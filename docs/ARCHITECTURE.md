@@ -9,11 +9,9 @@ This repository is intended to serve small, static, mobile-first browser games u
   - **Tier 2 (12 AdSense locales):** `sv`, `nb`, `da`, `fi`, `pl`, `cs`, `he`, `el`, `hu`, `ro`, `sk`, `ca`
   - **Tier 3 (26 AdSense locales):** `ar`, `id`, `vi`, `tr`, `th`, `ru`, `uk`, `fil`, `ms`, `hi`, `bn`, `ta`, `te`, `mr`, `gu`, `kn`, `ml`, `pa`, `ur`, `bg`, `hr`, `sr-Latn`, `sl`, `lt`, `lv`, `et`
   - **Tier 4 (35 non-AdSense locales):** Europe (11), Middle East and Central Asia (9), South and Southeast Asia (8), Africa (7)
-- **No untranslated or duplicate pages:** a locale becomes active and emits routes, sitemaps and `hreflang` alternates only once:
-  1. `src/i18n/ui/<locale-id>.json` and `src/i18n/categories/<locale-id>.json` exist, and
-  2. one or more published games have `src/apps/<slug>/locales/<locale-id>.json` copy.
+- **No untranslated or duplicate pages:** a published game's localized copy emits that game's route, sitemap entry and reciprocal `hreflang` alternate. A game locale without a full site UI/category pack also gets a small translated index page for that game's route. Full directory search and category hubs require `src/i18n/ui/<locale-id>.json` and `src/i18n/categories/<locale-id>.json`.
 - **Reciprocal `hreflang`:** `catalog.ts` tracks `localesForPath(path)` so every page and sitemap entry references only locales that exist for that route, plus `x-default` pointing to `en`.
-- **No cross-locale client JavaScript:** Astro passes only the active locale's `ui` and `common` dictionaries into each hydrated island. Adding a locale adds no bytes to other locales' bundles.
+- **No cross-locale client JavaScript:** Astro passes only the active locale's game UI dictionary into each hydrated game island. Adding a locale adds no bytes to other locales' bundles.
 - **AdSense isolation:** every page emits `data-adsense="eligible"` (Tiers 1–3) or `data-adsense="excluded"` (Tier 4). `scripts/verify.mjs` enforces that Tier 4 pages never include AdSense scripts. No game page loads ads until the self-hosted ads decision in [the strategy](STRATEGY.md#distribution-five-channel-groups-one-owned-home) is made.
 - **Games first for locales:** 271 registry ideas are almost text-free. Localize their titles, rules, FAQs and URLs before word games, which need native word lists and review per language.
 

@@ -3,7 +3,7 @@ import { IconBookmark, IconLock, IconX } from '@tabler/icons-react';
 import Footer from '../components/Footer.astro';
 import LanguagePicker from '../components/LanguagePicker.astro';
 import { getSiteUi } from '../lib/i18n/ui';
-import { base, url, type LocaleId } from '../lib/model';
+import { base, getLocale, url, type LocaleId } from '../lib/model';
 import { buildCanonicalSeo, buildPageGraph } from '../lib/seo';
 import '@fontsource-variable/geist/wght.css';
 import '@fontsource-variable/geist-mono/wght.css';
@@ -16,15 +16,31 @@ type Props = {
   description: string;
   path: string;
   availableLocales: readonly LocaleId[];
+  gameChrome?: {
+    homeHref: string;
+    homeLabel: string;
+    languageLabel: string;
+    skipToContent: string;
+  };
   schema?: Record<string, unknown>[];
   prevUrl?: string;
   nextUrl?: string;
   noindex?: boolean;
 };
 
-const { lang, path, title, description, availableLocales, schema, prevUrl, nextUrl, noindex } =
-  Astro.props;
-const ui = getSiteUi(lang).site;
+const {
+  lang,
+  path,
+  title,
+  description,
+  availableLocales,
+  gameChrome,
+  schema,
+  prevUrl,
+  nextUrl,
+  noindex,
+} = Astro.props;
+const ui = gameChrome ? undefined : getSiteUi(lang).site;
 const home = url(lang);
 const seo = buildCanonicalSeo(lang, path, availableLocales);
 const graph = buildPageGraph({
@@ -45,7 +61,7 @@ const graph = buildPageGraph({
   data-adsense={seo.adsenseEligible ? 'eligible' : 'excluded'}
 >
   <head>
-    {path === '' && !noindex && (
+    {path === '' && !gameChrome && !noindex && (
       <script is:inline defer src={base + '/landing-analytics.js'}></script>
     )}
     <meta charset="utf-8" />
@@ -89,62 +105,90 @@ const graph = buildPageGraph({
   </head>
   <body>
     <a class="skip" href="#main">
-      {ui.skipToContent}
+      {gameChrome ? gameChrome.skipToContent : ui!.skipToContent}
     </a>
-    <header class="mast shell">
-      <a class="identity" href={home} aria-label={ui.homeAria}>
-        <img src={base + '/brand/lumi-fulltext.svg'} alt="Lumi" width="88" height="45" />
-        <span>{ui.brandSuffix}</span>
-      </a>
-      <nav aria-label={ui.navAria}>
-        <button class="plain privacy" data-privacy>
-          <IconLock size={18} aria-hidden="true" />
-          {ui.privacy}
-        </button>
-        <a class="plain" href={home + '#saved'} data-saved aria-label={ui.savedGames}>
-          <IconBookmark size={19} aria-hidden="true" />
-          <span>{ui.saved}</span>
+    {gameChrome ? (
+      <header class="mast shell game-mast">
+        <a class="identity" href={gameChrome.homeHref} aria-label={gameChrome.homeLabel}>
+          <img src={base + '/brand/lumi-fulltext.svg'} alt="Lumi" width="88" height="45" />
         </a>
-        <LanguagePicker {lang} {path} {availableLocales} siteUi={ui} />
-      </nav>
-    </header>
+        <label class="game-language">
+          <span class="sr-only">{gameChrome.languageLabel}</span>
+          <select data-game-locale aria-label={gameChrome.languageLabel}>
+            {availableLocales.map((id) => {
+              const definition = getLocale(id);
+              return (
+                <option value={url(id, path)} selected={id === lang}>
+                  {definition.nativeName}
+                </option>
+              );
+            })}
+          </select>
+        </label>
+      </header>
+    ) : (
+      <header class="mast shell">
+        <a class="identity" href={home} aria-label={ui!.homeAria}>
+          <img src={base + '/brand/lumi-fulltext.svg'} alt="Lumi" width="88" height="45" />
+          <span>{ui!.brandSuffix}</span>
+        </a>
+        <nav aria-label={ui!.navAria}>
+          <button class="plain privacy" data-privacy>
+            <IconLock size={18} aria-hidden="true" />
+            {ui!.privacy}
+          </button>
+          <a class="plain" href={home + '#saved'} data-saved aria-label={ui!.savedGames}>
+            <IconBookmark size={19} aria-hidden="true" />
+            <span>{ui!.saved}</span>
+          </a>
+          <LanguagePicker {lang} {path} {availableLocales} siteUi={ui!} />
+        </nav>
+      </header>
+    )}
     <main id="main" class="shell">
       <slot />
-    {path === '' && !noindex && <p class="landing-note">{lang === 'vi' ? <>Trang giới thiệu này dùng Google Analytics để đo lượt truy cập. Google có thể dùng cookie và xử lý dữ liệu thiết bị và sử dụng. <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</> : <>This landing page uses Google Analytics to measure visits. Google may use cookies and process device and usage data. <a href="https://policies.google.com/privacy">Google privacy policy</a>.</>}</p>}
     </main>
-    {path === '' && !noindex && (
+    {path === '' && !gameChrome && !noindex && (
       <p class="shell landing-note">
         {lang === 'vi' ? (
           <>
-            Trang giới thiệu này dùng Google Analytics để đo lượt truy cập. Google có thể dùng cookie
-            và xử lý dữ liệu thiết bị và sử dụng.{' '}
+            Trang giới thiệu này dùng Google Analytics để đo lượt truy cập. Google có thể dùng cookie và
+            xử lý dữ liệu thiết bị và sử dụng.{' '}
             <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.
           </>
         ) : (
           <>
-            This landing page uses Google Analytics to measure visits. Google may use cookies and
-            process device and usage data.{' '}
+            This landing page uses Google Analytics to measure visits. Google may use cookies and process
+            device and usage data.{' '}
             <a href="https://policies.google.com/privacy">Google privacy policy</a>.
           </>
         )}
       </p>
     )}
-    <Footer {lang} {path} {availableLocales} />
-    <dialog id="privacy" aria-labelledby="privacy-title">
-      <div class="row">
-        <h2 id="privacy-title">{ui.privacyDialog.title}</h2>
-        <button class="icon-btn" data-close aria-label={ui.close}>
-          <IconX aria-hidden="true" />
-        </button>
-      </div>
-      <p>{ui.privacyDialog.p1}</p>
-      <p>{ui.privacyDialog.p2}</p>
-      <p>{ui.privacyDialog.p3}</p>
-    </dialog>
+    {!gameChrome && <Footer {lang} {path} {availableLocales} />}
+    {!gameChrome && (
+      <dialog id="privacy" aria-labelledby="privacy-title">
+        <div class="row">
+          <h2 id="privacy-title">{ui!.privacyDialog.title}</h2>
+          <button class="icon-btn" data-close aria-label={ui!.close}>
+            <IconX aria-hidden="true" />
+          </button>
+        </div>
+        <p>{ui!.privacyDialog.p1}</p>
+        <p>{ui!.privacyDialog.p2}</p>
+        <p>{ui!.privacyDialog.p3}</p>
+      </dialog>
+    )}
     <script>
       document.addEventListener('click', (e) => {
         const menu = document.querySelector<HTMLDetailsElement>('.mobile-categories[open]');
         if (menu && !menu.contains(e.target as Node)) menu.open = false;
+      });
+
+      document.querySelectorAll<HTMLSelectElement>('[data-game-locale]').forEach((select) => {
+        select.addEventListener('change', () => {
+          window.location.assign(select.value);
+        });
       });
       document.addEventListener('keydown', (e) => {
         const menu = document.querySelector<HTMLDetailsElement>('.mobile-categories[open]');

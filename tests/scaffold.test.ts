@@ -19,6 +19,10 @@ test('new game drafts include all 86 locale files and the review status', () => 
     assert.equal(meta.kind, 'game');
     assert.equal(meta.published, false);
     assert.equal(meta.translationStatus, 'machine-draft');
+    assert.equal(
+      JSON.parse(readFileSync(join(gameRoot, 'locales/en.json'), 'utf8')).categoryName,
+      'TODO',
+    );
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

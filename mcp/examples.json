@@ -1,1 +1,12 @@
-{}
+{
+  "dots-and-boxes": {
+    "rows": 1,
+    "cols": 1,
+    "moves": [
+      { "orientation": "horizontal", "row": 0, "col": 0 },
+      { "orientation": "horizontal", "row": 1, "col": 0 },
+      { "orientation": "vertical", "row": 0, "col": 0 },
+      { "orientation": "vertical", "row": 0, "col": 1 }
+    ]
+  }
+}

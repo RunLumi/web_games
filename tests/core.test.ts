@@ -166,6 +166,7 @@ test('game SEO uses localized canonicals and GameApplication schema', () => {
 
   const copy = {
     name: 'Dots and boxes',
+    categoryName: 'Two-player games',
     title: 'Dots and boxes online',
     summary: 'A two-player grid game.',
     description: 'Connect dots and close boxes.',
@@ -193,8 +194,8 @@ test('game SEO uses localized canonicals and GameApplication schema', () => {
     description: copy.description,
     game,
     copy,
-    categoryLabel: 'Two-player, one screen',
     allGamesLabel: 'All games',
+    categoryUrl: 'https://runlumi.app/webgames/category/two-player',
   });
   assert.equal(graph[0]['@type'], 'WebApplication');
   assert.equal(graph[0].applicationCategory, 'GameApplication');

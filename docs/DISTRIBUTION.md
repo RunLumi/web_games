@@ -4,7 +4,7 @@ Checked 20 December 2026. This plan separates five kinds of reach. It does not a
 
 ## Current state
 
-The repository has **500 scored ideas and zero published games**. The eight apps currently in `src/apps/` are inherited tools, not games. The registry is a planning list, not a catalog ready for syndication. The full localization target is 86 locale entries, but only English and Vietnamese site packs exist today. No portal build, SDK integration or external submission exists yet.
+The repository has **500 scored ideas and one game enabled for static builds**: Dots and Boxes, a same-phone two-player game. Its localized game copy is machine-draft across all 86 locale entries. The English and Vietnamese directory UI has full site packs; other locales have a small localized game index. Native translation review, five unassisted phone playtests and production deployment are not verified. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
 
 ## Five channel groups
 
@@ -14,7 +14,7 @@ The repository has **500 scored ideas and zero published games**. The eight apps
 | B2B distribution networks | GamePix, GameDistribution, Playgama Bridge, GameMonetize, Gamezop | Reaching partner sites after a game has a stable build | SDK and contract review; “one integration” does not mean automatic approval or publication everywhere |
 | Social and embedded play | YouTube Playables, Telegram, Discord Activities, Facebook/MSN, Zalo Mini Apps | Games whose core loop depends on chat, a group or a short in-app session | Each host has its own onboarding, SDK, runtime and policy; Zalo game distribution remains unverified |
 | Indie communities | itch.io, Newgrounds, GameJolt, GX.games | Early feedback, a public demo and a source of player comments | Build format, review and monetization vary; do not count a listing as demand |
-| Owned search hub | `runlumi.app/webgames` | Canonical pages, localized search and share links | The repo needs real games and complete copy for all 86 targets before it can test search traffic |
+| Owned search hub | `runlumi.app/webgames` | Canonical pages, localized search and share links | Dots and Boxes has complete machine-draft game copy for all 86 targets; native review, playtest data and a verified deployment are still missing |
 
 The list is a set of candidates, not five commitments for every game. Fit each game to one primary channel first. Do not build 500 copies or assume that the registry's scores predict traffic.
 

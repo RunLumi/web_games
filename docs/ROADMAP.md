@@ -6,7 +6,7 @@ A person should land on a game, understand it in seconds, finish a round and wan
 
 Do this before the first deployment to `runlumi.app/webgames`.
 
-The old utility manifests are excluded from the game catalog, the 12 game categories and EN/VI game-facing copy are in place, the MCP surface advertises no inherited tools, and per-game initial transfer budgets are enforced. The legacy source is retained for reversible migration work.
+The old utility manifests are excluded from the game catalog, the 12 game categories are in place, and per-game initial transfer budgets are enforced. The first published game tool is `dots-and-boxes`; no inherited utility tools are exposed. The legacy source is retained for reversible migration work.
 
 | Change | Done when |
 | --- | --- |
@@ -30,7 +30,9 @@ Six Tier S games, each estimated at one to two build days, chosen to test every 
 | G093 | Vietnamese daily word guess (6 letters) | Niche daily habit | Tests local-language daily play; needs a licensed word list |
 | G479 | Hex path blocking puzzle | HTML5 portal | A small one-tap puzzle to take through an indie listing and a direct portal test |
 
-Drafts begin in English and Vietnamese. A game stays unpublished until site packs and game copy exist for all 86 locale targets. Machine-generated copy can publish with `translationStatus: 'machine-draft'` for later tester review. Each game also needs an MCP tool for its rules engine and the release checks in [AGENTS.md](../AGENTS.md#release-checks).
+G107 is implemented as a same-phone pass-and-play game with pure rules shared by browser, tests and MCP. Its game copy exists in all 86 locales as `machine-draft`; native tester review remains open. The full directory UI remains English/Vietnamese, with localized game-index pages in the other locales. The first game still needs the full production verify and browser suite, plus five unassisted real-phone playtests before its playtest gate is claimed.
+
+Other drafts can begin in English and Vietnamese. A game stays unpublished until complete game copy and UI strings exist for all 86 locale targets. Machine-generated copy can publish with `translationStatus: 'machine-draft'` for later tester review. Each game also needs an MCP tool for its rules engine and the release checks in [AGENTS.md](../AGENTS.md#release-checks).
 
 **Signals from week one (playtests).** Five people per game play on their own phones without coaching. Target: four of five finish a round unassisted, first interaction in under two seconds on a mid-range phone, and at least three ask to play again or send it to someone. Fix confusion before adding scope.
 

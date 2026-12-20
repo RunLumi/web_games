@@ -4,7 +4,7 @@ An agent can call the same pure rules a browser game uses without scripting a br
 
 ## Current status
 
-No game is published, so both local transports and the public Worker currently advertise **zero game tools**. The `lumi://web-games/examples` resource returns an empty JSON object. The inherited utility source is not exposed through MCP.
+The published game surface currently advertises one tool: `dots-and-boxes`. It replays a bounded list of moves through the game's pure rules and returns the board, score and next player. The `lumi://web-games/examples` resource contains a complete one-box example. Inherited utility source is not exposed through MCP.
 
 When a game is published, its exact slug can become an MCP tool backed by the same pure `rules.ts` used in the browser. A tool may generate a seeded board or link, validate a move or solution, or suggest a bounded computer move. It must not reveal hidden information or today's answer unless the caller explicitly asks to solve it.
 
@@ -20,7 +20,7 @@ Connect a Streamable HTTP client to **https://runlumi.app/webgames/mcp**. No key
 
 **Only send approved, non-sensitive inputs.** Requests leave your device. Cloudflare processes them and uses the connecting IP for rate limiting. The handler has no persistent session, user storage or payload logs. Responses specify no-store. This does not guarantee zero retention by infrastructure or your AI provider. The browser apps never call this endpoint.
 
-The public handler accepts JSON requests up to 1 MiB and rate-limits by connecting IP. There are no published game tools or game payloads yet. Recheck the limits and platform policy before adding the first remote rules call.
+The public handler accepts JSON requests up to 1 MiB and rate-limits by connecting IP. The rules tool is stateless and does not save game payloads. Recheck the limits and platform policy before adding more remote rules calls.
 
 ### Local execution
 
@@ -33,8 +33,8 @@ Both options above run on your device. Never expose this unauthenticated listene
 
 ## First call
 
-Initialize an MCP client and call `tools/list`. It returns an empty list until a game is published. Read `lumi://web-games/examples` for the current example object (`{}`). Do not treat the absence of tools as a transport failure.
+Initialize an MCP client and call `tools/list`. It returns `dots-and-boxes`. Read `lumi://web-games/examples` for a one-box move sequence that finishes a game.
 
 ## Release gate
 
-Run `npm run test:mcp` for a fast check. `npm test` runs [the same transport suite](../tests/mcp.test.ts). The tests currently confirm that both local transports return no tools and an empty examples resource. `tests/mcp.spec.ts` checks the public Worker’s privacy headers and request rejection. When the first game is published, add its useful result, boundary and invalid-input cases to both local transports and the Worker test. Keep MCP SDK imports outside browser bundles.
+Run `npm run test:mcp` for a fast check. `npm test` runs [the same transport suite](../tests/mcp.test.ts). The tests cover the completed one-box result, an invalid move and a board-size boundary through both local transports. `tests/mcp.spec.ts` covers the public Worker’s useful result, invalid move, privacy headers and request rejection. Keep MCP SDK imports outside browser bundles.

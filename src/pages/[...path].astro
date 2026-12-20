@@ -3,7 +3,6 @@ import type { AstroInstance } from 'astro';
 import { IconArrowRight, IconChevronRight, IconLock } from '@tabler/icons-react';
 import Blueprint from '../components/Blueprint.astro';
 import Directory from '../components/Directory';
-import Save from '../components/Save';
 import Site from '../layouts/Site.astro';
 import {
   activeLocales,
@@ -14,7 +13,7 @@ import {
   sectionsForLocale,
   gamesForLocale,
 } from '../lib/catalog';
-import { getCategoryLabels, getCategoryPack, getSiteUi } from '../lib/i18n/ui';
+import { getCategoryLabels, getCategoryPack, getSiteUi, hasSiteLocale } from '../lib/i18n/ui';
 import {
   abs,
   base,
@@ -48,28 +47,35 @@ type Props = {
 };
 
 const { lang, section, game } = Astro.props;
-const uiPack = getSiteUi(lang);
-const categoryPack = getCategoryPack(lang);
-const categoryLabels = getCategoryLabels(lang);
+const hasSitePack = hasSiteLocale(lang);
+const uiPack = hasSitePack ? getSiteUi(lang) : undefined;
+const categoryPack = hasSitePack ? getCategoryPack(lang) : undefined;
+const categoryLabels = hasSitePack ? getCategoryLabels(lang) : undefined;
 const localizedGames = gamesForLocale(lang);
 
 const path = game?.slug ?? section?.path ?? '';
 const canonical = abs(url(lang, path));
 const availableLocales = localesForPath(path);
 const category = section?.category ?? game?.category;
-const categoryCopy = category ? categoryPack[category] : undefined;
+const categoryCopy = category ? categoryPack?.[category] : undefined;
 const copy = game ? getGameCopy(game, lang) : undefined;
+const hubGame = section && !hasSitePack ? localizedGames[0] : undefined;
+const hubCopy = hubGame ? getGameCopy(hubGame, lang) : undefined;
+const shellCopy = copy ?? hubCopy;
 
-const heading = categoryCopy ? categoryCopy.h1 : uiPack.home.heading;
-const tagline = categoryCopy ? categoryCopy.summary : uiPack.home.tagline;
-const suffix = section && section.pages > 1 ? uiPack.home.pageSuffix + section.page : '';
+const heading = categoryCopy?.h1 ?? uiPack?.home.heading ?? hubCopy?.name ?? '';
+const tagline = categoryCopy?.summary ?? uiPack?.home.tagline ?? hubCopy?.summary ?? '';
+const suffix = section && section.pages > 1 ? uiPack!.home.pageSuffix + section.page : '';
 
 const title =
-  (copy?.title ?? (categoryCopy ? categoryCopy.title : uiPack.home.title)) +
+  (copy?.title ??
+    categoryCopy?.title ??
+    uiPack?.home.title ??
+    (hubCopy ? `${hubCopy.ui.allGames} | ${hubCopy.title}` : '')) +
   suffix +
   ' | Lumi Web Games';
 
-const description = copy?.description ?? (categoryCopy ? categoryCopy.description : tagline) + suffix;
+const description = copy?.description ?? categoryCopy?.description ?? tagline + suffix;
 
 const prevUrl =
   section && section.page > 1 ? abs(url(lang, browse(section.category, section.page - 1))) : undefined;
@@ -79,15 +85,16 @@ const nextUrl =
     : undefined;
 
 const schema =
-  game && copy && categoryCopy
+  game && copy
     ? buildGameSchema({
         lang,
         canonical,
         description,
         game,
         copy,
-        categoryLabel: categoryCopy.name,
-        allGamesLabel: uiPack.directory.allGames,
+        allGamesLabel: copy.ui.allGames,
+        allGamesUrl: abs(url(lang)),
+        categoryUrl: categoryCopy && category ? abs(url(lang, browse(category))) : undefined,
       })
     : buildDirectorySchema({
         lang,
@@ -99,7 +106,7 @@ const schema =
         })),
         category: section?.category,
         categoryLabel: categoryCopy?.name,
-        allGamesLabel: uiPack.directory.allGames,
+        allGamesLabel: uiPack?.directory.allGames ?? hubCopy?.ui.allGames ?? '',
       });
 
 const views = import.meta.glob<AstroInstance['default']>('../apps/*/View.astro', {
@@ -107,59 +114,89 @@ const views = import.meta.glob<AstroInstance['default']>('../apps/*/View.astro',
 });
 const View = game ? await views[`../apps/${game.slug}/View.astro`]() : null;
 const related = game ? relatedGames(game, localizedGames, 6) : [];
+const gameChrome = shellCopy
+  ? {
+      homeHref: url(lang),
+      homeLabel: shellCopy.ui.allGames,
+      languageLabel: shellCopy.ui.languageLabel,
+      skipToContent: shellCopy.ui.skipToContent,
+    }
+  : undefined;
 ---
 
-<Site {lang} {path} {title} {description} {availableLocales} {schema} {prevUrl} {nextUrl}>
+<Site {lang} {path} {title} {description} {availableLocales} {schema} {prevUrl} {nextUrl} {gameChrome}>
   {section && (
     <>
-      <section class="intro">
-        <h1>
-          {heading}
-          <span>.</span>
-        </h1>
-        <p>{tagline}</p>
-        <Blueprint />
-      </section>
-      <Directory
-        client:load
-        {lang}
-        items={section.items.map((t) => card(t, lang))}
-        page={section.page}
-        pages={section.pages}
-        category={section.category}
-        count={localizedGames.length}
-        categories={categoriesForLocale(lang)}
-        ui={uiPack.directory}
-        common={uiPack.controls}
-        {categoryLabels}
-      />
+      {hasSitePack ? (
+        <>
+          <section class="intro">
+            <h1>
+              {heading}
+              <span>.</span>
+            </h1>
+            <p>{tagline}</p>
+            <Blueprint />
+          </section>
+          <Directory
+            client:load
+            {lang}
+            items={section.items.map((t) => card(t, lang))}
+            page={section.page}
+            pages={section.pages}
+            category={section.category}
+            count={localizedGames.length}
+            categories={categoriesForLocale(lang)}
+            ui={uiPack!.directory}
+            common={uiPack!.controls}
+            categoryLabels={categoryLabels!}
+          />
+        </>
+      ) : hubGame && hubCopy ? (
+        <section class="mini-index">
+          <p class="eyebrow">{hubCopy.categoryName}</p>
+          <h1>{hubCopy.name}</h1>
+          <p>{hubCopy.summary}</p>
+          <a class="mini-index-card" href={url(lang, hubGame.slug)}>
+            <img src={base + '/icons/' + hubGame.icon + '.svg'} width="36" height="36" alt="" />
+            <span>
+              <strong>{hubCopy.name}</strong>
+              <span>{hubCopy.summary}</span>
+            </span>
+            <IconArrowRight size={20} className="rtl-flip" aria-hidden />
+          </a>
+        </section>
+      ) : null}
     </>
   )}
-  {game && copy && categoryCopy && View && (
+  {game && copy && View && (
     <>
-      <nav class="crumbs" aria-label={uiPack.game.breadcrumbsAria}>
-        <a href={url(lang)}>{uiPack.game.allGames}</a>
-        <IconChevronRight size={16} className="rtl-flip" aria-hidden />
-        <a href={url(lang, browse(game.category))}>{categoryCopy.name}</a>
+      <nav class="crumbs" aria-label={copy.ui.allGames}>
+        <a href={url(lang)}>{copy.ui.allGames}</a>
+        {categoryCopy && (
+          <>
+            <IconChevronRight size={16} className="rtl-flip" aria-hidden />
+            <a href={url(lang, browse(game.category))}>{categoryCopy.name}</a>
+          </>
+        )}
       </nav>
       <div class="game-head row">
         <div>
           <h1>{copy.h1 ?? copy.name}</h1>
           <p>{copy.description}</p>
         </div>
-        <Save client:load common={uiPack.controls} slug={game.slug} name={copy.name} />
       </div>
-      <noscript>{uiPack.game.enableJs}</noscript>
+      <p class="translation-status">{copy.ui.machineDraftNotice}</p>
+      <noscript>{copy.ui.enableJs}</noscript>
       <section class="workbench" aria-label={copy.name}>
-        <View lang={lang} ui={copy.ui} common={uiPack.controls} />
+        <View lang={lang} ui={copy.ui} common={copy.ui} />
       </section>
       <div class="local">
         <IconLock size={17} aria-hidden />
-        {uiPack.game.processedLocally}
+        {copy.ui.processedLocally}
       </div>
       <div class="notes">
         <section>
-          <h2>{uiPack.game.howToUse}</h2>
+          <h2>{copy.ui.howToPlay}</h2>
           <ol>
             {copy.steps.map((step) => (
               <li>{step}</li>
@@ -167,7 +204,7 @@ const related = game ? relatedGames(game, localizedGames, 6) : [];
           </ol>
         </section>
         <section>
-          <h2>{uiPack.game.example}</h2>
+          <h2>{copy.ui.exampleLabel}</h2>
           <p>{copy.example}</p>
           {copy.faqs.map((faq) => (
             <>
@@ -179,7 +216,7 @@ const related = game ? relatedGames(game, localizedGames, 6) : [];
       </div>
       {related.length > 0 && (
         <section class="related">
-          <h2>{uiPack.game.relatedGames}</h2>
+          <h2>{copy.ui.relatedGames}</h2>
           {related.map((t) => (
             <a href={url(lang, t.slug)}>
               <img src={base + '/icons/' + t.icon + '.svg'} width="24" height="24" alt="" />

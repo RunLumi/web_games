@@ -14,6 +14,8 @@ import {
 } from '../src/lib/model.ts';
 
 const read = (path) => readFileSync(path, 'utf8');
+const hasSiteLocale = (lang) =>
+  existsSync(`src/i18n/ui/${lang}.json`) && existsSync(`src/i18n/categories/${lang}.json`);
 const dist = 'dist' + base;
 const expected = new Set();
 const titles = new Set();
@@ -62,7 +64,7 @@ assert(activeLocales.includes(defaultLocale), 'Default English locale must be ac
 // 2. Build expected canonical path -> locale map across all active locales
 for (const lang of activeLocales) {
   const cards = JSON.parse(read(dist + '/catalog-' + lang + '.json'));
-  const sections = directories(cards);
+  const sections = directories(cards).filter((section) => hasSiteLocale(lang) || !section.category);
   const paths = [...sections.map((s) => s.path), ...cards.map((c) => c.slug)];
   localePages.set(lang, { cards, paths, sections });
 
@@ -112,12 +114,14 @@ for (const lang of activeLocales) {
     };
 
     one('h1');
-    assert(
-      nodes.some(
-        (n) => n.tag === 'time' && n.attrs.datetime && !Number.isNaN(Date.parse(n.attrs.datetime)),
-      ),
-      canonical + ' missing valid <time datetime> build timestamp',
-    );
+    if (hasSiteLocale(lang) && !gameSlugs.has(path)) {
+      assert(
+        nodes.some(
+          (n) => n.tag === 'time' && n.attrs.datetime && !Number.isNaN(Date.parse(n.attrs.datetime)),
+        ),
+        canonical + ' missing valid <time datetime> build timestamp',
+      );
+    }
     const htmlNode = one('html');
     assert.equal(htmlNode.attrs.lang, locale.code, canonical + ' wrong <html lang>');
     assert.equal(htmlNode.attrs.dir, locale.dir, canonical + ' wrong <html dir>');
@@ -157,15 +161,18 @@ for (const lang of activeLocales) {
 
     const title = one('title').text;
     const desc = one('meta', 'name', 'description').attrs.content;
-    assert(title && !titles.has(title), 'Repeated title ' + title);
-    assert(desc && !descriptions.has(desc), 'Repeated description ' + desc);
+    assert(title && !titles.has(lang + '\0' + title), 'Repeated title in ' + lang + ': ' + title);
+    assert(
+      desc && !descriptions.has(lang + '\0' + desc),
+      'Repeated description in ' + lang + ': ' + desc,
+    );
     assert(!html.includes('noindex') && !html.includes('TODO'), canonical);
 
     const image = one('meta', 'property', 'og:image').attrs.content;
     assert(image.startsWith(abs(base + '/og/')) && existsSync('dist' + new URL(image).pathname), image);
 
-    titles.add(title);
-    descriptions.add(desc);
+    titles.add(lang + '\0' + title);
+    descriptions.add(lang + '\0' + desc);
 
     const graph = JSON.parse(one('script', 'type', 'application/ld+json').text)['@graph'];
     assert.equal(graph[0].url, canonical);
@@ -179,6 +186,10 @@ for (const lang of activeLocales) {
           graph.some((e) => e['@type'] === 'BreadcrumbList') &&
           graph.some((e) => e['@type'] === 'FAQPage'),
         canonical + ' missing workbench, BreadcrumbList, or FAQPage schema',
+      );
+      assert(
+        html.includes('class="translation-status"'),
+        canonical + ' missing translation review notice',
       );
       assert(
         nodes.some(
@@ -245,8 +256,16 @@ for (const lang of activeLocales) {
 
     assert.equal(
       html.includes('/landing-analytics.js'),
-      path === '',
+      path === '' && hasSiteLocale(lang),
       canonical + ' landing analytics must be limited to the directory page',
+    );
+    const landingNotes = nodes.filter((node) =>
+      (node.attrs.class ?? '').split(/\s+/).includes('landing-note'),
+    );
+    assert.equal(
+      landingNotes.length,
+      path === '' && hasSiteLocale(lang) ? 1 : 0,
+      canonical + ' must show exactly one landing privacy notice only on site-pack directories',
     );
 
     const linked = [];

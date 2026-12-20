@@ -1,11 +1,11 @@
 import examples from './examples.json' with { type: 'json' };
+import { z } from 'zod';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
-import { ListToolsRequestSchema } from '@modelcontextprotocol/sdk/types.js';
+import { applyMove, createGame, type Edge } from '../src/apps/dots-and-boxes/rules.ts';
 
 /** Retained so preserved legacy MCP helpers continue to type-check. */
 export type ImageArgs = { base64: string; format: 'jpeg' | 'webp'; edge: number; quality: number };
 
-/** No games are published yet, so the server advertises no game tools. */
 export function createServer(remote = false) {
   const notice = remote
     ? 'Remote processing on Cloudflare. Send only non-sensitive data. Use local MCP for private inputs. '
@@ -14,11 +14,64 @@ export function createServer(remote = false) {
     { name: 'lumi-web-games', version: '1.0.0' },
     {
       instructions:
-        notice + 'No game rules tools are published yet. Read lumi://web-games/examples for examples.',
+        notice +
+        'Use game tools to run the same pure rules as the browser games. Inputs are bounded and never stored. Read lumi://web-games/examples for examples.',
     },
   );
   server.server.registerCapabilities({ tools: { listChanged: false } });
-  server.server.setRequestHandler(ListToolsRequestSchema, () => ({ tools: [] }));
+  server.registerTool(
+    'dots-and-boxes',
+    {
+      title: 'Dots and Boxes rules',
+      description:
+        'Replay a bounded list of legal same-screen Dots and Boxes moves and return the board, scores and next player. This tool does not connect players or save game state.',
+      inputSchema: {
+        rows: z.number().int().min(1).max(6).default(3),
+        cols: z.number().int().min(1).max(6).default(3),
+        moves: z
+          .array(
+            z.object({
+              orientation: z.enum(['horizontal', 'vertical']),
+              row: z.number().int().min(0).max(6),
+              col: z.number().int().min(0).max(6),
+            }),
+          )
+          .max(84)
+          .default([]),
+      },
+    },
+    ({ rows, cols, moves }) => {
+      try {
+        let state = createGame(rows, cols);
+        for (const edge of moves as Edge[]) state = applyMove(state, edge).state;
+        return {
+          content: [
+            {
+              type: 'text',
+              text: JSON.stringify({
+                coordinateSystem:
+                  'row and column start at 0; row 0 is at the top; columns increase left to right',
+                status: state.status,
+                turn: state.turn + 1,
+                scores: state.scores,
+                moves: state.moves,
+                horizontal: state.horizontal,
+                vertical: state.vertical,
+                boxes: state.boxes,
+              }),
+            },
+          ],
+        };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid game state.' },
+          ],
+        };
+      }
+    },
+  );
   server.registerResource(
     'examples',
     'lumi://web-games/examples',

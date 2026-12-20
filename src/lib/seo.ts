@@ -78,10 +78,11 @@ export function buildGameSchema(params: {
   description: string;
   game: Game;
   copy: GameLocaleCopy;
-  categoryLabel: string;
   allGamesLabel: string;
+  allGamesUrl?: string;
+  categoryUrl?: string;
 }): Record<string, unknown>[] {
-  const { lang, canonical, description, game, copy, categoryLabel, allGamesLabel } = params;
+  const { lang, canonical, description, game, copy, allGamesLabel, allGamesUrl, categoryUrl } = params;
   const locale = getLocale(lang);
   const gameCategory = game.schemaCategory ?? getCategory(game.category).schemaCategory;
 
@@ -102,14 +103,14 @@ export function buildGameSchema(params: {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        [allGamesLabel, ''],
-        [categoryLabel, browse(game.category)],
-        [copy.name, game.slug],
-      ].map(([name, p], i) => ({
+        { name: allGamesLabel, item: allGamesUrl ?? abs(url(lang)) },
+        ...(categoryUrl ? [{ name: copy.categoryName, item: categoryUrl }] : []),
+        { name: copy.name, item: canonical },
+      ].map((crumb, i) => ({
         '@type': 'ListItem',
         position: i + 1,
-        name,
-        item: abs(url(lang, p)),
+        name: crumb.name,
+        item: crumb.item,
       })),
     },
   ];

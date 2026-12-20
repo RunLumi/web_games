@@ -1,0 +1,44 @@
+{
+  "name": "Pisteet ja ruudut",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Pisteet ja ruudut verkossa | Ilmainen kahden pelaajan peli",
+  "summary": "Nopea kahden pelaajan peli yhdellä puhelimella.",
+  "description": "Piirtäkää viivoja vuorotellen. Ruudun sulkeminen tuo pisteen ja uuden vuoron. Eniten ruutuja kerännyt voittaa. Tiliä tai verkkoyhteyttä ei tarvita.",
+  "keywords": "pisteet ja ruudut, kahden pelaajan ruutupeli, ruutujen piirtäminen puhelimella",
+  "steps": [
+    "Napauta Uusi peli. Pelaaja 1 aloittaa.",
+    "Piirrä vapaa viiva. Ruudun sulkeminen tuo pisteen ja lisävuoron.",
+    "Kun kaikki ruudut on täytetty, suurempi pistemäärä voittaa."
+  ],
+  "example": "3 × 3 -laudalla ruudun neljäs sivu tuo pisteen ja uuden vuoron.",
+  "faqs": [
+    {
+      "q": "Voiko kaksi ihmistä pelata yhdellä puhelimella?",
+      "a": "Kyllä. Pelatkaa vuorotellen samalla näytöllä. Peli toimii selaimessa ilman tiliä tai palvelinta."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "player": "Pelaaja",
+    "turn": "Vuoro",
+    "drawHorizontal": "Piirrä vaakaviiva",
+    "drawVertical": "Piirrä pystyviiva",
+    "boardLabel": "Pisteet ja ruudut -pelilauta",
+    "moves": "Siirrot",
+    "winner": "Voittaja:",
+    "draw": "Tasapeli.",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultTitle": "Tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa."
+  }
+}

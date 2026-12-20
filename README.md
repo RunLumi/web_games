@@ -6,7 +6,7 @@ Small mobile browser games that start in under two seconds, need no sign-in or i
 - **What next:** the [roadmap](docs/ROADMAP.md) starts with phase 0 (resetting the copied platform for games) and a first wave of six games.
 - **What exists and what is planned:** the [game registry](docs/GAME_REGISTRY.md) summarizes the 500 scored ideas in [idea_registry.csv](docs/idea_registry.csv).
 
-> **Status.** This repository was copied from `web_apps` on 20 December 2026. No game is published yet. The eight inherited utility source folders are excluded from the game catalog; their routes remain in `/webapps`. The full game localization target is 86 locale entries. Only English and Vietnamese site packs are installed today.
+> **Status.** One same-phone game is enabled for static builds. Its copy is a machine-translated draft in all 86 target locales and still needs native tester review. The full directory UI and category packs are installed for English and Vietnamese; other game locales get a small localized game index. The eight inherited utility source folders are excluded from game routes and MCP; their routes remain in `/webapps`. Production deployment was not verified in this change.
 
 ## Agent access
 
@@ -48,7 +48,7 @@ This creates `src/apps/dots-and-boxes/` with a game manifest, UI shell, and loca
 
 ## 86-locale support and coverage
 
-All 86 target locales (51 AdSense-eligible locales across Tiers 1–3 + 35 AdSense-excluded Tier 4 locales, including 5 RTL languages) are registered in `src/lib/i18n/locales.ts`. These entries include regional and script variants. A published game must have site packs (`src/i18n/ui/<id>.json` and `src/i18n/categories/<id>.json`) and game copy for all 86 targets. Machine-generated copy can publish with `translationStatus: 'machine-draft'` for tester review. There are no untranslated fallbacks.
+All 86 target locales (51 AdSense-eligible locales across Tiers 1–3 + 35 AdSense-excluded Tier 4 locales, including 5 RTL languages) are registered in `src/lib/i18n/locales.ts`. These entries include regional and script variants. A game can publish only with complete game copy and game UI strings in all 86 locales. Full directory and category pages also require their site packs; locales without those packs get a small localized index for the published game. Machine-generated copy can publish with `translationStatus: 'machine-draft'` for tester review. There are no untranslated fallbacks.
 
 Check translation progress anytime:
 

@@ -1,11 +1,15 @@
 import { test, expect, type Page } from '@playwright/test';
+import { localeIds } from '../src/lib/i18n/locales.ts';
 
 const root = '/webgames';
 async function open(page: Page, path = '') {
   const result = await page.goto(root + path);
   expect(result?.status()).toBe(200);
-  await page.locator('astro-island:not([ssr])').first().waitFor({ state: 'attached' });
-  await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+  await expect(page.locator('h1').first()).toBeVisible();
+  if ((await page.locator('astro-island').count()) > 0) {
+    await page.locator('astro-island:not([ssr])').first().waitFor({ state: 'attached' });
+    await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+  }
 }
 
 test('Worker serves only scoped assets, redirects cleanly, and returns real 404s', async ({
@@ -29,37 +33,104 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
   expect((await request.get('/')).status()).toBe(404);
 });
 
-test('English and Vietnamese landing pages explain the empty game catalog', async ({ page }) => {
+test('English and Vietnamese directories expose the first playable game', async ({ page }) => {
   await open(page);
   await expect(page.locator('h1')).toContainText('Quick browser games');
-  await expect(page.locator('.card')).toHaveCount(0);
-  await expect(page.locator('.empty')).toContainText('Games are in progress');
+  await expect(page.locator('.card')).toHaveCount(1);
+  await expect(page.locator('.card')).toContainText('Dots and Boxes');
+  await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.keyboard.press('/');
   await expect(page.getByRole('searchbox')).toBeFocused();
-  await page.getByRole('searchbox').fill('word puzzle');
+  await page.getByRole('searchbox').fill('no such game');
   await expect(page.locator('.empty')).toContainText('No matching games');
+  await page.getByRole('searchbox').fill('dots and boxes');
+  await expect(page.locator('.card')).toHaveCount(1);
   await page.locator('header').getByRole('link', { name: 'Saved games' }).click();
   await expect(page.locator('.empty')).toContainText('No saved games yet');
-  await page.locator('header').getByRole('link', { name: 'Tiếng Việt' }).click();
+  await page.locator('header').getByRole('button', { name: 'Language: English' }).click();
+  await page.locator('#languages [data-lang-filter]').fill('Tiếng Việt');
+  await page
+    .getByRole('dialog')
+    .getByRole('link', { name: /Tiếng Việt/ })
+    .click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.empty')).toContainText('đang được xây dựng');
+  await expect(page.locator('.card')).toContainText('Chấm và ô vuông');
+  await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.locator('footer [data-privacy]').click();
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
   await page.keyboard.press('Escape');
   await expect(page.getByRole('dialog')).not.toBeVisible();
 });
 
-test('no categories or inherited utility pages are indexed', async ({ request }) => {
+test('all game locales are indexed and inherited utility pages stay out', async ({ request }) => {
   const index = await (await request.get(root + '/sitemap.xml')).text();
   const english = await (await request.get(root + '/sitemaps/en.xml')).text();
   const vietnamese = await (await request.get(root + '/sitemaps/vi.xml')).text();
   expect(index).toContain('/webgames/sitemaps/en.xml');
+  expect((index.match(/<sitemap>/g) ?? []).length).toBe(86);
   expect(english).toContain('<loc>https://runlumi.app/webgames</loc>');
   expect(vietnamese).toContain('<loc>https://runlumi.app/webgames/vi</loc>');
-  expect(english).not.toContain('/category/');
-  expect(vietnamese).not.toContain('/category/');
+  expect(english).toContain('/dots-and-boxes</loc>');
+  expect(vietnamese).toContain('/dots-and-boxes</loc>');
+  expect(english).toContain('/category/two-player</loc>');
   expect(english).not.toContain('image-compressor');
   expect(english).not.toContain('json-to-csv');
+  for (const locale of localeIds.filter((id) => id !== 'en')) {
+    const response = await request.get(root + '/' + locale + '/dots-and-boxes');
+    expect(response.status(), locale).toBe(200);
+  }
+});
+
+test('Dots and Boxes completes a full round and resets its local board', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  await open(page, '/dots-and-boxes');
+  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  await expect(page.locator('.dots-grid button')).toHaveCount(24);
+
+  const firstEdge = page.getByRole('button', { name: 'Draw horizontal edge 1, 1' });
+  await firstEdge.click();
+  await expect(firstEdge).toBeDisabled();
+  const firstState = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(firstState.moves).toBe(1);
+  expect(firstState.turn).toBe(2);
+
+  const edges = page.locator('.dots-grid button');
+  const count = await edges.count();
+  for (let index = 0; index < count; index++) {
+    const edge = edges.nth(index);
+    if (await edge.isEnabled()) await edge.click();
+  }
+  await expect(page.locator('.dots-status')).toContainText('Wins:');
+  const finalState = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(finalState.mode).toBe('finished');
+  expect(finalState.moves).toBe(24);
+  expect(finalState.scores[0] + finalState.scores[1]).toBe(9);
+  await page.getByRole('button', { name: 'New game' }).click();
+  const reset = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(reset.mode).toBe('playing');
+  expect(reset.moves).toBe(0);
+  expect(errors).toEqual([]);
+});
+
+test('game locale switching preserves the game route and supports RTL', async ({ page }) => {
+  await open(page, '/dots-and-boxes');
+  await page.locator('[data-game-locale]').selectOption('/webgames/ja/dots-and-boxes');
+  await expect(page).toHaveURL(/\/webgames\/ja\/dots-and-boxes$/);
+  await expect(page.locator('h1')).toContainText('点と箱');
+
+  await open(page, '/ar/dots-and-boxes');
+  await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+  await expect(page.getByRole('button', { name: /ارسم ضلعًا أفقيًا/ }).first()).toBeEnabled();
+  await page
+    .getByRole('button', { name: /ارسم ضلعًا أفقيًا/ })
+    .first()
+    .click();
+  const state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.moves).toBe(1);
 });
 
 for (const width of [320, 375, 768, 1440])
@@ -74,7 +145,7 @@ for (const width of [320, 375, 768, 1440])
         errors.push(request.url());
     });
     await page.setViewportSize({ width, height: 900 });
-    for (const path of ['', '/vi']) {
+    for (const path of ['', '/vi', '/dots-and-boxes']) {
       await open(page, path);
       await page.evaluate(() => document.fonts.ready);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);

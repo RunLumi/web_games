@@ -30,6 +30,7 @@ export function createApp(
     const label = fixture ? `${lang} fixture ${fixture}` : 'TODO';
     return {
       name: label,
+      categoryName: fixture ? `${lang} ${category} games` : 'TODO',
       title: fixture ? `${label} browser game` : 'TODO',
       summary: fixture ? `Summary for ${label}.` : 'TODO',
       description: fixture ? `Description for ${label} running locally in your browser.` : 'TODO',

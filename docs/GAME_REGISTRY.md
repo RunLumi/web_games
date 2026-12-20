@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Published games | 0 |
+| Games enabled for static builds | 1 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -23,7 +23,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 - **Names are references, not product names.** Many titles cite well-known games, some of them trademarks (Wordle, Connections, Boggle, Codenames, Heads Up!, Scattergories, Wavelength, Battleship, Rush Hour, Mastermind, Spyfall, Kahoot and others). Ship under a descriptive name that targets the generic search term, with original art and presentation. Record the chosen name here when work starts.
 - **Chance games ship without stakes.** Bầu cua, Xóc đĩa, Lô tô and similar ideas are entertainment only: no wagering, currency or payouts. Check portal policies on gambling themes.
 - **Local ideas need local sources.** Vietnamese word, proverb, province and licence-plate games need licensed or original word lists and fact-checked data. Record the source and licence beside the game.
-- **Status values:** *Idea* (nothing built), *Pilot* (selected for [the first wave](ROADMAP.md#phase-1--first-wave-one-game-per-growth-engine)), *Draft* (a manifest exists, unpublished), *Published* (`published: true`, all 86 locale targets have complete copy and `translationStatus` is recorded), *Retired* (redirected). Machine-draft translations remain marked for tester review.
+- **Status values:** *Idea* (nothing built), *Pilot* (selected for [the first wave](ROADMAP.md#phase-1--first-wave-one-game-per-growth-engine)), *Draft* (a manifest exists, unpublished), *Published* (`published: true`, all 86 locale targets have complete copy and `translationStatus` is recorded), *Retired* (redirected). Published means included in static builds; it does not prove a production deploy or real-phone playtests. Machine-draft translations remain marked for tester review.
 
 ## Ideas by category and tier
 
@@ -65,7 +65,9 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 
 ## Published games
 
-None yet. The first wave is planned in the [roadmap](ROADMAP.md#phase-1--first-wave-one-game-per-growth-engine).
+| Registry ID | Generic name | Manifest | Locales | Copy status | Production deploy |
+| --- | --- | --- | ---: | --- | --- |
+| G107 | Dots and boxes, two players on one phone | [dots-and-boxes](../src/apps/dots-and-boxes/meta.ts) | 86 | Machine-draft; tester review pending | Not verified |
 
 ## Legacy utility source
 
@@ -89,7 +91,7 @@ All 72 ideas scoring 90 or more, in registry rank order. The full list of 500, w
 | Rank | ID | Idea (reference name) | Category | Growth engine | Backend | Localization | Score | Days | Status |
 | ---: | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
 | 1 | G482 | Custom Connections Maker (URL) | Async URL Challenges & Niche | Async URL Viral | State in link | Medium | 96 | 1-2 | Pilot |
-| 2 | G107 | Dots and Boxes (2 Player) | 2-Player Same-Screen | Zero-Install Social | None | Very High | 96 | 1-2 | Pilot |
+| 2 | G107 | Dots and Boxes (2 Player) | 2-Player Same-Screen | Zero-Install Social | None | Very High | 96 | 1-2 | Published |
 | 3 | G216 | Mental Math 60-Second Sprint | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Pilot |
 | 4 | G202 | Mobile Aim / Target Tap Trainer | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Idea |
 | 5 | G331 | Nối Từ Tiếng Việt vs AI | Word, Language & Trivia | Evergreen SEO | None | Low (VN only) | 93 | 1-2 | Idea |

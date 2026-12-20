@@ -1,0 +1,143 @@
+.dots-game {
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+.dots-score {
+  width: min(100%, 30rem);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+.dots-score > span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  color: var(--slate);
+  overflow-wrap: anywhere;
+}
+.dots-score > span.active {
+  color: var(--navy);
+  border-color: var(--blue);
+  background: var(--soft);
+}
+.dots-score strong {
+  color: var(--navy);
+  font-size: 1.2rem;
+}
+.dots-status {
+  min-height: 1.6rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+.dots-grid {
+  direction: ltr;
+  display: grid;
+  grid-template-columns: repeat(7, 44px);
+  grid-template-rows: repeat(7, 44px);
+  justify-content: center;
+  align-content: center;
+  padding: 0.75rem;
+  border-radius: 1rem;
+  background: #f7f9fc;
+  touch-action: manipulation;
+  user-select: none;
+}
+.dots-dot,
+.dots-edge,
+.dots-box {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+}
+.dots-dot::before {
+  content: '';
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--navy);
+  box-shadow: 0 1px 2px #102a4340;
+  z-index: 1;
+}
+.dots-edge {
+  position: relative;
+  padding: 0;
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+}
+.dots-edge span {
+  display: block;
+  border-radius: 999px;
+  background: #c5ccd7;
+  transition:
+    background-color 0.15s,
+    transform 0.15s;
+}
+.dots-edge.horizontal span {
+  width: 100%;
+  height: 6px;
+}
+.dots-edge.vertical span {
+  width: 6px;
+  height: 100%;
+}
+.dots-edge:not(:disabled):hover span,
+.dots-edge:focus-visible span {
+  background: var(--blue);
+}
+.dots-edge.drawn span {
+  background: var(--blue);
+}
+.dots-box {
+  color: var(--navy);
+  font-weight: 650;
+  border-radius: 0.45rem;
+}
+.dots-box.owner-0 {
+  background: #d9efff;
+}
+.dots-box.owner-1 {
+  background: #ffeadb;
+}
+.dots-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+.dots-actions .btn {
+  min-height: 44px;
+  padding-inline: 1rem;
+}
+.dots-notice {
+  min-height: 1.5rem;
+  text-align: center;
+}
+@media (max-width: 380px) {
+  .dots-game {
+    padding: 4px;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .dots-grid {
+    padding: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dots-edge span {
+    transition: none;
+  }
+}

@@ -50,6 +50,7 @@ function assertCompleteCopy(
 ) {
   const requiredStrings: [string, string | undefined][] = [
     ['name', copy.name],
+    ['categoryName', copy.categoryName],
     ['title', copy.title],
     ['summary', copy.summary],
     ['description', copy.description],
@@ -103,9 +104,7 @@ export const games: Game[] = gameManifests
   .map(([file, meta]) => {
     const slug = file.split('/').at(-2)!;
     const gameLocales = localesBySlug.get(slug) ?? {};
-    const availableLocales = localeIds.filter(
-      (id) => Boolean(gameLocales[id]) && hasSiteLocale(id),
-    ) as LocaleId[];
+    const availableLocales = localeIds.filter((id) => Boolean(gameLocales[id])) as LocaleId[];
     return {
       ...meta,
       slug,
@@ -137,9 +136,7 @@ for (const game of games) {
   }
   if (!hasFullLocaleCoverage(game.availableLocales)) {
     const missing = localeIds.filter((locale) => !game.availableLocales.includes(locale));
-    throw new Error(
-      `Published game ${game.slug} is missing locale and site packs: ${missing.join(', ')}`,
-    );
+    throw new Error(`Published game ${game.slug} is missing locale copy: ${missing.join(', ')}`);
   }
 
   assertCompleteCopy(game.slug, defaultLocale, enCopy);
@@ -157,8 +154,7 @@ for (const game of games) {
  * emit only the empty directory page and its matching sitemap.
  */
 export const activeLocales: readonly LocaleId[] = localeIds.filter(
-  (lang) =>
-    hasSiteLocale(lang) && (games.length === 0 || games.some((game) => Boolean(game.locales[lang]))),
+  (lang) => hasSiteLocale(lang) || games.some((game) => Boolean(game.locales[lang])),
 ) as LocaleId[];
 
 const gamesByLocale = new Map<LocaleId, Game[]>();
@@ -173,7 +169,9 @@ function registerPathLocale(path: string, lang: LocaleId) {
 
 for (const lang of activeLocales) {
   const localizedGames = games.filter((t) => Boolean(t.locales[lang]));
-  const localizedSections = directories(localizedGames);
+  const localizedSections = hasSiteLocale(lang)
+    ? directories(localizedGames)
+    : directories(localizedGames).filter((section) => !section.category);
   gamesByLocale.set(lang, localizedGames);
   sectionsByLocale.set(lang, localizedSections);
 

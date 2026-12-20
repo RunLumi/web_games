@@ -46,6 +46,7 @@ export type FaqItem = {
 
 export type GameLocaleCopy = {
   name: string;
+  categoryName: string;
   h1?: string;
   title: string;
   summary: string;
@@ -125,10 +126,13 @@ export type Card = {
   tags: string[];
 };
 
-export type AppProps<Ui extends Record<string, string> = Record<string, string>> = {
+export type AppProps<
+  Ui extends Record<string, string> = Record<string, string>,
+  Common extends Record<string, string> = ControlsUi,
+> = {
   lang: LocaleId;
   ui: Ui;
-  common: ControlsUi;
+  common: Common;
 };
 
 export type DirectorySection<T = Game> = {

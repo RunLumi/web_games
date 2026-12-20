@@ -5,9 +5,23 @@ import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
 import { httpServer } from '../mcp/http.ts';
+import examples from '../mcp/examples.json' with { type: 'json' };
+
+function textContent(result: unknown) {
+  if (!result || typeof result !== 'object' || !('content' in result)) {
+    throw new Error('Expected a text result.');
+  }
+  const content = (result as { content?: unknown }).content;
+  if (!Array.isArray(content) || !content[0] || typeof content[0] !== 'object') {
+    throw new Error('Expected a text result.');
+  }
+  const text = (content[0] as { text?: unknown }).text;
+  if (typeof text !== 'string') throw new Error('Expected a text result.');
+  return text;
+}
 
 for (const mode of ['stdio', 'http'])
-  test('empty game MCP surface via ' + mode, { timeout: 30000 }, async (t) => {
+  test('Dots and Boxes MCP rules via ' + mode, { timeout: 30000 }, async (t) => {
     const client = new Client({ name: 'contract', version: '1' });
     if (mode === 'stdio') {
       await client.connect(
@@ -30,10 +44,45 @@ for (const mode of ['stdio', 'http'])
     }
 
     t.after(() => client.close());
-    assert.deepEqual((await client.listTools()).tools, []);
+    const listed = await client.listTools();
+    assert.deepEqual(
+      listed.tools.map((tool) => tool.name),
+      ['dots-and-boxes'],
+    );
+    const played = await client.callTool({
+      name: 'dots-and-boxes',
+      arguments: {
+        rows: 1,
+        cols: 1,
+        moves: [
+          { orientation: 'horizontal', row: 0, col: 0 },
+          { orientation: 'horizontal', row: 1, col: 0 },
+          { orientation: 'vertical', row: 0, col: 0 },
+          { orientation: 'vertical', row: 0, col: 1 },
+        ],
+      },
+    });
+    assert.equal(played.isError, undefined);
+    assert.deepEqual(JSON.parse(textContent(played)), {
+      coordinateSystem: 'row and column start at 0; row 0 is at the top; columns increase left to right',
+      status: 'finished',
+      turn: 2,
+      scores: [0, 1],
+      moves: 4,
+      horizontal: [[true], [true]],
+      vertical: [[true, true]],
+      boxes: [[1]],
+    });
+    const invalid = await client.callTool({
+      name: 'dots-and-boxes',
+      arguments: { rows: 1, cols: 1, moves: [{ orientation: 'vertical', row: 2, col: 0 }] },
+    });
+    assert.equal(invalid.isError, true);
+    const boundary = await client.callTool({ name: 'dots-and-boxes', arguments: { rows: 0, cols: 1 } });
+    assert.equal(boundary.isError, true);
     const uri = 'lumi://web-games/examples';
     assert.ok((await client.listResources()).resources.some((resource) => resource.uri === uri));
     const { contents } = await client.readResource({ uri });
     assert.ok('text' in contents[0]);
-    assert.deepEqual(JSON.parse(contents[0].text), {});
+    assert.deepEqual(JSON.parse(contents[0].text), examples);
   });
