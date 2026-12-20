@@ -75,7 +75,7 @@ const title =
   suffix +
   ' | Lumi Web Games';
 
-const description = copy?.description ?? categoryCopy?.description ?? tagline + suffix;
+const description = copy?.description ?? (categoryCopy?.description ?? tagline) + suffix;
 
 const prevUrl =
   section && section.page > 1 ? abs(url(lang, browse(section.category, section.page - 1))) : undefined;

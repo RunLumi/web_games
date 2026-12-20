@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { IconArrowsMaximize, IconArrowsMinimize, IconRefresh, IconShare3 } from '@tabler/icons-react';
 import { platform } from '../../lib/game/platform';
+import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import type { AppProps } from '../../lib/model';
 import { applyMove, createGame, type Edge, type Player } from './rules';
 import './game.css';
@@ -14,6 +16,7 @@ declare global {
 export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
   const [game, setGame] = useState(() => createGame(3, 3));
   const [notice, setNotice] = useState('');
+  const fullScreen = useGameFullscreen();
   const stateRef = useRef(game);
   const number = new Intl.NumberFormat(lang);
   const playerName = (player: Player) => `${ui.player} ${number.format(player + 1)}`;
@@ -39,6 +42,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
         turn: current.turn + 1,
         scores: current.scores,
         moves: current.moves,
+        fullScreen: fullScreen.active,
         horizontal: current.horizontal,
         vertical: current.vertical,
         boxes: current.boxes,
@@ -49,7 +53,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
       delete window.render_game_to_text;
       delete window.advanceTime;
     };
-  }, [game]);
+  }, [game, fullScreen.active]);
 
   function draw(edge: Edge) {
     try {
@@ -144,7 +148,11 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   }
 
   return (
-    <section className="dots-game" aria-label={ui.boardLabel}>
+    <section
+      ref={fullScreen.ref}
+      className={`dots-game${fullScreen.fallback ? ' game-fullscreen-fallback' : ''}`}
+      aria-label={ui.boardLabel}
+    >
       <div className="dots-score" aria-live="polite">
         <span className={game.turn === 0 && game.status === 'playing' ? 'active' : ''}>
           {playerName(0)} <strong>{number.format(game.scores[0])}</strong>
@@ -168,10 +176,28 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
       </p>
       <div className="dots-actions">
         <button className="btn primary" type="button" onClick={newGame}>
+          <IconRefresh size={18} aria-hidden="true" />
           {ui.newGame}
         </button>
         <button className="btn secondary" type="button" onClick={shareResult}>
+          <IconShare3 size={18} aria-hidden="true" />
           {ui.share}
+        </button>
+        <button
+          className="dots-fullscreen"
+          type="button"
+          data-fullscreen-toggle
+          aria-label={ui.fullscreen}
+          title={ui.fullscreen}
+          aria-pressed={fullScreen.active}
+          onClick={() => void fullScreen.toggle()}
+        >
+          {fullScreen.active ? (
+            <IconArrowsMinimize size={20} aria-hidden="true" />
+          ) : (
+            <IconArrowsMaximize size={20} aria-hidden="true" />
+          )}
+          <span className="sr-only">{ui.fullscreen}</span>
         </button>
       </div>
       {notice && (
