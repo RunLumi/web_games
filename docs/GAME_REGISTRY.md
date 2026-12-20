@@ -1,0 +1,186 @@
+# Game registry
+
+A planning inventory of published games and the 500 scored ideas in [idea_registry.csv](idea_registry.csv). This document creates no routes. The manifests in `src/apps/*/meta.ts` remain the source of truth for what is published.
+
+## Snapshot
+
+| Measure | Count |
+| --- | ---: |
+| Published games | 0 |
+| Inherited utility tools to remove before launch | 8 |
+| Scored ideas | 500 |
+| Tier S ideas | 72 |
+| Tier A ideas | 174 |
+| Tier B ideas | 196 |
+| Tier C ideas | 58 |
+| Ideas needing no backend (static or state in the link) | 494 |
+| Ideas with an optional room server | 6 |
+
+## How to read and maintain the registry
+
+- **The CSV is the idea source.** Keep `ID` stable (`G001`–`G500`). Add new ideas with new IDs. `Rank` is a sort order and may change.
+- **Scores are planning estimates.** `Total_Score_100` weights search intent 25%, low competition 20%, retention 20%, organic sharing 15%, build simplicity 10% and zero maintenance 10%, each scored 1–5. Nobody has measured them. Tiers: S ≥ 90 (build first), A 85–89, B 78–84, C < 78. `Est_Build_Days` excludes localization and review.
+- **Names are references, not product names.** Many titles cite well-known games, some of them trademarks (Wordle, Connections, Boggle, Codenames, Heads Up!, Scattergories, Wavelength, Battleship, Rush Hour, Mastermind, Spyfall, Kahoot and others). Ship under a descriptive name that targets the generic search term, with original art and presentation. Record the chosen name here when work starts.
+- **Chance games ship without stakes.** Bầu cua, Xóc đĩa, Lô tô and similar ideas are entertainment only: no wagering, currency or payouts. Check portal policies on gambling themes.
+- **Local ideas need local sources.** Vietnamese word, proverb, province and licence-plate games need licensed or original word lists and fact-checked data. Record the source and licence beside the game.
+- **Status values:** *Idea* (nothing built), *Pilot* (selected for [the first wave](ROADMAP.md#phase-1--first-wave-one-game-per-growth-engine)), *Draft* (a manifest exists, unpublished), *Published* (`published: true`, EN and VI live), *Retired* (redirected). Update the row and link the manifest when work starts.
+
+## Ideas by category and tier
+
+Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-game-taxonomy).
+
+| Category | S | A | B | C | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Logic & Grid Puzzles | 0 | 1 | 20 | 39 | 60 |
+| 2-Player Same-Screen | 10 | 15 | 18 | 2 | 45 |
+| Skill Benchmarks & Micro-Tests | 11 | 26 | 8 | 0 | 45 |
+| Word, Language & Trivia | 8 | 21 | 16 | 0 | 45 |
+| Party & Pass-and-Play | 13 | 18 | 13 | 1 | 45 |
+| 1-Tap Casual & Arcade | 4 | 16 | 22 | 3 | 45 |
+| Daily Niche Puzzles | 4 | 13 | 28 | 0 | 45 |
+| Classic Card & Tile Solitaire | 1 | 12 | 23 | 9 | 45 |
+| Micro-Incremental & Simulators | 5 | 18 | 12 | 0 | 35 |
+| Sorting, Cozy & Low-Stress | 5 | 14 | 16 | 0 | 35 |
+| Board & Tabletop vs AI | 2 | 11 | 18 | 4 | 35 |
+| Async URL Challenges & Niche | 9 | 9 | 2 | 0 | 20 |
+
+## Ideas by growth engine and localization
+
+| Growth engine | Ideas |
+| --- | ---: |
+| Evergreen SEO | 185 |
+| HTML5 Portal | 115 |
+| Zero-Install Social | 90 |
+| Tool-Game Hybrid | 54 |
+| Niche Daily Habit | 45 |
+| Async URL Viral | 11 |
+
+| Localization potential | Ideas |
+| --- | ---: |
+| Very High (Zero-Text) | 271 |
+| High (Minimal UI) | 117 |
+| Medium (Word/Culture) | 99 |
+| Low (Local VN) | 12 |
+| Low (US Focus) | 1 |
+
+## Published games
+
+None yet. The first wave is planned in the [roadmap](ROADMAP.md#phase-1--first-wave-one-game-per-growth-engine).
+
+## Inherited utility tools
+
+Copied from `web_apps`, where they remain live at `runlumi.app/webapps`. Remove or unpublish them here before the first deployment to avoid duplicate pages.
+
+| Tool | Manifest |
+| --- | --- |
+| Image compressor | [image-compressor](../src/apps/image-compressor/meta.ts) |
+| JSON to CSV | [json-to-csv](../src/apps/json-to-csv/meta.ts) |
+| Focus timer | [focus-timer](../src/apps/focus-timer/meta.ts) |
+| Pour-over coffee | [pour-over-coffee](../src/apps/pour-over-coffee/meta.ts) |
+| Subtitle shifter | [subtitle-shifter](../src/apps/subtitle-shifter/meta.ts) |
+| CSS box shadow | [css-box-shadow](../src/apps/css-box-shadow/meta.ts) |
+| Random teams | [team-generator](../src/apps/team-generator/meta.ts) |
+| Running pace | [running-pace](../src/apps/running-pace/meta.ts) |
+
+## Tier S ideas (build first)
+
+All 72 ideas scoring 90 or more, in registry rank order. The full list of 500, with keywords and rationale, is in the CSV.
+
+| Rank | ID | Idea (reference name) | Category | Growth engine | Backend | Localization | Score | Days | Status |
+| ---: | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
+| 1 | G482 | Custom Connections Maker (URL) | Async URL Challenges & Niche | Async URL Viral | State in link | Medium | 96 | 1-2 | Pilot |
+| 2 | G107 | Dots and Boxes (2 Player) | 2-Player Same-Screen | Zero-Install Social | None | Very High | 96 | 1-2 | Pilot |
+| 3 | G216 | Mental Math 60-Second Sprint | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Pilot |
+| 4 | G202 | Mobile Aim / Target Tap Trainer | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Idea |
+| 5 | G331 | Nối Từ Tiếng Việt vs AI | Word, Language & Trivia | Evergreen SEO | None | Low (VN only) | 93 | 1-2 | Idea |
+| 6 | G335 | Quordle / Octordle Unlimited | Word, Language & Trivia | Evergreen SEO | None | Medium | 93 | 1-2 | Idea |
+| 7 | G219 | Schulte Table Focus Grid | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Idea |
+| 8 | G198 | Sequence Memory (Simon Says) | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Idea |
+| 9 | G479 | Trap the Cat (Hex Surround) | Micro-Incremental & Simulators | HTML5 Portal | None | Very High | 93 | 1-2 | Pilot |
+| 10 | G486 | Shared-Seed Boggle 3-Min Battle | Async URL Challenges & Niche | Async URL Viral | State in link | Medium | 93 | 2-3 | Idea |
+| 11 | G490 | Turn-by-Turn Chess via Link | Async URL Challenges & Niche | Async URL Viral | State in link | Very High | 93 | 2-3 | Idea |
+| 12 | G416 | Arrow Escape (Tap Away Arrows) | Sorting, Cozy & Low-Stress | HTML5 Portal | None | Very High | 92 | 2-3 | Idea |
+| 13 | G420 | Hexa Sort Stack Merge | Sorting, Cozy & Low-Stress | HTML5 Portal | None | Very High | 92 | 2-3 | Idea |
+| 14 | G197 | Chimp Test (Working Memory) | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 92 | 1-2 | Idea |
+| 15 | G203 | Color Vision Odd-One-Out | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 92 | 1-2 | Idea |
+| 16 | G481 | Custom Wordle Maker (URL Link) | Async URL Challenges & Niche | Async URL Viral | State in link | Medium | 92 | 1-2 | Idea |
+| 17 | G152 | Imposter Word Game | Party & Pass-and-Play | Zero-Install Social | None | Medium | 92 | 1-2 | Idea |
+| 18 | G154 | Mini Werewolf / Ma Sói 1 Máy | Party & Pass-and-Play | Zero-Install Social | None | Medium | 92 | 1-2 | Idea |
+| 19 | G205 | Mobile Thumb Typing Speed | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Medium | 92 | 1-2 | Idea |
+| 20 | G207 | Perfect Circle Drawing Game | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 92 | 1-2 | Idea |
+| 21 | G166 | Scattergories Generator + Timer | Party & Pass-and-Play | Zero-Install Social | None | Medium | 92 | 1-2 | Idea |
+| 22 | G151 | Undercover / Ai Là Gián Điệp | Party & Pass-and-Play | Zero-Install Social | None | Medium | 92 | 1-2 | Pilot |
+| 23 | G106 | Gomoku (Cờ Caro 2 Người) | 2-Player Same-Screen | Zero-Install Social | None | Very High | 92 | 1-2 | Idea |
+| 24 | G426 | Loopover (2D Flat Rubik's) | Sorting, Cozy & Low-Stress | HTML5 Portal | None | Very High | 92 | 1-2 | Idea |
+| 25 | G460 | 1-Minute Stock Market Sim | Micro-Incremental & Simulators | HTML5 Portal | None | High | 91 | 2-3 | Idea |
+| 26 | G394 | 2D Mini Golf Putting (1-Drag) | 1-Tap Casual & Arcade | HTML5 Portal | None | Very High | 91 | 2-3 | Idea |
+| 27 | G395 | Basketball Arc Flick | 1-Tap Casual & Arcade | HTML5 Portal | None | Very High | 91 | 2-3 | Idea |
+| 28 | G328 | Boggle 4x4 Solo (3-Minute) | Word, Language & Trivia | Evergreen SEO | None | Medium | 91 | 2-3 | Idea |
+| 29 | G333 | Letter Swap Waffle (6x6 Grid) | Word, Language & Trivia | Evergreen SEO | None | Medium | 91 | 2-3 | Idea |
+| 30 | G210 | 10-Second Blind Time Test | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 91 | 1-2 | Idea |
+| 31 | G168 | Chameleon (Tắc Kè Hoa 1 Máy) | Party & Pass-and-Play | Zero-Install Social | None | Medium | 91 | 1-2 | Idea |
+| 32 | G177 | Fishbowl / Celebrity 3-Round | Party & Pass-and-Play | Zero-Install Social | None | Medium | 91 | 1-2 | Idea |
+| 33 | G165 | Hot Potato Bomb Word (Quả Bom Từ) | Party & Pass-and-Play | Zero-Install Social | None | Medium | 91 | 1-2 | Idea |
+| 34 | G134 | Split-Screen Math Speed Duel | 2-Player Same-Screen | Zero-Install Social | None | Very High | 91 | 1-2 | Idea |
+| 35 | G129 | Split-Screen Reaction Duel | 2-Player Same-Screen | Zero-Install Social | None | Very High | 91 | 1-2 | Idea |
+| 36 | G130 | Split-Screen Tug-of-War Tap | 2-Player Same-Screen | Zero-Install Social | None | Very High | 91 | 1-2 | Idea |
+| 37 | G140 | Split-Screen Word Chain Duel | 2-Player Same-Screen | Zero-Install Social | None | Very High | 91 | 1-2 | Idea |
+| 38 | G208 | Straight Line Drawing Score | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 91 | 1-2 | Idea |
+| 39 | G175 | Trivia 4-Corner Buzzer | Party & Pass-and-Play | Zero-Install Social | None | Medium | 91 | 1-2 | Idea |
+| 40 | G090 | Đoán Biển Số Xe Việt Nam Daily | Daily Niche Puzzles | Niche Daily Habit | None | Low (VN only) | 91 | 1-2 | Idea |
+| 41 | G091 | Đoán Tỉnh Thành Việt Nam (Bản Đồ) | Daily Niche Puzzles | Niche Daily Habit | None | Low (VN only) | 91 | 1-2 | Idea |
+| 42 | G109 | Ultimate Tic-Tac-Toe | 2-Player Same-Screen | Zero-Install Social | None | Very High | 91 | 1-2 | Idea |
+| 43 | G093 | Wordle Tiếng Việt (6 Chữ Cái) | Daily Niche Puzzles | Niche Daily Habit | None | Low (VN only) | 91 | 1-2 | Pilot |
+| 44 | G414 | Screw Pin Jam Unscrew | Sorting, Cozy & Low-Stress | HTML5 Portal | None | Very High | 90 | 3-4 | Idea |
+| 45 | G163 | Bầu Cua Tôm Cá Party | Party & Pass-and-Play | Zero-Install Social | None | Low (VN only) | 90 | 2-3 | Idea |
+| 46 | G156 | Heads Up! (Đoán Từ Trên Trán) | Party & Pass-and-Play | Zero-Install Social | None | Medium | 90 | 2-3 | Idea |
+| 47 | G204 | Hue Sorting Test (Color Arranger) | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 90 | 2-3 | Idea |
+| 48 | G162 | Lô Tô Kêu Số (Vietnamese Bingo) | Party & Pass-and-Play | Zero-Install Social | None | High | 90 | 2-3 | Idea |
+| 49 | G137 | Pass-Screen Battleship | 2-Player Same-Screen | Zero-Install Social | None | Very High | 90 | 2-3 | Idea |
+| 50 | G127 | Split-Screen Air Hockey | 2-Player Same-Screen | Zero-Install Social | None | Very High | 90 | 2-3 | Idea |
+| 51 | G155 | Wavelength (Spectrum Dial) | Party & Pass-and-Play | Zero-Install Social | None | Medium | 90 | 2-3 | Idea |
+| 52 | G359 | Đố Vui Dân Gian & Mẹo Việt Nam | Word, Language & Trivia | Evergreen SEO | None | Low (VN only) | 90 | 1-2 | Idea |
+| 53 | G325 | Cryptogram Famous Quotes | Word, Language & Trivia | Evergreen SEO | None | Medium | 90 | 1-2 | Idea |
+| 54 | G492 | Guitar Fretboard Note Trainer | Async URL Challenges & Niche | Tool-Game Hybrid | None | Very High | 90 | 1-2 | Idea |
+| 55 | G341 | Japanese Kana (Hiragana/Katakana) Drop | Word, Language & Trivia | Evergreen SEO | None | High | 90 | 1-2 | Idea |
+| 56 | G300 | Mastermind (Codebreaker) | Board & Tabletop vs AI | Evergreen SEO | None | Very High | 90 | 1-2 | Idea |
+| 57 | G401 | One-Line Draw (Euler Path) | 1-Tap Casual & Arcade | HTML5 Portal | None | Very High | 90 | 1-2 | Idea |
+| 58 | G422 | Rope & Knot Untangle (Planarity) | Sorting, Cozy & Low-Stress | HTML5 Portal | None | Very High | 90 | 1-2 | Idea |
+| 59 | G400 | Rush Hour / Unblock Car Slide | 1-Tap Casual & Arcade | HTML5 Portal | None | Very High | 90 | 1-2 | Idea |
+| 60 | G305 | Shut the Box (1-12 Tiles) | Board & Tabletop vs AI | Evergreen SEO | None | High | 90 | 1-2 | Idea |
+| 61 | G345 | Spanish / French Gender (El/La) Blitz | Word, Language & Trivia | Evergreen SEO | None | Medium | 90 | 1-2 | Idea |
+| 62 | G167 | Codenames Spymaster Board | Party & Pass-and-Play | Zero-Install Social | Optional room | Medium | 90 | 2-3 | Idea |
+| 63 | G452 | Bonsai Tree Pruning Sim | Micro-Incremental & Simulators | HTML5 Portal | None | High | 90 | 2-3 | Idea |
+| 64 | G448 | Bánh Mì Street Cart Sim | Micro-Incremental & Simulators | HTML5 Portal | None | Medium | 90 | 2-3 | Idea |
+| 65 | G497 | Regex Crossword Mini | Async URL Challenges & Niche | Tool-Game Hybrid | None | High | 90 | 2-3 | Idea |
+| 66 | G263 | Scoundrel (Solo Dungeon Deck) | Classic Card & Tile Solitaire | Evergreen SEO | None | Medium | 90 | 2-3 | Idea |
+| 67 | G142 | Split-Screen Xiangqi (Cờ Tướng 2P) | 2-Player Same-Screen | Zero-Install Social | None | Very High | 90 | 2-3 | Idea |
+| 68 | G446 | Universal Paperclip-Style Micro | Micro-Incremental & Simulators | HTML5 Portal | None | Medium | 90 | 2-3 | Idea |
+| 69 | G495 | Vim Motions Speed Game | Async URL Challenges & Niche | Tool-Game Hybrid | None | High | 90 | 2-3 | Idea |
+| 70 | G092 | Đoán Ca Dao Tục Ngữ Daily | Daily Niche Puzzles | Niche Daily Habit | None | Low (VN only) | 90 | 1-2 | Idea |
+| 71 | G485 | Shared-Seed 2048 3-Minute Duel | Async URL Challenges & Niche | Async URL Viral | State in link | Very High | 90 | 1-2 | Idea |
+| 72 | G491 | Turn-by-Turn Gomoku via Link | Async URL Challenges & Niche | Async URL Viral | State in link | Very High | 90 | 1-2 | Idea |
+
+## Ideas that change the architecture
+
+These need more than a static page. Review them against [the backend levels](STRATEGY.md#backend-start-at-zero) before building.
+
+| ID | Idea | Requirement | Tier |
+| --- | --- | --- | --- |
+| G482 | Custom Connections Maker (URL) | State in link | Tier S |
+| G486 | Shared-Seed Boggle 3-Min Battle | State in link | Tier S |
+| G490 | Turn-by-Turn Chess via Link | State in link | Tier S |
+| G481 | Custom Wordle Maker (URL Link) | State in link | Tier S |
+| G167 | Codenames Spymaster Board | Optional room server | Tier S |
+| G485 | Shared-Seed 2048 3-Minute Duel | State in link | Tier S |
+| G491 | Turn-by-Turn Gomoku via Link | State in link | Tier S |
+| G483 | Custom Mini Crossword Maker | State in link | Tier A |
+| G489 | Custom 5-Question Friend Quiz | State in link | Tier A |
+| G484 | Shared-Seed 60s Minesweeper Duel | State in link | Tier A |
+| G191 | Party Room Spyfall (4-Char Code) | Optional room server | Tier A |
+| G192 | Party Room Codenames (4-Char Code) | Optional room server | Tier A |
+| G195 | Party Room Drawing Guess Lite | Optional room server | Tier A |
+| G487 | Shared-Seed Maze Speedrun | State in link | Tier A |
+| G488 | Shared-Seed Reaction 5-Round | State in link | Tier A |
+| G194 | Party Room Trivia Kahoot-Lite | Optional room server | Tier B |
+| G193 | Party Room Wavelength (4-Char Code) | Optional room server | Tier B |

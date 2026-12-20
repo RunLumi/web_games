@@ -1,67 +1,93 @@
 # Where Lumi Web Games can win, 2026–2030
 
-Decision memo · 19 December 2026 · Baseline 0a1cc73
+Decision memo · 20 December 2026 · Sources: three internal planning briefs (December 2026, Vietnamese) and the scored [idea registry](idea_registry.csv)
 
-**Recommendation.** Spend the next week testing whether bilingual editors can deliver a corrected subtitle file faster and with fewer errors using Lumi. Keep the existing eight tools available. Let observed failures determine the next feature. Success means the file works in the destination and the editor chooses Lumi again.
+**Goal.** Ship small mobile browser games that can each reach **1,000 monthly active players without paid marketing**. That is roughly 35–50 new players a day, or about 300 people who return regularly. Graphics do not decide this. Traffic that already exists does: searches people already type, links groups already send each other, a daily habit, or a portal's recommendation feed. A web game has no app store behind it, so every game must be attached to one of those sources from the first day.
 
-**Strongest objection.** Editors may prefer their existing software, and small standalone tools can capture many independent searches cheaply. A broad catalog could win if usage data shows many unrelated tasks succeed with little support. We have no comparative completion data or Search Console export in this review. Choosing subtitles first is a low-cost experiment based on existing code and testability. It carries no claim about market size.
+**Recommendation.** Build static, zero-backend games around mechanics people already know how to search for or are forced to share. Start with one small wave that covers each growth engine (see [the roadmap](ROADMAP.md)). Self-host clean builds on `runlumi.app/webgames` for multilingual search. Once a game holds players, send the same build through a thin platform adapter to non-exclusive portals. No accounts, no matchmaking, no servers for the first wave. Add a short-lived room server only after a pass-and-play version of the same game proves demand.
 
-## Agents are a second way to complete every task
+**Strongest objection.** Every score in the registry is a planning estimate, not a measurement. Portal reach, revenue shares, approval rules and SEO timelines below are figures reported in the briefs and have not been verified for this project. A large catalog of near-identical clones can earn nothing while established sites keep the head terms. The answer is to ship a small wave quickly, measure it, and let results, not the registry, pick the next games.
 
-Ship the browser workflow and [local and public MCP contract](MCP.md) together. Use the same slug, calculation rules and destination checks. A listing or browser link alone does not count. The public endpoint removes installation for non-sensitive tasks. It adds abuse risk and sends data to Cloudflare. Keep private work local and never route browser inputs to MCP automatically.
+## Four ways a game reaches 1,000 players without marketing
 
-The strongest objection is maintenance cost for workflows where a browser is simpler. Test this during the first week with five agent users and synthetic SRT files. Ask each to connect, discover the shifter, correct a delay and reopen the result without coaching. Count setup failures separately. Record completion, retries and silent losses without retaining files. Target four successful imports out of five and zero silent losses. Pause expansion after any silent loss or fewer than four successes. Fix the first failed step before adding more capabilities. These are proposed thresholds, not evidence of adoption.
+| Engine | Main traffic source | Reported time to 1,000 MAU | Biggest risk | Durability to 2030 | Registry ideas |
+| --- | --- | --- | --- | --- | ---: |
+| **Niche daily puzzle** | Bookmarks and return visits, daily-game aggregators, spoiler-free result sharing | 2–6 months | Daily content runs dry, or day-2 return is weak | Very high while the streak holds | 45 |
+| **Zero-install social** (same screen, pass-and-play, link challenges) | Situational searches ("2 player game one phone") and links sent in group chats | 3–6 months | Play is occasional, so it depends on a steady flow of new searches | Very high; nobody wants a 100 MB install for ten minutes | 101 |
+| **Evergreen long tail and skill tests** | Multilingual search for a specific variant or a measurable skill | 3–9 months | Picking a keyword already owned by long-standing sites | Highest; demand is year-round | 239 |
+| **HTML5 portals** | The portal's recommendation algorithm | 1–4 weeks if approved | Failing the retention test or the size limit | Medium to high; depends on portal policy | 115 |
 
-## What is already available
+Registry counts come from the `Growth_Engine` column: zero-install social combines *Zero-Install Social* (90) and *Async URL Viral* (11); evergreen combines *Evergreen SEO* (185) and *Tool-Game Hybrid* (54).
 
-- The local coverage report counts eight tools with English and Vietnamese packs. The architecture defines 12 categories and 86 target locales. The scale fixture exercises five locales. File presence alone cannot establish translation quality.
-- [SubShifter](https://subshifter.bitsnbites.eu/help.php) explains two-point drift correction. [Subtitle Tools](https://subtitletools.com/sync-subtitles-with-video) offers automatic alignment. [SubtitleFixer](https://subtitlefixer.com/srt-validator) describes local validation and [TranscriptKits](https://transcriptkits.com/subtitle-quality-checker) offers reviewable fixes. These are published product descriptions. No head-to-head speed or accuracy test has been run.
-- Lumi's [shift function](../src/apps/subtitle-shifter/shift.ts) applies a constant offset. It drops cues ending at or before zero, clips those crossing zero and previews the first three. The returned count of removed cues omits clipped cues. A mid-file problem can escape the preview. [YouTube documents](https://support.google.com/youtube/answer/2734698?hl=en) basic UTF-8 SRT support and ignores style markup. File validity and correct timing against speech require separate checks.
+- **Niche daily puzzles.** One puzzle per day builds a bookmark habit. A copyable result grid that hides the answer spreads in chats. English daily word games are saturated, but local-language puzzles (Vietnamese words, provinces, licence plates, proverbs, landmarks; the same pattern in Indonesian, Thai, Portuguese, Polish or Japanese) face little competition. Short logic formats (sum-elimination grids, deduction grids, liar puzzles, cryptograms) and daily equation puzzles fit two to three minutes a day.
+- **Zero-install social.** Two to eight people at a café, in a car or waiting for food will not all install an app. One person searches, opens the page and pulls the others in. Formats: two players on one phone (dots and boxes, gomoku, connect four, Ô ăn quan, air hockey, reaction duels); role-hiding party games passed around one phone (undercover, mini werewolf, imposter word, spectrum guessing, truth or dare); and asynchronous challenges where player A plays a seeded round and sends a link so player B plays the exact same board.
+- **Evergreen long tail and skill tests.** "Sudoku" and "chess" are taken. Specific variants with a clear filter are not: no-guess minesweeper, nonograms, killer sudoku, kakuro, slitherlink, large-print solitaire and mahjong for older players. Seasonal and regional games (daily xiangqi problems, lô tô number calling, team draws) spike around holidays. Skill benchmarks (reaction time, sequence and working memory, colour perception, phone typing speed, pitch, map recall) sit between tool and game, and people share their scores.
+- **HTML5 portals.** The fastest route if waiting months for search is not acceptable. Fast one-tap mobile puzzles lead there: block placement, colour and screw sorting, arrow escape, merge physics, and short idle games with an ending in 15–45 minutes.
 
-## The first comparison
+## Rules every game must pass
 
-Recruit ten editors who delivered captions within the last month, five working in Vietnamese and five in English. Start with existing creator contacts and captioning communities that permit requests. Limit founder time to four hours and spend nothing on ads. Suggested invitation — “Could you try a ten-minute subtitle repair with your usual tool and Lumi? We'll supply sample files. You keep your own media on your device.”
+1. **Playable in under two seconds, with no sign-in.** On mobile, any sign-up wall or a load over five seconds loses more than half the players before the first touch. Keep a self-hosted game's total initial transfer under 2–3 MB, and aim far lower for most games. Reported portal limits: CrazyGames mobile homepage under 20 MB, Poki recommends under 8 MB. Confirm both before submitting.
+2. **Localize by search intent, not just by translating English.** 271 registry ideas have almost no text (`Very High (Zero-Text)`), and 117 more need minimal UI. Localize the title, rules and URL into 15–30 low-competition languages (Southeast Asia, Eastern Europe, Latin America). The working hypothesis is that each locale needs to bring only 40–60 MAU. This is a hypothesis to test, not a result.
+3. **Attach to a known keyword or a forced share.** A brand-new mechanic with no marketing and no portal gets zero searches. A game must match a term people already type, or a situation where sending a link to someone else is the only way to play.
+4. **Use descriptive names and original presentation.** Build well-known mechanics under generic names. Many reference titles in the registry, such as Wordle, Connections, Boggle, Codenames, Heads Up!, Scattergories, Wavelength, Battleship, Rush Hour and Mastermind, are or may be trademarks. Target the generic search term ("5-letter word guess", "word group puzzle maker"), not the brand, and never copy another game's name, art, levels or trade dress.
+5. **No real-money mechanics.** Chance games such as Bầu cua, Xóc đĩa and Lô tô ship as entertainment only: no stakes, no currency, no payouts. Check each portal's policy on gambling themes before submitting them.
 
-1. Days 1–2. Prepare two equivalent synthetic clips and caption tracks with known speech timings, Vietnamese diacritics and cues near zero. Alternate which tool goes first and which file each tool receives. Test a fixed delay using today's shifter. Separately show a drifting file and ask how they would detect it. Record unsupported tasks separately.
-2. Days 3–5. Ask participants to correct and reopen the result in their usual editor or player. Observe first, without coaching. Check first, middle and final cues against the known times, preserved text, and every clipped or removed cue. Record anonymous counts, elapsed time, retries, destination and failure type only. No files, transcripts or identifiers in the repo.
-3. Days 6–7. Review failures. If editors cannot see destructive changes, prototype a before/after list with cue IDs and explicit approval before export. If drift dominates, test two reference points and a third independent checkpoint. A cut in the video can invalidate linear correction. Avoid applying a global adjustment silently.
-4. By day 14. Ask who voluntarily used Lumi on another job. For editors without another job, record no opportunity separately. Share a bilingual sample and a link to the working tool with participating groups only where invited.
+## Backend: start at zero
 
-**Provisional decision rules.** Aim for 8/10 unassisted successful imports, at least 4/5 in each language, no silent data loss and at least three voluntary repeat users. Compare median paired time on successful pairs only and report the denominator. Seek at least 20% lower time with no lower success rate, or two additional successes with no slower median. These small samples direct the next test and cannot substantiate public superiority claims. Below six sessions, recruitment is inconclusive. Stop expansion after any silent loss and add a regression case before resuming. If two rounds fail to show preference or a measurable gain, test JSON-to-CSV with spreadsheet users instead.
+| Level | Self-operated backend | Best fit | Biggest limitation | Registry ideas |
+| --- | --- | --- | --- | ---: |
+| **1. None: same device or state in the link** | No | Two players on one screen, pass-and-play party games, seeded challenges, turn-based games by link | No simultaneous real-time play across two phones | 494 |
+| **2. Peer-to-peer WebRTC** (public signalling or QR pairing) | None or almost none | Simple real-time two-player games when people sit together | Reportedly 10–25% of mobile players behind carrier NAT cannot connect without a TURN relay; the connection drops when the host locks the screen or switches app | 0 |
+| **3. Ephemeral rooms** (WebSocket to a per-room object, such as Cloudflare Durable Objects) | Small, no database | Party games with 3–8 phones and a 4-character room code; real-time 1v1 by link | Reconnect logic and limits on room creation | 6 (optional) |
+| **4. Full backend** (matchmaking, accounts, database) | Large | Competitive PvP at more than about 50,000 MAU | Empty lobbies at small scale | 0 |
 
-| Alternative | Reason to try | Why it comes later |
-| --- | --- | --- |
-| JSON to CSV | A destination spreadsheet can expose changed IDs, dates and unsafe formulas | Different import settings complicate comparisons. Pick one destination and locale first. |
-| Image compressor | A form's byte limit gives a clear pass condition | Small output can still be unusable. Compare legibility at the same byte limit. |
-| More tools and languages | More entry points for discovery | Each route adds translation, testing and support work. Prioritize demonstrated demand and a reviewer. |
+**Decision.** Level 1 is the default for every game. Level 2 is not a primary path, because of the reported mobile failure rate. Level 3 is allowed only after the pass-and-play version of the same game shows demand. It runs on this repository's Worker with no stored accounts, short time-to-live rooms, rate-limited room creation and server-side arbitration for hidden roles or cards. Level 4 is out of scope. At 1,000 MAU, two strangers pressing "Find match" in the same minute is close to impossible, and a player who waits ten seconds in an empty lobby rarely returns.
 
-## Repository changes in order
+**State in the link.** Encode a seed, a score or a whole move history as a versioned payload, compressed with `fflate` (already a dependency) and base64url-encoded. Validate and bound every decoded field. Test real links in Zalo, Messenger and WhatsApp before relying on long ones. Anyone who has the link can read what it contains, so obfuscation is not secrecy. A custom puzzle's answer in the link is visible to a curious recipient, and the game must say so.
 
-| Priority | Change | Evidence to accept |
-| --- | --- | --- |
-| First | Keep one stable route for each task. Add synthetic input, expected output and failure cases beside the tool logic. Record destination, version, locale and last successful import in a small compatibility table. | A contributor can reproduce a failure without the original user's file. Every claim links to a fixture or a dated manual check. |
-| First | Review category summaries against the actual localized catalog. The English audio-video description advertises audio/video editing with only an SRT shifter published. Add an editorial check when the first or last tool changes in a category. | A visitor following each promise reaches a working tool in that language. |
-| Next | Separate the pure operation, validation, preview and export from the React view. Share a parser when a second operation needs it. For subtitles, preserve source cue IDs and report changed, removed and clipped cues separately. | The same cases run in unit tests and through the browser download. Opening the result again preserves the expected content. |
-| Next | Add browser network checks after synthetic input for every file tool. Test with the network disabled after assets load. Measure first usable interaction and export time on a modest phone. | No input leaves the tab. Disclose any required asset fetch. Report cold load separately from processing. |
-| Next | Build once in CI. The [workflow](../.github/workflows/verify.yml) currently builds during verification and again at deployment. Pass the tested dist and headers to a protected deploy step tied to the same main commit. Scope credentials to deployment. | Compare artifact digests and median duration across five comparable runs. Keep the change only if the transfer cost and complexity pay off. |
-| Later | Review unused dependencies from the [library list](CLIENT_LIBRARIES.md) when changing the lockfile. Keep heavy imports inside their consuming tool or worker. | Compare clean install, build duration, initial route bytes and on-demand bytes. Installed size and transferred size are separate costs. |
+## Distribution: own the hub, rent the portals
 
-Maintain a public set of synthetic compatibility examples and a private tally of anonymized outcomes. Each confirmed defect should improve a test, the explanation and the export. The accumulated evidence and return visits are the potential advantage. A competitor can copy the interface and the public examples.
+| Channel | Reported approval | Exclusive? | Reported revenue model | Best fit |
+| --- | --- | --- | --- | --- |
+| **Self-hosted hub** (`runlumi.app/webgames`) | None | Fully owned | Ads optional and decided later; 100% retained | Evergreen search, two-player same screen, skill tests, link challenges, daily puzzles |
+| **itch.io** | None; ZIP upload | No | Donations or paid downloads | Prototypes, feedback, backlinks |
+| **CrazyGames** | Medium–high: Basic Launch (no SDK, no ads) measures retention, then Full Launch | Not required | Ad revenue share | One-tap arcade, sorting, mini simulators |
+| **GameDistribution, GamePix** | Medium | No | Reportedly about 33% and 50% of net revenue; €100 payout threshold | Solitaire, board vs AI, casual sorting |
+| **Playgama, Playhop/Yandex Games** | Medium | No | Ad revenue share; one SDK bridge to several destinations | Spreading a large catalog |
+| **Coolmath Games, Arkadium** | High, selective | Negotiated | Revenue share or licence | Logic, maths, brain benchmarks; premium classic card and word games |
+| **YouTube Playables** | High; early access or via a partner | No | AdSense formats; requires an IARC age rating | One-tap casual, sorting, classic puzzles |
+| **Telegram, Discord, Zalo Mini Apps** | Low–medium | No | Ads, in-app purchases, Stars | Party games, link challenges, daily quizzes; Zalo for Vietnam-only games |
+| **Poki** | Very selective | Usually web-exclusive | Ad revenue share | Only 1–2 standout games with 5–10 minute average sessions |
 
-## Search, trust and capacity
+**The platform adapter.** Games never call a portal SDK directly. A thin adapter exposes exactly four calls: `gameReady()`, `gameplayStart()`, `gameplayStop()` and `showAd(type)`. On the self-hosted site every call is a no-op. Release order:
 
-Follow [Google's AI search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). Put a precise task, worked example, limits and verifiable result in static HTML. Keep canonical URLs, reciprocal alternates and sitemap entries aligned. Link to the next task only when it is available. Compare search impressions and clicks per tool and locale with observed successful use separately. Avoid generating pages for synonyms or translating a whole cluster before someone can test the output.
+1. A clean build with no SDK goes to the self-hosted hub and to itch.io.
+2. A build flag adds one non-exclusive portal's SDK behind the adapter (CrazyGames, Playgama, GamePix, GameDistribution, Playhop) without changing game logic.
+3. Consider exclusivity only for a game whose measured sessions justify locking it to one portal.
 
-Keep third-party scripts away from private work surfaces. A tier flag alone says nothing about whether a script should run. Prefer a shareable preset containing only allowed settings and a synthetic example. Leave private content out of URLs and storage.
+Portal builds are separate artifacts. Their SDKs, ads and tracking never load on `runlumi.app/webgames`, and self-hosted pages stay free of third-party scripts until a separate, documented decision on self-hosted ads (respecting the existing Tier 4 AdSense exclusion).
 
-At 500 × 86, tool HTML alone would require 43,000 files. [Cloudflare's limits](https://developers.cloudflare.com/workers/platform/limits/) list 20,000 files on Free and 100,000 on Paid, with 25 MiB per asset. Confirm the actual plan. Include category pagination, assets, workers and fonts in counts. Benchmark a representative partial rollout before expanding. Track peak memory, largest asset and build duration. Use [Core Web Vitals](https://web.dev/articles/vitals) at the mobile and desktop 75th percentile when field data exists. Lab checks cannot establish field performance.
+## Measuring 1,000 MAU honestly
+
+The site has no visitor identifiers or event tracker, so it cannot count monthly active players today. Before claiming MAU, decide:
+
+- **The active event.** A finished round is better than a page load.
+- **The source.** Options include request counts per game path from Cloudflare (no client script), Search Console clicks and impressions per game and locale, portal dashboards, and opens of challenge links.
+- **The privacy approach.** No personal identifiers, and no payload logging.
+
+Until then, report page loads, search clicks, portal plays and challenge-link opens as separate numbers. None of them is MAU on its own.
+
+## What the repository inherits
+
+This repository was copied from `web_apps` on 20 December 2026. It inherits a working static platform: Astro pages, 86-locale routing with reciprocal `hreflang`, per-locale sitemaps, AdSense tier gating, OG image generation, MCP transports and build verification. It also inherits eight utility tools (subtitle shifter, JSON to CSV and others) that are live at `/webapps`. **Publishing them under `/webgames` would create duplicate pages.** Remove or unpublish them before the first deployment ([roadmap phase 0](ROADMAP.md#phase-0--reset-the-repository-for-games)).
 
 ## 2030 hypotheses
 
 | Forecast and confidence | Reversible move today | Signal to change course |
 | --- | --- | --- |
-| Medium. Assistants absorb more simple conversions and answers. | Prioritize tasks that end in a checked file or repeatable workflow. | If simple pages consistently generate more successful repeat use per maintenance hour, expand them. |
-| Medium. Agents increasingly invoke browser tools directly. [Chrome describes WebMCP as early preview](https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp). | Keep typed operations independent of the view. Pilot one read-only sample when users request it. Require user control of file selection and export. | Defer adapter work while browser coverage or observed use is low. |
-| Medium. Local processing becomes common while device limits still differ. | Keep a small deterministic path and offer large optional models only after an explicit choice. | Drop a model if its download and processing cost outweigh quality gains on target devices. |
+| Medium. AI answers absorb informational search traffic, while interactive pages with a daily return habit keep their visitors. | Favour daily formats and spoiler-free result sharing. | Daily games show weaker return visits than evergreen variants over a quarter. |
+| Medium. Distribution moves into super-apps and in-app surfaces (YouTube Playables, Telegram, Discord, Zalo). | Keep the adapter thin and builds static, so a new surface costs one flag. | A surface's approval or SDK cost exceeds the plays it brings. |
+| Medium. Portals change revenue shares or exclusivity terms. | Keep the self-hosted hub as the canonical home of every game. | Portal plays dominate and search grows slowly; then put more effort into portal-first genres. |
+| Low–medium. Mobile browsers improve background WebRTC and push. | Stay at backend level 1; keep room logic out of game rules. | Measured P2P connection success on target networks exceeds 95%. |
 
-Review quarterly using successful repeat tasks per maintenance hour, support burden and unrecovered output errors. Retain a narrow workflow only while users demonstrate a reason to prefer it.
+Review quarterly, using games that reached 1,000 active players, players per maintenance hour, and support or bug load. Retire games that stay near zero after their engine's expected time window.

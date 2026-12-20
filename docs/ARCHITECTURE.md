@@ -1,60 +1,107 @@
-# Architecture for 500 Apps × 86 Locales
+# Architecture for 500 games × 86 locales
 
-This repository is engineered to scale cleanly from the initial 8 tools to **500+ browser utilities** across **all 86 target locales** defined in `../docs/SEO_STRATEGY.md` while staying fast, static-first, and Cloudflare-friendly.
+This repository serves small, static, mobile-first browser games under `runlumi.app/webgames`. Its routing, localization, SEO and verification come from the `web_apps` platform, which was engineered to scale to 500+ entries across all 86 target locales defined in `../docs/SEO_STRATEGY.md`. Sections marked **planned** describe the game layer that [roadmap phase 0](ROADMAP.md#phase-0--reset-the-repository-for-games) adds; the rest describes code that exists today.
 
-## 1. 86-Locale System & Progressive Rollout
+## 1. 86-locale system and progressive rollout
 
 - **Single source of truth:** `src/lib/i18n/locales.ts` defines all 86 locales across 4 tiers:
   - **Tier 1 (13 locales / 12 AdSense entries):** `en`, `es-419`, `es-ES`, `de`, `ja`, `fr`, `pt-BR`, `pt-PT`, `it`, `nl`, `ko`, `zh-Hans`, `zh-Hant`
   - **Tier 2 (12 AdSense locales):** `sv`, `nb`, `da`, `fi`, `pl`, `cs`, `he`, `el`, `hu`, `ro`, `sk`, `ca`
   - **Tier 3 (26 AdSense locales):** `ar`, `id`, `vi`, `tr`, `th`, `ru`, `uk`, `fil`, `ms`, `hi`, `bn`, `ta`, `te`, `mr`, `gu`, `kn`, `ml`, `pa`, `ur`, `bg`, `hr`, `sr-Latn`, `sl`, `lt`, `lv`, `et`
-  - **Tier 4 (35 Non-AdSense locales):** Europe (11), Middle East & Central Asia (9), South & Southeast Asia (8), Africa (7)
-- **Zero untranslated / duplicate pages:** A locale only becomes active and emits routes/sitemaps/`hreflang` alternates once:
-  1. `src/i18n/ui/<locale-id>.json` and `src/i18n/categories/<locale-id>.json` exist, AND
-  2. One or more published apps have a verified `src/apps/<slug>/locales/<locale-id>.json`.
-- **Reciprocal `hreflang` precision:** `catalog.ts` tracks exact `localesForPath(path)` so every generated page and sitemap entry only references locales that actually exist for that exact route, plus `x-default` pointing to `en`.
-- **Zero 86-locale client JS bloat:** Astro passes ONLY the active locale's `ui` and `common` dictionaries as props into each hydrated `<App client:load />` island. Adding locale #86 adds zero bytes to English or Japanese client bundles.
-- **Hard AdSense isolation:** Every page emits `data-adsense="eligible"` (Tiers 1–3, 51 locales) or `data-adsense="excluded"` (Tier 4, 35 locales). `scripts/verify.mjs` enforces that Tier 4 pages never include AdSense scripts.
+  - **Tier 4 (35 non-AdSense locales):** Europe (11), Middle East and Central Asia (9), South and Southeast Asia (8), Africa (7)
+- **No untranslated or duplicate pages:** a locale becomes active and emits routes, sitemaps and `hreflang` alternates only once:
+  1. `src/i18n/ui/<locale-id>.json` and `src/i18n/categories/<locale-id>.json` exist, and
+  2. one or more published entries have a verified `src/apps/<slug>/locales/<locale-id>.json`.
+- **Reciprocal `hreflang`:** `catalog.ts` tracks `localesForPath(path)` so every page and sitemap entry references only locales that exist for that route, plus `x-default` pointing to `en`.
+- **No cross-locale client JavaScript:** Astro passes only the active locale's `ui` and `common` dictionaries into each hydrated island. Adding a locale adds no bytes to other locales' bundles.
+- **AdSense isolation:** every page emits `data-adsense="eligible"` (Tiers 1–3) or `data-adsense="excluded"` (Tier 4). `scripts/verify.mjs` enforces that Tier 4 pages never include AdSense scripts. No game page loads ads until the self-hosted ads decision in [the strategy](STRATEGY.md#distribution-own-the-hub-rent-the-portals) is made.
+- **Games first for locales:** 271 registry ideas are almost text-free. Localize their titles, rules, FAQs and URLs before word games, which need native word lists and review per language.
 
-## 2. Scalable 12-Category Taxonomy (for 500 Apps)
+## 2. Game taxonomy
 
-Defined in `src/lib/categories.ts`, grouping ~500 apps into ~40 apps per topical hub:
+**Planned.** The code still uses the 12 utility categories in `src/lib/categories.ts` (`pdf`, `images` … `everyday`). Phase 0 replaces them with 12 game categories that mirror the [registry](GAME_REGISTRY.md#ideas-by-category-and-tier):
 
-`pdf` · `images` · `audio-video` · `files` · `text` · `developer` · `design` · `calculators` · `converters` · `productivity` · `security` · `everyday`
+| Slug | Registry category | Ideas |
+| --- | --- | ---: |
+| `logic` | Logic & Grid Puzzles | 60 |
+| `two-player` | 2-Player Same-Screen | 45 |
+| `skill-tests` | Skill Benchmarks & Micro-Tests | 45 |
+| `word` | Word, Language & Trivia | 45 |
+| `party` | Party & Pass-and-Play | 45 |
+| `arcade` | 1-Tap Casual & Arcade | 45 |
+| `daily` | Daily Niche Puzzles | 45 |
+| `solitaire` | Classic Card & Tile Solitaire | 45 |
+| `idle` | Micro-Incremental & Simulators | 35 |
+| `sorting` | Sorting, Cozy & Low-Stress | 35 |
+| `board` | Board & Tabletop vs AI | 35 |
+| `challenges` | Async URL Challenges & Niche | 20 |
 
-- Only categories with ≥1 published tool in a locale emit indexable hub pages (no thin/empty category pages).
-- Each app also defines `tags: string[]` in `meta.ts` to power `relatedTools()` (category + shared tag scoring) for internal linking without creating thin tag archive URLs.
+- Category hubs are emitted only when they contain at least one published game in that locale.
+- `tags` in `meta.ts` drive `relatedTools()` internal links without creating thin tag archive URLs. Useful game tags: `same-screen`, `pass-and-play`, `link-challenge`, `daily`, `no-text`, `vs-computer`, `timed`.
 
-## 3. Modular App Anatomy
+## 3. Game anatomy
 
-Each tool is self-contained under `src/apps/<slug>/`:
+Each game is self-contained under `src/apps/<slug>/` and auto-discovered, so parallel work on different slugs never touches central route files.
 
 ```text
 src/apps/<slug>/
-├── meta.ts            # Locale-independent manifest: published, category, tags, order, icon, schemaCategory?
+├── meta.ts            # published, category, tags, order, icon, schemaCategory?
 ├── locales/
-│   ├── en.json        # Canonical English SEO + steps + example + FAQs + tool UI strings
-│   ├── vi.json        # Vietnamese localization
-│   └── <locale>.json  # Drop any of the 86 locale IDs to enable that language for this tool
-├── View.astro         # Astro island boundary injecting ONLY the active locale's ui + common strings
-├── App.tsx            # Interactive React component using Intl formatting (src/lib/i18n/format.ts)
-└── <logic>.ts         # Pure unit-tested logic (plus optional .worker.ts)
+│   ├── en.json        # Title, rules, how to play, worked example, FAQs, UI strings
+│   ├── vi.json
+│   └── <locale>.json
+├── View.astro         # Static rules and FAQ HTML + the hydration boundary
+├── App.tsx            # Game shell: screens, input, rendering
+├── rules.ts           # Pure rules engine: state, legal moves, scoring, win check (unit-tested, reused by MCP)
+├── ai.ts              # Optional computer opponent, bounded in time; move to a worker if it can block input
+└── content/           # Optional word lists or daily puzzles, with source and licence recorded
 ```
 
-## 4. SEO, Sitemaps & Asset Scaling
+Keep `rules.ts` free of DOM, timers and randomness that is not seeded. The view, the MCP tool and the tests all call the same functions.
 
-- **Sitemap Index:** `/webgames/sitemap.xml` is a `<sitemapindex>` referencing per-locale sitemaps (`/webgames/sitemaps/<locale-id>.xml`). Each locale sitemap stays well below Google's 50,000 URL / 50 MB limit even at 500+ apps × 86 locales.
-- **Structured Data (`src/lib/seo.ts`):**
-  - Tool pages emit `WebPage`, `WebApplication` (with accurate `applicationCategory`), `BreadcrumbList`, and `FAQPage`.
-  - Directory & category pages emit `CollectionPage`, `ItemList`, and `BreadcrumbList` (plus `<link rel="prev">` / `<link rel="next">` for pagination).
-- **Shared Per-Route OG Images (`scripts/pack.mjs`):** Generates 1 branded 1200×630 PNG per canonical route (`/og/index.png`, `/og/category-<cat>.png`, `/og/<slug>.png`) rather than per locale — ~513 PNGs at 500 apps instead of 43,000+, keeping total static files around ~44,700 at full 500×86 scale (well inside Cloudflare Workers Paid 100,000-asset limit) and script-safe across CJK/RTL/Indic locales.
-- **RTL & Multi-Script CSS:** `site.css` and `tools.css` use CSS logical properties (`padding-inline`, `margin-inline`, `inset-inline`, `border-inline-start`, `text-align: start`), automatic `[dir="rtl"] .rtl-flip` arrow mirroring, and zero-weight system font stacks via `html[data-script="..."]`.
+## 4. Shared game kit
 
-## 5. Adding a New App or Locale
+**Planned** for `src/lib/game/`. Each module is small, documented and unit-tested. Import only what a game uses.
 
-- **New app:** `npm run new -- <slug> <category>`
-- **Track 86-locale coverage:** `npm run i18n:status`
-- **Add a new language (e.g. Japanese `ja` or Arabic `ar`):**
-  1. Add `src/i18n/ui/<id>.json` and `src/i18n/categories/<id>.json`
-  2. Add `src/apps/<slug>/locales/<id>.json` for translated apps
-  3. Run `npm run verify` (automatically validates completeness, reciprocal `hreflang`, RTL direction, AdSense gate, and zero orphan pages)
+| Module | Responsibility |
+| --- | --- |
+| `rng.ts` | Seeded PRNG with a versioned algorithm. The same seed must produce the same board in every future release, or link challenges and daily puzzles break. |
+| `link-state.ts` | Encode and decode game state in the URL fragment: a versioned schema, `fflate` compression, base64url, size bounds and strict validation of every decoded field. Contents are readable by anyone who has the link. |
+| `daily.ts` | Puzzle of the day from the date in a declared time zone and a seed, with no server. Document when the day rolls over. |
+| `pass-and-play.tsx` | Privacy screen between turns ("Hand the phone to Minh, then tap to reveal") so hidden roles and cards are never visible to the wrong player. |
+| `split-screen.tsx` | Two-player layout on one phone: the top half rotated 180°, independent multi-touch per half, no accidental scrolling or zoom. |
+| `share.ts` | Spoiler-free result text (emoji grid, score, link) through the Web Share API, with a copy fallback. |
+| `wake-lock.ts` | Keep the screen awake during timed or party rounds; release on pause and when the page is hidden. |
+| `platform.ts` | The adapter: `gameReady()`, `gameplayStart()`, `gameplayStop()`, `showAd(type)`. No-op on the self-hosted site; portal builds swap the implementation at build time. |
+| `storage.ts` | Versioned local saves under `lumi.webgames.<slug>.`: best scores, streaks, settings. Nothing is sent anywhere. |
+
+## 5. Rendering, input and performance
+
+- **Rendering:** DOM and SVG for boards, cards and grids, which are accessible, crisp and cheap. Canvas 2D for physics, flicking and many moving sprites. Add a game engine only when a specific game needs one, lazy-loaded on that route ([client libraries](CLIENT_LIBRARIES.md#game-work)).
+- **Input:** Pointer Events for touch, mouse and pen; `touch-action` set on the play area; targets of at least 44 × 44 CSS pixels; keyboard play wherever the mechanic allows it; one-handed portrait layout by default.
+- **Motion and sound:** respect `prefers-reduced-motion`. Sound is off until the player turns it on, and starts only after a user gesture.
+- **Budgets:** first interaction in under two seconds on a mid-range phone; initial transfer well under 2–3 MB per game; no layout shift while the board loads. Phase 0 adds per-route checks to `scripts/verify.mjs`.
+- **Lifecycle:** pause timers and audio on `visibilitychange`; keep state when the page is backgrounded, because the phone gets passed around.
+
+## 6. Backend levels and builds
+
+- **Level 1, the default:** static pages; state lives in memory, local storage or the URL fragment. No requests carry game state.
+- **Level 3, planned and conditional:** a room service on this Worker using Durable Objects for 3–8 phones per room. It requires the [deployment changes](DEPLOYMENT.md#future-room-service) and is not built until [roadmap phase 4](ROADMAP.md#phase-4--ephemeral-rooms-conditional).
+- **Peer-to-peer WebRTC and matchmaking are out of scope.** See [the strategy](STRATEGY.md#backend-start-at-zero).
+- **Portal builds, planned:** one game exported as a self-contained ZIP (`index.html` plus assets, relative paths, no Lumi navigation) with a portal adapter selected by build flag. Portal builds are artifacts for upload and are never deployed by this Worker.
+
+## 7. SEO, sitemaps and asset scaling
+
+- **Sitemap index:** `/webgames/sitemap.xml` is a `<sitemapindex>` referencing per-locale sitemaps (`/webgames/sitemaps/<locale-id>.xml`). Each stays well below Google's 50,000-URL / 50 MB limit at 500 entries × 86 locales.
+- **Structured data (`src/lib/seo.ts`):** game pages emit `WebPage`, `WebApplication` with an accurate `applicationCategory` (`GameApplication` for games), `BreadcrumbList` and `FAQPage`. Hubs emit `CollectionPage`, `ItemList` and `BreadcrumbList`. Never add ratings, reviews or player counts that are not real.
+- **OG images (`scripts/pack.mjs`):** one 1200×630 PNG per canonical route, not per locale. That is about 513 images at 500 games instead of 43,000+.
+- **RTL and multiple scripts:** `site.css` and `tools.css` use CSS logical properties and `[dir="rtl"] .rtl-flip`. Boards that encode direction (for example, the side a player sits on) must be checked in RTL rather than mirrored automatically.
+
+## 8. Adding a game or a locale
+
+- **New game:** `npm run new -- <slug> <category>`. Until phase 0 ships, the scaffold accepts only the old utility categories.
+- **Coverage:** `npm run i18n:status`
+- **New language:**
+  1. Add `src/i18n/ui/<id>.json` and `src/i18n/categories/<id>.json`.
+  2. Add `src/apps/<slug>/locales/<id>.json` for each translated game.
+  3. Run `npm run verify`, which checks completeness, reciprocal `hreflang`, RTL direction, the AdSense gate and orphan pages.
