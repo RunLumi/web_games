@@ -46,7 +46,7 @@ const graph = buildPageGraph({
 >
   <head>
     {path === '' && !noindex && (
-      <script is:inline>if (/^(www\.)?runlumi\.app$/.test(location.hostname)) { window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments)} gtag('js', new Date()); gtag('config', 'G-V8Y0WNBFML', {page_location: location.origin + location.pathname, allow_google_signals: false}); const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-V8Y0WNBFML'; document.head.appendChild(s); }</script>
+      <script is:inline defer src={base + '/landing-analytics.js'}></script>
     )}
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
