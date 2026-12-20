@@ -1,6 +1,23 @@
 # Client-side libraries
 
-These dependencies are pinned for future tools. Installing them does not activate an engine, add a route, create translations, or improve the current apps. The existing JSON-to-CSV worker and English/Vietnamese routing remain in use. Add and validate each integration when a real task requires it.
+## Game work
+
+None of the pinned dependencies is a game engine, and most first-wave games need none. Start with the platform: DOM and SVG for boards, cards and grids; Canvas 2D for motion; Pointer Events for input; Web Audio for sound. Reach for a library only when a specific game needs it, import it only in that game, and record its initial transfer cost.
+
+| Need | Use first | Add only when needed |
+| --- | --- | --- |
+| Game state in a link | `fflate` (installed): deflate plus base64url in `src/lib/game/link-state.ts` | Do not add `lz-string` to do the same job. |
+| Sound effects and music | Web Audio directly; `tone` (installed) for scheduled music or rhythm games | Lazy-load after the first user gesture. |
+| Drag, sort and stack puzzles | Pointer Events; `@dnd-kit` (installed) only for list-style reordering | It is built for UI lists, not free movement on a board. |
+| Canvas scenes with many objects | Canvas 2D; `konva` (installed) for interactive shapes | A sprite or WebGL engine (for example PixiJS or Phaser) is not installed. Justify it per game with a measured need and keep it out of shared code. |
+| Physics (merge drops, flicks, golf) | Small hand-written integrators for simple arcs and bounces | A physics library (for example Matter.js or Planck.js) is not installed. Add it per game and measure it. |
+| Word lists and dictionaries | Original or permissively licensed lists stored under the game's `content/` | Record source and licence. Never scrape a list whose licence forbids redistribution. Bound list size and load it on demand. |
+| Computer opponents | Pure search in `ai.ts` with a time or node budget | Move to a worker (optionally via `comlink`) when a move can block input for more than about 50 ms. |
+| Portal SDKs | `src/lib/game/platform.ts` adapter, no-op by default | SDKs are added only to portal builds, never to `runlumi.app/webgames`. |
+
+## Inherited from web_apps
+
+These dependencies were pinned for utility tools. Installing them does not activate an engine, add a route, create translations, or improve the current apps. The existing JSON-to-CSV worker and English/Vietnamese routing remain in use until the inherited tools are removed. Many of these packages, such as the PDF, FFmpeg, DuckDB and model runtimes, serve no planned game. Prune them from `package.json` in roadmap phase 0, and compare clean-install and build times before and after. Add and validate each integration when a real game requires it.
 
 | Engine | Intended use | Integration boundary |
 | --- | --- | --- |

@@ -14,6 +14,27 @@ Astro uses `base: '/webgames'` and writes to `dist/webgames`. Wrangler serves **
 
 [Cloudflare matches the full URL and prefers the most specific route](https://developers.cloudflare.com/workers/configuration/routing/routes/#matching-behavior). A query string on the exact entry, for example `/webgames?utm_source=demo`, reaches the parent wildcard. Use the clean directory link or tag a specific tool URL. If campaign links to that exact entry are essential, arrange a narrowly scoped redirect on the parent site to strip the query. Avoid `/webgames*` because it would also take sibling paths like `/webgames-old`.
 
+## Before the first deployment
+
+- `main` in this repository was copied from `web_apps` and still names the `runlumi-web-apps` Worker and the `/webapps` routes until the rename branch is merged. Do not add Cloudflare secrets to this repository before that merge. Otherwise the deploy workflow publishes over the live web_apps site.
+- Remove or unpublish the eight inherited utility tools ([roadmap phase 0](ROADMAP.md#phase-0--reset-the-repository-for-games)). They are live at `/webapps`, and serving them at `/webgames` would duplicate pages.
+- After the first deployment, the post-release check is: the directory and one game load in both languages, a full round can be finished, and (once game tools exist) `tools/list` and the game examples succeed over HTTPS.
+
+## Portal builds
+
+Builds for itch.io and HTML5 portals are ZIP artifacts uploaded by hand or by a separate, explicitly approved job. This Worker never deploys them. They must not load anything from `runlumi.app` at runtime. Self-hosted pages keep `frame-ancestors` blocking, so portals host their own copy instead of framing the site.
+
+## Future room service
+
+Not built; see [roadmap phase 4](ROADMAP.md#phase-4--ephemeral-rooms-conditional). Adding one would change this Worker's surface, and it needs explicit approval before release:
+
+- a Durable Objects binding and migration in `wrangler.jsonc`;
+- a narrow `run_worker_first` path, for example `/webgames/rooms/*`, alongside `/webgames/mcp`;
+- WebSocket upgrades only on that path, room time-to-live and per-IP room-creation limits through the existing rate-limit binding pattern;
+- no logging of room payloads, chat or player names.
+
+Check the plan's Durable Objects pricing and limits before release, and record the measured cost per thousand rooms.
+
 ## GitHub Actions
 
 Configure repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` before enabling the production workflow. Use an API token scoped to the RunLumi account and `runlumi.app` zone with the permissions needed to deploy Workers and edit Worker routes. Pull requests run checks without deployment credentials. Pushes to `main` and manual runs on `main` deploy only after verification and Playwright pass. Production deployments are serialized. Check the [Actions runs](https://github.com/RunLumi/web_games/actions/workflows/verify.yml) for the verification and deployment results. After rotating the token, update the GitHub secret before the next deployment.

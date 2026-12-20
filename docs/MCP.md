@@ -1,6 +1,23 @@
-# Run Lumi tools from an agent
+# Run Lumi games and tools from an agent
 
-An agent can convert a JSON response into CSV or adjust an SRT file without scripting a browser. It supplies values, checks the result and asks the user before replacing a file. Browser tools still work independently.
+An agent can call the same rules a game uses without scripting a browser. Browser play never depends on MCP.
+
+## Games and MCP
+
+Every published game exposes its pure rules engine (`src/apps/<slug>/rules.ts`) as an MCP tool named after the exact slug. A useful game tool does one or more of the following:
+
+- generate a seeded board, the daily puzzle or a link challenge, and return the play URL;
+- validate a move or a full solution and return the score;
+- encode or decode the link-state payload, so an agent can build a custom puzzle (a word group set, for example) for someone else to play;
+- suggest a computer move within a declared time budget.
+
+It must never reveal another player's hidden role or card, or today's daily answer, unless the caller explicitly asks to solve it. It keeps no state between calls. The release gate below applies to games exactly as it does to tools.
+
+The eight tools documented below are inherited from `web_apps` and will be removed with them in [roadmap phase 0](ROADMAP.md#phase-0--reset-the-repository-for-games). Replace these examples with the first game's examples at that point.
+
+## Inherited tools
+
+An agent can convert a JSON response into CSV or adjust an SRT file. It supplies values, checks the result and asks the user before replacing a file.
 
 ## Connect
 
