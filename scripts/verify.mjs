@@ -164,10 +164,13 @@ for (const lang of activeLocales) {
 
     const title = one('title').text;
     const desc = one('meta', 'name', 'description').attrs.content;
-    assert(title && !titles.has(lang + '\0' + title), 'Repeated title in ' + lang + ': ' + title);
+    assert(
+      title && !titles.has(lang + '\0' + title),
+      canonical + ' repeated title in ' + lang + ': ' + title,
+    );
     assert(
       desc && !descriptions.has(lang + '\0' + desc),
-      'Repeated description in ' + lang + ': ' + desc,
+      canonical + ' repeated description in ' + lang + ': ' + desc,
     );
     assert(!html.includes('noindex') && !html.includes('TODO'), canonical);
 

@@ -34,10 +34,11 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - `npm test` passed all 20 tests under Node 24. `npm run test:e2e` passed all 11 browser tests under Node 24 with the installed Chrome browser. `scripts/verify.mjs` passed for 174 canonical URLs across all 86 locales.
 - `npm run i18n:status` reports 1 game with 86/86 complete game locale packs and 2/86 full site UI packs.
 - The Wrangler deployment dry-run passed: 573 files read, 1,427.26 KiB upload, 244.44 KiB gzip.
+- PR #8's clean Node 24 verify and E2E steps passed. Its first synthetic scale run found duplicate descriptions on paginated category pages; the route builder now appends the localized page suffix to category descriptions too.
 
 ## Remaining
 
-- Run the synthetic 500 × 86 scale check on the feature branch via workflow dispatch; local `npm run test:scale` stopped at Astro's Node >=22.23.4 gate because this shell only has Node 22.14.0 outside the desktop app. Then create and merge the follow-up PR and read back the remote CI/deploy state.
+- Push the category-description fix, rerun the 500 × 86 feature-branch scale workflow, update PR #8 and wait for clean CI before merging. Local `npm run test:scale` stopped at Astro's Node >=22.23.4 gate because this shell only has Node 22.14.0 outside the desktop app.
 - Five unassisted real-phone playtests and native review of the 86 machine drafts remain open. Do not report either as complete from browser automation.
 - The other first-wave games, portal exporter, vendor SDK adapters and external submissions are not implemented. Production status should be checked after the merge workflow.
 - Legacy utility source and dependencies remain in the checkout. Their routes and MCP tools stay excluded; physical cleanup remains blocked by the earlier approval review.
