@@ -24,7 +24,7 @@ for (const app of apps) {
   appLocales.set(app, new Set(langs));
 }
 
-console.log(`Lumi Web Apps — 86-Locale Coverage Report (${apps.length} apps, ${locales.length} target locales)\n`);
+console.log(`Lumi Web Games — 86-Locale Coverage Report (${apps.length} apps, ${locales.length} target locales)\n`);
 
 for (const tier of [1, 2, 3, 4]) {
   const tierLocales = locales.filter((l) => l.tier === tier);

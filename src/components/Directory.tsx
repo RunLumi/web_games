@@ -65,7 +65,7 @@ const icons: Record<CategoryId, typeof IconApps> = {
   everyday: IconCoffee,
 };
 
-const layoutKey = 'lumi.webapps.list';
+const layoutKey = 'lumi.webgames.list';
 
 export default function Directory({
   lang,

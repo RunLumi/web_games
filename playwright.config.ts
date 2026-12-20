@@ -12,7 +12,7 @@ export default defineConfig({
   },
   webServer: {
     command: 'npm run preview',
-    url: 'http://127.0.0.1:8787/webapps',
+    url: 'http://127.0.0.1:8787/webgames',
     timeout: 45000,
     env: {
       WRANGLER_SEND_METRICS: 'false',

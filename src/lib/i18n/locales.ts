@@ -35,7 +35,7 @@ export type LocaleDefinitionBase = {
   id: string;
   /** Canonical BCP 47 tag for <html lang>, hreflang, Schema.org inLanguage, and Intl APIs. */
   code: string;
-  /** URL path segment under /webapps (empty string for default English). */
+  /** URL path segment under /webgames (empty string for default English). */
   urlPrefix: string;
   /** Native endonym displayed in the language switcher. */
   nativeName: string;

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-const key = 'lumi.webapps.saved.v1';
+const key = 'lumi.webgames.saved.v1';
 const event = 'lumi:bookmarks';
 function read() {
   try {
