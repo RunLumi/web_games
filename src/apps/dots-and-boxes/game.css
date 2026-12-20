@@ -120,6 +120,57 @@
 .dots-actions .btn {
   min-height: 44px;
   padding-inline: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.dots-fullscreen {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  color: var(--navy);
+  background: var(--white);
+}
+.dots-fullscreen:hover,
+.dots-fullscreen[aria-pressed='true'] {
+  border-color: var(--blue);
+  color: var(--blue);
+  background: var(--soft);
+}
+.dots-game:fullscreen {
+  width: 100vw;
+  height: 100dvh;
+  min-height: 100dvh;
+  max-width: none;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+  background: var(--paper);
+  box-shadow: none;
+}
+.dots-game:fullscreen .dots-grid,
+.dots-game.game-fullscreen-fallback .dots-grid {
+  grid-template-columns: repeat(7, max(44px, min(12vmin, 82px)));
+  grid-template-rows: repeat(7, max(44px, min(12vmin, 82px)));
+}
+.dots-game:fullscreen .dots-dot,
+.dots-game:fullscreen .dots-edge,
+.dots-game:fullscreen .dots-box,
+.dots-game.game-fullscreen-fallback .dots-dot,
+.dots-game.game-fullscreen-fallback .dots-edge,
+.dots-game.game-fullscreen-fallback .dots-box {
+  width: 100%;
+  height: 100%;
+}
+.dots-game:fullscreen .dots-edge,
+.dots-game.game-fullscreen-fallback .dots-edge {
+  min-width: 44px;
+  min-height: 44px;
 }
 .dots-notice {
   min-height: 1.5rem;

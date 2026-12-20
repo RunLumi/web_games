@@ -36,13 +36,14 @@ Open [127.0.0.1:8787/webgames](http://127.0.0.1:8787/webgames). Stop the preview
 npm run new -- dots-and-boxes two-player
 ```
 
-This creates `src/apps/dots-and-boxes/` with a game manifest, UI shell, and locale stubs for all 86 target locales. The manifest is marked `kind: 'game'`, `published: false`, and `translationStatus: 'machine-draft'`. Add a pure `rules.ts`, complete and test every locale, then set `published: true`. The 12 game categories are listed in the [architecture](docs/ARCHITECTURE.md#2-game-taxonomy).
+This creates `src/apps/dots-and-boxes/` with a unique `DESIGN.md` template, full-screen UI hook, game manifest, shell and locale stubs for all 86 target locales. The manifest is marked `kind: 'game'`, `published: false`, and `translationStatus: 'machine-draft'`. Define the game's own visual system, add a pure `rules.ts`, complete and test every locale, then set `published: true`. The 12 game categories are listed in the [architecture](docs/ARCHITECTURE.md#2-game-taxonomy).
 
 | File | Owns |
 | --- | --- |
+| `DESIGN.md` | A distinct visual system for this game: palette, type, board, motion, full-screen and accessibility |
 | `meta.ts` | Locale-independent manifest: `kind: 'game'`, `published`, `translationStatus`, `category`, `tags`, `order`, `icon`, optional `schemaCategory` |
 | `locales/<lang>.json` | Per-locale SEO and content: name, title, summary, description, how to play, worked example, FAQs and `ui` strings |
-| `App.tsx` | Game shell receiving only the active locale's `ui` and `common` props |
+| `App.tsx` | Game shell receiving the active locale's UI, including full-screen controls |
 | `View.astro` | Static rules and FAQ HTML, and the hydration boundary |
 | `rules.ts` | Pure, seeded, unit-tested rules engine shared by the view, tests and the MCP tool |
 

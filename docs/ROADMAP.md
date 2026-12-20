@@ -30,7 +30,7 @@ Six Tier S games, each estimated at one to two build days, chosen to test every 
 | G093 | Vietnamese daily word guess (6 letters) | Niche daily habit | Tests local-language daily play; needs a licensed word list |
 | G479 | Hex path blocking puzzle | HTML5 portal | A small one-tap puzzle to take through an indie listing and a direct portal test |
 
-G107 is implemented as a same-phone pass-and-play game with pure rules shared by browser, tests and MCP. Its game copy exists in all 86 locales as `machine-draft`; native tester review remains open. The full directory UI remains English/Vietnamese, with localized game-index pages in the other locales. The first game still needs the full production verify and browser suite, plus five unassisted real-phone playtests before its playtest gate is claimed.
+G107 is implemented as a same-phone pass-and-play game with pure rules shared by browser, tests and MCP, a distinct visual system, and native/CSS full-screen modes. Its game copy exists in all 86 locales as `machine-draft`; native tester review remains open. The full directory UI remains English/Vietnamese, with localized game-index pages in the other locales. Five unassisted real-phone playtests remain before its playtest gate is claimed.
 
 Other drafts can begin in English and Vietnamese. A game stays unpublished until complete game copy and UI strings exist for all 86 locale targets. Machine-generated copy can publish with `translationStatus: 'machine-draft'` for later tester review. Each game also needs an MCP tool for its rules engine and the release checks in [AGENTS.md](../AGENTS.md#release-checks).
 

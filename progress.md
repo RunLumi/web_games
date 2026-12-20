@@ -25,13 +25,19 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Current task
 
-- The adapter and five-group distribution plan are implemented.
-- `npm run verify`, `npm run test:e2e`, `npm run test:scale`, and `npm run i18n:status` were run under Node 24.
-- Captured and inspected English and Vietnamese directory screenshots after aligning the landing privacy note.
-- Verified the draft scaffold creates exactly 86 locale files and records `translationStatus: 'machine-draft'`.
+- G107 Dots and Boxes is a same-phone, pass-and-play game with a pure, tested rules engine. The browser and MCP tool use the same move rules.
+- The game has a distinct Paper Arcade `DESIGN.md`, icon-led score/action UI, native full-screen mode, Escape exit and a CSS viewport fallback. The scaffold includes the shared full-screen hook and a per-game design template; the verifier rejects a published game without both.
+- The game has explicit machine-draft copy in all 86 locale files, including the full-screen label. Full site UI packs remain EN/VI; the other locales get a small localized game index. Native language review is still pending.
+- The landing privacy notice now appears once and stays centered. Captured and inspected desktop landing and 320 px game screenshots; the game board fits without horizontal overflow, and the rendered state matched one move.
+- Captured and inspected the 1771 px landing view and the full-screen game view; full screen enlarges the grid without changing game state.
+- Local Astro check/build plus pack and route verification passed with the installed Node 22 CLI wrapper. This machine's Node 24 binary cannot load the signed macOS Rollup binding; the supported Node 24 CI run remains the authoritative check.
+- `npm test` passed all 20 tests under Node 24. `npm run test:e2e` passed all 11 browser tests under Node 24 with the installed Chrome browser. `scripts/verify.mjs` passed for 174 canonical URLs across all 86 locales.
+- `npm run i18n:status` reports 1 game with 86/86 complete game locale packs and 2/86 full site UI packs.
+- The Wrangler deployment dry-run passed: 573 files read, 1,427.26 KiB upload, 244.44 KiB gzip.
 
 ## Remaining
 
-- There are still zero actual games and only English/Vietnamese site packs. New game drafts now have 86 locale stubs; the 84 additional site packs and game copy still need machine translation. The 86-locale scale fixture uses synthetic copy; it proves route/build capacity, not translation quality.
-- No actual games, portal exporter, vendor SDK adapters, external submissions, or production deployment exist yet.
-- Legacy utility source and its dependencies remain in the checkout. The game routes and MCP surface exclude those utilities; physical cleanup was blocked by the approval reviewer.
+- Run the synthetic 500 × 86 scale check on the feature branch via workflow dispatch; local `npm run test:scale` stopped at Astro's Node >=22.23.4 gate because this shell only has Node 22.14.0 outside the desktop app. Then create and merge the follow-up PR and read back the remote CI/deploy state.
+- Five unassisted real-phone playtests and native review of the 86 machine drafts remain open. Do not report either as complete from browser automation.
+- The other first-wave games, portal exporter, vendor SDK adapters and external submissions are not implemented. Production status should be checked after the merge workflow.
+- Legacy utility source and dependencies remain in the checkout. Their routes and MCP tools stay excluded; physical cleanup remains blocked by the earlier approval review.

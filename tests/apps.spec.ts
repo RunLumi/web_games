@@ -90,6 +90,21 @@ test('Dots and Boxes completes a full round and resets its local board', async (
   await open(page, '/dots-and-boxes');
   await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
   await expect(page.locator('.dots-grid button')).toHaveCount(24);
+  const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
+  const fullScreenBox = await fullScreenButton.boundingBox();
+  expect(fullScreenBox?.width).toBeGreaterThanOrEqual(44);
+  expect(fullScreenBox?.height).toBeGreaterThanOrEqual(44);
+  await fullScreenButton.click();
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'true');
+  expect(
+    await page.evaluate(
+      () =>
+        document.fullscreenElement === document.querySelector('.dots-game') ||
+        document.querySelector('.dots-game')?.classList.contains('game-fullscreen-fallback'),
+    ),
+  ).toBe(true);
+  await page.keyboard.press('Escape');
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'false');
 
   const firstEdge = page.getByRole('button', { name: 'Draw horizontal edge 1, 1' });
   await firstEdge.click();

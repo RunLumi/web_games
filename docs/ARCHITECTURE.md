@@ -44,6 +44,7 @@ Each game is self-contained under `src/apps/<slug>/` and auto-discovered when it
 ```text
 src/apps/<slug>/
 ├── meta.ts            # kind: game, published, translationStatus, category, tags, order, icon
+├── DESIGN.md          # Unique palette, type, board style, motion, full-screen and accessibility
 ├── locales/
 │   ├── en.json        # Title, rules, how to play, worked example, FAQs, UI strings
 │   ├── vi.json
@@ -67,6 +68,7 @@ The shared kit lives under `src/lib/game/`. The platform adapter is implemented;
 | `link-state.ts` | Encode and decode game state in the URL fragment: a versioned schema, `fflate` compression, base64url, size bounds and strict validation of every decoded field. Contents are readable by anyone who has the link. |
 | `daily.ts` | Puzzle of the day from the date in a declared time zone and a seed, with no server. Document when the day rolls over. |
 | `pass-and-play.tsx` | Privacy screen between turns ("Hand the phone to Minh, then tap to reveal") so hidden roles and cards are never visible to the wrong player. |
+| `use-game-fullscreen.ts` | Native Fullscreen API with Escape exit and a CSS viewport fallback when the browser denies it. |
 | `split-screen.tsx` | Two-player layout on one phone: the top half rotated 180°, independent multi-touch per half, no accidental scrolling or zoom. |
 | `share.ts` | Spoiler-free result text (emoji grid, score, link) through the Web Share API, with a copy fallback. |
 | `wake-lock.ts` | Keep the screen awake during timed or party rounds; release on pause and when the page is hidden. |
