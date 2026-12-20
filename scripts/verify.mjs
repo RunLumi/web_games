@@ -15,6 +15,8 @@ import {
 
 const read = (path) => readFileSync(path, 'utf8');
 const dist = 'dist' + base;
+const analyticsScript = read(`${dist}/landing-analytics.js`);
+assert(analyticsScript.includes('G-V8Y0WNBFML'), 'landing analytics asset uses the shared measurement ID');
 const expected = new Set();
 const titles = new Set();
 const descriptions = new Set();
@@ -178,7 +180,7 @@ for (const lang of activeLocales) {
       assert(graph[1].itemListElement.length > 0, canonical);
     }
 
-    assert.equal(html.includes('G-V8Y0WNBFML'), path === '', canonical + ' analytics must be limited to landing pages');
+    assert.equal(html.includes('landing-analytics.js'), path === '', canonical + ' analytics script must be limited to landing pages');
 
     const linked = [];
     for (const { tag, attrs } of nodes) {
