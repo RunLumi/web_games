@@ -27,11 +27,11 @@ const localePages = new Map();
 const wrangler = JSON.parse(read('wrangler.jsonc'));
 assert.deepEqual(
   wrangler.routes.map((r) => r.pattern),
-  ['runlumi.app/webapps', 'runlumi.app/webapps/*'],
+  ['runlumi.app/webgames', 'runlumi.app/webgames/*'],
 );
 assert.equal(wrangler.assets.directory, './dist');
 assert.equal(wrangler.assets.html_handling, 'drop-trailing-slash');
-assert.deepEqual(readdirSync('dist').sort(), ['_headers', 'webapps']);
+assert.deepEqual(readdirSync('dist').sort(), ['_headers', 'webgames']);
 
 // 1. Verify Sitemap Index and discover active locales
 const sitemapIndexXml = read(dist + '/sitemap.xml');
@@ -41,7 +41,7 @@ assert(sitemapLocs.length > 0, 'Sitemap index must reference at least one locale
 
 const activeLocales = sitemapLocs.map((loc) => {
   const pathname = new URL(loc).pathname;
-  const match = pathname.match(/^\/webapps\/sitemaps\/([a-z0-9-]+)\.xml$/);
+  const match = pathname.match(/^\/webgames\/sitemaps\/([a-z0-9-]+)\.xml$/);
   assert(match && isLocaleId(match[1]), 'Invalid locale sitemap URL: ' + loc);
   assert.equal(loc, abs(localeSitemapPath(match[1])), 'Unexpected sitemap URL format: ' + loc);
   return match[1];

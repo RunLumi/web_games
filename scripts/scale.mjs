@@ -84,8 +84,8 @@ try {
   run(join(root, 'scripts/pack.mjs'), []);
   run(join(root, 'scripts/verify.mjs'), []);
 
-  const catalog = JSON.parse(readFileSync(join(root, 'dist/webapps/catalog-en.json'), 'utf8'));
-  const files = readdirSync(join(root, 'dist/webapps'), { recursive: true });
+  const catalog = JSON.parse(readFileSync(join(root, 'dist/webgames/catalog-en.json'), 'utf8'));
+  const files = readdirSync(join(root, 'dist/webgames'), { recursive: true });
   const htmlCount = files.filter((f) => f.endsWith('.html')).length;
   const ogCount = files.filter((f) => f.endsWith('.png')).length;
   console.log(

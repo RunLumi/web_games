@@ -99,7 +99,7 @@ export type DirectorySection<T = Tool> = {
 
 export const pageSize = 24;
 export const origin = 'https://runlumi.app';
-export const base = '/webapps';
+export const base = '/webgames';
 
 export const reservedSlugs: ReadonlySet<string> = new Set([
   ...localeIds,

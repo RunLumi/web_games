@@ -4,8 +4,8 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   site: 'https://runlumi.app',
-  base: '/webapps',
-  outDir: './dist/webapps',
+  base: '/webgames',
+  outDir: './dist/webgames',
   output: 'static',
   trailingSlash: 'never',
   integrations: [react()],

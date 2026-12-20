@@ -1,6 +1,10 @@
-# Lumi Web Apps
+# Lumi Web Games
 
-Browser tools built for **500+ apps across 86 target locales**, powered by Astro, React, Tailwind CSS, and strict TypeScript. Shared UI can use code-owned shadcn/ui components backed by Base UI. Cloudflare Workers Static Assets serves the generated site under [runlumi.app/webapps](https://runlumi.app/webapps). Pushes to `main` deploy after the verification and browser tests pass.
+Browser tools built for **500+ apps across 86 target locales**, powered by Astro, React, Tailwind CSS, and strict TypeScript. Shared UI can use code-owned shadcn/ui components backed by Base UI. Cloudflare Workers Static Assets serves the generated site under [runlumi.app/webgames](https://runlumi.app/webgames). Pushes to `main` deploy after the verification and browser tests pass.
+
+## Agent access
+
+Connect an MCP client to **https://runlumi.app/webgames/mcp** for all eight tools over Streamable HTTP. Cloudflare processes these calls remotely. Use synthetic or non-sensitive data. Browser tools remain local. For private work use local MCP with a trusted client. After `npm ci` on Node 24, use [.mcp.json](.mcp.json) for stdio or start `npm run mcp:http` at `http://127.0.0.1:8788/mcp`. See the [connection guide and first call](docs/MCP.md). Run `npm run test:mcp` to check both transports.
 
 ## Run locally
 
@@ -11,14 +15,14 @@ npm ci
 npm run dev
 ```
 
-Open [localhost:4321/webapps](http://localhost:4321/webapps) or [the Vietnamese directory](http://localhost:4321/webapps/vi). Astro dev includes drafts. To check redirects, production metadata, previews, sitemaps, and headers, use the production build:
+Open [localhost:4321/webgames](http://localhost:4321/webgames) or [the Vietnamese directory](http://localhost:4321/webgames/vi). Astro dev includes drafts. To check redirects, production metadata, previews, sitemaps, and headers, use the production build:
 
 ```sh
 npm run verify
 npm run preview
 ```
 
-Open [127.0.0.1:8787/webapps](http://127.0.0.1:8787/webapps). Stop the preview before running Playwright, which launches its own local Worker.
+Open [127.0.0.1:8787/webgames](http://127.0.0.1:8787/webgames). Stop the preview before running Playwright, which launches its own local Worker.
 
 ## Start another tool
 
@@ -77,4 +81,4 @@ npm run test:scale
 - `verify` runs Astro diagnostics, Node unit tests, a production build, Sitemap Index & per-locale sitemap validation, reciprocal `hreflang`, RTL/AdSense gate checks, JSON-LD checks, link/asset validation, and a Wrangler dry run.
 - `test:scale` builds 500 synthetic apps across 5 diverse locales (`en`, `vi`, `ja` [CJK], `ar` [RTL], `is` [Tier 4 AdSense-excluded]) in a temporary isolated checkout to prove 500-app multilingual capacity.
 
-Read the [client-library guide](docs/CLIENT_LIBRARIES.md), [app registry](docs/APP_REGISTRY.md), [architecture](docs/ARCHITECTURE.md), [deployment and rollback](docs/DEPLOYMENT.md), [the roadmap](docs/ROADMAP.md), and [contributor guidance](AGENTS.md). The Lumi marks are owned by CLOUDJET SOLUTIONS PTE. LTD. See the [original notice](public/brand/NOTICE.md). Dependency license notices are bundled at `/webapps/notices.txt`.
+Read the [client-library guide](docs/CLIENT_LIBRARIES.md), [app registry](docs/APP_REGISTRY.md), [architecture](docs/ARCHITECTURE.md), [deployment and rollback](docs/DEPLOYMENT.md), [the roadmap](docs/ROADMAP.md), and [contributor guidance](AGENTS.md). The Lumi marks are owned by CLOUDJET SOLUTIONS PTE. LTD. See the [original notice](public/brand/NOTICE.md). Dependency license notices are bundled at `/webgames/notices.txt`.

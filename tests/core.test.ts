@@ -37,8 +37,8 @@ test('86-locale registry matches SEO strategy tiers, RTL scripts and AdSense pol
   const jaSeo = buildCanonicalSeo('ja', 'json-to-csv', ['en', 'ja', 'is']);
   assert.equal(jaSeo.adsenseEligible, true);
   assert.equal(jaSeo.locale.dir, 'ltr');
-  assert.equal(jaSeo.canonical, 'https://runlumi.app/webapps/ja/json-to-csv');
-  assert.equal(jaSeo.xDefault, 'https://runlumi.app/webapps/json-to-csv');
+  assert.equal(jaSeo.canonical, 'https://runlumi.app/webgames/ja/json-to-csv');
+  assert.equal(jaSeo.xDefault, 'https://runlumi.app/webgames/json-to-csv');
 
   const isSeo = buildCanonicalSeo('is', 'json-to-csv', ['en', 'ja', 'is']);
   assert.equal(isSeo.adsenseEligible, false);
@@ -70,13 +70,13 @@ test('directory pagination covers 500+ tools once per index and once per categor
       apps.filter((t) => t.category === category),
     );
   }
-  assert.equal(url('vi', all[1].path), '/webapps/vi/page/2');
-  assert.equal(url('pt-br', 'json-to-csv'), '/webapps/pt-br/json-to-csv');
-  assert.equal(url('en'), '/webapps');
-  assert.equal(ogImagePath(''), '/webapps/og/index.png');
-  assert.equal(ogImagePath('page/2'), '/webapps/og/index.png');
-  assert.equal(ogImagePath('category/images/page/2'), '/webapps/og/category-images.png');
-  assert.equal(ogImagePath('json-to-csv'), '/webapps/og/json-to-csv.png');
+  assert.equal(url('vi', all[1].path), '/webgames/vi/page/2');
+  assert.equal(url('pt-br', 'json-to-csv'), '/webgames/pt-br/json-to-csv');
+  assert.equal(url('en'), '/webgames');
+  assert.equal(ogImagePath(''), '/webgames/og/index.png');
+  assert.equal(ogImagePath('page/2'), '/webgames/og/index.png');
+  assert.equal(ogImagePath('category/images/page/2'), '/webgames/og/category-images.png');
+  assert.equal(ogImagePath('json-to-csv'), '/webgames/og/json-to-csv.png');
 });
 
 test('relatedTools prioritizes same category and shared tags', () => {

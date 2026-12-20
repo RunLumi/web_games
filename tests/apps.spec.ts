@@ -2,7 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 import { readFile } from 'node:fs/promises';
 import sharp from 'sharp';
 
-const root = '/webapps';
+const root = '/webgames';
 async function open(page: Page, path = '') {
   const result = await page.goto(root + path);
   expect(result?.status()).toBe(200);
@@ -21,7 +21,7 @@ test('Cloudflare serves only scoped assets with redirects, security headers and 
   expect(entry.status()).toBe(200);
   expect(entry.headers()['referrer-policy']).toBe('no-referrer');
   expect(entry.headers()['content-security-policy']).toContain("frame-ancestors 'none'");
-  expect((await request.get(root + '/running-pace/')).url()).toMatch(/\/webapps\/running-pace$/);
+  expect((await request.get(root + '/running-pace/')).url()).toMatch(/\/webgames\/running-pace$/);
   expect((await request.get(root + '/sitemap.xml')).headers()['content-type']).toContain('xml');
   expect((await request.get(root + '/sitemaps/en.xml')).status()).toBe(200);
   expect((await request.get(root + '/sitemaps/vi.xml')).status()).toBe(200);
@@ -63,20 +63,20 @@ test('footer exposes categories, SEO language switcher, sitemaps and latest buil
   const footer = page.locator('footer.site-footer');
   await expect(footer.getByRole('link', { name: 'Developer & data' })).toHaveAttribute(
     'href',
-    '/webapps/category/developer',
+    '/webgames/category/developer',
   );
   await expect(footer.getByRole('link', { name: 'Sitemap', exact: true })).toHaveAttribute(
     'href',
-    '/webapps/sitemap.xml',
+    '/webgames/sitemap.xml',
   );
   const buildTime = footer.locator('time[datetime]');
   await expect(buildTime).toBeVisible();
   const iso = await buildTime.getAttribute('datetime');
   expect(iso && !Number.isNaN(Date.parse(iso))).toBe(true);
   const viSwitch = footer.locator('.foot-lang-list a[hreflang="vi"]');
-  await expect(viSwitch).toHaveAttribute('href', '/webapps/vi/json-to-csv');
+  await expect(viSwitch).toHaveAttribute('href', '/webgames/vi/json-to-csv');
   await viSwitch.click();
-  await expect(page).toHaveURL(/\/webapps\/vi\/json-to-csv$/);
+  await expect(page).toHaveURL(/\/webgames\/vi\/json-to-csv$/);
   await expect(page.locator('footer.site-footer .foot-lang-list a[hreflang="vi"]')).toHaveAttribute(
     'aria-current',
     'page',
@@ -221,7 +221,7 @@ for (const width of [320, 375, 768, 1440])
       if (m.type() === 'error') errors.push(m.text());
     });
     page.on('request', (r) => {
-      if (!/^(http:\/\/127\.0\.0\.1:8787\/webapps|blob:|data:)/.test(r.url()) || r.method() !== 'GET')
+      if (!/^(http:\/\/127\.0\.0\.1:8787\/webgames|blob:|data:)/.test(r.url()) || r.method() !== 'GET')
         errors.push(r.url());
     });
     await page.setViewportSize({ width, height: 900 });

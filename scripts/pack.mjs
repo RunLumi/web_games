@@ -67,13 +67,13 @@ async function render([file, { href, html }]) {
     <rect width="1200" height="630" fill="#f4f0e8"/>
     <g transform="translate(60 40) scale(.2)">${artwork}</g>
     <path d="M270 70v46 M80 480h1040" stroke="#c8d0de" stroke-width="2"/>
-    ${line('Web Apps', 300, 106, 38, 500, true)}
+    ${line('Web Games', 300, 106, 38, 500, true)}
     <path fill="#ffffff" stroke="#c8d0de" stroke-width="2" d="M896 204h178l46 46v178H896Z"/>
     <path fill="#e4f3fc" d="M1074 204v46h46Z"/>
     <g transform="translate(944 252)">${icon}</g>
     ${line(graph[1].name, 80, 314, 88, 770, true)}
     ${line(app?.summary ?? graph[0].description, 80, 390, 33, 770)}
-    ${line('runlumi.app/webapps', 80, 557, 32, 700, true)}
+    ${line('runlumi.app/webgames', 80, 557, 32, 700, true)}
   </svg>`;
   await sharp(Buffer.from(svg)).png().toFile(file);
 }
