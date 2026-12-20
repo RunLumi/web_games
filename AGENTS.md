@@ -64,7 +64,7 @@ Split work between planning and execution models:
 ## Implementation
 
 - Return useful static HTML and hydrate only the active game. Pause timers and audio when the page is hidden. Keep state when it is backgrounded. Respect `prefers-reduced-motion`. Sound stays off until the player turns it on.
-- No browser backend, credentials, tracking pixels, analytics scripts, ads or third-party runtime resources on `runlumi.app/webgames`. Portal SDKs exist only in portal builds. Treat URL fragments, shared links and storage as untrusted: validate and bound every decoded field. Avoid raw HTML rendering. Never read other applications' storage, cookies or APIs on this shared origin.
+- The `/webgames/` directory landing page may load Google Analytics `G-V8Y0WNBFML` for pageview measurement, with a visible privacy disclosure. Do not load analytics on game, category or other routes. No ads or other third-party runtime resources. Portal SDKs exist only in portal builds. Treat URL fragments, shared links and storage as untrusted: validate and bound every decoded field. Avoid raw HTML rendering. Never read other applications' storage, cookies or APIs on this shared origin.
 - Anything in a link is readable by whoever has it. Never put private data in a link, and tell players when a custom puzzle's answer travels in the link.
 - Hidden information (roles, cards, secret words) is shown only behind the pass-and-play privacy screen, never in the URL or the DOM before reveal.
 - Save only scores, streaks and settings, under `lumi.webgames.<slug>.`, with versioned keys. Disclose any new persistence.
