@@ -15,14 +15,14 @@
   color: var(--slate);
   padding: 8px 0;
 }
-.tool-head {
+.game-head {
   margin-bottom: 28px;
 }
-.tool-head > div:first-child {
+.game-head > div:first-child {
   max-width: 850px;
   flex: 1 1 70%;
 }
-.tool-head p {
+.game-head p {
   margin-top: 12px;
   font-size: 18px;
   max-width: 68ch;
@@ -365,7 +365,7 @@ input::file-selector-button {
   .workbench {
     padding: 22px;
   }
-  .tool-head p {
+  .game-head p {
     font-size: 16px;
   }
   .crumbs {
@@ -380,19 +380,19 @@ input::file-selector-button {
   .workbench .pair {
     gap: 10px;
   }
-  .tool-head {
+  .game-head {
     display: block;
     position: relative;
     margin-bottom: 18px;
   }
-  .tool-head .bookmark {
+  .game-head .bookmark {
     position: absolute;
     inset-inline-end: 0;
     top: -57px;
     width: 44px;
     padding: 0;
   }
-  .tool-head .bookmark span {
+  .game-head .bookmark span {
     display: none;
   }
   .crumbs {
@@ -403,7 +403,7 @@ input::file-selector-button {
     gap: 8px;
   }
   .workbench .btn,
-  .tool-head .btn {
+  .game-head .btn {
     padding: 9px 12px;
   }
   .workbench

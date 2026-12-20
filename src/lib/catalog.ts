@@ -3,16 +3,19 @@ import {
   categoryIds,
   defaultLocale,
   directories,
+  hasFullLocaleCoverage,
   isCategoryId,
+  isGameMeta,
   isLocaleId,
   localeIds,
   reservedSlugs,
-  type AppLocaleCopy,
+  type GameLocaleCopy,
   type Card,
   type DirectorySection,
+  type GameMeta,
   type LocaleId,
   type Meta,
-  type Tool,
+  type Game,
 } from './model.ts';
 
 const manifests = import.meta.glob<Meta>('../apps/*/meta.ts', {
@@ -20,19 +23,19 @@ const manifests = import.meta.glob<Meta>('../apps/*/meta.ts', {
   import: 'default',
 });
 
-const localeFiles = import.meta.glob<AppLocaleCopy>('../apps/*/locales/*.json', {
+const localeFiles = import.meta.glob<GameLocaleCopy>('../apps/*/locales/*.json', {
   eager: true,
   import: 'default',
 });
 
-const localesBySlug = new Map<string, Partial<Record<LocaleId, AppLocaleCopy>>>();
+const localesBySlug = new Map<string, Partial<Record<LocaleId, GameLocaleCopy>>>();
 
 for (const [file, copy] of Object.entries(localeFiles)) {
   const parts = file.split('/');
   const slug = parts.at(-3);
   const langFile = parts.at(-1)?.replace(/\.json$/, '') ?? '';
   if (!slug || !isLocaleId(langFile)) {
-    throw new Error(`Invalid app locale file path: ${file}`);
+    throw new Error(`Invalid game locale file path: ${file}`);
   }
   const bucket = localesBySlug.get(slug) ?? {};
   bucket[langFile] = copy;
@@ -42,7 +45,7 @@ for (const [file, copy] of Object.entries(localeFiles)) {
 function assertCompleteCopy(
   slug: string,
   lang: LocaleId,
-  copy: AppLocaleCopy,
+  copy: GameLocaleCopy,
   referenceUiKeys?: string[],
 ) {
   const requiredStrings: [string, string | undefined][] = [
@@ -91,64 +94,75 @@ function assertCompleteCopy(
   }
 }
 
-export const tools: Tool[] = Object.entries(manifests)
-  .filter(([, meta]) => meta.published || import.meta.env.DEV)
+const gameManifests = Object.entries(manifests).filter(
+  (entry): entry is [string, GameMeta] =>
+    isGameMeta(entry[1]) && (entry[1].published || import.meta.env.DEV),
+);
+
+export const games: Game[] = gameManifests
   .map(([file, meta]) => {
     const slug = file.split('/').at(-2)!;
-    const appLocales = localesBySlug.get(slug) ?? {};
+    const gameLocales = localesBySlug.get(slug) ?? {};
     const availableLocales = localeIds.filter(
-      (id) => Boolean(appLocales[id]) && hasSiteLocale(id),
+      (id) => Boolean(gameLocales[id]) && hasSiteLocale(id),
     ) as LocaleId[];
     return {
       ...meta,
       slug,
-      locales: appLocales,
+      locales: gameLocales,
       availableLocales,
     };
   })
   .sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug));
 
-for (const tool of tools) {
+for (const game of games) {
   if (
-    !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(tool.slug) ||
-    reservedSlugs.has(tool.slug) ||
-    !isCategoryId(tool.category) ||
-    !Array.isArray(tool.tags) ||
-    tool.tags.some((t) => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(t)) ||
-    !/^[a-z0-9-]+$/.test(tool.icon)
+    !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(game.slug) ||
+    reservedSlugs.has(game.slug) ||
+    !isCategoryId(game.category) ||
+    !Array.isArray(game.tags) ||
+    game.tags.some((t) => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(t)) ||
+    !/^[a-z0-9-]+$/.test(game.icon)
   ) {
-    throw new Error('Invalid manifest for ' + tool.slug);
+    throw new Error('Invalid manifest for ' + game.slug);
   }
-  const enCopy = tool.locales[defaultLocale];
+  const enCopy = game.locales[defaultLocale];
   if (!enCopy) {
-    throw new Error(`Missing canonical English locale (locales/en.json) for ${tool.slug}`);
+    throw new Error(`Missing canonical English locale (locales/en.json) for ${game.slug}`);
   }
-  if (!tool.published) continue;
+  if (!game.published) continue;
 
-  assertCompleteCopy(tool.slug, defaultLocale, enCopy);
+  if (!['machine-draft', 'reviewed'].includes(game.translationStatus)) {
+    throw new Error(`Published game ${game.slug} needs a translationStatus value.`);
+  }
+  if (!hasFullLocaleCoverage(game.availableLocales)) {
+    const missing = localeIds.filter((locale) => !game.availableLocales.includes(locale));
+    throw new Error(
+      `Published game ${game.slug} is missing locale and site packs: ${missing.join(', ')}`,
+    );
+  }
+
+  assertCompleteCopy(game.slug, defaultLocale, enCopy);
   const enUiKeys = Object.keys(enCopy.ui);
 
-  for (const lang of tool.availableLocales) {
+  for (const lang of game.availableLocales) {
     if (lang === defaultLocale) continue;
-    assertCompleteCopy(tool.slug, lang, tool.locales[lang]!, enUiKeys);
+    assertCompleteCopy(game.slug, lang, game.locales[lang]!, enUiKeys);
   }
-}
-
-if (!tools.length) {
-  throw new Error('The directory needs at least one published app.');
 }
 
 /**
  * Locales that have BOTH installed site UI/category packs AND at least one
- * published translated tool. Only active locales emit indexable routes,
- * sitemaps, and hreflang alternates (preventing duplicate/untranslated pages).
+ * published translated game. Before the first game, installed site locales
+ * emit only the empty directory page and its matching sitemap.
  */
 export const activeLocales: readonly LocaleId[] = localeIds.filter(
-  (lang) => hasSiteLocale(lang) && tools.some((t) => Boolean(t.locales[lang])),
+  (lang) =>
+    hasSiteLocale(lang) && (games.length === 0 || games.some((game) => Boolean(game.locales[lang]))),
 ) as LocaleId[];
 
-const toolsByLocale = new Map<LocaleId, Tool[]>();
-const sectionsByLocale = new Map<LocaleId, DirectorySection<Tool>[]>();
+const gamesByLocale = new Map<LocaleId, Game[]>();
+const sectionsByLocale = new Map<LocaleId, DirectorySection<Game>[]>();
 const pathLocaleMap = new Map<string, LocaleId[]>();
 
 function registerPathLocale(path: string, lang: LocaleId) {
@@ -158,29 +172,29 @@ function registerPathLocale(path: string, lang: LocaleId) {
 }
 
 for (const lang of activeLocales) {
-  const localizedTools = tools.filter((t) => Boolean(t.locales[lang]));
-  const localizedSections = directories(localizedTools);
-  toolsByLocale.set(lang, localizedTools);
+  const localizedGames = games.filter((t) => Boolean(t.locales[lang]));
+  const localizedSections = directories(localizedGames);
+  gamesByLocale.set(lang, localizedGames);
   sectionsByLocale.set(lang, localizedSections);
 
   for (const section of localizedSections) {
     registerPathLocale(section.path, lang);
   }
-  for (const tool of localizedTools) {
-    registerPathLocale(tool.slug, lang);
+  for (const game of localizedGames) {
+    registerPathLocale(game.slug, lang);
   }
 }
 
-export function toolsForLocale(lang: LocaleId): Tool[] {
-  return toolsByLocale.get(lang) ?? [];
+export function gamesForLocale(lang: LocaleId): Game[] {
+  return gamesByLocale.get(lang) ?? [];
 }
 
-export function sectionsForLocale(lang: LocaleId): DirectorySection<Tool>[] {
+export function sectionsForLocale(lang: LocaleId): DirectorySection<Game>[] {
   return sectionsByLocale.get(lang) ?? [];
 }
 
 export function categoriesForLocale(lang: LocaleId) {
-  const localized = toolsForLocale(lang);
+  const localized = gamesForLocale(lang);
   return categoryIds.filter((c) => localized.some((t) => t.category === c));
 }
 
@@ -188,28 +202,25 @@ export function localesForPath(path: string): LocaleId[] {
   return pathLocaleMap.get(path) ?? [defaultLocale];
 }
 
-export function getToolCopy(tool: Tool, lang: LocaleId): AppLocaleCopy {
-  const copy = tool.locales[lang];
-  if (!copy) throw new Error(`Missing locale ${lang} for tool ${tool.slug}`);
+export function getGameCopy(game: Game, lang: LocaleId): GameLocaleCopy {
+  const copy = game.locales[lang];
+  if (!copy) throw new Error(`Missing locale ${lang} for game ${game.slug}`);
   return copy;
 }
 
-export function card(tool: Tool, lang: LocaleId): Card {
-  const copy = getToolCopy(tool, lang);
+export function card(game: Game, lang: LocaleId): Card {
+  const copy = getGameCopy(game, lang);
   return {
-    slug: tool.slug,
-    category: tool.category,
-    icon: tool.icon,
+    slug: game.slug,
+    category: game.category,
+    icon: game.icon,
     name: copy.name,
     summary: copy.summary,
     keywords: copy.keywords,
-    tags: tool.tags,
+    tags: game.tags,
   };
 }
 
 export function pathsForLocale(lang: LocaleId): string[] {
-  return [
-    ...sectionsForLocale(lang).map((s) => s.path),
-    ...toolsForLocale(lang).map((t) => t.slug),
-  ];
+  return [...sectionsForLocale(lang).map((s) => s.path), ...gamesForLocale(lang).map((t) => t.slug)];
 }

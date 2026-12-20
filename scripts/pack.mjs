@@ -10,7 +10,7 @@ mkdirSync(root + '/og', { recursive: true });
 
 // Convert self-hosted Geist outlines into shared per-route social previews at build time.
 // Generating one OG image per canonical route (not per locale) keeps builds fast,
-// script-safe across all 86 locales, and well under Cloudflare static asset limits (~513 PNGs at 500 apps).
+// script-safe across all 86 locales, without multiplying assets for each locale.
 const fonts = ['latin', 'vietnamese', 'latin-ext'].map((set) =>
   fontkit.openSync(`node_modules/@fontsource-variable/geist/files/geist-${set}-wght-normal.woff2`),
 );
@@ -33,7 +33,7 @@ function line(text, x, y, size, maxWidth, bold = false) {
 
 const artwork = read(root + '/brand/lumi-fulltext.svg').replace(/<svg[^>]*>|<\/svg>/g, '');
 const enCatalog = JSON.parse(read(root + '/catalog-' + defaultLocale + '.json'));
-const apps = new Map(enCatalog.map((t) => [abs(url(defaultLocale, t.slug)), t]));
+const games = new Map(enCatalog.map((game) => [abs(url(defaultLocale, game.slug)), game]));
 const enSitemap = read(root + '/sitemaps/' + defaultLocale + '.xml');
 const enPages = [...enSitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
 
@@ -52,10 +52,10 @@ async function render([file, { href, html }]) {
   const graph = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])[
     '@graph'
   ];
-  const app = apps.get(href);
+  const game = games.get(href);
   const rel = new URL(href).pathname.slice(base.length + 1);
-  let iconName = app?.icon ?? 'apps';
-  if (!app && rel.startsWith('category/')) {
+  let iconName = game?.icon ?? 'device-gamepad-2';
+  if (!game && rel.startsWith('category/')) {
     const cat = rel.split('/')[1];
     if (isCategoryId(cat)) iconName = getCategory(cat).icon;
   }
@@ -72,7 +72,7 @@ async function render([file, { href, html }]) {
     <path fill="#e4f3fc" d="M1074 204v46h46Z"/>
     <g transform="translate(944 252)">${icon}</g>
     ${line(graph[1].name, 80, 314, 88, 770, true)}
-    ${line(app?.summary ?? graph[0].description, 80, 390, 33, 770)}
+    ${line(game?.summary ?? graph[0].description, 80, 390, 33, 770)}
     ${line('runlumi.app/webgames', 80, 557, 32, 700, true)}
   </svg>`;
   await sharp(Buffer.from(svg)).png().toFile(file);

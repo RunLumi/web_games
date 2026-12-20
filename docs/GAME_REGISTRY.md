@@ -7,7 +7,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 | Measure | Count |
 | --- | ---: |
 | Published games | 0 |
-| Inherited utility tools to remove before launch | 8 |
+| Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
 | Tier A ideas | 174 |
@@ -23,7 +23,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 - **Names are references, not product names.** Many titles cite well-known games, some of them trademarks (Wordle, Connections, Boggle, Codenames, Heads Up!, Scattergories, Wavelength, Battleship, Rush Hour, Mastermind, Spyfall, Kahoot and others). Ship under a descriptive name that targets the generic search term, with original art and presentation. Record the chosen name here when work starts.
 - **Chance games ship without stakes.** Bầu cua, Xóc đĩa, Lô tô and similar ideas are entertainment only: no wagering, currency or payouts. Check portal policies on gambling themes.
 - **Local ideas need local sources.** Vietnamese word, proverb, province and licence-plate games need licensed or original word lists and fact-checked data. Record the source and licence beside the game.
-- **Status values:** *Idea* (nothing built), *Pilot* (selected for [the first wave](ROADMAP.md#phase-1--first-wave-one-game-per-growth-engine)), *Draft* (a manifest exists, unpublished), *Published* (`published: true`, EN and VI live), *Retired* (redirected). Update the row and link the manifest when work starts.
+- **Status values:** *Idea* (nothing built), *Pilot* (selected for [the first wave](ROADMAP.md#phase-1--first-wave-one-game-per-growth-engine)), *Draft* (a manifest exists, unpublished), *Published* (`published: true`, all 86 locale targets have complete copy and `translationStatus` is recorded), *Retired* (redirected). Machine-draft translations remain marked for tester review.
 
 ## Ideas by category and tier
 
@@ -67,9 +67,9 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 
 None yet. The first wave is planned in the [roadmap](ROADMAP.md#phase-1--first-wave-one-game-per-growth-engine).
 
-## Inherited utility tools
+## Legacy utility source
 
-Copied from `web_apps`, where they remain live at `runlumi.app/webapps`. Remove or unpublish them here before the first deployment to avoid duplicate pages.
+These folders were copied from `web_apps`, where their routes remain live at `runlumi.app/webapps`. Their manifests lack `kind: 'game'`, so the game catalog excludes them. The source is retained locally for reversible migration work and does not create `/webgames` routes.
 
 | Tool | Manifest |
 | --- | --- |

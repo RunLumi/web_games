@@ -1,4 +1,4 @@
-@import './tools.css';
+@import './games.css';
 :root {
   --blue: #006093;
   --hover: #004f80;
@@ -26,7 +26,10 @@
 }
 /* Multi-script zero-weight system font stacks for CJK, RTL, and Indic locales */
 html[data-script='cjk'] {
-  font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', 'Microsoft JhengHei', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK SC', system-ui, sans-serif;
+  font-family:
+    'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', 'PingFang SC', 'PingFang TC',
+    'Microsoft YaHei', 'Microsoft JhengHei', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK SC',
+    system-ui, sans-serif;
 }
 html[data-script='arabic'] {
   font-family: 'SF Arabic', 'Segoe UI', 'Geeza Pro', 'Tahoma', 'Noto Sans Arabic', system-ui, sans-serif;
@@ -55,7 +58,8 @@ html[data-script='ethiopic'] {
   font-family: system-ui, 'Segoe UI', 'Nirmala UI', 'Kohinoor Devanagari', 'Noto Sans', sans-serif;
 }
 /* Prevent negative tracking from breaking ligatures and conjuncts in non-Latin scripts */
-html:not([data-script='latin']) :is(h1, h2, h3, .intro h1, .intro p, .card h2, .card p, .identity, .categories a) {
+html:not([data-script='latin'])
+  :is(h1, h2, h3, .intro h1, .intro p, .card h2, .card p, .identity, .categories a) {
   letter-spacing: 0;
 }
 [dir='rtl'] .rtl-flip {
@@ -153,6 +157,11 @@ p {
 .shell {
   width: min(1200px, calc(100% - 112px));
   margin-inline: auto;
+}
+.landing-note {
+  margin-block: 1.5rem 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
 }
 .skip {
   position: absolute;

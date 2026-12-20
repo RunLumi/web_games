@@ -1,4 +1,3 @@
-import { localImage } from './local-image.ts';
 import { createServer as listen } from 'node:http';
 import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/streamableHttp.js';
 import { createServer } from './tools.ts';
@@ -12,7 +11,7 @@ export function httpServer() {
     if (req.method !== 'POST') return res.writeHead(405, { Allow: 'POST' }).end();
     if (req.headers['content-type']?.split(';')[0].trim() !== 'application/json')
       return res.writeHead(415).end();
-    const server = createServer(localImage);
+    const server = createServer();
     res.once('close', () => void server.close());
     try {
       let size = 0;

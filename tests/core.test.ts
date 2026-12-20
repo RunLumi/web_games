@@ -1,252 +1,202 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { convert } from '../src/apps/json-to-csv/convert.ts';
-import { css, initial, parseHash, serialize } from '../src/apps/css-box-shadow/shadow.ts';
-import { shift } from '../src/apps/subtitle-shifter/shift.ts';
-import { recipe } from '../src/apps/pour-over-coffee/recipe.ts';
-import { pace, mile } from '../src/apps/running-pace/pace.ts';
-import { teams } from '../src/apps/team-generator/teams.ts';
 import { adsenseLocaleIds, locales, rtlLocaleIds, tier4LocaleIds } from '../src/lib/i18n/locales.ts';
+import { categoryIds } from '../src/lib/categories.ts';
 import {
-  categoryIds,
   directories,
-  ogImagePath,
-  pageSize,
-  relatedTools,
+  hasFullLocaleCoverage,
+  isGameMeta,
+  localeIds,
+  relatedGames,
   reservedSlugs,
   searchCards,
   url,
+  type CategoryId,
 } from '../src/lib/model.ts';
-import { buildCanonicalSeo } from '../src/lib/seo.ts';
-import { time } from '../src/lib/time.ts';
+import { buildCanonicalSeo, buildGameSchema } from '../src/lib/seo.ts';
 
-test('86-locale registry matches SEO strategy tiers, RTL scripts and AdSense policy gate', () => {
+test('86-locale registry matches the SEO tiers, RTL scripts, and AdSense gate', () => {
   assert.equal(locales.length, 86);
-  assert.equal(locales.filter((l) => l.tier === 1).length, 13);
-  assert.equal(locales.filter((l) => l.tier === 2).length, 12);
-  assert.equal(locales.filter((l) => l.tier === 3).length, 26);
-  assert.equal(locales.filter((l) => l.tier === 4).length, 35);
+  assert.equal(locales.filter((locale) => locale.tier === 1).length, 13);
+  assert.equal(locales.filter((locale) => locale.tier === 2).length, 12);
+  assert.equal(locales.filter((locale) => locale.tier === 3).length, 26);
+  assert.equal(locales.filter((locale) => locale.tier === 4).length, 35);
   assert.equal(adsenseLocaleIds.length, 51);
   assert.equal(tier4LocaleIds.length, 35);
   assert.deepEqual([...rtlLocaleIds].sort(), ['ar', 'fa', 'he', 'ps', 'ur']);
-  assert.equal(new Set(locales.map((l) => l.id)).size, 86);
-  assert.equal(new Set(locales.map((l) => l.code)).size, 86);
-  assert(locales.every((l) => reservedSlugs.has(l.id)));
-
-  // Tier 1-3 AdSense eligible; Tier 4 hard-excluded
-  const jaSeo = buildCanonicalSeo('ja', 'json-to-csv', ['en', 'ja', 'is']);
-  assert.equal(jaSeo.adsenseEligible, true);
-  assert.equal(jaSeo.locale.dir, 'ltr');
-  assert.equal(jaSeo.canonical, 'https://runlumi.app/webgames/ja/json-to-csv');
-  assert.equal(jaSeo.xDefault, 'https://runlumi.app/webgames/json-to-csv');
-
-  const isSeo = buildCanonicalSeo('is', 'json-to-csv', ['en', 'ja', 'is']);
-  assert.equal(isSeo.adsenseEligible, false);
-
-  const arSeo = buildCanonicalSeo('ar', 'json-to-csv', ['en', 'ar']);
-  assert.equal(arSeo.locale.dir, 'rtl');
-  assert.equal(arSeo.adsenseEligible, true);
+  assert.equal(new Set(locales.map((locale) => locale.id)).size, 86);
+  assert.equal(new Set(locales.map((locale) => locale.code)).size, 86);
+  assert(locales.every((locale) => reservedSlugs.has(locale.id)));
 });
 
-test('directory pagination covers 500+ tools once per index and once per category across 12 categories', () => {
+test('game taxonomy has twelve categories and legacy utility manifests are not games', () => {
   assert.equal(categoryIds.length, 12);
-  const apps = Array.from({ length: 500 }, (_, i) => ({
-    slug: 'app-' + i,
-    category: categoryIds[i % categoryIds.length],
+  assert.equal(new Set(categoryIds).size, 12);
+  assert.equal(
+    isGameMeta({
+      published: true,
+      category: 'developer',
+      tags: ['json'],
+      order: 1,
+      icon: 'braces',
+    }),
+    false,
+  );
+  assert.equal(
+    isGameMeta({
+      kind: 'game',
+      published: false,
+      translationStatus: 'machine-draft',
+      category: 'logic',
+      tags: ['grid'],
+      order: 1,
+      icon: 'puzzle',
+    }),
+    true,
+  );
+  const empty = directories([]);
+  assert.equal(empty.length, 1);
+  assert.equal(empty[0].path, '');
+  assert.equal(empty[0].total, 0);
+  assert.deepEqual(empty[0].items, []);
+});
+
+test('a published game must have copy and site packs for all 86 locale targets', () => {
+  assert.equal(localeIds.length, 86);
+  assert.equal(hasFullLocaleCoverage(localeIds), true);
+  assert.equal(hasFullLocaleCoverage(['en', 'vi']), false);
+});
+
+test('game directory pagination covers 500 games once across twelve categories', () => {
+  const catalog = Array.from({ length: 500 }, (_, index) => ({
+    slug: 'game-' + index,
+    category: categoryIds[index % categoryIds.length],
   }));
-  const sections = directories(apps);
-  const all = sections.filter((s) => !s.category);
-  assert.equal(all.length, Math.ceil(500 / pageSize));
+  const sections = directories(catalog);
+  const all = sections.filter((section) => !section.category);
+  assert.equal(all.length, Math.ceil(500 / 24));
   assert.equal(all[0].path, '');
   assert.deepEqual(
-    all.flatMap((s) => s.items),
-    apps,
+    all.flatMap((section) => section.items),
+    catalog,
   );
-  assert.equal(new Set(sections.map((s) => s.path)).size, sections.length);
-  assert(sections.every((s) => s.items.length && s.items.length <= pageSize));
+  assert.equal(new Set(sections.map((section) => section.path)).size, sections.length);
+  assert(sections.every((section) => section.items.length > 0 && section.items.length <= 24));
   for (const category of categoryIds) {
     assert.deepEqual(
-      sections.filter((s) => s.category === category).flatMap((s) => s.items),
-      apps.filter((t) => t.category === category),
+      sections.filter((section) => section.category === category).flatMap((section) => section.items),
+      catalog.filter((game) => game.category === category),
     );
   }
   assert.equal(url('vi', all[1].path), '/webgames/vi/page/2');
-  assert.equal(url('pt-br', 'json-to-csv'), '/webgames/pt-br/json-to-csv');
+  assert.equal(url('pt-br', 'dots-and-boxes'), '/webgames/pt-br/dots-and-boxes');
   assert.equal(url('en'), '/webgames');
-  assert.equal(ogImagePath(''), '/webgames/og/index.png');
-  assert.equal(ogImagePath('page/2'), '/webgames/og/index.png');
-  assert.equal(ogImagePath('category/images/page/2'), '/webgames/og/category-images.png');
-  assert.equal(ogImagePath('json-to-csv'), '/webgames/og/json-to-csv.png');
 });
 
-test('relatedTools prioritizes same category and shared tags', () => {
+test('related games rank same-category and shared-tag candidates first', () => {
   const pool = [
-    { slug: 'a', category: 'developer' as const, tags: ['json', 'csv'], order: 1 },
-    { slug: 'b', category: 'developer' as const, tags: ['xml'], order: 2 },
-    { slug: 'c', category: 'calculators' as const, tags: ['csv', 'splits'], order: 3 },
-    { slug: 'd', category: 'developer' as const, tags: ['json', 'csv'], order: 4 },
+    { slug: 'a', category: 'logic' as const, tags: ['grid', 'seeded'], order: 1 },
+    { slug: 'b', category: 'logic' as const, tags: ['daily'], order: 2 },
+    { slug: 'c', category: 'daily' as const, tags: ['seeded'], order: 3 },
+    { slug: 'd', category: 'logic' as const, tags: ['grid', 'seeded'], order: 4 },
   ];
-  const rel = relatedTools(pool[0], pool, 3).map((t) => t.slug);
-  assert.deepEqual(rel, ['d', 'b', 'c']);
+  assert.deepEqual(
+    relatedGames(pool[0], pool, 3).map((game) => game.slug),
+    ['d', 'b', 'c'],
+  );
 });
 
 test('multilingual search handles Vietnamese diacritics, CJK, and Arabic normalization', () => {
-  const subtitle = {
-    slug: 'subtitle-shifter',
-    category: 'audio-video' as const,
-    name: 'Chỉnh giờ phụ đề',
-    icon: 'subtitles',
-    summary: '',
-    keywords: 'srt',
-    tags: ['srt'],
+  const wordGame = {
+    slug: 'viet-word-chain',
+    category: 'word' as const,
+    name: 'Nối từ tiếng Việt',
+    icon: 'book',
+    summary: 'Chơi nối từ nhanh',
+    keywords: 'nối chữ tiếng việt',
+    tags: ['word', 'vietnamese'],
   };
-  const timer = {
-    ...subtitle,
-    slug: 'focus-timer',
-    category: 'productivity' as const,
-    name: 'Hẹn giờ tập trung',
-    keywords: 'phút đếm ngược',
-    tags: ['timer'],
-  };
-  assert.deepEqual(searchCards([timer, subtitle], 'phu de', 'vi'), [subtitle]);
-  assert.deepEqual(searchCards([timer, subtitle], 'PHU de srt', 'vi'), [subtitle]);
-  assert.deepEqual(searchCards([subtitle], 'subtitle shifter', 'vi'), [subtitle]);
-  assert.deepEqual(searchCards([subtitle], 'phu de MP3', 'vi'), []);
+  assert.deepEqual(searchCards([wordGame], 'noi tu', 'vi'), [wordGame]);
+  assert.deepEqual(searchCards([wordGame], 'TIẾNG việt', 'vi'), [wordGame]);
 
-  // CJK substring search without word spaces
-  const jaPdf = {
-    slug: 'pdf-compress',
-    category: 'pdf' as const,
-    name: 'PDF圧縮',
-    icon: 'file-type-pdf',
-    summary: 'ブラウザでPDFファイルを小さくする',
-    keywords: 'PDF 圧縮 軽量化',
-    tags: ['pdf'],
+  const jaGame = {
+    ...wordGame,
+    slug: 'kana-match',
+    name: 'かな合わせ',
+    summary: 'ひらがなのゲーム',
+    keywords: 'かな あわせ',
   };
-  assert.deepEqual(searchCards([jaPdf], '圧縮', 'ja'), [jaPdf]);
-  assert.deepEqual(searchCards([jaPdf], '軽量', 'ja'), [jaPdf]);
+  assert.deepEqual(searchCards([jaGame], 'あわせ', 'ja'), [jaGame]);
 
-  // Arabic Alef normalization (أ/إ/آ -> ا)
-  const arImg = {
-    slug: 'image-compressor',
-    category: 'images' as const,
-    name: 'ضغط الصور',
-    icon: 'photo-down',
-    summary: 'تقليل حجم الصور أونلاين',
-    keywords: 'ضغط صور',
-    tags: ['image'],
+  const arGame = {
+    ...wordGame,
+    slug: 'arabic-letters',
+    name: 'لعبة الكلمات',
+    summary: 'لعبة كلمات عربية',
+    keywords: 'كلمات عربية',
   };
-  assert.deepEqual(searchCards([arImg], 'اونلاين', 'ar'), [arImg]);
+  assert.deepEqual(searchCards([arGame], 'كلمات', 'ar'), [arGame]);
 });
 
-test('search puts names before keyword hits and keeps prefix matching', () => {
-  const focus = {
-    name: 'Focus timer',
+test('search ranks game names before keyword matches and keeps prefix matching', () => {
+  const first = {
+    slug: 'quick-reaction',
+    name: 'Quick reaction test',
     summary: '',
-    category: 'productivity' as const,
-    icon: 'clock',
-    slug: 'focus-timer',
+    category: 'skill-tests' as const,
+    icon: 'target',
     keywords: '',
-    tags: ['timer'],
+    tags: ['reaction'],
   };
-  const coffee = {
-    ...focus,
-    name: 'Pour-over coffee',
-    slug: 'pour-over-coffee',
-    keywords: 'timer brew',
-    tags: ['coffee', 'timer'],
+  const second = {
+    ...first,
+    name: 'Tap target game',
+    slug: 'tap-target',
+    keywords: 'quick reaction',
   };
-  assert.deepEqual(searchCards([coffee, focus], 'tim', 'en'), [focus, coffee]);
-  assert.deepEqual(searchCards([coffee, focus], 'brew tim', 'en'), [coffee]);
+  assert.deepEqual(searchCards([second, first], 'quick', 'en'), [first, second]);
+  assert.deepEqual(searchCards([second, first], 'reaction qui', 'en'), [second, first]);
 });
 
-test('CSV preserves nested fields, dotted keys, embedded quotes, arrays, rows and Unicode', () => {
-  const data = [{ 'a.b': 'A, "B"', a: { b: 2 }, n: null, arr: [1, 2] }, { more: 'Huế\nĐà Nẵng' }];
-  const result = convert(JSON.stringify(data));
-  assert.equal(result.columns, 5);
-  assert.equal(
-    result.csv,
-    '"a\\.b","a.b","n","arr","more"\r\n"A, ""B""","2","","[1,2]",""\r\n"","","","","Huế\nĐà Nẵng"',
-  );
-});
+test('game SEO uses localized canonicals and GameApplication schema', () => {
+  const seo = buildCanonicalSeo('vi', 'dots-and-boxes', ['en', 'vi']);
+  assert.equal(seo.canonical, 'https://runlumi.app/webgames/vi/dots-and-boxes');
+  assert.equal(seo.xDefault, 'https://runlumi.app/webgames/dots-and-boxes');
+  assert.equal(seo.locale.dir, 'ltr');
 
-test('CSV guards formula-like headers and text without changing negative numbers', () => {
-  assert.equal(convert('{"=a":" @b","n":-3}', ';').csv, '"\'=a";"n"\r\n"\' @b";"-3"');
-  assert.equal(convert('{"__proto__":"=1"}', ',', false).csv, '"__proto__"\r\n"=1"');
-  assert.throws(() => convert('[1,2]'), /shape/);
-  assert.throws(() => convert('{"n":1e309}'), /shape/);
-  assert.throws(() => convert('[]'), /shape/);
-  assert.throws(() => convert(' '.repeat(2000001)), /limit/);
-  assert.throws(
-    () => convert(JSON.stringify(Object.fromEntries(Array.from({ length: 201 }, (_, i) => [i, i])))),
-    /limit/,
-  );
-});
-
-test('subtitle shifts cross hour boundaries and preserve multibyte cues', () => {
-  const s = '\ufeff1\r\n00:59:59,900 --> 01:00:01,000\r\nChào\r\nbạn';
-  assert.equal(shift(s, 101).text, '1\r\n01:00:00,001 --> 01:00:01,101\r\nChào\r\nbạn\r\n');
-});
-
-test('subtitles before zero drop and those crossing zero clip and renumber', () => {
-  const s = '1\n00:00:00,100 --> 00:00:00,500\nOne\n\n2\n00:00:00,700 --> 00:00:01,500\nTwo';
-  const r = shift(s, -750);
-  assert.equal(r.removed, 1);
-  assert.equal(r.clipped, 1);
-  assert.deepEqual(
-    r.changes.map((c) => [c.id, c.after]),
-    [
-      ['1', null],
-      ['2', '00:00:00,000 – 00:00:00,750'],
-    ],
-  );
-  assert.deepEqual(shift(s, -100).changes, []);
-  assert.equal(r.text, '1\r\n00:00:00,000 --> 00:00:00,750\r\nTwo\r\n');
-  assert.equal(shift(s, -2000).text, '');
-  assert.throws(() => shift(s, 0.1), /offset/);
-  assert.throws(() => shift('1\n00:61:01,000 --> 00:00:03,000\nBad', 0), /format/);
-  assert.throws(() => shift('1\n00:00:02,000 --> 00:00:01,000\nBad', 0), /format/);
-});
-
-test('only bounded settings round trip to CSS', () => {
-  const s = { ...initial, x: -60, y: 60, alpha: 18, blur: 0, inset: true };
-  assert.deepEqual(parseHash(serialize(s)), s);
-  assert.equal(css(s), 'inset -60px 60px 0px -6px rgb(16 42 67 / 18%)');
-  for (const bad of [
-    '',
-    '0,0,2,0,101,ffffff,0',
-    '0,0,-1,0,50,ffffff,1',
-    '0,0,2,0,30,red,1',
-    '0,0,0,0,0,aaaaaa,3',
-  ])
-    assert.equal(parseHash(bad), null);
-});
-
-test('coffee recipe uses cumulative scale readings', () => {
-  assert.deepEqual(recipe(20, 16), [60, 160, 240, 320]);
-  assert.deepEqual(recipe(15.5, 15.5), [47, 120, 180, 240]);
-  assert.equal(recipe(0, 15), null);
-  assert.equal(recipe(20, 30), null);
-});
-
-test('splits honor the exact finish time over fractional distances and units', () => {
-  assert.equal(pace(10, '00:50:00', false)?.per, '05:00');
-  assert.deepEqual(pace(10, '0:50:00', false)?.splits[6], ['7', '05:00', '35:00']);
-  assert.equal(pace(42.195, '04:00:00', true)?.splits.at(-1)?.[2], '4:00:00');
-  assert.equal(pace(mile, '00:07:00', true)?.splits.length, 1);
-  assert.equal(pace(0, '00:07:00', true), null);
-  assert.equal(pace(1, '00:65:00', false), null);
-  assert.equal(time(3599.6), '1:00:00');
-});
-
-test('shuffling preserves all roster entries and balances sizes', () => {
-  const people = ['An', 'An', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'];
-  const out = teams(people, 3, () => 0.2);
-  assert.deepEqual(
-    out.map((g) => g.length),
-    [4, 4, 3],
-  );
-  assert.deepEqual(out.flat().sort(), [...people].sort());
-  assert.deepEqual(people.slice(0, 2), ['An', 'An']);
-  assert.throws(() => teams(people, 12), /count/);
+  const copy = {
+    name: 'Dots and boxes',
+    title: 'Dots and boxes online',
+    summary: 'A two-player grid game.',
+    description: 'Connect dots and close boxes.',
+    keywords: 'dots boxes two player',
+    steps: ['Draw an edge.'],
+    example: 'Complete the last edge to claim a box.',
+    faqs: [{ q: 'How do I win?', a: 'Claim more boxes.' }],
+    ui: {},
+  };
+  const game = {
+    kind: 'game' as const,
+    published: true,
+    translationStatus: 'reviewed' as const,
+    category: 'two-player' as CategoryId,
+    tags: ['grid', 'same-screen'],
+    order: 1,
+    icon: 'device-gamepad-2',
+    slug: 'dots-and-boxes',
+    locales: { en: copy },
+    availableLocales: ['en' as const],
+  };
+  const graph = buildGameSchema({
+    lang: 'en',
+    canonical: 'https://runlumi.app/webgames/dots-and-boxes',
+    description: copy.description,
+    game,
+    copy,
+    categoryLabel: 'Two-player, one screen',
+    allGamesLabel: 'All games',
+  });
+  assert.equal(graph[0]['@type'], 'WebApplication');
+  assert.equal(graph[0].applicationCategory, 'GameApplication');
+  assert.equal(graph.at(-1)?.['@type'], 'FAQPage');
 });

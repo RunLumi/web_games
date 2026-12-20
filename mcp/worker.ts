@@ -1,6 +1,5 @@
 import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js';
 import { createServer } from './tools.ts';
-import { edgeImage } from './edge-image.ts';
 
 const limit = 1048576;
 const headers = {
@@ -71,7 +70,7 @@ export default {
         typeof parsedBody.method !== 'string'
       )
         return reject(400, 'Send a single MCP request');
-      const server = createServer(edgeImage, true);
+      const server = createServer(true);
       const transport = new WebStandardStreamableHTTPServerTransport({
         sessionIdGenerator: undefined,
         enableJsonResponse: true,

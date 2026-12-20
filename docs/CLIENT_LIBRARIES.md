@@ -13,11 +13,11 @@ None of the pinned dependencies is a game engine, and most first-wave games need
 | Physics (merge drops, flicks, golf) | Small hand-written integrators for simple arcs and bounces | A physics library (for example Matter.js or Planck.js) is not installed. Add it per game and measure it. |
 | Word lists and dictionaries | Original or permissively licensed lists stored under the game's `content/` | Record source and licence. Never scrape a list whose licence forbids redistribution. Bound list size and load it on demand. |
 | Computer opponents | Pure search in `ai.ts` with a time or node budget | Move to a worker (optionally via `comlink`) when a move can block input for more than about 50 ms. |
-| Portal SDKs | `src/lib/game/platform.ts` adapter, no-op by default | SDKs are added only to portal builds, never to `runlumi.app/webgames`. |
+| Portal SDKs | `src/lib/game/platform.ts` adapter, no-op by default | No vendor SDK or export target is installed yet. Add a target-specific integration only after review; never load it on `runlumi.app/webgames`. |
 
-## Inherited from web_apps
+## Legacy dependencies retained with source
 
-These dependencies were pinned for utility tools. Installing them does not activate an engine, add a route, create translations, or improve the current apps. The existing JSON-to-CSV worker and English/Vietnamese routing remain in use until the inherited tools are removed. Many of these packages, such as the PDF, FFmpeg, DuckDB and model runtimes, serve no planned game. Prune them from `package.json` in roadmap phase 0, and compare clean-install and build times before and after. Add and validate each integration when a real game requires it.
+Several packages were pinned for inherited utilities. Those source folders are excluded from the game catalog but remain in the checkout for reversible migration work, so package pruning is still pending. Before removing a dependency, check active route imports and measure clean-install and build times. Add and validate a library only when a real game requires it.
 
 | Engine | Intended use | Integration boundary |
 | --- | --- | --- |
@@ -56,9 +56,9 @@ These dependencies were pinned for utility tools. Installing them does not activ
 
 ## Performance and maintenance
 
-- Use direct dynamic imports at the tool or worker boundary; never import all engines in a shared layout, catalog or barrel. Static HTML must remain useful before hydration.
+- Use direct dynamic imports at the game or worker boundary; never import all engines in a shared layout, catalog or barrel. Static HTML must remain useful before hydration.
 - A dynamic import splits code but does not guarantee a specific download size, on-demand loading time or worker isolation. Inspect production network requests and emitted assets, including workers and WASM.
-- Set measured per-tool input, memory, output and processing limits. Avoid blocking the main thread for expensive work, but do not add worker/RPC overhead where measurements do not justify it.
+- Set measured per-game input, memory, output and processing limits. Avoid blocking the main thread for expensive work, but do not add worker/RPC overhead where measurements do not justify it.
 - Preserve the no-upload policy: package workers, fonts and WASM locally, inspect network requests with private test data and avoid remote runtime CDNs.
 - Review transitive vulnerabilities, licenses, bundle size, download size, build time and support status when adding or updating dependencies. Pin versions and keep the lockfile reproducible.
 - Benchmarks and coverage estimates in the proposed list are hypotheses, not measurements for this project. Record before/after results on representative devices before claiming an improvement.

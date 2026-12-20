@@ -1,12 +1,4 @@
-export type SchemaApplicationCategory =
-  | 'UtilitiesApplication'
-  | 'MultimediaApplication'
-  | 'DeveloperApplication'
-  | 'DesignApplication'
-  | 'FinanceApplication'
-  | 'BusinessApplication'
-  | 'SecurityApplication'
-  | 'LifestyleApplication';
+export type SchemaApplicationCategory = 'GameApplication';
 
 type RawCategory = {
   id: string;
@@ -15,23 +7,20 @@ type RawCategory = {
   schemaCategory: SchemaApplicationCategory;
 };
 
-/**
- * Scalable 12-category taxonomy built to organize 500+ web apps into clear
- * topical hubs (~40 apps per category) without thin tag pages or deep nesting.
- */
+/** Twelve focused game categories for the scored idea registry. */
 export const categoryList = [
-  { id: 'pdf', order: 10, icon: 'file-type-pdf', schemaCategory: 'UtilitiesApplication' },
-  { id: 'images', order: 20, icon: 'photo', schemaCategory: 'MultimediaApplication' },
-  { id: 'audio-video', order: 30, icon: 'movie', schemaCategory: 'MultimediaApplication' },
-  { id: 'files', order: 40, icon: 'folder', schemaCategory: 'UtilitiesApplication' },
-  { id: 'text', order: 50, icon: 'file-text', schemaCategory: 'UtilitiesApplication' },
-  { id: 'developer', order: 60, icon: 'code', schemaCategory: 'DeveloperApplication' },
-  { id: 'design', order: 70, icon: 'palette', schemaCategory: 'DesignApplication' },
-  { id: 'calculators', order: 80, icon: 'calculator', schemaCategory: 'FinanceApplication' },
-  { id: 'converters', order: 90, icon: 'arrows-exchange', schemaCategory: 'UtilitiesApplication' },
-  { id: 'productivity', order: 100, icon: 'briefcase', schemaCategory: 'BusinessApplication' },
-  { id: 'security', order: 110, icon: 'shield-lock', schemaCategory: 'SecurityApplication' },
-  { id: 'everyday', order: 120, icon: 'coffee', schemaCategory: 'LifestyleApplication' },
+  { id: 'logic', order: 10, icon: 'puzzle', schemaCategory: 'GameApplication' },
+  { id: 'two-player', order: 20, icon: 'users', schemaCategory: 'GameApplication' },
+  { id: 'skill-tests', order: 30, icon: 'target', schemaCategory: 'GameApplication' },
+  { id: 'word', order: 40, icon: 'book', schemaCategory: 'GameApplication' },
+  { id: 'party', order: 50, icon: 'confetti', schemaCategory: 'GameApplication' },
+  { id: 'arcade', order: 60, icon: 'device-gamepad-2', schemaCategory: 'GameApplication' },
+  { id: 'daily', order: 70, icon: 'calendar', schemaCategory: 'GameApplication' },
+  { id: 'solitaire', order: 80, icon: 'cards', schemaCategory: 'GameApplication' },
+  { id: 'idle', order: 90, icon: 'clock', schemaCategory: 'GameApplication' },
+  { id: 'sorting', order: 100, icon: 'arrows-sort', schemaCategory: 'GameApplication' },
+  { id: 'board', order: 110, icon: 'chess', schemaCategory: 'GameApplication' },
+  { id: 'challenges', order: 120, icon: 'link', schemaCategory: 'GameApplication' },
 ] as const satisfies readonly RawCategory[];
 
 export type CategoryId = (typeof categoryList)[number]['id'];
