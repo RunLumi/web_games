@@ -67,7 +67,7 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 
 | Registry ID | Generic name | Manifest | Design | Locales | Copy status | Production deploy |
 | --- | --- | --- | --- | ---: | --- | --- |
-| G107 | Dots and boxes, two players on one phone | [dots-and-boxes](../src/apps/dots-and-boxes/meta.ts) | [Paper Arcade](../src/apps/dots-and-boxes/DESIGN.md) | 86 | Machine-draft; tester review pending | Not verified |
+| G107 | Dots and boxes, two players on one phone | [dots-and-boxes](../src/apps/dots-and-boxes/meta.ts) | [Paper Arcade](../src/apps/dots-and-boxes/DESIGN.md) | 86 | Machine-draft; tester review pending | Deployed; EN and AR routes read back |
 
 ## Legacy utility source
 

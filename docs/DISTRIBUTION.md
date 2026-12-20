@@ -4,7 +4,7 @@ Checked 20 December 2026. This plan separates five kinds of reach. It does not a
 
 ## Current state
 
-The repository has **500 scored ideas and one game enabled for static builds**: Dots and Boxes, a same-phone two-player game. Its localized game copy is machine-draft across all 86 locale entries. The English and Vietnamese directory UI has full site packs; other locales have a small localized game index. Native translation review, five unassisted phone playtests and production deployment are not verified. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
+The repository has **500 scored ideas and one deployed game**: Dots and Boxes, a same-phone two-player game. Its localized game copy is machine-draft across all 86 locale entries. The English and Vietnamese directory UI has full site packs; other locales have a small localized game index. The main workflow smoke-tested production; direct live readback confirmed the landing notice appears once and English/Arabic game routes return 200. Native translation review and five unassisted phone playtests remain open. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
 
 ## Five channel groups
 
