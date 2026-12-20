@@ -6,11 +6,11 @@ Small mobile browser games that start in under two seconds, need no sign-in or i
 - **What next:** the [roadmap](docs/ROADMAP.md) starts with phase 0 (resetting the copied platform for games) and a first wave of six games.
 - **What exists and what is planned:** the [game registry](docs/GAME_REGISTRY.md) summarizes the 500 scored ideas in [idea_registry.csv](docs/idea_registry.csv).
 
-> **Status.** One same-phone game is enabled for static builds. Its copy is a machine-translated draft in all 86 target locales and still needs native tester review. The full directory UI and category packs are installed for English and Vietnamese; other game locales get a small localized game index. The eight inherited utility source folders are excluded from game routes and MCP; their routes remain in `/webapps`. Production deployment was not verified in this change.
+> **Status.** One same-phone game is deployed. Its copy is a machine-translated draft in all 86 target locales and still needs native tester review. The full directory UI and category packs are installed for English and Vietnamese; other game locales get a small localized game index. The eight inherited utility source folders are excluded from game routes and MCP; their routes remain in `/webapps`. The main workflow smoke-tested the deployment, and direct live readback confirmed the landing page and English/Arabic game routes.
 
 ## Agent access
 
-Every published game will expose its rules engine as an MCP tool. See [docs/MCP.md](docs/MCP.md). The public endpoint is **https://runlumi.app/webgames/mcp** (Streamable HTTP). Use synthetic or non-sensitive data. For local use after `npm ci` on Node 24, use [.mcp.json](.mcp.json) for stdio or `npm run mcp:http` at `http://127.0.0.1:8788/mcp`. Run `npm run test:mcp` to check both transports.
+Each published game exposes its rules engine as an MCP tool. See [docs/MCP.md](docs/MCP.md). The public endpoint is **https://runlumi.app/webgames/mcp** (Streamable HTTP). Use synthetic or non-sensitive data. For local use after `npm ci` on Node 24, use [.mcp.json](.mcp.json) for stdio or `npm run mcp:http` at `http://127.0.0.1:8788/mcp`. Run `npm run test:mcp` to check both transports.
 
 ## Run locally
 
