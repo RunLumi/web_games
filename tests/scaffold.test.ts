@@ -1,0 +1,25 @@
+import { mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { locales } from '../src/lib/i18n/locales.ts';
+import { createApp } from '../scripts/scaffold.mjs';
+
+test('new game drafts include all 86 locale files and the review status', () => {
+  const root = mkdtempSync(join(tmpdir(), 'lumi-game-draft-'));
+  const gameRoot = join(root, 'src/apps/dots-and-boxes');
+  try {
+    createApp(root, 'dots-and-boxes', 'two-player');
+    const files = readdirSync(join(gameRoot, 'locales')).sort();
+    assert.deepEqual(files, locales.map((locale) => locale.id + '.json').sort());
+    const meta = JSON.parse(
+      readFileSync(join(gameRoot, 'meta.ts'), 'utf8').split('default ')[1].split(' satisfies')[0],
+    );
+    assert.equal(meta.kind, 'game');
+    assert.equal(meta.published, false);
+    assert.equal(meta.translationStatus, 'machine-draft');
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});

@@ -13,21 +13,21 @@ export type ControlsUi = {
   reset: string;
   save: string;
   saved: string;
-  saveApp: string;
+  saveGame: string;
   removeFromSaved: string;
   saveError: string;
 };
 
 export type DirectoryUi = {
-  allApps: string;
-  allAppsShort: string;
+  allGames: string;
+  allGamesShort: string;
   searchLabel: string;
   searchPlaceholder: string;
   clearSearch: string;
   categoriesAria: string;
   gridView: string;
   listView: string;
-  savedApps: string;
+  savedGames: string;
   searchResults: string;
   showAll: string;
   indexError: string;
@@ -36,13 +36,16 @@ export type DirectoryUi = {
   noSavedBody: string;
   noResultsTitle: string;
   noResultsBody: string;
-  appsAria: string;
+  emptyTitle: string;
+  emptyBody: string;
+  gamesAria: string;
   showMore: string;
   prev: string;
   next: string;
 };
 
 export type SiteUiPack = {
+  translationStatus: 'machine-draft' | 'reviewed';
   site: {
     brandSuffix: string;
     skipToContent: string;
@@ -52,7 +55,7 @@ export type SiteUiPack = {
     privacyFooter: string;
     licenses: string;
     saved: string;
-    savedApps: string;
+    savedGames: string;
     language: string;
     chooseLanguage: string;
     searchLanguages: string;
@@ -73,20 +76,20 @@ export type SiteUiPack = {
     pageSuffix: string;
   };
   directory: DirectoryUi;
-  tool: {
+  game: {
     breadcrumbsAria: string;
-    allApps: string;
+    allGames: string;
     enableJs: string;
     processedLocally: string;
     howToUse: string;
     example: string;
     faq: string;
-    relatedApps: string;
+    relatedGames: string;
   };
   controls: ControlsUi;
   footer: {
     tagline: string;
-    toolsLabel: string;
+    gamesLabel: string;
     languagesCountLabel: string;
     localOnly: string;
     categoriesHeading: string;
@@ -124,7 +127,11 @@ const categoryModules = import.meta.glob<CategoryPack>('../../i18n/categories/*.
 function extractLocaleMap<T>(modules: Record<string, T>): Map<LocaleId, T> {
   const result = new Map<LocaleId, T>();
   for (const [path, data] of Object.entries(modules)) {
-    const id = path.split('/').at(-1)?.replace(/\.json$/, '') ?? '';
+    const id =
+      path
+        .split('/')
+        .at(-1)
+        ?.replace(/\.json$/, '') ?? '';
     if (!isLocaleId(id)) {
       throw new Error('Unknown locale file in i18n pack: ' + path);
     }
@@ -166,5 +173,7 @@ export function getCategoryLabels(lang: LocaleId): Record<CategoryId, string> {
 }
 
 if (!hasSiteLocale(defaultLocale)) {
-  throw new Error('Default English locale packs (src/i18n/ui/en.json & categories/en.json) are required.');
+  throw new Error(
+    'Default English locale packs (src/i18n/ui/en.json & categories/en.json) are required.',
+  );
 }

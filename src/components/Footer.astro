@@ -1,22 +1,10 @@
 ---
 import { IconClock, IconLock, IconWorld } from '@tabler/icons-react';
 import { buildInfo, formatBuildTime } from '../lib/build-info';
-import {
-  activeLocales,
-  categoriesForLocale,
-  getToolCopy,
-  toolsForLocale,
-} from '../lib/catalog';
+import { activeLocales, categoriesForLocale, getGameCopy, gamesForLocale } from '../lib/catalog';
 import { formatNumber } from '../lib/i18n/format';
 import { getCategoryLabels, getSiteUi } from '../lib/i18n/ui';
-import {
-  base,
-  browse,
-  getLocale,
-  localeSitemapPath,
-  url,
-  type LocaleId,
-} from '../lib/model';
+import { base, browse, getLocale, localeSitemapPath, url, type LocaleId } from '../lib/model';
 
 type Props = {
   lang: LocaleId;
@@ -32,18 +20,16 @@ const categoryLabels = getCategoryLabels(lang);
 
 const home = url(lang);
 const currentLocale = getLocale(lang);
-const localizedTools = toolsForLocale(lang);
+const localizedGames = gamesForLocale(lang);
 const activeCategories = categoriesForLocale(lang);
-const featuredTools = localizedTools.slice(0, 6);
+const featuredGames = localizedGames.slice(0, 6);
 
 const localeDefs = availableLocales.map(getLocale);
 const showInlineAll = localeDefs.length <= 12;
 const primaryLocales = showInlineAll
   ? localeDefs
   : localeDefs.filter((l) => l.tier === 1 || l.id === lang);
-const extraLocales = showInlineAll
-  ? []
-  : localeDefs.filter((l) => l.tier > 1 && l.id !== lang);
+const extraLocales = showInlineAll ? [] : localeDefs.filter((l) => l.tier > 1 && l.id !== lang);
 
 const builtLabel = formatBuildTime(lang);
 ---
@@ -62,7 +48,7 @@ const builtLabel = formatBuildTime(lang);
           {footUi.localOnly}
         </span>
         <span class="foot-badge">
-          {formatNumber(lang, localizedTools.length)} {footUi.toolsLabel}
+          {formatNumber(lang, localizedGames.length)} {footUi.gamesLabel}
         </span>
         <span class="foot-badge">
           {formatNumber(lang, activeLocales.length)} {footUi.languagesCountLabel}
@@ -74,7 +60,7 @@ const builtLabel = formatBuildTime(lang);
       <h2 class="foot-heading">{footUi.categoriesHeading}</h2>
       <ul>
         <li>
-          <a href={home}>{uiPack.directory.allApps}</a>
+          <a href={home}>{uiPack.directory.allGames}</a>
         </li>
         {activeCategories.map((cat) => (
           <li>
@@ -87,9 +73,9 @@ const builtLabel = formatBuildTime(lang);
     <nav class="foot-col" aria-label={footUi.popularHeading}>
       <h2 class="foot-heading">{footUi.popularHeading}</h2>
       <ul>
-        {featuredTools.map((t) => (
+        {featuredGames.map((t) => (
           <li>
-            <a href={url(lang, t.slug)}>{getToolCopy(t, lang).name}</a>
+            <a href={url(lang, t.slug)}>{getGameCopy(t, lang).name}</a>
           </li>
         ))}
       </ul>
@@ -99,10 +85,12 @@ const builtLabel = formatBuildTime(lang);
       <h2 class="foot-heading">{footUi.resourcesHeading}</h2>
       <ul>
         <li>
-          <a href={home + '#saved'}>{siteUi.savedApps}</a>
+          <a href={home + '#saved'}>{siteUi.savedGames}</a>
         </li>
         <li>
-          <button class="foot-btn" data-privacy>{siteUi.privacyFooter}</button>
+          <button class="foot-btn" data-privacy>
+            {siteUi.privacyFooter}
+          </button>
         </li>
         <li>
           <a href={base + '/notices.txt'}>{siteUi.licenses}</a>

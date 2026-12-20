@@ -2,7 +2,7 @@
 
 Ship small mobile browser games under `https://runlumi.app/webgames` that each can reach **1,000 monthly players without paid marketing**. A game earns its place by attaching to traffic that already exists: a search people already type, a link a group must send to play, a daily habit, or a portal feed. Read [the strategy](docs/STRATEGY.md) before choosing what to build, and [the roadmap](docs/ROADMAP.md) for the current phase. Ideas, scores and status live in the [game registry](docs/GAME_REGISTRY.md) and [idea_registry.csv](docs/idea_registry.csv).
 
-> The repository was copied from `web_apps`. Until [phase 0](docs/ROADMAP.md#phase-0--reset-the-repository-for-games) lands, eight inherited utility tools and the old 12 utility categories remain in the code. Do not add new tools; build games.
+> The repository was copied from `web_apps`. The eight inherited utility source folders remain for reversible migration work, but the game catalog excludes them. The directory uses the game taxonomy. Do not add new tools; build games.
 
 ## Non-negotiables for every game
 
@@ -26,6 +26,7 @@ Update `mcp/tools.ts`, `mcp/examples.json` and `tests/mcp.test.ts` together. Ver
 - Read [README.md](README.md), the [roadmap](docs/ROADMAP.md), the registry row for the idea (ID, growth engine, backend, keywords) and a neighbouring game. State the player, the situation, the search term or share path, the round length, and how a playtester shows it works. Prefer a new mode of an existing game (a daily mode, a link duel, a board size) over a near-duplicate page.
 - Run `npm ci` on Node 24. Create a draft with `npm run new -- <slug> <category>`. Keep slugs stable. No central route registration is needed.
 - Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) before adding locales, changing routing or SEO, or adding to the shared game kit in `src/lib/game/`. All 86 locales live in `src/lib/i18n/locales.ts`, site UI and categories live in `src/i18n/`, and per-game translations live in `src/apps/<slug>/locales/<id>.json`. Never inject AdSense scripts on Tier 4 routes.
+- Read the [distribution plan](docs/DISTRIBUTION.md) before adding platform hooks or preparing exports. The shared adapter is a game-facing seam; vendor SDKs, upload artifacts and submissions are separate work and must be verified for each target.
 - Use the [Lumi brand system](https://github.com/RunLumi/brand.runlumi/blob/main/DESIGN.md), the supplied marks and [their ownership notice](public/brand/NOTICE.md). Directory pages keep the warm paper, white surfaces, navy headings, blue actions, self-hosted Geist and Tabler Outline icons. Inside the play area, a game may have its own palette, built on the Lumi colour tokens, as long as contrast and colour-blind safety hold.
 
 ## Stack and shared code
@@ -58,7 +59,7 @@ Split work between planning and execution models:
 
 - Each game page carries crawlable HTML before hydration: what the game is, how to play, a worked example or starting position, limits and real FAQs. Title it with the generic term players search for, localized by intent.
 - Reuse `Site.astro`, catalog and URL helpers for canonical URLs, reciprocal alternates, Open Graph, structured data (`GameApplication`) and the scoped sitemap. Never invent ratings, reviews, player counts or leaderboards.
-- Do not publish near-duplicate keyword pages or unreviewed translations. Zero-text games are localized first. Word games need a native word list and native review per language.
+- Do not publish near-duplicate keyword pages or untranslated fallbacks. Zero-text games are localized first. A complete machine-generated translation may publish with `translationStatus: 'machine-draft'`; collect native tester feedback and change it to `reviewed` after correction. Word games still need a valid native word list per language.
 - When publishing or retiring a game, check that each localized category hub promises only games available in that locale. Do not promise rankings or AI citations.
 
 ## Implementation
@@ -75,7 +76,7 @@ Split work between planning and execution models:
 
 1. Unit-test the rules: a normal game, an edge (draw, last move, empty board) and an invalid move or payload. Assert that a fixed seed produces a fixed board. Playwright plays a full round to the result screen, and for link games opens the generated link in a fresh context.
 2. Five unassisted playtests on real phones: four of five finish a round. Check first interaction in under two seconds on a mid-range phone, split-screen multi-touch, the pass-and-play privacy screen, rotation, backgrounding and reduced motion.
-3. Set `published: true` only after both locales work. Run `npm run format`, `npm run verify` and `npm run test:e2e`. Review at 320, 375, 768 and 1440 px with keyboard and touch. Confirm that no network request carries game state.
+3. Set `published: true` only after complete site packs and game copy exist for all 86 locale targets and the game works in every locale. Mark machine-generated copy as `translationStatus: 'machine-draft'` for later tester review. Run `npm run format`, `npm run verify` and `npm run test:e2e`. Review at 320, 375, 768 and 1440 px with keyboard and touch. Confirm that no network request carries game state.
 4. After directory or routing changes, run `npm run test:scale`. Its fixtures are temporary. Never commit generated pages, local credentials or test outputs.
 5. Update the game's row in [docs/GAME_REGISTRY.md](docs/GAME_REGISTRY.md) with its status, generic name, manifest link and content sources.
 6. Report the exact checks, and distinguish repository changes, local proof and production results. Deployment, portal submissions and changes to other repositories need explicit direction. Follow the [deployment notes](docs/DEPLOYMENT.md).

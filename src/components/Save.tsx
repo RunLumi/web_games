@@ -15,7 +15,7 @@ export function Bookmark({
   onClick: () => void;
   label?: boolean;
 }) {
-  const title = active ? common.removeFromSaved : common.saveApp;
+  const title = active ? common.removeFromSaved : common.saveGame;
   const Icon = active ? IconCheck : IconBookmark;
   return (
     <button

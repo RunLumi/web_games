@@ -1,28 +1,28 @@
 # Cloudflare deployment and rollback
 
-The main RunLumi site has its own Worker on `runlumi.app/*`. This repository configures a separate Worker named `runlumi-web-games`. Only `/webgames/mcp` runs the [public MCP handler](MCP.md) before assets. Other paths retain static routing. Keep the ASSETS and MCP_LIMIT bindings, HTTPS enforcement and disabled Worker observability. Verify a clean GET returns 405 with no-store, then run tools/list and all eight synthetic calls over HTTPS after release. GitHub Actions validates changes and deploys pushes to `main` after validation passes.
+The main RunLumi site has its own Worker on `runlumi.app/*`. This repository configures a separate Worker named `runlumi-web-games`. Only `/webgames/mcp` runs the [public MCP handler](MCP.md) before assets. Other paths retain static routing. Keep the ASSETS and MCP_LIMIT bindings, HTTPS enforcement and disabled Worker observability. Verify a clean GET returns 405 with no-store, then confirm `tools/list` is empty until a game is published. GitHub Actions validates changes and deploys pushes to `main` after validation passes.
 
 | Entry | Expected behavior |
 | --- | --- |
 | `runlumi.app/webgames` | Exact English directory |
-| `runlumi.app/webgames/*` | Apps, localized routes, category pages, scoped sitemap and static assets |
+| `runlumi.app/webgames/*` | Games, localized routes, category pages, scoped sitemap and static assets |
 | `runlumi.app/webgames/` | Redirect to the no-slash canonical address |
 | `runlumi.app/webgames/unknown` | Real 404 and noindex |
 | `runlumi.app/`, `/vi`, `/workspace`, `/robots.txt` and other paths | Existing site remains responsible |
 
 Astro uses `base: '/webgames'` and writes to `dist/webgames`. Wrangler serves **dist** so the prefix is retained. The build places `_headers` at the asset root. Keep `html_handling` set to `drop-trailing-slash`. Do not add the root wildcard, a zone-wide custom domain, a SPA fallback or a root service worker.
 
-[Cloudflare matches the full URL and prefers the most specific route](https://developers.cloudflare.com/workers/configuration/routing/routes/#matching-behavior). A query string on the exact entry, for example `/webgames?utm_source=demo`, reaches the parent wildcard. Use the clean directory link or tag a specific tool URL. If campaign links to that exact entry are essential, arrange a narrowly scoped redirect on the parent site to strip the query. Avoid `/webgames*` because it would also take sibling paths like `/webgames-old`.
+[Cloudflare matches the full URL and prefers the most specific route](https://developers.cloudflare.com/workers/configuration/routing/routes/#matching-behavior). A query string on the exact entry, for example `/webgames?utm_source=demo`, reaches the parent wildcard. Use the clean directory link or tag a specific game URL. If campaign links to that exact entry are essential, arrange a narrowly scoped redirect on the parent site to strip the query. Avoid `/webgames*` because it would also take sibling paths like `/webgames-old`.
 
 ## Before the first deployment
 
-- `main` in this repository was copied from `web_apps` and still names the `runlumi-web-apps` Worker and the `/webapps` routes until the rename branch is merged. Do not add Cloudflare secrets to this repository before that merge. Otherwise the deploy workflow publishes over the live web_apps site.
-- Remove or unpublish the eight inherited utility tools ([roadmap phase 0](ROADMAP.md#phase-0--reset-the-repository-for-games)). They are live at `/webapps`, and serving them at `/webgames` would duplicate pages.
+- This checkout configures a separate `runlumi-web-games` Worker for the two `/webgames` routes. Before any production deploy, verify the intended Cloudflare account, current route owners and deployed Worker version; this repository does not prove those external facts.
+- Verify the eight inherited utility manifests remain excluded from the game catalog ([roadmap phase 0](ROADMAP.md#phase-0--reset-the-repository-for-games)). Their live `/webapps` routes must not be duplicated under `/webgames`.
 - After the first deployment, the post-release check is: the directory and one game load in both languages, a full round can be finished, and (once game tools exist) `tools/list` and the game examples succeed over HTTPS.
 
 ## Portal builds
 
-Builds for itch.io and HTML5 portals are ZIP artifacts uploaded by hand or by a separate, explicitly approved job. This Worker never deploys them. They must not load anything from `runlumi.app` at runtime. Self-hosted pages keep `frame-ancestors` blocking, so portals host their own copy instead of framing the site.
+This repository does not yet have a game ZIP exporter or vendor SDK adapters. Do not describe a portal target as ready until its artifact has been built and tested against that platform's current requirements. Later exports must be separate artifacts, uploaded manually or by a separately reviewed job; this Worker never deploys them. They must not load anything from `runlumi.app` at runtime. Self-hosted pages keep `frame-ancestors` blocking, so portals host their own copy instead of framing the site. See the [distribution plan](DISTRIBUTION.md).
 
 ## Future room service
 
@@ -31,6 +31,7 @@ Not built; see [roadmap phase 4](ROADMAP.md#phase-4--ephemeral-rooms-conditional
 - a Durable Objects binding and migration in `wrangler.jsonc`;
 - a narrow `run_worker_first` path, for example `/webgames/rooms/*`, alongside `/webgames/mcp`;
 - WebSocket upgrades only on that path, room time-to-live and per-IP room-creation limits through the existing rate-limit binding pattern;
+- room-state recovery across Durable Object hibernation or restart, with hidden information kept server-side until reveal;
 - no logging of room payloads, chat or player names.
 
 Check the plan's Durable Objects pricing and limits before release, and record the measured cost per thousand rooms.
@@ -44,14 +45,12 @@ Configure repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` 
 1. In the intended Cloudflare account, check that the apex record is proxied, the zone is active and neither of the two specific routes is already assigned. Save the current route owners and version IDs. Check if any parent service worker, analytics injection, access policy or redirect affects the namespace.
 2. In an authenticated checkout run `npm ci`, `npm run verify` and `npm run test:e2e`. The preview and dry run need no production credentials. Use `./node_modules/.bin/wrangler login` for an authorized interactive release. Keep tokens out of the repo and client code.
 3. Run `npm run deploy` only for an approved production release. This runs verification again, then deploys this Worker and the two routes. Record the version ID. The paths-in-assets Wrangler warning is expected with this directory layout.
-4. Confirm a fresh browser can use an app in both languages, download a real result and reach the sitemap. Confirm the existing homepage and unrelated routes are unchanged. Check the network panel while processing a file. The browser must never send file bytes or tool inputs.
+4. Confirm the directory in both languages, reach the sitemap and verify unknown game paths return 404. Confirm the existing homepage and unrelated routes are unchanged. Check that game state stays client-side and the self-hosted game routes load no portal SDK.
 5. Once live, link the directory from the main site's English and Vietnamese navigation and submit the sitemap to the corresponding Search Console property. Any root robots or parent site changes belong to the existing site owner. These steps are outside this repository.
 
 ```sh
 curl -I https://runlumi.app/webgames
 curl -I https://runlumi.app/webgames/vi
-curl -I https://runlumi.app/webgames/running-pace
-curl -I https://runlumi.app/webgames/running-pace/
 curl -I https://runlumi.app/webgames/sitemap.xml
 curl -I https://runlumi.app/webgames/does-not-exist
 curl -I https://runlumi.app/
@@ -63,6 +62,6 @@ For a content regression, restore the prior recorded version of `runlumi-web-gam
 
 ## Privacy boundaries
 
-Paths on the same origin share browser storage and some credentials. Keep the tool inputs in memory and use versioned, namespaced keys for preferences. The `/webgames/` directory landing page may load the approved Google Analytics script for page views only, with a visible privacy disclosure; game and category pages do not load it. Do not load tracking scripts on game routes, load arbitrary HTML, read parent-site data or send same-origin API requests. The site's content policy includes Astro script hashes, allows local fonts, styles, workers and image previews, and blocks framing. Hosting still involves ordinary request metadata. Avoid claims of anonymity or guaranteed offline relaunch.
+Paths on the same origin share browser storage and some credentials. Keep game state in memory and use versioned, namespaced keys for preferences. The directory landing page may load its documented pageview script; do not load analytics or portal SDKs on game routes. Do not load arbitrary HTML, read parent-site data or send game state to same-origin APIs. The site's content policy includes Astro script hashes, allows local fonts, styles, workers and image previews, and blocks framing. Hosting still involves ordinary request metadata. Avoid claims of anonymity or guaranteed offline relaunch.
 
 References include [Astro base paths](https://docs.astro.build/en/reference/configuration-reference/#base), [Cloudflare HTML handling](https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/) and [headers](https://developers.cloudflare.com/workers/static-assets/headers/).

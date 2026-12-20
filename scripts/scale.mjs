@@ -1,17 +1,26 @@
-// Isolated 500-app multilingual static-build exercise (LTR + RTL + CJK + Tier 4 AdSense-excluded).
+// Isolated 500-game multilingual static-build exercise (LTR + RTL + CJK + Tier 4 AdSense-excluded).
 // Generated pages must never enter the real dist directory.
-import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import {
+  cpSync,
+  mkdtempSync,
+  readFileSync,
+  readdirSync,
+  rmSync,
+  symlinkSync,
+  writeFileSync,
+} from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { createApp } from './scaffold.mjs';
 import { categoryIds } from '../src/lib/model.ts';
+import { locales } from '../src/lib/i18n/locales.ts';
 
 const root = mkdtempSync(join(tmpdir(), 'lumi-scale-'));
 const start = performance.now();
 
-// Exercise 5 diverse locales spanning all 4 tiers, RTL (ar), CJK (ja), and Tier 4 AdSense exclusion (is).
-const syntheticExtraLocales = ['ja', 'ar', 'is'];
+// Exercise every registered locale target, including RTL, CJK, and Tier 4.
+const syntheticExtraLocales = locales.map((locale) => locale.id).filter((id) => id !== 'en');
 
 function writeSyntheticSitePacks(baseRoot, lang) {
   const enUi = JSON.parse(readFileSync(join(baseRoot, 'src/i18n/ui/en.json'), 'utf8'));
@@ -64,13 +73,7 @@ try {
   }
 
   for (let i = 1; i <= 500; i++) {
-    createApp(
-      root,
-      'scale-test-' + i,
-      categoryIds[i % categoryIds.length],
-      i,
-      ['vi', ...syntheticExtraLocales],
-    );
+    createApp(root, 'scale-test-' + i, categoryIds[i % categoryIds.length], i, syntheticExtraLocales);
   }
 
   const run = (cmd, args) =>
@@ -89,7 +92,7 @@ try {
   const htmlCount = files.filter((f) => f.endsWith('.html')).length;
   const ogCount = files.filter((f) => f.endsWith('.png')).length;
   console.log(
-    `${catalog.length} apps × 5 locales (en, vi, ja [CJK], ar [RTL], is [Tier 4]): ` +
+    `${catalog.length} games × ${locales.length} locale targets (including CJK, RTL, and Tier 4): ` +
       `${htmlCount} HTML files, ${ogCount} shared OG PNGs, ${((performance.now() - start) / 1000).toFixed(1)}s including full validation.`,
   );
 } finally {

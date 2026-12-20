@@ -7,10 +7,10 @@ import {
   isAdsenseEligible,
   ogImagePath,
   url,
-  type AppLocaleCopy,
+  type GameLocaleCopy,
   type CategoryId,
   type LocaleId,
-  type Tool,
+  type Game,
 } from './model.ts';
 
 export type AlternateLink = {
@@ -25,7 +25,10 @@ export const publisherEntity = {
   url: 'https://runlumi.app',
 } as const;
 
-export function buildAlternateLinks(path: string, availableLocales: readonly LocaleId[]): AlternateLink[] {
+export function buildAlternateLinks(
+  path: string,
+  availableLocales: readonly LocaleId[],
+): AlternateLink[] {
   return availableLocales.map((lang) => ({
     lang,
     hreflang: getLocale(lang).code,
@@ -50,11 +53,7 @@ export function buildOgAlternateLocales(
   return out;
 }
 
-export function buildCanonicalSeo(
-  lang: LocaleId,
-  path: string,
-  availableLocales: readonly LocaleId[],
-) {
+export function buildCanonicalSeo(lang: LocaleId, path: string, availableLocales: readonly LocaleId[]) {
   const locale = getLocale(lang);
   const canonical = abs(url(lang, path));
   const xDefaultLocale = availableLocales.includes(defaultLocale)
@@ -73,18 +72,18 @@ export function buildCanonicalSeo(
   };
 }
 
-export function buildToolSchema(params: {
+export function buildGameSchema(params: {
   lang: LocaleId;
   canonical: string;
   description: string;
-  tool: Tool;
-  copy: AppLocaleCopy;
+  game: Game;
+  copy: GameLocaleCopy;
   categoryLabel: string;
-  allAppsLabel: string;
+  allGamesLabel: string;
 }): Record<string, unknown>[] {
-  const { lang, canonical, description, tool, copy, categoryLabel, allAppsLabel } = params;
+  const { lang, canonical, description, game, copy, categoryLabel, allGamesLabel } = params;
   const locale = getLocale(lang);
-  const appCategory = tool.schemaCategory ?? getCategory(tool.category).schemaCategory;
+  const gameCategory = game.schemaCategory ?? getCategory(game.category).schemaCategory;
 
   const entities: Record<string, unknown>[] = [
     {
@@ -93,7 +92,7 @@ export function buildToolSchema(params: {
       name: copy.name,
       url: canonical,
       description,
-      applicationCategory: appCategory,
+      applicationCategory: gameCategory,
       operatingSystem: 'Any',
       browserRequirements: 'JavaScript',
       inLanguage: locale.code,
@@ -103,9 +102,9 @@ export function buildToolSchema(params: {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        [allAppsLabel, ''],
-        [categoryLabel, browse(tool.category)],
-        [copy.name, tool.slug],
+        [allGamesLabel, ''],
+        [categoryLabel, browse(game.category)],
+        [copy.name, game.slug],
       ].map(([name, p], i) => ({
         '@type': 'ListItem',
         position: i + 1,
@@ -139,9 +138,9 @@ export function buildDirectorySchema(params: {
   items: { slug: string; name: string }[];
   category?: CategoryId;
   categoryLabel?: string;
-  allAppsLabel: string;
+  allGamesLabel: string;
 }): Record<string, unknown>[] {
-  const { lang, canonical, heading, items, category, categoryLabel, allAppsLabel } = params;
+  const { lang, canonical, heading, items, category, categoryLabel, allGamesLabel } = params;
   const entities: Record<string, unknown>[] = [
     {
       '@type': 'ItemList',
@@ -164,7 +163,7 @@ export function buildDirectorySchema(params: {
         {
           '@type': 'ListItem',
           position: 1,
-          name: allAppsLabel,
+          name: allGamesLabel,
           item: abs(url(lang)),
         },
         {

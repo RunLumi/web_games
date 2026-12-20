@@ -44,7 +44,7 @@ export type FaqItem = {
   a: string;
 };
 
-export type AppLocaleCopy = {
+export type GameLocaleCopy = {
   name: string;
   h1?: string;
   title: string;
@@ -57,8 +57,40 @@ export type AppLocaleCopy = {
   ui: Record<string, string>;
 };
 
-export type Meta = {
+type LegacyMeta = {
+  kind?: undefined;
   published: boolean;
+  category:
+    | 'pdf'
+    | 'images'
+    | 'audio-video'
+    | 'files'
+    | 'text'
+    | 'developer'
+    | 'design'
+    | 'calculators'
+    | 'converters'
+    | 'productivity'
+    | 'security'
+    | 'everyday';
+  tags: string[];
+  order: number;
+  icon: string;
+  schemaCategory?:
+    | 'UtilitiesApplication'
+    | 'MultimediaApplication'
+    | 'DeveloperApplication'
+    | 'DesignApplication'
+    | 'FinanceApplication'
+    | 'BusinessApplication'
+    | 'SecurityApplication'
+    | 'LifestyleApplication';
+};
+
+export type GameMeta = {
+  kind: 'game';
+  published: boolean;
+  translationStatus: 'machine-draft' | 'reviewed';
   category: CategoryId;
   tags: string[];
   order: number;
@@ -66,9 +98,20 @@ export type Meta = {
   schemaCategory?: SchemaApplicationCategory;
 };
 
-export type Tool = Meta & {
+export type Meta = GameMeta | LegacyMeta;
+
+export function isGameMeta(meta: Meta): meta is GameMeta {
+  return meta.kind === 'game';
+}
+
+export function hasFullLocaleCoverage(available: readonly LocaleId[]): boolean {
+  const covered = new Set(available);
+  return localeIds.every((locale) => covered.has(locale));
+}
+
+export type Game = GameMeta & {
   slug: string;
-  locales: Partial<Record<LocaleId, AppLocaleCopy>>;
+  locales: Partial<Record<LocaleId, GameLocaleCopy>>;
   availableLocales: LocaleId[];
 };
 
@@ -88,7 +131,7 @@ export type AppProps<Ui extends Record<string, string> = Record<string, string>>
   common: ControlsUi;
 };
 
-export type DirectorySection<T = Tool> = {
+export type DirectorySection<T = Game> = {
   path: string;
   category?: CategoryId;
   page: number;
@@ -127,8 +170,8 @@ export const browse = (category?: CategoryId, page = 1): string =>
 export const abs = (path: string): string => new URL(path, origin).href;
 
 /**
- * Shared OG image path per canonical route (not per locale), keeping total PNGs
- * at ~513 for 500 apps + 12 categories + home instead of 43,000+ across 86 locales.
+ * Shared OG image path per canonical route (not per locale), so locale growth
+ * does not multiply social preview assets.
  */
 export function ogImageKey(path = ''): string {
   if (!path || path.startsWith('page/')) return 'index';
@@ -143,10 +186,11 @@ export const ogImagePath = (path = ''): string => `${base}/og/${ogImageKey(path)
 export const localeSitemapPath = (lang: LocaleId): string => `${base}/sitemaps/${lang}.xml`;
 export const catalogJsonPath = (lang: LocaleId): string => `${base}/catalog-${lang}.json`;
 
-export function directories<T extends { category: CategoryId }>(tools: T[]): DirectorySection<T>[] {
+export function directories<T extends { category: CategoryId }>(games: T[]): DirectorySection<T>[] {
   return [undefined, ...categoryIds].flatMap((category) => {
-    const members = category ? tools.filter((t) => t.category === category) : tools;
-    const pages = Math.ceil(members.length / pageSize);
+    const members = category ? games.filter((game) => game.category === category) : games;
+    if (category && !members.length) return [];
+    const pages = Math.max(1, Math.ceil(members.length / pageSize));
     return Array.from({ length: pages }, (_, i) => ({
       path: browse(category, i + 1),
       category,
@@ -159,17 +203,16 @@ export function directories<T extends { category: CategoryId }>(tools: T[]): Dir
 }
 
 /**
- * Computes topically related tools using category match + shared tag overlap
- * to build a strong internal-linking mesh across 500+ tools.
+ * Computes related games using category match and shared tag overlap.
  */
-export function relatedTools<
+export function relatedGames<
   T extends { slug: string; category: CategoryId; tags: string[]; order: number },
->(tool: T, all: readonly T[], limit = 6): T[] {
-  const tagSet = new Set(tool.tags);
+>(game: T, all: readonly T[], limit = 6): T[] {
+  const tagSet = new Set(game.tags);
   return all
-    .filter((candidate) => candidate.slug !== tool.slug)
+    .filter((candidate) => candidate.slug !== game.slug)
     .map((candidate) => {
-      let score = candidate.category === tool.category ? 3 : 0;
+      let score = candidate.category === game.category ? 3 : 0;
       for (const tag of candidate.tags) {
         if (tagSet.has(tag)) score += 2;
       }
@@ -186,7 +229,8 @@ export function relatedTools<
     .map(({ candidate }) => candidate);
 }
 
-const noSpaceScriptPattern = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]/u;
+const noSpaceScriptPattern =
+  /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]/u;
 
 export function normalizeSearchText(s: string): string {
   return s

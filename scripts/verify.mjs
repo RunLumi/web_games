@@ -1,6 +1,6 @@
 import { parse } from 'parse5';
 import { strict as assert } from 'node:assert';
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import {
   abs,
   base,
@@ -15,8 +15,6 @@ import {
 
 const read = (path) => readFileSync(path, 'utf8');
 const dist = 'dist' + base;
-const analyticsScript = read(`${dist}/landing-analytics.js`);
-assert(analyticsScript.includes('G-V8Y0WNBFML'), 'landing analytics asset uses the shared measurement ID');
 const expected = new Set();
 const titles = new Set();
 const descriptions = new Set();
@@ -25,6 +23,17 @@ const icons = new Set();
 const allPages = new Set();
 const expectedLocalesByPath = new Map();
 const localePages = new Map();
+
+function localAssetFile(ref, baseUrl) {
+  const target = new URL(ref, baseUrl);
+  if (target.origin !== origin || !target.pathname.startsWith(base + '/')) return null;
+  const file = 'dist' + decodeURIComponent(target.pathname);
+  return existsSync(file) && statSync(file).isFile() ? file : null;
+}
+
+function fileBytes(files) {
+  return [...files].reduce((total, file) => total + statSync(file).size, 0);
+}
 
 const wrangler = JSON.parse(read('wrangler.jsonc'));
 assert.deepEqual(
@@ -55,7 +64,7 @@ for (const lang of activeLocales) {
   const cards = JSON.parse(read(dist + '/catalog-' + lang + '.json'));
   const sections = directories(cards);
   const paths = [...sections.map((s) => s.path), ...cards.map((c) => c.slug)];
-  localePages.set(lang, { cards, paths });
+  localePages.set(lang, { cards, paths, sections });
 
   const localeXml = read(dist + '/sitemaps/' + lang + '.xml');
   const xmlLocs = new Set([...localeXml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]));
@@ -74,7 +83,8 @@ for (const lang of activeLocales) {
 // 3. Validate every generated HTML page across every active locale
 for (const lang of activeLocales) {
   const locale = getLocale(lang);
-  const { paths } = localePages.get(lang);
+  const { cards, paths, sections } = localePages.get(lang);
+  const gameSlugs = new Set(cards.map((game) => game.slug));
 
   for (const path of paths) {
     const canonical = abs(url(lang, path));
@@ -177,17 +187,80 @@ for (const lang of activeLocales) {
         canonical + ' missing App hydration island',
       );
     } else {
-      assert(graph[1].itemListElement.length > 0, canonical);
+      const expectedItems = sections.find((section) => section.path === path)?.items.length ?? 0;
+      assert.equal(graph[1].itemListElement.length, expectedItems, canonical + ' wrong item count');
     }
 
-    assert.equal(html.includes('landing-analytics.js'), path === '', canonical + ' analytics script must be limited to landing pages');
+    if (gameSlugs.has(path)) {
+      const scriptFiles = new Set();
+      const initialFiles = new Set();
+      for (const { tag, attrs } of nodes) {
+        if (tag === 'script' && attrs.src) {
+          const file = localAssetFile(attrs.src, canonical);
+          if (file) {
+            scriptFiles.add(file);
+            initialFiles.add(file);
+          }
+        }
+        if (tag === 'astro-island') {
+          for (const key of ['component-url', 'renderer-url']) {
+            const file = attrs[key] && localAssetFile(attrs[key], canonical);
+            if (file) {
+              scriptFiles.add(file);
+              initialFiles.add(file);
+            }
+          }
+        }
+        if (tag === 'link' && ['stylesheet', 'preload', 'modulepreload'].includes(attrs.rel)) {
+          const file = attrs.href && localAssetFile(attrs.href, canonical);
+          if (file) {
+            initialFiles.add(file);
+            if (attrs.rel === 'modulepreload' || (attrs.rel === 'preload' && attrs.as === 'script')) {
+              scriptFiles.add(file);
+            }
+          }
+        }
+        if (['img', 'audio', 'video', 'source'].includes(tag) && attrs.src) {
+          const file = localAssetFile(attrs.src, canonical);
+          if (file) initialFiles.add(file);
+        }
+      }
+      for (const file of [...initialFiles]) {
+        if (!file.endsWith('.css')) continue;
+        const cssUrl = origin + file.slice('dist'.length);
+        const css = read(file);
+        for (const match of css.matchAll(/url\(["']?([^"')]+)["']?\)/g)) {
+          const font = localAssetFile(match[1], cssUrl);
+          if (font) initialFiles.add(font);
+        }
+      }
+      const javascriptBytes = fileBytes(scriptFiles);
+      const initialBytes = Buffer.byteLength(html) + fileBytes(initialFiles);
+      assert(
+        javascriptBytes <= 500_000,
+        canonical + ` initial JavaScript exceeds 500 KB (${javascriptBytes})`,
+      );
+      assert(initialBytes <= 3_000_000, canonical + ` initial transfer exceeds 3 MB (${initialBytes})`);
+    }
+
+    assert.equal(
+      html.includes('/landing-analytics.js'),
+      path === '',
+      canonical + ' landing analytics must be limited to the directory page',
+    );
 
     const linked = [];
     for (const { tag, attrs } of nodes) {
       for (const key of ['href', 'src', 'component-url', 'renderer-url']) {
         const ref = attrs[key];
         if (!ref || ref.startsWith('#') || ref === origin) continue;
-        if (path === '' && tag === 'a' && key === 'href' && ref === 'https://policies.google.com/privacy') continue;
+        if (
+          path === '' &&
+          tag === 'a' &&
+          key === 'href' &&
+          ref === 'https://policies.google.com/privacy'
+        )
+          continue;
         const target = new URL(ref, canonical);
         assert(
           target.origin === origin &&

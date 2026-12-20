@@ -3,23 +3,23 @@ import {
   IconApps,
   IconArrowLeft,
   IconArrowRight,
-  IconArrowsExchange,
+  IconArrowsSort,
   IconBookmark,
-  IconBriefcase,
-  IconCalculator,
+  IconBook,
+  IconCalendar,
+  IconCards,
+  IconChess,
   IconChevronDown,
-  IconCode,
-  IconCoffee,
-  IconFileText,
-  IconFileTypePdf,
-  IconFolder,
+  IconConfetti,
+  IconDeviceGamepad2,
   IconLayoutGrid,
+  IconLink,
   IconList,
-  IconMovie,
-  IconPalette,
-  IconPhoto,
+  IconClock,
+  IconPuzzle,
   IconSearch,
-  IconShieldLock,
+  IconTarget,
+  IconUsers,
   IconX,
 } from '@tabler/icons-react';
 import type { ControlsUi, DirectoryUi } from '../lib/i18n/ui';
@@ -51,18 +51,18 @@ type Props = {
 };
 
 const icons: Record<CategoryId, typeof IconApps> = {
-  pdf: IconFileTypePdf,
-  images: IconPhoto,
-  'audio-video': IconMovie,
-  files: IconFolder,
-  text: IconFileText,
-  developer: IconCode,
-  design: IconPalette,
-  calculators: IconCalculator,
-  converters: IconArrowsExchange,
-  productivity: IconBriefcase,
-  security: IconShieldLock,
-  everyday: IconCoffee,
+  logic: IconPuzzle,
+  'two-player': IconUsers,
+  'skill-tests': IconTarget,
+  word: IconBook,
+  party: IconConfetti,
+  arcade: IconDeviceGamepad2,
+  daily: IconCalendar,
+  solitaire: IconCards,
+  idle: IconClock,
+  sorting: IconArrowsSort,
+  board: IconChess,
+  challenges: IconLink,
 };
 
 const layoutKey = 'lumi.webgames.list';
@@ -201,7 +201,7 @@ export default function Directory({
         <details className="mobile-categories">
           <summary>
             <IconApps size={18} aria-hidden />
-            {category && !filtering ? categoryLabels[category] : ui.allAppsShort}
+            {category && !filtering ? categoryLabels[category] : ui.allGamesShort}
             <IconChevronDown size={18} aria-hidden />
           </summary>
           <nav aria-label={ui.categoriesAria}>
@@ -211,7 +211,7 @@ export default function Directory({
                 href={url(lang, browse(c))}
                 aria-current={!filtering && category === c ? 'page' : undefined}
               >
-                {c ? categoryLabels[c] : ui.allAppsShort}
+                {c ? categoryLabels[c] : ui.allGamesShort}
               </a>
             ))}
           </nav>
@@ -226,7 +226,7 @@ export default function Directory({
                 aria-current={!filtering && category === c ? 'page' : undefined}
               >
                 <Icon size={18} aria-hidden />
-                {c ? categoryLabels[c] : ui.allAppsShort}
+                {c ? categoryLabels[c] : ui.allGamesShort}
               </a>
             );
           })}
@@ -245,7 +245,7 @@ export default function Directory({
         <div className="row result-head" role="status">
           <span className="actions">
             {onlySaved && <IconBookmark size={18} />}
-            {onlySaved ? ui.savedApps : ui.searchResults}
+            {onlySaved ? ui.savedGames : ui.searchResults}
             {index ? ' (' + results.length + ')' : '…'}
           </span>
           <a href={url(lang)}>{ui.showAll}</a>
@@ -261,11 +261,15 @@ export default function Directory({
       )}
       {index && !results.length && (
         <div className="empty">
-          <h2>{onlySaved && !saved.size ? ui.noSavedTitle : ui.noResultsTitle}</h2>
-          <p>{onlySaved && !saved.size ? ui.noSavedBody : ui.noResultsBody}</p>
+          <h2>
+            {onlySaved && !saved.size ? ui.noSavedTitle : filtering ? ui.noResultsTitle : ui.emptyTitle}
+          </h2>
+          <p>
+            {onlySaved && !saved.size ? ui.noSavedBody : filtering ? ui.noResultsBody : ui.emptyBody}
+          </p>
         </div>
       )}
-      <ul className={list ? 'cards list' : 'cards'} aria-label={ui.appsAria}>
+      <ul className={list ? 'cards list' : 'cards'} aria-label={ui.gamesAria}>
         {results.slice(0, limit).map((t) => (
           <li key={t.slug} className="card">
             <a href={url(lang, t.slug)}>
