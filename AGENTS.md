@@ -12,9 +12,6 @@ Ship small mobile browser games under `https://runlumi.app/webgames` that each c
 - **A reason to come back or to share:** a seeded challenge link, a daily puzzle, a spoiler-free result, a best score or a rematch.
 - **No real-money mechanics.** Chance games have no stakes, currency or payouts.
 - **Phone first:** portrait, one hand, touch targets of at least 44 × 44 px, and working keyboard play wherever the mechanic allows.
-- **Own visual identity:** every game has a distinct `src/apps/<slug>/DESIGN.md` for palette, type, shapes, motion, sound, icons and accessibility. Do not ship the same generic game skin under different titles.
-- **Full screen:** every published game has an obvious full-screen toggle, an Escape path out and a layout that uses the screen well on mobile.
-- **Visual first:** prefer a clear board, icons and short labels over paragraphs in the play area. Keep detailed rules below the board for search and assistive technology.
 
 ## Agent support is a release requirement
 
@@ -68,7 +65,7 @@ Split work between planning and execution models:
 ## Implementation
 
 - Return useful static HTML and hydrate only the active game. Pause timers and audio when the page is hidden. Keep state when it is backgrounded. Respect `prefers-reduced-motion`. Sound stays off until the player turns it on.
-- The `/webgames/` directory landing page may load Google Analytics `G-V8Y0WNBFML` for pageview measurement, with a visible privacy disclosure. Do not load analytics on game, category or other routes. No ads or other third-party runtime resources. Portal SDKs exist only in portal builds. Treat URL fragments, shared links and storage as untrusted: validate and bound every decoded field. Avoid raw HTML rendering. Never read other applications' storage, cookies or APIs on this shared origin.
+- Every public `/webgames/` page loads Google Analytics `G-V8Y0WNBFML` to count site visits, with a visible privacy disclosure. The configured page location and referrer omit query and fragment values, including shared puzzle data. Do not send game inputs, state or results to analytics. Game code adds no analytics SDKs or other third-party scripts. Portal SDKs exist only in portal builds. Treat URL fragments, shared links and storage as untrusted: validate and bound every decoded field. Avoid raw HTML rendering. Never read other applications' storage, cookies or APIs on this shared origin.
 - Anything in a link is readable by whoever has it. Never put private data in a link, and tell players when a custom puzzle's answer travels in the link.
 - Hidden information (roles, cards, secret words) is shown only behind the pass-and-play privacy screen, never in the URL or the DOM before reveal.
 - Save only scores, streaks and settings, under `lumi.webgames.<slug>.`, with versioned keys. Disclose any new persistence.
@@ -79,7 +76,7 @@ Split work between planning and execution models:
 
 1. Unit-test the rules: a normal game, an edge (draw, last move, empty board) and an invalid move or payload. Assert that a fixed seed produces a fixed board. Playwright plays a full round to the result screen, and for link games opens the generated link in a fresh context.
 2. Five unassisted playtests on real phones: four of five finish a round. Check first interaction in under two seconds on a mid-range phone, split-screen multi-touch, the pass-and-play privacy screen, rotation, backgrounding and reduced motion.
-3. Set `published: true` only after complete game copy and game UI strings exist for all 86 locale targets, the game has its own complete `DESIGN.md`, and it works in every locale. Full directory and category routes need site packs; locales without them get a small localized game index. Mark machine-generated copy as `translationStatus: 'machine-draft'` for later tester review. Run `npm run format`, `npm run verify` and `npm run test:e2e`. Review at 320, 375, 768 and 1440 px with keyboard, touch and full-screen enter/exit. Confirm that no network request carries game state.
+3. Set `published: true` only after complete game copy and game UI strings exist for all 86 locale targets and the game works in every locale. Full directory and category routes need site packs; locales without them get a small localized index for the game. Mark machine-generated copy as `translationStatus: 'machine-draft'` for later tester review. Run `npm run format`, `npm run verify` and `npm run test:e2e`. Review at 320, 375, 768 and 1440 px with keyboard and touch. Confirm that no network request carries game state.
 4. After directory or routing changes, run `npm run test:scale`. Its fixtures are temporary. Never commit generated pages, local credentials or test outputs.
 5. Update the game's row in [docs/GAME_REGISTRY.md](docs/GAME_REGISTRY.md) with its status, generic name, manifest link and content sources.
 6. Report the exact checks, and distinguish repository changes, local proof and production results. Deployment, portal submissions and changes to other repositories need explicit direction. Follow the [deployment notes](docs/DEPLOYMENT.md).

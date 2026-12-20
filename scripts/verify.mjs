@@ -17,15 +17,14 @@ const read = (path) => readFileSync(path, 'utf8');
 const hasSiteLocale = (lang) =>
   existsSync(`src/i18n/ui/${lang}.json`) && existsSync(`src/i18n/categories/${lang}.json`);
 const dist = 'dist' + base;
+const siteHeaders = read('scripts/headers');
+assert(siteHeaders.includes('https://www.googletagmanager.com') && siteHeaders.includes('https://www.google-analytics.com'), 'site CSP allows Google Analytics');
 const expected = new Set();
 const titles = new Set();
 const descriptions = new Set();
 const links = new Map();
 const icons = new Set();
 const allPages = new Set();
-const designTitles = new Set();
-const designVisualIdentities = new Set();
-const checkedDesigns = new Set();
 const expectedLocalesByPath = new Map();
 const localePages = new Map();
 
@@ -164,13 +163,10 @@ for (const lang of activeLocales) {
 
     const title = one('title').text;
     const desc = one('meta', 'name', 'description').attrs.content;
-    assert(
-      title && !titles.has(lang + '\0' + title),
-      canonical + ' repeated title in ' + lang + ': ' + title,
-    );
+    assert(title && !titles.has(lang + '\0' + title), 'Repeated title in ' + lang + ': ' + title);
     assert(
       desc && !descriptions.has(lang + '\0' + desc),
-      canonical + ' repeated description in ' + lang + ': ' + desc,
+      'Repeated description in ' + lang + ': ' + desc,
     );
     assert(!html.includes('noindex') && !html.includes('TODO'), canonical);
 
@@ -197,7 +193,6 @@ for (const lang of activeLocales) {
         html.includes('class="translation-status"'),
         canonical + ' missing translation review notice',
       );
-      assert(html.includes('data-fullscreen-toggle'), canonical + ' missing full-screen control');
       assert(
         nodes.some(
           (n) => n.tag === 'astro-island' && n.attrs['component-url']?.startsWith(base + '/_astro/App.'),
@@ -210,24 +205,6 @@ for (const lang of activeLocales) {
     }
 
     if (gameSlugs.has(path)) {
-      if (!checkedDesigns.has(path)) {
-        const designPath = `src/apps/${path}/DESIGN.md`;
-        assert(existsSync(designPath), `${path} needs a unique DESIGN.md`);
-        const design = read(designPath);
-        const heading = design.match(/^#\s+(.+)$/m)?.[1];
-        const visualIdentity = design.split('## Visual identity')[1]?.split('\n## ')[0].trim();
-        assert(heading && !designTitles.has(heading), `${path} needs its own design-system title`);
-        assert(
-          visualIdentity && visualIdentity.length > 60 && !designVisualIdentities.has(visualIdentity),
-          `${path} needs a distinct visual identity`,
-        );
-        assert(!design.includes('TODO'), `${path}/DESIGN.md still contains TODO copy`);
-        assert(/## Visual identity/i.test(design), `${path}/DESIGN.md needs a visual identity`);
-        assert(/## Full-screen/i.test(design), `${path}/DESIGN.md needs a full-screen layout rule`);
-        designTitles.add(heading);
-        designVisualIdentities.add(visualIdentity);
-        checkedDesigns.add(path);
-      }
       const scriptFiles = new Set();
       const initialFiles = new Set();
       for (const { tag, attrs } of nodes) {
@@ -279,18 +256,17 @@ for (const lang of activeLocales) {
       assert(initialBytes <= 3_000_000, canonical + ` initial transfer exceeds 3 MB (${initialBytes})`);
     }
 
-    assert.equal(
+    assert(
       html.includes('/landing-analytics.js'),
-      path === '' && hasSiteLocale(lang),
-      canonical + ' landing analytics must be limited to the directory page',
+      canonical + ' must load site analytics',
     );
     const landingNotes = nodes.filter((node) =>
       (node.attrs.class ?? '').split(/\s+/).includes('landing-note'),
     );
     assert.equal(
       landingNotes.length,
-      path === '' && hasSiteLocale(lang) ? 1 : 0,
-      canonical + ' must show exactly one landing privacy notice only on site-pack directories',
+      1,
+      canonical + ' must show exactly one site analytics disclosure',
     );
 
     const linked = [];
@@ -299,7 +275,6 @@ for (const lang of activeLocales) {
         const ref = attrs[key];
         if (!ref || ref.startsWith('#') || ref === origin) continue;
         if (
-          path === '' &&
           tag === 'a' &&
           key === 'href' &&
           ref === 'https://policies.google.com/privacy'

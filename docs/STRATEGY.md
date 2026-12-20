@@ -67,7 +67,7 @@ The site has no visitor identifiers or event tracker, so it cannot count monthly
 - **The source.** Options include request counts per game path from Cloudflare (no client script), Search Console clicks and impressions per game and locale, portal dashboards, and opens of challenge links.
 - **The privacy approach.** No personal identifiers, and no payload logging.
 
-Until then, report page loads, search clicks, portal plays and challenge-link opens as separate numbers. None of them is MAU on its own. The directory landing page's Google Analytics pageviews are not a player metric; game routes remain free of analytics scripts until a separate privacy review.
+Report page loads, search clicks, portal plays and challenge-link opens as separate numbers. None of them is MAU on its own. Google Analytics pageviews run across the `/webgames/` routes and measure site visits, not player MAU. Game telemetry remains a separate first-party product feature.
 
 ## What the repository inherits
 

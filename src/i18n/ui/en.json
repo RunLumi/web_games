@@ -22,7 +22,7 @@
     },
     "privacyDialog": {
       "title": "What stays here?",
-      "p1": "Game state stays in this tab unless you choose to share a link. Lumi serves the site through Cloudflare. Loading a page sends normal web requests, including your IP address and the page path. The /webgames/ directory landing page also uses Google Analytics to count visits; game and category pages do not load it. Google may process device and usage data.",
+      "p1": "Game state stays in this tab unless you choose to share a link. Lumi serves the site through Cloudflare. Loading a page sends normal web requests, including your IP address and the page path. Every /webgames/ page uses Google Analytics to count visits. Analytics page URLs omit query and fragment values, so shared puzzle data in links is not included. Google may use cookies and process device and usage data.",
       "p2": "Only saved game IDs and the layout preference use local storage. Clear them by removing bookmarks and resetting the view, or clearing site data. Other pages on this domain share the same browser storage.",
       "p3": "A challenge link may include its puzzle or settings. Anyone with that link can read its contents. Clipboard copies and downloads stay under your control."
     }
