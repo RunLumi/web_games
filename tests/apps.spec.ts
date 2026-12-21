@@ -36,6 +36,8 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
 test('English and Vietnamese directories expose the current game wave', async ({ page }) => {
   await open(page);
   await expect(page.locator('h1')).toContainText('Quick browser games');
+  await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
+  await expect(page.locator('footer [data-language-links] a')).toHaveCount(86);
   await expect(page.locator('.card')).toHaveCount(5);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
@@ -51,12 +53,9 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card')).toHaveCount(1);
   await page.locator('header').getByRole('link', { name: 'Saved games' }).click();
   await expect(page.locator('.empty')).toContainText('No saved games yet');
-  await page.locator('header').getByRole('button', { name: 'Language: English' }).click();
-  await page.locator('#languages [data-lang-filter]').fill('Tiếng Việt');
-  await page
-    .getByRole('dialog')
-    .getByRole('link', { name: /Tiếng Việt/ })
-    .click();
+  const footerLanguages = page.locator('footer [data-language-links]');
+  await footerLanguages.locator('details summary').click();
+  await footerLanguages.getByRole('link', { name: /Tiếng Việt/ }).click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
   await expect(page.locator('.card')).toHaveCount(5);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
@@ -466,7 +465,12 @@ test('Secret Word Party has no horizontal overflow across phone, tablet and desk
 
 test('game locale switching preserves the game route and supports RTL', async ({ page }) => {
   await open(page, '/dots-and-boxes');
-  await page.locator('[data-game-locale]').selectOption('/webgames/ja/dots-and-boxes');
+  await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
+  await expect(page.locator('footer [data-language-links] a')).toHaveCount(86);
+  await page
+    .locator('footer [data-language-links]')
+    .getByRole('link', { name: /日本語/ })
+    .click();
   await expect(page).toHaveURL(/\/webgames\/ja\/dots-and-boxes$/);
   await expect(page.locator('h1')).toContainText('点と箱');
 

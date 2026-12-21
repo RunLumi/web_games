@@ -1,0 +1,67 @@
+---
+import { IconWorld } from '@tabler/icons-react';
+import { formatNumber } from '../lib/i18n/format';
+import { getLocale, url, type LocaleId } from '../lib/model';
+
+type Props = {
+  lang: LocaleId;
+  path: string;
+  availableLocales: readonly LocaleId[];
+  heading: string;
+  moreLabel?: string;
+};
+
+const { lang, path, availableLocales, heading, moreLabel } = Astro.props;
+const definitions = availableLocales.map(getLocale);
+const showInlineAll = definitions.length <= 12;
+const primary = showInlineAll
+  ? definitions
+  : definitions.filter((locale) => locale.tier === 1 || locale.id === lang);
+const extra = showInlineAll ? [] : definitions.filter((locale) => locale.tier > 1 && locale.id !== lang);
+---
+
+<nav class="foot-langs" aria-label={heading} data-language-links>
+  <div class="foot-langs-head">
+    <IconWorld size={16} aria-hidden="true" />
+    <span>{heading}</span>
+  </div>
+  <ul class="foot-lang-list">
+    {primary.map((locale) => (
+      <li>
+        <a
+          href={url(locale.id, path)}
+          lang={locale.code}
+          hreflang={locale.code}
+          dir={locale.dir}
+          aria-current={lang === locale.id ? 'page' : undefined}
+        >
+          <span>{locale.nativeName}</span>
+          <span class="foot-lang-code">{locale.code}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  {extra.length > 0 && (
+    <details class="foot-more-langs">
+      <summary aria-label={`${heading}: ${formatNumber(lang, extra.length)}`}>
+        {moreLabel ? `${moreLabel} ` : ''}+{formatNumber(lang, extra.length)}
+      </summary>
+      <ul class="foot-lang-list">
+        {extra.map((locale) => (
+          <li>
+            <a
+              href={url(locale.id, path)}
+              lang={locale.code}
+              hreflang={locale.code}
+              dir={locale.dir}
+              aria-current={lang === locale.id ? 'page' : undefined}
+            >
+              <span>{locale.nativeName}</span>
+              <span class="foot-lang-code">{locale.code}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )}
+</nav>
