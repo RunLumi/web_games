@@ -7,6 +7,8 @@ import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/
 import { httpServer } from '../mcp/http.ts';
 import examples from '../mcp/examples.json' with { type: 'json' };
 import { generateQuestion } from '../src/apps/mental-math-sprint/rules.ts';
+import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
+import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 
 function textContent(result: unknown) {
   if (!result || typeof result !== 'object' || !('content' in result)) {
@@ -20,6 +22,8 @@ function textContent(result: unknown) {
   if (typeof text !== 'string') throw new Error('Expected a text result.');
   return text;
 }
+
+const dailyWordBank = dailyWordBankJson as WordBank;
 
 for (const mode of ['stdio', 'http'])
   test('Dots and Boxes MCP rules via ' + mode, { timeout: 30000 }, async (t) => {
@@ -54,6 +58,7 @@ for (const mode of ['stdio', 'http'])
         'word-group-maker',
         'secret-word-party',
         'hex-path-blocker',
+        'vietnamese-daily-word-guess',
       ],
     );
     const played = await client.callTool({
@@ -213,4 +218,32 @@ for (const mode of ['stdio', 'http'])
       radius: 3,
       moves: [0],
     });
+    const dateKey = '2026-12-21';
+    const dailyStart = await client.callTool({
+      name: 'vietnamese-daily-word-guess',
+      arguments: { action: 'start', dateKey },
+    });
+    const startedState = JSON.parse(textContent(dailyStart)).state;
+    assert.equal(startedState.status, 'playing');
+    assert.equal('answer' in startedState, false);
+    const dailyAnswer = createDailyGame(dateKey, dailyWordBank).answer;
+    const dailyMiss = dailyWordBank.guesses.find((word) => word !== dailyAnswer)!;
+    const dailyGuess = await client.callTool({
+      name: 'vietnamese-daily-word-guess',
+      arguments: { action: 'guess', dateKey, guess: dailyMiss },
+    });
+    const guessedState = JSON.parse(textContent(dailyGuess)).state;
+    assert.equal(guessedState.guesses.length, 1);
+    assert.equal('answer' in guessedState, false);
+    const dailySolve = await client.callTool({
+      name: 'vietnamese-daily-word-guess',
+      arguments: { action: 'solve', dateKey },
+    });
+    assert.equal(JSON.parse(textContent(dailySolve)).answer, dailyAnswer);
+    const invalidDailyDate = await client.callTool({
+      name: 'vietnamese-daily-word-guess',
+      arguments: { action: 'start', dateKey: '2026-2-3' },
+    });
+    assert.equal(invalidDailyDate.isError, true);
+    assert.deepEqual(examples['vietnamese-daily-word-guess'], { action: 'start', dateKey });
   });

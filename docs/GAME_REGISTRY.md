@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 5 |
+| Games enabled for static builds | 6 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -72,6 +72,7 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 | G482 | Custom word-group puzzle maker | [word-group-maker](../src/apps/word-group-maker/meta.ts) | [Puzzle Post](../src/apps/word-group-maker/DESIGN.md) | 86 | Machine-draft; tester review pending | Creator-authored words and answers in the URL fragment; no built-in word bank or server | Included in this main-build release |
 | G151 | Secret Word Party, same-phone hidden-word game | [secret-word-party](../src/apps/secret-word-party/meta.ts) | [Lantern Room](../src/apps/secret-word-party/DESIGN.md) | 86 | Machine-draft; tester review pending | Four localized word pairs; seeded client-side deal; no account or server | Deployed; 86 locale routes and MCP read back |
 | G479 | Hex Path Blocker, one-player hex path puzzle | [hex-path-blocker](../src/apps/hex-path-blocker/meta.ts) | [Beacon Trace](../src/apps/hex-path-blocker/DESIGN.md) | 86 | Machine-draft; tester review pending | Original seeded pathfinding rules; no external board or word data | Pending main deployment |
+| G093 | Vietnamese daily word guess, six Vietnamese letters | [vietnamese-daily-word-guess](../src/apps/vietnamese-daily-word-guess/meta.ts) | [Cedar Grid](../src/apps/vietnamese-daily-word-guess/DESIGN.md) | 86 | Machine-draft; native word-list review pending | GPL-2.0 source pinned in `content/SOURCES.md`; 87 daily answer candidates | Pending main deployment |
 
 ## Legacy utility source
 

@@ -1,0 +1,47 @@
+{
+  "name": "Arvaa päivän vietnaminkielinen sana",
+  "categoryName": "Päivittäiset sanapulmat",
+  "title": "Arvaa päivän vietnaminkielinen sana | Päivittäiset sanapulmat",
+  "summary": "Arvaa tämän päivän kuusikirjaiminen vietnaminkielinen sana.",
+  "description": "Arvaa tämän päivän kuusikirjaiminen vietnaminkielinen sana. Uusi sana klo 00:00 UTC. Peli pysyy tällä laitteella.",
+  "keywords": "Arvaa päivän vietnaminkielinen sana, Päivittäiset sanapulmat",
+  "steps": [
+    "Kirjoita kuusikirjaiminen vietnaminkielinen sana.",
+    "Oikea paikka: ✓ · Sanassa, eri kohdassa: • · Ei sanassa: ×.",
+    "Arvauksia jäljellä: Uusi sana klo 00:00 UTC."
+  ],
+  "example": "Oikea paikka ✓ · Sanassa, eri kohdassa • · Ei sanassa ×",
+  "faqs": [
+    {
+      "q": "Milloin päivän sana vaihtuu?",
+      "a": "Uusi sana klo 00:00 UTC"
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "fullscreen": "Koko näyttö",
+    "newGame": "Uusi peli",
+    "gameName": "Arvaa päivän vietnaminkielinen sana",
+    "summary": "Arvaa tämän päivän kuusikirjaiminen vietnaminkielinen sana.",
+    "enterGuess": "Kirjoita kuusikirjaiminen vietnaminkielinen sana",
+    "submitGuess": "Arvaa",
+    "tryAnother": "Kokeile toista sanaa.",
+    "correct": "Oikea paikka",
+    "present": "Sanassa, eri kohdassa",
+    "absent": "Ei sanassa",
+    "guessesLeft": "Arvauksia jäljellä",
+    "won": "Löysit päivän sanan.",
+    "lost": "Päivän sana oli",
+    "sourceNotice": "Sanaluettelon lähde ja GPL-2.0-lisenssi",
+    "returnTomorrow": "Uusi sana klo 00:00 UTC",
+    "example": "Oikea paikka ✓ · Sanassa, eri kohdassa • · Ei sanassa ×"
+  }
+}

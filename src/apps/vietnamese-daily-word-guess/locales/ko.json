@@ -1,0 +1,47 @@
+{
+  "name": "오늘의 베트남어 단어 맞히기",
+  "categoryName": "매일 단어 퍼즐",
+  "title": "오늘의 베트남어 단어 맞히기 | 매일 단어 퍼즐",
+  "summary": "오늘의 여섯 글자 베트남어 단어를 맞혀 보세요.",
+  "description": "오늘의 여섯 글자 베트남어 단어를 맞혀 보세요. 새 단어는 00:00 UTC에 공개. 게임은 이 기기에만 저장됩니다.",
+  "keywords": "오늘의 베트남어 단어 맞히기, 매일 단어 퍼즐",
+  "steps": [
+    "여섯 글자 베트남어 단어 입력.",
+    "위치가 맞음: ✓ · 단어에 있지만 위치가 다름: • · 단어에 없음: ×.",
+    "남은 시도 횟수: 새 단어는 00:00 UTC에 공개."
+  ],
+  "example": "위치가 맞음 ✓ · 단어에 있지만 위치가 다름 • · 단어에 없음 ×",
+  "faqs": [
+    {
+      "q": "오늘의 단어는 언제 바뀌나요?",
+      "a": "새 단어는 00:00 UTC에 공개"
+    }
+  ],
+  "ui": {
+    "allGames": "모든 게임",
+    "languageLabel": "언어",
+    "skipToContent": "게임으로 건너뛰기",
+    "machineDraftNotice": "기계 번역 초안입니다. 검토와 수정 의견을 환영합니다.",
+    "enableJs": "게임을 하려면 JavaScript가 필요합니다.",
+    "processedLocally": "게임은 이 기기에만 저장됩니다.",
+    "howToPlay": "게임 방법",
+    "exampleLabel": "예시",
+    "relatedGames": "관련 게임",
+    "fullscreen": "전체 화면",
+    "newGame": "새 게임",
+    "gameName": "오늘의 베트남어 단어 맞히기",
+    "summary": "오늘의 여섯 글자 베트남어 단어를 맞혀 보세요.",
+    "enterGuess": "여섯 글자 베트남어 단어 입력",
+    "submitGuess": "맞히기",
+    "tryAnother": "다른 단어를 시도하세요.",
+    "correct": "위치가 맞음",
+    "present": "단어에 있지만 위치가 다름",
+    "absent": "단어에 없음",
+    "guessesLeft": "남은 시도 횟수",
+    "won": "오늘의 단어를 맞혔습니다.",
+    "lost": "오늘의 단어는",
+    "sourceNotice": "단어 목록 출처 및 GPL-2.0 라이선스",
+    "returnTomorrow": "새 단어는 00:00 UTC에 공개",
+    "example": "위치가 맞음 ✓ · 단어에 있지만 위치가 다름 • · 단어에 없음 ×"
+  }
+}

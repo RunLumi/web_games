@@ -1,0 +1,47 @@
+{
+  "name": "Gissa dagens vietnamesiska ord",
+  "categoryName": "Dagliga ordpussel",
+  "title": "Gissa dagens vietnamesiska ord | Dagliga ordpussel",
+  "summary": "Gissa dagens vietnamesiska ord med sex bokstäver.",
+  "description": "Gissa dagens vietnamesiska ord med sex bokstäver. Nytt ord kl. 00:00 UTC. Spelet stannar på den här enheten.",
+  "keywords": "Gissa dagens vietnamesiska ord, Dagliga ordpussel",
+  "steps": [
+    "Skriv ett vietnamesiskt ord med sex bokstäver.",
+    "Rätt plats: ✓ · Finns i ordet, på annan plats: • · Finns inte i ordet: ×.",
+    "Gissningar kvar: Nytt ord kl. 00:00 UTC."
+  ],
+  "example": "Rätt plats ✓ · Finns i ordet, på annan plats • · Finns inte i ordet ×",
+  "faqs": [
+    {
+      "q": "När byts dagens ord?",
+      "a": "Nytt ord kl. 00:00 UTC"
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "processedLocally": "Spelet stannar på den här enheten.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "fullscreen": "Helskärm",
+    "newGame": "Nytt spel",
+    "gameName": "Gissa dagens vietnamesiska ord",
+    "summary": "Gissa dagens vietnamesiska ord med sex bokstäver.",
+    "enterGuess": "Skriv ett vietnamesiskt ord med sex bokstäver",
+    "submitGuess": "Gissa",
+    "tryAnother": "Prova ett annat ord.",
+    "correct": "Rätt plats",
+    "present": "Finns i ordet, på annan plats",
+    "absent": "Finns inte i ordet",
+    "guessesLeft": "Gissningar kvar",
+    "won": "Du hittade dagens ord.",
+    "lost": "Dagens ord var",
+    "sourceNotice": "Ordlistans källa och GPL-2.0-licens",
+    "returnTomorrow": "Nytt ord kl. 00:00 UTC",
+    "example": "Rätt plats ✓ · Finns i ordet, på annan plats • · Finns inte i ordet ×"
+  }
+}

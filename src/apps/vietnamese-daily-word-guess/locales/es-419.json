@@ -1,0 +1,47 @@
+{
+  "name": "Adivina la palabra vietnamita del día",
+  "categoryName": "Rompecabezas de palabras diarias",
+  "title": "Adivina la palabra vietnamita del día | Rompecabezas de palabras diarias",
+  "summary": "Adivina la palabra vietnamita de seis letras de hoy.",
+  "description": "Adivina la palabra vietnamita de seis letras de hoy. Nueva palabra a las 00:00 UTC. La partida se queda en este dispositivo.",
+  "keywords": "Adivina la palabra vietnamita del día, Rompecabezas de palabras diarias",
+  "steps": [
+    "Escribe una palabra vietnamita de seis letras.",
+    "Posición correcta: ✓ · Está en la palabra, en otro lugar: • · No está en la palabra: ×.",
+    "Intentos restantes: Nueva palabra a las 00:00 UTC."
+  ],
+  "example": "Posición correcta ✓ · Está en la palabra, en otro lugar • · No está en la palabra ×",
+  "faqs": [
+    {
+      "q": "¿Cuándo cambia la palabra diaria?",
+      "a": "Nueva palabra a las 00:00 UTC"
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "fullscreen": "Pantalla completa",
+    "newGame": "Juego nuevo",
+    "gameName": "Adivina la palabra vietnamita del día",
+    "summary": "Adivina la palabra vietnamita de seis letras de hoy.",
+    "enterGuess": "Escribe una palabra vietnamita de seis letras",
+    "submitGuess": "Adivinar",
+    "tryAnother": "Prueba otra palabra.",
+    "correct": "Posición correcta",
+    "present": "Está en la palabra, en otro lugar",
+    "absent": "No está en la palabra",
+    "guessesLeft": "Intentos restantes",
+    "won": "Encontraste la palabra de hoy.",
+    "lost": "La palabra diaria era",
+    "sourceNotice": "Fuente de palabras y licencia GPL-2.0",
+    "returnTomorrow": "Nueva palabra a las 00:00 UTC",
+    "example": "Posición correcta ✓ · Está en la palabra, en otro lugar • · No está en la palabra ×"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Đoán từ tiếng Việt hằng ngày",
+  "categoryName": "Trò chơi chữ hằng ngày",
+  "title": "Đoán từ tiếng Việt hằng ngày | Trò chơi từ tiếng Việt mỗi ngày",
+  "summary": "Đoán từ tiếng Việt sáu chữ hằng ngày. Dấu thanh được tính trong mỗi chữ.",
+  "description": "Đoán từ hằng ngày trong sáu lượt. Các ô cho biết chữ đúng, sai vị trí hoặc không có trong từ. Từ mới xuất hiện lúc 00:00 UTC. Không cần tài khoản hay máy chủ trò chơi.",
+  "keywords": "đoán từ tiếng Việt hằng ngày, trò chơi từ tiếng Việt sáu chữ, trò chơi chữ mỗi ngày",
+  "steps": [
+    "Nhập một từ tiếng Việt gồm sáu chữ.",
+    "Xem dấu đúng vị trí, sai vị trí hoặc không có.",
+    "Đoán trong sáu lượt. Từ mới lúc 00:00 UTC."
+  ],
+  "example": "✓ Đúng vị trí · • Có trong từ ở chỗ khác · × Không có.",
+  "faqs": [
+    {
+      "q": "Từ hằng ngày đổi lúc nào?",
+      "a": "Từ mới xuất hiện lúc 00:00 UTC."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "processedLocally": "Ván chơi chỉ nằm trên thiết bị này.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "fullscreen": "Toàn màn hình",
+    "newGame": "Ván mới",
+    "gameName": "Đoán từ tiếng Việt hằng ngày",
+    "summary": "Đoán từ tiếng Việt sáu chữ hằng ngày. Dấu thanh được tính trong mỗi chữ.",
+    "enterGuess": "Nhập một từ tiếng Việt gồm sáu chữ",
+    "submitGuess": "Đoán",
+    "tryAnother": "Hãy thử một từ khác.",
+    "correct": "Đúng vị trí",
+    "present": "Có trong từ, ở chỗ khác",
+    "absent": "Không có trong từ",
+    "guessesLeft": "Lượt đoán còn lại",
+    "won": "Bạn đã đoán đúng từ hôm nay.",
+    "lost": "Từ hôm nay là",
+    "returnTomorrow": "Từ mới lúc 00:00 UTC",
+    "sourceNotice": "Nguồn danh sách từ và giấy phép GPL-2.0",
+    "example": "✓ Đúng vị trí · • Có trong từ ở chỗ khác · × Không có."
+  }
+}

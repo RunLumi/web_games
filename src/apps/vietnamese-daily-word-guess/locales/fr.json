@@ -1,0 +1,47 @@
+{
+  "name": "Mot vietnamien du jour",
+  "categoryName": "Puzzles de mots quotidiens",
+  "title": "Mot vietnamien du jour | Puzzles de mots quotidiens",
+  "summary": "Devinez le mot vietnamien de six lettres du jour.",
+  "description": "Devinez le mot vietnamien de six lettres du jour. Nouveau mot à 00:00 UTC. La partie reste sur cet appareil.",
+  "keywords": "Mot vietnamien du jour, Puzzles de mots quotidiens",
+  "steps": [
+    "Saisissez un mot vietnamien de six lettres.",
+    "Bonne position: ✓ · Dans le mot, ailleurs: • · Absent du mot: ×.",
+    "Essais restants: Nouveau mot à 00:00 UTC."
+  ],
+  "example": "Bonne position ✓ · Dans le mot, ailleurs • · Absent du mot ×",
+  "faqs": [
+    {
+      "q": "Quand le mot du jour change-t-il ?",
+      "a": "Nouveau mot à 00:00 UTC"
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "fullscreen": "Plein écran",
+    "newGame": "Nouvelle partie",
+    "gameName": "Mot vietnamien du jour",
+    "summary": "Devinez le mot vietnamien de six lettres du jour.",
+    "enterGuess": "Saisissez un mot vietnamien de six lettres",
+    "submitGuess": "Deviner",
+    "tryAnother": "Essayez un autre mot.",
+    "correct": "Bonne position",
+    "present": "Dans le mot, ailleurs",
+    "absent": "Absent du mot",
+    "guessesLeft": "Essais restants",
+    "won": "Vous avez trouvé le mot du jour.",
+    "lost": "Le mot du jour était",
+    "sourceNotice": "Source de la liste de mots et licence GPL-2.0",
+    "returnTomorrow": "Nouveau mot à 00:00 UTC",
+    "example": "Bonne position ✓ · Dans le mot, ailleurs • · Absent du mot ×"
+  }
+}

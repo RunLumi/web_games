@@ -1,0 +1,12 @@
+---
+import App from './App';
+import { base } from '../../lib/model';
+import type { AppProps as Props } from '../../lib/model';
+---
+
+<div class="vietnamese-word-view">
+  <App lang={Astro.props.lang} ui={Astro.props.ui} common={Astro.props.common} client:load />
+  <p class="vietnamese-word-source">
+    <a href={base + '/notices.txt'}>{Astro.props.ui.sourceNotice}</a>
+  </p>
+</div>

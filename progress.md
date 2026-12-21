@@ -122,3 +122,13 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - Removed the header language dropdown and game-page language select. Both directory and game pages now render direct links to every available locale in the footer, using the matching page path and `hreflang` attributes.
 - Added a shared server-rendered footer language nav and regression coverage that checks all 86 links and same-route switching. The static site header has no locale control.
 - Hosted build, responsive browser, route and production readback checks remain pending for this change.
+
+## G093 — Vietnamese Daily Word Guess
+
+- Added the Cedar Grid design, Vietnamese six-grapheme rules, duplicate-letter scoring, fixed UTC daily order, local current-day save, full-screen/Escape and an explicit source/license link. The first action stays visible at 320 × 640; Vietnamese input and tiles stay left-to-right on RTL routes.
+- Added the GPL-2.0 word bank from `duyet/vietnamese-wordlist`, pinned to `688b0953c8cdb21ee090ce80b83cefdb052fe2cd`: 87 answer candidates and 332 accepted guesses. The pool is not frequency-ranked and repeats after 87 days. A native reviewer must reject unfair or uncommon candidates before retention is evaluated.
+- Added 86 complete machine-draft locale packs. All tester review remains open.
+- Added stateless MCP start/guess/solve behavior. Active answers are omitted from the result; terminal rounds and explicit `solve` reveal them. The public answer bank is client data, so this is a casual puzzle rather than an anti-cheat boundary.
+- Added source/license entries to `/notices.txt`, updated strategy, registry and MCP docs, and added rule, locale, MCP, route, storage, fullscreen, RTL and overflow coverage.
+- Local Node 24 checks passed: `npm run check`, `npm test` (55 tests), `npm run build` (614 canonical URLs across 86 locales) and `npm run test:e2e` (20 browser tests). Captured and inspected 320 × 640 normal and full-screen screenshots for all six release-candidate games; no horizontal overflow or browser errors were recorded.
+- Remaining: create the G093 PR with `gh`, wait for hosted checks, merge, read back the production routes and MCP, then record native word-list review and unassisted phone playtests separately.

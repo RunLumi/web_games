@@ -14,6 +14,14 @@ import {
   createGame as createHexGame,
   getBoardCells as getHexBoardCells,
 } from '../src/apps/hex-path-blocker/rules.ts';
+import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
+import {
+  createDailyGame,
+  revealAnswer as revealDailyAnswer,
+  submitGuess as submitDailyGuess,
+  visibleGameState as visibleDailyGameState,
+  type WordBank,
+} from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 
 /** Retained so preserved legacy MCP helpers continue to type-check. */
 export type ImageArgs = { base64: string; format: 'jpeg' | 'webp'; edge: number; quality: number };
@@ -262,6 +270,69 @@ export function createServer(remote = false) {
           isError: true,
           content: [
             { type: 'text', text: error instanceof Error ? error.message : 'Invalid hex path request.' },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'vietnamese-daily-word-guess',
+    {
+      title: 'Vietnamese daily word guess rules',
+      description:
+        'Start or replay one UTC daily Vietnamese word round using the same local word bank as the browser. Ongoing guesses do not reveal the answer; a terminal result or an explicit solve action does. This tool does not save rounds or connect players.',
+      inputSchema: {
+        action: z.enum(['start', 'guess', 'solve']).default('start'),
+        dateKey: z.string().regex(/^\d{4}-\d{2}-\d{2}$/u),
+        guesses: z.array(z.string().max(32)).max(6).default([]),
+        guess: z.string().max(32).optional(),
+      },
+    },
+    ({ action, dateKey, guesses, guess }) => {
+      try {
+        let state = createDailyGame(dateKey, dailyWordBank as WordBank);
+        for (const priorGuess of guesses) {
+          const next = submitDailyGuess(state, priorGuess, dailyWordBank as WordBank);
+          if (typeof next === 'string') throw new RangeError(`Invalid prior guess: ${next}.`);
+          state = next;
+        }
+        if (action === 'solve') {
+          return {
+            content: [
+              {
+                type: 'text',
+                text: JSON.stringify({
+                  state: visibleDailyGameState(state),
+                  answer: revealDailyAnswer(state),
+                }),
+              },
+            ],
+          };
+        }
+        if (action === 'guess') {
+          if (guess === undefined) {
+            return {
+              isError: true,
+              content: [{ type: 'text', text: 'A six-letter Vietnamese guess is required.' }],
+            };
+          }
+          const next = submitDailyGuess(state, guess, dailyWordBank as WordBank);
+          if (typeof next === 'string') {
+            return { isError: true, content: [{ type: 'text', text: next }] };
+          }
+          state = next;
+        }
+        return {
+          content: [{ type: 'text', text: JSON.stringify({ state: visibleDailyGameState(state) }) }],
+        };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid daily word request.',
+            },
           ],
         };
       }

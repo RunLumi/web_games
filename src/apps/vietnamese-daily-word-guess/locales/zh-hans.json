@@ -1,0 +1,47 @@
+{
+  "name": "越南语每日猜词",
+  "categoryName": "每日文字谜题",
+  "title": "越南语每日猜词 | 每日文字谜题",
+  "summary": "猜出今天的六字越南语单词。",
+  "description": "猜出今天的六字越南语单词。 新单词于 00:00 UTC 更新. 游戏过程保留在此设备上。",
+  "keywords": "越南语每日猜词, 每日文字谜题",
+  "steps": [
+    "输入一个六字越南语单词.",
+    "位置正确: ✓ · 单词中有，位置不同: • · 单词中没有: ×.",
+    "剩余猜测次数: 新单词于 00:00 UTC 更新."
+  ],
+  "example": "位置正确 ✓ · 单词中有，位置不同 • · 单词中没有 ×",
+  "faqs": [
+    {
+      "q": "每日单词何时更新？",
+      "a": "新单词于 00:00 UTC 更新"
+    }
+  ],
+  "ui": {
+    "allGames": "所有游戏",
+    "languageLabel": "语言",
+    "skipToContent": "跳转到游戏",
+    "machineDraftNotice": "机器翻译草稿，欢迎检查和反馈。",
+    "enableJs": "游戏需要 JavaScript。",
+    "processedLocally": "游戏过程保留在此设备上。",
+    "howToPlay": "玩法",
+    "exampleLabel": "示例",
+    "relatedGames": "相关游戏",
+    "fullscreen": "全屏",
+    "newGame": "新游戏",
+    "gameName": "越南语每日猜词",
+    "summary": "猜出今天的六字越南语单词。",
+    "enterGuess": "输入一个六字越南语单词",
+    "submitGuess": "猜词",
+    "tryAnother": "请尝试其他单词。",
+    "correct": "位置正确",
+    "present": "单词中有，位置不同",
+    "absent": "单词中没有",
+    "guessesLeft": "剩余猜测次数",
+    "won": "你猜中了今天的单词。",
+    "lost": "今日单词是",
+    "sourceNotice": "词表来源和 GPL-2.0 许可证",
+    "returnTomorrow": "新单词于 00:00 UTC 更新",
+    "example": "位置正确 ✓ · 单词中有，位置不同 • · 单词中没有 ×"
+  }
+}

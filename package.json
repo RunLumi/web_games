@@ -16,6 +16,7 @@
     "deploy": "npm run verify && wrangler deploy",
     "new": "node scripts/new-app.mjs",
     "i18n:status": "node scripts/i18n-status.mjs",
+    "content:wordbank:vi": "node scripts/build-vietnamese-word-bank.mjs",
     "test:scale": "node scripts/scale.mjs",
     "format": "prettier --write mcp src scripts tests *.ts *.mjs *.json *.jsonc",
     "mcp": "node mcp/stdio.ts",

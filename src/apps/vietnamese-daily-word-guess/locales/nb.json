@@ -1,0 +1,47 @@
+{
+  "name": "Gjett dagens vietnamesiske ord",
+  "categoryName": "Daglige ordoppgaver",
+  "title": "Gjett dagens vietnamesiske ord | Daglige ordoppgaver",
+  "summary": "Gjett dagens vietnamesiske ord på seks bokstaver.",
+  "description": "Gjett dagens vietnamesiske ord på seks bokstaver. Nytt ord kl. 00:00 UTC. Spillet blir på denne enheten.",
+  "keywords": "Gjett dagens vietnamesiske ord, Daglige ordoppgaver",
+  "steps": [
+    "Skriv et vietnamesisk ord på seks bokstaver.",
+    "Riktig plass: ✓ · Finnes i ordet, et annet sted: • · Finnes ikke i ordet: ×.",
+    "Forsøk igjen: Nytt ord kl. 00:00 UTC."
+  ],
+  "example": "Riktig plass ✓ · Finnes i ordet, et annet sted • · Finnes ikke i ordet ×",
+  "faqs": [
+    {
+      "q": "Når byttes dagens ord?",
+      "a": "Nytt ord kl. 00:00 UTC"
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "processedLocally": "Spillet blir på denne enheten.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "fullscreen": "Fullskjerm",
+    "newGame": "Nytt spill",
+    "gameName": "Gjett dagens vietnamesiske ord",
+    "summary": "Gjett dagens vietnamesiske ord på seks bokstaver.",
+    "enterGuess": "Skriv et vietnamesisk ord på seks bokstaver",
+    "submitGuess": "Gjett",
+    "tryAnother": "Prøv et annet ord.",
+    "correct": "Riktig plass",
+    "present": "Finnes i ordet, et annet sted",
+    "absent": "Finnes ikke i ordet",
+    "guessesLeft": "Forsøk igjen",
+    "won": "Du fant dagens ord.",
+    "lost": "Dagens ord var",
+    "sourceNotice": "Kilde for ordlisten og GPL-2.0-lisens",
+    "returnTomorrow": "Nytt ord kl. 00:00 UTC",
+    "example": "Riktig plass ✓ · Finnes i ordet, et annet sted • · Finnes ikke i ordet ×"
+  }
+}

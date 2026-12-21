@@ -1,7 +1,10 @@
 import { test, expect, type Page } from '@playwright/test';
 import { localeIds } from '../src/lib/i18n/locales.ts';
+import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
+import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 
 const root = '/webgames';
+const dailyWordBank = dailyWordBankJson as WordBank;
 async function open(page: Page, path = '') {
   const result = await page.goto(root + path);
   expect(result?.status()).toBe(200);
@@ -24,6 +27,14 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
   expect((await request.get(root + '/sitemaps/en.xml')).status()).toBe(200);
   expect((await request.get(root + '/sitemaps/vi.xml')).status()).toBe(200);
   expect((await request.get(root + '/og/index.png')).status()).toBe(200);
+  const notices = await request.get(root + '/notices.txt');
+  expect(notices.status()).toBe(200);
+  const noticeText = await notices.text();
+  expect(noticeText).toContain('Viet39K.txt');
+  expect(noticeText).toContain('GNU GENERAL PUBLIC LICENSE');
+  expect(noticeText.match(/Vietnamese Daily Word Guess data source and filtering notes/g)?.length).toBe(
+    1,
+  );
   for (const slug of ['image-compressor', 'json-to-csv', 'focus-timer', 'running-pace']) {
     expect((await request.get(root + '/' + slug)).status()).toBe(404);
   }
@@ -38,12 +49,13 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(86);
-  await expect(page.locator('.card')).toHaveCount(5);
+  await expect(page.locator('.card')).toHaveCount(6);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Custom Word Group Puzzle');
   await expect(page.locator('.card').nth(3)).toContainText('Secret word party game');
   await expect(page.locator('.card').nth(4)).toContainText('Hex Path Blocker');
+  await expect(page.locator('.card').nth(5)).toContainText('Vietnamese Daily Word Guess');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.keyboard.press('/');
   await expect(page.getByRole('searchbox')).toBeFocused();
@@ -57,12 +69,13 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await footerLanguages.locator('details summary').click();
   await footerLanguages.getByRole('link', { name: /Tiếng Việt/ }).click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.card')).toHaveCount(5);
+  await expect(page.locator('.card')).toHaveCount(6);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
   await expect(page.locator('.card').nth(2)).toContainText('Câu đố ghép nhóm từ');
   await expect(page.locator('.card').nth(3)).toContainText('Trò chơi từ bí mật');
   await expect(page.locator('.card').nth(4)).toContainText('Chặn đường lục giác');
+  await expect(page.locator('.card').nth(5)).toContainText('Đoán từ tiếng Việt hằng ngày');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.locator('footer [data-privacy]').click();
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
@@ -83,11 +96,13 @@ test('all game locales are indexed and inherited utility pages stay out', async 
   expect(english).toContain('/word-group-maker</loc>');
   expect(english).toContain('/secret-word-party</loc>');
   expect(english).toContain('/hex-path-blocker</loc>');
+  expect(english).toContain('/vietnamese-daily-word-guess</loc>');
   expect(vietnamese).toContain('/dots-and-boxes</loc>');
   expect(vietnamese).toContain('/mental-math-sprint</loc>');
   expect(vietnamese).toContain('/word-group-maker</loc>');
   expect(vietnamese).toContain('/secret-word-party</loc>');
   expect(vietnamese).toContain('/hex-path-blocker</loc>');
+  expect(vietnamese).toContain('/vietnamese-daily-word-guess</loc>');
   expect(english).toContain('/category/two-player</loc>');
   expect(english).toContain('/category/skill-tests</loc>');
   expect(english).not.toContain('image-compressor');
@@ -99,11 +114,73 @@ test('all game locales are indexed and inherited utility pages stay out', async 
       'word-group-maker',
       'secret-word-party',
       'hex-path-blocker',
+      'vietnamese-daily-word-guess',
     ]) {
       const response = await request.get(root + '/' + locale + '/' + slug);
       expect(response.status(), locale + '/' + slug).toBe(200);
     }
   }
+});
+
+test('Vietnamese daily word round restores locally, hides its answer, and runs full screen', async ({
+  page,
+}) => {
+  const pageErrors: string[] = [];
+  const requests: string[] = [];
+  page.on('pageerror', (error) => pageErrors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') pageErrors.push(message.text());
+  });
+  page.on('request', (request) => requests.push(`${request.method()} ${request.url()}`));
+  await page.setViewportSize({ width: 320, height: 640 });
+  await open(page, '/vietnamese-daily-word-guess');
+  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  await expect(page.locator('.vietnamese-word-source')).toContainText('Word-list source');
+  const entryBottom = await page
+    .locator('.daily-word-entry')
+    .evaluate((entry) => entry.getBoundingClientRect().bottom);
+  expect(entryBottom).toBeLessThanOrEqual(640);
+  const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
+  const fullScreenBox = await fullScreenButton.boundingBox();
+  expect(fullScreenBox?.width).toBeGreaterThanOrEqual(44);
+  expect(fullScreenBox?.height).toBeGreaterThanOrEqual(44);
+  const initial = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(initial.mode).toBe('playing');
+  expect(initial).not.toHaveProperty('answer');
+  const answer = createDailyGame(initial.dateKey, dailyWordBank).answer;
+  const miss = dailyWordBank.guesses.find((word) => word !== answer)!;
+  await page.getByLabel('Enter a six-letter Vietnamese word').fill(miss);
+  await page.getByRole('button', { name: 'Guess', exact: true }).click();
+  let state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.guesses).toHaveLength(1);
+  expect(state).not.toHaveProperty('answer');
+  await page.reload();
+  await expect(page.locator('.daily-word-row').first()).toContainText(miss);
+  state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.guesses).toHaveLength(1);
+  expect(state).not.toHaveProperty('answer');
+  await fullScreenButton.click();
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'true');
+  await page.keyboard.press('Escape');
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'false');
+  await page.getByLabel('Enter a six-letter Vietnamese word').fill(answer);
+  await page.getByRole('button', { name: 'Guess', exact: true }).click();
+  await expect(page.locator('.daily-word-result')).toContainText(answer);
+  state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.mode).toBe('won');
+  expect(state.answer).toBe(answer);
+  expect(requests.filter((request) => !request.startsWith('GET '))).toEqual([]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+  expect(pageErrors).toEqual([]);
+});
+
+test('Vietnamese word tiles and input stay left-to-right on RTL locale pages', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await open(page, '/ar/vietnamese-daily-word-guess');
+  await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+  await expect(page.locator('.daily-word-board')).toHaveAttribute('dir', 'ltr');
+  await expect(page.locator('.daily-word-entry input')).toHaveAttribute('dir', 'ltr');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
 });
 
 test('Dots and Boxes completes a full round and resets its local board', async ({ page }) => {
@@ -505,6 +582,7 @@ for (const width of [320, 375, 768, 1440])
       '/word-group-maker',
       '/secret-word-party',
       '/hex-path-blocker',
+      '/vietnamese-daily-word-guess',
     ]) {
       await open(page, path);
       await page.evaluate(() => document.fonts.ready);

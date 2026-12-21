@@ -71,7 +71,7 @@ Report page loads, search clicks, portal plays and challenge-link opens as separ
 
 ## What the repository inherits
 
-This repository was copied from `web_apps` on 20 December 2026. It inherits static routing, localization, SEO, MCP transports and build verification. Eight utility folders remain in source but are excluded from the game catalog; their routes remain under `/webapps`. Five games now cover same-screen play, solo skill tests, link challenges, pass-and-play and a portal-style path puzzle. Their machine-draft copy covers 86 locale targets; native translation review and real-phone playtest evidence remain separate gates.
+This repository was copied from `web_apps` on 20 December 2026. It inherits static routing, localization, SEO, MCP transports and build verification. Eight utility folders remain in source but are excluded from the game catalog; their routes remain under `/webapps`. Six games now cover same-screen play, solo skill tests, link challenges, pass-and-play, a portal-style path puzzle and a Vietnamese daily word puzzle. Their machine-draft copy covers 86 locale targets; native translation review and real-phone playtest evidence remain separate gates.
 
 ## 2030 hypotheses
 
