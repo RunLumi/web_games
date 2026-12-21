@@ -36,6 +36,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'word-group-maker',
       'secret-word-party',
       'hex-path-blocker',
+      'vietnamese-daily-word-guess',
     ]);
     const result = await client.callTool({
       name: 'dots-and-boxes',
@@ -219,6 +220,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
     expect(JSON.parse(content.text)).toHaveProperty('word-group-maker');
     expect(JSON.parse(content.text)).toHaveProperty('secret-word-party');
     expect(JSON.parse(content.text)).toHaveProperty('hex-path-blocker');
+    expect(JSON.parse(content.text)).toHaveProperty('vietnamese-daily-word-guess');
   } finally {
     await client.close();
   }

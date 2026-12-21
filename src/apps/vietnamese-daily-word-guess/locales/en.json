@@ -1,0 +1,47 @@
+{
+  "name": "Vietnamese Daily Word Guess",
+  "categoryName": "Daily word puzzles",
+  "title": "Vietnamese Daily Word Guess | Daily Vietnamese word puzzle",
+  "summary": "Guess the daily six-letter Vietnamese word. Tone marks count as letters.",
+  "description": "Guess the daily word in six turns. Tiles mark correct, misplaced and absent letters. A new word arrives at 00:00 UTC. No account or game server is used.",
+  "keywords": "Vietnamese daily word guess, six-letter Vietnamese word puzzle",
+  "steps": [
+    "Enter a six-letter Vietnamese word.",
+    "Check correct, misplaced and absent marks.",
+    "Solve in six guesses. A new word arrives at 00:00 UTC."
+  ],
+  "example": "✓ Correct place · • In the word elsewhere · × Not in the word.",
+  "faqs": [
+    {
+      "q": "When does the daily word change?",
+      "a": "The daily word changes at 00:00 UTC."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "fullscreen": "Full screen",
+    "newGame": "New game",
+    "gameName": "Vietnamese Daily Word Guess",
+    "summary": "Guess the daily six-letter Vietnamese word. Tone marks count as letters.",
+    "enterGuess": "Enter a six-letter Vietnamese word",
+    "submitGuess": "Guess",
+    "tryAnother": "Try another word.",
+    "correct": "Correct place",
+    "present": "In the word, elsewhere",
+    "absent": "Not in the word",
+    "guessesLeft": "Guesses left",
+    "won": "You found today’s word.",
+    "lost": "The daily word was",
+    "returnTomorrow": "New word at 00:00 UTC",
+    "sourceNotice": "Word-list source and GPL-2.0 license",
+    "example": "✓ Correct place · • In the word elsewhere · × Not in the word."
+  }
+}

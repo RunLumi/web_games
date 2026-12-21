@@ -1,0 +1,47 @@
+{
+  "name": "Günün Vietnamca kelimesini tahmin et",
+  "categoryName": "Günlük kelime bulmacaları",
+  "title": "Günün Vietnamca kelimesini tahmin et | Günlük kelime bulmacaları",
+  "summary": "Bugünün altı harfli Vietnamca kelimesini tahmin et.",
+  "description": "Bugünün altı harfli Vietnamca kelimesini tahmin et. Yeni kelime 00:00 UTC’de. Oyun bu cihazda kalır.",
+  "keywords": "Günün Vietnamca kelimesini tahmin et, Günlük kelime bulmacaları",
+  "steps": [
+    "Altı harfli bir Vietnamca kelime yaz.",
+    "Doğru yerde: ✓ · Kelimenin içinde, başka yerde: • · Kelimenin içinde değil: ×.",
+    "Kalan tahminler: Yeni kelime 00:00 UTC’de."
+  ],
+  "example": "Doğru yerde ✓ · Kelimenin içinde, başka yerde • · Kelimenin içinde değil ×",
+  "faqs": [
+    {
+      "q": "Günün kelimesi ne zaman değişir?",
+      "a": "Yeni kelime 00:00 UTC’de"
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "fullscreen": "Tam ekran",
+    "newGame": "Yeni oyun",
+    "gameName": "Günün Vietnamca kelimesini tahmin et",
+    "summary": "Bugünün altı harfli Vietnamca kelimesini tahmin et.",
+    "enterGuess": "Altı harfli bir Vietnamca kelime yaz",
+    "submitGuess": "Tahmin et",
+    "tryAnother": "Başka bir kelime dene.",
+    "correct": "Doğru yerde",
+    "present": "Kelimenin içinde, başka yerde",
+    "absent": "Kelimenin içinde değil",
+    "guessesLeft": "Kalan tahminler",
+    "won": "Bugünün kelimesini buldun.",
+    "lost": "Günün kelimesi",
+    "sourceNotice": "Kelime listesi kaynağı ve GPL-2.0 lisansı",
+    "returnTomorrow": "Yeni kelime 00:00 UTC’de",
+    "example": "Doğru yerde ✓ · Kelimenin içinde, başka yerde • · Kelimenin içinde değil ×"
+  }
+}

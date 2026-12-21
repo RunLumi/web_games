@@ -1,0 +1,47 @@
+{
+  "name": "Günün Vyetnam sözünü tap",
+  "categoryName": "Gündəlik söz tapmacaları",
+  "title": "Günün Vyetnam sözünü tap | Gündəlik söz tapmacaları",
+  "summary": "Bu günün altı hərfli Vyetnam sözünü tap.",
+  "description": "Bu günün altı hərfli Vyetnam sözünü tap. Yeni söz saat 00:00 UTC-də. Oyun bu cihazda qalır.",
+  "keywords": "Günün Vyetnam sözünü tap, Gündəlik söz tapmacaları",
+  "steps": [
+    "Altı hərfli Vyetnam sözü daxil et.",
+    "Düzgün yer: ✓ · Sözdə var, başqa yerdə: • · Sözdə yoxdur: ×.",
+    "Qalan cəhdlər: Yeni söz saat 00:00 UTC-də."
+  ],
+  "example": "Düzgün yer ✓ · Sözdə var, başqa yerdə • · Sözdə yoxdur ×",
+  "faqs": [
+    {
+      "q": "Günün sözü nə vaxt dəyişir?",
+      "a": "Yeni söz saat 00:00 UTC-də"
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "processedLocally": "Oyun bu cihazda qalır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "fullscreen": "Tam ekran",
+    "newGame": "Yeni oyun",
+    "gameName": "Günün Vyetnam sözünü tap",
+    "summary": "Bu günün altı hərfli Vyetnam sözünü tap.",
+    "enterGuess": "Altı hərfli Vyetnam sözü daxil et",
+    "submitGuess": "Tap",
+    "tryAnother": "Başqa söz yoxla.",
+    "correct": "Düzgün yer",
+    "present": "Sözdə var, başqa yerdə",
+    "absent": "Sözdə yoxdur",
+    "guessesLeft": "Qalan cəhdlər",
+    "won": "Bu günün sözünü tapdın.",
+    "lost": "Günün sözü",
+    "sourceNotice": "Söz siyahısının mənbəyi və GPL-2.0 lisenziyası",
+    "returnTomorrow": "Yeni söz saat 00:00 UTC-də",
+    "example": "Düzgün yer ✓ · Sözdə var, başqa yerdə • · Sözdə yoxdur ×"
+  }
+}

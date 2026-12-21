@@ -6,7 +6,7 @@ Small mobile browser games that start in under two seconds, need no sign-in or i
 - **What next:** the [roadmap](docs/ROADMAP.md) starts with phase 0 (resetting the copied platform for games) and a first wave of six games.
 - **What exists and what is planned:** the [game registry](docs/GAME_REGISTRY.md) summarizes the 500 scored ideas in [idea_registry.csv](docs/idea_registry.csv).
 
-> **Status.** Five games are enabled for static builds: same-phone Dots and Boxes, a 60-second mental-math sprint, a custom word-group puzzle maker, Secret Word Party, and Hex Path Blocker. The first four have production readback; Hex Path Blocker is in this release candidate. All five have machine-draft copy in all 86 target locales and still need native tester review. The full directory UI and category packs are installed for English and Vietnamese; other game locales get a small localized game index. The eight inherited utility source folders are excluded from game routes and MCP; their routes remain in `/webapps`.
+> **Status.** Six game pilots cover same-phone Dots and Boxes, a 60-second mental-math sprint, custom word-group links, Secret Word Party, Hex Path Blocker and Vietnamese Daily Word Guess. All six have machine-draft copy in all 86 target locales; native translation and Vietnamese word-list review remain open. Per-pilot production readback is recorded in the game registry. The full directory UI and category packs are available in English and Vietnamese; other locales have localized game pages and indexes. The eight inherited utility source folders stay out of game routes and MCP; their routes remain in `/webapps`.
 
 ## Agent access
 
