@@ -1,0 +1,49 @@
+{
+  "name": "Ugankarska igra Quick Hex Pot",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Ugankarska igra Quick Hex Pot | Logične in mrežne uganke",
+  "summary": "Blokiraj en hex naenkrat, da odvrneš tekača od roba.",
+  "description": "Dotaknite se odprtega šestnajstnika na plošči s 37 celicami. Tekač naredi en korak po najkrajši poti proti robu. Zaprite vsako pot, da jo ujamete; če prvi doseže mejo, se krog konča. Ne uporablja se račun, časovnik ali omrežno predvajanje.",
+  "keywords": "uganka s šesterokotno potjo, igra blokovne poti, uganka s šesterokotnikom, logična igra z enim dotikom",
+  "steps": [
+    "Dotaknite se katerega koli odprtega šestnajstnika, da ga blokirate.",
+    "Tekač se premakne za en korak po najkrajši odprti poti do roba.",
+    "Zaprite vsako pot, preden tekač pobegne."
+  ],
+  "example": "Blokiraj zadnjo odprto pot in tekač ostane ujet.",
+  "faqs": [
+    {
+      "q": "Ali lahko igram brez povezave?",
+      "a": "Da. Celoten krog teče na tej napravi brez računa ali igralnega strežnika."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "processedLocally": "Igra ostane v tej napravi.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "fullscreen": "Celozaslonski način",
+    "newGame": "Nova igra",
+    "gameName": "Ugankarska igra Quick Hex Pot",
+    "summary": "Blokiraj en hex naenkrat, da odvrneš tekača od roba.",
+    "example": "Blokiraj zadnjo odprto pot in tekač ostane ujet.",
+    "boardLabel": "Hex plošča poti",
+    "runner": "Tekač",
+    "blocked": "Blokiran",
+    "blockCell": "Blokiraj ta hex",
+    "blockHint": "Blokiraj en hex",
+    "moves": "Poteze",
+    "trapped": "Pot zaprta",
+    "escaped": "Runner je pobegnil",
+    "stepStart": "Dotaknite se katerega koli odprtega šestnajstnika, da ga blokirate.",
+    "stepBlock": "Tekač se premakne za en korak po najkrajši odprti poti do roba.",
+    "stepFinish": "Zaprite vsako pot, preden tekač pobegne.",
+    "faqQuestion": "Ali lahko igram brez povezave?",
+    "faqAnswer": "Da. Celoten krog teče na tej napravi brez računa ali igralnega strežnika."
+  }
+}

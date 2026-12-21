@@ -1,0 +1,49 @@
+{
+  "name": "Greitas šešiakampio kelio dėlionės žaidimas",
+  "categoryName": "Loginiai ir tinklelio galvosūkiai",
+  "title": "Greitas šešiakampio kelio dėlionės žaidimas | Loginiai ir tinklelio galvosūkiai",
+  "summary": "Blokuokite vieną šešiakampį vienu metu, kad bėgikas nenutoltų nuo krašto.",
+  "description": "Bakstelėkite atvirą šešiakampę 37 langelių lentoje. Bėgikas žengia vieną žingsnį trumpiausiu maršrutu link krašto. Uždarykite kiekvieną maršrutą, kad jį sugautumėte; jei jis pirmas pasiekia ribą, ratas baigiasi. Nenaudojama paskyra, laikmatis ar tinklo atkūrimas.",
+  "keywords": "šešiakampio kelio galvosūkis, bloko kelio žaidimas, šešiakampio galvosūkis, logikos žaidimas vienu paspaudimu",
+  "steps": [
+    "Bakstelėkite bet kurią atidarytą šešiakampį, kad jį užblokuotumėte.",
+    "Bėgikas juda vienu žingsniu trumpiausiu atviru maršrutu iki krašto.",
+    "Uždarykite kiekvieną maršrutą, kol bėgikas nepabėgs."
+  ],
+  "example": "Užblokuokite paskutinį atvirą maršrutą ir bėgikas įstrigs.",
+  "faqs": [
+    {
+      "q": "Ar galiu žaisti neprisijungęs?",
+      "a": "Taip. Visas turas vyksta šiame įrenginyje be paskyros ar žaidimų serverio."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "processedLocally": "Žaidimas lieka šiame įrenginyje.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "fullscreen": "Per visą ekraną",
+    "newGame": "Naujas žaidimas",
+    "gameName": "Greitas šešiakampio kelio dėlionės žaidimas",
+    "summary": "Blokuokite vieną šešiakampį vienu metu, kad bėgikas nenutoltų nuo krašto.",
+    "example": "Užblokuokite paskutinį atvirą maršrutą ir bėgikas įstrigs.",
+    "boardLabel": "Šešiakampio tako lenta",
+    "runner": "Bėgikas",
+    "blocked": "Užblokuotas",
+    "blockCell": "Blokuoti šį šešioliktainį",
+    "blockHint": "Blokuoti vieną šešiakampį",
+    "moves": "Ėjimai",
+    "trapped": "blokai",
+    "escaped": "QSPath pabėgti",
+    "stepStart": "Bakstelėkite bet kurią atidarytą šešiakampį, kad jį užblokuotumėte.",
+    "stepBlock": "Bėgikas juda vienu žingsniu trumpiausiu atviru maršrutu iki krašto.",
+    "stepFinish": "Uždarykite kiekvieną maršrutą, kol bėgikas nepabėgs.",
+    "faqQuestion": "Ar galiu žaisti neprisijungęs?",
+    "faqAnswer": "Taip. Visas turas vyksta šiame įrenginyje be paskyros ar žaidimų serverio."
+  }
+}

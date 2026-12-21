@@ -1,0 +1,49 @@
+{
+  "name": "Nopea hex polku pulmapeli",
+  "categoryName": "Logiikka ja ruudukkopalapelit",
+  "title": "Nopea hex polku pulmapeli | Logiikka ja ruudukkopalapelit",
+  "summary": "Estä yksi kuusio kerrallaan pitääksesi juoksijan poissa reunasta.",
+  "description": "Napauta avointa heksaani 37-soluisella levyllä. Juoksija ottaa askeleen lyhintä reittiä kohti reunaa. Sulje jokainen reitti, jotta se jää kiinni; jos se saavuttaa rajan ensin, kierros päättyy. Tiliä, ajastinta tai verkkotoistoa ei käytetä.",
+  "keywords": "hex polku palapeli, lohko polku peli, kuusikulmio palapeli, yhden kosketuksen logiikkapeli",
+  "steps": [
+    "Napauta mitä tahansa avointa heksaani estääksesi sen.",
+    "Juoksija liikkuu askeleen lyhintä avointa reittiä pitkin reunaan.",
+    "Sulje jokainen reitti ennen kuin juoksija pakenee."
+  ],
+  "example": "Estä viimeinen avoin reitti ja juoksija jää loukkuun.",
+  "faqs": [
+    {
+      "q": "Voinko pelata offline-tilassa?",
+      "a": "Kyllä. Koko kierros suoritetaan tällä laitteella ilman tiliä tai pelipalvelinta."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "fullscreen": "Koko näyttö",
+    "newGame": "Uusi peli",
+    "gameName": "Nopea hex polku pulmapeli",
+    "summary": "Estä yksi kuusio kerrallaan pitääksesi juoksijan poissa reunasta.",
+    "example": "Estä viimeinen avoin reitti ja juoksija jää loukkuun.",
+    "boardLabel": "Hex polkulevy",
+    "runner": "Juoksija",
+    "blocked": "Estetty",
+    "blockCell": "Estä tämä hex",
+    "blockHint": "Estä yksi kuusio",
+    "moves": "Siirrot",
+    "trapped": "Polku suljettu",
+    "escaped": "Juoksija pakeni",
+    "stepStart": "Napauta mitä tahansa avointa heksaani estääksesi sen.",
+    "stepBlock": "Juoksija liikkuu askeleen lyhintä avointa reittiä pitkin reunaan.",
+    "stepFinish": "Sulje jokainen reitti ennen kuin juoksija pakenee.",
+    "faqQuestion": "Voinko pelata offline-tilassa?",
+    "faqAnswer": "Kyllä. Koko kierros suoritetaan tällä laitteella ilman tiliä tai pelipalvelinta."
+  }
+}

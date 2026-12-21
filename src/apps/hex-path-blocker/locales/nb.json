@@ -1,0 +1,49 @@
+{
+  "name": "Rask hex-bane-puslespill",
+  "categoryName": "Logikk og rutenettoppgaver",
+  "title": "Rask hex-bane-puslespill | Logikk og rutenettoppgaver",
+  "summary": "Blokker én hex om gangen for å holde løperen unna kanten.",
+  "description": "Trykk på en åpen sekskant på 37-cellers brettet. Løperen tar ett skritt langs en korteste vei mot kanten. Lukk hver rute for å fange den; når den først grensen, avsluttes runden. Ingen konto, timer eller nettverksspilling brukes.",
+  "keywords": "sekskantpuslespill, blokkbanespill, sekskantpuslespill, logikkspill med ett trykk",
+  "steps": [
+    "Trykk på en åpen sekskant for å blokkere den.",
+    "Løperen beveger seg ett skritt langs den korteste åpne ruten til kanten.",
+    "Steng hver rute før løperen slipper unna."
+  ],
+  "example": "Blokker den siste åpne ruten og løperen er fanget.",
+  "faqs": [
+    {
+      "q": "Kan jeg spille offline?",
+      "a": "Ja. Hele runden kjører på denne enheten uten konto eller spillserver."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "processedLocally": "Spillet blir på denne enheten.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "fullscreen": "Fullskjerm",
+    "newGame": "Nytt spill",
+    "gameName": "Rask hex-bane-puslespill",
+    "summary": "Blokker én hex om gangen for å holde løperen unna kanten.",
+    "example": "Blokker den siste åpne ruten og løperen er fanget.",
+    "boardLabel": "Hex-banekort",
+    "runner": "Løper",
+    "blocked": "Blokkert",
+    "blockCell": "Blokker denne sekskant",
+    "blockHint": "Blokker én sekskant",
+    "moves": "Trekk",
+    "trapped": "Runner-bane lukket",
+    "escaped": "Runner-bane",
+    "stepStart": "Trykk på en åpen sekskant for å blokkere den.",
+    "stepBlock": "Løperen beveger seg ett skritt langs den korteste åpne ruten til kanten.",
+    "stepFinish": "Steng hver rute før løperen slipper unna.",
+    "faqQuestion": "Kan jeg spille offline?",
+    "faqAnswer": "Ja. Hele runden kjører på denne enheten uten konto eller spillserver."
+  }
+}

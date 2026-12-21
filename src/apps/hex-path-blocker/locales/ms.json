@@ -1,0 +1,49 @@
+{
+  "name": "Permainan teka-teki laluan hex pantas",
+  "categoryName": "Logik dan teka-teki grid",
+  "title": "Permainan teka-teki laluan hex pantas | Logik dan teka-teki grid",
+  "summary": "Sekat satu hex pada satu masa untuk menjauhkan pelari dari tepi.",
+  "description": "Ketik heks terbuka pada papan 37 sel. Pelari mengambil satu langkah di sepanjang laluan terpendek ke arah tepi. Tutup setiap laluan untuk memerangkapnya; kalau sampai sempadan dulu, pusingan tamat. Tiada akaun, pemasa atau mainan rangkaian digunakan.",
+  "keywords": "teka-teki laluan hex, permainan laluan blok, teka-teki heksagon, permainan logik satu ketikan",
+  "steps": [
+    "untuk menyekatnya.",
+    "Pelari bergerak satu langkah di sepanjang laluan terbuka terpendek ke tepi.",
+    "Tutup setiap laluan sebelum pelari melarikan diri."
+  ],
+  "example": "Sekat laluan terbuka terakhir dan pelari terperangkap.",
+  "faqs": [
+    {
+      "q": "Bolehkah saya bermain di luar talian?",
+      "a": "Ya. Seluruh pusingan berjalan pada peranti ini tanpa akaun atau pelayan permainan."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan kekal pada peranti ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "fullscreen": "Skrin penuh",
+    "newGame": "Permainan baharu",
+    "gameName": "Permainan teka-teki laluan hex pantas",
+    "summary": "Sekat satu hex pada satu masa untuk menjauhkan pelari dari tepi.",
+    "example": "Sekat laluan terbuka terakhir dan pelari terperangkap.",
+    "boardLabel": "Papan laluan hex",
+    "runner": "Pelari",
+    "blocked": "Disekat",
+    "blockCell": "Sekat hex ini",
+    "blockHint": "Sekat satu hex",
+    "moves": "Gerakan",
+    "trapped": "Laluan ditutup",
+    "escaped": "Pelari melarikan diri dari",
+    "stepStart": "untuk menyekatnya.",
+    "stepBlock": "Pelari bergerak satu langkah di sepanjang laluan terbuka terpendek ke tepi.",
+    "stepFinish": "Tutup setiap laluan sebelum pelari melarikan diri.",
+    "faqQuestion": "Bolehkah saya bermain di luar talian?",
+    "faqAnswer": "Ya. Seluruh pusingan berjalan pada peranti ini tanpa akaun atau pelayan permainan."
+  }
+}

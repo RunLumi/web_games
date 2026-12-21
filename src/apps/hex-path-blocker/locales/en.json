@@ -1,0 +1,49 @@
+{
+  "name": "Hex Path Blocker",
+  "categoryName": "Logic and grid puzzles",
+  "title": "Hex Path Blocker: Quick hex path puzzle game",
+  "summary": "Block one hex at a time to keep the runner away from the edge.",
+  "description": "Tap an open hex on the 37-cell board. The runner takes one step along a shortest route toward the edge. Close every route to trap it; if it reaches the boundary first, the round ends. No account, timer or network play is used.",
+  "keywords": "hex path puzzle, block path game, hexagon puzzle, one tap logic game",
+  "steps": [
+    "Tap any open hex to block it.",
+    "The runner moves one step along a shortest open route to the edge.",
+    "Close every route before the runner escapes."
+  ],
+  "example": "Block the last open route and the runner is trapped.",
+  "faqs": [
+    {
+      "q": "Can I play offline?",
+      "a": "Yes. The whole round runs on this device without an account or game server."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "fullscreen": "Full screen",
+    "newGame": "New game",
+    "gameName": "Hex Path Blocker",
+    "summary": "Block one hex at a time to keep the runner away from the edge.",
+    "boardLabel": "Hex path board",
+    "runner": "Runner marker",
+    "blocked": "Blocked cell",
+    "blockCell": "Tap to block this cell",
+    "blockHint": "Tap a hex to block it",
+    "moves": "Moves",
+    "trapped": "The runner has no route",
+    "escaped": "The runner reached the edge",
+    "stepStart": "Tap any open hex to block it.",
+    "stepBlock": "The runner moves one step along a shortest open route to the edge.",
+    "stepFinish": "Close every route before the runner escapes.",
+    "faqQuestion": "Can I play offline?",
+    "faqAnswer": "Yes. The whole round runs on this device without an account or game server.",
+    "example": "Block the last open route and the runner is trapped."
+  }
+}

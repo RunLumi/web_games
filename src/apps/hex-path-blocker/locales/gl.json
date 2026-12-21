@@ -1,0 +1,49 @@
+{
+  "name": "Xogo de crebacabezas de ruta hexadecimal rápida",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Xogo de crebacabezas de ruta hexadecimal rápida | Crebacabezas lóxicos e de cuadrícula",
+  "summary": "Bloquea un hexadecimal á vez para manter o corredor lonxe do bordo.",
+  "description": "Toca un hexágono aberto no taboleiro de 37 celas. O corredor dá un paso pola ruta máis curta cara ao bordo. Pecha todas as rutas para atrapalo; se chega primeiro ao límite, remata a rolda. Non se utiliza ningunha conta, temporizador ou reprodución en rede.",
+  "keywords": "Crebacabezas de ruta hexadecimal, xogo de ruta de bloqueo, crebacabezas de hexágonos, xogo de lóxica dun toque",
+  "steps": [
+    "Hex. iso.",
+    "O corredor avanza un paso por unha ruta aberta máis curta ata o bordo.",
+    "Pecha todas as rutas antes de que o corredor escape."
+  ],
+  "example": "Bloquea a última ruta aberta e o corredor queda atrapado.",
+  "faqs": [
+    {
+      "q": "Podo xogar sen conexión?",
+      "a": "Si. Toda a rolda execútase neste dispositivo sen unha conta nin servidor de xogos."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "processedLocally": "A partida queda neste dispositivo.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "fullscreen": "Pantalla completa",
+    "newGame": "Nova partida",
+    "gameName": "Xogo de crebacabezas de ruta hexadecimal rápida",
+    "summary": "Bloquea un hexadecimal á vez para manter o corredor lonxe do bordo.",
+    "example": "Bloquea a última ruta aberta e o corredor queda atrapado.",
+    "boardLabel": "Placa de ruta hexadecimal",
+    "runner": "Corredor",
+    "blocked": "Bloqueado",
+    "blockCell": "Bloquear este hexadecimal",
+    "blockHint": "Bloquear un hexadecimal",
+    "moves": "Movementos",
+    "trapped": "Ruta pechada",
+    "escaped": "Executar calquera bloque",
+    "stepStart": "Hex. iso.",
+    "stepBlock": "O corredor avanza un paso por unha ruta aberta máis curta ata o bordo.",
+    "stepFinish": "Pecha todas as rutas antes de que o corredor escape.",
+    "faqQuestion": "Podo xogar sen conexión?",
+    "faqAnswer": "Si. Toda a rolda execútase neste dispositivo sen unha conta nin servidor de xogos."
+  }
+}

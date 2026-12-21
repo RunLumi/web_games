@@ -1,0 +1,49 @@
+{
+  "name": "Permainan puzzle jalur hex cepat",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Permainan puzzle jalur hex cepat | Teka-teki logika dan kisi",
+  "summary": "Blokir hex satu per satu untuk menjauhkan pelari dari tepi.",
+  "description": "Ketuk hex terbuka pada papan 37 sel. Pelari mengambil satu langkah sepanjang rute terpendek menuju tepian. Tutup setiap rute untuk menjebaknya; jika mencapai batas terlebih dahulu, putaran berakhir. Tidak ada akun, pengatur waktu, atau permainan jaringan yang digunakan.",
+  "keywords": "teka-teki jalur hex, permainan jalur blok, teka-teki segi enam, permainan logika satu ketukan",
+  "steps": [
+    "Ketuk mana saja yang terbuka hex untuk memblokirnya.",
+    "Pelari bergerak satu langkah sepanjang rute terbuka terpendek ke tepi.",
+    "Tutup setiap rute sebelum pelari melarikan diri."
+  ],
+  "example": "Blokir rute terbuka terakhir dan pelari terjebak.",
+  "faqs": [
+    {
+      "q": "Bisakah saya bermain offline?",
+      "a": "Ya. Seluruh putaran berjalan di perangkat ini tanpa akun atau server game."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan tetap di perangkat ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "fullscreen": "Layar penuh",
+    "newGame": "Gim baru",
+    "gameName": "Permainan puzzle jalur hex cepat",
+    "summary": "Blokir hex satu per satu untuk menjauhkan pelari dari tepi.",
+    "example": "Blokir rute terbuka terakhir dan pelari terjebak.",
+    "boardLabel": "Papan jalur hex",
+    "runner": "Pelari",
+    "blocked": "Diblokir",
+    "blockCell": "Blokir hex ini",
+    "blockHint": "Blok satu hex",
+    "moves": "Langkah",
+    "trapped": "Jalur ditutup",
+    "escaped": "Pelari lolos",
+    "stepStart": "Ketuk mana saja yang terbuka hex untuk memblokirnya.",
+    "stepBlock": "Pelari bergerak satu langkah sepanjang rute terbuka terpendek ke tepi.",
+    "stepFinish": "Tutup setiap rute sebelum pelari melarikan diri.",
+    "faqQuestion": "Bisakah saya bermain offline?",
+    "faqAnswer": "Ya. Seluruh putaran berjalan di perangkat ini tanpa akun atau server game."
+  }
+}

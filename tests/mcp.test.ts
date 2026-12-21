@@ -48,7 +48,13 @@ for (const mode of ['stdio', 'http'])
     const listed = await client.listTools();
     assert.deepEqual(
       listed.tools.map((tool) => tool.name),
-      ['dots-and-boxes', 'mental-math-sprint', 'word-group-maker', 'secret-word-party'],
+      [
+        'dots-and-boxes',
+        'mental-math-sprint',
+        'word-group-maker',
+        'secret-word-party',
+        'hex-path-blocker',
+      ],
     );
     const played = await client.callTool({
       name: 'dots-and-boxes',
@@ -178,5 +184,33 @@ for (const mode of ['stdio', 'http'])
       seed: 42,
       playerCount: 5,
       pairCount: 4,
+    });
+    const hexStart = await client.callTool({
+      name: 'hex-path-blocker',
+      arguments: { action: 'start', seed: 42, radius: 3 },
+    });
+    const hexStartResult = JSON.parse(textContent(hexStart));
+    assert.equal(hexStartResult.state.status, 'playing');
+    assert.equal(hexStartResult.cells.length, 37);
+    const hexSimulated = await client.callTool({
+      name: 'hex-path-blocker',
+      arguments: { action: 'simulate', seed: 42, radius: 3, moves: [0] },
+    });
+    assert.equal(JSON.parse(textContent(hexSimulated)).state.moves, 1);
+    const tooSmallHexBoard = await client.callTool({
+      name: 'hex-path-blocker',
+      arguments: { action: 'start', seed: 42, radius: 2 },
+    });
+    assert.equal(tooSmallHexBoard.isError, true);
+    const blockedRunner = await client.callTool({
+      name: 'hex-path-blocker',
+      arguments: { action: 'simulate', seed: 42, radius: 3, moves: [hexStartResult.state.runner] },
+    });
+    assert.equal(blockedRunner.isError, true);
+    assert.deepEqual(examples['hex-path-blocker'], {
+      action: 'simulate',
+      seed: 42,
+      radius: 3,
+      moves: [0],
     });
   });

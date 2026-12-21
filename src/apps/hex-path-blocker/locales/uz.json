@@ -1,0 +1,49 @@
+{
+  "name": "Tez olti burchakli boshqotirma o'yini",
+  "categoryName": "Mantiq va grid boshqotirmalari",
+  "title": "Tez olti burchakli boshqotirma o'yini | Mantiq va grid boshqotirmalari",
+  "summary": "Yuguruvchini chetidan uzoqroq tutish uchun bir vaqtning o'zida bir olti burchakni to'sib qo'ying.",
+  "description": "37-hujayrali taxtada ochiq olti burchakni bosing. Yuguruvchi eng qisqa yo'l bo'ylab chekka tomon bir qadam tashlaydi. Uni tuzoqqa tushirish uchun har bir marshrutni yoping; chegaraga birinchi yetib borsa, dumaloq tugaydi. Hech qanday hisob, taymer yoki tarmoq o'ynash ishlatilmaydi.",
+  "keywords": "olti burchakli jumboq, blokli yo'l o'yini, olti burchakli jumboq, bitta teginish mantiqiy o'yini",
+  "steps": [
+    "Uni bloklash uchun har qanday ochiq olti burchakni bosing.",
+    "Yuguruvchi eng qisqa ochiq yo'l bo'ylab chekkagacha bir qadam harakat qiladi.",
+    "Yuguruvchi qochishdan oldin har bir marshrutni yoping."
+  ],
+  "example": "Oxirgi ochiq marshrutni to'sib qo'ying va yuguruvchi tuzoqqa tushadi.",
+  "faqs": [
+    {
+      "q": "Oflayn o'ynasam bo'ladimi?",
+      "a": "Ha. Butun davra ushbu qurilmada hisob yoki o'yin serverisiz ishlaydi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "processedLocally": "O‘yin shu qurilmada qoladi.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "fullscreen": "To‘liq ekran",
+    "newGame": "Yangi o‘yin",
+    "gameName": "Tez olti burchakli boshqotirma o'yini",
+    "summary": "Yuguruvchini chetidan uzoqroq tutish uchun bir vaqtning o'zida bir olti burchakni to'sib qo'ying.",
+    "example": "Oxirgi ochiq marshrutni to'sib qo'ying va yuguruvchi tuzoqqa tushadi.",
+    "boardLabel": "Olti burchakli yo'l taxtasi",
+    "runner": "Yuguruvchi",
+    "blocked": "Bloklangan",
+    "blockCell": "Ushbu olti burchakni bloklang",
+    "blockHint": "Bitta olti burchakni bloklash",
+    "moves": "Yurishlar",
+    "trapped": "Yo‘l yopildi",
+    "escaped": "Runner qochib ketdi",
+    "stepStart": "Uni bloklash uchun har qanday ochiq olti burchakni bosing.",
+    "stepBlock": "Yuguruvchi eng qisqa ochiq yo'l bo'ylab chekkagacha bir qadam harakat qiladi.",
+    "stepFinish": "Yuguruvchi qochishdan oldin har bir marshrutni yoping.",
+    "faqQuestion": "Oflayn o'ynasam bo'ladimi?",
+    "faqAnswer": "Ha. Butun davra ushbu qurilmada hisob yoki o'yin serverisiz ishlaydi."
+  }
+}

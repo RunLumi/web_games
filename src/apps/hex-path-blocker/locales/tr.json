@@ -1,0 +1,49 @@
+{
+  "name": "Hızlı altıgen yol bulmaca oyunu",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Hızlı altıgen yol bulmaca oyunu | Mantık ve ızgara bulmacaları",
+  "summary": "Koşucuyu kenardan uzak tutmak için her seferinde bir altıgen bloklayın.",
+  "description": "37 hücreli kartta açık bir altıgen işaretine dokunun. Koşucu en kısa rota boyunca kenara doğru bir adım atar. Onu tuzağa düşürmek için her yolu kapatın; Eğer sınıra ilk ulaşırsa tur sona erer. Hiçbir hesap, zamanlayıcı veya ağ üzerinden oynatma kullanılmaz.",
+  "keywords": "altıgen yol bulmacası, blok yol oyunu, altıgen bulmaca, tek dokunuşla mantık oyunu",
+  "steps": [
+    "Dokunun engellemek için herhangi bir açık altıgen.",
+    "Koşucu en kısa açık rota boyunca kenara doğru bir adım ilerler.",
+    "Koşucu kaçmadan önce tüm rotaları kapatın."
+  ],
+  "example": "Son açık rotayı bloke edin ve koşucu tuzağa düşer.",
+  "faqs": [
+    {
+      "q": "Çevrimdışı oynayabilir miyim?",
+      "a": "Evet. Tüm tur bu cihazda bir hesap veya oyun sunucusu olmadan çalışır."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "fullscreen": "Tam ekran",
+    "newGame": "Yeni oyun",
+    "gameName": "Hızlı altıgen yol bulmaca oyunu",
+    "summary": "Koşucuyu kenardan uzak tutmak için her seferinde bir altıgen bloklayın.",
+    "example": "Son açık rotayı bloke edin ve koşucu tuzağa düşer.",
+    "boardLabel": "Altıgen yol panosu",
+    "runner": "Koşucu",
+    "blocked": "Engellendi",
+    "blockCell": "Bu altıgeni engelle",
+    "blockHint": "Bir onaltılıyı engelle",
+    "moves": "Hamle",
+    "trapped": "Yol kapalı",
+    "escaped": "Koşucu kaçtı",
+    "stepStart": "Dokunun engellemek için herhangi bir açık altıgen.",
+    "stepBlock": "Koşucu en kısa açık rota boyunca kenara doğru bir adım ilerler.",
+    "stepFinish": "Koşucu kaçmadan önce tüm rotaları kapatın.",
+    "faqQuestion": "Çevrimdışı oynayabilir miyim?",
+    "faqAnswer": "Evet. Tüm tur bu cihazda bir hesap veya oyun sunucusu olmadan çalışır."
+  }
+}

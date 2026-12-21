@@ -1,0 +1,49 @@
+{
+  "name": "Snabbt hex-väg pusselspel",
+  "categoryName": "Logik och rutnätspussel",
+  "title": "Snabbt hex-väg pusselspel | Logik och rutnätspussel",
+  "summary": "Blockera en sexkant i taget för att hålla löparen borta från kanten.",
+  "description": "Tryck på en öppen hex på 37-cellstavlan. Löparen tar ett steg längs den kortaste vägen mot kanten. Stäng varje väg för att fånga den; om den når gränsen först, slutar rundan. Inget konto, timer eller nätverksspel används.",
+  "keywords": "hex path pussel, block path spel, hexagon pussel, ett tryck logik spel",
+  "steps": [
+    "Tryck på valfri öppen hex för att blockera den.",
+    "Löparen rör sig ett steg längs den kortaste öppna vägen till kanten.",
+    "Stäng varje rutt innan löparen flyr."
+  ],
+  "example": "Blockera den sista öppna rutten och löparen är instängd.",
+  "faqs": [
+    {
+      "q": "Kan jag spela offline?",
+      "a": "Ja. Hela omgången körs på den här enheten utan konto eller spelserver."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "processedLocally": "Spelet stannar på den här enheten.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "fullscreen": "Helskärm",
+    "newGame": "Nytt spel",
+    "gameName": "Snabbt hex-väg pusselspel",
+    "summary": "Blockera en sexkant i taget för att hålla löparen borta från kanten.",
+    "example": "Blockera den sista öppna rutten och löparen är instängd.",
+    "boardLabel": "Hex-vägstavla",
+    "runner": "Löpare",
+    "blocked": "Blockerad",
+    "blockCell": "Blockera denna hex",
+    "blockHint": "Blockera en hex",
+    "moves": "Drag",
+    "trapped": "Vägen stängd",
+    "escaped": "Runner rymde",
+    "stepStart": "Tryck på valfri öppen hex för att blockera den.",
+    "stepBlock": "Löparen rör sig ett steg längs den kortaste öppna vägen till kanten.",
+    "stepFinish": "Stäng varje rutt innan löparen flyr.",
+    "faqQuestion": "Kan jag spela offline?",
+    "faqAnswer": "Ja. Hela omgången körs på den här enheten utan konto eller spelserver."
+  }
+}

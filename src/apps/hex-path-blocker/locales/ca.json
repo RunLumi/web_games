@@ -1,0 +1,49 @@
+{
+  "name": "Joc de trencaclosques de ruta hexagonal ràpida",
+  "categoryName": "Trencaclosques de lògica i quadrícula",
+  "title": "Joc de trencaclosques de ruta hexagonal ràpida | Trencaclosques de lògica i quadrícula",
+  "summary": "Bloqueja un hexagonal a la vegada per mantenir el corredor lluny de la vora.",
+  "description": "Toqueu un hexagonal obert al tauler de 37 cel·les. El corredor fa un pas per la ruta més curta cap a la vora. Tanca totes les rutes per atrapar-la; si arriba primer al límit, s'acaba la ronda. No s'utilitza cap compte, temporitzador o reproducció en xarxa.",
+  "keywords": "trencaclosques de ruta hexagonal, joc de ruta de bloqueig, trencaclosques hexagonal, joc de lògica d'un sol toc",
+  "steps": [
+    "Toqueu qualsevol hexagonal obert per bloquejar-lo.",
+    "El corredor es mou un pas per la ruta oberta més curta fins a la vora.",
+    "Tanca totes les rutes abans que el corredor s'escapi."
+  ],
+  "example": "Bloqueja l'última ruta oberta i el corredor queda atrapat.",
+  "faqs": [
+    {
+      "q": "Puc jugar fora de línia?",
+      "a": "Sí. Tota la ronda s'executa en aquest dispositiu sense un compte ni un servidor de jocs."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "fullscreen": "Pantalla completa",
+    "newGame": "Nova partida",
+    "gameName": "Joc de trencaclosques de ruta hexagonal ràpida",
+    "summary": "Bloqueja un hexagonal a la vegada per mantenir el corredor lluny de la vora.",
+    "example": "Bloqueja l'última ruta oberta i el corredor queda atrapat.",
+    "boardLabel": "Tauler de ruta hexagonal",
+    "runner": "Corredor",
+    "blocked": "Bloquejat",
+    "blockCell": "Bloqueja aquest hexadecimal",
+    "blockHint": "Bloqueja un hexagonal",
+    "moves": "Moviments",
+    "trapped": "Camí tancat",
+    "escaped": "El corredor es va escapar",
+    "stepStart": "Toqueu qualsevol hexagonal obert per bloquejar-lo.",
+    "stepBlock": "El corredor es mou un pas per la ruta oberta més curta fins a la vora.",
+    "stepFinish": "Tanca totes les rutes abans que el corredor s'escapi.",
+    "faqQuestion": "Puc jugar fora de línia?",
+    "faqAnswer": "Sí. Tota la ronda s'executa en aquest dispositiu sense un compte ni un servidor de jocs."
+  }
+}

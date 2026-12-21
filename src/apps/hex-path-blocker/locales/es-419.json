@@ -1,0 +1,49 @@
+{
+  "name": "Hex Path Blocker: rápido juego de rompecabezas de rutas hexagonales",
+  "categoryName": "Rompecabezas de lógica y cuadrícula.",
+  "title": "Hex Path Blocker: rápido juego de rompecabezas de rutas hexagonales | Rompecabezas de lógica y cuadrícula.",
+  "summary": "Bloquea un hexágono a la vez para mantener al corredor alejado del borde.",
+  "description": "Toca un hexágono abierto en el tablero de 37 celdas. El corredor da un paso por la ruta más corta hacia el borde. Cierra todas las rutas para atraparlo; si llega primero al límite, la ronda termina. No se utiliza cuenta, temporizador o juego en red.",
+  "keywords": "rompecabezas de ruta hexagonal, juego de ruta de bloques, rompecabezas hexagonal, juego de lógica de un toque",
+  "steps": [
+    "Toca cualquier hexágono abierto para bloquearlo.",
+    "El corredor avanza un paso a lo largo de una ruta abierta más corta hasta el borde.",
+    "Cierra todas las rutas antes de que el corredor escape."
+  ],
+  "example": "Bloquea la última ruta abierta y el corredor queda atrapado.",
+  "faqs": [
+    {
+      "q": "¿Puedo jugar sin conexión?",
+      "a": "Sí. Toda la ronda se ejecuta en este dispositivo sin cuenta ni servidor de juego."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "fullscreen": "Pantalla completa",
+    "newGame": "Juego nuevo",
+    "gameName": "Hex Path Blocker: rápido juego de rompecabezas de rutas hexagonales",
+    "summary": "Bloquea un hexágono a la vez para mantener al corredor alejado del borde.",
+    "example": "Bloquea la última ruta abierta y el corredor queda atrapado.",
+    "boardLabel": "Tablero de ruta hexagonal",
+    "runner": "marcador de corredor",
+    "blocked": "Celda bloqueada",
+    "blockCell": "Toca para bloquear esta celda",
+    "blockHint": "Toca un hexágono para bloquearlo",
+    "moves": "Jugadas",
+    "trapped": "El corredor no tiene ruta.",
+    "escaped": "El corredor llegó al borde.",
+    "stepStart": "Toca cualquier hexágono abierto para bloquearlo.",
+    "stepBlock": "El corredor avanza un paso a lo largo de una ruta abierta más corta hasta el borde.",
+    "stepFinish": "Cierra todas las rutas antes de que el corredor escape.",
+    "faqQuestion": "¿Puedo jugar sin conexión?",
+    "faqAnswer": "Sí. Toda la ronda se ejecuta en este dispositivo sin cuenta ni servidor de juego."
+  }
+}

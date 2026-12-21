@@ -83,3 +83,36 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - Hosted verify passed with 438 canonical URLs across 86 locales, a 1,442.19 KiB Wrangler dry run and 17 browser tests. The hosted scale run passed with 500 synthetic games plus four real games: 47,214 canonical URLs, 47,215 HTML pages and 517 shared OG images in 271 seconds.
 - Local Astro check/build and Playwright cannot run in this checkout: the installed Node 24 app runtime cannot load the local macOS Rolldown binding; the default Node 22 runtime is below Astro's supported version. Hosted CI provided the build and browser evidence.
 - Real-phone playtests and native review of all machine drafts are still pending. G093, G479, portal exports and provider submissions remain after this release.
+
+## G151 production readback
+
+- PR #14 merged as `641a8b6`. Main verification, deploy and smoke checks passed.
+- Live readback passed for the sitemap index, all 86 locale sitemaps and all 86 Secret Word Party routes.
+- Live MCP listed four tools and passed synthetic G151 prepare, explicit player-card reveal and examples resource checks.
+
+## G479 — Hex Path Blocker spec
+
+- Player: one person on a phone; searches for a fast hex path puzzle and repeats a round when the runner escapes.
+- Generic name/search term: Hex Path Blocker / hex path puzzle. No cat character, copied art or borrowed trade dress.
+- Board: radius-3 axial hex grid (37 cells), giving each of seven cells across a 44 px touch target on a 320 px phone. Tap one open cell to block it; a deterministic, seeded shortest-path runner takes one step toward any open boundary cell.
+- Win: every route to the boundary is closed. Loss: the runner reaches a boundary. No timer, account, network, storage or player data.
+- Release tests: fixed-seed replay, legal neighbor movement, trapped and escape outcomes, input bounds, all 86 route packs, one complete browser round, full-screen/Escape, keyboard action and 320/375/768/1440 px overflow checks.
+- G093 remains deferred pending data provenance. The main Vietnamese dictionary candidate is GPL-3 and aggregates several sources; the separate MIT `@vntk/dictionary` package does not document the underlying word-data provenance. Do not ship either as a word bank until exact dataset rights are clear.
+
+## G479 — Hex Path Blocker implementation
+
+- Implemented a 37-cell radius-3 hex board with 44 px cell targets, a seeded shortest-path runner, one-block-per-tap play, and trapped/escaped outcomes. The runner never takes a longer path while a shorter route remains open.
+- Added the distinct Beacon Trace design, immediate playable board, full-screen/Escape control, reduced-motion rules and no backend, account, storage, timer or third-party game request.
+- Added machine-draft packs for all 86 locales. A structural check confirms matching keys, no missing strings, no English fallback on the main action/result labels and no leaked batch delimiters. Native review remains open.
+- Added MCP start/simulate support with bounds, an example and both local/public transport tests. Browser coverage checks 44 px cells, keyboard activation, a complete round, fullscreen, no game-state requests, all locale routes and mobile overflow.
+- `npm test` passes 47 tests. `tsc --noEmit --ignoreDeprecations 6.0` and locale coverage pass; all five games have 86/86 packs.
+- G093 stays deferred until the exact Vietnamese word data and extraction rights are clear. Public candidates include GPL-3 data with multiple sources and an MIT package without documented data provenance.
+- Local Astro/browser runs remain blocked by this machine's macOS Rolldown binding. Hosted PR verification and the 500 × 86 scale workflow remain to run.
+
+## G479 implementation status
+
+- Added the seeded pathfinding rules and Beacon Trace UI. The 37-cell radius-3 board is playable immediately; cells keep 44 px targets at 320 px. A shortest-path runner moves after each tap; blocking all routes wins, reaching the boundary loses.
+- Added fullscreen/Escape, reduced-motion support, a new-round action, a privacy-safe rules MCP tool and a distinct generic name. No cat art, external game assets, account, backend, storage or game-state network request is used.
+- Added complete machine-draft content for all 86 locales. Corrected malformed batch delimiters, stale English names and several control labels; the locale test now rejects incomplete packs, English action fallbacks and leftover delimiters. Native review is still pending.
+- `npm test` passes all 47 tests. The TypeScript check and `npm run i18n:status` pass; all five games have 86/86 packs.
+- G479 is ready for hosted build/browser verification. Local Astro and Playwright remain blocked by the Mac Rolldown binding.
