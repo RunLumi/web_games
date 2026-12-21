@@ -6,7 +6,7 @@ A person should land on a game, understand it in seconds, finish a round and wan
 
 Do this before the first deployment to `runlumi.app/webgames`.
 
-The old utility manifests are excluded from the game catalog, the 12 game categories are in place, and per-game initial transfer budgets are enforced. The first published game tool is `dots-and-boxes`; no inherited utility tools are exposed. The legacy source is retained for reversible migration work.
+The old utility manifests are excluded from the game catalog, the 12 game categories are in place, and per-game initial transfer budgets are enforced. Six game pilots are published and each exposes its pure rules through MCP; no inherited utility tools are exposed. The legacy source is retained for reversible migration work.
 
 | Change | Done when |
 | --- | --- |
@@ -61,7 +61,7 @@ Only if a pass-and-play party game shows clear demand and players ask for one ph
 
 ## Phase 5 — Scale past 100 games
 
-Measure page weight, asset count, build time and slow-device performance as the catalog grows. Checked 20 December 2026, Cloudflare Workers Static Assets allow 20,000 files per version on Free and 100,000 on Paid. A scale run with 500 synthetic games plus the four current games across 86 locales created 47,215 HTML files and 517 shared OG images, before other shared assets, so the full catalog cannot fit on the Free file limit. The repo pins Wrangler 4.176.0, above the documented 4.34.0 minimum for using the increased count. Confirm the account plan and exact final file count before scaling; see [Cloudflare Worker limits](https://developers.cloudflare.com/workers/platform/limits/). Retire games that stay near zero after a predeclared review window, and redirect their paths to the closest related game.
+Measure page weight, asset count, build time and slow-device performance as the catalog grows. Checked 20 December 2026, Cloudflare Workers Static Assets allow 20,000 files per version on Free and 100,000 on Paid. A local scale run on 21 December with 500 synthetic games plus the six current pilots across 86 locales created 47,473 HTML files, 47,472 canonical URLs and 519 shared OG images in 176.4 seconds, before other shared assets. The full 500-game catalog cannot fit on the Free file limit. The repo pins Wrangler 4.176.0, above the documented 4.34.0 minimum for using the increased count. Confirm the account plan and exact final file count before scaling; see [Cloudflare Worker limits](https://developers.cloudflare.com/workers/platform/limits/). Retire games that stay near zero after a predeclared review window, and redirect their paths to the closest related game.
 
 ## Publication rules
 
