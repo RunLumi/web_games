@@ -683,10 +683,16 @@ kbd {
   flex-wrap: wrap;
   gap: 8px;
 }
+.foot-lang-list li {
+  min-width: 0;
+  max-width: 100%;
+}
 .foot-lang-list a {
   display: inline-flex;
   align-items: center;
   gap: 7px;
+  min-width: 0;
+  max-width: 100%;
   min-height: 36px;
   padding: 5px 11px;
   border-radius: 8px;
@@ -695,6 +701,10 @@ kbd {
   color: var(--navy);
   font-size: 14px;
   font-weight: 500;
+}
+.foot-lang-list a > span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 .foot-lang-list a:hover,
 .foot-lang-list a[aria-current='page'] {

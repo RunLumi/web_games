@@ -508,6 +508,12 @@ for (const width of [320, 375, 768, 1440])
     ]) {
       await open(page, path);
       await page.evaluate(() => document.fonts.ready);
+      if (width === 320 && path === '') {
+        const moreLanguages = page.locator('footer .foot-more-langs');
+        await moreLanguages.locator('summary').click();
+        expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+        await moreLanguages.locator('summary').click();
+      }
       if (path === '/mental-math-sprint') {
         await page.getByRole('button', { name: 'Start', exact: true }).click();
         await expect(page.locator('.mental-question')).toBeVisible();
