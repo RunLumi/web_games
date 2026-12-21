@@ -1,9 +1,9 @@
 ---
 import { IconBookmark, IconLock, IconX } from '@tabler/icons-react';
 import Footer from '../components/Footer.astro';
-import LanguagePicker from '../components/LanguagePicker.astro';
+import FooterLanguages from '../components/FooterLanguages.astro';
 import { getSiteUi } from '../lib/i18n/ui';
-import { base, getLocale, url, type LocaleId } from '../lib/model';
+import { base, url, type LocaleId } from '../lib/model';
 import { buildCanonicalSeo, buildPageGraph } from '../lib/seo';
 import '@fontsource-variable/geist/wght.css';
 import '@fontsource-variable/geist-mono/wght.css';
@@ -110,19 +110,6 @@ const graph = buildPageGraph({
         <a class="identity" href={gameChrome.homeHref} aria-label={gameChrome.homeLabel}>
           <img src={base + '/brand/lumi-fulltext.svg'} alt="Lumi" width="88" height="45" />
         </a>
-        <label class="game-language">
-          <span class="sr-only">{gameChrome.languageLabel}</span>
-          <select data-game-locale aria-label={gameChrome.languageLabel}>
-            {availableLocales.map((id) => {
-              const definition = getLocale(id);
-              return (
-                <option value={url(id, path)} selected={id === lang}>
-                  {definition.nativeName}
-                </option>
-              );
-            })}
-          </select>
-        </label>
       </header>
     ) : (
       <header class="mast shell">
@@ -139,7 +126,6 @@ const graph = buildPageGraph({
             <IconBookmark size={19} aria-hidden="true" />
             <span>{ui!.saved}</span>
           </a>
-          <LanguagePicker {lang} {path} {availableLocales} siteUi={ui!} />
         </nav>
       </header>
     )}
@@ -147,7 +133,13 @@ const graph = buildPageGraph({
       <slot />
       <p class="landing-note">{lang === 'vi' ? <>Mọi trang trên website này dùng Google Analytics để đo lượt truy cập. Địa chỉ trang được gửi không kèm giá trị truy vấn hoặc mảnh URL. Google có thể dùng cookie và xử lý dữ liệu thiết bị, sử dụng. <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</> : <>This site uses Google Analytics on every page to count visits. Page URLs are sent without query or fragment values. Google may use cookies and process device and usage data. <a href="https://policies.google.com/privacy">Google privacy policy</a>.</>}</p>
     </main>
-    {!gameChrome && <Footer {lang} {path} {availableLocales} />}
+    {gameChrome ? (
+      <footer class="shell site-footer game-footer">
+        <FooterLanguages lang={lang} {path} {availableLocales} heading={gameChrome.languageLabel} />
+      </footer>
+    ) : (
+      <Footer {lang} {path} {availableLocales} />
+    )}
     {!gameChrome && (
       <dialog id="privacy" aria-labelledby="privacy-title">
         <div class="row">
@@ -167,11 +159,6 @@ const graph = buildPageGraph({
         if (menu && !menu.contains(e.target as Node)) menu.open = false;
       });
 
-      document.querySelectorAll<HTMLSelectElement>('[data-game-locale]').forEach((select) => {
-        select.addEventListener('change', () => {
-          window.location.assign(select.value);
-        });
-      });
       document.addEventListener('keydown', (e) => {
         const menu = document.querySelector<HTMLDetailsElement>('.mobile-categories[open]');
         if (e.key === 'Escape' && menu) {
@@ -186,7 +173,7 @@ const graph = buildPageGraph({
         document.querySelectorAll(triggerSelector).forEach((button) =>
           button.addEventListener('click', () => {
             dialog.showModal();
-            dialog.querySelector<HTMLInputElement>('[data-lang-filter]')?.focus();
+            dialog.querySelector<HTMLElement>('[data-close]')?.focus();
           }),
         );
         dialog.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
@@ -204,23 +191,6 @@ const graph = buildPageGraph({
       }
 
       wireDialog('#privacy', '[data-privacy]');
-      wireDialog('#languages', '[data-lang-picker]');
-
-      const langFilter = document.querySelector<HTMLInputElement>('[data-lang-filter]');
-      if (langFilter) {
-        langFilter.addEventListener('input', () => {
-          const q = langFilter.value.trim().toLowerCase();
-          document.querySelectorAll<HTMLElement>('[data-lang-group]').forEach((group) => {
-            let visible = 0;
-            group.querySelectorAll<HTMLElement>('[data-lang-item]').forEach((item) => {
-              const match = !q || (item.dataset.langItem ?? '').includes(q);
-              item.hidden = !match;
-              if (match) visible++;
-            });
-            group.hidden = visible === 0;
-          });
-        });
-      }
     </script>
   </body>
 </html>

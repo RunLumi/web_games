@@ -116,3 +116,9 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - Added complete machine-draft content for all 86 locales. Corrected malformed batch delimiters, stale English names and several control labels; the locale test now rejects incomplete packs, English action fallbacks and leftover delimiters. Native review is still pending.
 - `npm test` passes all 47 tests. The TypeScript check and `npm run i18n:status` pass; all five games have 86/86 packs.
 - G479 is ready for hosted build/browser verification. Local Astro and Playwright remain blocked by the Mac Rolldown binding.
+
+## Footer locale navigation
+
+- Removed the header language dropdown and game-page language select. Both directory and game pages now render direct links to every available locale in the footer, using the matching page path and `hreflang` attributes.
+- Added a shared server-rendered footer language nav and regression coverage that checks all 86 links and same-route switching. The static site header has no locale control.
+- Hosted build, responsive browser, route and production readback checks remain pending for this change.

@@ -1,10 +1,11 @@
 ---
-import { IconClock, IconLock, IconWorld } from '@tabler/icons-react';
+import { IconClock, IconLock } from '@tabler/icons-react';
 import { buildInfo, formatBuildTime } from '../lib/build-info';
 import { activeLocales, categoriesForLocale, getGameCopy, gamesForLocale } from '../lib/catalog';
 import { formatNumber } from '../lib/i18n/format';
 import { getCategoryLabels, getSiteUi } from '../lib/i18n/ui';
 import { base, browse, getLocale, localeSitemapPath, url, type LocaleId } from '../lib/model';
+import FooterLanguages from './FooterLanguages.astro';
 
 type Props = {
   lang: LocaleId;
@@ -23,13 +24,6 @@ const currentLocale = getLocale(lang);
 const localizedGames = gamesForLocale(lang);
 const activeCategories = categoriesForLocale(lang);
 const featuredGames = localizedGames.slice(0, 6);
-
-const localeDefs = availableLocales.map(getLocale);
-const showInlineAll = localeDefs.length <= 12;
-const primaryLocales = showInlineAll
-  ? localeDefs
-  : localeDefs.filter((l) => l.tier === 1 || l.id === lang);
-const extraLocales = showInlineAll ? [] : localeDefs.filter((l) => l.tier > 1 && l.id !== lang);
 
 const builtLabel = formatBuildTime(lang);
 ---
@@ -107,51 +101,13 @@ const builtLabel = formatBuildTime(lang);
     </nav>
   </div>
 
-  <nav class="foot-langs" aria-label={footUi.languagesHeading}>
-    <div class="foot-langs-head">
-      <IconWorld size={16} aria-hidden="true" />
-      <span>{footUi.languagesHeading}</span>
-    </div>
-    <ul class="foot-lang-list">
-      {primaryLocales.map((def) => (
-        <li>
-          <a
-            href={url(def.id, path)}
-            lang={def.code}
-            hreflang={def.code}
-            dir={def.dir}
-            aria-current={lang === def.id ? 'page' : undefined}
-          >
-            <span>{def.nativeName}</span>
-            <span class="foot-lang-code">{def.code}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
-    {extraLocales.length > 0 && (
-      <details class="foot-more-langs">
-        <summary>
-          {footUi.moreLanguages} (+{formatNumber(lang, extraLocales.length)})
-        </summary>
-        <ul class="foot-lang-list">
-          {extraLocales.map((def) => (
-            <li>
-              <a
-                href={url(def.id, path)}
-                lang={def.code}
-                hreflang={def.code}
-                dir={def.dir}
-                aria-current={lang === def.id ? 'page' : undefined}
-              >
-                <span>{def.nativeName}</span>
-                <span class="foot-lang-code">{def.code}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </details>
-    )}
-  </nav>
+  <FooterLanguages
+    {lang}
+    {path}
+    {availableLocales}
+    heading={footUi.languagesHeading}
+    moreLabel={footUi.moreLanguages}
+  />
 
   <div class="foot-meta">
     <p class="foot-copy">
