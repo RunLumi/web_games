@@ -35,7 +35,7 @@ Coolmath Games, Arkadium, Facebook Instant Games, MSN Games, Newgrounds, GameJol
 
 ## Execution order
 
-1. Run the five-person unassisted playtest for each first-wave game. Keep the self-hosted page as the canonical home and use its search and sharing paths as the baseline.
+1. Run the [five-person unassisted playtest](PLAYTEST_PROTOCOL.md) for each first-wave game. Keep the self-hosted page as the canonical home and use its search and sharing paths as the baseline.
 2. Export a clean demo for an indie listing when a game is ready for outside feedback. The repository does not have a game ZIP exporter yet.
 3. Submit one portal-fit game to one direct portal. Use its real play and retention data to decide whether an aggregator is worth integrating.
 4. Add a network adapter only after checking its SDK, license, data collection, payout terms, rights and build requirements. Keep the build non-exclusive unless measured revenue makes exclusivity worth the lost channels.

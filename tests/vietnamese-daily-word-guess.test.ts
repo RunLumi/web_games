@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
 import wordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
-import { buildWordBank } from '../scripts/build-vietnamese-word-bank.mjs';
+import { applyAnswerReview, buildWordBank } from '../scripts/build-vietnamese-word-bank.mjs';
 import { localeIds } from '../src/lib/i18n/locales.ts';
 import {
   createDailyGame,
@@ -19,6 +19,7 @@ import {
 } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 
 const localeDir = new URL('../src/apps/vietnamese-daily-word-guess/locales/', import.meta.url);
+const contentDir = new URL('../src/apps/vietnamese-daily-word-guess/content/', import.meta.url);
 const sourceDir = new URL('../src/apps/vietnamese-daily-word-guess/content/source/', import.meta.url);
 const wordBank = wordBankJson as WordBank;
 
@@ -85,6 +86,31 @@ test('guess validation handles unlisted, duplicate, finished and six-miss rounds
   }
   assert.equal(lost.status, 'lost');
   assert.equal(submitGuess(lost, game.answer, wordBank), 'game-finished');
+});
+
+test('answer review ledger covers each candidate and rejected words stay out of future builds', () => {
+  const reviewCsv = readFileSync(new URL('answer-review.csv', contentDir), 'utf8');
+  assert.equal(reviewCsv.trim().split(/\r?\n/u).length, wordBank.answers.length + 1);
+  const [reviewedWord] = wordBank.answers;
+  const rejectedCsv = reviewCsv.replace(
+    `${reviewedWord},pending,`,
+    `${reviewedWord},rejected,rare or unfair`,
+  );
+  const revisedAnswers = applyAnswerReview(wordBank.answers, rejectedCsv);
+  assert.equal(revisedAnswers.length, wordBank.answers.length - 1);
+  assert.equal(revisedAnswers.includes(reviewedWord), false);
+  assert.throws(
+    () => applyAnswerReview(wordBank.answers, reviewCsv.replace(`${reviewedWord},pending,`, '')),
+    /each answer candidate exactly once/,
+  );
+  assert.throws(
+    () =>
+      applyAnswerReview(
+        wordBank.answers,
+        reviewCsv.replace(`${reviewedWord},pending,`, `${reviewedWord},rejected,`),
+      ),
+    /needs a rejection reason/,
+  );
 });
 
 test('local save replays only the current UTC day and discards corrupt or stale data', () => {

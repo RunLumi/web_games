@@ -16,6 +16,41 @@ export function splitGraphemes(text) {
   return clusters.map((cluster) => cluster.normalize('NFC'));
 }
 
+export function applyAnswerReview(answerCandidates, reviewCsv) {
+  const [header, ...lines] = reviewCsv.trimEnd().split(/\r?\n/u);
+  if (header !== 'word,status,reason') {
+    throw new Error('Vietnamese answer review must use the word,status,reason CSV header.');
+  }
+  const review = new Map();
+  for (const [index, line] of lines.entries()) {
+    if (!line.trim()) continue;
+    const firstComma = line.indexOf(',');
+    const secondComma = line.indexOf(',', firstComma + 1);
+    if (firstComma < 1 || secondComma < 0) {
+      throw new Error(`Vietnamese answer review row ${index + 2} is malformed.`);
+    }
+    const word = line.slice(0, firstComma).normalize('NFC').toLocaleLowerCase('vi-VN');
+    const status = line.slice(firstComma + 1, secondComma);
+    const reason = line.slice(secondComma + 1).trim();
+    if (!['pending', 'approved', 'rejected'].includes(status)) {
+      throw new Error(`Vietnamese answer review row ${index + 2} has an invalid status.`);
+    }
+    if (status === 'rejected' && !reason) {
+      throw new Error(`Vietnamese answer review row ${index + 2} needs a rejection reason.`);
+    }
+    if (review.has(word)) throw new Error(`Vietnamese answer review contains duplicate word: ${word}.`);
+    review.set(word, status);
+  }
+  if (
+    review.size !== answerCandidates.length ||
+    answerCandidates.some((word) => !review.has(word)) ||
+    [...review.keys()].some((word) => !answerCandidates.includes(word))
+  ) {
+    throw new Error('Vietnamese answer review must contain each answer candidate exactly once.');
+  }
+  return answerCandidates.filter((word) => review.get(word) !== 'rejected');
+}
+
 function sixLetterEntries(sourcePath) {
   const result = new Set();
   const source = readFileSync(sourcePath, 'utf8');
@@ -27,12 +62,15 @@ function sixLetterEntries(sourcePath) {
   return [...result].sort((left, right) => (left < right ? -1 : left > right ? 1 : 0));
 }
 
-export function buildWordBank(answerSourcePath, guessSourcePath) {
-  const answers = sixLetterEntries(answerSourcePath);
+const answerReviewPath = fileURLToPath(new URL('answer-review.csv', contentDir));
+
+export function buildWordBank(answerSourcePath, guessSourcePath, reviewPath = answerReviewPath) {
+  const candidates = sixLetterEntries(answerSourcePath);
+  const answers = applyAnswerReview(candidates, readFileSync(reviewPath, 'utf8'));
   const guesses = new Set(sixLetterEntries(guessSourcePath));
-  for (const answer of answers) guesses.add(answer);
+  for (const answer of candidates) guesses.add(answer);
   const validGuesses = [...guesses].sort((left, right) => (left < right ? -1 : left > right ? 1 : 0));
-  if (answers.length !== 87 || validGuesses.length !== 332) {
+  if (candidates.length !== 87 || answers.length < 1 || validGuesses.length !== 332) {
     throw new Error(
       `Unexpected source counts: ${answers.length} answers and ${validGuesses.length} guesses.`,
     );
