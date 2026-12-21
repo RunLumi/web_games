@@ -67,7 +67,7 @@ The shared kit lives under `src/lib/game/`. The platform adapter and bounded lin
 | `rng.ts` | Seeded PRNG with a versioned algorithm. The same seed must produce the same board in every future release, or link challenges and daily puzzles break. |
 | `link-state.ts` | **Implemented:** encode and decode small JSON state in a versioned URL fragment with `fflate` compression, base64url, an 8 KB uncompressed bound and strict game-level shape validation. G482 uses it. Contents are readable by anyone who has the link. |
 | `daily.ts` | Puzzle of the day from the date in a declared time zone and a seed, with no server. Document when the day rolls over. |
-| `pass-and-play.tsx` | Privacy screen between turns ("Hand the phone to Minh, then tap to reveal") so hidden roles and cards are never visible to the wrong player. |
+| `pass-and-play.tsx` | **Implemented:** renders no private card during handoff, mounts one card only after a reveal action, and supports G151's same-phone hidden-word flow. |
 | `use-game-fullscreen.ts` | Native Fullscreen API with Escape exit and a CSS viewport fallback when the browser denies it. |
 | `split-screen.tsx` | Two-player layout on one phone: the top half rotated 180°, independent multi-touch per half, no accidental scrolling or zoom. |
 | `share.ts` | Spoiler-free result text (emoji grid, score, link) through the Web Share API, with a copy fallback. |

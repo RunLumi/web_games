@@ -34,6 +34,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'dots-and-boxes',
       'mental-math-sprint',
       'word-group-maker',
+      'secret-word-party',
     ]);
     const result = await client.callTool({
       name: 'dots-and-boxes',
@@ -145,6 +146,47 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       arguments: { action: 'check', ...wordPuzzle, guess: ['cat', 'cat', 'bird', 'fish'] },
     });
     expect(invalidWordPuzzle.isError).toBe(true);
+    const preparedParty = await client.callTool({
+      name: 'secret-word-party',
+      arguments: { action: 'prepare', seed: 42, playerCount: 5, pairCount: 4 },
+    });
+    expect(preparedParty.isError).toBeUndefined();
+    if (
+      !Array.isArray(preparedParty.content) ||
+      !preparedParty.content[0] ||
+      typeof preparedParty.content[0] !== 'object'
+    ) {
+      throw new Error('Expected a party preparation result.');
+    }
+    const preparedText = (preparedParty.content[0] as { text?: unknown }).text;
+    if (typeof preparedText !== 'string') throw new Error('Expected a party preparation result.');
+    expect(JSON.parse(preparedText)).toEqual({ ready: true, playerCount: 5, privateCards: 5 });
+    const tooFewPartyPlayers = await client.callTool({
+      name: 'secret-word-party',
+      arguments: { action: 'prepare', seed: 42, playerCount: 2, pairCount: 4 },
+    });
+    expect(tooFewPartyPlayers.isError).toBe(true);
+    const privatePartyCard = await client.callTool({
+      name: 'secret-word-party',
+      arguments: {
+        action: 'reveal-player',
+        seed: 42,
+        playerCount: 5,
+        playerNumber: 2,
+        wordPair: ['tea', 'coffee'],
+      },
+    });
+    expect(privatePartyCard.isError).toBeUndefined();
+    if (
+      !Array.isArray(privatePartyCard.content) ||
+      !privatePartyCard.content[0] ||
+      typeof privatePartyCard.content[0] !== 'object'
+    ) {
+      throw new Error('Expected one explicitly revealed party card.');
+    }
+    const cardText = (privatePartyCard.content[0] as { text?: unknown }).text;
+    if (typeof cardText !== 'string') throw new Error('Expected one explicitly revealed party card.');
+    expect(Object.keys(JSON.parse(cardText)).sort()).toEqual(['playerNumber', 'role', 'word']);
     const uri = 'lumi://web-games/examples';
     const { contents } = await client.readResource({ uri });
     const content = contents[0];
@@ -152,6 +194,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
     expect(JSON.parse(content.text)).toHaveProperty('dots-and-boxes');
     expect(JSON.parse(content.text)).toHaveProperty('mental-math-sprint');
     expect(JSON.parse(content.text)).toHaveProperty('word-group-maker');
+    expect(JSON.parse(content.text)).toHaveProperty('secret-word-party');
   } finally {
     await client.close();
   }

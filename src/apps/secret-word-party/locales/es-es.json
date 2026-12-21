@@ -1,0 +1,54 @@
+{
+  "name": "Juego de palabras secretas",
+  "categoryName": "Juego de palabras secretas",
+  "title": "Juego de palabras secretas | Pase un teléfono: la mayoría de los jugadores obtienen una palabra y el otro obtiene una palabra relacionada.",
+  "summary": "Pase un teléfono: la mayoría de los jugadores obtienen una palabra y el otro obtiene una palabra relacionada.",
+  "description": "Pase un teléfono: la mayoría de los jugadores obtienen una palabra y el otro obtiene una palabra relacionada. Discute, vota en voz alta y luego revela las tarjetas.",
+  "keywords": "Juego de palabras secretas",
+  "steps": [
+    "Elige de 3 a 8 jugadores y comienza la ronda.",
+    "Entregue el teléfono para que cada jugador pueda ver una palabra en privado.",
+    "Discute, vota en voz alta y luego revela las tarjetas."
+  ],
+  "example": "La mayoría de los jugadores ven té; un jugador ve café.",
+  "faqs": [
+    {
+      "q": "¿Los jugadores necesitan teléfonos separados?",
+      "a": "No. Toda la ronda permanece en un teléfono; no se utiliza ninguna cuenta o servidor."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "fullscreen": "Pantalla completa",
+    "newGame": "Nueva partida",
+    "player": "Jugador",
+    "gameName": "Juego de palabras secretas",
+    "summary": "Pase un teléfono: la mayoría de los jugadores obtienen una palabra y el otro obtiene una palabra relacionada.",
+    "tapToReveal": "Toque para revelar su palabra",
+    "hideAndPass": "Ocultar y pasar",
+    "revealRoles": "Revelar los roles",
+    "undercover": "Palabra diferente",
+    "pairPackError": "No se pudo cargar el paquete de palabras local.",
+    "stepStart": "Elige de 3 a 8 jugadores y comienza la ronda.",
+    "stepPass": "Entregue el teléfono para que cada jugador pueda ver una palabra en privado.",
+    "stepDiscuss": "Discute, vota en voz alta y luego revela las tarjetas.",
+    "faqAnswer": "No. Toda la ronda permanece en un teléfono; no se utiliza ninguna cuenta o servidor.",
+    "faqQuestion": "¿Los jugadores necesitan teléfonos separados?",
+    "example": "La mayoría de los jugadores ven té; un jugador ve café.",
+    "start": "Empezar"
+  },
+  "wordPairs": [
+    ["gato", "perro"],
+    ["té", "café"],
+    ["autobús", "tren"],
+    ["luna", "sol"]
+  ]
+}

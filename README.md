@@ -6,7 +6,7 @@ Small mobile browser games that start in under two seconds, need no sign-in or i
 - **What next:** the [roadmap](docs/ROADMAP.md) starts with phase 0 (resetting the copied platform for games) and a first wave of six games.
 - **What exists and what is planned:** the [game registry](docs/GAME_REGISTRY.md) summarizes the 500 scored ideas in [idea_registry.csv](docs/idea_registry.csv).
 
-> **Status.** Three games are enabled for static builds: same-phone Dots and Boxes, a 60-second mental-math sprint, and a custom word-group puzzle maker. Dots and Boxes and Mental Math Sprint are live; Word Group Maker is included in this release. All three have machine-translated draft copy in all 86 target locales and still need native tester review. The full directory UI and category packs are installed for English and Vietnamese; other game locales get a small localized game index. The eight inherited utility source folders are excluded from game routes and MCP; their routes remain in `/webapps`.
+> **Status.** Four games are enabled for static builds: same-phone Dots and Boxes, a 60-second mental-math sprint, a custom word-group puzzle maker, and Secret Word Party. Dots and Boxes, Mental Math Sprint and Word Group Maker have production readback; Secret Word Party is in this release candidate. All four have machine-translated draft copy in all 86 target locales and still need native tester review. The full directory UI and category packs are installed for English and Vietnamese; other game locales get a small localized game index. The eight inherited utility source folders are excluded from game routes and MCP; their routes remain in `/webapps`.
 
 ## Agent access
 
