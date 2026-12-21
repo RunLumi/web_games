@@ -18,7 +18,7 @@ Astro uses `base: '/webgames'` and writes to `dist/webgames`. Wrangler serves **
 
 - This checkout configures a separate `runlumi-web-games` Worker for the two `/webgames` routes. Before any production deploy, verify the intended Cloudflare account, current route owners and deployed Worker version; this repository does not prove those external facts.
 - Verify the eight inherited utility manifests remain excluded from the game catalog ([roadmap phase 0](ROADMAP.md#phase-0--reset-the-repository-for-games)). Their live `/webapps` routes must not be duplicated under `/webgames`.
-- After the first deployment, the post-release check is: the directory and one game load in both languages, a full round can be finished, and (once game tools exist) `tools/list` and the game examples succeed over HTTPS.
+- After each deployment, read back the directory and every published game route in its supported locales, finish a browser round, and check `tools/list` plus the game examples over HTTPS.
 
 ## Portal builds
 

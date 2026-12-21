@@ -273,11 +273,15 @@ p {
   margin-top: 14px;
   font-size: 1.1rem;
 }
+.mini-index-grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 28px;
+}
 .mini-index-card {
   display: flex;
   align-items: center;
   gap: 14px;
-  margin-top: 28px;
   padding: 18px;
   border: 1px solid var(--border);
   border-radius: 16px;

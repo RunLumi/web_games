@@ -1,0 +1,320 @@
+.mental-game {
+  --pulse-bg: #0b1020;
+  --pulse-panel: #151d31;
+  --pulse-border: #34405a;
+  --pulse-text: #f6f8ee;
+  --pulse-muted: #aab4cb;
+  --pulse-lime: #c8f75a;
+  --pulse-violet: #8772ff;
+  --pulse-coral: #ff7185;
+  width: 100%;
+  min-height: 600px;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 18px;
+  padding: clamp(18px, 4vw, 38px);
+  border: 1px solid #29344a;
+  border-radius: 22px;
+  color: var(--pulse-text);
+  background-color: var(--pulse-bg);
+  background-image: radial-gradient(#29344a 1px, transparent 1px);
+  background-size: 22px 22px;
+  box-shadow: 0 18px 45px #0b102033;
+  color-scheme: dark;
+}
+.mental-game-ready {
+  min-height: 300px;
+}
+.mental-topbar {
+  width: min(100%, 56rem);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.mental-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  color: var(--pulse-lime);
+  border: 1px solid #4c6230;
+  border-radius: 14px;
+  background: #1a2533;
+}
+.mental-game-code {
+  color: var(--pulse-muted);
+  font: 600 0.9rem var(--mono);
+  letter-spacing: 0.08em;
+}
+.mental-header-actions {
+  margin-inline-start: auto;
+}
+.mental-icon-button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--pulse-text);
+  border: 1px solid var(--pulse-border);
+  border-radius: 13px;
+  background: var(--pulse-panel);
+}
+.mental-icon-button:hover,
+.mental-icon-button[aria-pressed='true'] {
+  color: var(--pulse-lime);
+  border-color: var(--pulse-lime);
+}
+.mental-ready,
+.mental-round,
+.mental-finished {
+  width: min(100%, 56rem);
+  margin: auto;
+  display: grid;
+  justify-items: center;
+  gap: 22px;
+}
+.mental-ready-icon,
+.mental-trophy {
+  width: 82px;
+  height: 82px;
+  display: grid;
+  place-items: center;
+  color: var(--pulse-lime);
+  border: 1px solid #4c6230;
+  border-radius: 24px;
+  background: #1a2533;
+}
+.mental-score-label,
+.mental-overline {
+  color: var(--pulse-muted);
+  text-align: center;
+}
+.mental-primary,
+.mental-secondary {
+  min-height: 52px;
+  padding-inline: 24px;
+  border-radius: 14px;
+  font-weight: 650;
+}
+.mental-primary {
+  color: var(--pulse-bg);
+  background: var(--pulse-lime);
+  box-shadow: 0 6px 0 #85ad25;
+}
+.mental-primary:hover {
+  background: #d9ff7f;
+  transform: translateY(-1px);
+}
+.mental-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--pulse-text);
+  border: 1px solid var(--pulse-border);
+  background: var(--pulse-panel);
+}
+.mental-metrics {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 12px;
+}
+.mental-timer,
+.mental-score {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border: 1px solid var(--pulse-border);
+  border-radius: 16px;
+  background: var(--pulse-panel);
+}
+.mental-timer strong,
+.mental-score strong {
+  color: var(--pulse-text);
+  font: 650 1.5rem var(--mono);
+}
+.mental-timer > span:last-child,
+.mental-score > span {
+  color: var(--pulse-muted);
+  font-size: 0.88rem;
+}
+.mental-timer-icon,
+.mental-streak {
+  color: var(--pulse-lime);
+}
+.mental-timer-track {
+  width: 100%;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #2c364a;
+}
+.mental-timer-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--pulse-lime);
+  transition: width 200ms linear;
+}
+.mental-question {
+  min-height: clamp(130px, 20vh, 190px);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 3vw, 28px);
+  direction: ltr;
+  color: var(--pulse-text);
+  border: 1px solid #3d4263;
+  border-radius: 22px;
+  background: #191e36;
+  font: 650 clamp(2.5rem, 9vw, 5.8rem) var(--mono);
+  letter-spacing: -0.08em;
+}
+.mental-question .math-operator {
+  color: var(--pulse-lime);
+}
+.mental-question .math-equals {
+  color: var(--pulse-muted);
+}
+.mental-question .math-unknown {
+  color: var(--pulse-violet);
+}
+.mental-question.mental-feedback-correct {
+  border-color: var(--pulse-lime);
+  box-shadow: inset 0 0 0 1px var(--pulse-lime);
+}
+.mental-question.mental-feedback-wrong {
+  border-color: var(--pulse-coral);
+  box-shadow: inset 0 0 0 1px var(--pulse-coral);
+}
+.mental-feedback-mark {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.mental-feedback-correct .mental-feedback-mark {
+  color: var(--pulse-lime);
+}
+.mental-feedback-wrong .mental-feedback-mark {
+  color: var(--pulse-coral);
+}
+.mental-answers {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.mental-answer {
+  min-width: 0;
+  min-height: 68px;
+  color: var(--pulse-text);
+  border: 1px solid var(--pulse-border);
+  border-radius: 16px;
+  background: var(--pulse-panel);
+  font: 600 1.35rem var(--mono);
+  touch-action: manipulation;
+}
+.mental-answer:hover,
+.mental-answer:focus-visible {
+  color: var(--pulse-lime);
+  border-color: var(--pulse-lime);
+  background: #1e2a39;
+}
+.mental-answer-0 {
+  border-inline-start: 3px solid var(--pulse-violet);
+}
+.mental-answer-1 {
+  border-inline-start: 3px solid var(--pulse-lime);
+}
+.mental-answer-2 {
+  border-inline-start: 3px solid #55c7e6;
+}
+.mental-answer-3 {
+  border-inline-start: 3px solid var(--pulse-coral);
+}
+.mental-trophy {
+  color: var(--pulse-lime);
+}
+.mental-overline {
+  font: 600 0.9rem var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.mental-final-score {
+  color: var(--pulse-lime);
+  font: 700 clamp(4rem, 14vw, 7rem) var(--mono);
+  line-height: 1;
+}
+.mental-finish-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.mental-notice {
+  color: var(--pulse-muted);
+}
+.mental-game:fullscreen {
+  width: 100vw;
+  height: 100dvh;
+  min-height: 100dvh;
+  max-width: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.mental-game:fullscreen .mental-question,
+.mental-game.game-fullscreen-fallback .mental-question {
+  min-height: min(26vh, 240px);
+  font-size: clamp(3rem, 12vmin, 8rem);
+}
+.mental-game:fullscreen .mental-answers,
+.mental-game.game-fullscreen-fallback .mental-answers {
+  max-width: 48rem;
+}
+@media (max-width: 520px) {
+  .mental-game {
+    min-height: 560px;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 0.9rem;
+  }
+  .mental-game.mental-game-ready {
+    min-height: 300px;
+  }
+  .mental-metrics {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .mental-timer,
+  .mental-score {
+    min-height: 56px;
+    padding: 8px 10px;
+    gap: 6px;
+  }
+  .mental-timer strong,
+  .mental-score strong {
+    font-size: 1.2rem;
+  }
+  .mental-answer {
+    min-height: 60px;
+    font-size: 1.18rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mental-timer-track span,
+  .mental-primary {
+    transition: none;
+    transform: none;
+  }
+}

@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
+import { generateQuestion } from '../src/apps/mental-math-sprint/rules.ts';
 
 const path = '/webgames/mcp';
 test('public MCP rejects unsafe requests and prevents caching', async ({ request }) => {
@@ -29,7 +30,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
   await client.connect(new StreamableHTTPClientTransport(new URL(path, baseURL)));
   try {
     const { tools } = await client.listTools();
-    expect(tools.map((tool) => tool.name)).toEqual(['dots-and-boxes']);
+    expect(tools.map((tool) => tool.name)).toEqual(['dots-and-boxes', 'mental-math-sprint']);
     const result = await client.callTool({
       name: 'dots-and-boxes',
       arguments: {
@@ -59,11 +60,50 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       arguments: { rows: 1, cols: 1, moves: [{ orientation: 'vertical', row: 2, col: 0 }] },
     });
     expect(invalid.isError).toBe(true);
+    const mathQuestion = await client.callTool({
+      name: 'mental-math-sprint',
+      arguments: { action: 'question', seed: 42, index: 0, level: 0 },
+    });
+    expect(mathQuestion.isError).toBeUndefined();
+    if (
+      !Array.isArray(mathQuestion.content) ||
+      !mathQuestion.content[0] ||
+      typeof mathQuestion.content[0] !== 'object'
+    ) {
+      throw new Error('Expected a mental-math text result.');
+    }
+    const mathText = (mathQuestion.content[0] as { text?: unknown }).text;
+    if (typeof mathText !== 'string') throw new Error('Expected a mental-math text result.');
+    const mathVisible = JSON.parse(mathText).question;
+    expect(mathVisible.choices).toHaveLength(4);
+    expect(mathVisible).not.toHaveProperty('answer');
+    const solution = generateQuestion(42, 0, 0).answer;
+    const checked = await client.callTool({
+      name: 'mental-math-sprint',
+      arguments: { action: 'check', seed: 42, index: 0, level: 0, answer: solution },
+    });
+    expect(checked.isError).toBeUndefined();
+    if (
+      !Array.isArray(checked.content) ||
+      !checked.content[0] ||
+      typeof checked.content[0] !== 'object'
+    ) {
+      throw new Error('Expected a mental-math check result.');
+    }
+    const checkText = (checked.content[0] as { text?: unknown }).text;
+    if (typeof checkText !== 'string') throw new Error('Expected a mental-math check result.');
+    expect(JSON.parse(checkText)).toEqual({ correct: true });
+    const invalidMath = await client.callTool({
+      name: 'mental-math-sprint',
+      arguments: { action: 'question', seed: 42, level: 101 },
+    });
+    expect(invalidMath.isError).toBe(true);
     const uri = 'lumi://web-games/examples';
     const { contents } = await client.readResource({ uri });
     const content = contents[0];
     if (!('text' in content)) throw new Error('The examples resource must be text.');
     expect(JSON.parse(content.text)).toHaveProperty('dots-and-boxes');
+    expect(JSON.parse(content.text)).toHaveProperty('mental-math-sprint');
   } finally {
     await client.close();
   }
