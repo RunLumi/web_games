@@ -400,6 +400,12 @@ input::file-selector-button {
     position: relative;
     margin-bottom: 18px;
   }
+  .game-head-play {
+    margin-bottom: 12px;
+  }
+  .game-head-play h1 {
+    font-size: clamp(1.9rem, 8vw, 2.25rem);
+  }
   .game-head .bookmark {
     position: absolute;
     inset-inline-end: 0;

@@ -33,11 +33,12 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
   expect((await request.get('/')).status()).toBe(404);
 });
 
-test('English and Vietnamese directories expose the first playable game', async ({ page }) => {
+test('English and Vietnamese directories expose the first game wave', async ({ page }) => {
   await open(page);
   await expect(page.locator('h1')).toContainText('Quick browser games');
-  await expect(page.locator('.card')).toHaveCount(1);
-  await expect(page.locator('.card')).toContainText('Dots and Boxes');
+  await expect(page.locator('.card')).toHaveCount(2);
+  await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
+  await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.keyboard.press('/');
   await expect(page.getByRole('searchbox')).toBeFocused();
@@ -54,7 +55,9 @@ test('English and Vietnamese directories expose the first playable game', async 
     .getByRole('link', { name: /Tiếng Việt/ })
     .click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.card')).toContainText('Chấm và ô vuông');
+  await expect(page.locator('.card')).toHaveCount(2);
+  await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
+  await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.locator('footer [data-privacy]').click();
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
@@ -71,13 +74,18 @@ test('all game locales are indexed and inherited utility pages stay out', async 
   expect(english).toContain('<loc>https://runlumi.app/webgames</loc>');
   expect(vietnamese).toContain('<loc>https://runlumi.app/webgames/vi</loc>');
   expect(english).toContain('/dots-and-boxes</loc>');
+  expect(english).toContain('/mental-math-sprint</loc>');
   expect(vietnamese).toContain('/dots-and-boxes</loc>');
+  expect(vietnamese).toContain('/mental-math-sprint</loc>');
   expect(english).toContain('/category/two-player</loc>');
+  expect(english).toContain('/category/skill-tests</loc>');
   expect(english).not.toContain('image-compressor');
   expect(english).not.toContain('json-to-csv');
   for (const locale of localeIds.filter((id) => id !== 'en')) {
-    const response = await request.get(root + '/' + locale + '/dots-and-boxes');
-    expect(response.status(), locale).toBe(200);
+    for (const slug of ['dots-and-boxes', 'mental-math-sprint']) {
+      const response = await request.get(root + '/' + locale + '/' + slug);
+      expect(response.status(), locale + '/' + slug).toBe(200);
+    }
   }
 });
 
@@ -131,6 +139,74 @@ test('Dots and Boxes completes a full round and resets its local board', async (
   expect(errors).toEqual([]);
 });
 
+test('Mental Math Sprint runs a timed round without exposing the answer', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  await open(page, '/mental-math-sprint');
+  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
+  await fullScreenButton.click();
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'true');
+  expect(
+    await page.evaluate(
+      () =>
+        document.fullscreenElement === document.querySelector('.mental-game') ||
+        document.querySelector('.mental-game')?.classList.contains('game-fullscreen-fallback'),
+    ),
+  ).toBe(true);
+  await page.keyboard.press('Escape');
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'false');
+  await fullScreenButton.focus();
+  await page.keyboard.press('Tab');
+  const startButton = page.getByRole('button', { name: 'Start', exact: true });
+  await expect(startButton).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('.mental-answers button').first()).toBeFocused();
+  let state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.mode).toBe('running');
+  expect(state.timeLeftSeconds).toBe(60);
+  expect(state.question.choices).toHaveLength(4);
+  expect(state.question).not.toHaveProperty('answer');
+
+  await page.keyboard.press('Enter');
+  state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.question.index).toBe(1);
+  expect(state.question).not.toHaveProperty('answer');
+  await expect(page.locator('.mental-feedback-mark')).toBeVisible();
+  await expect(page.locator('.mental-answers button').first()).toBeFocused();
+
+  await page.evaluate(() => window.advanceTime?.(60_000));
+  await expect(page.locator('.mental-finished')).toBeVisible();
+  state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.mode).toBe('finished');
+  expect(state.timeLeftSeconds).toBe(0);
+  await fullScreenButton.focus();
+  await page.keyboard.press('Tab');
+  const newGameButton = page.getByRole('button', { name: 'New game' });
+  await expect(newGameButton).toBeFocused();
+  await page.keyboard.press('Enter');
+  state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.mode).toBe('ready');
+  expect(state.timeLeftSeconds).toBe(60);
+  await expect(startButton).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('.mental-answers button').first()).toBeFocused();
+  expect(errors).toEqual([]);
+});
+
+test('Mental Math Sprint start is visible on the first narrow phone screen', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await open(page, '/mental-math-sprint');
+  const startButton = page.getByRole('button', { name: 'Start', exact: true });
+  await expect(startButton).toBeVisible();
+  const bottom = await startButton.evaluate((button) => button.getBoundingClientRect().bottom);
+  expect(bottom).toBeLessThanOrEqual(640);
+  await expect(page.locator('.notes')).toContainText('Answer addition');
+});
+
 test('game locale switching preserves the game route and supports RTL', async ({ page }) => {
   await open(page, '/dots-and-boxes');
   await page.locator('[data-game-locale]').selectOption('/webgames/ja/dots-and-boxes');
@@ -160,11 +236,15 @@ for (const width of [320, 375, 768, 1440])
         errors.push(request.url());
     });
     await page.setViewportSize({ width, height: 900 });
-    for (const path of ['', '/vi', '/dots-and-boxes']) {
+    for (const path of ['', '/vi', '/dots-and-boxes', '/mental-math-sprint']) {
       await open(page, path);
       await page.evaluate(() => document.fonts.ready);
+      if (path === '/mental-math-sprint') {
+        await page.getByRole('button', { name: 'Start', exact: true }).click();
+        await expect(page.locator('.mental-question')).toBeVisible();
+      }
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
-      expect(overflow, path + ' overflows').toBe(false);
+      expect(overflow, path + ' overflows at ' + width + 'px').toBe(false);
     }
     expect(errors).toEqual([]);
   });

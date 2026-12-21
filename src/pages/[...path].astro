@@ -59,12 +59,16 @@ const availableLocales = localesForPath(path);
 const category = section?.category ?? game?.category;
 const categoryCopy = category ? categoryPack?.[category] : undefined;
 const copy = game ? getGameCopy(game, lang) : undefined;
-const hubGame = section && !hasSitePack ? localizedGames[0] : undefined;
-const hubCopy = hubGame ? getGameCopy(hubGame, lang) : undefined;
+const hubCopies =
+  section && !hasSitePack
+    ? localizedGames.map((hubGame) => ({ game: hubGame, copy: getGameCopy(hubGame, lang) }))
+    : [];
+const hubCopy = hubCopies[0]?.copy;
 const shellCopy = copy ?? hubCopy;
 
-const heading = categoryCopy?.h1 ?? uiPack?.home.heading ?? hubCopy?.name ?? '';
-const tagline = categoryCopy?.summary ?? uiPack?.home.tagline ?? hubCopy?.summary ?? '';
+const heading = categoryCopy?.h1 ?? uiPack?.home.heading ?? hubCopy?.ui.allGames ?? '';
+const hubDescription = hubCopies.map(({ copy: gameCopy }) => gameCopy.summary).join(' ');
+const tagline = categoryCopy?.summary ?? uiPack?.home.tagline ?? hubDescription;
 const suffix = section && section.pages > 1 ? uiPack!.home.pageSuffix + section.page : '';
 
 const title =
@@ -151,19 +155,22 @@ const gameChrome = shellCopy
             categoryLabels={categoryLabels!}
           />
         </>
-      ) : hubGame && hubCopy ? (
+      ) : hubCopies.length > 0 && hubCopy ? (
         <section class="mini-index">
-          <p class="eyebrow">{hubCopy.categoryName}</p>
-          <h1>{hubCopy.name}</h1>
-          <p>{hubCopy.summary}</p>
-          <a class="mini-index-card" href={url(lang, hubGame.slug)}>
-            <img src={base + '/icons/' + hubGame.icon + '.svg'} width="36" height="36" alt="" />
-            <span>
-              <strong>{hubCopy.name}</strong>
-              <span>{hubCopy.summary}</span>
-            </span>
-            <IconArrowRight size={20} className="rtl-flip" aria-hidden />
-          </a>
+          <h1>{heading}</h1>
+          <p>{tagline}</p>
+          <div class="mini-index-grid">
+            {hubCopies.map(({ game: hubGame, copy: gameCopy }) => (
+              <a class="mini-index-card" href={url(lang, hubGame.slug)}>
+                <img src={base + '/icons/' + hubGame.icon + '.svg'} width="36" height="36" alt="" />
+                <span>
+                  <strong>{gameCopy.name}</strong>
+                  <span>{gameCopy.summary}</span>
+                </span>
+                <IconArrowRight size={20} className="rtl-flip" aria-hidden />
+              </a>
+            ))}
+          </div>
         </section>
       ) : null}
     </>
@@ -179,10 +186,9 @@ const gameChrome = shellCopy
           </>
         )}
       </nav>
-      <div class="game-head row">
+      <div class="game-head game-head-play row">
         <div>
           <h1>{copy.h1 ?? copy.name}</h1>
-          <p>{copy.description}</p>
         </div>
       </div>
       <p class="translation-status">{copy.ui.machineDraftNotice}</p>
@@ -196,6 +202,7 @@ const gameChrome = shellCopy
       </div>
       <div class="notes">
         <section>
+          <p>{copy.description}</p>
           <h2>{copy.ui.howToPlay}</h2>
           <ol>
             {copy.steps.map((step) => (

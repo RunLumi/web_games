@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 1 |
+| Games enabled for static builds | 2 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -65,9 +65,10 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 
 ## Published games
 
-| Registry ID | Generic name | Manifest | Design | Locales | Copy status | Production deploy |
-| --- | --- | --- | --- | ---: | --- | --- |
-| G107 | Dots and boxes, two players on one phone | [dots-and-boxes](../src/apps/dots-and-boxes/meta.ts) | [Paper Arcade](../src/apps/dots-and-boxes/DESIGN.md) | 86 | Machine-draft; tester review pending | Deployed; EN and AR routes read back |
+| Registry ID | Generic name | Manifest | Design | Locales | Copy status | Content source | Production deploy |
+| --- | --- | --- | --- | ---: | --- | --- | --- |
+| G107 | Dots and boxes, two players on one phone | [dots-and-boxes](../src/apps/dots-and-boxes/meta.ts) | [Paper Arcade](../src/apps/dots-and-boxes/DESIGN.md) | 86 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/dots-and-boxes/rules.ts); no external content | Deployed; EN and AR routes read back |
+| G216 | 60-second mental math sprint | [mental-math-sprint](../src/apps/mental-math-sprint/meta.ts) | [Pulse Club](../src/apps/mental-math-sprint/DESIGN.md) | 86 | Machine-draft; tester review pending | Seeded arithmetic in [rules.ts](../src/apps/mental-math-sprint/rules.ts); no external question bank | Included in this main-build release |
 
 ## Legacy utility source
 
@@ -92,7 +93,7 @@ All 72 ideas scoring 90 or more, in registry rank order. The full list of 500, w
 | ---: | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
 | 1 | G482 | Custom Connections Maker (URL) | Async URL Challenges & Niche | Async URL Viral | State in link | Medium | 96 | 1-2 | Pilot |
 | 2 | G107 | Dots and Boxes (2 Player) | 2-Player Same-Screen | Zero-Install Social | None | Very High | 96 | 1-2 | Published |
-| 3 | G216 | Mental Math 60-Second Sprint | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Pilot |
+| 3 | G216 | Mental Math 60-Second Sprint | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Published |
 | 4 | G202 | Mobile Aim / Target Tap Trainer | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Idea |
 | 5 | G331 | Nối Từ Tiếng Việt vs AI | Word, Language & Trivia | Evergreen SEO | None | Low (VN only) | 93 | 1-2 | Idea |
 | 6 | G335 | Quordle / Octordle Unlimited | Word, Language & Trivia | Evergreen SEO | None | Medium | 93 | 1-2 | Idea |
