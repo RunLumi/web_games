@@ -1,5 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
-import { localeIds } from '../src/lib/i18n/locales.ts';
+import { localeIds, locales } from '../src/lib/i18n/locales.ts';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 
@@ -181,6 +181,23 @@ test('Vietnamese word tiles and input stay left-to-right on RTL locale pages', a
   await expect(page.locator('.daily-word-board')).toHaveAttribute('dir', 'ltr');
   await expect(page.locator('.daily-word-entry input')).toHaveAttribute('dir', 'ltr');
   expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+});
+
+test('Vietnamese Daily Word Guess has no horizontal overflow in all 86 locales at 320px', async ({
+  page,
+}) => {
+  const pageErrors: string[] = [];
+  let activeLocale = '';
+  page.on('pageerror', (error) => pageErrors.push(`${activeLocale}: ${error.message}`));
+  await page.setViewportSize({ width: 320, height: 640 });
+  for (const locale of locales) {
+    activeLocale = locale.id;
+    const prefix = locale.urlPrefix ? `/${locale.urlPrefix}` : '';
+    await open(page, `${prefix}/vietnamese-daily-word-guess`);
+    const scrollWidth = await page.evaluate(() => document.documentElement.scrollWidth);
+    expect(scrollWidth, `${locale.id} overflows at 320px`).toBeLessThanOrEqual(320);
+  }
+  expect(pageErrors).toEqual([]);
 });
 
 test('Dots and Boxes completes a full round and resets its local board', async ({ page }) => {
