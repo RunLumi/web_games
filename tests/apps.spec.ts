@@ -36,10 +36,11 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
 test('English and Vietnamese directories expose the current game wave', async ({ page }) => {
   await open(page);
   await expect(page.locator('h1')).toContainText('Quick browser games');
-  await expect(page.locator('.card')).toHaveCount(3);
+  await expect(page.locator('.card')).toHaveCount(4);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Custom Word Group Puzzle');
+  await expect(page.locator('.card').nth(3)).toContainText('Secret word party game');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.keyboard.press('/');
   await expect(page.getByRole('searchbox')).toBeFocused();
@@ -56,10 +57,11 @@ test('English and Vietnamese directories expose the current game wave', async ({
     .getByRole('link', { name: /Tiếng Việt/ })
     .click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.card')).toHaveCount(3);
+  await expect(page.locator('.card')).toHaveCount(4);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
   await expect(page.locator('.card').nth(2)).toContainText('Câu đố ghép nhóm từ');
+  await expect(page.locator('.card').nth(3)).toContainText('Trò chơi từ bí mật');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.locator('footer [data-privacy]').click();
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
@@ -78,15 +80,22 @@ test('all game locales are indexed and inherited utility pages stay out', async 
   expect(english).toContain('/dots-and-boxes</loc>');
   expect(english).toContain('/mental-math-sprint</loc>');
   expect(english).toContain('/word-group-maker</loc>');
+  expect(english).toContain('/secret-word-party</loc>');
   expect(vietnamese).toContain('/dots-and-boxes</loc>');
   expect(vietnamese).toContain('/mental-math-sprint</loc>');
   expect(vietnamese).toContain('/word-group-maker</loc>');
+  expect(vietnamese).toContain('/secret-word-party</loc>');
   expect(english).toContain('/category/two-player</loc>');
   expect(english).toContain('/category/skill-tests</loc>');
   expect(english).not.toContain('image-compressor');
   expect(english).not.toContain('json-to-csv');
   for (const locale of localeIds.filter((id) => id !== 'en')) {
-    for (const slug of ['dots-and-boxes', 'mental-math-sprint', 'word-group-maker']) {
+    for (const slug of [
+      'dots-and-boxes',
+      'mental-math-sprint',
+      'word-group-maker',
+      'secret-word-party',
+    ]) {
       const response = await request.get(root + '/' + locale + '/' + slug);
       expect(response.status(), locale + '/' + slug).toBe(200);
     }
@@ -296,6 +305,107 @@ test('Word Group Maker first input is visible on a narrow phone screen', async (
   expect(bottom).toBeLessThanOrEqual(640);
 });
 
+test('Secret Word Party keeps each word private until its player reveals it', async ({ page }) => {
+  const requests: string[] = [];
+  const errors: string[] = [];
+  page.on('request', (request) => requests.push(request.url()));
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  await page.setViewportSize({ width: 320, height: 640 });
+  await open(page, '/secret-word-party');
+  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+
+  const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
+  await fullScreenButton.click();
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'true');
+  await page.keyboard.press('Escape');
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'false');
+
+  const startButton = page.getByRole('button', { name: 'Start', exact: true });
+  await expect(startButton).toBeVisible();
+  const startBottom = await startButton.evaluate((button) => button.getBoundingClientRect().bottom);
+  expect(startBottom).toBeLessThanOrEqual(640);
+  await page.getByRole('button', { name: 'Player −' }).click();
+  await startButton.click();
+
+  let state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state).toMatchObject({ mode: 'handoff', playerCount: 3, currentPlayerNumber: 1 });
+  expect(state).not.toHaveProperty('privateWord');
+  expect(state).not.toHaveProperty('cards');
+  await expect(page.locator('.secret-private-card')).toHaveCount(0);
+
+  for (let playerNumber = 1; playerNumber <= 3; playerNumber++) {
+    await page.getByRole('button', { name: 'Tap to reveal your word' }).click();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state).toMatchObject({ mode: 'private', currentPlayerNumber: playerNumber });
+    expect(typeof state.privateWord).toBe('string');
+    expect(state.privateWord.length).toBeGreaterThan(0);
+    expect(state).not.toHaveProperty('cards');
+    const currentWord = state.privateWord as string;
+    expect(await page.locator('.secret-game').innerText()).toContain(currentWord);
+
+    if (playerNumber === 1) {
+      await page.evaluate(() => {
+        Object.defineProperty(document, 'visibilityState', { configurable: true, value: 'hidden' });
+        document.dispatchEvent(new Event('visibilitychange'));
+      });
+      await expect(page.locator('.secret-private-card')).toHaveCount(0);
+      state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+      expect(state).toMatchObject({ mode: 'handoff', currentPlayerNumber: 1 });
+      expect(state).not.toHaveProperty('privateWord');
+      await page.evaluate(() => {
+        Object.defineProperty(document, 'visibilityState', { configurable: true, value: 'visible' });
+      });
+      await page.getByRole('button', { name: 'Tap to reveal your word' }).click();
+      state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+      expect(state.privateWord).toBe(currentWord);
+    }
+
+    await page.getByRole('button', { name: 'Hide and pass' }).click();
+    await expect(page.locator('.secret-private-card')).toHaveCount(0);
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state).not.toHaveProperty('privateWord');
+    expect(state).not.toHaveProperty('cards');
+    if (playerNumber < 3) {
+      expect(state).toMatchObject({ mode: 'handoff', currentPlayerNumber: playerNumber + 1 });
+      expect(await page.locator('.secret-game').innerText()).not.toContain(currentWord);
+    } else {
+      expect(state).toMatchObject({ mode: 'discussion', currentPlayerNumber: null });
+      expect(await page.locator('.secret-game').innerText()).not.toContain(currentWord);
+    }
+  }
+
+  await page.getByRole('button', { name: 'Reveal the roles' }).click();
+  state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.mode).toBe('revealed');
+  expect(state.cards).toHaveLength(3);
+  expect(state.cards.filter((card: { role: string }) => card.role === 'undercover')).toHaveLength(1);
+  expect(new Set(state.cards.map((card: { word: string }) => card.word)).size).toBe(2);
+  await expect(page.locator('.secret-result-card')).toHaveCount(3);
+  await page.getByRole('button', { name: 'New round' }).click();
+  state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.mode).toBe('setup');
+  expect(
+    requests.every((url) => !url.includes('#') && !/\?(?:.*(?:privateWord|cards)=)/.test(url)),
+  ).toBe(true);
+  expect(errors).toEqual([]);
+});
+
+test('Secret Word Party has no horizontal overflow across phone, tablet and desktop widths', async ({
+  page,
+}) => {
+  for (const width of [320, 375, 768, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await open(page, '/secret-word-party');
+    await page.getByRole('button', { name: 'Start', exact: true }).click();
+    await expect(page.locator('.pass-handoff')).toBeVisible();
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
+    expect(overflow, `secret word party overflows at ${width}px`).toBe(false);
+  }
+});
+
 test('game locale switching preserves the game route and supports RTL', async ({ page }) => {
   await open(page, '/dots-and-boxes');
   await page.locator('[data-game-locale]').selectOption('/webgames/ja/dots-and-boxes');
@@ -325,7 +435,14 @@ for (const width of [320, 375, 768, 1440])
         errors.push(request.url());
     });
     await page.setViewportSize({ width, height: 900 });
-    for (const path of ['', '/vi', '/dots-and-boxes', '/mental-math-sprint', '/word-group-maker']) {
+    for (const path of [
+      '',
+      '/vi',
+      '/dots-and-boxes',
+      '/mental-math-sprint',
+      '/word-group-maker',
+      '/secret-word-party',
+    ]) {
       await open(page, path);
       await page.evaluate(() => document.fonts.ready);
       if (path === '/mental-math-sprint') {

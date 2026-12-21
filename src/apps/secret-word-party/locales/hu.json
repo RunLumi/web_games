@@ -1,0 +1,54 @@
+{
+  "name": "Titkos szópartijáték",
+  "categoryName": "Titkos szópartijáték",
+  "title": "Titkos szópartijáték | Adj át egy telefont: a legtöbb játékos egy szót kap, a másik pedig egy kapcsolódó szót.",
+  "summary": "Adj át egy telefont: a legtöbb játékos egy szót kap, a másik pedig egy kapcsolódó szót.",
+  "description": "Adj át egy telefont: a legtöbb játékos egy szót kap, a másik pedig egy kapcsolódó szót. Beszélje meg, szavazzon hangosan, majd fedje fel a kártyákat.",
+  "keywords": "Titkos szópartijáték",
+  "steps": [
+    "Válassz ki 3-8 játékost, és kezdd el a kört.",
+    "Add át a telefont, hogy minden játékos privátban lásson egy szót.",
+    "Beszélje meg, szavazzon hangosan, majd fedje fel a kártyákat."
+  ],
+  "example": "A legtöbb játékos teát lát; az egyik játékos kávét lát.",
+  "faqs": [
+    {
+      "q": "A játékosoknak külön telefonra van szükségük?",
+      "a": "Nem. Az egész kör egy telefonon marad; nem használ fiókot vagy szervert."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "processedLocally": "A játék ezen az eszközön marad.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "fullscreen": "Teljes képernyő",
+    "newGame": "Új játék",
+    "player": "Játékos",
+    "gameName": "Titkos szópartijáték",
+    "summary": "Adj át egy telefont: a legtöbb játékos egy szót kap, a másik pedig egy kapcsolódó szót.",
+    "tapToReveal": "Koppintson a szó felfedéséhez",
+    "hideAndPass": "Elrejtés és átadás",
+    "revealRoles": "A szerepek felfedése",
+    "undercover": "Különböző szavak",
+    "pairPackError": "A helyi szócsomag betöltése nem sikerült.",
+    "stepStart": "Válassz ki 3-8 játékost, és kezdd el a kört.",
+    "stepPass": "Add át a telefont, hogy minden játékos privátban lásson egy szót.",
+    "stepDiscuss": "Beszélje meg, szavazzon hangosan, majd fedje fel a kártyákat.",
+    "faqAnswer": "Nem. Az egész kör egy telefonon marad; nem használ fiókot vagy szervert.",
+    "faqQuestion": "A játékosoknak külön telefonra van szükségük?",
+    "example": "A legtöbb játékos teát lát; az egyik játékos kávét lát.",
+    "start": "Indítás"
+  },
+  "wordPairs": [
+    ["macska", "kutya"],
+    ["tea", "kávé"],
+    ["busz", "vonat"],
+    ["hold", "nap"]
+  ]
+}

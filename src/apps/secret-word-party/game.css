@@ -1,0 +1,365 @@
+.secret-game {
+  --lantern-ink: #261a35;
+  --lantern-plum: #49345f;
+  --lantern-gold: #f3bd52;
+  --lantern-lilac: #d9c8ed;
+  --lantern-coral: #e77568;
+  --lantern-paper: #f7f1fb;
+  --lantern-line: #d8cee3;
+  width: 100%;
+  min-height: 560px;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 18px;
+  padding: clamp(18px, 4vw, 36px);
+  border: 1px solid #cfc2dd;
+  border-radius: 22px;
+  color: var(--lantern-ink);
+  background-color: var(--lantern-paper);
+  background-image: radial-gradient(#49345f12 1px, transparent 1px);
+  background-size: 18px 18px;
+  box-shadow: 0 18px 45px #261a351a;
+}
+.secret-topbar {
+  width: min(100%, 44rem);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.secret-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  color: var(--lantern-gold);
+  border: 1px solid #94733b;
+  border-radius: 14px;
+  background: var(--lantern-plum);
+}
+.secret-game-name {
+  color: #685775;
+  font-size: 0.87rem;
+  font-weight: 650;
+}
+.secret-icon-button {
+  width: 44px;
+  height: 44px;
+  margin-inline-start: auto;
+  display: grid;
+  place-items: center;
+  color: var(--lantern-ink);
+  border: 1px solid var(--lantern-line);
+  border-radius: 14px;
+  background: #fffaff;
+}
+.secret-icon-button:hover,
+.secret-icon-button[aria-pressed='true'] {
+  color: var(--lantern-plum);
+  border-color: var(--lantern-gold);
+  background: #fff6df;
+}
+.secret-setup,
+.secret-discussion,
+.secret-results {
+  width: min(100%, 44rem);
+  margin: auto;
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  text-align: center;
+}
+.secret-hero-icon {
+  width: 82px;
+  height: 82px;
+  display: grid;
+  place-items: center;
+  color: var(--lantern-gold);
+  border: 1px solid #806297;
+  border-radius: 26px;
+  background: var(--lantern-plum);
+  box-shadow: 0 6px 0 #322442;
+}
+.secret-setup h2,
+.secret-discussion p {
+  max-width: 32ch;
+  color: var(--lantern-ink);
+  font-size: clamp(1.25rem, 4vw, 1.85rem);
+  line-height: 1.28;
+}
+.secret-player-count {
+  width: min(100%, 20rem);
+  min-height: 82px;
+  display: grid;
+  grid-template-columns: 54px 1fr 54px;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid var(--lantern-line);
+  border-radius: 18px;
+  background: #fffaff;
+}
+.secret-player-count button {
+  width: 48px;
+  height: 48px;
+  color: var(--lantern-ink);
+  border: 1px solid var(--lantern-line);
+  border-radius: 14px;
+  background: #f0e9f7;
+  font: 700 1.4rem var(--mono);
+}
+.secret-player-count button:disabled {
+  opacity: 0.42;
+}
+.secret-player-count > div {
+  display: grid;
+  justify-items: center;
+  gap: 1px;
+}
+.secret-player-count strong {
+  color: var(--lantern-plum);
+  font: 750 2rem var(--mono);
+}
+.secret-player-count span {
+  color: #776b82;
+  font-size: 0.85rem;
+}
+.secret-primary,
+.secret-secondary,
+.pass-and-play button {
+  min-height: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 20px;
+  border-radius: 14px;
+  font-weight: 700;
+}
+.secret-primary {
+  color: var(--lantern-ink);
+  background: var(--lantern-gold);
+  box-shadow: 0 4px 0 #b47c22;
+}
+.secret-primary:hover {
+  background: #ffd273;
+  transform: translateY(-1px);
+}
+.secret-secondary,
+.pass-and-play button {
+  color: var(--lantern-ink);
+  border: 1px solid var(--lantern-line);
+  background: #fffaff;
+}
+.secret-secondary:hover,
+.pass-and-play button:hover {
+  color: var(--lantern-plum);
+  border-color: var(--lantern-gold);
+  background: #fff6df;
+}
+.secret-error {
+  color: #a63d3e;
+  font-weight: 650;
+}
+.secret-handoff {
+  width: min(100%, 38rem);
+  margin: auto;
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  text-align: center;
+}
+.pass-handoff {
+  width: min(100%, 38rem);
+  min-height: 280px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 18px;
+  padding: clamp(18px, 5vw, 40px);
+  border: 1px solid #b9a8cd;
+  border-radius: 26px;
+  background: #efe5f6;
+  box-shadow: 0 8px 0 #c1b1d1;
+}
+.pass-handoff strong {
+  color: var(--lantern-plum);
+  font: 700 clamp(1.6rem, 6vw, 2.5rem)/1.1 var(--sans, 'Geist Variable', system-ui, sans-serif);
+}
+.pass-handoff > svg {
+  color: #73558f;
+}
+.pass-private {
+  width: min(100%, 38rem);
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+}
+.secret-private-card {
+  width: 100%;
+  min-height: 290px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 15px;
+  padding: 24px;
+  color: var(--lantern-ink);
+  border: 2px solid #ad94c2;
+  border-radius: 26px;
+  background: var(--lantern-lilac);
+  box-shadow: 0 8px 0 #b8a2cc;
+  animation: secret-card-reveal 140ms ease-out;
+}
+.secret-private-card svg {
+  color: #70538f;
+}
+.secret-private-card span {
+  color: #5f4d70;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+.secret-private-card strong {
+  color: var(--lantern-ink);
+  font-size: clamp(2.3rem, 10vw, 4.5rem);
+  line-height: 1.12;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.secret-results {
+  gap: 16px;
+}
+.secret-result-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #73558f;
+}
+.secret-result-heading h2 {
+  color: var(--lantern-ink);
+  font-size: clamp(1.3rem, 5vw, 1.8rem);
+}
+.secret-card-list {
+  width: min(100%, 38rem);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+@keyframes secret-card-reveal {
+  from {
+    opacity: 0.72;
+    transform: translateY(6px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.secret-result-card {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  padding: 12px;
+  color: var(--lantern-ink);
+  border: 1px solid var(--lantern-line);
+  border-radius: 16px;
+  background: #fffaff;
+  text-align: start;
+}
+.secret-result-card > div {
+  display: grid;
+  gap: 4px;
+}
+.secret-result-card strong {
+  font-size: 0.9rem;
+}
+.secret-result-card span {
+  color: #73558f;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.secret-result-card b {
+  grid-column: 1;
+  color: #5e4b6f;
+  font-size: 1.05rem;
+  overflow-wrap: anywhere;
+}
+.secret-result-card svg {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
+  color: var(--lantern-coral);
+}
+.secret-result-card.secret-undercover {
+  border-color: var(--lantern-coral);
+  background: #fff0e9;
+}
+.secret-game:fullscreen,
+.secret-game.game-fullscreen-fallback {
+  width: 100vw;
+  height: 100dvh;
+  min-height: 100dvh;
+  max-width: none;
+  overflow: auto;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.secret-game:fullscreen .secret-topbar,
+.secret-game.game-fullscreen-fallback .secret-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding-block: 2px;
+  background: var(--lantern-paper);
+}
+@media (max-width: 520px) {
+  .secret-game {
+    min-height: 520px;
+    gap: 8px;
+    padding: 8px;
+    border-radius: 16px;
+  }
+  .secret-setup {
+    align-content: start;
+    gap: 8px;
+    margin-block: 0;
+  }
+  .secret-setup .secret-hero-icon {
+    display: none;
+  }
+  .secret-setup h2 {
+    margin: 0;
+    font-size: 1.12rem;
+  }
+  .secret-player-count {
+    min-height: 60px;
+    padding: 8px;
+  }
+  .secret-player-count button {
+    width: 44px;
+    height: 44px;
+  }
+  .secret-card-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .secret-private-card {
+    min-height: 250px;
+    padding: 18px;
+  }
+  .pass-handoff {
+    min-height: 240px;
+    padding: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .secret-private-card {
+    animation: none;
+  }
+  .secret-game *,
+  .secret-game *::before,
+  .secret-game *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

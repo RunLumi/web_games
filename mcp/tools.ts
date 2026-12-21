@@ -8,6 +8,7 @@ import {
   visibleQuestion,
 } from '../src/apps/mental-math-sprint/rules.ts';
 import { checkGroupGuess, createPuzzle } from '../src/apps/word-group-maker/rules.ts';
+import { createDeal, getPlayerCard } from '../src/apps/secret-word-party/rules.ts';
 
 /** Retained so preserved legacy MCP helpers continue to type-check. */
 export type ImageArgs = { base64: string; format: 'jpeg' | 'webp'; edge: number; quality: number };
@@ -173,6 +174,57 @@ export function createServer(remote = false) {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid word group puzzle.',
             },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'secret-word-party',
+    {
+      title: 'Secret word party deal rules',
+      description:
+        'Prepare a bounded same-phone party round without revealing its assignments, or explicitly reveal one requested player card when given a word pair. The tool never stores words or connects phones.',
+      inputSchema: {
+        action: z.enum(['prepare', 'reveal-player']).default('prepare'),
+        seed: z.number().int().min(0).max(0xffff_ffff),
+        playerCount: z.number().int().min(3).max(8),
+        pairCount: z.number().int().min(1).max(1_000).default(1),
+        playerNumber: z.number().int().min(1).max(8).optional(),
+        wordPair: z.array(z.string().min(1).max(48)).length(2).optional(),
+      },
+    },
+    ({ action, seed, playerCount, pairCount, playerNumber, wordPair }) => {
+      try {
+        const deal = createDeal(seed, playerCount, action === 'prepare' ? pairCount : 1);
+        if (action === 'prepare') {
+          return {
+            content: [
+              {
+                type: 'text',
+                text: JSON.stringify({ ready: true, playerCount, privateCards: playerCount }),
+              },
+            ],
+          };
+        }
+        if (playerNumber === undefined || !wordPair) {
+          return {
+            isError: true,
+            content: [
+              {
+                type: 'text',
+                text: 'An explicit player number and two words are required to reveal a card.',
+              },
+            ],
+          };
+        }
+        const card = getPlayerCard(deal, playerNumber, [wordPair as [string, string]]);
+        return { content: [{ type: 'text', text: JSON.stringify(card) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid party deal.' },
           ],
         };
       }

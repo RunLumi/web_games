@@ -67,7 +67,7 @@ The shared kit lives under `src/lib/game/`. The platform adapter and bounded lin
 | `rng.ts` | Seeded PRNG with a versioned algorithm. The same seed must produce the same board in every future release, or link challenges and daily puzzles break. |
 | `link-state.ts` | **Implemented:** encode and decode small JSON state in a versioned URL fragment with `fflate` compression, base64url, an 8 KB uncompressed bound and strict game-level shape validation. G482 uses it. Contents are readable by anyone who has the link. |
 | `daily.ts` | Puzzle of the day from the date in a declared time zone and a seed, with no server. Document when the day rolls over. |
-| `pass-and-play.tsx` | Privacy screen between turns ("Hand the phone to Minh, then tap to reveal") so hidden roles and cards are never visible to the wrong player. |
+| `pass-and-play.tsx` | **Implemented:** renders no private card during handoff, mounts one card only after a reveal action, and supports G151's same-phone hidden-word flow. |
 | `use-game-fullscreen.ts` | Native Fullscreen API with Escape exit and a CSS viewport fallback when the browser denies it. |
 | `split-screen.tsx` | Two-player layout on one phone: the top half rotated 180°, independent multi-touch per half, no accidental scrolling or zoom. |
 | `share.ts` | Spoiler-free result text (emoji grid, score, link) through the Web Share API, with a copy fallback. |
@@ -96,7 +96,7 @@ The shared kit lives under `src/lib/game/`. The platform adapter and bounded lin
 - **Sitemap index:** `/webgames/sitemap.xml` is a `<sitemapindex>` referencing per-locale sitemaps (`/webgames/sitemaps/<locale-id>.xml`). Each stays well below Google's 50,000-URL / 50 MB limit at 500 entries × 86 locales.
 - **Structured data (`src/lib/seo.ts`):** game pages emit `WebPage`, `WebApplication` with an accurate `applicationCategory` (`GameApplication` for games), `BreadcrumbList` and `FAQPage`. Hubs emit `CollectionPage`, `ItemList` and `BreadcrumbList`. Never add ratings, reviews or player counts that are not real.
 - **OG images (`scripts/pack.mjs`):** one 1200×630 PNG per canonical route, not per locale. That is about 513 images at 500 games instead of 43,000+.
-- **Capacity evidence:** `npm run test:scale` passed 500 synthetic games plus the three current games across all 86 locales: 47,129 HTML pages and 516 shared OG PNGs. The fixture uses synthetic copy and does not prove translation quality or production deployment capacity.
+- **Capacity evidence:** `npm run test:scale` passed 500 synthetic games plus the four current games across all 86 locales: 47,215 HTML pages and 517 shared OG PNGs. The fixture uses synthetic copy and does not prove translation quality or production deployment capacity.
 - **RTL and multiple scripts:** `site.css` and `games.css` use CSS logical properties and `[dir="rtl"] .rtl-flip`. Boards that encode direction (for example, the side a player sits on) must be checked in RTL rather than mirrored automatically.
 
 ## 8. Adding a game or a locale

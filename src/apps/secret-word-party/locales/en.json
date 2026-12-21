@@ -1,0 +1,54 @@
+{
+  "name": "Secret word party game",
+  "categoryName": "Party and pass-and-play",
+  "title": "Secret word party game | Pass and Play on One Phone",
+  "summary": "Take turns handing one phone around: most players see one word and one sees a related word.",
+  "description": "Choose 3 to 8 players, hand the phone around so each person can privately see one word, then discuss who got the related word. One phone is enough; no account or server is used.",
+  "keywords": "secret word party game, pass and play word game, same phone party game",
+  "steps": [
+    "Choose 3 to 8 players and start the round.",
+    "Pass the phone so each player can privately see one word.",
+    "Discuss, vote out loud, then reveal the cards."
+  ],
+  "example": "Most players see tea; one player sees coffee.",
+  "faqs": [
+    {
+      "q": "Do players need separate phones?",
+      "a": "No. The whole round stays on one phone; no account or server is used."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "fullscreen": "Full screen",
+    "newGame": "New round",
+    "start": "Start",
+    "player": "Player",
+    "gameName": "Secret word party game",
+    "summary": "Pass one phone: most players get one word and one gets a related word.",
+    "tapToReveal": "Tap to reveal your word",
+    "hideAndPass": "Hide and pass",
+    "revealRoles": "Reveal the roles",
+    "undercover": "Different word",
+    "pairPackError": "The local word pack could not be loaded.",
+    "stepStart": "Choose 3 to 8 players and start the round.",
+    "stepPass": "Hand the phone around so each player can privately see one word.",
+    "stepDiscuss": "Discuss, vote out loud, then reveal the cards.",
+    "faqAnswer": "No. The whole round stays on one phone; no account or server is used.",
+    "faqQuestion": "Do players need separate phones?",
+    "example": "Most players see tea; one player sees coffee."
+  },
+  "wordPairs": [
+    ["cat", "dog"],
+    ["tea", "coffee"],
+    ["bus", "train"],
+    ["moon", "sun"]
+  ]
+}

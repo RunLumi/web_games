@@ -1,0 +1,54 @@
+{
+  "name": "Salasõna peomäng",
+  "categoryName": "Salasõna peomäng",
+  "title": "Salasõna peomäng | Ühe telefonikõne läbimine: enamik mängijaid saab ühe sõna ja üks seotud sõna.",
+  "summary": "Ühe telefonikõne läbimine: enamik mängijaid saab ühe sõna ja üks seotud sõna.",
+  "description": "Ühe telefonikõne läbimine: enamik mängijaid saab ühe sõna ja üks seotud sõna. Arutage, hääletage valjusti, seejärel paljastage kaardid.",
+  "keywords": "Salasõna peomäng",
+  "steps": [
+    "Valige 3–8 mängijat ja alustage vooru.",
+    "Andke telefon ümber, et iga mängija näeks privaatselt üht sõna.",
+    "Arutage, hääletage valjusti, seejärel paljastage kaardid."
+  ],
+  "example": "Enamik mängijaid näeb teed; üks mängija näeb kohvi.",
+  "faqs": [
+    {
+      "q": "Kas mängijad vajavad eraldi telefone?",
+      "a": "Ei. Kogu ring jääb ühele telefonile; kontot ega serverit ei kasutata."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "fullscreen": "Täisekraan",
+    "newGame": "Uus mäng",
+    "player": "Mängija",
+    "gameName": "Salasõna peomäng",
+    "summary": "Ühe telefonikõne läbimine: enamik mängijaid saab ühe sõna ja üks seotud sõna.",
+    "tapToReveal": "Oma sõna nägemiseks puudutage",
+    "hideAndPass": "Peida ja edastage",
+    "revealRoles": "Rollide kuvamine",
+    "undercover": "Erinev sõna",
+    "pairPackError": "Kohalikku sõnapaketti ei saanud laadida.",
+    "stepStart": "Valige 3–8 mängijat ja alustage vooru.",
+    "stepPass": "Andke telefon ümber, et iga mängija näeks privaatselt üht sõna.",
+    "stepDiscuss": "Arutage, hääletage valjusti, seejärel paljastage kaardid.",
+    "faqAnswer": "Ei. Kogu ring jääb ühele telefonile; kontot ega serverit ei kasutata.",
+    "faqQuestion": "Kas mängijad vajavad eraldi telefone?",
+    "example": "Enamik mängijaid näeb teed; üks mängija näeb kohvi.",
+    "start": "Alusta"
+  },
+  "wordPairs": [
+    ["kass", "koer"],
+    ["tee", "kohv"],
+    ["buss", "rong"],
+    ["kuu", "päike"]
+  ]
+}

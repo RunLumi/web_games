@@ -55,7 +55,7 @@ Managed services such as PartyKit, Supabase Realtime or Firebase Realtime are al
 
 The five groups are direct portals, B2B distribution networks, social and embedded play, indie communities, and the owned search hub. Their packaging, SDKs, review and economics differ. They are options to test, not five destinations for every game. See the [distribution plan](DISTRIBUTION.md) for current evidence, gates and a channel-by-channel rollout.
 
-The repo contains 500 scored ideas and three first-wave game implementations, with no portal-ready artifacts. Dots and Boxes and the mental-math sprint are live; the custom word-group maker is included in this release. The next move is to validate these pilots through native translation review and phone playtests. Keep the self-hosted hub as each game's canonical home; add a direct portal or syndication network only when a game has evidence of play quality. Chat and embedded surfaces need a mechanic that fits the host and a separate target build. Do not use revenue shares or player counts from the planning brief as forecasts.
+The repo contains 500 scored ideas and four first-wave game implementations, with no portal-ready artifacts. Dots and Boxes, the mental-math sprint and the custom word-group maker have production readback; Secret Word Party is in this release candidate. The next move is to validate these pilots through native translation review and phone playtests. Keep the self-hosted hub as each game's canonical home; add a direct portal or syndication network only when a game has evidence of play quality. Chat and embedded surfaces need a mechanic that fits the host and a separate target build. Do not use revenue shares or player counts from the planning brief as forecasts.
 
 The game-facing adapter at `src/lib/game/platform.ts` has four calls: `gameReady()`, `gameplayStart()`, `gameplayStop()` and `showAd(type)`. It defaults to no-op and currently has no vendor implementation or ZIP exporter. A future target wrapper may map those calls to a platform SDK, but cannot remove target-specific packaging, SDK ordering, review or contract requirements. Provider SDKs and ads must never load on `runlumi.app/webgames`.
 
@@ -71,7 +71,7 @@ Report page loads, search clicks, portal plays and challenge-link opens as separ
 
 ## What the repository inherits
 
-This repository was copied from `web_apps` on 20 December 2026. It inherits static routing, localization, SEO, MCP transports and build verification. Eight utility folders remain in source but are excluded from the game catalog; their routes remain under `/webapps`. Dots and Boxes is live; Mental Math Sprint is the second pilot in the release branch. Both have machine-draft copy across 86 locale entries. Native translation and real-phone playtest evidence remain separate gates.
+This repository was copied from `web_apps` on 20 December 2026. It inherits static routing, localization, SEO, MCP transports and build verification. Eight utility folders remain in source but are excluded from the game catalog; their routes remain under `/webapps`. Four games now cover same-screen play, solo skill tests, link challenges and pass-and-play. Their machine-draft copy covers 86 locale targets; native translation review and real-phone playtest evidence remain separate gates.
 
 ## 2030 hypotheses
 

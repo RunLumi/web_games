@@ -1,0 +1,54 @@
+{
+  "name": "Salainen sana -juhlapeli",
+  "categoryName": "Salainen sana -juhlapeli",
+  "title": "Salainen sana -juhlapeli | Pelaa vuorotellen yhdellä puhelimella",
+  "summary": "Useimmat pelaajat saavat saman sanan, ja yksi saa siihen liittyvän sanan.",
+  "description": "Valitse 3–8 pelaajaa, anna puhelin pelaajalta toiselle ja näytä jokaiselle sana yksityisesti. Keskustelkaa sitten siitä, kuka sai eri sanan. Yksi puhelin riittää; tiliä tai pelipalvelinta ei tarvita.",
+  "keywords": "salainen sana juhlapeli, sanapeli yhdellä puhelimella, seurapeli",
+  "steps": [
+    "Valitse 3–8 pelaajaa ja aloita kierros.",
+    "Anna puhelin ympärillesi, jotta jokainen pelaaja näkee yksityisesti yhden sanan.",
+    "Keskustele, äänestä ääneen ja paljasta sitten kortit."
+  ],
+  "example": "Useimmat pelaajat näkevät teetä; yksi pelaaja näkee kahvia.",
+  "faqs": [
+    {
+      "q": "Tarvitsevatko pelaajat erilliset puhelimet?",
+      "a": "Ei. Koko kierros pysyy yhdellä puhelimella; tiliä tai palvelinta ei käytetä."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "fullscreen": "Koko näyttö",
+    "newGame": "Uusi peli",
+    "player": "Pelaaja",
+    "gameName": "Salainen sana -juhlapeli",
+    "summary": "Useimmat pelaajat saavat saman sanan, ja yksi saa siihen liittyvän sanan.",
+    "tapToReveal": "Napauta nähdäksesi sanasi",
+    "hideAndPass": "Piilota ja siirrä eteenpäin",
+    "revealRoles": "Paljasta roolit",
+    "undercover": "Eri sana",
+    "pairPackError": "Paikallista sanapakettia ei voitu ladata.",
+    "stepStart": "Valitse 3–8 pelaajaa ja aloita kierros.",
+    "stepPass": "Anna puhelin ympärillesi, jotta jokainen pelaaja näkee yksityisesti yhden sanan.",
+    "stepDiscuss": "Keskustele, äänestä ääneen ja paljasta sitten kortit.",
+    "faqAnswer": "Ei. Koko kierros pysyy yhdellä puhelimella; tiliä tai palvelinta ei käytetä.",
+    "faqQuestion": "Tarvitsevatko pelaajat erilliset puhelimet?",
+    "example": "Useimmat pelaajat näkevät teetä; yksi pelaaja näkee kahvia.",
+    "start": "Aloita"
+  },
+  "wordPairs": [
+    ["kissa", "koira"],
+    ["tee", "kahvi"],
+    ["bussi", "juna"],
+    ["kuu", "aurinko"]
+  ]
+}

@@ -48,7 +48,7 @@ for (const mode of ['stdio', 'http'])
     const listed = await client.listTools();
     assert.deepEqual(
       listed.tools.map((tool) => tool.name),
-      ['dots-and-boxes', 'mental-math-sprint', 'word-group-maker'],
+      ['dots-and-boxes', 'mental-math-sprint', 'word-group-maker', 'secret-word-party'],
     );
     const played = await client.callTool({
       name: 'dots-and-boxes',
@@ -137,10 +137,46 @@ for (const mode of ['stdio', 'http'])
       },
     });
     assert.equal(invalidWordPuzzle.isError, true);
+    const preparedParty = await client.callTool({
+      name: 'secret-word-party',
+      arguments: { action: 'prepare', seed: 42, playerCount: 3, pairCount: 4 },
+    });
+    const preparedText = JSON.parse(textContent(preparedParty));
+    assert.deepEqual(preparedText, { ready: true, playerCount: 3, privateCards: 3 });
+    assert.equal('undercoverPlayer' in preparedText, false);
+    const tooFewPartyPlayers = await client.callTool({
+      name: 'secret-word-party',
+      arguments: { action: 'prepare', seed: 42, playerCount: 2, pairCount: 4 },
+    });
+    assert.equal(tooFewPartyPlayers.isError, true);
+    const privateCard = await client.callTool({
+      name: 'secret-word-party',
+      arguments: {
+        action: 'reveal-player',
+        seed: 42,
+        playerCount: 5,
+        playerNumber: 2,
+        wordPair: ['tea', 'coffee'],
+      },
+    });
+    const privateText = JSON.parse(textContent(privateCard));
+    assert.deepEqual(Object.keys(privateText).sort(), ['playerNumber', 'role', 'word']);
+    assert.equal(privateText.playerNumber, 2);
+    const missingPair = await client.callTool({
+      name: 'secret-word-party',
+      arguments: { action: 'reveal-player', seed: 42, playerCount: 5, playerNumber: 2 },
+    });
+    assert.equal(missingPair.isError, true);
     const uri = 'lumi://web-games/examples';
     assert.ok((await client.listResources()).resources.some((resource) => resource.uri === uri));
     const { contents } = await client.readResource({ uri });
     assert.ok('text' in contents[0]);
     assert.deepEqual(JSON.parse(contents[0].text), examples);
     assert.deepEqual(examples['word-group-maker'].guess, ['cat', 'dog', 'bird', 'fish']);
+    assert.deepEqual(examples['secret-word-party'], {
+      action: 'prepare',
+      seed: 42,
+      playerCount: 5,
+      pairCount: 4,
+    });
   });

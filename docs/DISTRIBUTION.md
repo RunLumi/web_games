@@ -4,7 +4,7 @@ Checked 20 December 2026. This plan separates five kinds of reach. It does not a
 
 ## Current state
 
-The repository has **500 scored ideas and three first-wave game implementations**: same-phone Dots and Boxes, a 60-second mental-math sprint, and a custom word-group puzzle maker. Each game's localized copy is machine-draft across all 86 locale entries. Dots and Boxes and Mental Math Sprint are live; Word Group Maker is included in this release. The English and Vietnamese directory UI has full site packs; other locales have a small localized game index. Native translation review and five unassisted phone playtests remain open. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
+The repository has **500 scored ideas and four first-wave game implementations**: same-phone Dots and Boxes, a 60-second mental-math sprint, a custom word-group puzzle maker, and Secret Word Party. Each game's localized copy is machine-draft across all 86 locale entries. Dots and Boxes, Mental Math Sprint and Word Group Maker have production readback; Secret Word Party is in this release candidate. The English and Vietnamese directory UI has full site packs; other locales have a small localized game index. Native translation review and five unassisted phone playtests remain open. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
 
 ## Five channel groups
 

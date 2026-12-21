@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 3 |
+| Games enabled for static builds | 4 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -70,6 +70,7 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 | G107 | Dots and boxes, two players on one phone | [dots-and-boxes](../src/apps/dots-and-boxes/meta.ts) | [Paper Arcade](../src/apps/dots-and-boxes/DESIGN.md) | 86 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/dots-and-boxes/rules.ts); no external content | Deployed; EN and AR routes read back |
 | G216 | 60-second mental math sprint | [mental-math-sprint](../src/apps/mental-math-sprint/meta.ts) | [Pulse Club](../src/apps/mental-math-sprint/DESIGN.md) | 86 | Machine-draft; tester review pending | Seeded arithmetic in [rules.ts](../src/apps/mental-math-sprint/rules.ts); no external question bank | Included in this main-build release |
 | G482 | Custom word-group puzzle maker | [word-group-maker](../src/apps/word-group-maker/meta.ts) | [Puzzle Post](../src/apps/word-group-maker/DESIGN.md) | 86 | Machine-draft; tester review pending | Creator-authored words and answers in the URL fragment; no built-in word bank or server | Included in this main-build release |
+| G151 | Secret Word Party, same-phone hidden-word game | [secret-word-party](../src/apps/secret-word-party/meta.ts) | [Lantern Room](../src/apps/secret-word-party/DESIGN.md) | 86 | Machine-draft; tester review pending | Four localized word pairs; seeded client-side deal; no account or server | Pending main deployment |
 
 ## Legacy utility source
 
@@ -113,7 +114,7 @@ All 72 ideas scoring 90 or more, in registry rank order. The full list of 500, w
 | 19 | G205 | Mobile Thumb Typing Speed | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Medium | 92 | 1-2 | Idea |
 | 20 | G207 | Perfect Circle Drawing Game | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 92 | 1-2 | Idea |
 | 21 | G166 | Scattergories Generator + Timer | Party & Pass-and-Play | Zero-Install Social | None | Medium | 92 | 1-2 | Idea |
-| 22 | G151 | Undercover / Ai Là Gián Điệp | Party & Pass-and-Play | Zero-Install Social | None | Medium | 92 | 1-2 | Pilot |
+| 22 | G151 | Undercover / Ai Là Gián Điệp | Party & Pass-and-Play | Zero-Install Social | None | Medium | 92 | 1-2 | Published |
 | 23 | G106 | Gomoku (Cờ Caro 2 Người) | 2-Player Same-Screen | Zero-Install Social | None | Very High | 92 | 1-2 | Idea |
 | 24 | G426 | Loopover (2D Flat Rubik's) | Sorting, Cozy & Low-Stress | HTML5 Portal | None | Very High | 92 | 1-2 | Idea |
 | 25 | G460 | 1-Minute Stock Market Sim | Micro-Incremental & Simulators | HTML5 Portal | None | High | 91 | 2-3 | Idea |

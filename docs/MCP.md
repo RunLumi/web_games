@@ -4,7 +4,7 @@ An agent can call the same pure rules a browser game uses without scripting a br
 
 ## Current status
 
-The published game surface advertises three tools. `dots-and-boxes` replays a bounded move list through the pure rules and returns the board and scores. `mental-math-sprint` generates a seeded question without revealing its answer, or checks a caller-supplied answer. `word-group-maker` validates a creator-supplied puzzle or checks an explicit four-word guess without returning the puzzle answer. The `lumi://web-games/examples` resource contains an example for each tool. Inherited utility source is not exposed through MCP.
+The published game surface advertises four tools. `dots-and-boxes` replays a bounded move list through the pure rules and returns the board and scores. `mental-math-sprint` generates a seeded question without revealing its answer, or checks a caller-supplied answer. `word-group-maker` validates a creator-supplied puzzle or checks an explicit four-word guess without returning the puzzle answer. `secret-word-party` prepares a bounded round without returning assignments, or returns one requested player's card after an explicit reveal request. The `lumi://web-games/examples` resource contains an example for each tool. Inherited utility source is not exposed through MCP.
 
 When a game is published, its exact slug can become an MCP tool backed by the same pure `rules.ts` used in the browser. A tool may generate a seeded board or link, validate a move or solution, or suggest a bounded computer move. It must not reveal hidden information or today's answer unless the caller explicitly asks to solve it.
 
@@ -33,8 +33,8 @@ Both options above run on your device. Never expose this unauthenticated listene
 
 ## First call
 
-Initialize an MCP client and call `tools/list`. It returns `dots-and-boxes`, `mental-math-sprint` and `word-group-maker`. Read `lumi://web-games/examples` for a finished one-box round and a synthetic four-group puzzle.
+Initialize an MCP client and call `tools/list`. It returns `dots-and-boxes`, `mental-math-sprint`, `word-group-maker` and `secret-word-party`. Read `lumi://web-games/examples` for a finished one-box round, a synthetic four-group puzzle and a private-party round preparation.
 
 ## Release gate
 
-Run `npm run test:mcp` for a fast check. `npm test` runs [the same transport suite](../tests/mcp.test.ts). The tests cover the completed one-box result, invalid moves, a board-size boundary, seeded question output without the answer, explicit answer checks, and word-group puzzle validation and guesses through both local transports. `tests/mcp.spec.ts` covers the public Worker's useful results, invalid inputs, privacy headers and request rejection. Keep MCP SDK imports outside browser bundles.
+Run `npm run test:mcp` for a fast check. `npm test` runs [the same transport suite](../tests/mcp.test.ts). The tests cover the completed one-box result, invalid moves, a board-size boundary, seeded question output without the answer, explicit answer checks, word-group puzzle validation and guesses, and bounded party preparation and explicit player-card reveal through both local transports. `tests/mcp.spec.ts` covers the public Worker's useful results, invalid inputs, privacy headers and request rejection. Keep MCP SDK imports outside browser bundles.

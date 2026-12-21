@@ -52,7 +52,8 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - Local checks passed: `npm run verify`, 13 Playwright tests, and a 502-game × 86-locale scale run (47,043 HTML files and 47,042 canonical URLs).
 - Production readback passed for all 174 directory/game routes, MCP `tools/list`, seeded question, explicit answer check, examples resource, and a full browser round at 320 × 640. The Start action was visible at 574.875 px.
 - Next planned pilot: G482 custom word-group challenge by link. It tests the zero-backend async URL-state path from the strategy.
-- Remaining across the project: native review of machine-draft translations, five unassisted phone playtests per pilot, four other Phase 1 pilots, and portal-specific exports/submissions.
+- PR #13 merged as `0172be1`. Main CI, deploy, and smoke test passed. Production readback passed for all 260 directory/game routes, MCP tools/list and examples, and a live synthetic puzzle creation/solve round; the answer remained out of active DOM state and network requests.
+- Remaining across the project: native review of machine-draft translations, five unassisted phone playtests per pilot, three Phase 1 pilots (G151, G093, G479), and portal-specific exports/submissions.
 
 ## G482 — custom word-group link challenge
 
@@ -66,4 +67,19 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - `npm run format` completed; unrelated formatting-only changes were restored. The final `npm run test:scale` passed with 500 synthetic games plus three real games: 47,128 canonical URLs, 47,129 HTML files and 516 shared OG images in 160.3 seconds.
 - Inspected Puzzle Post screenshots at 320 × 640 for the maker, mixed board, selected tile, full-screen board and solved result. The full-screen 4 × 4 board and check button fit the viewport; no page errors were recorded.
 - The `develop-web-game` Playwright client captured the seeded solver state; the state output showed one selected visible word and no errors. A temporary loader pointed the skill client to the project Playwright package and installed Chrome because the managed browser cache was incomplete.
-- Remaining: create and merge the G482 PR, deploy on main, read back all 260 directory/game routes plus MCP and a production browser round. Native translation review and five unassisted phone playtests per pilot remain open.
+- G482 production checks passed: all 260 routes, MCP validation/check/examples, first input at 320 × 640, and a live answer-safe shared-puzzle round.
+- Next planned pilot: G151 pass-and-play hidden-word party game; keep role/card DOM private behind the handoff screen. Native word-pair review remains pending.
+- Remaining: native translation review and five unassisted phone playtests per pilot, plus G151, G093, G479, portal exporter, and provider submissions.
+
+## G151 — Secret Word Party release candidate
+
+- Added G151 as a same-phone, 3–8 player hidden-word party game. It uses seeded pure rules, an explicit player-at-a-time privacy screen, a final reveal, no accounts, no game backend, and no URL or storage state.
+- Added the distinct Lantern Room design and responsive full-screen UI. The pass screen now uses a closed-eye icon, current player number and one reveal action; private cards unmount on handoff and when the page is backgrounded.
+- Added 86 locale packs, all marked machine-draft. A structural sweep found and corrected malformed or English fallback control labels in Finnish, German, Bengali, Malayalam, Kazakh, Estonian, Hungarian and Odia; removed unused split handoff fragments from all packs. Native review remains open.
+- Added an MCP tool that prepares a bounded deal without assignments and reveals only a requested player card; both local transports and the public Worker test cover it.
+- Updated the catalog, route, MCP, strategy and distribution docs for the fourth game. Browser coverage now checks the 3-player lower boundary, private handoff state, background hiding, final reveal, full-screen Escape, all 86 locale routes and 320/375/768/1440 px layouts.
+- Hosted browser runs found the setup action at 805 px, then 726 px, on a 320 × 640 screen. Removed mobile setup centering and tightened spacing; the final run passed with the action inside the viewport.
+- `npm test` passed all 41 tests. `tsc --noEmit --ignoreDeprecations 6.0` passed. `npm run i18n:status` reports four games with 86/86 packs each.
+- Hosted verify passed with 438 canonical URLs across 86 locales, a 1,442.19 KiB Wrangler dry run and 17 browser tests. The hosted scale run passed with 500 synthetic games plus four real games: 47,214 canonical URLs, 47,215 HTML pages and 517 shared OG images in 271 seconds.
+- Local Astro check/build and Playwright cannot run in this checkout: the installed Node 24 app runtime cannot load the local macOS Rolldown binding; the default Node 22 runtime is below Astro's supported version. Hosted CI provided the build and browser evidence.
+- Real-phone playtests and native review of all machine drafts are still pending. G093, G479, portal exports and provider submissions remain after this release.

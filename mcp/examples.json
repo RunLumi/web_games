@@ -24,5 +24,11 @@
       { "label": "Travel", "words": ["train", "bus", "plane", "boat"] }
     ],
     "guess": ["cat", "dog", "bird", "fish"]
+  },
+  "secret-word-party": {
+    "action": "prepare",
+    "seed": 42,
+    "playerCount": 5,
+    "pairCount": 4
   }
 }
