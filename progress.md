@@ -43,3 +43,27 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - Five unassisted real-phone playtests and native review of the 86 machine drafts remain open. Do not report either as complete from browser automation.
 - The other first-wave games, portal exporter, vendor SDK adapters and external submissions are not implemented. Production status should be checked after the merge workflow.
 - Legacy utility source and dependencies remain in the checkout. Their routes and MCP tools stay excluded; physical cleanup remains blocked by the earlier approval review.
+
+## 2026-12-21 — G216 release and continuation
+
+- Added G216 Mental Math Sprint with an original Pulse Club design, 86 machine-draft locale packs, seeded rules, a privacy-safe MCP tool, keyboard play, and full-screen support.
+- Adjusted the phone layout after screenshot review: the Start button is visible at 320 × 640. Keyboard focus now survives answer changes and round restarts; correct and wrong answers use check/cross icons as well as color.
+- PR #12 merged as `19ad8cf`. Main verification, browser tests, deploy, and production smoke test all passed.
+- Local checks passed: `npm run verify`, 13 Playwright tests, and a 502-game × 86-locale scale run (47,043 HTML files and 47,042 canonical URLs).
+- Production readback passed for all 174 directory/game routes, MCP `tools/list`, seeded question, explicit answer check, examples resource, and a full browser round at 320 × 640. The Start action was visible at 574.875 px.
+- Next planned pilot: G482 custom word-group challenge by link. It tests the zero-backend async URL-state path from the strategy.
+- Remaining across the project: native review of machine-draft translations, five unassisted phone playtests per pilot, four other Phase 1 pilots, and portal-specific exports/submissions.
+
+## G482 — custom word-group link challenge
+
+- Started `word-group-maker` from synced `main` to test the strategy's 0-backend async URL-state path. The creator supplies all words; there is no built-in word list or user database.
+- Added a versioned, compressed URL-state codec with 8 KB uncompressed and 12,000-character fragment limits. Codec tests cover Unicode, malformed versions/base64/JSON, oversize input, and decompression bounds.
+- Added seeded 4 × 4 grouping rules and tests for deterministic shuffle, correct groups, mistakes, win/loss, selection, and invalid author input.
+- Wrote the English and Vietnamese copy and the distinct Puzzle Post design. Two workers completed the other 84 machine-draft locale packs in separate file ranges; the 86-pack test confirms exact UI-key coverage and no English name/summary fallbacks.
+- Context7 quota was exhausted for `fflate`; inspected the pinned 0.8.4 package README and type declarations locally and verified the bounded decode API in Node 24.
+- Implemented the creator form and solver, compressed fragment sharing, a clear answer-in-link disclosure, and MCP validation/guess checks. The active solver text state omits hidden group answers; terminal states reveal them.
+- `npm run verify` passes with 37 unit/MCP tests, 350 canonical URLs across 86 locales and a 1,437.24 KiB Wrangler dry run. `npm run test:e2e` passes 15 tests, including share-link open in a fresh page, no answer in active DOM/state, clipboard fallback, 320 × 640 first input, full-screen and all 86 game routes.
+- `npm run format` completed; unrelated formatting-only changes were restored. The final `npm run test:scale` passed with 500 synthetic games plus three real games: 47,128 canonical URLs, 47,129 HTML files and 516 shared OG images in 160.3 seconds.
+- Inspected Puzzle Post screenshots at 320 × 640 for the maker, mixed board, selected tile, full-screen board and solved result. The full-screen 4 × 4 board and check button fit the viewport; no page errors were recorded.
+- The `develop-web-game` Playwright client captured the seeded solver state; the state output showed one selected visible word and no errors. A temporary loader pointed the skill client to the project Playwright package and installed Chrome because the managed browser cache was incomplete.
+- Remaining: create and merge the G482 PR, deploy on main, read back all 260 directory/game routes plus MCP and a production browser round. Native translation review and five unassisted phone playtests per pilot remain open.
