@@ -78,7 +78,7 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - Added 86 locale packs, all marked machine-draft. A structural sweep found and corrected malformed or English fallback control labels in Finnish, German, Bengali, Malayalam, Kazakh, Estonian, Hungarian and Odia; removed unused split handoff fragments from all packs. Native review remains open.
 - Added an MCP tool that prepares a bounded deal without assignments and reveals only a requested player card; both local transports and the public Worker test cover it.
 - Updated the catalog, route, MCP, strategy and distribution docs for the fourth game. Browser coverage now checks the 3-player lower boundary, private handoff state, background hiding, final reveal, full-screen Escape, all 86 locale routes and 320/375/768/1440 px layouts.
-- The first hosted browser run found the setup action below the fold at 320 × 640 (805 px). Tightened the phone setup layout; a rerun is pending.
+- Hosted browser runs found the setup action at 805 px, then 726 px, on a 320 × 640 screen. Removed mobile setup centering and tightened spacing again; another CI run is pending.
 - `npm test` passed all 41 tests. `tsc --noEmit --ignoreDeprecations 6.0` passed. `npm run i18n:status` reports four games with 86/86 packs each.
 - Local Astro check/build and Playwright cannot run in this checkout: the installed Node 24 app runtime cannot load the local macOS Rolldown binding; the default Node 22 runtime is below Astro's supported version. Hosted PR checks are required for build and browser evidence.
 - Real-phone playtests and native review of all machine drafts are still pending. G093, G479, portal exports and provider submissions remain after this release.

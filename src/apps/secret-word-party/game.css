@@ -316,23 +316,24 @@
 @media (max-width: 520px) {
   .secret-game {
     min-height: 520px;
-    gap: 10px;
-    padding: 12px;
+    gap: 8px;
+    padding: 8px;
     border-radius: 16px;
   }
   .secret-setup {
     align-content: start;
-    gap: 10px;
+    gap: 8px;
+    margin-block: 0;
   }
   .secret-setup .secret-hero-icon {
     display: none;
   }
   .secret-setup h2 {
     margin: 0;
-    font-size: 1.2rem;
+    font-size: 1.12rem;
   }
   .secret-player-count {
-    min-height: 64px;
+    min-height: 60px;
     padding: 8px;
   }
   .secret-player-count button {
