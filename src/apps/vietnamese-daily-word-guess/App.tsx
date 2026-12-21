@@ -50,16 +50,14 @@ function loadDailyGame(dateKey: string) {
   }
 }
 
-export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
+export default function App({ ui }: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
   const [game, setGame] = useState(() => createDailyGame(utcDateKey(), wordBank));
   const [guess, setGuess] = useState('');
   const [notice, setNotice] = useState('');
   const stateRef = useRef(game);
   const inputRef = useRef<HTMLInputElement | null>(null);
-  const dateLabel = new Intl.DateTimeFormat(lang, { dateStyle: 'medium', timeZone: 'UTC' }).format(
-    new Date(`${game.dateKey}T00:00:00.000Z`),
-  );
+  const dateLabel = game.dateKey;
   const inputLetters = splitGraphemes(guess);
   const answerLetters = game.status === 'playing' ? [] : splitGraphemes(game.answer);
 

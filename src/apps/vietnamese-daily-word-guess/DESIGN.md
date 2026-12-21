@@ -26,6 +26,7 @@ Cedar Grid uses the colors of a shaded garden at noon. It is distinct from Paper
 
 - Use the shared native Fullscreen API hook. Keep the board and entry field inside the portrait viewport; Escape exits.
 - Keep Vietnamese tiles, input and revealed answers left-to-right on right-to-left locale pages.
+- Show the day as a UTC ISO date so static HTML and browser hydration stay identical across locale runtimes.
 - Use a brief 120 ms fill only when guess marks appear. Respect `prefers-reduced-motion`; do not animate the board position.
 - Use semantic inputs and buttons, a visible focus state, one accessible label for each tile, and a polite result announcement.
 - No sound, timer, remote request, account or cross-day history.
