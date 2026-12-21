@@ -1,0 +1,49 @@
+{
+  "name": "Gyors hatszögletű kirakós játék",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Gyors hatszögletű kirakós játék | Logikai és rácsos rejtvények",
+  "summary": "Egyszerre blokkoljon egy hatszöget, hogy távol tartsa a futót a szélétől.",
+  "description": "Érintse meg a nyitott hatszögletet a 37 cellás táblán. A futó egy lépést tesz a legrövidebb úton a széle felé. Zárjon be minden útvonalat, hogy elkapja; ha előbb éri el a határt, akkor a kör véget ér. Nincs fiók, időzítő vagy hálózati lejátszás.",
+  "keywords": "hatszögletű kirakós játék, blokkút-játék, hatszögletű puzzle, logikai játék egy érintéssel",
+  "steps": [
+    "Érintse meg bármelyik nyitott hatszögletet a blokkoláshoz.",
+    "A futó egy lépést tesz a legrövidebb nyílt útvonalon a széléig.",
+    "Zárjon le minden útvonalat, mielőtt a futó elmenekül."
+  ],
+  "example": "Blokkolja az utolsó nyitott útvonalat, és a futó csapdába esik.",
+  "faqs": [
+    {
+      "q": "Játszhatok offline?",
+      "a": "Igen. Az egész kör ezen az eszközön fut fiók vagy játékszerver nélkül."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "processedLocally": "A játék ezen az eszközön marad.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "fullscreen": "Teljes képernyő",
+    "newGame": "Új játék",
+    "gameName": "Gyors hatszögletű kirakós játék",
+    "summary": "Egyszerre blokkoljon egy hatszöget, hogy távol tartsa a futót a szélétől.",
+    "example": "Blokkolja az utolsó nyitott útvonalat, és a futó csapdába esik.",
+    "boardLabel": "Hatlapú úttábla",
+    "runner": "Futó",
+    "blocked": "Zárolt",
+    "blockCell": "Blokkolja ezt a hexát",
+    "blockHint": "Egy hatszög blokkolása",
+    "moves": "Lépések",
+    "trapped": "Út lezárva",
+    "escaped": "Runner megszökött",
+    "stepStart": "Érintse meg bármelyik nyitott hatszögletet a blokkoláshoz.",
+    "stepBlock": "A futó egy lépést tesz a legrövidebb nyílt útvonalon a széléig.",
+    "stepFinish": "Zárjon le minden útvonalat, mielőtt a futó elmenekül.",
+    "faqQuestion": "Játszhatok offline?",
+    "faqAnswer": "Igen. Az egész kör ezen az eszközön fut fiók vagy játékszerver nélkül."
+  }
+}

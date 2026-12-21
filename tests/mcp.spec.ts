@@ -35,6 +35,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'mental-math-sprint',
       'word-group-maker',
       'secret-word-party',
+      'hex-path-blocker',
     ]);
     const result = await client.callTool({
       name: 'dots-and-boxes',
@@ -187,6 +188,28 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
     const cardText = (privatePartyCard.content[0] as { text?: unknown }).text;
     if (typeof cardText !== 'string') throw new Error('Expected one explicitly revealed party card.');
     expect(Object.keys(JSON.parse(cardText)).sort()).toEqual(['playerNumber', 'role', 'word']);
+    const hexStart = await client.callTool({
+      name: 'hex-path-blocker',
+      arguments: { action: 'start', seed: 42, radius: 3 },
+    });
+    expect(hexStart.isError).toBeUndefined();
+    if (
+      !Array.isArray(hexStart.content) ||
+      !hexStart.content[0] ||
+      typeof hexStart.content[0] !== 'object'
+    ) {
+      throw new Error('Expected a public hex board result.');
+    }
+    const hexStartText = (hexStart.content[0] as { text?: unknown }).text;
+    if (typeof hexStartText !== 'string') throw new Error('Expected the public hex board.');
+    const hexStartResult = JSON.parse(hexStartText);
+    expect(hexStartResult.state.status).toBe('playing');
+    expect(hexStartResult.cells).toHaveLength(37);
+    const tooSmallHexBoard = await client.callTool({
+      name: 'hex-path-blocker',
+      arguments: { action: 'start', seed: 42, radius: 2 },
+    });
+    expect(tooSmallHexBoard.isError).toBe(true);
     const uri = 'lumi://web-games/examples';
     const { contents } = await client.readResource({ uri });
     const content = contents[0];
@@ -195,6 +218,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
     expect(JSON.parse(content.text)).toHaveProperty('mental-math-sprint');
     expect(JSON.parse(content.text)).toHaveProperty('word-group-maker');
     expect(JSON.parse(content.text)).toHaveProperty('secret-word-party');
+    expect(JSON.parse(content.text)).toHaveProperty('hex-path-blocker');
   } finally {
     await client.close();
   }

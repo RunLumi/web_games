@@ -1,0 +1,49 @@
+{
+  "name": "Rychlá hexová logická hra",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Rychlá hexová logická hra | Logické a mřížkové hádanky",
+  "summary": "Blokujte jeden hex po druhém, abyste udrželi běžce daleko od okraje.",
+  "description": "Klepněte na otevřený hex na desce s 37 buňkami. Běžec udělá jeden krok po nejkratší trase směrem k okraji. Zavřete každou cestu, abyste ji uvěznili; pokud dosáhne hranice jako první, kolo končí. Není použit žádný účet, časovač nebo síťové přehrávání.",
+  "keywords": "hex cesta puzzle, blok cesty hra, šestiúhelník puzzle, jedno klepnutí logická hra",
+  "steps": [
+    "Klepnutím na libovolný otevřený hex jej zablokujete.",
+    "Běžec se pohybuje o jeden krok po nejkratší otevřené cestě k okraji.",
+    "Zavřete každou cestu, než běžec uteče."
+  ],
+  "example": "Zablokujte poslední otevřenou cestu a běžec je uvězněn.",
+  "faqs": [
+    {
+      "q": "Mohu hrát offline?",
+      "a": "Ano. Celé kolo běží na tomto zařízení bez účtu nebo herního serveru."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "processedLocally": "Hra zůstává v tomto zařízení.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "fullscreen": "Celá obrazovka",
+    "newGame": "Nová hra",
+    "gameName": "Rychlá hexová logická hra",
+    "summary": "Blokujte jeden hex po druhém, abyste udrželi běžce daleko od okraje.",
+    "example": "Zablokujte poslední otevřenou cestu a běžec je uvězněn.",
+    "boardLabel": "Deska s šestihrannou cestou",
+    "runner": "Běžec",
+    "blocked": "Blokováno",
+    "blockCell": "Zablokujte tento hex",
+    "blockHint": "Blokujte jeden hex",
+    "moves": "Tahy",
+    "trapped": "Cesta uzavřena",
+    "escaped": "Runner utekl",
+    "stepStart": "Klepnutím na libovolný otevřený hex jej zablokujete.",
+    "stepBlock": "Běžec se pohybuje o jeden krok po nejkratší otevřené cestě k okraji.",
+    "stepFinish": "Zavřete každou cestu, než běžec uteče.",
+    "faqQuestion": "Mohu hrát offline?",
+    "faqAnswer": "Ano. Celé kolo běží na tomto zařízení bez účtu nebo herního serveru."
+  }
+}

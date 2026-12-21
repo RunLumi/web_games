@@ -1,0 +1,49 @@
+{
+  "name": "Hex Path Blocker: Schnelles Hex-Pfad-Puzzlespiel",
+  "categoryName": "Logik- und Rasterrätsel",
+  "title": "Hex Path Blocker: Schnelles Hex-Pfad-Puzzlespiel | Logik- und Rasterrätsel",
+  "summary": "Blockieren Sie jeweils ein Hexfeld, um den Läufer vom Rand fernzuhalten.",
+  "description": "Tippen Sie auf ein offenes Hexfeld auf dem 37-Zellen-Brett. Der Läufer macht einen Schritt auf dem kürzesten Weg zum Rand. Schließen Sie jeden Weg, um ihn einzufangen. Erreicht es zuerst die Grenze, endet die Runde. Es wird kein Konto, kein Timer oder keine Netzwerkwiedergabe verwendet.",
+  "keywords": "Hex-Pfad-Puzzle, Block-Pfad-Spiel, Sechseck-Puzzle, One-Tap-Logikspiel",
+  "steps": [
+    "Tippen Sie auf ein beliebiges offenes Hexfeld, um es zu blockieren.",
+    "Der Läufer bewegt sich einen Schritt entlang einer kürzesten offenen Strecke bis zum Rand.",
+    "Schließen Sie jede Route, bevor der Läufer entkommt."
+  ],
+  "example": "Blockieren Sie die letzte offene Route und der Läufer ist gefangen.",
+  "faqs": [
+    {
+      "q": "Kann ich offline spielen?",
+      "a": "Ja. Die ganze Runde läuft auf diesem Gerät ohne Account oder Gameserver."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "fullscreen": "Vollbild",
+    "newGame": "Neues Spiel",
+    "gameName": "Hex Path Blocker: Schnelles Hex-Pfad-Puzzlespiel",
+    "summary": "Blockieren Sie jeweils ein Hexfeld, um den Läufer vom Rand fernzuhalten.",
+    "example": "Blockieren Sie die letzte offene Route und der Läufer ist gefangen.",
+    "boardLabel": "Hex-Pfadbrett",
+    "runner": "Läufermarkierung",
+    "blocked": "Blockierte Zelle",
+    "blockCell": "Tippen Sie, um diese Zelle zu blockieren",
+    "blockHint": "Tippen Sie auf ein Feld, um es zu blockieren",
+    "moves": "Züge",
+    "trapped": "Der Läufer hat keine Route",
+    "escaped": "Der Läufer erreichte den Rand",
+    "stepStart": "Tippen Sie auf ein beliebiges offenes Hexfeld, um es zu blockieren.",
+    "stepBlock": "Der Läufer bewegt sich einen Schritt entlang einer kürzesten offenen Strecke bis zum Rand.",
+    "stepFinish": "Schließen Sie jede Route, bevor der Läufer entkommt.",
+    "faqQuestion": "Kann ich offline spielen?",
+    "faqAnswer": "Ja. Die ganze Runde läuft auf diesem Gerät ohne Account oder Gameserver."
+  }
+}

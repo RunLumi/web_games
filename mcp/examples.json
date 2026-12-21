@@ -30,5 +30,11 @@
     "seed": 42,
     "playerCount": 5,
     "pairCount": 4
+  },
+  "hex-path-blocker": {
+    "action": "simulate",
+    "seed": 42,
+    "radius": 3,
+    "moves": [0]
   }
 }

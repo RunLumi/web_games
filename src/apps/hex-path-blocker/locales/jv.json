@@ -1,0 +1,49 @@
+{
+  "name": "Game teka-teki path hex cepet",
+  "categoryName": "Logika lan teka-teki kothak",
+  "title": "Game teka-teki path hex cepet | Logika lan teka-teki kothak",
+  "summary": "Blokir hex siji-siji supaya pelari adoh saka pinggir.",
+  "description": "Tutul hex sing mbukak ing papan 37 sel. Pelari njupuk siji langkah ing rute paling cedhak menyang pinggir. Nutup saben rute kanggo trap; yen tekan wates dhisik, babak rampung. Ora ana akun, wektu utawa dolanan jaringan sing digunakake.",
+  "keywords": "teka-teki jalur hex, game jalur blok, teka-teki heksagon, game logika siji tap",
+  "steps": [
+    "Tutul sembarang hex mbukak kanggo mblokir.",
+    "Pelari ngobahake siji langkah ing rute mbukak paling cedhak menyang pinggir.",
+    "Nutup saben rute sadurunge pelari lolos."
+  ],
+  "example": "Blokir rute mbukak pungkasan lan pelari kepepet.",
+  "faqs": [
+    {
+      "q": "Bisa muter offline?",
+      "a": "ya wis. Babak kabèh mlaku ing piranti iki tanpa akun utawa server game."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabeh dolanan",
+    "languageLabel": "Basa",
+    "skipToContent": "Menyang dolanan",
+    "machineDraftNotice": "Draf terjemahan mesin. Umpan balik lan koreksi ditampa.",
+    "enableJs": "JavaScript dibutuhake kanggo main.",
+    "processedLocally": "Dolanan tetep ing piranti iki.",
+    "howToPlay": "Cara main",
+    "exampleLabel": "Tuladha",
+    "relatedGames": "Dolanan sing gegandhengan",
+    "fullscreen": "Layar wutuh",
+    "newGame": "Dolanan anyar",
+    "gameName": "Game teka-teki path hex cepet",
+    "summary": "Blokir hex siji-siji supaya pelari adoh saka pinggir.",
+    "example": "Blokir rute mbukak pungkasan lan pelari kepepet.",
+    "boardLabel": "Papan jalur hex",
+    "runner": "pelari",
+    "blocked": "Diblokir",
+    "blockCell": "Blokir hex iki",
+    "blockHint": "Blok siji hex",
+    "moves": "Obah",
+    "trapped": "Path ditutup",
+    "escaped": "Runner oncat",
+    "stepStart": "Tutul sembarang hex mbukak kanggo mblokir.",
+    "stepBlock": "Pelari ngobahake siji langkah ing rute mbukak paling cedhak menyang pinggir.",
+    "stepFinish": "Nutup saben rute sadurunge pelari lolos.",
+    "faqQuestion": "Bisa muter offline?",
+    "faqAnswer": "ya wis. Babak kabèh mlaku ing piranti iki tanpa akun utawa server game."
+  }
+}

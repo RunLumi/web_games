@@ -1,0 +1,49 @@
+{
+  "name": "Logħba tal-puzzle tal-passaġġ hex malajr",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Logħba tal-puzzle tal-passaġġ hex malajr | Puzzles tal-loġika u tal-grilja",
+  "summary": "Imblokka hex wieħed kull darba biex iżżomm ir-runner 'il bogħod mit-tarf.",
+  "description": "Tektek hex miftuħ fuq il-bord ta '37 ċellula. Ir-runner jagħmel pass tul l-iqsar rotta lejn it-tarf. Agħlaq kull rotta biex tinqabadha; jekk tilħaq il-konfini l-ewwel, ir-rawnd jintemm. Ma jintuża l-ebda kont, tajmer jew logħob tan-netwerk.",
+  "keywords": "puzzle tal-mogħdija hex, logħba tal-mogħdija tal-blokk, puzzle tal-ħeksagon, logħba tal-loġika tal-vit wieħed",
+  "steps": [
+    "Tektek kull hex miftuħ biex timblokkah.",
+    "Ir-runner jimxi pass wieħed tul l-iqsar rotta miftuħa sat-tarf.",
+    "Agħlaq kull rotta qabel ma jaħrab ir-runner."
+  ],
+  "example": "Imblokka l-aħħar rotta miftuħa u r-runner jinqabad.",
+  "faqs": [
+    {
+      "q": "Nista' nilgħab offline?",
+      "a": "Iva. Ir-rawnd kollu jimxi fuq dan l-apparat mingħajr kont jew server tal-logħob."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "processedLocally": "Il-logħba tibqa' fuq dan it-tagħmir.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "fullscreen": "Skrin sħiħ",
+    "newGame": "Logħba ġdida",
+    "gameName": "Logħba tal-puzzle tal-passaġġ hex malajr",
+    "summary": "Imblokka hex wieħed kull darba biex iżżomm ir-runner 'il bogħod mit-tarf.",
+    "example": "Imblokka l-aħħar rotta miftuħa u r-runner jinqabad.",
+    "boardLabel": "Bord tal-mogħdija hex",
+    "runner": "Ġerrej",
+    "blocked": "Imblukkat",
+    "blockCell": "Imblokka dan hex",
+    "blockHint": "Imblokka hex wieħed",
+    "moves": "Movimenti",
+    "trapped": "Passaġġ magħluq",
+    "escaped": "Runner ħarab",
+    "stepStart": "Tektek kull hex miftuħ biex timblokkah.",
+    "stepBlock": "Ir-runner jimxi pass wieħed tul l-iqsar rotta miftuħa sat-tarf.",
+    "stepFinish": "Agħlaq kull rotta qabel ma jaħrab ir-runner.",
+    "faqQuestion": "Nista' nilgħab offline?",
+    "faqAnswer": "Iva. Ir-rawnd kollu jimxi fuq dan l-apparat mingħajr kont jew server tal-logħob."
+  }
+}

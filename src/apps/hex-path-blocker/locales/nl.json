@@ -1,0 +1,49 @@
+{
+  "name": "Hex Path Blocker: snel puzzelspel met hex-paden",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Hex Path Blocker: snel puzzelspel met hex-paden | Logica- en rasterpuzzels",
+  "summary": "Blokkeer één vakje per keer om de loper weg te houden van de rand.",
+  "description": "Tik op een open vakje op het bord met 37 cellen. De loper zet één stap langs de kortste route naar de rand. Sluit elke route om deze in de val te lokken; als hij als eerste de grens bereikt, eindigt de ronde. Er wordt geen account-, timer- of netwerkplay gebruikt.",
+  "keywords": "zeshoekige padpuzzel, blokpadspel, zeshoekige puzzel, logisch spel met één tik",
+  "steps": [
+    "Tik op een open vakje om het te blokkeren.",
+    "De loper zet één stap langs een kortste open route naar de rand.",
+    "Sluit elke route voordat de loper ontsnapt."
+  ],
+  "example": "Blokkeer de laatste open route en de loper zit vast.",
+  "faqs": [
+    {
+      "q": "Kan ik offline spelen?",
+      "a": "Ja. De hele ronde draait op dit apparaat zonder account of spelserver."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "processedLocally": "Het spel blijft op dit apparaat.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "fullscreen": "Volledig scherm",
+    "newGame": "Nieuw spel",
+    "gameName": "Hex Path Blocker: snel puzzelspel met hex-paden",
+    "summary": "Blokkeer één vakje per keer om de loper weg te houden van de rand.",
+    "example": "Blokkeer de laatste open route en de loper zit vast.",
+    "boardLabel": "Hex padbord",
+    "runner": "Loper",
+    "blocked": "Geblokkeerde cel",
+    "blockCell": "Tik om deze cel te blokkeren",
+    "blockHint": "Tik op een vakje om het te blokkeren",
+    "moves": "Zetten",
+    "trapped": "De loper heeft geen route",
+    "escaped": "De loper bereikte de rand",
+    "stepStart": "Tik op een open vakje om het te blokkeren.",
+    "stepBlock": "De loper zet één stap langs een kortste open route naar de rand.",
+    "stepFinish": "Sluit elke route voordat de loper ontsnapt.",
+    "faqQuestion": "Kan ik offline spelen?",
+    "faqAnswer": "Ja. De hele ronde draait op dit apparaat zonder account of spelserver."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Kiire kuusnurkne puslemäng",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Kiire kuusnurkne puslemäng | Loogika- ja võrgumõistatused",
+  "summary": "Blokeerige üks kuusnurk korraga, et hoida jooksjat servast eemal.",
+  "description": "Puudutage 37-lahtrilisel tahvlil avatud kuusnurka. Jooksja astub ühe sammu mööda lühimat teed ääre poole. Selle püüdmiseks sulgege kõik marsruudid; kui see jõuab esimesena piirini, siis ring lõpeb. Kontot, taimerit ega võrgumängimist ei kasutata.",
+  "keywords": "kuusnurkne rada, plokkide teemäng, kuusnurkne pusle, ühe puudutusega loogikamäng",
+  "steps": [
+    "Puudutage mis tahes avatud kuusnurka selle blokeerimiseks.",
+    "Jooksja liigub ühe sammu mööda lühimat avatud marsruuti servani.",
+    "Sulgege kõik marsruudid enne, kui jooksja põgeneb."
+  ],
+  "example": "Blokeerige viimane avatud marsruut ja jooksja jääb lõksu.",
+  "faqs": [
+    {
+      "q": "Kas ma saan mängida võrguühenduseta?",
+      "a": "Jah. Kogu ring jookseb selles seadmes ilma konto või mänguserverita."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "fullscreen": "Täisekraan",
+    "newGame": "Uus mäng",
+    "gameName": "Kiire kuusnurkne puslemäng",
+    "summary": "Blokeerige üks kuusnurk korraga, et hoida jooksjat servast eemal.",
+    "example": "Blokeerige viimane avatud marsruut ja jooksja jääb lõksu.",
+    "boardLabel": "Hex tee tahvel",
+    "runner": "Jooksja",
+    "blocked": "Blokeeritud",
+    "blockCell": "Blokeeri see kuusnurk",
+    "blockHint": "Blokeeri üks kuusnurk",
+    "moves": "Käigud",
+    "trapped": "Path on suletud",
+    "escaped": "QSner",
+    "stepStart": "Puudutage mis tahes avatud kuusnurka selle blokeerimiseks.",
+    "stepBlock": "Jooksja liigub ühe sammu mööda lühimat avatud marsruuti servani.",
+    "stepFinish": "Sulgege kõik marsruudid enne, kui jooksja põgeneb.",
+    "faqQuestion": "Kas ma saan mängida võrguühenduseta?",
+    "faqAnswer": "Jah. Kogu ring jookseb selles seadmes ilma konto või mänguserverita."
+  }
+}

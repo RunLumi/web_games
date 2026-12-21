@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 4 |
+| Games enabled for static builds | 5 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -31,7 +31,7 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 
 | Category | S | A | B | C | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Logic & Grid Puzzles | 0 | 1 | 20 | 39 | 60 |
+| Logic & Grid Puzzles | 1 | 1 | 20 | 39 | 61 |
 | 2-Player Same-Screen | 10 | 15 | 18 | 2 | 45 |
 | Skill Benchmarks & Micro-Tests | 11 | 26 | 8 | 0 | 45 |
 | Word, Language & Trivia | 8 | 21 | 16 | 0 | 45 |
@@ -39,7 +39,7 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 | 1-Tap Casual & Arcade | 4 | 16 | 22 | 3 | 45 |
 | Daily Niche Puzzles | 4 | 13 | 28 | 0 | 45 |
 | Classic Card & Tile Solitaire | 1 | 12 | 23 | 9 | 45 |
-| Micro-Incremental & Simulators | 5 | 18 | 12 | 0 | 35 |
+| Micro-Incremental & Simulators | 4 | 18 | 12 | 0 | 34 |
 | Sorting, Cozy & Low-Stress | 5 | 14 | 16 | 0 | 35 |
 | Board & Tabletop vs AI | 2 | 11 | 18 | 4 | 35 |
 | Async URL Challenges & Niche | 9 | 9 | 2 | 0 | 20 |
@@ -70,7 +70,8 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 | G107 | Dots and boxes, two players on one phone | [dots-and-boxes](../src/apps/dots-and-boxes/meta.ts) | [Paper Arcade](../src/apps/dots-and-boxes/DESIGN.md) | 86 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/dots-and-boxes/rules.ts); no external content | Deployed; EN and AR routes read back |
 | G216 | 60-second mental math sprint | [mental-math-sprint](../src/apps/mental-math-sprint/meta.ts) | [Pulse Club](../src/apps/mental-math-sprint/DESIGN.md) | 86 | Machine-draft; tester review pending | Seeded arithmetic in [rules.ts](../src/apps/mental-math-sprint/rules.ts); no external question bank | Included in this main-build release |
 | G482 | Custom word-group puzzle maker | [word-group-maker](../src/apps/word-group-maker/meta.ts) | [Puzzle Post](../src/apps/word-group-maker/DESIGN.md) | 86 | Machine-draft; tester review pending | Creator-authored words and answers in the URL fragment; no built-in word bank or server | Included in this main-build release |
-| G151 | Secret Word Party, same-phone hidden-word game | [secret-word-party](../src/apps/secret-word-party/meta.ts) | [Lantern Room](../src/apps/secret-word-party/DESIGN.md) | 86 | Machine-draft; tester review pending | Four localized word pairs; seeded client-side deal; no account or server | Pending main deployment |
+| G151 | Secret Word Party, same-phone hidden-word game | [secret-word-party](../src/apps/secret-word-party/meta.ts) | [Lantern Room](../src/apps/secret-word-party/DESIGN.md) | 86 | Machine-draft; tester review pending | Four localized word pairs; seeded client-side deal; no account or server | Deployed; 86 locale routes and MCP read back |
+| G479 | Hex Path Blocker, one-player hex path puzzle | [hex-path-blocker](../src/apps/hex-path-blocker/meta.ts) | [Beacon Trace](../src/apps/hex-path-blocker/DESIGN.md) | 86 | Machine-draft; tester review pending | Original seeded pathfinding rules; no external board or word data | Pending main deployment |
 
 ## Legacy utility source
 
@@ -101,7 +102,7 @@ All 72 ideas scoring 90 or more, in registry rank order. The full list of 500, w
 | 6 | G335 | Quordle / Octordle Unlimited | Word, Language & Trivia | Evergreen SEO | None | Medium | 93 | 1-2 | Idea |
 | 7 | G219 | Schulte Table Focus Grid | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Idea |
 | 8 | G198 | Sequence Memory (Simon Says) | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Idea |
-| 9 | G479 | Trap the Cat (Hex Surround) | Micro-Incremental & Simulators | HTML5 Portal | None | Very High | 93 | 1-2 | Pilot |
+| 9 | G479 | Trap the Cat (Hex Surround) | Logic & Grid Puzzles | HTML5 Portal | None | Very High | 93 | 1-2 | Published |
 | 10 | G486 | Shared-Seed Boggle 3-Min Battle | Async URL Challenges & Niche | Async URL Viral | State in link | Medium | 93 | 2-3 | Idea |
 | 11 | G490 | Turn-by-Turn Chess via Link | Async URL Challenges & Niche | Async URL Viral | State in link | Very High | 93 | 2-3 | Idea |
 | 12 | G416 | Arrow Escape (Tap Away Arrows) | Sorting, Cozy & Low-Stress | HTML5 Portal | None | Very High | 92 | 2-3 | Idea |

@@ -1,0 +1,49 @@
+{
+  "name": "Bide hexagonal azkarra puzzle jokoa",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Bide hexagonal azkarra puzzle jokoa | Logika eta sareko puzzleak",
+  "summary": "Blokeatu haize bat aldi berean korrikalaria ertzetik urrun mantentzeko.",
+  "description": "Sakatu irekitako hex bat 37 gelaxkako taulan. Korrikalariak pauso bat ematen du ertzerantz doan ibilbide laburrenetik. Itxi bide guztiak harrapatzeko; lehen mugara iristen bada, txanda amaitzen da. Ez da konturik, tenporizadorerik edo sareko erreprodukziorik erabiltzen.",
+  "keywords": "hex bidearen puzzlea, blokearen bide-jokoa, hexagonoaren puzzlea, kolpe bakarreko logika-jokoa",
+  "steps": [
+    "Ukitu irekitako edozein hexalde hura blokeatzeko.",
+    "Lasterkariak urrats bat egiten du ibilbide irekirik laburrenean ertzeraino.",
+    "Itxi ibilbide guztiak korrikalariak ihes egin baino lehen."
+  ],
+  "example": "Irekitako azken ibilbidea blokeatu eta korrikalaria harrapatuta geratuko da.",
+  "faqs": [
+    {
+      "q": "Lineaz kanpo jokatu al dezaket?",
+      "a": "Bai. Txanda osoa gailu honetan exekutatzen da konturik edo joko zerbitzaririk gabe."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "processedLocally": "Jokoa gailu honetan geratzen da.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "fullscreen": "Pantaila osoa",
+    "newGame": "Joko berria",
+    "gameName": "Bide hexagonal azkarra puzzle jokoa",
+    "summary": "Blokeatu haize bat aldi berean korrikalaria ertzetik urrun mantentzeko.",
+    "example": "Irekitako azken ibilbidea blokeatu eta korrikalaria harrapatuta geratuko da.",
+    "boardLabel": "Hex bide-taula",
+    "runner": "Korrikalari",
+    "blocked": "Blokeatua",
+    "blockCell": "Blokeatu hex hau",
+    "blockHint": "Blokeatu hex",
+    "moves": "Mugimenduak",
+    "trapped": "Bidea itxita",
+    "escaped": "Korrikalariak ihes egin zuen",
+    "stepStart": "Ukitu irekitako edozein hexalde hura blokeatzeko.",
+    "stepBlock": "Lasterkariak urrats bat egiten du ibilbide irekirik laburrenean ertzeraino.",
+    "stepFinish": "Itxi ibilbide guztiak korrikalariak ihes egin baino lehen.",
+    "faqQuestion": "Lineaz kanpo jokatu al dezaket?",
+    "faqAnswer": "Bai. Txanda osoa gailu honetan exekutatzen da konturik edo joko zerbitzaririk gabe."
+  }
+}

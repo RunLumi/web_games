@@ -1,0 +1,49 @@
+{
+  "name": "Slagalica s brzim šesterokutnim putem",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Slagalica s brzim šesterokutnim putem | Logičke i mrežne zagonetke",
+  "summary": "Blokirajte jedan po jedan šesterokut kako biste držali trkača podalje od ruba.",
+  "description": "Dodirnite otvoreni šesterokut na ploči s 37 ćelija. Trkač napravi jedan korak duž najkraćeg puta prema rubu. Zatvorite svaki put da ga uhvatite u zamku; ako prva stigne do granice, runda završava. Ne koristi se račun, mjerač vremena ili mrežna igra.",
+  "keywords": "zagonetka hex putanje, igra blok staze, šesterokutna zagonetka, logička igra jednim dodirom",
+  "steps": [
+    "Dodirnite bilo koji otvoreni heks kako biste ga blokirali.",
+    "Trkač se kreće jedan korak duž najkraće otvorene rute do ruba.",
+    "Zatvorite sve rute prije nego što trkač pobjegne."
+  ],
+  "example": "Blokirajte posljednju otvorenu rutu i trkač će biti zarobljen.",
+  "faqs": [
+    {
+      "q": "Mogu li igrati offline?",
+      "a": "Da. Cijeli krug se izvodi na ovom uređaju bez računa ili poslužitelja igre."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "fullscreen": "Cijeli zaslon",
+    "newGame": "Nova igra",
+    "gameName": "Slagalica s brzim šesterokutnim putem",
+    "summary": "Blokirajte jedan po jedan šesterokut kako biste držali trkača podalje od ruba.",
+    "example": "Blokirajte posljednju otvorenu rutu i trkač će biti zarobljen.",
+    "boardLabel": "Šesterokutna ploča",
+    "runner": "Trkač",
+    "blocked": "Blokiran",
+    "blockCell": "Blokiraj ovaj hex",
+    "blockHint": "Blokiraj jedan heks",
+    "moves": "Potezi",
+    "trapped": "Put zatvoren",
+    "escaped": "Trkač je pobjegao",
+    "stepStart": "Dodirnite bilo koji otvoreni heks kako biste ga blokirali.",
+    "stepBlock": "Trkač se kreće jedan korak duž najkraće otvorene rute do ruba.",
+    "stepFinish": "Zatvorite sve rute prije nego što trkač pobjegne.",
+    "faqQuestion": "Mogu li igrati offline?",
+    "faqAnswer": "Da. Cijeli krug se izvodi na ovom uređaju bez računa ili poslužitelja igre."
+  }
+}

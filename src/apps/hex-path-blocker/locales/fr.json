@@ -1,0 +1,49 @@
+{
+  "name": "Hex Path Blocker : jeu de réflexion rapide sur les chemins hexagonaux",
+  "categoryName": "Puzzles de logique et de grille",
+  "title": "Hex Path Blocker : jeu de réflexion rapide sur les chemins hexagonaux | Puzzles de logique et de grille",
+  "summary": "Bloquez un hexagone à la fois pour éloigner le coureur du bord.",
+  "description": "Appuyez sur un hexagone ouvert sur le tableau à 37 cellules. Le coureur fait un pas sur le chemin le plus court vers le bord. Fermez toutes les routes pour le piéger ; s'il atteint la limite en premier, le tour se termine. Aucun compte, minuterie ou lecture en réseau n'est utilisé.",
+  "keywords": "puzzle de chemin hexagonal, jeu de chemin de bloc, puzzle hexagonal, jeu de logique en un clic",
+  "steps": [
+    "Appuyez sur n’importe quel hexagone ouvert pour le bloquer.",
+    "Le coureur fait un pas le long du chemin ouvert le plus court jusqu'au bord.",
+    "Fermez chaque itinéraire avant que le coureur ne s'échappe."
+  ],
+  "example": "Bloquez la dernière route ouverte et le coureur est piégé.",
+  "faqs": [
+    {
+      "q": "Puis-je jouer hors ligne ?",
+      "a": "Oui. L'intégralité du tour se déroule sur cet appareil sans compte ni serveur de jeu."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "fullscreen": "Plein écran",
+    "newGame": "Nouvelle partie",
+    "gameName": "Hex Path Blocker : jeu de réflexion rapide sur les chemins hexagonaux",
+    "summary": "Bloquez un hexagone à la fois pour éloigner le coureur du bord.",
+    "example": "Bloquez la dernière route ouverte et le coureur est piégé.",
+    "boardLabel": "Tableau de chemin hexagonal",
+    "runner": "Marqueur de coureur",
+    "blocked": "Cellule bloquée",
+    "blockCell": "Appuyez pour bloquer cette cellule",
+    "blockHint": "Appuyez sur un hexagone pour le bloquer",
+    "moves": "Coups",
+    "trapped": "Le coureur n'a pas de parcours",
+    "escaped": "Le coureur a atteint le bord",
+    "stepStart": "Appuyez sur n’importe quel hexagone ouvert pour le bloquer.",
+    "stepBlock": "Le coureur fait un pas le long du chemin ouvert le plus court jusqu'au bord.",
+    "stepFinish": "Fermez chaque itinéraire avant que le coureur ne s'échappe.",
+    "faqQuestion": "Puis-je jouer hors ligne ?",
+    "faqAnswer": "Oui. L'intégralité du tour se déroule sur cet appareil sans compte ni serveur de jeu."
+  }
+}

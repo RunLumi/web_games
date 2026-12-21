@@ -9,6 +9,11 @@ import {
 } from '../src/apps/mental-math-sprint/rules.ts';
 import { checkGroupGuess, createPuzzle } from '../src/apps/word-group-maker/rules.ts';
 import { createDeal, getPlayerCard } from '../src/apps/secret-word-party/rules.ts';
+import {
+  applyBlock as applyHexBlock,
+  createGame as createHexGame,
+  getBoardCells as getHexBoardCells,
+} from '../src/apps/hex-path-blocker/rules.ts';
 
 /** Retained so preserved legacy MCP helpers continue to type-check. */
 export type ImageArgs = { base64: string; format: 'jpeg' | 'webp'; edge: number; quality: number };
@@ -225,6 +230,38 @@ export function createServer(remote = false) {
           isError: true,
           content: [
             { type: 'text', text: error instanceof Error ? error.message : 'Invalid party deal.' },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'hex-path-blocker',
+    {
+      title: 'Hex path blocker rules',
+      description:
+        'Create the seeded 37-cell hex board or replay a bounded list of player blocks through the same shortest-path rules as the browser game. The tool does not store a board or connect players.',
+      inputSchema: {
+        action: z.enum(['start', 'simulate']).default('start'),
+        seed: z.number().int().min(0).max(0xffff_ffff),
+        radius: z.number().int().min(3).max(5).default(3),
+        moves: z.array(z.number().int().min(0).max(90)).max(90).default([]),
+      },
+    },
+    ({ action, seed, radius, moves }) => {
+      try {
+        let state = createHexGame(seed, radius);
+        if (action === 'simulate') {
+          for (const move of moves) state = applyHexBlock(state, move);
+        }
+        return {
+          content: [{ type: 'text', text: JSON.stringify({ state, cells: getHexBoardCells(radius) }) }],
+        };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid hex path request.' },
           ],
         };
       }

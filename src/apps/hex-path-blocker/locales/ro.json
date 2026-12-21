@@ -1,0 +1,49 @@
+{
+  "name": "Joc de puzzle cu cale hexagonală rapidă",
+  "categoryName": "Puzzle-uri de logică și grilă",
+  "title": "Joc de puzzle cu cale hexagonală rapidă | Puzzle-uri de logică și grilă",
+  "summary": "Blocați câte un hexagonal la un moment dat pentru a ține alergătorul departe de margine.",
+  "description": "Atingeți un hex deschis pe placa cu 37 de celule. Alergatorul face un pas pe cel mai scurt traseu spre margine. Închideți fiecare rută pentru a o prinde; dacă ajunge primul la graniță, runda se termină. Nu este utilizat niciun cont, temporizator sau redare în rețea.",
+  "keywords": "Puzzle de cale hexagonală, joc de blocare a căii, puzzle de hexagon, joc de logică cu o singură atingere",
+  "steps": [
+    "SE deschisă ea.",
+    "Alergatorul face un pas pe cel mai scurt traseu deschis pana la margine.",
+    "Închideți fiecare traseu înainte ca alergătorul să scape."
+  ],
+  "example": "Blocați ultimul traseu deschis și alergătorul este prins.",
+  "faqs": [
+    {
+      "q": "Pot să joc offline?",
+      "a": "Da. Întreaga rundă rulează pe acest dispozitiv fără un cont sau un server de joc."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "fullscreen": "Ecran complet",
+    "newGame": "Joc nou",
+    "gameName": "Joc de puzzle cu cale hexagonală rapidă",
+    "summary": "Blocați câte un hexagonal la un moment dat pentru a ține alergătorul departe de margine.",
+    "example": "Blocați ultimul traseu deschis și alergătorul este prins.",
+    "boardLabel": "Placă de cale hexagonală",
+    "runner": "Alergător",
+    "blocked": "Blocat",
+    "blockCell": "Blocați acest hex",
+    "blockHint": "Blocați un hex",
+    "moves": "Mutări",
+    "trapped": "Cale închisă",
+    "escaped": "Rulați orice blocare",
+    "stepStart": "SE deschisă ea.",
+    "stepBlock": "Alergatorul face un pas pe cel mai scurt traseu deschis pana la margine.",
+    "stepFinish": "Închideți fiecare traseu înainte ca alergătorul să scape.",
+    "faqQuestion": "Pot să joc offline?",
+    "faqAnswer": "Da. Întreaga rundă rulează pe acest dispozitiv fără un cont sau un server de joc."
+  }
+}

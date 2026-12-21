@@ -1,0 +1,49 @@
+{
+  "name": "Blocco del percorso esagonale: rapido rompicapo con percorso esagonale",
+  "categoryName": "Puzzle di logica e griglia",
+  "title": "Blocco del percorso esagonale: rapido rompicapo con percorso esagonale | Puzzle di logica e griglia",
+  "summary": "Blocca un esagono alla volta per tenere il corridore lontano dal bordo.",
+  "description": "Tocca un esagono aperto sul tabellone da 37 celle. Il corridore fa un passo lungo il percorso più breve verso il bordo. Chiudi ogni percorso per intrappolarlo; se raggiunge prima il confine, il round finisce. Non viene utilizzato alcun account, timer o riproduzione in rete.",
+  "keywords": "puzzle con percorso esagonale, gioco con percorso a blocchi, puzzle esagonale, gioco di logica con un solo tocco",
+  "steps": [
+    "Tocca qualsiasi esagono aperto per bloccarlo.",
+    "Il corridore muove un passo lungo il percorso aperto più breve fino al bordo.",
+    "Chiudi ogni percorso prima che il corridore scappi."
+  ],
+  "example": "Blocca l'ultimo percorso aperto e il corridore rimane intrappolato.",
+  "faqs": [
+    {
+      "q": "Posso giocare offline?",
+      "a": "SÌ. L'intero round viene eseguito su questo dispositivo senza un account o un server di gioco."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "processedLocally": "La partita resta su questo dispositivo.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "fullscreen": "Schermo intero",
+    "newGame": "Nuova partita",
+    "gameName": "Blocco del percorso esagonale: rapido rompicapo con percorso esagonale",
+    "summary": "Blocca un esagono alla volta per tenere il corridore lontano dal bordo.",
+    "example": "Blocca l'ultimo percorso aperto e il corridore rimane intrappolato.",
+    "boardLabel": "Tabellone del percorso esagonale",
+    "runner": "Indicatore del corridore",
+    "blocked": "Cella bloccata",
+    "blockCell": "Tocca per bloccare questa cella",
+    "blockHint": "Tocca un esagono per bloccarlo",
+    "moves": "Mosse",
+    "trapped": "Il corridore non ha percorso",
+    "escaped": "Il corridore ha raggiunto il bordo",
+    "stepStart": "Tocca qualsiasi esagono aperto per bloccarlo.",
+    "stepBlock": "Il corridore muove un passo lungo il percorso aperto più breve fino al bordo.",
+    "stepFinish": "Chiudi ogni percorso prima che il corridore scappi.",
+    "faqQuestion": "Posso giocare offline?",
+    "faqAnswer": "SÌ. L'intero round viene eseguito su questo dispositivo senza un account o un server di gioco."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Lojë me enigmë me shtigje gjashtëkëndore të shpejtë",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Lojë me enigmë me shtigje gjashtëkëndore të shpejtë | Puzzles logjike dhe rrjeti",
+  "summary": "Blloko një nga një gjashtëkëndësh për ta mbajtur vrapuesin larg skajit.",
+  "description": "Prekni një heks të hapur në tabelën me 37 qeliza. Vrapuesi bën një hap përgjatë një rruge më të shkurtër drejt skajit. Mbyllni çdo rrugë për ta kapur atë; nëse e arrin kufirin i pari, raundi përfundon. Nuk përdoret asnjë llogari, kohëmatës ose luajtje në rrjet.",
+  "keywords": "enigmë e rrugës gjashtëkëndore, lojë e rrugës së bllokut, enigmë gjashtëkëndëshe, lojë logjike me një trokitje",
+  "steps": [
+    "Prekni çdo heks të hapur për ta bllokuar.",
+    "Vrapuesi lëviz një hap përgjatë një rruge më të shkurtër të hapur deri në skaj.",
+    "Mbyllni çdo rrugë përpara se vrapuesi të ikë."
+  ],
+  "example": "Blloko rrugën e fundit të hapur dhe vrapuesi bllokohet.",
+  "faqs": [
+    {
+      "q": "A mund të luaj jashtë linje?",
+      "a": "Po. I gjithë raundi funksionon në këtë pajisje pa një llogari ose server lojërash."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "processedLocally": "Loja mbetet në këtë pajisje.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "fullscreen": "Ekran i plotë",
+    "newGame": "Lojë e re",
+    "gameName": "Lojë me enigmë me shtigje gjashtëkëndore të shpejtë",
+    "summary": "Blloko një nga një gjashtëkëndësh për ta mbajtur vrapuesin larg skajit.",
+    "example": "Blloko rrugën e fundit të hapur dhe vrapuesi bllokohet.",
+    "boardLabel": "heks bordi i shtigjeve",
+    "runner": "Vrapues",
+    "blocked": "i bllokuar",
+    "blockCell": "Blloko këtë heks",
+    "blockHint": "Blloko një gjashtëkëndësh",
+    "moves": "Lëvizje",
+    "trapped": "e mbyllur",
+    "escaped": "e mbyllur",
+    "stepStart": "Prekni çdo heks të hapur për ta bllokuar.",
+    "stepBlock": "Vrapuesi lëviz një hap përgjatë një rruge më të shkurtër të hapur deri në skaj.",
+    "stepFinish": "Mbyllni çdo rrugë përpara se vrapuesi të ikë.",
+    "faqQuestion": "A mund të luaj jashtë linje?",
+    "faqAnswer": "Po. I gjithë raundi funksionon në këtë pajisje pa një llogari ose server lojërash."
+  }
+}

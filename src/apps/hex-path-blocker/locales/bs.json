@@ -1,0 +1,49 @@
+{
+  "name": "Quick hex path puzzle igra",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Quick hex path puzzle igra | Logičke i mrežne zagonetke",
+  "summary": "Blokirajte jedan po jedan heks kako biste držali trkač dalje od ivice.",
+  "description": "Dodirnite otvoreni šesterokut na ploči sa 37 ćelija. Trkač ide jedan korak najkraćim putem prema ivici. Zatvorite svaku rutu da je zarobite; ako prvi stigne do granice, runda se završava. Ne koristi se račun, tajmer ili mrežna igra.",
+  "keywords": "heksagonalna slagalica, igra blok putanje, heksagonalna slagalica, logička igra jednim dodirom",
+  "steps": [
+    "Dodirnite bilo koji otvoreni heks da ga blokirate.",
+    "Trkač se kreće jedan korak duž najkraće otvorene rute do ivice.",
+    "Zatvorite sve rute prije nego što trkač pobjegne."
+  ],
+  "example": "Blokirajte posljednju otvorenu rutu i trkač je zarobljen.",
+  "faqs": [
+    {
+      "q": "Mogu li igrati van mreže?",
+      "a": "Da. Cijeli krug se odvija na ovom uređaju bez naloga ili servera za igre."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "fullscreen": "Cijeli ekran",
+    "newGame": "Nova igra",
+    "gameName": "Quick hex path puzzle igra",
+    "summary": "Blokirajte jedan po jedan heks kako biste držali trkač dalje od ivice.",
+    "example": "Blokirajte posljednju otvorenu rutu i trkač je zarobljen.",
+    "boardLabel": "Hex ploča za staze",
+    "runner": "Trkač",
+    "blocked": "Blokirano",
+    "blockCell": "Blokiraj ovaj heks",
+    "blockHint": "Blokiraj jedan heks",
+    "moves": "Potezi",
+    "trapped": "Put zatvoren",
+    "escaped": "Trkač je pobegao",
+    "stepStart": "Dodirnite bilo koji otvoreni heks da ga blokirate.",
+    "stepBlock": "Trkač se kreće jedan korak duž najkraće otvorene rute do ivice.",
+    "stepFinish": "Zatvorite sve rute prije nego što trkač pobjegne.",
+    "faqQuestion": "Mogu li igrati van mreže?",
+    "faqAnswer": "Da. Cijeli krug se odvija na ovom uređaju bez naloga ili servera za igre."
+  }
+}

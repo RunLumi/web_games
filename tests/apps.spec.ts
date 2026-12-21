@@ -36,11 +36,12 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
 test('English and Vietnamese directories expose the current game wave', async ({ page }) => {
   await open(page);
   await expect(page.locator('h1')).toContainText('Quick browser games');
-  await expect(page.locator('.card')).toHaveCount(4);
+  await expect(page.locator('.card')).toHaveCount(5);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Custom Word Group Puzzle');
   await expect(page.locator('.card').nth(3)).toContainText('Secret word party game');
+  await expect(page.locator('.card').nth(4)).toContainText('Hex Path Blocker');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.keyboard.press('/');
   await expect(page.getByRole('searchbox')).toBeFocused();
@@ -57,11 +58,12 @@ test('English and Vietnamese directories expose the current game wave', async ({
     .getByRole('link', { name: /Tiếng Việt/ })
     .click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.card')).toHaveCount(4);
+  await expect(page.locator('.card')).toHaveCount(5);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
   await expect(page.locator('.card').nth(2)).toContainText('Câu đố ghép nhóm từ');
   await expect(page.locator('.card').nth(3)).toContainText('Trò chơi từ bí mật');
+  await expect(page.locator('.card').nth(4)).toContainText('Chặn đường lục giác');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.locator('footer [data-privacy]').click();
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
@@ -81,10 +83,12 @@ test('all game locales are indexed and inherited utility pages stay out', async 
   expect(english).toContain('/mental-math-sprint</loc>');
   expect(english).toContain('/word-group-maker</loc>');
   expect(english).toContain('/secret-word-party</loc>');
+  expect(english).toContain('/hex-path-blocker</loc>');
   expect(vietnamese).toContain('/dots-and-boxes</loc>');
   expect(vietnamese).toContain('/mental-math-sprint</loc>');
   expect(vietnamese).toContain('/word-group-maker</loc>');
   expect(vietnamese).toContain('/secret-word-party</loc>');
+  expect(vietnamese).toContain('/hex-path-blocker</loc>');
   expect(english).toContain('/category/two-player</loc>');
   expect(english).toContain('/category/skill-tests</loc>');
   expect(english).not.toContain('image-compressor');
@@ -95,6 +99,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
       'mental-math-sprint',
       'word-group-maker',
       'secret-word-party',
+      'hex-path-blocker',
     ]) {
       const response = await request.get(root + '/' + locale + '/' + slug);
       expect(response.status(), locale + '/' + slug).toBe(200);
@@ -305,6 +310,59 @@ test('Word Group Maker first input is visible on a narrow phone screen', async (
   expect(bottom).toBeLessThanOrEqual(640);
 });
 
+test('Hex Path Blocker blocks cells, moves the runner, and ends a round', async ({ page }) => {
+  const requests: { url: string; method: string; postData: string | null }[] = [];
+  const errors: string[] = [];
+  page.on('request', (request) =>
+    requests.push({ url: request.url(), method: request.method(), postData: request.postData() }),
+  );
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  await page.setViewportSize({ width: 320, height: 640 });
+  await open(page, '/hex-path-blocker');
+  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  await expect(page.locator('.hex-cell')).toHaveCount(37);
+
+  const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
+  await fullScreenButton.click();
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'true');
+  await page.keyboard.press('Escape');
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'false');
+
+  const firstCell = page.locator('[data-cell-index="0"]');
+  const cellBox = await firstCell.boundingBox();
+  expect(cellBox?.width).toBeGreaterThanOrEqual(44);
+  expect(cellBox?.height).toBeGreaterThanOrEqual(44);
+  expect((cellBox?.y ?? Number.POSITIVE_INFINITY) + (cellBox?.height ?? 0)).toBeLessThanOrEqual(640);
+  await firstCell.focus();
+  await page.keyboard.press('Enter');
+  let state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state).toMatchObject({ mode: 'playing', radius: 3, moves: 1, blocked: [0] });
+  expect(state.runner).not.toBe(Math.floor(state.cells.length / 2));
+  expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+
+  for (let move = 1; move < 37 && state.mode === 'playing'; move++) {
+    const nextCell = state.cells.findIndex(
+      (_cell: { q: number; r: number }, index: number) =>
+        index !== state.runner && !state.blocked.includes(index),
+    );
+    expect(nextCell).toBeGreaterThanOrEqual(0);
+    await page.locator(`[data-cell-index="${nextCell}"]`).click();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  }
+  expect(['won', 'lost']).toContain(state.mode);
+  await expect(page.locator('.hex-status')).toContainText(
+    state.mode === 'won' ? 'The runner has no route' : 'The runner reached the edge',
+  );
+  await page.getByRole('button', { name: 'New game' }).click();
+  state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state).toMatchObject({ mode: 'playing', moves: 0, blocked: [] });
+  expect(requests.every((request) => request.method === 'GET' && request.postData === null)).toBe(true);
+  expect(errors).toEqual([]);
+});
+
 test('Secret Word Party keeps each word private until its player reveals it', async ({ page }) => {
   const requests: string[] = [];
   const errors: string[] = [];
@@ -442,6 +500,7 @@ for (const width of [320, 375, 768, 1440])
       '/mental-math-sprint',
       '/word-group-maker',
       '/secret-word-party',
+      '/hex-path-blocker',
     ]) {
       await open(page, path);
       await page.evaluate(() => document.fonts.ready);

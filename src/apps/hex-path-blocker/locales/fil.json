@@ -1,0 +1,49 @@
+{
+  "name": "Quick hex path puzzle game",
+  "categoryName": "Logic at grid puzzle",
+  "title": "Quick hex path puzzle game | Logic at grid puzzle",
+  "summary": "I-block ang isang hex nang paisa-isa para ilayo ang mananakbo sa gilid.",
+  "description": "Mag-tap ng bukas na hex sa 37-cell board. Ang mananakbo ay tumatagal ng isang hakbang sa pinakamaikling ruta patungo sa gilid. Isara ang bawat ruta upang bitag ito; kung ito ay umabot muna sa hangganan, ang pag-ikot ay matatapos. Walang account, timer o network play ang ginagamit.",
+  "keywords": "laro ng hexagonal na landas, pagharang sa daan, hexagon puzzle",
+  "steps": [
+    "I-tap ang anumang bukas na hex para harangan ito.",
+    "Ang mananakbo ay gumagalaw ng isang hakbang kasama ang pinakamaikling bukas na ruta patungo sa gilid.",
+    "Isara ang bawat ruta bago makatakas ang mananakbo."
+  ],
+  "example": "I-block ang huling bukas na ruta at ang mananakbo ay nakulong.",
+  "faqs": [
+    {
+      "q": "Maaari ba akong maglaro offline?",
+      "a": "Oo. Ang buong round ay tumatakbo sa device na ito nang walang account o server ng laro."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "processedLocally": "Nananatili sa device na ito ang laro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "fullscreen": "Buong screen",
+    "newGame": "Bagong laro",
+    "gameName": "Quick hex path puzzle game",
+    "summary": "I-block ang isang hex nang paisa-isa para ilayo ang mananakbo sa gilid.",
+    "example": "I-block ang huling bukas na ruta at ang mananakbo ay nakulong.",
+    "boardLabel": "Board ng hexagonal na landas",
+    "runner": "Mananakbo",
+    "blocked": "Na-block ang",
+    "blockCell": "I-block ang hex na ito",
+    "blockHint": "I-block ang isang hex",
+    "moves": "Mga tira",
+    "trapped": "Wala nang bukas na daan ang mananakbo",
+    "escaped": "Nakarating sa gilid ang mananakbo",
+    "stepStart": "I-tap ang anumang bukas na hex para harangan ito.",
+    "stepBlock": "Ang mananakbo ay gumagalaw ng isang hakbang kasama ang pinakamaikling bukas na ruta patungo sa gilid.",
+    "stepFinish": "Isara ang bawat ruta bago makatakas ang mananakbo.",
+    "faqQuestion": "Maaari ba akong maglaro offline?",
+    "faqAnswer": "Oo. Ang buong round ay tumatakbo sa device na ito nang walang account o server ng laro."
+  }
+}

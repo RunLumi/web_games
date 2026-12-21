@@ -1,0 +1,49 @@
+{
+  "name": "Quick hex slóð ráðgáta leikur",
+  "categoryName": "Rökfræði og rist þrautir",
+  "title": "Quick hex slóð ráðgáta leikur | Rökfræði og rist þrautir",
+  "summary": "Lokaðu fyrir einn hex í einu til að halda hlauparanum frá brúninni.",
+  "description": "Bankaðu á opinn sexkant á 37 hólfa borðinu. Hlauparinn tekur eitt skref eftir stystu leiðinni í átt að brúninni. Lokaðu hverri leið til að fanga hana; ef það nær fyrst mörkunum lýkur umferðinni. Enginn reikningur, tímamælir eða netspilun er notuð.",
+  "keywords": "sexhyrningaþraut, blokkarslóðaleikur, sexhyrningaþraut, rökfræðileikur með einum tappa",
+  "steps": [
+    "Pikkaðu á hvaða opna hex til að loka á það.",
+    "Hlauparinn færist eitt skref eftir stystu opnu leiðinni að brúninni.",
+    "Lokaðu hverri leið áður en hlauparinn sleppur."
+  ],
+  "example": "Lokaðu síðustu opnu leiðinni og hlauparinn er fastur.",
+  "faqs": [
+    {
+      "q": "Get ég spilað án nettengingar?",
+      "a": "Já. Öll umferðin keyrir á þessu tæki án reiknings eða leikjaþjóns."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "processedLocally": "Leikurinn helst á þessu tæki.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "fullscreen": "Allur skjárinn",
+    "newGame": "Nýr leikur",
+    "gameName": "Quick hex slóð ráðgáta leikur",
+    "summary": "Lokaðu fyrir einn hex í einu til að halda hlauparanum frá brúninni.",
+    "example": "Lokaðu síðustu opnu leiðinni og hlauparinn er fastur.",
+    "boardLabel": "Hex slóðaborð",
+    "runner": "Hlaupari",
+    "blocked": "Lokað",
+    "blockCell": "Loka á þetta ásex",
+    "blockHint": "Loka eitt ásex",
+    "moves": "Leikferðir",
+    "trapped": "hlauparabraut lokað",
+    "escaped": "hlaupari",
+    "stepStart": "Pikkaðu á hvaða opna hex til að loka á það.",
+    "stepBlock": "Hlauparinn færist eitt skref eftir stystu opnu leiðinni að brúninni.",
+    "stepFinish": "Lokaðu hverri leið áður en hlauparinn sleppur.",
+    "faqQuestion": "Get ég spilað án nettengingar?",
+    "faqAnswer": "Já. Öll umferðin keyrir á þessu tæki án reiknings eða leikjaþjóns."
+  }
+}

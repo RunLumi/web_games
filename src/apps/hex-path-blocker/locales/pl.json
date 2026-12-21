@@ -1,0 +1,49 @@
+{
+  "name": "Szybka gra logiczna ze ścieżką heksów",
+  "categoryName": "Łamigłówki logiczne i siatkowe",
+  "title": "Szybka gra logiczna ze ścieżką heksów | Łamigłówki logiczne i siatkowe",
+  "summary": "Blokuj jeden heks na raz, aby utrzymać biegacza z dala od krawędzi.",
+  "description": "Naciśnij otwarty heks na planszy 37-komórkowej. Biegacz wykonuje jeden krok najkrótszą trasą w stronę krawędzi. Zamknij każdą drogę, aby go złapać; jeśli jako pierwszy dotrze do granicy, runda się kończy. Nie jest używane żadne konto, timer ani gra sieciowa.",
+  "keywords": "łamigłówka sześciokątna, gra polegająca na blokowaniu ścieżki, łamigłówka sześciokątna, gra logiczna z jednym dotknięciem",
+  "steps": [
+    "Naciśnij dowolny otwarty heks, aby go zablokować.",
+    "Biegacz porusza się o jeden krok najkrótszą otwartą trasą do krawędzi.",
+    "Zamknij każdą trasę, zanim biegacz ucieknie."
+  ],
+  "example": "Zablokuj ostatnią otwartą trasę, a biegacz zostanie uwięziony.",
+  "faqs": [
+    {
+      "q": "Czy mogę grać w trybie offline?",
+      "a": "Tak. Cała runda przebiega na tym urządzeniu bez konta i serwera gry."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "fullscreen": "Pełny ekran",
+    "newGame": "Nowa gra",
+    "gameName": "Szybka gra logiczna ze ścieżką heksów",
+    "summary": "Blokuj jeden heks na raz, aby utrzymać biegacza z dala od krawędzi.",
+    "example": "Zablokuj ostatnią otwartą trasę, a biegacz zostanie uwięziony.",
+    "boardLabel": "Sześciokątna tablica ścieżki",
+    "runner": "Biegacz",
+    "blocked": "Zablokowany",
+    "blockCell": "Zablokuj ten heks",
+    "blockHint": "Zablokuj jeden heks",
+    "moves": "Ruchy",
+    "trapped": "Ścieżka zamknięta",
+    "escaped": "Biegacz uciekł",
+    "stepStart": "Naciśnij dowolny otwarty heks, aby go zablokować.",
+    "stepBlock": "Biegacz porusza się o jeden krok najkrótszą otwartą trasą do krawędzi.",
+    "stepFinish": "Zamknij każdą trasę, zanim biegacz ucieknie.",
+    "faqQuestion": "Czy mogę grać w trybie offline?",
+    "faqAnswer": "Tak. Cała runda przebiega na tym urządzeniu bez konta i serwera gry."
+  }
+}
