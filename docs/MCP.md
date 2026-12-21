@@ -4,7 +4,7 @@ An agent can call the same pure rules a browser game uses without scripting a br
 
 ## Current status
 
-The published game surface currently advertises one tool: `dots-and-boxes`. It replays a bounded list of moves through the game's pure rules and returns the board, score and next player. The `lumi://web-games/examples` resource contains a complete one-box example. Inherited utility source is not exposed through MCP.
+The published game surface currently advertises two tools. `dots-and-boxes` replays a bounded move list through the pure rules and returns the board and scores. `mental-math-sprint` generates a seeded question without revealing its answer, or checks a caller-supplied answer. The `lumi://web-games/examples` resource contains an example for each tool. Inherited utility source is not exposed through MCP.
 
 When a game is published, its exact slug can become an MCP tool backed by the same pure `rules.ts` used in the browser. A tool may generate a seeded board or link, validate a move or solution, or suggest a bounded computer move. It must not reveal hidden information or today's answer unless the caller explicitly asks to solve it.
 
@@ -37,4 +37,4 @@ Initialize an MCP client and call `tools/list`. It returns `dots-and-boxes`. Rea
 
 ## Release gate
 
-Run `npm run test:mcp` for a fast check. `npm test` runs [the same transport suite](../tests/mcp.test.ts). The tests cover the completed one-box result, an invalid move and a board-size boundary through both local transports. `tests/mcp.spec.ts` covers the public Worker’s useful result, invalid move, privacy headers and request rejection. Keep MCP SDK imports outside browser bundles.
+Run `npm run test:mcp` for a fast check. `npm test` runs [the same transport suite](../tests/mcp.test.ts). The tests cover the completed one-box result, invalid moves, a board-size boundary, seeded question output without the answer, and an explicit answer check through both local transports. `tests/mcp.spec.ts` covers the public Worker's useful results, invalid inputs, privacy headers and request rejection. Keep MCP SDK imports outside browser bundles.

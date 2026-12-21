@@ -6,6 +6,7 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
 import { httpServer } from '../mcp/http.ts';
 import examples from '../mcp/examples.json' with { type: 'json' };
+import { generateQuestion } from '../src/apps/mental-math-sprint/rules.ts';
 
 function textContent(result: unknown) {
   if (!result || typeof result !== 'object' || !('content' in result)) {
@@ -47,7 +48,7 @@ for (const mode of ['stdio', 'http'])
     const listed = await client.listTools();
     assert.deepEqual(
       listed.tools.map((tool) => tool.name),
-      ['dots-and-boxes'],
+      ['dots-and-boxes', 'mental-math-sprint'],
     );
     const played = await client.callTool({
       name: 'dots-and-boxes',
@@ -80,6 +81,24 @@ for (const mode of ['stdio', 'http'])
     assert.equal(invalid.isError, true);
     const boundary = await client.callTool({ name: 'dots-and-boxes', arguments: { rows: 0, cols: 1 } });
     assert.equal(boundary.isError, true);
+    const mathQuestion = await client.callTool({
+      name: 'mental-math-sprint',
+      arguments: { action: 'question', seed: 42, index: 0, level: 0 },
+    });
+    const visible = JSON.parse(textContent(mathQuestion)).question;
+    assert.equal('answer' in visible, false);
+    assert.equal(visible.choices.length, 4);
+    const solution = generateQuestion(42, 0, 0).answer;
+    const checked = await client.callTool({
+      name: 'mental-math-sprint',
+      arguments: { action: 'check', seed: 42, index: 0, level: 0, answer: solution },
+    });
+    assert.deepEqual(JSON.parse(textContent(checked)), { correct: true });
+    const badMathRequest = await client.callTool({
+      name: 'mental-math-sprint',
+      arguments: { action: 'question', seed: 42, level: 101 },
+    });
+    assert.equal(badMathRequest.isError, true);
     const uri = 'lumi://web-games/examples';
     assert.ok((await client.listResources()).resources.some((resource) => resource.uri === uri));
     const { contents } = await client.readResource({ uri });
