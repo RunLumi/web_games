@@ -20,7 +20,7 @@ Beacon Trace is a quiet midnight map, separate from Paper Arcade's paper grid, P
 - Show the move count and a short turn/result label above the board. Keep the runner, open cells and X-marked blocks legible without relying on prose.
 - Use a compact new-round action and a separate full-screen icon control.
 
-## Full screen, motion and access
+## Full-screen layout, motion and access
 
 - Use the shared native Fullscreen API hook. Keep the full board, turn/result label and exit control visible in portrait mode; Escape exits.
 - Add a 120 ms color fill only when a hex is blocked. The runner does not jump between cells; swap its location directly and respect `prefers-reduced-motion`.
