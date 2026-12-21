@@ -33,12 +33,13 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
   expect((await request.get('/')).status()).toBe(404);
 });
 
-test('English and Vietnamese directories expose the first game wave', async ({ page }) => {
+test('English and Vietnamese directories expose the current game wave', async ({ page }) => {
   await open(page);
   await expect(page.locator('h1')).toContainText('Quick browser games');
-  await expect(page.locator('.card')).toHaveCount(2);
+  await expect(page.locator('.card')).toHaveCount(3);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
+  await expect(page.locator('.card').nth(2)).toContainText('Custom Word Group Puzzle');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.keyboard.press('/');
   await expect(page.getByRole('searchbox')).toBeFocused();
@@ -55,9 +56,10 @@ test('English and Vietnamese directories expose the first game wave', async ({ p
     .getByRole('link', { name: /Tiếng Việt/ })
     .click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.card')).toHaveCount(2);
+  await expect(page.locator('.card')).toHaveCount(3);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
+  await expect(page.locator('.card').nth(2)).toContainText('Câu đố ghép nhóm từ');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await page.locator('footer [data-privacy]').click();
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
@@ -75,14 +77,16 @@ test('all game locales are indexed and inherited utility pages stay out', async 
   expect(vietnamese).toContain('<loc>https://runlumi.app/webgames/vi</loc>');
   expect(english).toContain('/dots-and-boxes</loc>');
   expect(english).toContain('/mental-math-sprint</loc>');
+  expect(english).toContain('/word-group-maker</loc>');
   expect(vietnamese).toContain('/dots-and-boxes</loc>');
   expect(vietnamese).toContain('/mental-math-sprint</loc>');
+  expect(vietnamese).toContain('/word-group-maker</loc>');
   expect(english).toContain('/category/two-player</loc>');
   expect(english).toContain('/category/skill-tests</loc>');
   expect(english).not.toContain('image-compressor');
   expect(english).not.toContain('json-to-csv');
   for (const locale of localeIds.filter((id) => id !== 'en')) {
-    for (const slug of ['dots-and-boxes', 'mental-math-sprint']) {
+    for (const slug of ['dots-and-boxes', 'mental-math-sprint', 'word-group-maker']) {
       const response = await request.get(root + '/' + locale + '/' + slug);
       expect(response.status(), locale + '/' + slug).toBe(200);
     }
@@ -207,6 +211,91 @@ test('Mental Math Sprint start is visible on the first narrow phone screen', asy
   await expect(page.locator('.notes')).toContainText('Answer addition');
 });
 
+test('Word Group Maker shares an answer-in-link puzzle and solves it in a fresh page', async ({
+  page,
+  browser,
+}) => {
+  const requests: string[] = [];
+  const pageErrors: string[] = [];
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
+  });
+  await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+  page.on('pageerror', (error) => pageErrors.push(error.message));
+  page.on('request', (request) => requests.push(request.url()));
+  await open(page, '/word-group-maker');
+  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+
+  const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
+  await fullScreenButton.click();
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'true');
+  await page.keyboard.press('Escape');
+  await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'false');
+
+  const groups = [
+    { label: 'Animals', words: ['cat', 'dog', 'bird', 'fish'] },
+    { label: 'Colors', words: ['red', 'blue', 'green', 'yellow'] },
+    { label: 'Drinks', words: ['tea', 'coffee', 'water', 'juice'] },
+    { label: 'Travel', words: ['train', 'bus', 'plane', 'boat'] },
+  ];
+  for (let index = 0; index < groups.length; index++) {
+    const fieldset = page.locator('.word-group-input').nth(index);
+    await fieldset.locator('input').fill(groups[index].label);
+    await fieldset.locator('textarea').fill(groups[index].words.join('\n'));
+  }
+  await page.getByRole('button', { name: 'Create link', exact: true }).click();
+  await expect(page.locator('.word-ready')).toBeVisible();
+  const link = await page.locator('.word-share-url').inputValue();
+  expect(new URL(link).hash).toMatch(/^#p=v1\./);
+  await page.getByRole('button', { name: 'Share link', exact: true }).click();
+  await expect(page.locator('.word-notice')).toContainText('Link ready to share');
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(link);
+
+  const recipientContext = await browser.newContext({ viewport: { width: 320, height: 640 } });
+  try {
+    const recipient = await recipientContext.newPage();
+    recipient.on('pageerror', (error) => pageErrors.push(error.message));
+    recipient.on('request', (request) => requests.push(request.url()));
+    await recipient.goto(link);
+    await expect(recipient.locator('.word-tile-grid')).toBeVisible();
+    let state = JSON.parse(await recipient.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.mode).toBe('play');
+    expect(state.wordCount).toBe(16);
+    expect(state).not.toHaveProperty('answers');
+    await expect(recipient.locator('body')).not.toContainText('Animals');
+
+    for (let index = 0; index < groups.length; index++) {
+      for (const word of groups[index].words) {
+        await recipient.getByRole('button', { name: word, exact: true }).click();
+      }
+      await recipient.getByRole('button', { name: 'Check groups', exact: true }).click();
+      state = JSON.parse(await recipient.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+      expect(state.solvedGroups).toBe(index + 1);
+      if (index < groups.length - 1) expect(state).not.toHaveProperty('answers');
+    }
+
+    await expect(recipient.locator('.word-finish')).toBeVisible();
+    state = JSON.parse(await recipient.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.status).toBe('won');
+    expect(state.answers).toHaveLength(4);
+    expect(
+      requests.every((requestUrl) => !requestUrl.includes('#') && !requestUrl.includes('p=v1.')),
+    ).toBe(true);
+    expect(pageErrors).toEqual([]);
+  } finally {
+    await recipientContext.close();
+  }
+});
+
+test('Word Group Maker first input is visible on a narrow phone screen', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await open(page, '/word-group-maker');
+  const firstInput = page.locator('.word-group-input').first().locator('input');
+  await expect(firstInput).toBeVisible();
+  const bottom = await firstInput.evaluate((input) => input.getBoundingClientRect().bottom);
+  expect(bottom).toBeLessThanOrEqual(640);
+});
+
 test('game locale switching preserves the game route and supports RTL', async ({ page }) => {
   await open(page, '/dots-and-boxes');
   await page.locator('[data-game-locale]').selectOption('/webgames/ja/dots-and-boxes');
@@ -236,7 +325,7 @@ for (const width of [320, 375, 768, 1440])
         errors.push(request.url());
     });
     await page.setViewportSize({ width, height: 900 });
-    for (const path of ['', '/vi', '/dots-and-boxes', '/mental-math-sprint']) {
+    for (const path of ['', '/vi', '/dots-and-boxes', '/mental-math-sprint', '/word-group-maker']) {
       await open(page, path);
       await page.evaluate(() => document.fonts.ready);
       if (path === '/mental-math-sprint') {

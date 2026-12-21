@@ -48,7 +48,7 @@ for (const mode of ['stdio', 'http'])
     const listed = await client.listTools();
     assert.deepEqual(
       listed.tools.map((tool) => tool.name),
-      ['dots-and-boxes', 'mental-math-sprint'],
+      ['dots-and-boxes', 'mental-math-sprint', 'word-group-maker'],
     );
     const played = await client.callTool({
       name: 'dots-and-boxes',
@@ -99,9 +99,48 @@ for (const mode of ['stdio', 'http'])
       arguments: { action: 'question', seed: 42, level: 101 },
     });
     assert.equal(badMathRequest.isError, true);
+    const wordPuzzle = {
+      groups: [
+        { label: 'Animals', words: ['cat', 'dog', 'bird', 'fish'] },
+        { label: 'Colors', words: ['red', 'blue', 'green', 'yellow'] },
+        { label: 'Drinks', words: ['tea', 'coffee', 'water', 'juice'] },
+        { label: 'Travel', words: ['train', 'bus', 'plane', 'boat'] },
+      ],
+    };
+    const validatedPuzzle = await client.callTool({
+      name: 'word-group-maker',
+      arguments: { action: 'validate', ...wordPuzzle },
+    });
+    assert.deepEqual(JSON.parse(textContent(validatedPuzzle)), {
+      valid: true,
+      groupCount: 4,
+      wordCount: 16,
+    });
+    const rightGroup = await client.callTool({
+      name: 'word-group-maker',
+      arguments: { action: 'check', ...wordPuzzle, guess: ['fish', 'cat', 'dog', 'bird'] },
+    });
+    assert.deepEqual(JSON.parse(textContent(rightGroup)), { correct: true });
+    const wrongGroup = await client.callTool({
+      name: 'word-group-maker',
+      arguments: { action: 'check', ...wordPuzzle, guess: ['cat', 'red', 'tea', 'train'] },
+    });
+    assert.deepEqual(JSON.parse(textContent(wrongGroup)), { correct: false });
+    const invalidWordPuzzle = await client.callTool({
+      name: 'word-group-maker',
+      arguments: {
+        action: 'validate',
+        groups: [
+          ...wordPuzzle.groups.slice(0, 3),
+          { label: 'Other', words: ['cat', 'bus', 'plane', 'boat'] },
+        ],
+      },
+    });
+    assert.equal(invalidWordPuzzle.isError, true);
     const uri = 'lumi://web-games/examples';
     assert.ok((await client.listResources()).resources.some((resource) => resource.uri === uri));
     const { contents } = await client.readResource({ uri });
     assert.ok('text' in contents[0]);
     assert.deepEqual(JSON.parse(contents[0].text), examples);
+    assert.deepEqual(examples['word-group-maker'].guess, ['cat', 'dog', 'bird', 'fish']);
   });

@@ -30,7 +30,11 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
   await client.connect(new StreamableHTTPClientTransport(new URL(path, baseURL)));
   try {
     const { tools } = await client.listTools();
-    expect(tools.map((tool) => tool.name)).toEqual(['dots-and-boxes', 'mental-math-sprint']);
+    expect(tools.map((tool) => tool.name)).toEqual([
+      'dots-and-boxes',
+      'mental-math-sprint',
+      'word-group-maker',
+    ]);
     const result = await client.callTool({
       name: 'dots-and-boxes',
       arguments: {
@@ -98,12 +102,56 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       arguments: { action: 'question', seed: 42, level: 101 },
     });
     expect(invalidMath.isError).toBe(true);
+    const wordPuzzle = {
+      groups: [
+        { label: 'Animals', words: ['cat', 'dog', 'bird', 'fish'] },
+        { label: 'Colors', words: ['red', 'blue', 'green', 'yellow'] },
+        { label: 'Drinks', words: ['tea', 'coffee', 'water', 'juice'] },
+        { label: 'Travel', words: ['train', 'bus', 'plane', 'boat'] },
+      ],
+    };
+    const validWordPuzzle = await client.callTool({
+      name: 'word-group-maker',
+      arguments: { action: 'validate', ...wordPuzzle },
+    });
+    expect(validWordPuzzle.isError).toBeUndefined();
+    if (
+      !Array.isArray(validWordPuzzle.content) ||
+      !validWordPuzzle.content[0] ||
+      typeof validWordPuzzle.content[0] !== 'object'
+    ) {
+      throw new Error('Expected a word-puzzle result.');
+    }
+    const validText = (validWordPuzzle.content[0] as { text?: unknown }).text;
+    if (typeof validText !== 'string') throw new Error('Expected a word-puzzle result.');
+    expect(JSON.parse(validText)).toEqual({ valid: true, groupCount: 4, wordCount: 16 });
+    const checkedWordGroup = await client.callTool({
+      name: 'word-group-maker',
+      arguments: { action: 'check', ...wordPuzzle, guess: ['fish', 'cat', 'dog', 'bird'] },
+    });
+    expect(checkedWordGroup.isError).toBeUndefined();
+    if (
+      !Array.isArray(checkedWordGroup.content) ||
+      !checkedWordGroup.content[0] ||
+      typeof checkedWordGroup.content[0] !== 'object'
+    ) {
+      throw new Error('Expected a word-puzzle check result.');
+    }
+    const checkedText = (checkedWordGroup.content[0] as { text?: unknown }).text;
+    if (typeof checkedText !== 'string') throw new Error('Expected a word-puzzle check result.');
+    expect(JSON.parse(checkedText)).toEqual({ correct: true });
+    const invalidWordPuzzle = await client.callTool({
+      name: 'word-group-maker',
+      arguments: { action: 'check', ...wordPuzzle, guess: ['cat', 'cat', 'bird', 'fish'] },
+    });
+    expect(invalidWordPuzzle.isError).toBe(true);
     const uri = 'lumi://web-games/examples';
     const { contents } = await client.readResource({ uri });
     const content = contents[0];
     if (!('text' in content)) throw new Error('The examples resource must be text.');
     expect(JSON.parse(content.text)).toHaveProperty('dots-and-boxes');
     expect(JSON.parse(content.text)).toHaveProperty('mental-math-sprint');
+    expect(JSON.parse(content.text)).toHaveProperty('word-group-maker');
   } finally {
     await client.close();
   }

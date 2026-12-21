@@ -60,12 +60,12 @@ Keep `rules.ts` free of DOM, timers and randomness that is not seeded. The view,
 
 ## 4. Shared game kit
 
-The shared kit lives under `src/lib/game/`. The platform adapter is implemented; the other modules remain planned. Each module must stay small, documented and unit-tested. Import only what a game uses.
+The shared kit lives under `src/lib/game/`. The platform adapter and bounded link-state codec are implemented; the other modules remain planned. Each module must stay small, documented and unit-tested. Import only what a game uses.
 
 | Module | Responsibility |
 | --- | --- |
 | `rng.ts` | Seeded PRNG with a versioned algorithm. The same seed must produce the same board in every future release, or link challenges and daily puzzles break. |
-| `link-state.ts` | Encode and decode game state in the URL fragment: a versioned schema, `fflate` compression, base64url, size bounds and strict validation of every decoded field. Contents are readable by anyone who has the link. |
+| `link-state.ts` | **Implemented:** encode and decode small JSON state in a versioned URL fragment with `fflate` compression, base64url, an 8 KB uncompressed bound and strict game-level shape validation. G482 uses it. Contents are readable by anyone who has the link. |
 | `daily.ts` | Puzzle of the day from the date in a declared time zone and a seed, with no server. Document when the day rolls over. |
 | `pass-and-play.tsx` | Privacy screen between turns ("Hand the phone to Minh, then tap to reveal") so hidden roles and cards are never visible to the wrong player. |
 | `use-game-fullscreen.ts` | Native Fullscreen API with Escape exit and a CSS viewport fallback when the browser denies it. |
@@ -96,7 +96,7 @@ The shared kit lives under `src/lib/game/`. The platform adapter is implemented;
 - **Sitemap index:** `/webgames/sitemap.xml` is a `<sitemapindex>` referencing per-locale sitemaps (`/webgames/sitemaps/<locale-id>.xml`). Each stays well below Google's 50,000-URL / 50 MB limit at 500 entries × 86 locales.
 - **Structured data (`src/lib/seo.ts`):** game pages emit `WebPage`, `WebApplication` with an accurate `applicationCategory` (`GameApplication` for games), `BreadcrumbList` and `FAQPage`. Hubs emit `CollectionPage`, `ItemList` and `BreadcrumbList`. Never add ratings, reviews or player counts that are not real.
 - **OG images (`scripts/pack.mjs`):** one 1200×630 PNG per canonical route, not per locale. That is about 513 images at 500 games instead of 43,000+.
-- **Capacity evidence:** `npm run test:scale` passed a synthetic 500-game × 86-locale build and verified 46,871 HTML pages plus 513 shared OG PNGs. The fixture uses synthetic copy and does not prove translation quality or production deployment capacity.
+- **Capacity evidence:** `npm run test:scale` passed 500 synthetic games plus the three current games across all 86 locales: 47,129 HTML pages and 516 shared OG PNGs. The fixture uses synthetic copy and does not prove translation quality or production deployment capacity.
 - **RTL and multiple scripts:** `site.css` and `games.css` use CSS logical properties and `[dir="rtl"] .rtl-flip`. Boards that encode direction (for example, the side a player sits on) must be checked in RTL rather than mirrored automatically.
 
 ## 8. Adding a game or a locale

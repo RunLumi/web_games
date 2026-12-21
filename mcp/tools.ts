@@ -7,6 +7,7 @@ import {
   generateQuestion,
   visibleQuestion,
 } from '../src/apps/mental-math-sprint/rules.ts';
+import { checkGroupGuess, createPuzzle } from '../src/apps/word-group-maker/rules.ts';
 
 /** Retained so preserved legacy MCP helpers continue to type-check. */
 export type ImageArgs = { base64: string; format: 'jpeg' | 'webp'; edge: number; quality: number };
@@ -118,6 +119,60 @@ export function createServer(remote = false) {
           isError: true,
           content: [
             { type: 'text', text: error instanceof Error ? error.message : 'Invalid question request.' },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'word-group-maker',
+    {
+      title: 'Custom word group puzzle rules',
+      description:
+        'Validate a user-created 4 × 4 word grouping puzzle or check an explicitly supplied four-word guess. The tool does not create links, store puzzle content, or return the puzzle answer unless the caller supplies the guess to check.',
+      inputSchema: {
+        action: z.enum(['validate', 'check']).default('validate'),
+        groups: z
+          .array(
+            z.object({
+              label: z.string().min(1).max(40),
+              words: z.array(z.string().min(1).max(48)).length(4),
+            }),
+          )
+          .length(4),
+        guess: z.array(z.string().min(1).max(48)).length(4).optional(),
+      },
+    },
+    ({ action, groups, guess }) => {
+      try {
+        const puzzle = createPuzzle(0, groups);
+        if (action === 'validate') {
+          return {
+            content: [
+              {
+                type: 'text',
+                text: JSON.stringify({ valid: true, groupCount: 4, wordCount: 16 }),
+              },
+            ],
+          };
+        }
+        if (!guess) {
+          return {
+            isError: true,
+            content: [{ type: 'text', text: 'Four guess words are required for the check action.' }],
+          };
+        }
+        return {
+          content: [{ type: 'text', text: JSON.stringify({ correct: checkGroupGuess(puzzle, guess) }) }],
+        };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid word group puzzle.',
+            },
           ],
         };
       }

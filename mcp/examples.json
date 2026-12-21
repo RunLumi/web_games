@@ -14,5 +14,15 @@
     "seed": 42,
     "index": 0,
     "level": 0
+  },
+  "word-group-maker": {
+    "action": "check",
+    "groups": [
+      { "label": "Animals", "words": ["cat", "dog", "bird", "fish"] },
+      { "label": "Colors", "words": ["red", "blue", "green", "yellow"] },
+      { "label": "Drinks", "words": ["tea", "coffee", "water", "juice"] },
+      { "label": "Travel", "words": ["train", "bus", "plane", "boat"] }
+    ],
+    "guess": ["cat", "dog", "bird", "fish"]
   }
 }
