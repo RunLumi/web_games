@@ -25,6 +25,9 @@ const descriptions = new Set();
 const links = new Map();
 const icons = new Set();
 const allPages = new Set();
+const designTitles = new Set();
+const designVisualIdentities = new Set();
+const checkedDesigns = new Set();
 const expectedLocalesByPath = new Map();
 const localePages = new Map();
 
@@ -193,6 +196,7 @@ for (const lang of activeLocales) {
         html.includes('class="translation-status"'),
         canonical + ' missing translation review notice',
       );
+      assert(html.includes('data-fullscreen-toggle'), canonical + ' missing full-screen control');
       assert(
         nodes.some(
           (n) => n.tag === 'astro-island' && n.attrs['component-url']?.startsWith(base + '/_astro/App.'),
@@ -205,6 +209,24 @@ for (const lang of activeLocales) {
     }
 
     if (gameSlugs.has(path)) {
+      if (!checkedDesigns.has(path)) {
+        const designPath = `src/apps/${path}/DESIGN.md`;
+        assert(existsSync(designPath), `${path} needs a unique DESIGN.md`);
+        const design = read(designPath);
+        const heading = design.match(/^#\s+(.+)$/m)?.[1];
+        const visualIdentity = design.split('## Visual identity')[1]?.split('\n## ')[0].trim();
+        assert(heading && !designTitles.has(heading), `${path} needs its own design-system title`);
+        assert(
+          visualIdentity && visualIdentity.length > 60 && !designVisualIdentities.has(visualIdentity),
+          `${path} needs a distinct visual identity`,
+        );
+        assert(!design.includes('TODO'), `${path}/DESIGN.md still contains TODO copy`);
+        assert(/## Visual identity/i.test(design), `${path}/DESIGN.md needs a visual identity`);
+        assert(/## Full-screen/i.test(design), `${path}/DESIGN.md needs a full-screen layout rule`);
+        designTitles.add(heading);
+        designVisualIdentities.add(visualIdentity);
+        checkedDesigns.add(path);
+      }
       const scriptFiles = new Set();
       const initialFiles = new Set();
       for (const { tag, attrs } of nodes) {
