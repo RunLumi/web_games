@@ -7,6 +7,8 @@
 
 The filter accepts a whitespace-free entry made of letters and combining marks with exactly six Unicode grapheme clusters. The 87-answer pool is not frequency-ranked, repeats after 87 days, and does not remove every rare or technical term. A native Vietnamese reviewer still needs to check which entries make fair daily answers. The game is published as a review draft; do not treat the pool as a native-approved vocabulary list.
 
+`answer-review.csv` is the native review queue. All candidates start as `pending`; mark a reviewed word `approved` or `rejected`, and give rejected words a short reason. Regenerate with `node scripts/build-vietnamese-word-bank.mjs`; the build keeps pending and approved answers and removes rejected answers from the daily pool.
+
 The upstream `source/LICENSE-GPL-2.0.txt` is GNU GPL version 2. Line endings are normalized to LF and trailing spaces are removed from the retained source snapshots. The derived `word-bank.json` is distributed under GPL-2.0. SHA-256 checksums:
 
 - `source/Viet39K.txt`: `5c139a85964bf8980c6659418007e2ba5e3e5cc0098fe16c08f1bf5a6dd91ec5`
