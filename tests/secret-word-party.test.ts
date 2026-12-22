@@ -7,6 +7,7 @@ import {
   getPlayerCard,
   MAX_PLAYERS,
   MIN_PLAYERS,
+  recordPlayedPair,
   revealDeal,
 } from '../src/apps/secret-word-party/rules.ts';
 
@@ -16,7 +17,42 @@ const pairs = [
   ['bus', 'train'],
   ['moon', 'sun'],
 ] as const;
+/** Large languages whose packs must last a whole evening without a repeated pair. */
+const fullPackLocales = [
+  'ar',
+  'bn',
+  'cs',
+  'de',
+  'en',
+  'es-419',
+  'es-es',
+  'fa',
+  'fr',
+  'hi',
+  'id',
+  'it',
+  'ja',
+  'ko',
+  'ms',
+  'nl',
+  'pl',
+  'pt-br',
+  'pt-pt',
+  'ro',
+  'ru',
+  'sv',
+  'th',
+  'tr',
+  'uk',
+  'ur',
+  'vi',
+  'yue',
+  'zh-hans',
+  'zh-hant',
+];
+const EXTRA_PAIR_COUNT = 20;
 const localeDir = new URL('../src/apps/secret-word-party/locales/', import.meta.url);
+const wordPackDir = new URL('../src/apps/secret-word-party/word-packs/', import.meta.url);
 
 function copyFor(locale: string) {
   return JSON.parse(readFileSync(new URL(`${locale}.json`, localeDir), 'utf8'));
@@ -31,7 +67,43 @@ test('a fixed seed creates one undercover player and one related word pair', () 
   assert.equal(cards.length, 5);
   assert.equal(cards.filter((card) => card.role === 'undercover').length, 1);
   assert.equal(new Set(cards.map((card) => card.word)).size, 2);
-  assert.equal(cards[deal.undercoverPlayer].word, pairs[deal.pairIndex][1]);
+  assert.equal(cards[deal.undercoverPlayer].word, pairs[deal.pairIndex][deal.swapWords ? 0 : 1]);
+});
+
+test('knowing a word pair does not tell a player who is undercover', () => {
+  const rounds = 4_000;
+  const undercoverWords = new Map<string, number>();
+  for (let round = 0; round < rounds; round++) {
+    const deal = createDeal(Math.imul(round, 0x9e3779b1) >>> 0, 5, pairs.length);
+    const { word } = revealDeal(deal, pairs)[deal.undercoverPlayer];
+    undercoverWords.set(word, (undercoverWords.get(word) ?? 0) + 1);
+  }
+  const expected = rounds / (pairs.length * 2);
+  for (const word of pairs.flat()) {
+    const count = undercoverWords.get(word) ?? 0;
+    assert.ok(Math.abs(count - expected) < expected * 0.25, `${word} was undercover ${count} times`);
+  }
+});
+
+test('every pair is played once before any pair returns, and none is played twice in a row', () => {
+  for (const pairCount of [2, 4, 24]) {
+    let played: readonly number[] = [];
+    let previous = -1;
+    for (let cycle = 0; cycle < 3; cycle++) {
+      const seen = new Set<number>(cycle === 0 ? [] : [previous]);
+      const rounds = cycle === 0 ? pairCount : pairCount - 1;
+      for (let round = 0; round < rounds; round++) {
+        const seed = Math.imul(cycle * 100 + round + 1, 0x9e3779b1) >>> 0;
+        const { pairIndex } = createDeal(seed, 4, pairCount, played);
+        assert.equal(seen.has(pairIndex), false, `pair ${pairIndex} of ${pairCount} came back early`);
+        seen.add(pairIndex);
+        played = recordPlayedPair(played, pairIndex, pairCount);
+        previous = pairIndex;
+      }
+      assert.equal(seen.size, pairCount);
+    }
+  }
+  assert.equal(createDeal(7, 4, 1, [0]).pairIndex, 0);
 });
 
 test('player reveal returns only one card', () => {
@@ -54,6 +126,10 @@ test('invalid seeds, player counts, pair counts, and word pairs are rejected', (
   const valid = createDeal(42, 4, pairs.length);
   assert.throws(() => getPlayerCard({ ...valid, pairIndex: Number.NaN }, 1, pairs), RangeError);
   assert.throws(() => revealDeal({ ...valid, playerCount: 50 }, pairs), RangeError);
+  assert.throws(
+    () => revealDeal({ ...valid, swapWords: 'yes' as unknown as boolean }, pairs),
+    RangeError,
+  );
 });
 
 test('secret-word party has complete copy and word pairs in every locale route', () => {
@@ -113,6 +189,36 @@ test('secret-word party has complete copy and word pairs in every locale route',
         english.wordPairs,
         `${locale} uses the English word-pair pack`,
       );
+    }
+  }
+});
+
+test('large languages have 20 more playable pairs, and no word is in two pairs', () => {
+  assert.deepEqual(
+    readdirSync(wordPackDir).sort(),
+    fullPackLocales.map((locale) => `${locale}.json`).sort(),
+  );
+  const normalize = (word: string) => word.normalize('NFKC').trim().toLowerCase();
+  const readPack = (locale: string) =>
+    JSON.parse(readFileSync(new URL(`${locale}.json`, wordPackDir), 'utf8')) as [string, string][];
+  const english = readPack('en');
+  for (const locale of localeIds) {
+    const extra = fullPackLocales.includes(locale) ? readPack(locale) : [];
+    if (fullPackLocales.includes(locale)) {
+      assert.equal(extra.length, EXTRA_PAIR_COUNT, `${locale} extra pair count`);
+    }
+    const allPairs = [...copyFor(locale).wordPairs, ...extra];
+    const words = allPairs.flat().map(normalize);
+    assert.equal(words.length, allPairs.length * 2, `${locale} has a pair without two words`);
+    assert.equal(new Set(words).size, words.length, `${locale} uses a word in more than one pair`);
+    for (let pairIndex = 0; pairIndex < allPairs.length; pairIndex++) {
+      const deal = { ...createDeal(1, 3, allPairs.length), pairIndex };
+      assert.equal(revealDeal(deal, allPairs).length, 3, `${locale} pair ${pairIndex + 1}`);
+    }
+    if (locale !== 'en') {
+      // Loanwords such as Indonesian "pizza / burger" may match English, a whole pack may not.
+      const sameAsEnglish = extra.filter((pair, index) => pair.join() === english[index].join());
+      assert.ok(sameAsEnglish.length <= 1, `${locale} leaves pairs in English: ${sameAsEnglish}`);
     }
   }
 });

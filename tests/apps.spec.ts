@@ -695,6 +695,65 @@ test('Secret Word Party keeps each word private until its player reveals it', as
   expect(errors).toEqual([]);
 });
 
+for (const { path, pairCount } of [
+  { path: '/fi/secret-word-party', pairCount: 4 },
+  { path: '/de/secret-word-party', pairCount: 24 },
+]) {
+  test(`Secret Word Party plays all ${pairCount} pairs of ${path} before one returns`, async ({
+    page,
+  }) => {
+    // The large pack plays 25 full rounds, which needs more than the default time on a slow runner.
+    test.slow();
+    await page.setViewportSize({ width: 320, height: 640 });
+    await open(page, path);
+    await page.locator('.secret-player-count button').first().click();
+    const played: string[] = [];
+    for (let round = 0; round <= pairCount; round++) {
+      await page.locator('.secret-setup .secret-primary').click();
+      for (let player = 0; player < 3; player++) {
+        await page.locator('.secret-handoff button').click();
+        const word = page.locator('.secret-private-card strong');
+        expect(
+          await word.evaluate((element) => {
+            const { left, right } = element.getBoundingClientRect();
+            return left >= 0 && right <= innerWidth && element.scrollWidth <= element.clientWidth + 1;
+          }),
+        ).toBe(true);
+        await page.locator('.secret-handoff button').click();
+      }
+      await page.locator('.secret-discussion .secret-primary').click();
+      const words = await page.locator('.secret-result-card b').allInnerTexts();
+      expect(new Set(words).size).toBe(2);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+      played.push([...new Set(words)].sort().join(' / '));
+      await page.locator('.secret-results .secret-secondary').click();
+    }
+    expect(new Set(played.slice(0, pairCount)).size).toBe(pairCount);
+    expect(played[pairCount]).not.toBe(played[pairCount - 1]);
+  });
+}
+
+test('Secret Word Party still plays when the extra word pack cannot be downloaded', async ({ page }) => {
+  let blockedPacks = 0;
+  await page.route('**/*.js', async (route) => {
+    const response = await route.fetch();
+    const body = await response.text();
+    if (body.includes('Schmetterling')) {
+      blockedPacks++;
+      await route.abort();
+    } else {
+      await route.fulfill({ response, body });
+    }
+  });
+  await open(page, '/de/secret-word-party');
+  await page.locator('.secret-setup .secret-primary').click();
+  await page.locator('.secret-handoff button').click();
+  const basePairs = ['Katze', 'Hund', 'Tee', 'Kaffee', 'Bus', 'Zug', 'Mond', 'Sonne'];
+  expect(basePairs).toContain(await page.locator('.secret-private-card strong').innerText());
+  expect(blockedPacks).toBe(1);
+  await expect(page.locator('.secret-error')).toHaveCount(0);
+});
+
 test('Secret Word Party has no horizontal overflow across phone, tablet and desktop widths', async ({
   page,
 }) => {

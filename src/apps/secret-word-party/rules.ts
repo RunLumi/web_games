@@ -9,6 +9,8 @@ export type Deal = {
   playerCount: number;
   undercoverPlayer: number;
   pairIndex: number;
+  /** When true the undercover player holds the first word of the pair, otherwise the second. */
+  swapWords: boolean;
 };
 export type PlayerCard = { playerNumber: number; role: SecretRole; word: string };
 
@@ -20,7 +22,16 @@ function randomSource(seed: number) {
   };
 }
 
-export function createDeal(seed: number, playerCount: number, pairCount: number): Deal {
+/**
+ * Deals one round. `playedPairs` lists pairs this group has already seen; they are skipped while any
+ * other pair is left, so a word that came up before cannot return too soon.
+ */
+export function createDeal(
+  seed: number,
+  playerCount: number,
+  pairCount: number,
+  playedPairs: readonly number[] = [],
+): Deal {
   if (!Number.isInteger(seed) || seed < 0 || seed > 0xffff_ffff) {
     throw new RangeError('Seed must be an unsigned 32-bit integer.');
   }
@@ -31,14 +42,28 @@ export function createDeal(seed: number, playerCount: number, pairCount: number)
     throw new RangeError('Word pair count is out of range.');
   }
 
+  const allPairs = Array.from({ length: pairCount }, (_, index) => index);
+  const unplayed = allPairs.filter((index) => !playedPairs.includes(index));
+  const choices = unplayed.length > 0 ? unplayed : allPairs;
   const random = randomSource(seed);
   return {
     version: 1,
     seed,
     playerCount,
     undercoverPlayer: Math.floor(random() * playerCount),
-    pairIndex: Math.floor(random() * pairCount),
+    pairIndex: choices[Math.floor(random() * choices.length)],
+    swapWords: random() < 0.5,
   };
+}
+
+/** Adds a dealt pair to the played list. Once every pair is used, only the latest stays excluded. */
+export function recordPlayedPair(
+  playedPairs: readonly number[],
+  pairIndex: number,
+  pairCount: number,
+): readonly number[] {
+  const next = playedPairs.includes(pairIndex) ? playedPairs : [...playedPairs, pairIndex];
+  return next.length >= pairCount ? [pairIndex] : next;
 }
 
 function validatePair(pair: unknown) {
@@ -82,6 +107,9 @@ function validateDeal(deal: Deal, wordPairs: readonly WordPair[]) {
   ) {
     throw new RangeError('Deal undercover assignment is invalid.');
   }
+  if (typeof deal.swapWords !== 'boolean') {
+    throw new RangeError('Deal word order is invalid.');
+  }
   if (
     !Array.isArray(wordPairs) ||
     !Number.isInteger(deal.pairIndex) ||
@@ -98,7 +126,7 @@ export function getPlayerCard(
   playerNumber: number,
   wordPairs: readonly WordPair[],
 ): PlayerCard {
-  const [regularWord, alternateWord] = validateDeal(deal, wordPairs);
+  const [firstWord, secondWord] = validateDeal(deal, wordPairs);
   if (!Number.isInteger(playerNumber) || playerNumber < 1 || playerNumber > deal.playerCount) {
     throw new RangeError('Player number is out of range.');
   }
@@ -106,7 +134,7 @@ export function getPlayerCard(
   return {
     playerNumber,
     role: undercover ? 'undercover' : 'player',
-    word: undercover ? alternateWord : regularWord,
+    word: undercover === deal.swapWords ? firstWord : secondWord,
   };
 }
 

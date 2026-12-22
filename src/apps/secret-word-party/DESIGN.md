@@ -16,6 +16,9 @@ Lantern Room feels like a warm after-hours card table. It is distinct from Paper
 ## Pass-and-play flow
 
 - A round has 3–8 players. Deal the same word to every player except one, who receives a related word.
+- Either word of a pair can go to the undercover player, so remembering a pair never gives the role away.
+- A group plays every pair once before any pair returns, and the last pair of one pass is left out of the next. The played list stays in memory and is gone when the page closes.
+- Large languages carry 24 pairs, the others four. Prefer everyday things that are clear when read alone: avoid a word with a second common meaning, and never use a word in two pairs.
 - The pass screen shows only who holds the phone and a reveal action. Mount one private word only after that player taps Reveal.
 - Hide and unmount the word before the next handoff. If the page becomes hidden while a card is open, hide it before returning.
 - After everyone has seen a word, the group discusses and votes out loud. The app reveals all players and their words only after a deliberate reveal action.
