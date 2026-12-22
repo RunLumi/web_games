@@ -143,7 +143,8 @@
   font-size: 16px;
   letter-spacing: 0.06em;
 }
-.daily-word-submit {
+.daily-word-submit,
+.daily-word-share {
   height: 48px;
   min-height: 48px;
   display: inline-flex;
@@ -194,11 +195,13 @@
 }
 .daily-word-fullscreen:focus-visible,
 .daily-word-submit:focus-visible,
+.daily-word-share:focus-visible,
 .daily-word-entry input:focus-visible {
   outline: 3px solid #d39b2d;
   outline-offset: 3px;
 }
-.daily-word-submit:not(:disabled):hover {
+.daily-word-submit:not(:disabled):hover,
+.daily-word-share:hover {
   filter: brightness(1.06);
 }
 @keyframes cedar-mark {

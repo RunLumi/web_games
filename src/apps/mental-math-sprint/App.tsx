@@ -11,6 +11,7 @@ import {
   IconX,
 } from '@tabler/icons-react';
 import { platform } from '../../lib/game/platform';
+import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
@@ -159,18 +160,8 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   }
 
   async function shareResult() {
-    const text = `${ui.resultTitle}: ${number.format(game.score)}`;
-    try {
-      if (navigator.share) {
-        await navigator.share({ text });
-        setNotice(ui.resultShared);
-      } else if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(text);
-        setNotice(ui.resultShared);
-      } else setNotice(ui.shareUnavailable);
-    } catch {
-      setNotice(ui.shareUnavailable);
-    }
+    const result = `${ui.resultTitle}: ${number.format(game.score)}`;
+    setNotice(await shareResultLines([ui.gameName, result], ui));
   }
 
   const equation: ReactNode[] = [
