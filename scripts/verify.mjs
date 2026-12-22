@@ -20,8 +20,14 @@ const dist = 'dist' + base;
 const siteHeaders = read('scripts/headers');
 assert(
   siteHeaders.includes('https://www.googletagmanager.com') &&
-    siteHeaders.includes('https://www.google-analytics.com'),
+    siteHeaders.includes('https://www.google-analytics.com') &&
+    siteHeaders.includes('https://*.google-analytics.com') &&
+    siteHeaders.includes('https://*.google.com'),
   'site CSP allows Google Analytics',
+);
+assert(
+  !siteHeaders.includes('doubleclick') && !siteHeaders.includes('googlesyndication'),
+  'site CSP excludes Google Ads collection endpoints',
 );
 assert(
   siteHeaders.includes('Cache-Control: public, max-age=0, must-revalidate, no-transform'),
@@ -130,6 +136,13 @@ for (const lang of activeLocales) {
     assert(
       csp.includes('https://www.googletagmanager.com'),
       canonical + ' CSP must allow the documented Google Analytics loader',
+    );
+    assert(
+      csp.includes("connect-src 'self' https://*.google-analytics.com https://*.google.com") &&
+        csp.includes(
+          "img-src 'self' blob: data: https://www.googletagmanager.com https://*.google-analytics.com",
+        ),
+      canonical + ' CSP must allow standard Google Analytics collection endpoints',
     );
     assert(
       !html.includes('static.cloudflareinsights.com'),
