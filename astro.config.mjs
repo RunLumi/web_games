@@ -14,6 +14,10 @@ export default defineConfig({
   markdown: { syntaxHighlight: false },
   security: {
     csp: {
+      directives: [
+        "connect-src 'self' https://*.google-analytics.com https://*.google.com",
+        "img-src 'self' blob: data: https://www.googletagmanager.com https://*.google-analytics.com",
+      ],
       scriptDirective: {
         resources: ["'self'", 'https://www.googletagmanager.com'],
       },
