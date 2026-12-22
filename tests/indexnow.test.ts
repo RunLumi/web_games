@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import { strict as assert } from 'node:assert';
 import { readFileSync, readdirSync } from 'node:fs';
-import { changedUrls, htmlFile, indexNowBody, keyCovers, locs } from '../scripts/indexnow.mjs';
+import { changedUrls, htmlFile, indexNowBody, keyCovers, locs, until } from '../scripts/indexnow.mjs';
 
 const base = 'https://runlumi.app/webgames';
 
@@ -57,4 +57,13 @@ test('only URLs below the key file folder are sent', () => {
 test('the build time printed on directory pages does not count as a change', () => {
   const page = (time: string) => `<p><time datetime="${time}">${time}</time></p><h1>Games</h1>`;
   assert.deepEqual(changedUrls(new Map([[base, page('a')]]), new Map([[base, page('b')]])), []);
+});
+
+test('waits for a key file that is not live yet, and gives up after the last attempt', async () => {
+  let calls = 0;
+  assert.equal(await until(async () => ++calls === 3, 5, 0), true);
+  assert.equal(calls, 3);
+  calls = 0;
+  assert.equal(await until(async () => (++calls, false), 4, 0), false);
+  assert.equal(calls, 4);
 });
