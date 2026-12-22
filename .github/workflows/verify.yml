@@ -65,6 +65,13 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      - name: Read the pages IndexNow has not been told about yet
+        uses: actions/cache/restore@v6
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/indexnow.json
+          key: indexnow-unsent-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: indexnow-unsent-
       - name: List changed pages for IndexNow
         timeout-minutes: 3
         continue-on-error: true
@@ -80,6 +87,13 @@ jobs:
           check 404 "$base/does-not-exist"
           check 405 "$base/mcp"
       - name: Tell IndexNow about changed pages
-        timeout-minutes: 3
+        timeout-minutes: 8
         continue-on-error: true
         run: node scripts/indexnow.mjs --send "$RUNNER_TEMP/indexnow.json"
+      - name: Keep the pages that could not be sent for the next deploy
+        if: always()
+        uses: actions/cache/save@v6
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/indexnow.json
+          key: indexnow-unsent-${{ github.run_id }}-${{ github.run_attempt }}
