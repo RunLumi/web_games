@@ -183,6 +183,20 @@ test('Vietnamese word tiles and input stay left-to-right on RTL locale pages', a
   expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
 });
 
+test('daily UTC rollover does not mismatch static HTML during hydration', async ({ page }) => {
+  const pageErrors: string[] = [];
+  page.on('pageerror', (error) => pageErrors.push(error.message));
+  await page.addInitScript(() => {
+    Date.prototype.toISOString = () => '2030-01-01T12:00:00.000Z';
+  });
+  await open(page, '/vietnamese-daily-word-guess');
+  await page.waitForFunction(
+    () => JSON.parse(window.render_game_to_text?.() ?? '{}').dateKey === '2030-01-01',
+  );
+  await expect(page.locator('.daily-word-date')).toContainText('2030-01-01');
+  expect(pageErrors).toEqual([]);
+});
+
 test('Vietnamese Daily Word Guess has no horizontal overflow in all 86 locales at 320px', async ({
   page,
 }) => {
@@ -196,6 +210,19 @@ test('Vietnamese Daily Word Guess has no horizontal overflow in all 86 locales a
     await open(page, `${prefix}/vietnamese-daily-word-guess`);
     const scrollWidth = await page.evaluate(() => document.documentElement.scrollWidth);
     expect(scrollWidth, `${locale.id} overflows at 320px`).toBeLessThanOrEqual(320);
+    const fullScreenButton = page.locator('[data-fullscreen-toggle]');
+    await fullScreenButton.click();
+    await expect(fullScreenButton, `${locale.id} fullscreen did not activate`).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
+    const fullScreenWidth = await page.evaluate(() => document.documentElement.scrollWidth);
+    expect(fullScreenWidth, `${locale.id} fullscreen overflows at 320px`).toBeLessThanOrEqual(320);
+    await page.keyboard.press('Escape');
+    await expect(fullScreenButton, `${locale.id} Escape did not exit fullscreen`).toHaveAttribute(
+      'aria-pressed',
+      'false',
+    );
   }
   expect(pageErrors).toEqual([]);
 });
