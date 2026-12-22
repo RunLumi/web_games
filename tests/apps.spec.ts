@@ -27,6 +27,21 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
   expect(entry.headers()['cache-control']).toContain('no-transform');
   expect(entry.headers()['content-security-policy']).toContain("frame-ancestors 'none'");
   expect(entry.headers()['content-security-policy']).toContain('https://*.google.com');
+  const hashedFiles = (await entry.text()).match(/\/webgames\/_astro\/[\w.-]+\.(?:css|js)/g) ?? [];
+  expect(hashedFiles.some((file) => file.endsWith('.css'))).toBe(true);
+  expect(hashedFiles.some((file) => file.endsWith('.js'))).toBe(true);
+  const hashedCache = 'public, max-age=3600, stale-while-revalidate=31536000';
+  for (const file of new Set(hashedFiles)) {
+    const asset = await request.get(file);
+    expect(asset.status(), file).toBe(200);
+    // Exact match: an inherited no-transform would stop Cloudflare from compressing the file.
+    expect(asset.headers()['cache-control'], file).toBe(hashedCache);
+    expect(asset.headers()['x-content-type-options'], file).toBe('nosniff');
+  }
+  // A file missing during a deploy gets the same rule, so it must never be cached for good.
+  const missingFile = await request.get(root + '/_astro/missing.js');
+  expect(missingFile.status()).toBe(404);
+  expect(missingFile.headers()['cache-control']).toBe(hashedCache);
   expect((await request.get(root + '/')).url()).toMatch(/\/webgames$/);
   expect((await request.get(root + '/sitemap.xml')).headers()['content-type']).toContain('xml');
   expect((await request.get(root + '/sitemaps/en.xml')).status()).toBe(200);

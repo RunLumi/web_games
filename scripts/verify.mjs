@@ -36,6 +36,13 @@ assert(
   siteHeaders.includes('Cache-Control: public, max-age=0, must-revalidate, no-transform'),
   'site HTML prevents unconfigured edge script injection',
 );
+// Rules add up, so without the detach line hashed files would inherit no-transform and be sent uncompressed.
+// Not immutable: the rule also covers a missing file's 404, which must not stay in a browser for a year.
+assert.match(
+  siteHeaders,
+  /^\/webgames\/_astro\/\*\n {2}! Cache-Control\n {2}Cache-Control: public, max-age=3600, stale-while-revalidate=31536000$/m,
+  'hashed scripts and styles can be compressed, and a missing one is asked for again',
+);
 const earlyTapHash = createHash('sha256').update(earlyTapScript).digest('base64');
 const expected = new Set();
 const titles = new Set();
