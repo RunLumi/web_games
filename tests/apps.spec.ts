@@ -694,3 +694,121 @@ for (const width of [320, 375, 768, 1440])
     }
     expect(errors).toEqual([]);
   });
+
+for (const slug of [
+  'dots-and-boxes',
+  'mental-math-sprint',
+  'word-group-maker',
+  'secret-word-party',
+  'hex-path-blocker',
+  'vietnamese-daily-word-guess',
+]) {
+  test(`${slug} fits fullscreen at phone, tablet and desktop widths`, async ({ page }) => {
+    const errors: string[] = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    page.on('console', (message) => {
+      if (message.type() === 'error') errors.push(message.text());
+    });
+
+    for (const width of [320, 375, 768, 1440]) {
+      const height = width <= 375 ? 640 : 900;
+      await page.setViewportSize({ width, height });
+      await open(page, `/${slug}`);
+      const fullScreenButton = page.locator('[data-fullscreen-toggle]');
+      const target = await fullScreenButton.boundingBox();
+      expect(target?.width, `${width}px fullscreen target is narrow`).toBeGreaterThanOrEqual(44);
+      expect(target?.height, `${width}px fullscreen target is short`).toBeGreaterThanOrEqual(44);
+      expect(
+        await page.evaluate(() => document.documentElement.scrollWidth),
+        `${width}px normal layout overflows`,
+      ).toBeLessThanOrEqual(width);
+
+      await fullScreenButton.click();
+      await expect(fullScreenButton, `${width}px fullscreen did not activate`).toHaveAttribute(
+        'aria-pressed',
+        'true',
+      );
+      expect(
+        await page.evaluate(() => document.documentElement.scrollWidth),
+        `${width}px fullscreen layout overflows`,
+      ).toBeLessThanOrEqual(width);
+
+      await page.keyboard.press('Escape');
+      await expect(fullScreenButton, `${width}px Escape did not exit fullscreen`).toHaveAttribute(
+        'aria-pressed',
+        'false',
+      );
+      expect(
+        await page.evaluate(() => document.documentElement.scrollWidth),
+        `${width}px layout overflows after Escape`,
+      ).toBeLessThanOrEqual(width);
+    }
+    expect(errors).toEqual([]);
+  });
+}
+
+test('all six games accept phone touch input', async ({ browser }) => {
+  const context = await browser.newContext({
+    baseURL: 'http://127.0.0.1:8787',
+    viewport: { width: 320, height: 640 },
+    isMobile: true,
+    hasTouch: true,
+  });
+  const page = await context.newPage();
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  try {
+    await open(page, '/dots-and-boxes');
+    await page.locator('.dots-grid button').first().tap();
+    let state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.moves).toBe(1);
+
+    await open(page, '/mental-math-sprint');
+    await page.getByRole('button', { name: 'Start', exact: true }).tap();
+    await page.locator('.mental-answers button').first().tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.question.index).toBe(1);
+
+    await open(page, '/word-group-maker');
+    const groups = [
+      { label: 'Animals', words: ['cat', 'dog', 'bird', 'fish'] },
+      { label: 'Colors', words: ['red', 'blue', 'green', 'yellow'] },
+      { label: 'Drinks', words: ['tea', 'coffee', 'water', 'juice'] },
+      { label: 'Travel', words: ['train', 'bus', 'plane', 'boat'] },
+    ];
+    for (let index = 0; index < groups.length; index++) {
+      const fieldset = page.locator('.word-group-input').nth(index);
+      await fieldset.locator('input').fill(groups[index].label);
+      await fieldset.locator('textarea').fill(groups[index].words.join('\n'));
+    }
+    await page.getByRole('button', { name: 'Create link', exact: true }).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.mode).toBe('ready');
+
+    await open(page, '/secret-word-party');
+    await page.getByRole('button', { name: 'Start', exact: true }).tap();
+    await page.getByRole('button', { name: 'Tap to reveal your word' }).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.mode).toBe('private');
+
+    await open(page, '/hex-path-blocker');
+    await page.locator('.hex-cell').first().tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.moves).toBe(1);
+
+    await open(page, '/vietnamese-daily-word-guess');
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    const answer = createDailyGame(state.dateKey, dailyWordBank).answer;
+    const miss = dailyWordBank.guesses.find((word) => word !== answer)!;
+    await page.getByLabel('Enter a six-letter Vietnamese word').fill(miss);
+    await page.getByRole('button', { name: 'Guess', exact: true }).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.guesses).toHaveLength(1);
+    expect(errors).toEqual([]);
+  } finally {
+    await context.close();
+  }
+});
