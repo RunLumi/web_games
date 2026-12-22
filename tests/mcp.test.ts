@@ -197,6 +197,7 @@ for (const mode of ['stdio', 'http'])
     const hexStartResult = JSON.parse(textContent(hexStart));
     assert.equal(hexStartResult.state.status, 'playing');
     assert.equal(hexStartResult.cells.length, 37);
+    assert.equal(hexStartResult.state.blocked.length, 8);
     const hexSimulated = await client.callTool({
       name: 'hex-path-blocker',
       arguments: { action: 'simulate', seed: 42, radius: 3, moves: [0] },

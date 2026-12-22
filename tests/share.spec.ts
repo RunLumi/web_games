@@ -47,6 +47,7 @@ test.beforeEach(({ page }) => page.setViewportSize({ width: 320, height: 640 }))
 test('a finished Hex Path Blocker round can be shared with a link to the game', async ({ page }) => {
   await openWithoutShareSheet(page, '/hex-path-blocker');
   await expect(page.locator('.hex-share')).toHaveCount(0);
+  await expect(page.locator('.hex-cell.is-blocked')).toHaveCount(8);
   let state = await gameState(page);
   while (state.mode === 'playing') {
     const next = state.cells.findIndex(

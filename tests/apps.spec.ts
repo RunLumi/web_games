@@ -2,6 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 import { localeIds, locales } from '../src/lib/i18n/locales.ts';
 import { MAX_DIFFICULTY_LEVEL } from '../src/apps/mental-math-sprint/rules.ts';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
+import { createGame as createHexGame, findWinningBlocks } from '../src/apps/hex-path-blocker/rules.ts';
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 
 const root = '/webgames';
@@ -540,15 +541,23 @@ test('Hex Path Blocker blocks cells, moves the runner, and ends a round', async 
   await page.keyboard.press('Escape');
   await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'false');
 
-  const firstCell = page.locator('[data-cell-index="0"]');
+  await expect(page.locator('.hex-cell.is-blocked')).toHaveCount(8);
+  let state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  const walls: number[] = state.blocked;
+  expect(walls).toHaveLength(8);
+  await expect(page.locator('.hex-cell.is-blocked').first()).toHaveCSS('opacity', '1');
+  await expect(page.locator('.hex-cell.is-runner')).toHaveCSS('opacity', '1');
+  const first = [0, 1, 2, 3, 4, 5, 6, 7, 8].find((index) => !walls.includes(index))!;
+  const firstCell = page.locator(`[data-cell-index="${first}"]`);
   const cellBox = await firstCell.boundingBox();
   expect(cellBox?.width).toBeGreaterThanOrEqual(44);
   expect(cellBox?.height).toBeGreaterThanOrEqual(44);
   expect((cellBox?.y ?? Number.POSITIVE_INFINITY) + (cellBox?.height ?? 0)).toBeLessThanOrEqual(640);
   await firstCell.focus();
   await page.keyboard.press('Enter');
-  let state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
-  expect(state).toMatchObject({ mode: 'playing', radius: 3, moves: 1, blocked: [0] });
+  state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state).toMatchObject({ mode: 'playing', radius: 3, moves: 1 });
+  expect(state.blocked).toEqual([...walls, first].sort((a, b) => a - b));
   expect(state.runner).not.toBe(Math.floor(state.cells.length / 2));
   expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
 
@@ -567,8 +576,34 @@ test('Hex Path Blocker blocks cells, moves the runner, and ends a round', async 
   );
   await page.getByRole('button', { name: 'New game' }).click();
   state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
-  expect(state).toMatchObject({ mode: 'playing', moves: 0, blocked: [] });
+  expect(state).toMatchObject({ mode: 'playing', moves: 0 });
+  expect(state.blocked).toHaveLength(8);
   expect(requests.every((request) => request.method === 'GET' && request.postData === null)).toBe(true);
+  expect(errors).toEqual([]);
+});
+
+test('Hex Path Blocker can be won in the browser, round after round', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  await page.setViewportSize({ width: 320, height: 640 });
+  await open(page, '/hex-path-blocker');
+  for (let round = 0; round < 3; round++) {
+    // The walls appear when the round is ready to play.
+    await expect(page.locator('.hex-cell.is-blocked')).toHaveCount(8);
+    const { seed, blocked } = JSON.parse(
+      await page.evaluate(() => window.render_game_to_text?.() ?? '{}'),
+    );
+    const start = createHexGame(seed);
+    expect(blocked).toEqual(start.blocked);
+    for (const cell of findWinningBlocks(start)!) {
+      await page.locator(`[data-cell-index="${cell}"]`).click();
+    }
+    await expect(page.locator('.hex-status')).toContainText('The runner has no route');
+    await page.getByRole('button', { name: 'New game' }).click();
+  }
   expect(errors).toEqual([]);
 });
 
@@ -835,7 +870,8 @@ test('all six games accept phone touch input', async ({ browser }) => {
     expect(state.mode).toBe('private');
 
     await open(page, '/hex-path-blocker');
-    await page.locator('.hex-cell').first().tap();
+    await expect(page.locator('.hex-cell.is-blocked')).toHaveCount(8);
+    await page.locator('.hex-cell:enabled').first().tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state.moves).toBe(1);
 

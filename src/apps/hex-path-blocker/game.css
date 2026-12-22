@@ -164,6 +164,8 @@
 }
 .hex-cell:disabled {
   cursor: default;
+  /* The runner and the walls are disabled buttons, and must stay the clearest cells. */
+  opacity: 1;
 }
 .hex-actions {
   width: min(100%, 36rem);
