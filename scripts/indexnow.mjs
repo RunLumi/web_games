@@ -49,6 +49,15 @@ const fetchText = async (url) => {
 
 const keyIsLive = async (key) => (await fetchText(`${base}/${key}.txt`))?.trim() === key;
 
+/** A deploy takes a while to reach the edge, so a new key file is not readable at once. */
+export async function until(check, attempts, delayMs) {
+  for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    if (await check().catch(() => false)) return true;
+    if (attempt < attempts) await new Promise((resolve) => setTimeout(resolve, delayMs));
+  }
+  return false;
+}
+
 async function sitemapUrls(read) {
   const index = locs((await read(`${base}/sitemap.xml`)) ?? '');
   const urls = [];
@@ -79,7 +88,8 @@ async function send(file, dryRun) {
   const body = indexNowBody(key, JSON.parse(readFileSync(file, 'utf8')));
   if (body.urlList.length === 0) return console.log('IndexNow: no changed pages to send.');
   if (dryRun) return console.log(`IndexNow dry run: ${body.urlList.length} page(s).`);
-  if (!(await keyIsLive(key))) throw new Error(`The key file is not live at ${body.keyLocation}.`);
+  if (!(await until(() => keyIsLive(key), 10, 10_000)))
+    throw new Error(`The key file is not live at ${body.keyLocation}.`);
   const res = await fetch(endpoint, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
