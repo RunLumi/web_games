@@ -7,12 +7,13 @@ export type ShareHost = {
 };
 
 /**
- * Put the result first and a link to the game last. The query and fragment are
- * dropped, so a shared result never carries game state or tracking values.
+ * Put the result first and a link to the game last. The page's own query and
+ * fragment are dropped, so a shared result never carries tracking values, and
+ * carries game state only when the game passes a public challenge `fragment`.
  */
-export function buildShareMessage(lines: readonly string[], pageUrl: string): string {
+export function buildShareMessage(lines: readonly string[], pageUrl: string, fragment = ''): string {
   const { origin, pathname } = new URL(pageUrl);
-  return [...lines, `${origin}${pathname}`].join('\n');
+  return [...lines, `${origin}${pathname}${fragment}`].join('\n');
 }
 
 function isCancel(error: unknown): boolean {
@@ -49,8 +50,9 @@ export async function shareMessage(
 export async function shareResultLines(
   lines: readonly string[],
   ui: Record<string, string>,
+  fragment = '',
 ): Promise<string> {
-  const outcome = await shareMessage(buildShareMessage(lines, window.location.href));
+  const outcome = await shareMessage(buildShareMessage(lines, window.location.href, fragment));
   if (outcome === 'cancelled') return '';
   return outcome === 'unavailable' ? ui.shareUnavailable : ui.resultShared;
 }
