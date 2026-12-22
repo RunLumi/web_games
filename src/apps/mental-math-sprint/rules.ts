@@ -22,6 +22,7 @@ export type SprintState = {
 export type AnswerResult = { state: SprintState; correct: boolean };
 
 export const ROUND_DURATION_MS = 60_000;
+export const MAX_DIFFICULTY_LEVEL = 100;
 
 function randomSource(seed: number) {
   let state = seed >>> 0 || 0x6d2b79f5;
@@ -42,8 +43,8 @@ export function generateQuestion(seed: number, index = 0, level = 0): Question {
   if (!Number.isInteger(index) || index < 0 || index > 1_000_000) {
     throw new RangeError('Question index is out of range.');
   }
-  if (!Number.isInteger(level) || level < 0 || level > 100) {
-    throw new RangeError('Difficulty level must be an integer from 0 to 100.');
+  if (!Number.isInteger(level) || level < 0 || level > MAX_DIFFICULTY_LEVEL) {
+    throw new RangeError(`Difficulty level must be an integer from 0 to ${MAX_DIFFICULTY_LEVEL}.`);
   }
 
   const random = randomSource((seed + Math.imul(index + 1, 0x9e37_79b9)) >>> 0);
@@ -141,7 +142,7 @@ export function answerSprint(state: SprintState, answer: number): AnswerResult {
       score,
       streak: correct ? state.streak + 1 : 0,
       questionIndex,
-      question: generateQuestion(state.seed, questionIndex, score),
+      question: generateQuestion(state.seed, questionIndex, Math.min(MAX_DIFFICULTY_LEVEL, score)),
     },
   };
 }
