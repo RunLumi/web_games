@@ -61,7 +61,7 @@ Keep `rules.ts` free of DOM, timers and randomness that is not seeded. The view,
 
 ## 4. Shared game kit
 
-The shared kit lives under `src/lib/game/`. The platform adapter and bounded link-state codec are implemented; the other modules remain planned. Each module must stay small, documented and unit-tested. Import only what a game uses.
+The shared kit lives under `src/lib/game/`. The modules marked as implemented exist; the other modules remain planned. Each module must stay small, documented and unit-tested. Import only what a game uses.
 
 | Module | Responsibility |
 | --- | --- |
@@ -71,7 +71,7 @@ The shared kit lives under `src/lib/game/`. The platform adapter and bounded lin
 | `pass-and-play.tsx` | **Implemented:** renders no private card during handoff, mounts one card only after a reveal action, and supports G151's same-phone hidden-word flow. |
 | `use-game-fullscreen.ts` | Native Fullscreen API with Escape exit and a CSS viewport fallback when the browser denies it. |
 | `split-screen.tsx` | Two-player layout on one phone: the top half rotated 180°, independent multi-touch per half, no accidental scrolling or zoom. |
-| `share.ts` | Spoiler-free result text (emoji grid, score, link) through the Web Share API, with a copy fallback. |
+| `share.ts` | **Implemented:** spoiler-free result text (emoji grid, score, link) through the Web Share API, with a copy fallback. |
 | `wake-lock.ts` | Keep the screen awake during timed or party rounds; release on pause and when the page is hidden. |
 | `platform.ts` | Four game-facing calls: `gameReady()`, `gameplayStart()`, `gameplayStop()`, `showAd(type)`. Implemented with a no-op self-hosted default. A target wrapper can provide `globalThis.__LUMI_GAME_PLATFORM__` before game code loads. |
 | `storage.ts` | Versioned local saves under `lumi.webgames.<slug>.`: best scores, streaks, settings. Nothing is sent anywhere. |

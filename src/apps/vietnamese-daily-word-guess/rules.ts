@@ -13,6 +13,19 @@ export type WordBank = {
   guesses: string[];
 };
 export type GuessResult = { word: string; marks: TileMark[] };
+
+const MARK_TILES: Record<TileMark, string> = { correct: '🟩', present: '🟨', absent: '⬛' };
+
+/**
+ * Rows of coloured squares for a shared result. Letters and the answer are left out.
+ * Each row is a left-to-right isolate, so a right-to-left chat does not mirror it.
+ */
+export function marksGrid(guesses: readonly GuessResult[]): string {
+  return guesses
+    .map(({ marks }) => `\u2066${marks.map((mark) => MARK_TILES[mark]).join('')}\u2069`)
+    .join('\n');
+}
+
 export type GameStatus = 'playing' | 'won' | 'lost';
 export type GameState = {
   version: 1;
