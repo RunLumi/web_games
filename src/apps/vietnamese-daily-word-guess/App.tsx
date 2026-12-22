@@ -9,6 +9,7 @@ import {
   IconShare3,
   IconX,
 } from '@tabler/icons-react';
+import { useEarlyTaps } from '../../lib/game/early-taps';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
@@ -55,6 +56,7 @@ function loadDailyGame(dateKey: string) {
 
 export default function App({ ui }: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
+  useEarlyTaps();
   const [game, setGame] = useState(() => createDailyGame(utcDateKey(), wordBank));
   const [ready, setReady] = useState(false);
   const [guess, setGuess] = useState('');

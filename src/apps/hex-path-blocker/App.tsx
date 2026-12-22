@@ -9,6 +9,7 @@ import {
   IconSparkles,
   IconX,
 } from '@tabler/icons-react';
+import { useEarlyTaps } from '../../lib/game/early-taps';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
@@ -33,6 +34,7 @@ function newSeed() {
 
 export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
+  useEarlyTaps();
   // The prerendered page cannot know the seed, so the walls appear once the game loads.
   const [game, setGame] = useState(() => ({ ...createGame(0), blocked: [] as number[] }));
   const [notice, setNotice] = useState('');
@@ -146,7 +148,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
         </span>
       </div>
 
-      <div className="hex-board" role="group" aria-label={ui.boardLabel}>
+      <div className="hex-board" role="group" aria-label={ui.boardLabel} data-early-tap="ignore">
         {[...rows.entries()].map(([row, rowCells]) => (
           <div className="hex-row" key={row}>
             {rowCells.map(({ index, q, r }) => {

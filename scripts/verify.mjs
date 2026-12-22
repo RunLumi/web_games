@@ -1,5 +1,6 @@
 import { parse } from 'parse5';
 import { strict as assert } from 'node:assert';
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import {
   abs,
@@ -12,6 +13,8 @@ import {
   origin,
   url,
 } from '../src/lib/model.ts';
+import { earlyTapScript } from '../src/lib/game/early-taps.ts';
+import { moduleGraph } from './preload.mjs';
 
 const read = (path) => readFileSync(path, 'utf8');
 const hasSiteLocale = (lang) =>
@@ -33,6 +36,7 @@ assert(
   siteHeaders.includes('Cache-Control: public, max-age=0, must-revalidate, no-transform'),
   'site HTML prevents unconfigured edge script injection',
 );
+const earlyTapHash = createHash('sha256').update(earlyTapScript).digest('base64');
 const expected = new Set();
 const titles = new Set();
 const descriptions = new Set();
@@ -54,6 +58,12 @@ function localAssetFile(ref, baseUrl) {
 
 function fileBytes(files) {
   return [...files].reduce((total, file) => total + statSync(file).size, 0);
+}
+
+const scripts = new Map();
+function readScript(path) {
+  if (!scripts.has(path)) scripts.set(path, read('dist' + path));
+  return scripts.get(path);
 }
 
 const wrangler = JSON.parse(read('wrangler.jsonc'));
@@ -149,6 +159,19 @@ for (const lang of activeLocales) {
       canonical + ' must not embed an undisclosed analytics beacon',
     );
 
+    const islandScripts = nodes
+      .filter((n) => n.tag === 'astro-island')
+      .flatMap((n) => [n.attrs['component-url'], n.attrs['renderer-url']].filter(Boolean));
+    assert.deepEqual(
+      new Set(
+        nodes
+          .filter((n) => n.tag === 'link' && n.attrs.rel === 'modulepreload')
+          .map((n) => n.attrs.href),
+      ),
+      new Set(moduleGraph(islandScripts, readScript)),
+      canonical + ' must preload every script its island needs before the first tap works',
+    );
+
     one('h1');
     if (hasSiteLocale(lang) && !gameSlugs.has(path)) {
       assert(
@@ -226,6 +249,11 @@ for (const lang of activeLocales) {
       assert(
         html.includes('class="translation-status"'),
         canonical + ' missing translation review notice',
+      );
+      const earlyTaps = nodes.find((n) => n.tag === 'script' && n.text === earlyTapScript);
+      assert(
+        earlyTaps && csp.includes(`'sha256-${earlyTapHash}'`),
+        canonical + ' must remember taps made before the game loads, and its CSP must allow it',
       );
       assert(html.includes('data-fullscreen-toggle'), canonical + ' missing full-screen control');
       assert(
