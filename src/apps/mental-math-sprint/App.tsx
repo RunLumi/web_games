@@ -12,6 +12,7 @@ import {
   IconTrophy,
   IconX,
 } from '@tabler/icons-react';
+import { useEarlyTaps } from '../../lib/game/early-taps';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
@@ -53,6 +54,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   const restoreAnswerFocus = useRef<number | null>(null);
   const restoreStartFocus = useRef(false);
   const fullScreen = useGameFullscreen();
+  useEarlyTaps();
   const number = gameNumberFormatter(lang);
   const question = game.question;
   const secondsLeft = Math.ceil(game.remainingMs / 1000);

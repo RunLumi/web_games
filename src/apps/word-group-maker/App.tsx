@@ -10,6 +10,7 @@ import {
   IconTrophy,
   IconX,
 } from '@tabler/icons-react';
+import { useEarlyTaps } from '../../lib/game/early-taps';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import { gameNumberFormatter } from '../../lib/i18n/format';
@@ -50,6 +51,7 @@ function createSeed() {
 
 export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
+  useEarlyTaps();
   const [screen, setScreen] = useState<Screen>('maker');
   const [groups, setGroups] = useState<EditorGroup[]>(emptyGroups);
   const [puzzle, setPuzzle] = useState<Puzzle | null>(null);
@@ -312,7 +314,12 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
             <IconInfoCircle size={18} aria-hidden="true" />
             {ui.linkWarning}
           </p>
-          <button className="word-primary" type="button" onClick={makePuzzleLink}>
+          <button
+            className="word-primary"
+            type="button"
+            data-early-tap="ignore"
+            onClick={makePuzzleLink}
+          >
             <IconLink size={19} aria-hidden="true" />
             {ui.createLink}
           </button>

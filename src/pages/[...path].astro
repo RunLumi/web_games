@@ -1,4 +1,5 @@
 ---
+import { createHash } from 'node:crypto';
 import type { AstroInstance } from 'astro';
 import { IconArrowRight, IconChevronRight, IconLock } from '@tabler/icons-react';
 import Blueprint from '../components/Blueprint.astro';
@@ -13,6 +14,7 @@ import {
   sectionsForLocale,
   gamesForLocale,
 } from '../lib/catalog';
+import { earlyTapScript } from '../lib/game/early-taps';
 import { getCategoryLabels, getCategoryPack, getSiteUi, hasSiteLocale } from '../lib/i18n/ui';
 import {
   abs,
@@ -113,6 +115,11 @@ const schema =
         allGamesLabel: uiPack?.directory.allGames ?? hubCopy?.ui.allGames ?? '',
       });
 
+// Inline scripts run only when the page's CSP lists their hash.
+if (game) {
+  Astro.csp?.insertScriptHash(`sha256-${createHash('sha256').update(earlyTapScript).digest('base64')}`);
+}
+
 const views = import.meta.glob<AstroInstance['default']>('../apps/*/View.astro', {
   import: 'default',
 });
@@ -193,6 +200,7 @@ const gameChrome = shellCopy
       </div>
       <p class="translation-status">{copy.ui.machineDraftNotice}</p>
       <noscript>{copy.ui.enableJs}</noscript>
+      <script is:inline set:html={earlyTapScript} />
       <section class="workbench" aria-label={copy.name}>
         <View lang={lang} ui={copy.ui} common={copy.ui} />
       </section>

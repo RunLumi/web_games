@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { IconArrowsMaximize, IconArrowsMinimize, IconRefresh, IconShare3 } from '@tabler/icons-react';
+import { useEarlyTaps } from '../../lib/game/early-taps';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
@@ -19,6 +20,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   const [game, setGame] = useState(() => createGame(3, 3));
   const [notice, setNotice] = useState('');
   const fullScreen = useGameFullscreen();
+  useEarlyTaps();
   const stateRef = useRef(game);
   const number = gameNumberFormatter(lang);
   const playerName = (player: Player) => `${ui.player} ${number.format(player + 1)}`;
@@ -169,7 +171,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
           <IconRefresh size={18} aria-hidden="true" />
           {ui.newGame}
         </button>
-        <button className="btn secondary" type="button" onClick={shareResult}>
+        <button className="btn secondary" type="button" data-early-tap="ignore" onClick={shareResult}>
           <IconShare3 size={18} aria-hidden="true" />
           {ui.share}
         </button>

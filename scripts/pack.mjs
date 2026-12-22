@@ -1,7 +1,8 @@
-import { copyFileSync, mkdirSync, readFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import * as fontkit from 'fontkit';
 import sharp from 'sharp';
 import { abs, base, defaultLocale, getCategory, isCategoryId, url } from '../src/lib/model.ts';
+import { addModulePreloads } from './preload.mjs';
 
 const read = (file) => readFileSync(file, 'utf8');
 const root = 'dist' + base;
@@ -83,3 +84,19 @@ for (let i = 0; i < entries.length; i += 8) {
   await Promise.all(entries.slice(i, i + 8).map(render));
 }
 console.log(`Generated ${entries.length} shared social preview images.`);
+
+const modules = new Map();
+const readModule = (path) => {
+  if (!modules.has(path)) modules.set(path, read('dist' + path));
+  return modules.get(path);
+};
+let preloaded = 0;
+for (const name of readdirSync(root, { recursive: true })) {
+  if (!name.endsWith('.html')) continue;
+  const html = read(root + '/' + name);
+  const packed = addModulePreloads(html, readModule);
+  if (packed === html) continue;
+  writeFileSync(root + '/' + name, packed);
+  preloaded++;
+}
+console.log(`Listed script preloads on ${preloaded} pages.`);

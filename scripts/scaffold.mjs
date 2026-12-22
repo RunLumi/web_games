@@ -101,12 +101,14 @@ import type { AppProps as Props } from '../../lib/model';
     `import { useEffect, useState } from 'react';
 import { IconArrowsMaximize, IconArrowsMinimize } from '@tabler/icons-react';
 import { platform } from '../../lib/game/platform';
+import { useEarlyTaps } from '../../lib/game/early-taps';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import type { AppProps } from '../../lib/model';
 
 export default function App({ ui }: AppProps) {
   const [playing, setPlaying] = useState(false);
   const fullScreen = useGameFullscreen();
+  useEarlyTaps();
 
   useEffect(() => {
     void platform.gameReady();

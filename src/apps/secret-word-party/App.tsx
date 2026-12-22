@@ -11,6 +11,7 @@ import {
   IconX,
 } from '@tabler/icons-react';
 import { PassAndPlay } from '../../lib/game/pass-and-play';
+import { useEarlyTaps } from '../../lib/game/early-taps';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import { gameNumberFormatter } from '../../lib/i18n/format';
@@ -61,6 +62,7 @@ function newSeed() {
 
 export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
+  useEarlyTaps();
   const [screen, setScreen] = useState<Screen>('setup');
   const [playerCount, setPlayerCount] = useState(4);
   const [deal, setDeal] = useState<Deal | null>(null);
@@ -234,7 +236,12 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
             <IconEyeOff size={34} stroke={1.7} />
           </div>
           <h2>{ui.summary}</h2>
-          <div className="secret-player-count" role="group" aria-label={ui.player}>
+          <div
+            className="secret-player-count"
+            role="group"
+            aria-label={ui.player}
+            data-early-tap="repeat"
+          >
             <button
               type="button"
               aria-label={`${ui.player} −`}
