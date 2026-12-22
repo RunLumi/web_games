@@ -53,11 +53,12 @@ function loadDailyGame(dateKey: string) {
 export default function App({ ui }: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
   const [game, setGame] = useState(() => createDailyGame(utcDateKey(), wordBank));
+  const [ready, setReady] = useState(false);
   const [guess, setGuess] = useState('');
   const [notice, setNotice] = useState('');
   const stateRef = useRef(game);
   const inputRef = useRef<HTMLInputElement | null>(null);
-  const dateLabel = game.dateKey;
+  const dateLabel = ready ? game.dateKey : '';
   const inputLetters = splitGraphemes(guess);
   const answerLetters = game.status === 'playing' ? [] : splitGraphemes(game.answer);
 
@@ -72,6 +73,7 @@ export default function App({ ui }: AppProps<Record<string, string>, Record<stri
 
   useEffect(() => {
     setGame(loadDailyGame(utcDateKey()));
+    setReady(true);
   }, []);
 
   useEffect(() => {
@@ -109,23 +111,28 @@ export default function App({ ui }: AppProps<Record<string, string>, Record<stri
   useEffect(() => {
     stateRef.current = game;
     window.render_game_to_text = () =>
-      JSON.stringify({
-        mode: stateRef.current.status,
-        dateKey: stateRef.current.dateKey,
-        guesses: stateRef.current.guesses,
-        guessesLeft: Math.max(0, MAX_GUESSES - stateRef.current.guesses.length),
-        answer: stateRef.current.status === 'playing' ? undefined : stateRef.current.answer,
-        fullScreen: fullScreen.active,
-      });
+      JSON.stringify(
+        ready
+          ? {
+              mode: stateRef.current.status,
+              dateKey: stateRef.current.dateKey,
+              guesses: stateRef.current.guesses,
+              guessesLeft: Math.max(0, MAX_GUESSES - stateRef.current.guesses.length),
+              answer: stateRef.current.status === 'playing' ? undefined : stateRef.current.answer,
+              fullScreen: fullScreen.active,
+            }
+          : { mode: 'loading', fullScreen: fullScreen.active },
+      );
     window.advanceTime = () => undefined;
     return () => {
       delete window.render_game_to_text;
       delete window.advanceTime;
     };
-  }, [game, fullScreen.active]);
+  }, [game, fullScreen.active, ready]);
 
   function submit(event: { preventDefault(): void }) {
     event.preventDefault();
+    if (!ready) return;
     const next = submitGuess(game, guess, wordBank);
     if (typeof next === 'string') {
       const messages: Record<string, string> = {
@@ -199,7 +206,11 @@ export default function App({ ui }: AppProps<Record<string, string>, Record<stri
             onChange={(event) => setGuess(normalizeGuess(event.target.value))}
             aria-label={ui.enterGuess}
           />
-          <button className="daily-word-submit" type="submit" disabled={inputLetters.length !== 6}>
+          <button
+            className="daily-word-submit"
+            type="submit"
+            disabled={!ready || inputLetters.length !== 6}
+          >
             <IconArrowRight size={18} aria-hidden="true" />
             {ui.submitGuess}
           </button>
