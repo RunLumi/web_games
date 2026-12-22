@@ -1,5 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
+import { MAX_CHALLENGE_SCORE, challengeFragment } from '../src/apps/mental-math-sprint/link.ts';
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 
 const dailyWordBank = dailyWordBankJson as WordBank;
@@ -88,6 +89,117 @@ test('Mental Math Sprint and Dots and Boxes results link back to the game', asyn
   );
   await openWithoutShareSheet(page, '/dots-and-boxes');
   expect(await shareAndFollow(page, 'Share result', '/dots-and-boxes')).toContain('Result: 0–0\n');
+});
+
+test('a Mental Math Sprint result challenges a friend from the same question seed', async ({
+  page,
+  context,
+}) => {
+  const errors: string[] = [];
+  const requests: string[] = [];
+  const answerCorrectly = async (target: Page) => {
+    const { question } = await gameState(target);
+    const { a, b } = question;
+    const answers: Record<string, number> = { '+': a + b, '−': a - b, '×': a * b, '÷': a / b };
+    const choice = question.choices.indexOf(answers[question.operator]);
+    await target.locator('.mental-answers button').nth(choice).click();
+    return question;
+  };
+
+  await openWithoutShareSheet(page, '/mental-math-sprint');
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  const asked = [await answerCorrectly(page), await answerCorrectly(page)];
+  await page.evaluate(() => window.advanceTime?.(60_000));
+  const text = await shareAndFollow(page, 'Share result', '/mental-math-sprint');
+  expect(text).toContain('Result: 2\n');
+  const { hash } = new URL(text.split('\n').at(-1)!);
+  expect(hash).toMatch(/^#c=v1\./);
+
+  const friend = await context.newPage();
+  friend.on('pageerror', (error) => errors.push(error.message));
+  friend.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  friend.on('request', (request) =>
+    requests.push(request.url().split('#')[0] + (request.postData() ?? '')),
+  );
+  await friend.setViewportSize({ width: 320, height: 640 });
+  await openWithoutShareSheet(friend, '/mental-math-sprint' + hash);
+  await expect(friend.locator('.mental-ready .mental-target')).toHaveText('2Score');
+  const start = friend.getByRole('button', { name: 'Start', exact: true });
+  const box = (await start.boundingBox())!;
+  expect(box.y + box.height).toBeLessThanOrEqual(640);
+  await start.click();
+  await expect(friend.locator('.mental-score strong')).toHaveText('0/2');
+  expect([await answerCorrectly(friend), await answerCorrectly(friend)]).toEqual(asked);
+  await answerCorrectly(friend);
+  await friend.evaluate(() => window.advanceTime?.(60_000));
+  await expect(friend.getByRole('img', { name: '3 > 🎯 2' })).toHaveClass(/mental-target-beaten/);
+  await expect(friend.locator('.mental-final-score')).toHaveCSS('color', 'rgb(200, 247, 90)');
+  expect(await shareAndFollow(friend, 'Share result', '/mental-math-sprint')).toContain('Result: 3\n');
+
+  await friend.getByRole('button', { name: 'New game' }).click();
+  await expect(friend.locator('.mental-target')).toHaveCount(0);
+  expect(new URL(friend.url()).hash).toBe('');
+  expect((await gameState(friend)).target).toBeNull();
+
+  // Back past the skip link repeats the fragment and must not restart the round.
+  await friend.evaluate((fragment) => (location.hash = fragment), hash);
+  await expect(friend.getByRole('img', { name: '🎯 2 Score' })).toBeVisible();
+  await friend.evaluate(() => (location.hash = '#main'));
+  await start.click();
+  await answerCorrectly(friend);
+  await friend.goBack();
+  await expect.poll(() => new URL(friend.url()).hash).toBe(hash);
+  expect(await gameState(friend)).toMatchObject({ mode: 'running', score: 1, target: 2 });
+  await friend.evaluate(() => window.advanceTime?.(60_000));
+
+  // A challenge pasted into the open tab, ending in a miss and then a tie.
+  for (const [points, outcome] of [
+    [1, 'missed'],
+    [2, 'equal'],
+  ] as const) {
+    await friend.getByRole('button', { name: 'New game' }).click();
+    await friend.evaluate((fragment) => (location.hash = fragment), hash);
+    await expect(friend.locator('.mental-ready .mental-target')).toBeVisible();
+    await start.click();
+    for (let i = 0; i < points; i++) await answerCorrectly(friend);
+    await friend.evaluate(() => window.advanceTime?.(60_000));
+    await expect(friend.locator(`.mental-target-${outcome}`)).toBeVisible();
+  }
+  expect(errors).toEqual([]);
+  expect(requests.filter((sent) => sent.includes(hash.slice(3)))).toEqual([]);
+});
+
+test('a Mental Math Sprint round fits 320px with long labels and the largest target', async ({
+  page,
+}) => {
+  const largest = challengeFragment({ seed: 42, score: MAX_CHALLENGE_SCORE });
+  for (const locale of ['', '/de', '/es-419', '/pt-br', '/ml', '/ar']) {
+    for (const fragment of ['', largest]) {
+      await page.goto('about:blank');
+      await openWithoutShareSheet(page, `${locale}/mental-math-sprint${fragment}`);
+      await expect(page.locator('.mental-target')).toHaveCount(fragment ? 1 : 0);
+      await page.locator('.mental-primary').click();
+      const problems = await page.locator('.mental-game').evaluate((game) => {
+        const { left, right } = game.getBoundingClientRect();
+        return ['.mental-timer', '.mental-score', '.mental-question', '.mental-answers'].filter(
+          (part) => {
+            const element = game.querySelector(part)!;
+            const box = element.getBoundingClientRect();
+            return box.left < left || box.right > right || element.scrollWidth > element.clientWidth;
+          },
+        );
+      });
+      expect(problems, `${locale || '/en'} ${fragment && 'challenge'}`).toEqual([]);
+    }
+  }
+});
+
+test('a damaged Mental Math Sprint challenge link opens a normal game', async ({ page }) => {
+  await openWithoutShareSheet(page, '/mental-math-sprint#c=v1.broken');
+  await expect(page.getByRole('button', { name: 'Start', exact: true })).toBeVisible();
+  await expect(page.locator('.mental-target')).toHaveCount(0);
 });
 
 test('closing the share sheet shows no error', async ({ page }) => {

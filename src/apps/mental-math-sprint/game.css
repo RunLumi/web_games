@@ -250,10 +250,38 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
-.mental-final-score {
+.mental-finished .mental-final-score {
   color: var(--pulse-lime);
   font: 700 clamp(4rem, 14vw, 7rem) var(--mono);
   line-height: 1;
+}
+.mental-target {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 8px 16px;
+  color: var(--pulse-muted);
+  border: 1px solid var(--pulse-border);
+  border-radius: 14px;
+  background: var(--pulse-panel);
+}
+.mental-target strong {
+  color: var(--pulse-text);
+  font: 650 1.5rem var(--mono);
+}
+.mental-target-beaten {
+  color: var(--pulse-lime);
+  border-color: var(--pulse-lime);
+}
+.mental-target-missed {
+  color: var(--pulse-coral);
+}
+.mental-score strong {
+  white-space: nowrap;
+}
+.mental-score-target {
+  color: var(--pulse-muted);
 }
 .mental-finish-actions {
   display: flex;
@@ -293,14 +321,23 @@
     min-height: 300px;
   }
   .mental-metrics {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
     gap: 8px;
   }
   .mental-timer,
   .mental-score {
     min-height: 56px;
     padding: 8px 10px;
-    gap: 6px;
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 0 6px;
+  }
+  /* Long labels wrap under the number instead of widening the round. */
+  .mental-timer > span:last-child,
+  .mental-score > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
   .mental-timer strong,
   .mental-score strong {

@@ -5,8 +5,10 @@ import {
   IconBrain,
   IconCheck,
   IconClock,
+  IconEqual,
   IconShare3,
   IconSparkles,
+  IconTargetArrow,
   IconTrophy,
   IconX,
 } from '@tabler/icons-react';
@@ -15,6 +17,7 @@ import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
+import { challengeFragment, challengeOutcome, readChallenge, type Challenge } from './link';
 import { answerSprint, createSprint, startSprint, tickSprint, visibleQuestion } from './rules';
 import './game.css';
 
@@ -25,6 +28,12 @@ declare global {
   }
 }
 
+const outcomeMarks = {
+  beaten: { Icon: IconCheck, sign: '>' },
+  equal: { Icon: IconEqual, sign: '=' },
+  missed: { Icon: IconX, sign: '<' },
+};
+
 function roundSeed() {
   const values = new Uint32Array(1);
   if (typeof crypto !== 'undefined' && crypto.getRandomValues) crypto.getRandomValues(values);
@@ -34,9 +43,11 @@ function roundSeed() {
 
 export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
   const [game, setGame] = useState(() => createSprint(0x4c554d49));
+  const [challenge, setChallenge] = useState<Challenge | null>(null);
   const [notice, setNotice] = useState('');
   const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(null);
   const stateRef = useRef(game);
+  const openedChallenge = useRef<Challenge | null>(null);
   const startButton = useRef<HTMLButtonElement | null>(null);
   const answerButtons = useRef<(HTMLButtonElement | null)[]>([]);
   const restoreAnswerFocus = useRef<number | null>(null);
@@ -45,6 +56,8 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   const number = gameNumberFormatter(lang);
   const question = game.question;
   const secondsLeft = Math.ceil(game.remainingMs / 1000);
+  const outcome = challenge && challengeOutcome(game.score, challenge.score);
+  const outcomeMark = outcome && outcomeMarks[outcome];
   const timerWidth = `${(game.remainingMs / 60_000) * 100}%`;
 
   useEffect(() => {
@@ -54,6 +67,26 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
       delete window.render_game_to_text;
       delete window.advanceTime;
     };
+  }, []);
+
+  // A friend's link opens the same question seed with their score as the target.
+  useEffect(() => {
+    const openChallenge = () => {
+      const linked = readChallenge(window.location.hash);
+      if (!linked) return;
+      const opened = openedChallenge.current;
+      // Going back past a skip link repeats the same fragment; keep the round.
+      if (opened?.seed === linked.seed && opened.score === linked.score) return;
+      openedChallenge.current = linked;
+      setChallenge(linked);
+      setGame(createSprint(linked.seed));
+      setNotice('');
+      setFeedback(null);
+      void platform.gameplayStop();
+    };
+    openChallenge();
+    window.addEventListener('hashchange', openChallenge);
+    return () => window.removeEventListener('hashchange', openChallenge);
   }, []);
 
   useEffect(() => {
@@ -101,6 +134,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
         timeLeftSeconds: Math.ceil(current.remainingMs / 1000),
         score: current.score,
         streak: current.streak,
+        target: challenge?.score ?? null,
         question: current.status === 'running' ? visibleQuestion(current.question) : null,
         fullScreen: fullScreen.active,
       });
@@ -112,7 +146,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
       delete window.render_game_to_text;
       delete window.advanceTime;
     };
-  }, [game, fullScreen.active]);
+  }, [game, challenge, fullScreen.active]);
 
   function startRound() {
     const activeElement = document.activeElement;
@@ -123,7 +157,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
         ? 0
         : null;
     restoreStartFocus.current = false;
-    setGame(startSprint(createSprint(roundSeed())));
+    setGame(startSprint(createSprint(challenge?.seed ?? roundSeed())));
     setNotice('');
     setFeedback(null);
     void platform.gameplayStart();
@@ -154,6 +188,12 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
       activeElement.closest('.mental-finish-actions') !== null &&
       activeElement.matches(':focus-visible');
     setGame(createSprint(roundSeed()));
+    if (challenge) {
+      openedChallenge.current = null;
+      setChallenge(null);
+      // A reload should not bring the finished challenge back.
+      window.history.replaceState(window.history.state, '', window.location.pathname);
+    }
     setNotice('');
     setFeedback(null);
     restoreAnswerFocus.current = null;
@@ -161,7 +201,8 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
 
   async function shareResult() {
     const result = `${ui.resultTitle}: ${number.format(game.score)}`;
-    setNotice(await shareResultLines([ui.gameName, result], ui));
+    const fragment = challengeFragment({ seed: game.seed, score: game.score });
+    setNotice(await shareResultLines([ui.gameName, result], ui, fragment));
   }
 
   const equation: ReactNode[] = [
@@ -213,8 +254,22 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
       {game.status === 'ready' && (
         <div className="mental-ready">
           <div className="mental-ready-icon" aria-hidden="true">
-            <IconSparkles size={38} stroke={1.7} />
+            {challenge ? (
+              <IconTargetArrow size={38} stroke={1.7} />
+            ) : (
+              <IconSparkles size={38} stroke={1.7} />
+            )}
           </div>
+          {challenge && (
+            <p
+              className="mental-target"
+              role="img"
+              aria-label={`🎯 ${number.format(challenge.score)} ${ui.score}`}
+            >
+              <strong>{number.format(challenge.score)}</strong>
+              <span>{ui.score}</span>
+            </p>
+          )}
           <button ref={startButton} className="mental-primary" type="button" onClick={startRound}>
             {ui.start}
           </button>
@@ -230,7 +285,12 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
               <span>{ui.time}</span>
             </div>
             <div className="mental-score" aria-live="polite">
-              <strong>{number.format(game.score)}</strong>
+              <strong>
+                {number.format(game.score)}
+                {challenge && (
+                  <span className="mental-score-target">/{number.format(challenge.score)}</span>
+                )}
+              </strong>
               <span>{ui.score}</span>
             </div>
           </div>
@@ -279,6 +339,17 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
           <p className="mental-overline">{ui.resultTitle}</p>
           <strong className="mental-final-score">{number.format(game.score)}</strong>
           <p className="mental-score-label">{ui.score}</p>
+          {challenge && outcomeMark && (
+            <p
+              className={`mental-target mental-target-${outcome}`}
+              role="img"
+              aria-label={`${number.format(game.score)} ${outcomeMark.sign} 🎯 ${number.format(challenge.score)}`}
+            >
+              <IconTargetArrow size={24} stroke={1.8} aria-hidden="true" />
+              <strong>{number.format(challenge.score)}</strong>
+              <outcomeMark.Icon size={24} stroke={2.5} aria-hidden="true" />
+            </p>
+          )}
           <div className="mental-finish-actions">
             <button className="mental-primary" type="button" onClick={newRound}>
               {ui.newGame}

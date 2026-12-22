@@ -35,7 +35,9 @@ Show a brief lime outline for a correct answer and coral for a miss. Respect `pr
 
 ## Localization and share
 
-Keep numerals locale-aware but arithmetic symbols unchanged. Show short labels for score, streak and seconds. The result share contains only the score; do not send answers, seeds or gameplay events to a server.
+Keep numerals locale-aware but arithmetic symbols unchanged. Show short labels for score, streak and seconds. The shared text contains the game name, the score and a link. After a round with points, the link's fragment (`#c=`) holds the question seed and the score to beat, so a friend answers from the same seed. Difficulty still follows each player's own score, so the numbers can differ once the scores do; do not call them identical questions. Browsers do not send the fragment to the server; do not send answers, seeds or gameplay events anywhere else.
+
+A challenge is shown without sentences: a target icon with the score on the start screen, `score/target` during the round, and the target with a check, equals or cross mark at the end. "New game" leaves the challenge. A damaged link opens a normal game.
 
 ## Performance budget
 
