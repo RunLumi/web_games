@@ -5,10 +5,12 @@ import {
   IconHexagon,
   IconRefresh,
   IconRoute,
+  IconShare3,
   IconSparkles,
   IconX,
 } from '@tabler/icons-react';
 import { platform } from '../../lib/game/platform';
+import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
@@ -32,6 +34,7 @@ function newSeed() {
 export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
   const [game, setGame] = useState(() => createGame(newSeed()));
+  const [notice, setNotice] = useState('');
   const stateRef = useRef(game);
   const number = gameNumberFormatter(lang);
   const cells = getBoardCells(game.radius);
@@ -86,10 +89,16 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   function newGame() {
     if (game.status === 'playing' && game.moves > 0) void platform.gameplayStop();
     setGame(createGame(newSeed(), game.radius));
+    setNotice('');
   }
 
   const statusLabel =
     game.status === 'won' ? ui.trapped : game.status === 'lost' ? ui.escaped : ui.blockHint;
+
+  async function shareResult() {
+    const moves = `${ui.moves}: ${number.format(game.moves)}`;
+    setNotice(await shareResultLines([ui.gameName, statusLabel, moves], ui));
+  }
 
   return (
     <section
@@ -175,7 +184,18 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
           <IconRefresh size={18} aria-hidden="true" />
           {ui.newGame}
         </button>
+        {game.status !== 'playing' && (
+          <button className="hex-share" type="button" onClick={() => void shareResult()}>
+            <IconShare3 size={18} aria-hidden="true" />
+            {ui.share}
+          </button>
+        )}
       </div>
+      {notice && (
+        <p className="hex-notice" role="status">
+          {notice}
+        </p>
+      )}
     </section>
   );
 }

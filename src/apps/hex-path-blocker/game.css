@@ -168,9 +168,12 @@
 .hex-actions {
   width: min(100%, 36rem);
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
+  gap: 10px;
 }
-.hex-new-game {
+.hex-new-game,
+.hex-share {
   min-height: 44px;
   display: inline-flex;
   align-items: center;
@@ -182,6 +185,21 @@
   border-radius: 13px;
   background: var(--trace-mint);
   font-weight: 750;
+}
+.hex-share {
+  color: var(--trace-route);
+  border-color: #50627d;
+  background: #1c2b43;
+}
+.hex-share:hover {
+  color: var(--trace-mint);
+  border-color: var(--trace-mint);
+}
+.hex-notice {
+  margin: 0;
+  color: #aabbd3;
+  font-size: 0.86rem;
+  text-align: center;
 }
 .hex-new-game:hover {
   background: #b4f2db;

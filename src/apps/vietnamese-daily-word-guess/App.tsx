@@ -6,13 +6,16 @@ import {
   IconCalendar,
   IconCheck,
   IconCircleFilled,
+  IconShare3,
   IconX,
 } from '@tabler/icons-react';
 import { platform } from '../../lib/game/platform';
+import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import type { AppProps } from '../../lib/model';
 import {
   createDailyGame,
+  marksGrid,
   MAX_GUESSES,
   normalizeGuess,
   restoreDailyGame,
@@ -151,6 +154,12 @@ export default function App({ ui }: AppProps<Record<string, string>, Record<stri
     if (next.status !== 'playing') void platform.gameplayStop();
   }
 
+  async function shareResult() {
+    const tries = game.status === 'won' ? game.guesses.length : 'X';
+    const score = `${game.dateKey} ${tries}/${MAX_GUESSES}`;
+    setNotice(await shareResultLines([ui.gameName, score, marksGrid(game.guesses)], ui));
+  }
+
   const currentGuessRow = game.guesses.length;
 
   return (
@@ -222,10 +231,17 @@ export default function App({ ui }: AppProps<Record<string, string>, Record<stri
             {answerLetters.join('')}
           </span>
           <span className="daily-word-tomorrow">{ui.returnTomorrow}</span>
+          <button className="daily-word-share" type="button" onClick={() => void shareResult()}>
+            <IconShare3 size={18} aria-hidden="true" />
+            {ui.share}
+          </button>
         </div>
       )}
 
-      <div className="daily-word-feedback" role={notice ? 'alert' : 'status'}>
+      <div
+        className="daily-word-feedback"
+        role={notice && game.status === 'playing' ? 'alert' : 'status'}
+      >
         {notice || `${ui.guessesLeft}: ${MAX_GUESSES - game.guesses.length}`}
       </div>
 

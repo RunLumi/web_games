@@ -9,7 +9,7 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - Added route and pack tests for the 86 ranked targets, BCP 47 tags, schemas, no exact English fallback strings, writing systems and word-pair counts. Fixed React hydration differences by pinning number systems for Sindhi, Bhojpuri, Assamese and Haryanvi.
 - `npm run verify` passed with 61 unit tests, an 867-page build, 866 canonical URLs across 122 locales, route/SEO checks and a Wrangler dry run (1,463.74 KiB upload).
 - `npm run test:e2e` passed 34 Playwright tests in installed Chrome. The suite checked all 122 locales for Vietnamese Daily Word Guess and the other five games at 320 px with fullscreen entry/exit, plus responsive layouts at 320, 375, 768 and 1440 px, phone touch, link sharing, privacy and RTL.
-- `npm run test:scale` passed for 506 games × 122 locales: 67,345 HTML files, 67,344 canonical URLs and 519 shared OG images in 321.3 seconds. This is synthetic scale evidence, not translation or production capacity proof.
+- `npm run test:scale` passed for 506 games × 122 locales: 67,345 HTML files, 67,344 canonical URLs and 519 shared OG images in 293.4 seconds after incorporating the latest share-feature changes from `main`. This is synthetic scale evidence, not translation or production capacity proof.
 - All machine-draft translations still need native tester review. Wu, Xiang, Min Nan, Hakka and Gan use written Chinese approximations; Arabic and other low-resource varieties need dialect review. Vietnamese Daily Word Guess still uses a Vietnamese answer bank in every UI locale. Production readback of the new 36 routes and five unassisted real-phone plays per game remain open.
 
 - Read the attached distribution strategy brief before inspecting the repository.
