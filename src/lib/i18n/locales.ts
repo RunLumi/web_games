@@ -43,7 +43,7 @@ export type LocaleDefinitionBase = {
   englishName: string;
   tier: LocaleTier;
   dir: TextDirection;
-  /** True for all 50 official Google AdSense languages (51 locales across Tiers 1-3); false for all 35 Tier 4 locales. */
+  /** True for all 50 official Google AdSense languages (51 locales across Tiers 1-3); false for all 71 Tier 4 routes. */
   adsense: boolean;
   ogLocale: string;
   script: ScriptFamily;
@@ -576,7 +576,7 @@ const rawLocales = [
   },
 
   // =========================================================================
-  // TIER 4: Zero-Competition Long Tail (35 Non-AdSense Locales)
+  // TIER 4: Long-tail and additional speaker-ranked languages (71 Non-AdSense Locales)
   // AdSense MUST remain disabled on all Tier 4 routes.
   // =========================================================================
   // Europe (11)
@@ -919,6 +919,345 @@ const rawLocales = [
     ogLocale: 'zu_ZA',
     script: 'latin',
   },
+  {
+    id: 'wuu',
+    code: 'wuu',
+    nativeName: '吴语',
+    englishName: 'Wu Chinese',
+    tier: 4,
+    ogLocale: 'wuu_CN',
+    script: 'cjk',
+    noWordSpaces: true,
+  },
+  {
+    id: 'yue',
+    code: 'yue',
+    nativeName: '粵語',
+    englishName: 'Cantonese',
+    tier: 4,
+    ogLocale: 'yue_HK',
+    script: 'cjk',
+    noWordSpaces: true,
+  },
+  {
+    id: 'arz',
+    code: 'arz',
+    nativeName: 'مصري',
+    englishName: 'Egyptian Arabic',
+    tier: 4,
+    ogLocale: 'arz_EG',
+    script: 'arabic',
+    dir: 'rtl',
+  },
+  {
+    id: 'pcm',
+    code: 'pcm',
+    nativeName: 'Naijá',
+    englishName: 'Nigerian Pidgin',
+    tier: 4,
+    ogLocale: 'pcm_NG',
+    script: 'latin',
+  },
+  {
+    id: 'apc',
+    code: 'apc',
+    nativeName: 'شامي',
+    englishName: 'Levantine Arabic',
+    tier: 4,
+    ogLocale: 'apc_LB',
+    script: 'arabic',
+    dir: 'rtl',
+  },
+  {
+    id: 'om',
+    code: 'om',
+    nativeName: 'Afaan Oromoo',
+    englishName: 'Oromo',
+    tier: 4,
+    ogLocale: 'om_ET',
+    script: 'latin',
+  },
+  {
+    id: 'sd',
+    code: 'sd',
+    nativeName: 'سنڌي',
+    englishName: 'Sindhi',
+    tier: 4,
+    ogLocale: 'sd_PK',
+    script: 'arabic',
+    dir: 'rtl',
+  },
+  {
+    id: 'hsn',
+    code: 'hsn',
+    nativeName: '湘语',
+    englishName: 'Xiang Chinese',
+    tier: 4,
+    ogLocale: 'hsn_CN',
+    script: 'cjk',
+    noWordSpaces: true,
+  },
+  {
+    id: 'nan',
+    code: 'nan',
+    nativeName: '閩南語',
+    englishName: 'Min Nan Chinese',
+    tier: 4,
+    ogLocale: 'nan_TW',
+    script: 'cjk',
+    noWordSpaces: true,
+  },
+  {
+    id: 'arq',
+    code: 'arq',
+    nativeName: 'الدارجة الجزائرية',
+    englishName: 'Algerian Arabic',
+    tier: 4,
+    ogLocale: 'arq_DZ',
+    script: 'arabic',
+    dir: 'rtl',
+  },
+  {
+    id: 'bho',
+    code: 'bho',
+    nativeName: 'भोजपुरी',
+    englishName: 'Bhojpuri',
+    tier: 4,
+    ogLocale: 'bho_IN',
+    script: 'devanagari',
+  },
+  {
+    id: 'hak',
+    code: 'hak',
+    nativeName: '客家話',
+    englishName: 'Hakka Chinese',
+    tier: 4,
+    ogLocale: 'hak_CN',
+    script: 'cjk',
+    noWordSpaces: true,
+  },
+  {
+    id: 'su',
+    code: 'su',
+    nativeName: 'Basa Sunda',
+    englishName: 'Sundanese',
+    tier: 4,
+    ogLocale: 'su_ID',
+    script: 'latin',
+  },
+  {
+    id: 'ary',
+    code: 'ary',
+    nativeName: 'الدارجة المغربية',
+    englishName: 'Moroccan Arabic',
+    tier: 4,
+    ogLocale: 'ary_MA',
+    script: 'arabic',
+    dir: 'rtl',
+  },
+  {
+    id: 'apd',
+    code: 'apd',
+    nativeName: 'عربي سوداني',
+    englishName: 'Sudanese Arabic',
+    tier: 4,
+    ogLocale: 'apd_SD',
+    script: 'arabic',
+    dir: 'rtl',
+  },
+  {
+    id: 'skr',
+    code: 'skr',
+    nativeName: 'سرائیکی',
+    englishName: 'Saraiki',
+    tier: 4,
+    ogLocale: 'skr_PK',
+    script: 'arabic',
+    dir: 'rtl',
+  },
+  {
+    id: 'mg',
+    code: 'mg',
+    nativeName: 'Malagasy',
+    englishName: 'Malagasy',
+    tier: 4,
+    ogLocale: 'mg_MG',
+    script: 'latin',
+  },
+  {
+    id: 'awa',
+    code: 'awa',
+    nativeName: 'अवधी',
+    englishName: 'Awadhi',
+    tier: 4,
+    ogLocale: 'awa_IN',
+    script: 'devanagari',
+  },
+  {
+    id: 'so',
+    code: 'so',
+    nativeName: 'Soomaali',
+    englishName: 'Somali',
+    tier: 4,
+    ogLocale: 'so_SO',
+    script: 'latin',
+  },
+  {
+    id: 'gan',
+    code: 'gan',
+    nativeName: '赣语',
+    englishName: 'Gan Chinese',
+    tier: 4,
+    ogLocale: 'gan_CN',
+    script: 'cjk',
+    noWordSpaces: true,
+  },
+  {
+    id: 'bar',
+    code: 'bar',
+    nativeName: 'Boarisch',
+    englishName: 'Bavarian',
+    tier: 4,
+    ogLocale: 'bar_DE',
+    script: 'latin',
+  },
+  {
+    id: 'mai',
+    code: 'mai',
+    nativeName: 'मैथिली',
+    englishName: 'Maithili',
+    tier: 4,
+    ogLocale: 'mai_IN',
+    script: 'devanagari',
+  },
+  {
+    id: 'ny',
+    code: 'ny',
+    nativeName: 'Chinyanja',
+    englishName: 'Nyanja',
+    tier: 4,
+    ogLocale: 'ny_MW',
+    script: 'latin',
+  },
+  {
+    id: 'as',
+    code: 'as',
+    nativeName: 'অসমীয়া',
+    englishName: 'Assamese',
+    tier: 4,
+    ogLocale: 'as_IN',
+    script: 'bengali',
+  },
+  {
+    id: 'mad',
+    code: 'mad',
+    nativeName: 'Basa Madura',
+    englishName: 'Madurese',
+    tier: 4,
+    ogLocale: 'mad_ID',
+    script: 'latin',
+  },
+  {
+    id: 'rkt',
+    code: 'rkt',
+    nativeName: 'রংপুরী',
+    englishName: 'Rangpuri',
+    tier: 4,
+    ogLocale: 'rkt_BD',
+    script: 'bengali',
+  },
+  {
+    id: 'bgc',
+    code: 'bgc',
+    nativeName: 'हरियाणवी',
+    englishName: 'Haryanvi',
+    tier: 4,
+    ogLocale: 'bgc_IN',
+    script: 'devanagari',
+  },
+  {
+    id: 'mag',
+    code: 'mag',
+    nativeName: 'मगही',
+    englishName: 'Magahi',
+    tier: 4,
+    ogLocale: 'mag_IN',
+    script: 'devanagari',
+  },
+  {
+    id: 'mwr',
+    code: 'mwr',
+    nativeName: 'मारवाड़ी',
+    englishName: 'Marwari',
+    tier: 4,
+    ogLocale: 'mwr_IN',
+    script: 'devanagari',
+  },
+  {
+    id: 'tts',
+    code: 'tts',
+    nativeName: 'ภาษาอีสาน',
+    englishName: 'Isan',
+    tier: 4,
+    ogLocale: 'tts_TH',
+    script: 'thai',
+    noWordSpaces: true,
+  },
+  {
+    id: 'fuv',
+    code: 'fuv',
+    nativeName: 'Fulfulde',
+    englishName: 'Nigerian Fulfulde',
+    tier: 4,
+    ogLocale: 'fuv_NG',
+    script: 'latin',
+  },
+  {
+    id: 'hne',
+    code: 'hne',
+    nativeName: 'छत्तीसगढ़ी',
+    englishName: 'Chhattisgarhi',
+    tier: 4,
+    ogLocale: 'hne_IN',
+    script: 'devanagari',
+  },
+  {
+    id: 'dcc',
+    code: 'dcc',
+    nativeName: 'دکنی',
+    englishName: 'Deccani',
+    tier: 4,
+    ogLocale: 'dcc_IN',
+    script: 'arabic',
+    dir: 'rtl',
+  },
+  {
+    id: 'sn',
+    code: 'sn',
+    nativeName: 'chiShona',
+    englishName: 'Shona',
+    tier: 4,
+    ogLocale: 'sn_ZW',
+    script: 'latin',
+  },
+  {
+    id: 'ak',
+    code: 'ak',
+    nativeName: 'Akan',
+    englishName: 'Akan',
+    tier: 4,
+    ogLocale: 'ak_GH',
+    script: 'latin',
+  },
+  {
+    id: 'wo',
+    code: 'wo',
+    nativeName: 'Wolof',
+    englishName: 'Wolof',
+    tier: 4,
+    ogLocale: 'wo_SN',
+    script: 'latin',
+  },
 ] as const satisfies readonly RawLocale[];
 
 export type LocaleId = (typeof rawLocales)[number]['id'];
@@ -937,21 +1276,13 @@ export const locales: readonly LocaleDefinition[] = rawLocales.map((entry) => ({
 
 export const localeIds = locales.map((l) => l.id) as readonly LocaleId[];
 
-export const localeMap: ReadonlyMap<string, LocaleDefinition> = new Map(
-  locales.map((l) => [l.id, l]),
-);
+export const localeMap: ReadonlyMap<string, LocaleDefinition> = new Map(locales.map((l) => [l.id, l]));
 
-export const rtlLocaleIds: readonly LocaleId[] = locales
-  .filter((l) => l.dir === 'rtl')
-  .map((l) => l.id);
+export const rtlLocaleIds: readonly LocaleId[] = locales.filter((l) => l.dir === 'rtl').map((l) => l.id);
 
-export const adsenseLocaleIds: readonly LocaleId[] = locales
-  .filter((l) => l.adsense)
-  .map((l) => l.id);
+export const adsenseLocaleIds: readonly LocaleId[] = locales.filter((l) => l.adsense).map((l) => l.id);
 
-export const tier4LocaleIds: readonly LocaleId[] = locales
-  .filter((l) => !l.adsense)
-  .map((l) => l.id);
+export const tier4LocaleIds: readonly LocaleId[] = locales.filter((l) => !l.adsense).map((l) => l.id);
 
 export function isLocaleId(value: string): value is LocaleId {
   return localeMap.has(value);

@@ -1,9 +1,11 @@
 import { test, expect, type Page } from '@playwright/test';
 import { localeIds, locales } from '../src/lib/i18n/locales.ts';
+import { MAX_DIFFICULTY_LEVEL } from '../src/apps/mental-math-sprint/rules.ts';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 
 const root = '/webgames';
+const localOrigin = `http://127.0.0.1:${process.env.WEBGAMES_E2E_PORT ?? '8787'}`;
 const dailyWordBank = dailyWordBankJson as WordBank;
 async function open(page: Page, path = '') {
   const result = await page.goto(root + path);
@@ -58,7 +60,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   );
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
-  await expect(page.locator('footer [data-language-links] a')).toHaveCount(86);
+  await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
   await expect(page.locator('.card')).toHaveCount(6);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
@@ -67,7 +69,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(4)).toContainText('Hex Path Blocker');
   await expect(page.locator('.card').nth(5)).toContainText('Vietnamese Daily Word Guess');
   await expect(page.locator('.landing-note')).toHaveCount(1);
-  await expect(page.locator('.foot-badge').nth(2)).toHaveText('86 language options');
+  await expect(page.locator('.foot-badge').nth(2)).toHaveText(`${locales.length} language options`);
   await page.keyboard.press('/');
   await expect(page.getByRole('searchbox')).toBeFocused();
   await page.getByRole('searchbox').fill('no such game');
@@ -88,7 +90,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(4)).toContainText('Chặn đường lục giác');
   await expect(page.locator('.card').nth(5)).toContainText('Đoán từ tiếng Việt hằng ngày');
   await expect(page.locator('.landing-note')).toHaveCount(1);
-  await expect(page.locator('.foot-badge').nth(2)).toHaveText('86 lựa chọn ngôn ngữ');
+  await expect(page.locator('.foot-badge').nth(2)).toHaveText(`${locales.length} lựa chọn ngôn ngữ`);
   await page.locator('footer [data-privacy]').click();
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
   await page.keyboard.press('Escape');
@@ -100,7 +102,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
   const english = await (await request.get(root + '/sitemaps/en.xml')).text();
   const vietnamese = await (await request.get(root + '/sitemaps/vi.xml')).text();
   expect(index).toContain('/webgames/sitemaps/en.xml');
-  expect((index.match(/<sitemap>/g) ?? []).length).toBe(86);
+  expect((index.match(/<sitemap>/g) ?? []).length).toBe(locales.length);
   expect(english).toContain('<loc>https://runlumi.app/webgames</loc>');
   expect(vietnamese).toContain('<loc>https://runlumi.app/webgames/vi</loc>');
   expect(english).toContain('/dots-and-boxes</loc>');
@@ -195,7 +197,7 @@ test('Vietnamese word tiles and input stay left-to-right on RTL locale pages', a
   expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
 });
 
-test('Vietnamese Daily Word Guess hydrates and fits fullscreen in all 86 locales at 320px', async ({
+test('Vietnamese Daily Word Guess hydrates and fits fullscreen in all locales at 320px', async ({
   page,
 }) => {
   const pageErrors: string[] = [];
@@ -239,7 +241,7 @@ for (const slug of [
   'secret-word-party',
   'hex-path-blocker',
 ]) {
-  test(`${slug} fits and exits fullscreen on all 86 locale pages at 320px`, async ({ page }) => {
+  test(`${slug} fits and exits fullscreen on all locale pages at 320px`, async ({ page }) => {
     const pageErrors: string[] = [];
     let activeLocale = '';
     page.on('pageerror', (error) => pageErrors.push(`${activeLocale}: ${error.message}`));
@@ -383,6 +385,42 @@ test('Mental Math Sprint runs a timed round without exposing the answer', async 
   await expect(startButton).toBeFocused();
   await page.keyboard.press('Enter');
   await expect(page.locator('.mental-answers button').first()).toBeFocused();
+  expect(errors).toEqual([]);
+});
+
+test('Mental Math Sprint continues after the score reaches its maximum difficulty', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  await open(page, '/mental-math-sprint');
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
+
+  let state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+  expect(state.mode).toBe('running');
+  for (let score = 1; score <= MAX_DIFFICULTY_LEVEL + 5; score++) {
+    const question = state.question;
+    const answer =
+      question.operator === '+'
+        ? question.a + question.b
+        : question.operator === '−'
+          ? question.a - question.b
+          : question.operator === '×'
+            ? question.a * question.b
+            : question.a / question.b;
+    const correctChoice = question.choices.indexOf(answer);
+    expect(
+      correctChoice,
+      `question ${question.index} must expose its correct choice`,
+    ).toBeGreaterThanOrEqual(0);
+    await page.locator('.mental-answers button').nth(correctChoice).click();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.mode).toBe('running');
+    expect(state.score).toBe(score);
+    expect(state.question.index).toBe(score);
+    expect(state.question).not.toHaveProperty('answer');
+  }
   expect(errors).toEqual([]);
 });
 
@@ -638,7 +676,7 @@ test('Secret Word Party has no horizontal overflow across phone, tablet and desk
 test('game locale switching preserves the game route and supports RTL', async ({ page }) => {
   await open(page, '/dots-and-boxes');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
-  await expect(page.locator('footer [data-language-links] a')).toHaveCount(86);
+  await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
   await page
     .locator('footer [data-language-links]')
     .getByRole('link', { name: /日本語/ })
@@ -665,7 +703,7 @@ for (const width of [320, 375, 768, 1440])
       if (message.type() === 'error') errors.push(message.text());
     });
     page.on('request', (request) => {
-      if (!/^(http:\/\/127\.0\.0\.1:8787\/webgames|blob:|data:)/.test(request.url()))
+      if (!request.url().startsWith(`${localOrigin}${root}`) && !/^(blob:|data:)/.test(request.url()))
         errors.push(request.url());
     });
     await page.setViewportSize({ width, height: 900 });
@@ -751,7 +789,7 @@ for (const slug of [
 
 test('all six games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
-    baseURL: 'http://127.0.0.1:8787',
+    baseURL: localOrigin,
     viewport: { width: 320, height: 640 },
     isMobile: true,
     hasTouch: true,

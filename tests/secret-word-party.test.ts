@@ -56,11 +56,10 @@ test('invalid seeds, player counts, pair counts, and word pairs are rejected', (
   assert.throws(() => revealDeal({ ...valid, playerCount: 50 }, pairs), RangeError);
 });
 
-test('secret-word party has complete machine-draft copy and word pairs in all 86 locales', () => {
+test('secret-word party has complete copy and word pairs in every locale route', () => {
   const english = copyFor('en');
   const uiKeys = Object.keys(english.ui).sort();
-  assert.equal(localeIds.length, 86);
-  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, 86);
+  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, localeIds.length);
   for (const locale of localeIds) {
     const copy = copyFor(locale);
     for (const field of [

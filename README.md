@@ -1,12 +1,12 @@
 # Lumi Web Games
 
-Small mobile browser games that start in under two seconds, need no sign-in or install, and aim for **1,000 monthly players each without paid marketing**: two players on one phone, pass-and-play party games, challenges sent by link, daily puzzles, skill tests and quick puzzles for portals. The site is static and has no game backend. It is built with Astro, React, Tailwind CSS and strict TypeScript, and supports staged rollout under [runlumi.app/webgames](https://runlumi.app/webgames) across up to 86 locales. Pushes to `main` deploy after verification and browser tests pass.
+Small mobile browser games that start in under two seconds, need no sign-in or install, and aim for **1,000 monthly players each without paid marketing**: two players on one phone, pass-and-play party games, challenges sent by link, daily puzzles, skill tests and quick puzzles for portals. The site is static and has no game backend. It is built with Astro, React, Tailwind CSS and strict TypeScript, and supports the 86 largest speaker-ranked languages across 122 locale routes under [runlumi.app/webgames](https://runlumi.app/webgames). Pushes to `main` deploy after verification and browser tests pass.
 
 - **Why and how:** the [2026–2030 strategy](docs/STRATEGY.md) covers the growth engines and backend levels; the [distribution plan](docs/DISTRIBUTION.md) covers five channel groups and their gates.
 - **What next:** the [roadmap](docs/ROADMAP.md) starts with phase 0 (resetting the copied platform for games) and a first wave of six games.
 - **What exists and what is planned:** the [game registry](docs/GAME_REGISTRY.md) summarizes the 500 scored ideas in [idea_registry.csv](docs/idea_registry.csv).
 
-> **Status.** Six game pilots cover same-phone Dots and Boxes, a 60-second mental-math sprint, custom word-group links, Secret Word Party, Hex Path Blocker and Vietnamese Daily Word Guess. All six have machine-draft copy in all 86 target locales; native translation and Vietnamese word-list review remain open. Per-pilot production readback is recorded in the game registry. The full directory UI and category packs are available in English and Vietnamese; other locales have localized game pages and indexes. The eight inherited utility source folders stay out of game routes and MCP; their routes remain in `/webapps`.
+> **Status.** Six game pilots cover same-phone Dots and Boxes, a 60-second mental-math sprint, custom word-group links, Secret Word Party, Hex Path Blocker and Vietnamese Daily Word Guess. All six have machine-draft copy in all 122 locale routes; these routes cover the adopted top 86 by total speaker estimate and preserve the former locale URLs. Native translation and Vietnamese word-list review remain open. Per-pilot production readback is recorded in the game registry. The full directory UI and category packs are available in English and Vietnamese; other locales have localized game pages and indexes. The eight inherited utility source folders stay out of game routes and MCP; their routes remain in `/webapps`.
 
 ## Agent access
 
@@ -36,20 +36,20 @@ Open [127.0.0.1:8787/webgames](http://127.0.0.1:8787/webgames). Stop the preview
 npm run new -- new-arcade-game arcade
 ```
 
-This creates `src/apps/new-arcade-game/` with a unique `DESIGN.md` template, full-screen UI hook, game manifest, shell and locale stubs for all 86 target locales. The manifest is marked `kind: 'game'`, `published: false`, and `translationStatus: 'machine-draft'`. Define the game's own visual system, add a pure `rules.ts`, complete and test every locale, then set `published: true`. The 12 game categories are listed in the [architecture](docs/ARCHITECTURE.md#2-game-taxonomy).
+This creates `src/apps/new-arcade-game/` with a unique `DESIGN.md` template, full-screen UI hook, game manifest, shell and locale stubs for all 122 registered locale routes. The manifest is marked `kind: 'game'`, `published: false`, and `translationStatus: 'machine-draft'`. Define the game's own visual system, add a pure `rules.ts`, complete and test every locale, then set `published: true`. The 12 game categories are listed in the [architecture](docs/ARCHITECTURE.md#2-game-taxonomy).
 
-| File | Owns |
-| --- | --- |
-| `DESIGN.md` | A distinct visual system for this game: palette, type, board, motion, full-screen and accessibility |
-| `meta.ts` | Locale-independent manifest: `kind: 'game'`, `published`, `translationStatus`, `category`, `tags`, `order`, `icon`, optional `schemaCategory` |
-| `locales/<lang>.json` | Per-locale SEO and content: name, title, summary, description, how to play, worked example, FAQs and `ui` strings |
-| `App.tsx` | Game shell receiving the active locale's UI, including full-screen controls |
-| `View.astro` | Static rules and FAQ HTML, and the hydration boundary |
-| `rules.ts` | Pure, seeded, unit-tested rules engine shared by the view, tests and the MCP tool |
+| File                  | Owns                                                                                                                                          |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| `DESIGN.md`           | A distinct visual system for this game: palette, type, board, motion, full-screen and accessibility                                           |
+| `meta.ts`             | Locale-independent manifest: `kind: 'game'`, `published`, `translationStatus`, `category`, `tags`, `order`, `icon`, optional `schemaCategory` |
+| `locales/<lang>.json` | Per-locale SEO and content: name, title, summary, description, how to play, worked example, FAQs and `ui` strings                             |
+| `App.tsx`             | Game shell receiving the active locale's UI, including full-screen controls                                                                   |
+| `View.astro`          | Static rules and FAQ HTML, and the hydration boundary                                                                                         |
+| `rules.ts`            | Pure, seeded, unit-tested rules engine shared by the view, tests and the MCP tool                                                             |
 
-## 86-locale support and coverage
+## 86 ranked languages and 122 locale routes
 
-All 86 target locales (51 AdSense-eligible locales across Tiers 1–3 + 35 AdSense-excluded Tier 4 locales, including 5 RTL languages) are registered in `src/lib/i18n/locales.ts`. These entries include regional and script variants. A game can publish only with complete game copy and game UI strings in all 86 locales. Full directory and category pages also require their site packs; locales without those packs get a small localized index for the published game. Machine-generated copy can publish with `translationStatus: 'machine-draft'` for tester review. There are no untranslated fallbacks.
+The adopted public 2026 ranking estimates total speakers (L1+L2) using Unicode CLDR 49 language shares and UN World Population Prospects 2024 population estimates. Its 86 language targets are recorded in `src/lib/i18n/top-speaker-languages-2026.ts`. To preserve existing search URLs, the locale registry has 122 route IDs: 51 AdSense-eligible routes across Tiers 1–3 and 71 AdSense-excluded Tier 4 routes, including regional/script variants and retained long-tail languages. A game can publish only with complete game copy and game UI strings for every registered locale. Full directory and category pages also require their site packs; locales without those packs get a small localized index for the published game. Machine-generated copy can publish with `translationStatus: 'machine-draft'` for tester review. There are no untranslated fallbacks.
 
 Check translation progress anytime:
 
@@ -57,7 +57,7 @@ Check translation progress anytime:
 npm run i18n:status
 ```
 
-Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the 500-game × 86-locale architecture, the shared game kit, Sitemap Index design, RTL/multi-script typography, and Cloudflare asset budget.
+Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the 500-game × 122-route architecture, the shared game kit, Sitemap Index design, RTL/multi-script typography, and Cloudflare asset budget.
 
 ## Legacy source
 
@@ -74,6 +74,6 @@ npm run test:scale
 ```
 
 - `verify` runs Astro diagnostics, Node unit tests, a production build, Sitemap Index & per-locale sitemap validation, reciprocal `hreflang`, RTL/AdSense gate checks, JSON-LD checks, link/asset validation, and a Wrangler dry run.
-- `test:scale` builds 500 synthetic games across all 86 locale targets in a temporary isolated checkout. Its synthetic copy checks routing and layout structure, not translation quality or deployment-plan capacity.
+- `test:scale` builds 500 synthetic games plus the six current pilots across all 122 registered locale routes in a temporary isolated checkout. Its synthetic copy checks routing and layout structure, not translation quality or deployment-plan capacity.
 
 Read the [client-library guide](docs/CLIENT_LIBRARIES.md), [game registry](docs/GAME_REGISTRY.md), [architecture](docs/ARCHITECTURE.md), [deployment and rollback](docs/DEPLOYMENT.md), [the roadmap](docs/ROADMAP.md), [the strategy](docs/STRATEGY.md) and [contributor guidance](AGENTS.md). The Lumi marks are owned by CLOUDJET SOLUTIONS PTE. LTD. See the [original notice](public/brand/NOTICE.md). Dependency license notices are bundled at `/webgames/notices.txt`.

@@ -93,14 +93,13 @@ test('invalid seeds, radii, moves, duplicate blocks, and runner blocks are rejec
   assert.throws(() => applyBlock(first, 0), /already blocked/);
 });
 
-test('game copy and controls are complete in all 86 locale packs', () => {
+test('game copy and controls are complete in every locale pack', () => {
   const localeDir = new URL('../src/apps/hex-path-blocker/locales/', import.meta.url);
   const copyFor = (locale: string) =>
     JSON.parse(readFileSync(new URL(`${locale}.json`, localeDir), 'utf8'));
   const english = copyFor('en');
   const uiKeys = Object.keys(english.ui).sort();
-  assert.equal(localeIds.length, 86);
-  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, 86);
+  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, localeIds.length);
   for (const locale of localeIds) {
     const copy = copyFor(locale);
     for (const field of [

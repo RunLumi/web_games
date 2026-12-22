@@ -1,14 +1,15 @@
-# Architecture for 500 games × 86 locales
+# Architecture for 500 games × 122 locale routes
 
-This repository is intended to serve small, static, mobile-first browser games under `runlumi.app/webgames`. Its inherited routing, localization, SEO and verification have a 500-entry multilingual scale test, but that test is not proof of capacity for 500 real games and 86 locales. The game taxonomy and platform adapter exist; other sections marked **planned** remain future work.
+This repository is intended to serve small, static, mobile-first browser games under `runlumi.app/webgames`. Its inherited routing, localization, SEO and verification have a 500-entry multilingual scale test, but that test is not proof of capacity for 500 real games and 122 locale routes. The game taxonomy and platform adapter exist; other sections marked **planned** remain future work.
 
-## 1. 86-locale system and progressive rollout
+## 1. 86 ranked languages and 122 locale routes
 
-- **Single source of truth:** `src/lib/i18n/locales.ts` defines all 86 locales across 4 tiers:
+- **Route registry:** `src/lib/i18n/locales.ts` defines 122 locale routes across 4 tiers. `src/lib/i18n/top-speaker-languages-2026.ts` maps the 86 top entries from the adopted public 2026 total-speaker estimate (L1 + L2) to those routes. The estimate combines Unicode CLDR 49 language shares with UN World Population Prospects 2024 population data; CLDR shares are not a global census, and language/dialect boundaries vary by source.
   - **Tier 1 (13 locales / 12 AdSense entries):** `en`, `es-419`, `es-ES`, `de`, `ja`, `fr`, `pt-BR`, `pt-PT`, `it`, `nl`, `ko`, `zh-Hans`, `zh-Hant`
   - **Tier 2 (12 AdSense locales):** `sv`, `nb`, `da`, `fi`, `pl`, `cs`, `he`, `el`, `hu`, `ro`, `sk`, `ca`
   - **Tier 3 (26 AdSense locales):** `ar`, `id`, `vi`, `tr`, `th`, `ru`, `uk`, `fil`, `ms`, `hi`, `bn`, `ta`, `te`, `mr`, `gu`, `kn`, `ml`, `pa`, `ur`, `bg`, `hr`, `sr-Latn`, `sl`, `lt`, `lv`, `et`
-  - **Tier 4 (35 non-AdSense locales):** Europe (11), Middle East and Central Asia (9), South and Southeast Asia (8), Africa (7)
+  - **Tier 4 (71 non-AdSense locale routes):** 35 prior long-tail routes plus 36 routes added for languages in the speaker ranking.
+- **Route preservation:** existing locale IDs remain available, so the site has 122 locale routes for 86 ranked language targets. Regional and script variants remain separate URLs.
 - **No untranslated or duplicate pages:** a published game's localized copy emits that game's route, sitemap entry and reciprocal `hreflang` alternate. A game locale without a full site UI/category pack also gets a small translated index page for that game's route. Full directory search and category hubs require `src/i18n/ui/<locale-id>.json` and `src/i18n/categories/<locale-id>.json`.
 - **Reciprocal `hreflang`:** `catalog.ts` tracks `localesForPath(path)` so every page and sitemap entry references only locales that exist for that route, plus `x-default` pointing to `en`.
 - **Footer language links:** directory and game pages render direct anchors in the footer to the same path in each available locale. The header has no language dropdown; reciprocal `hreflang` remains the search signal.
@@ -20,20 +21,20 @@ This repository is intended to serve small, static, mobile-first browser games u
 
 `src/lib/categories.ts` defines these twelve categories. They mirror the [idea registry](GAME_REGISTRY.md#ideas-by-category-and-tier):
 
-| Slug | Registry category | Ideas |
-| --- | --- | ---: |
-| `logic` | Logic & Grid Puzzles | 60 |
-| `two-player` | 2-Player Same-Screen | 45 |
-| `skill-tests` | Skill Benchmarks & Micro-Tests | 45 |
-| `word` | Word, Language & Trivia | 45 |
-| `party` | Party & Pass-and-Play | 45 |
-| `arcade` | 1-Tap Casual & Arcade | 45 |
-| `daily` | Daily Niche Puzzles | 45 |
-| `solitaire` | Classic Card & Tile Solitaire | 45 |
-| `idle` | Micro-Incremental & Simulators | 35 |
-| `sorting` | Sorting, Cozy & Low-Stress | 35 |
-| `board` | Board & Tabletop vs AI | 35 |
-| `challenges` | Async URL Challenges & Niche | 20 |
+| Slug          | Registry category              | Ideas |
+| ------------- | ------------------------------ | ----: |
+| `logic`       | Logic & Grid Puzzles           |    60 |
+| `two-player`  | 2-Player Same-Screen           |    45 |
+| `skill-tests` | Skill Benchmarks & Micro-Tests |    45 |
+| `word`        | Word, Language & Trivia        |    45 |
+| `party`       | Party & Pass-and-Play          |    45 |
+| `arcade`      | 1-Tap Casual & Arcade          |    45 |
+| `daily`       | Daily Niche Puzzles            |    45 |
+| `solitaire`   | Classic Card & Tile Solitaire  |    45 |
+| `idle`        | Micro-Incremental & Simulators |    35 |
+| `sorting`     | Sorting, Cozy & Low-Stress     |    35 |
+| `board`       | Board & Tabletop vs AI         |    35 |
+| `challenges`  | Async URL Challenges & Niche   |    20 |
 
 - Category hubs are emitted only when they contain at least one published game in that locale.
 - `tags` in `meta.ts` drive `relatedGames()` internal links without creating thin tag archive URLs. Useful game tags: `same-screen`, `pass-and-play`, `link-challenge`, `daily`, `no-text`, `vs-computer`, `timed`.
@@ -63,18 +64,18 @@ Keep `rules.ts` free of DOM, timers and randomness that is not seeded. The view,
 
 The shared kit lives under `src/lib/game/`. The modules marked as implemented exist; the other modules remain planned. Each module must stay small, documented and unit-tested. Import only what a game uses.
 
-| Module | Responsibility |
-| --- | --- |
-| `rng.ts` | Seeded PRNG with a versioned algorithm. The same seed must produce the same board in every future release, or link challenges and daily puzzles break. |
-| `link-state.ts` | **Implemented:** encode and decode small JSON state in a versioned URL fragment with `fflate` compression, base64url, an 8 KB uncompressed bound and strict game-level shape validation. G482 uses it. Contents are readable by anyone who has the link. |
-| `daily.ts` | Puzzle of the day from the date in a declared time zone and a seed, with no server. Document when the day rolls over. |
-| `pass-and-play.tsx` | **Implemented:** renders no private card during handoff, mounts one card only after a reveal action, and supports G151's same-phone hidden-word flow. |
-| `use-game-fullscreen.ts` | Native Fullscreen API with Escape exit and a CSS viewport fallback when the browser denies it. |
-| `split-screen.tsx` | Two-player layout on one phone: the top half rotated 180°, independent multi-touch per half, no accidental scrolling or zoom. |
-| `share.ts` | **Implemented:** spoiler-free result text (emoji grid, score, link) through the Web Share API, with a copy fallback. |
-| `wake-lock.ts` | Keep the screen awake during timed or party rounds; release on pause and when the page is hidden. |
-| `platform.ts` | Four game-facing calls: `gameReady()`, `gameplayStart()`, `gameplayStop()`, `showAd(type)`. Implemented with a no-op self-hosted default. A target wrapper can provide `globalThis.__LUMI_GAME_PLATFORM__` before game code loads. |
-| `storage.ts` | Versioned local saves under `lumi.webgames.<slug>.`: best scores, streaks, settings. Nothing is sent anywhere. |
+| Module                   | Responsibility                                                                                                                                                                                                                                           |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `rng.ts`                 | Seeded PRNG with a versioned algorithm. The same seed must produce the same board in every future release, or link challenges and daily puzzles break.                                                                                                   |
+| `link-state.ts`          | **Implemented:** encode and decode small JSON state in a versioned URL fragment with `fflate` compression, base64url, an 8 KB uncompressed bound and strict game-level shape validation. G482 uses it. Contents are readable by anyone who has the link. |
+| `daily.ts`               | Puzzle of the day from the date in a declared time zone and a seed, with no server. Document when the day rolls over.                                                                                                                                    |
+| `pass-and-play.tsx`      | **Implemented:** renders no private card during handoff, mounts one card only after a reveal action, and supports G151's same-phone hidden-word flow.                                                                                                    |
+| `use-game-fullscreen.ts` | Native Fullscreen API with Escape exit and a CSS viewport fallback when the browser denies it.                                                                                                                                                           |
+| `split-screen.tsx`       | Two-player layout on one phone: the top half rotated 180°, independent multi-touch per half, no accidental scrolling or zoom.                                                                                                                            |
+| `share.ts`               | **Implemented:** spoiler-free result text (emoji grid, score, link) through the Web Share API, with a copy fallback.                                                                                                                                     |
+| `wake-lock.ts`           | Keep the screen awake during timed or party rounds; release on pause and when the page is hidden.                                                                                                                                                        |
+| `platform.ts`            | Four game-facing calls: `gameReady()`, `gameplayStart()`, `gameplayStop()`, `showAd(type)`. Implemented with a no-op self-hosted default. A target wrapper can provide `globalThis.__LUMI_GAME_PLATFORM__` before game code loads.                       |
+| `storage.ts`             | Versioned local saves under `lumi.webgames.<slug>.`: best scores, streaks, settings. Nothing is sent anywhere.                                                                                                                                           |
 
 ## 5. Rendering, input and performance
 
@@ -94,10 +95,10 @@ The shared kit lives under `src/lib/game/`. The modules marked as implemented ex
 
 ## 7. SEO, sitemaps and asset scaling
 
-- **Sitemap index:** `/webgames/sitemap.xml` is a `<sitemapindex>` referencing per-locale sitemaps (`/webgames/sitemaps/<locale-id>.xml`). Each stays well below Google's 50,000-URL / 50 MB limit at 500 entries × 86 locales.
+- **Sitemap index:** `/webgames/sitemap.xml` is a `<sitemapindex>` referencing per-locale sitemaps (`/webgames/sitemaps/<locale-id>.xml`). Each stays well below Google's 50,000-URL / 50 MB limit at 500 entries × 122 locale routes.
 - **Structured data (`src/lib/seo.ts`):** game pages emit `WebPage`, `WebApplication` with an accurate `applicationCategory` (`GameApplication` for games), `BreadcrumbList` and `FAQPage`. Hubs emit `CollectionPage`, `ItemList` and `BreadcrumbList`. Never add ratings, reviews or player counts that are not real.
 - **OG images (`scripts/pack.mjs`):** one 1200×630 PNG per canonical route, not per locale. That is about 513 images at 500 games instead of 43,000+.
-- **Capacity evidence:** `npm run test:scale` passed 500 synthetic games plus the six current pilots across all 86 locales: 47,473 HTML pages, 47,472 canonical URLs and 519 shared OG PNGs in 176.4 seconds. The fixture uses synthetic copy and does not prove translation quality or production deployment capacity.
+- **Capacity evidence:** `npm run test:scale` passed with 500 synthetic games plus the six current pilots across all 122 locale routes: 67,345 HTML files, 67,344 canonical URLs and 519 shared OG PNGs in 293.4 seconds. The fixture uses synthetic copy and does not prove translation quality or production deployment capacity.
 - **RTL and multiple scripts:** `site.css` and `games.css` use CSS logical properties and `[dir="rtl"] .rtl-flip`. Boards that encode direction (for example, the side a player sits on) must be checked in RTL rather than mirrored automatically.
 
 ## 8. Adding a game or a locale
@@ -106,5 +107,5 @@ The shared kit lives under `src/lib/game/`. The modules marked as implemented ex
 - **Coverage:** `npm run i18n:status`
 - **New language:**
   1. Add `src/i18n/ui/<id>.json` and `src/i18n/categories/<id>.json`.
-  2. Add `src/apps/<slug>/locales/<id>.json` for each translated game.
+  2. Add `src/apps/<slug>/locales/<id>.json` for each registered locale route. All 86 ranked language targets are included; regional variants and retained long-tail routes remain part of the registry.
   3. Run `npm run verify`, which checks completeness, reciprocal `hreflang`, RTL direction, the AdSense gate and orphan pages.

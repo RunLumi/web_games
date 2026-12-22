@@ -1,0 +1,52 @@
+{
+  "name": "六角格封路遊戲",
+  "categoryName": "邏輯同格仔謎題",
+  "title": "六角格封路遊戲：廣東話六角路徑邏輯遊戲",
+  "summary": "每次封住一格六角格，唔畀棋子行到邊界。",
+  "description": "喺37格棋盤撳一格空位。棋子每次會沿最短嘅開放路線向邊界行一步。封晒所有路線就可以困住佢；如果佢先到邊界，呢局就完。唔使帳戶、計時器或者上網。",
+  "keywords": "六角路徑謎題,封路遊戲,六角形謎題,單點邏輯遊戲",
+  "steps": [
+    "撳任何一格空嘅六角格去封住佢。",
+    "棋子會沿最短嘅開放路線向邊界行一步。",
+    "喺棋子走到邊界之前封晒所有路線。"
+  ],
+  "example": "封住最後一條開放路線，棋子就冇路走。",
+  "faqs": [
+    {
+      "q": "可以離線玩嗎？",
+      "a": "可以。成局都喺呢部裝置上運行，唔使帳戶或者遊戲伺服器。"
+    }
+  ],
+  "ui": {
+    "allGames": "所有遊戲",
+    "languageLabel": "語言",
+    "skipToContent": "跳到遊戲",
+    "machineDraftNotice": "機器翻譯草稿，歡迎幫手審核。",
+    "enableJs": "要開啟 JavaScript 先可以玩。",
+    "processedLocally": "遊戲只會留喺呢部裝置。",
+    "howToPlay": "玩法",
+    "exampleLabel": "例子",
+    "relatedGames": "相關遊戲",
+    "fullscreen": "全螢幕",
+    "newGame": "新一局",
+    "share": "分享結果",
+    "resultShared": "結果準備好分享喇。",
+    "shareUnavailable": "呢個瀏覽器唔支援分享。",
+    "gameName": "六角格封路遊戲",
+    "summary": "每次封住一格六角格，唔畀棋子行到邊界。",
+    "boardLabel": "六角路徑棋盤",
+    "runner": "跑手棋子",
+    "blocked": "已封格仔",
+    "blockCell": "撳呢格嚟封住",
+    "blockHint": "撳一格六角格嚟封路",
+    "moves": "步數",
+    "trapped": "跑手冇路行",
+    "escaped": "跑手到咗邊界",
+    "stepStart": "撳任何一格空嘅六角格去封住佢。",
+    "stepBlock": "棋子會沿最短嘅開放路線向邊界行一步。",
+    "stepFinish": "喺棋子走到邊界之前封晒所有路線。",
+    "faqQuestion": "可以離線玩嗎？",
+    "faqAnswer": "可以。成局都喺呢部裝置上運行，唔使帳戶或者遊戲伺服器。",
+    "example": "封住最後一條開放路線，棋子就冇路走。"
+  }
+}

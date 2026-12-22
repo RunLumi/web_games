@@ -159,11 +159,10 @@ test('the GPL-2.0 word bank is reproducible from the pinned, checksummed source 
   assert.ok(wordBank.answers.every((answer) => wordBank.guesses.includes(answer)));
 });
 
-test('all 86 locales have complete game copy, key parity and no English game-name fallbacks', () => {
+test('all locales have complete game copy, key parity and no English game-name fallbacks', () => {
   const english = copyFor('en');
   const uiKeys = Object.keys(english.ui).sort();
-  assert.equal(localeIds.length, 86);
-  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, 86);
+  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, localeIds.length);
   for (const locale of localeIds) {
     const copy = copyFor(locale);
     for (const field of [

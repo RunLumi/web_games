@@ -1,0 +1,52 @@
+{
+  "name": "Hex Road Block Game",
+  "categoryName": "Logic and grid puzzle dem",
+  "title": "Hex Road Block Game: Fast hex puzzle wey you block road",
+  "summary": "Block one hex each time make the runner no reach edge.",
+  "description": "Tap one open cell for the 37-cell board. The runner go one step on the shortest open road to the edge. Close every road to trap am; if e reach the boundary first, the round finish. No account, timer or internet needed.",
+  "keywords": "hex path puzzle, block road game, hexagon puzzle, one-tap logic game",
+  "steps": [
+    "Tap any open hex make you block am.",
+    "The runner dey move one step for the shortest open road to the edge.",
+    "Close every road before the runner escape reach edge."
+  ],
+  "example": "Block the last open road and the runner don trap.",
+  "faqs": [
+    {
+      "q": "I fit play am offline?",
+      "a": "Yes. The whole round dey run for this device; no account or game server needed."
+    }
+  ],
+  "ui": {
+    "allGames": "All game dem",
+    "languageLabel": "Basa",
+    "skipToContent": "Jomp go game",
+    "machineDraftNotice": "Na machine translation draft; review welcome.",
+    "enableJs": "JavaScript must dey on before you fit play.",
+    "processedLocally": "Your game dey stay for this device.",
+    "howToPlay": "How you go play",
+    "exampleLabel": "Small sample",
+    "relatedGames": "Other games wey be like this",
+    "fullscreen": "Make screen full",
+    "newGame": "Start fresh game",
+    "share": "Show result make people see",
+    "resultShared": "Your result don ready; you fit share am.",
+    "shareUnavailable": "You no fit share am with this browser.",
+    "gameName": "Hex Road Block Game",
+    "summary": "Block one hex each time make the runner no reach edge.",
+    "boardLabel": "Board wey get hex road",
+    "runner": "Runner mark",
+    "blocked": "Cell wey dem block",
+    "blockCell": "Tap am make this cell block",
+    "blockHint": "Tap one hex make you block am",
+    "moves": "How many moves",
+    "trapped": "Runner no get road again",
+    "escaped": "Runner don reach edge",
+    "stepStart": "Tap any open hex make you block am.",
+    "stepBlock": "The runner dey move one step for the shortest open road to the edge.",
+    "stepFinish": "Close every road before the runner escape reach edge.",
+    "faqQuestion": "I fit play am offline?",
+    "faqAnswer": "Yes. The whole round dey run for this device; no account or game server needed.",
+    "example": "Block the last open road and the runner don trap."
+  }
+}

@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { adsenseLocaleIds, locales, rtlLocaleIds, tier4LocaleIds } from '../src/lib/i18n/locales.ts';
+import { topSpeakerLanguageTargets2026 } from '../src/lib/i18n/top-speaker-languages-2026.ts';
 import { categoryIds } from '../src/lib/categories.ts';
 import { gameNumberFormatter } from '../src/lib/i18n/format.ts';
 import {
@@ -16,24 +17,42 @@ import {
 } from '../src/lib/model.ts';
 import { buildCanonicalSeo, buildGameSchema } from '../src/lib/seo.ts';
 
-test('86-locale registry matches the SEO tiers, RTL scripts, and AdSense gate', () => {
-  assert.equal(locales.length, 86);
+test('122 locale routes include all 86 ranked language targets and preserve SEO tiers', () => {
+  assert.equal(locales.length, 122);
   assert.equal(locales.filter((locale) => locale.tier === 1).length, 13);
   assert.equal(locales.filter((locale) => locale.tier === 2).length, 12);
   assert.equal(locales.filter((locale) => locale.tier === 3).length, 26);
-  assert.equal(locales.filter((locale) => locale.tier === 4).length, 35);
+  assert.equal(locales.filter((locale) => locale.tier === 4).length, 71);
   assert.equal(adsenseLocaleIds.length, 51);
-  assert.equal(tier4LocaleIds.length, 35);
-  assert.deepEqual([...rtlLocaleIds].sort(), ['ar', 'fa', 'he', 'ps', 'ur']);
-  assert.equal(new Set(locales.map((locale) => locale.id)).size, 86);
-  assert.equal(new Set(locales.map((locale) => locale.code)).size, 86);
+  assert.equal(tier4LocaleIds.length, 71);
+  assert.deepEqual(
+    [...rtlLocaleIds].sort(),
+    ['apc', 'apd', 'ar', 'arq', 'arz', 'dcc', 'fa', 'he', 'ps', 'sd', 'skr', 'ur', 'ary'].sort(),
+  );
+  assert.equal(new Set(locales.map((locale) => locale.id)).size, 122);
+  assert.equal(new Set(locales.map((locale) => locale.code)).size, 122);
+  assert.equal(new Set(locales.map((locale) => locale.code.toLowerCase().split('-')[0])).size, 119);
+  assert(locales.every((locale) => Intl.getCanonicalLocales(locale.code).length === 1));
   assert(locales.every((locale) => reservedSlugs.has(locale.id)));
+  assert.equal(topSpeakerLanguageTargets2026.length, 86);
+  assert(topSpeakerLanguageTargets2026.every((target, index) => target.rank === index + 1));
+  assert.equal(new Set(topSpeakerLanguageTargets2026.map((target) => target.rank)).size, 86);
+  assert.equal(new Set(topSpeakerLanguageTargets2026.map((target) => target.localeId)).size, 86);
+  assert(
+    topSpeakerLanguageTargets2026.every((target) =>
+      locales.some((locale) => locale.id === target.localeId),
+    ),
+  );
 });
 
 test('game counters keep locale digits stable across SSR and browser ICU versions', () => {
   assert.equal(gameNumberFormatter('ps').format(123), '۱۲۳');
   assert.equal(gameNumberFormatter('ne').format(123), '१२३');
   assert.equal(gameNumberFormatter('my').format(123), '၁၂၃');
+  assert.equal(gameNumberFormatter('sd').format(123), '١٢٣');
+  assert.equal(gameNumberFormatter('bho').format(123), '१२३');
+  assert.equal(gameNumberFormatter('as').format(123), '১২৩');
+  assert.equal(gameNumberFormatter('bgc').format(123), '१२३');
   assert.equal(gameNumberFormatter('ar').format(123), '123');
   assert.equal(gameNumberFormatter('en').format(1234), '1234');
 });
@@ -70,8 +89,8 @@ test('game taxonomy has twelve categories and legacy utility manifests are not g
   assert.deepEqual(empty[0].items, []);
 });
 
-test('a published game must have copy and site packs for all 86 locale targets', () => {
-  assert.equal(localeIds.length, 86);
+test('published games must have complete packs for every registered locale route', () => {
+  assert.equal(localeIds.length, 122);
   assert.equal(hasFullLocaleCoverage(localeIds), true);
   assert.equal(hasFullLocaleCoverage(['en', 'vi']), false);
 });

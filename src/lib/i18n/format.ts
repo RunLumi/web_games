@@ -16,6 +16,10 @@ const stableGameNumbering: Partial<Record<LocaleId, Intl.NumberFormatOptions['nu
   ps: 'arabext',
   ne: 'deva',
   my: 'mymr',
+  sd: 'arab',
+  bho: 'deva',
+  as: 'beng',
+  bgc: 'deva',
 };
 
 /** Stable small game counters across the Node SSR and browser ICU implementations. */

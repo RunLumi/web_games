@@ -1,0 +1,50 @@
+{
+  "name": "越南語每日猜詞",
+  "categoryName": "每日文字謎題",
+  "title": "越南語每日猜詞｜粵語介面的越南語每日詞謎",
+  "summary": "估中今日嘅六個字母越南語詞。聲調符號都計作字母。",
+  "description": "你有六次機會估今日嘅越南語詞。方格會標示字母啱位、喺詞入面但位置唔啱，或者唔喺詞入面。每日 00:00 UTC 換新詞。唔使帳戶，亦唔使遊戲伺服器。",
+  "keywords": "越南語每日猜詞，六字母越南語文字謎題",
+  "steps": [
+    "輸入一個六個字母嘅越南語詞。",
+    "睇清楚字母啱位、位置唔啱，同埋唔喺詞入面嘅標記。",
+    "喺六次估詞內搵到答案。每日 00:00 UTC 換新詞。"
+  ],
+  "example": "✓ 位置正確 · • 詞入面但位置唔同 · × 唔喺詞入面。",
+  "faqs": [
+    {
+      "q": "每日個詞幾時會換？",
+      "a": "每日個詞會喺 00:00 UTC 換。"
+    }
+  ],
+  "ui": {
+    "allGames": "所有遊戲",
+    "languageLabel": "語言",
+    "skipToContent": "跳到遊戲",
+    "machineDraftNotice": "機器翻譯草稿，歡迎幫手審閱。",
+    "enableJs": "要啟用 JavaScript 先可以玩。",
+    "processedLocally": "遊戲只會喺呢部裝置運行。",
+    "howToPlay": "玩法",
+    "exampleLabel": "例子",
+    "relatedGames": "相關遊戲",
+    "fullscreen": "全螢幕",
+    "newGame": "新一局",
+    "gameName": "越南語每日猜詞",
+    "summary": "估中今日嘅六個字母越南語詞。聲調符號都計作字母。",
+    "enterGuess": "輸入一個六字母越南語詞",
+    "submitGuess": "估詞",
+    "tryAnother": "再試另一個詞。",
+    "correct": "位置正確",
+    "present": "喺詞入面，位置唔同",
+    "absent": "唔喺詞入面",
+    "guessesLeft": "剩餘估詞次數",
+    "won": "你搵到今日嘅詞。",
+    "lost": "今日嘅詞係",
+    "returnTomorrow": "00:00 UTC 換新詞",
+    "sourceNotice": "詞表來源及 GPL-2.0 授權",
+    "example": "✓ 位置正確 · • 詞入面但位置唔同 · × 唔喺詞入面。",
+    "share": "分享結果",
+    "resultShared": "結果可以分享喇。",
+    "shareUnavailable": "呢個瀏覽器唔支援分享。"
+  }
+}

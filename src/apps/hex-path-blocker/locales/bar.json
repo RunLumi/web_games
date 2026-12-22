@@ -1,0 +1,52 @@
+{
+  "name": "Hexagon-Weg-Sperrspiel",
+  "categoryName": "Logik- und Rasterrätsel",
+  "title": "Hexagon-Weg-Sperrspiel: schnelles Logikrätsel zum Wegsperren",
+  "summary": "Sperr pro Zug a Sechseck, damit d’Figur ned zum Rand kimmt.",
+  "description": "Klick a freies Feld aufm Brett mit 37 Feldern o. D’Figur geht pro Zug an Schritt aufm kürzesten freien Weg zum Rand. Sperr alle Wege, damitst s’Fangerl fängst; kimmt s’zuerst zum Rand, is d’Runde aus. Koan Konto, Timer oder Internet nötig.",
+  "keywords": "Hexagon-Weg-Rätsel, Weg sperren, Sechseckrätsel, Logikspiel mit einem Tipp",
+  "steps": [
+    "Klick a freies Sechseckfeld zum Sperrn.",
+    "D’Figur geht an Schritt aufm kürzesten freien Weg zum Rand.",
+    "Sperr alle Wege, bevor d’Figur zum Rand ausbüxt."
+  ],
+  "example": "Sperr den letzten freien Weg, dann sitzt d’Figur fest.",
+  "faqs": [
+    {
+      "q": "Geht des offline?",
+      "a": "Ja. D’ganze Runde lafft auf dem Gerät; koa Konto und koa Spielserver nötig."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf; Rückmeldung is willkommen.",
+    "enableJs": "Zum Spielen musst JavaScript einschalten.",
+    "processedLocally": "Des Spiel bleibt auf dem Gerät.",
+    "howToPlay": "So geht’s",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "fullscreen": "Vollbild",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Des Ergebnis is zum Teilen bereit.",
+    "shareUnavailable": "Teilen geht in dem Browser ned.",
+    "gameName": "Hexagon-Weg-Sperrspiel",
+    "summary": "Sperr pro Zug a Sechseck, damit d’Figur ned zum Rand kimmt.",
+    "boardLabel": "Hexagon-Wegbrett",
+    "runner": "Läufermarkerl",
+    "blocked": "Gesperrtes Feld",
+    "blockCell": "Klick zum Sperrn von dem Feld",
+    "blockHint": "Klick a Sechseck zum Sperrn",
+    "moves": "Züge",
+    "trapped": "D’Figur hat koan Weg mehr",
+    "escaped": "D’Figur is am Rand angekommen",
+    "stepStart": "Klick a freies Sechseckfeld zum Sperrn.",
+    "stepBlock": "D’Figur geht an Schritt aufm kürzesten freien Weg zum Rand.",
+    "stepFinish": "Sperr alle Wege, bevor d’Figur zum Rand ausbüxt.",
+    "faqQuestion": "Geht des offline?",
+    "faqAnswer": "Ja. D’ganze Runde lafft auf dem Gerät; koa Konto und koa Spielserver nötig.",
+    "example": "Sperr den letzten freien Weg, dann sitzt d’Figur fest."
+  }
+}

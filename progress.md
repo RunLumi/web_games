@@ -2,6 +2,16 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-22 — expand the 86-language target
+
+- Adopted the public 2026 CLDR/UN total-speaker estimate as the explicit ranking method. All 86 ranked entries map to registered routes; the prior URLs remain, producing 122 locale routes and 119 base language subtags.
+- Added 36 machine-draft locale packs to each of six published games: 216 packs total. `npm run i18n:status` reports 122/122 complete packs for every game. Full directory and category UI packs remain English/Vietnamese only; other language routes use localized game indexes.
+- Added route and pack tests for the 86 ranked targets, BCP 47 tags, schemas, no exact English fallback strings, writing systems and word-pair counts. Fixed React hydration differences by pinning number systems for Sindhi, Bhojpuri, Assamese and Haryanvi.
+- `npm run verify` passed with 61 unit tests, an 867-page build, 866 canonical URLs across 122 locales, route/SEO checks and a Wrangler dry run (1,463.74 KiB upload).
+- `npm run test:e2e` passed 34 Playwright tests in installed Chrome. The suite checked all 122 locales for Vietnamese Daily Word Guess and the other five games at 320 px with fullscreen entry/exit, plus responsive layouts at 320, 375, 768 and 1440 px, phone touch, link sharing, privacy and RTL.
+- `npm run test:scale` passed for 506 games × 122 locales: 67,345 HTML files, 67,344 canonical URLs and 519 shared OG images in 293.4 seconds after incorporating the latest share-feature changes from `main`. This is synthetic scale evidence, not translation or production capacity proof.
+- All machine-draft translations still need native tester review. Wu, Xiang, Min Nan, Hakka and Gan use written Chinese approximations; Arabic and other low-resource varieties need dialect review. Vietnamese Daily Word Guess still uses a Vietnamese answer bank in every UI locale. Production readback of the new 36 routes and five unassisted real-phone plays per game remain open.
+
 - Read the attached distribution strategy brief before inspecting the repository.
 - Read the second pasted distribution/backend brief; it repeats the five-channel plan and adds the four-level multiplayer backend model.
 - Read the third growth brief; folded its four organic growth engines into the existing strategy and rechecked portal/search claims.

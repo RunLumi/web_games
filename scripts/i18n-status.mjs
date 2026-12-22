@@ -48,18 +48,21 @@ for (const game of games) {
 }
 
 console.log(
-  `Lumi Web Games — 86-Locale Coverage Report (${games.length} games, ${locales.length} target locales)\n`,
+  `Lumi Web Games — ${locales.length}-Locale Route Coverage Report (${games.length} games, ${locales.length} target locales)\n`,
 );
 
 for (const tier of [1, 2, 3, 4]) {
   const tierLocales = locales.filter((l) => l.tier === tier);
   const ready = tierLocales.filter((l) => installedUi.has(l.id) && installedCat.has(l.id));
-  const draftPacks = ready.filter((locale) => uiPacks.get(locale.id)?.translationStatus === 'machine-draft');
-  const reviewedPacks = ready.filter((locale) => uiPacks.get(locale.id)?.translationStatus === 'reviewed');
+  const draftPacks = ready.filter(
+    (locale) => uiPacks.get(locale.id)?.translationStatus === 'machine-draft',
+  );
+  const reviewedPacks = ready.filter(
+    (locale) => uiPacks.get(locale.id)?.translationStatus === 'reviewed',
+  );
   const fullGames = ready.filter(
     (locale) =>
-      games.length > 0 &&
-      games.every((game) => gameLocales.get(game.slug)?.get(locale.id) === true),
+      games.length > 0 && games.every((game) => gameLocales.get(game.slug)?.get(locale.id) === true),
   );
   const adTag = tier <= 3 ? 'AdSense-eligible' : 'AdSense-EXCLUDED';
   console.log(
