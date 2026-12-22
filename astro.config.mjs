@@ -13,7 +13,12 @@ export default defineConfig({
   devToolbar: { enabled: false },
   markdown: { syntaxHighlight: false },
   security: {
-    csp: { styleDirective: { resources: [{ resource: "'unsafe-inline'", kind: 'attribute' }] } },
+    csp: {
+      scriptDirective: {
+        resources: ["'self'", 'https://www.googletagmanager.com'],
+      },
+      styleDirective: { resources: [{ resource: "'unsafe-inline'", kind: 'attribute' }] },
+    },
   },
   build: { inlineStylesheets: 'never' },
 });
