@@ -40,6 +40,10 @@ Check the plan's Durable Objects pricing and limits before release, and record t
 
 Configure repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` before enabling the production workflow. Use an API token scoped to the RunLumi account and `runlumi.app` zone with the permissions needed to deploy Workers and edit Worker routes. Pull requests run checks without deployment credentials. Pushes to `main` and manual runs on `main` deploy only after verification and Playwright pass. Production deployments are serialized. Check the [Actions runs](https://github.com/RunLumi/web_games/actions/workflows/verify.yml) for the verification and deployment results. After rotating the token, update the GitHub secret before the next deployment.
 
+## IndexNow
+
+After a deploy, the workflow tells IndexNow search engines (Bing, Yandex, Seznam, Naver and others; not Google) which pages changed. [`scripts/indexnow.mjs`](../scripts/indexnow.mjs) compares the built pages with the live ones before `wrangler deploy` and sends the new, changed and removed URLs afterwards. The first deploy with the key sends every page. The key file in `public/` is public by design and covers URLs below `/webgames/` only, so the `/webgames` hub is left to normal crawling. A failure prints a warning and does not fail the deploy. A manual `npm run deploy` sends nothing.
+
 ## First launch
 
 1. In the intended Cloudflare account, check that the apex record is proxied, the zone is active and neither of the two specific routes is already assigned. Save the current route owners and version IDs. Check if any parent service worker, analytics injection, access policy or redirect affects the namespace.
