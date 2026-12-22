@@ -18,6 +18,7 @@ import type { AppProps } from '../../lib/model';
 import {
   createDeal,
   getPlayerCard,
+  recordPlayedPair,
   revealDeal,
   type Deal,
   type PlayerCard,
@@ -36,6 +37,20 @@ type Screen = 'setup' | 'handoff' | 'private' | 'discussion' | 'revealed';
 type WordPack = { default: { wordPairs: WordPair[] } };
 
 const wordPackLoaders = import.meta.glob<WordPack>('./locales/*.json');
+/** More pairs for large languages. A locale without a file plays with its four base pairs. */
+const extraPairLoaders = import.meta.glob<{ default: WordPair[] }>('./word-packs/*.json');
+
+async function loadWordPairs(loadBase: () => Promise<WordPack>, lang: string): Promise<WordPair[]> {
+  const loadExtra = extraPairLoaders[`./word-packs/${lang}.json`];
+  const [base, extra] = await Promise.all([
+    loadBase(),
+    // The base pairs are enough to play, so a failed extra download must not stop the round.
+    loadExtra ? loadExtra().catch(() => ({ default: [] })) : { default: [] },
+  ]);
+  const pairs = base.default.wordPairs;
+  if (!Array.isArray(pairs) || pairs.length === 0) throw new Error('Word pack is empty.');
+  return [...pairs, ...extra.default];
+}
 
 function newSeed() {
   const values = new Uint32Array(1);
@@ -53,6 +68,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   const [privateCard, setPrivateCard] = useState<PlayerCard | null>(null);
   const [wordPairs, setWordPairs] = useState<WordPair[]>([]);
   const [pairError, setPairError] = useState(false);
+  const playedPairsRef = useRef<readonly number[]>([]);
   const number = gameNumberFormatter(lang);
   const stateRef = useRef({
     screen,
@@ -71,10 +87,8 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
       return;
     }
     let disposed = false;
-    void loader()
-      .then((module) => {
-        const pairs = module.default.wordPairs;
-        if (!Array.isArray(pairs) || pairs.length === 0) throw new Error('Word pack is empty.');
+    void loadWordPairs(loader, lang)
+      .then((pairs) => {
         if (!disposed) setWordPairs(pairs);
       })
       .catch(() => {
@@ -143,7 +157,12 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
       setPairError(true);
       return;
     }
-    const nextDeal = createDeal(newSeed(), playerCount, wordPairs.length);
+    const nextDeal = createDeal(newSeed(), playerCount, wordPairs.length, playedPairsRef.current);
+    playedPairsRef.current = recordPlayedPair(
+      playedPairsRef.current,
+      nextDeal.pairIndex,
+      wordPairs.length,
+    );
     setDeal(nextDeal);
     setPlayerIndex(0);
     setPrivateCard(null);
