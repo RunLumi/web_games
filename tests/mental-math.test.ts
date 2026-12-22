@@ -3,6 +3,7 @@ import { test } from 'node:test';
 import { readFileSync, readdirSync } from 'node:fs';
 import { localeIds } from '../src/lib/i18n/locales.ts';
 import {
+  MAX_DIFFICULTY_LEVEL,
   answerSprint,
   checkQuestionAnswer,
   createSprint,
@@ -56,6 +57,22 @@ test('correct and incorrect answers update score, streak, and the next question'
   assert.equal(wrong.correct, false);
   assert.equal(wrong.state.score, 1);
   assert.equal(wrong.state.streak, 0);
+});
+
+test('scores above the maximum difficulty level continue without throwing', () => {
+  let state = startSprint(createSprint(2026));
+  for (let i = 0; i < MAX_DIFFICULTY_LEVEL + 5; i++) {
+    const result = answerSprint(state, state.question.answer);
+    assert.equal(result.correct, true);
+    state = result.state;
+  }
+  assert.equal(state.score, MAX_DIFFICULTY_LEVEL + 5);
+  assert.equal(state.streak, MAX_DIFFICULTY_LEVEL + 5);
+  assert.equal(state.questionIndex, MAX_DIFFICULTY_LEVEL + 5);
+  assert.deepEqual(
+    state.question,
+    generateQuestion(state.seed, state.questionIndex, MAX_DIFFICULTY_LEVEL),
+  );
 });
 
 test('the sprint starts ready, counts down to 60 seconds, and finishes at zero', () => {
