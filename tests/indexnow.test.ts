@@ -1,7 +1,20 @@
 import { test } from 'node:test';
 import { strict as assert } from 'node:assert';
-import { readFileSync, readdirSync } from 'node:fs';
-import { changedUrls, htmlFile, indexNowBody, keyCovers, locs, until } from '../scripts/indexnow.mjs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import {
+  changedUrls,
+  deliver,
+  htmlFile,
+  indexNowBody,
+  keyCovers,
+  locs,
+  readUnsent,
+  send,
+  until,
+  urlsToSend,
+} from '../scripts/indexnow.mjs';
 
 const base = 'https://runlumi.app/webgames';
 
@@ -66,4 +79,103 @@ test('waits for a key file that is not live yet, and gives up after the last att
   calls = 0;
   assert.equal(await until(async () => (++calls, false), 4, 0), false);
   assert.equal(calls, 4);
+});
+
+test('pages an earlier deploy could not send are sent with the next one, even if removed since', () => {
+  const [a, b, gone] = [`${base}/a`, `${base}/b`, `${base}/gone`];
+  assert.deepEqual(urlsToSend([b], [a, b]), [a, b]);
+  assert.deepEqual(urlsToSend([a, b], [gone]), [a, b, gone]);
+  assert.deepEqual(urlsToSend([a], null), [a]);
+  assert.deepEqual(urlsToSend([], []), []);
+});
+
+test('the list is emptied only after IndexNow accepts it', async (t) => {
+  const dir = mkdtempSync(join(tmpdir(), 'indexnow-'));
+  const file = join(dir, 'unsent.json');
+  const key = readdirSync('public')
+    .find((name) => /^[0-9a-f]{32}\.txt$/.test(name))!
+    .slice(0, -4);
+  let status = 422;
+  t.mock.method(globalThis, 'fetch', async (_url: string, init?: RequestInit) =>
+    init?.method === 'POST' ? new Response('reason', { status }) : new Response(key),
+  );
+  t.mock.method(console, 'log', () => {});
+  try {
+    writeFileSync(file, JSON.stringify([`${base}/a`]));
+    await assert.rejects(send(file, false), /answered 422/);
+    assert.deepEqual(readUnsent(file), [`${base}/a`]);
+    status = 202;
+    await send(file, false);
+    assert.deepEqual(readUnsent(file), []);
+  } finally {
+    rmSync(dir, { recursive: true });
+  }
+});
+
+test('the unsent list is read back, and a missing or broken one counts as no record', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'indexnow-'));
+  const file = join(dir, 'unsent.json');
+  try {
+    assert.equal(readUnsent(file), null);
+    for (const broken of ['', '{"a":1}', '[1]']) {
+      writeFileSync(file, broken);
+      assert.equal(readUnsent(file), null, broken);
+    }
+    for (const urls of [[], [`${base}/a`]]) {
+      writeFileSync(file, JSON.stringify(urls));
+      assert.deepEqual(readUnsent(file), urls);
+    }
+  } finally {
+    rmSync(dir, { recursive: true });
+  }
+});
+
+test('retries while the key is refused or the service is down, but not on other answers', async () => {
+  const answers = (...statuses: number[]) => {
+    const calls: number[] = [];
+    const post = async () => {
+      calls.push(statuses[calls.length]);
+      return new Response('reason', { status: calls.at(-1) });
+    };
+    return { calls, post };
+  };
+  const recovered = answers(403, 503, 202);
+  assert.equal(await deliver(recovered.post, 3, 0), 202);
+  assert.equal(recovered.calls.length, 3);
+
+  const refused = answers(403, 403, 403);
+  await assert.rejects(deliver(refused.post, 3, 0), /IndexNow answered 403: reason/);
+  assert.equal(refused.calls.length, 3);
+
+  for (const status of [400, 422, 429]) {
+    const final = answers(status, 200);
+    await assert.rejects(deliver(final.post, 3, 0), new RegExp(`answered ${status}`));
+    assert.equal(final.calls.length, 1);
+  }
+});
+
+test('the deploy keeps the unsent list between runs, also when a step fails', () => {
+  const workflow = readFileSync('.github/workflows/verify.yml', 'utf8');
+  const steps = workflow.split(/\n {6}- /);
+  const at = (text: string) => steps.findIndex((step) => step.includes(text));
+  const order = [
+    'actions/cache/restore@',
+    '--plan',
+    '.bin/wrangler deploy',
+    '--send',
+    'actions/cache/save@',
+  ];
+  const found = order.map(at);
+  assert.ok(!found.includes(-1), `missing step: ${order[found.indexOf(-1)]}`);
+  assert.deepEqual(
+    found,
+    found.toSorted((a, b) => a - b),
+  );
+  const restore = steps[at('actions/cache/restore@')];
+  const save = steps[at('actions/cache/save@')];
+  const field = (step: string, name: string) => step.match(new RegExp(`^ +${name}: (.+)$`, 'm'))?.[1];
+  assert.match(save, /if: always\(\)/);
+  assert.ok(field(save, 'path'));
+  assert.equal(field(save, 'path'), field(restore, 'path'));
+  assert.ok(field(save, 'key')?.startsWith(field(restore, 'restore-keys') ?? 'missing'));
 });

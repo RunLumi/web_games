@@ -42,7 +42,7 @@ Configure repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` 
 
 ## IndexNow
 
-After a deploy, the workflow tells IndexNow search engines (Bing, Yandex, Seznam, Naver and others; not Google) which pages changed. [`scripts/indexnow.mjs`](../scripts/indexnow.mjs) compares the built pages with the live ones before `wrangler deploy` and sends the new, changed and removed URLs afterwards. The first deploy with the key sends every page. The key file in `public/` is public by design and covers URLs below `/webgames/` only, so the `/webgames` hub is left to normal crawling. A failure prints a warning and does not fail the deploy. A manual `npm run deploy` sends nothing.
+After a deploy, the workflow tells IndexNow search engines (Bing, Yandex, Seznam, Naver and others; not Google) which pages changed. [`scripts/indexnow.mjs`](../scripts/indexnow.mjs) compares the built pages with the live ones before `wrangler deploy` and sends the new, changed and removed URLs afterwards. Pages that could not be sent stay on a list in the GitHub Actions cache and go out with the next deploy; when that list is missing (the first run, or after GitHub drops a cache unused for 7 days) every page is sent. The key file in `public/` is public by design and covers URLs below `/webgames/` only, so the `/webgames` hub is left to normal crawling. A failure prints a warning and does not fail the deploy. A manual `npm run deploy` sends nothing.
 
 ## First launch
 
