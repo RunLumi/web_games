@@ -67,6 +67,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(4)).toContainText('Hex Path Blocker');
   await expect(page.locator('.card').nth(5)).toContainText('Vietnamese Daily Word Guess');
   await expect(page.locator('.landing-note')).toHaveCount(1);
+  await expect(page.locator('.foot-badge').nth(2)).toHaveText('86 language options');
   await page.keyboard.press('/');
   await expect(page.getByRole('searchbox')).toBeFocused();
   await page.getByRole('searchbox').fill('no such game');
@@ -87,6 +88,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(4)).toContainText('Chặn đường lục giác');
   await expect(page.locator('.card').nth(5)).toContainText('Đoán từ tiếng Việt hằng ngày');
   await expect(page.locator('.landing-note')).toHaveCount(1);
+  await expect(page.locator('.foot-badge').nth(2)).toHaveText('86 lựa chọn ngôn ngữ');
   await page.locator('footer [data-privacy]').click();
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
   await page.keyboard.press('Escape');
