@@ -29,6 +29,8 @@ Beacon Trace is a quiet midnight map, separate from Paper Arcade's paper grid, P
 
 ## Rules and content
 
+- Each round starts with 8 of the 37 cells already blocked, chosen by the seed. An empty board cannot be won: a search of every play found no win from it. `createGame` therefore keeps a layout only after `findWinningBlocks` finds a winning play for it.
+- Starting walls look and read exactly like blocks the player places, and do not count as moves.
 - The seeded tie-break changes which equal-length route the runner takes. It never chooses a longer route while a shorter route remains open.
 - A win means no boundary cell remains reachable. A loss means the runner reaches a boundary.
 - Rules and examples use original copy. No external map, word bank, account, backend or saved state is used.

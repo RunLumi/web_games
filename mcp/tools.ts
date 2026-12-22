@@ -248,7 +248,7 @@ export function createServer(remote = false) {
     {
       title: 'Hex path blocker rules',
       description:
-        'Create the seeded 37-cell hex board or replay a bounded list of player blocks through the same shortest-path rules as the browser game. The tool does not store a board or connect players.',
+        'Create the seeded hex board, whose starting walls always leave a winning play, or replay a bounded list of player blocks through the same shortest-path rules as the browser game. The tool does not store a board or connect players.',
       inputSchema: {
         action: z.enum(['start', 'simulate']).default('start'),
         seed: z.number().int().min(0).max(0xffff_ffff),

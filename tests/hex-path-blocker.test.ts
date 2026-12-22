@@ -6,6 +6,7 @@ import {
   applyBlock,
   createGame,
   DEFAULT_RADIUS,
+  findWinningBlocks,
   getBoardCells,
   getNeighborIndices,
   getRunnerNextStep,
@@ -24,14 +25,55 @@ test('hex boards have bounded cell counts and a stable center', () => {
   assert.equal(new Set(getBoardCells(center.radius).map((cell) => `${cell.q},${cell.r}`)).size, 37);
 });
 
+test('every new board can be won, from its seed alone', () => {
+  for (let seed = 0; seed < 100; seed++) {
+    const start = createGame(seed);
+    assert.deepEqual(createGame(seed), start, `seed ${seed} is not stable`);
+    assert.equal(start.status, 'playing');
+    assert.equal(start.moves, 0);
+    assert.ok(!start.blocked.includes(start.runner));
+    const blocks = findWinningBlocks(start);
+    assert.ok(blocks, `seed ${seed} cannot be won`);
+    assert.equal(blocks.reduce(applyBlock, start).status, 'won', `seed ${seed} replay`);
+  }
+});
+
+test('larger boards can be won too', () => {
+  for (const radius of [4, 5]) {
+    for (let seed = 0; seed < 20; seed++) {
+      const start = createGame(seed, radius);
+      const blocks = findWinningBlocks(start);
+      assert.ok(blocks, `radius ${radius} seed ${seed} cannot be won`);
+      assert.equal(blocks.reduce(applyBlock, start).status, 'won');
+    }
+  }
+});
+
+test('starting walls vary by seed and leave a real puzzle', () => {
+  const boards = Array.from({ length: 100 }, (_, seed) => createGame(seed));
+  assert.ok(new Set(boards.map((board) => board.blocked.join())).size > 95);
+  for (const board of boards) assert.equal(board.blocked.length, 8);
+  // Always blocking the cell the runner wants next is the obvious play; it must not be enough.
+  const obviousWins = boards.filter((board) => {
+    let state = board;
+    while (state.status === 'playing') state = applyBlock(state, getRunnerNextStep(state)!);
+    return state.status === 'won';
+  });
+  assert.ok(obviousWins.length < 40, `${obviousWins.length} of 100 boards are trivial`);
+});
+
+test('an empty board, the old starting position, has no winning play', () => {
+  assert.equal(findWinningBlocks({ ...createGame(42), blocked: [] }), null);
+});
+
 test('a seeded block moves the runner one legal step on a shortest route', () => {
   const game = createGame(42);
   const next = applyBlock(game, 0);
   assert.deepEqual(applyBlock(game, 0), next);
   assert.equal(game.moves, 0);
-  assert.deepEqual(game.blocked, []);
+  assert.ok(!game.blocked.includes(0));
   assert.equal(next.moves, 1);
-  assert.deepEqual(next.blocked, [0]);
+  assert.deepEqual(next.blocked, [0, ...game.blocked]);
   assert.ok(getNeighborIndices(game.runner).includes(next.runner));
   assert.equal(next.status, 'playing');
 });

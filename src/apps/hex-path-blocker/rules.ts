@@ -15,6 +15,12 @@ export const MIN_RADIUS = 3;
 export const MAX_RADIUS = 5;
 export const DEFAULT_RADIUS = 3;
 
+/** Share of cells walled off at the start. With none, the default board cannot be won. */
+const STARTING_WALL_SHARE = 0.22;
+/** Positions examined before a starting layout is given up in favour of the next one. */
+const LAYOUT_SEARCH_LIMIT = 150;
+const LAYOUTS_PER_WALL_COUNT = 10;
+
 const directions: readonly HexCell[] = [
   { q: 1, r: 0 },
   { q: 1, r: -1 },
@@ -30,7 +36,29 @@ function validateRadius(radius: number) {
   }
 }
 
+type Board = { cells: readonly HexCell[]; neighbors: readonly (readonly number[])[] };
+const boards = new Map<number, Board>();
+
+/** Each board size is worked out once, because the layout search reads it at every position. */
+function getBoard(radius: number): Board {
+  const known = boards.get(radius);
+  if (known) return known;
+  const cells = buildCells(radius);
+  const neighbors = cells.map((from) =>
+    directions
+      .map(({ q, r }) => cells.findIndex((cell) => cell.q === from.q + q && cell.r === from.r + r))
+      .filter((index) => index >= 0),
+  );
+  const board = { cells, neighbors };
+  boards.set(radius, board);
+  return board;
+}
+
 export function getBoardCells(radius = DEFAULT_RADIUS): HexCell[] {
+  return getBoard(radius).cells.map((cell) => ({ ...cell }));
+}
+
+function buildCells(radius: number): HexCell[] {
   validateRadius(radius);
   const cells: HexCell[] = [];
   for (let r = -radius; r <= radius; r++) {
@@ -46,14 +74,11 @@ export function isBoundaryCell(cell: HexCell, radius: number): boolean {
 }
 
 export function getNeighborIndices(cellIndex: number, radius = DEFAULT_RADIUS): number[] {
-  const cells = getBoardCells(radius);
+  const { cells, neighbors } = getBoard(radius);
   if (!Number.isInteger(cellIndex) || cellIndex < 0 || cellIndex >= cells.length) {
     throw new RangeError('Cell index is outside the board.');
   }
-  const current = cells[cellIndex];
-  return directions
-    .map(({ q, r }) => cells.findIndex((cell) => cell.q === current.q + q && cell.r === current.r + r))
-    .filter((index) => index >= 0);
+  return [...neighbors[cellIndex]];
 }
 
 function tieRank(seed: number, moves: number, from: number, to: number): number {
@@ -83,7 +108,7 @@ function validateState(state: GameState) {
   ) {
     throw new RangeError('Game state is invalid.');
   }
-  const cells = getBoardCells(state.radius);
+  const { cells } = getBoard(state.radius);
   if (!Number.isInteger(state.runner) || state.runner < 0 || state.runner >= cells.length) {
     throw new RangeError('Runner position is outside the board.');
   }
@@ -102,13 +127,29 @@ function validateState(state: GameState) {
   return cells;
 }
 
+/** Start a round on a seeded board whose walls leave at least one winning play. */
 export function createGame(seed: number, radius = DEFAULT_RADIUS): GameState {
   if (!Number.isInteger(seed) || seed < 0 || seed > 0xffff_ffff) {
     throw new RangeError('Seed must be an unsigned 32-bit integer.');
   }
   const cells = getBoardCells(radius);
   const runner = cells.findIndex((cell) => cell.q === 0 && cell.r === 0);
-  return { version: 1, seed, radius, runner, blocked: [], moves: 0, status: 'playing' };
+  const open = cells.map((_, index) => index).filter((index) => index !== runner);
+  const wallCount = Math.round(cells.length * STARTING_WALL_SHARE);
+  const layouts = LAYOUTS_PER_WALL_COUNT * (open.length - wallCount);
+
+  for (let layout = 0; layout < layouts; layout++) {
+    const blocked = open
+      .map((index) => ({ index, rank: tieRank(seed, layout, runner, index) }))
+      .sort((a, b) => a.rank - b.rank)
+      .slice(0, wallCount + Math.floor(layout / LAYOUTS_PER_WALL_COUNT))
+      .map(({ index }) => index)
+      .sort((a, b) => a - b);
+    const state: GameState = { version: 1, seed, radius, runner, blocked, moves: 0, status: 'playing' };
+    const startsTrapped = getRunnerNextStep(state) === null;
+    if (!startsTrapped && findWinningBlocks(state, LAYOUT_SEARCH_LIMIT)) return state;
+  }
+  throw new Error('No winnable board was found.');
 }
 
 /** Find the first step on a seeded shortest path from the runner to any board edge. */
@@ -165,4 +206,34 @@ export function applyBlock(state: GameState, cellIndex: number): GameState {
     runner: nextRunner,
     status: isBoundaryCell(cells[nextRunner], state.radius) ? 'lost' : 'playing',
   };
+}
+
+/**
+ * Find blocks that trap the runner, or null when none are found. The search is complete unless it
+ * examines more than `limit` positions.
+ */
+export function findWinningBlocks(start: GameState, limit = Number.POSITIVE_INFINITY): number[] | null {
+  const allCells = getBoardCells(start.radius).map((_, index) => index);
+  const seen = new Set<string>();
+
+  function search(state: GameState): number[] | null {
+    if (state.status === 'won') return [];
+    const key = `${state.runner}:${state.blocked}`;
+    if (state.status === 'lost' || seen.has(key) || seen.size >= limit) return null;
+    seen.add(key);
+    // Cells near the runner matter most, so try them before the rest of the board.
+    const candidates = new Set([
+      getRunnerNextStep(state),
+      ...getNeighborIndices(state.runner, state.radius),
+      ...allCells,
+    ]);
+    for (const cell of candidates) {
+      if (cell === null || cell === state.runner || state.blocked.includes(cell)) continue;
+      const rest = search(applyBlock(state, cell));
+      if (rest) return [cell, ...rest];
+    }
+    return null;
+  }
+
+  return search(start);
 }

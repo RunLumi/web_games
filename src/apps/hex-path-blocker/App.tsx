@@ -33,7 +33,8 @@ function newSeed() {
 
 export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
-  const [game, setGame] = useState(() => createGame(newSeed()));
+  // The prerendered page cannot know the seed, so the walls appear once the game loads.
+  const [game, setGame] = useState(() => ({ ...createGame(0), blocked: [] as number[] }));
   const [notice, setNotice] = useState('');
   const stateRef = useRef(game);
   const number = gameNumberFormatter(lang);
@@ -47,6 +48,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   });
 
   useEffect(() => {
+    setGame(createGame(newSeed()));
     void platform.gameReady();
     return () => {
       void platform.gameplayStop();
