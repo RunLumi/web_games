@@ -21,6 +21,7 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
   const entry = await request.get(root);
   expect(entry.status()).toBe(200);
   expect(entry.headers()['referrer-policy']).toBe('no-referrer');
+  expect(entry.headers()['cache-control']).toContain('no-transform');
   expect(entry.headers()['content-security-policy']).toContain("frame-ancestors 'none'");
   expect((await request.get(root + '/')).url()).toMatch(/\/webgames$/);
   expect((await request.get(root + '/sitemap.xml')).headers()['content-type']).toContain('xml');
@@ -46,6 +47,10 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
 
 test('English and Vietnamese directories expose the current game wave', async ({ page }) => {
   await open(page);
+  await expect(page.locator('meta[http-equiv="content-security-policy"]')).toHaveAttribute(
+    'content',
+    /https:\/\/www\.googletagmanager\.com/,
+  );
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(86);

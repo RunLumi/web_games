@@ -18,7 +18,15 @@ const hasSiteLocale = (lang) =>
   existsSync(`src/i18n/ui/${lang}.json`) && existsSync(`src/i18n/categories/${lang}.json`);
 const dist = 'dist' + base;
 const siteHeaders = read('scripts/headers');
-assert(siteHeaders.includes('https://www.googletagmanager.com') && siteHeaders.includes('https://www.google-analytics.com'), 'site CSP allows Google Analytics');
+assert(
+  siteHeaders.includes('https://www.googletagmanager.com') &&
+    siteHeaders.includes('https://www.google-analytics.com'),
+  'site CSP allows Google Analytics',
+);
+assert(
+  siteHeaders.includes('Cache-Control: public, max-age=0, must-revalidate, no-transform'),
+  'site HTML prevents unconfigured edge script injection',
+);
 const expected = new Set();
 const titles = new Set();
 const descriptions = new Set();
@@ -117,6 +125,16 @@ for (const lang of activeLocales) {
       assert.equal(found.length, 1, canonical + ' needs one ' + (value || tag));
       return found[0];
     };
+
+    const csp = one('meta', 'http-equiv', 'content-security-policy').attrs.content;
+    assert(
+      csp.includes('https://www.googletagmanager.com'),
+      canonical + ' CSP must allow the documented Google Analytics loader',
+    );
+    assert(
+      !html.includes('static.cloudflareinsights.com'),
+      canonical + ' must not embed an undisclosed analytics beacon',
+    );
 
     one('h1');
     if (hasSiteLocale(lang) && !gameSlugs.has(path)) {
