@@ -71,9 +71,8 @@ test('board dimensions are bounded and must be positive integers', () => {
   assert.throws(() => createGame(7, 1), RangeError);
 });
 
-test('published game copy is complete and has an explicit machine-draft pack in all 86 locales', () => {
-  assert.equal(localeIds.length, 86);
-  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, 86);
+test('published game copy is complete in every registered locale route', () => {
+  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, localeIds.length);
   const reference = copyFor('en');
   const referenceKeys = Object.keys(reference.ui).sort();
   const titles = new Set<string>();
@@ -103,5 +102,5 @@ test('published game copy is complete and has an explicit machine-draft pack in 
     assert.ok(!titles.has(copy.title), `Duplicate localized title: ${copy.title}`);
     titles.add(copy.title);
   }
-  assert.equal(titles.size, 86);
+  assert.equal(titles.size, localeIds.length);
 });

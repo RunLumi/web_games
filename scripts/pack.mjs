@@ -10,7 +10,7 @@ mkdirSync(root + '/og', { recursive: true });
 
 // Convert self-hosted Geist outlines into shared per-route social previews at build time.
 // Generating one OG image per canonical route (not per locale) keeps builds fast,
-// script-safe across all 86 locales, without multiplying assets for each locale.
+// script-safe across every registered locale route, without multiplying assets for each locale.
 const fonts = ['latin', 'vietnamese', 'latin-ext'].map((set) =>
   fontkit.openSync(`node_modules/@fontsource-variable/geist/files/geist-${set}-wght-normal.woff2`),
 );

@@ -1,0 +1,47 @@
+{
+  "name": "Guess Vietnamese Word Every Day",
+  "categoryName": "Puzul wey dem dey play every day",
+  "title": "Guess Vietnamese Word Every Day | Daily Vietnamese word puzzle",
+  "summary": "Guess the six-letter Vietnamese word for today. Tone marks count as letters.",
+  "description": "Guess today word within six tries. Tiles show letters wey correct, dey another place, or no dey the word. New word come every day for 00:00 UTC. No account or game server need.",
+  "keywords": "Guess Vietnamese word wey get six letters every day, Vietnamese word puzul",
+  "steps": [
+    "Enter one six-letter Vietnamese word.",
+    "Check the marks for correct, misplaced, and missing letters.",
+    "Solve am in six guesses. New word dey come for 00:00 UTC."
+  ],
+  "example": "✓ E dey correct place · • E dey inside but another place · × E no dey the word.",
+  "faqs": [
+    {
+      "q": "When the daily word go change?",
+      "a": "The daily word dey change for 00:00 UTC."
+    }
+  ],
+  "ui": {
+    "allGames": "All di games",
+    "languageLabel": "Language wey dem dey use",
+    "skipToContent": "Skip go game",
+    "machineDraftNotice": "Na machine-translated draft. Your review dey welcome.",
+    "enableJs": "JavaScript must dey on before you fit play.",
+    "processedLocally": "Your game dey this device only.",
+    "howToPlay": "How to play am",
+    "exampleLabel": "Example wey show how e be",
+    "relatedGames": "Other games like dis",
+    "fullscreen": "Full screen mode",
+    "newGame": "Start new one",
+    "gameName": "Guess Vietnamese Word Every Day",
+    "summary": "Guess the six-letter Vietnamese word for today. Tone marks count as letters.",
+    "enterGuess": "Enter one six-letter Vietnamese word",
+    "submitGuess": "Guess am",
+    "tryAnother": "Try one more word",
+    "correct": "E dey correct place",
+    "present": "E dey inside, another place",
+    "absent": "E no dey inside",
+    "guessesLeft": "Guesses wey remain",
+    "won": "You find today word.",
+    "lost": "Today word na",
+    "returnTomorrow": "New word for 00:00 UTC",
+    "sourceNotice": "Where di word list come from and GPL-2.0 license",
+    "example": "✓ E dey correct place · • E dey inside but another place · × E no dey the word."
+  }
+}

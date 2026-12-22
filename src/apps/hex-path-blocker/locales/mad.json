@@ -1,0 +1,49 @@
+{
+  "name": "Permainan Nutup Jalur Heksagon",
+  "categoryName": "Teka-teki logika sareng kotak",
+  "title": "Permainan Nutup Jalur Heksagon: teka-teki logika nutup jalur heksagon",
+  "summary": "Tutup satu kotak heksagon saban giliran supaya pelari tak sampai ke pinggir.",
+  "description": "Tekan kotak kosong di papan 37 kotak. Pelari maju satu langkah di jalur kosong paling pendek menuju pinggir. Tutup semua jalur untuk menjebaknya; kalau dia sampai pinggir lebih dulu, giliran berakhir. Tak perlu akun, timer, atau internet.",
+  "keywords": "teka-teki jalur heksagon, permainan tutup jalur, teka-teki heksagon, permainan logika sekali tekan",
+  "steps": [
+    "Tekan kotak heksagon kosong mana saja untuk menutupnya.",
+    "Pelari maju satu langkah di jalur kosong paling pendek ke pinggir.",
+    "Tutup semua jalur sebelum pelari kabur ke pinggir."
+  ],
+  "example": "Tutup jalur kosong terakhir supaya pelari terjebak.",
+  "faqs": [
+    {
+      "q": "Bisa main tanpa internet?",
+      "a": "Bisa. Seluruh giliran berjalan di perangkat ini; tidak perlu akun atau server permainan."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin; masukan diterima.",
+    "enableJs": "Aktifkan JavaScript untuk bermain.",
+    "processedLocally": "Permainan tetap di perangkat ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan terkait",
+    "fullscreen": "Layar penuh",
+    "newGame": "Permainan baru",
+    "gameName": "Permainan Nutup Jalur Heksagon",
+    "summary": "Tutup satu kotak heksagon saban giliran supaya pelari tak sampai ke pinggir.",
+    "boardLabel": "Papan jalur heksagon",
+    "runner": "Penanda pelari",
+    "blocked": "Kotak tertutup",
+    "blockCell": "Tekan untuk menutup kotak ini",
+    "blockHint": "Tekan heksagon untuk menutupnya",
+    "moves": "Langkah",
+    "trapped": "Pelari tidak punya jalur",
+    "escaped": "Pelari sudah sampai pinggir",
+    "stepStart": "Tekan kotak heksagon kosong mana saja untuk menutupnya.",
+    "stepBlock": "Pelari maju satu langkah di jalur kosong paling pendek ke pinggir.",
+    "stepFinish": "Tutup semua jalur sebelum pelari kabur ke pinggir.",
+    "faqQuestion": "Bisa main tanpa internet?",
+    "faqAnswer": "Bisa. Seluruh giliran berjalan di perangkat ini; tidak perlu akun atau server permainan.",
+    "example": "Tutup jalur kosong terakhir supaya pelari terjebak."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "逐日猜越南語詞",
+  "categoryName": "逐日文字謎題",
+  "title": "逐日猜越南語詞｜每日越南語文字謎題",
+  "summary": "猜今晡日个六隻字越南語詞。聲調符號也算字。",
+  "description": "用六擺機會猜出今晡日个越南語詞。格仔會標示字正確、位毋著抑係毋在詞肚。逐日 00:00 UTC 換新詞。毋使帳號，也毋使遊戲伺服器。",
+  "keywords": "逐日猜越南語詞，六隻字越南語文字謎題",
+  "steps": [
+    "輸入一隻六隻字个越南語詞。",
+    "看字正確、位毋著同毋在詞肚个標記。",
+    "六擺肚猜著答案。逐日 00:00 UTC 換新詞。"
+  ],
+  "example": "✓ 位著 · • 在詞肚、位毋著 · × 毋在詞肚。",
+  "faqs": [
+    {
+      "q": "逐日个詞麼時節換？",
+      "a": "逐日个詞在 00:00 UTC 換。"
+    }
+  ],
+  "ui": {
+    "allGames": "所有遊戲",
+    "languageLabel": "語言",
+    "skipToContent": "跳到遊戲",
+    "machineDraftNotice": "機器翻譯草稿，歡迎審閱。",
+    "enableJs": "愛開 JavaScript 正會當玩。",
+    "processedLocally": "遊戲淨在這台設備肚運作。",
+    "howToPlay": "玩法",
+    "exampleLabel": "例子",
+    "relatedGames": "相關遊戲",
+    "fullscreen": "全螢幕",
+    "newGame": "新遊戲",
+    "gameName": "逐日猜越南語詞",
+    "summary": "猜今晡日个六隻字越南語詞。聲調符號也算字。",
+    "enterGuess": "輸入一隻六隻字个越南語詞",
+    "submitGuess": "猜詞",
+    "tryAnother": "換一隻詞試看啊。",
+    "correct": "位置正確",
+    "present": "在詞肚，位置毋著",
+    "absent": "毋在詞肚",
+    "guessesLeft": "賰幾擺猜",
+    "won": "你揣著今晡日个詞。",
+    "lost": "今晡日个詞係",
+    "returnTomorrow": "00:00 UTC 換新詞",
+    "sourceNotice": "詞表來源摎 GPL-2.0 授權",
+    "example": "✓ 位著 · • 在詞肚、位毋著 · × 毋在詞肚。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "点格棋",
+  "categoryName": "双人游戏",
+  "title": "吴语点格棋在线玩 | 两人手机轮流画格",
+  "summary": "用一部手机快速玩一局双人游戏。",
+  "description": "轮流画一条边。围成一个方格就得一分，并再走一手。方格最多的人获胜。无需账号或联网。",
+  "keywords": "点格棋，双人方格游戏，手机画线游戏",
+  "steps": [
+    "点“新游戏”。玩家 1 先走。",
+    "在任意空边上画线。围成方格得一分，并可再走一手。",
+    "所有方格都被占后，分数较高者获胜。"
+  ],
+  "example": "在 3 × 3 棋盘上，画出一个方格的第四条边即可占领它，并继续走。",
+  "faqs": [
+    {
+      "q": "两个人可以在同一部手机上玩吗？",
+      "a": "可以。两人轮流在同一屏幕上玩。游戏只在此浏览器运行；无需账号或服务器。"
+    }
+  ],
+  "ui": {
+    "allGames": "全部游戏",
+    "languageLabel": "语言",
+    "skipToContent": "跳到游戏",
+    "machineDraftNotice": "机器翻译草稿，欢迎提出修改。",
+    "enableJs": "需要启用 JavaScript 才能玩。",
+    "processedLocally": "游戏只保存在这台设备上。",
+    "howToPlay": "玩法说明",
+    "exampleLabel": "示例",
+    "relatedGames": "相关游戏",
+    "player": "玩家",
+    "turn": "回合",
+    "drawHorizontal": "画横边",
+    "drawVertical": "画竖边",
+    "boardLabel": "点格棋棋盘",
+    "moves": "步数",
+    "winner": "获胜：",
+    "draw": "平局。",
+    "newGame": "新游戏",
+    "share": "分享结果",
+    "resultTitle": "结果",
+    "resultShared": "结果已可分享。",
+    "shareUnavailable": "此浏览器无法分享。",
+    "fullscreen": "全屏"
+  }
+}

@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { locales } from '../src/lib/i18n/locales.ts';
 import { createApp } from '../scripts/scaffold.mjs';
 
-test('new game drafts include all 86 locale files and the review status', () => {
+test('new game drafts include all registered locale files and the review status', () => {
   const root = mkdtempSync(join(tmpdir(), 'lumi-game-draft-'));
   const gameRoot = join(root, 'src/apps/dots-and-boxes');
   try {

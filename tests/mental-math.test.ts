@@ -98,9 +98,8 @@ test('invalid seeds, answers, and elapsed times are rejected', () => {
   assert.throws(() => tickSprint(running, -1), RangeError);
 });
 
-test('mental math game has complete, machine-draft UI copy in all 86 locales', () => {
-  assert.equal(localeIds.length, 86);
-  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, 86);
+test('mental math game has complete UI copy in every locale route', () => {
+  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, localeIds.length);
   const referenceKeys = Object.keys(copyFor('en').ui).sort();
   for (const locale of localeIds) {
     const copy = copyFor(locale);

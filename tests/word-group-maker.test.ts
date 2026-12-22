@@ -134,11 +134,10 @@ test('an explicit group guess is checked without returning any puzzle answers', 
   assert.throws(() => checkGroupGuess(puzzle, ['cat', 'dog', 'bird', 'CAT']), /repeat/);
 });
 
-test('word group game copy is complete and machine-draft in all 86 locales', () => {
+test('word group game copy is complete in every locale route', () => {
   const english = copyFor('en');
   const uiKeys = Object.keys(english.ui).sort();
-  assert.equal(localeIds.length, 86);
-  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, 86);
+  assert.equal(readdirSync(localeDir).filter((file) => file.endsWith('.json')).length, localeIds.length);
   for (const locale of localeIds) {
     const copy = copyFor(locale);
     for (const field of [
