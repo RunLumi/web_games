@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { IconArrowsMaximize, IconArrowsMinimize, IconRefresh, IconShare3 } from '@tabler/icons-react';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import { applyMove, createGame, type Edge, type Player } from './rules';
 import './game.css';
@@ -18,7 +19,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   const [notice, setNotice] = useState('');
   const fullScreen = useGameFullscreen();
   const stateRef = useRef(game);
-  const number = new Intl.NumberFormat(lang);
+  const number = gameNumberFormatter(lang);
   const playerName = (player: Player) => `${ui.player} ${number.format(player + 1)}`;
 
   useEffect(() => {

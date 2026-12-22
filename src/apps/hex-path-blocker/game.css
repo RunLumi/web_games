@@ -26,6 +26,7 @@
 .hex-mark {
   width: 40px;
   height: 40px;
+  flex: 0 0 40px;
   display: grid;
   place-items: center;
   color: var(--trace-mint);
@@ -34,13 +35,17 @@
   background: #1c2b43;
 }
 .hex-game-name {
+  flex: 1;
+  min-width: 0;
   color: #e4edff;
   font-size: 0.9rem;
   font-weight: 700;
+  overflow-wrap: anywhere;
 }
 .hex-fullscreen {
   width: 44px;
   height: 44px;
+  flex: 0 0 44px;
   margin-inline-start: auto;
   display: grid;
   place-items: center;

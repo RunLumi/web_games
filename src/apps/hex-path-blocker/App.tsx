@@ -10,6 +10,7 @@ import {
 } from '@tabler/icons-react';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import { applyBlock, createGame, getBoardCells, isBoundaryCell } from './rules';
 import './game.css';
@@ -32,7 +33,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   const fullScreen = useGameFullscreen();
   const [game, setGame] = useState(() => createGame(newSeed()));
   const stateRef = useRef(game);
-  const number = new Intl.NumberFormat(lang);
+  const number = gameNumberFormatter(lang);
   const cells = getBoardCells(game.radius);
   const blocked = new Set(game.blocked);
   const rows = new Map<number, { index: number; q: number; r: number }[]>();

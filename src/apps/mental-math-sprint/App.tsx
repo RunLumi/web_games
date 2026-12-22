@@ -12,6 +12,7 @@ import {
 } from '@tabler/icons-react';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import { answerSprint, createSprint, startSprint, tickSprint, visibleQuestion } from './rules';
 import './game.css';
@@ -40,7 +41,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   const restoreAnswerFocus = useRef<number | null>(null);
   const restoreStartFocus = useRef(false);
   const fullScreen = useGameFullscreen();
-  const number = new Intl.NumberFormat(lang);
+  const number = gameNumberFormatter(lang);
   const question = game.question;
   const secondsLeft = Math.ceil(game.remainingMs / 1000);
   const timerWidth = `${(game.remainingMs / 60_000) * 100}%`;
