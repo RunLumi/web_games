@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { adsenseLocaleIds, locales, rtlLocaleIds, tier4LocaleIds } from '../src/lib/i18n/locales.ts';
 import { categoryIds } from '../src/lib/categories.ts';
+import { gameNumberFormatter } from '../src/lib/i18n/format.ts';
 import {
   directories,
   hasFullLocaleCoverage,
@@ -27,6 +28,14 @@ test('86-locale registry matches the SEO tiers, RTL scripts, and AdSense gate', 
   assert.equal(new Set(locales.map((locale) => locale.id)).size, 86);
   assert.equal(new Set(locales.map((locale) => locale.code)).size, 86);
   assert(locales.every((locale) => reservedSlugs.has(locale.id)));
+});
+
+test('game counters keep locale digits stable across SSR and browser ICU versions', () => {
+  assert.equal(gameNumberFormatter('ps').format(123), '۱۲۳');
+  assert.equal(gameNumberFormatter('ne').format(123), '१२३');
+  assert.equal(gameNumberFormatter('my').format(123), '၁၂၃');
+  assert.equal(gameNumberFormatter('ar').format(123), '123');
+  assert.equal(gameNumberFormatter('en').format(1234), '1234');
 });
 
 test('game taxonomy has twelve categories and legacy utility manifests are not games', () => {

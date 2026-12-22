@@ -13,6 +13,7 @@ import {
 import { PassAndPlay } from '../../lib/game/pass-and-play';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import {
   createDeal,
@@ -52,7 +53,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   const [privateCard, setPrivateCard] = useState<PlayerCard | null>(null);
   const [wordPairs, setWordPairs] = useState<WordPair[]>([]);
   const [pairError, setPairError] = useState(false);
-  const number = new Intl.NumberFormat(lang);
+  const number = gameNumberFormatter(lang);
   const stateRef = useRef({
     screen,
     playerCount,

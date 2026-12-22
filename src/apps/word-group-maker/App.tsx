@@ -12,6 +12,7 @@ import {
 } from '@tabler/icons-react';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import { decodePuzzleFragment, encodePuzzleFragment } from './link';
 import {
@@ -56,7 +57,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
   const [shareUrl, setShareUrl] = useState('');
   const [notice, setNotice] = useState('');
   const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(null);
-  const number = new Intl.NumberFormat(lang);
+  const number = gameNumberFormatter(lang);
   const stateRef = useRef({ screen, game, groups, shareUrl, fullScreen: fullScreen.active });
   const newPuzzleButton = useRef<HTMLButtonElement | null>(null);
   const restoreTileFocus = useRef(false);
