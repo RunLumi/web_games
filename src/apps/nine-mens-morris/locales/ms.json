@@ -1,0 +1,89 @@
+{
+  "name": "Permainan Mill",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Permainan Mill Dalam Talian | Lawan Komputer atau 2 Pemain",
+  "summary": "Susun tiga sebaris dan ambil satu buah: komputer, satu telefon atau pautan.",
+  "description": "Main mill (Nine Men's Morris) dengan 6, 9 atau 12 buah. Lawan komputer pada tiga tahap, kongsi satu telefon, atau hantar gerakan sebagai pautan. Tiada akaun.",
+  "keywords": "permainan mill, main mill dalam talian, nine men's morris, permainan 9 buah, morabaraba dalam talian",
+  "steps": [
+    "Pilih lawan: komputer, kawan pada telefon ini atau kawan melalui pautan.",
+    "Bergilir-gilir meletakkan buah pada titik kosong. Tiga buah anda yang sebaris di atas satu garisan membentuk mill, dan setiap mill baharu membolehkan anda mengambil satu buah lawan.",
+    "Apabila semua buah sudah diletakkan, gerakkan satu buah setiap giliran mengikut garisan ke titik kosong seterusnya. Anda menang apabila lawan tinggal dua buah sahaja atau tidak boleh bergerak."
+  ],
+  "example": "Anda mempunyai dua buah pada satu garisan dan titik ketiga kosong. Letakkan sebiji buah di situ: itulah mill, dan anda ambil satu buah. Kemudian, gerakkan sebiji buah keluar dari mill dan masuk semula untuk membentuk mill baharu.",
+  "faqs": [
+    {
+      "q": "Buah mana yang boleh saya ambil?",
+      "a": "Mana-mana buah yang bukan sebahagian daripada mill. Jika semua buah lawan berada dalam mill, anda boleh ambil mana-mana satu. Satu gerakan mengambil satu buah, walaupun ia membentuk dua mill."
+    },
+    {
+      "q": "Apakah itu terbang?",
+      "a": "Dengan 9 atau 12 buah, pihak yang tinggal tiga buah sahaja boleh memindahkan buah ke mana-mana titik kosong. Pilih “9 buah, tanpa terbang” untuk bermain tanpa peraturan ini. Permainan dengan 6 buah tiada terbang."
+    },
+    {
+      "q": "Apa yang berubah dengan 6 atau 12 buah?",
+      "a": "Permainan dengan 6 buah menggunakan papan lebih kecil dan lebih cepat tamat. Permainan dengan 12 buah menambah garisan pepenjuru, seperti dalam Morabaraba, jadi ada lebih banyak cara membentuk mill."
+    },
+    {
+      "q": "Bilakah permainan berakhir seri?",
+      "a": "Apabila kedudukan yang sama berlaku tiga kali, selepas 50 gerakan oleh setiap pihak tanpa ada buah diambil, atau apabila buah memenuhi seluruh papan."
+    },
+    {
+      "q": "Bagaimana hendak bermain dengan kawan melalui pautan?",
+      "a": "Buat gerakan anda, ketik Hantar gerakan dan kongsikan pautan itu. Kawan anda membukanya, bermain dan menghantar pautan baharu kembali. Gerakan dibawa di dalam pautan, jadi anda tidak perlu akaun atau berada dalam talian pada masa yang sama."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Hanya tetapan anda dan rentetan kemenangan lawan komputer, dalam pelayar ini. Meninggalkan permainan yang belum tamat selepas anda membuat lima gerakan atau lebih akan menamatkan rentetan kemenangan semasa."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan kekal pada peranti ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "draw": "Seri.",
+    "newGame": "Permainan baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "gameName": "Permainan Mill",
+    "boardLabel": "Papan permainan mill",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu telefon",
+    "byLink": "Guna pautan",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "undo": "Buat asal",
+    "you": "Anda",
+    "friend": "Kawan",
+    "sendMove": "Hantar gerakan",
+    "waiting": "Hantar gerakan ini, kemudian tunggu pautan kawan anda.",
+    "streak": "Menang berturut",
+    "best": "Terbaik",
+    "dark": "Hitam",
+    "light": "Putih",
+    "rules": "Peraturan",
+    "nine": "9 buah",
+    "grounded": "9 buah, tanpa terbang",
+    "six": "6 buah, papan kecil",
+    "twelve": "12 buah, dengan pepenjuru",
+    "placeHint": "Letakkan buah pada titik kosong",
+    "moveHint": "Gerakkan buah mengikut garisan",
+    "flyHint": "Pindahkan buah ke mana-mana titik kosong",
+    "takeHint": "Tiga sebaris! Ambil satu buah",
+    "taken": "diambil:",
+    "inHand": "Belum diletakkan"
+  }
+}

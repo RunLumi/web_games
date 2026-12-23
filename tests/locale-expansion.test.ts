@@ -46,6 +46,7 @@ const addedLocaleIds = [
 
 const gameSlugs = [
   'checkers',
+  'nine-mens-morris',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',

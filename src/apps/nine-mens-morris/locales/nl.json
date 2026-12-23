@@ -1,0 +1,89 @@
+{
+  "name": "Molenspel",
+  "categoryName": "Spellen voor twee",
+  "title": "Molenspel online | Tegen de computer of met 2 spelers",
+  "summary": "Maak een molen en sla een stuk: tegen de computer, op één telefoon of via een link.",
+  "description": "Speel het molenspel met 6, 9 of 12 stukken. Speel tegen de computer op drie niveaus, deel één telefoon of stuur je zetten als links naar een vriend. Zonder account.",
+  "keywords": "molenspel, molenspel online, molenspel tegen computer, molenspel 2 spelers, molen bordspel",
+  "steps": [
+    "Kies een tegenstander: de computer, een vriend op deze telefoon of een vriend via een link.",
+    "Zet om de beurt een stuk op een leeg punt. Drie van je stukken op een rij langs een lijn vormen een molen, en bij elke nieuwe molen mag je een stuk van de tegenstander slaan.",
+    "Als alle stukken geplaatst zijn, verschuif je per beurt één stuk langs een lijn naar het volgende lege punt. Je wint als de ander nog maar twee stukken heeft of niet meer kan zetten."
+  ],
+  "example": "Je hebt twee stukken op één lijn en het derde punt is leeg. Zet daar een stuk neer: dat is een molen en je slaat een stuk. Schuif later een stuk uit de molen en weer terug om een nieuwe molen te maken.",
+  "faqs": [
+    {
+      "q": "Welke stukken mag ik slaan?",
+      "a": "Elk stuk dat niet in een molen zit. Als alle stukken van de tegenstander in molens zitten, mag je er een van kiezen. Eén zet slaat één stuk, ook als je er twee molens mee maakt."
+    },
+    {
+      "q": "Wat is springen?",
+      "a": "Met 9 of 12 stukken mag een speler die er nog maar drie heeft een stuk naar elk leeg punt verplaatsen. Kies ‘9 stukken, niet springen’ om zonder deze regel te spelen. Het spel met 6 stukken kent geen springen."
+    },
+    {
+      "q": "Wat verandert er met 6 of 12 stukken?",
+      "a": "Het spel met 6 stukken gebruikt een kleiner bord en is sneller afgelopen. Het spel met 12 stukken krijgt er diagonale lijnen bij, zoals bij Morabaraba, dus er zijn meer manieren om een molen te maken."
+    },
+    {
+      "q": "Wanneer is een partij remise?",
+      "a": "Als dezelfde stelling drie keer voorkomt, na 50 zetten van elke kant zonder dat er een stuk is geslagen, of als de stukken het hele bord vullen."
+    },
+    {
+      "q": "Hoe speel ik via een link tegen een vriend?",
+      "a": "Doe je zet, tik op Verstuur zet en deel de link. Je vriend opent hem, speelt en stuurt een nieuwe link terug. De zetten zitten in de link, dus jullie hebben geen account nodig en hoeven niet tegelijk online te zijn."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Alleen je instellingen en je winstreeksen tegen de computer, in deze browser. Een onafgemaakt spel verlaten nadat je zelf vijf of meer zetten hebt gedaan, beëindigt je huidige winstreeks."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "processedLocally": "Het spel blijft op dit apparaat.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "turn": "Beurt",
+    "winner": "Wint:",
+    "draw": "Gelijkspel.",
+    "newGame": "Nieuw spel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "gameName": "Molenspel",
+    "boardLabel": "Molenbord",
+    "opponent": "Tegenstander",
+    "computer": "De computer",
+    "onePhone": "Eén telefoon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "medium": "Gemiddeld",
+    "hard": "Moeilijk",
+    "undo": "Terugnemen",
+    "you": "Jij",
+    "friend": "Vriend",
+    "sendMove": "Verstuur zet",
+    "waiting": "Verstuur deze zet en wacht dan op de link van je vriend.",
+    "streak": "Winstreeks",
+    "best": "Record",
+    "dark": "Zwart",
+    "light": "Wit",
+    "rules": "Regels",
+    "nine": "9 stukken",
+    "grounded": "9 stukken, niet springen",
+    "six": "6 stukken, klein bord",
+    "twelve": "12 stukken, met diagonalen",
+    "placeHint": "Zet een stuk op een leeg punt",
+    "moveHint": "Schuif een stuk langs een lijn",
+    "flyHint": "Spring naar een willekeurig leeg punt",
+    "takeHint": "Drie op een rij! Sla een stuk",
+    "taken": "geslagen:",
+    "inHand": "Nog te plaatsen"
+  }
+}

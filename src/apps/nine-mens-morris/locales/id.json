@@ -1,0 +1,89 @@
+{
+  "name": "Permainan Mill",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Permainan Mill Online | Lawan Komputer atau 2 Pemain",
+  "summary": "Jajarkan tiga lalu ambil satu bidak: lawan komputer, satu ponsel, atau tautan.",
+  "description": "Main mill (Nine Men's Morris) dengan 6, 9, atau 12 bidak. Lawan komputer di tiga tingkat, berbagi satu ponsel, atau kirim langkah ke teman lewat tautan. Tanpa akun.",
+  "keywords": "permainan mill, nine men's morris online, game tiga sejajar, permainan 9 bidak, morabaraba online",
+  "steps": [
+    "Pilih lawan: komputer, teman di ponsel ini, atau teman lewat tautan.",
+    "Bergiliran meletakkan bidak di titik kosong. Tiga bidak Anda yang berjajar pada satu garis membentuk mill, dan setiap mill baru membolehkan Anda mengambil satu bidak lawan.",
+    "Setelah semua bidak diletakkan, gerakkan satu bidak per giliran sepanjang garis ke titik kosong berikutnya. Anda menang jika lawan tinggal punya dua bidak atau tidak bisa bergerak."
+  ],
+  "example": "Anda punya dua bidak pada satu garis dan titik ketiganya kosong. Letakkan satu bidak di sana: itu mill, dan Anda mengambil satu bidak. Kemudian, keluarkan satu bidak dari mill lalu kembalikan lagi untuk membentuk mill baru.",
+  "faqs": [
+    {
+      "q": "Bidak mana yang boleh saya ambil?",
+      "a": "Bidak mana pun yang bukan bagian dari mill. Jika semua bidak lawan berada dalam mill, Anda boleh mengambil yang mana saja. Satu langkah mengambil satu bidak, meskipun membentuk dua mill."
+    },
+    {
+      "q": "Apa itu terbang?",
+      "a": "Dengan 9 atau 12 bidak, pihak yang tinggal punya tiga bidak boleh memindahkan bidak ke titik kosong mana pun. Pilih “9 bidak, tanpa terbang” untuk bermain tanpa aturan ini. Permainan dengan 6 bidak tidak mengenal terbang."
+    },
+    {
+      "q": "Apa bedanya dengan 6 atau 12 bidak?",
+      "a": "Permainan dengan 6 bidak memakai papan yang lebih kecil dan lebih cepat selesai. Permainan dengan 12 bidak menambahkan garis diagonal, seperti dalam Morabaraba, sehingga ada lebih banyak cara membentuk mill."
+    },
+    {
+      "q": "Kapan permainan berakhir seri?",
+      "a": "Jika posisi yang sama muncul tiga kali, setelah 50 langkah dari tiap pihak tanpa ada bidak yang diambil, atau jika bidak memenuhi seluruh papan."
+    },
+    {
+      "q": "Bagaimana cara bermain dengan teman lewat tautan?",
+      "a": "Jalankan langkah Anda, ketuk Kirim langkah, lalu bagikan tautannya. Teman Anda membukanya, bermain, dan mengirim balik tautan baru. Langkah dibawa di dalam tautan, jadi tidak perlu akun atau online pada waktu yang sama."
+    },
+    {
+      "q": "Apa yang disimpan gim ini?",
+      "a": "Hanya pengaturan dan rentetan kemenangan Anda melawan komputer, di browser ini. Meninggalkan gim yang belum selesai setelah Anda melakukan lima langkah atau lebih akan mengakhiri rentetan kemenangan saat ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan tetap di perangkat ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "draw": "Seri.",
+    "newGame": "Gim baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "gameName": "Permainan Mill",
+    "boardLabel": "Papan permainan mill",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu ponsel",
+    "byLink": "Via tautan",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit",
+    "undo": "Urungkan",
+    "you": "Anda",
+    "friend": "Teman",
+    "sendMove": "Kirim langkah",
+    "waiting": "Kirim langkah ini, lalu tunggu tautan dari teman Anda.",
+    "streak": "Menang beruntun",
+    "best": "Terbaik",
+    "dark": "Hitam",
+    "light": "Putih",
+    "rules": "Aturan",
+    "nine": "9 bidak",
+    "grounded": "9 bidak, tanpa terbang",
+    "six": "6 bidak, papan kecil",
+    "twelve": "12 bidak, dengan diagonal",
+    "placeHint": "Letakkan bidak di titik kosong",
+    "moveHint": "Gerakkan bidak sepanjang garis",
+    "flyHint": "Pindahkan bidak ke titik kosong mana pun",
+    "takeHint": "Tiga sejajar! Ambil satu bidak",
+    "taken": "diambil:",
+    "inHand": "Belum diletakkan"
+  }
+}

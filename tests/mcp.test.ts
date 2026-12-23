@@ -66,6 +66,7 @@ for (const mode of ['stdio', 'http'])
         'reversi',
         'mancala',
         'checkers',
+        'nine-mens-morris',
       ],
     );
     const played = await client.callTool({
@@ -438,5 +439,46 @@ for (const mode of ['stdio', 'http'])
       { rule: 'house' },
     ]) {
       assert.equal((await checkers(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const morris = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'nine-mens-morris', arguments: args });
+    const morrisOpening = JSON.parse(textContent(await morris(examples['nine-mens-morris'])));
+    assert.equal(morrisOpening.turn, 1);
+    assert.equal(morrisOpening.phase, 'place');
+    assert.deepEqual(morrisOpening.inHand, { player1: 8, player2: 8 });
+    assert.equal(morrisOpening.legalMoves.length, 22);
+    assert.ok(
+      morrisOpening.legalMoves.some((move: object) => isDeepStrictEqual(move, morrisOpening.suggestion)),
+    );
+    const placing = [9, 15, 12, 10, 17, 8, 14, 1, 13].map((to) => ({ to }));
+    const morrisMill = JSON.parse(textContent(await morris({ moves: placing })));
+    assert.equal(morrisMill.phase, 'take');
+    assert.equal(morrisMill.turn, 1);
+    const morrisWin = [
+      ...placing,
+      { from: 1 },
+      ...[1, 23, 0, 2, 7, 6, 5, 3, 4].map((to) => ({ to })),
+      { from: 12, to: 11 },
+    ];
+    const morrisEnd = JSON.parse(textContent(await morris({ moves: morrisWin })));
+    assert.equal(morrisEnd.status, 'won');
+    assert.equal(morrisEnd.winner, 1);
+    assert.deepEqual(morrisEnd.pieces, { player1: 9, player2: 8 });
+    const smallBoard = JSON.parse(textContent(await morris({ rule: 'six' })));
+    assert.equal(smallBoard.owners, '0'.repeat(16));
+    for (const bad of [
+      { moves: [{}] },
+      { moves: [{ to: 24 }] },
+      { moves: [{ to: 3 }, { to: 3 }] },
+      { moves: [{ from: 0, to: 1 }] },
+      { moves: [...placing, { to: 5 }] },
+      { moves: [...morrisWin, { from: 11, to: 12 }] },
+      { action: 'suggest', moves: morrisWin },
+      { rule: 'six', moves: [{ to: 16 }] },
+      { level: 'hard' },
+      { rule: 'house' },
+    ]) {
+      assert.equal((await morris(bad)).isError, true, JSON.stringify(bad));
     }
   });

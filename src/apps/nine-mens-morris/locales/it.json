@@ -1,0 +1,89 @@
+{
+  "name": "Mulino",
+  "categoryName": "Giochi per due",
+  "title": "Mulino online (Filetto) | Contro il computer o in 2 giocatori",
+  "summary": "Fai tre in fila e prendi un pezzo: col computer, su un telefono o via link.",
+  "description": "Gioca a Mulino (Filetto) con 6, 9 o 12 pezzi. Sfida il computer su tre livelli, condividete un telefono o manda le mosse a un amico via link. Non serve un account.",
+  "keywords": "mulino online, gioco del mulino, filetto online, mulino contro il computer, mulino 2 giocatori",
+  "steps": [
+    "Scegli l’avversario: il computer, un amico su questo telefono o un amico via link.",
+    "A turno posate i vostri pezzi sui punti vuoti. Tre tuoi pezzi in fila lungo una linea formano un mulino, e ogni nuovo mulino ti permette di prendere un pezzo dell’avversario.",
+    "Quando tutti i pezzi sono sul tavoliere, a ogni turno sposta un pezzo lungo una linea fino al punto vuoto vicino. Vinci quando all’avversario restano solo due pezzi o non può muovere."
+  ],
+  "example": "Hai due pezzi su una linea e il terzo punto è vuoto. Metti lì un pezzo: è un mulino, e prendi un pezzo. Più tardi sposta un pezzo fuori dal mulino e poi riportalo indietro per formare un nuovo mulino.",
+  "faqs": [
+    {
+      "q": "Quali pezzi posso prendere?",
+      "a": "Qualsiasi pezzo che non faccia parte di un mulino. Se tutti i pezzi avversari sono in un mulino, puoi prenderne uno qualsiasi. Una mossa prende un solo pezzo, anche se forma due mulini."
+    },
+    {
+      "q": "Che cos’è il volo?",
+      "a": "Con 9 o 12 pezzi, chi ne ha solo tre può spostare un pezzo in qualsiasi punto vuoto. Scegli «9 pezzi, senza volo» per giocare senza questa regola. La partita con 6 pezzi non prevede il volo."
+    },
+    {
+      "q": "Che cosa cambia con 6 o 12 pezzi?",
+      "a": "La partita con 6 pezzi usa un tavoliere più piccolo e finisce prima. La partita con 12 pezzi aggiunge le linee diagonali, come nel Morabaraba, quindi ci sono più modi di fare un mulino."
+    },
+    {
+      "q": "Quando la partita finisce in parità?",
+      "a": "Quando la stessa posizione si presenta tre volte, dopo 50 mosse per parte senza che sia stato preso un pezzo, oppure quando i pezzi riempiono tutto il tavoliere."
+    },
+    {
+      "q": "Come si gioca con un amico via link?",
+      "a": "Fai la tua mossa, tocca Invia mossa e condividi il link. Il tuo amico lo apre, gioca e ti rimanda un nuovo link. Le mosse viaggiano dentro il link, quindi non servono account né essere online nello stesso momento."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Solo le tue impostazioni e le serie di vittorie contro il computer, in questo browser. Abbandonare una partita non finita dopo aver fatto cinque o più mosse tue interrompe la serie in corso."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "processedLocally": "La partita resta su questo dispositivo.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "turn": "Turno",
+    "winner": "Vince:",
+    "draw": "Pareggio.",
+    "newGame": "Nuova partita",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "gameName": "Mulino",
+    "boardLabel": "Tavoliere del mulino",
+    "opponent": "Avversario",
+    "computer": "PC",
+    "onePhone": "Un telefono",
+    "byLink": "Via link",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "undo": "Annulla",
+    "you": "Tu",
+    "friend": "Amico",
+    "sendMove": "Invia mossa",
+    "waiting": "Invia questa mossa, poi aspetta il link del tuo amico.",
+    "streak": "Serie di vittorie",
+    "best": "Record",
+    "dark": "Nero",
+    "light": "Bianco",
+    "rules": "Regole",
+    "nine": "9 pezzi",
+    "grounded": "9 pezzi, senza volo",
+    "six": "6 pezzi, tavoliere piccolo",
+    "twelve": "12 pezzi, con diagonali",
+    "placeHint": "Metti un pezzo su un punto vuoto",
+    "moveHint": "Muovi un pezzo lungo una linea",
+    "flyHint": "Sposta un pezzo su un punto vuoto",
+    "takeHint": "Tre in fila! Prendi un pezzo",
+    "taken": "presi:",
+    "inHand": "Ancora da mettere"
+  }
+}

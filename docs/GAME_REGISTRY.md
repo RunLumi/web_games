@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 12 |
+| Games enabled for static builds | 13 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -80,7 +80,8 @@ The 23 December main deployment after PR #59 passed production readback for all 
 | G108, G316 | Four in a row (drop discs, 7 × 6 or 9 × 7): computer, one phone or link | [four-in-a-row](../src/apps/four-in-a-row/meta.ts) | [Biscuit Tray](../src/apps/four-in-a-row/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/four-in-a-row/rules.ts) and [computer.ts](../src/apps/four-in-a-row/computer.ts); no external content; brand names are kept out by a test | Deployed; 122 locale routes |
 | G111, G317 | Reversi (8 × 8 or 6 × 6): computer, one phone or link | [reversi](../src/apps/reversi/meta.ts) | [Night and Day](../src/apps/reversi/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/reversi/rules.ts) and [computer.ts](../src/apps/reversi/computer.ts); no external content; the brand name is kept out by a test | Deployed; 122 locale routes |
 | G112, G318 | Mancala (six pits a side, four stones; capture or avalanche): computer, one phone or link | [mancala](../src/apps/mancala/meta.ts) | [Moss Garden](../src/apps/mancala/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/mancala/rules.ts) and [computer.ts](../src/apps/mancala/computer.ts); no external content | Deployed; 122 locale routes |
-| G110, G296 | Checkers (American, international 10 × 10, Brazilian, Russian, Spanish or Turkish rules): computer, one phone or link | [checkers](../src/apps/checkers/meta.ts) | [Picnic Cloth](../src/apps/checkers/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/checkers/rules.ts) and [computer.ts](../src/apps/checkers/computer.ts); no external content | In source; deploys when merged |
+| G110, G296 | Checkers (American, international 10 × 10, Brazilian, Russian, Spanish or Turkish rules): computer, one phone or link | [checkers](../src/apps/checkers/meta.ts) | [Picnic Cloth](../src/apps/checkers/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/checkers/rules.ts) and [computer.ts](../src/apps/checkers/computer.ts); no external content | Deployed; 122 locale routes |
+| G115, G319 | Nine men's morris (9 pieces with or without flying, 6 pieces, or 12 with diagonals): computer, one phone or link | [nine-mens-morris](../src/apps/nine-mens-morris/meta.ts) | [Mill Yard](../src/apps/nine-mens-morris/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/nine-mens-morris/rules.ts) and [computer.ts](../src/apps/nine-mens-morris/computer.ts); no external content | In source; deploys when merged |
 
 ## Legacy utility source
 

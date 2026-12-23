@@ -1,0 +1,89 @@
+{
+  "name": "Cờ cối xay",
+  "categoryName": "Trò chơi hai người",
+  "title": "Cờ cối xay online | Đấu với máy hoặc 2 người chơi",
+  "summary": "Xếp ba quân thẳng hàng rồi lấy một quân: với máy, chung điện thoại, qua liên kết.",
+  "description": "Chơi cờ cối xay (Nine Men's Morris) 6, 9 hoặc 12 quân. Đấu với máy ở ba cấp độ, chung một điện thoại, hoặc gửi nước đi cho bạn qua liên kết. Không cần tài khoản.",
+  "keywords": "cờ cối xay, cờ cối xay online, nine men's morris, cờ 9 quân, morabaraba online",
+  "steps": [
+    "Chọn đối thủ: máy tính, bạn chơi chung điện thoại này, hoặc bạn chơi qua liên kết.",
+    "Lần lượt đặt quân vào các điểm trống. Ba quân của bạn thẳng hàng trên một đường tạo thành một “cối”, và mỗi cối mới cho bạn lấy đi một quân của đối phương.",
+    "Khi đã đặt hết quân, mỗi lượt đi một quân theo đường kẻ đến điểm trống kế bên. Bạn thắng khi đối phương chỉ còn hai quân hoặc không đi được nữa."
+  ],
+  "example": "Bạn có hai quân trên một đường và điểm thứ ba đang trống. Đặt một quân vào đó: thế là thành cối, và bạn lấy một quân. Sau đó, đi một quân ra khỏi cối rồi đi trở lại để tạo cối mới.",
+  "faqs": [
+    {
+      "q": "Tôi được lấy quân nào?",
+      "a": "Bất kỳ quân nào không nằm trong cối. Nếu mọi quân của đối phương đều nằm trong cối, bạn được lấy quân nào cũng được. Một nước đi chỉ lấy một quân, kể cả khi tạo được hai cối."
+    },
+    {
+      "q": "Bay là gì?",
+      "a": "Khi chơi 9 hoặc 12 quân, bên chỉ còn ba quân được chuyển một quân đến bất kỳ điểm trống nào. Chọn “9 quân, không bay” để chơi không có luật này. Ván 6 quân không có luật bay."
+    },
+    {
+      "q": "Chơi 6 hoặc 12 quân thì khác gì?",
+      "a": "Ván 6 quân dùng bàn nhỏ hơn và kết thúc nhanh hơn. Ván 12 quân có thêm các đường chéo, như trong Morabaraba, nên có nhiều cách tạo cối hơn."
+    },
+    {
+      "q": "Khi nào ván cờ hòa?",
+      "a": "Khi cùng một thế cờ xuất hiện ba lần, sau 50 nước của mỗi bên mà không quân nào bị lấy, hoặc khi quân lấp kín cả bàn."
+    },
+    {
+      "q": "Làm sao chơi với bạn qua liên kết?",
+      "a": "Đi nước của bạn, nhấn Gửi nước đi rồi chia sẻ liên kết. Bạn của bạn mở ra, đi một nước và gửi lại liên kết mới. Các nước đi nằm ngay trong liên kết, nên hai người không cần tài khoản hay phải trực tuyến cùng lúc."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Chỉ lưu cài đặt và chuỗi thắng của bạn trước máy tính, ngay trong trình duyệt này. Bỏ dở một ván sau khi bạn đã đi từ năm nước trở lên sẽ kết thúc chuỗi thắng hiện tại."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "processedLocally": "Ván chơi chỉ nằm trên thiết bị này.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "turn": "Lượt",
+    "winner": "Người thắng:",
+    "draw": "Hòa.",
+    "newGame": "Ván mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "gameName": "Cờ cối xay",
+    "boardLabel": "Bàn cờ cối xay",
+    "opponent": "Đối thủ",
+    "computer": "Máy tính",
+    "onePhone": "Chung máy",
+    "byLink": "Qua liên kết",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "undo": "Đi lại",
+    "you": "Bạn",
+    "friend": "Bạn bè",
+    "sendMove": "Gửi nước đi",
+    "waiting": "Hãy gửi nước đi này rồi chờ liên kết của bạn mình.",
+    "streak": "Chuỗi thắng",
+    "best": "Kỷ lục",
+    "dark": "Đen",
+    "light": "Trắng",
+    "rules": "Luật",
+    "nine": "9 quân",
+    "grounded": "9 quân, không bay",
+    "six": "6 quân, bàn nhỏ",
+    "twelve": "12 quân, có đường chéo",
+    "placeHint": "Đặt một quân vào điểm trống",
+    "moveHint": "Đi một quân theo đường kẻ",
+    "flyHint": "Chuyển quân đến điểm trống bất kỳ",
+    "takeHint": "Ba quân thẳng hàng! Lấy một quân",
+    "taken": "đã lấy:",
+    "inHand": "Còn phải đặt"
+  }
+}

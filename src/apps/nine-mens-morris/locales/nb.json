@@ -1,0 +1,89 @@
+{
+  "name": "Mølle",
+  "categoryName": "Spill for to",
+  "title": "Mølle på nett | Mot datamaskinen eller 2 spillere",
+  "summary": "Få tre på rad og ta en brikke: mot datamaskinen, på én telefon eller via lenke.",
+  "description": "Spill mølle med 6, 9 eller 12 brikker. Møt datamaskinen på tre nivåer, del én telefon, eller send trekk til en venn som lenker. Du trenger ingen konto.",
+  "keywords": "mølle, mølle på nett, mølle spill, mølle mot datamaskinen, morabaraba på nett",
+  "steps": [
+    "Velg motstander: datamaskinen, en venn på denne telefonen eller en venn via lenke.",
+    "Bytt på å sette brikkene deres på tomme punkter. Tre av brikkene dine på rad langs en linje danner en mølle, og for hver nye mølle får du ta en av motstanderens brikker.",
+    "Når alle brikkene er satt ut, flytter du én brikke per tur langs en linje til neste tomme punkt. Du vinner når den andre siden bare har to brikker igjen eller ikke kan flytte."
+  ],
+  "example": "Du har to brikker på samme linje, og det tredje punktet er tomt. Sett en brikke der: det blir en mølle, og du tar en brikke. Senere kan du flytte en brikke ut av møllen og tilbake igjen for å lage en ny mølle.",
+  "faqs": [
+    {
+      "q": "Hvilke brikker kan jeg ta?",
+      "a": "Hvilken som helst brikke som ikke er en del av en mølle. Står alle motstanderens brikker i møller, kan du ta hvilken som helst av dem. Ett trekk tar én brikke, selv om det danner to møller."
+    },
+    {
+      "q": "Hva er flyging?",
+      "a": "Med 9 eller 12 brikker kan en side som bare har tre igjen, flytte en brikke til et hvilket som helst tomt punkt. Velg «9 brikker, uten flyging» for å spille uten dette. Spillet med 6 brikker har ikke flyging."
+    },
+    {
+      "q": "Hva endres med 6 eller 12 brikker?",
+      "a": "Spillet med 6 brikker har et mindre brett og er raskere over. Spillet med 12 brikker har også diagonale linjer, som i Morabaraba, så det finnes flere måter å lage mølle på."
+    },
+    {
+      "q": "Når blir det uavgjort?",
+      "a": "Når samme stilling oppstår tre ganger, etter 50 trekk av hver side uten at en brikke er tatt, eller når brikkene fyller hele brettet."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn via lenke?",
+      "a": "Gjør trekket ditt, trykk på Send trekk og del lenken. Vennen din åpner den, spiller og sender en ny lenke tilbake. Trekkene følger med i lenken, så dere trenger ikke kontoer eller å være på nett samtidig."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bare innstillingene dine og seiersrekkene mot datamaskinen, i denne nettleseren. Forlater du et uferdig spill etter fem eller flere egne trekk, brytes den nåværende seiersrekken."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "processedLocally": "Spillet blir på denne enheten.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Uavgjort.",
+    "newGame": "Nytt spill",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "gameName": "Mølle",
+    "boardLabel": "Møllebrett",
+    "opponent": "Motstander",
+    "computer": "Datamaskin",
+    "onePhone": "Én telefon",
+    "byLink": "Via lenke",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "undo": "Angre",
+    "you": "Du",
+    "friend": "Venn",
+    "sendMove": "Send trekk",
+    "waiting": "Send dette trekket, og vent så på lenken fra vennen din.",
+    "streak": "Seiersrekke",
+    "best": "Rekord",
+    "dark": "Svart",
+    "light": "Hvit",
+    "rules": "Regler",
+    "nine": "9 brikker",
+    "grounded": "9 brikker, uten flyging",
+    "six": "6 brikker, lite brett",
+    "twelve": "12 brikker, med diagonaler",
+    "placeHint": "Sett en brikke på et tomt punkt",
+    "moveHint": "Flytt en brikke langs en linje",
+    "flyHint": "Flytt en brikke til et tomt punkt",
+    "takeHint": "Tre på rad! Ta en brikke",
+    "taken": "tatt:",
+    "inHand": "Igjen å sette ut"
+  }
+}

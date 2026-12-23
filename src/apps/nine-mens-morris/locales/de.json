@@ -1,0 +1,89 @@
+{
+  "name": "Mühle",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Mühle online spielen | Gegen den Computer oder zu zweit",
+  "summary": "Bilde Mühlen und nimm Steine: gegen den Computer, an einem Handy oder per Link.",
+  "description": "Spiele Mühle mit 6, 9 oder 12 Steinen: in drei Stufen gegen den Computer, zu zweit an einem Handy oder mit Zügen als Link an Freunde. Ohne Konto.",
+  "keywords": "mühle online, mühle spielen gegen computer, mühle zu zweit, mühlespiel online, mühle brettspiel",
+  "steps": [
+    "Wähle einen Gegner: den Computer, einen Freund an diesem Handy oder einen Freund per Link.",
+    "Setzt abwechselnd eure Steine auf freie Punkte. Drei eigene Steine in einer Reihe auf einer Linie bilden eine Mühle, und bei jeder neuen Mühle darfst du einen gegnerischen Stein vom Brett nehmen.",
+    "Wenn alle Steine gesetzt sind, ziehst du pro Zug einen Stein entlang einer Linie auf den nächsten freien Punkt. Du gewinnst, wenn die andere Seite nur noch zwei Steine hat oder nicht mehr ziehen kann."
+  ],
+  "example": "Du hast zwei Steine auf einer Linie, und der dritte Punkt ist frei. Setze einen Stein dorthin: Das ist eine Mühle, und du nimmst einen Stein. Ziehe später einen Stein aus der Mühle heraus und wieder zurück, um eine neue Mühle zu schließen.",
+  "faqs": [
+    {
+      "q": "Welche Steine darf ich nehmen?",
+      "a": "Jeden Stein, der nicht zu einer Mühle gehört. Stehen alle gegnerischen Steine in Mühlen, darfst du jeden davon nehmen. Ein Zug nimmt nur einen Stein, auch wenn er zwei Mühlen bildet."
+    },
+    {
+      "q": "Was bedeutet Springen?",
+      "a": "Bei 9 oder 12 Steinen darf eine Seite, die nur noch drei hat, mit einem Stein auf jeden freien Punkt springen. Wähle „9 Steine, ohne Springen“, um ohne diese Regel zu spielen. Beim Spiel mit 6 Steinen wird nicht gesprungen."
+    },
+    {
+      "q": "Was ändert sich bei 6 oder 12 Steinen?",
+      "a": "Das Spiel mit 6 Steinen nutzt ein kleineres Brett und ist schneller vorbei. Beim Spiel mit 12 Steinen kommen wie bei Morabaraba diagonale Linien dazu, sodass es mehr Möglichkeiten für eine Mühle gibt."
+    },
+    {
+      "q": "Wann endet eine Partie unentschieden?",
+      "a": "Wenn dieselbe Stellung dreimal vorkommt, nach 50 Zügen jeder Seite, ohne dass ein Stein genommen wurde, oder wenn die Steine das ganze Brett füllen."
+    },
+    {
+      "q": "Wie spiele ich per Link gegen einen Freund?",
+      "a": "Mach deinen Zug, tippe auf Zug senden und teile den Link. Dein Freund öffnet ihn, zieht und schickt einen neuen Link zurück. Die Züge stecken im Link, ihr braucht also keine Konten und müsst nicht gleichzeitig online sein."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien gegen den Computer, und zwar in diesem Browser. Wenn du ein unfertiges Spiel nach fünf oder mehr eigenen Zügen verlässt, endet deine aktuelle Siegesserie."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "turn": "Zug",
+    "winner": "Gewonnen:",
+    "draw": "Unentschieden.",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Mühle",
+    "boardLabel": "Mühlebrett",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "byLink": "Per Link",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "undo": "Rückgängig",
+    "you": "Du",
+    "friend": "Freund",
+    "sendMove": "Zug senden",
+    "waiting": "Sende diesen Zug und warte dann auf den Link deines Freundes.",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "dark": "Dunkel",
+    "light": "Hell",
+    "rules": "Regeln",
+    "nine": "9 Steine",
+    "grounded": "9 Steine, ohne Springen",
+    "six": "6 Steine, kleines Brett",
+    "twelve": "12 Steine, mit Diagonalen",
+    "placeHint": "Setze einen Stein auf einen freien Punkt",
+    "moveHint": "Ziehe einen Stein entlang einer Linie",
+    "flyHint": "Springe auf irgendeinen freien Punkt",
+    "takeHint": "Mühle! Nimm einen Stein",
+    "taken": "geschlagen:",
+    "inHand": "Noch zu setzen"
+  }
+}

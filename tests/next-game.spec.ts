@@ -17,6 +17,9 @@ const press = (page: Page, name: string) => page.getByRole('button', { name, exa
 /** X wins the boards on the falling diagonal. */
 const ULTIMATE_WIN = [80, 72, 4, 36, 5, 49, 42, 58, 43, 63, 3, 35, 79, 67, 44, 76, 78];
 
+/** A nine men's morris game in which the last move, 12 to 11, shuts the dark pieces in. */
+const MORRIS_WIN = [9, 15, 12, 10, 17, 8, 14, 1, 13, 1, 1, 23, 0, 2, 7, 6, 5, 3, 4, 12, 11];
+
 /** A short American checkers game. Each move is from-square × 64 + to-square. */
 const CHECKERS_WIN = [
   2851, 1114, 2257, 538, 2721, 657, 2981, 1244, 2131, 794, 2387, 332, 1221, 1502, 343, 1509, 1697, 2586,
@@ -89,6 +92,14 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
         await page.locator(`[data-cell="${Math.floor(step / 64)}"]`).click();
         await page.locator(`[data-cell="${step % 64}"]`).click();
       }
+    },
+  },
+  {
+    slug: 'nine-mens-morris',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'One phone');
+      for (const cell of MORRIS_WIN) await page.locator(`[data-cell="${cell}"]`).click();
     },
   },
   {

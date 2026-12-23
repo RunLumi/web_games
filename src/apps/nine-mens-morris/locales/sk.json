@@ -1,0 +1,89 @@
+{
+  "name": "Mlyn",
+  "categoryName": "Hry pre dvoch",
+  "title": "Mlyn online | Proti počítaču alebo pre dvoch hráčov",
+  "summary": "Urobte trojicu a zoberte kameň: s počítačom, na jednom telefóne alebo cez odkaz.",
+  "description": "Hrajte mlyn so 6, 9 alebo 12 kameňmi. Vyzvite počítač na troch úrovniach, hrajte vo dvojici na jednom telefóne alebo posielajte ťahy ako odkazy. Bez účtu.",
+  "keywords": "mlyn, mlyn online, hra mlyn, mlyn proti počítaču, morabaraba online",
+  "steps": [
+    "Vyberte si súpera: počítač, priateľa pri tomto telefóne alebo priateľa cez odkaz.",
+    "Striedavo klaďte svoje kamene na voľné body. Tri vaše kamene v rade na jednej línii tvoria mlyn a za každý nový mlyn môžete zobrať jeden súperov kameň.",
+    "Keď sú všetky kamene na doske, v každom ťahu posuňte jeden kameň po línii na susedný voľný bod. Vyhráte, keď súperovi ostanú len dva kamene alebo nemôže ťahať."
+  ],
+  "example": "Máte dva kamene na jednej línii a tretí bod je voľný. Položte tam kameň: vznikne mlyn a vy zoberiete kameň. Neskôr vytiahnite kameň z mlyna a vráťte ho späť, a tým vytvoríte nový mlyn.",
+  "faqs": [
+    {
+      "q": "Ktoré kamene môžem zobrať?",
+      "a": "Ktorýkoľvek kameň, ktorý nie je súčasťou mlyna. Ak sú všetky súperove kamene v mlynoch, môžete zobrať ktorýkoľvek z nich. Jeden ťah berie jeden kameň, aj keď vytvorí dva mlyny."
+    },
+    {
+      "q": "Čo je skákanie?",
+      "a": "Pri hre s 9 alebo 12 kameňmi môže strana, ktorej ostali len tri, presunúť kameň na ktorýkoľvek voľný bod. Ak chcete hrať bez toho, zvoľte „9 kameňov, bez skákania“. V hre so 6 kameňmi sa neskáče."
+    },
+    {
+      "q": "Čo sa zmení so 6 alebo 12 kameňmi?",
+      "a": "Hra so 6 kameňmi má menšiu dosku a skončí sa skôr. Hra s 12 kameňmi pridáva uhlopriečne línie ako v Morabaraba, takže mlyn sa dá vytvoriť viacerými spôsobmi."
+    },
+    {
+      "q": "Kedy je remíza?",
+      "a": "Keď sa rovnaká pozícia objaví trikrát, po 50 ťahoch každej strany bez zobratia kameňa, alebo keď kamene zaplnia celú dosku."
+    },
+    {
+      "q": "Ako hrať s priateľom cez odkaz?",
+      "a": "Urobte ťah, ťuknite na „Poslať ťah“ a zdieľajte odkaz. Priateľ ho otvorí, zahrá a pošle späť nový odkaz. Ťahy sa prenášajú priamo v odkaze, takže nepotrebujete účty ani byť online v rovnakom čase."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Iba vaše nastavenia a série výhier proti počítaču, v tomto prehliadači. Ak opustíte nedohranú hru po piatich alebo viacerých vlastných ťahoch, aktuálna séria výhier sa skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "processedLocally": "Hra zostáva v tomto zariadení.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Ťah",
+    "winner": "Vyhráva:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Mlyn",
+    "boardLabel": "Doska na mlyn",
+    "opponent": "Súper",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Cez odkaz",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "undo": "Späť",
+    "you": "Vy",
+    "friend": "Priateľ",
+    "sendMove": "Poslať ťah",
+    "waiting": "Pošlite tento ťah a počkajte na odkaz od priateľa.",
+    "streak": "Séria výhier",
+    "best": "Rekord",
+    "dark": "Čierny",
+    "light": "Biely",
+    "rules": "Pravidlá",
+    "nine": "9 kameňov",
+    "grounded": "9 kameňov, bez skákania",
+    "six": "6 kameňov, malá doska",
+    "twelve": "12 kameňov, s uhlopriečkami",
+    "placeHint": "Položte kameň na voľný bod",
+    "moveHint": "Posuňte kameň po línii",
+    "flyHint": "Presuňte kameň na ľubovoľný voľný bod",
+    "takeHint": "Tri v rade! Zoberte kameň",
+    "taken": "zobraté:",
+    "inHand": "Ostáva položiť"
+  }
+}

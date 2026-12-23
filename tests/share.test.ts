@@ -14,6 +14,7 @@ const sharingGames = [
   'reversi',
   'mancala',
   'checkers',
+  'nine-mens-morris',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

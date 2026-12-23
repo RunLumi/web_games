@@ -1,0 +1,89 @@
+{
+  "name": "Dokuz Taş",
+  "categoryName": "İki kişilik oyunlar",
+  "title": "Dokuz Taş Online | Bilgisayara Karşı veya İki Kişilik",
+  "summary": "Üç taşı sıraya diz, bir taş al: bilgisayara karşı, tek telefonda veya bağlantıyla.",
+  "description": "6, 9 veya 12 taşla Dokuz Taş oyna. Bilgisayara karşı üç seviyede oyna, tek telefonu paylaş veya arkadaşına hamleleri bağlantıyla gönder. Hesap gerekmez.",
+  "keywords": "dokuz taş, dokuz taş oyna, online dokuz taş, iki kişilik dokuz taş, morabaraba online",
+  "steps": [
+    "Rakip seç: bilgisayar, bu telefondaki bir arkadaşın veya bağlantıyla bir arkadaşın.",
+    "Sırayla taşlarını boş noktalara yerleştir. Bir çizgi boyunca yan yana üç taşın bir “üçlü” oluşturur ve her yeni üçlü, rakibin taşlarından birini almanı sağlar.",
+    "Tüm taşlar yerleştirilince her sırada bir taşı çizgi boyunca yandaki boş noktaya oynat. Rakibin yalnızca iki taşı kaldığında veya rakip hamle yapamadığında kazanırsın."
+  ],
+  "example": "Bir çizgide iki taşın var ve üçüncü nokta boş. Oraya bir taş koy: bu bir üçlüdür ve bir taş alırsın. Sonra üçlüden bir taşı çıkarıp geri getirerek yeni bir üçlü yap.",
+  "faqs": [
+    {
+      "q": "Hangi taşları alabilirim?",
+      "a": "Bir üçlünün parçası olmayan herhangi bir taşı. Rakibin tüm taşları üçlülerdeyse herhangi birini alabilirsin. Bir hamle iki üçlü oluştursa bile yalnızca bir taş alınır."
+    },
+    {
+      "q": "Uçma nedir?",
+      "a": "9 veya 12 taşlı oyunda yalnızca üç taşı kalan taraf, bir taşını herhangi bir boş noktaya taşıyabilir. Bu olmadan oynamak için “9 taş, uçma yok” seçeneğini seç. 6 taşlı oyunda uçma yoktur."
+    },
+    {
+      "q": "6 veya 12 taşla ne değişir?",
+      "a": "6 taşlı oyun daha küçük bir tahtada oynanır ve daha çabuk biter. 12 taşlı oyunda Morabaraba’daki gibi çapraz çizgiler eklenir, böylece üçlü yapmanın daha çok yolu olur."
+    },
+    {
+      "q": "Oyun ne zaman berabere biter?",
+      "a": "Aynı konum üç kez oluştuğunda, her iki taraf da hiç taş alınmadan 50 hamle yaptığında veya taşlar tahtanın tamamını doldurduğunda."
+    },
+    {
+      "q": "Arkadaşımla bağlantıyla nasıl oynarım?",
+      "a": "Hamleni yap, Hamleyi gönder düğmesine dokun ve bağlantıyı paylaş. Arkadaşın bağlantıyı açar, oynar ve sana yeni bir bağlantı yollar. Hamleler bağlantının içinde taşınır; hesap açmanız veya aynı anda çevrimiçi olmanız gerekmez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yalnızca ayarlarını ve bilgisayara karşı galibiyet serilerini, bu tarayıcıda. Kendi beş veya daha fazla hamlenden sonra bitmemiş bir oyundan ayrılmak, mevcut galibiyet serisini sona erdirir."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "turn": "Sıra",
+    "winner": "Kazanan:",
+    "draw": "Berabere.",
+    "newGame": "Yeni oyun",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Dokuz Taş",
+    "boardLabel": "Dokuz Taş tahtası",
+    "opponent": "Rakip",
+    "computer": "Bilgisayar",
+    "onePhone": "Tek telefon",
+    "byLink": "Bağlantıyla",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "undo": "Geri al",
+    "you": "Sen",
+    "friend": "Arkadaş",
+    "sendMove": "Hamleyi gönder",
+    "waiting": "Bu hamleyi gönder, sonra arkadaşının bağlantısını bekle.",
+    "streak": "Galibiyet serisi",
+    "best": "En iyi",
+    "dark": "Siyah",
+    "light": "Beyaz",
+    "rules": "Kurallar",
+    "nine": "9 taş",
+    "grounded": "9 taş, uçma yok",
+    "six": "6 taş, küçük tahta",
+    "twelve": "12 taş, çaprazlı",
+    "placeHint": "Boş bir noktaya taş koy",
+    "moveHint": "Bir taşı çizgi boyunca oynat",
+    "flyHint": "Bir taşı istediğin boş noktaya taşı",
+    "takeHint": "Üçlü oldu! Bir taş al",
+    "taken": "alınan:",
+    "inHand": "Kalan taş"
+  }
+}

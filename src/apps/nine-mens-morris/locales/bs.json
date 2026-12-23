@@ -1,0 +1,89 @@
+{
+  "name": "Mica (mlin)",
+  "categoryName": "Igre za dvoje",
+  "title": "Mica (mlin) online | Protiv računara ili udvoje",
+  "summary": "Spojite tri u nizu i uzmite figuru: s računarom, na jednom telefonu ili putem linka.",
+  "description": "Igra mica (mlin) sa 6, 9 ili 12 figura. Igrajte protiv računara na tri nivoa, udvoje na jednom telefonu ili s prijateljem putem linka. Nalog nije potreban.",
+  "keywords": "igra mica, mica online, mlin igra za dvoje, mica protiv računara, morabaraba online",
+  "steps": [
+    "Izaberite protivnika: računar, prijatelja na ovom telefonu ili prijatelja putem linka.",
+    "Naizmjenično postavljajte figure na prazne tačke. Tri vaše figure u nizu na istoj liniji čine micu, a svaka nova mica dozvoljava vam da uzmete jednu protivničku figuru.",
+    "Kada su sve figure postavljene, u svakom potezu pomjerite jednu figuru po liniji na susjednu praznu tačku. Pobjeđujete kada protivniku ostanu samo dvije figure ili se ne može pomjeriti."
+  ],
+  "example": "Imate dvije figure na jednoj liniji, a treća tačka je prazna. Stavite figuru tamo: to je mica i uzimate figuru. Kasnije izmaknite figuru iz mice i vratite je nazad da napravite novu micu.",
+  "faqs": [
+    {
+      "q": "Koje figure mogu uzeti?",
+      "a": "Bilo koju figuru koja nije dio mice. Ako su sve protivničke figure u micama, možete uzeti bilo koju od njih. Jednim potezom uzima se jedna figura, čak i ako napravi dvije mice."
+    },
+    {
+      "q": "Šta je „letenje“?",
+      "a": "Sa 9 ili 12 figura, strana kojoj su ostale samo tri može premjestiti figuru na bilo koju praznu tačku. Izaberite „9 figura, bez letenja“ za igru bez toga. U igri sa 6 figura nema letenja."
+    },
+    {
+      "q": "Šta se mijenja sa 6 ili 12 figura?",
+      "a": "Igra sa 6 figura igra se na manjoj ploči i kraće traje. Igra sa 12 figura dodaje dijagonalne linije, kao u morabarabi (Morabaraba), pa ima više načina da napravite micu."
+    },
+    {
+      "q": "Kada je partija neriješena?",
+      "a": "Kada se ista pozicija pojavi tri puta, nakon 50 poteza svake strane bez uzete figure ili kada figure popune cijelu ploču."
+    },
+    {
+      "q": "Kako da igram s prijateljem putem linka?",
+      "a": "Odigrajte potez, dodirnite „Pošalji potez“ i podijelite link. Prijatelj ga otvori, odigra i pošalje novi link nazad. Potezi putuju unutar linka, pa vam ne trebaju nalozi niti da budete na mreži u isto vrijeme."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo vaše postavke i nizove pobjeda protiv računara, u ovom pregledniku. Ako napustite nezavršenu igru nakon pet ili više svojih poteza, trenutni niz pobjeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobjeđuje:",
+    "draw": "Neriješeno.",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "gameName": "Mica (mlin)",
+    "boardLabel": "Ploča za micu",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan tel.",
+    "byLink": "Putem linka",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "undo": "Vrati",
+    "you": "Vi",
+    "friend": "Prijatelj",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošaljite ovaj potez, pa sačekajte prijateljev link.",
+    "streak": "Niz pobjeda",
+    "best": "Rekord",
+    "dark": "Tamni",
+    "light": "Svijetli",
+    "rules": "Pravila",
+    "nine": "9 figura",
+    "grounded": "9 figura, bez letenja",
+    "six": "6 figura, mala ploča",
+    "twelve": "12 figura, s dijagonalama",
+    "placeHint": "Postavite figuru na praznu tačku",
+    "moveHint": "Pomjerite figuru po liniji",
+    "flyHint": "Premjestite figuru na bilo koju tačku",
+    "takeHint": "Tri u nizu! Uzmite figuru",
+    "taken": "uzeto:",
+    "inHand": "Još za postaviti"
+  }
+}
