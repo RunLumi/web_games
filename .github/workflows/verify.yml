@@ -86,6 +86,9 @@ jobs:
           check 200 "$base/sitemap.xml"
           check 404 "$base/does-not-exist"
           check 405 "$base/mcp"
+      - name: Read back every production page
+        timeout-minutes: 10
+        run: npm run verify:live
       - name: Tell IndexNow about changed pages
         timeout-minutes: 8
         continue-on-error: true

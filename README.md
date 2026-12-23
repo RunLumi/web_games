@@ -74,6 +74,7 @@ npm run test:scale
 ```
 
 - `verify` runs Astro diagnostics, Node unit tests, a production build, Sitemap Index & per-locale sitemap validation, reciprocal `hreflang`, RTL/AdSense gate checks, JSON-LD checks, link/asset validation, and a Wrangler dry run.
+- `verify:live` runs after a production deploy and reads back every generated canonical page, checking HTTP status, title, locale/direction, canonical URL, analytics disclosure and footer language links.
 - `test:scale` builds 500 synthetic games plus the six current pilots across all 122 registered locale routes in a temporary isolated checkout. Its synthetic copy checks routing and layout structure, not translation quality or deployment-plan capacity.
 
 Read the [client-library guide](docs/CLIENT_LIBRARIES.md), [game registry](docs/GAME_REGISTRY.md), [architecture](docs/ARCHITECTURE.md), [deployment and rollback](docs/DEPLOYMENT.md), [the roadmap](docs/ROADMAP.md), [the strategy](docs/STRATEGY.md) and [contributor guidance](AGENTS.md). The Lumi marks are owned by CLOUDJET SOLUTIONS PTE. LTD. See the [original notice](public/brand/NOTICE.md). Dependency license notices are bundled at `/webgames/notices.txt`.
