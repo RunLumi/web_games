@@ -29,6 +29,9 @@ export function Board({ game, canPlay, format, onPlay, label, columnLabel }: Boa
   const grid = useRef<HTMLDivElement>(null);
   const touching = useRef(false);
   const touchedAt = useRef(-Infinity);
+  const scrollTouchStart = useRef<{ x: number; y: number } | null>(null);
+  const scrollTouchMoved = useRef(false);
+  const ignoreScrollClick = useRef(false);
   /** The game a touch began on. A reply that arrives during the touch cancels it. */
   const touchedGame = useRef<GameState | null>(null);
   const focusable = Math.min(cursor, columns - 1);
@@ -62,19 +65,52 @@ export function Board({ game, canPlay, format, onPlay, label, columnLabel }: Boa
     if (byTouch && !event.isPrimary) {
       // A second finger means a pinch, not a move.
       touching.current = false;
+      scrollTouchStart.current = null;
+      scrollTouchMoved.current = false;
       setPointed(null);
       return;
     }
+
+    const boardScroll = grid.current?.closest('.fourrow-board-scroll') as HTMLElement | null;
+    if (byTouch && boardScroll && boardScroll.scrollWidth > boardScroll.clientWidth + 1) {
+      // The large board scrolls horizontally when its 44 px columns cannot all fit.
+      // A tap still triggers the column's normal click handler.
+      scrollTouchStart.current = { x: event.clientX, y: event.clientY };
+      scrollTouchMoved.current = false;
+      ignoreScrollClick.current = false;
+      touching.current = false;
+      touchedGame.current = null;
+      touchedAt.current = -Infinity;
+      setPointed(null);
+      return;
+    }
+
+    scrollTouchStart.current = null;
+    scrollTouchMoved.current = false;
     touching.current = byTouch;
     touchedGame.current = canPlay ? game : null;
     if (byTouch) setPointed(columnAt(event));
   }
 
   function touchMove(event: PointerEvent) {
+    if (scrollTouchStart.current && event.isPrimary) {
+      const distance = Math.hypot(
+        event.clientX - scrollTouchStart.current.x,
+        event.clientY - scrollTouchStart.current.y,
+      );
+      if (distance > 8) scrollTouchMoved.current = true;
+      return;
+    }
     if (touching.current && event.isPrimary) setPointed(columnAt(event));
   }
 
   function touchEnd(event: PointerEvent) {
+    if (scrollTouchStart.current && event.isPrimary) {
+      if (scrollTouchMoved.current) ignoreScrollClick.current = true;
+      scrollTouchStart.current = null;
+      scrollTouchMoved.current = false;
+      return;
+    }
     if (!touching.current || !event.isPrimary) return;
     touching.current = false;
     touchedAt.current = event.timeStamp;
@@ -83,13 +119,24 @@ export function Board({ game, canPlay, format, onPlay, label, columnLabel }: Boa
     if (column !== null && touchedGame.current === game) play(column);
   }
 
-  function touchCancel() {
+  function touchCancel(event: PointerEvent) {
+    if (scrollTouchStart.current) {
+      ignoreScrollClick.current = true;
+      scrollTouchStart.current = null;
+      scrollTouchMoved.current = false;
+      return;
+    }
     touching.current = false;
     setPointed(null);
+    touchedAt.current = event.timeStamp;
   }
 
   function click(event: MouseEvent, column: number) {
     // Keys send a click with no count, so they always play.
+    if (event.detail > 0 && ignoreScrollClick.current) {
+      ignoreScrollClick.current = false;
+      return;
+    }
     if (event.detail > 0 && event.timeStamp - touchedAt.current < CLICK_AFTER_TOUCH_MS) return;
     play(column);
   }
@@ -159,20 +206,28 @@ export function Board({ game, canPlay, format, onPlay, label, columnLabel }: Boa
   }
 
   return (
-    <div
-      ref={grid}
-      className={`fourrow-board${canPlay ? ' can-play' : ''}${game.line.length ? ' is-won' : ''}`}
-      style={{ '--columns': columns, '--rows': rows } as CSSProperties}
-      role="group"
-      aria-label={label}
-      data-early-tap="ignore"
-      onPointerDown={touchStart}
-      onPointerMove={touchMove}
-      onPointerUp={touchEnd}
-      onPointerCancel={touchCancel}
-      onKeyDown={pressKey}
-    >
-      {range(columns).map(renderColumn)}
+    <div className={`fourrow-board-scroll${game.rule === 'large' ? ' is-large' : ''}`}>
+      <div
+        ref={grid}
+        className={`fourrow-board${canPlay ? ' can-play' : ''}${game.line.length ? ' is-won' : ''}${game.rule === 'large' ? ' is-large' : ''}`}
+        style={
+          {
+            '--columns': columns,
+            '--rows': rows,
+            '--touch-width': `${columns * 44}px`,
+          } as CSSProperties
+        }
+        role="group"
+        aria-label={label}
+        data-early-tap="ignore"
+        onPointerDown={touchStart}
+        onPointerMove={touchMove}
+        onPointerUp={touchEnd}
+        onPointerCancel={touchCancel}
+        onKeyDown={pressKey}
+      >
+        {range(columns).map(renderColumn)}
+      </div>
     </div>
   );
 }

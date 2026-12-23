@@ -77,6 +77,24 @@ async function drag(page: Page, from: number, to: number, rise = 0) {
   };
 }
 
+async function scrollBoardLeft(page: Page) {
+  const scroller = page.locator('.fourrow-board-scroll');
+  const board = page.locator('.fourrow-board');
+  const frame = (await scroller.boundingBox())!;
+  const grid = (await board.boundingBox())!;
+  const start = { x: frame.x + frame.width - 18, y: grid.y + grid.height / 2 };
+  const end = { x: frame.x + 18, y: start.y };
+  const client = await page.context().newCDPSession(page);
+  const send = (type: 'touchStart' | 'touchMove' | 'touchEnd', points: { x: number; y: number }[]) =>
+    client.send('Input.dispatchTouchEvent', { type, touchPoints: points });
+  await send('touchStart', [start]);
+  for (let step = 1; step <= 6; step++) {
+    await send('touchMove', [{ x: start.x + ((end.x - start.x) * step) / 6, y: start.y }]);
+  }
+  await send('touchEnd', []);
+  await client.detach();
+}
+
 test('a round against the computer ends, is recorded and can be shared', async ({ page }) => {
   const errors = collectErrors(page);
   await page.addInitScript(() => {
@@ -240,6 +258,87 @@ test('the large board is kept and wins at its edge', async ({ page }) => {
   await expect(page.locator('.fourrow-column')).toHaveCount(9);
 });
 
+test('the large board scrolls inside its frame without shrinking touch targets', async ({
+  browser,
+  baseURL,
+}) => {
+  const phone = await newPhone(browser, baseURL!);
+  try {
+    const { page } = phone;
+    await open(page, path);
+    await page.getByRole('button', { name: 'One phone', exact: true }).tap();
+    await page.getByRole('checkbox', { name: 'Large board (9 × 7)' }).check();
+
+    const sizes = await page.locator('.fourrow-board-scroll').evaluate((frame) => {
+      const columns = [...frame.querySelectorAll<HTMLElement>('.fourrow-column')];
+      const bounds = columns.map(({ offsetWidth, offsetHeight }) => [offsetWidth, offsetHeight]);
+      return {
+        scrollWidth: frame.scrollWidth,
+        clientWidth: frame.clientWidth,
+        bounds,
+        documentWidth: document.documentElement.scrollWidth,
+        viewportWidth: innerWidth,
+      };
+    });
+    expect(sizes.bounds).toHaveLength(9);
+    expect(sizes.bounds.every(([width, height]) => width >= 44 && height >= 44)).toBe(true);
+    expect(sizes.scrollWidth).toBeGreaterThan(sizes.clientWidth);
+    expect(sizes.documentWidth).toBeLessThanOrEqual(sizes.viewportWidth);
+
+    await scrollBoardLeft(page);
+    await expect
+      .poll(() => page.locator('.fourrow-board-scroll').evaluate((frame) => frame.scrollLeft))
+      .toBeGreaterThan(0);
+    expect((await state(page)).moves).toEqual([]);
+
+    await column(page, 8).tap();
+    await expect.poll(async () => (await state(page)).moves).toEqual([8]);
+  } finally {
+    await phone.context.close();
+  }
+});
+
+test('the large board keeps its 44 px columns in fullscreen on a short phone', async ({
+  browser,
+  baseURL,
+}) => {
+  const context = await browser.newContext({
+    baseURL,
+    viewport: { width: 320, height: 400 },
+    isMobile: true,
+    hasTouch: true,
+  });
+  try {
+    const page = await context.newPage();
+    await open(page, path);
+    await page.getByRole('button', { name: 'One phone', exact: true }).tap();
+    await page.getByRole('checkbox', { name: 'Large board (9 × 7)' }).check();
+    const fullScreen = page.locator('[data-fullscreen-toggle]');
+    await fullScreen.click();
+    await expect(fullScreen).toHaveAttribute('aria-pressed', 'true');
+
+    const layout = await page.locator('.fourrow-board-scroll').evaluate((frame) => {
+      const column = frame.querySelector<HTMLElement>('.fourrow-column')!;
+      const space = frame.querySelector<HTMLElement>('.fourrow-space')!;
+      return {
+        columnWidth: column.getBoundingClientRect().width,
+        spaceWidth: space.getBoundingClientRect().width,
+        spaceHeight: space.getBoundingClientRect().height,
+        documentWidth: document.documentElement.scrollWidth,
+        viewportWidth: innerWidth,
+      };
+    });
+    expect(layout.columnWidth).toBeGreaterThanOrEqual(44);
+    expect(layout.spaceWidth).toBeGreaterThanOrEqual(44);
+    expect(Math.abs(layout.spaceWidth - layout.spaceHeight)).toBeLessThan(1);
+    expect(layout.documentWidth).toBeLessThanOrEqual(layout.viewportWidth);
+    await fullScreen.click();
+    await expect(fullScreen).toHaveAttribute('aria-pressed', 'false');
+  } finally {
+    await context.close();
+  }
+});
+
 test('two phones finish a game by sending links', async ({ browser, baseURL }) => {
   const first = await newPhone(browser, baseURL!);
   const second = await newPhone(browser, baseURL!);
@@ -325,9 +424,15 @@ test('controls are large enough and the board fits every width', async ({ page }
         const cut = [...game.querySelectorAll<HTMLElement>('button:not(.fourrow-column), label, p')]
           .filter((element) => element.scrollWidth > element.clientWidth + 1)
           .map((element) => 'cut: ' + element.textContent);
+        const targets = [...game.querySelectorAll<HTMLElement>('.fourrow-column')].map(
+          ({ offsetWidth, offsetHeight }) => [offsetWidth, offsetHeight],
+        );
+        const smallTargets = targets
+          .filter(([width, height]) => width < 44 || height < 44)
+          .map(([width, height]) => `column ${width} × ${height}`);
         const { width, height } = game.querySelector('.fourrow-space')!.getBoundingClientRect();
-        const round = Math.abs(width - height) < 1 && width >= 38;
-        return [...small, ...cut, ...(round ? [] : [`space ${width} × ${height}`])];
+        const round = Math.abs(width - height) < 1 && width >= 44;
+        return [...small, ...smallTargets, ...cut, ...(round ? [] : [`space ${width} × ${height}`])];
       });
       expect(problems, `${locale || '/en'} at ${width}`).toEqual([]);
       expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
