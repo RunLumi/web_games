@@ -152,6 +152,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     activeLocale = locale.id;
     const prefix = locale.urlPrefix ? `/${locale.urlPrefix}` : '';
     await open(page, prefix);
+    await expect(page.locator('.mast .identity span')).toBeHidden();
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);

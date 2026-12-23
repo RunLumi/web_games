@@ -1024,6 +1024,9 @@ dialog p {
   }
 }
 @media (max-width: 365px) {
+  .identity span {
+    display: none;
+  }
   .identity img {
     width: 60px;
   }
