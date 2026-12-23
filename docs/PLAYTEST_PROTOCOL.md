@@ -1,6 +1,6 @@
-# First-wave playtest protocol
+# Published-game playtest protocol
 
-Use this before adding more games or exporting to a portal. Test five people per game on their own phones. Include first-time players and do not explain the rules.
+Use this for every published game before claiming playtest readiness. Test five first-time players per game on their own phones. Include first-time players and do not explain the rules.
 
 ## Session
 
@@ -21,15 +21,22 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Secret Word Party           | Set up three players, pass the phone, then finish the discussion and reveal.      |
 | Trap the Cat Hex Puzzle     | Block the cat until the round ends.                                               |
 | Vietnamese Daily Word Guess | Make guesses without help. After play, check the answer list as a native speaker. |
+| Gomoku                      | Play a game of Gomoku against the computer or another person on one phone.        |
+| Ultimate Tic-Tac-Toe        | Play a game of Ultimate Tic-Tac-Toe against the computer or another person.       |
+| Four in a Row               | Play the standard board to a result; then try a few moves on the large board.     |
+
+## Phone checks
+
+During the five sessions for each game, record the exact phone and browser. Include a mid-range phone. After the unassisted round, check rotation to landscape and back, background and return, and reduced-motion mode. If the game has two simultaneous sides, check two-finger play; if it has hidden pass-and-play information, verify that the previous player's secret is hidden before handoff. Use `N/A` only when a check does not apply to that game.
 
 For Vietnamese word review, check every answer candidate in the [review queue](../src/apps/vietnamese-daily-word-guess/content/answer-review.csv) for commonness, natural spelling and fairness. Mark rejects with a short reason. Do not treat the accepted-guess list as an answer list.
 
 ## Record
 
-| Game | Locale | Phone and browser | First action (seconds) | Finished without help? | Asked to replay/share? | Confusion, defect or word notes |
-| ---- | ------ | ----------------- | ---------------------: | ---------------------- | ---------------------- | ------------------------------- |
-|      |        |                   |                        |                        |                        |                                 |
+| Game | Locale | Phone and browser | First action (seconds) | Finished without help? | Rotate/background/reduced motion | Multi-touch/privacy check | Asked to replay/share? | Confusion, defect or word notes |
+| ---- | ------ | ----------------- | ---------------------: | ---------------------- | -------------------------------- | ------------------------- | ---------------------- | ------------------------------- |
+|      |        |                   |                        |                        |                                  |                           |                        |                                 |
 
 ## Pass bar
 
-A game passes only when four of five players finish a round without help, first action is under two seconds on a mid-range phone, at least three ask to replay or share, and there are no unresolved critical bugs. If it fails, fix the observed issue and repeat with five new players. Keep locale correction status at `machine-draft` until native review is complete for that game's published packs.
+A game passes only when four of five players finish a round without help, first action is under two seconds on a mid-range phone, at least three ask to replay or share, the applicable phone checks pass, and there are no unresolved critical bugs. If it fails, fix the observed issue and repeat with five new players. Keep locale correction status at `machine-draft` until native review is complete for that game's published packs.
