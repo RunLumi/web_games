@@ -2,10 +2,21 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-23 — full site locale packs and screenshot regression coverage
+
+- Added full directory and category packs for all 122 routes, including a localized analytics disclosure used on every route. `npm run i18n:status` reports 122/122 site packs and 122/122 game packs for each of the six pilots; all remain marked `machine-draft` for tester review.
+- Added checks for every site UI/category key, script-family text, distinct category summaries and descriptions, and unique localized game titles. The focused locale/core run passed all 14 tests.
+- Against the current main base, `npm run check` passed with zero errors, warnings or hints. `npm run build` passed with 1,587 generated pages and 1,586 canonical URLs across 122 locales. `wrangler deploy --dry-run` passed at 1,466.32 KiB (253.62 KiB gzip).
+- `npm run test:scale` passed for 506 games × 122 locale targets: 67,345 HTML pages, 67,344 canonical URLs and 519 shared OG images in 371.8 seconds. This is synthetic routing/build evidence, not translation-quality or production-capacity proof.
+- Added browser coverage for one visible analytics disclosure and no horizontal overflow at the reported 1,787 × 406 desktop size and 320 × 640 phone size. The all-locale directory/category browser test now checks disclosure count and 320 px overflow for every route.
+- The full local `npm test` run passed 95 of 96 tests. The MCP HTTP test's `127.0.0.1` listener/fetch is blocked in this sandbox; hosted CI must verify that transport.
+- Local Playwright did not reach the app: Wrangler reported ready, but requests to its local port timed out. The new 122-locale and screenshot-size checks need the hosted browser job.
+- A live production UI run has not started because TinyFish reports a wallet balance of -$2.63. Production state and mobile rendering therefore remain unverified in this turn.
+
 ## 2026-12-22 — expand the 86-language target
 
 - Adopted the public 2026 CLDR/UN total-speaker estimate as the explicit ranking method. All 86 ranked entries map to registered routes; the prior URLs remain, producing 122 locale routes and 119 base language subtags.
-- Added 36 machine-draft locale packs to each of six published games: 216 packs total. `npm run i18n:status` reports 122/122 complete packs for every game. Full directory and category UI packs remain English/Vietnamese only; other language routes use localized game indexes.
+- Added 36 machine-draft locale packs to each of six published games: 216 packs total. Added machine-draft directory and category UI packs for all 120 non-English/non-Vietnamese locale routes; `npm run i18n:status` reports 122/122 site packs and game packs.
 - Added route and pack tests for the 86 ranked targets, BCP 47 tags, schemas, no exact English fallback strings, writing systems and word-pair counts. Fixed React hydration differences by pinning number systems for Sindhi, Bhojpuri, Assamese and Haryanvi.
 - `npm run verify` passed after merging current main: Astro check, the full unit suite, an 867-page build, 866 canonical URLs across 122 locales, route/SEO checks and a Wrangler dry run (1,463.74 KiB upload).
 - `npm run test:e2e` passed all 38 Playwright tests in installed Chrome. The suite checked all 122 locales for Vietnamese Daily Word Guess and the other five games at 320 px with fullscreen entry/exit, plus responsive layouts at 320, 375, 768 and 1440 px, phone touch, sharing, privacy and RTL.

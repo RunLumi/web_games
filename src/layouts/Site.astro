@@ -40,7 +40,8 @@ const {
   nextUrl,
   noindex,
 } = Astro.props;
-const ui = gameChrome ? undefined : getSiteUi(lang).site;
+const siteUi = getSiteUi(lang).site;
+const ui = gameChrome ? undefined : siteUi;
 const home = url(lang);
 const seo = buildCanonicalSeo(lang, path, availableLocales);
 const graph = buildPageGraph({
@@ -131,7 +132,13 @@ const graph = buildPageGraph({
     )}
     <main id="main" class="shell">
       <slot />
-      <p class="landing-note">{lang === 'vi' ? <>Mọi trang trên website này dùng Google Analytics để đo lượt truy cập. Địa chỉ trang được gửi không kèm giá trị truy vấn hoặc mảnh URL. Google có thể dùng cookie và xử lý dữ liệu thiết bị, sử dụng. <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</> : <>This site uses Google Analytics on every page to count visits. Page URLs are sent without query or fragment values. Google may use cookies and process device and usage data. <a href="https://policies.google.com/privacy">Google privacy policy</a>.</>}</p>
+      <p class="landing-note" data-analytics-disclosure>
+        <IconLock size={16} aria-hidden="true" />
+        <span>
+          {siteUi.analyticsNotice}{' '}
+          <a href="https://policies.google.com/privacy">{siteUi.privacyFooter}</a>.
+        </span>
+      </p>
     </main>
     {gameChrome ? (
       <footer class="shell site-footer game-footer">

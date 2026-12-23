@@ -18,6 +18,34 @@ async function open(page: Page, path = '') {
   }
 }
 
+async function expectNoHorizontalOverflow(page: Page, label: string) {
+  const measurement = await page.evaluate(() => {
+    const width = innerWidth;
+    const scrollWidth = document.documentElement.scrollWidth;
+    if (scrollWidth <= width) return { width, scrollWidth, offenders: [] };
+
+    const offenders = [...document.querySelectorAll('body *')]
+      .map((element) => {
+        const bounds = element.getBoundingClientRect();
+        const className = typeof element.className === 'string' ? element.className.trim() : '';
+        const text = (element.textContent ?? '').replace(/\s+/g, ' ').trim().slice(0, 48);
+        return {
+          name: element.tagName.toLowerCase() + (className ? `.${className.replace(/\s+/g, '.')}` : ''),
+          text,
+          right: Math.round(bounds.right),
+        };
+      })
+      .filter((element) => element.right > width + 1)
+      .slice(0, 8);
+    return { width, scrollWidth, offenders };
+  });
+
+  expect(
+    measurement.scrollWidth,
+    `${label}: ${JSON.stringify(measurement.offenders)}`,
+  ).toBeLessThanOrEqual(measurement.width);
+}
+
 test('Worker serves only scoped assets, redirects cleanly, and returns real 404s', async ({
   request,
 }) => {
@@ -111,6 +139,80 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
   await page.keyboard.press('Escape');
   await expect(page.getByRole('dialog')).not.toBeVisible();
+});
+
+test('all locale directories and category hubs render full site UI at 320px', async ({ page }) => {
+  test.setTimeout(180_000);
+  const pageErrors: string[] = [];
+  let activeLocale = '';
+  page.on('pageerror', (error) => pageErrors.push(`${activeLocale}: ${error.message}`));
+  await page.setViewportSize({ width: 320, height: 640 });
+
+  for (const locale of locales) {
+    activeLocale = locale.id;
+    const prefix = locale.urlPrefix ? `/${locale.urlPrefix}` : '';
+    await open(page, prefix);
+    await expect(page.locator('.mast .identity span')).toBeHidden();
+    await expect(page.locator('.landing-note')).toHaveCount(1);
+    await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
+    await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
+    await expect(page.locator('.card')).toHaveCount(6);
+    await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
+    const languageLinks = page.locator('footer [data-language-links]');
+    await expect(languageLinks.locator('a')).toHaveCount(locales.length);
+    await languageLinks.locator('details summary').click();
+    await expectNoHorizontalOverflow(page, `${locale.id} expanded footer language list`);
+
+    await open(page, `${prefix}/category/two-player`);
+    await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
+    await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
+    await expect(page.locator('.card')).toHaveCount(1);
+    await expectNoHorizontalOverflow(page, `${locale.id} two-player category hub`);
+  }
+
+  expect(pageErrors).toEqual([]);
+});
+
+test('landing analytics disclosure stays single and fits the reported desktop and phone sizes', async ({
+  page,
+}) => {
+  for (const viewport of [
+    { width: 1787, height: 406 },
+    { width: 320, height: 640 },
+  ]) {
+    await page.setViewportSize(viewport);
+    await open(page);
+    await expect(page.locator('.landing-note')).toHaveCount(1);
+
+    const visibleDisclosureCount = await page
+      .locator('p')
+      .evaluateAll(
+        (paragraphs) =>
+          paragraphs.filter(
+            (paragraph) =>
+              paragraph.getClientRects().length > 0 &&
+              /Google Analytics/i.test(paragraph.textContent ?? ''),
+          ).length,
+      );
+    expect(visibleDisclosureCount, `disclosure count at ${viewport.width}px`).toBe(1);
+
+    const scrollWidth = await page.evaluate(() => document.documentElement.scrollWidth);
+    expect(scrollWidth, `document overflows at ${viewport.width}px`).toBeLessThanOrEqual(viewport.width);
+
+    const noteBounds = await page.locator('.landing-note').evaluate((note) => {
+      const bounds = note.getBoundingClientRect();
+      return { left: bounds.left, right: bounds.right };
+    });
+    expect(noteBounds.left, `disclosure starts offscreen at ${viewport.width}px`).toBeGreaterThanOrEqual(
+      0,
+    );
+    expect(noteBounds.right, `disclosure ends offscreen at ${viewport.width}px`).toBeLessThanOrEqual(
+      viewport.width,
+    );
+
+    await page.locator('footer').scrollIntoViewIfNeeded();
+    await expect(page.locator('footer')).toBeVisible();
+  }
 });
 
 test('all game locales are indexed and inherited utility pages stay out', async ({ request }) => {
