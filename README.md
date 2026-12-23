@@ -6,7 +6,7 @@ Small mobile browser games that start in under two seconds, need no sign-in or i
 - **What next:** the [roadmap](docs/ROADMAP.md) starts with phase 0 (resetting the copied platform for games) and a first wave of six games.
 - **What exists and what is planned:** the [game registry](docs/GAME_REGISTRY.md) summarizes the 500 scored ideas in [idea_registry.csv](docs/idea_registry.csv).
 
-> **Status.** Six game pilots cover same-phone Dots and Boxes, a 60-second mental-math sprint, custom word-group links, Secret Word Party, Hex Path Blocker and Vietnamese Daily Word Guess. All six have machine-draft copy in all 122 locale routes; these routes cover the adopted top 86 by total speaker estimate and preserve the former locale URLs. Native translation and Vietnamese word-list review remain open. Per-pilot production readback is recorded in the game registry. The full directory UI and category packs are available in English and Vietnamese; other locales have localized game pages and indexes. The eight inherited utility source folders stay out of game routes and MCP; their routes remain in `/webapps`.
+> **Status.** Six game pilots cover same-phone Dots and Boxes, a 60-second mental-math sprint, custom word-group links, Secret Word Party, Hex Path Blocker and Vietnamese Daily Word Guess. All six have machine-draft copy in all 122 locale routes; these routes cover the adopted top 86 by total speaker estimate and preserve the former locale URLs. Full directory, category, and game copy now has machine-draft packs for all 122 routes. Native translation and Vietnamese word-list review remain open. Per-pilot production readback is recorded in the game registry. The eight inherited utility source folders stay out of game routes and MCP; their routes remain in `/webapps`.
 
 ## Agent access
 
@@ -49,7 +49,7 @@ This creates `src/apps/new-arcade-game/` with a unique `DESIGN.md` template, ful
 
 ## 86 ranked languages and 122 locale routes
 
-The adopted public 2026 ranking estimates total speakers (L1+L2) using Unicode CLDR 49 language shares and UN World Population Prospects 2024 population estimates. Its 86 language targets are recorded in `src/lib/i18n/top-speaker-languages-2026.ts`. To preserve existing search URLs, the locale registry has 122 route IDs: 51 AdSense-eligible routes across Tiers 1–3 and 71 AdSense-excluded Tier 4 routes, including regional/script variants and retained long-tail languages. A game can publish only with complete game copy and game UI strings for every registered locale. Full directory and category pages also require their site packs; locales without those packs get a small localized index for the published game. Machine-generated copy can publish with `translationStatus: 'machine-draft'` for tester review. There are no untranslated fallbacks.
+The adopted public 2026 ranking estimates total speakers (L1+L2) using Unicode CLDR 49 language shares and UN World Population Prospects 2024 population estimates. Its 86 language targets are recorded in `src/lib/i18n/top-speaker-languages-2026.ts`. To preserve existing search URLs, the locale registry has 122 route IDs: 51 AdSense-eligible routes across Tiers 1–3 and 71 AdSense-excluded Tier 4 routes, including regional/script variants and retained long-tail languages. Game, directory, and category copy has complete machine-draft packs for all 122 routes. Human tester review remains open; there are no untranslated fallbacks.
 
 Check translation progress anytime:
 

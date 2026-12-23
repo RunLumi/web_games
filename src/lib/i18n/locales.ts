@@ -15,6 +15,7 @@ export type ScriptFamily =
   | 'gujarati'
   | 'kannada'
   | 'malayalam'
+  | 'sinhala'
   | 'gurmukhi'
   | 'odia'
   | 'khmer'
@@ -795,7 +796,7 @@ const rawLocales = [
     englishName: 'Sinhala',
     tier: 4,
     ogLocale: 'si_LK',
-    script: 'latin',
+    script: 'sinhala',
   },
   {
     id: 'km',

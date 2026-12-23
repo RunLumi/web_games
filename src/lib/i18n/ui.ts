@@ -53,6 +53,7 @@ export type SiteUiPack = {
     navAria: string;
     privacy: string;
     privacyFooter: string;
+    analyticsNotice: string;
     licenses: string;
     saved: string;
     savedGames: string;

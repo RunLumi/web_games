@@ -159,12 +159,23 @@ p {
   margin-inline: auto;
 }
 .landing-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
   width: calc(100% - 2rem);
   box-sizing: border-box;
   max-width: 72ch;
-  margin-block: 1.5rem 0;
-  font-size: 0.875rem;
+  margin: 1.25rem auto 0;
+  font-size: 0.9rem;
   line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.landing-note > svg {
+  flex: 0 0 auto;
+  margin-block-start: 0.1em;
+}
+.landing-note > span {
+  min-width: 0;
 }
 .skip {
   position: absolute;
@@ -1070,5 +1081,3 @@ dialog p {
     display: none;
   }
 }
-
-.landing-note{width:calc(100% - 2rem);box-sizing:border-box;max-width:72ch;margin:1.25rem auto 0;font-size:.9rem;line-height:1.5;overflow-wrap:anywhere}

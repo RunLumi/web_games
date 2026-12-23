@@ -53,6 +53,32 @@ const gameSlugs = [
   'word-group-maker',
 ] as const;
 
+const scriptByFamily = {
+  latin: 'Latin',
+  cjk: 'Han',
+  arabic: 'Arabic',
+  hebrew: 'Hebrew',
+  cyrillic: 'Cyrillic',
+  greek: 'Greek',
+  thai: 'Thai',
+  devanagari: 'Devanagari',
+  bengali: 'Bengali',
+  tamil: 'Tamil',
+  telugu: 'Telugu',
+  gujarati: 'Gujarati',
+  kannada: 'Kannada',
+  malayalam: 'Malayalam',
+  sinhala: 'Sinhala',
+  gurmukhi: 'Gurmukhi',
+  odia: 'Oriya',
+  khmer: 'Khmer',
+  myanmar: 'Myanmar',
+  lao: 'Lao',
+  georgian: 'Georgian',
+  armenian: 'Armenian',
+  ethiopic: 'Ethiopic',
+} as const;
+
 const scriptByLocale: Record<(typeof addedLocaleIds)[number], string> = {
   wuu: 'Han',
   yue: 'Han',
@@ -97,6 +123,14 @@ const allowedSharedTerms = new Set([
   'HTML5',
   'URL',
   'JSON',
+  'MCP',
+  'MCP_LIMIT',
+  'Google Analytics',
+  'Cloudflare',
+  'Lumi Web Games',
+  'Lumi',
+  'Google',
+  '/webgames/',
   '4×4',
   '00:00 UTC',
   ...Array.from({ length: 10 }, (_, number) => String(number)),
@@ -166,6 +200,65 @@ test('all 86 ranked speaker targets map to registered locales', () => {
   for (const [index, target] of topSpeakerLanguageTargets2026.entries()) {
     assert.equal(target.rank, index + 1);
     assert.ok(registered.has(target.localeId), `Missing route for ${target.name}`);
+  }
+});
+
+test('every locale has complete full-directory UI and category packs in its registered script', () => {
+  const englishUi = JSON.parse(readFileSync('src/i18n/ui/en.json', 'utf8')) as Record<string, unknown>;
+  const englishCategories = JSON.parse(readFileSync('src/i18n/categories/en.json', 'utf8')) as Record<
+    string,
+    unknown
+  >;
+
+  for (const locale of locales) {
+    const uiPath = `src/i18n/ui/${locale.id}.json`;
+    const categoryPath = `src/i18n/categories/${locale.id}.json`;
+    const uiFiles = new Set(readdirSync('src/i18n/ui').filter((file) => file.endsWith('.json')));
+    const categoryFiles = new Set(
+      readdirSync('src/i18n/categories').filter((file) => file.endsWith('.json')),
+    );
+    assert.ok(uiFiles.has(`${locale.id}.json`), `${locale.id}: missing site UI pack`);
+    assert.ok(categoryFiles.has(`${locale.id}.json`), `${locale.id}: missing category pack`);
+
+    const ui = JSON.parse(readFileSync(uiPath, 'utf8')) as Record<string, unknown>;
+    const categories = JSON.parse(readFileSync(categoryPath, 'utf8')) as Record<string, unknown>;
+    assertSameShape(englishUi, ui, `${locale.id}/site-ui`);
+    assertSameShape(englishCategories, categories, `${locale.id}/categories`);
+    const categoryCopy = Object.values(categories) as Array<{
+      summary: string;
+      description: string;
+    }>;
+    assert.equal(
+      new Set(categoryCopy.map((copy) => copy.summary)).size,
+      12,
+      `${locale.id}: category summaries need distinct intent`,
+    );
+    assert.equal(
+      new Set(categoryCopy.map((copy) => copy.description)).size,
+      12,
+      `${locale.id}: category descriptions need distinct intent`,
+    );
+    assert.ok(
+      ui.translationStatus === 'machine-draft' || ui.translationStatus === 'reviewed',
+      `${locale.id}: missing translation status`,
+    );
+    assert.ok(!JSON.stringify(ui).includes('TODO'), `${locale.id}: UI placeholder`);
+    assert.ok(!JSON.stringify(categories).includes('TODO'), `${locale.id}: category placeholder`);
+
+    if (locale.id !== 'en') {
+      const { translationStatus: _status, ...englishText } = englishUi;
+      const { translationStatus: _localizedStatus, ...localizedText } = ui;
+      assertNoExactEnglishFallbacks(englishText, localizedText, `${locale.id}/site-ui`);
+      assertNoExactEnglishFallbacks(englishCategories, categories, `${locale.id}/categories`);
+    }
+
+    const writingSystem =
+      locale.script === 'cjk' && locale.id === 'ko' ? 'Hangul' : scriptByFamily[locale.script];
+    assert.match(
+      `${JSON.stringify(ui)}${JSON.stringify(categories)}`,
+      new RegExp(`\\p{Script=${writingSystem}}`, 'u'),
+      `${locale.id}: missing ${writingSystem} site copy`,
+    );
   }
 });
 

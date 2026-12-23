@@ -1,6 +1,6 @@
 # Language coverage audit
 
-Checked 22 December 2026 against the user goal to support the 86 biggest languages. The registry now includes every entry in the adopted total-speaker ranking while retaining the previous locale URLs.
+Checked 23 December 2026 against the user goal to support the 86 biggest languages. The registry now includes every entry in the adopted total-speaker ranking while retaining the previous locale URLs.
 
 ## Method
 
@@ -105,4 +105,4 @@ Mapped ranking entries: **86 of 86**. Each now has a locale route and game pack;
 
 ## Coverage limits
 
-“Biggest” depends on the ranking and on how dialect continua are divided. This implementation uses the public CLDR/UN total-speaker estimate and keeps all earlier locale URLs. The game packs are marked machine-draft. `vietnamese-daily-word-guess` still uses a Vietnamese word bank in every UI locale; its title and copy identify that limit. Full directory and category UI packs remain available in English and Vietnamese only.
+“Biggest” depends on the ranking and on how dialect continua are divided. This implementation uses the public CLDR/UN total-speaker estimate and keeps all earlier locale URLs. Game, directory and category packs are machine-draft across all 122 routes. `vietnamese-daily-word-guess` still uses a Vietnamese word bank in every UI locale; its title and copy identify that limit. Native language review is still required.

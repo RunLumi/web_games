@@ -32,6 +32,7 @@ test('122 locale routes include all 86 ranked language targets and preserve SEO 
   assert.equal(new Set(locales.map((locale) => locale.id)).size, 122);
   assert.equal(new Set(locales.map((locale) => locale.code)).size, 122);
   assert.equal(new Set(locales.map((locale) => locale.code.toLowerCase().split('-')[0])).size, 119);
+  assert.equal(locales.find((locale) => locale.id === 'si')?.script, 'sinhala');
   assert(locales.every((locale) => Intl.getCanonicalLocales(locale.code).length === 1));
   assert(locales.every((locale) => reservedSlugs.has(locale.id)));
   assert.equal(topSpeakerLanguageTargets2026.length, 86);
