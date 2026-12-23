@@ -63,6 +63,7 @@ for (const mode of ['stdio', 'http'])
         'ultimate-tic-tac-toe',
         'four-in-a-row',
         'reversi',
+        'mancala',
       ],
     );
     const played = await client.callTool({
@@ -339,5 +340,30 @@ for (const mode of ['stdio', 'http'])
       { board: 'large' },
     ]) {
       assert.equal((await reversi(bad)).isError, true, JSON.stringify(bad));
+    }
+    const mancala = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'mancala', arguments: args });
+    const sown = JSON.parse(textContent(await mancala(examples.mancala)));
+    assert.equal(sown.turn, 1);
+    assert.equal(sown.anotherTurn, true);
+    assert.deepEqual(sown.player1Pits, [4, 4, 0, 5, 5, 5]);
+    assert.ok(sown.legalMoves.includes(sown.suggestion));
+    const shortGame = [2, 5, 8, 9, 0, 10, 0, 11, 0, 12];
+    const shortEnd = JSON.parse(textContent(await mancala({ moves: shortGame })));
+    assert.equal(shortEnd.winner, 1);
+    assert.deepEqual(shortEnd.scores, { player1: 41, player2: 7 });
+    const relay = JSON.parse(textContent(await mancala({ rule: 'avalanche', moves: [0] })));
+    assert.deepEqual(relay.player1Pits, [1, 4, 1, 10, 1, 1]);
+    assert.deepEqual(relay.player2Pits, [3, 0, 2, 9, 2, 9]);
+    for (const bad of [
+      { moves: [6] },
+      { moves: [7] },
+      { moves: [13] },
+      { moves: [...shortGame, 0] },
+      { action: 'suggest', moves: shortGame },
+      { level: 'hard' },
+      { rule: 'huge' },
+    ]) {
+      assert.equal((await mancala(bad)).isError, true, JSON.stringify(bad));
     }
   });

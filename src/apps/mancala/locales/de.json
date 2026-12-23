@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Mancala online | Gegen den Computer oder zu zweit",
+  "summary": "Steine ums Brett verteilen: gegen den Computer, an einem Handy oder per Link.",
+  "description": "Nimm die Steine aus einer deiner Mulden und lege sie einzeln rund ums Brett ab. Wer am Ende die meisten im Speicher hat, gewinnt. Spiele in drei Stufen gegen den Computer, zu zweit an einem Handy oder schicke einem Freund Züge als Links. Ohne Konto.",
+  "keywords": "mancala, mancala online, mancala gegen computer, mancala zu zweit, kalaha online",
+  "steps": [
+    "Wähle einen Gegner: den Computer, einen Freund an diesem Handy oder einen Freund per Link.",
+    "Wähle eine deiner sechs Mulden. Ihre Steine werden gegen den Uhrzeigersinn einzeln in die nächsten Mulden gelegt. Dein eigener Speicher bekommt auch einen, der Speicher des Gegners wird übersprungen. Landet der letzte Stein in deinem Speicher, bist du noch einmal dran.",
+    "Landet der letzte Stein in einer leeren Mulde auf deiner Seite und liegen in der Mulde gegenüber Steine, kommen alle in deinen Speicher. Hat eine Seite keine Steine mehr in ihren Mulden, behält die andere Seite die Steine aus ihren eigenen Mulden. Wer mehr Steine hat, gewinnt."
+  ],
+  "example": "Am Anfang liegen in jeder Mulde vier Steine. Spiele deine dritte Mulde: Die Steine landen in deiner vierten, fünften und sechsten Mulde und dann in deinem Speicher. Der letzte landet in deinem Speicher, also bist du noch einmal dran.",
+  "faqs": [
+    {
+      "q": "Was ist ein guter erster Zug?",
+      "a": "Wenn du anfängst, deine dritte Mulde: Ihr letzter Stein landet in deinem Speicher, also bist du noch einmal dran. Suche danach weitere Züge, die in deinem Speicher enden, dann Steine, die du erobern kannst. Achte auf deine vollen Mulden gegenüber einer leeren, denn der Gegner kann sie vielleicht erobern."
+    },
+    {
+      "q": "Was ist der Lawinenmodus?",
+      "a": "Landet der letzte Stein in einer Mulde, in der schon Steine liegen, egal auf welcher Seite, nimmst du alle auf und machst weiter. Dein Zug endet, wenn der letzte Stein in einer leeren Mulde landet. Landet er in deinem Speicher, bist du noch einmal dran. Aus der Mulde gegenüber wird nichts genommen."
+    },
+    {
+      "q": "Kann ich sehen, wo der letzte Stein landet?",
+      "a": "Ja. Zeige mit der Maus auf eine deiner Mulden oder halte den Finger darauf, dann wird die Stelle umrandet, an der der Zug endet. Gedrückthalten zeigt sie nur; kurzes Tippen spielt."
+    },
+    {
+      "q": "Wie spiele ich per Link gegen einen Freund?",
+      "a": "Mach deinen Zug, tippe auf Zug senden und teile den Link. Dein Freund öffnet ihn, zieht und schickt einen neuen Link zurück. Die Züge stecken im Link, ihr braucht also keine Konten und müsst nicht gleichzeitig online sein."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien gegen den Computer, und zwar in diesem Browser. Wenn du ein unfertiges Spiel nach fünf oder mehr eigenen Zügen verlässt, endet deine aktuelle Siegesserie."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "turn": "Zug",
+    "winner": "Gewonnen:",
+    "draw": "Unentschieden.",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Mancala",
+    "boardLabel": "Mancala-Spielbrett",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "byLink": "Per Link",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "undo": "Rückgängig",
+    "you": "Du",
+    "friend": "Freund",
+    "sendMove": "Zug senden",
+    "waiting": "Sende diesen Zug und warte dann auf den Link deines Freundes.",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "player": "Spieler",
+    "again": "noch ein Zug",
+    "avalanche": "Lawinenmodus"
+  }
+}

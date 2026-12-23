@@ -107,7 +107,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(10);
+  await expect(page.locator('.card')).toHaveCount(11);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
@@ -118,6 +118,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(7)).toContainText('Ultimate Tic-Tac-Toe');
   await expect(page.locator('.card').nth(8)).toContainText('Four in a Row');
   await expect(page.locator('.card').nth(9)).toContainText('Reversi');
+  await expect(page.locator('.card').nth(10)).toContainText('Mancala');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await expect(page.locator('.foot-badge').nth(2)).toHaveText(`${locales.length} language options`);
   await page.keyboard.press('/');
@@ -132,7 +133,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await footerLanguages.locator('details summary').click();
   await footerLanguages.getByRole('link', { name: /Tiếng Việt/ }).click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.card')).toHaveCount(10);
+  await expect(page.locator('.card')).toHaveCount(11);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
   await expect(page.locator('.card').nth(2)).toContainText('Trò chơi ghép nhóm từ');
@@ -143,6 +144,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(7)).toContainText('Tic Tac Toe');
   await expect(page.locator('.card').nth(8)).toContainText('Cờ 4 quân');
   await expect(page.locator('.card').nth(9)).toContainText('Cờ lật');
+  await expect(page.locator('.card').nth(10)).toContainText('Mancala');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await expect(page.locator('.foot-badge').nth(2)).toHaveText(`${locales.length} lựa chọn ngôn ngữ`);
   await page.locator('footer [data-privacy]').click();
@@ -166,7 +168,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(10);
+    await expect(page.locator('.card')).toHaveCount(11);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -176,7 +178,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await open(page, `${prefix}/category/two-player`);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(5);
+    await expect(page.locator('.card')).toHaveCount(6);
     await expectNoHorizontalOverflow(page, `${locale.id} two-player category hub`);
   }
 
@@ -290,6 +292,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
       'ultimate-tic-tac-toe',
       'four-in-a-row',
       'reversi',
+      'mancala',
     ]) {
       const response = await request.get(root + '/' + locale + '/' + slug);
       expect(response.status(), locale + '/' + slug).toBe(200);
@@ -405,6 +408,7 @@ for (const slug of [
   'ultimate-tic-tac-toe',
   'four-in-a-row',
   'reversi',
+  'mancala',
 ]) {
   test(`${slug} fits and exits fullscreen on all locale pages at 320px`, async ({ page }) => {
     const pageErrors: string[] = [];
@@ -1092,6 +1096,7 @@ for (const slug of [
   'ultimate-tic-tac-toe',
   'four-in-a-row',
   'reversi',
+  'mancala',
 ]) {
   test(`${slug} fits fullscreen at phone, tablet and desktop widths`, async ({ page }) => {
     const errors: string[] = [];
@@ -1137,7 +1142,7 @@ for (const slug of [
   });
 }
 
-test('all ten games accept phone touch input', async ({ browser }) => {
+test('all eleven games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
     baseURL: localOrigin,
     viewport: { width: 320, height: 640 },
@@ -1224,6 +1229,11 @@ test('all ten games accept phone touch input', async ({ browser }) => {
     await page.locator('[data-cell="19"]').tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state.moves[0]).toBe(19);
+
+    await open(page, '/mancala');
+    await page.locator('[data-cell="2"]').tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.moves[0]).toBe(2);
     expect(errors).toEqual([]);
   } finally {
     await context.close();

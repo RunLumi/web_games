@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Lojëra për dy veta",
+  "title": "Mancala online | Me kompjuterin ose për dy lojtarë",
+  "summary": "Shpërndaj gurët në tabelë: me kompjuterin, në një telefon ose me lidhje.",
+  "description": "Merr gurët nga një gropë e jotja dhe lëshoji një nga një rreth e rrotull. Fiton kush ka më shumë gurë në depo. Luaj me kompjuterin në tre nivele, ndani një telefon ose dërgoji një miku lëvizjet si lidhje. Pa llogari.",
+  "keywords": "mancala, mancala online, mancala me kompjuterin, mancala për dy lojtarë, mancala ortek",
+  "steps": [
+    "Zgjidh kundërshtarin: kompjuterin, një mik në këtë telefon ose një mik me lidhje.",
+    "Zgjidh një nga gjashtë gropat e tua. Gurët e saj bien një nga një në gropat pasuese, në drejtim të kundërt me akrepat e orës. Edhe depoja jote merr një, por depoja e kundërshtarit kapërcehet. Nëse guri i fundit bie në depon tënde, luan përsëri.",
+    "Nëse guri i fundit bie në një gropë bosh në anën tënde dhe gropa përballë ka gurë, të gjithë shkojnë në depon tënde. Kur njërës anë nuk i mbeten gurë në gropa, ana tjetër mban gurët e gropave të veta. Fiton lojtari me më shumë gurë."
+  ],
+  "example": "Në fillim çdo gropë ka katër gurë. Luaj gropën tënde të tretë: gurët bien në gropën e katërt, të pestë dhe të gjashtë e pastaj në depon tënde. I fundit bie në depo, ndaj luan përsëri.",
+  "faqs": [
+    {
+      "q": "Cila është një lëvizje e parë e mirë?",
+      "a": "Nëse luan i pari, gropa e tretë: guri i fundit bie në depon tënde dhe luan përsëri. Pastaj kërko lëvizje të tjera që mbarojnë në depo, e më pas gurë që mund t'i marrësh. Ruaj gropat e tua të mbushura përballë gropave bosh, sepse kundërshtari mund t'i marrë."
+    },
+    {
+      "q": "Çfarë është mënyra ortek?",
+      "a": "Nëse guri i fundit bie në një gropë që ka tashmë gurë, në cilëndo anë, i merr të gjithë dhe vazhdon. Radha jote mbaron kur guri i fundit bie në një gropë bosh. Nëse bie në depon tënde, luan përsëri. Nga gropa përballë nuk merret asgjë."
+    },
+    {
+      "q": "A mund të shoh ku do të bjerë guri i fundit?",
+      "a": "Po. Vendos miun mbi një gropë tënden ose mbaje gishtin mbi të dhe vendi ku mbaron lëvizja rrethohet me vijë. Mbajtja vetëm e tregon; një prekje e shpejtë luan."
+    },
+    {
+      "q": "Si të luaj me një mik me lidhje?",
+      "a": "Bëj lëvizjen, prek „Dërgo lëvizjen“ dhe ndaje lidhjen. Miku e hap, luan dhe të kthen një lidhje të re. Lëvizjet udhëtojnë brenda lidhjes, ndaj nuk ju duhen llogari e as të jeni online në të njëjtën kohë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Vetëm cilësimet e tua dhe seritë e fitoreve kundër kompjuterit, në këtë shfletues. Nëse largohesh nga një lojë e papërfunduar pasi ke bërë pesë ose më shumë lëvizje të tuat, seria aktuale përfundon."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "processedLocally": "Loja mbetet në këtë pajisje.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "turn": "Radha",
+    "winner": "Fiton:",
+    "draw": "Barazim.",
+    "newGame": "Lojë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "gameName": "Mancala",
+    "boardLabel": "Tabela e lojës mancala",
+    "opponent": "Kundërshtari",
+    "computer": "Kompjuteri",
+    "onePhone": "Një telefon",
+    "byLink": "Me lidhje",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "medium": "Mesatar",
+    "hard": "Vështirë",
+    "undo": "Zhbëj",
+    "you": "Ti",
+    "friend": "Miku",
+    "sendMove": "Dërgo lëvizjen",
+    "waiting": "Dërgoje këtë lëvizje, pastaj prit lidhjen e mikut.",
+    "streak": "Fitore radhazi",
+    "best": "Rekordi",
+    "player": "Lojtari",
+    "again": "edhe një lëvizje",
+    "avalanche": "Mënyra ortek"
+  }
+}

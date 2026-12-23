@@ -56,6 +56,8 @@ export type BoardView<G> = {
   game: G;
   /** False while someone else is to move or the game is over. */
   canPlay: boolean;
+  /** The side of the person holding this phone; the first side when two people share it. */
+  mySide: Side;
   /** A square picked by touch and not yet played. */
   aim: number | null;
   format: (value: number) => string;
@@ -364,6 +366,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   const view: BoardView<G> = {
     game,
     canPlay: isMyTurn,
+    mySide,
     aim,
     format,
     nameOf,

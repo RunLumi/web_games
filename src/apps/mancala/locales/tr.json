@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "İki kişilik oyunlar",
+  "title": "Mancala Oyna | Bilgisayara Karşı veya İki Kişilik",
+  "summary": "Taşları tahtaya dağıt: bilgisayara karşı, tek telefonda veya bağlantıyla oyna.",
+  "description": "Kuyularından birindeki taşları al ve sırayla birer birer bırak. Haznesinde en çok taş olan kazanır. Bilgisayara karşı üç seviyede oyna, tek telefonu paylaş veya arkadaşına hamleleri bağlantıyla gönder. Hesap gerekmez.",
+  "keywords": "mancala, mancala oyna, mancala bilgisayara karşı, iki kişilik mancala, mancala çığ modu",
+  "steps": [
+    "Rakip seç: bilgisayar, bu telefondaki bir arkadaşın veya bağlantıyla bir arkadaşın.",
+    "Altı kuyundan birini seç. İçindeki taşlar saat yönünün tersine, sonraki kuyulara birer birer düşer. Kendi haznene de bir taş gider, ama rakibin haznesi atlanır. Son taş haznene düşerse tekrar oynarsın.",
+    "Son taş senin tarafındaki boş bir kuyuya düşerse ve karşı kuyuda taş varsa, hepsi haznene gider. Bir tarafın kuyularında taş kalmayınca, diğer taraf kendi kuyularındaki taşları alır. Daha çok taşı olan oyuncu kazanır."
+  ],
+  "example": "Başta her kuyuda dört taş vardır. Üçüncü kuyunu oyna: taşlar dördüncü, beşinci ve altıncı kuyuna, sonra da haznene düşer. Sonuncusu haznene düştüğü için tekrar oynarsın.",
+  "faqs": [
+    {
+      "q": "İyi bir ilk hamle nedir?",
+      "a": "İlk sen oynuyorsan üçüncü kuyun: son taş haznene düşer ve tekrar oynarsın. Sonra haznende biten başka hamleler, ardından alabileceğin taşlar ara. Boş kuyuların karşısındaki dolu kuyularına dikkat et, çünkü rakip onları alabilir."
+    },
+    {
+      "q": "Çığ modu nedir?",
+      "a": "Son taş, hangi tarafta olursa olsun, içinde taş olan bir kuyuya düşerse hepsini alıp devam edersin. Son taş boş bir kuyuya düşünce sıran biter. Haznene düşerse tekrar oynarsın. Karşı kuyudan taş alınmaz."
+    },
+    {
+      "q": "Son taşın nereye düşeceğini görebilir miyim?",
+      "a": "Evet. Fareyi bir kuyunun üzerine getir veya parmağını üzerinde basılı tut, hamlenin biteceği yer çerçevelenir. Basılı tutmak yalnızca gösterir; kısa bir dokunuş oynar."
+    },
+    {
+      "q": "Arkadaşımla bağlantıyla nasıl oynarım?",
+      "a": "Hamleni yap, Hamleyi gönder düğmesine dokun ve bağlantıyı paylaş. Arkadaşın bağlantıyı açar, oynar ve sana yeni bir bağlantı yollar. Hamleler bağlantının içinde taşınır; hesap açmanız veya aynı anda çevrimiçi olmanız gerekmez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yalnızca ayarlarını ve bilgisayara karşı galibiyet serilerini, bu tarayıcıda. Kendi beş veya daha fazla hamlenden sonra bitmemiş bir oyundan ayrılmak, mevcut galibiyet serisini sona erdirir."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "turn": "Sıra",
+    "winner": "Kazanan:",
+    "draw": "Berabere.",
+    "newGame": "Yeni oyun",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Mancala",
+    "boardLabel": "Mancala tahtası",
+    "opponent": "Rakip",
+    "computer": "Bilgisayar",
+    "onePhone": "Tek telefon",
+    "byLink": "Bağlantıyla",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "undo": "Geri al",
+    "you": "Sen",
+    "friend": "Arkadaş",
+    "sendMove": "Hamleyi gönder",
+    "waiting": "Bu hamleyi gönder, sonra arkadaşının bağlantısını bekle.",
+    "streak": "Galibiyet serisi",
+    "best": "En iyi",
+    "player": "Oyuncu",
+    "again": "bir hamle daha",
+    "avalanche": "Çığ modu"
+  }
+}

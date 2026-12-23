@@ -35,6 +35,14 @@ import {
   sizes as reversiSizes,
   winnerOf as reversiWinner,
 } from '../src/apps/reversi/rules.ts';
+import { chooseMove as chooseMancalaMove } from '../src/apps/mancala/computer.ts';
+import { MAX_LINK_MOVES as MAX_MANCALA_MOVES } from '../src/apps/mancala/link.ts';
+import {
+  legalMoves as mancalaMoves,
+  replay as replayMancala,
+  scoreOf as mancalaScores,
+  winnerOf as mancalaWinner,
+} from '../src/apps/mancala/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -569,6 +577,51 @@ export function createServer(remote = false) {
           isError: true,
           content: [
             { type: 'text', text: error instanceof Error ? error.message : 'Invalid reversi request.' },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'mancala',
+    {
+      title: 'Mancala rules',
+      description:
+        'Replay a bounded list of pits in a mancala game and return the stones in every pit, both stores, the legal moves and the result, or suggest one pit for the side to move at the easy or medium level. Six pits a side, four stones in each. Player 1 owns pits 0 to 5 and store 6, player 2 owns pits 7 to 12 and store 13. A last stone in your own store gives another turn. With the capture rule a last stone in an empty pit of your own takes the stones opposite; with the avalanche rule a last stone in a filled pit picks that pit up and carries on. This tool does not connect players or save games.',
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        rule: z.enum(['capture', 'avalanche']).default('capture'),
+        moves: z.array(z.number().int().min(0).max(12)).max(MAX_MANCALA_MOVES).default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, moves, level, seed }) => {
+      try {
+        const state = replayMancala(rule, moves);
+        const [player1, player2] = mancalaScores(state);
+        const result = {
+          coordinateSystem:
+            'moves, legalMoves, landed and suggestion are places in the direction of play: pits 0 to 5 and store 6 of player 1, then pits 7 to 12 and store 13 of player 2',
+          rule,
+          status: state.status,
+          turn: state.status === 'playing' ? state.turn : null,
+          winner: state.status === 'won' ? mancalaWinner(state) : null,
+          anotherTurn: state.again,
+          scores: { player1, player2 },
+          moves: moves.length,
+          player1Pits: state.board.slice(0, 6),
+          player2Pits: state.board.slice(7, 13),
+          landed: state.landed,
+          legalMoves: mancalaMoves(state),
+          ...(action === 'suggest' ? { suggestion: chooseMancalaMove(state, level, seed) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid mancala request.' },
           ],
         };
       }

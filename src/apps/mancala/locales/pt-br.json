@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Jogos para duas pessoas",
+  "title": "Mancala online | Contra o computador ou para 2 jogadores",
+  "summary": "Distribua pedras pelo tabuleiro: contra o computador, em um celular ou por link.",
+  "description": "Pegue as pedras de uma das suas covas e solte uma a uma em volta do tabuleiro. Vence quem tiver mais pedras no armazém. Jogue contra o computador em três níveis, dividam um celular ou envie jogadas a um amigo por link. Sem conta.",
+  "keywords": "mancala, mancala online, mancala contra o computador, mancala 2 jogadores, jogo mancala",
+  "steps": [
+    "Escolha o adversário: o computador, um amigo neste celular ou um amigo por link.",
+    "Escolha uma das suas seis covas. As pedras caem uma a uma nas covas seguintes, no sentido anti-horário. O seu armazém também recebe uma, mas o do adversário é pulado. Se a última pedra cair no seu armazém, você joga de novo.",
+    "Se a última pedra cair em uma cova vazia do seu lado e a cova da frente tiver pedras, todas vão para o seu armazém. Quando um lado fica sem pedras nas covas, o outro fica com as pedras das próprias covas. Vence o jogador com mais pedras."
+  ],
+  "example": "No começo, cada cova tem quatro pedras. Jogue a sua terceira cova: as pedras caem na quarta, na quinta e na sexta e depois no seu armazém. A última cai no seu armazém, então você joga de novo.",
+  "faqs": [
+    {
+      "q": "Qual é uma boa primeira jogada?",
+      "a": "Se você começar, a terceira cova: a última pedra cai no seu armazém e você joga de novo. Depois, procure mais jogadas que terminem no armazém e então pedras que você possa capturar. Cuidado com as suas covas cheias em frente a uma cova vazia, porque o adversário pode conseguir capturá-las."
+    },
+    {
+      "q": "O que é o modo avalanche?",
+      "a": "Se a última pedra cair em uma cova que já tem pedras, de qualquer lado, você pega todas e continua. A sua vez acaba quando a última pedra cai em uma cova vazia. Se cair no seu armazém, você joga de novo. Nada é tirado da cova da frente."
+    },
+    {
+      "q": "Posso ver onde a última pedra vai cair?",
+      "a": "Sim. Aponte o mouse para uma das suas covas ou mantenha o dedo sobre ela, e o lugar onde a jogada termina fica contornado. Segurar apenas mostra; um toque rápido faz a jogada."
+    },
+    {
+      "q": "Como jogar com um amigo por link?",
+      "a": "Faça sua jogada, toque em Enviar jogada e compartilhe o link. Seu amigo abre, joga e manda um novo link de volta. As jogadas vão dentro do link, então vocês não precisam de conta nem estar on-line ao mesmo tempo."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Apenas suas configurações e suas sequências de vitórias contra o computador, neste navegador. Sair de uma partida inacabada depois de fazer cinco ou mais jogadas suas encerra a sequência atual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "processedLocally": "A partida fica neste dispositivo.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "turn": "Vez",
+    "winner": "Vence:",
+    "draw": "Empate.",
+    "newGame": "Novo jogo",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "gameName": "Mancala",
+    "boardLabel": "Tabuleiro de Mancala",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "Um celular",
+    "byLink": "Por link",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "undo": "Desfazer",
+    "you": "Você",
+    "friend": "Amigo",
+    "sendMove": "Enviar jogada",
+    "waiting": "Envie esta jogada e espere o link do seu amigo.",
+    "streak": "Vitórias seguidas",
+    "best": "Recorde",
+    "player": "Jogador",
+    "again": "mais uma vez",
+    "avalanche": "Modo avalanche"
+  }
+}

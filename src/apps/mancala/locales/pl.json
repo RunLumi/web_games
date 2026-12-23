@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Mancala online | Z komputerem lub dla 2 graczy",
+  "summary": "Rozsiewaj kamyki po planszy: z komputerem, na jednym telefonie lub przez link.",
+  "description": "Weź kamyki z jednego ze swoich dołków i rozkładaj je po jednym wokół planszy. Wygrywa ten, kto ma więcej kamyków w bazie. Graj z komputerem na trzech poziomach, we dwoje na jednym telefonie lub wysyłaj znajomemu ruchy jako linki. Bez konta.",
+  "keywords": "mancala, mancala online, mancala z komputerem, mancala dla 2 graczy, gra kalaha",
+  "steps": [
+    "Wybierz przeciwnika: komputer, znajomego przy tym telefonie lub znajomego przez link.",
+    "Wybierz jeden ze swoich sześciu dołków. Kamyki trafiają po jednym do kolejnych dołków, przeciwnie do ruchu wskazówek zegara. Twoja baza też dostaje jeden, ale bazę przeciwnika się pomija. Jeśli ostatni kamyk trafi do Twojej bazy, grasz jeszcze raz.",
+    "Jeśli ostatni kamyk trafi do pustego dołka po Twojej stronie, a w dołku naprzeciwko są kamyki, wszystkie idą do Twojej bazy. Gdy jedna strona nie ma już kamyków w dołkach, druga zatrzymuje te ze swoich dołków. Wygrywa gracz z większą liczbą kamyków."
+  ],
+  "example": "Na początku w każdym dołku są cztery kamyki. Zagraj trzecim dołkiem: kamyki trafią do czwartego, piątego i szóstego dołka, a potem do bazy. Ostatni ląduje w bazie, więc grasz jeszcze raz.",
+  "faqs": [
+    {
+      "q": "Jaki jest dobry pierwszy ruch?",
+      "a": "Jeśli zaczynasz, wybierz trzeci dołek: ostatni kamyk trafi do bazy i grasz jeszcze raz. Potem szukaj kolejnych ruchów kończących się w bazie, a następnie kamyków do zbicia. Uważaj na swoje pełne dołki naprzeciw pustych, bo przeciwnik może je zbić."
+    },
+    {
+      "q": "Na czym polega tryb lawiny?",
+      "a": "Jeśli ostatni kamyk trafi do dołka, w którym są już kamyki, po dowolnej stronie, zabierasz je wszystkie i grasz dalej. Kolejka kończy się, gdy ostatni kamyk trafi do pustego dołka. Jeśli trafi do Twojej bazy, grasz jeszcze raz. Z dołka naprzeciwko nic nie zabierasz."
+    },
+    {
+      "q": "Czy widać, gdzie wyląduje ostatni kamyk?",
+      "a": "Tak. Wskaż myszą jeden ze swoich dołków albo przytrzymaj na nim palec, a miejsce, w którym kończy się ruch, zostanie obrysowane. Przytrzymanie tylko je pokazuje; szybkie dotknięcie wykonuje ruch."
+    },
+    {
+      "q": "Jak grać ze znajomym przez link?",
+      "a": "Wykonaj ruch, dotknij Wyślij ruch i udostępnij link. Znajomy otwiera go, gra i odsyła nowy link. Ruchy są zapisane w linku, więc nie potrzebujecie kont ani nie musicie być online w tym samym czasie."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko Twoje ustawienia i serie zwycięstw z komputerem, w tej przeglądarce. Opuszczenie nieukończonej gry po wykonaniu co najmniej pięciu własnych ruchów przerywa bieżącą serię zwycięstw."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "turn": "Ruch",
+    "winner": "Wygrywa:",
+    "draw": "Remis.",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "gameName": "Mancala",
+    "boardLabel": "Plansza do gry mancala",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "byLink": "Przez link",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "undo": "Cofnij",
+    "you": "Ty",
+    "friend": "Znajomy",
+    "sendMove": "Wyślij ruch",
+    "waiting": "Wyślij ten ruch i poczekaj na link od znajomego.",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord",
+    "player": "Gracz",
+    "again": "jeszcze jeden ruch",
+    "avalanche": "Tryb lawiny"
+  }
+}

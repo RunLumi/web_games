@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Spellen voor twee",
+  "title": "Mancala online | Tegen de computer of met 2 spelers",
+  "summary": "Verdeel steentjes over het bord: tegen de computer, op één telefoon of via link.",
+  "description": "Pak de steentjes uit een van je kuiltjes en leg ze een voor een rond het bord. Wie de meeste in zijn thuiskuil heeft, wint. Speel tegen de computer op drie niveaus, deel één telefoon of stuur een vriend je zetten als links. Zonder account.",
+  "keywords": "mancala, mancala online, mancala tegen computer, mancala 2 spelers, kalaha online",
+  "steps": [
+    "Kies een tegenstander: de computer, een vriend op deze telefoon of een vriend via een link.",
+    "Kies een van je zes kuiltjes. De steentjes gaan een voor een in de volgende kuiltjes, tegen de klok in. Je eigen thuiskuil krijgt er ook een, maar die van je tegenstander sla je over. Eindigt het laatste steentje in je thuiskuil, dan mag je nog een keer.",
+    "Komt het laatste steentje in een leeg kuiltje aan jouw kant en liggen er steentjes in het kuiltje ertegenover, dan gaan ze allemaal naar je thuiskuil. Heeft een kant geen steentjes meer in de kuiltjes, dan houdt de andere kant de steentjes uit de eigen kuiltjes. Wie de meeste steentjes heeft, wint."
+  ],
+  "example": "Aan het begin liggen in elk kuiltje vier steentjes. Speel je derde kuiltje: de steentjes gaan naar je vierde, vijfde en zesde kuiltje en dan naar je thuiskuil. Het laatste komt in je thuiskuil, dus je mag nog een keer.",
+  "faqs": [
+    {
+      "q": "Wat is een goede eerste zet?",
+      "a": "Begin je, dan je derde kuiltje: het laatste steentje komt in je thuiskuil, dus je mag nog een keer. Zoek daarna meer zetten die in je thuiskuil eindigen en dan steentjes die je kunt slaan. Let op je volle kuiltjes tegenover een leeg kuiltje, want je tegenstander kan ze misschien slaan."
+    },
+    {
+      "q": "Wat is de lawinestand?",
+      "a": "Komt het laatste steentje in een kuiltje waar al steentjes liggen, aan welke kant ook, dan pak je ze allemaal op en ga je door. Je beurt eindigt als het laatste steentje in een leeg kuiltje komt. Komt het in je thuiskuil, dan mag je nog een keer. Uit het kuiltje ertegenover wordt niets gepakt."
+    },
+    {
+      "q": "Kan ik zien waar het laatste steentje komt?",
+      "a": "Ja. Wijs met de muis een van je kuiltjes aan, of houd je vinger erop, dan krijgt de plek waar de zet eindigt een rand. Vasthouden toont het alleen; een korte tik doet de zet."
+    },
+    {
+      "q": "Hoe speel ik via een link tegen een vriend?",
+      "a": "Doe je zet, tik op Verstuur zet en deel de link. Je vriend opent hem, speelt en stuurt een nieuwe link terug. De zetten zitten in de link, dus jullie hebben geen account nodig en hoeven niet tegelijk online te zijn."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Alleen je instellingen en je winstreeksen tegen de computer, in deze browser. Een onafgemaakt spel verlaten nadat je zelf vijf of meer zetten hebt gedaan, beëindigt je huidige winstreeks."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "processedLocally": "Het spel blijft op dit apparaat.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "turn": "Beurt",
+    "winner": "Wint:",
+    "draw": "Gelijkspel.",
+    "newGame": "Nieuw spel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "gameName": "Mancala",
+    "boardLabel": "Mancalabord",
+    "opponent": "Tegenstander",
+    "computer": "De computer",
+    "onePhone": "Eén telefoon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "medium": "Gemiddeld",
+    "hard": "Moeilijk",
+    "undo": "Terugnemen",
+    "you": "Jij",
+    "friend": "Vriend",
+    "sendMove": "Verstuur zet",
+    "waiting": "Verstuur deze zet en wacht dan op de link van je vriend.",
+    "streak": "Winstreeks",
+    "best": "Record",
+    "player": "Speler",
+    "again": "nog een beurt",
+    "avalanche": "Lawinestand"
+  }
+}

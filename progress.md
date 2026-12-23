@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Mancala, the eleventh game
+
+- Added `mancala` (G112 and G318): against the computer (three levels), on one phone, or turn by turn through links, with the usual capture rule or avalanche mode. Pointing at a pit, or holding a finger on it, outlines where the last stone will land, and every move is shown stone by stone.
+- On a phone the stores lie above and below the pits, so all twelve pits are at least 44 px wide at 320 px. The player's own pits are always the near row; for that the shared turn game now tells a board which side holds the phone.
+- In avalanche mode a deep search took 35 to 38 of the 48 stones before the other player had moved. Both upper levels therefore look only two moves ahead there and take at most 17 in 600 measured openings.
+- In local matches medium beat easy 38 of 40 and hard beat medium 9 of 10 with captures, and 69% and 77% of 400 games in avalanche mode. A move took at most about 0.1 s on a desktop Mac. Strength against people and speed on phones are not measured.
+- Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
 ## 2026-12-23 — Reversi, the tenth game
 
 - Added `reversi` (G111 and G317): against the computer (three levels), on one phone, or turn by turn through links, on 8 × 8 or 6 × 6. Dots mark the playable squares; pointing at one, or holding a finger on it, outlines the discs it turns over.

@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Hry pre dvoch",
+  "title": "Mancala online | Proti počítaču alebo pre dvoch hráčov",
+  "summary": "Rozsievajte kamienky po ploche: s počítačom, na jednom telefóne alebo cez odkaz.",
+  "description": "Vezmite kamienky z jednej svojej jamky a ukladajte ich po jednom dookola po ploche. Vyhráva, kto má v zásobníku viac kamienkov. Hrajte proti počítaču na troch úrovniach, na jednom telefóne alebo s priateľom cez odkaz. Účet netreba.",
+  "keywords": "mancala, mancala online, mancala proti počítaču, mancala pre dvoch, hra kalaha",
+  "steps": [
+    "Vyberte si súpera: počítač, priateľa pri tomto telefóne alebo priateľa cez odkaz.",
+    "Vyberte si jednu zo svojich šiestich jamiek. Kamienky padajú po jednom do ďalších jamiek proti smeru hodinových ručičiek. Jeden dostane aj váš zásobník, ale súperov sa preskakuje. Ak posledný kamienok skončí vo vašom zásobníku, hráte znova.",
+    "Ak posledný kamienok skončí v prázdnej jamke na vašej strane a v náprotivnej jamke sú kamienky, všetky putujú do vášho zásobníka. Keď jedna strana nemá v jamkách žiadne kamienky, druhej strane zostanú kamienky v jej jamkách. Vyhráva hráč s viac kamienkami."
+  ],
+  "example": "Na začiatku sú v každej jamke štyri kamienky. Zahrajte tretiu jamku: kamienky padnú do štvrtej, piatej a šiestej jamky a potom do zásobníka. Posledný skončí v zásobníku, takže hráte znova.",
+  "faqs": [
+    {
+      "q": "Aký je dobrý prvý ťah?",
+      "a": "Ak začínate, zvoľte tretiu jamku: posledný kamienok skončí v zásobníku a hráte znova. Potom hľadajte ďalšie ťahy, ktoré sa končia v zásobníku, a potom kamienky, ktoré môžete zobrať. Dávajte pozor na plné jamky oproti prázdnym, lebo súper ich môže zobrať."
+    },
+    {
+      "q": "Čo je lavínový režim?",
+      "a": "Ak posledný kamienok skončí v jamke, kde už kamienky sú, na ktorejkoľvek strane, vezmete ich všetky a pokračujete. Ťah sa končí, keď posledný kamienok padne do prázdnej jamky. Ak skončí vo vašom zásobníku, hráte znova. Z náprotivnej jamky sa nič neberie."
+    },
+    {
+      "q": "Uvidím, kde skončí posledný kamienok?",
+      "a": "Áno. Ukážte myšou na jednu zo svojich jamiek alebo na nej podržte prst a miesto, kde sa ťah skončí, sa zvýrazní obrysom. Podržanie ho iba ukáže; krátke ťuknutie vykoná ťah."
+    },
+    {
+      "q": "Ako hrať s priateľom cez odkaz?",
+      "a": "Urobte ťah, ťuknite na „Poslať ťah“ a zdieľajte odkaz. Priateľ ho otvorí, zahrá a pošle späť nový odkaz. Ťahy sa prenášajú priamo v odkaze, takže nepotrebujete účty ani byť online v rovnakom čase."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Iba vaše nastavenia a série výhier proti počítaču, v tomto prehliadači. Ak opustíte nedohranú hru po piatich alebo viacerých vlastných ťahoch, aktuálna séria výhier sa skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "processedLocally": "Hra zostáva v tomto zariadení.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Ťah",
+    "winner": "Vyhráva:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Mancala",
+    "boardLabel": "Plocha hry mancala",
+    "opponent": "Súper",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Cez odkaz",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "undo": "Späť",
+    "you": "Vy",
+    "friend": "Priateľ",
+    "sendMove": "Poslať ťah",
+    "waiting": "Pošlite tento ťah a počkajte na odkaz od priateľa.",
+    "streak": "Séria výhier",
+    "best": "Rekord",
+    "player": "Hráč",
+    "again": "ešte jeden ťah",
+    "avalanche": "Lavínový režim"
+  }
+}

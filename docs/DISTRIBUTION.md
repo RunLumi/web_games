@@ -4,7 +4,7 @@ Checked 23 December 2026. This plan separates five kinds of reach. It does not a
 
 ## Current state
 
-The repository has **500 scored ideas and ten published game implementations**: the six first-wave games plus Gomoku, Ultimate Tic-Tac-Toe, Four in a Row and Reversi. All ten have machine-draft game copy across the 122 locale routes covering the adopted top 86 by total speaker estimate. The main workflow after PR #59, with nine games, passed production readback for all 1,952 canonical pages across those locales. The deploy workflow repeats that check on every main push. Native language and word-list review, plus five unassisted phone playtests per game, remain open. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
+The repository has **500 scored ideas and eleven published game implementations**: the six first-wave games plus Gomoku, Ultimate Tic-Tac-Toe, Four in a Row, Reversi and Mancala. All eleven have machine-draft game copy across the 122 locale routes covering the adopted top 86 by total speaker estimate. The main workflow after PR #59, with nine games, passed production readback for all 1,952 canonical pages across those locales. The deploy workflow repeats that check on every main push. Native language and word-list review, plus five unassisted phone playtests per game, remain open. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
 
 ## Five channel groups
 
@@ -14,7 +14,7 @@ The repository has **500 scored ideas and ten published game implementations**: 
 | B2B distribution networks | GamePix, GameDistribution, Playgama Bridge, GameMonetize, Gamezop | Reaching partner sites after a game has a stable build | SDK and contract review; “one integration” does not mean automatic approval or publication everywhere |
 | Social and embedded play | YouTube Playables, Telegram, Discord Activities, Facebook/MSN, Zalo Mini Apps | Games whose core loop depends on chat, a group or a short in-app session | Each host has its own onboarding, SDK, runtime and policy; Zalo game distribution remains unverified |
 | Indie communities | itch.io, Newgrounds, GameJolt, GX.games | Early feedback, a public demo and a source of player comments | Build format, review and monetization vary; do not count a listing as demand |
-| Owned search hub | `runlumi.app/webgames` | Canonical pages, localized search and share links | Directory, category and all ten game pages have machine-draft copy for all 122 locale routes. Native review and unassisted playtest data remain missing |
+| Owned search hub | `runlumi.app/webgames` | Canonical pages, localized search and share links | Directory, category and all eleven game pages have machine-draft copy for all 122 locale routes. Native review and unassisted playtest data remain missing |
 
 The list is a set of candidates, not five commitments for every game. Fit each game to one primary channel first. Do not build 500 copies or assume that the registry's scores predict traffic.
 

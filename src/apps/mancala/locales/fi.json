@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Mancala netissä | Tietokonetta vastaan tai kaksinpeli",
+  "summary": "Kylvä kivet laudan ympäri: konetta vastaan, yhdellä puhelimella tai linkillä.",
+  "description": "Nosta kivet yhdestä kuopastasi ja pudota ne yksitellen laudan ympäri. Eniten kiviä varastoonsa saanut voittaa. Pelaa tietokonetta vastaan kolmella tasolla, jakakaa puhelin tai lähetä siirrot kaverille linkkeinä. Tiliä ei tarvita.",
+  "keywords": "mancala, mancala netissä, mancala tietokonetta vastaan, mancala kaksinpeli, kalaha",
+  "steps": [
+    "Valitse vastustaja: tietokone, kaveri tällä puhelimella tai kaveri linkin kautta.",
+    "Valitse yksi kuudesta kuopastasi. Sen kivet pudotetaan yksitellen seuraaviin kuoppiin vastapäivään. Myös oma varastosi saa yhden, mutta vastustajan varasto ohitetaan. Jos viimeinen kivi päätyy varastoosi, saat pelata uudelleen.",
+    "Jos viimeinen kivi päätyy tyhjään kuoppaan omalla puolellasi ja vastapäisessä kuopassa on kiviä, ne kaikki siirtyvät varastoosi. Kun toisen puolen kuopat ovat tyhjät, toinen saa pitää omissa kuopissaan olevat kivet. Enemmän kiviä saanut voittaa."
+  ],
+  "example": "Alussa jokaisessa kuopassa on neljä kiveä. Pelaa kolmas kuoppasi: kivet putoavat neljänteen, viidenteen ja kuudenteen kuoppaan ja sitten varastoon. Viimeinen päätyy varastoon, joten saat pelata uudelleen.",
+  "faqs": [
+    {
+      "q": "Mikä on hyvä avaussiirto?",
+      "a": "Jos aloitat, pelaa kolmas kuoppasi: viimeinen kivi päätyy varastoon ja saat uuden vuoron. Etsi sitten lisää varastoon päättyviä siirtoja ja sen jälkeen kiviä, jotka voit kaapata. Varo täysiä kuoppiasi, joiden vastapäätä on tyhjä kuoppa, sillä vastustaja voi ehkä kaapata ne."
+    },
+    {
+      "q": "Mikä on vyörytila?",
+      "a": "Jos viimeinen kivi päätyy kuoppaan, jossa on jo kiviä, kummalla puolella tahansa, nostat ne kaikki ja jatkat. Vuorosi päättyy, kun viimeinen kivi päätyy tyhjään kuoppaan. Jos se päätyy varastoosi, pelaat uudelleen. Vastapäisestä kuopasta ei oteta mitään."
+    },
+    {
+      "q": "Näenkö, mihin viimeinen kivi päätyy?",
+      "a": "Kyllä. Osoita yhtä kuoppaasi hiirellä tai pidä sormea sen päällä, niin paikka, johon siirto päättyy, saa ääriviivan. Painettuna pitäminen vain näyttää sen; nopea napautus tekee siirron."
+    },
+    {
+      "q": "Miten pelaan kaverin kanssa linkillä?",
+      "a": "Tee siirtosi, napauta ”Lähetä siirto” ja jaa linkki. Kaverisi avaa sen, pelaa ja lähettää takaisin uuden linkin. Siirrot kulkevat linkin mukana, joten tilejä ei tarvita eikä teidän tarvitse olla verkossa samaan aikaan."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi tietokonetta vastaan, tähän selaimeen. Keskeneräisen pelin jättäminen sen jälkeen, kun olet tehnyt vähintään viisi omaa siirtoa, katkaisee nykyisen voittoputken."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "draw": "Tasapeli.",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Mancala",
+    "boardLabel": "Mancalan pelilauta",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "byLink": "Linkillä",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "undo": "Kumoa",
+    "you": "Sinä",
+    "friend": "Kaveri",
+    "sendMove": "Lähetä siirto",
+    "waiting": "Lähetä tämä siirto ja odota sitten kaverisi linkkiä.",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "player": "Pelaaja",
+    "again": "uusi vuoro",
+    "avalanche": "Vyörytila"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Mancala en línia | Contra l'ordinador o 2 jugadors",
+  "summary": "Sembra pedres pel tauler: contra l'ordinador, en un sol mòbil o per enllaç.",
+  "description": "Agafa les pedres d'un dels teus clots i deixa-les d'una en una al voltant del tauler. Guanya qui té més pedres al magatzem. Juga contra l'ordinador en tres nivells, compartiu un mòbil o envia jugades a un amic amb enllaços. Sense compte.",
+  "keywords": "mancala, mancala en línia, mancala contra l'ordinador, mancala 2 jugadors, mancala allau",
+  "steps": [
+    "Tria un rival: l'ordinador, un amic en aquest mòbil o un amic mitjançant un enllaç.",
+    "Tria un dels teus sis clots. Les seves pedres cauen d'una en una als clots següents, en sentit antihorari. El teu magatzem també en rep una, però el del rival se salta. Si l'última pedra cau al teu magatzem, tornes a jugar.",
+    "Si l'última pedra cau en un clot buit del teu costat i el clot del davant té pedres, totes van al teu magatzem. Quan un bàndol no té pedres als seus clots, l'altre es queda les pedres dels seus. El jugador amb més pedres guanya."
+  ],
+  "example": "Al principi cada clot té quatre pedres. Juga el tercer clot: les pedres cauen al quart, al cinquè i al sisè clot i després al teu magatzem. L'última cau al magatzem, o sigui que tornes a jugar.",
+  "faqs": [
+    {
+      "q": "Quina és una bona primera jugada?",
+      "a": "Si comences, el tercer clot: l'última pedra cau al teu magatzem i tornes a jugar. Després busca més jugades que acabin al magatzem i, tot seguit, pedres que puguis capturar. Vigila els teus clots plens que tenen davant un clot buit, perquè el rival potser els pot capturar."
+    },
+    {
+      "q": "Què és el mode allau?",
+      "a": "Si l'última pedra cau en un clot que ja té pedres, de qualsevol costat, les agafes totes i continues. El torn s'acaba quan l'última pedra cau en un clot buit. Si cau al teu magatzem, tornes a jugar. No es treu res del clot del davant."
+    },
+    {
+      "q": "Puc veure on caurà l'última pedra?",
+      "a": "Sí. Apunta amb el ratolí a un dels teus clots, o mantén-hi el dit, i el lloc on acaba la jugada es ressaltarà amb un contorn. Mantenir el dit només el mostra; un toc ràpid fa la jugada."
+    },
+    {
+      "q": "Com puc jugar amb un amic mitjançant un enllaç?",
+      "a": "Fes la jugada, toca «Envia jugada» i comparteix l'enllaç. El teu amic l'obre, juga i te'n torna un de nou. Les jugades viatgen dins de l'enllaç, així que no cal tenir compte ni estar connectats alhora."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l'ordinador, en aquest navegador. Si abandones una partida sense acabar després d'haver fet cinc jugades teves o més, la ratxa actual s'acaba."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "draw": "Empat.",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Mancala",
+    "boardLabel": "Tauler de mancala",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "byLink": "Per enllaç",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "undo": "Desfés",
+    "you": "Tu",
+    "friend": "Amic",
+    "sendMove": "Envia jugada",
+    "waiting": "Envia aquesta jugada i espera l'enllaç del teu amic.",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "player": "Jugador",
+    "again": "un altre torn",
+    "avalanche": "Mode allau"
+  }
+}

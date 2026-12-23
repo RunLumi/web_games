@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Mancala võrgus | Arvuti vastu või kahele mängijale",
+  "summary": "Külva kive ümber laua: arvuti vastu, ühes telefonis või lingiga.",
+  "description": "Võta ühest oma august kivid ja pane neid ükshaaval ümber laua. Võidab see, kelle aidas on rohkem kive. Mängi arvuti vastu kolmel tasemel, jagage üht telefoni või saada käigud sõbrale linkidena. Kontot pole vaja.",
+  "keywords": "mancala, mancala võrgus, mancala arvuti vastu, mancala kahele, kalaha",
+  "steps": [
+    "Vali vastane: arvuti, sõber selles telefonis või sõber lingi kaudu.",
+    "Vali üks oma kuuest august. Selle kivid pannakse ükshaaval järgmistesse aukudesse vastupäeva. Ka sinu ait saab ühe, kuid vastase ait jäetakse vahele. Kui viimane kivi maandub sinu aidas, käid uuesti.",
+    "Kui viimane kivi maandub sinu poolel tühjas augus ja vastasaugus on kive, lähevad need kõik sinu aita. Kui ühe poole aukudes pole enam kive, jäävad teisele tema aukudes olevad kivid. Rohkemate kividega mängija võidab."
+  ],
+  "example": "Alguses on igas augus neli kivi. Mängi oma kolmandat auku: kivid lähevad neljandasse, viiendasse ja kuuendasse auku ning siis aita. Viimane maandub aidas, seega käid uuesti.",
+  "faqs": [
+    {
+      "q": "Milline on hea avakäik?",
+      "a": "Kui alustad, vali kolmas auk: viimane kivi maandub aidas ja saad uuesti käia. Seejärel otsi veel käike, mis lõpevad aidas, ja siis kive, mida saad võtta. Jälgi oma täis auke, mille vastas on tühi auk, sest vastane võib need endale saada."
+    },
+    {
+      "q": "Mis on laviinirežiim?",
+      "a": "Kui viimane kivi maandub augus, kus on juba kive, ükskõik kummal poolel, võtad need kõik üles ja jätkad. Sinu kord lõpeb, kui viimane kivi maandub tühjas augus. Kui see maandub sinu aidas, käid uuesti. Vastasaugust ei võeta midagi."
+    },
+    {
+      "q": "Kas ma näen, kuhu viimane kivi maandub?",
+      "a": "Jah. Vii hiir ühele oma augule või hoia sellel sõrme ja koht, kus käik lõpeb, saab ümber piirjoone. Hoidmine ainult näitab seda; kiire puudutus teeb käigu."
+    },
+    {
+      "q": "Kuidas mängida sõbraga lingi kaudu?",
+      "a": "Tee oma käik, vajuta „Saada käik“ ja jaga linki. Sõber avab selle, mängib ja saadab uue lingi tagasi. Käigud liiguvad lingi sees, nii et kontosid pole vaja ega pea ka korraga võrgus olema."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu seaded ja võiduseeriad arvuti vastu, siinses brauseris. Pooleli mängust lahkumine pärast seda, kui oled teinud vähemalt viis oma käiku, lõpetab käimasoleva võiduseeria."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "turn": "Käik",
+    "winner": "Võidab:",
+    "draw": "Viik.",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "gameName": "Mancala",
+    "boardLabel": "Mancala mängulaud",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "byLink": "Lingiga",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "undo": "Võta tagasi",
+    "you": "Sina",
+    "friend": "Sõber",
+    "sendMove": "Saada käik",
+    "waiting": "Saada see käik ja oota siis sõbra linki.",
+    "streak": "Võiduseeria",
+    "best": "Parim",
+    "player": "Mängija",
+    "again": "veel üks käik",
+    "avalanche": "Laviinirežiim"
+  }
+}

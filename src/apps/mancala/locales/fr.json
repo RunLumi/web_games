@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Jeux à deux",
+  "title": "Mancala en ligne | Contre l’ordinateur ou à 2",
+  "summary": "Semez les graines sur le plateau : contre l’ordinateur, sur un téléphone ou par lien.",
+  "description": "Prenez les graines d’un de vos trous et déposez-les une à une autour du plateau. Le plus de graines au grenier l’emporte. Affrontez l’ordinateur sur trois niveaux, partagez un téléphone ou envoyez vos coups à un ami par lien. Sans compte.",
+  "keywords": "mancala, mancala en ligne, mancala contre ordinateur, mancala 2 joueurs, jeu mancala avalanche",
+  "steps": [
+    "Choisissez un adversaire : l’ordinateur, un ami sur ce téléphone ou un ami par lien.",
+    "Choisissez un de vos six trous. Ses graines tombent une à une dans les trous suivants, dans le sens inverse des aiguilles d’une montre. Votre grenier en reçoit une aussi, mais on saute celui de l’adversaire. Si la dernière graine tombe dans votre grenier, vous rejouez.",
+    "Si la dernière graine tombe dans un trou vide de votre côté et que le trou d’en face contient des graines, elles vont toutes dans votre grenier. Quand un camp n’a plus de graines dans ses trous, l’autre garde les graines de ses propres trous. Le joueur qui a le plus de graines gagne."
+  ],
+  "example": "Au début, chaque trou contient quatre graines. Jouez votre troisième trou : les graines tombent dans vos quatrième, cinquième et sixième trous, puis dans votre grenier. La dernière tombe dans votre grenier, donc vous rejouez.",
+  "faqs": [
+    {
+      "q": "Quel est un bon premier coup ?",
+      "a": "Si vous commencez, votre troisième trou : sa dernière graine tombe dans votre grenier, donc vous rejouez. Cherchez ensuite d’autres coups qui finissent au grenier, puis des graines à prendre. Surveillez vos trous remplis face à un trou vide, car l’adversaire pourrait les prendre."
+    },
+    {
+      "q": "Qu’est-ce que le mode avalanche ?",
+      "a": "Si la dernière graine tombe dans un trou qui contient déjà des graines, d’un côté ou de l’autre, vous les ramassez toutes et continuez. Votre tour finit quand la dernière graine tombe dans un trou vide. Si elle tombe dans votre grenier, vous rejouez. Rien n’est pris dans le trou d’en face."
+    },
+    {
+      "q": "Puis-je voir où tombera la dernière graine ?",
+      "a": "Oui. Pointez un de vos trous avec la souris, ou gardez le doigt dessus, et l’endroit où le coup se termine est entouré. Le maintien le montre seulement ; une touche rapide joue le coup."
+    },
+    {
+      "q": "Comment jouer avec un ami par lien ?",
+      "a": "Jouez votre coup, touchez Envoyer le coup et partagez le lien. Votre ami l’ouvre, joue et vous renvoie un nouveau lien. Les coups voyagent dans le lien : pas besoin de compte ni d’être connectés en même temps."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Uniquement vos réglages et vos séries de victoires contre l’ordinateur, dans ce navigateur. Quitter une partie inachevée après avoir joué cinq coups ou plus met fin à la série en cours."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "turn": "Tour",
+    "winner": "Gagne :",
+    "draw": "Égalité.",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "gameName": "Mancala",
+    "boardLabel": "Plateau de mancala",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "byLink": "Par lien",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "undo": "Annuler",
+    "you": "Vous",
+    "friend": "Ami",
+    "sendMove": "Envoyer le coup",
+    "waiting": "Envoyez ce coup, puis attendez le lien de votre ami.",
+    "streak": "Série de victoires",
+    "best": "Record",
+    "player": "Joueur",
+    "again": "encore un tour",
+    "avalanche": "Mode avalanche"
+  }
+}

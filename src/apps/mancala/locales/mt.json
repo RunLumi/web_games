@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Logħob għal tnejn",
+  "title": "Mancala online | Kontra l-kompjuter jew għal 2 plejers",
+  "summary": "Iżra' l-ġebel madwar il-bord: kontra l-kompjuter, mowbajl wieħed jew b'link.",
+  "description": "Aqbad il-ġebel minn waħda mill-ħofor tiegħek u waqqgħu wieħed wieħed madwar il-bord. Jirbaħ min ikollu l-aktar ġebel fil-maħżen. Ilgħab kontra l-kompjuter fuq tliet livelli, aqsmu mowbajl jew ibgħat il-mossi lil ħabib b'links. M'hemmx bżonn kont.",
+  "keywords": "mancala, mancala online, mancala kontra l-kompjuter, mancala għal tnejn, logħba mancala",
+  "steps": [
+    "Agħżel avversarju: il-kompjuter, ħabib fuq dan il-mowbajl, jew ħabib permezz ta' link.",
+    "Agħżel waħda mis-sitt ħofor tiegħek. Il-ġebel tagħha jaqa' wieħed wieħed fil-ħofor li jmiss, kontra l-arloġġ. Il-maħżen tiegħek jieħu ġebla wkoll, imma l-maħżen tal-avversarju jinqabeż. Jekk l-aħħar ġebla taqa' fil-maħżen tiegħek, terġa' tilgħab.",
+    "Jekk l-aħħar ġebla taqa' f'ħofra vojta fin-naħa tiegħek u l-ħofra opposta fiha l-ġebel, dak kollu jmur fil-maħżen tiegħek. Meta naħa ma jkunx fadlilha ġebel fil-ħofor tagħha, in-naħa l-oħra żżomm il-ġebel li hemm fil-ħofor tagħha stess. Jirbaħ min ikollu l-aktar ġebel."
+  ],
+  "example": "Fil-bidu kull ħofra fiha erba' ġebliet. Ilgħab it-tielet ħofra tiegħek: il-ġebel jaqa' fir-raba', il-ħames u s-sitt ħofra tiegħek u mbagħad fil-maħżen. L-aħħar ġebla taqa' fil-maħżen, għalhekk terġa' tilgħab.",
+  "faqs": [
+    {
+      "q": "X'inhi l-ewwel mossa tajba?",
+      "a": "Jekk tibda int, it-tielet ħofra tiegħek: l-aħħar ġebla taqa' fil-maħżen, għalhekk terġa' tilgħab. Wara dan, fittex aktar mossi li jispiċċaw fil-maħżen, imbagħad ġebel li tista' taqbad. Oqgħod attent għall-ħofor mimlija tiegħek li jħarsu lejn ħofra vojta, għax l-avversarju jista' jkun kapaċi jeħodhom."
+    },
+    {
+      "q": "X'inhu l-mod valanga?",
+      "a": "Jekk l-aħħar ġebla taqa' f'ħofra li diġà fiha l-ġebel, fi kwalunkwe naħa, taqbadhom kollha u tkompli. Id-dawra tiegħek tispiċċa meta l-aħħar ġebla taqa' f'ħofra vojta. Jekk taqa' fil-maħżen tiegħek, terġa' tilgħab. Ma jittieħed xejn mill-ħofra opposta."
+    },
+    {
+      "q": "Nista' nara fejn se taqa' l-aħħar ġebla?",
+      "a": "Iva. Ipponta l-maws fuq waħda mill-ħofor tiegħek, jew żomm subgħajk fuqha, u l-post fejn tispiċċa l-mossa jiġi mdawwar b'linja. Jekk iżżomm magħfus jidher biss; tektika ħafifa tilgħab il-mossa."
+    },
+    {
+      "q": "Kif nilgħab ma' ħabib permezz ta' link?",
+      "a": "Agħmel il-mossa tiegħek, agħfas Ibgħat il-mossa u aqsam il-link. Il-ħabib tiegħek jiftħu, jilgħab u jibgħatlek link ġdid. Il-mossi jivvjaġġaw ġewwa l-link, għalhekk m'għandkomx bżonn kontijiet jew li tkunu online fl-istess ħin."
+    },
+    {
+      "q": "X'jissejvja l-logħba?",
+      "a": "Is-settings tiegħek u s-sensiliet ta' rebħ kontra l-kompjuter biss, f'dan il-browser. Jekk titlaq minn logħba mhux mitmuma wara li tkun għamilt ħames mossi jew aktar tiegħek, is-sensiela attwali tintemm."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "processedLocally": "Il-logħba tibqa' fuq dan it-tagħmir.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "turn": "Dawra",
+    "winner": "Jirbaħ:",
+    "draw": "Draw.",
+    "newGame": "Logħba ġdida",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "gameName": "Mancala",
+    "boardLabel": "Bord tal-Mancala",
+    "opponent": "Avversarju",
+    "computer": "Kompjuter",
+    "onePhone": "Fuq mowbajl",
+    "byLink": "B'link",
+    "level": "Livell",
+    "easy": "Faċli",
+    "medium": "Medju",
+    "hard": "Iebes",
+    "undo": "Annulla",
+    "you": "Int",
+    "friend": "Ħabib",
+    "sendMove": "Ibgħat il-mossa",
+    "waiting": "Ibgħat din il-mossa, imbagħad stenna l-link ta' ħabibek.",
+    "streak": "Rebħ wara xulxin",
+    "best": "L-aħjar",
+    "player": "Plejer",
+    "again": "dawra oħra",
+    "avalanche": "Mod valanga"
+  }
+}

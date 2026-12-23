@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Two-player games",
+  "title": "Mancala Online | vs Computer or 2 Players",
+  "summary": "Sow stones around the board: play the computer, one phone or by link.",
+  "description": "Pick up the stones from one of your pits and drop them one by one around the board. The most stones in store wins. Play the computer at three levels, share one phone, or send moves to a friend as links. No account is needed.",
+  "keywords": "mancala, mancala online, mancala vs computer, mancala 2 player, mancala avalanche",
+  "steps": [
+    "Choose an opponent: the computer, a friend on this phone, or a friend by link.",
+    "Choose one of your six pits. Its stones drop one by one into the next pits, counterclockwise. Your own store gets one too, but the other player's store is skipped. If the last stone lands in your store, you play again.",
+    "If the last stone lands in an empty pit on your side and the pit opposite has stones, all of them go into your store. When one side has no stones left in its pits, the other side keeps the stones in its own pits. The player with more stones wins."
+  ],
+  "example": "At the start every pit holds four stones. Play your third pit: the stones drop into your fourth, fifth and sixth pits and then your store. The last one lands in your store, so you play again.",
+  "faqs": [
+    {
+      "q": "What is a good first move?",
+      "a": "If you go first, your third pit: its last stone lands in your store, so you play again. After that, look for more moves that end in your store, then for stones you can take. Watch your full pits that face an empty pit, because the other side may be able to take them."
+    },
+    {
+      "q": "What is avalanche mode?",
+      "a": "If the last stone lands in a pit that already has stones, on either side, you pick them all up and keep going. Your turn ends when the last stone lands in an empty pit. If it lands in your store, you play again. Nothing is taken from the pit opposite."
+    },
+    {
+      "q": "Can I see where the last stone will land?",
+      "a": "Yes. Point at one of your pits with the mouse, or hold a finger on it, and the place where the move ends is outlined. Holding only shows it; a quick tap plays."
+    },
+    {
+      "q": "How do I play a friend by link?",
+      "a": "Make your move, tap Send move and share the link. Your friend opens it, plays and sends a new link back. The moves travel inside the link, so you do not need accounts or to be online at the same time."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks against the computer, in this browser. Leaving an unfinished game after five or more of your own moves ends the current streak."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "turn": "Turn",
+    "winner": "Wins:",
+    "draw": "The game is a tie.",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "gameName": "Mancala",
+    "boardLabel": "Mancala board",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "byLink": "By link",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "undo": "Undo",
+    "you": "You",
+    "friend": "Friend",
+    "sendMove": "Send move",
+    "waiting": "Send this move, then wait for your friend's link.",
+    "streak": "Win streak",
+    "best": "Best",
+    "player": "Player",
+    "again": "one more turn",
+    "avalanche": "Avalanche mode"
+  }
+}

@@ -68,5 +68,12 @@
     "moves": [19, 18, 17],
     "level": "medium",
     "seed": 1
+  },
+  "mancala": {
+    "action": "suggest",
+    "rule": "capture",
+    "moves": [2],
+    "level": "medium",
+    "seed": 1
   }
 }
