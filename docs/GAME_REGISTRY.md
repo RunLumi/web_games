@@ -65,6 +65,8 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 
 ## Published games
 
+The 23 December main deployment after PR #59 passed production readback for all 1,952 canonical pages across 122 locales, including all nine game routes.
+
 | Registry ID | Generic name | Manifest | Design | Locales | Copy status | Content source | Production deploy |
 | --- | --- | --- | --- | ---: | --- | --- | --- |
 | G107 | Dots and boxes, two players on one phone | [dots-and-boxes](../src/apps/dots-and-boxes/meta.ts) | [Paper Arcade](../src/apps/dots-and-boxes/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/dots-and-boxes/rules.ts); no external content | Deployed; 122 locale routes read back; MCP rules previously verified |
