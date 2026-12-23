@@ -1,0 +1,83 @@
+{
+  "name": "Dambrete",
+  "categoryName": "Spēles diviem",
+  "title": "Dambrete tiešsaistē | Pret datoru vai diviem spēlētājiem",
+  "summary": "Spēlē dambreti pēc zināmiem noteikumiem: pret datoru, vienā tālrunī vai ar saiti.",
+  "description": "Dambrete pēc amerikāņu, starptautiskajiem, brazīliešu, krievu, spāņu vai turku noteikumiem. Spēlē pret datoru trīs līmeņos, divatā vienā tālrunī vai sūti gājienus draugam kā saites. Konts nav vajadzīgs.",
+  "keywords": "dambrete, dambrete tiešsaistē, dambrete pret datoru, dambrete diviem, spēlēt dambreti",
+  "steps": [
+    "Izvēlies pretinieku: datoru, draugu šajā tālrunī vai draugu ar saiti.",
+    "Pieskaries savam kauliņam un tad lauciņam, uz kuru tam jāiet, vai aizvelc to turp. Vienkāršs kauliņš iet vienu lauciņu pa diagonāli uz priekšu. Pēc turku noteikumiem tas tā vietā iet vienu lauciņu taisni uz priekšu vai sāņus.",
+    "Pārlec pretinieka kauliņam uz tukšu lauciņu aiz tā, lai to noņemtu no galdiņa. Ja vari sist, tas jādara, un vienā gājienā var nosist vairākus. Kauliņš, kas sasniedz pēdējo rindu, kļūst par dāmu. Tu uzvari, kad pretiniekam vairs nav kauliņu vai viņš nevar iet."
+  ],
+  "example": "Tava kauliņa priekšā stāv pretinieka kauliņš, un lauciņš aiz tā ir tukšs. Pārlec tam, un tas tiek noņemts no galdiņa. Ja tas pats kauliņš no jaunā lauciņa var sist vēlreiz, tas turpina tajā pašā gājienā.",
+  "faqs": [
+    {
+      "q": "Kādus noteikumus var izvēlēties?",
+      "a": "Amerikāņu: vienkāršie kauliņi sit tikai uz priekšu, un dāmas iet vienu lauciņu. Starptautiskie (10 × 10 lauciņi) un brazīliešu (8 × 8): kauliņi sit arī atpakaļ, dāmas šķērso jebkādu skaitu tukšu lauciņu, un jānosit pēc iespējas vairāk kauliņu. Krievu: kā brazīliešu, bet var izvēlēties jebkuru sitienu. Spāņu: vienkāršie kauliņi sit tikai uz priekšu, dāmas iet tālu, un jānosit pēc iespējas vairāk. Turku: kauliņi virzās pa taisnām līnijām, nevis pa diagonāli."
+    },
+    {
+      "q": "Kāpēc nevaru iet ar kauliņu, ar kuru gribu?",
+      "a": "Ja var sist, tas ir jādara, tāpēc apvilkti ir tikai tie kauliņi, kas var sist. Pēc starptautiskajiem, brazīliešu, spāņu un turku noteikumiem atļauti tikai tie sitieni, ar kuriem noņem visvairāk kauliņu."
+    },
+    {
+      "q": "Kad spēle beidzas neizšķirti?",
+      "a": "Kad viena un tā pati pozīcija atkārtojas trīs reizes vai pēc 40 katras puses gājieniem, kuros nekas nav nosists un gājušas tikai dāmas. Pēc turku noteikumiem neizšķirts ir arī tad, kad katrai pusei palicis viens kauliņš un nevienu nevar nosist."
+    },
+    {
+      "q": "Kā spēlēt ar draugu, izmantojot saiti?",
+      "a": "Izdari gājienu, nospied “Sūtīt gājienu” un kopīgo saiti. Draugs to atver, izspēlē savu gājienu un atsūta jaunu saiti. Gājieni ceļo pašā saitē, tāpēc nav vajadzīgi ne konti, ne vienlaicīga būšana tiešsaistē."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tikai tavus iestatījumus un uzvaru sērijas pret datoru, šajā pārlūkā. Pametot nepabeigtu spēli pēc pieciem vai vairāk saviem gājieniem, pašreizējā uzvaru sērija beidzas."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "processedLocally": "Spēle paliek šajā ierīcē.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "turn": "Gājiens",
+    "winner": "Uzvar:",
+    "draw": "Neizšķirts.",
+    "newGame": "Jauna spēle",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "gameName": "Dambrete",
+    "boardLabel": "Dambretes galdiņš",
+    "opponent": "Pretinieks",
+    "computer": "Dators",
+    "onePhone": "1 tālrunis",
+    "byLink": "Ar saiti",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "undo": "Atsaukt",
+    "you": "Tu",
+    "friend": "Draugs",
+    "sendMove": "Sūtīt gājienu",
+    "waiting": "Nosūti šo gājienu un gaidi drauga saiti.",
+    "streak": "Uzvaru sērija",
+    "best": "Rekords",
+    "dark": "Melnie",
+    "light": "Baltie",
+    "rules": "Noteikumi",
+    "american": "amerikāņu",
+    "international": "starptautiskie (10 × 10)",
+    "brazilian": "brazīliešu",
+    "russian": "krievu",
+    "spanish": "spāņu",
+    "turkish": "turku",
+    "mustCapture": "Tev jāsit",
+    "king": "dāma"
+  }
+}

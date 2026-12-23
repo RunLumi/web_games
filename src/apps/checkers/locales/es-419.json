@@ -1,0 +1,83 @@
+{
+  "name": "Damas",
+  "categoryName": "Juegos para dos",
+  "title": "Damas online | Contra la computadora o de 2 jugadores",
+  "summary": "Juega damas con tus reglas: contra la computadora, en un teléfono o por enlace.",
+  "description": "Juega damas con reglas americanas, internacionales, brasileñas, rusas, españolas o turcas. Enfrenta a la computadora en tres niveles, comparte un teléfono o manda jugadas a un amigo por enlace. Sin cuenta.",
+  "keywords": "damas, damas online, damas 2 jugadores, damas contra la computadora, juego de damas gratis",
+  "steps": [
+    "Elige un rival: la computadora, un amigo en este teléfono o un amigo por enlace.",
+    "Toca una de tus piezas y luego la casilla a la que debe ir, o arrástrala hasta allí. Una ficha simple avanza una casilla en diagonal. En las reglas turcas, en cambio, se mueve una casilla recto hacia adelante o hacia un lado.",
+    "Salta por encima de una pieza rival hasta una casilla vacía detrás de ella para sacarla del tablero. Si puedes comer una pieza, debes hacerlo, y en una sola jugada puedes comer varias. Una pieza que llega a la última fila se convierte en reina. Ganas cuando al rival no le quedan piezas o no puede moverse."
+  ],
+  "example": "Hay una pieza rival frente a la tuya y la casilla de atrás está vacía. Salta sobre ella y sale del tablero. Si la misma pieza puede volver a saltar desde su nueva casilla, continúa en el mismo turno.",
+  "faqs": [
+    {
+      "q": "¿Qué reglas puedo elegir?",
+      "a": "Americanas: las fichas simples solo comen hacia adelante y las reinas se mueven una casilla. Internacionales (10 × 10 casillas) y brasileñas (8 × 8): las fichas también comen hacia atrás, las reinas cruzan cualquier cantidad de casillas vacías y debes comer la mayor cantidad posible de piezas. Rusas: como las brasileñas, pero puedes elegir cualquier captura. Españolas: las fichas simples solo comen hacia adelante, las reinas llegan lejos y debes comer la mayor cantidad posible. Turcas: las piezas se mueven en línea recta, no en diagonal."
+    },
+    {
+      "q": "¿Por qué no puedo mover la pieza que quiero?",
+      "a": "Cuando se puede comer, tienes que hacerlo, así que solo se resaltan las piezas que pueden comer. En las reglas internacionales, brasileñas, españolas y turcas solo se permiten las capturas que comen más piezas."
+    },
+    {
+      "q": "¿Cuándo hay empate?",
+      "a": "Cuando la misma posición se repite tres veces, o después de 40 jugadas de cada bando en las que no se comió nada y solo se movieron reinas. En las reglas turcas también hay empate cuando a cada bando le queda una pieza y ninguna puede ser comida."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, toca Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas viajan dentro del enlace, así que no necesitan cuentas ni estar conectados al mismo tiempo."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tus ajustes y tus rachas ganadoras contra la computadora, en este navegador. Si dejas un juego sin terminar después de haber hecho cinco o más jugadas propias, se termina tu racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Damas",
+    "boardLabel": "Tablero de damas",
+    "opponent": "Rival",
+    "computer": "Computadora",
+    "onePhone": "Un teléfono",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha ganadora",
+    "best": "Récord",
+    "dark": "Oscuras",
+    "light": "Claras",
+    "rules": "Reglas",
+    "american": "Americanas",
+    "international": "Internacionales (10 × 10)",
+    "brazilian": "Brasileñas",
+    "russian": "Rusas",
+    "spanish": "Españolas",
+    "turkish": "Turcas",
+    "mustCapture": "Tienes que comer una pieza",
+    "king": "reina"
+  }
+}

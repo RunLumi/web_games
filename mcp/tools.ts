@@ -43,6 +43,19 @@ import {
   scoreOf as mancalaScores,
   winnerOf as mancalaWinner,
 } from '../src/apps/mancala/rules.ts';
+import { chooseMove as chooseCheckersMove } from '../src/apps/checkers/computer.ts';
+import { MAX_LINK_MOVES as MAX_CHECKERS_MOVES } from '../src/apps/checkers/link.ts';
+import {
+  legalMoves as checkersMoves,
+  mustCapture as mustCaptureInCheckers,
+  readStep as readCheckersStep,
+  replay as replayCheckers,
+  rules as checkersRules,
+  ruleSets as checkersRuleSets,
+  scoreOf as checkersPieces,
+  stepOf as checkersStep,
+  winnerOf as checkersWinner,
+} from '../src/apps/checkers/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -622,6 +635,66 @@ export function createServer(remote = false) {
           isError: true,
           content: [
             { type: 'text', text: error instanceof Error ? error.message : 'Invalid mancala request.' },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'checkers',
+    {
+      title: 'Checkers rules',
+      description:
+        'Replay a bounded list of moves in a checkers (draughts) game and return the board, the pieces left, the legal moves and the result, or suggest one move for the side to move at the easy or medium level. Six rule sets: american, international (10 x 10), brazilian, russian, spanish and turkish. Squares count from 0 at the top left, row by row; player 1 starts at the bottom and moves first. A capture must be made when there is one. Each jump of a longer capture is its own move, and the same player then moves again. This tool does not connect players or save games.',
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        rule: z.enum(checkersRules).default('american'),
+        moves: z
+          .array(
+            z.object({ from: z.number().int().min(0).max(99), to: z.number().int().min(0).max(99) }),
+          )
+          .max(MAX_CHECKERS_MOVES)
+          .default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, moves, level, seed }) => {
+      try {
+        const { size } = checkersRuleSets[rule];
+        if (moves.some(({ from, to }) => from >= size ** 2 || to >= size ** 2)) {
+          throw new RangeError(`Squares go from 0 to ${size ** 2 - 1} on this board.`);
+        }
+        const state = replayCheckers(
+          rule,
+          moves.map(({ from, to }) => checkersStep(rule, from, to)),
+        );
+        const [player1, player2] = checkersPieces(state);
+        const result = {
+          coordinateSystem:
+            'squares count from 0 at the top left, row by row; in rows, 1 and 2 are the plain pieces of each player and 3 and 4 their kings',
+          rule,
+          status: state.status,
+          turn: state.status === 'playing' ? state.turn : null,
+          winner: state.status === 'won' ? checkersWinner(state) : null,
+          mustCapture: mustCaptureInCheckers(state),
+          pieces: { player1, player2 },
+          moves: moves.length,
+          rows: Array.from({ length: size }, (_, row) =>
+            state.board.slice(row * size, (row + 1) * size).join(''),
+          ),
+          legalMoves: checkersMoves(state).map((step) => readCheckersStep(rule, step)),
+          ...(action === 'suggest'
+            ? { suggestion: readCheckersStep(rule, chooseCheckersMove(state, level, seed)) }
+            : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid checkers request.' },
           ],
         };
       }

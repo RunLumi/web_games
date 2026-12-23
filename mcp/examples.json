@@ -75,5 +75,12 @@
     "moves": [2],
     "level": "medium",
     "seed": 1
+  },
+  "checkers": {
+    "action": "suggest",
+    "rule": "american",
+    "moves": [{ "from": 40, "to": 33 }],
+    "level": "medium",
+    "seed": 1
   }
 }

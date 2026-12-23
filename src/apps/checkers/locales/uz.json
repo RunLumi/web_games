@@ -1,0 +1,83 @@
+{
+  "name": "Shashka",
+  "categoryName": "Ikki kishilik o‘yinlar",
+  "title": "Shashka onlayn | Kompyuterga qarshi yoki ikki kishilik",
+  "summary": "O‘zingiz bilgan qoidalarda shashka: kompyuter bilan, bitta telefonda yoki havolada.",
+  "description": "Amerikacha, xalqaro, Braziliyacha, ruscha, ispancha yoki turkcha qoidalarda shashka o‘ynang. Kompyuterga qarshi uch darajada, bitta telefonda yoki do‘stingiz bilan havola orqali o‘ynang. Hisob kerak emas.",
+  "keywords": "shashka, shashka onlayn, shashka o‘yini, ikki kishilik shashka, kompyuterga qarshi shashka",
+  "steps": [
+    "Raqibni tanlang: kompyuter, shu telefondagi do‘st yoki havola orqali do‘st.",
+    "Donalaringizdan birini, keyin u boradigan katakni bosing yoki donani o‘sha yerga sudrab olib boring. Oddiy dona diagonal bo‘yicha bir katak oldinga yuradi. Turkcha qoidalarda esa u bir katak to‘g‘ri oldinga yoki yon tomonga yuradi.",
+    "Raqib donasining ustidan uning orqasidagi bo‘sh katakka sakrab, uni taxtadan oling. Dona urish mumkin bo‘lsa, urishingiz shart, bitta yurishda bir nechta donani urish mumkin. Oxirgi qatorga yetgan dona damkaga aylanadi. Raqibning donasi qolmasa yoki u yura olmasa, siz yutasiz."
+  ],
+  "example": "Raqib donasi sizning donangiz oldida turibdi, uning orqasidagi katak esa bo‘sh. Uning ustidan sakrang va u taxtadan chiqadi. O‘sha dona yangi katagidan yana sakray olsa, shu navbatda davom etadi.",
+  "faqs": [
+    {
+      "q": "Qaysi qoidalarni tanlashim mumkin?",
+      "a": "Amerikacha: oddiy donalar faqat oldinga uradi, damka esa bir katak yuradi. Xalqaro (10 × 10 katak) va Braziliyacha (8 × 8): donalar orqaga ham uradi, damkalar istalgancha bo‘sh katakdan o‘tadi va imkon qadar ko‘p dona urishingiz shart. Ruscha: Braziliyachaga o‘xshaydi, lekin istalgan urishni tanlashingiz mumkin. Ispancha: oddiy donalar faqat oldinga uradi, damkalar uzoqqa yuradi va imkon qadar ko‘p dona urishingiz shart. Turkcha: donalar diagonal emas, to‘g‘ri chiziq bo‘ylab yuradi."
+    },
+    {
+      "q": "Nega o‘zim xohlagan donani yura olmayapman?",
+      "a": "Urish mumkin bo‘lsa, urishingiz shart, shuning uchun faqat ura oladigan donalar chiziq bilan o‘ralgan. Xalqaro, Braziliyacha, ispancha va turkcha qoidalarda faqat eng ko‘p dona uradigan yurishlarga ruxsat beriladi."
+    },
+    {
+      "q": "O‘yin qachon durang bo‘ladi?",
+      "a": "Bir xil holat uch marta takrorlansa yoki har bir tomon 40 tadan yurish qilganda hech narsa urilmagan va faqat damkalar yurgan bo‘lsa. Turkcha qoidalarda har bir tomonda bittadan dona qolib, hech birini urib bo‘lmasa ham durang bo‘ladi."
+    },
+    {
+      "q": "Do‘stim bilan havola orqali qanday o‘ynayman?",
+      "a": "Yurishingizni qiling, “Yurishni yuborish” tugmasini bosing va havolani ulashing. Do‘stingiz uni ochib yuradi va yangi havolani qaytarib yuboradi. Yurishlar havola ichida boradi, shuning uchun hisob ham, bir vaqtda onlayn bo‘lish ham kerak emas."
+    },
+    {
+      "q": "O‘yin nimani saqlaydi?",
+      "a": "Faqat sozlamalaringiz va kompyuterga qarshi ketma-ket g‘alabalaringizni, shu brauzerda. O‘zingiz beshta yoki undan ko‘p yurish qilgach tugamagan o‘yindan chiqsangiz, joriy ketma-ket g‘alaba uziladi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "processedLocally": "O‘yin shu qurilmada qoladi.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "turn": "Navbat",
+    "winner": "G‘olib:",
+    "draw": "Durang.",
+    "newGame": "Yangi o‘yin",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "gameName": "Shashka",
+    "boardLabel": "Shashka taxtasi",
+    "opponent": "Raqib",
+    "computer": "Kompyuter",
+    "onePhone": "Bir telefon",
+    "byLink": "Havolada",
+    "level": "Daraja",
+    "easy": "Oson",
+    "medium": "O‘rtacha",
+    "hard": "Qiyin",
+    "undo": "Qaytarish",
+    "you": "Siz",
+    "friend": "Do‘st",
+    "sendMove": "Yurishni yuborish",
+    "waiting": "Bu yurishni yuboring, so‘ng do‘stingizning havolasini kuting.",
+    "streak": "Ketma-ket g‘alaba",
+    "best": "Eng yaxshi",
+    "dark": "Qoralar",
+    "light": "Oqlar",
+    "rules": "Qoidalar",
+    "american": "Amerikacha",
+    "international": "Xalqaro (10 × 10)",
+    "brazilian": "Braziliyacha",
+    "russian": "Ruscha",
+    "spanish": "Ispancha",
+    "turkish": "Turkcha",
+    "mustCapture": "Donani urish shart",
+    "king": "damka"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Dáma",
+  "categoryName": "Hry pro dva",
+  "title": "Dáma online | Proti počítači nebo pro dva hráče",
+  "summary": "Hrajte dámu podle známých pravidel: s počítačem, na jednom telefonu nebo přes odkaz.",
+  "description": "Dáma podle amerických, mezinárodních, brazilských, ruských, španělských nebo tureckých pravidel. Hrajte proti počítači ve třech úrovních, ve dvou na jednom telefonu nebo posílejte tahy kamarádovi jako odkazy. Bez účtu.",
+  "keywords": "dáma, dáma online, dáma hra, dáma pro dva, dáma proti počítači",
+  "steps": [
+    "Vyberte soupeře: počítač, kamaráda u tohoto telefonu, nebo kamaráda přes odkaz.",
+    "Klepněte na svůj kámen a potom na pole, kam má jít, nebo ho tam přetáhněte. Obyčejný kámen se pohybuje o jedno pole šikmo dopředu. Podle tureckých pravidel se místo toho pohybuje o jedno pole rovně dopředu nebo do strany.",
+    "Přeskočte soupeřův kámen na prázdné pole za ním, a tím ho odstraníte z desky. Když můžete brát, musíte, a jedním tahem lze sebrat i více kamenů. Kámen, který dojde do poslední řady, se stane dámou. Vyhrajete, když soupeři nezbydou žádné kameny nebo nemůže táhnout."
+  ],
+  "example": "Před vaším kamenem stojí soupeřův a pole za ním je prázdné. Přeskočte ho a zmizí z desky. Pokud může stejný kámen z nového pole skočit znovu, pokračuje v tomtéž tahu.",
+  "faqs": [
+    {
+      "q": "Jaká pravidla si mohu vybrat?",
+      "a": "Americká: obyčejné kameny berou jen dopředu a dámy se pohybují o jedno pole. Mezinárodní (10 × 10 polí) a brazilská (8 × 8): kameny berou i dozadu, dámy přejdou libovolný počet prázdných polí a musíte sebrat co nejvíce kamenů. Ruská: jako brazilská, ale můžete si vybrat jakékoli braní. Španělská: obyčejné kameny berou jen dopředu, dámy táhnou daleko a musíte sebrat co nejvíce. Turecká: kameny se pohybují po přímkách, ne šikmo."
+    },
+    {
+      "q": "Proč nemohu táhnout kamenem, kterým chci?",
+      "a": "Když je možné brát, musíte to udělat, proto jsou orámované jen kameny, které mohou brát. Podle mezinárodních, brazilských, španělských a tureckých pravidel je dovoleno jen braní, které sebere nejvíce kamenů."
+    },
+    {
+      "q": "Kdy končí hra remízou?",
+      "a": "Když se stejná pozice objeví třikrát nebo po 40 tazích každé strany, během nichž se nic nesebralo a táhlo se jen dámami. Podle tureckých pravidel je remíza i tehdy, když každé straně zbývá jeden kámen a žádný nelze sebrat."
+    },
+    {
+      "q": "Jak hrát s kamarádem přes odkaz?",
+      "a": "Udělejte tah, klepněte na „Poslat tah“ a sdílejte odkaz. Kamarád ho otevře, zahraje a pošle zpět nový. Tahy se přenášejí přímo v odkazu, takže nepotřebujete účty ani být online ve stejnou chvíli."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Jen vaše nastavení a série výher proti počítači, a to v tomto prohlížeči. Když opustíte nedohranou hru po pěti nebo více vlastních tazích, aktuální série výher skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "processedLocally": "Hra zůstává v tomto zařízení.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Tah",
+    "winner": "Vyhrává:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Dáma",
+    "boardLabel": "Deska na dámu",
+    "opponent": "Soupeř",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Přes odkaz",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "undo": "Zpět",
+    "you": "Vy",
+    "friend": "Kamarád",
+    "sendMove": "Poslat tah",
+    "waiting": "Pošlete tento tah a počkejte na kamarádův odkaz.",
+    "streak": "Série výher",
+    "best": "Rekord",
+    "dark": "Tmaví",
+    "light": "Světlí",
+    "rules": "Pravidla",
+    "american": "americká",
+    "international": "mezinárodní (10 × 10)",
+    "brazilian": "brazilská",
+    "russian": "ruská",
+    "spanish": "španělská",
+    "turkish": "turecká",
+    "mustCapture": "Musíte brát",
+    "king": "dáma"
+  }
+}

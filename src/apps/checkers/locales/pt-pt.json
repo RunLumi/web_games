@@ -1,0 +1,83 @@
+{
+  "name": "Damas",
+  "categoryName": "Jogos para dois",
+  "title": "Damas online | Contra o computador ou a dois",
+  "summary": "Jogue damas com as regras que conhece: com o computador, num telemóvel ou por link.",
+  "description": "Jogue às damas com regras americanas, internacionais, brasileiras, russas, espanholas ou turcas. Desafie o computador em três níveis, partilhem um telemóvel ou envie jogadas a um amigo por link. Sem conta.",
+  "keywords": "jogo das damas, jogar damas online, damas para dois, damas contra o computador, damas grátis",
+  "steps": [
+    "Escolha o adversário: o computador, um amigo neste telemóvel ou um amigo por link.",
+    "Toque numa das suas peças e depois na casa para onde deve ir, ou arraste-a até lá. Uma pedra avança uma casa na diagonal. Nas regras turcas, move-se antes uma casa a direito para a frente ou para o lado.",
+    "Salte por cima de uma peça adversária para uma casa vazia atrás dela e retire-a do tabuleiro. Se puder capturar, é obrigatório fazê-lo, e uma jogada pode capturar várias peças. Uma peça que chega à última fila passa a dama. Ganha quando o outro lado fica sem peças ou não se consegue mexer."
+  ],
+  "example": "Há uma peça adversária à frente da sua e a casa atrás dela está vazia. Salte por cima e ela sai do tabuleiro. Se a mesma peça puder voltar a saltar a partir da nova casa, continua na mesma vez.",
+  "faqs": [
+    {
+      "q": "Que regras posso escolher?",
+      "a": "Americanas: as pedras só capturam para a frente e as damas andam uma casa. Internacionais (10 × 10 casas) e brasileiras (8 × 8): as pedras também capturam para trás, as damas atravessam quaisquer casas vazias seguidas e é preciso capturar o maior número possível de peças. Russas: como as brasileiras, mas pode escolher qualquer captura. Espanholas: as pedras só capturam para a frente, as damas vão longe e é preciso capturar o máximo possível. Turcas: as peças movem-se em linhas retas, não na diagonal."
+    },
+    {
+      "q": "Porque não consigo mexer a peça que quero?",
+      "a": "Quando é possível capturar, tem de o fazer, por isso só ficam contornadas as peças que podem capturar. Nas regras internacionais, brasileiras, espanholas e turcas, só são permitidas as capturas que retiram mais peças."
+    },
+    {
+      "q": "Quando é que há empate?",
+      "a": "Quando a mesma posição surge três vezes, ou após 40 jogadas de cada lado em que nada foi capturado e só as damas se moveram. Nas regras turcas, também há empate quando cada lado tem uma única peça e nenhuma pode ser capturada."
+    },
+    {
+      "q": "Como jogo com um amigo por link?",
+      "a": "Faça a sua jogada, toque em Enviar jogada e partilhe o link. O seu amigo abre-o, joga e devolve um novo link. As jogadas seguem dentro do link, por isso não precisam de contas nem de estar online ao mesmo tempo."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Apenas as suas definições e as séries de vitórias contra o computador, neste navegador. Abandonar um jogo inacabado depois de ter feito cinco ou mais jogadas suas termina a série atual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "processedLocally": "A partida fica neste dispositivo.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "turn": "Vez",
+    "winner": "Ganha:",
+    "draw": "Empate.",
+    "newGame": "Novo jogo",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "gameName": "Damas",
+    "boardLabel": "Tabuleiro de damas",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "1 telemóvel",
+    "byLink": "Por link",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "undo": "Anular",
+    "you": "Você",
+    "friend": "Amigo",
+    "sendMove": "Enviar jogada",
+    "waiting": "Envie esta jogada e aguarde o link do seu amigo.",
+    "streak": "Série de vitórias",
+    "best": "Recorde",
+    "dark": "Pretas",
+    "light": "Brancas",
+    "rules": "Regras",
+    "american": "Americanas",
+    "international": "Internacionais (10 × 10)",
+    "brazilian": "Brasileiras",
+    "russian": "Russas",
+    "spanish": "Espanholas",
+    "turkish": "Turcas",
+    "mustCapture": "Tem de capturar uma peça",
+    "king": "dama"
+  }
+}

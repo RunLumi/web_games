@@ -1,0 +1,83 @@
+{
+  "name": "Jeu de dames",
+  "categoryName": "Jeux à deux",
+  "title": "Jeu de dames en ligne | Contre l’ordinateur ou à 2",
+  "summary": "Les dames selon vos règles : contre l’ordinateur, sur un seul téléphone ou par lien.",
+  "description": "Jouez aux dames avec les règles américaines, internationales, brésiliennes, russes, espagnoles ou turques. Trois niveaux contre l’ordinateur, à deux sur un téléphone ou par lien avec un ami. Sans compte.",
+  "keywords": "jeu de dames, jeu de dames en ligne, jeu de dames à 2, jeu de dames contre l’ordinateur, dames gratuit",
+  "steps": [
+    "Choisissez un adversaire : l’ordinateur, un ami sur ce téléphone ou un ami par lien.",
+    "Touchez une de vos pièces, puis la case où elle doit aller, ou faites-la glisser jusque-là. Un pion avance d’une case en diagonale. Avec les règles turques, il avance d’une case tout droit ou se déplace d’une case sur le côté.",
+    "Sautez par-dessus une pièce adverse jusqu’à une case vide située derrière elle pour la retirer du plateau. Si vous pouvez prendre, vous devez le faire, et un même coup peut prendre plusieurs pièces. Un pion qui atteint la dernière rangée devient une dame. Vous gagnez quand l’adversaire n’a plus de pièces ou ne peut plus jouer."
+  ],
+  "example": "Une pièce adverse se trouve devant la vôtre, et la case derrière elle est vide. Sautez par-dessus et elle quitte le plateau. Si la même pièce peut encore prendre depuis sa nouvelle case, elle continue dans le même tour.",
+  "faqs": [
+    {
+      "q": "Quelles règles puis-je choisir ?",
+      "a": "Américaines : les pions ne prennent que vers l’avant et les dames avancent d’une case. Internationales (10 × 10 cases) et brésiliennes (8 × 8) : les pions prennent aussi en arrière, les dames franchissent autant de cases vides qu’elles veulent, et il faut prendre le plus de pièces possible. Russes : comme les brésiliennes, mais vous pouvez choisir n’importe quelle prise. Espagnoles : les pions ne prennent que vers l’avant, les dames vont loin, et il faut prendre le plus possible. Turques : les pièces se déplacent en ligne droite, pas en diagonale."
+    },
+    {
+      "q": "Pourquoi ne puis-je pas jouer la pièce que je veux ?",
+      "a": "Quand une prise est possible, vous devez prendre : seules les pièces qui peuvent le faire sont donc entourées. Avec les règles internationales, brésiliennes, espagnoles et turques, seules les prises qui enlèvent le plus de pièces sont permises."
+    },
+    {
+      "q": "Quand la partie est-elle nulle ?",
+      "a": "Quand la même position se présente trois fois, ou après 40 coups de chaque camp sans aucune prise et où seules des dames ont bougé. Avec les règles turques, la partie est aussi nulle quand il reste une pièce à chaque camp et qu’aucune ne peut être prise."
+    },
+    {
+      "q": "Comment jouer avec un ami par lien ?",
+      "a": "Jouez votre coup, touchez Envoyer le coup et partagez le lien. Votre ami l’ouvre, joue et vous renvoie un nouveau lien. Les coups voyagent dans le lien : pas besoin de compte ni d’être connectés en même temps."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Uniquement vos réglages et vos séries de victoires contre l’ordinateur, dans ce navigateur. Quitter une partie inachevée après avoir joué cinq coups ou plus met fin à la série en cours."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "turn": "Tour",
+    "winner": "Gagne :",
+    "draw": "Égalité.",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "gameName": "Jeu de dames",
+    "boardLabel": "Plateau de dames",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "byLink": "Par lien",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "undo": "Annuler",
+    "you": "Vous",
+    "friend": "Ami",
+    "sendMove": "Envoyer le coup",
+    "waiting": "Envoyez ce coup, puis attendez le lien de votre ami.",
+    "streak": "Série de victoires",
+    "best": "Record",
+    "dark": "Foncés",
+    "light": "Clairs",
+    "rules": "Règles",
+    "american": "Américaines",
+    "international": "Internationales (10 × 10)",
+    "brazilian": "Brésiliennes",
+    "russian": "Russes",
+    "spanish": "Espagnoles",
+    "turkish": "Turques",
+    "mustCapture": "La prise est obligatoire",
+    "king": "dame"
+  }
+}

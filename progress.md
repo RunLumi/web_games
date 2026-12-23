@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Checkers, the twelfth game
+
+- Added `checkers` (G110 and G296): against the computer (three levels), on one phone, or turn by turn through links, with American, international (10 × 10), Brazilian, Russian, Spanish or Turkish rules. Each language starts with its usual rules or the nearest set; the choice is remembered.
+- Each jump of a longer capture is its own move in the list, so links, undo and the computer needed no new format. The shared turn game now offers a list of rules when a game has more than two, and passes the rules to side names, because dark opens only in the American game.
+- The American move generator matches the published move counts for the first six moves (7, 49, 302, 1469, 7361, 36768). The counts of the other sets are kept in a test to guard against changes; they were not compared with a published source.
+- In local matches hard beat medium 24 of 24 (four games per rule set) and medium beat easy 60 of 60 (American, international and Turkish). Strength against people and speed on phones are not measured.
+- Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
 ## 2026-12-24 — Mancala, the eleventh game
 
 - Added `mancala` (G112 and G318): against the computer (three levels), on one phone, or turn by turn through links, with the usual capture rule or avalanche mode. Pointing at a pit, or holding a finger on it, outlines where the last stone will land, and every move is shown stone by stone.

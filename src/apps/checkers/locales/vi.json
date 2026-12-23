@@ -1,0 +1,83 @@
+{
+  "name": "Cờ đam",
+  "categoryName": "Trò chơi hai người",
+  "title": "Cờ đam online | Đấu với máy hoặc 2 người chơi",
+  "summary": "Chơi cờ đam theo luật bạn quen: với máy, chung một điện thoại hoặc qua liên kết.",
+  "description": "Chơi cờ đam theo luật Mỹ, quốc tế, Brazil, Nga, Tây Ban Nha hoặc Thổ Nhĩ Kỳ. Đấu với máy ở ba cấp độ, chơi chung một điện thoại, hoặc gửi nước đi cho bạn bè qua liên kết. Không cần tài khoản.",
+  "keywords": "cờ đam, cờ đam online, cờ đam 2 người, chơi cờ đam với máy, game cờ đam",
+  "steps": [
+    "Chọn đối thủ: máy tính, bạn chơi chung điện thoại này, hoặc bạn chơi qua liên kết.",
+    "Nhấn vào một quân của bạn, rồi nhấn vào ô muốn đến, hoặc kéo quân tới đó. Quân thường đi chéo lên phía trước một ô. Theo luật Thổ Nhĩ Kỳ, quân đi thẳng lên hoặc sang ngang một ô.",
+    "Nhảy qua quân đối phương đến ô trống phía sau để loại quân đó khỏi bàn. Nếu ăn được thì bắt buộc phải ăn, và một nước có thể ăn nhiều quân. Quân đi đến hàng cuối sẽ thành vua. Bạn thắng khi đối phương hết quân hoặc không đi được nữa."
+  ],
+  "example": "Một quân đối phương đứng trước quân của bạn, và ô phía sau nó đang trống. Nhảy qua nó thì nó bị loại khỏi bàn. Nếu quân đó có thể nhảy tiếp từ ô mới, nó đi tiếp ngay trong lượt này.",
+  "faqs": [
+    {
+      "q": "Có thể chọn những luật nào?",
+      "a": "Mỹ: quân thường chỉ ăn về phía trước, vua đi một ô. Quốc tế (10 × 10 ô) và Brazil (8 × 8): quân còn được ăn lùi, vua đi qua bao nhiêu ô trống cũng được, và phải ăn nhiều quân nhất có thể. Nga: giống Brazil, nhưng được chọn bất kỳ cách ăn nào. Tây Ban Nha: quân thường chỉ ăn về phía trước, vua đi xa, và phải ăn nhiều nhất có thể. Thổ Nhĩ Kỳ: quân đi theo đường thẳng, không đi chéo."
+    },
+    {
+      "q": "Sao tôi không đi được quân mình muốn?",
+      "a": "Khi có thể ăn quân thì bạn bắt buộc phải ăn, nên chỉ những quân ăn được mới được viền sáng. Theo luật quốc tế, Brazil, Tây Ban Nha và Thổ Nhĩ Kỳ, chỉ được chọn những cách ăn được nhiều quân nhất."
+    },
+    {
+      "q": "Khi nào ván cờ hòa?",
+      "a": "Khi cùng một thế cờ xuất hiện ba lần, hoặc sau 40 nước của mỗi bên mà không quân nào bị ăn và chỉ có vua di chuyển. Theo luật Thổ Nhĩ Kỳ, ván cũng hòa khi mỗi bên còn một quân và không quân nào ăn được."
+    },
+    {
+      "q": "Làm sao chơi với bạn qua liên kết?",
+      "a": "Đi nước của bạn, nhấn Gửi nước đi rồi chia sẻ liên kết. Bạn của bạn mở ra, đi một nước và gửi lại liên kết mới. Các nước đi nằm ngay trong liên kết, nên hai người không cần tài khoản hay phải trực tuyến cùng lúc."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Chỉ lưu cài đặt và chuỗi thắng của bạn trước máy tính, ngay trong trình duyệt này. Bỏ dở một ván sau khi bạn đã đi từ năm nước trở lên sẽ kết thúc chuỗi thắng hiện tại."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "processedLocally": "Ván chơi chỉ nằm trên thiết bị này.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "turn": "Lượt",
+    "winner": "Người thắng:",
+    "draw": "Hòa.",
+    "newGame": "Ván mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "gameName": "Cờ đam",
+    "boardLabel": "Bàn cờ đam",
+    "opponent": "Đối thủ",
+    "computer": "Máy tính",
+    "onePhone": "Chung máy",
+    "byLink": "Qua liên kết",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "undo": "Đi lại",
+    "you": "Bạn",
+    "friend": "Bạn bè",
+    "sendMove": "Gửi nước đi",
+    "waiting": "Hãy gửi nước đi này rồi chờ liên kết của bạn mình.",
+    "streak": "Chuỗi thắng",
+    "best": "Kỷ lục",
+    "dark": "Đen",
+    "light": "Trắng",
+    "rules": "Luật",
+    "american": "Mỹ",
+    "international": "Quốc tế (10 × 10)",
+    "brazilian": "Brazil",
+    "russian": "Nga",
+    "spanish": "Tây Ban Nha",
+    "turkish": "Thổ Nhĩ Kỳ",
+    "mustCapture": "Bạn bắt buộc phải ăn quân",
+    "king": "vua"
+  }
+}

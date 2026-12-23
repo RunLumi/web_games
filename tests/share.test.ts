@@ -13,6 +13,7 @@ const sharingGames = [
   'mental-math-sprint',
   'reversi',
   'mancala',
+  'checkers',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

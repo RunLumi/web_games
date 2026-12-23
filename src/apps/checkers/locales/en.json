@@ -1,0 +1,83 @@
+{
+  "name": "Checkers",
+  "categoryName": "Two-player games",
+  "title": "Checkers Online | vs Computer or 2 Players",
+  "summary": "Play checkers by the rules you know: the computer, one phone or by link.",
+  "description": "Play checkers (draughts) with American, international, Brazilian, Russian, Spanish or Turkish rules. Play the computer at three levels, share one phone, or send moves to a friend as links. No account is needed.",
+  "keywords": "checkers, checkers online, checkers 2 player, checkers vs computer, draughts online",
+  "steps": [
+    "Choose an opponent: the computer, a friend on this phone, or a friend by link.",
+    "Tap one of your pieces, then the square it should go to, or drag it there. A plain piece moves one square diagonally forward. In Turkish rules it moves one square straight ahead or sideways instead.",
+    "Jump over an opposing piece to an empty square behind it to take it off the board. If you can take a piece, you must, and one move can take several. A piece that reaches the last row becomes a king. You win when the other side has no pieces left or cannot move."
+  ],
+  "example": "An opposing piece stands in front of your piece, and the square behind it is empty. Jump over it and it comes off the board. If the same piece can jump again from its new square, it carries on in the same turn.",
+  "faqs": [
+    {
+      "q": "Which rules can I choose?",
+      "a": "American: plain pieces only take forward and kings move one square. International (10 × 10 squares) and Brazilian (8 × 8): pieces also take backward, kings cross any number of empty squares, and you must take as many pieces as possible. Russian: like Brazilian, but you may choose any capture. Spanish: plain pieces only take forward, kings move far, and you must take as many as possible. Turkish: pieces move in straight lines, not diagonally."
+    },
+    {
+      "q": "Why can I not move the piece I want?",
+      "a": "When a capture is possible, you must make one, so only the pieces that can take are outlined. In international, Brazilian, Spanish and Turkish rules, only the captures that take the most pieces are allowed."
+    },
+    {
+      "q": "When is a game a tie?",
+      "a": "When the same position comes up three times, or after 40 moves by each side in which nothing was taken and only kings moved. In Turkish rules it is also a tie when each side has one piece left and neither can be taken."
+    },
+    {
+      "q": "How do I play a friend by link?",
+      "a": "Make your move, tap Send move and share the link. Your friend opens it, plays and sends a new link back. The moves travel inside the link, so you do not need accounts or to be online at the same time."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks against the computer, in this browser. Leaving an unfinished game after five or more of your own moves ends the current streak."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "turn": "Turn",
+    "winner": "Wins:",
+    "draw": "The game is a tie.",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "gameName": "Checkers",
+    "boardLabel": "Checkers board",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "byLink": "By link",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "undo": "Undo",
+    "you": "You",
+    "friend": "Friend",
+    "sendMove": "Send move",
+    "waiting": "Send this move, then wait for your friend's link.",
+    "streak": "Win streak",
+    "best": "Best",
+    "dark": "Dark",
+    "light": "Light",
+    "rules": "Rules",
+    "american": "American",
+    "international": "International (10 × 10)",
+    "brazilian": "Brazilian",
+    "russian": "Russian",
+    "spanish": "Spanish",
+    "turkish": "Turkish",
+    "mustCapture": "You must take a piece",
+    "king": "king"
+  }
+}

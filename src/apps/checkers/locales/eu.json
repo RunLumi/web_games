@@ -1,0 +1,83 @@
+{
+  "name": "Dama jokoa",
+  "categoryName": "Bi lagunentzako jokoak",
+  "title": "Dama jokoa sarean | Ordenagailuaren aurka edo binaka",
+  "summary": "Jokatu dametan ezagutzen dituzun arauekin: ordenagailuz, mugikor batean edo estekaz.",
+  "description": "Jokatu dametan arau amerikar, nazioarteko, brasildar, errusiar, espainiar edo turkiarrekin. Aritu ordenagailuaren aurka hiru mailatan, partekatu mugikorra edo bidali jokaldiak lagunari esteka gisa. Konturik gabe.",
+  "keywords": "dama jokoa, damak sarean, dama jokoa bi jokalari, damak ordenagailuaren aurka, dametan jokatu",
+  "steps": [
+    "Aukeratu aurkaria: ordenagailua, telefono honetako lagun bat edo esteka bidezko lagun bat.",
+    "Ukitu zure fitxa bat eta gero joan behar duen laukia, edo arrastatu hara. Fitxa arrunt bat lauki bat mugitzen da diagonalean aurrera. Arau turkiarretan, ordea, lauki bat mugitzen da zuzen aurrera edo alboetara.",
+    "Egin salto aurkariaren fitxa baten gainetik haren atzeko lauki huts batera, fitxa hori taulatik kentzeko. Fitxa bat jan badezakezu, jan egin behar duzu, eta jokaldi bakarrean hainbat jan daitezke. Azken errenkadara iristen den fitxa dama bihurtzen da. Irabazi egiten duzu aurkariari fitxarik geratzen ez zaionean edo mugitu ezin denean."
+  ],
+  "example": "Aurkariaren fitxa bat zurearen aurrean dago, eta haren atzeko laukia hutsik dago. Egin salto gainetik, eta fitxa taulatik kanpo geratzen da. Fitxa berak lauki berritik berriro salto egin badezake, txanda berean jarraitzen du.",
+  "faqs": [
+    {
+      "q": "Zein arau aukera ditzaket?",
+      "a": "Amerikarrak: fitxa arruntek aurrera bakarrik jaten dute, eta damak lauki bat mugitzen dira. Nazioartekoak (10 × 10 lauki) eta brasildarrak (8 × 8): fitxek atzera ere jaten dute, damek nahi adina lauki huts zeharkatzen dituzte, eta ahalik eta fitxa gehien jan behar dira. Errusiarrak: brasildarrak bezala, baina edozein jate aukera dezakezu. Espainiarrak: fitxa arruntek aurrera bakarrik jaten dute, damak urrun iristen dira, eta ahalik eta gehien jan behar da. Turkiarrak: fitxak lerro zuzenean mugitzen dira, ez diagonalean."
+    },
+    {
+      "q": "Zergatik ezin dut nahi dudan fitxa mugitu?",
+      "a": "Fitxa bat jateko aukera dagoenean, jan egin behar duzu; horregatik, jan dezaketen fitxak bakarrik nabarmentzen dira. Nazioarteko, brasildar, espainiar eta turkiar arauetan, fitxa gehien jaten dituzten jokaldiak bakarrik onartzen dira."
+    },
+    {
+      "q": "Noiz da berdinketa?",
+      "a": "Posizio bera hiru aldiz errepikatzen denean, edo alde bakoitzak 40 jokaldi egin ondoren ezer jan ez bada eta damak bakarrik mugitu badira. Arau turkiarretan, berdinketa da halaber alde bakoitzari fitxa bana geratzen zaionean eta bat ere ezin denean jan."
+    },
+    {
+      "q": "Nola jokatu lagun batekin esteka bidez?",
+      "a": "Egin zure jokaldia, sakatu «Bidali jokaldia» eta partekatu esteka. Zure lagunak ireki, jokatu eta esteka berri bat bidaliko dizu. Jokaldiak estekaren barruan doaz; beraz, ez duzue konturik behar, ez aldi berean konektatuta egon beharrik."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure ezarpenak eta ordenagailuaren aurkako garaipen-boladak soilik, nabigatzaile honetan. Zure bost jokaldi edo gehiago egin ondoren amaitu gabeko partida bat uzten baduzu, uneko bolada amaitu egiten da."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "processedLocally": "Jokoa gailu honetan geratzen da.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "turn": "Txanda",
+    "winner": "Irabazlea:",
+    "draw": "Berdinketa.",
+    "newGame": "Joko berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "gameName": "Dama jokoa",
+    "boardLabel": "Dama-taula",
+    "opponent": "Aurkaria",
+    "computer": "Ordenagailua",
+    "onePhone": "Mugikor bat",
+    "byLink": "Estekaz",
+    "level": "Maila",
+    "easy": "Erraza",
+    "medium": "Ertaina",
+    "hard": "Zaila",
+    "undo": "Desegin",
+    "you": "Zu",
+    "friend": "Laguna",
+    "sendMove": "Bidali jokaldia",
+    "waiting": "Bidali jokaldi hau eta itxaron lagunaren esteka.",
+    "streak": "Garaipen-bolada",
+    "best": "Onena",
+    "dark": "Ilunak",
+    "light": "Argiak",
+    "rules": "Arauak",
+    "american": "Amerikarrak",
+    "international": "Nazioartekoak (10 × 10)",
+    "brazilian": "Brasildarrak",
+    "russian": "Errusiarrak",
+    "spanish": "Espainiarrak",
+    "turkish": "Turkiarrak",
+    "mustCapture": "Fitxa bat jan behar duzu",
+    "king": "dama"
+  }
+}

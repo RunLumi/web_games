@@ -1,0 +1,83 @@
+{
+  "name": "Dama",
+  "categoryName": "Mga larong pang-dalawahan",
+  "title": "Dama Online | Laban sa Computer o Dalawang Manlalaro",
+  "summary": "Mag-dama sa alam mong patakaran: vs computer, isang telepono, o link.",
+  "description": "Maglaro ng dama (checkers) sa patakarang Amerikano, internasyonal, Brasilenyo, Ruso, Espanyol o Turko. Labanan ang computer sa tatlong antas, maghiraman ng isang telepono, o magpadala ng tira sa kaibigan bilang link. Walang account.",
+  "keywords": "dama, dama online, dama laban sa computer, dama dalawang manlalaro, larong dama",
+  "steps": [
+    "Pumili ng kalaban: ang computer, kaibigan sa teleponong ito, o kaibigan gamit ang link.",
+    "I-tap ang isa sa mga pitsa mo, saka ang parisukat na pupuntahan nito, o i-drag ito roon. Ang karaniwang pitsa ay umuusad ng isang parisukat nang pahilis pasulong. Sa patakarang Turko, isang parisukat ito nang diretso pasulong o patagilid.",
+    "Talunan ang pitsa ng kalaban papunta sa bakanteng parisukat sa likod nito para kainin ito at alisin sa board. Kung may makakain ka, kailangan mong kumain, at puwedeng marami ang makain sa isang tira. Ang pitsang umabot sa huling hilera ay nagiging dama. Panalo ka kapag wala nang pitsa ang kalaban o hindi na siya makatira."
+  ],
+  "example": "May pitsa ng kalaban sa harap ng pitsa mo, at bakante ang parisukat sa likod nito. Talunan ito at aalisin ito sa board. Kung makakatalon ulit ang parehong pitsa mula sa bago nitong parisukat, itutuloy nito sa iisang turno.",
+  "faqs": [
+    {
+      "q": "Anong mga patakaran ang mapipili ko?",
+      "a": "Amerikano: pasulong lang kumakain ang karaniwang pitsa at isang parisukat ang galaw ng dama. Internasyonal (10 × 10 na parisukat) at Brasilenyo (8 × 8): kumakain din nang paatras ang mga pitsa, nakatatawid ang dama ng kahit ilang bakanteng parisukat, at kailangang kainin ang pinakamaraming kaya. Ruso: gaya ng Brasilenyo, pero malaya kang pumili ng kahit aling pagkain. Espanyol: pasulong lang kumakain ang karaniwang pitsa, malayo ang galaw ng dama, at kailangang kainin ang pinakamarami. Turko: tuwid ang galaw ng mga pitsa, hindi pahilis."
+    },
+    {
+      "q": "Bakit hindi ko magalaw ang pitsang gusto ko?",
+      "a": "Kapag may makakain, kailangan mong kumain, kaya ang mga pitsang makakakain lang ang may guhit sa paligid. Sa patakarang internasyonal, Brasilenyo, Espanyol at Turko, ang mga pagkain lang na pinakamarami ang makukuha ang pinapayagan."
+    },
+    {
+      "q": "Kailan nagiging tabla ang laro?",
+      "a": "Kapag tatlong beses lumitaw ang parehong posisyon, o pagkatapos ng 40 tira ng bawat panig na walang nakain at mga dama lang ang gumalaw. Sa patakarang Turko, tabla rin kapag tig-isang pitsa na lang ang bawat panig at walang makakain sa alinman."
+    },
+    {
+      "q": "Paano makipaglaro sa kaibigan gamit ang link?",
+      "a": "Tumira, i-tap ang “Ipadala” at ibahagi ang link. Bubuksan ito ng kaibigan mo, titira siya at magpapadala pabalik ng bagong link. Nasa loob ng link ang mga tira, kaya hindi kailangan ng account o sabay na pagiging online."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga setting mo at sunod-sunod mong panalo laban sa computer lang, sa browser na ito. Kapag iniwan mo ang isang hindi pa tapos na laro pagkatapos ng lima o higit pang sarili mong tira, matatapos ang kasalukuyan mong sunod na panalo."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "processedLocally": "Nananatili sa device na ito ang laro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "turn": "Tira",
+    "winner": "Panalo:",
+    "draw": "Tabla.",
+    "newGame": "Bagong laro",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "gameName": "Dama",
+    "boardLabel": "Board ng dama",
+    "opponent": "Kalaban",
+    "computer": "Kompyuter",
+    "onePhone": "Isang phone",
+    "byLink": "Sa link",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "undo": "Bawiin",
+    "you": "Ikaw",
+    "friend": "Kaibigan",
+    "sendMove": "Ipadala",
+    "waiting": "Ipadala ang tirang ito, saka hintayin ang link ng kaibigan mo.",
+    "streak": "Sunod na panalo",
+    "best": "Pinakamataas",
+    "dark": "Itim",
+    "light": "Puti",
+    "rules": "Patakaran",
+    "american": "Amerikano",
+    "international": "Internasyonal (10 × 10)",
+    "brazilian": "Brasilenyo",
+    "russian": "Ruso",
+    "spanish": "Espanyol",
+    "turkish": "Turko",
+    "mustCapture": "Kailangan mong kumain ng pitsa",
+    "king": "dama"
+  }
+}

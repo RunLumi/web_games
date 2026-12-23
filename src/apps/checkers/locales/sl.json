@@ -1,0 +1,83 @@
+{
+  "name": "Dama",
+  "categoryName": "Igre za dva",
+  "title": "Dama na spletu | Proti računalniku ali za dva",
+  "summary": "Igraj damo po znanih pravilih: z računalnikom, na enem telefonu ali s povezavo.",
+  "description": "Dama po ameriških, mednarodnih, brazilskih, ruskih, španskih ali turških pravilih. Igraj proti računalniku na treh stopnjah, v dvoje na enem telefonu ali pošiljaj poteze prijatelju kot povezave. Račun ni potreben.",
+  "keywords": "dama, dama na spletu, igra dama, dama za dva, dama proti računalniku",
+  "steps": [
+    "Izberi nasprotnika: računalnik, prijatelja na tem telefonu ali prijatelja prek povezave.",
+    "Tapni svojo figuro in nato polje, na katero naj gre, ali jo tja povleci. Navadna figura se premakne za eno polje diagonalno naprej. Po turških pravilih se namesto tega premakne za eno polje naravnost naprej ali vstran.",
+    "Preskoči nasprotnikovo figuro na prazno polje za njo in jo tako odstrani s plošče. Če lahko vzameš figuro, jo moraš, in z eno potezo jih lahko vzameš več. Figura, ki pride do zadnje vrste, postane dama. Zmagaš, ko nasprotnik nima več figur ali se ne more premakniti."
+  ],
+  "example": "Pred tvojo figuro stoji nasprotnikova, polje za njo pa je prazno. Preskoči jo in odstranjena bo s plošče. Če lahko ista figura z novega polja spet preskoči, nadaljuje v isti potezi.",
+  "faqs": [
+    {
+      "q": "Katera pravila lahko izberem?",
+      "a": "Ameriška: navadne figure jemljejo samo naprej, dame pa se premikajo za eno polje. Mednarodna (10 × 10 polj) in brazilska (8 × 8): figure jemljejo tudi nazaj, dame prečkajo poljubno število praznih polj in vzeti moraš čim več figur. Ruska: kot brazilska, vendar lahko izbereš katero koli jemanje. Španska: navadne figure jemljejo samo naprej, dame se premikajo daleč in vzeti moraš čim več. Turška: figure se premikajo po ravnih črtah, ne diagonalno."
+    },
+    {
+      "q": "Zakaj ne morem premakniti figure, ki jo želim?",
+      "a": "Kadar je mogoče vzeti figuro, jo moraš, zato so obrobljene le figure, ki lahko jemljejo. Po mednarodnih, brazilskih, španskih in turških pravilih so dovoljena le jemanja, ki vzamejo največ figur."
+    },
+    {
+      "q": "Kdaj je igra neodločena?",
+      "a": "Ko se isti položaj pojavi trikrat ali po 40 potezah vsake strani, v katerih ni bila vzeta nobena figura in so se premikale samo dame. Po turških pravilih je neodločeno tudi, ko ima vsaka stran le še eno figuro in nobene ni mogoče vzeti."
+    },
+    {
+      "q": "Kako igram s prijateljem prek povezave?",
+      "a": "Naredi potezo, tapni »Pošlji potezo« in deli povezavo. Prijatelj jo odpre, odigra in ti pošlje nazaj novo povezavo. Poteze potujejo v povezavi, zato ne potrebujeta računov in ni treba, da sta na spletu hkrati."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Samo tvoje nastavitve in nize zmag proti računalniku, v tem brskalniku. Če po petih ali več svojih potezah zapustiš nedokončano igro, se trenutni niz zmag konča."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "processedLocally": "Igra ostane v tej napravi.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "turn": "Poteza",
+    "winner": "Zmaga:",
+    "draw": "Neodločeno.",
+    "newGame": "Nova igra",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "gameName": "Dama",
+    "boardLabel": "Plošča za damo",
+    "opponent": "Nasprotnik",
+    "computer": "Računalnik",
+    "onePhone": "En telefon",
+    "byLink": "Povezava",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "undo": "Razveljavi",
+    "you": "Ti",
+    "friend": "Prijatelj",
+    "sendMove": "Pošlji potezo",
+    "waiting": "Pošlji to potezo in počakaj na prijateljevo povezavo.",
+    "streak": "Niz zmag",
+    "best": "Rekord",
+    "dark": "Črni",
+    "light": "Beli",
+    "rules": "Pravila",
+    "american": "ameriška",
+    "international": "mednarodna (10 × 10)",
+    "brazilian": "brazilska",
+    "russian": "ruska",
+    "spanish": "španska",
+    "turkish": "turška",
+    "mustCapture": "Figuro moraš vzeti",
+    "king": "dama"
+  }
+}

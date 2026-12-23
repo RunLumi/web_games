@@ -37,13 +37,15 @@ type Mode = (typeof modes)[number];
 /** The rules, links and computer opponent of one game. Keep it outside the component. */
 export type TurnEngine<R extends string, G extends Turns<R>> = {
   storageKey: string;
-  /** The usual rule first, then the one the checkbox turns on. */
-  rules: readonly [R, R];
+  /** With two rules, the usual one first, then the one the checkbox turns on. */
+  rules: readonly R[];
   createGame: (rule: R) => G;
   playMove: (game: G, cell: number) => G;
   replay: (rule: R, moves: readonly number[]) => G;
   /** Only asked for a won game. */
   winnerOf: (game: G) => Side;
+  /** How many moves a side has made, where players count otherwise than the list of moves does. */
+  countMoves?: (game: G, side: Side) => number;
   /** Points per side, for games won on points. */
   scoreOf?: (game: G) => readonly [number, number];
   chooseMove: (game: G, level: Level, seed: number) => number;
@@ -70,6 +72,8 @@ type TurnGameProps<R extends string, G extends Turns<R>> = Pick<AppProps, 'lang'
   engine: TurnEngine<R, G>;
   defaultRule: R;
   ruleLabel: string;
+  /** Names for a list to choose from, for games with more than two rules. */
+  ruleNames?: Readonly<Record<R, string>>;
   /** Starts every class name, so each game keeps its own look. */
   prefix: string;
   /** What sighted players see on the board: the aimed square, the last move and the winning row. */
@@ -79,9 +83,9 @@ type TurnGameProps<R extends string, G extends Turns<R>> = Pick<AppProps, 'lang'
   /** Extra fields for `render_game_to_text`. */
   describe: (game: G) => Record<string, unknown>;
   /** What two people on one phone are called. X and O unless the game has other names. */
-  sideName?: (side: Side) => string;
+  sideName?: (side: Side, rule: R) => string;
   /** The small picture of a side beside the status. */
-  sideMark?: (side: Side, className: string) => ReactNode;
+  sideMark?: (side: Side, className: string, rule: R) => ReactNode;
   /** False when a touch plays at once, so there is no aimed square to confirm. */
   hasPlaceButton?: boolean;
   children: (view: BoardView<G>) => ReactNode;
@@ -115,6 +119,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   engine,
   defaultRule,
   ruleLabel,
+  ruleNames,
   prefix,
   boardNews,
   hint,
@@ -183,7 +188,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   const isCommitted = (changed: G) =>
     mode === 'computer' &&
     changed.status === 'playing' &&
-    moveCountOf(changed, mySide) >= MOVES_THAT_COMMIT;
+    (engine.countMoves ?? moveCountOf)(changed, mySide) >= MOVES_THAT_COMMIT;
 
   /** Store a committed game as lost until it ends, so closing or reloading the page also leaves it. */
   function storeWhilePlaying(changed: G) {
@@ -249,8 +254,8 @@ export function TurnGame<R extends string, G extends Turns<R>>({
         opponent: mode,
         level,
         rule: game.rule,
-        turn: sideName(turn),
-        mySide: sideName(mySide),
+        turn: sideName(turn, game.rule),
+        mySide: sideName(mySide, game.rule),
         moves: game.moves,
         ...describe(game),
         aim,
@@ -348,14 +353,14 @@ export function TurnGame<R extends string, G extends Turns<R>>({
         : [
             ui.gameName,
             engine.scoreOf
-              ? `${sideName(1)}: ${first} · ${sideName(2)}: ${second}`
-              : `${sideName(1)} ${first}–${second} ${sideName(2)}`,
+              ? `${sideName(1, game.rule)}: ${first} · ${sideName(2, game.rule)}: ${second}`
+              : `${sideName(1, game.rule)} ${first}–${second} ${sideName(2, game.rule)}`,
           ];
     setNotice(await shareResultLines(lines, ui));
   }
 
   function nameOf(side: Side) {
-    if (mode === 'onePhone') return sideName(side);
+    if (mode === 'onePhone') return sideName(side, game.rule);
     if (side === mySide) return ui.you;
     return mode === 'computer' ? ui.computer : ui.friend;
   }
@@ -400,7 +405,8 @@ export function TurnGame<R extends string, G extends Turns<R>>({
       </fieldset>
 
       <p className={`${prefix}-status`} role="status">
-        {game.status !== 'draw' && sideMark(playing ? turn : engine.winnerOf(game), `${prefix}-mark`)}
+        {game.status !== 'draw' &&
+          sideMark(playing ? turn : engine.winnerOf(game), `${prefix}-mark`, game.rule)}
         <span>{statusText()}</span>
         {hintNow && <span className={`${prefix}-hint`}>{hintNow}</span>}
         <span className="sr-only">{boardNews(view)}</span>
@@ -520,15 +526,32 @@ export function TurnGame<R extends string, G extends Turns<R>>({
           </p>
         </>
       )}
-      <label className={`${prefix}-rule`}>
-        <input
-          type="checkbox"
-          checked={game.rule === engine.rules[1]}
-          disabled={isUnderway}
-          onChange={(event) => changeRule(engine.rules[event.target.checked ? 1 : 0])}
-        />
-        <span>{ruleLabel}</span>
-      </label>
+      {ruleNames ? (
+        <label className={`${prefix}-rule`}>
+          <span>{ruleLabel}</span>
+          <select
+            value={game.rule}
+            disabled={isUnderway}
+            onChange={(event) => changeRule(event.target.value as R)}
+          >
+            {engine.rules.map((rule) => (
+              <option key={rule} value={rule}>
+                {ruleNames[rule]}
+              </option>
+            ))}
+          </select>
+        </label>
+      ) : (
+        <label className={`${prefix}-rule`}>
+          <input
+            type="checkbox"
+            checked={game.rule === engine.rules[1]}
+            disabled={isUnderway}
+            onChange={(event) => changeRule(engine.rules[event.target.checked ? 1 : 0])}
+          />
+          <span>{ruleLabel}</span>
+        </label>
+      )}
     </section>
   );
 }

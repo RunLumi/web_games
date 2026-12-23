@@ -1,0 +1,83 @@
+{
+  "name": "Dama",
+  "categoryName": "İki kişilik oyunlar",
+  "title": "Dama Oyna | Bilgisayara Karşı veya İki Kişilik",
+  "summary": "Bildiğin kurallarla dama: bilgisayara karşı, tek telefonda veya bağlantıyla oyna.",
+  "description": "Amerikan, uluslararası, Brezilya, Rus, İspanyol veya Türk daması kurallarıyla oyna. Bilgisayara karşı üç seviyede oyna, tek telefonu paylaş veya arkadaşına hamleleri bağlantıyla gönder. Hesap gerekmez.",
+  "keywords": "dama, dama oyna, online dama, iki kişilik dama, bilgisayara karşı dama",
+  "steps": [
+    "Rakip seç: bilgisayar, bu telefondaki bir arkadaşın veya bağlantıyla bir arkadaşın.",
+    "Taşlarından birine, sonra gideceği kareye dokun ya da taşı oraya sürükle. Normal bir taş çapraz olarak bir kare ileri gider. Türk kurallarında ise bir kare düz ileriye veya yana gider.",
+    "Rakip taşın üzerinden arkasındaki boş kareye atlayarak onu tahtadan kaldır. Taş alabiliyorsan almak zorundasın ve tek hamlede birkaç taş alınabilir. Son sıraya ulaşan taş dama olur. Karşı tarafın taşı kalmadığında veya hamle yapamadığında kazanırsın."
+  ],
+  "example": "Taşının önünde rakip bir taş var ve arkasındaki kare boş. Üzerinden atla, rakip taş tahtadan çıkar. Aynı taş yeni karesinden tekrar atlayabiliyorsa aynı sırada devam eder.",
+  "faqs": [
+    {
+      "q": "Hangi kuralları seçebilirim?",
+      "a": "Amerikan: normal taşlar yalnızca ileriye doğru taş alır ve dama bir kare gider. Uluslararası (10 × 10 kare) ve Brezilya (8 × 8): taşlar geriye doğru da taş alır, dama istediği kadar boş kare geçer ve mümkün olan en çok taşı almak zorundasın. Rus: Brezilya gibidir, ama istediğin alışı seçebilirsin. İspanyol: normal taşlar yalnızca ileriye alır, dama uzağa gider ve mümkün olan en çok taşı almak zorundasın. Türk: taşlar çapraz değil, düz çizgide gider."
+    },
+    {
+      "q": "İstediğim taşı neden oynatamıyorum?",
+      "a": "Taş alma imkânı varsa almak zorundasın, bu yüzden yalnızca taş alabilen taşların çevresi çizilir. Uluslararası, Brezilya, İspanyol ve Türk kurallarında yalnızca en çok taşı alan hamlelere izin verilir."
+    },
+    {
+      "q": "Oyun ne zaman berabere biter?",
+      "a": "Aynı konum üç kez oluştuğunda veya her iki taraf da hiç taş alınmadan ve yalnızca damalar oynayarak 40 hamle yaptığında. Türk kurallarında her tarafın birer taşı kaldığında ve ikisi de alınamadığında da oyun berabere biter."
+    },
+    {
+      "q": "Arkadaşımla bağlantıyla nasıl oynarım?",
+      "a": "Hamleni yap, Hamleyi gönder düğmesine dokun ve bağlantıyı paylaş. Arkadaşın bağlantıyı açar, oynar ve sana yeni bir bağlantı yollar. Hamleler bağlantının içinde taşınır; hesap açmanız veya aynı anda çevrimiçi olmanız gerekmez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yalnızca ayarlarını ve bilgisayara karşı galibiyet serilerini, bu tarayıcıda. Kendi beş veya daha fazla hamlenden sonra bitmemiş bir oyundan ayrılmak, mevcut galibiyet serisini sona erdirir."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "turn": "Sıra",
+    "winner": "Kazanan:",
+    "draw": "Berabere.",
+    "newGame": "Yeni oyun",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Dama",
+    "boardLabel": "Dama tahtası",
+    "opponent": "Rakip",
+    "computer": "Bilgisayar",
+    "onePhone": "Tek telefon",
+    "byLink": "Bağlantıyla",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "undo": "Geri al",
+    "you": "Sen",
+    "friend": "Arkadaş",
+    "sendMove": "Hamleyi gönder",
+    "waiting": "Bu hamleyi gönder, sonra arkadaşının bağlantısını bekle.",
+    "streak": "Galibiyet serisi",
+    "best": "En iyi",
+    "dark": "Siyah",
+    "light": "Beyaz",
+    "rules": "Kurallar",
+    "american": "Amerikan",
+    "international": "Uluslararası (10 × 10)",
+    "brazilian": "Brezilya",
+    "russian": "Rus",
+    "spanish": "İspanyol",
+    "turkish": "Türk",
+    "mustCapture": "Taş almak zorundasın",
+    "king": "dama"
+  }
+}

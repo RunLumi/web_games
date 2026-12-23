@@ -17,6 +17,12 @@ const press = (page: Page, name: string) => page.getByRole('button', { name, exa
 /** X wins the boards on the falling diagonal. */
 const ULTIMATE_WIN = [80, 72, 4, 36, 5, 49, 42, 58, 43, 63, 3, 35, 79, 67, 44, 76, 78];
 
+/** A short American checkers game. Each move is from-square × 64 + to-square. */
+const CHECKERS_WIN = [
+  2851, 1114, 2257, 538, 2721, 657, 2981, 1244, 2131, 794, 2387, 332, 1221, 1502, 343, 1509, 1697, 2586,
+  1672, 1374, 2391, 462, 1477, 74, 3178, 204, 339, 1217,
+];
+
 /** Plays one round to its end. The replay button is absent where the next round is tomorrow. */
 const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: string }[] = [
   {
@@ -72,6 +78,17 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
       await press(page, 'One phone');
       for (const pit of [2, 5, 8, 9, 0, 10, 0, 11, 0, 12])
         await page.locator(`[data-cell="${pit}"]`).click();
+    },
+  },
+  {
+    slug: 'checkers',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'One phone');
+      for (const step of CHECKERS_WIN) {
+        await page.locator(`[data-cell="${Math.floor(step / 64)}"]`).click();
+        await page.locator(`[data-cell="${step % 64}"]`).click();
+      }
     },
   },
   {

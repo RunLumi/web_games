@@ -1,0 +1,83 @@
+{
+  "name": "Dáma",
+  "categoryName": "Hry pre dvoch",
+  "title": "Dáma online | Proti počítaču alebo pre dvoch hráčov",
+  "summary": "Hrajte dámu podľa známych pravidiel: s počítačom, na jednom telefóne alebo cez odkaz.",
+  "description": "Dáma podľa amerických, medzinárodných, brazílskych, ruských, španielskych či tureckých pravidiel. Hrajte proti počítaču na troch úrovniach, vo dvojici na jednom telefóne alebo posielajte ťahy priateľovi ako odkazy. Bez účtu.",
+  "keywords": "dáma, dáma online, dáma hra, dáma pre dvoch, dáma proti počítaču",
+  "steps": [
+    "Vyberte si súpera: počítač, priateľa pri tomto telefóne alebo priateľa cez odkaz.",
+    "Ťuknite na svoj kameň a potom na pole, kam má ísť, alebo ho tam potiahnite. Obyčajný kameň sa hýbe o jedno pole šikmo dopredu. Podľa tureckých pravidiel sa namiesto toho hýbe o jedno pole rovno dopredu alebo do strany.",
+    "Preskočte súperov kameň na prázdne pole za ním, a tým ho odstránite z dosky. Ak môžete brať, musíte, a jedným ťahom možno zobrať aj viac kameňov. Kameň, ktorý dôjde do posledného radu, sa stane dámou. Vyhráte, keď súperovi neostanú žiadne kamene alebo nemôže ťahať."
+  ],
+  "example": "Pred vaším kameňom stojí súperov a pole za ním je prázdne. Preskočte ho a zmizne z dosky. Ak môže ten istý kameň z nového poľa skočiť znova, pokračuje v tom istom ťahu.",
+  "faqs": [
+    {
+      "q": "Aké pravidlá si môžem vybrať?",
+      "a": "Americké: obyčajné kamene berú len dopredu a dámy sa hýbu o jedno pole. Medzinárodné (10 × 10 polí) a brazílske (8 × 8): kamene berú aj dozadu, dámy prejdú ľubovoľný počet prázdnych polí a musíte zobrať čo najviac kameňov. Ruské: ako brazílske, ale môžete si vybrať akékoľvek branie. Španielske: obyčajné kamene berú len dopredu, dámy ťahajú ďaleko a musíte zobrať čo najviac. Turecké: kamene sa pohybujú po priamkach, nie šikmo."
+    },
+    {
+      "q": "Prečo nemôžem potiahnuť kameňom, ktorým chcem?",
+      "a": "Keď sa dá brať, musíte to urobiť, preto sú zvýraznené len kamene, ktoré môžu brať. Podľa medzinárodných, brazílskych, španielskych a tureckých pravidiel je dovolené len branie, ktoré zoberie najviac kameňov."
+    },
+    {
+      "q": "Kedy sa hra skončí remízou?",
+      "a": "Keď sa rovnaká pozícia objaví trikrát alebo po 40 ťahoch každej strany, počas ktorých sa nič nezobralo a ťahalo sa len dámami. Podľa tureckých pravidiel je remíza aj vtedy, keď každej strane ostane jeden kameň a ani jeden sa nedá zobrať."
+    },
+    {
+      "q": "Ako hrať s priateľom cez odkaz?",
+      "a": "Urobte ťah, ťuknite na „Poslať ťah“ a zdieľajte odkaz. Priateľ ho otvorí, zahrá a pošle späť nový odkaz. Ťahy sa prenášajú priamo v odkaze, takže nepotrebujete účty ani byť online v rovnakom čase."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Iba vaše nastavenia a série výhier proti počítaču, v tomto prehliadači. Ak opustíte nedohranú hru po piatich alebo viacerých vlastných ťahoch, aktuálna séria výhier sa skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "processedLocally": "Hra zostáva v tomto zariadení.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Ťah",
+    "winner": "Vyhráva:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Dáma",
+    "boardLabel": "Doska na dámu",
+    "opponent": "Súper",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Cez odkaz",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "undo": "Späť",
+    "you": "Vy",
+    "friend": "Priateľ",
+    "sendMove": "Poslať ťah",
+    "waiting": "Pošlite tento ťah a počkajte na odkaz od priateľa.",
+    "streak": "Séria výhier",
+    "best": "Rekord",
+    "dark": "Čierny",
+    "light": "Biely",
+    "rules": "Pravidlá",
+    "american": "americké",
+    "international": "medzinárodné (10 × 10)",
+    "brazilian": "brazílske",
+    "russian": "ruské",
+    "spanish": "španielske",
+    "turkish": "turecké",
+    "mustCapture": "Musíte brať",
+    "king": "dáma"
+  }
+}

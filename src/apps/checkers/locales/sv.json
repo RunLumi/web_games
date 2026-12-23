@@ -1,0 +1,83 @@
+{
+  "name": "Dam",
+  "categoryName": "Spel för två",
+  "title": "Dam online | Mot datorn eller för 2 spelare",
+  "summary": "Spela dam med reglerna du kan: mot datorn, på en mobil eller via länk.",
+  "description": "Spela dam med amerikanska, internationella, brasilianska, ryska, spanska eller turkiska regler. Spela mot datorn på tre nivåer, dela på en mobil eller skicka dragen till en kompis som länkar. Inget konto behövs.",
+  "keywords": "dam, dam online, dam mot datorn, dam 2 spelare, spela dam gratis",
+  "steps": [
+    "Välj motståndare: datorn, en kompis vid samma mobil eller en kompis via länk.",
+    "Tryck på en av dina brickor och sedan på rutan den ska till, eller dra den dit. En vanlig bricka går ett steg snett framåt. Med turkiska regler går den i stället ett steg rakt fram eller åt sidan.",
+    "Hoppa över en av motståndarens brickor till en tom ruta bakom den för att ta bort den från brädet. Kan du ta en bricka måste du göra det, och ett drag kan ta flera. En bricka som når sista raden blir en dam. Du vinner när den andra sidan inte har några brickor kvar eller inte kan flytta."
+  ],
+  "example": "En av motståndarens brickor står framför din bricka och rutan bakom den är tom. Hoppa över den så tas den bort från brädet. Kan samma bricka hoppa igen från sin nya ruta fortsätter den i samma tur.",
+  "faqs": [
+    {
+      "q": "Vilka regler kan jag välja?",
+      "a": "Amerikanska: vanliga brickor tar bara framåt och damer går ett steg. Internationella (10 × 10 rutor) och brasilianska (8 × 8): brickorna tar även bakåt, damer går hur många tomma rutor som helst och du måste ta så många brickor som möjligt. Ryska: som brasilianska, men du får välja vilket slag som helst. Spanska: vanliga brickor tar bara framåt, damer går långt och du måste ta så många som möjligt. Turkiska: brickorna går i raka linjer, inte snett."
+    },
+    {
+      "q": "Varför kan jag inte flytta den bricka jag vill?",
+      "a": "När du kan ta en bricka måste du göra det, så bara brickorna som kan ta får en kontur. Med internationella, brasilianska, spanska och turkiska regler är bara de slag tillåtna som tar flest brickor."
+    },
+    {
+      "q": "När blir det oavgjort?",
+      "a": "När samma ställning uppstår tre gånger, eller efter 40 drag av vardera sidan där inget har tagits och bara damer har flyttats. Med turkiska regler blir det också oavgjort när vardera sidan har en bricka kvar och ingen av dem kan tas."
+    },
+    {
+      "q": "Hur spelar jag mot en kompis via länk?",
+      "a": "Gör ditt drag, tryck på Skicka drag och dela länken. Din kompis öppnar den, gör sitt drag och skickar tillbaka en ny länk. Dragen följer med i länken, så ni behöver varken konton eller vara uppkopplade samtidigt."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Bara dina inställningar och dina segersviter mot datorn, i den här webbläsaren. Om du lämnar ett oavslutat spel efter fem eller fler egna drag bryts din nuvarande segersvit."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "processedLocally": "Spelet stannar på den här enheten.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Oavgjort.",
+    "newGame": "Nytt spel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "gameName": "Dam",
+    "boardLabel": "Dambräde",
+    "opponent": "Motståndare",
+    "computer": "Datorn",
+    "onePhone": "En mobil",
+    "byLink": "Via länk",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "undo": "Ångra",
+    "you": "Du",
+    "friend": "Kompis",
+    "sendMove": "Skicka drag",
+    "waiting": "Skicka draget och vänta sedan på kompisens länk.",
+    "streak": "Segersvit",
+    "best": "Bästa",
+    "dark": "Svart",
+    "light": "Vit",
+    "rules": "Regler",
+    "american": "Amerikanska",
+    "international": "Internationella (10 × 10)",
+    "brazilian": "Brasilianska",
+    "russian": "Ryska",
+    "spanish": "Spanska",
+    "turkish": "Turkiska",
+    "mustCapture": "Du måste ta en bricka",
+    "king": "dam"
+  }
+}

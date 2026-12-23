@@ -1,0 +1,83 @@
+{
+  "name": "Warcaby",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Warcaby online | Z komputerem lub dla 2 graczy",
+  "summary": "Graj w warcaby na znanych zasadach: z komputerem, na jednym telefonie lub przez link.",
+  "description": "Warcaby na zasadach amerykańskich, międzynarodowych, brazylijskich, rosyjskich, hiszpańskich lub tureckich. Graj z komputerem na trzech poziomach, we dwoje na jednym telefonie lub wysyłaj znajomemu ruchy jako linki. Bez konta.",
+  "keywords": "warcaby, warcaby online, warcaby z komputerem, warcaby dla 2 graczy, gra w warcaby",
+  "steps": [
+    "Wybierz przeciwnika: komputer, znajomego przy tym telefonie lub znajomego przez link.",
+    "Dotknij swojej bierki, a potem pola, na które ma pójść, albo przeciągnij ją tam. Zwykły pionek rusza się o jedno pole po skosie do przodu. W zasadach tureckich rusza się zamiast tego o jedno pole prosto do przodu lub w bok.",
+    "Przeskocz bierkę przeciwnika na puste pole za nią, aby zdjąć ją z planszy. Jeśli możesz bić, musisz, a jednym ruchem można zbić kilka bierek. Pionek, który dojdzie do ostatniego rzędu, zostaje damką. Wygrywasz, gdy przeciwnik nie ma już bierek albo nie może się ruszyć."
+  ],
+  "example": "Przed Twoją bierką stoi bierka przeciwnika, a pole za nią jest puste. Przeskocz ją, a zostanie zdjęta z planszy. Jeśli ta sama bierka może z nowego pola bić ponownie, robi to w tej samej kolejce.",
+  "faqs": [
+    {
+      "q": "Jakie zasady mogę wybrać?",
+      "a": "Amerykańskie: pionki biją tylko do przodu, a damki ruszają się o jedno pole. Międzynarodowe (plansza 10 × 10) i brazylijskie (8 × 8): pionki biją też do tyłu, damki przechodzą przez dowolną liczbę pustych pól i trzeba zbić jak najwięcej bierek. Rosyjskie: jak brazylijskie, ale można wybrać dowolne bicie. Hiszpańskie: pionki biją tylko do przodu, damki chodzą daleko i trzeba zbić jak najwięcej. Tureckie: bierki poruszają się po liniach prostych, a nie po skosie."
+    },
+    {
+      "q": "Dlaczego nie mogę ruszyć wybraną bierką?",
+      "a": "Gdy bicie jest możliwe, musisz je wykonać, dlatego obrysowane są tylko bierki, które mogą bić. W zasadach międzynarodowych, brazylijskich, hiszpańskich i tureckich dozwolone są tylko bicia zdejmujące najwięcej bierek."
+    },
+    {
+      "q": "Kiedy partia kończy się remisem?",
+      "a": "Gdy ta sama pozycja powstanie trzy razy albo po 40 ruchach każdej strony, w których nic nie zbito i ruszały się tylko damki. W zasadach tureckich remis jest też wtedy, gdy każdej stronie zostaje jedna bierka i żadnej nie da się zbić."
+    },
+    {
+      "q": "Jak grać ze znajomym przez link?",
+      "a": "Wykonaj ruch, dotknij Wyślij ruch i udostępnij link. Znajomy otwiera go, gra i odsyła nowy link. Ruchy są zapisane w linku, więc nie potrzebujecie kont ani nie musicie być online w tym samym czasie."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko Twoje ustawienia i serie zwycięstw z komputerem, w tej przeglądarce. Opuszczenie nieukończonej gry po wykonaniu co najmniej pięciu własnych ruchów przerywa bieżącą serię zwycięstw."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "turn": "Ruch",
+    "winner": "Wygrywa:",
+    "draw": "Remis.",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "gameName": "Warcaby",
+    "boardLabel": "Plansza do warcabów",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "byLink": "Przez link",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "undo": "Cofnij",
+    "you": "Ty",
+    "friend": "Znajomy",
+    "sendMove": "Wyślij ruch",
+    "waiting": "Wyślij ten ruch i poczekaj na link od znajomego.",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord",
+    "dark": "Czarne",
+    "light": "Białe",
+    "rules": "Zasady",
+    "american": "amerykańskie",
+    "international": "międzynarodowe (10 × 10)",
+    "brazilian": "brazylijskie",
+    "russian": "rosyjskie",
+    "spanish": "hiszpańskie",
+    "turkish": "tureckie",
+    "mustCapture": "Musisz bić",
+    "king": "damka"
+  }
+}
