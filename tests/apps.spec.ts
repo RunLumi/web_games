@@ -18,6 +18,34 @@ async function open(page: Page, path = '') {
   }
 }
 
+async function expectNoHorizontalOverflow(page: Page, label: string) {
+  const measurement = await page.evaluate(() => {
+    const width = innerWidth;
+    const scrollWidth = document.documentElement.scrollWidth;
+    if (scrollWidth <= width) return { width, scrollWidth, offenders: [] };
+
+    const offenders = [...document.querySelectorAll('body *')]
+      .map((element) => {
+        const bounds = element.getBoundingClientRect();
+        const className = typeof element.className === 'string' ? element.className.trim() : '';
+        const text = (element.textContent ?? '').replace(/\s+/g, ' ').trim().slice(0, 48);
+        return {
+          name: element.tagName.toLowerCase() + (className ? `.${className.replace(/\s+/g, '.')}` : ''),
+          text,
+          right: Math.round(bounds.right),
+        };
+      })
+      .filter((element) => element.right > width + 1)
+      .slice(0, 8);
+    return { width, scrollWidth, offenders };
+  });
+
+  expect(
+    measurement.scrollWidth,
+    `${label}: ${JSON.stringify(measurement.offenders)}`,
+  ).toBeLessThanOrEqual(measurement.width);
+}
+
 test('Worker serves only scoped assets, redirects cleanly, and returns real 404s', async ({
   request,
 }) => {
@@ -128,22 +156,17 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
     await expect(page.locator('.card')).toHaveCount(6);
+    await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
     await languageLinks.locator('details summary').click();
-    expect(
-      await page.evaluate(() => document.documentElement.scrollWidth),
-      `${locale.id} expanded footer language list overflows at 320px`,
-    ).toBeLessThanOrEqual(320);
+    await expectNoHorizontalOverflow(page, `${locale.id} expanded footer language list`);
 
     await open(page, `${prefix}/category/two-player`);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
     await expect(page.locator('.card')).toHaveCount(1);
-    expect(
-      await page.evaluate(() => document.documentElement.scrollWidth),
-      `${locale.id} category hub overflows at 320px`,
-    ).toBeLessThanOrEqual(320);
+    await expectNoHorizontalOverflow(page, `${locale.id} two-player category hub`);
   }
 
   expect(pageErrors).toEqual([]);
