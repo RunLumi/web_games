@@ -364,7 +364,7 @@
   border-radius: 12px;
   background: #fffdf5;
   /* Shrink a long word until it fits a quarter of the board, but not below 10px. */
-  font-size: max(10px, min(var(--tile-text), calc((25cqi - 16px) / (var(--letters, 1) * 0.6))));
+  font-size: max(10px, min(var(--tile-text), calc((25cqi - 9px) / (var(--letters, 1) * 0.68))));
   font-weight: 650;
   line-height: 1.2;
   overflow-wrap: anywhere;
@@ -507,6 +507,14 @@
   }
   .word-solved-groups {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* The narrowest phones: use the page frame's space, so that long words fit a tile. */
+@media (max-width: 360px) {
+  .word-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: auto;
+    margin-inline: -13px;
+    padding-inline: 8px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

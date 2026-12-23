@@ -135,7 +135,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card')).toHaveCount(10);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
-  await expect(page.locator('.card').nth(2)).toContainText('Câu đố ghép nhóm từ');
+  await expect(page.locator('.card').nth(2)).toContainText('Trò chơi ghép nhóm từ');
   await expect(page.locator('.card').nth(3)).toContainText('Ai là gián điệp');
   await expect(page.locator('.card').nth(4)).toContainText('Nhốt mèo');
   await expect(page.locator('.card').nth(5)).toContainText('Đoán từ tiếng Việt hằng ngày');

@@ -33,7 +33,8 @@ export function encodeLinkState(value: unknown) {
   const input = strToU8(json);
   if (input.length > MAX_LINK_STATE_BYTES) throw new RangeError('Link state is too large.');
 
-  const encoded = PREFIX + toBase64Url(compressSync(input, { level: 6 }));
+  // Without `mtime: 0` the header holds the current second, and one game gives many links.
+  const encoded = PREFIX + toBase64Url(compressSync(input, { level: 6, mtime: 0 }));
   if (encoded.length > MAX_LINK_STATE_FRAGMENT_CHARS) throw new RangeError('Link state is too large.');
   return encoded;
 }
