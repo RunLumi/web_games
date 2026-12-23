@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Gemau i ddau",
+  "title": "Mancala ar-lein | Yn erbyn y cyfrifiadur neu i 2 chwaraewr",
+  "summary": "Heuwch gerrig o amgylch y bwrdd: yn erbyn y cyfrifiadur, ar un ffôn neu drwy ddolen.",
+  "description": "Codwch y cerrig o un o'ch pantiau a'u gollwng fesul un o amgylch y bwrdd. Y mwyaf o gerrig yn y storfa sy'n ennill. Chwaraewch y cyfrifiadur ar dair lefel, rhannwch ffôn neu anfonwch symudiadau at ffrind fel dolenni. Heb gyfrif.",
+  "keywords": "mancala, mancala ar-lein, mancala yn erbyn y cyfrifiadur, mancala i 2 chwaraewr, mancala eirlithriad",
+  "steps": [
+    "Dewiswch wrthwynebydd: y cyfrifiadur, ffrind ar y ffôn hwn, neu ffrind drwy ddolen.",
+    "Dewiswch un o'ch chwe phant. Mae ei gerrig yn disgyn fesul un i'r pantiau nesaf, yn wrthglocwedd. Mae eich storfa chi'n cael un hefyd, ond caiff storfa'r chwaraewr arall ei hepgor. Os yw'r garreg olaf yn disgyn yn eich storfa, rydych yn chwarae eto.",
+    "Os yw'r garreg olaf yn disgyn mewn pant gwag ar eich ochr chi a bod cerrig yn y pant gyferbyn, mae'r garreg honno a'r holl gerrig gyferbyn yn mynd i'ch storfa. Pan nad oes cerrig ar ôl ym mhantiau un ochr, mae'r ochr arall yn cadw'r cerrig yn ei phantiau ei hun. Y chwaraewr â'r mwyaf o gerrig sy'n ennill."
+  ],
+  "example": "Ar y dechrau mae pedair carreg ym mhob pant. Chwaraewch eich trydydd pant: mae'r cerrig yn disgyn i'ch pedwerydd, pumed a chweched pant ac yna i'ch storfa. Mae'r olaf yn disgyn yn eich storfa, felly rydych yn chwarae eto.",
+  "faqs": [
+    {
+      "q": "Beth yw symudiad cyntaf da?",
+      "a": "Os chi sy'n dechrau, eich trydydd pant: mae ei garreg olaf yn disgyn yn eich storfa, felly rydych yn chwarae eto. Wedyn chwiliwch am ragor o symudiadau sy'n gorffen yn eich storfa, yna am gerrig y gallwch eu cipio. Gwyliwch eich pantiau llawn sy'n wynebu pant gwag, oherwydd gall yr ochr arall eu cipio."
+    },
+    {
+      "q": "Beth yw modd eirlithriad?",
+      "a": "Os yw'r garreg olaf yn disgyn mewn pant sydd â cherrig ynddo eisoes, ar y naill ochr neu'r llall, rydych yn eu codi i gyd ac yn dal ati. Daw eich tro i ben pan fydd y garreg olaf yn disgyn mewn pant gwag. Os yw'n disgyn yn eich storfa, rydych yn chwarae eto. Ni chymerir dim o'r pant gyferbyn."
+    },
+    {
+      "q": "A allaf weld ble bydd y garreg olaf yn disgyn?",
+      "a": "Gallwch. Pwyntiwch at un o'ch pantiau â'r llygoden, neu daliwch fys arno, ac amlinellir y man lle mae'r symudiad yn gorffen. Dim ond ei ddangos y mae dal; mae tap cyflym yn chwarae."
+    },
+    {
+      "q": "Sut mae chwarae ffrind drwy ddolen?",
+      "a": "Gwnewch eich symudiad, tapiwch ‘Anfon symudiad’ a rhannwch y ddolen. Mae'ch ffrind yn ei hagor, yn chwarae ac yn anfon dolen newydd yn ôl. Mae'r symudiadau'n teithio yn y ddolen, felly does dim angen cyfrifon na bod ar-lein ar yr un pryd."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Dim ond eich gosodiadau a'ch rhediadau ennill yn erbyn y cyfrifiadur, yn y porwr hwn. Mae gadael gêm heb ei gorffen ar ôl pump neu ragor o'ch symudiadau eich hun yn dod â'r rhediad presennol i ben."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "processedLocally": "Mae'r gêm yn aros ar y ddyfais hon.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "turn": "Tro",
+    "winner": "Enillydd:",
+    "draw": "Gêm gyfartal.",
+    "newGame": "Gêm newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "gameName": "Mancala",
+    "boardLabel": "Bwrdd mancala",
+    "opponent": "Gwrthwynebydd",
+    "computer": "Cyfrifiadur",
+    "onePhone": "Un ffôn",
+    "byLink": "Drwy ddolen",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "undo": "Dadwneud",
+    "you": "Chi",
+    "friend": "Ffrind",
+    "sendMove": "Anfon symudiad",
+    "waiting": "Anfonwch y symudiad hwn, yna arhoswch am ddolen eich ffrind.",
+    "streak": "Rhediad ennill",
+    "best": "Gorau",
+    "player": "Chwaraewr",
+    "again": "un symudiad arall",
+    "avalanche": "Modd eirlithriad"
+  }
+}

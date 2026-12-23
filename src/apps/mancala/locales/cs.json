@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Hry pro dva",
+  "title": "Mancala online | Proti počítači nebo pro dva hráče",
+  "summary": "Rozsévejte kameny po desce: s počítačem, na jednom telefonu nebo přes odkaz.",
+  "description": "Vezměte kameny z jednoho svého důlku a pokládejte je po jednom dokola po desce. Vyhrává, kdo má v zásobníku víc kamenů. Hrajte proti počítači ve třech úrovních, na jednom telefonu nebo posílejte tahy kamarádovi jako odkazy. Účet není potřeba.",
+  "keywords": "mancala, mancala online, mancala proti počítači, mancala pro dva, hra kalaha",
+  "steps": [
+    "Vyberte soupeře: počítač, kamaráda u tohoto telefonu, nebo kamaráda přes odkaz.",
+    "Vyberte jeden ze svých šesti důlků. Kameny padají po jednom do dalších důlků proti směru hodinových ručiček. Jeden dostane i váš zásobník, ale soupeřův se přeskakuje. Když poslední kámen skončí ve vašem zásobníku, hrajete znovu.",
+    "Když poslední kámen skončí v prázdném důlku na vaší straně a v protějším důlku jsou kameny, tento kámen i všechny protější putují do vašeho zásobníku. Jakmile jedna strana nemá v důlcích žádné kameny, druhé straně zůstanou kameny v jejích důlcích. Vyhrává hráč s více kameny."
+  ],
+  "example": "Na začátku jsou v každém důlku čtyři kameny. Zahrajte třetí důlek: kameny padnou do čtvrtého, pátého a šestého důlku a pak do zásobníku. Poslední skončí v zásobníku, takže hrajete znovu.",
+  "faqs": [
+    {
+      "q": "Jaký je dobrý první tah?",
+      "a": "Pokud začínáte, zvolte třetí důlek: poslední kámen skončí v zásobníku a hrajete znovu. Pak hledejte další tahy končící v zásobníku a potom kameny, které můžete sebrat. Hlídejte si plné důlky naproti prázdným, protože soupeř je může sebrat."
+    },
+    {
+      "q": "Co je lavinový režim?",
+      "a": "Když poslední kámen skončí v důlku, kde už kameny jsou, na kterékoli straně, seberete je všechny a pokračujete. Tah končí, když poslední kámen padne do prázdného důlku. Když skončí ve vašem zásobníku, hrajete znovu. Z protějšího důlku se nic nebere."
+    },
+    {
+      "q": "Uvidím, kde skončí poslední kámen?",
+      "a": "Ano. Najeďte myší na jeden ze svých důlků nebo na něm podržte prst a místo, kde tah skončí, se orámuje. Podržení ho jen ukáže; tah se provede rychlým klepnutím."
+    },
+    {
+      "q": "Jak hrát s kamarádem přes odkaz?",
+      "a": "Udělejte tah, klepněte na „Poslat tah“ a sdílejte odkaz. Kamarád ho otevře, zahraje a pošle zpět nový. Tahy se přenášejí přímo v odkazu, takže nepotřebujete účty ani být online ve stejnou chvíli."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Jen vaše nastavení a série výher proti počítači, a to v tomto prohlížeči. Když opustíte nedohranou hru po pěti nebo více vlastních tazích, aktuální série výher skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "processedLocally": "Hra zůstává v tomto zařízení.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Tah",
+    "winner": "Vyhrává:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Mancala",
+    "boardLabel": "Deska hry mancala",
+    "opponent": "Soupeř",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Přes odkaz",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "undo": "Zpět",
+    "you": "Vy",
+    "friend": "Kamarád",
+    "sendMove": "Poslat tah",
+    "waiting": "Pošlete tento tah a počkejte na kamarádův odkaz.",
+    "streak": "Série výher",
+    "best": "Rekord",
+    "player": "Hráč",
+    "again": "ještě jeden tah",
+    "avalanche": "Lavinový režim"
+  }
+}

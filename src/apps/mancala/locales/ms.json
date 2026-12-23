@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Mancala Dalam Talian | Lawan Komputer atau 2 Pemain",
+  "summary": "Agihkan biji keliling papan: lawan komputer, satu telefon atau pautan.",
+  "description": "Ambil biji dari satu lubang anda, lalu jatuhkan satu demi satu keliling papan. Biji terbanyak di rumah menang. Lawan komputer pada tiga tahap, kongsi satu telefon, atau hantar gerakan kepada kawan melalui pautan. Tanpa akaun.",
+  "keywords": "mancala, mancala dalam talian, mancala lawan komputer, mancala 2 pemain, permainan mancala",
+  "steps": [
+    "Pilih lawan: komputer, kawan pada telefon ini atau kawan melalui pautan.",
+    "Pilih satu daripada enam lubang anda. Bijinya jatuh satu demi satu ke lubang seterusnya, mengikut arah lawan jam. Rumah anda juga dapat satu, tetapi rumah lawan dilangkau. Jika biji terakhir jatuh di rumah anda, anda main lagi.",
+    "Jika biji terakhir jatuh di lubang kosong di bahagian anda dan lubang bertentangan ada biji, biji itu dan semua biji di lubang bertentangan masuk ke rumah anda. Apabila lubang di satu pihak sudah habis, pihak lain menyimpan biji dalam lubangnya sendiri. Pemain dengan biji lebih banyak menang."
+  ],
+  "example": "Pada mulanya setiap lubang ada empat biji. Mainkan lubang ketiga anda: biji jatuh ke lubang keempat, kelima, keenam, kemudian rumah. Biji terakhir jatuh di rumah anda, jadi anda main lagi.",
+  "faqs": [
+    {
+      "q": "Apakah gerakan pertama yang baik?",
+      "a": "Jika anda mula dahulu, lubang ketiga: biji terakhirnya jatuh di rumah anda, jadi anda main lagi. Selepas itu, cari gerakan lain yang berakhir di rumah, kemudian peluang menawan biji. Perhatikan lubang berisi anda yang bertentangan dengan lubang kosong, kerana lawan mungkin boleh menawannya."
+    },
+    {
+      "q": "Apakah mod runtuhan salji?",
+      "a": "Jika biji terakhir jatuh di lubang yang sudah ada biji, di mana-mana bahagian, ambil semuanya dan teruskan. Giliran anda tamat apabila biji terakhir jatuh di lubang kosong. Jika jatuh di rumah anda, anda main lagi. Tiada biji diambil dari lubang bertentangan."
+    },
+    {
+      "q": "Bolehkah saya lihat di mana biji terakhir akan jatuh?",
+      "a": "Boleh. Halakan tetikus pada satu lubang anda, atau tahan jari padanya, dan tempat gerakan berakhir akan digariskan. Menahan hanya menunjukkannya; ketikan pantas akan bergerak."
+    },
+    {
+      "q": "Bagaimana hendak bermain dengan kawan melalui pautan?",
+      "a": "Buat gerakan anda, ketik Hantar gerakan dan kongsikan pautan itu. Kawan anda membukanya, bermain dan menghantar pautan baharu kembali. Gerakan dibawa di dalam pautan, jadi anda tidak perlu akaun atau berada dalam talian pada masa yang sama."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Hanya tetapan anda dan rentetan kemenangan lawan komputer, dalam pelayar ini. Meninggalkan permainan yang belum tamat selepas anda membuat lima gerakan atau lebih akan menamatkan rentetan kemenangan semasa."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan kekal pada peranti ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "draw": "Seri.",
+    "newGame": "Permainan baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "gameName": "Mancala",
+    "boardLabel": "Papan mancala",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu telefon",
+    "byLink": "Guna pautan",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "undo": "Buat asal",
+    "you": "Anda",
+    "friend": "Kawan",
+    "sendMove": "Hantar gerakan",
+    "waiting": "Hantar gerakan ini, kemudian tunggu pautan kawan anda.",
+    "streak": "Menang berturut",
+    "best": "Terbaik",
+    "player": "Pemain",
+    "again": "satu giliran lagi",
+    "avalanche": "Mod runtuhan salji"
+  }
+}

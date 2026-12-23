@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Kétszemélyes játékok",
+  "title": "Mancala online | A gép ellen vagy két játékosnak",
+  "summary": "Vesd szét a köveket a táblán: gép ellen, egy telefonon vagy linkkel.",
+  "description": "Vedd fel a köveket az egyik gödrödből, és ejtsd őket egyesével körbe a táblán. Az nyer, akinek több kő van a gyűjtőjében. Játssz a gép ellen három szinten, osztozzatok egy telefonon, vagy küldd el a lépést egy barátnak linkben. Fiók nem kell.",
+  "keywords": "mancala, mancala online, mancala gép ellen, mancala két játékos, kalaha játék",
+  "steps": [
+    "Válassz ellenfelet: a gépet, egy barátot ezen a telefonon, vagy egy barátot linken keresztül.",
+    "Válassz egyet a hat gödröd közül. A kövei egyesével a következő gödrökbe kerülnek, az óramutató járásával ellentétesen. A saját gyűjtőd is kap egyet, az ellenfélét viszont kihagyod. Ha az utolsó kő a gyűjtődbe esik, újra te jössz.",
+    "Ha az utolsó kő a saját oldaladon üres gödörbe esik, és a szemközti gödörben vannak kövek, ez a kő és az összes szemközti kő a gyűjtődbe kerül. Ha az egyik fél gödrei kiürülnek, a másiké maradnak a saját gödreiben lévő kövek. Az nyer, akinek több köve van."
+  ],
+  "example": "Kezdéskor minden gödörben négy kő van. Lépj a harmadik gödröddel: a kövek a negyedik, ötödik és hatodik gödrödbe, majd a gyűjtődbe esnek. Az utolsó a gyűjtőbe kerül, így újra te jössz.",
+  "faqs": [
+    {
+      "q": "Mi a jó első lépés?",
+      "a": "Ha te kezdesz, a harmadik gödör: az utolsó kő a gyűjtődbe esik, és újra te jössz. Utána keress további, a gyűjtőben végződő lépéseket, majd elvehető köveket. Figyelj az üres gödörrel szemközti teli gödreidre, mert az ellenfél talán elveheti őket."
+    },
+    {
+      "q": "Mi a lavina mód?",
+      "a": "Ha az utolsó kő olyan gödörbe esik, amelyben már van kő, bármelyik oldalon, mindet felveszed, és folytatod. A köröd akkor ér véget, amikor az utolsó kő üres gödörbe esik. Ha a gyűjtődbe esik, újra te jössz. A szemközti gödörből semmit nem veszel el."
+    },
+    {
+      "q": "Láthatom, hová esik az utolsó kő?",
+      "a": "Igen. Vidd az egeret az egyik gödröd fölé, vagy tartsd rajta az ujjad, és a hely, ahol a lépés véget ér, keretet kap. A nyomva tartás csak megmutatja; a gyors koppintás lép."
+    },
+    {
+      "q": "Hogyan játszhatok egy baráttal linken keresztül?",
+      "a": "Lépj, koppints a Lépés küldése gombra, és oszd meg a linket. A barátod megnyitja, lép, és visszaküld egy új linket. A lépések a linkben utaznak, így nem kell fiók, és nem kell egyszerre online lennetek."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Csak a beállításaidat és a gép elleni győzelmi szériáidat, ebben a böngészőben. Ha legalább öt saját lépés után otthagysz egy befejezetlen játékot, az aktuális győzelmi széria véget ér."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "processedLocally": "A játék ezen az eszközön marad.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "turn": "Kör",
+    "winner": "Nyertes:",
+    "draw": "Döntetlen.",
+    "newGame": "Új játék",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "gameName": "Mancala",
+    "boardLabel": "Mancala játéktábla",
+    "opponent": "Ellenfél",
+    "computer": "Gép",
+    "onePhone": "Egy telefon",
+    "byLink": "Linkkel",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "undo": "Visszavonás",
+    "you": "Te",
+    "friend": "Barát",
+    "sendMove": "Lépés küldése",
+    "waiting": "Küldd el ezt a lépést, majd várd a barátod linkjét.",
+    "streak": "Győzelmi széria",
+    "best": "Legjobb",
+    "player": "Játékos",
+    "again": "még egy lépés",
+    "avalanche": "Lavina mód"
+  }
+}

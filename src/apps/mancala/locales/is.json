@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Leikir fyrir tvo",
+  "title": "Mancala á netinu | Gegn tölvunni eða fyrir tvo",
+  "summary": "Sáðu steinum um borðið: gegn tölvunni, á einum síma eða með tengli.",
+  "description": "Taktu steinana úr einni af holunum þínum og láttu þá falla einn og einn hringinn um borðið. Flestir steinar í geymslunni sigra. Spilaðu við tölvuna á þremur stigum, deilið síma eða sendu vini leiki sem tengla. Enginn reikningur.",
+  "keywords": "mancala, mancala á netinu, mancala gegn tölvu, mancala fyrir tvo, kalaha",
+  "steps": [
+    "Veldu mótherja: tölvuna, vin á þessum síma eða vin í gegnum tengil.",
+    "Veldu eina af sex holunum þínum. Steinarnir falla einn og einn í næstu holur, rangsælis. Þín geymsla fær líka einn, en geymslu mótherjans er sleppt. Ef síðasti steinninn lendir í þinni geymslu leikurðu aftur.",
+    "Ef síðasti steinninn lendir í tómri holu þín megin og í holunni á móti eru steinar, fara sá steinn og allir steinarnir á móti í þína geymslu. Þegar annar á enga steina eftir í holunum sínum fær hinn steinana í sínum holum. Sá sem á fleiri steina sigrar."
+  ],
+  "example": "Í upphafi eru fjórir steinar í hverri holu. Leiktu þriðju holunni: steinarnir falla í fjórðu, fimmtu og sjöttu holu og svo í geymsluna. Sá síðasti lendir í geymslunni, svo þú leikur aftur.",
+  "faqs": [
+    {
+      "q": "Hver er góður fyrsti leikur?",
+      "a": "Ef þú byrjar, veldu þriðju holuna: síðasti steinninn lendir í geymslunni og þú leikur aftur. Leitaðu svo að fleiri leikjum sem enda í geymslunni og síðan að steinum sem þú getur tekið. Gættu að fullum holum þínum á móti tómri holu, því mótherjinn gæti náð þeim."
+    },
+    {
+      "q": "Hvað er snjóflóðshamur?",
+      "a": "Ef síðasti steinninn lendir í holu sem í eru steinar, hvorum megin sem er, tekurðu þá alla upp og heldur áfram. Umferðinni lýkur þegar síðasti steinninn lendir í tómri holu. Lendi hann í þinni geymslu leikurðu aftur. Ekkert er tekið úr holunni á móti."
+    },
+    {
+      "q": "Get ég séð hvar síðasti steinninn lendir?",
+      "a": "Já. Bentu á eina af holunum þínum með músinni eða haltu fingri á henni, þá fær staðurinn þar sem leikurinn endar útlínu. Að halda inni sýnir það aðeins; snögg snerting leikur leiknum."
+    },
+    {
+      "q": "Hvernig spila ég við vin með tengli?",
+      "a": "Leiktu þinn leik, ýttu á „Senda leik“ og deildu tenglinum. Vinur þinn opnar hann, leikur og sendir nýjan tengil til baka. Leikirnir ferðast í tenglinum, svo þið þurfið hvorki reikninga né að vera á netinu samtímis."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Aðeins stillingarnar þínar og sigurgöngur þínar gegn tölvunni, í þessum vafra. Ef þú hættir í ókláruðum leik eftir að hafa leikið fimm sinnum eða oftar lýkur núverandi sigurgöngu."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "processedLocally": "Leikurinn helst á þessu tæki.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "turn": "Leikur",
+    "winner": "Sigrar:",
+    "draw": "Jafntefli.",
+    "newGame": "Nýr leikur",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "gameName": "Mancala",
+    "boardLabel": "Mancala-borð",
+    "opponent": "Mótherji",
+    "computer": "Tölva",
+    "onePhone": "Einn sími",
+    "byLink": "Með tengli",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "medium": "Miðlungs",
+    "hard": "Erfitt",
+    "undo": "Afturkalla",
+    "you": "Þú",
+    "friend": "Vinur",
+    "sendMove": "Senda leik",
+    "waiting": "Sendu þennan leik og bíddu svo eftir tengli frá vini þínum.",
+    "streak": "Sigurganga",
+    "best": "Met",
+    "player": "Leikmaður",
+    "again": "leikur aftur",
+    "avalanche": "Snjóflóðshamur"
+  }
+}

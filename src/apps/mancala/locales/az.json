@@ -1,0 +1,75 @@
+{
+  "name": "Mankala",
+  "categoryName": "İki nəfərlik oyunlar",
+  "title": "Mankala oyunu | Kompüterə qarşı və ya iki nəfərlik",
+  "summary": "Daşları lövhəyə paylayın: kompüterə qarşı, bir telefonda və ya linklə oynayın.",
+  "description": "Öz quyularınızdan birindəki daşları götürüb dövrə boyu bir-bir qoyun. Xəzinəsində daşı çox olan qalib gəlir. Kompüterə qarşı üç səviyyədə, bir telefonda oynayın və ya dostunuza gedişləri linklə göndərin. Hesab lazım deyil.",
+  "keywords": "mankala, mankala oyunu onlayn, mankala kompüterə qarşı, iki nəfərlik mankala, mankala uçqun rejimi",
+  "steps": [
+    "Rəqib seçin: kompüter, bu telefonda dostunuz və ya linklə dostunuz.",
+    "Altı quyunuzdan birini seçin. İçindəki daşlar saat əqrəbinin əksinə növbəti quyulara bir-bir düşür. Öz xəzinənizə də bir daş düşür, rəqibin xəzinəsi isə ötürülür. Sonuncu daş xəzinənizə düşsə, yenə oynayırsınız.",
+    "Sonuncu daş sizin tərəfdəki boş quyuya düşsə və qarşı quyuda daş varsa, həmin daş və qarşıdakı bütün daşlar xəzinənizə gedir. Bir tərəfin quyularında daş qalmadıqda, digər tərəf öz quyularındakı daşları götürür. Daşı çox olan oyunçu qalib gəlir."
+  ],
+  "example": "Başlanğıcda hər quyuda dörd daş olur. Üçüncü quyunuzdan oynayın: daşlar dördüncü, beşinci və altıncı quyuya, sonra isə xəzinənizə düşür. Sonuncusu xəzinəyə düşdüyü üçün yenə oynayırsınız.",
+  "faqs": [
+    {
+      "q": "Yaxşı ilk gediş hansıdır?",
+      "a": "Birinci oynayırsınızsa, üçüncü quyunu seçin: sonuncu daş xəzinənizə düşür və yenə oynayırsınız. Sonra xəzinədə bitən başqa gedişlər, ardınca götürə biləcəyiniz daşlar axtarın. Boş quyularla üzbəüz olan dolu quyularınıza diqqət edin, çünki rəqib onları götürə bilər."
+    },
+    {
+      "q": "Uçqun rejimi nədir?",
+      "a": "Sonuncu daş istənilən tərəfdə içində daş olan quyuya düşsə, hamısını götürüb davam edirsiniz. Sonuncu daş boş quyuya düşəndə növbəniz bitir. Xəzinənizə düşsə, yenə oynayırsınız. Qarşı quyudan heç nə götürülmür."
+    },
+    {
+      "q": "Sonuncu daşın hara düşəcəyini görə bilərəmmi?",
+      "a": "Bəli. Siçanı öz quyunuzun üzərinə gətirin və ya barmağınızı üstündə saxlayın, gedişin bitəcəyi yer haşiyələnəcək. Basıb saxlamaq yalnız göstərir, qısa toxunuş isə oynayır."
+    },
+    {
+      "q": "Dostumla linklə necə oynayım?",
+      "a": "Gedişinizi edin, Gedişi göndər düyməsinə toxunun və linki paylaşın. Dostunuz onu açır, oynayır və sizə yeni link göndərir. Gedişlər linkin içində ötürülür, ona görə nə hesab, nə də eyni vaxtda onlayn olmaq lazımdır."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yalnız ayarlarınızı və kompüterə qarşı qələbə seriyalarınızı, bu brauzerdə. Özünüz beş və ya daha çox gediş etdikdən sonra bitməmiş oyundan çıxsanız, cari qələbə seriyası bitir."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "processedLocally": "Oyun bu cihazda qalır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "turn": "Növbə",
+    "winner": "Qalib:",
+    "draw": "Heç-heçə.",
+    "newGame": "Yeni oyun",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Mankala",
+    "boardLabel": "Mankala lövhəsi",
+    "opponent": "Rəqib",
+    "computer": "Kompüter",
+    "onePhone": "Bir telefon",
+    "byLink": "Linklə",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "undo": "Geri al",
+    "you": "Siz",
+    "friend": "Dost",
+    "sendMove": "Gedişi göndər",
+    "waiting": "Bu gedişi göndərin, sonra dostunuzun linkini gözləyin.",
+    "streak": "Qələbə seriyası",
+    "best": "Rekord",
+    "player": "Oyunçu",
+    "again": "daha bir gediş",
+    "avalanche": "Uçqun rejimi"
+  }
+}

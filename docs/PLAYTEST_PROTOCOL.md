@@ -25,6 +25,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Ultimate Tic-Tac-Toe        | Play a game of Ultimate Tic-Tac-Toe against the computer or another person.       |
 | Four in a Row               | Play the standard board to a result; then try a few moves on the large board.     |
 | Reversi                     | Play the small board to a result against the computer or another person.         |
+| Mancala                     | Play one game to a result; then try a few moves in avalanche mode.               |
 
 ## Phone checks
 

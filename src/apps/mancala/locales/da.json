@@ -1,0 +1,75 @@
+{
+  "name": "Kalaha",
+  "categoryName": "Spil for to",
+  "title": "Kalaha (Mancala) online | Mod computer eller 2 spillere",
+  "summary": "Så sten rundt på brættet: spil mod computeren, på én telefon eller via link.",
+  "description": "Tag stenene fra et af dine huller, og læg dem én ad gangen rundt på brættet. Flest sten i lageret vinder. Spil mod computeren i tre niveauer, del én telefon, eller send træk til en ven som links. Ingen konto nødvendig.",
+  "keywords": "kalaha, kalaha online, kalaha mod computeren, kalaha 2 spillere, mancala lavine",
+  "steps": [
+    "Vælg en modstander: computeren, en ven på denne telefon eller en ven via link.",
+    "Vælg et af dine seks huller. Stenene lægges én ad gangen i de næste huller, mod uret. Dit eget lager får også en, men modstanderens lager springes over. Lander den sidste sten i dit lager, må du spille igen.",
+    "Lander den sidste sten i et tomt hul på din side, og hullet overfor har sten, går den sten og alle stenene overfor i dit lager. Når den ene side ikke har flere sten i sine huller, beholder den anden stenene i sine egne. Spilleren med flest sten vinder."
+  ],
+  "example": "Fra start ligger der fire sten i hvert hul. Spil dit tredje hul: stenene falder i dit fjerde, femte og sjette hul og så i lageret. Den sidste lander i lageret, så du må spille igen.",
+  "faqs": [
+    {
+      "q": "Hvad er et godt første træk?",
+      "a": "Begynder du, så tag dit tredje hul: den sidste sten lander i lageret, og du må spille igen. Se derefter efter flere træk, der slutter i lageret, og så efter sten, du kan tage. Hold øje med dine fyldte huller over for et tomt hul, for modstanderen kan måske tage dem."
+    },
+    {
+      "q": "Hvad er lavinetilstand?",
+      "a": "Lander den sidste sten i et hul, der allerede har sten, på en af siderne, tager du dem alle op og fortsætter. Din tur slutter, når den sidste sten lander i et tomt hul. Lander den i dit lager, må du spille igen. Der tages intet fra hullet overfor."
+    },
+    {
+      "q": "Kan jeg se, hvor den sidste sten lander?",
+      "a": "Ja. Peg på et af dine huller med musen, eller hold fingeren på det, så får stedet, hvor trækket slutter, en kant omkring sig. At holde viser det kun; et hurtigt tryk spiller trækket."
+    },
+    {
+      "q": "Hvordan spiller jeg med en ven via link?",
+      "a": "Lav dit træk, tryk på »Send træk«, og del linket. Din ven åbner det, spiller og sender et nyt link tilbage. Trækkene ligger i linket, så I behøver hverken konti eller at være online samtidig."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Kun dine indstillinger og dine sejrsstimer mod computeren, i denne browser. Forlader du et uafsluttet spil, efter at du selv har lavet fem eller flere træk, slutter den aktuelle sejrsstime."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "processedLocally": "Spillet bliver på denne enhed.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "turn": "Tur",
+    "winner": "Vinder:",
+    "draw": "Uafgjort.",
+    "newGame": "Nyt spil",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "gameName": "Kalaha",
+    "boardLabel": "Kalahabræt",
+    "opponent": "Modstander",
+    "computer": "Computeren",
+    "onePhone": "Én telefon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "undo": "Fortryd",
+    "you": "Du",
+    "friend": "Ven",
+    "sendMove": "Send træk",
+    "waiting": "Send dette træk, og vent så på din vens link.",
+    "streak": "Sejrsstime",
+    "best": "Rekord",
+    "player": "Spiller",
+    "again": "en tur mere",
+    "avalanche": "Lavinetilstand"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Trò chơi hai người",
+  "title": "Mancala online | Đấu với máy hoặc 2 người chơi",
+  "summary": "Rải sỏi quanh bàn cờ: đấu với máy, chơi chung một điện thoại hoặc qua liên kết.",
+  "description": "Bốc sỏi ở một ô của bạn rồi rải từng viên quanh bàn. Ai có nhiều sỏi nhất trong kho sẽ thắng. Chơi với máy ở ba cấp độ, chơi chung một điện thoại, hoặc gửi nước đi cho bạn bằng liên kết. Không cần tài khoản.",
+  "keywords": "mancala, mancala online, mancala đấu với máy, mancala 2 người, cờ mancala",
+  "steps": [
+    "Chọn đối thủ: máy tính, bạn chơi chung điện thoại này, hoặc bạn chơi qua liên kết.",
+    "Chọn một trong sáu ô của bạn. Sỏi trong ô được rải từng viên vào các ô tiếp theo, ngược chiều kim đồng hồ. Kho của bạn cũng nhận một viên, còn kho của đối thủ thì bỏ qua. Nếu viên cuối rơi vào kho của bạn, bạn được đi tiếp.",
+    "Nếu viên cuối rơi vào một ô trống bên bạn và ô đối diện có sỏi, viên đó cùng toàn bộ sỏi ở ô đối diện vào kho của bạn. Khi một bên không còn sỏi trong các ô, bên kia được giữ sỏi trong các ô của mình. Ai nhiều sỏi hơn sẽ thắng."
+  ],
+  "example": "Lúc đầu mỗi ô có bốn viên sỏi. Đi ô thứ ba của bạn: sỏi rơi vào ô thứ tư, thứ năm, thứ sáu rồi vào kho. Viên cuối rơi vào kho của bạn nên bạn được đi tiếp.",
+  "faqs": [
+    {
+      "q": "Nước đầu tiên nên đi thế nào?",
+      "a": "Nếu bạn đi trước, hãy đi ô thứ ba: viên cuối rơi vào kho của bạn nên bạn được đi tiếp. Sau đó tìm thêm nước kết thúc ở kho, rồi đến nước ăn được sỏi. Để ý những ô có sỏi của bạn đang đối diện ô trống, vì đối thủ có thể ăn chúng."
+    },
+    {
+      "q": "Chế độ lở tuyết là gì?",
+      "a": "Nếu viên cuối rơi vào ô đã có sỏi, ở bên nào cũng vậy, bạn bốc hết lên và rải tiếp. Lượt của bạn kết thúc khi viên cuối rơi vào ô trống. Nếu rơi vào kho, bạn được đi tiếp. Không ăn sỏi ở ô đối diện."
+    },
+    {
+      "q": "Tôi có xem được viên cuối sẽ rơi ở đâu không?",
+      "a": "Được. Trỏ chuột vào một ô của bạn, hoặc giữ ngón tay trên đó, chỗ nước đi kết thúc sẽ được viền lại. Giữ chỉ để xem; chạm nhanh là đi."
+    },
+    {
+      "q": "Làm sao chơi với bạn qua liên kết?",
+      "a": "Đi nước của bạn, nhấn Gửi nước đi rồi chia sẻ liên kết. Bạn của bạn mở ra, đi một nước và gửi lại liên kết mới. Các nước đi nằm ngay trong liên kết, nên hai người không cần tài khoản hay phải trực tuyến cùng lúc."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Chỉ lưu cài đặt và chuỗi thắng của bạn trước máy tính, ngay trong trình duyệt này. Bỏ dở một ván sau khi bạn đã đi từ năm nước trở lên sẽ kết thúc chuỗi thắng hiện tại."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "processedLocally": "Ván chơi chỉ nằm trên thiết bị này.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "turn": "Lượt",
+    "winner": "Người thắng:",
+    "draw": "Hòa.",
+    "newGame": "Ván mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "gameName": "Mancala",
+    "boardLabel": "Bàn cờ mancala",
+    "opponent": "Đối thủ",
+    "computer": "Máy tính",
+    "onePhone": "Chung máy",
+    "byLink": "Qua liên kết",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "undo": "Đi lại",
+    "you": "Bạn",
+    "friend": "Bạn bè",
+    "sendMove": "Gửi nước đi",
+    "waiting": "Hãy gửi nước đi này rồi chờ liên kết của bạn mình.",
+    "streak": "Chuỗi thắng",
+    "best": "Kỷ lục",
+    "player": "Người chơi",
+    "again": "được đi thêm lượt",
+    "avalanche": "Chế độ lở tuyết"
+  }
+}

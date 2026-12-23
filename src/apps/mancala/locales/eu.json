@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Bi lagunentzako jokoak",
+  "title": "Mancala sarean | Ordenagailuaren aurka edo bi jokalari",
+  "summary": "Banatu harriak taulan: ordenagailuaren aurka, mugikor batean edo estekaz.",
+  "description": "Hartu zure zulo bateko harriak eta utzi banan-banan taularen inguruan. Biltegian harri gehien duenak irabazten du. Jokatu ordenagailuaren aurka hiru mailatan, partekatu mugikorra edo bidali jokaldiak lagunari esteka gisa. Konturik gabe.",
+  "keywords": "mancala, mancala sarean, mancala ordenagailuaren aurka, mancala bi jokalari, mancala jokoa",
+  "steps": [
+    "Aukeratu aurkaria: ordenagailua, telefono honetako lagun bat edo esteka bidezko lagun bat.",
+    "Aukeratu zure sei zuloetako bat. Bertako harriak banan-banan erortzen dira hurrengo zuloetan, erlojuaren orratzen aurkako noranzkoan. Zure biltegiak ere bat jasotzen du, baina aurkariarena saltatu egiten da. Azken harria zure biltegian erortzen bada, berriro jokatzen duzu.",
+    "Azken harria zure aldeko zulo huts batean erortzen bada eta aurreko zuloak harriak baditu, harri hori eta aurreko harri guztiak zure biltegira doaz. Alde bati bere zuloetan harririk geratzen ez zaionean, besteak bere zuloetako harriak gordetzen ditu. Harri gehien dituen jokalariak irabazten du."
+  ],
+  "example": "Hasieran zulo bakoitzak lau harri ditu. Jokatu zure hirugarren zuloa: harriak zure laugarren, bosgarren eta seigarren zuloetan erortzen dira, eta gero zure biltegian. Azkena biltegian erortzen da; beraz, berriro jokatzen duzu.",
+  "faqs": [
+    {
+      "q": "Zein da lehen jokaldi on bat?",
+      "a": "Zu hasten bazara, zure hirugarren zuloa: azken harria zure biltegian erortzen da, eta berriro jokatzen duzu. Gero, bilatu biltegian amaitzen diren jokaldi gehiago, eta ondoren har ditzakezun harriak. Kontuz zulo huts baten aurrean dituzun zulo beteekin, aurkariak har baititzake."
+    },
+    {
+      "q": "Zer da elur-jausi modua?",
+      "a": "Azken harria dagoeneko harriak dituen zulo batean erortzen bada, edozein aldetan, denak hartu eta jarraitu egiten duzu. Zure txanda amaitzen da azken harria zulo huts batean erortzen denean. Zure biltegian erortzen bada, berriro jokatzen duzu. Aurreko zulotik ez da ezer hartzen."
+    },
+    {
+      "q": "Ikus dezaket azken harria non eroriko den?",
+      "a": "Bai. Seinalatu zure zulo bat saguarekin, edo eduki hatza haren gainean, eta jokaldia amaitzen den lekua inguru-marra batekin agertuko da. Sakatuta edukitzeak erakutsi besterik ez du egiten; ukitu azkar batek jokatzen du."
+    },
+    {
+      "q": "Nola jokatu lagun batekin esteka bidez?",
+      "a": "Egin zure jokaldia, sakatu «Bidali jokaldia» eta partekatu esteka. Zure lagunak ireki, jokatu eta esteka berri bat bidaliko dizu. Jokaldiak estekaren barruan doaz; beraz, ez duzue konturik behar, ez aldi berean konektatuta egon beharrik."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure ezarpenak eta ordenagailuaren aurkako garaipen-boladak soilik, nabigatzaile honetan. Zure bost jokaldi edo gehiago egin ondoren amaitu gabeko partida bat uzten baduzu, uneko bolada amaitu egiten da."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "processedLocally": "Jokoa gailu honetan geratzen da.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "turn": "Txanda",
+    "winner": "Irabazlea:",
+    "draw": "Berdinketa.",
+    "newGame": "Joko berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "gameName": "Mancala",
+    "boardLabel": "Mancala taula",
+    "opponent": "Aurkaria",
+    "computer": "Ordenagailua",
+    "onePhone": "Mugikor bat",
+    "byLink": "Estekaz",
+    "level": "Maila",
+    "easy": "Erraza",
+    "medium": "Ertaina",
+    "hard": "Zaila",
+    "undo": "Desegin",
+    "you": "Zu",
+    "friend": "Laguna",
+    "sendMove": "Bidali jokaldia",
+    "waiting": "Bidali jokaldi hau eta itxaron lagunaren esteka.",
+    "streak": "Garaipen-bolada",
+    "best": "Onena",
+    "player": "Jokalaria",
+    "again": "beste txanda bat",
+    "avalanche": "Elur-jausi modua"
+  }
+}

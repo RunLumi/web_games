@@ -56,6 +56,8 @@ export type BoardView<G> = {
   game: G;
   /** False while someone else is to move or the game is over. */
   canPlay: boolean;
+  /** The side of the person holding this phone; the first side when two people share it. */
+  mySide: Side;
   /** A square picked by touch and not yet played. */
   aim: number | null;
   format: (value: number) => string;
@@ -154,7 +156,11 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   const turn = turnOf(game);
   const isMyTurn = playing && (mode === 'onePhone' || turn === mySide);
   const myMoves = game.moves.length - received;
-  const isUnderway = playing && (mode === 'computer' ? game.moves.length > 1 : game.moves.length > 0);
+  // The computer's opening, which can be several moves long, does not lock the player's choices.
+  const isUnderway =
+    playing &&
+    game.moves.length > (mode === 'computer' ? 1 : 0) &&
+    (mode !== 'computer' || moveCountOf(game, mySide) > 0);
   // A move that keeps the turn is not sent yet: the friend could not answer it.
   const mustSend = mode === 'byLink' && myMoves > 0 && !isMyTurn;
   const streak = record.streaks[level];
@@ -364,6 +370,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   const view: BoardView<G> = {
     game,
     canPlay: isMyTurn,
+    mySide,
     aim,
     format,
     nameOf,

@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Mga larong pang-dalawahan",
+  "title": "Mancala Online | Laban sa Computer o 2 Manlalaro",
+  "summary": "Maghulog ng bato paikot sa board: vs computer, isang telepono, o link.",
+  "description": "Damputin ang mga bato sa isa mong butas at ihulog nang isa-isa paikot sa board. Panalo ang may pinakamaraming bato sa bahay. Labanan ang computer sa tatlong antas, maghiraman ng telepono, o magpadala ng tira sa kaibigan bilang link. Walang account na kailangan.",
+  "keywords": "mancala, mancala online, mancala laban sa computer, mancala 2 manlalaro, larong parang sungka",
+  "steps": [
+    "Pumili ng kalaban: ang computer, kaibigan sa teleponong ito, o kaibigan gamit ang link.",
+    "Pumili ng isa sa anim mong butas. Isa-isang ihuhulog ang mga bato nito sa mga kasunod na butas, pakaliwa (counterclockwise). Lalagyan din ng isa ang bahay mo, pero lalaktawan ang bahay ng kalaban. Kapag sa bahay mo bumagsak ang huling bato, titira ka ulit.",
+    "Kapag ang huling bato ay bumagsak sa bakanteng butas sa panig mo at may bato ang katapat na butas, mapupunta sa bahay mo ang batong iyon at lahat ng bato sa katapat. Kapag wala nang bato sa mga butas ng isang panig, sa kabilang panig ang mga batong nasa sarili nitong mga butas. Panalo ang may mas maraming bato."
+  ],
+  "example": "Sa simula, may apat na bato ang bawat butas. Itira ang ikatlo mong butas: mahuhulog ang mga bato sa ikaapat, ikalima, at ikaanim mong butas, at sa bahay mo. Sa bahay bumagsak ang huli, kaya titira ka ulit.",
+  "faqs": [
+    {
+      "q": "Ano ang magandang unang tira?",
+      "a": "Kung ikaw ang mauuna, ang ikatlo mong butas: sa bahay mo babagsak ang huling bato, kaya titira ka ulit. Pagkatapos, maghanap pa ng tirang nagtatapos sa bahay mo, saka ng mga batong makukuha mo. Bantayan ang mga butas mong may laman na katapat ng bakanteng butas, dahil baka makuha ang mga iyon ng kalaban."
+    },
+    {
+      "q": "Ano ang paraang avalanche?",
+      "a": "Kapag bumagsak ang huling bato sa butas na may laman na, sa alinmang panig, damputin mo lahat at magpatuloy. Matatapos ang turno mo kapag bumagsak ang huling bato sa bakanteng butas. Kung sa bahay mo bumagsak, titira ka ulit. Walang kukunin sa katapat na butas."
+    },
+    {
+      "q": "Makikita ko ba kung saan babagsak ang huling bato?",
+      "a": "Oo. Itapat ang mouse sa isa mong butas, o idiin at panatilihin dito ang daliri, at magkakaroon ng guhit sa paligid ng lugar kung saan matatapos ang tira. Ang pagdiin nang matagal ay nagpapakita lang; ang mabilis na tap ang tumitira."
+    },
+    {
+      "q": "Paano makipaglaro sa kaibigan gamit ang link?",
+      "a": "Tumira, i-tap ang “Ipadala” at ibahagi ang link. Bubuksan ito ng kaibigan mo, titira siya at magpapadala pabalik ng bagong link. Nasa loob ng link ang mga tira, kaya hindi kailangan ng account o sabay na pagiging online."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga setting mo at sunod-sunod mong panalo laban sa computer lang, sa browser na ito. Kapag iniwan mo ang isang hindi pa tapos na laro pagkatapos ng lima o higit pang sarili mong tira, matatapos ang kasalukuyan mong sunod na panalo."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "processedLocally": "Nananatili sa device na ito ang laro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "turn": "Tira",
+    "winner": "Panalo:",
+    "draw": "Tabla.",
+    "newGame": "Bagong laro",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "gameName": "Mancala",
+    "boardLabel": "Board ng mancala",
+    "opponent": "Kalaban",
+    "computer": "Kompyuter",
+    "onePhone": "Isang phone",
+    "byLink": "Sa link",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "undo": "Bawiin",
+    "you": "Ikaw",
+    "friend": "Kaibigan",
+    "sendMove": "Ipadala",
+    "waiting": "Ipadala ang tirang ito, saka hintayin ang link ng kaibigan mo.",
+    "streak": "Sunod na panalo",
+    "best": "Pinakamataas",
+    "player": "Manlalaro",
+    "again": "isa pang tira",
+    "avalanche": "Paraang avalanche"
+  }
+}

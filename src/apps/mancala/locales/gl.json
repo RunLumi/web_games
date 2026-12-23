@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Xogos para dous",
+  "title": "Mancala en liña | Contra o ordenador ou 2 xogadores",
+  "summary": "Sementa pedras polo taboleiro: contra o ordenador, nun móbil ou por ligazón.",
+  "description": "Colle as pedras dun dos teus buratos e vainas deixando unha a unha arredor do taboleiro. Gaña quen teña máis pedras no almacén. Xoga contra o ordenador en tres niveis, compartide un móbil ou envía as xogadas a un amigo por ligazón. Non fai falta conta.",
+  "keywords": "mancala, mancala en liña, mancala contra o ordenador, mancala 2 xogadores, mancala avalancha",
+  "steps": [
+    "Escolle rival: o ordenador, un amigo neste móbil ou un amigo por ligazón.",
+    "Escolle un dos teus seis buratos. As súas pedras caen unha a unha nos buratos seguintes, en sentido antihorario. O teu almacén tamén recibe unha, pero o do rival sáltase. Se a última pedra cae no teu almacén, xogas outra vez.",
+    "Se a última pedra cae nun burato baleiro do teu lado e o burato de enfronte ten pedras, esa pedra e todas as de enfronte van para o teu almacén. Cando un lado queda sen pedras nos seus buratos, o outro queda coas pedras dos seus. Gaña o xogador con máis pedras."
+  ],
+  "example": "Ao comezo cada burato ten catro pedras. Xoga o teu terceiro burato: as pedras caen no cuarto, no quinto e no sexto e logo no teu almacén. A última cae no almacén, así que xogas outra vez.",
+  "faqs": [
+    {
+      "q": "Cal é unha boa primeira xogada?",
+      "a": "Se comezas ti, o terceiro burato: a última pedra cae no teu almacén e xogas outra vez. Despois busca máis xogadas que rematen no almacén e logo pedras que poidas capturar. Vixía os teus buratos cheos que teñen enfronte un burato baleiro, porque o rival pode capturalos."
+    },
+    {
+      "q": "Que é o modo avalancha?",
+      "a": "Se a última pedra cae nun burato que xa ten pedras, de calquera lado, cólleas todas e segues. A túa quenda remata cando a última pedra cae nun burato baleiro. Se cae no teu almacén, xogas outra vez. Non se colle nada do burato de enfronte."
+    },
+    {
+      "q": "Podo ver onde vai caer a última pedra?",
+      "a": "Si. Apunta co rato a un dos teus buratos, ou mantén un dedo sobre el, e o sitio onde remata a xogada aparece contornado. Manter o dedo só o amosa; un toque rápido fai a xogada."
+    },
+    {
+      "q": "Como xogo cun amigo por ligazón?",
+      "a": "Fai a túa xogada, toca Enviar xogada e comparte a ligazón. O teu amigo ábrea, xoga e mándache unha ligazón nova. As xogadas viaxan dentro da ligazón, así que non precisades contas nin estar conectados ao mesmo tempo."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Só os teus axustes e as túas series de vitorias contra o ordenador, neste navegador. Abandonar unha partida sen rematar despois de facer cinco ou máis xogadas túas pon fin á serie actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "processedLocally": "A partida queda neste dispositivo.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "turn": "Quenda",
+    "winner": "Gaña:",
+    "draw": "Empate.",
+    "newGame": "Nova partida",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Mancala",
+    "boardLabel": "Taboleiro de mancala",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móbil",
+    "byLink": "Por ligazón",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Desfacer",
+    "you": "Ti",
+    "friend": "Amigo",
+    "sendMove": "Enviar xogada",
+    "waiting": "Envía esta xogada e agarda a ligazón do teu amigo.",
+    "streak": "Vitorias seguidas",
+    "best": "Marca",
+    "player": "Xogador",
+    "again": "outra quenda",
+    "avalanche": "Modo avalancha"
+  }
+}

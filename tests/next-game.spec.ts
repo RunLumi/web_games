@@ -64,6 +64,17 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'mancala',
+    replay: 'New game',
+    finish: async (page) => {
+      // Without motion a move is final at once; otherwise the next click only skips the picture.
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await press(page, 'One phone');
+      for (const pit of [2, 5, 8, 9, 0, 10, 0, 11, 0, 12])
+        await page.locator(`[data-cell="${pit}"]`).click();
+    },
+  },
+  {
     slug: 'hex-path-blocker',
     replay: 'New game',
     finish: async (page) => {
