@@ -414,43 +414,48 @@ for (const slug of [
   'mancala',
   'checkers',
 ]) {
-  test(`${slug} fits and exits fullscreen on all locale pages at 320px`, async ({ page }) => {
-    const pageErrors: string[] = [];
-    let activeLocale = '';
-    page.on('pageerror', (error) => pageErrors.push(`${activeLocale}: ${error.message}`));
-    page.on('console', (message) => {
-      if (message.type() === 'error') pageErrors.push(`${activeLocale}: ${message.text()}`);
+  // Two halves, so that a slow machine has time for every language.
+  for (const half of [0, 1]) {
+    test(`${slug} fits and exits fullscreen on all locale pages at 320px, part ${half + 1}`, async ({
+      page,
+    }) => {
+      const pageErrors: string[] = [];
+      let activeLocale = '';
+      page.on('pageerror', (error) => pageErrors.push(`${activeLocale}: ${error.message}`));
+      page.on('console', (message) => {
+        if (message.type() === 'error') pageErrors.push(`${activeLocale}: ${message.text()}`);
+      });
+      await page.setViewportSize({ width: 320, height: 640 });
+      for (const locale of locales.filter((_, index) => index % 2 === half)) {
+        activeLocale = locale.id;
+        const prefix = locale.urlPrefix ? `/${locale.urlPrefix}` : '';
+        await open(page, `${prefix}/${slug}`);
+        expect(
+          await page.evaluate(() => document.documentElement.scrollWidth),
+          `${locale.id} normal layout overflows at 320px`,
+        ).toBeLessThanOrEqual(320);
+        const fullScreenButton = page.locator('[data-fullscreen-toggle]');
+        const box = await fullScreenButton.boundingBox();
+        expect(box?.width, `${locale.id} fullscreen target is narrow`).toBeGreaterThanOrEqual(44);
+        expect(box?.height, `${locale.id} fullscreen target is short`).toBeGreaterThanOrEqual(44);
+        await fullScreenButton.click();
+        await expect(fullScreenButton, `${locale.id} fullscreen did not activate`).toHaveAttribute(
+          'aria-pressed',
+          'true',
+        );
+        expect(
+          await page.evaluate(() => document.documentElement.scrollWidth),
+          `${locale.id} fullscreen layout overflows at 320px`,
+        ).toBeLessThanOrEqual(320);
+        await page.keyboard.press('Escape');
+        await expect(fullScreenButton, `${locale.id} Escape did not exit fullscreen`).toHaveAttribute(
+          'aria-pressed',
+          'false',
+        );
+      }
+      expect(pageErrors).toEqual([]);
     });
-    await page.setViewportSize({ width: 320, height: 640 });
-    for (const locale of locales) {
-      activeLocale = locale.id;
-      const prefix = locale.urlPrefix ? `/${locale.urlPrefix}` : '';
-      await open(page, `${prefix}/${slug}`);
-      expect(
-        await page.evaluate(() => document.documentElement.scrollWidth),
-        `${locale.id} normal layout overflows at 320px`,
-      ).toBeLessThanOrEqual(320);
-      const fullScreenButton = page.locator('[data-fullscreen-toggle]');
-      const box = await fullScreenButton.boundingBox();
-      expect(box?.width, `${locale.id} fullscreen target is narrow`).toBeGreaterThanOrEqual(44);
-      expect(box?.height, `${locale.id} fullscreen target is short`).toBeGreaterThanOrEqual(44);
-      await fullScreenButton.click();
-      await expect(fullScreenButton, `${locale.id} fullscreen did not activate`).toHaveAttribute(
-        'aria-pressed',
-        'true',
-      );
-      expect(
-        await page.evaluate(() => document.documentElement.scrollWidth),
-        `${locale.id} fullscreen layout overflows at 320px`,
-      ).toBeLessThanOrEqual(320);
-      await page.keyboard.press('Escape');
-      await expect(fullScreenButton, `${locale.id} Escape did not exit fullscreen`).toHaveAttribute(
-        'aria-pressed',
-        'false',
-      );
-    }
-    expect(pageErrors).toEqual([]);
-  });
+  }
 }
 
 test('Dots and Boxes completes a full round and resets its local board', async ({ page }) => {
