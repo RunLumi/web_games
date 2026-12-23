@@ -2,6 +2,13 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-23 — nine-game mobile and production verification
+
+- PR #59 merged as `8c1a633`. Four in a Row now keeps 44 px mobile targets: the standard board fits at 320 px, the large board scrolls inside its frame, and fullscreen keeps the target size on short screens.
+- Local `npm run verify` passed on Node 24.22.2. All 11 Four-in-a-Row browser tests passed after the final layout fix.
+- Hosted main run `51333519971` passed all 105 Playwright tests, deployed, and read back all 1,952 production pages across 122 locale routes. Local `npm run test:scale` passed with 509 games × 122 locale targets: 67,711 HTML files, 67,710 canonical URLs, 522 shared OG images, in 676.8 seconds.
+- `npm run i18n:status` reports complete packs for all nine games across all 122 routes; every game and site pack remains `machine-draft`. Native translation and Vietnamese word-list review, plus five unassisted real-phone plays per game, remain open.
+
 ## 2026-12-23 — Hex Path Blocker becomes Trap the Cat Hex Puzzle
 
 - Google suggests nothing for “hex path blocker”. On 2026-12-23 it suggested “trap the cat hexagon game”, “circle the cat game online”, “encierra al gato juego”, “cercar o gato jogo”, “поймай кота онлайн”, “vang de kat spel” and “고양이 가두기 게임”. These show wording, not volume. The rules were already this puzzle, so the runner is now a cat and every locale uses that name. The slug, seeds, rules and MCP input are unchanged.
