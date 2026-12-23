@@ -11,6 +11,7 @@ import {
   isLocaleId,
   localeSitemapPath,
   origin,
+  relatedLimit,
   url,
 } from '../src/lib/model.ts';
 import { earlyTapScript } from '../src/lib/game/early-taps.ts';
@@ -380,6 +381,14 @@ for (const lang of activeLocales) {
           assert(existsSync('dist' + target.pathname), canonical + ' missing ' + ref);
         }
       }
+    }
+    if (gameSlugs.has(path)) {
+      const otherGames = cards.filter((game) => game.slug !== path);
+      const linkedGames = otherGames.filter((game) => linked.includes(abs(url(lang, game.slug))));
+      assert(
+        linkedGames.length >= Math.min(relatedLimit, otherGames.length),
+        canonical + ` links to only ${linkedGames.length} other game(s)`,
+      );
     }
     links.set(canonical, linked);
   }

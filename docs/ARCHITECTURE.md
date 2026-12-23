@@ -37,7 +37,7 @@ This repository is intended to serve small, static, mobile-first browser games u
 | `challenges`  | Async URL Challenges & Niche   |    20 |
 
 - Category hubs are emitted only when they contain at least one published game in that locale.
-- `tags` in `meta.ts` drive `relatedGames()` internal links without creating thin tag archive URLs. Useful game tags: `same-screen`, `pass-and-play`, `link-challenge`, `daily`, `no-text`, `vs-computer`, `timed`.
+- `tags` in `meta.ts` drive `relatedGames()` internal links without creating thin tag archive URLs. Games that share no category or tag rank last and only fill free slots, so every game page links to up to six others; `scripts/verify.mjs` checks this. Useful game tags: `same-screen`, `pass-and-play`, `link-challenge`, `daily`, `no-text`, `vs-computer`, `timed`.
 
 ## 3. Game anatomy
 

@@ -173,6 +173,38 @@ test('all locale directories and category hubs render full site UI at 320px', as
   expect(pageErrors).toEqual([]);
 });
 
+test('every game leads to the other five games at 320px', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  const slugs = [
+    'dots-and-boxes',
+    'mental-math-sprint',
+    'word-group-maker',
+    'secret-word-party',
+    'hex-path-blocker',
+    'vietnamese-daily-word-guess',
+  ];
+  for (const prefix of ['', '/vi', '/ar', '/de']) {
+    for (const slug of slugs) {
+      await open(page, `${prefix}/${slug}`);
+      const hrefs = await page
+        .locator('.related a')
+        .evaluateAll((anchors) => anchors.map((anchor) => anchor.getAttribute('href')));
+      expect([...hrefs].sort(), `${prefix}/${slug}`).toEqual(
+        slugs
+          .filter((other) => other !== slug)
+          .map((other) => `${root}${prefix}/${other}`)
+          .sort(),
+      );
+      await expectNoHorizontalOverflow(page, `${prefix}/${slug} related games`);
+    }
+  }
+
+  await open(page, '/dots-and-boxes');
+  await page.locator('.related a[href$="/mental-math-sprint"]').click();
+  await expect(page).toHaveURL(/\/webgames\/mental-math-sprint$/);
+  await expect(page.locator('h1')).toBeVisible();
+});
+
 test('landing analytics disclosure stays single and fits the reported desktop and phone sizes', async ({
   page,
 }) => {
