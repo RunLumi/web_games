@@ -110,7 +110,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Custom Word Group Puzzle');
-  await expect(page.locator('.card').nth(3)).toContainText('Secret word party game');
+  await expect(page.locator('.card').nth(3)).toContainText('Imposter word game');
   await expect(page.locator('.card').nth(4)).toContainText('Hex Path Blocker');
   await expect(page.locator('.card').nth(5)).toContainText('Vietnamese Daily Word Guess');
   await expect(page.locator('.card').nth(6)).toContainText('Gomoku Five in a Row');
@@ -132,7 +132,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
   await expect(page.locator('.card').nth(2)).toContainText('Câu đố ghép nhóm từ');
-  await expect(page.locator('.card').nth(3)).toContainText('Trò chơi từ bí mật');
+  await expect(page.locator('.card').nth(3)).toContainText('Ai là gián điệp');
   await expect(page.locator('.card').nth(4)).toContainText('Chặn đường lục giác');
   await expect(page.locator('.card').nth(5)).toContainText('Đoán từ tiếng Việt hằng ngày');
   await expect(page.locator('.card').nth(6)).toContainText('Cờ caro');
