@@ -2,4 +2,10 @@
 import App from './App';
 ---
 
-<App lang={Astro.props.lang} ui={Astro.props.ui} common={Astro.props.common} client:load />
+<App
+  lang={Astro.props.lang}
+  ui={Astro.props.ui}
+  common={Astro.props.common}
+  next={Astro.props.next}
+  client:load
+/>

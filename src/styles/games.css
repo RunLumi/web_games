@@ -266,6 +266,43 @@ a.primary:hover,
 .related a:hover {
   text-decoration: underline;
 }
+/* Inside a game: takes the game's own text color, so it fits light and dark palettes. */
+.next-games {
+  width: min(100%, 30rem);
+  display: grid;
+  gap: 8px;
+  margin-inline: auto;
+  text-align: start;
+}
+.next-games p {
+  margin: 0;
+  color: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.next-games a {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 14px;
+  color: inherit;
+  border: 1px solid color-mix(in srgb, currentColor 45%, transparent);
+  border-radius: 12px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.next-games a:hover {
+  border-color: currentColor;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+.next-games a:focus-visible {
+  outline-color: currentColor;
+}
+.next-games a svg {
+  flex: none;
+}
 .table-scroll {
   max-height: 340px;
   overflow: auto;

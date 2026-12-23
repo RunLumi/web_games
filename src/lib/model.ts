@@ -92,6 +92,8 @@ export type GameMeta = {
   kind: 'game';
   published: boolean;
   translationStatus: 'machine-draft' | 'reviewed';
+  /** Set when a round needs one language, such as a word bank. Omit when anyone can play. */
+  playableIn?: LocaleId[];
   category: CategoryId;
   tags: string[];
   order: number;
@@ -126,6 +128,9 @@ export type Card = {
   tags: string[];
 };
 
+/** A link to another game, offered when a round ends. */
+export type NextGame = { href: string; name: string };
+
 export type AppProps<
   Ui extends Record<string, string> = Record<string, string>,
   Common extends Record<string, string> = ControlsUi,
@@ -133,6 +138,7 @@ export type AppProps<
   lang: LocaleId;
   ui: Ui;
   common: Common;
+  next?: NextGame[];
 };
 
 export type DirectorySection<T = Game> = {
@@ -209,6 +215,9 @@ export function directories<T extends { category: CategoryId }>(games: T[]): Dir
 /** Most links to other games shown on one game page. */
 export const relatedLimit = 6;
 
+/** Most links to other games offered inside a game when a round ends. */
+export const nextLimit = 2;
+
 /**
  * Ranks other games by category match and shared tags. Games that share nothing
  * come last and only fill free slots, so no game page is a dead end.
@@ -234,6 +243,15 @@ export function relatedGames<
     )
     .slice(0, limit)
     .map(({ candidate }) => candidate);
+}
+
+/** The related games a reader of this locale can actually play, for the end of a round. */
+export function nextGames<T extends { playableIn?: LocaleId[] }>(
+  related: readonly T[],
+  lang: LocaleId,
+  limit = nextLimit,
+): T[] {
+  return related.filter(({ playableIn }) => !playableIn || playableIn.includes(lang)).slice(0, limit);
 }
 
 const noSpaceScriptPattern =

@@ -53,6 +53,7 @@ export function createApp(
         playing: fixture ? `Playing ${label}` : 'TODO',
         finish: fixture ? 'Finish round' : 'TODO',
         fullscreen: fixture ? 'Full screen' : 'TODO',
+        relatedGames: fixture ? 'Related games' : 'TODO',
       },
     };
   }
@@ -93,20 +94,22 @@ import App from './App';
 import type { AppProps as Props } from '../../lib/model';
 ---
 
-<App lang={Astro.props.lang} ui={Astro.props.ui} common={Astro.props.common} client:load />`,
+<App lang={Astro.props.lang} ui={Astro.props.ui} common={Astro.props.common} next={Astro.props.next} client:load />`,
   );
 
   write(
     'App.tsx',
     `import { useEffect, useState } from 'react';
 import { IconArrowsMaximize, IconArrowsMinimize } from '@tabler/icons-react';
+import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { useEarlyTaps } from '../../lib/game/early-taps';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import type { AppProps } from '../../lib/model';
 
-export default function App({ ui }: AppProps) {
+export default function App({ ui, next }: AppProps) {
   const [playing, setPlaying] = useState(false);
+  const [finished, setFinished] = useState(false);
   const fullScreen = useGameFullscreen();
   useEarlyTaps();
 
@@ -119,11 +122,13 @@ export default function App({ ui }: AppProps) {
 
   function startRound() {
     setPlaying(true);
+    setFinished(false);
     void platform.gameplayStart();
   }
 
   function finishRound() {
     setPlaying(false);
+    setFinished(true);
     void platform.gameplayStop();
   }
 
@@ -150,6 +155,7 @@ export default function App({ ui }: AppProps) {
       >
         {fullScreen.active ? <IconArrowsMinimize aria-hidden="true" /> : <IconArrowsMaximize aria-hidden="true" />}
       </button>
+      {finished && <NextGames label={ui.relatedGames} games={next} />}
     </section>
   );
 }`,

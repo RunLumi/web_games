@@ -1,0 +1,167 @@
+import { test, expect, type Page } from '@playwright/test';
+import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
+import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
+
+const dailyWordBank = dailyWordBankJson as WordBank;
+
+async function open(page: Page, path: string) {
+  expect((await page.goto('/webgames' + path))?.status()).toBe(200);
+  await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+}
+
+const gameState = async (page: Page) =>
+  JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+
+const press = (page: Page, name: string) => page.getByRole('button', { name, exact: true }).click();
+
+/** Plays one round to its end. The replay button is absent where the next round is tomorrow. */
+const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: string }[] = [
+  {
+    slug: 'dots-and-boxes',
+    replay: 'New game',
+    finish: async (page) => {
+      for (const edge of await page.locator('.dots-grid button').all()) await edge.click();
+    },
+  },
+  {
+    slug: 'hex-path-blocker',
+    replay: 'New game',
+    finish: async (page) => {
+      await expect(page.locator('.hex-cell.is-blocked')).toHaveCount(8);
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.hex-cell:enabled').first().click();
+      }
+    },
+  },
+  {
+    slug: 'mental-math-sprint',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'Start');
+      await page.evaluate(() => window.advanceTime?.(60_000));
+    },
+  },
+  {
+    slug: 'secret-word-party',
+    replay: 'New round',
+    finish: async (page) => {
+      await press(page, 'Player −');
+      await press(page, 'Start');
+      for (let player = 1; player <= 3; player++) {
+        await press(page, 'Tap to reveal your word');
+        await press(page, 'Hide and pass');
+      }
+      await expect(page.locator('.next-games')).toHaveCount(0);
+      await press(page, 'Reveal the roles');
+    },
+  },
+  {
+    slug: 'word-group-maker',
+    replay: 'New puzzle',
+    finish: async (page) => {
+      const groups = [0, 1, 2, 3].map((group) => [0, 1, 2, 3].map((word) => `g${group}w${word}`));
+      for (const [index, words] of groups.entries()) {
+        const fieldset = page.locator('.word-group-input').nth(index);
+        await fieldset.locator('input').fill(`Group ${index + 1}`);
+        await fieldset.locator('textarea').fill(words.join('\n'));
+      }
+      await press(page, 'Create link');
+      const link = await page.locator('.word-share-url').inputValue();
+      await page.goto('about:blank');
+      await page.goto(link);
+      for (const words of groups) {
+        for (const word of words) await press(page, word);
+        await press(page, 'Check groups');
+      }
+    },
+  },
+  {
+    slug: 'vietnamese-daily-word-guess',
+    finish: async (page) => {
+      const { answer } = createDailyGame((await gameState(page)).dateKey, dailyWordBank);
+      await page.getByLabel('Enter a six-letter Vietnamese word').fill(answer);
+      await press(page, 'Guess');
+    },
+  },
+];
+
+for (const { slug, finish, replay } of rounds) {
+  test(`${slug} offers other games only when a round ends`, async ({ page }) => {
+    const errors: string[] = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    await page.setViewportSize({ width: 320, height: 640 });
+    await open(page, '/' + slug);
+    const links = page.locator('.workbench .next-games a');
+    await expect(links).toHaveCount(0);
+    await finish(page);
+    await expect(links).toHaveCount(2);
+    for (const link of await links.all()) {
+      const box = (await link.boundingBox())!;
+      expect(box.height).toBeGreaterThanOrEqual(44);
+      expect(box.x).toBeGreaterThanOrEqual(0);
+      expect(box.x + box.width).toBeLessThanOrEqual(320);
+    }
+    expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+    if (replay) {
+      await press(page, replay);
+      await expect(links).toHaveCount(0);
+    } else {
+      await page.reload();
+      await expect(links).toHaveCount(2);
+    }
+    expect(errors).toEqual([]);
+  });
+}
+
+test('a tap meant for the round that just ended does not leave the game', async ({ page }) => {
+  await open(page, '/mental-math-sprint');
+  await press(page, 'Start');
+  const prevented = await page.evaluate(async () => {
+    window.advanceTime?.(60_000);
+    while (!document.querySelector('.next-games a')) await new Promise(requestAnimationFrame);
+    const click = new MouseEvent('click', { bubbles: true, cancelable: true });
+    document.querySelector('.next-games a')!.dispatchEvent(click);
+    return click.defaultPrevented;
+  });
+  expect(prevented).toBe(true);
+  await page.waitForTimeout(800);
+  const link = page.locator('.next-games a').first();
+  const href = await link.getAttribute('href');
+  await link.click();
+  await expect(page).toHaveURL(new RegExp(`${href}$`));
+  await expect(page.locator('h1')).toBeVisible();
+});
+
+test('the offered games stay in the page language and fit 320px', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  for (const lang of ['de', 'ar', 'ta', 'vi']) {
+    await open(page, `/${lang}/mental-math-sprint`);
+    await page.locator('.mental-ready .mental-primary').click();
+    await page.evaluate(() => window.advanceTime?.(60_000));
+    const links = page.locator('.next-games a');
+    await expect(links, lang).toHaveCount(2);
+    for (const link of await links.all()) {
+      expect(await link.getAttribute('href'), lang).toContain(`/webgames/${lang}/`);
+    }
+    expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), lang).toBe(
+      false,
+    );
+  }
+});
+
+test('the offered games can be reached in full screen on a short screen', async ({ page }) => {
+  await page.setViewportSize({ width: 640, height: 320 });
+  await open(page, '/mental-math-sprint');
+  await press(page, 'Full screen');
+  await expect(page.getByRole('button', { name: 'Full screen' })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+  await press(page, 'Start');
+  await page.evaluate(() => window.advanceTime?.(60_000));
+  await page.locator('.next-games a').last().waitFor();
+  // Scroll as a player would: a script can also scroll a box that hides its overflow.
+  await page.mouse.move(320, 160);
+  await page.mouse.wheel(0, 2000);
+  await expect(page.locator('.next-games a').last()).toBeInViewport({ ratio: 1 });
+});

@@ -11,6 +11,7 @@ import {
   IconX,
 } from '@tabler/icons-react';
 import { useEarlyTaps } from '../../lib/game/early-taps';
+import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import { gameNumberFormatter } from '../../lib/i18n/format';
@@ -49,7 +50,11 @@ function createSeed() {
   return values[0];
 }
 
-export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
+export default function App({
+  lang,
+  ui,
+  next,
+}: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
   useEarlyTaps();
   const [screen, setScreen] = useState<Screen>('maker');
@@ -441,6 +446,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
               <button ref={newPuzzleButton} className="word-secondary" type="button" onClick={startOver}>
                 {ui.newGame}
               </button>
+              <NextGames label={ui.relatedGames} games={next} />
             </div>
           )}
         </div>

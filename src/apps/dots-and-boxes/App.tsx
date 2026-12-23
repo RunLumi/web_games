@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { IconArrowsMaximize, IconArrowsMinimize, IconRefresh, IconShare3 } from '@tabler/icons-react';
 import { useEarlyTaps } from '../../lib/game/early-taps';
+import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
@@ -16,7 +17,11 @@ declare global {
   }
 }
 
-export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
+export default function App({
+  lang,
+  ui,
+  next,
+}: AppProps<Record<string, string>, Record<string, string>>) {
   const [game, setGame] = useState(() => createGame(3, 3));
   const [notice, setNotice] = useState('');
   const fullScreen = useGameFullscreen();
@@ -197,6 +202,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
           {notice}
         </p>
       )}
+      {game.status === 'finished' && <NextGames label={ui.relatedGames} games={next} />}
     </section>
   );
 }

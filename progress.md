@@ -2,6 +2,12 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-23 — other games offered when a round ends
+
+- Every game page linked to other games only below its rules. All six games now also show up to two of those links inside the game when a round ends, in all 122 locales, using the existing "Related games" text.
+- The links ignore taps for 0.7 s after they appear, because Mental Math Sprint can end while a player is still tapping answers. New drafts from `npm run new` include them.
+- Vietnamese Daily Word Guess is offered this way only on Vietnamese pages (`playableIn` in its `meta.ts`); elsewhere most players could not finish it. The full list below the rules is unchanged.
+
 ## 2026-12-23 — every game links to the other games
 
 - Dots and Boxes and Mental Math Sprint linked to no other game, and no game linked to them, because `relatedGames()` dropped games without a shared category or tag. The other four were linked mainly through the technical tag `no-backend`.

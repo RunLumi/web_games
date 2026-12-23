@@ -10,6 +10,7 @@ import {
   IconX,
 } from '@tabler/icons-react';
 import { useEarlyTaps } from '../../lib/game/early-taps';
+import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
@@ -32,7 +33,11 @@ function newSeed() {
   return values[0];
 }
 
-export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
+export default function App({
+  lang,
+  ui,
+  next,
+}: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
   useEarlyTaps();
   // The prerendered page cannot know the seed, so the walls appear once the game loads.
@@ -200,6 +205,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
           {notice}
         </p>
       )}
+      {game.status !== 'playing' && <NextGames label={ui.relatedGames} games={next} />}
     </section>
   );
 }
