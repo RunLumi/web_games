@@ -124,6 +124,7 @@ for (const lang of activeLocales) {
   const locale = getLocale(lang);
   const { cards, paths, sections } = localePages.get(lang);
   const gameSlugs = new Set(cards.map((game) => game.slug));
+  const gameUrls = new Set(cards.map((game) => abs(url(lang, game.slug))));
 
   for (const path of paths) {
     const canonical = abs(url(lang, path));
@@ -383,11 +384,10 @@ for (const lang of activeLocales) {
       }
     }
     if (gameSlugs.has(path)) {
-      const otherGames = cards.filter((game) => game.slug !== path);
-      const linkedGames = otherGames.filter((game) => linked.includes(abs(url(lang, game.slug))));
+      const linkedGames = new Set(linked.filter((href) => gameUrls.has(href) && href !== canonical));
       assert(
-        linkedGames.length >= Math.min(relatedLimit, otherGames.length),
-        canonical + ` links to only ${linkedGames.length} other game(s)`,
+        linkedGames.size >= Math.min(relatedLimit, gameUrls.size - 1),
+        canonical + ` links to only ${linkedGames.size} other game(s)`,
       );
     }
     links.set(canonical, linked);
