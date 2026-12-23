@@ -61,6 +61,7 @@ for (const mode of ['stdio', 'http'])
         'vietnamese-daily-word-guess',
         'gomoku',
         'ultimate-tic-tac-toe',
+        'four-in-a-row',
       ],
     );
     const played = await client.callTool({
@@ -290,5 +291,27 @@ for (const mode of ['stdio', 'http'])
       { rule: 'misere' },
     ]) {
       assert.equal((await ultimate(bad)).isError, true, JSON.stringify(bad));
+    }
+    const fourInARow = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'four-in-a-row', arguments: args });
+    const threatened = JSON.parse(textContent(await fourInARow(examples['four-in-a-row'])));
+    assert.equal(threatened.status, 'playing');
+    assert.equal(threatened.turn, 'O');
+    assert.equal(threatened.suggestion, 3, 'the suggestion blocks three in a column');
+    const finished = JSON.parse(textContent(await fourInARow({ moves: [3, 0, 3, 0, 3, 0, 3] })));
+    assert.equal(finished.status, 'won');
+    assert.equal(finished.winner, 'X');
+    assert.deepEqual(finished.line, [17, 24, 31, 38]);
+    assert.equal(finished.board.at(-1), 'O..X...');
+    const large = JSON.parse(textContent(await fourInARow({ board: 'large', moves: [8] })));
+    assert.equal(large.board.at(-1), '........X');
+    for (const bad of [
+      { moves: [7] },
+      { moves: [0, 0, 0, 0, 0, 0, 0] },
+      { moves: [3, 0, 3, 0, 3, 0, 3, 0] },
+      { level: 'hard' },
+      { board: 'huge' },
+    ]) {
+      assert.equal((await fourInARow(bad)).isError, true, JSON.stringify(bad));
     }
   });

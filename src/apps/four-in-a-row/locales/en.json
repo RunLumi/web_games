@@ -1,0 +1,70 @@
+{
+  "name": "Four in a Row",
+  "categoryName": "Two-player games",
+  "title": "Four in a Row Online | vs Computer or 2 Players",
+  "summary": "Drop discs to line up four: play the computer, one phone or by link.",
+  "description": "Drop discs into a grid and be the first to line up four across, up or diagonally. Play the computer at three levels, share one phone, or send moves to a friend as links. No account is needed.",
+  "keywords": "four in a row online, 4 in a row, four in a row vs computer, 4 in a row 2 player, four in a row with friends",
+  "steps": [
+    "Choose an opponent: the computer, a friend on this phone, or a friend by link.",
+    "X goes first. Tap a column to drop a disc; it lands on the lowest free space. On a touch screen you can also hold, slide to another column and let go.",
+    "Line up four of your discs across, up and down, or diagonally to win."
+  ],
+  "example": "With three discs side by side on the bottom row and both ends free, you win on your next move, because your opponent can block only one end.",
+  "faqs": [
+    {
+      "q": "Does the player who goes first always win?",
+      "a": "Only with perfect play. On the usual board of 7 columns and 6 rows, the first player can force a win by starting in the middle column, but people rarely play perfectly. Against the computer, you take turns going first after each finished game."
+    },
+    {
+      "q": "What does the large board change?",
+      "a": "It has 9 columns and 7 rows instead of 7 columns and 6 rows, so there is more room to build and block. Four in a row still wins."
+    },
+    {
+      "q": "How do I play a friend by link?",
+      "a": "Make your move, tap Send move and share the link. Your friend opens it, plays and sends a new link back. The moves travel inside the link, so you do not need accounts or to be online at the same time."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks against the computer, in this browser. Leaving an unfinished game after five or more of your own moves ends the current streak."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "turn": "Turn",
+    "winner": "Wins:",
+    "draw": "The game is a tie.",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "gameName": "Four in a Row",
+    "boardLabel": "Four in a row board",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "byLink": "By link",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "undo": "Undo",
+    "you": "You",
+    "friend": "Friend",
+    "sendMove": "Send move",
+    "waiting": "Send this move, then wait for your friend's link.",
+    "streak": "Win streak",
+    "best": "Best",
+    "largeBoard": "Large board (9 × 7)",
+    "column": "Column"
+  }
+}

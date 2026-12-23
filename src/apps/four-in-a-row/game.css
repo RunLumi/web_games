@@ -1,0 +1,278 @@
+.fourrow-game {
+  --peach: #ffe4d6;
+  --peach-deep: #f6c4ab;
+  --cream: #fff6ef;
+  --cocoa: #4a2318;
+  --cocoa-soft: #7a4a3b;
+  --mint: #0b5d55;
+  --berry: #c22a5e;
+  --honey: #ffc857;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  /* Rows keep their full height in full screen, where the game scrolls instead. */
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 1.5rem;
+  background: var(--peach);
+  color: var(--cocoa);
+}
+.fourrow-choice {
+  width: min(100%, 34rem);
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: 1.75rem;
+  background: var(--peach-deep);
+}
+.fourrow-choice button {
+  min-height: 44px;
+  padding: 0.5rem 0.25rem;
+  border-radius: 1.5rem;
+  background: transparent;
+  color: var(--cocoa);
+  font-size: 0.9375rem;
+  font-weight: 560;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.fourrow-choice button[aria-pressed='true'] {
+  background: var(--cocoa);
+  color: var(--cream);
+}
+.fourrow-choice button:not([aria-pressed='true']):hover:enabled {
+  background: #eeb093;
+}
+.fourrow-status {
+  min-height: 2.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  gap: 0.125rem 0.625rem;
+  margin: 0;
+  color: var(--cocoa);
+  font-size: 1.1875rem;
+  font-weight: 640;
+  line-height: 1.25;
+  text-align: center;
+}
+.fourrow-mark {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #fff;
+  stroke-linecap: round;
+  stroke-width: 3;
+}
+.fourrow-status .fourrow-mark {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+}
+.fourrow-status .side-1,
+.disc-1 {
+  background: var(--mint);
+}
+.fourrow-status .side-2,
+.disc-2 {
+  background: var(--berry);
+}
+/* Columns keep their order in right-to-left languages. */
+.fourrow-board {
+  direction: ltr;
+  width: min(100%, 34rem);
+  aspect-ratio: var(--columns) / var(--rows);
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  overflow: hidden;
+  border-radius: clamp(0.75rem, 4vw, 1.5rem);
+  background: var(--cocoa);
+  box-shadow: 0 0.5rem 0 #2d130c;
+  /* A finger slides across to choose a column; up and down still scrolls the page. */
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.fourrow-column {
+  position: relative;
+  min-width: 0;
+  display: grid;
+  grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+  padding: 0;
+  overflow: hidden;
+  background: var(--cream);
+  cursor: default;
+}
+.can-play .fourrow-column[aria-disabled='false'] {
+  cursor: pointer;
+}
+.fourrow-space {
+  position: relative;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+/* The tray in front of the discs: one round hole for each space. */
+.fourrow-space::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  /* Hides the hairline between neighbouring spaces. */
+  inset: -0.5px;
+  background: radial-gradient(
+    circle closest-side,
+    transparent 83%,
+    var(--tray-edge, #2d130c) 85%,
+    var(--tray, var(--cocoa)) 92%
+  );
+  pointer-events: none;
+}
+.fourrow-column.is-pointed {
+  --tray: #6b3728;
+}
+.fourrow-column:focus-visible {
+  outline: none;
+  --tray: #6b3728;
+  --tray-edge: var(--honey);
+}
+.fourrow-disc {
+  width: 85%;
+  height: 85%;
+  display: grid;
+  place-items: center;
+  padding: 10%;
+  border-radius: 50%;
+}
+.fourrow-disc:not(.is-landing) {
+  animation: fourrow-fall calc(140ms + var(--fall) * 45ms) cubic-bezier(0.5, 0, 0.9, 0.6);
+}
+@keyframes fourrow-fall {
+  from {
+    transform: translateY(calc(var(--fall) * -118%));
+  }
+}
+.fourrow-disc.is-landing {
+  opacity: 0.38;
+}
+.fourrow-disc.is-last {
+  box-shadow: inset 0 0 0 3px var(--honey);
+}
+/* A finished row stays bright while the other discs step back. */
+.is-won .fourrow-disc:not(.is-winning) {
+  opacity: 0.35;
+}
+.fourrow-disc.is-winning {
+  box-shadow: inset 0 0 0 4px var(--honey);
+}
+.fourrow-actions {
+  width: min(100%, 34rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.fourrow-button {
+  min-width: 44px;
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--cocoa);
+  border-radius: 1.5rem;
+  color: var(--cocoa);
+  font-weight: 600;
+}
+.fourrow-button:hover:enabled {
+  background: var(--cream);
+}
+.fourrow-button:active:enabled {
+  transform: translateY(1px);
+}
+.fourrow-main {
+  background: var(--honey);
+}
+.fourrow-main:hover:enabled {
+  background: #ffd888;
+}
+.fourrow-fullscreen {
+  padding: 0;
+}
+.workbench .fourrow-link {
+  width: min(100%, 34rem);
+  min-height: 44px;
+}
+.fourrow-notice,
+.fourrow-streak {
+  margin: 0;
+  color: var(--cocoa);
+  text-align: center;
+}
+.fourrow-streak {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.5rem;
+}
+.workbench .fourrow-rule {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--cocoa);
+  cursor: pointer;
+}
+.workbench .fourrow-rule input {
+  flex: none;
+  accent-color: var(--cocoa);
+}
+.workbench .fourrow-rule:has(input:disabled) {
+  opacity: 0.7;
+  cursor: default;
+}
+.fourrow-game :is(.fourrow-choice, .fourrow-actions, .fourrow-rule) :is(button, input):focus-visible {
+  outline-color: var(--mint);
+}
+.fourrow-game:fullscreen,
+.fourrow-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-radius: 0;
+  background: var(--peach);
+}
+.fourrow-game:fullscreen .fourrow-board,
+.fourrow-game.game-fullscreen-fallback .fourrow-board {
+  width: min(100%, max(18rem, (100dvh - 19rem) * var(--columns) / var(--rows)));
+}
+/* On a phone the game fills its frame, because every pixel makes the columns easier to hit. */
+@media (max-width: 480px) {
+  .fourrow-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100% + 2rem);
+    margin-inline: -1rem;
+  }
+  .fourrow-game {
+    padding: 0.5rem 0.125rem 0.75rem;
+    border-radius: 0.75rem;
+  }
+  .fourrow-choice button {
+    font-size: 0.875rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fourrow-disc:not(.is-landing) {
+    animation: none;
+  }
+}

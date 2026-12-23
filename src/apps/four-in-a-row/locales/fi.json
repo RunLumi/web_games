@@ -1,0 +1,70 @@
+{
+  "name": "Neljän suora",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Neljän suora netissä | Tietokonetta vastaan tai kaksinpeli",
+  "summary": "Pudota kiekkoja ja tee neljän suora: konetta vastaan, puhelimella tai linkillä.",
+  "description": "Pudota kiekkoja ruudukkoon ja tee ensimmäisenä neljän suora vaakaan, pystyyn tai vinottain. Pelaa tietokonetta vastaan kolmella tasolla, jakakaa puhelin tai lähetä siirrot linkkeinä. Ei tiliä.",
+  "keywords": "neljän suora, neljän suora peli, 4 suora netissä, neljän suora kaksinpeli, neljän suora kaverin kanssa",
+  "steps": [
+    "Valitse vastustaja: tietokone, kaveri tällä puhelimella tai kaveri linkin kautta.",
+    "X aloittaa. Pudota kiekko napauttamalla saraketta; se putoaa alimpaan vapaaseen paikkaan. Kosketusnäytöllä voit myös pitää sormea painettuna, liu’uttaa toiseen sarakkeeseen ja päästää irti.",
+    "Voitat, kun saat neljä omaa kiekkoasi suoraan vaakaan, pystyyn tai vinottain."
+  ],
+  "example": "Jos sinulla on alarivillä kolme kiekkoa vierekkäin ja molemmat päät ovat vapaina, voitat seuraavalla siirrolla, koska vastustaja ehtii tukkia vain toisen pään.",
+  "faqs": [
+    {
+      "q": "Voittaako aloittaja aina?",
+      "a": "Vain täydellisellä pelillä. Tavallisella laudalla, jossa on 7 saraketta ja 6 riviä, aloittaja voi pakottaa voiton aloittamalla keskimmäisestä sarakkeesta, mutta ihmiset pelaavat harvoin täydellisesti. Tietokonetta vastaan aloitusvuoro vaihtuu jokaisen loppuun pelatun pelin jälkeen."
+    },
+    {
+      "q": "Mitä iso lauta muuttaa?",
+      "a": "Siinä on 9 saraketta ja 7 riviä eikä 7 saraketta ja 6 riviä, joten tilaa on enemmän sekä rakentamiseen että torjumiseen. Neljän suora voittaa edelleen."
+    },
+    {
+      "q": "Miten pelaan kaverin kanssa linkillä?",
+      "a": "Tee siirtosi, napauta ”Lähetä siirto” ja jaa linkki. Kaverisi avaa sen, pelaa ja lähettää takaisin uuden linkin. Siirrot kulkevat linkin mukana, joten tilejä ei tarvita eikä teidän tarvitse olla verkossa samaan aikaan."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi tietokonetta vastaan, tähän selaimeen. Keskeneräisen pelin jättäminen sen jälkeen, kun olet tehnyt vähintään viisi omaa siirtoa, katkaisee nykyisen voittoputken."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "draw": "Tasapeli.",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Neljän suora",
+    "boardLabel": "Neljän suoran pelilauta",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "byLink": "Linkillä",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "undo": "Kumoa",
+    "you": "Sinä",
+    "friend": "Kaveri",
+    "sendMove": "Lähetä siirto",
+    "waiting": "Lähetä tämä siirto ja odota sitten kaverisi linkkiä.",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "largeBoard": "Iso lauta (9 × 7)",
+    "column": "Sarake"
+  }
+}

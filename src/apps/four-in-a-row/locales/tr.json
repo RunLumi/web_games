@@ -1,0 +1,70 @@
+{
+  "name": "Dörtlü Sıra",
+  "categoryName": "İki kişilik oyunlar",
+  "title": "Dörtlü Sıra | Bilgisayara Karşı veya İki Kişilik Oyna",
+  "summary": "Pulları bırak, dördünü sırala: bilgisayara karşı, tek telefonda veya bağlantıyla.",
+  "description": "Pulları sütunlara bırak ve dördünü yatay, dikey veya çapraz olarak ilk sen sırala. Bilgisayara karşı üç seviyede oyna, tek telefonu paylaş veya arkadaşınla bağlantıyla oyna. Hesap gerekmez.",
+  "keywords": "dörtlü sıra oyunu, 4'lü sıra oyunu, dörtlü sıra bilgisayara karşı, iki kişilik dörtlü sıra, arkadaşla dörtlü sıra",
+  "steps": [
+    "Rakip seç: bilgisayar, bu telefondaki bir arkadaşın veya bağlantıyla bir arkadaşın.",
+    "İlk hamleyi X yapar. Pul bırakmak için bir sütuna dokun; pul en alttaki boş yere düşer. Dokunmatik ekranda basılı tutup başka bir sütuna kaydırabilir ve bırakabilirsin.",
+    "Kazanmak için kendi pullarından dördünü yatay, dikey veya çapraz olarak sırala."
+  ],
+  "example": "En alt satırda üç pulun yan yanaysa ve iki uç da boşsa sonraki hamlende kazanırsın, çünkü rakibin yalnızca bir ucu kapatabilir.",
+  "faqs": [
+    {
+      "q": "İlk başlayan oyuncu her zaman kazanır mı?",
+      "a": "Yalnızca kusursuz oynarsa. 7 sütunlu ve 6 satırlı normal tahtada ilk oyuncu orta sütundan başlayarak kazanmayı garantileyebilir, ama insanlar nadiren kusursuz oynar. Bilgisayara karşı, biten her oyundan sonra ilk başlama sırası değişir."
+    },
+    {
+      "q": "Büyük tahta neyi değiştirir?",
+      "a": "7 sütun ve 6 satır yerine 9 sütun ve 7 satır vardır; yani dizmek ve kapatmak için daha çok yer olur. Kazanmak için yine dördünü sıralamak yeter."
+    },
+    {
+      "q": "Arkadaşımla bağlantıyla nasıl oynarım?",
+      "a": "Hamleni yap, Hamleyi gönder düğmesine dokun ve bağlantıyı paylaş. Arkadaşın bağlantıyı açar, oynar ve sana yeni bir bağlantı yollar. Hamleler bağlantının içinde taşınır; hesap açmanız veya aynı anda çevrimiçi olmanız gerekmez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yalnızca ayarlarını ve bilgisayara karşı galibiyet serilerini, bu tarayıcıda. Kendi beş veya daha fazla hamlenden sonra bitmemiş bir oyundan ayrılmak, mevcut galibiyet serisini sona erdirir."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "turn": "Sıra",
+    "winner": "Kazanan:",
+    "draw": "Berabere.",
+    "newGame": "Yeni oyun",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Dörtlü Sıra",
+    "boardLabel": "Dörtlü Sıra tahtası",
+    "opponent": "Rakip",
+    "computer": "Bilgisayar",
+    "onePhone": "Tek telefon",
+    "byLink": "Bağlantıyla",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "undo": "Geri al",
+    "you": "Sen",
+    "friend": "Arkadaş",
+    "sendMove": "Hamleyi gönder",
+    "waiting": "Bu hamleyi gönder, sonra arkadaşının bağlantısını bekle.",
+    "streak": "Galibiyet serisi",
+    "best": "En iyi",
+    "largeBoard": "Büyük tahta (9 × 7)",
+    "column": "Sütun"
+  }
+}

@@ -16,6 +16,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - In 19 languages the answer to “Do players need separate phones?” began with “Number” instead of “No”; others left “No.” in English or ran two sentences together. All are corrected, as are summaries that read “pass” as passing an exam or walking past.
 - Unit tests cover title length, search terms and the “No” answers. All copy is still a machine draft that needs native review.
 
+## 2026-12-23 — Four in a row, the ninth game
+
+- Added `four-in-a-row` (G108 and G316): drop discs against the computer (three levels), on one phone, or turn by turn through links. A pale disc shows where a move lands; a finger can slide to another column before letting go. A 9 × 7 board is optional.
+- It uses the shared `turn-game.tsx`, whose Place button is now optional.
+- In this game, Gomoku and Ultimate Tic-Tac-Toe, closing or reloading the page after five of your own moves against the computer now ends the streak, as the pages already said. Before, a reload saved it.
+- The computer searches a fixed number of positions, so a move depends only on board, level and seed. The seed also varies moves of nearly equal value: without that, one winning game against it could be repeated move for move. In local matches medium beat easy 80 of 80 before that change, and after it hard beat medium 47 of 48, at most about 0.15 s a move on a desktop Mac. Its strength against people and its speed on phones are not measured.
+- The name is generic in all 122 locales, and a test keeps brand names out. Copy is a machine draft. No real-phone playtests yet.
+
 ## 2026-12-23 — Ultimate tic-tac-toe, the eighth game
 
 - Added `ultimate-tic-tac-toe` (G109): nine small boards against the computer (three levels), on one phone, or turn by turn through links. Aiming at a square shows the board it sends the opponent to. An optional rule lets the side with more boards win a tie; it is off by default.

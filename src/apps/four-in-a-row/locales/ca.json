@@ -1,0 +1,70 @@
+{
+  "name": "Quatre en ratlla",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Quatre en ratlla en línia | Contra l'ordinador o 2 jugadors",
+  "summary": "Deixa caure fitxes i fes quatre en ratlla: ordinador, un mòbil o per enllaç.",
+  "description": "Deixa caure fitxes i sigues el primer a alinear-ne quatre en horitzontal, vertical o diagonal. Juga contra l'ordinador en tres nivells, compartiu un mòbil o envia jugades amb enllaços. Sense compte.",
+  "keywords": "quatre en ratlla, 4 en ratlla en línia, quatre en ratlla contra l'ordinador, 4 en ratlla 2 jugadors, quatre en ratlla amb amics",
+  "steps": [
+    "Tria un rival: l'ordinador, un amic en aquest mòbil o un amic mitjançant un enllaç.",
+    "Comença X. Toca una columna per deixar-hi caure una fitxa; anirà a parar a l'espai lliure més baix. En una pantalla tàctil també pots mantenir premut, lliscar fins a una altra columna i deixar anar.",
+    "Alinea quatre fitxes teves en horitzontal, vertical o diagonal per guanyar."
+  ],
+  "example": "Si tens tres fitxes de costat a la fila de baix i els dos extrems lliures, guanyes a la jugada següent, perquè el rival només pot tapar un extrem.",
+  "faqs": [
+    {
+      "q": "Guanya sempre qui comença?",
+      "a": "Només si juga a la perfecció. Al tauler habitual de 7 columnes i 6 files, el primer jugador pot forçar la victòria si comença a la columna del mig, però la gent poques vegades juga perfectament. Contra l'ordinador, us alterneu per començar després de cada partida acabada."
+    },
+    {
+      "q": "Què canvia amb el tauler gran?",
+      "a": "Té 9 columnes i 7 files en lloc de 7 columnes i 6 files, de manera que hi ha més espai per construir i bloquejar. Es continua guanyant amb quatre en ratlla."
+    },
+    {
+      "q": "Com puc jugar amb un amic mitjançant un enllaç?",
+      "a": "Fes la jugada, toca «Envia jugada» i comparteix l'enllaç. El teu amic l'obre, juga i te'n torna un de nou. Les jugades viatgen dins de l'enllaç, així que no cal tenir compte ni estar connectats alhora."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l'ordinador, en aquest navegador. Si abandones una partida sense acabar després d'haver fet cinc jugades teves o més, la ratxa actual s'acaba."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "draw": "Empat.",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Quatre en ratlla",
+    "boardLabel": "Tauler de quatre en ratlla",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "byLink": "Per enllaç",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "undo": "Desfés",
+    "you": "Tu",
+    "friend": "Amic",
+    "sendMove": "Envia jugada",
+    "waiting": "Envia aquesta jugada i espera l'enllaç del teu amic.",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "largeBoard": "Tauler gran (9 × 7)",
+    "column": "Columna"
+  }
+}

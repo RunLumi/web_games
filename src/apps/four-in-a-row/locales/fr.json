@@ -1,0 +1,70 @@
+{
+  "name": "Quatre à la suite",
+  "categoryName": "Jeux à deux",
+  "title": "Quatre à la suite en ligne | Contre l’ordinateur ou à 2",
+  "summary": "Alignez quatre jetons : contre l’ordinateur, sur un téléphone ou par lien.",
+  "description": "Lâchez des jetons et soyez le premier à en aligner quatre à l’horizontale, à la verticale ou en diagonale. Affrontez l’ordinateur sur trois niveaux, partagez un téléphone ou jouez par lien. Sans compte.",
+  "keywords": "quatre à la suite, 4 à la suite en ligne, jeu aligner 4 jetons, quatre à la suite contre l’ordinateur, 4 à la suite à deux joueurs",
+  "steps": [
+    "Choisissez un adversaire : l’ordinateur, un ami sur ce téléphone ou un ami par lien.",
+    "X commence. Touchez une colonne pour y lâcher un jeton ; il tombe dans la case libre la plus basse. Sur un écran tactile, vous pouvez aussi maintenir le doigt, glisser vers une autre colonne et relâcher.",
+    "Alignez quatre de vos jetons à l’horizontale, à la verticale ou en diagonale pour gagner."
+  ],
+  "example": "Si vous avez trois jetons côte à côte sur la rangée du bas et les deux extrémités libres, vous gagnez au coup suivant, car votre adversaire ne peut en bloquer qu’une.",
+  "faqs": [
+    {
+      "q": "Le joueur qui commence gagne-t-il toujours ?",
+      "a": "Seulement s’il joue parfaitement. Sur la grille habituelle de 7 colonnes et 6 rangées, le premier joueur peut forcer la victoire en commençant par la colonne centrale, mais on joue rarement à la perfection. Contre l’ordinateur, vous commencez à tour de rôle après chaque partie terminée."
+    },
+    {
+      "q": "Que change la grande grille ?",
+      "a": "Elle compte 9 colonnes et 7 rangées au lieu de 7 colonnes et 6 rangées : il y a plus de place pour construire et bloquer. Il faut toujours aligner quatre jetons pour gagner."
+    },
+    {
+      "q": "Comment jouer avec un ami par lien ?",
+      "a": "Jouez votre coup, touchez Envoyer le coup et partagez le lien. Votre ami l’ouvre, joue et vous renvoie un nouveau lien. Les coups voyagent dans le lien : pas besoin de compte ni d’être connectés en même temps."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Uniquement vos réglages et vos séries de victoires contre l’ordinateur, dans ce navigateur. Quitter une partie inachevée après avoir joué cinq coups ou plus met fin à la série en cours."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "turn": "Tour",
+    "winner": "Gagne :",
+    "draw": "Égalité.",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "gameName": "Quatre à la suite",
+    "boardLabel": "Grille de quatre à la suite",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "byLink": "Par lien",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "undo": "Annuler",
+    "you": "Vous",
+    "friend": "Ami",
+    "sendMove": "Envoyer le coup",
+    "waiting": "Envoyez ce coup, puis attendez le lien de votre ami.",
+    "streak": "Série de victoires",
+    "best": "Record",
+    "largeBoard": "Grande grille (9 × 7)",
+    "column": "Colonne"
+  }
+}
