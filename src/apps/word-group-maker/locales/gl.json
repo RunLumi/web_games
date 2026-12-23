@@ -1,14 +1,14 @@
 {
-  "name": "Enigma personalizado de grupos de palabras",
+  "name": "Xogo de grupos de palabras",
   "categoryName": "Enigma personalizado de grupos de palabras",
-  "title": "Enigma personalizado de grupos de palabras | Crear ligazón",
-  "summary": "Crea catro grupos de catro palabras e comparte a ligazón do enigma.",
-  "description": "Crea catro grupos de catro palabras e comparte a ligazón do enigma. A ligazón contén as palabras e as respostas. Calquera persoa que a teña pode velas.",
-  "keywords": "Enigma personalizado de grupos de palabras",
+  "title": "Xogo de grupos de palabras: xoga en liña ou crea o teu",
+  "summary": "Ordena 16 palabras en catro grupos ou crea un xogo coas túas palabras.",
+  "description": "Ordena 16 palabras mesturadas en catro grupos de catro. Xoga en liña a un xa preparado sen conta, ou crea un coas túas palabras e envíao cunha ligazón.",
+  "keywords": "xogo de grupos de palabras, clasificar palabras en liña, 4 grupos de 4 palabras, crear xogo de palabras",
   "steps": [
-    "Crea catro grupos de catro palabras relacionadas.",
-    "Comparte a ligazón. Contén as respostas.",
-    "Escolle catro palabras relacionadas e comproba o grupo."
+    "Xoga a un xogo xa preparado ou crea un coas túas palabras.",
+    "Escolle catro palabras relacionadas e comproba o grupo. Con catro erros remata a partida.",
+    "Envía un xogo cunha ligazón. A ligazón inclúe as respostas."
   ],
   "example": "Un grupo pode conter catro nomes de animais.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Resultado",
     "resultShared": "A ligazón do enigma está lista.",
     "shareUnavailable": "Non se pode compartir neste navegador.",
-    "gameName": "Enigma personalizado de grupos de palabras",
-    "summary": "Crea catro grupos de catro palabras e comparte a ligazón do enigma.",
+    "gameName": "Xogo de grupos de palabras",
+    "summary": "Ordena 16 palabras en catro grupos ou crea un xogo coas túas palabras.",
     "groupLabel": "Grupo",
     "wordsLabel": "Palabras",
     "createLink": "Crear ligazón",
@@ -43,10 +43,13 @@
     "mistakes": "Erros",
     "solved": "Resolto",
     "invalidPuzzle": "Pon un título e catro palabras distintas en cada grupo.",
-    "stepCreate": "Crea catro grupos de catro palabras relacionadas.",
-    "stepShare": "Comparte a ligazón. Contén as respostas.",
-    "stepSolve": "Escolle catro palabras relacionadas e comproba o grupo.",
+    "stepCreate": "Xoga a un xogo xa preparado ou crea un coas túas palabras.",
+    "stepShare": "Envía un xogo cunha ligazón. A ligazón inclúe as respostas.",
+    "stepSolve": "Escolle catro palabras relacionadas e comproba o grupo. Con catro erros remata a partida.",
     "example": "Un grupo pode conter catro nomes de animais.",
-    "faqQuestion": "Pódense ler as respostas desde a ligazón?"
+    "faqQuestion": "Pódense ler as respostas desde a ligazón?",
+    "playReady": "Xogar unha partida",
+    "makeOwn": "Crea o teu propio xogo",
+    "packError": "Non se puido cargar o paquete de palabras local."
   }
 }

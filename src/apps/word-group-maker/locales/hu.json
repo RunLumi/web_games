@@ -1,14 +1,14 @@
 {
-  "name": "Egyéni szó-csoportos rejtvény",
+  "name": "Szócsoportosító játék",
   "categoryName": "Egyéni szó-csoportos rejtvény",
-  "title": "Egyéni szó-csoportos rejtvény | Link létrehozása",
-  "summary": "Hozz létre négy, egyenként négy szóból álló csoportot, majd oszd meg a linket.",
-  "description": "Hozz létre négy, egyenként négy szóból álló csoportot, majd oszd meg a linket. A link tartalmazza a szavakat és a válaszokat. Bárki láthatja őket, aki megkapja a linket.",
-  "keywords": "Egyéni szó-csoportos rejtvény",
+  "title": "Szócsoportosító játék: játssz online, vagy készíts sajátot",
+  "summary": "Rendezz 16 szót négy csoportba, vagy készíts játékot a saját szavaidból.",
+  "description": "Rendezz 16 összekevert szót négy, négyes csoportba. Játssz kész játékot online, fiók nélkül, vagy készíts sajátot a saját szavaidból, és küldd el linkkel.",
+  "keywords": "szócsoportosító játék, szavak csoportosítása online, 4 csoport 4 szóval, saját szójáték készítése",
   "steps": [
-    "Hozz létre négy csoportot, mindegyikben négy összetartozó szóval.",
-    "Oszd meg a linket. A válaszokat is tartalmazza.",
-    "Válassz ki négy összetartozó szót, és ellenőrizd a csoportot."
+    "Játssz egy kész játékot, vagy készíts sajátot a saját szavaiddal.",
+    "Válassz ki négy összetartozó szót, és ellenőrizd a csoportot. Négy hiba után a kör véget ér.",
+    "Küldd el a játékot linkkel. A link tartalmazza a válaszokat."
   ],
   "example": "Egy csoportban négy állatnév is lehet.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Eredmény",
     "resultShared": "A rejtvény linkje készen áll.",
     "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
-    "gameName": "Egyéni szó-csoportos rejtvény",
-    "summary": "Hozz létre négy, egyenként négy szóból álló csoportot, majd oszd meg a linket.",
+    "gameName": "Szócsoportosító játék",
+    "summary": "Rendezz 16 szót négy csoportba, vagy készíts játékot a saját szavaidból.",
     "groupLabel": "Csoport",
     "wordsLabel": "Szavak",
     "createLink": "Link létrehozása",
@@ -43,10 +43,13 @@
     "mistakes": "Hibák",
     "solved": "Megoldva",
     "invalidPuzzle": "Adj címet és négy különböző szót minden csoportnak.",
-    "stepCreate": "Hozz létre négy csoportot, mindegyikben négy összetartozó szóval.",
-    "stepShare": "Oszd meg a linket. A válaszokat is tartalmazza.",
-    "stepSolve": "Válassz ki négy összetartozó szót, és ellenőrizd a csoportot.",
+    "stepCreate": "Játssz egy kész játékot, vagy készíts sajátot a saját szavaiddal.",
+    "stepShare": "Küldd el a játékot linkkel. A link tartalmazza a válaszokat.",
+    "stepSolve": "Válassz ki négy összetartozó szót, és ellenőrizd a csoportot. Négy hiba után a kör véget ér.",
     "example": "Egy csoportban négy állatnév is lehet.",
-    "faqQuestion": "Kiolvashatók a válaszok a linkből?"
+    "faqQuestion": "Kiolvashatók a válaszok a linkből?",
+    "playReady": "Játék indítása",
+    "makeOwn": "Készíts saját játékot",
+    "packError": "A helyi szócsomag betöltése nem sikerült."
   }
 }

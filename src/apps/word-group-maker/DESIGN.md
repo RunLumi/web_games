@@ -1,8 +1,8 @@
-# Custom Word Group Puzzle — Puzzle Post
+# Word Grouping Game — Puzzle Post
 
 ## Player promise
 
-Make a small word puzzle from your own ideas, then send one link. The recipient sees a mixed 4 × 4 word board and groups four related words at a time.
+Play a ready word puzzle at once, or make one from your own ideas and send one link. The recipient sees a mixed 4 × 4 word board and groups four related words at a time.
 
 ## Visual identity
 
@@ -12,6 +12,14 @@ Puzzle Post treats a custom puzzle like a bright printed postcard. It differs fr
 - Coral `#e56c57` marks a wrong group; use an X icon and text with it, never color alone.
 - Each solved group gets a separate pastel panel: teal, lavender, peach, or blue, with its title and four words visible.
 - Use Geist for headings and labels. Give word tiles sturdy rounded corners and a printed-card edge, without copying another puzzle's layout or colors.
+
+## Ready puzzles
+
+- The first button plays a ready puzzle. The maker follows below it under its own heading, so both visitors find their task on one screen.
+- `word-packs/<locale>.json` holds eight everyday groups of five words. A seed draws four groups and four words from each. No word may fit two groups.
+- English, Spanish, Portuguese, German and Turkish also have finished puzzles with decoys: words that seem to fit two groups, while only one full solution exists. Each is used once per visit before the everyday groups.
+- The pack loads when the player asks for a puzzle, so the page source never holds its answers.
+- A finished round offers a new puzzle, a link to this puzzle, and the maker.
 
 ## Creation and play
 
@@ -34,7 +42,7 @@ Use the shared native Fullscreen API hook. Keep the puzzle tiles, selection coun
 
 ## Localization and link state
 
-The creator provides all 16 words and four group labels in their own language. A compressed, versioned payload lives in the URL fragment. It contains the answer, has strict byte and shape limits, and is not a private channel. The game makes no network request with puzzle content.
+In a custom puzzle, the creator provides all 16 words and four group labels in their own language. Ready puzzles use the page's language. A compressed, versioned payload lives in the URL fragment. It contains the answer, has strict byte and shape limits, and is not a private channel. The game makes no network request with puzzle content.
 
 ## Performance budget
 

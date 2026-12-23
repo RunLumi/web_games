@@ -1,14 +1,14 @@
 {
-  "name": "Eigenes Wortgruppenrätsel",
+  "name": "Wortgruppen-Spiel",
   "categoryName": "Eigenes Wortgruppenrätsel",
-  "title": "Eigenes Wortgruppenrätsel | Link erstellen",
-  "summary": "Erstelle vier Gruppen mit je vier Wörtern und teile den Rätsellink.",
-  "description": "Erstelle vier Gruppen mit je vier Wörtern und teile den Rätsellink. Der Link enthält die Wörter und Antworten. Jeder mit dem Link kann sie ansehen.",
-  "keywords": "Eigenes Wortgruppenrätsel",
+  "title": "Wortgruppen-Spiel: online spielen oder selbst erstellen",
+  "summary": "Sortiere 16 Wörter in vier Gruppen oder erstelle ein Rätsel aus eigenen Wörtern.",
+  "description": "Sortiere 16 gemischte Wörter in vier Vierergruppen. Spiele ein fertiges Rätsel online ohne Konto oder erstelle eines aus eigenen Wörtern und verschicke den Link.",
+  "keywords": "Wortgruppen-Spiel, Wörter sortieren online, 4 Gruppen mit 4 Wörtern, eigenes Worträtsel erstellen",
   "steps": [
-    "Erstelle vier Gruppen mit je vier zusammengehörigen Wörtern.",
-    "Teile den Link. Er enthält die Antworten.",
-    "Wähle vier zusammengehörige Wörter aus und prüfe die Gruppe."
+    "Spiele ein fertiges Rätsel oder erstelle eines mit eigenen Wörtern.",
+    "Wähle vier zusammengehörige Wörter und prüfe die Gruppe. Nach vier Fehlern ist die Runde vorbei.",
+    "Verschicke ein Rätsel per Link. Der Link enthält die Lösungen."
   ],
   "example": "Eine Gruppe kann vier Tiernamen enthalten.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Ergebnis",
     "resultShared": "Dein Rätsellink ist bereit.",
     "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
-    "gameName": "Eigenes Wortgruppenrätsel",
-    "summary": "Erstelle vier Gruppen mit je vier Wörtern und teile den Rätsellink.",
+    "gameName": "Wortgruppen-Spiel",
+    "summary": "Sortiere 16 Wörter in vier Gruppen oder erstelle ein Rätsel aus eigenen Wörtern.",
     "groupLabel": "Gruppe",
     "wordsLabel": "Wörter",
     "createLink": "Link erstellen",
@@ -43,10 +43,13 @@
     "mistakes": "Fehler",
     "solved": "Gelöst",
     "invalidPuzzle": "Gib jeder Gruppe einen Titel und vier verschiedene Wörter.",
-    "stepCreate": "Erstelle vier Gruppen mit je vier zusammengehörigen Wörtern.",
-    "stepShare": "Teile den Link. Er enthält die Antworten.",
-    "stepSolve": "Wähle vier zusammengehörige Wörter aus und prüfe die Gruppe.",
+    "stepCreate": "Spiele ein fertiges Rätsel oder erstelle eines mit eigenen Wörtern.",
+    "stepShare": "Verschicke ein Rätsel per Link. Der Link enthält die Lösungen.",
+    "stepSolve": "Wähle vier zusammengehörige Wörter und prüfe die Gruppe. Nach vier Fehlern ist die Runde vorbei.",
     "example": "Eine Gruppe kann vier Tiernamen enthalten.",
-    "faqQuestion": "Kann man die Antworten über den Link lesen?"
+    "faqQuestion": "Kann man die Antworten über den Link lesen?",
+    "playReady": "Rätsel spielen",
+    "makeOwn": "Eigenes Rätsel erstellen",
+    "packError": "Das lokale Wortpaket konnte nicht geladen werden."
   }
 }

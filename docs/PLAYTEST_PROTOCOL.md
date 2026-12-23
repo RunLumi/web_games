@@ -17,7 +17,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | --------------------------- | --------------------------------------------------------------------------------- |
 | Dots and Boxes              | Play a round against the computer or the person beside you.                       |
 | Mental Math Sprint          | Start a round and answer until it ends.                                           |
-| Custom Word Group Puzzle    | Create a puzzle, open its link on another phone and solve it.                     |
+| Word Grouping Game          | Solve a ready puzzle, then make one and solve its link on another phone.          |
 | Secret Word Party           | Set up three players, pass the phone, then finish the discussion and reveal.      |
 | Trap the Cat Hex Puzzle     | Block the cat until the round ends.                                               |
 | Vietnamese Daily Word Guess | Make guesses without help. After play, check the answer list as a native speaker. |

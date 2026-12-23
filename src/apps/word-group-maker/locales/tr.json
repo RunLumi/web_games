@@ -1,14 +1,14 @@
 {
-  "name": "Kendi kelime grubu bulmacan",
+  "name": "Kelime Gruplama Oyunu",
   "categoryName": "Kendi kelime grubu bulmacan",
-  "title": "Kendi kelime grubu bulmacan | Bağlantı oluştur",
-  "summary": "Dört kelime grubu oluştur ve bulmaca bağlantısını paylaş.",
-  "description": "Dört kelime grubu oluştur ve bulmaca bağlantısını paylaş. Bağlantıda kelimeler ve dört yanıtın tamamı bulunur. Bağlantıya sahip herkes bunları görebilir.",
-  "keywords": "Kendi kelime grubu bulmacan",
+  "title": "Kelime Gruplama Oyunu: Online Oyna veya Kendin Oluştur",
+  "summary": "16 kelimeyi dört gruba ayır ya da kendi kelimelerinle bulmaca hazırla.",
+  "description": "16 karışık kelimeyi dörderli dört gruba ayır. Hazır bir bulmacayı üye olmadan online oyna ya da kendi kelimelerinle hazırlayıp bağlantıyla gönder.",
+  "keywords": "kelime gruplama oyunu, online kelime eşleştirme oyunu, 16 kelime 4 grup oyunu, kendi kelime bulmacanı yap",
   "steps": [
-    "Dörder ilişkili kelimeden oluşan dört grup oluştur.",
-    "Bağlantıyı paylaş. Yanıtlar bağlantının içinde.",
-    "İlişkili dört kelime seç ve grubu kontrol et."
+    "Hazır bir bulmaca oyna ya da kendi kelimelerinle bir tane hazırla.",
+    "Birbiriyle ilişkili dört kelime seç ve grubu kontrol et. Dört hata turu bitirir.",
+    "Bulmacayı bağlantıyla gönder. Bağlantı yanıtları da içerir."
   ],
   "example": "Bir grupta dört hayvan adı olabilir.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Sonuç",
     "resultShared": "Bulmaca bağlantısı paylaşmaya hazır.",
     "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
-    "gameName": "Kendi kelime grubu bulmacan",
-    "summary": "Dört kelime grubu oluştur ve bulmaca bağlantısını paylaş.",
+    "gameName": "Kelime Gruplama Oyunu",
+    "summary": "16 kelimeyi dört gruba ayır ya da kendi kelimelerinle bulmaca hazırla.",
     "groupLabel": "Grup",
     "wordsLabel": "Kelimeler",
     "createLink": "Bağlantı oluştur",
@@ -43,10 +43,13 @@
     "mistakes": "Hatalar",
     "solved": "Çözüldü",
     "invalidPuzzle": "Her gruba bir başlık ve birbirinden farklı dört kelime ekle.",
-    "stepCreate": "Dörder ilişkili kelimeden oluşan dört grup oluştur.",
-    "stepShare": "Bağlantıyı paylaş. Yanıtlar bağlantının içinde.",
-    "stepSolve": "İlişkili dört kelime seç ve grubu kontrol et.",
+    "stepCreate": "Hazır bir bulmaca oyna ya da kendi kelimelerinle bir tane hazırla.",
+    "stepShare": "Bulmacayı bağlantıyla gönder. Bağlantı yanıtları da içerir.",
+    "stepSolve": "Birbiriyle ilişkili dört kelime seç ve grubu kontrol et. Dört hata turu bitirir.",
     "example": "Bir grupta dört hayvan adı olabilir.",
-    "faqQuestion": "Bulmaca bağlantısında neler var?"
+    "faqQuestion": "Bulmaca bağlantısında neler var?",
+    "playReady": "Bulmaca oyna",
+    "makeOwn": "Kendi bulmacanı oluştur",
+    "packError": "Yerel kelime paketi yüklenemedi."
   }
 }

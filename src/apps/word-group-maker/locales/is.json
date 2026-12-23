@@ -1,14 +1,14 @@
 {
-  "name": "Sérsniðin orðaflokkagáta",
+  "name": "Orðaflokkaleikur",
   "categoryName": "Sérsniðin orðaflokkagáta",
-  "title": "Sérsniðin orðaflokkagáta | Búa til tengil",
-  "summary": "Búðu til fjóra flokka með fjórum orðum í hverjum og deildu gátutenglinum.",
-  "description": "Búðu til fjóra flokka með fjórum orðum í hverjum og deildu gátutenglinum. Tengillinn inniheldur orðin og svörin. Allir með tengilinn geta séð þau.",
-  "keywords": "Sérsniðin orðaflokkagáta",
+  "title": "Orðaflokkaleikur: spilaðu á netinu eða búðu til þinn eigin",
+  "summary": "Flokkaðu 16 orð í fjóra flokka eða búðu til þraut úr eigin orðum.",
+  "description": "Flokkaðu 16 orð í fjóra flokka með fjórum orðum. Spilaðu tilbúna þraut á netinu án aðgangs eða búðu til þraut úr eigin orðum og sendu hana með tengli.",
+  "keywords": "orðaflokkaleikur, flokka orð á netinu, 4 flokkar með 4 orðum, búa til eigin orðaþraut",
   "steps": [
-    "Búðu til fjóra flokka með fjórum skyldum orðum í hverjum.",
-    "Deildu tenglinum. Svörin eru í honum.",
-    "Veldu fjögur skyld orð og athugaðu flokkinn."
+    "Spilaðu tilbúna þraut eða búðu til þraut með eigin orðum.",
+    "Veldu fjögur skyld orð og athugaðu flokkinn. Umferðinni lýkur eftir fjögur mistök.",
+    "Sendu þraut með tengli. Svörin fylgja með í tenglinum."
   ],
   "example": "Einn flokkur getur innihaldið fjögur dýranöfn.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Úrslit",
     "resultShared": "Gátutengillinn þinn er tilbúinn.",
     "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
-    "gameName": "Sérsniðin orðaflokkagáta",
-    "summary": "Búðu til fjóra flokka með fjórum orðum í hverjum og deildu gátutenglinum.",
+    "gameName": "Orðaflokkaleikur",
+    "summary": "Flokkaðu 16 orð í fjóra flokka eða búðu til þraut úr eigin orðum.",
     "groupLabel": "Flokkur",
     "wordsLabel": "Orð",
     "createLink": "Búa til tengil",
@@ -43,10 +43,13 @@
     "mistakes": "Mistök",
     "solved": "Leyst",
     "invalidPuzzle": "Gefðu hverjum flokki heiti og fjögur ólík orð.",
-    "stepCreate": "Búðu til fjóra flokka með fjórum skyldum orðum í hverjum.",
-    "stepShare": "Deildu tenglinum. Svörin eru í honum.",
-    "stepSolve": "Veldu fjögur skyld orð og athugaðu flokkinn.",
+    "stepCreate": "Spilaðu tilbúna þraut eða búðu til þraut með eigin orðum.",
+    "stepShare": "Sendu þraut með tengli. Svörin fylgja með í tenglinum.",
+    "stepSolve": "Veldu fjögur skyld orð og athugaðu flokkinn. Umferðinni lýkur eftir fjögur mistök.",
     "example": "Einn flokkur getur innihaldið fjögur dýranöfn.",
-    "faqQuestion": "Getur einhver lesið svörin úr tenglinum?"
+    "faqQuestion": "Getur einhver lesið svörin úr tenglinum?",
+    "playReady": "Spila þraut",
+    "makeOwn": "Búa til eigin þraut",
+    "packError": "Ekki var hægt að hlaða staðbundnum orðapakka."
   }
 }

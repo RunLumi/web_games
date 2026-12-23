@@ -1,14 +1,14 @@
 {
-  "name": "Puzzle personnalisé de groupes de mots",
+  "name": "Jeu des groupes de mots",
   "categoryName": "Puzzle personnalisé de groupes de mots",
-  "title": "Puzzle personnalisé de groupes de mots | Créer le lien",
-  "summary": "Créez quatre groupes de quatre mots et partagez le lien du puzzle.",
-  "description": "Créez quatre groupes de quatre mots et partagez le lien du puzzle. Le lien contient les mots et les réponses. Toute personne qui le possède peut les voir.",
-  "keywords": "Puzzle personnalisé de groupes de mots",
+  "title": "Jeu des groupes de mots : jouez en ligne ou créez le vôtre",
+  "summary": "Triez 16 mots en quatre groupes ou créez un jeu avec vos propres mots.",
+  "description": "Triez 16 mots mélangés en quatre groupes de quatre. Jouez en ligne à une grille prête, sans compte, ou créez la vôtre avec vos mots et envoyez-la par lien.",
+  "keywords": "jeu des groupes de mots, classer des mots en ligne, 4 groupes de 4 mots, créer un jeu de mots",
   "steps": [
-    "Créez quatre groupes de quatre mots associés.",
-    "Partagez le lien. Il contient les réponses.",
-    "Choisissez quatre mots associés et vérifiez le groupe."
+    "Jouez à une grille prête ou créez-en une avec vos propres mots.",
+    "Choisissez quatre mots liés et vérifiez le groupe. Quatre erreurs mettent fin à la partie.",
+    "Envoyez une grille par lien. Le lien contient les réponses."
   ],
   "example": "Un groupe peut contenir quatre noms d’animaux.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Résultat",
     "resultShared": "Le lien de votre puzzle est prêt.",
     "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
-    "gameName": "Puzzle personnalisé de groupes de mots",
-    "summary": "Créez quatre groupes de quatre mots et partagez le lien du puzzle.",
+    "gameName": "Jeu des groupes de mots",
+    "summary": "Triez 16 mots en quatre groupes ou créez un jeu avec vos propres mots.",
     "groupLabel": "Groupe",
     "wordsLabel": "Mots",
     "createLink": "Créer le lien",
@@ -43,10 +43,13 @@
     "mistakes": "Erreurs",
     "solved": "Résolu",
     "invalidPuzzle": "Donnez un titre et quatre mots différents à chaque groupe.",
-    "stepCreate": "Créez quatre groupes de quatre mots associés.",
-    "stepShare": "Partagez le lien. Il contient les réponses.",
-    "stepSolve": "Choisissez quatre mots associés et vérifiez le groupe.",
+    "stepCreate": "Jouez à une grille prête ou créez-en une avec vos propres mots.",
+    "stepShare": "Envoyez une grille par lien. Le lien contient les réponses.",
+    "stepSolve": "Choisissez quatre mots liés et vérifiez le groupe. Quatre erreurs mettent fin à la partie.",
     "example": "Un groupe peut contenir quatre noms d’animaux.",
-    "faqQuestion": "Peut-on lire les réponses à partir du lien ?"
+    "faqQuestion": "Peut-on lire les réponses à partir du lien ?",
+    "playReady": "Jouer à une grille",
+    "makeOwn": "Créer ma propre grille",
+    "packError": "Le pack de mots local n'a pas pu être chargé."
   }
 }

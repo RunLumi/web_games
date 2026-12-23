@@ -1,14 +1,14 @@
 {
-  "name": "Hitz talde pertsonalizatuen puzzlea",
+  "name": "Hitzak taldekatzeko jokoa",
   "categoryName": "Hitz talde pertsonalizatuen puzzlea",
-  "title": "Hitz talde pertsonalizatuen puzzlea | Sortu esteka",
-  "summary": "Sortu lau hitz-talde, bakoitzean lau hitz jarrita, eta partekatu puzzle-esteka.",
-  "description": "Sortu lau hitz-talde, bakoitzean lau hitz jarrita, eta partekatu puzzle-esteka. Estekak hitzak eta erantzunak ditu. Esteka duen edonork ikus ditzake.",
-  "keywords": "Hitz talde pertsonalizatuen puzzlea",
+  "title": "Hitzak taldekatzeko jokoa: jokatu online edo sortu zurea",
+  "summary": "Sailkatu 16 hitz lau taldetan, edo sortu joko bat zure hitzekin.",
+  "description": "Sailkatu 16 hitz nahasi lauko lau taldetan. Jokatu prest dagoen joko bat online, konturik gabe, edo sortu bat zure hitzekin eta bidali esteka bidez.",
+  "keywords": "hitzak taldekatzeko jokoa, hitzak sailkatu online, 4 hitzeko 4 talde, sortu zure hitz-jokoa",
   "steps": [
-    "Sortu lau talde, bakoitzean erlazionatutako lau hitz jarrita.",
-    "Partekatu esteka. Erantzunak ditu.",
-    "Aukeratu erlazionatutako lau hitz eta egiaztatu taldea."
+    "Jokatu prest dagoen joko bat, edo sortu bat zure hitzekin.",
+    "Aukeratu erlazionatutako lau hitz eta egiaztatu taldea. Lau akatsek txanda amaitzen dute.",
+    "Bidali joko bat esteka bidez. Estekak erantzunak ditu."
   ],
   "example": "Talde batek lau animalia-izen izan ditzake.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Emaitza",
     "resultShared": "Zure puzzle-esteka prest dago.",
     "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
-    "gameName": "Hitz talde pertsonalizatuen puzzlea",
-    "summary": "Sortu lau hitz-talde, bakoitzean lau hitz jarrita, eta partekatu puzzle-esteka.",
+    "gameName": "Hitzak taldekatzeko jokoa",
+    "summary": "Sailkatu 16 hitz lau taldetan, edo sortu joko bat zure hitzekin.",
     "groupLabel": "Taldea",
     "wordsLabel": "Hitzak",
     "createLink": "Sortu esteka",
@@ -43,10 +43,13 @@
     "mistakes": "Akatsak",
     "solved": "Ebatzita",
     "invalidPuzzle": "Jarri izenburua eta lau hitz desberdin talde bakoitzean.",
-    "stepCreate": "Sortu lau talde, bakoitzean erlazionatutako lau hitz jarrita.",
-    "stepShare": "Partekatu esteka. Erantzunak ditu.",
-    "stepSolve": "Aukeratu erlazionatutako lau hitz eta egiaztatu taldea.",
+    "stepCreate": "Jokatu prest dagoen joko bat, edo sortu bat zure hitzekin.",
+    "stepShare": "Bidali joko bat esteka bidez. Estekak erantzunak ditu.",
+    "stepSolve": "Aukeratu erlazionatutako lau hitz eta egiaztatu taldea. Lau akatsek txanda amaitzen dute.",
     "example": "Talde batek lau animalia-izen izan ditzake.",
-    "faqQuestion": "Norbaitek estekatik irakur ditzake erantzunak?"
+    "faqQuestion": "Norbaitek estekatik irakur ditzake erantzunak?",
+    "playReady": "Jokatu partida bat",
+    "makeOwn": "Sortu zure jokoa",
+    "packError": "Ezin izan da tokiko hitz-paketea kargatu."
   }
 }

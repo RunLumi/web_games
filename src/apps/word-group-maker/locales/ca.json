@@ -1,14 +1,14 @@
 {
-  "name": "Trencaclosques de grups de paraules personalitzat",
+  "name": "Joc de grups de paraules",
   "categoryName": "Trencaclosques de grups de paraules personalitzat",
-  "title": "Trencaclosques de grups de paraules personalitzat | Crea l’enllaç",
-  "summary": "Crea quatre grups de quatre paraules i comparteix l’enllaç del trencaclosques.",
-  "description": "Crea quatre grups de quatre paraules i comparteix l’enllaç del trencaclosques. L’enllaç conté les paraules i les respostes. Qualsevol persona que el tingui les pot veure.",
-  "keywords": "Trencaclosques de grups de paraules personalitzat",
+  "title": "Joc de grups de paraules: juga en línia o crea el teu",
+  "summary": "Ordena 16 paraules en quatre grups o crea un joc amb les teves paraules.",
+  "description": "Ordena 16 paraules barrejades en quatre grups de quatre. Juga en línia a un joc preparat sense compte, o crea’n un amb les teves paraules i envia’l amb un enllaç.",
+  "keywords": "joc de grups de paraules, classificar paraules en línia, 4 grups de 4 paraules, crear joc de paraules",
   "steps": [
-    "Crea quatre grups de quatre paraules relacionades.",
-    "Comparteix l’enllaç. Conté les respostes.",
-    "Tria quatre paraules relacionades i comprova el grup."
+    "Juga a un joc preparat o crea’n un amb les teves paraules.",
+    "Tria quatre paraules relacionades i comprova el grup. Amb quatre errors s’acaba la partida.",
+    "Envia un joc amb un enllaç. L’enllaç inclou les respostes."
   ],
   "example": "Un grup pot contenir quatre noms d’animals.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Resultat",
     "resultShared": "L’enllaç del trencaclosques està a punt.",
     "shareUnavailable": "No es pot compartir amb aquest navegador.",
-    "gameName": "Trencaclosques de grups de paraules personalitzat",
-    "summary": "Crea quatre grups de quatre paraules i comparteix l’enllaç del trencaclosques.",
+    "gameName": "Joc de grups de paraules",
+    "summary": "Ordena 16 paraules en quatre grups o crea un joc amb les teves paraules.",
     "groupLabel": "Grup",
     "wordsLabel": "Paraules",
     "createLink": "Crea l’enllaç",
@@ -43,10 +43,13 @@
     "mistakes": "Errors",
     "solved": "Resolt",
     "invalidPuzzle": "Posa un títol i quatre paraules diferents a cada grup.",
-    "stepCreate": "Crea quatre grups de quatre paraules relacionades.",
-    "stepShare": "Comparteix l’enllaç. Conté les respostes.",
-    "stepSolve": "Tria quatre paraules relacionades i comprova el grup.",
+    "stepCreate": "Juga a un joc preparat o crea’n un amb les teves paraules.",
+    "stepShare": "Envia un joc amb un enllaç. L’enllaç inclou les respostes.",
+    "stepSolve": "Tria quatre paraules relacionades i comprova el grup. Amb quatre errors s’acaba la partida.",
     "example": "Un grup pot contenir quatre noms d’animals.",
-    "faqQuestion": "Es poden llegir les respostes des de l’enllaç?"
+    "faqQuestion": "Es poden llegir les respostes des de l’enllaç?",
+    "playReady": "Juga una partida",
+    "makeOwn": "Crea el teu joc",
+    "packError": "No s'ha pogut carregar el paquet de paraules local."
   }
 }

@@ -1,14 +1,14 @@
 {
-  "name": "Puzal saincheaptha grúpaí focal",
+  "name": "Cluiche grúpála focal",
   "categoryName": "Puzal saincheaptha grúpaí focal",
-  "title": "Puzal saincheaptha grúpaí focal | Cruthaigh nasc",
-  "summary": "Cruthaigh ceithre ghrúpa le ceithre fhocal agus roinn nasc an phuzail.",
-  "description": "Cruthaigh ceithre ghrúpa le ceithre fhocal agus roinn nasc an phuzail. Tá na focail agus na freagraí sa nasc. Is féidir le haon duine a bhfuil an nasc aige iad a fheiceáil.",
-  "keywords": "Puzal saincheaptha grúpaí focal",
+  "title": "Cluiche grúpála focal: imir ar líne nó déan do cheann féin",
+  "summary": "Sórtáil 16 fhocal i gceithre ghrúpa, nó déan puzal le do chuid focal féin.",
+  "description": "Sórtáil 16 fhocal mheasctha i gceithre ghrúpa de cheithre cinn. Imir puzal réidh ar líne gan chuntas, nó déan ceann le d’fhocail féin agus seol é le nasc.",
+  "keywords": "cluiche grúpála focal, cluiche focal ar líne, 4 ghrúpa de 4 fhocal, déan do phuzal focal féin",
   "steps": [
-    "Cruthaigh ceithre ghrúpa le ceithre fhocal ghaolmhara i ngach ceann.",
-    "Roinn an nasc. Tá na freagraí ann.",
-    "Roghnaigh ceithre fhocal ghaolmhara agus seiceáil an grúpa."
+    "Imir puzal réidh, nó déan ceann le do chuid focal féin.",
+    "Roghnaigh ceithre fhocal ghaolmhara agus seiceáil an grúpa. Cuireann ceithre bhotún deireadh leis an mbabhta.",
+    "Seol puzal le nasc. Tá na freagraí sa nasc."
   ],
   "example": "D’fhéadfadh ceithre ainm ainmhithe a bheith i ngrúpa amháin.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Toradh",
     "resultShared": "Tá nasc do phuzail réidh.",
     "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
-    "gameName": "Puzal saincheaptha grúpaí focal",
-    "summary": "Cruthaigh ceithre ghrúpa le ceithre fhocal agus roinn nasc an phuzail.",
+    "gameName": "Cluiche grúpála focal",
+    "summary": "Sórtáil 16 fhocal i gceithre ghrúpa, nó déan puzal le do chuid focal féin.",
     "groupLabel": "Grúpa",
     "wordsLabel": "Focail",
     "createLink": "Cruthaigh nasc",
@@ -43,10 +43,13 @@
     "mistakes": "Botúin",
     "solved": "Réitithe",
     "invalidPuzzle": "Cuir teideal agus ceithre fhocal éagsúla le gach grúpa.",
-    "stepCreate": "Cruthaigh ceithre ghrúpa le ceithre fhocal ghaolmhara i ngach ceann.",
-    "stepShare": "Roinn an nasc. Tá na freagraí ann.",
-    "stepSolve": "Roghnaigh ceithre fhocal ghaolmhara agus seiceáil an grúpa.",
+    "stepCreate": "Imir puzal réidh, nó déan ceann le do chuid focal féin.",
+    "stepShare": "Seol puzal le nasc. Tá na freagraí sa nasc.",
+    "stepSolve": "Roghnaigh ceithre fhocal ghaolmhara agus seiceáil an grúpa. Cuireann ceithre bhotún deireadh leis an mbabhta.",
     "example": "D’fhéadfadh ceithre ainm ainmhithe a bheith i ngrúpa amháin.",
-    "faqQuestion": "An féidir le duine na freagraí a léamh ón nasc?"
+    "faqQuestion": "An féidir le duine na freagraí a léamh ón nasc?",
+    "playReady": "Imir puzal",
+    "makeOwn": "Déan do phuzal féin",
+    "packError": "Níorbh fhéidir an pacáiste focal áitiúil a luchtú."
   }
 }

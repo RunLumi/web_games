@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { test, expect, type Page } from '@playwright/test';
 import { localeIds, locales } from '../src/lib/i18n/locales.ts';
 import { relatedLimit } from '../src/lib/model.ts';
@@ -109,7 +110,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card')).toHaveCount(10);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
-  await expect(page.locator('.card').nth(2)).toContainText('Custom Word Group Puzzle');
+  await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
   await expect(page.locator('.card').nth(3)).toContainText('Imposter word game');
   await expect(page.locator('.card').nth(4)).toContainText('Trap the Cat Hex Puzzle');
   await expect(page.locator('.card').nth(5)).toContainText('Vietnamese Daily Word Guess');
@@ -134,7 +135,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card')).toHaveCount(10);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
-  await expect(page.locator('.card').nth(2)).toContainText('Câu đố ghép nhóm từ');
+  await expect(page.locator('.card').nth(2)).toContainText('Trò chơi ghép nhóm từ');
   await expect(page.locator('.card').nth(3)).toContainText('Ai là gián điệp');
   await expect(page.locator('.card').nth(4)).toContainText('Nhốt mèo');
   await expect(page.locator('.card').nth(5)).toContainText('Đoán từ tiếng Việt hằng ngày');
@@ -672,6 +673,91 @@ test('Word Group Maker shares an answer-in-link puzzle and solves it in a fresh 
     expect(pageErrors).toEqual([]);
   } finally {
     await recipientContext.close();
+  }
+});
+
+for (const path of ['/word-group-maker', '/tr/word-group-maker', '/ar/word-group-maker']) {
+  test(`a ready word puzzle at ${path} can be played, shared and replaced`, async ({ page }) => {
+    const requests: string[] = [];
+    const pageErrors: string[] = [];
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
+    });
+    await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+    page.on('pageerror', (error) => pageErrors.push(error.message));
+    page.on('request', (request) => requests.push(request.url()));
+    const state = async () =>
+      JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    await page.setViewportSize({ width: 320, height: 640 });
+    await open(page, path);
+    await page.locator('.word-play-ready').click();
+    await expect(page.locator('.word-tile')).toHaveCount(16);
+    const firstWords = (await state()).words.map(({ text }: { text: string }) => text);
+    expect(await state()).not.toHaveProperty('answers');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+
+    const pack = JSON.parse(
+      readFileSync(
+        `src/apps/word-group-maker/word-packs/${path.split('/').length > 2 ? path.split('/')[1] : 'en'}.json`,
+        'utf8',
+      ),
+    );
+    const candidates = [...(pack.puzzles ?? []), pack.groups];
+    const solution = candidates
+      .map((groups: { words: string[] }[]) =>
+        groups
+          .map(({ words }) => words.filter((word) => firstWords.includes(word)))
+          .filter((words) => words.length === 4),
+      )
+      .find((groups) => groups.length === 4)!;
+    for (const words of solution) {
+      for (const word of words) {
+        await page.locator('.word-tile').getByText(word, { exact: true }).click();
+      }
+      await page.locator('.word-check').click();
+    }
+    expect((await state()).status).toBe('won');
+    const actions = page.locator('.word-finish-actions button');
+    await actions.nth(1).click();
+    await expect(page.locator('.word-notice')).toBeVisible();
+    const link = await page.evaluate(() => navigator.clipboard.readText());
+    expect(new URL(link).hash).toMatch(/^#p=v1\./);
+
+    await actions.nth(0).click();
+    await expect(page.locator('.word-tile')).toHaveCount(16);
+    expect((await state()).words.map(({ text }: { text: string }) => text)).not.toEqual(firstWords);
+    await page.locator('.word-make-own').click();
+    await expect(page.locator('.word-group-input')).toHaveCount(4);
+    expect(requests.every((url) => !url.includes('p=v1.'))).toBe(true);
+
+    await page.goto('about:blank');
+    await page.goto(link);
+    await expect(page.locator('.word-tile')).toHaveCount(16);
+    expect((await state()).words.map(({ text }: { text: string }) => text)).toEqual(firstWords);
+    expect(pageErrors).toEqual([]);
+  });
+}
+
+test('ready puzzle words stay whole at 320px and a draft survives a ready puzzle', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await open(page, '/word-group-maker');
+  await page.locator('.word-group-input input').first().fill('My group');
+  for (let round = 0; round < 10; round++) {
+    await page.locator('.word-play-ready').click();
+    await expect(page.locator('.word-tile')).toHaveCount(16);
+    const broken = await page.locator('.word-tile').evaluateAll((tiles) =>
+      tiles
+        .filter((tile) => {
+          const range = document.createRange();
+          range.selectNodeContents(tile);
+          const lines = new Set([...range.getClientRects()].map(({ top }) => Math.round(top)));
+          return !/[\s-]/.test(tile.textContent) && lines.size > 1;
+        })
+        .map((tile) => tile.textContent),
+    );
+    expect(broken).toEqual([]);
+    await page.locator('.word-make-own').click();
+    await expect(page.locator('.word-group-input input').first()).toHaveValue('My group');
   }
 });
 

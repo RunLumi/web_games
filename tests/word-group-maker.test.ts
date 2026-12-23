@@ -13,6 +13,7 @@ import {
   toggleWord,
   wordAt,
 } from '../src/apps/word-group-maker/rules.ts';
+import { nextReadyPuzzle, type WordPack } from '../src/apps/word-group-maker/ready.ts';
 
 const groups = [
   { label: 'Animals', words: ['cat', 'dog', 'bird', 'fish'] },
@@ -25,6 +26,14 @@ const localeDir = new URL('../src/apps/word-group-maker/locales/', import.meta.u
 function copyFor(locale: string) {
   return JSON.parse(readFileSync(new URL(`${locale}.json`, localeDir), 'utf8'));
 }
+
+const packDir = new URL('../src/apps/word-group-maker/word-packs/', import.meta.url);
+
+function packFor(locale: string): WordPack {
+  return JSON.parse(readFileSync(new URL(`${locale}.json`, packDir), 'utf8'));
+}
+
+const normalized = (word: string) => word.normalize('NFKC').trim().toLowerCase();
 
 function chooseGroup(state: ReturnType<typeof createGame>, groupIndex: number) {
   for (let position = 0; position < state.wordOrder.length; position++) {
@@ -163,4 +172,64 @@ test('word group game copy is complete in every locale route', () => {
       assert.notEqual(copy.summary, english.summary, `${locale} uses the English summary`);
     }
   }
+});
+
+test('every locale has ready puzzles without repeated words, short enough for a phone tile', () => {
+  assert.equal(readdirSync(packDir).length, localeIds.length);
+  for (const locale of localeIds) {
+    const pack = packFor(locale);
+    assert.equal(pack.groups.length, 8, `${locale} needs eight everyday groups`);
+    const words = pack.groups.flatMap((group) => group.words);
+    assert.equal(words.length, 40, `${locale} needs five words per group`);
+    assert.equal(new Set(words.map(normalized)).size, 40, `${locale} repeats a word`);
+    assert.equal(new Set(pack.groups.map(({ label }) => normalized(label))).size, 8, locale);
+    for (const word of [...words, ...(pack.puzzles ?? []).flat().flatMap((group) => group.words)]) {
+      assert.ok([...word].length <= 16, `${locale}: ${word} is too long`);
+    }
+    if (locale !== 'en') assert.notDeepEqual(pack.groups, packFor('en').groups, locale);
+    for (let seed = 0; seed < 20; seed++) {
+      const { puzzle } = nextReadyPuzzle(
+        pack,
+        seed,
+        pack.puzzles?.map((_, index) => index),
+      );
+      assert.equal(createGame(puzzle).wordOrder.length, 16);
+    }
+    for (const puzzle of pack.puzzles ?? []) createPuzzle(1, puzzle);
+  }
+});
+
+test('ready puzzles are seeded, and finished ones come once each before the everyday groups', () => {
+  const pack = packFor('en');
+  const total = pack.puzzles!.length;
+  assert.ok(total >= 10);
+  assert.deepEqual(nextReadyPuzzle(pack, 5), nextReadyPuzzle(pack, 5));
+  let played: readonly number[] = [];
+  const firstLabels = new Set<string>();
+  for (let round = 0; round < total; round++) {
+    const next = nextReadyPuzzle(pack, round, played);
+    played = next.played;
+    firstLabels.add(next.puzzle.groups[0].label);
+  }
+  assert.equal(new Set(played).size, total);
+  assert.equal(firstLabels.size, total);
+  const everyday = nextReadyPuzzle(pack, 99, played);
+  assert.equal(everyday.played, played);
+  const labels = pack.groups.map(({ label }) => label);
+  for (const group of everyday.puzzle.groups) assert.ok(labels.includes(group.label));
+  assert.deepEqual(nextReadyPuzzle({ groups: pack.groups }, 3).played, []);
+});
+
+test('the page is named and titled as a game people can play', () => {
+  for (const locale of localeIds) {
+    const copy = copyFor(locale);
+    assert.ok([...copy.title].length <= 65, `${locale} title is too long`);
+    assert.ok([...copy.description].length <= 170, `${locale} description is too long`);
+    assert.equal(copy.ui.gameName, copy.name, locale);
+    assert.ok(
+      !/[Cc]onnections|New York Times|\bNYT\b/.test(JSON.stringify(copy)),
+      `${locale} uses a brand`,
+    );
+  }
+  assert.match(copyFor('en').title, /^Word Grouping Game/);
 });
