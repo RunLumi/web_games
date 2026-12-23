@@ -36,7 +36,7 @@ G093 uses [duyet/vietnamese-wordlist](https://github.com/duyet/vietnamese-wordli
 
 Other drafts can begin in English and Vietnamese. A game stays unpublished until complete game copy and UI strings exist for all 122 registered locale routes, including the 86 ranked language targets. Machine-generated copy can publish with `translationStatus: 'machine-draft'` for later tester review. Each game also needs an MCP tool for its rules engine and the release checks in [AGENTS.md](../AGENTS.md#release-checks).
 
-**Signals from week one (playtests).** Follow the [first-wave playtest protocol](PLAYTEST_PROTOCOL.md): five people per game on their own phones without coaching. Target: four of five finish a round unassisted, first interaction in under two seconds on a mid-range phone, and at least three ask to play again or send it to someone. Fix confusion before adding scope.
+**Signals from week one (playtests).** Follow the [published-game playtest protocol](PLAYTEST_PROTOCOL.md): five people per game on their own phones without coaching. Target: four of five finish a round unassisted, first interaction in under two seconds on a mid-range phone, and at least three ask to play again or send it to someone. Fix confusion before adding scope.
 
 **Signals from weeks 4–12 (traffic).** Record Search Console impressions and clicks per game and locale, challenge-link opens, and indie and portal plays. These are leading indicators, not monthly unique players. The two-to-nine-month range in earlier planning notes is unverified and should not be used as a forecast. Do not judge a search-led game on week-two traffic.
 

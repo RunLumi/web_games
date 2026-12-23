@@ -10,6 +10,11 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - A result can be shared only after a round ends; before, an unfinished score could be shared.
 - The new copy in all 122 locales joins sentences this game and four in a row already had. It is still a machine draft that needs native review.
 
+## 2026-12-23 — playtest protocol covers the published catalog
+
+- The playtest sheet now includes tasks for all nine published games and the required rotation, background/resume, reduced-motion, multi-touch and pass-and-play privacy checks.
+- No real-phone sessions have been recorded; the five-player release bar remains open for each game.
+
 ## 2026-12-23 — nine-game mobile and production verification
 
 - PR #59 merged as `8c1a633`. Four in a Row now keeps 44 px mobile targets: the standard board fits at 320 px, the large board scrolls inside its frame, and fullscreen keeps the target size on short screens.
