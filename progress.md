@@ -2,11 +2,17 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-23 — every game links to the other games
+
+- Dots and Boxes and Mental Math Sprint linked to no other game, and no game linked to them, because `relatedGames()` dropped games without a shared category or tag. The other four were linked mainly through the technical tag `no-backend`.
+- Real matches still come first; other games now fill the free slots, up to six links. The build check and a 320 px browser test cover it.
+
 ## 2026-12-23 — merge and route-wide production readback
 
 - PR #45 merged as `44bdc3cf1cabb6384cdbc6640dbe264c6c585b6d`. Its hosted `verify` job and all 51 Playwright tests passed, including all 122 directory/category routes at 320 px and the Greek narrow-header fix.
+- PR #46 also merged, adding related-game links on all six games.
 - The post-merge workflow deployed successfully. Its production smoke readback returned 200 for `/webgames` and `/webgames/sitemap.xml`, 404 for an unknown game route, and 405 for `/webgames/mcp`.
-- Added `npm run verify:live` to the deploy workflow. It derives all 1,586 canonical page URLs from the build catalogs and checks the production response, title, locale, direction, canonical, one analytics disclosure and 122 footer language links. Both validator tests pass, and the validator passed against all 1,586 local build pages; the post-deploy run will provide live route-wide evidence.
+- This follow-up adds `npm run verify:live` to the deploy workflow. It derives all 1,586 canonical page URLs from the build catalogs and checks the production response, title, locale, direction, canonical, one analytics disclosure and 122 footer language links. Both validator tests pass, and the validator passed against all 1,586 local build pages; the post-deploy run will provide live route-wide evidence.
 - The expanded local unit suite passed 97/98; the sole failure is the sandbox's `127.0.0.1` MCP HTTP bind restriction. Hosted CI will run that transport test.
 - Native review of machine-draft copy and five unassisted phone playtests per pilot remain open.
 
