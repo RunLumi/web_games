@@ -1,0 +1,89 @@
+{
+  "name": "Doqquz daş",
+  "categoryName": "İki nəfərlik oyunlar",
+  "title": "Doqquz daş onlayn | Kompüterə qarşı və ya iki nəfərlik",
+  "summary": "Üç daşı sıraya düzün və daş götürün: kompüterlə, bir telefonda və ya linklə.",
+  "description": "6, 9 və ya 12 daşla Doqquz daş oynayın. Kompüterə qarşı üç səviyyədə, bir telefonda iki nəfər və ya dostunuzla linklə oynayın. Hesab lazım deyil.",
+  "keywords": "doqquz daş oyunu, doqquz daş onlayn, iki nəfərlik doqquz daş, üç daş düzmək oyunu, morabaraba onlayn",
+  "steps": [
+    "Rəqib seçin: kompüter, bu telefonda dostunuz və ya linklə dostunuz.",
+    "Növbə ilə daşlarınızı boş nöqtələrə qoyun. Bir xətt üzrə yanaşı üç daşınız “üçlük” yaradır və hər yeni üçlük rəqibin bir daşını götürməyə imkan verir.",
+    "Bütün daşlar qoyulduqdan sonra hər növbədə bir daşı xətt üzrə qonşu boş nöqtəyə aparın. Rəqibin cəmi iki daşı qalanda və ya o, gediş edə bilməyəndə siz qalib gəlirsiniz."
+  ],
+  "example": "Bir xətdə iki daşınız var və üçüncü nöqtə boşdur. Ora daş qoyun: bu üçlükdür və siz bir daş götürürsünüz. Sonra üçlükdən bir daşı çıxarıb geri qaytarın ki, yeni üçlük yaransın.",
+  "faqs": [
+    {
+      "q": "Hansı daşları götürə bilərəm?",
+      "a": "Üçlüyə daxil olmayan istənilən daşı. Rəqibin bütün daşları üçlüklərdədirsə, onlardan istənilən birini götürə bilərsiniz. Bir gediş iki üçlük yaratsa belə, bir daş götürülür."
+    },
+    {
+      "q": "Uçuş nədir?",
+      "a": "9 və ya 12 daşla oyunda cəmi üç daşı qalan tərəf daşını istənilən boş nöqtəyə apara bilər. Bunsuz oynamaq üçün “9 daş, uçuşsuz” seçin. 6 daşlı oyunda uçuş yoxdur."
+    },
+    {
+      "q": "6 və ya 12 daşla nə dəyişir?",
+      "a": "6 daşlı oyun daha kiçik lövhədə oynanır və tez bitir. 12 daşlı oyuna Morabaraba oyunundakı kimi diaqonal xətlər əlavə olunur, buna görə üçlük yaratmağın yolları çoxalır."
+    },
+    {
+      "q": "Oyun nə vaxt heç-heçə olur?",
+      "a": "Eyni mövqe üç dəfə təkrarlandıqda, hər tərəf heç bir daş götürülmədən 50 gediş etdikdə və ya daşlar bütün lövhəni doldurduqda."
+    },
+    {
+      "q": "Dostumla linklə necə oynayım?",
+      "a": "Gedişinizi edin, Gedişi göndər düyməsinə toxunun və linki paylaşın. Dostunuz onu açır, oynayır və sizə yeni link göndərir. Gedişlər linkin içində ötürülür, ona görə nə hesab, nə də eyni vaxtda onlayn olmaq lazımdır."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yalnız ayarlarınızı və kompüterə qarşı qələbə seriyalarınızı, bu brauzerdə. Özünüz beş və ya daha çox gediş etdikdən sonra bitməmiş oyundan çıxsanız, cari qələbə seriyası bitir."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "processedLocally": "Oyun bu cihazda qalır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "turn": "Növbə",
+    "winner": "Qalib:",
+    "draw": "Heç-heçə.",
+    "newGame": "Yeni oyun",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Doqquz daş",
+    "boardLabel": "Doqquz daş lövhəsi",
+    "opponent": "Rəqib",
+    "computer": "Kompüter",
+    "onePhone": "Bir telefon",
+    "byLink": "Linklə",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "undo": "Geri al",
+    "you": "Siz",
+    "friend": "Dost",
+    "sendMove": "Gedişi göndər",
+    "waiting": "Bu gedişi göndərin, sonra dostunuzun linkini gözləyin.",
+    "streak": "Qələbə seriyası",
+    "best": "Rekord",
+    "dark": "Tünd",
+    "light": "Açıq",
+    "rules": "Qaydalar",
+    "nine": "9 daş",
+    "grounded": "9 daş, uçuşsuz",
+    "six": "6 daş, kiçik lövhə",
+    "twelve": "12 daş, diaqonallarla",
+    "placeHint": "Boş nöqtəyə daş qoyun",
+    "moveHint": "Daşı xətt üzrə aparın",
+    "flyHint": "Daşı istənilən boş nöqtəyə aparın",
+    "takeHint": "Üçü bir sırada! Daş götürün",
+    "taken": "götürülən:",
+    "inHand": "Qoyulacaq daş"
+  }
+}

@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Nine men's morris, the thirteenth game
+
+- Added `nine-mens-morris` (G115 and G319): against the computer (three levels), on one phone, or turn by turn through links, with 9 pieces (with or without flying), 6 pieces on a small board, or 12 pieces with diagonal lines, as in Morabaraba. The Zulu page starts with 12 pieces.
+- Making a mill and taking a piece are two steps by the same side, so links, undo and the computer needed no change in the shared turn game.
+- A test compares the legal moves of 240 random games with the rules written a second time from the drawing of the board.
+- In local matches hard scored 33 wins, 4 losses and 3 ties against medium, and medium beat easy 80 of 80 (all four sets of rules). Strength against people and speed on phones are not measured.
+- Copy in all 122 locales is a machine draft; many names in smaller languages are descriptive, not traditional. No real-phone playtests yet.
+
 ## 2026-12-24 — Imposter word game: hint and no-word rounds, up to 12 players
 
 - The game only gave the imposter a similar word without telling them. Google suggests “imposter word game with hint” and “imposter word game online with hint” (read 2026-12-24; wording, not volume), and the store and browser listings found that day describe an imposter who does not get the word, for groups of up to 12 or 20. The group now chooses: a similar word, a hint, or no word.

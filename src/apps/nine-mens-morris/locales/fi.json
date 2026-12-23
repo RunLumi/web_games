@@ -1,0 +1,89 @@
+{
+  "name": "Mylly",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Mylly netissä | Tietokonetta vastaan tai kaksinpeli",
+  "summary": "Tee kolmen suora ja syö nappula: konetta vastaan, yhdellä puhelimella tai linkillä.",
+  "description": "Pelaa myllyä 6, 9 tai 12 nappulalla. Kolme tasoa konetta vastaan, kaksinpeli samalla puhelimella tai siirrot kaverille linkkeinä. Ei tiliä.",
+  "keywords": "mylly, mylly netissä, myllypeli, mylly tietokonetta vastaan, morabaraba netissä",
+  "steps": [
+    "Valitse vastustaja: tietokone, kaveri tällä puhelimella tai kaveri linkin kautta.",
+    "Asettakaa vuorotellen nappuloita tyhjiin pisteisiin. Kolme nappulaasi rivissä samalla viivalla muodostaa myllyn, ja jokaisesta uudesta myllystä saat syödä yhden vastustajan nappulan.",
+    "Kun kaikki nappulat on asetettu, siirrä vuorollasi yhtä nappulaa viivaa pitkin viereiseen tyhjään pisteeseen. Voitat, kun vastapuolella on jäljellä vain kaksi nappulaa tai se ei voi siirtää."
+  ],
+  "example": "Sinulla on kaksi nappulaa samalla viivalla, ja kolmas piste on tyhjä. Aseta nappula siihen: syntyy mylly, ja saat syödä nappulan. Myöhemmin siirrä nappula pois myllystä ja takaisin, niin teet uuden myllyn.",
+  "faqs": [
+    {
+      "q": "Mitä nappuloita saan syödä?",
+      "a": "Minkä tahansa nappulan, joka ei kuulu myllyyn. Jos vastustajan kaikki nappulat ovat myllyissä, saat syödä minkä tahansa niistä. Yhdellä siirrolla syödään yksi nappula, vaikka se muodostaisi kaksi myllyä."
+    },
+    {
+      "q": "Mitä lentäminen tarkoittaa?",
+      "a": "Kun pelataan 9 tai 12 nappulalla, puoli, jolla on jäljellä enää kolme, saa siirtää nappulan mihin tahansa tyhjään pisteeseen. Valitse ”9 nappulaa, ei lentämistä”, jos haluat pelata ilman sitä. Pelissä, jossa on 6 nappulaa, ei lennetä."
+    },
+    {
+      "q": "Mikä muuttuu 6 tai 12 nappulalla?",
+      "a": "6 nappulan pelissä lauta on pienempi ja peli päättyy nopeammin. 12 nappulan pelissä on lisäksi vinoviivat, kuten Morabarabassa, joten myllyn voi tehdä useammalla tavalla."
+    },
+    {
+      "q": "Milloin peli on tasapeli?",
+      "a": "Kun sama asema toistuu kolme kertaa, kun kumpikin puoli on tehnyt 50 siirtoa ilman, että yhtään nappulaa on syöty, tai kun nappulat täyttävät koko laudan."
+    },
+    {
+      "q": "Miten pelaan kaverin kanssa linkillä?",
+      "a": "Tee siirtosi, napauta ”Lähetä siirto” ja jaa linkki. Kaverisi avaa sen, pelaa ja lähettää takaisin uuden linkin. Siirrot kulkevat linkin mukana, joten tilejä ei tarvita eikä teidän tarvitse olla verkossa samaan aikaan."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi tietokonetta vastaan, tähän selaimeen. Keskeneräisen pelin jättäminen sen jälkeen, kun olet tehnyt vähintään viisi omaa siirtoa, katkaisee nykyisen voittoputken."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "draw": "Tasapeli.",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Mylly",
+    "boardLabel": "Myllylauta",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "byLink": "Linkillä",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "undo": "Kumoa",
+    "you": "Sinä",
+    "friend": "Kaveri",
+    "sendMove": "Lähetä siirto",
+    "waiting": "Lähetä tämä siirto ja odota sitten kaverisi linkkiä.",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "dark": "Tumma",
+    "light": "Vaalea",
+    "rules": "Säännöt",
+    "nine": "9 nappulaa",
+    "grounded": "9 nappulaa, ei lentämistä",
+    "six": "6 nappulaa, pieni lauta",
+    "twelve": "12 nappulaa ja vinoviivat",
+    "placeHint": "Aseta nappula tyhjään pisteeseen",
+    "moveHint": "Siirrä nappulaa viivaa pitkin",
+    "flyHint": "Siirrä nappula mihin vain tyhjään",
+    "takeHint": "Kolmen suora! Syö nappula",
+    "taken": "syöty:",
+    "inHand": "Vielä asettamatta"
+  }
+}

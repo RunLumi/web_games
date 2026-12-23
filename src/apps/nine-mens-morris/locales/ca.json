@@ -1,0 +1,89 @@
+{
+  "name": "Joc del molí",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Joc del molí en línia | Contra l'ordinador o 2 jugadors",
+  "summary": "Fes tres en línia i captura una peça: amb l'ordinador, en un mòbil o per enllaç.",
+  "description": "Juga al joc del molí amb 6, 9 o 12 peces. Repta l'ordinador en tres nivells, compartiu un mòbil o envia jugades a un amic amb enllaços. Sense compte.",
+  "keywords": "joc del molí, joc del molí en línia, molí contra l'ordinador, joc del molí 2 jugadors, joc de taula del molí",
+  "steps": [
+    "Tria un rival: l'ordinador, un amic en aquest mòbil o un amic mitjançant un enllaç.",
+    "Col·loqueu per torns les vostres peces en punts buits. Tres peces teves seguides sobre una línia formen un molí, i cada molí nou et permet capturar una peça del rival.",
+    "Quan totes les peces són al tauler, a cada torn mou una peça per una línia fins al punt buit següent. Guanyes quan al rival només li queden dues peces o no es pot moure."
+  ],
+  "example": "Tens dues peces en una línia i el tercer punt és buit. Posa-hi una peça: és un molí, i captures una peça. Més tard, treu una peça del molí i torna-la a posar-hi per formar un molí nou.",
+  "faqs": [
+    {
+      "q": "Quines peces puc capturar?",
+      "a": "Qualsevol peça que no formi part d'un molí. Si totes les peces del rival són en molins, en pots capturar qualsevol. Una jugada només captura una peça, encara que formi dos molins."
+    },
+    {
+      "q": "Què és volar?",
+      "a": "Amb 9 o 12 peces, el bàndol que només en té tres pot moure una peça a qualsevol punt buit. Tria «9 peces, sense vol» per jugar sense aquesta regla. A la partida de 6 peces no es pot volar."
+    },
+    {
+      "q": "Què canvia amb 6 o 12 peces?",
+      "a": "La partida de 6 peces fa servir un tauler més petit i s'acaba abans. La de 12 peces afegeix línies diagonals, com al Morabaraba, de manera que hi ha més maneres de fer un molí."
+    },
+    {
+      "q": "Quan hi ha empat?",
+      "a": "Quan la mateixa posició apareix tres vegades, després de 50 jugades de cada bàndol sense que es capturi cap peça, o quan les peces omplen tot el tauler."
+    },
+    {
+      "q": "Com puc jugar amb un amic mitjançant un enllaç?",
+      "a": "Fes la jugada, toca «Envia jugada» i comparteix l'enllaç. El teu amic l'obre, juga i te'n torna un de nou. Les jugades viatgen dins de l'enllaç, així que no cal tenir compte ni estar connectats alhora."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l'ordinador, en aquest navegador. Si abandones una partida sense acabar després d'haver fet cinc jugades teves o més, la ratxa actual s'acaba."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "draw": "Empat.",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Joc del molí",
+    "boardLabel": "Tauler del joc del molí",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "byLink": "Per enllaç",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "undo": "Desfés",
+    "you": "Tu",
+    "friend": "Amic",
+    "sendMove": "Envia jugada",
+    "waiting": "Envia aquesta jugada i espera l'enllaç del teu amic.",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "dark": "Fosques",
+    "light": "Clares",
+    "rules": "Regles",
+    "nine": "9 peces",
+    "grounded": "9 peces, sense vol",
+    "six": "6 peces, tauler petit",
+    "twelve": "12 peces, amb diagonals",
+    "placeHint": "Posa una peça en un punt buit",
+    "moveHint": "Mou una peça per una línia",
+    "flyHint": "Vola a qualsevol punt buit",
+    "takeHint": "Tres en línia! Captura una peça",
+    "taken": "capturades:",
+    "inHand": "Per col·locar"
+  }
+}

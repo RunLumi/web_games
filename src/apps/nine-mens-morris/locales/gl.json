@@ -1,0 +1,89 @@
+{
+  "name": "Xogo do muíño",
+  "categoryName": "Xogos para dous",
+  "title": "Xogo do muíño en liña | Contra o ordenador ou 2 xogadores",
+  "summary": "Fai tres en liña e come unha peza: co ordenador, nun móbil ou por ligazón.",
+  "description": "Xoga ao muíño con 6, 9 ou 12 pezas. Reta o ordenador en tres niveis, compartide un móbil ou envía xogadas a un amigo por ligazón. Non fai falta conta.",
+  "keywords": "xogo do muíño, xogo do muíño en liña, muíño contra o ordenador, muíño para dous, xogo de mesa do muíño",
+  "steps": [
+    "Escolle rival: o ordenador, un amigo neste móbil ou un amigo por ligazón.",
+    "Colocade por quendas as vosas pezas en puntos baleiros. Tres pezas túas seguidas nunha liña forman un muíño, e cada muíño novo permíteche comer unha peza do rival.",
+    "Cando todas as pezas estean colocadas, move en cada quenda unha peza por unha liña ata o seguinte punto baleiro. Gañas cando ao outro bando só lle quedan dúas pezas ou non pode mover."
+  ],
+  "example": "Tes dúas pezas nunha liña e o terceiro punto está baleiro. Pon alí unha peza: iso é un muíño, e comes unha peza. Máis tarde, saca unha peza do muíño e vólvea meter para formar un muíño novo.",
+  "faqs": [
+    {
+      "q": "Que pezas podo comer?",
+      "a": "Calquera peza que non forme parte dun muíño. Se todas as pezas do rival están en muíños, podes comer calquera delas. Unha xogada come unha soa peza, aínda que forme dous muíños."
+    },
+    {
+      "q": "Que é voar?",
+      "a": "Con 9 ou 12 pezas, o bando ao que só lle quedan tres pode mover unha peza a calquera punto baleiro. Escolle «9 pezas, sen voo» para xogar sen esta regra. Na partida de 6 pezas non se voa."
+    },
+    {
+      "q": "Que cambia con 6 ou 12 pezas?",
+      "a": "A partida de 6 pezas usa un taboleiro máis pequeno e remata antes. A de 12 pezas engade liñas diagonais, coma no Morabaraba, así que hai máis maneiras de formar un muíño."
+    },
+    {
+      "q": "Cando hai empate?",
+      "a": "Cando a mesma posición se repite tres veces, despois de 50 xogadas de cada bando sen que se coma ningunha peza, ou cando as pezas enchen todo o taboleiro."
+    },
+    {
+      "q": "Como xogo cun amigo por ligazón?",
+      "a": "Fai a túa xogada, toca Enviar xogada e comparte a ligazón. O teu amigo ábrea, xoga e mándache unha ligazón nova. As xogadas viaxan dentro da ligazón, así que non precisades contas nin estar conectados ao mesmo tempo."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Só os teus axustes e as túas series de vitorias contra o ordenador, neste navegador. Abandonar unha partida sen rematar despois de facer cinco ou máis xogadas túas pon fin á serie actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "processedLocally": "A partida queda neste dispositivo.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "turn": "Quenda",
+    "winner": "Gaña:",
+    "draw": "Empate.",
+    "newGame": "Nova partida",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Xogo do muíño",
+    "boardLabel": "Taboleiro do xogo do muíño",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móbil",
+    "byLink": "Por ligazón",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Desfacer",
+    "you": "Ti",
+    "friend": "Amigo",
+    "sendMove": "Enviar xogada",
+    "waiting": "Envía esta xogada e agarda a ligazón do teu amigo.",
+    "streak": "Vitorias seguidas",
+    "best": "Marca",
+    "dark": "Negras",
+    "light": "Brancas",
+    "rules": "Regras",
+    "nine": "9 pezas",
+    "grounded": "9 pezas, sen voo",
+    "six": "6 pezas, taboleiro pequeno",
+    "twelve": "12 pezas, con diagonais",
+    "placeHint": "Pon unha peza nun punto baleiro",
+    "moveHint": "Move unha peza por unha liña",
+    "flyHint": "Voa a calquera punto baleiro",
+    "takeHint": "Tres en liña! Come unha peza",
+    "taken": "comidas:",
+    "inHand": "Por colocar"
+  }
+}

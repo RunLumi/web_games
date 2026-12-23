@@ -1,0 +1,89 @@
+{
+  "name": "Mylla",
+  "categoryName": "Leikir fyrir tvo",
+  "title": "Mylla á netinu | Gegn tölvunni eða fyrir tvo",
+  "summary": "Náðu þremur í röð og taktu skífu: gegn tölvunni, á einum síma eða með tengli.",
+  "description": "Spilaðu myllu með 6, 9 eða 12 skífum. Spilaðu við tölvuna á þremur stigum, deilið einum síma eða sendu vini leiki sem tengla. Enginn reikningur nauðsynlegur.",
+  "keywords": "mylla, mylla á netinu, spila myllu, mylla gegn tölvu, morabaraba á netinu",
+  "steps": [
+    "Veldu mótherja: tölvuna, vin á þessum síma eða vin í gegnum tengil.",
+    "Skiptist á að setja skífurnar á auða punkta. Þrjár af þínum skífum í röð eftir línu mynda myllu og fyrir hverja nýja myllu máttu taka eina af skífum mótherjans.",
+    "Þegar allar skífur eru komnar á borðið færir þú eina skífu í hverjum leik eftir línu á næsta auða punkt. Þú vinnur þegar mótherjinn á aðeins tvær skífur eftir eða getur ekki leikið."
+  ],
+  "example": "Þú átt tvær skífur á sömu línu og þriðji punkturinn er auður. Settu skífu þar: þá ertu með myllu og tekur skífu. Seinna geturðu fært skífu út úr myllunni og aftur til baka til að mynda nýja myllu.",
+  "faqs": [
+    {
+      "q": "Hvaða skífur má ég taka?",
+      "a": "Hvaða skífu sem er sem er ekki hluti af myllu. Ef allar skífur mótherjans eru í myllum máttu taka hverja þeirra sem er. Einn leikur tekur eina skífu, þótt hann myndi tvær myllur."
+    },
+    {
+      "q": "Hvað er að fljúga?",
+      "a": "Með 9 eða 12 skífum má sá sem á aðeins þrjár eftir færa skífu á hvaða auða punkt sem er. Veldu „9 skífur, ekkert flug“ til að spila án þess. Í leiknum með 6 skífum er ekkert flug."
+    },
+    {
+      "q": "Hvað breytist með 6 eða 12 skífum?",
+      "a": "Leikurinn með 6 skífum er á minna borði og tekur styttri tíma. Í leiknum með 12 skífum bætast við skálínur, eins og í Morabaraba, svo það eru fleiri leiðir til að mynda myllu."
+    },
+    {
+      "q": "Hvenær verður jafntefli?",
+      "a": "Þegar sama staðan kemur upp þrisvar, eftir 50 leiki hjá hvorum aðila án þess að skífa sé tekin, eða þegar skífurnar fylla allt borðið."
+    },
+    {
+      "q": "Hvernig spila ég við vin með tengli?",
+      "a": "Leiktu þinn leik, ýttu á „Senda leik“ og deildu tenglinum. Vinur þinn opnar hann, leikur og sendir nýjan tengil til baka. Leikirnir ferðast í tenglinum, svo þið þurfið hvorki reikninga né að vera á netinu samtímis."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Aðeins stillingarnar þínar og sigurgöngur þínar gegn tölvunni, í þessum vafra. Ef þú hættir í ókláruðum leik eftir að hafa leikið fimm sinnum eða oftar lýkur núverandi sigurgöngu."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "processedLocally": "Leikurinn helst á þessu tæki.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "turn": "Leikur",
+    "winner": "Sigrar:",
+    "draw": "Jafntefli.",
+    "newGame": "Nýr leikur",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "gameName": "Mylla",
+    "boardLabel": "Mylluborð",
+    "opponent": "Mótherji",
+    "computer": "Tölva",
+    "onePhone": "Einn sími",
+    "byLink": "Með tengli",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "medium": "Miðlungs",
+    "hard": "Erfitt",
+    "undo": "Afturkalla",
+    "you": "Þú",
+    "friend": "Vinur",
+    "sendMove": "Senda leik",
+    "waiting": "Sendu þennan leik og bíddu svo eftir tengli frá vini þínum.",
+    "streak": "Sigurganga",
+    "best": "Met",
+    "dark": "Svartur",
+    "light": "Hvítur",
+    "rules": "Reglur",
+    "nine": "9 skífur",
+    "grounded": "9 skífur, ekkert flug",
+    "six": "6 skífur, lítið borð",
+    "twelve": "12 skífur, með skálínum",
+    "placeHint": "Settu skífu á auðan punkt",
+    "moveHint": "Færðu skífu eftir línu",
+    "flyHint": "Færðu skífu á hvaða auða punkt sem er",
+    "takeHint": "Þrjár í röð! Taktu skífu",
+    "taken": "teknar:",
+    "inHand": "Eftir að setja"
+  }
+}

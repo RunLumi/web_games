@@ -1,0 +1,89 @@
+{
+  "name": "Gêm y felin",
+  "categoryName": "Gemau i ddau",
+  "title": "Gêm y felin ar-lein | Yn erbyn y cyfrifiadur neu i 2",
+  "summary": "Gwnewch res o dri a chipio darn: y cyfrifiadur, un ffôn neu ddolen.",
+  "description": "Chwaraewch gêm y felin â 6, 9 neu 12 darn. Heriwch y cyfrifiadur ar dair lefel, rhannwch un ffôn, neu anfonwch symudiadau at ffrind fel dolenni. Heb gyfrif.",
+  "keywords": "gêm y felin, gêm y felin ar-lein, nine men's morris yn gymraeg, gêm fwrdd i ddau ar-lein, morabaraba ar-lein",
+  "steps": [
+    "Dewiswch wrthwynebydd: y cyfrifiadur, ffrind ar y ffôn hwn, neu ffrind drwy ddolen.",
+    "Cymerwch eich tro i osod eich darnau ar bwyntiau gwag. Mae tri o'ch darnau mewn rhes ar hyd llinell yn gwneud melin, ac mae pob melin newydd yn gadael i chi gipio un o ddarnau'r ochr arall.",
+    "Pan fydd yr holl ddarnau wedi'u gosod, symudwch un darn bob tro ar hyd llinell i'r pwynt gwag nesaf. Rydych yn ennill pan fydd gan yr ochr arall ddim ond dau ddarn ar ôl neu pan na all symud."
+  ],
+  "example": "Mae gennych ddau ddarn ar un llinell ac mae'r trydydd pwynt yn wag. Rhowch ddarn yno: dyna felin, ac rydych yn cipio darn. Yn nes ymlaen, symudwch ddarn allan o'r felin ac yn ôl eto i wneud melin newydd.",
+  "faqs": [
+    {
+      "q": "Pa ddarnau y gallaf eu cipio?",
+      "a": "Unrhyw ddarn nad yw'n rhan o felin. Os yw holl ddarnau'r ochr arall mewn melinau, cewch gipio unrhyw un ohonynt. Mae un symudiad yn cipio un darn, hyd yn oed os yw'n gwneud dwy felin."
+    },
+    {
+      "q": "Beth yw hedfan?",
+      "a": "Gyda 9 neu 12 darn, caiff ochr sydd â dim ond tri ar ôl symud darn i unrhyw bwynt gwag. Dewiswch ‘9 darn, heb hedfan’ i chwarae heb y rheol hon. Nid oes hedfan yn y gêm â 6 darn."
+    },
+    {
+      "q": "Beth sy'n newid gyda 6 neu 12 darn?",
+      "a": "Mae'r gêm â 6 darn yn defnyddio bwrdd llai ac yn gorffen yn gynt. Mae'r gêm â 12 darn yn ychwanegu llinellau croeslin, fel yn Morabaraba, felly mae mwy o ffyrdd o wneud melin."
+    },
+    {
+      "q": "Pryd mae gêm yn gyfartal?",
+      "a": "Pan fydd yr un safle'n codi deirgwaith, ar ôl 50 symudiad gan bob ochr heb gipio darn, neu pan fydd y darnau'n llenwi'r bwrdd cyfan."
+    },
+    {
+      "q": "Sut mae chwarae ffrind drwy ddolen?",
+      "a": "Gwnewch eich symudiad, tapiwch ‘Anfon symudiad’ a rhannwch y ddolen. Mae'ch ffrind yn ei hagor, yn chwarae ac yn anfon dolen newydd yn ôl. Mae'r symudiadau'n teithio yn y ddolen, felly does dim angen cyfrifon na bod ar-lein ar yr un pryd."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Dim ond eich gosodiadau a'ch rhediadau ennill yn erbyn y cyfrifiadur, yn y porwr hwn. Mae gadael gêm heb ei gorffen ar ôl pump neu ragor o'ch symudiadau eich hun yn dod â'r rhediad presennol i ben."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "processedLocally": "Mae'r gêm yn aros ar y ddyfais hon.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "turn": "Tro",
+    "winner": "Enillydd:",
+    "draw": "Gêm gyfartal.",
+    "newGame": "Gêm newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "gameName": "Gêm y felin",
+    "boardLabel": "Bwrdd gêm y felin",
+    "opponent": "Gwrthwynebydd",
+    "computer": "Cyfrifiadur",
+    "onePhone": "Un ffôn",
+    "byLink": "Drwy ddolen",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "undo": "Dadwneud",
+    "you": "Chi",
+    "friend": "Ffrind",
+    "sendMove": "Anfon symudiad",
+    "waiting": "Anfonwch y symudiad hwn, yna arhoswch am ddolen eich ffrind.",
+    "streak": "Rhediad ennill",
+    "best": "Gorau",
+    "dark": "Tywyll",
+    "light": "Golau",
+    "rules": "Rheolau",
+    "nine": "9 darn",
+    "grounded": "9 darn, heb hedfan",
+    "six": "6 darn, bwrdd bach",
+    "twelve": "12 darn, gyda chroeslinau",
+    "placeHint": "Rhowch ddarn ar bwynt gwag",
+    "moveHint": "Symudwch ddarn ar hyd llinell",
+    "flyHint": "Symudwch ddarn i unrhyw bwynt gwag",
+    "takeHint": "Tri mewn rhes! Cipiwch ddarn",
+    "taken": "cipiwyd:",
+    "inHand": "I'w gosod o hyd"
+  }
+}

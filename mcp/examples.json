@@ -82,5 +82,12 @@
     "moves": [{ "from": 40, "to": 33 }],
     "level": "medium",
     "seed": 1
+  },
+  "nine-mens-morris": {
+    "action": "suggest",
+    "rule": "nine",
+    "moves": [{ "to": 9 }, { "to": 12 }],
+    "level": "medium",
+    "seed": 1
   }
 }

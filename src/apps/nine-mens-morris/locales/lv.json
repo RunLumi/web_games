@@ -1,0 +1,89 @@
+{
+  "name": "Dzirnavas",
+  "categoryName": "Spēles diviem",
+  "title": "Dzirnavas tiešsaistē | Pret datoru vai diviem spēlētājiem",
+  "summary": "Saliec trīs rindā un noņem kauliņu: pret datoru, vienā tālrunī vai ar saiti.",
+  "description": "Spēlē dzirnavas ar 6, 9 vai 12 kauliņiem. Spēlē pret datoru trīs līmeņos, divatā vienā tālrunī vai sūti gājienus draugam kā saites. Konts nav vajadzīgs.",
+  "keywords": "dzirnavas, dzirnavas spēle, dzirnavas tiešsaistē, dzirnavas pret datoru, morabaraba tiešsaistē",
+  "steps": [
+    "Izvēlies pretinieku: datoru, draugu šajā tālrunī vai draugu ar saiti.",
+    "Pēc kārtas lieciet savus kauliņus tukšos punktos. Trīs tavi kauliņi rindā uz vienas līnijas veido dzirnavas, un par katrām jaunām dzirnavām tu vari noņemt vienu pretinieka kauliņu.",
+    "Kad visi kauliņi ir salikti, katrā gājienā pārvieto vienu kauliņu pa līniju uz nākamo tukšo punktu. Tu uzvari, kad pretiniekam atlikuši tikai divi kauliņi vai viņš nevar iet."
+  ],
+  "example": "Tev ir divi kauliņi uz vienas līnijas, un trešais punkts ir tukšs. Noliec tur kauliņu: izveidojas dzirnavas, un tu noņem kauliņu. Vēlāk izej ar kauliņu no dzirnavām un atgriezies, lai izveidotu jaunas dzirnavas.",
+  "faqs": [
+    {
+      "q": "Kurus kauliņus drīkstu noņemt?",
+      "a": "Jebkuru kauliņu, kas neietilpst dzirnavās. Ja visi pretinieka kauliņi ir dzirnavās, drīkst noņemt jebkuru no tiem. Viens gājiens noņem vienu kauliņu, pat ja tas izveido divas dzirnavas."
+    },
+    {
+      "q": "Kas ir lidošana?",
+      "a": "Spēlē ar 9 vai 12 kauliņiem puse, kurai atlikuši tikai trīs, drīkst pārvietot kauliņu uz jebkuru tukšu punktu. Izvēlies “9 kauliņi, bez lidošanas”, lai spēlētu bez tās. Spēlē ar 6 kauliņiem lidošanas nav."
+    },
+    {
+      "q": "Kas mainās ar 6 vai 12 kauliņiem?",
+      "a": "Spēlē ar 6 kauliņiem galdiņš ir mazāks un spēle beidzas ātrāk. Spēlē ar 12 kauliņiem klāt nāk diagonālās līnijas, kā Morabaraba spēlē, tāpēc dzirnavas var izveidot vairākos veidos."
+    },
+    {
+      "q": "Kad ir neizšķirts?",
+      "a": "Kad viena un tā pati pozīcija atkārtojas trīs reizes, pēc 50 katras puses gājieniem, kuros nav noņemts neviens kauliņš, vai kad kauliņi aizpilda visu galdiņu."
+    },
+    {
+      "q": "Kā spēlēt ar draugu, izmantojot saiti?",
+      "a": "Izdari gājienu, nospied “Sūtīt gājienu” un kopīgo saiti. Draugs to atver, izspēlē savu gājienu un atsūta jaunu saiti. Gājieni ceļo pašā saitē, tāpēc nav vajadzīgi ne konti, ne vienlaicīga būšana tiešsaistē."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tikai tavus iestatījumus un uzvaru sērijas pret datoru, šajā pārlūkā. Pametot nepabeigtu spēli pēc pieciem vai vairāk saviem gājieniem, pašreizējā uzvaru sērija beidzas."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "processedLocally": "Spēle paliek šajā ierīcē.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "turn": "Gājiens",
+    "winner": "Uzvar:",
+    "draw": "Neizšķirts.",
+    "newGame": "Jauna spēle",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "gameName": "Dzirnavas",
+    "boardLabel": "Dzirnavu galdiņš",
+    "opponent": "Pretinieks",
+    "computer": "Dators",
+    "onePhone": "1 tālrunis",
+    "byLink": "Ar saiti",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "undo": "Atsaukt",
+    "you": "Tu",
+    "friend": "Draugs",
+    "sendMove": "Sūtīt gājienu",
+    "waiting": "Nosūti šo gājienu un gaidi drauga saiti.",
+    "streak": "Uzvaru sērija",
+    "best": "Rekords",
+    "dark": "Melnie",
+    "light": "Baltie",
+    "rules": "Noteikumi",
+    "nine": "9 kauliņi",
+    "grounded": "9 kauliņi, bez lidošanas",
+    "six": "6 kauliņi, mazs galdiņš",
+    "twelve": "12 kauliņi, ar diagonālēm",
+    "placeHint": "Noliec kauliņu tukšā punktā",
+    "moveHint": "Pārvieto kauliņu pa līniju",
+    "flyHint": "Pārvieto kauliņu uz jebkuru tukšu vietu",
+    "takeHint": "Trīs rindā! Noņem kauliņu",
+    "taken": "noņemti:",
+    "inHand": "Vēl jāieliek"
+  }
+}

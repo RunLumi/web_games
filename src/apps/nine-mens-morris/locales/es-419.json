@@ -1,0 +1,89 @@
+{
+  "name": "Juego del molino",
+  "categoryName": "Juegos para dos",
+  "title": "Juego del molino online | Contra la computadora o de 2",
+  "summary": "Haz tres en línea y come una pieza: con la computadora, en un teléfono o por enlace.",
+  "description": "Juega al molino con 6, 9 o 12 piezas. Enfrenta a la computadora en tres niveles, comparte un teléfono o manda jugadas a un amigo por enlace. Sin cuenta.",
+  "keywords": "juego del molino, molino juego de mesa online, juego del molino contra la computadora, molino 2 jugadores, juego del molino gratis",
+  "steps": [
+    "Elige un rival: la computadora, un amigo en este teléfono o un amigo por enlace.",
+    "Por turnos, pongan sus piezas en puntos vacíos. Tres piezas tuyas seguidas sobre una línea forman un molino, y con cada molino nuevo puedes comerte una pieza del rival.",
+    "Cuando ya se pusieron todas las piezas, en cada turno mueve una pieza por una línea hasta el siguiente punto vacío. Ganas cuando al rival le quedan solo dos piezas o no puede moverse."
+  ],
+  "example": "Tienes dos piezas en una línea y el tercer punto está libre. Coloca ahí una pieza: eso es un molino y te comes una pieza. Después, saca una pieza del molino y regrésala para armar un molino nuevo.",
+  "faqs": [
+    {
+      "q": "¿Qué piezas puedo comer?",
+      "a": "Cualquier pieza que no sea parte de un molino. Si todas las piezas del rival están en molinos, puedes comerte cualquiera. Una jugada come solo una pieza, aunque arme dos molinos."
+    },
+    {
+      "q": "¿Qué significa volar?",
+      "a": "Con 9 o 12 piezas, el bando al que solo le quedan tres puede mover una pieza a cualquier punto vacío. Elige “9 piezas, sin volar” para jugar sin esta regla. El juego de 6 piezas no permite volar."
+    },
+    {
+      "q": "¿Qué cambia con 6 o 12 piezas?",
+      "a": "El juego de 6 piezas usa un tablero más chico y termina antes. El de 12 piezas agrega líneas diagonales, como en el Morabaraba, así que hay más formas de armar un molino."
+    },
+    {
+      "q": "¿Cuándo hay empate?",
+      "a": "Cuando la misma posición se repite tres veces, después de 50 jugadas de cada bando sin que se coma ninguna pieza, o cuando las piezas llenan todo el tablero."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, toca Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas viajan dentro del enlace, así que no necesitan cuentas ni estar conectados al mismo tiempo."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tus ajustes y tus rachas ganadoras contra la computadora, en este navegador. Si dejas un juego sin terminar después de haber hecho cinco o más jugadas propias, se termina tu racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Juego del molino",
+    "boardLabel": "Tablero del juego del molino",
+    "opponent": "Rival",
+    "computer": "Computadora",
+    "onePhone": "Un teléfono",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha ganadora",
+    "best": "Récord",
+    "dark": "Oscuras",
+    "light": "Claras",
+    "rules": "Reglas",
+    "nine": "9 piezas",
+    "grounded": "9 piezas, sin volar",
+    "six": "6 piezas, tablero chico",
+    "twelve": "12 piezas, con diagonales",
+    "placeHint": "Coloca una pieza en un punto vacío",
+    "moveHint": "Mueve una pieza por una línea",
+    "flyHint": "Vuela a cualquier punto vacío",
+    "takeHint": "¡Molino! Cómete una pieza",
+    "taken": "comidas:",
+    "inHand": "Faltan por poner"
+  }
+}

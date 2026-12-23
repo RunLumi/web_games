@@ -1,0 +1,89 @@
+{
+  "name": "Młynek",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Młynek online | Z komputerem lub dla 2 graczy",
+  "summary": "Ułóż trzy w rzędzie i zbij pionek: z komputerem, na jednym telefonie lub przez link.",
+  "description": "Graj w młynek z 6, 9 lub 12 pionkami. Zmierz się z komputerem na trzech poziomach, graj we dwoje na jednym telefonie lub wysyłaj ruchy jako linki. Bez konta.",
+  "keywords": "młynek, młynek online, gra w młynek, młynek z komputerem, morabaraba online",
+  "steps": [
+    "Wybierz przeciwnika: komputer, znajomego przy tym telefonie lub znajomego przez link.",
+    "Na zmianę stawiajcie pionki na pustych punktach. Trzy Twoje pionki w rzędzie na jednej linii tworzą młynek, a każdy nowy młynek pozwala zbić jeden pionek przeciwnika.",
+    "Gdy wszystkie pionki są już na planszy, w każdej kolejce przesuń jeden pionek po linii na sąsiedni pusty punkt. Wygrywasz, gdy przeciwnikowi zostaną tylko dwa pionki albo nie może się ruszyć."
+  ],
+  "example": "Masz dwa pionki na jednej linii, a trzeci punkt jest pusty. Postaw tam pionek: powstaje młynek i zbijasz pionek. Później wyjdź pionkiem z młynka i wróć, aby utworzyć nowy młynek.",
+  "faqs": [
+    {
+      "q": "Które pionki mogę zbić?",
+      "a": "Dowolny pionek, który nie należy do młynka. Jeśli wszystkie pionki przeciwnika stoją w młynkach, możesz zbić dowolny z nich. Jeden ruch zbija jeden pionek, nawet gdy tworzy dwa młynki."
+    },
+    {
+      "q": "Co to jest latanie?",
+      "a": "Przy 9 lub 12 pionkach strona, której zostały tylko trzy, może przenieść pionek na dowolny pusty punkt. Wybierz „9 pionków, bez latania”, aby grać bez tej zasady. W grze z 6 pionkami nie ma latania."
+    },
+    {
+      "q": "Co zmienia się przy 6 lub 12 pionkach?",
+      "a": "Gra z 6 pionkami toczy się na mniejszej planszy i kończy się szybciej. W grze z 12 pionkami dochodzą linie po przekątnej, jak w Morabaraba, więc młynek można ułożyć na więcej sposobów."
+    },
+    {
+      "q": "Kiedy jest remis?",
+      "a": "Gdy ta sama pozycja powtórzy się trzy razy, po 50 ruchach każdej strony bez zbicia pionka albo gdy pionki zapełnią całą planszę."
+    },
+    {
+      "q": "Jak grać ze znajomym przez link?",
+      "a": "Wykonaj ruch, dotknij Wyślij ruch i udostępnij link. Znajomy otwiera go, gra i odsyła nowy link. Ruchy są zapisane w linku, więc nie potrzebujecie kont ani nie musicie być online w tym samym czasie."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko Twoje ustawienia i serie zwycięstw z komputerem, w tej przeglądarce. Opuszczenie nieukończonej gry po wykonaniu co najmniej pięciu własnych ruchów przerywa bieżącą serię zwycięstw."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "turn": "Ruch",
+    "winner": "Wygrywa:",
+    "draw": "Remis.",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "gameName": "Młynek",
+    "boardLabel": "Plansza do młynka",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "byLink": "Przez link",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "undo": "Cofnij",
+    "you": "Ty",
+    "friend": "Znajomy",
+    "sendMove": "Wyślij ruch",
+    "waiting": "Wyślij ten ruch i poczekaj na link od znajomego.",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord",
+    "dark": "Czarne",
+    "light": "Białe",
+    "rules": "Zasady",
+    "nine": "9 pionków",
+    "grounded": "9 pionków, bez latania",
+    "six": "6 pionków, mała plansza",
+    "twelve": "12 pionków, z przekątnymi",
+    "placeHint": "Postaw pionek na pustym punkcie",
+    "moveHint": "Przesuń pionek po linii",
+    "flyHint": "Przenieś pionek na dowolny pusty punkt",
+    "takeHint": "Trzy w rzędzie! Zbij pionek",
+    "taken": "zbite:",
+    "inHand": "Do postawienia"
+  }
+}

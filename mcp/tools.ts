@@ -62,6 +62,20 @@ import {
   stepOf as checkersStep,
   winnerOf as checkersWinner,
 } from '../src/apps/checkers/rules.ts';
+import { chooseMove as chooseMorrisMove } from '../src/apps/nine-mens-morris/computer.ts';
+import { MAX_LINK_MOVES as MAX_MORRIS_MOVES } from '../src/apps/nine-mens-morris/link.ts';
+import {
+  layouts as morrisLayouts,
+  legalMoves as morrisMoves,
+  ownerOf as morrisOwner,
+  phaseOf as morrisPhase,
+  readStep as readMorrisStep,
+  replay as replayMorris,
+  rules as morrisRules,
+  scoreOf as morrisPieces,
+  stepOf as morrisStep,
+  winnerOf as morrisWinner,
+} from '../src/apps/nine-mens-morris/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -708,6 +722,61 @@ export function createServer(remote = false) {
           isError: true,
           content: [
             { type: 'text', text: error instanceof Error ? error.message : 'Invalid checkers request.' },
+          ],
+        };
+      }
+    },
+  );
+
+  const morrisPoint = z.number().int().min(0).max(23).nullable().default(null);
+  server.registerTool(
+    'nine-mens-morris',
+    {
+      title: "Nine men's morris rules",
+      description:
+        "Replay a bounded list of moves in nine men's morris (mill, merels) and return the points, the pieces left, the legal moves and the result, or suggest one move for the side to move at the easy or medium level. Four rule sets: nine (9 pieces, a side with three flies), grounded (9 pieces, no flying), six (6 pieces, 16 points, no flying) and twelve (12 pieces with diagonal lines, as in Morabaraba, with flying). Points are numbered ring by ring from the outside, clockwise from the top left. A move with only `to` places a piece, one with `from` and `to` moves it, and one with only `from` takes a piece of the other side, which the same player must do right after making a mill. This tool does not connect players or save games.",
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        rule: z.enum(morrisRules).default('nine'),
+        moves: z
+          .array(z.object({ from: morrisPoint, to: morrisPoint }))
+          .max(MAX_MORRIS_MOVES)
+          .default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, moves, level, seed }) => {
+      try {
+        const state = replayMorris(rule, moves.map(morrisStep));
+        const [player1, player2] = morrisPieces(state);
+        const result = {
+          coordinateSystem:
+            'points are numbered ring by ring from the outside, clockwise from the top left; owners lists who stands on each point, 0 for nobody',
+          rule,
+          status: state.status,
+          turn: state.status === 'playing' ? state.turn : null,
+          phase: state.status === 'playing' ? morrisPhase(state) : null,
+          winner: state.status === 'won' ? morrisWinner(state) : null,
+          pieces: { player1, player2 },
+          inHand: { player1: state.hand[1], player2: state.hand[2] },
+          moves: moves.length,
+          owners: morrisLayouts[rule].points.map((_, point) => morrisOwner(state, point) ?? 0).join(''),
+          lines: morrisLayouts[rule].lines,
+          legalMoves: morrisMoves(state).map(readMorrisStep),
+          ...(action === 'suggest'
+            ? { suggestion: readMorrisStep(chooseMorrisMove(state, level, seed)) }
+            : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : "Invalid nine men's morris request.",
+            },
           ],
         };
       }

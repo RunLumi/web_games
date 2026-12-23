@@ -1,0 +1,89 @@
+{
+  "name": "Juego del molino",
+  "categoryName": "Juegos para dos",
+  "title": "Juego del molino online | Contra el ordenador o para dos",
+  "summary": "Haz tres en línea y come una ficha: contra el ordenador, en un móvil o por enlace.",
+  "description": "Juega al molino con 6, 9 o 12 fichas. Reta al ordenador en tres niveles, compartid un móvil o envía jugadas a un amigo por enlace. Sin cuenta.",
+  "keywords": "juego del molino, juego del molino online, molino contra el ordenador, juego del molino para dos, nueve hombres de morris",
+  "steps": [
+    "Elige rival: el ordenador, un amigo en este móvil o un amigo por enlace.",
+    "Colocad por turnos vuestras fichas en puntos vacíos. Tres fichas tuyas seguidas en una misma línea forman un molino, y cada molino nuevo te permite comer una ficha del rival.",
+    "Cuando estén colocadas todas las fichas, mueve en cada turno una ficha por una línea hasta el punto vacío contiguo. Ganas cuando al rival solo le quedan dos fichas o no puede mover."
+  ],
+  "example": "Tienes dos fichas en una línea y el tercer punto está vacío. Pon ahí una ficha: es un molino y te comes una ficha. Más tarde, saca una ficha del molino y devuélvela para formar un molino nuevo.",
+  "faqs": [
+    {
+      "q": "¿Qué fichas puedo comer?",
+      "a": "Cualquier ficha que no forme parte de un molino. Si todas las fichas del rival están en molinos, puedes comer cualquiera de ellas. Una jugada come una sola ficha, aunque forme dos molinos."
+    },
+    {
+      "q": "¿Qué es volar?",
+      "a": "Con 9 o 12 fichas, el bando al que solo le quedan tres puede mover una ficha a cualquier punto vacío. Elige «9 fichas, sin vuelo» para jugar sin esta regla. En la partida de 6 fichas no se vuela."
+    },
+    {
+      "q": "¿Qué cambia con 6 o 12 fichas?",
+      "a": "La partida de 6 fichas usa un tablero más pequeño y acaba antes. La de 12 fichas añade líneas diagonales, como en el Morabaraba, así que hay más maneras de formar un molino."
+    },
+    {
+      "q": "¿Cuándo hay tablas?",
+      "a": "Cuando la misma posición se repite tres veces, tras 50 jugadas de cada bando sin que se coma ninguna ficha, o cuando las fichas llenan todo el tablero."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, pulsa Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas van dentro del enlace, así que no necesitáis cuentas ni estar conectados a la vez."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Únicamente tus ajustes y tus rachas de victorias contra el ordenador, en este navegador. Si abandonas una partida sin terminar después de haber hecho cinco o más jugadas tuyas, se acaba la racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Nueva partida",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Juego del molino",
+    "boardLabel": "Tablero del juego del molino",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móvil",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha de victorias",
+    "best": "Récord",
+    "dark": "Oscuras",
+    "light": "Claras",
+    "rules": "Reglas",
+    "nine": "9 fichas",
+    "grounded": "9 fichas, sin vuelo",
+    "six": "6 fichas, tablero pequeño",
+    "twelve": "12 fichas, con diagonales",
+    "placeHint": "Pon una ficha en un punto vacío",
+    "moveHint": "Mueve una ficha por una línea",
+    "flyHint": "Mueve una ficha a cualquier punto vacío",
+    "takeHint": "¡Tres en línea! Come una ficha",
+    "taken": "comidas:",
+    "inHand": "Por colocar"
+  }
+}

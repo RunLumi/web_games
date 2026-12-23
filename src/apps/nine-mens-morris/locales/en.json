@@ -1,0 +1,89 @@
+{
+  "name": "Nine Men's Morris",
+  "categoryName": "Two-player games",
+  "title": "Nine Men's Morris Online | vs Computer or 2 Players",
+  "summary": "Make three in a row and take a piece: the computer, one phone or by link.",
+  "description": "Play Nine Men's Morris (Mill, Merels) with 6, 9 or 12 pieces. Play the computer at three levels, share one phone, or send moves to a friend as links. No account.",
+  "keywords": "nine men's morris, nine men's morris online, mill game, twelve men's morris, morabaraba online",
+  "steps": [
+    "Choose an opponent: the computer, a friend on this phone, or a friend by link.",
+    "Take turns placing your pieces on empty points. Three of your pieces in a row along a line make a mill, and each new mill lets you take one of the other side's pieces.",
+    "When all pieces are placed, move one piece per turn along a line to the next empty point. You win when the other side has only two pieces left or cannot move."
+  ],
+  "example": "You have two pieces on one line and the third point is empty. Put a piece there: that is a mill, and you take a piece. Later, move a piece out of the mill and back again to make a new mill.",
+  "faqs": [
+    {
+      "q": "Which pieces can I take?",
+      "a": "Any piece that is not part of a mill. If all the other side's pieces are in mills, you may take any of them. One move takes one piece, even if it makes two mills."
+    },
+    {
+      "q": "What is flying?",
+      "a": "With 9 or 12 pieces, a side that has only three left may move a piece to any empty point. Choose “9 pieces, no flying” to play without it. The game with 6 pieces has no flying."
+    },
+    {
+      "q": "What changes with 6 or 12 pieces?",
+      "a": "The game with 6 pieces uses a smaller board and is over sooner. The game with 12 pieces adds diagonal lines, as in Morabaraba, so there are more ways to make a mill."
+    },
+    {
+      "q": "When is a game a tie?",
+      "a": "When the same position comes up three times, after 50 moves by each side without a piece being taken, or when pieces fill the whole board."
+    },
+    {
+      "q": "How do I play a friend by link?",
+      "a": "Make your move, tap Send move and share the link. Your friend opens it, plays and sends a new link back. The moves travel inside the link, so you do not need accounts or to be online at the same time."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks against the computer, in this browser. Leaving an unfinished game after five or more of your own moves ends the current streak."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "turn": "Turn",
+    "winner": "Wins:",
+    "draw": "The game is a tie.",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "gameName": "Nine Men's Morris",
+    "boardLabel": "Nine Men's Morris board",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "byLink": "By link",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "undo": "Undo",
+    "you": "You",
+    "friend": "Friend",
+    "sendMove": "Send move",
+    "waiting": "Send this move, then wait for your friend's link.",
+    "streak": "Win streak",
+    "best": "Best",
+    "dark": "Dark",
+    "light": "Light",
+    "rules": "Rules",
+    "nine": "9 pieces",
+    "grounded": "9 pieces, no flying",
+    "six": "6 pieces, small board",
+    "twelve": "12 pieces, with diagonals",
+    "placeHint": "Place a piece on an empty point",
+    "moveHint": "Move a piece along a line",
+    "flyHint": "Move a piece to any empty point",
+    "takeHint": "Three in a row! Take a piece",
+    "taken": "taken:",
+    "inHand": "Still to place"
+  }
+}

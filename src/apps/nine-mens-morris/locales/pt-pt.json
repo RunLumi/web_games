@@ -1,0 +1,89 @@
+{
+  "name": "Jogo do Moinho",
+  "categoryName": "Jogos para dois",
+  "title": "Jogo do Moinho online | Contra o computador ou a dois",
+  "summary": "Faça três em linha e capture: com o computador, num telemóvel ou por link.",
+  "description": "Jogue ao Moinho com 6, 9 ou 12 peças. Desafie o computador em três níveis, partilhem um telemóvel ou envie jogadas a um amigo por link. Sem conta.",
+  "keywords": "jogo do moinho, jogar jogo do moinho online, moinho contra o computador, jogo do moinho a dois, jogo do moinho grátis",
+  "steps": [
+    "Escolha o adversário: o computador, um amigo neste telemóvel ou um amigo por link.",
+    "Coloquem à vez as vossas peças em pontos vazios. Três peças suas seguidas numa linha formam um moinho, e cada novo moinho permite-lhe capturar uma peça do adversário.",
+    "Quando todas as peças estiverem colocadas, mova em cada vez uma peça ao longo de uma linha até ao ponto vazio seguinte. Ganha quando o outro lado fica apenas com duas peças ou não se consegue mexer."
+  ],
+  "example": "Tem duas peças numa linha e o terceiro ponto está vazio. Ponha lá uma peça: é um moinho, e captura uma peça. Mais tarde, tire uma peça do moinho e volte a pô-la lá para formar um novo moinho.",
+  "faqs": [
+    {
+      "q": "Que peças posso capturar?",
+      "a": "Qualquer peça que não faça parte de um moinho. Se todas as peças do adversário estiverem em moinhos, pode capturar qualquer uma delas. Uma jogada captura uma só peça, mesmo que forme dois moinhos."
+    },
+    {
+      "q": "O que é voar?",
+      "a": "Com 9 ou 12 peças, o lado que só tem três pode mover uma peça para qualquer ponto vazio. Escolha «9 peças, sem voo» para jogar sem esta regra. No jogo com 6 peças não há voo."
+    },
+    {
+      "q": "O que muda com 6 ou 12 peças?",
+      "a": "O jogo com 6 peças usa um tabuleiro mais pequeno e termina mais depressa. O jogo com 12 peças acrescenta linhas diagonais, como no Morabaraba, por isso há mais formas de fazer um moinho."
+    },
+    {
+      "q": "Quando é que há empate?",
+      "a": "Quando a mesma posição surge três vezes, após 50 jogadas de cada lado sem que nenhuma peça seja capturada, ou quando as peças enchem o tabuleiro todo."
+    },
+    {
+      "q": "Como jogo com um amigo por link?",
+      "a": "Faça a sua jogada, toque em Enviar jogada e partilhe o link. O seu amigo abre-o, joga e devolve um novo link. As jogadas seguem dentro do link, por isso não precisam de contas nem de estar online ao mesmo tempo."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Apenas as suas definições e as séries de vitórias contra o computador, neste navegador. Abandonar um jogo inacabado depois de ter feito cinco ou mais jogadas suas termina a série atual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "processedLocally": "A partida fica neste dispositivo.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "turn": "Vez",
+    "winner": "Ganha:",
+    "draw": "Empate.",
+    "newGame": "Novo jogo",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "gameName": "Jogo do Moinho",
+    "boardLabel": "Tabuleiro do Jogo do Moinho",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "1 telemóvel",
+    "byLink": "Por link",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "undo": "Anular",
+    "you": "Você",
+    "friend": "Amigo",
+    "sendMove": "Enviar jogada",
+    "waiting": "Envie esta jogada e aguarde o link do seu amigo.",
+    "streak": "Série de vitórias",
+    "best": "Recorde",
+    "dark": "Pretas",
+    "light": "Brancas",
+    "rules": "Regras",
+    "nine": "9 peças",
+    "grounded": "9 peças, sem voo",
+    "six": "6 peças, tabuleiro pequeno",
+    "twelve": "12 peças, com diagonais",
+    "placeHint": "Ponha uma peça num ponto vazio",
+    "moveHint": "Mova uma peça ao longo de uma linha",
+    "flyHint": "Voe para qualquer ponto vazio",
+    "takeHint": "Três em linha! Capture uma peça",
+    "taken": "capturadas:",
+    "inHand": "Por colocar"
+  }
+}
