@@ -129,6 +129,45 @@
   color: #776b82;
   font-size: 0.85rem;
 }
+.secret-modes {
+  width: min(100%, 30rem);
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.secret-modes legend {
+  margin-inline: auto;
+  padding: 0 0 6px;
+  color: #685775;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+.secret-modes button {
+  min-width: 0;
+  min-height: 48px;
+  padding: 6px;
+  color: var(--lantern-ink);
+  border: 1px solid var(--lantern-line);
+  border-radius: 14px;
+  background: #fffaff;
+  font-size: 0.88rem;
+  font-weight: 650;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.secret-modes button:hover {
+  border-color: var(--lantern-gold);
+  background: #fff6df;
+}
+.secret-modes button[aria-pressed='true'] {
+  color: #fffaff;
+  border-color: var(--lantern-plum);
+  background: var(--lantern-plum);
+}
 .secret-primary,
 .secret-secondary,
 .pass-and-play button {
@@ -229,6 +268,20 @@
   line-height: 1.12;
   text-align: center;
   overflow-wrap: anywhere;
+}
+/* The same colours as every other card: a neighbour who glimpses it must not learn the role. */
+.secret-told strong {
+  font-size: clamp(1.6rem, 7vw, 2.8rem);
+}
+.secret-told p {
+  margin: 0;
+  color: #5f4d70;
+  font-size: 1.15rem;
+  overflow-wrap: anywhere;
+}
+.secret-told b {
+  color: var(--lantern-ink);
+  font-size: 1.5rem;
 }
 .secret-results {
   gap: 16px;
@@ -333,9 +386,11 @@
   .secret-setup .secret-hero-icon {
     display: none;
   }
+  /* Below Start, so that the controls stay on the first screen of a small phone. */
   .secret-setup h2 {
-    margin: 0;
-    font-size: 1.12rem;
+    order: 1;
+    margin: 6px 0 0;
+    font-size: 1rem;
   }
   .secret-player-count {
     min-height: 60px;

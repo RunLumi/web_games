@@ -3,10 +3,10 @@
   "categoryName": "Party- und Weitergabespiele",
   "title": "Imposter-Spiel mit Wörtern | Kostenlos auf einem Handy",
   "summary": "Gebt ein Handy herum: Alle sehen dasselbe Wort, nur der Imposter sieht ein ähnliches.",
-  "description": "Kostenloses Imposter-Spiel für 3 bis 8 Personen auf einem Handy. Jeder sieht heimlich ein Wort, der Imposter bekommt ein ähnliches. Diskutiert, stimmt ab und deckt auf.",
+  "description": "Kostenloses Imposter-Spiel für 3 bis 12 Personen auf einem Handy. Jeder sieht heimlich ein Wort, der Imposter bekommt ein ähnliches. Diskutiert, stimmt ab und deckt auf.",
   "keywords": "imposter spiel wörter, imposter spiel online, imposter spiel kostenlos, partyspiel ein handy, geheimwort spiel",
   "steps": [
-    "Wählt 3 bis 8 Spieler und beginnt die Runde.",
+    "Wählt 3 bis 12 Spieler und beginnt die Runde.",
     "Gebt das Handy herum, damit jeder heimlich ein Wort sehen kann.",
     "Diskutiert, stimmt laut ab und deckt dann die Karten auf."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Brauchen Spieler separate Telefone?",
       "a": "Nein. Die ganze Runde bleibt auf einem Telefon; es wird kein Konto oder Server verwendet."
+    },
+    {
+      "q": "Was sieht der Imposter?",
+      "a": "Ihr wählt vor jeder Runde: ein ähnliches Wort, ohne dass er es weiß, nur ein Hinweis oder gar kein Wort."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Rollen aufdecken",
     "undercover": "Anderes Wort",
     "pairPackError": "Das lokale Wortpaket konnte nicht geladen werden.",
-    "stepStart": "Wählt 3 bis 8 Spieler und beginnt die Runde.",
+    "stepStart": "Wählt 3 bis 12 Spieler und beginnt die Runde.",
     "stepPass": "Gebt das Handy herum, damit jeder heimlich ein Wort sehen kann.",
     "stepDiscuss": "Diskutiert, stimmt laut ab und deckt dann die Karten auf.",
     "faqAnswer": "Nein. Die ganze Runde bleibt auf einem Telefon; es wird kein Konto oder Server verwendet.",
     "faqQuestion": "Brauchen Spieler separate Telefone?",
     "example": "Die meisten Spieler sehen Tee; ein Spieler sieht Kaffee.",
-    "start": "Start"
+    "start": "Start",
+    "imposterSees": "Was sieht der Imposter?",
+    "modeSimilar": "Ähnliches Wort",
+    "modeHint": "Hinweis",
+    "modeNone": "Kein Wort",
+    "imposter": "Imposter",
+    "youAreImposter": "Du bist der Imposter"
   },
   "wordPairs": [
     ["Katze", "Hund"],

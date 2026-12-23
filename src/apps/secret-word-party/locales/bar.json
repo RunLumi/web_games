@@ -3,10 +3,10 @@
   "categoryName": "Party- und Weitergeb-Spui",
   "title": "Geheime Wörter-Spui für d’Party | Oa Handy",
   "summary": "Gib a Handy weida: Die meisten Spieler kriagn a Wort, ana kriagt a verwandts Wort.",
-  "description": "Such 3 bis 8 Spieler aus und fang a neie Rundn o. Gib s Handy weida, damit jeder sei Wort heimlich lesen ko. Redts drüber, stimmts laut ab und deckts dann d’Karten auf.",
+  "description": "Such 3 bis 12 Spieler aus und fang a neie Rundn o. Gib s Handy weida, damit jeder sei Wort heimlich lesen ko. Redts drüber, stimmts laut ab und deckts dann d’Karten auf.",
   "keywords": "Geheime Wörter-Spui für d’Party, Gib a Handy weida: Die meisten Spieler kriagn a Wort, ana kriagt a verwandts Wort.",
   "steps": [
-    "Such 3 bis 8 Spieler aus und fang a neie Rundn o.",
+    "Such 3 bis 12 Spieler aus und fang a neie Rundn o.",
     "Gib s Handy weida, damit jeder sei Wort heimlich lesen ko.",
     "Redts drüber, stimmts laut ab und deckts dann d’Karten auf."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Braucht jeder Spieler a eigenes Handy?",
       "a": "Na. Die ganze Rundn geht auf oam Handy; koa Konto und koa Server nötig."
+    },
+    {
+      "q": "Wos siagt da Schwindler?",
+      "a": "Ihr suachts as vor jeda Rundn aus: a ähnlichs Wort, ohne dass ers woaß, bloß an Hinweis oder gar koa Wort."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Rolln aufdecka",
     "undercover": "Anders Wort",
     "pairPackError": "Da lokale Wortpack hod ned ladn kinna.",
-    "stepStart": "Such 3 bis 8 Spieler aus und fang a neie Rundn o.",
+    "stepStart": "Such 3 bis 12 Spieler aus und fang a neie Rundn o.",
     "stepPass": "Gib s Handy weida, damit jeder sei Wort heimlich lesen ko.",
     "stepDiscuss": "Redts drüber, stimmts laut ab und deckts dann d’Karten auf.",
     "faqAnswer": "Na. Die ganze Rundn geht auf oam Handy; koa Konto und koa Server nötig.",
     "faqQuestion": "Braucht jeder Spieler a eigenes Handy?",
-    "example": "Die meisten sehn Katz; oana sieht Hund."
+    "example": "Die meisten sehn Katz; oana sieht Hund.",
+    "imposterSees": "Wos siagt da Schwindler?",
+    "modeSimilar": "Ähnlichs Wort",
+    "modeHint": "Hinweis",
+    "modeNone": "Koa Wort",
+    "imposter": "Schwindler",
+    "youAreImposter": "Du bist da Schwindler"
   },
   "wordPairs": [
     ["Katz", "Hund"],

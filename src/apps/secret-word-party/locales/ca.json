@@ -6,7 +6,7 @@
   "description": "Passa un telèfon: la majoria dels jugadors reben una paraula i un altre té una paraula relacionada. Discutiu, voteu en veu alta i, a continuació, reveleu les cartes.",
   "keywords": "Joc de festes de paraules secretes",
   "steps": [
-    "Tria de 3 a 8 jugadors i comença la ronda.",
+    "Tria de 3 a 12 jugadors i comença la ronda.",
     "Passeu el telèfon perquè cada jugador pugui veure una paraula de manera privada.",
     "Discutiu, voteu en veu alta i, a continuació, reveleu les cartes."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Els jugadors necessiten telèfons separats?",
       "a": "No. Tota la ronda es queda en un sol telèfon; no s'utilitza cap compte ni servidor."
+    },
+    {
+      "q": "Què veu l'impostor?",
+      "a": "Ho trieu abans de cada ronda: una paraula semblant sense saber que és l'impostor, només una pista o cap paraula."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Revela els rols",
     "undercover": "Paraula diferent",
     "pairPackError": "No s'ha pogut carregar el paquet de paraules local.",
-    "stepStart": "Tria de 3 a 8 jugadors i comença la ronda.",
+    "stepStart": "Tria de 3 a 12 jugadors i comença la ronda.",
     "stepPass": "Passeu el telèfon perquè cada jugador pugui veure una paraula de manera privada.",
     "stepDiscuss": "Discutiu, voteu en veu alta i, a continuació, reveleu les cartes.",
     "faqAnswer": "No. Tota la ronda es queda en un sol telèfon; no s'utilitza cap compte ni servidor.",
     "faqQuestion": "Els jugadors necessiten telèfons separats?",
     "example": "La majoria de jugadors veuen te; un jugador veu cafè.",
-    "start": "Comença"
+    "start": "Comença",
+    "imposterSees": "Què veu l'impostor?",
+    "modeSimilar": "Paraula semblant",
+    "modeHint": "Pista",
+    "modeNone": "Cap paraula",
+    "imposter": "Impostor",
+    "youAreImposter": "Ets l'impostor"
   },
   "wordPairs": [
     ["gat", "gos"],

@@ -998,6 +998,65 @@ for (const { path, pairCount } of [
   });
 }
 
+for (const path of ['/secret-word-party', '/ar/secret-word-party', '/ta/secret-word-party']) {
+  test(`the imposter is told on ${path} in hint and no-word rounds only`, async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 640 });
+    await open(page, path);
+    await page.locator('.secret-player-count button').first().click();
+    const modes = page.locator('.secret-modes button');
+    await expect(modes).toHaveCount(3);
+    await expect(modes.first()).toHaveAttribute('aria-pressed', 'true');
+    for (const [index, mode] of ['similar', 'hint', 'none'].entries()) {
+      await modes.nth(index).click();
+      await expect(modes.nth(index)).toHaveAttribute('aria-pressed', 'true');
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+      expect(
+        await modes.evaluateAll((buttons) => buttons.every((b) => b.scrollWidth <= b.clientWidth + 1)),
+      ).toBe(true);
+      const start = page.locator('.secret-setup .secret-primary');
+      expect((await modes.nth(index).boundingBox())!.height).toBeGreaterThanOrEqual(44);
+      await start.click();
+      let told = 0;
+      let hint = '';
+      for (let player = 0; player < 3; player++) {
+        await page.locator('.secret-handoff button').click();
+        const card = page.locator('.secret-told');
+        if (await card.count()) {
+          told++;
+          await expect(card.locator('b')).toHaveCount(mode === 'hint' ? 1 : 0);
+          if (mode === 'hint') hint = await card.locator('b').innerText();
+        }
+        expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+        await page.locator('.secret-handoff button').click();
+      }
+      expect(told, mode).toBe(mode === 'similar' ? 0 : 1);
+      await page.locator('.secret-discussion .secret-primary').click();
+      await expect(page.locator('.secret-undercover')).toHaveCount(1);
+      await expect(page.locator('.secret-result-card b')).toHaveCount(mode === 'none' ? 2 : 3);
+      const others = page.locator('.secret-result-card:not(.secret-undercover) b');
+      expect(new Set(await others.allInnerTexts()).size).toBe(1);
+      if (mode === 'hint') {
+        expect(await others.first().innerText()).not.toBe(hint);
+        await expect(page.locator('.secret-undercover b')).toContainText(hint);
+      }
+      await page.locator('.secret-results .secret-secondary').click();
+      // The choice stays for the next round.
+      await expect(modes.nth(index)).toHaveAttribute('aria-pressed', 'true');
+    }
+  });
+}
+
+test('Secret Word Party deals to twelve players and no more', async ({ page }) => {
+  await open(page, '/secret-word-party');
+  const plus = page.locator('.secret-player-count button').last();
+  for (let count = 4; count < 12; count++) await plus.click();
+  await expect(plus).toBeDisabled();
+  await page.locator('.secret-setup .secret-primary').click();
+  for (let step = 0; step < 24; step++) await page.locator('.secret-handoff button').click();
+  await page.locator('.secret-discussion .secret-primary').click();
+  await expect(page.locator('.secret-result-card')).toHaveCount(12);
+});
+
 test('Secret Word Party still plays when the extra word pack cannot be downloaded', async ({ page }) => {
   let blockedPacks = 0;
   await page.route('**/*.js', async (route) => {

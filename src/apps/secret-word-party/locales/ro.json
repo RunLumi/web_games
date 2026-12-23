@@ -3,10 +3,10 @@
   "categoryName": "Jocuri de petrecere și pasare",
   "title": "Jocul impostorului cu cuvinte | Gratuit, pe un singur telefon",
   "summary": "Dați telefonul din mână în mână: toți văd același cuvânt, iar impostorul unul asemănător.",
-  "description": "Jocul impostorului cu cuvinte, gratuit, pentru 3-8 jucători pe un singur telefon. Fiecare își vede cuvântul în secret, impostorul primește unul asemănător. Discutați, votați și aflați cine este.",
+  "description": "Jocul impostorului cu cuvinte, gratuit, pentru 3-12 jucători pe un singur telefon. Fiecare își vede cuvântul în secret, impostorul primește unul asemănător. Discutați, votați și aflați cine este.",
   "keywords": "joc impostor cuvinte, joc impostor cuvinte romana, joc de petrecere pe un telefon",
   "steps": [
-    "Alegeți 3 până la 8 jucători și începeți runda.",
+    "Alegeți 3 până la 12 jucători și începeți runda.",
     "Întindeți telefonul, astfel încât fiecare jucător să poată vedea în privat un cuvânt.",
     "Discutați, votați cu voce tare, apoi dezvăluiți cărțile."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Jucătorii au nevoie de telefoane separate?",
       "a": "Nu. Întreaga rundă rămâne pe un singur telefon; nu este folosit niciun cont sau server."
+    },
+    {
+      "q": "Ce vede impostorul?",
+      "a": "Alegeți înainte de fiecare rundă: un cuvânt asemănător fără să știe că e impostorul, doar un indiciu sau niciun cuvânt."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Dezvăluie rolurile",
     "undercover": "Cuvânt diferit",
     "pairPackError": "Pachetul de cuvinte local nu a putut fi încărcat.",
-    "stepStart": "Alegeți 3 până la 8 jucători și începeți runda.",
+    "stepStart": "Alegeți 3 până la 12 jucători și începeți runda.",
     "stepPass": "Întindeți telefonul, astfel încât fiecare jucător să poată vedea în privat un cuvânt.",
     "stepDiscuss": "Discutați, votați cu voce tare, apoi dezvăluiți cărțile.",
     "faqAnswer": "Nu. Întreaga rundă rămâne pe un singur telefon; nu este folosit niciun cont sau server.",
     "faqQuestion": "Jucătorii au nevoie de telefoane separate?",
     "example": "Majoritatea jucătorilor văd ceai; un jucător vede cafea.",
-    "start": "Start"
+    "start": "Start",
+    "imposterSees": "Ce vede impostorul?",
+    "modeSimilar": "Cuvânt asemănător",
+    "modeHint": "Indiciu",
+    "modeNone": "Niciun cuvânt",
+    "imposter": "Impostor",
+    "youAreImposter": "Tu ești impostorul"
   },
   "wordPairs": [
     ["pisica", "câine"],

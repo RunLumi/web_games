@@ -3,10 +3,10 @@
   "categoryName": "Kaulinan pésta jeung silih pasrahkeun",
   "title": "Kaulinan pésta kecap rusiah | Hiji telepon",
   "summary": "Pasrahkeun hiji telepon: kalolobaan pamaén meunang hiji kecap, hiji pamaén meunang kecap séjén nu patali.",
-  "description": "Pilih 3 nepi ka 8 pamaén, tuluy mimitian babak. Pasrahkeun telepon supaya unggal pamaén bisa ningali kecapna sacara pribadi. Sawala jeung pilih ku sora, tuluy buka kartu.",
+  "description": "Pilih 3 nepi ka 12 pamaén, tuluy mimitian babak. Pasrahkeun telepon supaya unggal pamaén bisa ningali kecapna sacara pribadi. Sawala jeung pilih ku sora, tuluy buka kartu.",
   "keywords": "Kaulinan pésta kecap rusiah, Pasrahkeun hiji telepon: kalolobaan pamaén meunang hiji kecap, hiji pamaén meunang kecap séjén nu patali.",
   "steps": [
-    "Pilih 3 nepi ka 8 pamaén, tuluy mimitian babak.",
+    "Pilih 3 nepi ka 12 pamaén, tuluy mimitian babak.",
     "Pasrahkeun telepon supaya unggal pamaén bisa ningali kecapna sacara pribadi.",
     "Sawala jeung pilih ku sora, tuluy buka kartu."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Naha unggal pamaén kudu boga telepon sorangan?",
       "a": "Henteu. Sakabéh babak dina hiji telepon; teu perlu akun atawa server."
+    },
+    {
+      "q": "Naon nu katingali ku panyamar?",
+      "a": "Aranjeun milih saméméh unggal babak: kecap nu sarupa tanpa dibéjaan, ngan pituduh, atawa tanpa kecap pisan."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Témbongkeun kalungguhan",
     "undercover": "Kecap séjén",
     "pairPackError": "Pakét kecap lokal teu bisa dimuat.",
-    "stepStart": "Pilih 3 nepi ka 8 pamaén, tuluy mimitian babak.",
+    "stepStart": "Pilih 3 nepi ka 12 pamaén, tuluy mimitian babak.",
     "stepPass": "Pasrahkeun telepon supaya unggal pamaén bisa ningali kecapna sacara pribadi.",
     "stepDiscuss": "Sawala jeung pilih ku sora, tuluy buka kartu.",
     "faqAnswer": "Henteu. Sakabéh babak dina hiji telepon; teu perlu akun atawa server.",
     "faqQuestion": "Naha unggal pamaén kudu boga telepon sorangan?",
-    "example": "Kalolobaan pamaén ningali ucing; saurang pamaén ningali anjing."
+    "example": "Kalolobaan pamaén ningali ucing; saurang pamaén ningali anjing.",
+    "imposterSees": "Naon nu katingali ku panyamar?",
+    "modeSimilar": "Kecap nu sarupa",
+    "modeHint": "Pituduh",
+    "modeNone": "Tanpa kecap",
+    "imposter": "Panyamar",
+    "youAreImposter": "Anjeun panyamarna"
   },
   "wordPairs": [
     ["ucing", "anjing"],

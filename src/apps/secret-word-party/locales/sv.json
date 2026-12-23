@@ -3,10 +3,10 @@
   "categoryName": "Partyspel att skicka vidare",
   "title": "Imposter-spel med ord | Gratis på en mobil",
   "summary": "Skicka runt en mobil: alla ser samma ord, utom impostern som ser ett liknande.",
-  "description": "Gratis imposter-spel med ord för 3 till 8 spelare på en mobil. Alla ser sitt ord i hemlighet, impostern får ett liknande. Diskutera, rösta och visa sedan korten.",
+  "description": "Gratis imposter-spel med ord för 3 till 12 spelare på en mobil. Alla ser sitt ord i hemlighet, impostern får ett liknande. Diskutera, rösta och visa sedan korten.",
   "keywords": "imposter spel ord, imposter ord spel svenska, partyspel på en mobil",
   "steps": [
-    "Välj 3 till 8 spelare och starta omgången.",
+    "Välj 3 till 12 spelare och starta omgången.",
     "Ge telefonen runt så att varje spelare kan se ett ord privat.",
     "Diskutera, rösta högt och avslöja sedan korten."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Behöver spelare separata telefoner?",
       "a": "Nej. Hela omgången stannar på en telefon; inget konto eller server används."
+    },
+    {
+      "q": "Vad ser impostern?",
+      "a": "Ni väljer före varje runda: ett liknande ord utan att få veta det, bara en ledtråd eller inget ord alls."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Avslöja rollerna",
     "undercover": "Annat ord",
     "pairPackError": "Det lokala ordpaketet kunde inte laddas.",
-    "stepStart": "Välj 3 till 8 spelare och starta omgången.",
+    "stepStart": "Välj 3 till 12 spelare och starta omgången.",
     "stepPass": "Ge telefonen runt så att varje spelare kan se ett ord privat.",
     "stepDiscuss": "Diskutera, rösta högt och avslöja sedan korten.",
     "faqAnswer": "Nej. Hela omgången stannar på en telefon; inget konto eller server används.",
     "faqQuestion": "Behöver spelare separata telefoner?",
     "example": "De flesta spelare ser te; en spelare ser kaffe.",
-    "start": "Starta"
+    "start": "Starta",
+    "imposterSees": "Vad ser impostern?",
+    "modeSimilar": "Liknande ord",
+    "modeHint": "Ledtråd",
+    "modeNone": "Inget ord",
+    "imposter": "Imposter",
+    "youAreImposter": "Du är impostern"
   },
   "wordPairs": [
     ["katt", "hund"],

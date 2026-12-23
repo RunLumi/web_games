@@ -6,7 +6,7 @@
   "description": "Nyefee otu ekwentị: ọtụtụ ndị egwuregwu na-enweta otu okwu ma otu na-enweta okwu yiri ya. Kwurịtara onwe gị, tụọ ụda olu, wee kpughee kaadị ndị ahụ.",
   "keywords": "Egwuregwu oriri na ọṅụṅụ nzuzo",
   "steps": [
-    "Họrọ ndị egwuregwu 3 ruo 8 wee malite okirikiri.",
+    "Họrọ ndị egwuregwu 3 ruo 12 wee malite okirikiri.",
     "Nyefee ekwentị gburugburu ka onye ọkpụkpọ ọ bụla nwee ike ịhụ otu mkpụrụ okwu na nzuzo.",
     "Kwurịtara onwe gị, tụọ ụda olu, wee kpughee kaadị ndị ahụ."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Ndị egwuregwu chọrọ ekwentị dị iche?",
       "a": "Mba. The dum gburugburu na-anọ n'otu ekwentị; enweghị akaụntụ ma ọ bụ ihe nkesa na-eji."
+    },
+    {
+      "q": "Gịnị ka onye aghụghọ na-ahụ?",
+      "a": "Unu na-ahọrọ tupu agba ọ bụla: okwu yiri ya na-agwaghị ya, naanị ntụaka, ma ọ bụ enweghị okwu ọ bụla."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Gosipụta ọrụ",
     "undercover": "Okwu dị iche",
     "pairPackError": "Enweghị ike ibunye ngwugwu okwu mpaghara.",
-    "stepStart": "Họrọ ndị egwuregwu 3 ruo 8 wee malite okirikiri.",
+    "stepStart": "Họrọ ndị egwuregwu 3 ruo 12 wee malite okirikiri.",
     "stepPass": "Nyefee ekwentị gburugburu ka onye ọkpụkpọ ọ bụla nwee ike ịhụ otu mkpụrụ okwu na nzuzo.",
     "stepDiscuss": "Kwurịtara onwe gị, tụọ ụda olu, wee kpughee kaadị ndị ahụ.",
     "faqAnswer": "Mba. The dum gburugburu na-anọ n'otu ekwentị; enweghị akaụntụ ma ọ bụ ihe nkesa na-eji.",
     "faqQuestion": "Ndị egwuregwu chọrọ ekwentị dị iche?",
     "example": "Ọtụtụ ndị egwuregwu na-ahụ tii; otu onye ọkpụkpọ na-ahụ kọfị.",
-    "start": "Malite"
+    "start": "Malite",
+    "imposterSees": "Gịnị ka onye aghụghọ na-ahụ?",
+    "modeSimilar": "Okwu yiri ya",
+    "modeHint": "Ntụaka",
+    "modeNone": "Enweghị okwu",
+    "imposter": "Onye aghụghọ",
+    "youAreImposter": "Ị bụ onye aghụghọ"
   },
   "wordPairs": [
     ["pusi", "nkịta"],

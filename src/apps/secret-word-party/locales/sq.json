@@ -6,7 +6,7 @@
   "description": "Kaloni një telefon: shumica e lojtarëve marrin një fjalë dhe njëri merr një fjalë të ngjashme. Diskutoni, votoni me zë të lartë dhe më pas zbuloni letrat.",
   "keywords": "Lojë e fshehtë e festave me fjalë",
   "steps": [
-    "Zgjidhni 3 deri në 8 lojtarë dhe filloni raundin.",
+    "Zgjidhni 3 deri në 12 lojtarë dhe filloni raundin.",
     "Dorëzoni telefonin në mënyrë që çdo lojtar të mund të shohë privatisht një fjalë.",
     "Diskutoni, votoni me zë të lartë dhe më pas zbuloni letrat."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "A kanë nevojë lojtarët për telefona të veçantë?",
       "a": "Jo. Gjithë raundi qëndron në një telefon; nuk përdoret asnjë llogari ose server."
+    },
+    {
+      "q": "Çfarë sheh mashtruesi?",
+      "a": "Ju zgjidhni para çdo raundi: një fjalë të ngjashme pa e ditur se është mashtruesi, vetëm një sugjerim ose asnjë fjalë."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Zbuloni rolet",
     "undercover": "Fjalë e ndryshme",
     "pairPackError": "Paketa lokale e fjalëve nuk mund të ngarkohej.",
-    "stepStart": "Zgjidhni 3 deri në 8 lojtarë dhe filloni raundin.",
+    "stepStart": "Zgjidhni 3 deri në 12 lojtarë dhe filloni raundin.",
     "stepPass": "Dorëzoni telefonin në mënyrë që çdo lojtar të mund të shohë privatisht një fjalë.",
     "stepDiscuss": "Diskutoni, votoni me zë të lartë dhe më pas zbuloni letrat.",
     "faqAnswer": "Jo. Gjithë raundi qëndron në një telefon; nuk përdoret asnjë llogari ose server.",
     "faqQuestion": "A kanë nevojë lojtarët për telefona të veçantë?",
     "example": "Shumica e lojtarëve shohin çaj; një lojtar sheh kafe.",
-    "start": "Fillo"
+    "start": "Fillo",
+    "imposterSees": "Çfarë sheh mashtruesi?",
+    "modeSimilar": "Fjalë e ngjashme",
+    "modeHint": "Sugjerim",
+    "modeNone": "Asnjë fjalë",
+    "imposter": "Mashtruesi",
+    "youAreImposter": "Ti je mashtruesi"
   },
   "wordPairs": [
     ["macja", "qeni"],

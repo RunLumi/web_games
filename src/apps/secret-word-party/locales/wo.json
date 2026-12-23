@@ -3,10 +3,10 @@
   "categoryName": "Foy party ak pass-and-play",
   "title": "Jeu bu baat yu nëbb | Benn telefon",
   "summary": "Joxleen benn téléphone: li ëpp ci fo yi am na benn baat, benn nit am baat bu aju ak moom.",
-  "description": "Tànnleen 3 ba 8 fo, ngeen tambali tour bu bees. Joxleen téléphone bi ngir ku nekk gis sa baat ci boppam. Waxtaanleen, vote ci kaw, te ngeen wone kart yi.",
+  "description": "Tànnleen 3 ba 12 fo, ngeen tambali tour bu bees. Joxleen téléphone bi ngir ku nekk gis sa baat ci boppam. Waxtaanleen, vote ci kaw, te ngeen wone kart yi.",
   "keywords": "Jeu bu baat yu nëbb, Joxleen benn téléphone: li ëpp ci fo yi am na benn baat, benn nit am baat bu aju ak moom.",
   "steps": [
-    "Tànnleen 3 ba 8 fo, ngeen tambali tour bu bees.",
+    "Tànnleen 3 ba 12 fo, ngeen tambali tour bu bees.",
     "Joxleen téléphone bi ngir ku nekk gis sa baat ci boppam.",
     "Waxtaanleen, vote ci kaw, te ngeen wone kart yi."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Ku nekk ci fo yi dafa soxla téléphone bu boppam?",
       "a": "Déedéet. Tour bi yépp ci benn téléphone la; amul compte walla serveur."
+    },
+    {
+      "q": "Lan la naxekat bi di gis?",
+      "a": "Dangeen di tànn laata wër gu nekk: baat bu ko niru te kenn du ko ko wax, tegtal rekk, walla amul benn baat."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Wone rôles yi",
     "undercover": "Baat bu weneen",
     "pairPackError": "Paq baat bi mënul yeb.",
-    "stepStart": "Tànnleen 3 ba 8 fo, ngeen tambali tour bu bees.",
+    "stepStart": "Tànnleen 3 ba 12 fo, ngeen tambali tour bu bees.",
     "stepPass": "Joxleen téléphone bi ngir ku nekk gis sa baat ci boppam.",
     "stepDiscuss": "Waxtaanleen, vote ci kaw, te ngeen wone kart yi.",
     "faqAnswer": "Déedéet. Tour bi yépp ci benn téléphone la; amul compte walla serveur.",
     "faqQuestion": "Ku nekk ci fo yi dafa soxla téléphone bu boppam?",
-    "example": "Li ëpp ci fo yi gis muus; kenn gis xaj."
+    "example": "Li ëpp ci fo yi gis muus; kenn gis xaj.",
+    "imposterSees": "Lan la naxekat bi di gis?",
+    "modeSimilar": "Baat bu ko niru",
+    "modeHint": "Tegtal",
+    "modeNone": "Amul baat",
+    "imposter": "Naxekat bi",
+    "youAreImposter": "Yaa di naxekat bi"
   },
   "wordPairs": [
     ["muus", "xaj"],

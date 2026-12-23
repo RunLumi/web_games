@@ -6,7 +6,7 @@
   "description": "Dodaj jedan telefon: većina igrača dobije jednu riječ, a jedan srodnu riječ. Diskutujte, glasajte naglas, a zatim otkrijte karte.",
   "keywords": "Tajna zabava riječi",
   "steps": [
-    "Odaberite 3 do 8 igrača i započnite krug.",
+    "Odaberite 3 do 12 igrača i započnite krug.",
     "Dajte telefon okolo tako da svaki igrač može privatno vidjeti jednu riječ.",
     "Diskutujte, glasajte naglas, a zatim otkrijte karte."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Trebaju li igrači odvojeni telefoni?",
       "a": "Ne. Cijela runda ostaje na jednom telefonu; se ne koristi nijedan nalog ili server."
+    },
+    {
+      "q": "Šta vidi uljez?",
+      "a": "Birate prije svake runde: slična riječ, a da ne zna da je uljez, samo nagovještaj ili nikakva riječ."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Otkrijte uloge",
     "undercover": "Drugačija riječ",
     "pairPackError": "Lokalni paket riječi nije mogao biti učitan.",
-    "stepStart": "Odaberite 3 do 8 igrača i započnite krug.",
+    "stepStart": "Odaberite 3 do 12 igrača i započnite krug.",
     "stepPass": "Dajte telefon okolo tako da svaki igrač može privatno vidjeti jednu riječ.",
     "stepDiscuss": "Diskutujte, glasajte naglas, a zatim otkrijte karte.",
     "faqAnswer": "Ne. Cijela runda ostaje na jednom telefonu; se ne koristi nijedan nalog ili server.",
     "faqQuestion": "Trebaju li igrači odvojeni telefoni?",
     "example": "Većina igrača vidi čaj; jedan igrač vidi kafu.",
-    "start": "Počni"
+    "start": "Počni",
+    "imposterSees": "Šta vidi uljez?",
+    "modeSimilar": "Slična riječ",
+    "modeHint": "Nagovještaj",
+    "modeNone": "Bez riječi",
+    "imposter": "Uljez",
+    "youAreImposter": "Ti si uljez"
   },
   "wordPairs": [
     ["mačka", "pas"],

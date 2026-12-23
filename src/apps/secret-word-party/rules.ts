@@ -1,8 +1,14 @@
 export const MIN_PLAYERS = 3;
-export const MAX_PLAYERS = 8;
+export const MAX_PLAYERS = 12;
 
 export type WordPair = readonly [string, string];
 export type SecretRole = 'player' | 'undercover';
+/**
+ * What the undercover player sees. `similar`: the other word of the pair, without being told the role.
+ * `hint`: the role and the other word. `none`: the role and no word.
+ */
+export const imposterModes = ['similar', 'hint', 'none'] as const;
+export type ImposterMode = (typeof imposterModes)[number];
 export type Deal = {
   version: 1;
   seed: number;
@@ -11,7 +17,9 @@ export type Deal = {
   pairIndex: number;
   /** When true the undercover player holds the first word of the pair, otherwise the second. */
   swapWords: boolean;
+  imposterMode: ImposterMode;
 };
+/** `word` is empty only for the undercover player of a `none` round. */
 export type PlayerCard = { playerNumber: number; role: SecretRole; word: string };
 
 function randomSource(seed: number) {
@@ -31,6 +39,7 @@ export function createDeal(
   playerCount: number,
   pairCount: number,
   playedPairs: readonly number[] = [],
+  imposterMode: ImposterMode = 'similar',
 ): Deal {
   if (!Number.isInteger(seed) || seed < 0 || seed > 0xffff_ffff) {
     throw new RangeError('Seed must be an unsigned 32-bit integer.');
@@ -41,6 +50,7 @@ export function createDeal(
   if (!Number.isInteger(pairCount) || pairCount < 1 || pairCount > 1_000) {
     throw new RangeError('Word pair count is out of range.');
   }
+  if (!imposterModes.includes(imposterMode)) throw new RangeError('Unknown imposter mode.');
 
   const allPairs = Array.from({ length: pairCount }, (_, index) => index);
   const unplayed = allPairs.filter((index) => !playedPairs.includes(index));
@@ -53,6 +63,7 @@ export function createDeal(
     undercoverPlayer: Math.floor(random() * playerCount),
     pairIndex: choices[Math.floor(random() * choices.length)],
     swapWords: random() < 0.5,
+    imposterMode,
   };
 }
 
@@ -110,6 +121,9 @@ function validateDeal(deal: Deal, wordPairs: readonly WordPair[]) {
   if (typeof deal.swapWords !== 'boolean') {
     throw new RangeError('Deal word order is invalid.');
   }
+  if (!imposterModes.includes(deal.imposterMode)) {
+    throw new RangeError('Deal imposter mode is invalid.');
+  }
   if (
     !Array.isArray(wordPairs) ||
     !Number.isInteger(deal.pairIndex) ||
@@ -131,10 +145,11 @@ export function getPlayerCard(
     throw new RangeError('Player number is out of range.');
   }
   const undercover = playerNumber - 1 === deal.undercoverPlayer;
+  const word = undercover === deal.swapWords ? firstWord : secondWord;
   return {
     playerNumber,
     role: undercover ? 'undercover' : 'player',
-    word: undercover === deal.swapWords ? firstWord : secondWord,
+    word: undercover && deal.imposterMode === 'none' ? '' : word,
   };
 }
 

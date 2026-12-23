@@ -6,7 +6,7 @@
   "description": "Dlulisanani ngefoni eyodwa: abadlali abaningi bathola igama elilodwa kanti oyedwa uthola igama elihlobene. Xoxa, vota ngokuzwakalayo, bese uveza amakhadi.",
   "keywords": "Umdlalo wephathi yamagama oyimfihlo",
   "steps": [
-    "Khetha abadlali abangu-3 kuya kwabayi-8 bese uqala umzuliswano.",
+    "Khetha abadlali abangu-3 kuya kwabangu-12 bese uqala umzuliswano.",
     "Hambisa ifoni ukuze umdlali ngamunye abone ngasese igama elilodwa.",
     "Xoxa, vota ngokuzwakalayo, bese uveza amakhadi."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Ingabe abadlali badinga amafoni ahlukene?",
       "a": "Cha. Umzuliswano wonke uhlala ocingweni olulodwa; ayikho i-akhawunti noma iseva esetshenziswayo."
+    },
+    {
+      "q": "Umkhohlisi ubonani?",
+      "a": "Nikhetha ngaphambi komzuliswano ngamunye: igama elicishe lifane ngaphandle kokumtshela, umkhondo kuphela, noma alikho igama nhlobo."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Veza izindima",
     "undercover": "Igama elihlukile",
     "pairPackError": "Iphakethe lamagama lasendaweni alikwazanga ukulayishwa.",
-    "stepStart": "Khetha abadlali abangu-3 kuya kwabayi-8 bese uqala umzuliswano.",
+    "stepStart": "Khetha abadlali abangu-3 kuya kwabangu-12 bese uqala umzuliswano.",
     "stepPass": "Hambisa ifoni ukuze umdlali ngamunye abone ngasese igama elilodwa.",
     "stepDiscuss": "Xoxa, vota ngokuzwakalayo, bese uveza amakhadi.",
     "faqAnswer": "Cha. Umzuliswano wonke uhlala ocingweni olulodwa; ayikho i-akhawunti noma iseva esetshenziswayo.",
     "faqQuestion": "Ingabe abadlali badinga amafoni ahlukene?",
     "example": "Iningi labadlali libona itiye; omunye umdlali ubona ikhofi.",
-    "start": "Qala"
+    "start": "Qala",
+    "imposterSees": "Umkhohlisi ubonani?",
+    "modeSimilar": "Igama elicishe lifane",
+    "modeHint": "Umkhondo",
+    "modeNone": "Alikho igama",
+    "imposter": "Umkhohlisi",
+    "youAreImposter": "Nguwe umkhohlisi"
   },
   "wordPairs": [
     ["ikati", "inja"],

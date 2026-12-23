@@ -3,10 +3,10 @@
   "categoryName": "Party game wey you go pass phone",
   "title": "Party game wey get secret word | One fone",
   "summary": "Pass one phone: most players get one word, one player get another word wey relate.",
-  "description": "Pick 3 to 8 players and start di round. Pass di phone make everybody see dem own word private. Talk and vote loud, den show di cards.",
+  "description": "Pick 3 to 12 players and start di round. Pass di phone make everybody see dem own word private. Talk and vote loud, den show di cards.",
   "keywords": "Party game wey get secret word, pass one phone, secret word",
   "steps": [
-    "Pick 3 to 8 players and start di round.",
+    "Pick 3 to 12 players and start di round.",
     "Pass di phone make everybody see dem own word private.",
     "Talk and vote loud, den show di cards."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Players need different phones?",
       "a": "No. Everybody play di whole round for one phone; no account or server dey."
+    },
+    {
+      "q": "Wetin di imposter dey see?",
+      "a": "Una go choose before each round: word wey resemble but dem no tell am, only small clue, or no word at all."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Show di roles",
     "undercover": "Another word",
     "pairPackError": "Local word pack no load.",
-    "stepStart": "Pick 3 to 8 players and start di round.",
+    "stepStart": "Pick 3 to 12 players and start di round.",
     "stepPass": "Pass di phone make everybody see dem own word private.",
     "stepDiscuss": "Talk and vote loud, den show di cards.",
     "faqAnswer": "No. Everybody play di whole round for one phone; no account or server dey.",
     "faqQuestion": "Players need different phones?",
-    "example": "Most players see pussy cat; one player see dog."
+    "example": "Most players see pussy cat; one player see dog.",
+    "imposterSees": "Wetin di imposter dey see?",
+    "modeSimilar": "Word wey resemble",
+    "modeHint": "Small clue",
+    "modeNone": "No word at all",
+    "imposter": "Di imposter",
+    "youAreImposter": "Na you be di imposter"
   },
   "wordPairs": [
     ["Kat", "Dọg"],

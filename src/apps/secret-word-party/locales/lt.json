@@ -6,7 +6,7 @@
   "description": "Perduokite vieną telefoną: dauguma žaidėjų gauna vieną žodį, o vienas – susijusį žodį. Aptarkite, balsuokite garsiai, tada atskleiskite kortas.",
   "keywords": "Slaptas žodžių vakarėlio žaidimas",
   "steps": [
-    "Pasirinkite nuo 3 iki 8 žaidėjų ir pradėkite raundą.",
+    "Pasirinkite nuo 3 iki 12 žaidėjų ir pradėkite raundą.",
     "Padėkite telefoną, kad kiekvienas žaidėjas galėtų asmeniškai matyti vieną žodį.",
     "Aptarkite, balsuokite garsiai, tada atskleiskite kortas."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Ar žaidėjams reikia atskirų telefonų?",
       "a": "Ne. Visas turas lieka viename telefone; nenaudojama jokia paskyra ar serveris."
+    },
+    {
+      "q": "Ką mato apsimetėlis?",
+      "a": "Renkatės prieš kiekvieną raundą: panašus žodis jam to nepasakius, tik užuomina arba visai jokio žodžio."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Atskleisti vaidmenis",
     "undercover": "Skirtingas žodis",
     "pairPackError": "Nepavyko įkelti vietinio žodžių paketo.",
-    "stepStart": "Pasirinkite nuo 3 iki 8 žaidėjų ir pradėkite raundą.",
+    "stepStart": "Pasirinkite nuo 3 iki 12 žaidėjų ir pradėkite raundą.",
     "stepPass": "Padėkite telefoną, kad kiekvienas žaidėjas galėtų asmeniškai matyti vieną žodį.",
     "stepDiscuss": "Aptarkite, balsuokite garsiai, tada atskleiskite kortas.",
     "faqAnswer": "Ne. Visas turas lieka viename telefone; nenaudojama jokia paskyra ar serveris.",
     "faqQuestion": "Ar žaidėjams reikia atskirų telefonų?",
     "example": "Dauguma žaidėjų mato arbatą; vienas žaidėjas mato kavą.",
-    "start": "Pradėti"
+    "start": "Pradėti",
+    "imposterSees": "Ką mato apsimetėlis?",
+    "modeSimilar": "Panašus žodis",
+    "modeHint": "Užuomina",
+    "modeNone": "Be žodžio",
+    "imposter": "Apsimetėlis",
+    "youAreImposter": "Tu esi apsimetėlis"
   },
   "wordPairs": [
     ["katė", "šuo"],

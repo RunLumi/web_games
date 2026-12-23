@@ -3,10 +3,10 @@
   "categoryName": "Mitambo yepati nekupasirana",
   "title": "Mutambo wemazwi akavanzika wepati | Foni imwe",
   "summary": "Pfuudzai foni imwe chete: vatambi vazhinji vanowana izwi rimwe, mumwe chete awane izwi rine hukama naro.",
-  "description": "Sarudzai vatambi 3 kusvika 8, mobva matanga mutambo mutsva. Pfuudzai foni kuti mutambi mumwe nomumwe aone izwi rake ari oga. Kurukurai, vhotai zvinonzwika, mobva maratidza makadhi.",
+  "description": "Sarudzai vatambi 3 kusvika 12, mobva matanga mutambo mutsva. Pfuudzai foni kuti mutambi mumwe nomumwe aone izwi rake ari oga. Kurukurai, vhotai zvinonzwika, mobva maratidza makadhi.",
   "keywords": "Mutambo wemazwi akavanzika wepati, Pfuudzai foni imwe chete: vatambi vazhinji vanowana izwi rimwe, mumwe chete awane izwi rine hukama naro.",
   "steps": [
-    "Sarudzai vatambi 3 kusvika 8, mobva matanga mutambo mutsva.",
+    "Sarudzai vatambi 3 kusvika 12, mobva matanga mutambo mutsva.",
     "Pfuudzai foni kuti mutambi mumwe nomumwe aone izwi rake ari oga.",
     "Kurukurai, vhotai zvinonzwika, mobva maratidza makadhi."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Mutambi mumwe nomumwe anoda foni yake here?",
       "a": "Kwete. Mutambo wose unoitwa pafoni imwe; hapana account kana server inodiwa."
+    },
+    {
+      "q": "Munyepedzeri anoonei?",
+      "a": "Munosarudza raundi imwe neimwe isati yatanga: izwi rakafanana asi asingaudzwi, chinongedzo chete, kana kuti hapana izwi zvachose."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Ratidza mabasa",
     "undercover": "Rimwe shoko",
     "pairPackError": "Mazwi emuno haana kuvhurika.",
-    "stepStart": "Sarudzai vatambi 3 kusvika 8, mobva matanga mutambo mutsva.",
+    "stepStart": "Sarudzai vatambi 3 kusvika 12, mobva matanga mutambo mutsva.",
     "stepPass": "Pfuudzai foni kuti mutambi mumwe nomumwe aone izwi rake ari oga.",
     "stepDiscuss": "Kurukurai, vhotai zvinonzwika, mobva maratidza makadhi.",
     "faqAnswer": "Kwete. Mutambo wose unoitwa pafoni imwe; hapana account kana server inodiwa.",
     "faqQuestion": "Mutambi mumwe nomumwe anoda foni yake here?",
-    "example": "Vatambi vazhinji vanoona katsi; mutambi mumwe anoona imbwa."
+    "example": "Vatambi vazhinji vanoona katsi; mutambi mumwe anoona imbwa.",
+    "imposterSees": "Munyepedzeri anoonei?",
+    "modeSimilar": "Izwi rakafanana",
+    "modeHint": "Chinongedzo",
+    "modeNone": "Hapana izwi",
+    "imposter": "Munyepedzeri",
+    "youAreImposter": "Ndiwe munyepedzeri"
   },
   "wordPairs": [
     ["katsi", "imbwa"],

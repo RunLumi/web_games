@@ -6,7 +6,7 @@
   "description": "Predaj en telefon: večina igralcev dobi eno besedo, eden pa sorodno besedo. Razpravljajte, glasno glasujte in nato razkrijte karte.",
   "keywords": "Skrivna besedna družabna igra",
   "steps": [
-    "Izberite 3 do 8 igralcev in začnite krog.",
+    "Izberite 3 do 12 igralcev in začnite krog.",
     "Izročite telefon, tako da lahko vsak igralec zasebno vidi eno besedo.",
     "Razpravljajte, glasno glasujte in nato razkrijte karte."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Ali igralci potrebujejo ločene telefone?",
       "a": "Ne. Celoten krog ostane na enem telefonu; ni uporabljen noben račun ali strežnik."
+    },
+    {
+      "q": "Kaj vidi vsiljivec?",
+      "a": "Pred vsakim krogom izberete: podobna beseda, ne da bi vedel za svojo vlogo, samo namig ali sploh nobene besede."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Razkrijte vloge",
     "undercover": "Druga beseda",
     "pairPackError": "Lokalnega besednega paketa ni bilo mogoče naložiti.",
-    "stepStart": "Izberite 3 do 8 igralcev in začnite krog.",
+    "stepStart": "Izberite 3 do 12 igralcev in začnite krog.",
     "stepPass": "Izročite telefon, tako da lahko vsak igralec zasebno vidi eno besedo.",
     "stepDiscuss": "Razpravljajte, glasno glasujte in nato razkrijte karte.",
     "faqAnswer": "Ne. Celoten krog ostane na enem telefonu; ni uporabljen noben račun ali strežnik.",
     "faqQuestion": "Ali igralci potrebujejo ločene telefone?",
     "example": "Večina igralcev vidi čaj; en igralec vidi kavo.",
-    "start": "Začni"
+    "start": "Začni",
+    "imposterSees": "Kaj vidi vsiljivec?",
+    "modeSimilar": "Podobna beseda",
+    "modeHint": "Namig",
+    "modeNone": "Brez besede",
+    "imposter": "Vsiljivec",
+    "youAreImposter": "Vsiljivec si ti"
   },
   "wordPairs": [
     ["mačka", "pes"],

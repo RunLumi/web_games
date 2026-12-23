@@ -3,10 +3,10 @@
   "categoryName": "Party- en doorgeefgames",
   "title": "Imposter-spel met woorden | Gratis op één telefoon",
   "summary": "Geef één telefoon door: iedereen ziet hetzelfde woord, behalve de imposter, die een verwant woord ziet.",
-  "description": "Gratis imposter-spel met woorden voor 3 tot 8 spelers op één telefoon. Iedereen ziet stiekem een woord, de imposter krijgt een verwant woord. Overleg, stem en onthul de kaarten.",
+  "description": "Gratis imposter-spel met woorden voor 3 tot 12 spelers op één telefoon. Iedereen ziet stiekem een woord, de imposter krijgt een verwant woord. Overleg, stem en onthul de kaarten.",
   "keywords": "imposter spel woorden, imposter spel woorden online, imposter spel nederlands, partyspel op één telefoon",
   "steps": [
-    "Kies 3 tot 8 spelers en start de ronde.",
+    "Kies 3 tot 12 spelers en start de ronde.",
     "Geef de telefoon rond zodat elke speler privé één woord kan zien.",
     "Bespreek, stem hardop en onthul vervolgens de kaarten."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Hebben spelers aparte telefoons nodig?",
       "a": "Nee. De hele ronde blijft op één telefoon; er wordt geen account of server gebruikt."
+    },
+    {
+      "q": "Wat ziet de imposter?",
+      "a": "Jullie kiezen voor elke ronde: een verwant woord zonder dat hij het weet, alleen een aanwijzing of helemaal geen woord."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "De rollen onthullen",
     "undercover": "Ander woord",
     "pairPackError": "Het lokale woordpakket kan niet worden geladen.",
-    "stepStart": "Kies 3 tot 8 spelers en start de ronde.",
+    "stepStart": "Kies 3 tot 12 spelers en start de ronde.",
     "stepPass": "Geef de telefoon rond zodat elke speler privé één woord kan zien.",
     "stepDiscuss": "Bespreek, stem hardop en onthul vervolgens de kaarten.",
     "faqAnswer": "Nee. De hele ronde blijft op één telefoon; er wordt geen account of server gebruikt.",
     "faqQuestion": "Hebben spelers aparte telefoons nodig?",
     "example": "De meeste spelers zien thee; één speler ziet koffie.",
-    "start": "Start"
+    "start": "Start",
+    "imposterSees": "Wat ziet de imposter?",
+    "modeSimilar": "Verwant woord",
+    "modeHint": "Aanwijzing",
+    "modeNone": "Geen woord",
+    "imposter": "Imposter",
+    "youAreImposter": "Jij bent de imposter"
   },
   "wordPairs": [
     ["kat", "hond"],

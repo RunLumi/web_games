@@ -6,7 +6,7 @@
   "description": "Têlefonek derbas bike: pir lîstikvan yek peyvê digirin û yek jî peyvek têkildar distînin. Nîqaş bikin, bi dengekî bilind deng bidin, dûv re qertan eşkere bikin.",
   "keywords": "Lîstika partiyê ya peyva veşartî",
   "steps": [
-    "Ji 3 heta 8 lîstikvanan hilbijêrin û dora xwe bidin destpêkirin.",
+    "Ji 3 heta 12 lîstikvanan hilbijêrin û dora xwe bidin destpêkirin.",
     "Têlefonê bidin dora xwe da ku her lîstikvanek bi taybetî yek peyvê bibîne.",
     "Nîqaş bikin, bi dengekî bilind deng bidin, dûv re qertan eşkere bikin."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Ma lîstikvan hewceyê têlefonên cihêreng in?",
       "a": "Na. Tevahiya dora li ser yek têlefonê dimîne; tu hesab an server nayê bikaranîn."
+    },
+    {
+      "q": "Sextekar çi dibîne?",
+      "a": "Hûn berî her dorê hildibijêrin: peyveke mîna wê bêyî ku jê re bê gotin, tenê nîşanek, an jî qet peyv tune."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Rolan eşkere bikin",
     "undercover": "Peyva cûda",
     "pairPackError": "Pakêta peyva herêmî nehat barkirin.",
-    "stepStart": "Ji 3 heta 8 lîstikvanan hilbijêrin û dora xwe bidin destpêkirin.",
+    "stepStart": "Ji 3 heta 12 lîstikvanan hilbijêrin û dora xwe bidin destpêkirin.",
     "stepPass": "Têlefonê bidin dora xwe da ku her lîstikvanek bi taybetî yek peyvê bibîne.",
     "stepDiscuss": "Nîqaş bikin, bi dengekî bilind deng bidin, dûv re qertan eşkere bikin.",
     "faqAnswer": "Na. Tevahiya dora li ser yek têlefonê dimîne; tu hesab an server nayê bikaranîn.",
     "faqQuestion": "Ma lîstikvan hewceyê têlefonên cihêreng in?",
     "example": "Pir lîstikvan çayê dibînin; yek lîstikvan qehwe dibîne.",
-    "start": "Dest pê bike"
+    "start": "Dest pê bike",
+    "imposterSees": "Sextekar çi dibîne?",
+    "modeSimilar": "Peyva mîna wê",
+    "modeHint": "Nîşan",
+    "modeNone": "Bê peyv",
+    "imposter": "Sextekar",
+    "youAreImposter": "Sextekar tu yî"
   },
   "wordPairs": [
     ["pisîka", "kûçik"],

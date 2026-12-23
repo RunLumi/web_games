@@ -6,7 +6,7 @@
   "description": "Látið einn síma ganga á milli: flestir spilarar fá sama orðið og einn fær skylt orð. Ræðið saman, kjósið upphátt og sýnið síðan spilin.",
   "keywords": "Leyniorðaflokksleikur",
   "steps": [
-    "Veldu 3 til 8 leikmenn og byrjaðu umferðina.",
+    "Veldu 3 til 12 leikmenn og byrjaðu umferðina.",
     "Gefðu símanum í kringum sig svo hver leikmaður geti séð eitt orð fyrir sig.",
     "Ræðið saman, kjósið upphátt og sýnið síðan spilin."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Þurfa leikmenn sérstaka síma?",
       "a": "Nei. Öll umferðin er í einum síma; enginn reikningur eða þjónn er notaður."
+    },
+    {
+      "q": "Hvað sér svikarinn?",
+      "a": "Þið veljið fyrir hverja umferð: svipað orð án þess að hann viti það, aðeins vísbending eða alls ekkert orð."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Sýna hlutverkin",
     "undercover": "Annað orð",
     "pairPackError": "Ekki var hægt að hlaða staðbundnum orðapakka.",
-    "stepStart": "Veldu 3 til 8 leikmenn og byrjaðu umferðina.",
+    "stepStart": "Veldu 3 til 12 leikmenn og byrjaðu umferðina.",
     "stepPass": "Gefðu símanum í kringum sig svo hver leikmaður geti séð eitt orð fyrir sig.",
     "stepDiscuss": "Ræðið saman, kjósið upphátt og sýnið síðan spilin.",
     "faqAnswer": "Nei. Öll umferðin er í einum síma; enginn reikningur eða þjónn er notaður.",
     "faqQuestion": "Þurfa leikmenn sérstaka síma?",
     "example": "Flestir leikmenn sjá te; einn leikmaður sér kaffi.",
-    "start": "Byrja"
+    "start": "Byrja",
+    "imposterSees": "Hvað sér svikarinn?",
+    "modeSimilar": "Svipað orð",
+    "modeHint": "Vísbending",
+    "modeNone": "Ekkert orð",
+    "imposter": "Svikari",
+    "youAreImposter": "Þú ert svikarinn"
   },
   "wordPairs": [
     ["köttur", "hundur"],

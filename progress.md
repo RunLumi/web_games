@@ -2,6 +2,13 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Imposter word game: hint and no-word rounds, up to 12 players
+
+- The game only gave the imposter a similar word without telling them. Google suggests “imposter word game with hint” and “imposter word game online with hint” (read 2026-12-24; wording, not volume), and the store and browser listings found that day describe an imposter who does not get the word, for groups of up to 12 or 20. The group now chooses: a similar word, a hint, or no word.
+- The start setting is still the similar word, so the summaries and the names 谁是卧底 and ワードウルフ stay right. Seeds deal the same players and words as before.
+- The limit is 12 players instead of 8. All 122 locales have the new labels and a second question on the page; they are machine drafts.
+- The MCP tool takes `imposterMode`; without it the answers are unchanged.
+
 ## 2026-12-24 — Checkers, the twelfth game
 
 - Added `checkers` (G110 and G296): against the computer (three levels), on one phone, or turn by turn through links, with American, international (10 × 10), Brazilian, Russian, Spanish or Turkish rules. Each language starts with its usual rules or the nearest set; the choice is remembered.

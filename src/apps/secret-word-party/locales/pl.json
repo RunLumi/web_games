@@ -3,10 +3,10 @@
   "categoryName": "Gry imprezowe przekazywane dalej",
   "title": "Impostor: gra słowna | Za darmo, na jednym telefonie",
   "summary": "Podawajcie sobie telefon: wszyscy widzą to samo słowo, a impostor podobne.",
-  "description": "Darmowa gra słowna impostor dla 3–8 osób na jednym telefonie. Każdy w tajemnicy widzi swoje słowo, impostor dostaje podobne. Porozmawiajcie, zagłosujcie i odkryjcie karty.",
+  "description": "Darmowa gra słowna impostor dla 3–12 osób na jednym telefonie. Każdy w tajemnicy widzi swoje słowo, impostor dostaje podobne. Porozmawiajcie, zagłosujcie i odkryjcie karty.",
   "keywords": "gra impostor słowa, impostor gra słowna, gra imprezowa na jednym telefonie",
   "steps": [
-    "Wybierz od 3 do 8 graczy i rozpocznij rundę.",
+    "Wybierz od 3 do 12 graczy i rozpocznij rundę.",
     "Podaj telefon, aby każdy gracz mógł prywatnie zobaczyć jedno słowo.",
     "Dyskutuj, głosuj na głos, a następnie odkryj karty."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Czy gracze potrzebują oddzielnych telefonów?",
       "a": "Nie. Cała runda odbywa się na jednym telefonie; żadne konto ani serwer nie jest używany."
+    },
+    {
+      "q": "Co widzi impostor?",
+      "a": "Wybieracie przed każdą rundą: podobne słowo bez informowania go o roli, tylko podpowiedź albo żadnego słowa."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Pokaż role",
     "undercover": "Inne słowo",
     "pairPackError": "Nie można załadować lokalnego pakietu słów.",
-    "stepStart": "Wybierz od 3 do 8 graczy i rozpocznij rundę.",
+    "stepStart": "Wybierz od 3 do 12 graczy i rozpocznij rundę.",
     "stepPass": "Podaj telefon, aby każdy gracz mógł prywatnie zobaczyć jedno słowo.",
     "stepDiscuss": "Dyskutuj, głosuj na głos, a następnie odkryj karty.",
     "faqAnswer": "Nie. Cała runda odbywa się na jednym telefonie; żadne konto ani serwer nie jest używany.",
     "faqQuestion": "Czy gracze potrzebują oddzielnych telefonów?",
     "example": "Większość graczy widzi herbatę; jeden z graczy widzi kawę.",
-    "start": "Start"
+    "start": "Start",
+    "imposterSees": "Co widzi impostor?",
+    "modeSimilar": "Podobne słowo",
+    "modeHint": "Podpowiedź",
+    "modeNone": "Bez słowa",
+    "imposter": "Impostor",
+    "youAreImposter": "Jesteś impostorem"
   },
   "wordPairs": [
     ["kot", "pies"],

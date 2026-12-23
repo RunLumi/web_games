@@ -3,10 +3,10 @@
   "categoryName": "Trò chơi tiệc tùng chuyền tay",
   "title": "Ai là gián điệp | Trò chơi từ bí mật, chung một điện thoại",
   "summary": "Chuyền tay một điện thoại: mọi người thấy cùng một từ, riêng gián điệp thấy một từ gần giống.",
-  "description": "Chơi Ai là gián điệp miễn phí trên web cho 3 đến 8 người, chỉ cần một điện thoại. Mỗi người xem riêng một từ, gián điệp nhận từ gần giống. Thảo luận, bình chọn rồi lật thẻ.",
+  "description": "Chơi Ai là gián điệp miễn phí trên web cho 3 đến 12 người, chỉ cần một điện thoại. Mỗi người xem riêng một từ, gián điệp nhận từ gần giống. Thảo luận, bình chọn rồi lật thẻ.",
   "keywords": "ai là gián điệp, ai là gián điệp online, ai là gián điệp web, trò chơi từ bí mật, trò chơi nhóm một điện thoại",
   "steps": [
-    "Chọn từ 3 đến 8 người rồi bắt đầu lượt chơi.",
+    "Chọn từ 3 đến 12 người rồi bắt đầu lượt chơi.",
     "Chuyền điện thoại để mỗi người xem riêng một từ.",
     "Thảo luận, bình chọn bằng lời rồi mở các thẻ."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Mỗi người có cần một điện thoại riêng không?",
       "a": "Không. Cả lượt chơi diễn ra trên một điện thoại; không cần tài khoản hay máy chủ."
+    },
+    {
+      "q": "Gián điệp thấy gì?",
+      "a": "Cả nhóm chọn trước mỗi ván: một từ gần giống mà không được báo, chỉ một gợi ý, hoặc không có từ nào."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Mở vai trò",
     "undercover": "Người có từ khác",
     "pairPackError": "Không thể tải bộ từ trên thiết bị.",
-    "stepStart": "Chọn từ 3 đến 8 người rồi bắt đầu lượt chơi.",
+    "stepStart": "Chọn từ 3 đến 12 người rồi bắt đầu lượt chơi.",
     "stepPass": "Chuyền điện thoại để từng người xem riêng một từ.",
     "stepDiscuss": "Thảo luận, bình chọn bằng lời rồi mở các thẻ.",
     "faqAnswer": "Không. Cả lượt chơi diễn ra trên một điện thoại; không cần tài khoản hay máy chủ.",
     "faqQuestion": "Mỗi người có cần một điện thoại riêng không?",
-    "example": "Đa số người chơi thấy trà; một người thấy cà phê."
+    "example": "Đa số người chơi thấy trà; một người thấy cà phê.",
+    "imposterSees": "Gián điệp thấy gì?",
+    "modeSimilar": "Từ gần giống",
+    "modeHint": "Gợi ý",
+    "modeNone": "Không có từ",
+    "imposter": "Gián điệp",
+    "youAreImposter": "Bạn là gián điệp"
   },
   "wordPairs": [
     ["mèo", "chó"],
