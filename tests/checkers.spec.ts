@@ -186,22 +186,29 @@ test('a forced capture is shown, and a long one is played jump by jump', async (
   expect((await state(page)).chain).not.toBeNull();
 });
 
-test('a forced capture does not move the board on a small phone', async ({ page }) => {
-  let forced = createGame('american');
-  const whole = wholeGame('american');
-  while (!mustCapture(forced)) forced = playMove(forced, whole.moves[forced.moves.length]);
-  const before = replay('american', forced.moves.slice(0, -1));
-  await page.setViewportSize({ width: 320, height: 640 });
-  for (const { id, urlPrefix } of locales) {
-    const tops: number[] = [];
-    for (const game of [before, forced]) {
+// Two halves, so that a slow machine has time for every language.
+for (const half of [0, 1]) {
+  test(`a forced capture does not move the board on a small phone, part ${half + 1}`, async ({
+    page,
+  }) => {
+    let forced = createGame('american');
+    const whole = wholeGame('american');
+    while (!mustCapture(forced)) forced = playMove(forced, whole.moves[forced.moves.length]);
+    await page.setViewportSize({ width: 320, height: 640 });
+    for (const { id, urlPrefix } of locales.filter((_, index) => index % 2 === half)) {
       await page.goto('about:blank');
-      await open(page, `${urlPrefix ? `/${urlPrefix}` : ''}${path}${moveFragment(game)}`);
-      tops.push(await board(page).evaluate((element) => (element as HTMLElement).offsetTop));
+      await open(page, `${urlPrefix ? `/${urlPrefix}` : ''}${path}${moveFragment(forced)}`);
+      await expect(page.locator('.checkers-hint'), id).toBeVisible();
+      const [withHint, without] = await board(page).evaluate((element) => {
+        const top = () => (element as HTMLElement).offsetTop;
+        const shown = top();
+        document.querySelector<HTMLElement>('.checkers-hint')!.style.display = 'none';
+        return [shown, top()];
+      });
+      expect(withHint, id).toBe(without);
     }
-    expect(tops[1], id).toBe(tops[0]);
-  }
-});
+  });
+}
 
 test('a piece can be dragged with the mouse, and a bad drop puts it back', async ({ page }) => {
   await open(page, path);
