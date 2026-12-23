@@ -587,7 +587,7 @@ export function createServer(remote = false) {
     {
       title: 'Mancala rules',
       description:
-        'Replay a bounded list of pits in a mancala game and return the stones in every pit, both stores, the legal moves and the result, or suggest one pit for the side to move at the easy or medium level. Six pits a side, four stones in each. Player 1 owns pits 0 to 5 and store 6, player 2 owns pits 7 to 12 and store 13. A last stone in your own store gives another turn. With the capture rule a last stone in an empty pit of your own takes the stones opposite; with the avalanche rule a last stone in a filled pit picks that pit up and carries on. This tool does not connect players or save games.',
+        'Replay a bounded list of pits in a mancala game and return the stones in every pit, both stores, the legal moves and the result, or suggest one pit for the side to move at the easy or medium level. Six pits a side, four stones in each. Player 1 owns pits 0 to 5 and store 6, player 2 owns pits 7 to 12 and store 13. A last stone in your own store gives another turn. With the capture rule a last stone in an empty pit of your own goes into your store together with the stones opposite, if there are any; with the avalanche rule a last stone in a filled pit picks that pit up and carries on. This tool does not connect players or save games.',
       inputSchema: {
         action: z.enum(['replay', 'suggest']).default('replay'),
         rule: z.enum(['capture', 'avalanche']).default('capture'),

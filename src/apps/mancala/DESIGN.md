@@ -20,7 +20,7 @@ Use the supplied Geist face.
 
 ## Board and touch
 
-On a phone the two stores lie above and below the pits, so all six pits of a row fit 320 px and are at least 44 px wide. From 700 px the stores stand at the ends. Your own pits are always the near row and your store is at its right end, also when you move second or open a friend's link. A tap plays. Resting a finger for almost half a second only shows where the move ends. Swipes scroll the page. A mouse shows the same outline and plays on click. Left and right arrows move along a row, up and down change rows; Enter and Space play. The board is one Tab stop.
+On a phone the two stores lie above and below the pits, so all six pits of a row fit 320 px and are at least 44 px wide. From 700 px the stores stand at the ends. Your own pits and store are always the near ones, also when you move second or open a friend's link. A tap plays. Resting a finger for almost half a second only shows where the move ends. Swipes scroll the page. A mouse shows the same outline and plays on click. Left and right arrows move along a row, up and down change rows; Enter and Space play. The board is one Tab stop.
 
 ## Controls
 
@@ -28,7 +28,7 @@ The controls, turns, links and streaks come from the shared `turn-game.tsx`, wit
 
 ## Rules in use
 
-Six pits a side, four stones in each. A last stone in your own store gives another turn. In the usual game a last stone in an empty pit of your own takes the stones opposite, if there are any. In avalanche mode a last stone in a filled pit picks that pit up and carries on, and nothing is taken. When one side has no stones left to play, the other side keeps its own.
+Six pits a side, four stones in each. A last stone in your own store gives another turn. In the usual game a last stone in an empty pit of your own goes into your store together with the stones opposite, if there are any. In avalanche mode a last stone in a filled pit picks that pit up and carries on, and nothing is taken. When one side has no stones left to play, the other side keeps its own.
 
 ## Levels
 
@@ -36,7 +36,7 @@ Easy mostly plays at random. Medium looks two moves ahead and Hard as far as 150
 
 ## Motion
 
-One stone every 130 ms, every 55 ms while more than 16 steps are waiting, and every 25 ms while more than 60 are. A tap on the board during a move finishes it at once and plays nothing. Reduced motion shows the finished move with its last place outlined.
+One stone every 130 ms, every 55 ms while more than 16 steps are waiting, and every 25 ms while more than 60 are. A tap on a pit during a move finishes it at once and plays nothing. Reduced motion shows the finished move with its last place outlined.
 
 ## Full-screen
 

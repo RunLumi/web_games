@@ -202,7 +202,7 @@ test('the computer plays legal moves, and the same request gives the same move',
   assert.throws(() => chooseMove(replay('capture', shortGame), 'easy', 1), /finished/);
 });
 
-test('medium takes a big capture and hard plays the last stones perfectly', () => {
+test('medium takes a big capture, and hard keeps the result of a capture ending', () => {
   const capture = position('capture', 1, [1, 0, 0, 0, 0, 3, 5, 1, 1, 1, 1, 9, 1, 5]);
   assert.equal(chooseMove(capture, 'medium', 1), 0);
 

@@ -8,7 +8,7 @@
   "steps": [
     "Rakip seç: bilgisayar, bu telefondaki bir arkadaşın veya bağlantıyla bir arkadaşın.",
     "Altı kuyundan birini seç. İçindeki taşlar saat yönünün tersine, sonraki kuyulara birer birer düşer. Kendi haznene de bir taş gider, ama rakibin haznesi atlanır. Son taş haznene düşerse tekrar oynarsın.",
-    "Son taş senin tarafındaki boş bir kuyuya düşerse ve karşı kuyuda taş varsa, hepsi haznene gider. Bir tarafın kuyularında taş kalmayınca, diğer taraf kendi kuyularındaki taşları alır. Daha çok taşı olan oyuncu kazanır."
+    "Son taş senin tarafındaki boş bir kuyuya düşerse ve karşı kuyuda taş varsa, o taş ve karşıdaki tüm taşlar haznene gider. Bir tarafın kuyularında taş kalmayınca, diğer taraf kendi kuyularındaki taşları alır. Daha çok taşı olan oyuncu kazanır."
   ],
   "example": "Başta her kuyuda dört taş vardır. Üçüncü kuyunu oyna: taşlar dördüncü, beşinci ve altıncı kuyuna, sonra da haznene düşer. Sonuncusu haznene düştüğü için tekrar oynarsın.",
   "faqs": [

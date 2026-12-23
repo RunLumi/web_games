@@ -103,6 +103,10 @@ test('a round against the computer ends, is recorded and can be shared', async (
   await press(page, 'New game');
   await expect.poll(async () => (await state(page)).moves.length).toBeGreaterThan(0);
   expect((await state(page)).mySide).toBe('Player 2');
+  // This opening has an extra turn. It must not lock the level before the player has moved.
+  await expect.poll(async () => (await state(page)).turn).toBe('Player 2');
+  expect((await state(page)).moves.length).toBeGreaterThan(1);
+  await expect(page.getByRole('button', { name: 'Easy', exact: true })).toBeEnabled();
   const [own, other] = [await pit(page, 7).boundingBox(), await pit(page, 0).boundingBox()];
   expect(own!.y).toBeGreaterThan(other!.y);
   expect(errors).toEqual([]);
@@ -198,7 +202,10 @@ test('the extra-turn line and undo do not move the board, and the mode is rememb
   await open(page, path);
   await press(page, 'One phone');
   await pit(page, 2).click();
+  const top = () => board(page).evaluate((element) => (element as HTMLElement).offsetTop);
+  const before = await top();
   await press(page, 'Undo');
+  expect(await top()).toBe(before);
   expect((await state(page)).moves).toEqual([]);
   await expect(page.locator('.is-landed')).toHaveCount(0);
   await page.getByRole('checkbox', { name: 'Avalanche mode' }).check();
