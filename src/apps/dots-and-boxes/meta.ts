@@ -5,7 +5,7 @@ export default {
   published: true,
   translationStatus: 'machine-draft',
   category: 'two-player',
-  tags: ['two-player', 'dots'],
+  tags: ['two-player', 'dots', 'vs-computer', 'link-challenge'],
   order: 1000,
   icon: 'device-gamepad-2',
 } satisfies Meta;

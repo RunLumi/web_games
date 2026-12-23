@@ -1,12 +1,12 @@
 {
   "name": "Pontos e quadrados",
   "categoryName": "Jogos para duas pessoas",
-  "title": "Pontos e quadrados online | Jogo grátis para duas pessoas",
-  "summary": "Um jogo rápido para duas pessoas no mesmo celular.",
-  "description": "Cada pessoa desenha uma linha na sua vez. Fechar um quadrado vale um ponto e dá outra jogada. Vence quem conquistar mais quadrados. Não precisa de conta nem internet.",
-  "keywords": "pontos e quadrados, jogo de grade para duas pessoas, desenhar quadrados no celular",
+  "title": "Pontos e quadrados | Contra o computador ou para 2 jogadores",
+  "summary": "Pontos e quadrados: contra o computador, no celular ou por link.",
+  "description": "Cada pessoa desenha uma linha na sua vez. Fechar um quadrado vale um ponto e dá outra jogada. Vence quem conquistar mais quadrados. Jogue contra o computador em três níveis, dividam um celular ou envie jogadas por link. Sem conta.",
+  "keywords": "pontos e quadrados, jogo de grade para duas pessoas, desenhar quadrados no celular, Pontos e quadrados contra o computador, Pontos e quadrados com amigos",
   "steps": [
-    "Toque em Novo jogo. A pessoa 1 começa.",
+    "Escolha o adversário: o computador, um amigo neste celular ou um amigo por link.",
     "Desenhe uma linha livre. Fechar um quadrado vale um ponto e mais uma jogada.",
     "Quando todos os quadrados forem ocupados, vence quem tiver mais pontos."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Duas pessoas podem jogar no mesmo celular?",
       "a": "Sim. Revezem na mesma tela. O jogo funciona neste navegador, sem conta nem servidor."
+    },
+    {
+      "q": "Como jogar com um amigo por link?",
+      "a": "Faça sua jogada, toque em Enviar jogada e compartilhe o link. Seu amigo abre, joga e manda um novo link de volta. As jogadas vão dentro do link, então vocês não precisam de conta nem estar on-line ao mesmo tempo."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Apenas suas configurações e suas sequências de vitórias contra o computador, neste navegador. Sair de uma partida inacabada depois de fazer cinco ou mais jogadas suas encerra a sequência atual."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Empate.",
     "newGame": "Novo jogo",
     "share": "Compartilhar resultado",
-    "resultTitle": "Resultado",
     "resultShared": "Resultado pronto para compartilhar.",
     "shareUnavailable": "Não é possível compartilhar neste navegador.",
     "fullscreen": "Tela cheia",
-    "gameName": "Pontos e quadrados"
+    "gameName": "Pontos e quadrados",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "Um celular",
+    "byLink": "Por link",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "undo": "Desfazer",
+    "you": "Você",
+    "friend": "Amigo",
+    "sendMove": "Enviar jogada",
+    "waiting": "Envie esta jogada e espere o link do seu amigo.",
+    "streak": "Vitórias seguidas",
+    "best": "Recorde",
+    "largeBoard": "Tabuleiro grande (4 × 4)"
   }
 }

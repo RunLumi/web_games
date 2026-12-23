@@ -465,12 +465,13 @@ test('Dots and Boxes completes a full round and resets its local board', async (
   await page.keyboard.press('Escape');
   await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'false');
 
+  await page.getByRole('button', { name: 'One phone', exact: true }).click();
   const firstEdge = page.getByRole('button', { name: 'Draw horizontal edge 1, 1' });
   await firstEdge.click();
   await expect(firstEdge).toBeDisabled();
   const firstState = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
-  expect(firstState.moves).toBe(1);
-  expect(firstState.turn).toBe(2);
+  expect(firstState.moves).toEqual([0]);
+  expect(firstState.turn).toBe('Player 2');
 
   const edges = page.locator('.dots-grid button');
   const count = await edges.count();
@@ -480,13 +481,13 @@ test('Dots and Boxes completes a full round and resets its local board', async (
   }
   await expect(page.locator('.dots-status')).toContainText('Wins:');
   const finalState = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
-  expect(finalState.mode).toBe('finished');
-  expect(finalState.moves).toBe(24);
+  expect(finalState.mode).toBe('won');
+  expect(finalState.moves).toHaveLength(24);
   expect(finalState.scores[0] + finalState.scores[1]).toBe(9);
   await page.getByRole('button', { name: 'New game' }).click();
   const reset = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
   expect(reset.mode).toBe('playing');
-  expect(reset.moves).toBe(0);
+  expect(reset.moves).toEqual([]);
   expect(errors).toEqual([]);
 });
 
@@ -947,7 +948,7 @@ test('game locale switching preserves the game route and supports RTL', async ({
     .first()
     .click();
   const state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
-  expect(state.moves).toBe(1);
+  expect(state.moves[0]).toBe(0);
 });
 
 for (const width of [320, 375, 768, 1440])
@@ -1062,7 +1063,7 @@ test('all nine games accept phone touch input', async ({ browser }) => {
     await open(page, '/dots-and-boxes');
     await page.locator('.dots-grid button').first().tap();
     let state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
-    expect(state.moves).toBe(1);
+    expect(state.moves[0]).toBe(0);
 
     await open(page, '/mental-math-sprint');
     await page.getByRole('button', { name: 'Start', exact: true }).tap();

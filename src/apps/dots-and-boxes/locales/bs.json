@@ -1,12 +1,12 @@
 {
   "name": "Tačke i kvadrati",
   "categoryName": "Igre za dvoje",
-  "title": "Tačke i kvadrati na mreži | Besplatna igra za dvoje",
-  "summary": "Brza igra za dvoje na jednom telefonu.",
-  "description": "Naizmjenično crtajte linije. Zatvoren kvadrat donosi bod i dodatni potez. Pobjeđuje igrač s više kvadrata. Nalog i internet nisu potrebni.",
-  "keywords": "tačke i kvadrati, igra na mreži za dvoje, crtanje kvadrata na telefonu",
+  "title": "Tačke i kvadrati online | Protiv računara ili za dva igrača",
+  "summary": "Tačke i kvadrati: protiv računara, na telefonu ili putem linka.",
+  "description": "Naizmjenično crtajte linije. Zatvoren kvadrat donosi bod i dodatni potez. Pobjeđuje igrač s više kvadrata. Igrajte protiv računara na tri nivoa, na jednom telefonu ili s prijateljem putem linka. Nalog nije potreban.",
+  "keywords": "tačke i kvadrati, igra na mreži za dvoje, crtanje kvadrata na telefonu, Tačke i kvadrati protiv računara, Tačke i kvadrati s prijateljem",
   "steps": [
-    "Dodirnite Nova igra. Igrač 1 počinje.",
+    "Izaberite protivnika: računar, prijatelja na ovom telefonu ili prijatelja putem linka.",
     "Nacrtajte slobodnu liniju. Zatvoren kvadrat donosi bod i dodatni potez.",
     "Kada su svi kvadrati zauzeti, pobjeđuje veći rezultat."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Mogu li dvije osobe igrati na jednom telefonu?",
       "a": "Da. Igrajte naizmjenično na istom ekranu. Igra radi u pregledniku bez naloga i servera."
+    },
+    {
+      "q": "Kako da igram s prijateljem putem linka?",
+      "a": "Odigrajte potez, dodirnite „Pošalji potez“ i podijelite link. Prijatelj ga otvori, odigra i pošalje novi link nazad. Potezi putuju unutar linka, pa vam ne trebaju nalozi niti da budete na mreži u isto vrijeme."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo vaše postavke i nizove pobjeda protiv računara, u ovom pregledniku. Ako napustite nezavršenu igru nakon pet ili više svojih poteza, trenutni niz pobjeda se prekida."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Neriješeno.",
     "newGame": "Nova igra",
     "share": "Podijeli rezultat",
-    "resultTitle": "Rezultat",
     "resultShared": "Rezultat je spreman za dijeljenje.",
     "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
     "fullscreen": "Cijeli ekran",
-    "gameName": "Tačke i kvadrati"
+    "gameName": "Tačke i kvadrati",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan tel.",
+    "byLink": "Putem linka",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "undo": "Vrati",
+    "you": "Vi",
+    "friend": "Prijatelj",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošaljite ovaj potez, pa sačekajte prijateljev link.",
+    "streak": "Niz pobjeda",
+    "best": "Rekord",
+    "largeBoard": "Velika ploča (4 × 4)"
   }
 }

@@ -1,12 +1,12 @@
 {
   "name": "Kolletjies en blokkies",
   "categoryName": "Speletjies vir twee",
-  "title": "Kolletjies en blokkies aanlyn | Gratis speletjie vir twee",
-  "summary": "'n Vinnige speletjie vir twee op een foon.",
-  "description": "Teken beurte om 'n lyn. Wie 'n blokkie toemaak, kry 'n punt en speel weer. Die speler met die meeste blokkies wen. Geen rekening of internet nodig nie.",
-  "keywords": "kolletjies en blokkies, roosterspeletjie vir twee, teken blokkies op 'n foon",
+  "title": "Kolletjies en blokkies aanlyn | Teen rekenaar of vir 2 spelers",
+  "summary": "Kolletjies en blokkies: teen die rekenaar, op een foon of per skakel.",
+  "description": "Teken beurte om 'n lyn. Wie 'n blokkie toemaak, kry 'n punt en speel weer. Die speler met die meeste blokkies wen. Speel teen die rekenaar op drie vlakke, deel een foon, of stuur skuiwe as skakels. Geen rekening is nodig nie.",
+  "keywords": "kolletjies en blokkies, roosterspeletjie vir twee, teken blokkies op 'n foon, Kolletjies en blokkies teen rekenaar, Kolletjies en blokkies met vriende",
   "steps": [
-    "Tik Nuwe speletjie. Speler 1 begin.",
+    "Kies 'n teenstander: die rekenaar, 'n vriend op hierdie foon, of 'n vriend per skakel.",
     "Teken 'n oop sy. 'n Toegemaakte blokkie gee 'n punt en nog 'n beurt.",
     "Wanneer al die blokkies geneem is, wen die hoogste telling."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Kan twee mense op een foon speel?",
       "a": "Ja. Maak beurte op dieselfde skerm. Die speletjie werk in die blaaier sonder 'n rekening of bediener."
+    },
+    {
+      "q": "Hoe speel ek teen 'n vriend per skakel?",
+      "a": "Maak jou skuif, tik Stuur skuif en deel die skakel. Jou vriend maak dit oop, speel en stuur 'n nuwe skakel terug. Die skuiwe reis binne-in die skakel, so julle het nie rekeninge nodig nie en hoef nie tegelyk aanlyn te wees nie."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Net jou instellings en jou wenreekse teen die rekenaar, in hierdie blaaier. As jy 'n onvoltooide speletjie verlaat nadat jy self vyf of meer skuiwe gemaak het, eindig die huidige wenreeks."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Gelykop.",
     "newGame": "Nuwe speletjie",
     "share": "Deel uitslag",
-    "resultTitle": "Uitslag",
     "resultShared": "Uitslag gereed om te deel.",
     "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
     "fullscreen": "Volskerm",
-    "gameName": "Kolletjies en blokkies"
+    "gameName": "Kolletjies en blokkies",
+    "opponent": "Teenstander",
+    "computer": "Rekenaar",
+    "onePhone": "Een foon",
+    "byLink": "Per skakel",
+    "level": "Vlak",
+    "easy": "Maklik",
+    "medium": "Gemiddeld",
+    "hard": "Moeilik",
+    "undo": "Ontdoen",
+    "you": "Jy",
+    "friend": "Vriend",
+    "sendMove": "Stuur skuif",
+    "waiting": "Stuur hierdie skuif en wag dan vir jou vriend se skakel.",
+    "streak": "Wenreeks",
+    "best": "Rekord",
+    "largeBoard": "Groot bord (4 × 4)"
   }
 }

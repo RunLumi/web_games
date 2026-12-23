@@ -1,12 +1,12 @@
 {
   "name": "Punkten a Felder",
   "categoryName": "Spiller fir zwee",
-  "title": "Punkten a Felder online | Gratis Spill fir zwee",
-  "summary": "E séiert Spill fir zwee op engem Telefon.",
-  "description": "Zeechent ofwiesselnd eng Linn. Wann e Feld zou ass, kritt een e Punkt an en extra Tour. Wien déi meescht Felder kritt, gewënnt. Kee Kont an keen Internet néideg.",
-  "keywords": "Punkten a Felder, Gitterspill fir zwee, Felder um Telefon zeechnen",
+  "title": "Punkten a Felder | Géint de Computer oder zu zwee",
+  "summary": "Punkten a Felder: Computer, een Telefon oder per Link.",
+  "description": "Zeechent ofwiesselnd eng Linn. Wann e Feld zou ass, kritt een e Punkt an en extra Tour. Wien déi meescht Felder kritt, gewënnt. Spillt géint de Computer an dräi Niveauen, deelt en Telefon oder schéckt Linken. Ouni Kont.",
+  "keywords": "Punkten a Felder, Gitterspill fir zwee, Felder um Telefon zeechnen, Punkten a Felder géint de computer, Punkten a Felder mat frënn",
   "steps": [
-    "Tippt op Neit Spill. Spiller 1 fänkt un.",
+    "Wielt e Géigner: de Computer, e Frënd op dësem Telefon oder e Frënd per Link.",
     "Zeechent eng fräi Säit. E zouent Feld gëtt e Punkt an en extra Tour.",
     "Wann all Felder geholl sinn, gewënnt déi méi héich Punktzuel."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Kënnen zwee Leit op engem Telefon spillen?",
       "a": "Jo. Spillt ofwiesselnd um selwechten Ecran. D'Spill leeft am Browser ouni Kont oder Server."
+    },
+    {
+      "q": "Wéi spillen ech per Link géint e Frënd?",
+      "a": "Maacht Ären Zuch, tippt op „Zuch schécken“ an deelt de Link. Äre Frënd mécht en op, spillt a schéckt en neie Link zréck. D'Zich reesen am Link mat, dir braucht also weder Konten nach musst dir gläichzäiteg online sinn."
+    },
+    {
+      "q": "Wat späichert d'Spill?",
+      "a": "Nëmmen Är Astellungen an Är Victoiresserie géint de Computer, an dësem Browser. Wann Dir en net fäerdegt Spill no fënnef oder méi eegenen Zich verloosst, ass déi aktuell Victoiresserie eriwwer."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Gläichspill.",
     "newGame": "Neit Spill",
     "share": "Resultat deelen",
-    "resultTitle": "Resultat",
     "resultShared": "D'Resultat ass prett fir ze deelen.",
     "shareUnavailable": "Deelen ass an dësem Browser net verfügbar.",
     "fullscreen": "Vollbild",
-    "gameName": "Punkten a Felder"
+    "gameName": "Punkten a Felder",
+    "opponent": "Géigner",
+    "computer": "De Computer",
+    "onePhone": "Een Telefon",
+    "byLink": "Per Link",
+    "level": "Niveau",
+    "easy": "Liicht",
+    "medium": "Mëttel",
+    "hard": "Schwéier",
+    "undo": "Zréck",
+    "you": "Dir",
+    "friend": "Frënd",
+    "sendMove": "Zuch schécken",
+    "waiting": "Schéckt dësen Zuch a waart dann op de Link vun Ärem Frënd.",
+    "streak": "Victoiresserie",
+    "best": "Rekord",
+    "largeBoard": "Grousst Spillfeld (4 × 4)"
   }
 }

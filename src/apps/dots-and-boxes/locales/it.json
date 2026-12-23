@@ -1,12 +1,12 @@
 {
   "name": "Punti e quadrati",
   "categoryName": "Giochi per due",
-  "title": "Punti e quadrati online | Gioco gratis per due",
-  "summary": "Un gioco veloce per due sullo stesso telefono.",
-  "description": "A turno, disegnate un lato. Chiude un quadrato? Ottieni un punto e giochi ancora. Vince chi conquista più quadrati. Non servono account o Internet.",
-  "keywords": "punti e quadrati, gioco a griglia per due, disegnare quadrati sul telefono",
+  "title": "Punti e quadrati online | Contro il computer o in 2 giocatori",
+  "summary": "Punti e quadrati: col computer, su un telefono o via link.",
+  "description": "A turno, disegnate un lato. Chi chiude un quadrato ottiene un punto e gioca ancora. Vince chi conquista più quadrati. Sfida il computer su tre livelli, condividete un telefono o manda le mosse via link. Non serve un account.",
+  "keywords": "punti e quadrati, gioco a griglia per due, disegnare quadrati sul telefono, Punti e quadrati contro il computer, Punti e quadrati con amici",
   "steps": [
-    "Tocca Nuova partita. Inizia il giocatore 1.",
+    "Scegli l’avversario: il computer, un amico su questo telefono o un amico via link.",
     "Disegna un lato libero. Chiudere un quadrato vale un punto e un altro turno.",
     "Quando tutti i quadrati sono assegnati, vince chi ha più punti."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Due persone possono giocare sullo stesso telefono?",
       "a": "Sì. Giocate a turno sullo stesso schermo. Il gioco funziona nel browser, senza account o server."
+    },
+    {
+      "q": "Come si gioca con un amico via link?",
+      "a": "Fai la tua mossa, tocca Invia mossa e condividi il link. Il tuo amico lo apre, gioca e ti rimanda un nuovo link. Le mosse viaggiano dentro il link, quindi non servono account né essere online nello stesso momento."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Solo le tue impostazioni e le serie di vittorie contro il computer, in questo browser. Abbandonare una partita non finita dopo aver fatto cinque o più mosse tue interrompe la serie in corso."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Pareggio.",
     "newGame": "Nuova partita",
     "share": "Condividi risultato",
-    "resultTitle": "Risultato",
     "resultShared": "Risultato pronto da condividere.",
     "shareUnavailable": "La condivisione non è disponibile in questo browser.",
     "fullscreen": "Schermo intero",
-    "gameName": "Punti e quadrati"
+    "gameName": "Punti e quadrati",
+    "opponent": "Avversario",
+    "computer": "PC",
+    "onePhone": "Un telefono",
+    "byLink": "Via link",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "undo": "Annulla",
+    "you": "Tu",
+    "friend": "Amico",
+    "sendMove": "Invia mossa",
+    "waiting": "Invia questa mossa, poi aspetta il link del tuo amico.",
+    "streak": "Serie di vittorie",
+    "best": "Record",
+    "largeBoard": "Griglia grande (4 × 4)"
   }
 }

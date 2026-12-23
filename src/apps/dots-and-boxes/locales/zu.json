@@ -1,12 +1,12 @@
 {
   "name": "Amachashazi namabhokisi",
   "categoryName": "Imidlalo yabadlali ababili",
-  "title": "Amachashazi namabhokisi ku-inthanethi | Umdlalo wamahhala wababili",
-  "summary": "Umdlalo osheshayo wabantu ababili ocingweni olulodwa.",
-  "description": "Shintshanani ngokudweba umugqa. Ukuvala ibhokisi kunikeza iphuzu nelinye ithuba. Othola amabhokisi amaningi uyawina. I-akhawunti noma i-inthanethi akudingeki.",
-  "keywords": "amachashazi namabhokisi, umdlalo wegridi wabadlali ababili, dweba amabhokisi ocingweni",
+  "title": "Amachashazi namabhokisi | Nekhompyutha noma Abadlali Ababili",
+  "summary": "Amachashazi namabhokisi: ikhompyutha, ucingo olulodwa noma ilinki.",
+  "description": "Shintshanani ngokudweba umugqa. Ukuvala ibhokisi kunikeza iphuzu nelinye ithuba. Othola amabhokisi amaningi uyawina. Dlala nekhompyutha emazingeni amathathu, nisebenzise ucingo olulodwa, noma uthumele iminyakazo ngelinki.",
+  "keywords": "amachashazi namabhokisi, umdlalo wegridi wabadlali ababili, dweba amabhokisi ocingweni, umdlalo wAmachashazi namabhokisi, Amachashazi namabhokisi abadlali ababili, Amachashazi namabhokisi nekhompyutha, Amachashazi namabhokisi nomngani",
   "steps": [
-    "Cindezela Umdlalo omusha. Umdlali 1 uqala.",
+    "Khetha ophikisana naye: ikhompyutha, umngani kulolu cingo, noma umngani ngelinki.",
     "Dweba uhlangothi olungenalutho. Ukuvala ibhokisi kunikeza iphuzu nelinye ithuba.",
     "Uma wonke amabhokisi ethathiwe, amaphuzu amaningi ayawina."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Bangadlala abantu ababili ocingweni olulodwa?",
       "a": "Yebo. Shintshanani esikrinini esisodwa. Umdlalo usebenza esipheqululini ngaphandle kwe-akhawunti noma iseva."
+    },
+    {
+      "q": "Ngidlala kanjani nomngani ngelinki?",
+      "a": "Yenza umnyakazo wakho, uthinte u-Thumela umnyakazo bese wabelana ngelinki. Umngani wakho uyayivula, adlale, abuyisele ilinki entsha. Iminyakazo ihamba ngaphakathi kwelinki, ngakho anidingi ama-akhawunti noma ukuba ku-inthanethi ngesikhathi esisodwa."
+    },
+    {
+      "q": "Umdlalo ulondolozani?",
+      "a": "Izilungiselelo zakho nokuwina kwakho okulandelanayo ngokumelene nekhompyutha kuphela, kulesi siphequluli. Ukushiya umdlalo ongakapheli ngemva kokwenza iminyakazo yakho emihlanu noma ngaphezulu kuqeda ukuwina kulandelana kwamanje."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Ukulingana.",
     "newGame": "Umdlalo omusha",
     "share": "Yabelana ngomphumela",
-    "resultTitle": "Umphumela",
     "resultShared": "Umphumela usulungele ukwabiwa.",
     "shareUnavailable": "Ukwabelana akutholakali kulesi siphequluli.",
     "fullscreen": "Isikrini esigcwele",
-    "gameName": "Amachashazi namabhokisi"
+    "gameName": "Amachashazi namabhokisi",
+    "opponent": "Ophikisana naye",
+    "computer": "Ikhompyutha",
+    "onePhone": "Ifoni eyodwa",
+    "byLink": "Ngelinki",
+    "level": "Izinga",
+    "easy": "Kulula",
+    "medium": "Maphakathi",
+    "hard": "Kunzima",
+    "undo": "Hlehlisa",
+    "you": "Wena",
+    "friend": "Umngani",
+    "sendMove": "Thumela umnyakazo",
+    "waiting": "Thumela lo mnyakazo, bese ulinda ilinki yomngani wakho.",
+    "streak": "Ukuwina kulandelana",
+    "best": "Okuhle kakhulu",
+    "largeBoard": "Ibhodi elikhulu (4 × 4)"
   }
 }

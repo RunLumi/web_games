@@ -28,6 +28,11 @@ async function openWithoutShareSheet(page: Page, path: string) {
 const gameState = async (page: Page) =>
   JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
 
+async function finishDotsOnOnePhone(page: Page) {
+  await page.getByRole('button', { name: 'One phone', exact: true }).click();
+  for (const edge of await page.locator('.dots-grid button').all()) await edge.click();
+}
+
 /** Share, then follow the link the way a friend would. */
 async function shareAndFollow(page: Page, buttonName: string, path: string) {
   const button = page.getByRole('button', { name: buttonName, exact: true });
@@ -89,7 +94,10 @@ test('Mental Math Sprint and Dots and Boxes results link back to the game', asyn
     '60-Second Mental Math Sprint\nResult: 0\n',
   );
   await openWithoutShareSheet(page, '/dots-and-boxes');
-  expect(await shareAndFollow(page, 'Share result', '/dots-and-boxes')).toContain('Result: 0–0\n');
+  await finishDotsOnOnePhone(page);
+  expect(await shareAndFollow(page, 'Share result', '/dots-and-boxes')).toMatch(
+    /^Dots and Boxes\nPlayer 1: \d · Player 2: \d\n/,
+  );
 });
 
 test('a Mental Math Sprint result challenges a friend from the same question seed', async ({
@@ -215,6 +223,7 @@ test('closing the share sheet shows no error', async ({ page }) => {
   });
   await page.goto('/webgames/dots-and-boxes');
   await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+  await finishDotsOnOnePhone(page);
   await page.getByRole('button', { name: 'Share result', exact: true }).click();
   await expect
     .poll(() => page.evaluate(() => window.sharedResult))

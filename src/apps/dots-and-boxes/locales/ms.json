@@ -1,12 +1,12 @@
 {
   "name": "Titik dan petak",
   "categoryName": "Permainan untuk dua orang",
-  "title": "Titik dan Petak Dalam Talian | Permainan Percuma untuk Dua",
-  "summary": "Permainan pantas untuk dua orang pada satu telefon.",
-  "description": "Bergilir-gilir melukis garisan. Menutup petak memberi mata dan giliran tambahan. Pemain yang mendapat petak terbanyak menang. Akaun atau internet tidak diperlukan.",
-  "keywords": "titik dan petak, permainan grid dua pemain, lukis petak pada telefon",
+  "title": "Titik dan petak Dalam Talian | Lawan Komputer atau 2 Pemain",
+  "summary": "Titik dan petak: lawan komputer, satu telefon atau pautan.",
+  "description": "Bergilir-gilir melukis garisan. Menutup petak memberi mata dan giliran tambahan. Pemain yang mendapat petak terbanyak menang. Lawan komputer pada tiga tahap, kongsi satu telefon, atau hantar gerakan kepada kawan melalui pautan.",
+  "keywords": "titik dan petak, permainan grid dua pemain, lukis petak pada telefon, permainan Titik dan petak, Titik dan petak lawan komputer, Titik dan petak dengan kawan",
   "steps": [
-    "Ketik Permainan baharu. Pemain 1 bermula.",
+    "Pilih lawan: komputer, kawan pada telefon ini atau kawan melalui pautan.",
     "Lukis sisi yang kosong. Petak yang lengkap memberi mata dan giliran tambahan.",
     "Apabila semua petak dimiliki, skor tertinggi menang."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Bolehkah dua orang bermain pada satu telefon?",
       "a": "Boleh. Bermain secara bergilir pada skrin yang sama. Permainan berjalan dalam pelayar tanpa akaun atau pelayan."
+    },
+    {
+      "q": "Bagaimana hendak bermain dengan kawan melalui pautan?",
+      "a": "Buat gerakan anda, ketik Hantar gerakan dan kongsikan pautan itu. Kawan anda membukanya, bermain dan menghantar pautan baharu kembali. Gerakan dibawa di dalam pautan, jadi anda tidak perlu akaun atau berada dalam talian pada masa yang sama."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Hanya tetapan anda dan rentetan kemenangan lawan komputer, dalam pelayar ini. Meninggalkan permainan yang belum tamat selepas anda membuat lima gerakan atau lebih akan menamatkan rentetan kemenangan semasa."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Seri.",
     "newGame": "Permainan baharu",
     "share": "Kongsi keputusan",
-    "resultTitle": "Keputusan",
     "resultShared": "Keputusan sedia untuk dikongsi.",
     "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
     "fullscreen": "Skrin penuh",
-    "gameName": "Titik dan petak"
+    "gameName": "Titik dan petak",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu telefon",
+    "byLink": "Guna pautan",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "undo": "Buat asal",
+    "you": "Anda",
+    "friend": "Kawan",
+    "sendMove": "Hantar gerakan",
+    "waiting": "Hantar gerakan ini, kemudian tunggu pautan kawan anda.",
+    "streak": "Menang berturut",
+    "best": "Terbaik",
+    "largeBoard": "Papan besar (4 × 4)"
   }
 }

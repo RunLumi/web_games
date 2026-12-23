@@ -1,12 +1,12 @@
 {
   "name": "Noktalar ve Kareler",
   "categoryName": "İki kişilik oyunlar",
-  "title": "Noktalar ve Kareler Çevrimiçi | Ücretsiz İki Kişilik Oyun",
-  "summary": "Tek telefonda iki kişiyle oynanan hızlı bir oyun.",
-  "description": "Sırayla bir çizgi çizin. Bir kareyi tamamlamak puan ve ek hamle kazandırır. En çok kareyi alan kazanır. Hesap veya internet gerekmez.",
-  "keywords": "noktalar ve kareler, iki kişilik ızgara oyunu, telefonda kare çizme",
+  "title": "Noktalar ve Kareler | Bilgisayara Karşı veya İki Kişilik Oyna",
+  "summary": "Noktalar ve Kareler: bilgisayara karşı, tek telefonda veya bağlantıyla.",
+  "description": "Sırayla bir çizgi çizin. Bir kareyi tamamlamak puan ve ek hamle kazandırır. En çok kareyi alan kazanır. Bilgisayara karşı üç seviyede oyna, tek telefonu paylaş veya arkadaşınla bağlantıyla oyna. Hesap gerekmez.",
+  "keywords": "noktalar ve kareler, iki kişilik ızgara oyunu, telefonda kare çizme, Noktalar ve Kareler oyunu, Noktalar ve Kareler bilgisayara karşı, iki kişilik Noktalar ve Kareler, arkadaşla Noktalar ve Kareler",
   "steps": [
-    "Yeni oyun'a dokunun. İlk hamleyi Oyuncu 1 yapar.",
+    "Rakip seç: bilgisayar, bu telefondaki bir arkadaşın veya bağlantıyla bir arkadaşın.",
     "Boş bir kenar çizin. Kareyi tamamlamak puan ve ek hamle kazandırır.",
     "Tüm kareler alındığında en yüksek puan kazanır."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "İki kişi tek telefonda oynayabilir mi?",
       "a": "Evet. Aynı ekranda sırayla oynayın. Oyun tarayıcıda çalışır; hesap veya sunucu kullanmaz."
+    },
+    {
+      "q": "Arkadaşımla bağlantıyla nasıl oynarım?",
+      "a": "Hamleni yap, Hamleyi gönder düğmesine dokun ve bağlantıyı paylaş. Arkadaşın bağlantıyı açar, oynar ve sana yeni bir bağlantı yollar. Hamleler bağlantının içinde taşınır; hesap açmanız veya aynı anda çevrimiçi olmanız gerekmez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yalnızca ayarlarını ve bilgisayara karşı galibiyet serilerini, bu tarayıcıda. Kendi beş veya daha fazla hamlenden sonra bitmemiş bir oyundan ayrılmak, mevcut galibiyet serisini sona erdirir."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Berabere.",
     "newGame": "Yeni oyun",
     "share": "Sonucu paylaş",
-    "resultTitle": "Sonuç",
     "resultShared": "Sonuç paylaşılmaya hazır.",
     "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
     "fullscreen": "Tam ekran",
-    "gameName": "Noktalar ve Kareler"
+    "gameName": "Noktalar ve Kareler",
+    "opponent": "Rakip",
+    "computer": "Bilgisayar",
+    "onePhone": "Tek telefon",
+    "byLink": "Bağlantıyla",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "undo": "Geri al",
+    "you": "Sen",
+    "friend": "Arkadaş",
+    "sendMove": "Hamleyi gönder",
+    "waiting": "Bu hamleyi gönder, sonra arkadaşının bağlantısını bekle.",
+    "streak": "Galibiyet serisi",
+    "best": "En iyi",
+    "largeBoard": "Büyük tahta (4 × 4)"
   }
 }

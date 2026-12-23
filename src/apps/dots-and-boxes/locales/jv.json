@@ -1,12 +1,12 @@
 {
   "name": "Titik lan kothak",
   "categoryName": "Dolanan kanggo wong loro",
-  "title": "Titik lan Kothak Online | Dolanan Gratis kanggo Wong Loro",
-  "summary": "Dolanan cepet kanggo wong loro ing siji telpon.",
-  "description": "Gantian nggambar garis. Yen nutup kothak, entuk angka lan giliran maneh. Sing entuk kothak paling akeh menang. Ora perlu akun utawa internet.",
-  "keywords": "titik lan kothak, dolanan kothak kanggo wong loro, nggambar kothak ing telpon",
+  "title": "Titik lan kothak | Lawan Komputer utawa Wong Loro",
+  "summary": "Titik lan kothak: lawan komputer, siji telpon, utawa link.",
+  "description": "Gantian nggambar garis. Yen nutup kothak, entuk angka lan giliran maneh. Sing entuk kothak paling akeh menang. Lawan komputer ing telung tingkat, gantian nganggo siji telpon, utawa kirim langkah menyang kanca liwat link.",
+  "keywords": "titik lan kothak, dolanan kothak kanggo wong loro, nggambar kothak ing telpon, dolanan Titik lan kothak, Titik lan kothak online, Titik lan kothak lawan komputer, Titik lan kothak karo kanca",
   "steps": [
-    "Tutul Dolanan anyar. Pamain 1 miwiti.",
+    "Pilih lawan: komputer, kanca ing telpon iki, utawa kanca liwat link.",
     "Gambar sisih sing kosong. Nutup kothak menehi angka lan giliran tambahan.",
     "Yen kabeh kothak wis kagungan, angka paling dhuwur menang."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Apa wong loro bisa main nganggo siji telpon?",
       "a": "Bisa. Gantian main ing layar sing padha. Dolanan mlaku ing browser tanpa akun utawa server."
+    },
+    {
+      "q": "Kepriye carane main karo kanca liwat link?",
+      "a": "Lakokna langkahmu, tutul “Kirim langkah” lan bagekna link-e. Kancamu mbukak, main, banjur ngirim link anyar bali. Langkah-langkahe kagawa ing njero link, dadi ora perlu akun utawa online bebarengan."
+    },
+    {
+      "q": "Apa sing disimpen dolanan iki?",
+      "a": "Mung setelanmu lan menangmu sing urut-urutan lawan komputer, ing browser iki. Ninggalake dolanan sing durung rampung sawise kowe mlaku ping lima utawa luwih bakal mungkasi menang urut sing lagi mlaku."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Seri.",
     "newGame": "Dolanan anyar",
     "share": "Nuduhake asil",
-    "resultTitle": "Asil",
     "resultShared": "Asil wis siap dienggo bareng.",
     "shareUnavailable": "Ora bisa nuduhake ing browser iki.",
     "fullscreen": "Layar wutuh",
-    "gameName": "Titik lan kothak"
+    "gameName": "Titik lan kothak",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Siji telpon",
+    "byLink": "Liwat link",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "medium": "Sedheng",
+    "hard": "Angel",
+    "undo": "Batalke",
+    "you": "Kowe",
+    "friend": "Kanca",
+    "sendMove": "Kirim langkah",
+    "waiting": "Kirim langkah iki, banjur enteni link saka kancamu.",
+    "streak": "Menang urut",
+    "best": "Rekor",
+    "largeBoard": "Papan gedhe (4 × 4)"
   }
 }

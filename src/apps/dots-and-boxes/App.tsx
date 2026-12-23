@@ -1,208 +1,85 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { IconArrowsMaximize, IconArrowsMinimize, IconRefresh, IconShare3 } from '@tabler/icons-react';
-import { useEarlyTaps } from '../../lib/game/early-taps';
-import { NextGames } from '../../lib/game/next-games';
-import { platform } from '../../lib/game/platform';
-import { shareResultLines } from '../../lib/game/share';
-import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { useCallback } from 'react';
+import { TurnGame, type BoardView, type TurnEngine } from '../../lib/game/turn-game';
+import { lastSide, type Side } from '../../lib/game/turns';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
-import { applyMove, createGame, type Edge, type Player } from './rules';
+import { Board } from './Board';
+import { chooseMove } from './computer';
+import { moveFragment, readMoves } from './link';
+import {
+  createGame,
+  edgeOf,
+  latestTurn,
+  playMove,
+  replay,
+  rules,
+  scoreOf,
+  winnerOf,
+  type DotsGame,
+  type Rule,
+} from './match';
 import './game.css';
 
-declare global {
-  interface Window {
-    render_game_to_text?: () => string;
-    advanceTime?: (milliseconds: number) => void;
-  }
-}
+const engine: TurnEngine<Rule, DotsGame> = {
+  storageKey: 'lumi.webgames.dots-and-boxes.v1',
+  rules,
+  createGame,
+  playMove,
+  replay,
+  winnerOf,
+  scoreOf,
+  chooseMove,
+  startWorker: () => new Worker(new URL('./computer.worker.ts', import.meta.url), { type: 'module' }),
+  moveFragment,
+  readMoves,
+};
 
-export default function App({
-  lang,
-  ui,
-  next,
-}: AppProps<Record<string, string>, Record<string, string>>) {
-  const [game, setGame] = useState(() => createGame(3, 3));
-  const [notice, setNotice] = useState('');
-  const fullScreen = useGameFullscreen();
-  useEarlyTaps();
-  const stateRef = useRef(game);
-  const number = gameNumberFormatter(lang);
-  const playerName = (player: Player) => `${ui.player} ${number.format(player + 1)}`;
+const describe = ({ board }: DotsGame) => ({
+  coordinateSystem:
+    'moves are lines from 0: horizontal ones row by row from the top left, then vertical ones; boxes hold the side that closed them, 0 or 1, or -1',
+  size: { rows: board.rows, cols: board.cols },
+  scores: board.scores,
+  boxes: board.boxes,
+});
 
-  useEffect(() => {
-    void platform.gameReady();
-    return () => {
-      void platform.gameplayStop();
-      delete window.render_game_to_text;
-      delete window.advanceTime;
-    };
-  }, []);
+export default function App({ lang, ui, next }: AppProps) {
+  const { format } = gameNumberFormatter(lang);
+  const lineLabels = { horizontal: ui.drawHorizontal, vertical: ui.drawVertical };
+  const sideName = useCallback(
+    (side: Side) => `${ui.player} ${gameNumberFormatter(lang).format(side)}`,
+    [ui.player, lang],
+  );
 
-  useEffect(() => {
-    stateRef.current = game;
-    window.render_game_to_text = () => {
-      const current = stateRef.current;
-      return JSON.stringify({
-        coordinateSystem:
-          'row and column start at 1; row 1 is at the top; columns increase left to right',
-        mode: current.status,
-        board: { rows: current.rows, cols: current.cols },
-        turn: current.turn + 1,
-        scores: current.scores,
-        moves: current.moves,
-        fullScreen: fullScreen.active,
-        horizontal: current.horizontal,
-        vertical: current.vertical,
-        boxes: current.boxes,
-      });
-    };
-    window.advanceTime = () => undefined;
-    return () => {
-      delete window.render_game_to_text;
-      delete window.advanceTime;
-    };
-  }, [game, fullScreen.active]);
-
-  function draw(edge: Edge) {
-    try {
-      if (game.moves === 0) void platform.gameplayStart();
-      const result = applyMove(game, edge);
-      setGame(result.state);
-      setNotice('');
-      if (result.state.status === 'finished') void platform.gameplayStop();
-    } catch {
-      // A disabled edge cannot be played, but keep malformed input harmless.
-    }
-  }
-
-  function newGame() {
-    if (game.status === 'finished') void platform.gameplayStart();
-    setGame(createGame(3, 3));
-    setNotice('');
-  }
-
-  async function shareResult() {
-    const message =
-      game.status === 'finished'
-        ? `${ui.resultTitle}: ${playerName(0)} ${game.scores[0]}–${game.scores[1]} ${playerName(1)}`
-        : `${ui.resultTitle}: ${game.scores[0]}–${game.scores[1]}`;
-    setNotice(await shareResultLines([ui.gameName, message], ui));
-  }
-
-  const currentPlayer = playerName(game.turn);
-  const winner = game.scores[0] === game.scores[1] ? null : game.scores[0] > game.scores[1] ? 0 : 1;
-  const totalEdges = game.rows * (game.cols + 1) + game.cols * (game.rows + 1);
-  const cells: ReactNode[] = [];
-
-  for (let row = 0; row <= game.rows * 2; row++) {
-    for (let col = 0; col <= game.cols * 2; col++) {
-      if (row % 2 === 0 && col % 2 === 0) {
-        cells.push(<span key={`dot-${row}-${col}`} className="dots-dot" aria-hidden="true" />);
-      } else if (row % 2 === 0) {
-        const edge: Edge = { orientation: 'horizontal', row: row / 2, col: (col - 1) / 2 };
-        const drawn = game.horizontal[edge.row][edge.col];
-        cells.push(
-          <button
-            key={`h-${edge.row}-${edge.col}`}
-            type="button"
-            className={`dots-edge horizontal${drawn ? ' drawn' : ''}`}
-            disabled={drawn || game.status === 'finished'}
-            aria-label={`${ui.drawHorizontal} ${number.format(edge.row + 1)}, ${number.format(edge.col + 1)}`}
-            aria-pressed={drawn}
-            onClick={() => draw(edge)}
-          >
-            <span aria-hidden="true" />
-          </button>,
-        );
-      } else if (col % 2 === 0) {
-        const edge: Edge = { orientation: 'vertical', row: (row - 1) / 2, col: col / 2 };
-        const drawn = game.vertical[edge.row][edge.col];
-        cells.push(
-          <button
-            key={`v-${edge.row}-${edge.col}`}
-            type="button"
-            className={`dots-edge vertical${drawn ? ' drawn' : ''}`}
-            disabled={drawn || game.status === 'finished'}
-            aria-label={`${ui.drawVertical} ${number.format(edge.row + 1)}, ${number.format(edge.col + 1)}`}
-            aria-pressed={drawn}
-            onClick={() => draw(edge)}
-          >
-            <span aria-hidden="true" />
-          </button>,
-        );
-      } else {
-        const boxRow = (row - 1) / 2;
-        const boxCol = (col - 1) / 2;
-        const owner = game.boxes[boxRow][boxCol];
-        cells.push(
-          <span key={`box-${boxRow}-${boxCol}`} className={`dots-box owner-${owner}`} aria-hidden="true">
-            {owner >= 0 ? number.format(owner + 1) : ''}
-          </span>,
-        );
-      }
-    }
+  function boardNews({ game, nameOf }: BoardView<DotsGame>) {
+    if (!game.moves.length) return '';
+    const lines = latestTurn(game).map((line) => {
+      const { orientation, row, col } = edgeOf(game.rule, line);
+      return `${lineLabels[orientation]} ${format(row + 1)}, ${format(col + 1)}`;
+    });
+    const [first, second] = scoreOf(game).map(format);
+    return `${nameOf(lastSide(game))}: ${lines.join('; ')}. ${nameOf(1)} ${first}, ${nameOf(2)} ${second}`;
   }
 
   return (
-    <section
-      ref={fullScreen.ref}
-      className={`dots-game${fullScreen.fallback ? ' game-fullscreen-fallback' : ''}`}
-      aria-label={ui.boardLabel}
-    >
-      <div className="dots-score" aria-live="polite">
-        <span className={game.turn === 0 && game.status === 'playing' ? 'active' : ''}>
-          {playerName(0)} <strong>{number.format(game.scores[0])}</strong>
+    <TurnGame
+      lang={lang}
+      ui={ui}
+      next={next}
+      engine={engine}
+      defaultRule="standard"
+      ruleLabel={ui.largeBoard}
+      prefix="dots"
+      boardNews={boardNews}
+      describe={describe}
+      sideName={sideName}
+      sideMark={(side, className) => (
+        <span className={`${className} side-${side}`} aria-hidden="true">
+          {format(side)}
         </span>
-        <span className={game.turn === 1 && game.status === 'playing' ? 'active' : ''}>
-          {playerName(1)} <strong>{number.format(game.scores[1])}</strong>
-        </span>
-      </div>
-      <p className="dots-status" role="status">
-        {game.status === 'finished'
-          ? winner === null
-            ? ui.draw
-            : `${ui.winner} ${playerName(winner)}`
-          : `${ui.turn}: ${currentPlayer}`}
-      </p>
-      <div className="dots-grid" role="group" aria-label={ui.boardLabel}>
-        {cells}
-      </div>
-      <p className="dots-moves">
-        {ui.moves}: {number.format(game.moves)} / {number.format(totalEdges)}
-      </p>
-      <div className="dots-actions">
-        <button className="btn primary" type="button" onClick={newGame}>
-          <IconRefresh size={18} aria-hidden="true" />
-          {ui.newGame}
-        </button>
-        <button className="btn secondary" type="button" data-early-tap="ignore" onClick={shareResult}>
-          <IconShare3 size={18} aria-hidden="true" />
-          {ui.share}
-        </button>
-        <button
-          className="dots-fullscreen"
-          type="button"
-          data-fullscreen-toggle
-          aria-label={ui.fullscreen}
-          title={ui.fullscreen}
-          aria-pressed={fullScreen.active}
-          onClick={() => void fullScreen.toggle()}
-        >
-          {fullScreen.active ? (
-            <IconArrowsMinimize size={20} aria-hidden="true" />
-          ) : (
-            <IconArrowsMaximize size={20} aria-hidden="true" />
-          )}
-          <span className="sr-only">{ui.fullscreen}</span>
-        </button>
-      </div>
-      {notice && (
-        <p className="dots-notice" role="status">
-          {notice}
-        </p>
       )}
-      {game.status === 'finished' && <NextGames label={ui.relatedGames} games={next} />}
-    </section>
+      hasPlaceButton={false}
+    >
+      {(view) => <Board {...view} label={ui.boardLabel} movesLabel={ui.moves} lineLabels={lineLabels} />}
+    </TurnGame>
   );
 }

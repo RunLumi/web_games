@@ -1,12 +1,12 @@
 {
   "name": "Punktar og reitir",
   "categoryName": "Leikir fyrir tvo",
-  "title": "Punktar og reitir á netinu | Ókeypis leikur fyrir tvo",
-  "summary": "Fljótur leikur fyrir tvo á einum síma.",
-  "description": "Teiknið línu til skiptis. Að loka reit gefur stig og aukaleik. Sá sem fær fleiri reiti vinnur. Hvorki reikningur né nettenging þarf.",
-  "keywords": "punktar og reitir, borðspil fyrir tvo, teikna reiti í síma",
+  "title": "Punktar og reitir á netinu | Gegn tölvunni eða fyrir tvo",
+  "summary": "Punktar og reitir: gegn tölvunni, á einum síma eða með tengli.",
+  "description": "Teiknið línu til skiptis. Að loka reit gefur stig og aukaleik. Sá sem fær fleiri reiti vinnur. Spilaðu við tölvuna á þremur stigum, deilið síma eða sendu leiki sem tengla. Enginn reikningur.",
+  "keywords": "punktar og reitir, borðspil fyrir tvo, teikna reiti í síma, Punktar og reitir á netinu, Punktar og reitir með vinum",
   "steps": [
-    "Ýttu á Nýr leikur. Leikmaður 1 byrjar.",
+    "Veldu mótherja: tölvuna, vin á þessum síma eða vin í gegnum tengil.",
     "Teiknaðu lausa línu. Lokaður reitur gefur stig og aukaleik.",
     "Þegar allir reitir eru teknir vinnur sá sem hefur fleiri stig."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Geta tveir spilað í einum síma?",
       "a": "Já. Skiptist á að spila á sama skjá. Leikurinn keyrir í vafranum án reiknings eða netþjóns."
+    },
+    {
+      "q": "Hvernig spila ég við vin með tengli?",
+      "a": "Leiktu þinn leik, ýttu á „Senda leik“ og deildu tenglinum. Vinur þinn opnar hann, leikur og sendir nýjan tengil til baka. Leikirnir ferðast í tenglinum, svo þið þurfið hvorki reikninga né að vera á netinu samtímis."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Aðeins stillingarnar þínar og sigurgöngur þínar gegn tölvunni, í þessum vafra. Ef þú hættir í ókláruðum leik eftir að hafa leikið fimm sinnum eða oftar lýkur núverandi sigurgöngu."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Jafntefli.",
     "newGame": "Nýr leikur",
     "share": "Deila úrslitum",
-    "resultTitle": "Úrslit",
     "resultShared": "Úrslit tilbúin til að deila.",
     "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
     "fullscreen": "Allur skjárinn",
-    "gameName": "Punktar og reitir"
+    "gameName": "Punktar og reitir",
+    "opponent": "Mótherji",
+    "computer": "Tölva",
+    "onePhone": "Einn sími",
+    "byLink": "Með tengli",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "medium": "Miðlungs",
+    "hard": "Erfitt",
+    "undo": "Afturkalla",
+    "you": "Þú",
+    "friend": "Vinur",
+    "sendMove": "Senda leik",
+    "waiting": "Sendu þennan leik og bíddu svo eftir tengli frá vini þínum.",
+    "streak": "Sigurganga",
+    "best": "Met",
+    "largeBoard": "Stórt borð (4 × 4)"
   }
 }

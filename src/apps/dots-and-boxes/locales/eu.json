@@ -1,12 +1,12 @@
 {
   "name": "Puntuak eta laukiak",
   "categoryName": "Bi lagunentzako jokoak",
-  "title": "Puntuak eta laukiak sarean | Doako bi lagunentzako jokoa",
-  "summary": "Bi lagunentzako joko azkarra telefono bakarrean.",
-  "description": "Txandaka marraztu lerro bat. Laukia ixteak puntu bat eta beste txanda bat ematen ditu. Lauki gehien lortzen dituenak irabazten du. Ez da konturik edo Internetik behar.",
-  "keywords": "puntuak eta laukiak, bi jokalariko sare-jokoa, telefonoan laukiak marraztu",
+  "title": "Puntuak eta laukiak | Ordenagailuaren aurka edo bi jokalari",
+  "summary": "Puntuak eta laukiak: ordenagailuaren aurka, mugikor batean edo estekaz.",
+  "description": "Txandaka marraztu lerro bat. Laukia ixteak puntu bat eta beste txanda bat ematen ditu. Lauki gehien lortzen dituenak irabazten du. Jokatu ordenagailuaren aurka hiru mailatan, partekatu mugikorra edo bidali estekak. Konturik gabe.",
+  "keywords": "puntuak eta laukiak, bi jokalariko sare-jokoa, telefonoan laukiak marraztu, Puntuak eta laukiak sarean, Puntuak eta laukiak bi jokalari, Puntuak eta laukiak lagunekin",
   "steps": [
-    "Sakatu Joko berria. 1. jokalaria hasten da.",
+    "Aukeratu aurkaria: ordenagailua, telefono honetako lagun bat edo esteka bidezko lagun bat.",
     "Marraztu hutsik dagoen alde bat. Laukia ixteak puntu bat eta beste txanda bat ematen ditu.",
     "Lauki guztiak hartzen direnean, puntu gehien dituenak irabazten du."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Bi lagunek joka dezakete telefono bakarrean?",
       "a": "Bai. Txandaka jokatu pantaila berean. Jokoa nabigatzailean dabil, konturik edo zerbitzaririk gabe."
+    },
+    {
+      "q": "Nola jokatu lagun batekin esteka bidez?",
+      "a": "Egin zure jokaldia, sakatu «Bidali jokaldia» eta partekatu esteka. Zure lagunak ireki, jokatu eta esteka berri bat bidaliko dizu. Jokaldiak estekaren barruan doaz; beraz, ez duzue konturik behar, ez aldi berean konektatuta egon beharrik."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure ezarpenak eta ordenagailuaren aurkako garaipen-boladak soilik, nabigatzaile honetan. Zure bost jokaldi edo gehiago egin ondoren amaitu gabeko partida bat uzten baduzu, uneko bolada amaitu egiten da."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Berdinketa.",
     "newGame": "Joko berria",
     "share": "Partekatu emaitza",
-    "resultTitle": "Emaitza",
     "resultShared": "Emaitza partekatzeko prest dago.",
     "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
     "fullscreen": "Pantaila osoa",
-    "gameName": "Puntuak eta laukiak"
+    "gameName": "Puntuak eta laukiak",
+    "opponent": "Aurkaria",
+    "computer": "Ordenagailua",
+    "onePhone": "Mugikor bat",
+    "byLink": "Estekaz",
+    "level": "Maila",
+    "easy": "Erraza",
+    "medium": "Ertaina",
+    "hard": "Zaila",
+    "undo": "Desegin",
+    "you": "Zu",
+    "friend": "Laguna",
+    "sendMove": "Bidali jokaldia",
+    "waiting": "Bidali jokaldi hau eta itxaron lagunaren esteka.",
+    "streak": "Garaipen-bolada",
+    "best": "Onena",
+    "largeBoard": "Taula handia (4 × 4)"
   }
 }

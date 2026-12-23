@@ -1,12 +1,12 @@
 {
   "name": "Dots and Boxes",
   "categoryName": "Two-player games",
-  "title": "Dots and Boxes Online | Free Two-Player Game",
-  "summary": "A quick two-player game on one phone.",
-  "description": "Take turns drawing one edge. Complete a box to score and move again. The player with the most boxes wins. No account or internet connection is needed.",
-  "keywords": "dots and boxes, two-player grid game, draw boxes on one phone",
+  "title": "Dots and Boxes Online | vs Computer or 2 Players",
+  "summary": "Dots and Boxes: play the computer, one phone or by link.",
+  "description": "Take turns drawing one edge. Complete a box to score and move again. The player with the most boxes wins. Play the computer at three levels, share one phone, or send moves to a friend as links. No account is needed.",
+  "keywords": "dots and boxes, two-player grid game, draw boxes on one phone, Dots and Boxes online, Dots and Boxes vs computer, Dots and Boxes with friends",
   "steps": [
-    "Tap New game. Player 1 moves first.",
+    "Choose an opponent: the computer, a friend on this phone, or a friend by link.",
     "Draw any empty edge. Completing a box scores a point and gives you another move.",
     "When all boxes are claimed, the higher score wins."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Can two people play on one phone?",
       "a": "Yes. Take turns on the same screen. The game runs in this browser; no account or server is used."
+    },
+    {
+      "q": "How do I play a friend by link?",
+      "a": "Make your move, tap Send move and share the link. Your friend opens it, plays and sends a new link back. The moves travel inside the link, so you do not need accounts or to be online at the same time."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks against the computer, in this browser. Leaving an unfinished game after five or more of your own moves ends the current streak."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "The game is a tie.",
     "newGame": "New game",
     "share": "Share result",
-    "resultTitle": "Result",
     "resultShared": "Result ready to share.",
     "shareUnavailable": "Sharing is unavailable in this browser.",
     "fullscreen": "Full screen",
-    "gameName": "Dots and Boxes"
+    "gameName": "Dots and Boxes",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "byLink": "By link",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "undo": "Undo",
+    "you": "You",
+    "friend": "Friend",
+    "sendMove": "Send move",
+    "waiting": "Send this move, then wait for your friend's link.",
+    "streak": "Win streak",
+    "best": "Best",
+    "largeBoard": "Large board (4 × 4)"
   }
 }

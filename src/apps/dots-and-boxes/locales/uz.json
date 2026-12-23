@@ -1,12 +1,12 @@
 {
   "name": "Nuqtalar va kataklar",
   "categoryName": "Ikki kishilik o‘yinlar",
-  "title": "Nuqtalar va kataklar onlayn | Ikki kishiga bepul o‘yin",
-  "summary": "Bitta telefonda ikki kishi uchun tezkor o‘yin.",
-  "description": "Navbat bilan chiziq chizing. Katakni yopish ochko va yana bir yurish beradi. Ko‘proq katak olgan o‘yinchi yutadi. Hisob yoki internet kerak emas.",
-  "keywords": "nuqtalar va kataklar, ikki kishilik tarmoq o‘yini, telefonda katak chizish",
+  "title": "Nuqtalar va kataklar | Kompyuterga qarshi yoki ikki kishilik",
+  "summary": "Nuqtalar va kataklar: kompyuter bilan, bitta telefonda yoki havola orqali.",
+  "description": "Navbat bilan chiziq chizing. Katakni yopish ochko va yana bir yurish beradi. Ko‘proq katak olgan o‘yinchi yutadi. Kompyuterga qarshi uch darajada, bitta telefonda yoki do‘st bilan havolada o‘ynang. Hisob kerak emas.",
+  "keywords": "nuqtalar va kataklar, ikki kishilik tarmoq o‘yini, telefonda katak chizish, Nuqtalar va kataklar kompyuterga qarshi, do‘st bilan Nuqtalar va kataklar",
   "steps": [
-    "Yangi o‘yin tugmasini bosing. 1-o‘yinchi boshlaydi.",
+    "Raqibni tanlang: kompyuter, shu telefondagi do‘st yoki havola orqali do‘st.",
     "Bo‘sh tomonga chiziq chizing. Katakni yopish ochko va qo‘shimcha yurish beradi.",
     "Barcha kataklar olinganda, ko‘p ochko olgan o‘yinchi yutadi."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Ikki kishi bitta telefonda o‘ynay oladimi?",
       "a": "Ha. Bir ekranda navbat bilan o‘ynang. O‘yin brauzerda ishlaydi, hisob yoki server kerak emas."
+    },
+    {
+      "q": "Do‘stim bilan havola orqali qanday o‘ynayman?",
+      "a": "Yurishingizni qiling, “Yurishni yuborish” tugmasini bosing va havolani ulashing. Do‘stingiz uni ochib yuradi va yangi havolani qaytarib yuboradi. Yurishlar havola ichida boradi, shuning uchun hisob ham, bir vaqtda onlayn bo‘lish ham kerak emas."
+    },
+    {
+      "q": "O‘yin nimani saqlaydi?",
+      "a": "Faqat sozlamalaringiz va kompyuterga qarshi ketma-ket g‘alabalaringizni, shu brauzerda. O‘zingiz beshta yoki undan ko‘p yurish qilgach tugamagan o‘yindan chiqsangiz, joriy ketma-ket g‘alaba uziladi."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Durang.",
     "newGame": "Yangi o‘yin",
     "share": "Natijani ulashish",
-    "resultTitle": "Natija",
     "resultShared": "Natija ulashishga tayyor.",
     "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
     "fullscreen": "To‘liq ekran",
-    "gameName": "Nuqtalar va kataklar"
+    "gameName": "Nuqtalar va kataklar",
+    "opponent": "Raqib",
+    "computer": "Kompyuter",
+    "onePhone": "Bir telefon",
+    "byLink": "Havolada",
+    "level": "Daraja",
+    "easy": "Oson",
+    "medium": "O‘rtacha",
+    "hard": "Qiyin",
+    "undo": "Qaytarish",
+    "you": "Siz",
+    "friend": "Do‘st",
+    "sendMove": "Yurishni yuborish",
+    "waiting": "Bu yurishni yuboring, so‘ng do‘stingizning havolasini kuting.",
+    "streak": "Ketma-ket g‘alaba",
+    "best": "Eng yaxshi",
+    "largeBoard": "Katta taxta (4 × 4)"
   }
 }

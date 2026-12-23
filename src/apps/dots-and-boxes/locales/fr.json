@@ -1,12 +1,12 @@
 {
   "name": "Points et carrés",
   "categoryName": "Jeux à deux",
-  "title": "Points et carrés en ligne | Jeu gratuit à deux",
-  "summary": "Un jeu rapide à deux sur un seul téléphone.",
-  "description": "À tour de rôle, tracez un côté. Fermer un carré rapporte un point et permet de rejouer. La personne qui possède le plus de carrés gagne. Aucun compte ni connexion Internet requis.",
-  "keywords": "points et carrés, jeu de grille à deux, tracer des carrés sur téléphone",
+  "title": "Points et carrés en ligne | Contre l’ordinateur ou à 2",
+  "summary": "Points et carrés : contre l’ordinateur, sur un téléphone ou par lien.",
+  "description": "À tour de rôle, tracez un côté. Fermer un carré rapporte un point et permet de rejouer. La personne qui possède le plus de carrés gagne. Affrontez l’ordinateur sur trois niveaux, partagez un téléphone ou jouez par lien. Sans compte.",
+  "keywords": "points et carrés, jeu de grille à deux, tracer des carrés sur téléphone, Points et carrés contre l’ordinateur",
   "steps": [
-    "Touchez Nouvelle partie. Le joueur 1 commence.",
+    "Choisissez un adversaire : l’ordinateur, un ami sur ce téléphone ou un ami par lien.",
     "Tracez un côté libre. Fermer un carré rapporte un point et un tour supplémentaire.",
     "Quand tous les carrés sont pris, le meilleur score gagne."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Deux personnes peuvent-elles jouer sur un téléphone ?",
       "a": "Oui. Jouez à tour de rôle sur le même écran. Le jeu tourne dans ce navigateur, sans compte ni serveur."
+    },
+    {
+      "q": "Comment jouer avec un ami par lien ?",
+      "a": "Jouez votre coup, touchez Envoyer le coup et partagez le lien. Votre ami l’ouvre, joue et vous renvoie un nouveau lien. Les coups voyagent dans le lien : pas besoin de compte ni d’être connectés en même temps."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Uniquement vos réglages et vos séries de victoires contre l’ordinateur, dans ce navigateur. Quitter une partie inachevée après avoir joué cinq coups ou plus met fin à la série en cours."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Égalité.",
     "newGame": "Nouvelle partie",
     "share": "Partager le résultat",
-    "resultTitle": "Résultat",
     "resultShared": "Résultat prêt à partager.",
     "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
     "fullscreen": "Plein écran",
-    "gameName": "Points et carrés"
+    "gameName": "Points et carrés",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "byLink": "Par lien",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "undo": "Annuler",
+    "you": "Vous",
+    "friend": "Ami",
+    "sendMove": "Envoyer le coup",
+    "waiting": "Envoyez ce coup, puis attendez le lien de votre ami.",
+    "streak": "Série de victoires",
+    "best": "Record",
+    "largeBoard": "Grande grille (4 × 4)"
   }
 }

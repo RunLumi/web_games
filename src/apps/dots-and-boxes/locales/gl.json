@@ -1,12 +1,12 @@
 {
   "name": "Puntos e cadrados",
   "categoryName": "Xogos para dous",
-  "title": "Puntos e cadrados en liña | Xogo gratis para dous",
-  "summary": "Un xogo rápido para dous no mesmo móbil.",
-  "description": "Debuxade unha liña por quendas. Pechar un cadrado dá un punto e outra quenda. Gaña quen consiga máis cadrados. Non fai falta conta nin Internet.",
-  "keywords": "puntos e cadrados, xogo de grella para dous, debuxar cadrados no móbil",
+  "title": "Puntos e cadrados en liña | Contra o ordenador ou 2 xogadores",
+  "summary": "Puntos e cadrados: ordenador, un móbil ou por ligazón.",
+  "description": "Debuxade unha liña por quendas. Pechar un cadrado dá un punto e outra quenda. Gaña quen consiga máis cadrados. Xoga contra o ordenador en tres niveis, compartide un móbil ou envía as xogadas por ligazón. Non fai falta conta.",
+  "keywords": "puntos e cadrados, xogo de grella para dous, debuxar cadrados no móbil, Puntos e cadrados contra o ordenador, Puntos e cadrados con amigos",
   "steps": [
-    "Toca Nova partida. Comeza o xogador 1.",
+    "Escolle rival: o ordenador, un amigo neste móbil ou un amigo por ligazón.",
     "Debuxa un lado libre. Pechar un cadrado dá un punto e outra quenda.",
     "Cando todos os cadrados estean ocupados, gaña quen teña máis puntos."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Poden xogar dúas persoas nun móbil?",
       "a": "Si. Xogade por quendas na mesma pantalla. O xogo funciona no navegador, sen conta nin servidor."
+    },
+    {
+      "q": "Como xogo cun amigo por ligazón?",
+      "a": "Fai a túa xogada, toca Enviar xogada e comparte a ligazón. O teu amigo ábrea, xoga e mándache unha ligazón nova. As xogadas viaxan dentro da ligazón, así que non precisades contas nin estar conectados ao mesmo tempo."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Só os teus axustes e as túas series de vitorias contra o ordenador, neste navegador. Abandonar unha partida sen rematar despois de facer cinco ou máis xogadas túas pon fin á serie actual."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Empate.",
     "newGame": "Nova partida",
     "share": "Compartir resultado",
-    "resultTitle": "Resultado",
     "resultShared": "O resultado está listo para compartir.",
     "shareUnavailable": "Non se pode compartir neste navegador.",
     "fullscreen": "Pantalla completa",
-    "gameName": "Puntos e cadrados"
+    "gameName": "Puntos e cadrados",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móbil",
+    "byLink": "Por ligazón",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Desfacer",
+    "you": "Ti",
+    "friend": "Amigo",
+    "sendMove": "Enviar xogada",
+    "waiting": "Envía esta xogada e agarda a ligazón do teu amigo.",
+    "streak": "Vitorias seguidas",
+    "best": "Marca",
+    "largeBoard": "Taboleiro grande (4 × 4)"
   }
 }

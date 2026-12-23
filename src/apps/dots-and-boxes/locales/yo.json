@@ -1,12 +1,12 @@
 {
   "name": "Àwọn àmì àti àpótí",
   "categoryName": "Eré fún ènìyàn méjì",
-  "title": "Àwọn Àmì àti Àpótí lórí ayélujára | Eré ọ̀fẹ́ fún méjì",
-  "summary": "Eré kíákíá fún ènìyàn méjì lórí fóònù kan.",
-  "description": "Ẹ máa yí ara yín padà láti ya ìlà. Tí ẹ bá ti àpótí kan, ẹ gba àmì àti ààyè míì. Ẹni tó bá gba àpótí jù ló ṣẹ́gun. Kò sí ìdí fún àkáǹtì tàbí íńtánẹ́ẹ̀tì.",
-  "keywords": "àwọn àmì àti àpótí, eré àkójọpọ̀ fún méjì, ya àpótí lórí fóònù",
+  "title": "Àwọn àmì àti àpótí | Kọ̀ǹpútà tàbí Ẹni Méjì",
+  "summary": "Àwọn àmì àti àpótí: bá kọ̀ǹpútà ṣeré, fóònù kan tàbí ìjápọ̀.",
+  "description": "Ẹ máa yí ara yín padà láti ya ìlà. Tí ẹ bá ti àpótí kan, ẹ gba àmì àti ààyè míì. Ẹni tó bá gba àpótí jù ló ṣẹ́gun. Bá kọ̀ǹpútà ṣeré ní ìpele mẹ́ta, ẹ pín fóònù kan lò, tàbí kí o fi ìgbésẹ̀ ránṣẹ́ sí ọ̀rẹ́.",
+  "keywords": "àwọn àmì àti àpótí, eré àkójọpọ̀ fún méjì, ya àpótí lórí fóònù, eré Àwọn àmì àti àpótí, Àwọn àmì àti àpótí ẹni méjì, Àwọn àmì àti àpótí pẹ̀lú kọ̀ǹpútà, Àwọn àmì àti àpótí pẹ̀lú ọ̀rẹ́",
   "steps": [
-    "Tẹ Eré tuntun. Ẹlẹ́sẹ̀ 1 bẹ̀rẹ̀.",
+    "Yan alátakò: kọ̀ǹpútà, ọ̀rẹ́ lórí fóònù yìí, tàbí ọ̀rẹ́ nípa ìjápọ̀.",
     "Ya ẹ̀gbẹ́ tó ṣófo. Títì àpótí ń fún ọ ní àmì àti ààyè míì.",
     "Nígbà tí gbogbo àpótí bá ti kún, ẹni tó ní àmì púpọ̀ ló ṣẹ́gun."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Ṣé ènìyàn méjì lè ṣeré lórí fóònù kan?",
       "a": "Bẹ́ẹ̀ ni. Ẹ máa ṣe ìgbà yín lórí ìbòjú kan náà. Eré náà ń ṣiṣẹ́ nínú ẹ̀rọ aṣàwákiri láìsí àkáǹtì tàbí sásì."
+    },
+    {
+      "q": "Báwo ni mo ṣe lè bá ọ̀rẹ́ ṣeré nípa ìjápọ̀?",
+      "a": "Ṣe ìgbésẹ̀ rẹ, tẹ Fi ìgbésẹ̀ ránṣẹ́, kí o sì pín ìjápọ̀ náà. Ọ̀rẹ́ rẹ yóò ṣí i, ṣeré, yóò sì fi ìjápọ̀ tuntun ránṣẹ́ padà. Àwọn ìgbésẹ̀ ń rìn nínú ìjápọ̀ náà, nítorí náà ẹ kò nílò àkáǹtì tàbí láti wà lórí ayélujára lẹ́ẹ̀kan náà."
+    },
+    {
+      "q": "Kí ni eré yìí ń fi pamọ́?",
+      "a": "Ètò rẹ àti ìṣẹ́gun rẹ tó tẹ̀léra lórí kọ̀ǹpútà nìkan, nínú ẹ̀rọ aṣàwákiri yìí. Fífi eré tí kò tíì parí sílẹ̀ lẹ́yìn tí o bá ti ṣe ìgbésẹ̀ márùn-ún tàbí jù bẹ́ẹ̀ lọ ti ara rẹ yóò fòpin sí ìṣẹ́gun tẹ̀léra tó ń lọ lọ́wọ́."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Ìdọ́gba.",
     "newGame": "Eré tuntun",
     "share": "Pín àbájáde",
-    "resultTitle": "Àbájáde",
     "resultShared": "Àbájáde ti ṣetán láti pín.",
     "shareUnavailable": "Kò ṣeé pín nínú ẹ̀rọ aṣàwákiri yìí.",
     "fullscreen": "Gbogbo ojú ibojú",
-    "gameName": "Àwọn àmì àti àpótí"
+    "gameName": "Àwọn àmì àti àpótí",
+    "opponent": "Alátakò",
+    "computer": "Kọ̀ǹpútà",
+    "onePhone": "Fóònù kan",
+    "byLink": "Ìjápọ̀",
+    "level": "Ìpele",
+    "easy": "Rọrùn",
+    "medium": "Àárín",
+    "hard": "Le",
+    "undo": "Dá padà",
+    "you": "Ìwọ",
+    "friend": "Ọ̀rẹ́",
+    "sendMove": "Fi ìgbésẹ̀ ránṣẹ́",
+    "waiting": "Fi ìgbésẹ̀ yìí ránṣẹ́, kí o sì dúró de ìjápọ̀ ọ̀rẹ́ rẹ.",
+    "streak": "Ìṣẹ́gun tẹ̀léra",
+    "best": "Tó ga jù",
+    "largeBoard": "Pátákó ńlá (4 × 4)"
   }
 }

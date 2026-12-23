@@ -1,12 +1,12 @@
 {
   "name": "Punts i quadrats",
   "categoryName": "Jocs per a dues persones",
-  "title": "Punts i quadrats en línia | Joc gratuït per a dues persones",
-  "summary": "Un joc ràpid per a dues persones en un sol mòbil.",
-  "description": "Dibuixeu un costat per torns. Tancar un quadrat dona un punt i un torn extra. Guanya qui aconsegueix més quadrats. No cal compte ni connexió a Internet.",
-  "keywords": "punts i quadrats, joc de graella per a dues persones, dibuixar quadrats al mòbil",
+  "title": "Punts i quadrats en línia | Contra l'ordinador o 2 jugadors",
+  "summary": "Punts i quadrats: ordinador, un mòbil o per enllaç.",
+  "description": "Dibuixeu un costat per torns. Tancar un quadrat dona un punt i un torn extra. Guanya qui aconsegueix més quadrats. Juga contra l'ordinador en tres nivells, compartiu un mòbil o envia jugades amb enllaços. Sense compte.",
+  "keywords": "punts i quadrats, joc de graella per a dues persones, dibuixar quadrats al mòbil, Punts i quadrats contra l'ordinador, Punts i quadrats amb amics",
   "steps": [
-    "Toca Nova partida. Comença el jugador 1.",
+    "Tria un rival: l'ordinador, un amic en aquest mòbil o un amic mitjançant un enllaç.",
     "Dibuixa un costat lliure. Tancar un quadrat dona un punt i un torn extra.",
     "Quan tots els quadrats estan ocupats, guanya qui té més punts."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Poden jugar dues persones amb un sol mòbil?",
       "a": "Sí. Jugueu per torns a la mateixa pantalla. El joc funciona al navegador, sense compte ni servidor."
+    },
+    {
+      "q": "Com puc jugar amb un amic mitjançant un enllaç?",
+      "a": "Fes la jugada, toca «Envia jugada» i comparteix l'enllaç. El teu amic l'obre, juga i te'n torna un de nou. Les jugades viatgen dins de l'enllaç, així que no cal tenir compte ni estar connectats alhora."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l'ordinador, en aquest navegador. Si abandones una partida sense acabar després d'haver fet cinc jugades teves o més, la ratxa actual s'acaba."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Empat.",
     "newGame": "Nova partida",
     "share": "Comparteix el resultat",
-    "resultTitle": "Resultat",
     "resultShared": "Resultat a punt per compartir.",
     "shareUnavailable": "No es pot compartir amb aquest navegador.",
     "fullscreen": "Pantalla completa",
-    "gameName": "Punts i quadrats"
+    "gameName": "Punts i quadrats",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "byLink": "Per enllaç",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "undo": "Desfés",
+    "you": "Tu",
+    "friend": "Amic",
+    "sendMove": "Envia jugada",
+    "waiting": "Envia aquesta jugada i espera l'enllaç del teu amic.",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "largeBoard": "Tauler gran (4 × 4)"
   }
 }

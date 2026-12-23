@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-23 — Dots and Boxes against the computer and by link
+
+- The live game worked only for two people on one phone. On 2026-12-23 Google suggested “dots and boxes vs computer”, “dots and boxes against computer”, “dots and boxes online 2 player” and “dots and boxes online with friends”. These show wording, not volume.
+- It now uses the shared turn game: the computer at three levels, one phone, or links, on 3 × 3 or 4 × 4 boxes. The computer is the default opponent. Hard plays the last 18 lines perfectly; a test compares it with a plain search through the real rules.
+- `turns.ts` can now follow a game where a move keeps the turn (`turn` and `movers`). Gomoku, ultimate tic-tac-toe and four in a row do not set them and alternate as before. A link is offered only when the turn has passed.
+- A result can be shared only after a round ends; before, an unfinished score could be shared.
+- The new copy in all 122 locales joins sentences this game and four in a row already had. It is still a machine draft that needs native review.
+
 ## 2026-12-23 — nine-game mobile and production verification
 
 - PR #59 merged as `8c1a633`. Four in a Row now keeps 44 px mobile targets: the standard board fits at 320 px, the large board scrolls inside its frame, and fullscreen keeps the target size on short screens.

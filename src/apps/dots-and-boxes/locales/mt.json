@@ -1,12 +1,12 @@
 {
   "name": "Tikek u kaxxi",
   "categoryName": "Logħob għal tnejn",
-  "title": "Tikek u kaxxi online | Logħba b'xejn għal tnejn",
-  "summary": "Logħba mgħaġġla għal tnejn fuq telefon wieħed.",
-  "description": "Araw min ikun imissu u pinġu linja. Kaxxa magħluqa tagħti punt u dawra oħra. Jirbaħ min jiġbor l-aktar kaxxi. M'hemmx bżonn kont jew internet.",
-  "keywords": "tikek u kaxxi, logħba għal tnejn, pinġi kaxxi fuq il-mowbajl",
+  "title": "Tikek u kaxxi | Kontra l-kompjuter jew għal żewġ plejers",
+  "summary": "Tikek u kaxxi: kompjuter, mowbajl wieħed jew link.",
+  "description": "Araw min ikun imissu u pinġu linja. Kaxxa magħluqa tagħti punt u dawra oħra. Jirbaħ min jiġbor l-aktar kaxxi. Ilgħab kontra l-kompjuter fuq tliet livelli, aqsmu mowbajl jew ibgħat links. Bla kont.",
+  "keywords": "tikek u kaxxi, logħba għal tnejn, pinġi kaxxi fuq il-mowbajl, Tikek u kaxxi kontra l-kompjuter, Tikek u kaxxi mal-ħbieb",
   "steps": [
-    "Agħfas Logħba ġdida. Jibda l-plejer 1.",
+    "Agħżel avversarju: il-kompjuter, ħabib fuq dan il-mowbajl, jew ħabib permezz ta' link.",
     "Pinġi ġenb vojt. Kaxxa magħluqa tagħti punt u dawra oħra.",
     "Meta jimtlew il-kaxxi kollha, jirbaħ l-ogħla punteġġ."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Jistgħu jilagħbu żewġ persuni fuq telefon wieħed?",
       "a": "Iva. Ilgħabu wara xulxin fuq l-istess skrin. Il-logħba taħdem fil-browser mingħajr kont jew server."
+    },
+    {
+      "q": "Kif nilgħab ma' ħabib permezz ta' link?",
+      "a": "Agħmel il-mossa tiegħek, agħfas Ibgħat il-mossa u aqsam il-link. Il-ħabib tiegħek jiftħu, jilgħab u jibgħatlek link ġdid. Il-mossi jivvjaġġaw ġewwa l-link, għalhekk m'għandkomx bżonn kontijiet jew li tkunu online fl-istess ħin."
+    },
+    {
+      "q": "X'jissejvja l-logħba?",
+      "a": "Is-settings tiegħek u s-sensiliet ta' rebħ kontra l-kompjuter biss, f'dan il-browser. Jekk titlaq minn logħba mhux mitmuma wara li tkun għamilt ħames mossi jew aktar tiegħek, is-sensiela attwali tintemm."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Draw.",
     "newGame": "Logħba ġdida",
     "share": "Aqsam ir-riżultat",
-    "resultTitle": "Riżultat",
     "resultShared": "Ir-riżultat lest biex jinqasam.",
     "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
     "fullscreen": "Skrin sħiħ",
-    "gameName": "Tikek u kaxxi"
+    "gameName": "Tikek u kaxxi",
+    "opponent": "Avversarju",
+    "computer": "Kompjuter",
+    "onePhone": "Fuq mowbajl",
+    "byLink": "B'link",
+    "level": "Livell",
+    "easy": "Faċli",
+    "medium": "Medju",
+    "hard": "Iebes",
+    "undo": "Annulla",
+    "you": "Int",
+    "friend": "Ħabib",
+    "sendMove": "Ibgħat il-mossa",
+    "waiting": "Ibgħat din il-mossa, imbagħad stenna l-link ta' ħabibek.",
+    "streak": "Rebħ wara xulxin",
+    "best": "L-aħjar",
+    "largeBoard": "Bord kbir (4 × 4)"
   }
 }

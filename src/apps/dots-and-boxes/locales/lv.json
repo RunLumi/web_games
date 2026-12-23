@@ -1,12 +1,12 @@
 {
   "name": "Punkti un kvadrāti",
   "categoryName": "Spēles diviem",
-  "title": "Punkti un kvadrāti tiešsaistē | Bezmaksas spēle diviem",
-  "summary": "Ātra spēle diviem vienā tālrunī.",
-  "description": "Pamīšus velciet līnijas. Aizvērts kvadrāts dod punktu un papildu gājienu. Uzvar spēlētājs ar vairāk kvadrātiem. Konts un internets nav vajadzīgs.",
-  "keywords": "punkti un kvadrāti, režģa spēle diviem, zīmēt kvadrātus tālrunī",
+  "title": "Punkti un kvadrāti tiešsaistē | Pret datoru vai divatā",
+  "summary": "Punkti un kvadrāti: pret datoru, vienā tālrunī vai ar saiti.",
+  "description": "Pamīšus velciet līnijas. Aizvērts kvadrāts dod punktu un papildu gājienu. Uzvar spēlētājs ar vairāk kvadrātiem. Spēlē pret datoru trīs līmeņos, izmantojiet vienu tālruni vai sūti gājienus kā saites. Konts nav vajadzīgs.",
+  "keywords": "punkti un kvadrāti, režģa spēle diviem, zīmēt kvadrātus tālrunī, Punkti un kvadrāti pret datoru, Punkti un kvadrāti ar draugu",
   "steps": [
-    "Pieskaries Jauna spēle. Sāk 1. spēlētājs.",
+    "Izvēlies pretinieku: datoru, draugu šajā tālrunī vai draugu ar saiti.",
     "Novelc brīvu malu. Aizvērts kvadrāts dod punktu un papildu gājienu.",
     "Kad aizņemti visi kvadrāti, uzvar lielākais punktu skaits."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Vai divi cilvēki var spēlēt vienā tālrunī?",
       "a": "Jā. Spēlējiet pārmaiņus vienā ekrānā. Spēle darbojas pārlūkā bez konta vai servera."
+    },
+    {
+      "q": "Kā spēlēt ar draugu, izmantojot saiti?",
+      "a": "Izdari gājienu, nospied “Sūtīt gājienu” un kopīgo saiti. Draugs to atver, izspēlē savu gājienu un atsūta jaunu saiti. Gājieni ceļo pašā saitē, tāpēc nav vajadzīgi ne konti, ne vienlaicīga būšana tiešsaistē."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tikai tavus iestatījumus un uzvaru sērijas pret datoru, šajā pārlūkā. Pametot nepabeigtu spēli pēc pieciem vai vairāk saviem gājieniem, pašreizējā uzvaru sērija beidzas."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Neizšķirts.",
     "newGame": "Jauna spēle",
     "share": "Kopīgot rezultātu",
-    "resultTitle": "Rezultāts",
     "resultShared": "Rezultāts ir gatavs kopīgošanai.",
     "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
     "fullscreen": "Pilnekrāns",
-    "gameName": "Punkti un kvadrāti"
+    "gameName": "Punkti un kvadrāti",
+    "opponent": "Pretinieks",
+    "computer": "Dators",
+    "onePhone": "1 tālrunis",
+    "byLink": "Ar saiti",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "undo": "Atsaukt",
+    "you": "Tu",
+    "friend": "Draugs",
+    "sendMove": "Sūtīt gājienu",
+    "waiting": "Nosūti šo gājienu un gaidi drauga saiti.",
+    "streak": "Uzvaru sērija",
+    "best": "Rekords",
+    "largeBoard": "Lielais laukums (4 × 4)"
   }
 }

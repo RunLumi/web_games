@@ -1,12 +1,12 @@
 {
   "name": "Puncte și pătrate",
   "categoryName": "Jocuri pentru doi",
-  "title": "Puncte și pătrate online | Joc gratuit pentru doi",
-  "summary": "Un joc rapid pentru doi pe un singur telefon.",
-  "description": "Desenați pe rând câte o linie. Închiderea unui pătrat aduce un punct și încă o mutare. Câștigă jucătorul cu cele mai multe pătrate. Nu ai nevoie de cont sau internet.",
-  "keywords": "puncte și pătrate, joc pe grilă pentru doi, desenează pătrate pe telefon",
+  "title": "Puncte și pătrate online | Cu calculatorul sau în doi jucători",
+  "summary": "Puncte și pătrate: cu calculatorul, pe un telefon sau prin link.",
+  "description": "Desenați pe rând câte o linie. Închiderea unui pătrat aduce un punct și încă o mutare. Câștigă jucătorul cu cele mai multe pătrate. Joacă împotriva calculatorului pe trei niveluri, folosiți un telefon sau trimite mutări prin link. Fără cont.",
+  "keywords": "puncte și pătrate, joc pe grilă pentru doi, desenează pătrate pe telefon, Puncte și pătrate cu calculatorul, Puncte și pătrate cu prietenii",
   "steps": [
-    "Apasă Joc nou. Începe jucătorul 1.",
+    "Alege adversarul: calculatorul, un prieten pe acest telefon sau un prieten prin link.",
     "Desenează o latură liberă. Închiderea unui pătrat aduce un punct și încă o mutare.",
     "Când toate pătratele sunt ocupate, câștigă scorul mai mare."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Pot juca două persoane pe același telefon?",
       "a": "Da. Jucați pe rând pe același ecran. Jocul rulează în browser, fără cont sau server."
+    },
+    {
+      "q": "Cum joc cu un prieten prin link?",
+      "a": "Fă mutarea, apasă „Trimite mutarea” și distribuie linkul. Prietenul îl deschide, mută și îți trimite înapoi un link nou. Mutările circulă în link, deci nu aveți nevoie de conturi sau să fiți online în același timp."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile de victorii contra calculatorului, în acest browser. Dacă părăsești un joc neterminat după cinci sau mai multe mutări proprii, seria actuală se încheie."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Egalitate.",
     "newGame": "Joc nou",
     "share": "Distribuie rezultatul",
-    "resultTitle": "Rezultat",
     "resultShared": "Rezultatul este gata de distribuit.",
     "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
     "fullscreen": "Ecran complet",
-    "gameName": "Puncte și pătrate"
+    "gameName": "Puncte și pătrate",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "byLink": "Prin link",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "undo": "Anulează",
+    "you": "Tu",
+    "friend": "Prieten",
+    "sendMove": "Trimite mutarea",
+    "waiting": "Trimite mutarea, apoi așteaptă linkul prietenului.",
+    "streak": "Victorii la rând",
+    "best": "Record",
+    "largeBoard": "Tablă mare (4 × 4)"
   }
 }

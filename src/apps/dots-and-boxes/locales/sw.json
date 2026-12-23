@@ -1,12 +1,12 @@
 {
   "name": "Nukta na visanduku",
   "categoryName": "Michezo ya watu wawili",
-  "title": "Nukta na Visanduku Mtandaoni | Mchezo wa Bure wa Wawili",
-  "summary": "Mchezo wa haraka wa watu wawili kwenye simu moja.",
-  "description": "Choreni mstari kwa zamu. Ukifunga kisanduku, unapata alama na zamu nyingine. Mwenye visanduku vingi hushinda. Akaunti au intaneti haihitajiki.",
-  "keywords": "nukta na visanduku, mchezo wa gridi wa watu wawili, chora visanduku kwenye simu",
+  "title": "Nukta na visanduku Mtandaoni | Kompyuta au Wachezaji 2",
+  "summary": "Nukta na visanduku: kompyuta, simu moja au kwa kiungo.",
+  "description": "Choreni mstari kwa zamu. Ukifunga kisanduku, unapata alama na zamu nyingine. Mwenye visanduku vingi hushinda. Cheza na kompyuta katika viwango vitatu, shirikianeni simu moja, au mtumie rafiki hatua kama viungo.",
+  "keywords": "nukta na visanduku, mchezo wa gridi wa watu wawili, chora visanduku kwenye simu, mchezo wa Nukta na visanduku, Nukta na visanduku mtandaoni, Nukta na visanduku wachezaji 2, Nukta na visanduku na kompyuta",
   "steps": [
-    "Bonyeza Mchezo mpya. Mchezaji 1 anaanza.",
+    "Chagua mpinzani: kompyuta, rafiki kwenye simu hii, au rafiki kwa kiungo.",
     "Chora upande ulio wazi. Kufunga kisanduku kunatoa alama na zamu nyingine.",
     "Visanduku vyote vikishachukuliwa, alama nyingi zaidi hushinda."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Je, watu wawili wanaweza kucheza kwenye simu moja?",
       "a": "Ndiyo. Chezeni kwa zamu kwenye skrini moja. Mchezo hufanya kazi kwenye kivinjari bila akaunti au seva."
+    },
+    {
+      "q": "Ninachezaje na rafiki kwa kiungo?",
+      "a": "Fanya hatua yako, gusa Tuma hatua na ushiriki kiungo. Rafiki yako anakifungua, anacheza na kukurudishia kiungo kipya. Hatua husafiri ndani ya kiungo, kwa hivyo hamhitaji akaunti wala kuwa mtandaoni kwa wakati mmoja."
+    },
+    {
+      "q": "Mchezo huhifadhi nini?",
+      "a": "Mipangilio yako na mfululizo wako wa ushindi dhidi ya kompyuta pekee, kwenye kivinjari hiki. Kuacha mchezo ambao haujaisha baada ya kufanya hatua tano au zaidi zako mwenyewe hukatiza ushindi mfululizo wa sasa."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Sare.",
     "newGame": "Mchezo mpya",
     "share": "Shiriki matokeo",
-    "resultTitle": "Matokeo",
     "resultShared": "Matokeo yako tayari kushirikiwa.",
     "shareUnavailable": "Kushiriki hakupatikani kwenye kivinjari hiki.",
     "fullscreen": "Skrini nzima",
-    "gameName": "Nukta na visanduku"
+    "gameName": "Nukta na visanduku",
+    "opponent": "Mpinzani",
+    "computer": "Kompyuta",
+    "onePhone": "Simu moja",
+    "byLink": "Kwa kiungo",
+    "level": "Kiwango",
+    "easy": "Rahisi",
+    "medium": "Wastani",
+    "hard": "Ngumu",
+    "undo": "Tendua",
+    "you": "Wewe",
+    "friend": "Rafiki",
+    "sendMove": "Tuma hatua",
+    "waiting": "Tuma hatua hii, kisha subiri kiungo cha rafiki yako.",
+    "streak": "Ushindi mfululizo",
+    "best": "Rekodi",
+    "largeBoard": "Ubao mkubwa (4 × 4)"
   }
 }

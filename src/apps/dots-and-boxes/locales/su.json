@@ -1,12 +1,12 @@
 {
   "name": "Kaulinan Titik jeung Kotak",
   "categoryName": "Kaulinan dua pamaén",
-  "title": "Kaulinan Titik jeung Kotak Online | Kaulinan Gratis Dua Pamaén",
-  "summary": "Kaulinan gancang dua pamaén dina hiji telepon.",
-  "description": "Giliran ngagambar hiji sisi. Lamun hiji kotak réngsé, meunang hiji poin jeung meunang giliran deui. Nu meunang kotak panglobana jadi juara. Teu kudu akun atawa internét.",
-  "keywords": "kaulinan titik jeung kotak, kaulinan kotak dua pamaén, ngagambar garis dina hiji telepon",
+  "title": "Kaulinan Titik jeung Kotak | Lawan Komputer atawa Duaan",
+  "summary": "Kaulinan Titik jeung Kotak: lawan komputer, hiji telepon, atawa tautan.",
+  "description": "Giliran ngagambar hiji sisi. Lamun hiji kotak réngsé, meunang hiji poin jeung meunang giliran deui. Nu meunang kotak panglobana jadi juara. Lawan komputer dina tilu tingkat, maén duaan dina hiji telepon, atawa kirim léngkah ka babaturan liwat tautan.",
+  "keywords": "kaulinan titik jeung kotak, kaulinan kotak dua pamaén, ngagambar garis dina hiji telepon, kaulinan Kaulinan Titik jeung Kotak, Kaulinan Titik jeung Kotak online, Kaulinan Titik jeung Kotak lawan komputer, Kaulinan Titik jeung Kotak jeung babaturan",
   "steps": [
-    "Ketok “Kaulinan anyar”. Pamaén 1 ngamimitian.",
+    "Pilih lawan: komputer, babaturan dina telepon ieu, atawa babaturan liwat tautan.",
     "Gambar garis dina sisi kosong mana waé. Lamun kotak réngsé, meunang hiji poin jeung giliran deui.",
     "Sanggeus kabéh kotak boga nu boga, pamaén nu poinna pangluhurna meunang."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Naha dua jalma bisa maén dina hiji telepon?",
       "a": "Bisa. Maén silih gentian dina layar nu sarua. Kaulinan jalan dina panyungsi ieu; teu kudu akun atawa server."
+    },
+    {
+      "q": "Kumaha cara maén jeung babaturan liwat tautan?",
+      "a": "Jalankeun léngkah anjeun, ketok Kirim léngkah, tuluy bagikeun tautanna. Babaturan muka tautan éta, jalan, lajeng ngirim tautan anyar. Léngkah-léngkah aya di jero tautan, jadi teu kudu akun atawa online babarengan."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Ngan setélan anjeun jeung runtuyan kameunangan ngalawan komputer, dina panyungsi ieu. Ninggalkeun kaulinan nu can réngsé sanggeus anjeun ngalakukeun lima léngkah atawa leuwih bakal mungkas runtuyan kameunangan nu ayeuna."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Sarua.",
     "newGame": "Kaulinan anyar",
     "share": "Bagikeun hasil",
-    "resultTitle": "Hasil",
     "resultShared": "Hasil siap dibagikeun.",
     "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
     "fullscreen": "Layar pinuh",
-    "gameName": "Kaulinan Titik jeung Kotak"
+    "gameName": "Kaulinan Titik jeung Kotak",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Hiji telepon",
+    "byLink": "Ku tautan",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "medium": "Sedeng",
+    "hard": "Hésé",
+    "undo": "Bolaykeun",
+    "you": "Anjeun",
+    "friend": "Babaturan",
+    "sendMove": "Kirim léngkah",
+    "waiting": "Kirimkeun léngkah ieu, tuluy antosan tautan ti babaturan.",
+    "streak": "Meunang terus",
+    "best": "Pangalusna",
+    "largeBoard": "Papan badag (4 × 4)"
   }
 }

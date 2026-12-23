@@ -1,12 +1,12 @@
 {
   "name": "Mutambo weMadhodhi neMabhokisi",
   "categoryName": "Mitambo yevatambi vaviri",
-  "title": "Mutambo weMadhodhi neMabhokisi paIndaneti | Mutambo Wemahara weVaviri",
-  "summary": "Mutambo mupfupi wevatambi vaviri parunhare rumwe.",
-  "description": "Chinjana pakudhirowa divi rimwe. Kana ukapedza bhokisi, unowana poindi imwe uye wotamba zvakare. Anowana mabhokisi akawanda ndiye anokunda. Hapana account kana internet inodiwa.",
-  "keywords": "mutambo wemadhodhi nemabhokisi, mutambo wemabhokisi wevaviri, dhirowa mitsetse parunhare rumwe",
+  "title": "Mutambo weMadhodhi neMabhokisi | Nekombiyuta kana Vatambi Vaviri",
+  "summary": "Mutambo weMadhodhi neMabhokisi: kombiyuta, foni imwe kana link.",
+  "description": "Chinjana pakudhirowa divi rimwe. Kana ukapedza bhokisi, unowana poindi imwe uye wotamba zvakare. Anowana mabhokisi akawanda ndiye anokunda. Tamba nekombiyuta pamatanho matatu, goveranai foni imwe, kana kutumira shamwari nhambwe selink.",
+  "keywords": "mutambo wemadhodhi nemabhokisi, mutambo wemabhokisi wevaviri, dhirowa mitsetse parunhare rumwe, mutambo weMutambo weMadhodhi neMabhokisi, Mutambo weMadhodhi neMabhokisi vaviri, Mutambo weMadhodhi neMabhokisi nekombiyuta, Mutambo weMadhodhi neMabhokisi neshamwari",
   "steps": [
-    "Baya “Mutambo mutsva”. Mutambi 1 anotanga.",
+    "Sarudza waunotamba naye: kombiyuta, shamwari pafoni ino, kana shamwari nelink.",
     "Dhirowa divi ripi zvaro risina chinhu. Kana wapedza bhokisi, unowana poindi uye wotamba zvakare.",
     "Kana mabhokisi ose atorwa, mutambi ane mapoinzi akawanda ndiye anokunda."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Vanhu vaviri vangatamba parunhare rumwe here?",
       "a": "Hongu. Chinjana muchitamba pachidzitiro chimwe chete. Mutambo uyu unomhanya mubrowser iyi; hapana account kana server inodiwa."
+    },
+    {
+      "q": "Ndingatamba sei neshamwari nelink?",
+      "a": "Ita nhambwe yako, baya “Tumira nhambwe” wogovera link. Shamwari yako inoivhura, yotamba, yodzosa link itsva. Nhambwe dzinofamba mukati melink, saka hamudi maaccount kana kuva paindaneti panguva imwe chete."
+    },
+    {
+      "q": "Mutambo unochengetei?",
+      "a": "Zvaunenge wasarudza pamaseting nekukunda kwako kwakatevedzana pakombiyuta chete, mubrowser ino. Kusiya mutambo usati wapera mushure mekunge waita nhambwe shanu kana kupfuura dzako pachako kunogumisa kukunda kwakatevedzana kwauri nako."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Dhirowa.",
     "newGame": "Mutambo mutsva",
     "share": "Govera zvabuda",
-    "resultTitle": "Zvabuda",
     "resultShared": "Zvabuda zvagadzirira kugoverwa.",
     "shareUnavailable": "Browser iyi haigoni kugovera.",
     "fullscreen": "Chidzitiro chose",
-    "gameName": "Mutambo weMadhodhi neMabhokisi"
+    "gameName": "Mutambo weMadhodhi neMabhokisi",
+    "opponent": "Mupikisi",
+    "computer": "Kombiyuta",
+    "onePhone": "Foni imwe",
+    "byLink": "Nelink",
+    "level": "Danho",
+    "easy": "Nyore",
+    "medium": "Pakati",
+    "hard": "Yakaoma",
+    "undo": "Dzosa",
+    "you": "Iwe",
+    "friend": "Shamwari",
+    "sendMove": "Tumira nhambwe",
+    "waiting": "Tumira nhambwe iyi, womirira link yeshamwari yako.",
+    "streak": "Kukunda kwakatevedzana",
+    "best": "Chepamusoro",
+    "largeBoard": "Bhodhi hombe (4 × 4)"
   }
 }

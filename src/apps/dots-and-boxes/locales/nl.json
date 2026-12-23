@@ -1,12 +1,12 @@
 {
   "name": "Punten en vakjes",
   "categoryName": "Spellen voor twee",
-  "title": "Punten en vakjes online | Gratis spel voor twee",
-  "summary": "Een snel spel voor twee op één telefoon.",
-  "description": "Teken om de beurt een lijn. Maak je een vakje af, dan krijg je een punt en nog een beurt. Wie de meeste vakjes heeft, wint. Geen account of internet nodig.",
-  "keywords": "punten en vakjes, rasterspel voor twee, vakjes tekenen op telefoon",
+  "title": "Punten en vakjes online | Tegen de computer of met 2 spelers",
+  "summary": "Punten en vakjes: tegen computer, op één telefoon of via link.",
+  "description": "Teken om de beurt een lijn. Maak je een vakje af, dan krijg je een punt en nog een beurt. Wie de meeste vakjes heeft, wint. Speel tegen de computer op drie niveaus, deel één telefoon of stuur je zetten als links. Zonder account.",
+  "keywords": "punten en vakjes, rasterspel voor twee, vakjes tekenen op telefoon, Punten en vakjes tegen computer, Punten en vakjes met vrienden",
   "steps": [
-    "Tik op Nieuw spel. Speler 1 begint.",
+    "Kies een tegenstander: de computer, een vriend op deze telefoon of een vriend via een link.",
     "Teken een vrije lijn. Een vakje afmaken geeft een punt en nog een beurt.",
     "Als alle vakjes zijn gevuld, wint de hoogste score."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Kunnen twee mensen op één telefoon spelen?",
       "a": "Ja. Speel om de beurt op hetzelfde scherm. Het spel draait in deze browser, zonder account of server."
+    },
+    {
+      "q": "Hoe speel ik via een link tegen een vriend?",
+      "a": "Doe je zet, tik op Verstuur zet en deel de link. Je vriend opent hem, speelt en stuurt een nieuwe link terug. De zetten zitten in de link, dus jullie hebben geen account nodig en hoeven niet tegelijk online te zijn."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Alleen je instellingen en je winstreeksen tegen de computer, in deze browser. Een onafgemaakt spel verlaten nadat je zelf vijf of meer zetten hebt gedaan, beëindigt je huidige winstreeks."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Gelijkspel.",
     "newGame": "Nieuw spel",
     "share": "Resultaat delen",
-    "resultTitle": "Resultaat",
     "resultShared": "Resultaat klaar om te delen.",
     "shareUnavailable": "Delen kan niet in deze browser.",
     "fullscreen": "Volledig scherm",
-    "gameName": "Punten en vakjes"
+    "gameName": "Punten en vakjes",
+    "opponent": "Tegenstander",
+    "computer": "De computer",
+    "onePhone": "Eén telefoon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "medium": "Gemiddeld",
+    "hard": "Moeilijk",
+    "undo": "Terugnemen",
+    "you": "Jij",
+    "friend": "Vriend",
+    "sendMove": "Verstuur zet",
+    "waiting": "Verstuur deze zet en wacht dan op de link van je vriend.",
+    "streak": "Winstreeks",
+    "best": "Record",
+    "largeBoard": "Groot bord (4 × 4)"
   }
 }

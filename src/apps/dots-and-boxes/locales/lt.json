@@ -1,12 +1,12 @@
 {
   "name": "Taškai ir kvadratai",
   "categoryName": "Žaidimai dviem",
-  "title": "Taškai ir kvadratai internete | Nemokamas žaidimas dviem",
-  "summary": "Greitas žaidimas dviem viename telefone.",
-  "description": "Pakaitomis brėžkite linijas. Uždaręs kvadratą gauni tašką ir papildomą ėjimą. Laimi daugiau kvadratų surinkęs žaidėjas. Paskyros ar interneto nereikia.",
-  "keywords": "taškai ir kvadratai, tinklelio žaidimas dviem, kvadratų piešimas telefone",
+  "title": "Taškai ir kvadratai internete | Prieš kompiuterį ar dviem",
+  "summary": "Taškai ir kvadratai: su kompiuteriu, telefone ar nuoroda.",
+  "description": "Pakaitomis brėžkite linijas. Uždaręs kvadratą gauni tašką ir papildomą ėjimą. Laimi daugiau kvadratų surinkęs žaidėjas. Žaisk prieš kompiuterį trimis lygiais, dalinkitės telefonu arba siųsk ėjimus nuorodomis. Paskyros nereikia.",
+  "keywords": "taškai ir kvadratai, tinklelio žaidimas dviem, kvadratų piešimas telefone, Taškai ir kvadratai prieš kompiuterį, Taškai ir kvadratai su draugu",
   "steps": [
-    "Paliesk Naujas žaidimas. Pradeda 1 žaidėjas.",
+    "Pasirink varžovą: kompiuterį, draugą šiame telefone arba draugą per nuorodą.",
     "Nubrėžk laisvą kraštinę. Uždaręs kvadratą gauni tašką ir papildomą ėjimą.",
     "Kai visi kvadratai užimti, laimi surinkęs daugiau taškų."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Ar du žmonės gali žaisti viename telefone?",
       "a": "Taip. Žaiskite pakaitomis tame pačiame ekrane. Žaidimas veikia naršyklėje, be paskyros ir serverio."
+    },
+    {
+      "q": "Kaip žaisti su draugu per nuorodą?",
+      "a": "Atlik ėjimą, paliesk „Siųsti ėjimą“ ir pasidalink nuoroda. Draugas ją atveria, padaro ėjimą ir atsiunčia naują nuorodą. Ėjimai keliauja pačioje nuorodoje, todėl nereikia nei paskyrų, nei būti prisijungus tuo pačiu metu."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Tik tavo nustatymus ir pergalių serijas prieš kompiuterį, šioje naršyklėje. Jei paliksi nebaigtą žaidimą po penkių ar daugiau savo ėjimų, dabartinė pergalių serija nutrūks."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Lygiosios.",
     "newGame": "Naujas žaidimas",
     "share": "Bendrinti rezultatą",
-    "resultTitle": "Rezultatas",
     "resultShared": "Rezultatas paruoštas bendrinti.",
     "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
     "fullscreen": "Per visą ekraną",
-    "gameName": "Taškai ir kvadratai"
+    "gameName": "Taškai ir kvadratai",
+    "opponent": "Varžovas",
+    "computer": "Kompiuteris",
+    "onePhone": "1 telefonas",
+    "byLink": "Nuoroda",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "undo": "Atšaukti",
+    "you": "Tu",
+    "friend": "Draugas",
+    "sendMove": "Siųsti ėjimą",
+    "waiting": "Nusiųsk šį ėjimą ir lauk draugo nuorodos.",
+    "streak": "Pergalių serija",
+    "best": "Rekordas",
+    "largeBoard": "Didelė lenta (4 × 4)"
   }
 }

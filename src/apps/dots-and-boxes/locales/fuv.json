@@ -1,12 +1,12 @@
 {
   "name": "Game Dot e Box",
   "categoryName": "Game yimɓe ɗiɗi",
-  "title": "Game Dot e Box Online | Game yimɓe ɗiɗi ko alaa ceede",
-  "summary": "Game seeɗa yimɓe ɗiɗi e telephone gooto.",
-  "description": "Ɗeeƴeeɓe njiɓondir, kuutoro ɗon ɗoɓɓi gooto. So a timmi box, a heɓi poŋ gooto, a waawi ciyaade kadi. Mo heɓi box ɓurɗi, o jaɓii. Alee jaɓɓorgo walla internet.",
-  "keywords": "game dot e box, game box yimɓe ɗiɗi, ɗoɓɓude laawol e telephone gooto",
+  "title": "Game Dot e Box | Fijirde be kompiita malla yimɓe ɗiɗo",
+  "summary": "Game Dot e Box: fija be kompiita, e telefon gooto, malla be link.",
+  "description": "Ɗeeƴeeɓe njiɓondir, kuutoro ɗon ɗoɓɓi gooto. So a timmi box, a heɓi poŋ gooto, a waawi ciyaade kadi. Mo heɓi box ɓurɗi, o jaɓii. Fija be kompiita e daraja tati, senndee telefon gooto, malla neldu fijirɗe sobaajo bano link.",
+  "keywords": "game dot e box, game box yimɓe ɗiɗi, ɗoɓɓude laawol e telephone gooto, fijirde Game Dot e Box, diskiiji Game Dot e Box, Game Dot e Box yimɓe ɗiɗo, Game Dot e Box be kompiita, Game Dot e Box be sobaajo",
   "steps": [
-    "Dobo “Game hesere”. Ciyaare 1 fuɗɗoto.",
+    "Suɓu mo a fijata be mum: kompiita, sobaajo dow telefon ɗoo, malla sobaajo be link.",
     "Ɗoɓɓu ɗon ɗoɓɓi e ñaawoore nde laaɓɗe. So a timmi box, a heɓi poŋ, a ciya kadi.",
     "So box fof heɓii jom mum, ciyaare ɓurɗo poŋ jaɓoto."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Yimɓe ɗiɗi mbaawi ciyaade e telephone gooto?",
       "a": "Eey. Njiɓondir e screen gooto. Game ɗee waɗa e browser ɗoo; alee jaɓɓorgo walla server."
+    },
+    {
+      "q": "Noy mi fijirta be sobaajo be link?",
+      "a": "Fija fijirde maa, memu Neldu fijirde, neldu link oo. Sobaajo maa maɓɓitan ɗum, fija, neldite link keso. Fijirɗe ɗen ina nder link oo, ngam non on haajaaka akawnt, on haajaaka wonde online e saanga gooto."
+    },
+    {
+      "q": "Ko fijirde nde resata?",
+      "a": "Teelte maa e limngal jaalorɗe maa jokkondirɗe dow kompiita tan, e nder browser ɗoo. So a acci fijirde nde timmaayi ɓaawo a fijii nde jowi malla ko ɓuri, jaalorɗe jokkuɗe joonde ɗen taƴan."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Njuɓɓondir.",
     "newGame": "Game hesere",
     "share": "Wostu jaɓɓorgo",
-    "resultTitle": "Jaɓɓorgo",
     "resultShared": "Jaɓɓorgo ina hebi ngam wostude.",
     "shareUnavailable": "Browser ɗoo waawataa wostude.",
     "fullscreen": "Screen fof",
-    "gameName": "Game Dot e Box"
+    "gameName": "Game Dot e Box",
+    "opponent": "Ganyo fijirde",
+    "computer": "Kompiita",
+    "onePhone": "Telefon go'o",
+    "byLink": "Be link",
+    "level": "Daraja",
+    "easy": "Newiiɗum",
+    "medium": "Hakkundeejum",
+    "hard": "Caɗɗum",
+    "undo": "Ruttu",
+    "you": "Aan",
+    "friend": "Sobaajo",
+    "sendMove": "Neldu fijirde",
+    "waiting": "Neldu fijirde nde, ndeen habda link sobaajo maa.",
+    "streak": "Jaalorɗe jokkuɗe",
+    "best": "Ɓurnde",
+    "largeBoard": "Hesere mawnde (4 × 4)"
   }
 }

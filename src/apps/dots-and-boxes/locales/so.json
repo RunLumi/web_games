@@ -1,12 +1,12 @@
 {
   "name": "Ciyaarta Dhibco iyo Sanduuqyo",
   "categoryName": "Ciyaaraha laba ciyaaryahan",
-  "title": "Ciyaarta Dhibco iyo Sanduuqyo ee Internetka | Ciyaar Bilaash ah oo Laba Qof ah",
-  "summary": "Ciyaar degdeg ah oo laba qof ku wada ciyaaraan hal telefoon.",
-  "description": "Isku beddela oo sawira hal dhinac. Marka sanduuq la dhammaystiro, dhibic baad helaysaa oo mar kale ayaad ciyaaraysaa. Qofka sanduuqyada ugu badan hela ayaa guulaysanaya. Akoon ama internet looma baahna.",
-  "keywords": "ciyaarta dhibco iyo sanduuqyo, ciyaar sanduuq laba qof ah, khad ku sawir hal telefoon",
+  "title": "Ciyaarta Dhibco iyo Sanduuqyo | Kombiyuutar ama Laba Ciyaaryahan",
+  "summary": "Ciyaarta Dhibco iyo Sanduuqyo: kombiyuutar, hal telefoon ama xiriiriye.",
+  "description": "Isku beddela oo sawira hal dhinac. Marka sanduuq la dhammaystiro, dhibic baad helaysaa oo mar kale ayaad ciyaaraysaa. Qofka sanduuqyada ugu badan hela ayaa guulaysanaya. La ciyaar kombiyuutarka saddex heer, wadaaga hal telefoon, ama dhaqaaqyada saaxiib ugu dir xiriiriye ahaan.",
+  "keywords": "ciyaarta dhibco iyo sanduuqyo, ciyaar sanduuq laba qof ah, khad ku sawir hal telefoon, ciyaarta Ciyaarta Dhibco iyo Sanduuqyo, Ciyaarta Dhibco iyo Sanduuqyo laba qof, Ciyaarta Dhibco iyo Sanduuqyo kombiyuutar, Ciyaarta Dhibco iyo Sanduuqyo saaxiib",
   "steps": [
-    "Taabo “Ciyaar cusub”. Ciyaaryahan 1 ayaa bilaabaya.",
+    "Dooro qofka kaa soo horjeeda: kombiyuutarka, saaxiib jooga telefoonkan, ama saaxiib xiriiriye ku ciyaaraya.",
     "Ku sawir khad dhinac kasta oo bannaan. Marka aad sanduuq dhammaystirto, dhibic hel oo mar kale ciyaar.",
     "Marka sanduuqyada oo dhan la qabsado, ciyaaryahanka dhibcaha badan ayaa guulaysanaya."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Laba qof ma hal telefoon bay ku ciyaari karaan?",
       "a": "Haa. Isku beddela shaashadda. Ciyaartu waxay ka socotaa biraawsarkan; akoon ama server looma baahna."
+    },
+    {
+      "q": "Sideen saaxiib ula ciyaaraa xiriiriye?",
+      "a": "Samee dhaqdhaqaaqaaga, taabo “Dir dhaqaaqa” oo wadaag xiriiriyaha. Saaxiibkaa wuu furayaa, wuu ciyaarayaa, wuxuuna kuu soo celinayaa xiriiriye cusub. Dhaqdhaqaaqyadu xiriiriyaha dhexdiisa ayay ku socdaan, markaa akoonno uma baahnidin, mana aha inaad isku mar wada joogtaan internetka."
+    },
+    {
+      "q": "Maxay ciyaartu kaydisaa?",
+      "a": "Kaliya dejimahaaga iyo guulaha isku xiga ee aad kombiyuutarka ka gaartay, biraawsarkan gudihiisa. Ka tagista ciyaar aan dhammaan kaddib shan dhaqaaq oo adiga kuu gaar ah ama ka badan waxay soo afjartaa guulaha isku xiga ee hadda."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Isku mid.",
     "newGame": "Ciyaar cusub",
     "share": "Wadaag natiijada",
-    "resultTitle": "Natiijo",
     "resultShared": "Natiijadu waa diyaar in la wadaago.",
     "shareUnavailable": "Biraawsarkan wax laguma wadaagi karo.",
     "fullscreen": "Shaashad buuxda",
-    "gameName": "Ciyaarta Dhibco iyo Sanduuqyo"
+    "gameName": "Ciyaarta Dhibco iyo Sanduuqyo",
+    "opponent": "Ka soo horjeede",
+    "computer": "Kombiyuutar",
+    "onePhone": "Hal telefoon",
+    "byLink": "Xiriiriye",
+    "level": "Heer",
+    "easy": "Fudud",
+    "medium": "Dhexdhexaad",
+    "hard": "Adag",
+    "undo": "Ka noqo",
+    "you": "Adiga",
+    "friend": "Saaxiib",
+    "sendMove": "Dir dhaqaaqa",
+    "waiting": "Dir dhaqaaqan, dabadeed sug xiriiriyaha saaxiibkaa.",
+    "streak": "Guulo isku xiga",
+    "best": "Ugu fiican",
+    "largeBoard": "Loox weyn (4 × 4)"
   }
 }

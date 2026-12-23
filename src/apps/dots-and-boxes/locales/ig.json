@@ -1,12 +1,12 @@
 {
   "name": "Ntụpọ na igbe",
   "categoryName": "Egwuregwu mmadụ abụọ",
-  "title": "Ntụpọ na Igbe n'Ịntanetị | Egwuregwu efu maka mmadụ abụọ",
-  "summary": "Egwuregwu ọsọ ọsọ maka mmadụ abụọ n'otu ekwentị.",
-  "description": "Na-ese ahịrị n'usoro. Imechi igbe na-enye akara na ohere ọzọ. Onye nwetara igbe kachasị emeri. Achọghị akaụntụ ma ọ bụ ịntanetị.",
-  "keywords": "ntụpọ na igbe, egwuregwu grid mmadụ abụọ, see igbe na ekwentị",
+  "title": "Ntụpọ na igbe | Gị na Kọmputa ma ọ bụ Mmadụ Abụọ",
+  "summary": "Ntụpọ na igbe: soro kọmputa, otu ekwentị ma ọ bụ njikọ gwuo.",
+  "description": "Na-ese ahịrị n'usoro. Imechi igbe na-enye akara na ohere ọzọ. Onye nwetara igbe kachasị emeri. Gị na kọmputa gwuo n'ọkwa atọ, kekọrịtanụ otu ekwentị, ma ọ bụ zigara enyi mmegharị dịka njikọ.",
+  "keywords": "ntụpọ na igbe, egwuregwu grid mmadụ abụọ, see igbe na ekwentị, egwuregwu Ntụpọ na igbe",
   "steps": [
-    "Pịa Egwuregwu ọhụrụ. Onye ọkpụkpọ 1 ga-amalite.",
+    "Họrọ onye gị na ya ga-egwu: kọmputa, enyi n'ekwentị a, ma ọ bụ enyi site na njikọ.",
     "See akụkụ efu. Imechi igbe na-enye akara na ohere ọzọ.",
     "Mgbe e jidere igbe niile, akara kachasị elu na-emeri."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Mmadụ abụọ nwere ike igwu egwu n'otu ekwentị?",
       "a": "Ee. Gbanwere onwe unu n'otu ihuenyo. Egwuregwu ahụ na-arụ ọrụ na ihe nchọgharị, enweghị akaụntụ ma ọ bụ sava."
+    },
+    {
+      "q": "Kedu ka m ga-esi soro enyi gwuo site na njikọ?",
+      "a": "Mee mmegharị gị, pịa “Zipu mmegharị” ma kekọrịta njikọ ahụ. Enyi gị ga-emepe ya, gwuo, ma zitere gị njikọ ọhụrụ. Mmegharị ndị ahụ dị n'ime njikọ ahụ, ya mere unu achọghị akaụntụ ma ọ bụ ịnọ n'ịntanetị n'otu oge."
+    },
+    {
+      "q": "Gịnị ka egwuregwu a na-echekwa?",
+      "a": "Naanị ntọala gị na mmeri ndị ị nwetara na-esochi ibe ha megide kọmputa, n'ihe nchọgharị a. Ịhapụ egwuregwu na-agwụbeghị mgbe i mechara mmegharị nke gị ise ma ọ bụ karịa na-akwụsị mmeri n'usoro ị nọ na ya ugbu a."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Egwuregwu nhata.",
     "newGame": "Egwuregwu ọhụrụ",
     "share": "Kekọrịta nsonaazụ",
-    "resultTitle": "Nsonaazụ",
     "resultShared": "Nsonaazụ dị njikere ikekọrịta.",
     "shareUnavailable": "Ịkekọrịta adịghị na ihe nchọgharị a.",
     "fullscreen": "Ihuenyo zuru ezu",
-    "gameName": "Ntụpọ na igbe"
+    "gameName": "Ntụpọ na igbe",
+    "opponent": "Onye mmegide",
+    "computer": "Kọmputa",
+    "onePhone": "Otu ekwentị",
+    "byLink": "Na njikọ",
+    "level": "Ọkwa",
+    "easy": "Dị mfe",
+    "medium": "Etiti",
+    "hard": "Siri ike",
+    "undo": "Weghachi",
+    "you": "Gị",
+    "friend": "Enyi",
+    "sendMove": "Zipu mmegharị",
+    "waiting": "Zipu mmegharị a, wee chere njikọ enyi gị.",
+    "streak": "Mmeri n'usoro",
+    "best": "Kacha elu",
+    "largeBoard": "Nnukwu bọọdụ (4 × 4)"
   }
 }

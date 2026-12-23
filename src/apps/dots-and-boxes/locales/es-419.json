@@ -1,12 +1,12 @@
 {
   "name": "Puntos y cajas",
   "categoryName": "Juegos para dos",
-  "title": "Puntos y cajas en línea | Juego gratis para dos",
-  "summary": "Un juego rápido para dos en un solo teléfono.",
-  "description": "Túrnense para dibujar un lado. Completa una casilla para sumar y volver a jugar. Gana quien reúna más casillas. No necesitas cuenta ni conexión a internet.",
-  "keywords": "puntos y cajas, juego de cuadrícula para dos, dibujar casillas en el celular",
+  "title": "Puntos y cajas | Contra la computadora o de 2 jugadores",
+  "summary": "Puntos y cajas: contra la computadora, en un teléfono o por enlace.",
+  "description": "Túrnense para dibujar un lado. Completa una casilla para sumar y volver a jugar. Gana quien reúna más casillas. Juega contra la computadora en tres niveles, comparte un teléfono o juega por enlace. Sin cuenta.",
+  "keywords": "puntos y cajas, juego de cuadrícula para dos, dibujar casillas en el celular, Puntos y cajas contra la computadora, Puntos y cajas con amigos",
   "steps": [
-    "Toca Juego nuevo. Empieza el jugador 1.",
+    "Elige un rival: la computadora, un amigo en este teléfono o un amigo por enlace.",
     "Dibuja un lado libre. Al completar una casilla sumas un punto y vuelves a jugar.",
     "Cuando se llenen todas las casillas, gana quien tenga más puntos."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "¿Pueden jugar dos personas en un teléfono?",
       "a": "Sí. Túrnense en la misma pantalla. El juego funciona en este navegador; no usa cuentas ni servidores."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, toca Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas viajan dentro del enlace, así que no necesitan cuentas ni estar conectados al mismo tiempo."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tus ajustes y tus rachas ganadoras contra la computadora, en este navegador. Si dejas un juego sin terminar después de haber hecho cinco o más jugadas propias, se termina tu racha actual."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Empate.",
     "newGame": "Juego nuevo",
     "share": "Compartir resultado",
-    "resultTitle": "Resultado",
     "resultShared": "Resultado listo para compartir.",
     "shareUnavailable": "No se puede compartir en este navegador.",
     "fullscreen": "Pantalla completa",
-    "gameName": "Puntos y cajas"
+    "gameName": "Puntos y cajas",
+    "opponent": "Rival",
+    "computer": "Computadora",
+    "onePhone": "Un teléfono",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha ganadora",
+    "best": "Récord",
+    "largeBoard": "Tablero grande (4 × 4)"
   }
 }

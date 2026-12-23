@@ -1,12 +1,12 @@
 {
   "name": "Tačkice i kvadrati",
   "categoryName": "Igre za dvoje",
-  "title": "Tačkice i kvadrati na mreži | Besplatna igra za dvoje",
-  "summary": "Brza igra za dvoje na jednom telefonu.",
-  "description": "Naizmenično crtajte linije. Zatvoren kvadrat donosi poen i dodatni potez. Pobeđuje igrač koji osvoji više kvadrata. Nalog i internet nisu potrebni.",
-  "keywords": "tačkice i kvadrati, igra na mreži za dvoje, crtanje kvadrata na telefonu",
+  "title": "Tačkice i kvadrati | Igraj protiv računara ili sa drugarom",
+  "summary": "Tačkice i kvadrati: protiv računara, na jednom telefonu ili linkom.",
+  "description": "Naizmenično crtajte linije. Zatvoren kvadrat donosi poen i dodatni potez. Pobeđuje igrač koji osvoji više kvadrata. Igraj protiv računara na tri nivoa, udvoje na jednom telefonu ili sa drugarom preko linka. Nalog nije potreban.",
+  "keywords": "tačkice i kvadrati, igra na mreži za dvoje, crtanje kvadrata na telefonu, Tačkice i kvadrati protiv računara, Tačkice i kvadrati sa drugarom",
   "steps": [
-    "Dodirnite Nova igra. Igrač 1 počinje.",
+    "Izaberi protivnika: računar, drugara na ovom telefonu ili drugara preko linka.",
     "Nacrtajte slobodnu liniju. Zatvaranje kvadrata donosi poen i dodatni potez.",
     "Kada su svi kvadrati zauzeti, pobeđuje veći rezultat."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Mogu li dve osobe da igraju na jednom telefonu?",
       "a": "Da. Igrajte naizmenično na istom ekranu. Igra radi u pregledaču bez naloga i servera."
+    },
+    {
+      "q": "Kako da igram sa drugarom preko linka?",
+      "a": "Odigraj potez, dodirni „Pošalji potez“ i podeli link. Drugar ga otvori, odigra i vrati ti novi link. Potezi putuju unutar linka, pa vam ne trebaju nalozi niti da budete na mreži u isto vreme."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo tvoja podešavanja i nizove pobeda protiv računara, u ovom pregledaču. Ako napustiš nezavršenu igru posle pet ili više svojih poteza, trenutni niz pobeda se prekida."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Nerešeno.",
     "newGame": "Nova igra",
     "share": "Podeli rezultat",
-    "resultTitle": "Rezultat",
     "resultShared": "Rezultat je spreman za deljenje.",
     "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
     "fullscreen": "Ceo ekran",
-    "gameName": "Tačkice i kvadrati"
+    "gameName": "Tačkice i kvadrati",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan telefon",
+    "byLink": "Preko linka",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "undo": "Opozovi",
+    "you": "Ti",
+    "friend": "Drugar",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošalji ovaj potez, pa sačekaj drugarov link.",
+    "streak": "Niz pobeda",
+    "best": "Rekord",
+    "largeBoard": "Velika tabla (4 × 4)"
   }
 }

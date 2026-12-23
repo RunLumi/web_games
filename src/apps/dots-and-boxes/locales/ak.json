@@ -1,12 +1,12 @@
 {
   "name": "Nsɛntitiri ne Adaka Agoru",
   "categoryName": "Agoru a Nnipa Mmienu",
-  "title": "Nsɛntitiri ne Adaka Agoru wɔ Intanɛt so | Agoru a Wonsɔ Ka biara ma Nnipa Mmienu",
-  "summary": "Agoru tiawa a nnipa mmienu bɛbɔ wɔ fon baako so.",
-  "description": "Momfa ntoatoa so ntwerɛ afã baako. Sɛ mode adaka baako wie a, wonya akontaabu baako na wotumi bɔ bio. Obi a onya adaka bebree no di nkonim. Akontaabu anaa intanɛt ho nhia.",
-  "keywords": "nsɛntitiri ne adaka agoru, adaka agoru ma nnipa mmienu, twitwa nsensanee wɔ fon baako so",
+  "title": "Nsɛntitiri ne Adaka Agoru | Wo ne kɔmputa anaa nnipa mmienu",
+  "summary": "Nsɛntitiri ne Adaka Agoru: wo ne kɔmputa, fon baako so, anaa link so.",
+  "description": "Momfa ntoatoa so ntwerɛ afã baako. Sɛ mode adaka baako wie a, wonya akontaabu baako na wotumi bɔ bio. Obi a onya adaka bebree no di nkonim. Wo ne kɔmputa nni agoru wɔ gyinabea mmiɛnsa so, mo mmienu mfa fon baako, anaa wo ne adamfo nni link so. Akawnt ho nhia.",
+  "keywords": "nsɛntitiri ne adaka agoru, adaka agoru ma nnipa mmienu, twitwa nsensanee wɔ fon baako so, Nsɛntitiri ne Adaka Agoru agoru, Nsɛntitiri ne Adaka Agoru nnipa mmienu, Nsɛntitiri ne Adaka Agoru ne kɔmputa, Nsɛntitiri ne Adaka Agoru ne adamfo",
   "steps": [
-    "Mia “Agoru foforo”. Ɔbɔfo 1 na odi kan.",
+    "Yi obi a wo ne no bɛsi akan: kɔmputa, adamfo wɔ fon yi so, anaa adamfo link so.",
     "Twerɛ nsensanee wɔ afã hunu biara so. Sɛ wode adaka wie a, wonya akontaabu baako na wosan bɔ.",
     "Sɛ wɔafa adaka nyinaa a, ɔbɔfo a ɔwɔ akontaabu pii no di nkonim."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Nnipa mmienu betumi abɔ wɔ fon baako so?",
       "a": "Aane. Momfa bere ntoatoa so mmɔ wɔ screen koro no ara so. Agoru no yɛ adwuma wɔ browser yi mu; akontaabu anaa server ho nhia."
+    },
+    {
+      "q": "Mɛyɛ dɛn ne m'adamfo abɔ wɔ link so?",
+      "a": "Fa wo kwan, mia Soma kwan na fa link no kɔma no. W'adamfo bue, ɔbɔ, na ɔsan de link foforo brɛ wo. Akwan no kɔ link no mu, enti akontaabu ho nhia na ɛho nhia sɛ mo mmienu nyinaa wɔ intanɛt so bere koro."
+    },
+    {
+      "q": "Dɛn na agoru no kora?",
+      "a": "Wo nhyehyɛe ne nkonim a woadi ntoatoa so atia kɔmputa nkutoo, wɔ browser yi mu. Sɛ wo ankasa woato disk anum anaa nea ɛboro saa na wugyaw agoru a ennya mmaa awiei mu a, nkonim toatoa a worekɔ so no to twa."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Ɛyɛ pɛ.",
     "newGame": "Agoru foforo",
     "share": "Kyɛ nea efi mu bae",
-    "resultTitle": "Nea efi mu bae",
     "resultShared": "Nea efi mu bae no ayɛ krado sɛ wɔbɛkyɛ.",
     "shareUnavailable": "Browser yi ntumi nkyɛ.",
     "fullscreen": "Screen nyinaa",
-    "gameName": "Nsɛntitiri ne Adaka Agoru"
+    "gameName": "Nsɛntitiri ne Adaka Agoru",
+    "opponent": "Sorɛtiafo",
+    "computer": "Kɔmputa",
+    "onePhone": "Fon baako",
+    "byLink": "Link so",
+    "level": "Gyinabea",
+    "easy": "Mmerɛw",
+    "medium": "Mfinimfini",
+    "hard": "Den",
+    "undo": "San kɔ",
+    "you": "Wo",
+    "friend": "Adamfo",
+    "sendMove": "Soma kwan",
+    "waiting": "Soma kwan yi, na twɛn w'adamfo link.",
+    "streak": "Nkonim toatoa",
+    "best": "Kɛse paa",
+    "largeBoard": "Agoprama kɛse (4 × 4)"
   }
 }

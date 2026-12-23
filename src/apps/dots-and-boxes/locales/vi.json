@@ -1,12 +1,12 @@
 {
   "name": "Chấm và ô vuông",
   "categoryName": "Trò chơi hai người",
-  "title": "Chấm và Ô vuông trực tuyến | Trò chơi miễn phí cho hai người",
-  "summary": "Trò chơi nhanh cho hai người trên cùng một điện thoại.",
-  "description": "Hai người lần lượt vẽ một cạnh. Khép kín một ô sẽ được một điểm và đi tiếp. Ai có nhiều ô hơn sẽ thắng. Không cần tài khoản hay kết nối mạng.",
-  "keywords": "chấm và ô vuông, trò chơi lưới hai người, vẽ ô vuông trên điện thoại",
+  "title": "Chấm và ô vuông online | Đấu với máy hoặc 2 người chơi",
+  "summary": "Chấm và ô vuông: đấu với máy, chung một điện thoại hoặc qua liên kết.",
+  "description": "Hai người lần lượt vẽ một cạnh. Khép kín một ô sẽ được một điểm và đi tiếp. Ai có nhiều ô hơn sẽ thắng. Đấu với máy tính ở ba cấp độ, chơi chung một điện thoại, hoặc gửi nước đi cho bạn bằng liên kết. Không cần tài khoản.",
+  "keywords": "chấm và ô vuông, trò chơi lưới hai người, vẽ ô vuông trên điện thoại, Chấm và ô vuông online, game Chấm và ô vuông 2 người, chơi Chấm và ô vuông với máy",
   "steps": [
-    "Nhấn Ván mới. Người chơi 1 đi trước.",
+    "Chọn đối thủ: máy tính, bạn chơi chung điện thoại này, hoặc bạn chơi qua liên kết.",
     "Chọn một cạnh còn trống. Khép kín một ô được một điểm và thêm lượt.",
     "Khi mọi ô đã có chủ, người có điểm cao hơn thắng."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Hai người có thể chơi trên cùng một điện thoại không?",
       "a": "Có. Hai người thay phiên nhau trên cùng màn hình. Trò chơi chạy trong trình duyệt, không cần tài khoản hay máy chủ."
+    },
+    {
+      "q": "Làm sao chơi với bạn qua liên kết?",
+      "a": "Đi nước của bạn, nhấn Gửi nước đi rồi chia sẻ liên kết. Bạn của bạn mở ra, đi một nước và gửi lại liên kết mới. Các nước đi nằm ngay trong liên kết, nên hai người không cần tài khoản hay phải trực tuyến cùng lúc."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Chỉ lưu cài đặt và chuỗi thắng của bạn trước máy tính, ngay trong trình duyệt này. Bỏ dở một ván sau khi bạn đã đi từ năm nước trở lên sẽ kết thúc chuỗi thắng hiện tại."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Hòa.",
     "newGame": "Ván mới",
     "share": "Chia sẻ kết quả",
-    "resultTitle": "Kết quả",
     "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
     "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
     "fullscreen": "Toàn màn hình",
-    "gameName": "Chấm và ô vuông"
+    "gameName": "Chấm và ô vuông",
+    "opponent": "Đối thủ",
+    "computer": "Máy tính",
+    "onePhone": "Chung máy",
+    "byLink": "Qua liên kết",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "undo": "Đi lại",
+    "you": "Bạn",
+    "friend": "Bạn bè",
+    "sendMove": "Gửi nước đi",
+    "waiting": "Hãy gửi nước đi này rồi chờ liên kết của bạn mình.",
+    "streak": "Chuỗi thắng",
+    "best": "Kỷ lục",
+    "largeBoard": "Bàn lớn (4 × 4)"
   }
 }

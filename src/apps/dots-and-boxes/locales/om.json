@@ -1,12 +1,12 @@
 {
   "name": "Tapha Tuqaalee fi Saanduqa",
   "categoryName": "Taphoota namoota lamaa",
-  "title": "Tapha Tuqaalee fi Saanduqa Intarneetii | Tapha bilisaa namoota lamaaf",
-  "summary": "Tapha gabaabaa namoota lamaaf bilbila tokko irratti.",
-  "description": "Tartiibaan qarqara tokko kaasi. Saanduqa tokko yoo xumurte qabxii argatta; itti aansitee taphachuu dandeessa. Namni saanduqota baayʼee qabu injifata. Herrega yookaan intarneetii hin barbaadu.",
-  "keywords": "tapha tuqaalee fi saanduqa, tapha saanduqaa namoota lamaa, sarara bilbila tokko irratti kaasi",
+  "title": "Tapha Tuqaalee fi Saanduqa | Kompiitara Waliin ykn Namoota Lamaaf",
+  "summary": "Tapha Tuqaalee fi Saanduqa: kompiitara, bilbila tokko ykn liinkii.",
+  "description": "Tartiibaan qarqara tokko kaasi. Saanduqa tokko yoo xumurte qabxii argatta; itti aansitee taphachuu dandeessa. Namni saanduqota baayʼee qabu injifata. Sadarkaa sadiin kompiitara waliin taphadhu, bilbila tokko qooddadhaa, ykn sochii liinkiidhaan hiriyaaf ergi.",
+  "keywords": "tapha tuqaalee fi saanduqa, tapha saanduqaa namoota lamaa, sarara bilbila tokko irratti kaasi, tapha Tapha Tuqaalee fi Saanduqa, Tapha Tuqaalee fi Saanduqa namoota lamaa, Tapha Tuqaalee fi Saanduqa kompiitara waliin, Tapha Tuqaalee fi Saanduqa hiriyaa waliin",
   "steps": [
-    "“Tapha haaraa” tuqi. Taphataan 1 jalqaba.",
+    "Morkataa filadhu: kompiitara, hiriyaa bilbila kana irratti, ykn hiriyaa liinkiidhaan.",
     "Qarqara duwwaa kamiyyuu irratti sarara kaasi. Saanduqa yoo xumurte qabxii argatta, achiis deebiʼii taphatta.",
     "Saanduqonni hundi yeroo qabaman, namni qabxii caalaa qabu injifata."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Namoonni lama bilbila tokko irratti taphachuu dandaʼuu?",
       "a": "Eeyyee. Isin lamaan iskiriinii tokko irratti dabaree taphadhaa. Taphi kun biraawzarii kana keessatti hojjetu; herrega yookaan sarvarii hin barbaadu."
+    },
+    {
+      "q": "Liinkiidhaan hiriyaa waliin akkamittan taphadha?",
+      "a": "Sochii kee godhi, “Sochii ergi” tuqiitii liinkii qoodi. Hiriyaan kee banee taphata, liinkii haaraas deebisee siif erga. Sochiiwwan liinkii keessa waan jiraniif, herregni hin barbaachisu; yeroo tokkottis toora irra jiraachuun hin barbaachisu."
+    },
+    {
+      "q": "Taphni kun maal olkaaʼa?",
+      "a": "Qindaaʼina keetii fi moʼannoo walitti aanaa kompiitara irratti argatte qofa, biraawzarii kana keessatti. Sochii mataa keetii shanii fi isaa ol erga gootee booda tapha hin xumuramin dhiisanii baʼuun moʼannoo walitti aanaa amma jiru addaan kuta."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Wal-qixxaate.",
     "newGame": "Tapha haaraa",
     "share": "Buʼaa qoodi",
-    "resultTitle": "Buʼaa",
     "resultShared": "Buʼaan qooduuf qophaaʼeera.",
     "shareUnavailable": "Biraawzariin kun qooduu hin dandaʼu.",
     "fullscreen": "Iskiriinii guutuu",
-    "gameName": "Tapha Tuqaalee fi Saanduqa"
+    "gameName": "Tapha Tuqaalee fi Saanduqa",
+    "opponent": "Morkataa",
+    "computer": "Kompiitara",
+    "onePhone": "Bilbila tokko",
+    "byLink": "Liinkiin",
+    "level": "Sadarkaa",
+    "easy": "Salphaa",
+    "medium": "Giddu",
+    "hard": "Cimaa",
+    "undo": "Deebisi",
+    "you": "Ati",
+    "friend": "Hiriyaa",
+    "sendMove": "Sochii ergi",
+    "waiting": "Sochii kana ergiitii liinkii hiriyaa keetii eegi.",
+    "streak": "Moʼannoo walitti aanaa",
+    "best": "Olaanaa",
+    "largeBoard": "Gabatee guddaa (4 × 4)"
   }
 }

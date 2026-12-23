@@ -1,12 +1,12 @@
 {
   "name": "Mga tuldok at kahon",
   "categoryName": "Mga larong pang-dalawahan",
-  "title": "Mga Tuldok at Kahon Online | Libreng Laro para sa Dalawa",
-  "summary": "Mabilis na laro para sa dalawang tao sa iisang telepono.",
-  "description": "Salitan kayong gumuhit ng linya. Kapag nakumpleto ang kahon, may puntos at dagdag na tira. Panalo ang may pinakamaraming kahon. Walang account o internet na kailangan.",
-  "keywords": "mga tuldok at kahon, grid game para sa dalawa, gumuhit ng kahon sa telepono",
+  "title": "Mga tuldok at kahon | Laban sa Computer o Dalawang Manlalaro",
+  "summary": "Mga tuldok at kahon: vs computer, isang telepono, o link.",
+  "description": "Salitan kayong gumuhit ng linya. Kapag nakumpleto ang kahon, may puntos at dagdag na tira. Panalo ang may pinakamaraming kahon. Labanan ang computer sa tatlong antas, maghiraman ng telepono, o magpadala ng tira bilang link. Walang account.",
+  "keywords": "mga tuldok at kahon, grid game para sa dalawa, gumuhit ng kahon sa telepono, larong Mga tuldok at kahon, Mga tuldok at kahon pang-dalawahan, Mga tuldok at kahon laban sa computer",
   "steps": [
-    "Pindutin ang Bagong laro. Mauuna ang Manlalaro 1.",
+    "Pumili ng kalaban: ang computer, kaibigan sa teleponong ito, o kaibigan gamit ang link.",
     "Gumuhit ng bakanteng gilid. Ang pagkumpleto ng kahon ay may puntos at dagdag na tira.",
     "Kapag nakuha na ang lahat ng kahon, panalo ang mas mataas ang puntos."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Puwede bang maglaro ang dalawa sa isang telepono?",
       "a": "Oo. Salitan kayo sa iisang screen. Tumatakbo ang laro sa browser nang walang account o server."
+    },
+    {
+      "q": "Paano makipaglaro sa kaibigan gamit ang link?",
+      "a": "Tumira, i-tap ang “Ipadala” at ibahagi ang link. Bubuksan ito ng kaibigan mo, titira siya at magpapadala pabalik ng bagong link. Nasa loob ng link ang mga tira, kaya hindi kailangan ng account o sabay na pagiging online."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga setting mo at sunod-sunod mong panalo laban sa computer lang, sa browser na ito. Kapag iniwan mo ang isang hindi pa tapos na laro pagkatapos ng lima o higit pang sarili mong tira, matatapos ang kasalukuyan mong sunod na panalo."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Tabla.",
     "newGame": "Bagong laro",
     "share": "Ibahagi ang resulta",
-    "resultTitle": "Resulta",
     "resultShared": "Handa nang ibahagi ang resulta.",
     "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
     "fullscreen": "Buong screen",
-    "gameName": "Mga tuldok at kahon"
+    "gameName": "Mga tuldok at kahon",
+    "opponent": "Kalaban",
+    "computer": "Kompyuter",
+    "onePhone": "Isang phone",
+    "byLink": "Sa link",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "undo": "Bawiin",
+    "you": "Ikaw",
+    "friend": "Kaibigan",
+    "sendMove": "Ipadala",
+    "waiting": "Ipadala ang tirang ito, saka hintayin ang link ng kaibigan mo.",
+    "streak": "Sunod na panalo",
+    "best": "Pinakamataas",
+    "largeBoard": "Malaking board (4 × 4)"
   }
 }

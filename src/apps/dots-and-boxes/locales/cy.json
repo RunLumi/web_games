@@ -1,12 +1,12 @@
 {
   "name": "Dotiau a blychau",
   "categoryName": "Gemau i ddau",
-  "title": "Dotiau a blychau ar-lein | Gêm am ddim i ddau",
-  "summary": "Gêm gyflym i ddau ar un ffôn.",
-  "description": "Tynnwch linell bob yn ail. Mae cau blwch yn rhoi pwynt a thro ychwanegol. Y chwaraewr â'r mwyaf o flychau sy'n ennill. Does dim angen cyfrif na rhyngrwyd.",
-  "keywords": "dotiau a blychau, gêm grid i ddau, tynnu blychau ar ffôn",
+  "title": "Dotiau a blychau | Yn erbyn y cyfrifiadur neu i 2 chwaraewr",
+  "summary": "Dotiau a blychau: cyfrifiadur, un ffôn neu ddolen.",
+  "description": "Tynnwch linell bob yn ail. Mae cau blwch yn rhoi pwynt a thro ychwanegol. Y chwaraewr â'r mwyaf o flychau sy'n ennill. Chwaraewch y cyfrifiadur ar dair lefel, rhannwch ffôn neu anfonwch ddolenni. Heb gyfrif.",
+  "keywords": "dotiau a blychau, gêm grid i ddau, tynnu blychau ar ffôn, gêm Dotiau a blychau, Dotiau a blychau i ddau, Dotiau a blychau gyda ffrindiau",
   "steps": [
-    "Tapiwch Gêm newydd. Chwaraewr 1 sy'n dechrau.",
+    "Dewiswch wrthwynebydd: y cyfrifiadur, ffrind ar y ffôn hwn, neu ffrind drwy ddolen.",
     "Tynnwch ochr wag. Mae cau blwch yn rhoi pwynt a thro arall.",
     "Pan fydd pob blwch wedi'i hawlio, y sgôr uchaf sy'n ennill."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "A all dau berson chwarae ar un ffôn?",
       "a": "Gallant. Cymerwch eich tro ar yr un sgrin. Mae'r gêm yn rhedeg yn y porwr heb gyfrif na gweinydd."
+    },
+    {
+      "q": "Sut mae chwarae ffrind drwy ddolen?",
+      "a": "Gwnewch eich symudiad, tapiwch ‘Anfon symudiad’ a rhannwch y ddolen. Mae'ch ffrind yn ei hagor, yn chwarae ac yn anfon dolen newydd yn ôl. Mae'r symudiadau'n teithio yn y ddolen, felly does dim angen cyfrifon na bod ar-lein ar yr un pryd."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Dim ond eich gosodiadau a'ch rhediadau ennill yn erbyn y cyfrifiadur, yn y porwr hwn. Mae gadael gêm heb ei gorffen ar ôl pump neu ragor o'ch symudiadau eich hun yn dod â'r rhediad presennol i ben."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Gêm gyfartal.",
     "newGame": "Gêm newydd",
     "share": "Rhannu canlyniad",
-    "resultTitle": "Canlyniad",
     "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
     "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
     "fullscreen": "Sgrin lawn",
-    "gameName": "Dotiau a blychau"
+    "gameName": "Dotiau a blychau",
+    "opponent": "Gwrthwynebydd",
+    "computer": "Cyfrifiadur",
+    "onePhone": "Un ffôn",
+    "byLink": "Drwy ddolen",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "undo": "Dadwneud",
+    "you": "Chi",
+    "friend": "Ffrind",
+    "sendMove": "Anfon symudiad",
+    "waiting": "Anfonwch y symudiad hwn, yna arhoswch am ddolen eich ffrind.",
+    "streak": "Rhediad ennill",
+    "best": "Gorau",
+    "largeBoard": "Bwrdd mawr (4 × 4)"
   }
 }

@@ -1,12 +1,12 @@
 {
   "name": "Pike in kvadrati",
   "categoryName": "Igre za dva",
-  "title": "Pike in kvadrati na spletu | Brezplačna igra za dva",
-  "summary": "Hitra igra za dva na enem telefonu.",
-  "description": "Izmenično rišita črte. Sklenjen kvadrat prinese točko in dodatno potezo. Zmaga igralec z več kvadrati. Račun in internet nista potrebna.",
-  "keywords": "pike in kvadrati, mrežna igra za dva, risanje kvadratov na telefonu",
+  "title": "Pike in kvadrati na spletu | Proti računalniku ali za dva",
+  "summary": "Pike in kvadrati: proti računalniku, na telefonu ali s povezavo.",
+  "description": "Izmenično rišita črte. Sklenjen kvadrat prinese točko in dodatno potezo. Zmaga igralec z več kvadrati. Igraj proti računalniku na treh stopnjah, na enem telefonu ali s prijateljem prek povezave. Račun ni potreben.",
+  "keywords": "pike in kvadrati, mrežna igra za dva, risanje kvadratov na telefonu, Pike in kvadrati proti računalniku, Pike in kvadrati s prijateljem",
   "steps": [
-    "Pritisni Nova igra. Začne igralec 1.",
+    "Izberi nasprotnika: računalnik, prijatelja na tem telefonu ali prijatelja prek povezave.",
     "Nariši prazno stranico. Sklenjen kvadrat prinese točko in dodatno potezo.",
     "Ko so vsi kvadrati zasedeni, zmaga višji rezultat."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Ali lahko dva igrata na enem telefonu?",
       "a": "Da. Igrata izmenično na istem zaslonu. Igra deluje v brskalniku brez računa ali strežnika."
+    },
+    {
+      "q": "Kako igram s prijateljem prek povezave?",
+      "a": "Naredi potezo, tapni »Pošlji potezo« in deli povezavo. Prijatelj jo odpre, odigra in ti pošlje nazaj novo povezavo. Poteze potujejo v povezavi, zato ne potrebujeta računov in ni treba, da sta na spletu hkrati."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Samo tvoje nastavitve in nize zmag proti računalniku, v tem brskalniku. Če po petih ali več svojih potezah zapustiš nedokončano igro, se trenutni niz zmag konča."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Neodločeno.",
     "newGame": "Nova igra",
     "share": "Deli rezultat",
-    "resultTitle": "Rezultat",
     "resultShared": "Rezultat je pripravljen za deljenje.",
     "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
     "fullscreen": "Celozaslonski način",
-    "gameName": "Pike in kvadrati"
+    "gameName": "Pike in kvadrati",
+    "opponent": "Nasprotnik",
+    "computer": "Računalnik",
+    "onePhone": "En telefon",
+    "byLink": "Povezava",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "undo": "Razveljavi",
+    "you": "Ti",
+    "friend": "Prijatelj",
+    "sendMove": "Pošlji potezo",
+    "waiting": "Pošlji to potezo in počakaj na prijateljevo povezavo.",
+    "streak": "Niz zmag",
+    "best": "Rekord",
+    "largeBoard": "Velika plošča (4 × 4)"
   }
 }

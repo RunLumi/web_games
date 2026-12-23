@@ -1,12 +1,12 @@
 {
   "name": "Permainan Titik ben Kotak",
   "categoryName": "Permainan dhua pemain",
-  "title": "Permainan Titik ben Kotak Online | Permainan Gratis Dhua Pemain",
-  "summary": "Permainan cepet dhua pemain e dalem settong telepon.",
-  "description": "Gantian gambar settong sisi. Mon kotak samporna, olle settong poin ben bisa maen pole. Se olle kotak paleng benyak bakal menang. Tak perlu akun ben internet.",
-  "keywords": "permainan titik ben kotak, permainan kotak dhua pemain, gambar garis e settong telepon",
+  "title": "Permainan Titik ben Kotak | Alaban Komputer otaba Oreng Dhuwa'",
+  "summary": "Permainan Titik ben Kotak: alaban komputer, settong telepon, otaba link.",
+  "description": "Gantian gambar settong sisi. Mon kotak samporna, olle settong poin ben bisa maen pole. Se olle kotak paleng benyak bakal menang. Alaban komputer e tello' tingkat, gantian ngangguy settong telepon, otaba kerem langkah ka kanca lebat link.",
+  "keywords": "permainan titik ben kotak, permainan kotak dhua pemain, gambar garis e settong telepon, permainan Permainan Titik ben Kotak, Permainan Titik ben Kotak online, Permainan Titik ben Kotak alaban komputer, Permainan Titik ben Kotak ban kanca",
   "steps": [
-    "Tekan “Permainan anyar”. Pemain 1 mulai dâri awal.",
+    "Pele lawan: komputer, kanca e telepon reya, otaba kanca lebat link.",
     "Gambar garis e sisi kosong se mana beih. Mon samporna kotak, olle settong poin ben giliran pole.",
     "Mon kabbi kotak la eisi, pemain se poinna paleng benyak bakal menang."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Apa dhua oreng bisa maen e settong telepon?",
       "a": "Bisa. Maen gantian e layar se padha. Permainan jalan e browser nika; tak perlu akun atawa server."
+    },
+    {
+      "q": "Baramma carana amaen ban kanca lebat link?",
+      "a": "Jalanagi langkahmu, tekan “Kerem langkah” ban bagi link-na. Kancamu mukka' link jareya, amaen, pas ngerem link anyar pole. Langkah-langkahna ebagibi e dhalem link, daddi ta' parlo akun otaba online abareng."
+    },
+    {
+      "q": "Apa se esempen permainan reya?",
+      "a": "Coma setelanmu ban kamenangan atoro'-toro' alaban komputer, e browser reya. Adina permainan se gi' ta' mare saellana ba'na ajalan lema' langkah otaba lebbi makapotong menang atoro' se sateya."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Sami.",
     "newGame": "Permainan anyar",
     "share": "Bagi hasil",
-    "resultTitle": "Hasil",
     "resultShared": "Hasil la siap ebagagi.",
     "shareUnavailable": "Browser nika tak bisa bagi.",
     "fullscreen": "Layar penuh",
-    "gameName": "Permainan Titik ben Kotak"
+    "gameName": "Permainan Titik ben Kotak",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "1 telepon",
+    "byLink": "Lebat link",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "medium": "Sedheng",
+    "hard": "Malarat",
+    "undo": "Burung",
+    "you": "Ba'na",
+    "friend": "Kanca",
+    "sendMove": "Kerem langkah",
+    "waiting": "Kerem langkah reya, pas antos link dhari kancamu.",
+    "streak": "Menang atoro'",
+    "best": "Rekor",
+    "largeBoard": "Papan raja (4 × 4)"
   }
 }
