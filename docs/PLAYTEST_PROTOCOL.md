@@ -30,6 +30,18 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 
 During the five sessions for each game, record the exact phone and browser. Include a mid-range phone. After the unassisted round, check rotation to landscape and back, background and return, and reduced-motion mode. If the game has two simultaneous sides, check two-finger play; if it has hidden pass-and-play information, verify that the previous player's secret is hidden before handoff. Use `N/A` only when a check does not apply to that game.
 
+## Automated screen and route review
+
+Before each release, run `npm run verify` and `npm run test:e2e`. The browser suite should:
+
+- Open every game in every registered locale at 320 px, including right-to-left routes, and check hydration, localized controls, full-screen entry and Escape exit, and horizontal overflow.
+- Open every game at 320, 375, 768 and 1440 px in normal and full-screen layouts. Confirm visible controls remain at least 44 × 44 px, the playable board stays usable, and no text or control is clipped.
+- Complete a real round from first action through result in each game's own browser test. Check reset, undo or resume, sharing and privacy when that game provides them.
+- Exercise touch and keyboard input, reduced motion, console errors and unexpected requests. Confirm no game state leaves the browser.
+- Verify every language choice is a footer anchor to the same game path, carries the correct locale, and agrees with the page's canonical and `hreflang` metadata. Keep the header free of a language dropdown.
+
+Automation can find broken layouts and interactions. It cannot replace the five unassisted player sessions or native review of machine-draft translations.
+
 For Vietnamese word review, check every answer candidate in the [review queue](../src/apps/vietnamese-daily-word-guess/content/answer-review.csv) for commonness, natural spelling and fairness. Mark rejects with a short reason. Do not treat the accepted-guess list as an answer list.
 
 ## Record

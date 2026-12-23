@@ -4,7 +4,7 @@ Checked 23 December 2026. This plan separates five kinds of reach. It does not a
 
 ## Current state
 
-The repository has **500 scored ideas and ten published game implementations**: the six first-wave games plus Gomoku, Ultimate Tic-Tac-Toe, Four in a Row and Reversi. All ten have machine-draft game copy across the 122 locale routes covering the adopted top 86 by total speaker estimate. The main workflow after PR #59, with nine games, passed production readback for all 1,952 canonical pages across those locales. The deploy workflow repeats that check on every main push. Native language and word-list review, plus five unassisted phone playtests per game, remain open. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
+The repository has **500 scored ideas and ten published game implementations**: the six first-wave games plus Gomoku, Ultimate Tic-Tac-Toe, Four in a Row and Reversi. All ten have machine-draft game copy across the 122 locale routes covering the adopted top 86 by total speaker estimate. The main workflow after PR #63 passed verification, all three browser shards and production readback of all 2,074 canonical pages across those locales; each page had 122 footer language links ([run 51372580013](https://github.com/RunLumi/web_games/actions/runs/51372580013)). The deploy workflow repeats the readback check on every main push. Native language and word-list review, plus five unassisted phone playtests per game, remain open. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
 
 ## Five channel groups
 
