@@ -45,6 +45,7 @@ const addedLocaleIds = [
 ] as const;
 
 const gameSlugs = [
+  'checkers',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',

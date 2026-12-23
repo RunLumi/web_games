@@ -1,0 +1,83 @@
+{
+  "name": "Drafftiau",
+  "categoryName": "Gemau i ddau",
+  "title": "Drafftiau ar-lein | Yn erbyn y cyfrifiadur neu i 2",
+  "summary": "Chwaraewch drafftiau â'r rheolau cyfarwydd: y cyfrifiadur, un ffôn neu ddolen.",
+  "description": "Chwaraewch drafftiau â rheolau Americanaidd, rhyngwladol, Brasilaidd, Rwsiaidd, Sbaenaidd neu Dwrcaidd. Heriwch y cyfrifiadur ar dair lefel, rhannwch un ffôn, neu anfonwch symudiadau at ffrind fel dolenni. Heb gyfrif.",
+  "keywords": "drafftiau, drafftiau ar-lein, drafftiau yn erbyn y cyfrifiadur, gêm drafftiau i ddau, chwarae drafftiau",
+  "steps": [
+    "Dewiswch wrthwynebydd: y cyfrifiadur, ffrind ar y ffôn hwn, neu ffrind drwy ddolen.",
+    "Tapiwch un o'ch darnau, yna'r sgwâr y dylai fynd iddo, neu llusgwch ef yno. Mae darn cyffredin yn symud un sgwâr yn groeslinol ymlaen. Yn y rheolau Twrcaidd mae'n symud un sgwâr yn syth ymlaen neu i'r ochr yn lle hynny.",
+    "Neidiwch dros ddarn y gwrthwynebydd i sgwâr gwag y tu ôl iddo i'w dynnu oddi ar y bwrdd. Os gallwch gipio darn, rhaid i chi wneud hynny, a gall un symudiad gipio sawl un. Mae darn sy'n cyrraedd y rhes olaf yn troi'n frenin. Rydych yn ennill pan nad oes darnau ar ôl gan yr ochr arall neu pan na all symud."
+  ],
+  "example": "Mae darn y gwrthwynebydd o flaen eich darn chi, ac mae'r sgwâr y tu ôl iddo yn wag. Neidiwch drosto ac mae'n dod oddi ar y bwrdd. Os gall yr un darn neidio eto o'i sgwâr newydd, mae'n parhau yn yr un tro.",
+  "faqs": [
+    {
+      "q": "Pa reolau y gallaf eu dewis?",
+      "a": "Americanaidd: dim ond ymlaen y mae darnau cyffredin yn cipio, ac mae brenhinoedd yn symud un sgwâr. Rhyngwladol (10 × 10 sgwâr) a Brasilaidd (8 × 8): mae darnau'n cipio tuag yn ôl hefyd, mae brenhinoedd yn croesi unrhyw nifer o sgwariau gwag, a rhaid cipio cynifer o ddarnau â phosibl. Rwsiaidd: fel Brasilaidd, ond cewch ddewis unrhyw gipiad. Sbaenaidd: dim ond ymlaen y mae darnau cyffredin yn cipio, mae brenhinoedd yn symud ymhell, a rhaid cipio cynifer â phosibl. Twrcaidd: mae'r darnau'n symud mewn llinellau syth, nid yn groeslinol."
+    },
+    {
+      "q": "Pam na allaf symud y darn rwyf am ei symud?",
+      "a": "Pan fo cipio'n bosibl, rhaid i chi gipio, felly dim ond y darnau sy'n gallu cipio sydd ag amlinell. Yn y rheolau rhyngwladol, Brasilaidd, Sbaenaidd a Thwrcaidd, dim ond y cipiadau sy'n cymryd y mwyaf o ddarnau a ganiateir."
+    },
+    {
+      "q": "Pryd mae gêm yn gyfartal?",
+      "a": "Pan fydd yr un safle'n codi deirgwaith, neu ar ôl 40 symudiad gan bob ochr lle na chipiwyd dim a dim ond brenhinoedd a symudodd. Yn y rheolau Twrcaidd mae'n gyfartal hefyd pan fydd un darn ar ôl gan bob ochr ac ni ellir cipio'r naill na'r llall."
+    },
+    {
+      "q": "Sut mae chwarae ffrind drwy ddolen?",
+      "a": "Gwnewch eich symudiad, tapiwch ‘Anfon symudiad’ a rhannwch y ddolen. Mae'ch ffrind yn ei hagor, yn chwarae ac yn anfon dolen newydd yn ôl. Mae'r symudiadau'n teithio yn y ddolen, felly does dim angen cyfrifon na bod ar-lein ar yr un pryd."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Dim ond eich gosodiadau a'ch rhediadau ennill yn erbyn y cyfrifiadur, yn y porwr hwn. Mae gadael gêm heb ei gorffen ar ôl pump neu ragor o'ch symudiadau eich hun yn dod â'r rhediad presennol i ben."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "processedLocally": "Mae'r gêm yn aros ar y ddyfais hon.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "turn": "Tro",
+    "winner": "Enillydd:",
+    "draw": "Gêm gyfartal.",
+    "newGame": "Gêm newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "gameName": "Drafftiau",
+    "boardLabel": "Bwrdd drafftiau",
+    "opponent": "Gwrthwynebydd",
+    "computer": "Cyfrifiadur",
+    "onePhone": "Un ffôn",
+    "byLink": "Drwy ddolen",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "undo": "Dadwneud",
+    "you": "Chi",
+    "friend": "Ffrind",
+    "sendMove": "Anfon symudiad",
+    "waiting": "Anfonwch y symudiad hwn, yna arhoswch am ddolen eich ffrind.",
+    "streak": "Rhediad ennill",
+    "best": "Gorau",
+    "dark": "Tywyll",
+    "light": "Golau",
+    "rules": "Rheolau",
+    "american": "Americanaidd",
+    "international": "Rhyngwladol (10 × 10)",
+    "brazilian": "Brasilaidd",
+    "russian": "Rwsiaidd",
+    "spanish": "Sbaenaidd",
+    "turkish": "Twrcaidd",
+    "mustCapture": "Rhaid i chi gipio darn",
+    "king": "brenin"
+  }
+}

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { isDeepStrictEqual } from 'node:util';
 import { once } from 'node:events';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
@@ -64,6 +65,7 @@ for (const mode of ['stdio', 'http'])
         'four-in-a-row',
         'reversi',
         'mancala',
+        'checkers',
       ],
     );
     const played = await client.callTool({
@@ -365,5 +367,38 @@ for (const mode of ['stdio', 'http'])
       { rule: 'huge' },
     ]) {
       assert.equal((await mancala(bad)).isError, true, JSON.stringify(bad));
+    }
+    const checkers = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'checkers', arguments: args });
+    const checkersOpening = JSON.parse(textContent(await checkers(examples.checkers)));
+    assert.equal(checkersOpening.turn, 2);
+    assert.deepEqual(checkersOpening.pieces, { player1: 12, player2: 12 });
+    assert.ok(
+      checkersOpening.legalMoves.some((move: object) =>
+        isDeepStrictEqual(move, checkersOpening.suggestion),
+      ),
+    );
+    const checkersWin = [
+      2851, 1114, 2257, 538, 2721, 657, 2981, 1244, 2131, 794, 2387, 332, 1221, 1502, 343, 1509, 1697,
+      2586, 1672, 1374, 2391, 462, 1477, 74, 3178, 204, 339, 1217,
+    ].map((step) => ({ from: Math.floor(step / 64), to: step % 64 }));
+    const checkersEnd = JSON.parse(textContent(await checkers({ moves: checkersWin })));
+    assert.equal(checkersEnd.status, 'won');
+    assert.equal(checkersEnd.winner, 1);
+    const wideBoard = JSON.parse(textContent(await checkers({ rule: 'international' })));
+    assert.equal(wideBoard.rows.length, 10);
+    assert.equal(wideBoard.legalMoves.length, 9);
+    const opening = { from: 40, to: 33 };
+    for (const bad of [
+      { moves: [{ from: 40, to: 40 }] },
+      { moves: [opening, opening] },
+      { moves: [{ from: 40, to: 64 }] },
+      { moves: [{ from: 40, to: 100 }] },
+      { moves: [...checkersWin, opening] },
+      { action: 'suggest', moves: checkersWin },
+      { level: 'hard' },
+      { rule: 'house' },
+    ]) {
+      assert.equal((await checkers(bad)).isError, true, JSON.stringify(bad));
     }
   });

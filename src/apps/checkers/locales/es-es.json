@@ -1,0 +1,83 @@
+{
+  "name": "Damas",
+  "categoryName": "Juegos para dos",
+  "title": "Damas online | Contra el ordenador o para dos",
+  "summary": "Las damas con las reglas que conoces: contra el ordenador, en un móvil o por enlace.",
+  "description": "Juega a las damas con reglas americanas, internacionales, brasileñas, rusas, españolas o turcas. Reta al ordenador en tres niveles, compartid un móvil o envía jugadas a un amigo por enlace. Sin cuenta.",
+  "keywords": "juego de damas, damas online, damas para dos jugadores, damas contra el ordenador, jugar a las damas gratis",
+  "steps": [
+    "Elige rival: el ordenador, un amigo en este móvil o un amigo por enlace.",
+    "Pulsa una de tus fichas y después la casilla a la que debe ir, o arrástrala hasta allí. Un peón avanza una casilla en diagonal. Con las reglas turcas, en cambio, mueve una casilla en recto hacia delante o hacia un lado.",
+    "Salta por encima de una ficha rival hasta una casilla vacía detrás de ella para quitarla del tablero. Si puedes comer, estás obligado a hacerlo, y en una jugada se pueden comer varias fichas. La ficha que llega a la última fila se convierte en dama. Ganas cuando el rival se queda sin fichas o no puede mover."
+  ],
+  "example": "Tienes una ficha rival delante de la tuya y la casilla de detrás está vacía. Sáltala y saldrá del tablero. Si la misma ficha puede volver a saltar desde su nueva casilla, sigue en el mismo turno.",
+  "faqs": [
+    {
+      "q": "¿Qué reglas puedo elegir?",
+      "a": "Americanas: los peones solo comen hacia delante y las damas mueven una casilla. Internacionales (10 × 10 casillas) y brasileñas (8 × 8): los peones también comen hacia atrás, las damas recorren las casillas vacías que quieran y hay que comer el mayor número posible de fichas. Rusas: como las brasileñas, pero puedes elegir cualquier captura. Españolas: los peones solo comen hacia delante, las damas llegan lejos y hay que comer el mayor número posible. Turcas: las fichas se mueven en línea recta, no en diagonal."
+    },
+    {
+      "q": "¿Por qué no puedo mover la ficha que quiero?",
+      "a": "Cuando es posible comer, hay que hacerlo, así que solo aparecen marcadas las fichas que pueden comer. Con las reglas internacionales, brasileñas, españolas y turcas solo se permiten las capturas que comen más fichas."
+    },
+    {
+      "q": "¿Cuándo hay tablas?",
+      "a": "Cuando la misma posición se repite tres veces, o tras 40 jugadas de cada bando en las que no se ha comido nada y solo se han movido damas. Con las reglas turcas también hay tablas cuando a cada bando le queda una ficha y ninguna puede ser comida."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, pulsa Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas van dentro del enlace, así que no necesitáis cuentas ni estar conectados a la vez."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Únicamente tus ajustes y tus rachas de victorias contra el ordenador, en este navegador. Si abandonas una partida sin terminar después de haber hecho cinco o más jugadas tuyas, se acaba la racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Nueva partida",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Damas",
+    "boardLabel": "Tablero de damas",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móvil",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha de victorias",
+    "best": "Récord",
+    "dark": "Oscuras",
+    "light": "Claras",
+    "rules": "Reglas",
+    "american": "Americanas",
+    "international": "Internacionales (10 × 10)",
+    "brazilian": "Brasileñas",
+    "russian": "Rusas",
+    "spanish": "Españolas",
+    "turkish": "Turcas",
+    "mustCapture": "Comer es obligatorio",
+    "king": "dama"
+  }
+}

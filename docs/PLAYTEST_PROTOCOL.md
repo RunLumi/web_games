@@ -26,6 +26,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Four in a Row               | Play the standard board to a result; then try a few moves on the large board.     |
 | Reversi                     | Play the small board to a result against the computer or another person.         |
 | Mancala                     | Play one game to a result; then try a few moves in avalanche mode.               |
+| Checkers                    | Play one game to a result with the rules you know; say if a rule surprised you.  |
 
 ## Phone checks
 

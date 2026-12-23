@@ -1,0 +1,83 @@
+{
+  "name": "Dame",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Dame online | Gegen den Computer oder zu zweit",
+  "summary": "Spiele Dame nach deinen Regeln: gegen den Computer, an einem Handy oder per Link.",
+  "description": "Spiele Dame nach amerikanischen, internationalen, brasilianischen, russischen, spanischen oder türkischen Regeln. In drei Stufen gegen den Computer, zu zweit an einem Handy oder mit Zügen als Link an Freunde. Ohne Konto.",
+  "keywords": "dame, dame online, dame spielen gegen computer, dame zu zweit, dame brettspiel online",
+  "steps": [
+    "Wähle einen Gegner: den Computer, einen Freund an diesem Handy oder einen Freund per Link.",
+    "Tippe auf einen deiner Steine und dann auf das Zielfeld, oder ziehe ihn dorthin. Ein einfacher Stein zieht ein Feld schräg nach vorn. Nach türkischen Regeln zieht er stattdessen ein Feld gerade nach vorn oder zur Seite.",
+    "Springe über einen gegnerischen Stein auf ein leeres Feld dahinter, um ihn vom Brett zu nehmen. Wenn du schlagen kannst, musst du es tun, und ein Zug kann mehrere Steine schlagen. Ein Stein, der die letzte Reihe erreicht, wird zur Dame. Du gewinnst, wenn die andere Seite keine Steine mehr hat oder nicht mehr ziehen kann."
+  ],
+  "example": "Ein gegnerischer Stein steht vor deinem Stein, und das Feld dahinter ist leer. Springe darüber, und er kommt vom Brett. Kann derselbe Stein von seinem neuen Feld aus weiterspringen, macht er im selben Zug weiter.",
+  "faqs": [
+    {
+      "q": "Welche Regeln kann ich wählen?",
+      "a": "Amerikanisch: Einfache Steine schlagen nur vorwärts, Damen ziehen ein Feld. International (10 × 10 Felder) und brasilianisch (8 × 8): Steine schlagen auch rückwärts, Damen ziehen über beliebig viele leere Felder, und du musst so viele Steine wie möglich schlagen. Russisch: wie brasilianisch, aber du darfst jeden Schlag wählen. Spanisch: Einfache Steine schlagen nur vorwärts, Damen ziehen weit, und du musst so viele wie möglich schlagen. Türkisch: Die Steine ziehen gerade, nicht schräg."
+    },
+    {
+      "q": "Warum kann ich nicht den Stein ziehen, den ich will?",
+      "a": "Wenn ein Schlag möglich ist, musst du schlagen. Deshalb sind nur die Steine umrandet, die schlagen können. Nach internationalen, brasilianischen, spanischen und türkischen Regeln sind nur die Schläge erlaubt, die die meisten Steine nehmen."
+    },
+    {
+      "q": "Wann endet eine Partie unentschieden?",
+      "a": "Wenn dieselbe Stellung dreimal vorkommt oder nach 40 Zügen jeder Seite, in denen nichts geschlagen wurde und nur Damen gezogen sind. Nach türkischen Regeln ist es auch unentschieden, wenn jede Seite noch einen Stein hat und keiner geschlagen werden kann."
+    },
+    {
+      "q": "Wie spiele ich per Link gegen einen Freund?",
+      "a": "Mach deinen Zug, tippe auf Zug senden und teile den Link. Dein Freund öffnet ihn, zieht und schickt einen neuen Link zurück. Die Züge stecken im Link, ihr braucht also keine Konten und müsst nicht gleichzeitig online sein."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien gegen den Computer, und zwar in diesem Browser. Wenn du ein unfertiges Spiel nach fünf oder mehr eigenen Zügen verlässt, endet deine aktuelle Siegesserie."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "turn": "Zug",
+    "winner": "Gewonnen:",
+    "draw": "Unentschieden.",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Dame",
+    "boardLabel": "Damebrett",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "byLink": "Per Link",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "undo": "Rückgängig",
+    "you": "Du",
+    "friend": "Freund",
+    "sendMove": "Zug senden",
+    "waiting": "Sende diesen Zug und warte dann auf den Link deines Freundes.",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "dark": "Dunkel",
+    "light": "Hell",
+    "rules": "Regeln",
+    "american": "Amerikanisch",
+    "international": "International (10 × 10 Felder)",
+    "brazilian": "Brasilianisch",
+    "russian": "Russisch",
+    "spanish": "Spanisch",
+    "turkish": "Türkisch",
+    "mustCapture": "Du musst schlagen",
+    "king": "Dame"
+  }
+}

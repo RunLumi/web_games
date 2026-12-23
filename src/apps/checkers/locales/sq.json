@@ -1,0 +1,83 @@
+{
+  "name": "Dama",
+  "categoryName": "Lojëra për dy veta",
+  "title": "Dama online | Me kompjuterin ose për dy lojtarë",
+  "summary": "Luaj damë me rregullat që njeh: me kompjuterin, në një telefon ose me lidhje.",
+  "description": "Luaj damë me rregulla amerikane, ndërkombëtare, braziliane, ruse, spanjolle ose turke. Sfido kompjuterin në tre nivele, ndani një telefon ose dërgoji një miku lëvizjet si lidhje. Nuk duhet llogari.",
+  "keywords": "dama, dama online, dama për dy lojtarë, dama me kompjuterin, loja e damës falas",
+  "steps": [
+    "Zgjidh kundërshtarin: kompjuterin, një mik në këtë telefon ose një mik me lidhje.",
+    "Prek një nga gurët e tu, pastaj kutinë ku duhet të shkojë, ose tërhiqe atje. Një gur i thjeshtë lëviz një kuti diagonalisht përpara. Me rregullat turke ai lëviz një kuti drejt përpara ose anash.",
+    "Kërce mbi një gur të kundërshtarit në një kuti bosh pas tij për ta hequr nga tabela. Nëse mund të hash një gur, duhet ta bësh, dhe një lëvizje mund të hajë disa. Guri që arrin rreshtin e fundit bëhet damë. Fiton kur kundërshtarit nuk i mbeten gurë ose nuk mund të lëvizë."
+  ],
+  "example": "Një gur i kundërshtarit ndodhet para gurit tënd dhe kutia pas tij është bosh. Kërce mbi të dhe ai del nga tabela. Nëse i njëjti gur mund të kërcejë përsëri nga kutia e re, vazhdon në të njëjtën radhë.",
+  "faqs": [
+    {
+      "q": "Cilat rregulla mund të zgjedh?",
+      "a": "Amerikane: gurët e thjeshtë hanë vetëm përpara dhe damat lëvizin një kuti. Ndërkombëtare (10 × 10 kuti) dhe braziliane (8 × 8): gurët hanë edhe prapa, damat përshkojnë sa kuti bosh të duan dhe duhet të hash sa më shumë gurë. Ruse: si ato braziliane, por mund të zgjedhësh cilëndo ngrënie. Spanjolle: gurët e thjeshtë hanë vetëm përpara, damat shkojnë larg dhe duhet të hash sa më shumë. Turke: gurët lëvizin në vija të drejta, jo diagonalisht."
+    },
+    {
+      "q": "Pse nuk mund ta lëviz gurin që dua?",
+      "a": "Kur është e mundur të hash, duhet ta bësh, ndaj rrethohen vetëm gurët që mund të hanë. Me rregullat ndërkombëtare, braziliane, spanjolle dhe turke lejohen vetëm lëvizjet që hanë më shumë gurë."
+    },
+    {
+      "q": "Kur përfundon loja barazim?",
+      "a": "Kur i njëjti pozicion shfaqet tri herë, ose pas 40 lëvizjesh nga secila palë pa u ngrënë asgjë dhe duke lëvizur vetëm damat. Me rregullat turke është barazim edhe kur secilës palë i mbetet një gur dhe asnjëri nuk mund të hahet."
+    },
+    {
+      "q": "Si të luaj me një mik me lidhje?",
+      "a": "Bëj lëvizjen, prek „Dërgo lëvizjen“ dhe ndaje lidhjen. Miku e hap, luan dhe të kthen një lidhje të re. Lëvizjet udhëtojnë brenda lidhjes, ndaj nuk ju duhen llogari e as të jeni online në të njëjtën kohë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Vetëm cilësimet e tua dhe seritë e fitoreve kundër kompjuterit, në këtë shfletues. Nëse largohesh nga një lojë e papërfunduar pasi ke bërë pesë ose më shumë lëvizje të tuat, seria aktuale përfundon."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "processedLocally": "Loja mbetet në këtë pajisje.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "turn": "Radha",
+    "winner": "Fiton:",
+    "draw": "Barazim.",
+    "newGame": "Lojë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "gameName": "Dama",
+    "boardLabel": "Tabela e damës",
+    "opponent": "Kundërshtari",
+    "computer": "Kompjuteri",
+    "onePhone": "Një telefon",
+    "byLink": "Me lidhje",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "medium": "Mesatar",
+    "hard": "Vështirë",
+    "undo": "Zhbëj",
+    "you": "Ti",
+    "friend": "Miku",
+    "sendMove": "Dërgo lëvizjen",
+    "waiting": "Dërgoje këtë lëvizje, pastaj prit lidhjen e mikut.",
+    "streak": "Fitore radhazi",
+    "best": "Rekordi",
+    "dark": "I zi",
+    "light": "I bardhë",
+    "rules": "Rregullat",
+    "american": "Amerikane",
+    "international": "Ndërkombëtare (10 × 10)",
+    "brazilian": "Braziliane",
+    "russian": "Ruse",
+    "spanish": "Spanjolle",
+    "turkish": "Turke",
+    "mustCapture": "Duhet të hash një gur",
+    "king": "damë"
+  }
+}

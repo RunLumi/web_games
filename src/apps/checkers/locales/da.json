@@ -1,0 +1,83 @@
+{
+  "name": "Dam",
+  "categoryName": "Spil for to",
+  "title": "Dam online | Mod computeren eller 2 spillere",
+  "summary": "Spil dam med de regler, du kender: mod computeren, på én telefon eller via link.",
+  "description": "Spil dam med amerikanske, internationale, brasilianske, russiske, spanske eller tyrkiske regler. Spil mod computeren i tre niveauer, del én telefon, eller send dine træk til en ven som links. Ingen konto nødvendig.",
+  "keywords": "dam, dam online, dam mod computeren, dam 2 spillere, dam brætspil",
+  "steps": [
+    "Vælg en modstander: computeren, en ven på denne telefon eller en ven via link.",
+    "Tryk på en af dine brikker og så på det felt, den skal hen til, eller træk den derhen. En almindelig brik rykker ét felt skråt fremad. Med tyrkiske regler rykker den i stedet ét felt lige frem eller til siden.",
+    "Hop over en af modstanderens brikker til et tomt felt bag den for at tage den af brættet. Kan du slå en brik, skal du gøre det, og ét træk kan slå flere. En brik, der når den sidste række, bliver til en dam. Du vinder, når den anden side ikke har flere brikker eller ikke kan trække."
+  ],
+  "example": "En af modstanderens brikker står foran din brik, og feltet bag den er tomt. Hop over den, så ryger den af brættet. Kan den samme brik hoppe igen fra sit nye felt, fortsætter den i samme tur.",
+  "faqs": [
+    {
+      "q": "Hvilke regler kan jeg vælge?",
+      "a": "Amerikanske: almindelige brikker slår kun fremad, og dammer rykker ét felt. Internationale (10 × 10 felter) og brasilianske (8 × 8): brikkerne slår også baglæns, dammer går over et vilkårligt antal tomme felter, og du skal slå så mange brikker som muligt. Russiske: som brasilianske, men du må vælge et hvilket som helst slag. Spanske: almindelige brikker slår kun fremad, dammer går langt, og du skal slå så mange som muligt. Tyrkiske: brikkerne går i lige linjer, ikke skråt."
+    },
+    {
+      "q": "Hvorfor kan jeg ikke flytte den brik, jeg vil?",
+      "a": "Når du kan slå, skal du gøre det, så kun de brikker, der kan slå, har en kant. Med internationale, brasilianske, spanske og tyrkiske regler er kun de slag tilladt, der tager flest brikker."
+    },
+    {
+      "q": "Hvornår er et spil uafgjort?",
+      "a": "Når den samme stilling opstår tre gange, eller efter 40 træk af hver side, hvor intet er slået, og kun dammer er flyttet. Med tyrkiske regler er det også uafgjort, når hver side har én brik tilbage, og ingen af dem kan slås."
+    },
+    {
+      "q": "Hvordan spiller jeg med en ven via link?",
+      "a": "Lav dit træk, tryk på »Send træk«, og del linket. Din ven åbner det, spiller og sender et nyt link tilbage. Trækkene ligger i linket, så I behøver hverken konti eller at være online samtidig."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Kun dine indstillinger og dine sejrsstimer mod computeren, i denne browser. Forlader du et uafsluttet spil, efter at du selv har lavet fem eller flere træk, slutter den aktuelle sejrsstime."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "processedLocally": "Spillet bliver på denne enhed.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "turn": "Tur",
+    "winner": "Vinder:",
+    "draw": "Uafgjort.",
+    "newGame": "Nyt spil",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "gameName": "Dam",
+    "boardLabel": "Dambræt",
+    "opponent": "Modstander",
+    "computer": "Computeren",
+    "onePhone": "Én telefon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "undo": "Fortryd",
+    "you": "Du",
+    "friend": "Ven",
+    "sendMove": "Send træk",
+    "waiting": "Send dette træk, og vent så på din vens link.",
+    "streak": "Sejrsstime",
+    "best": "Rekord",
+    "dark": "Mørk",
+    "light": "Lys",
+    "rules": "Regler",
+    "american": "Amerikanske",
+    "international": "Internationale (10 × 10)",
+    "brazilian": "Brasilianske",
+    "russian": "Russiske",
+    "spanish": "Spanske",
+    "turkish": "Tyrkiske",
+    "mustCapture": "Du skal slå en brik",
+    "king": "dam"
+  }
+}

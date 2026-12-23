@@ -1,0 +1,83 @@
+{
+  "name": "Dáma",
+  "categoryName": "Kétszemélyes játékok",
+  "title": "Dáma online | A gép ellen vagy két játékosnak",
+  "summary": "Dámázz az ismert szabályaiddal: a gép ellen, egy telefonon vagy linkkel.",
+  "description": "Dámázz amerikai, nemzetközi, brazil, orosz, spanyol vagy török szabályokkal. Játssz a gép ellen három szinten, osszatok meg egy telefont, vagy küldd el a lépéseidet egy barátnak linkként. Nem kell fiók.",
+  "keywords": "dáma, dáma online, dáma gép ellen, dáma két játékos, dámajáték",
+  "steps": [
+    "Válassz ellenfelet: a gépet, egy barátot ezen a telefonon, vagy egy barátot linken keresztül.",
+    "Koppints az egyik bábudra, majd arra a mezőre, ahová lépnie kell, vagy húzd oda. Az egyszerű bábu egy mezőt lép átlósan előre. A török szabályok szerint ehelyett egy mezőt egyenesen előre vagy oldalra lép.",
+    "Ugorj át egy ellenséges bábut a mögötte lévő üres mezőre, és az lekerül a tábláról. Ha tudsz ütni, kötelező, és egy lépésben több bábu is leüthető. Az utolsó sorba érő bábu dáma lesz. Akkor nyersz, ha a másik félnek nem marad bábuja, vagy nem tud lépni."
+  ],
+  "example": "Egy ellenséges bábu áll a bábud előtt, és a mögötte lévő mező üres. Ugord át, és lekerül a tábláról. Ha ugyanaz a bábu az új mezőjéről megint tud ugrani, ugyanabban a körben folytatja.",
+  "faqs": [
+    {
+      "q": "Milyen szabályokat választhatok?",
+      "a": "Amerikai: az egyszerű bábuk csak előre ütnek, a dámák egy mezőt lépnek. Nemzetközi (10 × 10 mező) és brazil (8 × 8): a bábuk hátrafelé is ütnek, a dámák akárhány üres mezőn átmehetnek, és a lehető legtöbb bábut kell leütni. Orosz: mint a brazil, de bármelyik ütést választhatod. Spanyol: az egyszerű bábuk csak előre ütnek, a dámák messzire lépnek, és a lehető legtöbbet kell leütni. Török: a bábuk egyenes vonalban lépnek, nem átlósan."
+    },
+    {
+      "q": "Miért nem léphetek azzal a bábuval, amelyikkel szeretnék?",
+      "a": "Ha lehet ütni, ütni kell, ezért csak az ütni tudó bábuk kapnak keretet. A nemzetközi, brazil, spanyol és török szabályok szerint csak azok az ütések engedélyezettek, amelyek a legtöbb bábut viszik le."
+    },
+    {
+      "q": "Mikor döntetlen a játszma?",
+      "a": "Ha ugyanaz az állás háromszor előfordul, vagy mindkét fél 40 lépése után, amelyek alatt semmit sem ütöttek le, és csak dámák léptek. A török szabályok szerint akkor is döntetlen, ha mindkét félnek egy bábuja maradt, és egyiket sem lehet leütni."
+    },
+    {
+      "q": "Hogyan játszhatok egy baráttal linken keresztül?",
+      "a": "Lépj, koppints a Lépés küldése gombra, és oszd meg a linket. A barátod megnyitja, lép, és visszaküld egy új linket. A lépések a linkben utaznak, így nem kell fiók, és nem kell egyszerre online lennetek."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Csak a beállításaidat és a gép elleni győzelmi szériáidat, ebben a böngészőben. Ha legalább öt saját lépés után otthagysz egy befejezetlen játékot, az aktuális győzelmi széria véget ér."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "processedLocally": "A játék ezen az eszközön marad.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "turn": "Kör",
+    "winner": "Nyertes:",
+    "draw": "Döntetlen.",
+    "newGame": "Új játék",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "gameName": "Dáma",
+    "boardLabel": "Dámatábla",
+    "opponent": "Ellenfél",
+    "computer": "Gép",
+    "onePhone": "Egy telefon",
+    "byLink": "Linkkel",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "undo": "Visszavonás",
+    "you": "Te",
+    "friend": "Barát",
+    "sendMove": "Lépés küldése",
+    "waiting": "Küldd el ezt a lépést, majd várd a barátod linkjét.",
+    "streak": "Győzelmi széria",
+    "best": "Legjobb",
+    "dark": "Sötét",
+    "light": "Világos",
+    "rules": "Szabályok",
+    "american": "Amerikai",
+    "international": "Nemzetközi (10 × 10)",
+    "brazilian": "Brazil",
+    "russian": "Orosz",
+    "spanish": "Spanyol",
+    "turkish": "Török",
+    "mustCapture": "Kötelező ütni",
+    "king": "dáma"
+  }
+}
