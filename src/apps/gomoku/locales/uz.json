@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: beshtasi bir qatorda",
+  "categoryName": "Ikki kishilik o‘yinlar",
+  "title": "Gomoku onlayn | Kompyuter yoki do‘st bilan 5 ta bir qatorda",
+  "summary": "Kompyuterga qarshi, bitta telefonda yoki havola orqali beshtani qatorga tizing.",
+  "description": "15 × 15 taxtada beshta belgini bir qatorga qo‘ying. Kompyuter bilan uch darajada o‘ynang, bitta telefonni baham ko‘ring yoki har bir yurishni do‘stingizga havola qilib yuboring. Hisob kerak emas.",
+  "keywords": "gomoku onlayn, beshtasi bir qatorda, x va o 5 ta qator, kompyuterga qarshi gomoku, 2 kishilik gomoku, havola orqali gomoku",
+  "steps": [
+    "Raqibni tanlang: kompyuter, shu telefondagi do‘st yoki havola orqali do‘st.",
+    "Navbat bilan bo‘sh katakka bittadan belgi qo‘ying. X birinchi yuradi. Sensorli ekranda nishonga olish uchun katakni bosing, so‘ng uni yana bosing yoki “Qo‘yish” tugmasini bosing.",
+    "G‘alaba uchun yotiq, tik yoki diagonal bo‘ylab besh va undan ortiq belgidan qator tuzing."
+  ],
+  "example": "To‘rtta belgi qatorda va ikkala uchi ochiq bo‘lsa, keyingi yurishda yutasiz, chunki raqib faqat bitta uchini to‘sa oladi. Agar to‘silgan beshlik hisobmas bo‘lsa, raqib belgilari o‘sha ikki uchdan bevosita narigi kataklarda bo‘lmasligi kerak.",
+  "faqs": [
+    {
+      "q": "“To‘silgan beshlik hisobmas” qoidasi nimani o‘zgartiradi?",
+      "a": "Qoida yoqilganda, raqib belgilari ikkala uchini yopgan roppa-rosa beshlik g‘alaba bermaydi. Taxta chekkasi to‘siq hisoblanmaydi, olti va undan ortiq qator esa doim yutadi. Vyetnam karosi ko‘pincha shunga o‘xshash qoida bilan o‘ynaladi."
+    },
+    {
+      "q": "Do‘stim bilan havola orqali qanday o‘ynayman?",
+      "a": "Yurishingizni qiling, “Yurishni yuborish” tugmasini bosing va havolani ulashing. Do‘stingiz uni ochib yuradi va yangi havolani qaytarib yuboradi. Yurishlar havola ichida boradi, shuning uchun hisob ham, bir vaqtda onlayn bo‘lish ham kerak emas."
+    },
+    {
+      "q": "O‘yin nimani saqlaydi?",
+      "a": "Faqat sozlamalaringiz va kompyuterga qarshi ketma-ket g‘alabalaringizni, shu brauzerda. O‘zingiz beshta yoki undan ko‘p yurish qilgach yangi o‘yin boshlasangiz, joriy ketma-ket g‘alaba uziladi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "processedLocally": "O‘yin shu qurilmada qoladi.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "turn": "Navbat",
+    "winner": "G‘olib:",
+    "draw": "Durang.",
+    "newGame": "Yangi o‘yin",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "gameName": "Gomoku: beshtasi bir qatorda",
+    "boardLabel": "Besh qator taxtasi",
+    "opponent": "Raqib",
+    "computer": "Kompyuter",
+    "onePhone": "Bir telefon",
+    "byLink": "Havolada",
+    "level": "Daraja",
+    "easy": "Oson",
+    "medium": "O‘rtacha",
+    "hard": "Qiyin",
+    "blockedRule": "To‘silgan beshlik hisobmas",
+    "place": "Qo‘yish",
+    "undo": "Qaytarish",
+    "you": "Siz",
+    "friend": "Do‘st",
+    "sendMove": "Yurishni yuborish",
+    "waiting": "Bu yurishni yuboring, so‘ng do‘stingizning havolasini kuting.",
+    "streak": "Ketma-ket g‘alaba",
+    "best": "Eng yaxshi"
+  }
+}

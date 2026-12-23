@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku – penki iš eilės",
+  "categoryName": "Žaidimai dviem",
+  "title": "Gomoku internete | Penki iš eilės prieš kompiuterį ar draugą",
+  "summary": "Surink penkis iš eilės prieš kompiuterį, viename telefone arba per nuorodą.",
+  "description": "Sudėk penkis ženklus į eilę 15 × 15 lentoje. Žaisk prieš kompiuterį trimis lygiais, dalinkitės vienu telefonu arba siųsk draugui kiekvieną ėjimą kaip nuorodą. Paskyros nereikia.",
+  "keywords": "gomoku internete, penki iš eilės, gomoku prieš kompiuterį, gomoku dviem, gomoku per nuorodą",
+  "steps": [
+    "Pasirink varžovą: kompiuterį, draugą šiame telefone arba draugą per nuorodą.",
+    "Pakaitomis dėkite po vieną ženklą į tuščią langelį. Pradeda X. Jutikliniame ekrane paliesk langelį, kad nusitaikytum, tada paliesk jį dar kartą arba spausk „Dėti“.",
+    "Kad laimėtum, sudaryk penkių ar daugiau ženklų eilę horizontaliai, vertikaliai arba įstrižai."
+  ],
+  "example": "Jei turi keturis iš eilės ir abu galai atviri, laimėsi kitu ėjimu, nes varžovas gali užblokuoti tik vieną galą. Jei užblokuoti penketai nesiskaito, varžovo ženklų neturi būti langeliuose iškart už tų dviejų galų.",
+  "faqs": [
+    {
+      "q": "Ką keičia taisyklė „Užblokuoti penketai nesiskaito“?",
+      "a": "Kai ji įjungta, lygiai penki iš eilės nelaimi, jei varžovo ženklai uždaro abu galus. Lentos kraštas nėra blokas, o šeši ar daugiau iš eilės laimi visada. Vietnamietiškas „caro“ dažnai žaidžiamas su panašia taisykle."
+    },
+    {
+      "q": "Kaip žaisti su draugu per nuorodą?",
+      "a": "Atlik ėjimą, paliesk „Siųsti ėjimą“ ir pasidalink nuoroda. Draugas ją atveria, padaro ėjimą ir atsiunčia naują nuorodą. Ėjimai keliauja pačioje nuorodoje, todėl nereikia nei paskyrų, nei būti prisijungus tuo pačiu metu."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Tik tavo nustatymus ir pergalių iš eilės serijas prieš kompiuterį, šioje naršyklėje. Jei pradėsi naują žaidimą po penkių ar daugiau savo ėjimų, dabartinė pergalių serija nutrūks."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "processedLocally": "Žaidimas lieka šiame įrenginyje.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "turn": "Ėjimas",
+    "winner": "Laimi:",
+    "draw": "Lygiosios.",
+    "newGame": "Naujas žaidimas",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "gameName": "Gomoku – penki iš eilės",
+    "boardLabel": "Penkių iš eilės lenta",
+    "opponent": "Varžovas",
+    "computer": "Kompiuteris",
+    "onePhone": "1 telefonas",
+    "byLink": "Nuoroda",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "blockedRule": "Užblokuoti penketai nesiskaito",
+    "place": "Dėti",
+    "undo": "Atšaukti",
+    "you": "Tu",
+    "friend": "Draugas",
+    "sendMove": "Siųsti ėjimą",
+    "waiting": "Nusiųsk šį ėjimą ir lauk draugo nuorodos.",
+    "streak": "Pergalių serija",
+    "best": "Rekordas"
+  }
+}

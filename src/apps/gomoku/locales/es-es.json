@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: cinco en raya",
+  "categoryName": "Juegos para dos",
+  "title": "Gomoku online | Cinco en raya contra la máquina o un amigo",
+  "summary": "Haz cinco en raya contra la máquina, en un móvil o por enlace.",
+  "description": "Coloca cinco fichas seguidas en un tablero de 15 × 15. Juega contra el ordenador en tres niveles, compartid un móvil o envía cada jugada a un amigo en un enlace. No hace falta cuenta.",
+  "keywords": "gomoku online, cinco en raya, gomoku contra el ordenador, gomoku 2 jugadores, gomoku por enlace",
+  "steps": [
+    "Elige rival: el ordenador, un amigo en este móvil o un amigo por enlace.",
+    "Por turnos, poned una ficha en una casilla vacía. Empieza X. En pantalla táctil, pulsa una casilla para apuntar y después púlsala otra vez o pulsa Poner.",
+    "Gana quien forme una línea de cinco o más en horizontal, vertical o diagonal."
+  ],
+  "example": "Con cuatro fichas seguidas y los dos extremos libres, ganas en tu siguiente turno, porque tu rival solo puede tapar uno. Si el cinco cerrado no vale, las fichas de tu rival no deben estar en las casillas que quedan justo más allá de esos dos extremos.",
+  "faqs": [
+    {
+      "q": "¿Qué cambia la regla «El cinco cerrado no vale»?",
+      "a": "Si está activada, cinco en raya exactos no ganan cuando las fichas del rival cierran los dos extremos. El borde del tablero no cuenta como bloqueo, y seis o más seguidas siempre ganan. El caro vietnamita se suele jugar con una regla parecida."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, pulsa Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas van dentro del enlace, así que no necesitáis cuentas ni estar conectados a la vez."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Únicamente tus ajustes y tus rachas de victorias contra el ordenador, en este navegador. Si empiezas una nueva partida después de haber hecho cinco o más movimientos tuyos, se termina la racha de victorias actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Nueva partida",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Gomoku: cinco en raya",
+    "boardLabel": "Tablero de cinco en raya",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móvil",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "blockedRule": "El cinco cerrado no vale",
+    "place": "Poner",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha de victorias",
+    "best": "Récord"
+  }
+}

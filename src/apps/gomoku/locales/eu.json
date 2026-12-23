@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: bost ilaran",
+  "categoryName": "Bi lagunentzako jokoak",
+  "title": "Gomoku sarean | Bost ilaran ordenagailuaren edo lagun baten aurka",
+  "summary": "Lortu bost ilaran ordenagailuaren aurka, telefono bakarrean edo esteka bidez.",
+  "description": "Jarri bost marka ilaran 15 × 15eko taula batean. Jokatu ordenagailuaren aurka hiru mailatan, partekatu telefono bat, edo bidali jokaldi bakoitza lagun bati esteka gisa. Ez da konturik behar.",
+  "keywords": "gomoku sarean, bost ilaran, gomoku ordenagailuaren aurka, bi jokalariko gomoku, gomoku esteka bidez",
+  "steps": [
+    "Aukeratu aurkaria: ordenagailua, telefono honetako lagun bat edo esteka bidezko lagun bat.",
+    "Txandaka, jarri marka bat lauki huts batean. X-ak hasten du. Ukipen-pantailan, sakatu lauki bat apuntatzeko, eta gero sakatu berriro edo sakatu «Jarri».",
+    "Irabazteko, egin bost edo gehiagoko ilara bat horizontalean, bertikalean edo diagonalean."
+  ],
+  "example": "Lau marka ilaran eta bi muturrak libre badituzu, hurrengo jokaldian irabaziko duzu, aurkariak mutur bakarra itxi baitezake. Itxitako bostekoek balio ez badute, aurkariaren markek ez dute egon behar bi mutur horien ondo-ondoko laukietan.",
+  "faqs": [
+    {
+      "q": "Zer aldatzen du «Itxitako bostekoek ez dute balio» arauak?",
+      "a": "Aktibatuta dagoenean, zehazki bost ilaran jartzeak ez du irabazten aurkariaren markek bi muturrak ixten badituzte. Taularen ertza ez da oztopotzat hartzen, eta sei edo gehiagoko ilarak beti irabazten du. Vietnamgo caro jokoa antzeko arau batekin jokatu ohi da."
+    },
+    {
+      "q": "Nola jokatu lagun batekin esteka bidez?",
+      "a": "Egin zure jokaldia, sakatu «Bidali jokaldia» eta partekatu esteka. Zure lagunak ireki, jokatu eta esteka berri bat bidaliko dizu. Jokaldiak estekaren barruan doaz; beraz, ez duzue konturik behar, ez aldi berean konektatuta egon beharrik."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure ezarpenak eta ordenagailuaren aurkako garaipen-boladak soilik, nabigatzaile honetan. Zure bost jokaldi edo gehiago egin ondoren joko berri bat hasten baduzu, uneko garaipen-bolada amaitu egiten da."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "processedLocally": "Jokoa gailu honetan geratzen da.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "turn": "Txanda",
+    "winner": "Irabazlea:",
+    "draw": "Berdinketa.",
+    "newGame": "Joko berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "gameName": "Gomoku: bost ilaran",
+    "boardLabel": "Bost ilaran taula",
+    "opponent": "Aurkaria",
+    "computer": "Ordenagailua",
+    "onePhone": "Mugikor bat",
+    "byLink": "Estekaz",
+    "level": "Maila",
+    "easy": "Erraza",
+    "medium": "Ertaina",
+    "hard": "Zaila",
+    "blockedRule": "Itxitako bostekoek ez dute balio",
+    "place": "Jarri",
+    "undo": "Desegin",
+    "you": "Zu",
+    "friend": "Laguna",
+    "sendMove": "Bidali jokaldia",
+    "waiting": "Bidali jokaldi hau eta itxaron lagunaren esteka.",
+    "streak": "Garaipen-bolada",
+    "best": "Onena"
+  }
+}

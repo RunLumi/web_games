@@ -24,6 +24,16 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'gomoku',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'One phone');
+      for (const cell of [0, 210, 1, 212, 2, 214, 3, 216, 4]) {
+        await page.locator(`[data-cell="${cell}"]`).click();
+      }
+    },
+  },
+  {
     slug: 'hex-path-blocker',
     replay: 'New game',
     finish: async (page) => {

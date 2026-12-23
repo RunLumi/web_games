@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 6 |
+| Games enabled for static builds | 7 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -73,6 +73,7 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 | G151 | Secret Word Party, same-phone hidden-word game | [secret-word-party](../src/apps/secret-word-party/meta.ts) | [Lantern Room](../src/apps/secret-word-party/DESIGN.md) | 122 | Machine-draft; tester review pending | 24 word pairs in 30 large locales and four in the other 92; no pair returns until all are played; seeded client-side deal; no account or server | Deployed; 122 locale routes read back; MCP rules previously verified |
 | G479 | Hex Path Blocker, one-player hex path puzzle | [hex-path-blocker](../src/apps/hex-path-blocker/meta.ts) | [Beacon Trace](../src/apps/hex-path-blocker/DESIGN.md) | 122 | Machine-draft; tester review pending | Original seeded pathfinding rules; no external board or word data | Deployed; 122 locale routes read back; MCP rules previously verified |
 | G093 | Vietnamese daily word guess, six Vietnamese letters | [vietnamese-daily-word-guess](../src/apps/vietnamese-daily-word-guess/meta.ts) | [Cedar Grid](../src/apps/vietnamese-daily-word-guess/DESIGN.md) | 122 | Machine-draft; native word-list review pending | GPL-2.0 source pinned in `content/SOURCES.md`; 87 daily answer candidates | Deployed; 122 locale routes read back; Vietnamese word-list review pending |
+| G106 | Gomoku (five in a row, cờ caro): computer, one phone or link | [gomoku](../src/apps/gomoku/meta.ts) | [Jade Court](../src/apps/gomoku/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/gomoku/rules.ts) and [computer.ts](../src/apps/gomoku/computer.ts); no external content | In source; deploys when merged |
 
 ## Legacy utility source
 
@@ -117,7 +118,7 @@ All 72 ideas scoring 90 or more, in registry rank order. The full list of 500, w
 | 20 | G207 | Perfect Circle Drawing Game | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 92 | 1-2 | Idea |
 | 21 | G166 | Scattergories Generator + Timer | Party & Pass-and-Play | Zero-Install Social | None | Medium | 92 | 1-2 | Idea |
 | 22 | G151 | Undercover / Ai Là Gián Điệp | Party & Pass-and-Play | Zero-Install Social | None | Medium | 92 | 1-2 | Published |
-| 23 | G106 | Gomoku (Cờ Caro 2 Người) | 2-Player Same-Screen | Zero-Install Social | None | Very High | 92 | 1-2 | Idea |
+| 23 | G106 | Gomoku (Cờ Caro 2 Người) | 2-Player Same-Screen | Zero-Install Social | None | Very High | 92 | 1-2 | Published |
 | 24 | G426 | Loopover (2D Flat Rubik's) | Sorting, Cozy & Low-Stress | HTML5 Portal | None | Very High | 92 | 1-2 | Idea |
 | 25 | G460 | 1-Minute Stock Market Sim | Micro-Incremental & Simulators | HTML5 Portal | None | High | 91 | 2-3 | Idea |
 | 26 | G394 | 2D Mini Golf Putting (1-Drag) | 1-Tap Casual & Arcade | HTML5 Portal | None | Very High | 91 | 2-3 | Idea |

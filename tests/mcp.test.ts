@@ -59,6 +59,7 @@ for (const mode of ['stdio', 'http'])
         'secret-word-party',
         'hex-path-blocker',
         'vietnamese-daily-word-guess',
+        'gomoku',
       ],
     );
     const played = await client.callTool({
@@ -247,4 +248,22 @@ for (const mode of ['stdio', 'http'])
     });
     assert.equal(invalidDailyDate.isError, true);
     assert.deepEqual(examples['vietnamese-daily-word-guess'], { action: 'start', dateKey });
+    const gomoku = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'gomoku', arguments: args });
+    const suggested = JSON.parse(textContent(await gomoku(examples.gomoku)));
+    assert.equal(suggested.status, 'playing');
+    assert.equal(suggested.turn, 'X');
+    assert.ok(
+      Number.isInteger(suggested.suggestion) && !examples.gomoku.moves.includes(suggested.suggestion),
+    );
+    const fiveMoves = [3, 2, 4, 8, 5, 210, 6, 212, 7];
+    const won = JSON.parse(textContent(await gomoku({ moves: fiveMoves })));
+    assert.equal(won.status, 'won');
+    assert.deepEqual(won.line, [3, 4, 5, 6, 7]);
+    assert.equal(won.board[0], '..OXXXXXO......');
+    const blocked = JSON.parse(textContent(await gomoku({ rule: 'blocked', moves: fiveMoves })));
+    assert.equal(blocked.status, 'playing');
+    for (const bad of [{ moves: [7, 7] }, { moves: [225] }, { level: 'hard' }, { rule: 'renju' }]) {
+      assert.equal((await gomoku(bad)).isError, true, JSON.stringify(bad));
+    }
   });

@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-23 — Gomoku, the seventh game
+
+- Added `gomoku` (G106): five in a row on 15 × 15 against the computer (three levels), on one phone, or turn by turn through links. An optional rule ignores a five closed at both ends, as many Vietnamese caro players expect; it is on by default on Vietnamese pages.
+- The computer counts positions, not time, so a move depends only on board, level and seed. In local matches medium beat easy 40 of 40 and hard beat medium 20 of 20. Its strength against people is not measured. It runs in a worker.
+- Squares are about 21 px on a 320 px phone, so a finger aims first and then confirms with a second tap or the Place button. A mouse or key plays at once.
+- Links hold the rule and the moves in the fragment. Opened links are replayed and ignored when a move is illegal.
+- Copy exists for all 122 locale routes as machine drafts. No real-phone playtests yet.
+
 ## 2026-12-23 — other games offered when a round ends
 
 - Every game page linked to other games only below its rules. All six games now also show up to two of those links inside the game when a round ends, in all 122 locales, using the existing "Related games" text.

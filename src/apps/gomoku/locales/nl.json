@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku – vijf op een rij",
+  "categoryName": "Spellen voor twee",
+  "title": "Vijf op een rij online | Gomoku tegen computer of vriend",
+  "summary": "Maak vijf op een rij tegen de computer, op één telefoon of via een link.",
+  "description": "Zet vijf tekens op een rij op een bord van 15 × 15. Speel tegen de computer op drie niveaus, deel één telefoon of stuur elke zet als link naar een vriend. Een account is niet nodig.",
+  "keywords": "vijf op een rij online, gomoku, vijf op een rij tegen computer, gomoku 2 spelers, gomoku via link",
+  "steps": [
+    "Kies een tegenstander: de computer, een vriend op deze telefoon of een vriend via een link.",
+    "Zet om de beurt één teken in een leeg vakje. X begint. Op een aanraakscherm tik je op een vakje om te richten en daarna nog eens erop, of op Zet.",
+    "Maak een rij van vijf of meer, horizontaal, verticaal of diagonaal, om te winnen."
+  ],
+  "example": "Heb je vier op een rij met beide uiteinden open, dan win je met je volgende zet, want je tegenstander kan maar één kant blokkeren. Telt een ingesloten vijf niet, dan mogen de tekens van je tegenstander niet op de vakjes direct voorbij die twee uiteinden staan.",
+  "faqs": [
+    {
+      "q": "Wat verandert de regel ‘Ingesloten vijf telt niet’?",
+      "a": "Staat de regel aan, dan wint precies vijf op een rij niet als de tekens van de tegenstander beide uiteinden afsluiten. De rand van het bord telt niet als blokkade, en zes of meer op een rij wint altijd. Vietnamese caro wordt vaak met zo'n regel gespeeld."
+    },
+    {
+      "q": "Hoe speel ik via een link tegen een vriend?",
+      "a": "Doe je zet, tik op Verstuur zet en deel de link. Je vriend opent hem, speelt en stuurt een nieuwe link terug. De zetten zitten in de link, dus jullie hebben geen account nodig en hoeven niet tegelijk online te zijn."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Alleen je instellingen en je winstreeksen tegen de computer, in deze browser. Een nieuw spel starten nadat je zelf vijf of meer zetten hebt gedaan, beëindigt je huidige winstreeks."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "processedLocally": "Het spel blijft op dit apparaat.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "turn": "Beurt",
+    "winner": "Wint:",
+    "draw": "Gelijkspel.",
+    "newGame": "Nieuw spel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "gameName": "Gomoku – vijf op een rij",
+    "boardLabel": "Bord voor vijf op een rij",
+    "opponent": "Tegenstander",
+    "computer": "De computer",
+    "onePhone": "Eén telefoon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "medium": "Gemiddeld",
+    "hard": "Moeilijk",
+    "blockedRule": "Ingesloten vijf telt niet",
+    "place": "Zet",
+    "undo": "Terugnemen",
+    "you": "Jij",
+    "friend": "Vriend",
+    "sendMove": "Verstuur zet",
+    "waiting": "Verstuur deze zet en wacht dan op de link van je vriend.",
+    "streak": "Winstreeks",
+    "best": "Record"
+  }
+}

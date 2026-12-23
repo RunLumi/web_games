@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: pet v vrsto",
+  "categoryName": "Igre za dva",
+  "title": "Gomoku na spletu | Pet v vrsto proti računalniku ali s prijateljem",
+  "summary": "Poveži pet v vrsto proti računalniku, na enem telefonu ali prek povezave.",
+  "description": "Postavi pet znakov v vrsto na plošči 15 × 15. Igraj proti računalniku na treh stopnjah, si delita en telefon ali pa vsako potezo pošlji prijatelju kot povezavo. Račun ni potreben.",
+  "keywords": "gomoku na spletu, pet v vrsto, gomoku proti računalniku, gomoku za dva, gomoku prek povezave",
+  "steps": [
+    "Izberi nasprotnika: računalnik, prijatelja na tem telefonu ali prijatelja prek povezave.",
+    "Izmenično postavljata po en znak na prazno polje. Začne X. Na zaslonu na dotik tapni polje, da nameriš, nato ga tapni še enkrat ali tapni »Postavi«.",
+    "Za zmago naredi vrsto petih ali več vodoravno, navpično ali poševno."
+  ],
+  "example": "Če imaš štiri znake v vrsti in sta oba konca prosta, zmagaš z naslednjo potezo, ker lahko nasprotnik zapre le en konec. Če blokirana petka ne šteje, nasprotnikovi znaki ne smejo biti na poljih tik za tema dvema koncema.",
+  "faqs": [
+    {
+      "q": "Kaj spremeni pravilo »Blokirana petka ne šteje«?",
+      "a": "Ko je vklopljeno, natanko pet v vrsti ne zmaga, če nasprotnikovi znaki zapirajo oba konca. Rob plošče ne šteje kot ovira, šest ali več v vrsti pa vedno zmaga. S podobnim pravilom se pogosto igra vietnamski caro."
+    },
+    {
+      "q": "Kako igram s prijateljem prek povezave?",
+      "a": "Naredi potezo, tapni »Pošlji potezo« in deli povezavo. Prijatelj jo odpre, odigra in ti pošlje nazaj novo povezavo. Poteze potujejo v povezavi, zato ne potrebujeta računov in ni treba, da sta na spletu hkrati."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Samo tvoje nastavitve in nize zmag proti računalniku, v tem brskalniku. Če po petih ali več svojih potezah začneš novo igro, se trenutni niz zmag konča."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "processedLocally": "Igra ostane v tej napravi.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "turn": "Poteza",
+    "winner": "Zmaga:",
+    "draw": "Neodločeno.",
+    "newGame": "Nova igra",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "gameName": "Gomoku: pet v vrsto",
+    "boardLabel": "Plošča za pet v vrsto",
+    "opponent": "Nasprotnik",
+    "computer": "Računalnik",
+    "onePhone": "En telefon",
+    "byLink": "Povezava",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "blockedRule": "Blokirana petka ne šteje",
+    "place": "Postavi",
+    "undo": "Razveljavi",
+    "you": "Ti",
+    "friend": "Prijatelj",
+    "sendMove": "Pošlji potezo",
+    "waiting": "Pošlji to potezo in počakaj na prijateljevo povezavo.",
+    "streak": "Niz zmag",
+    "best": "Rekord"
+  }
+}

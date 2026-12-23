@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: cinco en línea",
+  "categoryName": "Juegos para dos",
+  "title": "Gomoku en línea | Cinco en línea contra la computadora o un amigo",
+  "summary": "Haz cinco en línea contra la computadora, en un teléfono o por enlace.",
+  "description": "Coloca cinco marcas seguidas en un tablero de 15 × 15. Juega contra la computadora en tres niveles, comparte un teléfono o envía cada jugada a un amigo como enlace. No necesitas cuenta.",
+  "keywords": "gomoku en línea, cinco en línea, gomoku contra la computadora, gomoku para 2 jugadores, gomoku por enlace",
+  "steps": [
+    "Elige un rival: la computadora, un amigo en este teléfono o un amigo por enlace.",
+    "Por turnos, pongan una marca en una casilla vacía. Empieza X. En pantalla táctil, toca una casilla para apuntar y luego tócala otra vez o toca Colocar.",
+    "Gana quien forme una fila de cinco o más en horizontal, vertical o diagonal."
+  ],
+  "example": "Si tienes cuatro marcas seguidas con los dos extremos libres, ganas en tu siguiente jugada, porque tu rival solo puede tapar un extremo. Si el cinco bloqueado no vale, no debe haber marcas de tu rival en las casillas que están justo después de esos dos extremos.",
+  "faqs": [
+    {
+      "q": "¿Qué cambia la regla «Cinco bloqueado no vale»?",
+      "a": "Si está activada, exactamente cinco en línea no gana cuando las marcas del rival cierran ambos extremos. El borde del tablero no bloquea, y seis o más en línea siempre ganan. El caro vietnamita suele jugarse con una regla parecida."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, toca Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas viajan dentro del enlace, así que no necesitan cuentas ni estar conectados al mismo tiempo."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tus ajustes y tus rachas de victorias contra la computadora, en este navegador. Si empiezas un juego nuevo después de haber hecho cinco o más jugadas propias, se termina tu racha ganadora actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Gomoku: cinco en línea",
+    "boardLabel": "Tablero de cinco en línea",
+    "opponent": "Rival",
+    "computer": "Computadora",
+    "onePhone": "Un teléfono",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "blockedRule": "Cinco bloqueado no vale",
+    "place": "Colocar",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha ganadora",
+    "best": "Récord"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku – fem på rad",
+  "categoryName": "Spill for to",
+  "title": "Fem på rad på nett | Gomoku mot datamaskinen eller en venn",
+  "summary": "Få fem på rad mot datamaskinen, på én telefon eller via lenke.",
+  "description": "Sett fem merker på rad på et brett med 15 × 15 ruter. Spill mot datamaskinen på tre nivåer, del én telefon, eller send hvert trekk til en venn som lenke. Ingen konto trengs.",
+  "keywords": "fem på rad på nett, gomoku, fem på rad mot datamaskinen, fem på rad for to, gomoku med lenke",
+  "steps": [
+    "Velg motstander: datamaskinen, en venn på denne telefonen eller en venn via lenke.",
+    "Bytt på å sette ett merke i en tom rute. X begynner. På berøringsskjerm trykker du på en rute for å sikte, og trykker så på den igjen eller på Sett.",
+    "Lag en rekke på fem eller flere vannrett, loddrett eller på skrå for å vinne."
+  ],
+  "example": "Med fire på rad og åpent i begge ender vinner du i neste trekk, fordi motstanderen bare kan sperre den ene enden. Hvis sperrede femmere ikke teller, kan ikke motstanderens merker stå på rutene like utenfor de to endene.",
+  "faqs": [
+    {
+      "q": "Hva endrer regelen «Sperrede femmere teller ikke»?",
+      "a": "Når den er på, vinner ikke nøyaktig fem på rad hvis motstanderens merker sperrer begge ender. Kanten av brettet regnes ikke som sperring, og seks eller flere på rad vinner alltid. Vietnamesisk caro spilles ofte med en slik regel."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn via lenke?",
+      "a": "Gjør trekket ditt, trykk på Send trekk og del lenken. Vennen din åpner den, spiller og sender en ny lenke tilbake. Trekkene følger med i lenken, så dere trenger ikke kontoer eller å være på nett samtidig."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bare innstillingene dine og seiersrekkene mot datamaskinen, i denne nettleseren. Starter du et nytt spill etter fem eller flere egne trekk, brytes den nåværende seiersrekken."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "processedLocally": "Spillet blir på denne enheten.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Uavgjort.",
+    "newGame": "Nytt spill",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "gameName": "Gomoku – fem på rad",
+    "boardLabel": "Brett for fem på rad",
+    "opponent": "Motstander",
+    "computer": "Datamaskin",
+    "onePhone": "Én telefon",
+    "byLink": "Via lenke",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "blockedRule": "Sperrede femmere teller ikke",
+    "place": "Sett",
+    "undo": "Angre",
+    "you": "Du",
+    "friend": "Venn",
+    "sendMove": "Send trekk",
+    "waiting": "Send dette trekket, og vent så på lenken fra vennen din.",
+    "streak": "Seiersrekke",
+    "best": "Rekord"
+  }
+}

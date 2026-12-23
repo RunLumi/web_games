@@ -7,6 +7,7 @@ import { localeIds } from '../src/lib/i18n/locales.ts';
 
 const sharingGames = [
   'dots-and-boxes',
+  'gomoku',
   'hex-path-blocker',
   'mental-math-sprint',
   'vietnamese-daily-word-guess',

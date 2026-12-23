@@ -1,0 +1,66 @@
+{
+  "name": "Amőba: öt egy sorban",
+  "categoryName": "Kétszemélyes játékok",
+  "title": "Amőba online | Öt egy sorban a gép vagy egy barát ellen",
+  "summary": "Rakj ki ötöt egy sorban: gép ellen, egy telefonon vagy linkkel.",
+  "description": "Helyezz el öt jelet egy sorban a 15 × 15-ös táblán. Játssz a gép ellen három szinten, osztozzatok egy telefonon, vagy küldj minden lépést linkként egy barátnak. Fiók nem kell.",
+  "keywords": "amőba online, amőba játék, amőba gép ellen, kétszemélyes amőba, amőba linkkel, öt egy sorban",
+  "steps": [
+    "Válassz ellenfelet: a gépet, egy barátot ezen a telefonon, vagy egy barátot linken keresztül.",
+    "Felváltva tegyetek egy-egy jelet egy üres mezőre. X kezd. Érintőképernyőn koppints egy mezőre a célzáshoz, majd koppints rá újra, vagy a Lerakás gombra.",
+    "A győzelemhez rakj ki legalább ötöt egy sorban vízszintesen, függőlegesen vagy átlósan."
+  ],
+  "example": "Ha négy jeled van egy sorban, és mindkét vége nyitott, a következő lépéssel nyersz, mert az ellenfél csak az egyik végét tudja lezárni. Ha a lezárt ötös nem számít, az ellenfél jelei nem lehetnek a két végen közvetlenül túli mezőkön.",
+  "faqs": [
+    {
+      "q": "Mit változtat a „Lezárt ötös nem számít” szabály?",
+      "a": "Ha be van kapcsolva, a pontosan ötös sor nem nyer, ha az ellenfél jelei mindkét végét lezárják. A tábla széle nem számít lezárásnak, a hat vagy annál hosszabb sor pedig mindig nyer. A vietnámi carót gyakran hasonló szabállyal játsszák."
+    },
+    {
+      "q": "Hogyan játszhatok egy baráttal linken keresztül?",
+      "a": "Lépj, koppints a Lépés küldése gombra, és oszd meg a linket. A barátod megnyitja, lép, és visszaküld egy új linket. A lépések a linkben utaznak, így nem kell fiók, és nem kell egyszerre online lennetek."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Csak a beállításaidat és a gép elleni győzelmi sorozataidat, ebben a böngészőben. Ha legalább öt saját lépés után kezdesz új játékot, az aktuális győzelmi széria véget ér."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "processedLocally": "A játék ezen az eszközön marad.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "turn": "Kör",
+    "winner": "Nyertes:",
+    "draw": "Döntetlen.",
+    "newGame": "Új játék",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "gameName": "Amőba: öt egy sorban",
+    "boardLabel": "Amőbatábla",
+    "opponent": "Ellenfél",
+    "computer": "Gép",
+    "onePhone": "Egy telefon",
+    "byLink": "Linkkel",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "blockedRule": "Lezárt ötös nem számít",
+    "place": "Lerakás",
+    "undo": "Visszavonás",
+    "you": "Te",
+    "friend": "Barát",
+    "sendMove": "Lépés küldése",
+    "waiting": "Küldd el ezt a lépést, majd várd a barátod linkjét.",
+    "streak": "Győzelmi széria",
+    "best": "Legjobb"
+  }
+}
