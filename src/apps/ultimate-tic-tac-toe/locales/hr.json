@@ -1,0 +1,74 @@
+{
+  "name": "Super križić-kružić",
+  "categoryName": "Igre za dvoje",
+  "title": "Super križić-kružić | Protiv računala ili prijatelja",
+  "summary": "Devet malih ploča i jedna velika: protiv računala, na mobitelu ili poveznicom.",
+  "description": "Osvoji tri male ploče u nizu, a svaki potez određuje gdje protivnik igra sljedeći. Igraj protiv računala na tri razine, na jednom mobitelu ili šalji poteze prijatelju poveznicama. Račun nije potreban.",
+  "keywords": "super križić kružić, križić kružić 9x9, križić kružić za dvoje, križić kružić s prijateljem, ultimate tic tac toe",
+  "steps": [
+    "Odaberi protivnika: računalo, prijatelja na ovom telefonu ili prijatelja preko poveznice.",
+    "X počinje na bilo kojoj maloj ploči. Polje koje odabereš određuje gdje protivnik igra sljedeći: gornje desno polje šalje ga na gornju desnu ploču. Na dodirnom zaslonu dodirni polje da vidiš tu ploču, a zatim ga dodirni ponovno ili dodirni Postavi.",
+    "Tri znaka u nizu osvajaju malu ploču. Osvoji tri male ploče u nizu za pobjedu u igri."
+  ],
+  "example": "Ako odigraš srednje polje bilo koje male ploče, protivnik mora igrati na srednjoj ploči. Ako je ta ploča već osvojena ili puna, može igrati na bilo kojoj otvorenoj ploči.",
+  "faqs": [
+    {
+      "q": "Što ako me pošalju na ploču koja je već osvojena ili puna?",
+      "a": "Tada možeš igrati na bilo kojoj ploči koja je još otvorena. Sve otvorene ploče zasvijetle. Mala ploča koja se popuni bez pobjednika ne računa se nikome."
+    },
+    {
+      "q": "Što se događa kada nitko ne spoji tri ploče u nizu?",
+      "a": "Igra je neriješena. Ako prije igre uključiš „Kod neriješenog pobjeđuje tko ima više ploča“, pobjeđuje igrač koji je osvojio više malih ploča."
+    },
+    {
+      "q": "Kako igrati s prijateljem preko poveznice?",
+      "a": "Odigraj potez, dodirni Pošalji potez i podijeli poveznicu. Prijatelj je otvori, odigra i pošalje ti novu. Potezi putuju unutar poveznice, pa vam ne trebaju računi ni da budete na mreži u isto vrijeme."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Samo tvoje postavke i nizove pobjeda protiv računala, u ovom pregledniku. Ako pokreneš novu igru nakon pet ili više vlastitih poteza, trenutni niz pobjeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobjeđuje:",
+    "draw": "Neriješeno.",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "gameName": "Super križić-kružić",
+    "boardLabel": "Devet malih ploča za križić-kružić",
+    "opponent": "Protivnik",
+    "computer": "Računalo",
+    "onePhone": "Jedan mobitel",
+    "byLink": "Poveznicom",
+    "level": "Razina",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "place": "Postavi",
+    "undo": "Poništi",
+    "you": "Ti",
+    "friend": "Prijatelj",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošalji ovaj potez, a zatim pričekaj prijateljevu poveznicu.",
+    "streak": "Niz pobjeda",
+    "best": "Najbolji",
+    "tieRule": "Kod neriješenog pobjeđuje tko ima više ploča",
+    "litBoard": "Potez na osvijetljenoj ploči.",
+    "anyBoard": "Potez na bilo kojoj otvorenoj ploči.",
+    "nextBoard": "Sljedeća ploča",
+    "nextAny": "Slijedi: bilo koja otvorena ploča"
+  }
+}

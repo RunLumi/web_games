@@ -1,0 +1,74 @@
+{
+  "name": "Süper XOX",
+  "categoryName": "İki kişilik oyunlar",
+  "title": "Süper XOX | Bilgisayara veya Arkadaşa Karşı",
+  "summary": "Dokuz küçük, bir büyük tahta: bilgisayara karşı, tek telefonda veya bağlantıyla.",
+  "description": "Üç küçük tahtayı yan yana kazan; her hamle rakibinin sırada nerede oynayacağını belirler. Bilgisayara karşı üç seviyede oyna, tek telefonu paylaş veya arkadaşına hamleleri bağlantı olarak gönder. Hesap gerekmez.",
+  "keywords": "süper xox, 9x9 xox oyunu, iki kişilik xox, arkadaşla xox, ultimate tic tac toe",
+  "steps": [
+    "Rakip seç: bilgisayar, bu telefondaki bir arkadaşın veya bağlantıyla bir arkadaşın.",
+    "X istediği küçük tahtadan başlar. Seçtiğin kare rakibinin sırada nerede oynayacağını belirler: sağ üst kare onu sağ üst tahtaya gönderir. Dokunmatik ekranda o tahtayı görmek için bir kareye dokun, sonra tekrar dokun ya da Koy düğmesine dokun.",
+    "Yan yana üç işaret küçük tahtayı kazandırır. Oyunu kazanmak için üç küçük tahtayı yan yana kazan."
+  ],
+  "example": "Herhangi bir küçük tahtanın orta karesine oynarsan rakibin ortadaki tahtada oynamak zorundadır. O tahta zaten kazanılmış veya doluysa açık olan herhangi bir tahtada oynayabilir.",
+  "faqs": [
+    {
+      "q": "Kazanılmış veya dolu bir tahtaya gönderilirsem ne olur?",
+      "a": "O zaman hâlâ açık olan herhangi bir tahtada oynayabilirsin. Açık tahtaların hepsi ışıklandırılır. Kazananı olmadan dolan küçük tahta kimseye sayılmaz."
+    },
+    {
+      "q": "Kimse üç tahtayı yan yana alamazsa ne olur?",
+      "a": "Oyun berabere biter. Oyundan önce “Beraberlikte çok tahta alan kazanır” seçeneğini açarsan daha çok küçük tahta kazanan oyuncu kazanır."
+    },
+    {
+      "q": "Arkadaşımla bağlantıyla nasıl oynarım?",
+      "a": "Hamleni yap, Hamleyi gönder düğmesine dokun ve bağlantıyı paylaş. Arkadaşın bağlantıyı açar, oynar ve sana yeni bir bağlantı yollar. Hamleler bağlantının içinde taşınır; hesap açmanız veya aynı anda çevrimiçi olmanız gerekmez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yalnızca ayarlarını ve bilgisayara karşı galibiyet serilerini, bu tarayıcıda. Kendi beş veya daha fazla hamlenden sonra yeni oyun başlatmak, mevcut galibiyet serisini sona erdirir."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "turn": "Sıra",
+    "winner": "Kazanan:",
+    "draw": "Berabere.",
+    "newGame": "Yeni oyun",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Süper XOX",
+    "boardLabel": "Dokuz küçük XOX tahtası",
+    "opponent": "Rakip",
+    "computer": "Bilgisayar",
+    "onePhone": "Tek telefon",
+    "byLink": "Bağlantıyla",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "place": "Koy",
+    "undo": "Geri al",
+    "you": "Sen",
+    "friend": "Arkadaş",
+    "sendMove": "Hamleyi gönder",
+    "waiting": "Bu hamleyi gönder, sonra arkadaşının bağlantısını bekle.",
+    "streak": "Galibiyet serisi",
+    "best": "En iyi",
+    "tieRule": "Beraberlikte çok tahta alan kazanır",
+    "litBoard": "Hamle ışıklı tahtada.",
+    "anyBoard": "Hamle açık olan herhangi bir tahtada.",
+    "nextBoard": "Sıradaki tahta",
+    "nextAny": "Sırada: açık herhangi bir tahta"
+  }
+}

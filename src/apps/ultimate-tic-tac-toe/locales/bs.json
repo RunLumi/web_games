@@ -1,0 +1,74 @@
+{
+  "name": "Super iks-oks",
+  "categoryName": "Igre za dvoje",
+  "title": "Super iks-oks | Protiv računara ili prijatelja",
+  "summary": "Devet malih ploča i jedna velika: protiv računara, na telefonu ili putem linka.",
+  "description": "Osvojite tri male ploče u nizu, a svaki potez određuje gdje protivnik igra sljedeći. Igrajte protiv računara na tri nivoa, na jednom telefonu ili šaljite poteze prijatelju putem linkova. Nalog nije potreban.",
+  "keywords": "super iks oks, iks oks 9x9, iks oks za dvoje, iks oks s prijateljem, ultimate tic tac toe",
+  "steps": [
+    "Izaberite protivnika: računar, prijatelja na ovom telefonu ili prijatelja putem linka.",
+    "X počinje na bilo kojoj maloj ploči. Polje koje odaberete određuje gdje protivnik igra sljedeći: gornje desno polje šalje ga na gornju desnu ploču. Na ekranu osjetljivom na dodir dodirnite polje da vidite tu ploču, pa ga dodirnite ponovo ili dodirnite „Postavi“.",
+    "Tri znaka u nizu osvajaju malu ploču. Osvojite tri male ploče u nizu da pobijedite u igri."
+  ],
+  "example": "Ako odigrate srednje polje bilo koje male ploče, protivnik mora igrati na srednjoj ploči. Ako je ta ploča već osvojena ili puna, može igrati na bilo kojoj otvorenoj ploči.",
+  "faqs": [
+    {
+      "q": "Šta ako me pošalju na ploču koja je već osvojena ili puna?",
+      "a": "Tada možete igrati na bilo kojoj ploči koja je još otvorena. Sve otvorene ploče zasvijetle. Mala ploča koja se popuni bez pobjednika ne računa se nikome."
+    },
+    {
+      "q": "Šta se dešava kada niko ne spoji tri ploče u nizu?",
+      "a": "Igra je neriješena. Ako prije igre uključite „Kod neriješenog pobjeđuje ko ima više ploča“, pobjeđuje igrač koji je osvojio više malih ploča."
+    },
+    {
+      "q": "Kako da igram s prijateljem putem linka?",
+      "a": "Odigrajte potez, dodirnite „Pošalji potez“ i podijelite link. Prijatelj ga otvori, odigra i pošalje novi link nazad. Potezi putuju unutar linka, pa vam ne trebaju nalozi niti da budete na mreži u isto vrijeme."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo vaše postavke i nizove pobjeda protiv računara, u ovom pregledniku. Ako započnete novu igru nakon pet ili više svojih poteza, trenutni niz pobjeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobjeđuje:",
+    "draw": "Neriješeno.",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "gameName": "Super iks-oks",
+    "boardLabel": "Devet malih ploča za iks-oks",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan tel.",
+    "byLink": "Putem linka",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "place": "Postavi",
+    "undo": "Vrati",
+    "you": "Vi",
+    "friend": "Prijatelj",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošaljite ovaj potez, pa sačekajte prijateljev link.",
+    "streak": "Niz pobjeda",
+    "best": "Rekord",
+    "tieRule": "Kod neriješenog pobjeđuje ko ima više ploča",
+    "litBoard": "Potez na osvijetljenoj ploči.",
+    "anyBoard": "Potez na bilo kojoj otvorenoj ploči.",
+    "nextBoard": "Sljedeća ploča",
+    "nextAny": "Slijedi: bilo koja otvorena ploča"
+  }
+}

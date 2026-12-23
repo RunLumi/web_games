@@ -1,0 +1,74 @@
+{
+  "name": "Ultimate Tic Tac Toe",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Ultimate Tic Tac Toe | Gegen Computer oder Freunde",
+  "summary": "Neun kleine Bretter, ein großes: gegen den Computer, an einem Handy oder per Link.",
+  "description": "Gewinne drei kleine Bretter in einer Reihe, während jeder Zug bestimmt, wo dein Gegner als Nächstes spielt. Spiele in drei Stufen gegen den Computer, teilt euch ein Handy oder schicke deine Züge als Links. Ohne Konto.",
+  "keywords": "ultimate tic tac toe online, super tic tac toe, tic tac toe 9x9, ultimate tic tac toe zu zweit, drei gewinnt für profis",
+  "steps": [
+    "Wähle einen Gegner: den Computer, einen Freund an diesem Handy oder einen Freund per Link.",
+    "X beginnt in einem beliebigen kleinen Brett. Das gewählte Feld bestimmt, wo dein Gegner als Nächstes spielt: Das Feld oben rechts schickt ihn auf das Brett oben rechts. Auf dem Touchscreen tippst du ein Feld an, um dieses Brett zu sehen, und dann noch einmal darauf oder auf Setzen.",
+    "Drei in einer Reihe gewinnen ein kleines Brett. Wer drei kleine Bretter in einer Reihe gewinnt, gewinnt das Spiel."
+  ],
+  "example": "Spielst du das mittlere Feld eines kleinen Bretts, muss dein Gegner auf dem mittleren Brett spielen. Ist dieses Brett schon gewonnen oder voll, darf er auf jedem offenen Brett spielen.",
+  "faqs": [
+    {
+      "q": "Was, wenn ich auf ein gewonnenes oder volles Brett geschickt werde?",
+      "a": "Dann darfst du auf jedem Brett spielen, das noch offen ist. Alle offenen Bretter leuchten auf. Ein kleines Brett, das ohne Sieger voll wird, zählt für niemanden."
+    },
+    {
+      "q": "Was passiert, wenn niemand drei Bretter in einer Reihe schafft?",
+      "a": "Das Spiel endet unentschieden. Wenn du vor dem Spiel „Bei Gleichstand zählen die meisten Bretter“ einschaltest, gewinnt stattdessen, wer mehr kleine Bretter gewonnen hat."
+    },
+    {
+      "q": "Wie spiele ich per Link gegen einen Freund?",
+      "a": "Mach deinen Zug, tippe auf Zug senden und teile den Link. Dein Freund öffnet ihn, zieht und schickt einen neuen Link zurück. Die Züge stecken im Link, ihr braucht also keine Konten und müsst nicht gleichzeitig online sein."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien gegen den Computer, und zwar in diesem Browser. Wenn du nach fünf oder mehr eigenen Zügen ein neues Spiel startest, endet deine aktuelle Siegesserie."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "turn": "Zug",
+    "winner": "Gewonnen:",
+    "draw": "Unentschieden.",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Ultimate Tic Tac Toe",
+    "boardLabel": "Neun kleine Tic-Tac-Toe-Bretter",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "byLink": "Per Link",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "place": "Setzen",
+    "undo": "Rückgängig",
+    "you": "Du",
+    "friend": "Freund",
+    "sendMove": "Zug senden",
+    "waiting": "Sende diesen Zug und warte dann auf den Link deines Freundes.",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "tieRule": "Bei Gleichstand zählen die meisten Bretter",
+    "litBoard": "Gespielt wird im leuchtenden Brett.",
+    "anyBoard": "Jedes offene Brett ist erlaubt.",
+    "nextBoard": "Nächstes Brett",
+    "nextAny": "Als Nächstes: jedes offene Brett"
+  }
+}

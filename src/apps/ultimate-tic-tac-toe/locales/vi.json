@@ -1,0 +1,74 @@
+{
+  "name": "Cờ caro 9 bàn (Ultimate Tic Tac Toe)",
+  "categoryName": "Trò chơi hai người",
+  "title": "Ultimate Tic Tac Toe | Caro 9 bàn đấu máy hoặc bạn bè",
+  "summary": "Chín bàn nhỏ, một bàn lớn: đấu với máy, chung một máy hoặc qua liên kết.",
+  "description": "Thắng ba bàn nhỏ thẳng hàng, và mỗi nước đi quyết định đối thủ phải đánh ở đâu tiếp theo. Đấu với máy tính ở ba cấp độ, chơi chung một điện thoại, hoặc gửi từng nước cho bạn bằng liên kết. Không cần tài khoản.",
+  "keywords": "ultimate tic tac toe, cờ caro 9 bàn, caro 9x9 bàn lồng nhau, super tic tac toe, tic tac toe 2 người",
+  "steps": [
+    "Chọn đối thủ: máy tính, bạn chơi chung điện thoại này, hoặc bạn chơi qua liên kết.",
+    "X đi trước ở bàn nhỏ bất kỳ. Ô bạn chọn quyết định đối thủ đánh ở đâu tiếp theo: ô trên bên phải đưa họ đến bàn trên bên phải. Trên màn hình cảm ứng, chạm vào một ô để xem bàn đó, rồi chạm lại hoặc nhấn Đặt quân.",
+    "Ba quân thẳng hàng thắng một bàn nhỏ. Thắng ba bàn nhỏ thẳng hàng để thắng ván."
+  ],
+  "example": "Nếu bạn đánh vào ô giữa của bất kỳ bàn nhỏ nào, đối thủ phải đánh ở bàn giữa. Nếu bàn đó đã có người thắng hoặc đã đầy, họ được đánh ở bất kỳ bàn nào còn mở.",
+  "faqs": [
+    {
+      "q": "Nếu tôi bị đưa đến bàn đã có người thắng hoặc đã đầy thì sao?",
+      "a": "Khi đó bạn được đánh ở bất kỳ bàn nào còn mở. Tất cả bàn còn mở sẽ sáng lên để báo. Bàn nhỏ đầy mà không ai thắng thì không tính cho ai."
+    },
+    {
+      "q": "Nếu không ai có ba bàn thẳng hàng thì sao?",
+      "a": "Ván cờ hòa. Nếu bạn bật “Hòa thì ai nhiều bàn hơn sẽ thắng” trước khi chơi, người thắng nhiều bàn nhỏ hơn sẽ thắng."
+    },
+    {
+      "q": "Làm sao chơi với bạn qua liên kết?",
+      "a": "Đi nước của bạn, nhấn Gửi nước đi rồi chia sẻ liên kết. Bạn của bạn mở ra, đi một nước và gửi lại liên kết mới. Các nước đi nằm ngay trong liên kết, nên hai người không cần tài khoản hay phải trực tuyến cùng lúc."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Chỉ lưu cài đặt và chuỗi thắng của bạn trước máy tính, ngay trong trình duyệt này. Bắt đầu ván mới sau khi bạn đã đi từ năm nước trở lên sẽ kết thúc chuỗi thắng hiện tại."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "processedLocally": "Ván chơi chỉ nằm trên thiết bị này.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "turn": "Lượt",
+    "winner": "Người thắng:",
+    "draw": "Hòa.",
+    "newGame": "Ván mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "gameName": "Cờ caro 9 bàn (Ultimate Tic Tac Toe)",
+    "boardLabel": "Chín bàn tic tac toe nhỏ",
+    "opponent": "Đối thủ",
+    "computer": "Máy tính",
+    "onePhone": "Chung máy",
+    "byLink": "Qua liên kết",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "place": "Đặt quân",
+    "undo": "Đi lại",
+    "you": "Bạn",
+    "friend": "Bạn bè",
+    "sendMove": "Gửi nước đi",
+    "waiting": "Hãy gửi nước đi này rồi chờ liên kết của bạn mình.",
+    "streak": "Chuỗi thắng",
+    "best": "Kỷ lục",
+    "tieRule": "Hòa thì ai nhiều bàn hơn sẽ thắng",
+    "litBoard": "Đánh ở bàn đang sáng.",
+    "anyBoard": "Đánh ở bàn bất kỳ còn mở.",
+    "nextBoard": "Bàn kế tiếp",
+    "nextAny": "Kế tiếp: bàn mở bất kỳ"
+  }
+}

@@ -217,3 +217,17 @@ test('win streaks are kept per level and damaged storage starts clean', () => {
     assert.deepEqual(parseRecord(bad, 'blocked'), emptyRecord('blocked'), String(bad));
   }
 });
+
+test('links and records from before the shared turn code still open', () => {
+  assert.deepEqual(
+    readMoves('#g=v1.H4sIAM2FK2sAA6tWKlKyMtRRylWyijY0NNIxNDTWsbSIrQUAteSGjRgAAAA'),
+    replay('blocked', [112, 113, 98]),
+  );
+  assert.deepEqual(
+    readMoves('#g=v1.H4sIAM2FK2sAA6tWKlKyMtBRylWyijY0NNIxNDSOrQUAnWACchUAAAA'),
+    replay('free', [112, 113]),
+  );
+  const saved =
+    '{"rule":"blocked","level":"hard","streaks":{"easy":{"now":0,"best":0},"medium":{"now":1,"best":2},"hard":{"now":3,"best":3}}}';
+  assert.deepEqual(parseRecord(saved, 'free'), JSON.parse(saved));
+});

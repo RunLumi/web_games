@@ -1,0 +1,74 @@
+{
+  "name": "Super Tris",
+  "categoryName": "Giochi per due",
+  "title": "Super Tris online | Contro il computer o un amico",
+  "summary": "Nove griglie piccole, una grande: contro il computer, su un telefono o via link.",
+  "description": "Vinci tre griglie piccole in fila, sapendo che ogni mossa decide dove giocherà l’avversario. Sfida il computer su tre livelli, condividete un telefono o manda le mosse a un amico con dei link. Non serve un account.",
+  "keywords": "super tris, super tris online, tris 9x9, super tris in 2, super tris con amici, ultimate tic tac toe",
+  "steps": [
+    "Scegli l’avversario: il computer, un amico su questo telefono o un amico via link.",
+    "X comincia in una griglia piccola qualsiasi. La casella che scegli decide dove giocherà l’avversario: la casella in alto a destra lo manda nella griglia in alto a destra. Su touch screen, tocca una casella per vedere quella griglia, poi toccala di nuovo o tocca Piazza.",
+    "Tre segni in fila vincono una griglia piccola. Vinci tre griglie piccole in fila per vincere la partita."
+  ],
+  "example": "Se giochi la casella centrale di una griglia piccola, l’avversario deve giocare nella griglia al centro. Se quella griglia è già vinta o piena, può giocare in qualsiasi griglia aperta.",
+  "faqs": [
+    {
+      "q": "E se vengo mandato in una griglia già vinta o piena?",
+      "a": "Allora puoi giocare in qualsiasi griglia ancora aperta. Tutte le griglie aperte si illuminano per indicarlo. Una griglia piccola che si riempie senza vincitore non vale per nessuno."
+    },
+    {
+      "q": "Cosa succede se nessuno fa tre griglie in fila?",
+      "a": "La partita finisce in pareggio. Se prima di iniziare attivi «In caso di parità vince chi ha più griglie», vince il giocatore che ha conquistato più griglie piccole."
+    },
+    {
+      "q": "Come si gioca con un amico via link?",
+      "a": "Fai la tua mossa, tocca Invia mossa e condividi il link. Il tuo amico lo apre, gioca e ti rimanda un nuovo link. Le mosse viaggiano dentro il link, quindi non servono account né essere online nello stesso momento."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Solo le tue impostazioni e le serie di vittorie contro il computer, in questo browser. Iniziare una nuova partita dopo aver fatto cinque o più mosse tue interrompe la serie di vittorie in corso."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "processedLocally": "La partita resta su questo dispositivo.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "turn": "Turno",
+    "winner": "Vince:",
+    "draw": "Pareggio.",
+    "newGame": "Nuova partita",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "gameName": "Super Tris",
+    "boardLabel": "Nove griglie piccole di tris",
+    "opponent": "Avversario",
+    "computer": "PC",
+    "onePhone": "Un telefono",
+    "byLink": "Via link",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "place": "Piazza",
+    "undo": "Annulla",
+    "you": "Tu",
+    "friend": "Amico",
+    "sendMove": "Invia mossa",
+    "waiting": "Invia questa mossa, poi aspetta il link del tuo amico.",
+    "streak": "Serie di vittorie",
+    "best": "Record",
+    "tieRule": "In caso di parità vince chi ha più griglie",
+    "litBoard": "Mossa nella griglia illuminata.",
+    "anyBoard": "Vale qualsiasi griglia aperta.",
+    "nextBoard": "Prossima griglia",
+    "nextAny": "Prossima: qualsiasi griglia aperta"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Super X-O",
+  "categoryName": "Ikki kishilik o‘yinlar",
+  "title": "Super X-O | Kompyuter yoki do‘stga qarshi",
+  "summary": "To‘qqiz kichik, bitta katta taxta: kompyuter bilan, telefonda yoki havolada.",
+  "description": "Uchta kichik taxtani qatorasiga yutib oling; har bir yurish raqib keyin qayerda o‘ynashini hal qiladi. Kompyuterga qarshi uch darajada o‘ynang, bitta telefonni bo‘lishing yoki do‘stingizga yurishlarni havola qilib yuboring. Hisob kerak emas.",
+  "keywords": "super x o o‘yini, krestik nolik 9x9, ikki kishilik x o, do‘st bilan krestik nolik, ultimate tic tac toe",
+  "steps": [
+    "Raqibni tanlang: kompyuter, shu telefondagi do‘st yoki havola orqali do‘st.",
+    "X istalgan kichik taxtadan boshlaydi. Tanlangan katak raqib keyin qayerda yurishini hal qiladi: yuqori o‘ng katak uni yuqori o‘ng taxtaga yuboradi. Sensorli ekranda o‘sha taxtani ko‘rish uchun katakni bosing, so‘ng uni yana bosing yoki “Qo‘yish” tugmasini bosing.",
+    "Qatorasiga uchta belgi kichik taxtani yutadi. O‘yinda g‘olib bo‘lish uchun uchta kichik taxtani qatorasiga yuting."
+  ],
+  "example": "Istalgan kichik taxtaning markaziy katagiga yursangiz, raqib markaziy taxtada o‘ynashi shart. Agar u taxta allaqachon yutilgan yoki to‘lgan bo‘lsa, u istalgan ochiq taxtada o‘ynashi mumkin.",
+  "faqs": [
+    {
+      "q": "Yutilgan yoki to‘lgan taxtaga yuborilsam nima bo‘ladi?",
+      "a": "Unda hali ochiq bo‘lgan istalgan taxtada o‘ynashingiz mumkin. Barcha ochiq taxtalar yorishib turadi. G‘olibsiz to‘lgan kichik taxta hech kimga hisoblanmaydi."
+    },
+    {
+      "q": "Hech kim uchta taxtani qatorga tizolmasa nima bo‘ladi?",
+      "a": "O‘yin durang tugaydi. O‘yindan oldin “Durangda ko‘p taxta yutgan g‘olib” qoidasini yoqsangiz, ko‘proq kichik taxta yutgan o‘yinchi g‘olib bo‘ladi."
+    },
+    {
+      "q": "Do‘stim bilan havola orqali qanday o‘ynayman?",
+      "a": "Yurishingizni qiling, “Yurishni yuborish” tugmasini bosing va havolani ulashing. Do‘stingiz uni ochib yuradi va yangi havolani qaytarib yuboradi. Yurishlar havola ichida boradi, shuning uchun hisob ham, bir vaqtda onlayn bo‘lish ham kerak emas."
+    },
+    {
+      "q": "O‘yin nimani saqlaydi?",
+      "a": "Faqat sozlamalaringiz va kompyuterga qarshi ketma-ket g‘alabalaringizni, shu brauzerda. O‘zingiz beshta yoki undan ko‘p yurish qilgach yangi o‘yin boshlasangiz, joriy ketma-ket g‘alaba uziladi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "processedLocally": "O‘yin shu qurilmada qoladi.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "turn": "Navbat",
+    "winner": "G‘olib:",
+    "draw": "Durang.",
+    "newGame": "Yangi o‘yin",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "gameName": "Super X-O",
+    "boardLabel": "X-O o‘yinining to‘qqizta kichik taxtasi",
+    "opponent": "Raqib",
+    "computer": "Kompyuter",
+    "onePhone": "Bir telefon",
+    "byLink": "Havolada",
+    "level": "Daraja",
+    "easy": "Oson",
+    "medium": "O‘rtacha",
+    "hard": "Qiyin",
+    "place": "Qo‘yish",
+    "undo": "Qaytarish",
+    "you": "Siz",
+    "friend": "Do‘st",
+    "sendMove": "Yurishni yuborish",
+    "waiting": "Bu yurishni yuboring, so‘ng do‘stingizning havolasini kuting.",
+    "streak": "Ketma-ket g‘alaba",
+    "best": "Eng yaxshi",
+    "tieRule": "Durangda ko‘p taxta yutgan g‘olib",
+    "litBoard": "Yurish yoritilgan taxtada.",
+    "anyBoard": "Yurish istalgan ochiq taxtada.",
+    "nextBoard": "Keyingi taxta",
+    "nextAny": "Keyingisi: istalgan ochiq taxta"
+  }
+}

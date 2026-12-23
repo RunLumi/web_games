@@ -1,0 +1,74 @@
+{
+  "name": "Ultimate Tic Tac Toe (XOX Super)",
+  "categoryName": "Kaulinan dua pamaén",
+  "title": "Ultimate Tic Tac Toe | Lawan Komputer atawa Babaturan",
+  "summary": "Salapan papan leutik, hiji nu badag: lawan komputer, hiji telepon, atawa tautan.",
+  "description": "Meunangkeun tilu papan leutik sajajar, sarta unggal léngkah nangtukeun di mana lawan kudu maén salajengna. Lawan komputer dina tilu tingkat, maén duaan dina hiji telepon, atawa kirim léngkah ka babaturan mangrupa tautan. Teu kudu akun.",
+  "keywords": "ultimate tic tac toe, super tic tac toe, kaulinan XOX online, tic tac toe 9x9, XOX dua pamaén",
+  "steps": [
+    "Pilih lawan: komputer, babaturan dina telepon ieu, atawa babaturan liwat tautan.",
+    "X ngamimitian di papan leutik mana waé. Kotak anu dipilih ku anjeun nangtukeun di mana lawan maén salajengna: kotak katuhu luhur ngirim lawan ka papan katuhu luhur. Dina layar toél, ketok kotak pikeun ningali papan éta, tuluy ketok deui atawa ketok Teundeun.",
+    "Tilu tanda sajajar meunang hiji papan leutik. Meunangkeun tilu papan leutik sajajar pikeun meunang kaulinan."
+  ],
+  "example": "Lamun anjeun maén dina kotak tengah papan leutik mana waé, lawan kudu maén dina papan tengah. Lamun papan éta geus aya nu meunang atawa pinuh, lawan meunang maén dina papan mana waé nu masih muka.",
+  "faqs": [
+    {
+      "q": "Kumaha lamun kuring dikirim ka papan anu geus aya nu meunang atawa pinuh?",
+      "a": "Anjeun meunang maén dina papan mana waé nu masih muka. Sadaya papan nu muka bakal hurung pikeun nandaan. Papan leutik nu pinuh tanpa nu meunang henteu diitung pikeun saha waé."
+    },
+    {
+      "q": "Kumaha upami teu aya nu meunang tilu papan sajajar?",
+      "a": "Kaulinan réngsé sarua. Upami anjeun ngahurungkeun “Upami sarua, papan pangseueurna meunang” saméméh maén, pamaén anu meunang papan leutik langkung seueur anu janten juara."
+    },
+    {
+      "q": "Kumaha cara maén jeung babaturan liwat tautan?",
+      "a": "Jalankeun léngkah anjeun, ketok Kirim léngkah, tuluy bagikeun tautanna. Babaturan muka tautan éta, jalan, lajeng ngirim tautan anyar. Léngkah-léngkah aya di jero tautan, jadi teu kudu akun atawa online babarengan."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Ngan setélan anjeun jeung runtuyan kameunangan ngalawan komputer, dina panyungsi ieu. Ngamimitian kaulinan anyar saatos anjeun ngalakukeun lima léngkah atanapi langkung bakal mungkas runtuyan meunang terus anu ayeuna."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "processedLocally": "Kaulinan anjeun tetep dina alat ieu.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "turn": "Giliran",
+    "winner": "Juara:",
+    "draw": "Sarua.",
+    "newGame": "Kaulinan anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "gameName": "Ultimate Tic Tac Toe (XOX Super)",
+    "boardLabel": "Salapan papan tic-tac-toe leutik",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Hiji telepon",
+    "byLink": "Ku tautan",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "medium": "Sedeng",
+    "hard": "Hésé",
+    "place": "Teundeun",
+    "undo": "Bolaykeun",
+    "you": "Anjeun",
+    "friend": "Babaturan",
+    "sendMove": "Kirim léngkah",
+    "waiting": "Kirimkeun léngkah ieu, tuluy antosan tautan ti babaturan.",
+    "streak": "Meunang terus",
+    "best": "Pangalusna",
+    "tieRule": "Upami sarua, papan pangseueurna meunang",
+    "litBoard": "Maén dina papan nu hurung.",
+    "anyBoard": "Maén dina papan muka mana waé.",
+    "nextBoard": "Papan salajengna",
+    "nextAny": "Salajengna: papan muka mana waé"
+  }
+}

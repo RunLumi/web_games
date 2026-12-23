@@ -1,22 +1,41 @@
 import { useEffect, useRef } from 'react';
-import { chooseMove, type Level } from './computer';
-import type { MoveReply, MoveRequest } from './computer.worker';
-import type { GameState } from './rules';
+import type { Level, Turns } from './turns';
+
+export type MoveRequest<R extends string = string> = {
+  id: number;
+  rule: R;
+  moves: number[];
+  level: Level;
+  seed: number;
+};
+export type MoveReply = { id: number; move: number };
 
 /** Long enough to see the reply appear, short enough not to wait for it. */
 const MIN_THINKING_MS = 350;
 
-type ComputerTurn = {
+type ComputerTurn<G> = {
   /** True while the computer is to move. */
   active: boolean;
-  game: GameState;
+  game: G;
   level: Level;
   seed: number;
-  onMove: (game: GameState, cell: number) => void;
+  /** Must return a new worker that answers a `MoveRequest` with a `MoveReply`. */
+  startWorker: () => Worker;
+  /** The same choice on this thread, for browsers without workers. */
+  chooseMove: (game: G, level: Level, seed: number) => number;
+  onMove: (game: G, cell: number) => void;
 };
 
 /** Ask the computer for a move off the main thread. A move for an older board is dropped. */
-export function useComputer({ active, game, level, seed, onMove }: ComputerTurn) {
+export function useComputer<G extends Turns>({
+  active,
+  game,
+  level,
+  seed,
+  startWorker,
+  chooseMove,
+  onMove,
+}: ComputerTurn<G>) {
   const worker = useRef<Worker | null>(null);
   const requestId = useRef(0);
   const deliver = useRef(onMove);
@@ -47,9 +66,7 @@ export function useComputer({ active, game, level, seed, onMove }: ComputerTurn)
     };
 
     try {
-      worker.current ??= new Worker(new URL('./computer.worker.ts', import.meta.url), {
-        type: 'module',
-      });
+      worker.current ??= startWorker();
     } catch {
       answerHere();
       return () => window.clearTimeout(timer);
@@ -64,5 +81,5 @@ export function useComputer({ active, game, level, seed, onMove }: ComputerTurn)
       current.removeEventListener('message', onMessage);
       current.removeEventListener('error', onError);
     };
-  }, [active, game, level, seed]);
+  }, [active, game, level, seed, startWorker, chooseMove]);
 }

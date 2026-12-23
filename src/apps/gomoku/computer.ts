@@ -1,3 +1,5 @@
+import { createRandom } from '../../lib/game/random.ts';
+import type { Level } from '../../lib/game/turns.ts';
 import {
   CELLS,
   DIRECTIONS,
@@ -11,7 +13,7 @@ import {
   type Side,
 } from './rules.ts';
 
-export type Level = 'easy' | 'medium' | 'hard';
+export type { Level } from '../../lib/game/turns.ts';
 
 /** Limits count positions, not time, so a move depends only on the board, the level and the seed. */
 const limits = {
@@ -254,17 +256,6 @@ function search(
     if (alpha >= beta) break;
   }
   return best;
-}
-
-/** Small seeded generator (mulberry32). */
-function createRandom(seed: number): () => number {
-  let state = seed >>> 0;
-  return () => {
-    state = (state + 0x6d2b79f5) >>> 0;
-    let mixed = Math.imul(state ^ (state >>> 15), state | 1);
-    mixed ^= mixed + Math.imul(mixed ^ (mixed >>> 7), mixed | 61);
-    return ((mixed ^ (mixed >>> 14)) >>> 0) / 0x1_0000_0000;
-  };
 }
 
 function easyMove(board: SearchBoard, side: Side, random: () => number): number {

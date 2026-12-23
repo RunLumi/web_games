@@ -1,0 +1,74 @@
+{
+  "name": "Super Morpion",
+  "categoryName": "Jeux à deux",
+  "title": "Super Morpion en ligne | Contre l’ordinateur ou un ami",
+  "summary": "Neuf petites grilles, une grande : contre l’ordinateur, sur un téléphone ou par lien.",
+  "description": "Alignez trois petites grilles gagnées, sachant que chaque coup décide où l’adversaire jouera ensuite. Affrontez l’ordinateur sur trois niveaux, partagez un téléphone ou envoyez vos coups à un ami sous forme de liens. Aucun compte requis.",
+  "keywords": "super morpion, super morpion en ligne, morpion 9x9, super morpion à 2, morpion entre amis, ultimate tic tac toe",
+  "steps": [
+    "Choisissez un adversaire : l’ordinateur, un ami sur ce téléphone ou un ami par lien.",
+    "X commence dans n’importe quelle petite grille. La case choisie décide où l’adversaire jouera ensuite : la case en haut à droite l’envoie dans la grille en haut à droite. Sur écran tactile, touchez une case pour voir cette grille, puis touchez-la de nouveau ou touchez Placer.",
+    "Trois symboles alignés remportent une petite grille. Alignez trois petites grilles gagnées pour remporter la partie."
+  ],
+  "example": "Si vous jouez la case centrale d’une petite grille, votre adversaire doit jouer dans la grille du centre. Si elle est déjà gagnée ou pleine, il peut jouer dans n’importe quelle grille ouverte.",
+  "faqs": [
+    {
+      "q": "Et si l’on m’envoie dans une grille déjà gagnée ou pleine ?",
+      "a": "Vous pouvez alors jouer dans n’importe quelle grille encore ouverte. Toutes les grilles ouvertes s’allument pour le montrer. Une petite grille remplie sans vainqueur ne compte pour personne."
+    },
+    {
+      "q": "Que se passe-t-il si personne n’aligne trois grilles ?",
+      "a": "La partie se termine par une égalité. Si vous activez « À égalité, le plus de grilles l’emporte » avant la partie, c’est le joueur ayant gagné le plus de petites grilles qui l’emporte."
+    },
+    {
+      "q": "Comment jouer avec un ami par lien ?",
+      "a": "Jouez votre coup, touchez Envoyer le coup et partagez le lien. Votre ami l’ouvre, joue et vous renvoie un nouveau lien. Les coups voyagent dans le lien : pas besoin de compte ni d’être connectés en même temps."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Uniquement vos réglages et vos séries de victoires contre l’ordinateur, dans ce navigateur. Commencer une nouvelle partie après avoir joué cinq coups ou plus met fin à la série de victoires en cours."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "turn": "Tour",
+    "winner": "Gagne :",
+    "draw": "Égalité.",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "gameName": "Super Morpion",
+    "boardLabel": "Neuf petites grilles de morpion",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "byLink": "Par lien",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "place": "Placer",
+    "undo": "Annuler",
+    "you": "Vous",
+    "friend": "Ami",
+    "sendMove": "Envoyer le coup",
+    "waiting": "Envoyez ce coup, puis attendez le lien de votre ami.",
+    "streak": "Série de victoires",
+    "best": "Record",
+    "tieRule": "À égalité, le plus de grilles l’emporte",
+    "litBoard": "Coup dans la grille allumée.",
+    "anyBoard": "Toute grille ouverte est permise.",
+    "nextBoard": "Prochaine grille",
+    "nextAny": "Ensuite : toute grille ouverte"
+  }
+}

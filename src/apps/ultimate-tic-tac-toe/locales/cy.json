@@ -1,0 +1,74 @@
+{
+  "name": "Super OXO",
+  "categoryName": "Gemau i ddau",
+  "title": "Super OXO ar-lein | Yn erbyn y cyfrifiadur neu ffrind",
+  "summary": "Naw bwrdd bach, un mawr: yn erbyn y cyfrifiadur, ar un ffôn neu drwy ddolen.",
+  "description": "Enillwch dri bwrdd bach mewn rhes, tra bo pob symudiad yn penderfynu ble bydd eich gwrthwynebydd yn chwarae nesaf. Chwaraewch y cyfrifiadur ar dair lefel, rhannwch un ffôn, neu anfonwch symudiadau at ffrind fel dolenni. Does dim angen cyfrif.",
+  "keywords": "super oxo, oxo 9x9, ultimate tic tac toe, oxo ar-lein, oxo i ddau, oxo gyda ffrindiau",
+  "steps": [
+    "Dewiswch wrthwynebydd: y cyfrifiadur, ffrind ar y ffôn hwn, neu ffrind drwy ddolen.",
+    "X sy'n dechrau ar unrhyw fwrdd bach. Mae'r sgwâr a ddewiswch yn penderfynu ble bydd eich gwrthwynebydd yn chwarae nesaf: mae'r sgwâr ar y dde uchaf yn ei anfon i'r bwrdd ar y dde uchaf. Ar sgrin gyffwrdd, tapiwch sgwâr i weld y bwrdd hwnnw, yna tapiwch ef eto neu tapiwch ‘Gosod’.",
+    "Mae tri mewn rhes yn ennill bwrdd bach. Enillwch dri bwrdd bach mewn rhes i ennill y gêm."
+  ],
+  "example": "Os chwaraewch sgwâr canol unrhyw fwrdd bach, rhaid i'ch gwrthwynebydd chwarae ar y bwrdd canol. Os yw'r bwrdd hwnnw eisoes wedi'i ennill neu'n llawn, gall chwarae ar unrhyw fwrdd agored.",
+  "faqs": [
+    {
+      "q": "Beth os caf fy anfon i fwrdd sydd eisoes wedi'i ennill neu'n llawn?",
+      "a": "Yna gallwch chwarae ar unrhyw fwrdd sy'n dal yn agored. Mae pob bwrdd agored yn goleuo i ddangos hynny. Nid yw bwrdd bach sy'n llenwi heb enillydd yn cyfrif i neb."
+    },
+    {
+      "q": "Beth sy'n digwydd pan nad oes neb yn cael tri bwrdd mewn rhes?",
+      "a": "Mae'r gêm yn gyfartal. Os trowch ‘Mwyaf o fyrddau sy'n ennill gêm gyfartal’ ymlaen cyn y gêm, y chwaraewr sydd wedi ennill mwy o fyrddau bach sy'n ennill."
+    },
+    {
+      "q": "Sut mae chwarae ffrind drwy ddolen?",
+      "a": "Gwnewch eich symudiad, tapiwch ‘Anfon symudiad’ a rhannwch y ddolen. Mae'ch ffrind yn ei hagor, yn chwarae ac yn anfon dolen newydd yn ôl. Mae'r symudiadau'n teithio yn y ddolen, felly does dim angen cyfrifon na bod ar-lein ar yr un pryd."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Dim ond eich gosodiadau a'ch rhediadau buddugol yn erbyn y cyfrifiadur, yn y porwr hwn. Mae dechrau gêm newydd ar ôl pump neu ragor o'ch symudiadau eich hun yn dod â'r rhediad ennill presennol i ben."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "processedLocally": "Mae'r gêm yn aros ar y ddyfais hon.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "turn": "Tro",
+    "winner": "Enillydd:",
+    "draw": "Gêm gyfartal.",
+    "newGame": "Gêm newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "gameName": "Super OXO",
+    "boardLabel": "Naw bwrdd OXO bach",
+    "opponent": "Gwrthwynebydd",
+    "computer": "Cyfrifiadur",
+    "onePhone": "Un ffôn",
+    "byLink": "Drwy ddolen",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "place": "Gosod",
+    "undo": "Dadwneud",
+    "you": "Chi",
+    "friend": "Ffrind",
+    "sendMove": "Anfon symudiad",
+    "waiting": "Anfonwch y symudiad hwn, yna arhoswch am ddolen eich ffrind.",
+    "streak": "Rhediad ennill",
+    "best": "Gorau",
+    "tieRule": "Mwyaf o fyrddau sy'n ennill gêm gyfartal",
+    "litBoard": "Chwarae ar y bwrdd sydd wedi'i oleuo.",
+    "anyBoard": "Chwarae ar unrhyw fwrdd agored.",
+    "nextBoard": "Bwrdd nesaf",
+    "nextAny": "Nesaf: unrhyw fwrdd agored"
+  }
+}

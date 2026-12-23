@@ -1,0 +1,74 @@
+{
+  "name": "Super X și 0",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Super X și 0 online | Cu calculatorul sau cu un prieten",
+  "summary": "Nouă table mici, una mare: cu calculatorul, pe un telefon sau prin link.",
+  "description": "Câștigă trei table mici în linie, știind că fiecare mutare hotărăște unde joacă adversarul. Joacă împotriva calculatorului pe trei niveluri, folosiți un singur telefon sau trimite mutările unui prieten ca linkuri. Nu ai nevoie de cont.",
+  "keywords": "super x și 0, x și 0 9x9, super x și 0 în doi, x și 0 cu prietenii, x și 0 online, ultimate tic tac toe",
+  "steps": [
+    "Alege adversarul: calculatorul, un prieten pe acest telefon sau un prieten prin link.",
+    "X începe în orice tablă mică. Căsuța aleasă hotărăște unde joacă apoi adversarul: căsuța din dreapta sus îl trimite la tabla din dreapta sus. Pe ecran tactil, atinge o căsuță ca să vezi acea tablă, apoi atinge-o din nou sau apasă „Pune”.",
+    "Trei în linie câștigă o tablă mică. Câștigă trei table mici în linie ca să câștigi jocul."
+  ],
+  "example": "Dacă joci în căsuța din mijloc a oricărei table mici, adversarul trebuie să joace în tabla din centru. Dacă acea tablă este deja câștigată sau plină, poate juca în orice tablă deschisă.",
+  "faqs": [
+    {
+      "q": "Ce se întâmplă dacă sunt trimis la o tablă deja câștigată sau plină?",
+      "a": "Atunci poți juca în orice tablă încă deschisă. Toate tablele deschise se luminează ca să se vadă. O tablă mică umplută fără câștigător nu contează pentru nimeni."
+    },
+    {
+      "q": "Ce se întâmplă dacă nimeni nu face trei table în linie?",
+      "a": "Jocul se încheie la egalitate. Dacă activezi „La egalitate câștigă cine are mai multe table” înainte de joc, câștigă jucătorul care a luat mai multe table mici."
+    },
+    {
+      "q": "Cum joc cu un prieten prin link?",
+      "a": "Fă mutarea, apasă „Trimite mutarea” și distribuie linkul. Prietenul îl deschide, mută și îți trimite înapoi un link nou. Mutările circulă în link, deci nu aveți nevoie de conturi sau să fiți online în același timp."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile de victorii contra calculatorului, în acest browser. Dacă începi un joc nou după cinci sau mai multe mutări proprii, seria actuală de victorii la rând se încheie."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "turn": "Tură",
+    "winner": "Câștigă:",
+    "draw": "Egalitate.",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "gameName": "Super X și 0",
+    "boardLabel": "Nouă table mici de X și 0",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "byLink": "Prin link",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "place": "Pune",
+    "undo": "Anulează",
+    "you": "Tu",
+    "friend": "Prieten",
+    "sendMove": "Trimite mutarea",
+    "waiting": "Trimite mutarea, apoi așteaptă linkul prietenului.",
+    "streak": "Victorii la rând",
+    "best": "Record",
+    "tieRule": "La egalitate câștigă cine are mai multe table",
+    "litBoard": "Mutare în tabla luminată.",
+    "anyBoard": "Orice tablă deschisă e permisă.",
+    "nextBoard": "Următoarea tablă",
+    "nextAny": "Urmează: orice tablă deschisă"
+  }
+}

@@ -1,4 +1,5 @@
 import { useRef, useState, type KeyboardEvent, type MouseEvent } from 'react';
+import { XoMark } from '../../lib/game/xo-mark';
 import { CELLS, SIZE, cellAt, sideToMove, type GameState, type Side } from './rules';
 
 type BoardProps = {
@@ -20,17 +21,7 @@ const arrows: Record<string, [number, number]> = {
   ArrowRight: [0, 1],
 };
 
-export function Mark({ side }: { side: Side }) {
-  return (
-    <svg className={`gomoku-mark side-${side}`} viewBox="0 0 24 24" aria-hidden="true">
-      {side === 1 ? (
-        <path d="M5.5 5.5 18.5 18.5 M18.5 5.5 5.5 18.5" />
-      ) : (
-        <circle cx="12" cy="12" r="7" />
-      )}
-    </svg>
-  );
-}
+const Mark = ({ side }: { side: Side }) => <XoMark side={side} className="gomoku-mark" />;
 
 export function Board({ game, label, canPlay, aim, format, onAim, onPlay }: BoardProps) {
   const [cursor, setCursor] = useState(cellAt(7, 7));

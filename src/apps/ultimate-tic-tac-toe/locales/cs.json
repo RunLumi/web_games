@@ -1,0 +1,74 @@
+{
+  "name": "Ultimátní piškvorky",
+  "categoryName": "Hry pro dva",
+  "title": "Ultimátní piškvorky | Proti počítači nebo s kamarádem",
+  "summary": "Devět malých desek, jedna velká: s počítačem, na telefonu nebo přes odkaz.",
+  "description": "Vyhrajte tři malé desky v řadě, přičemž každý tah určuje, kde bude soupeř hrát příště. Hrajte proti počítači ve třech úrovních, střídejte se na jednom telefonu nebo posílejte tahy kamarádovi jako odkazy. Účet není potřeba.",
+  "keywords": "ultimátní piškvorky, super piškvorky, piškvorky 9x9, ultimate tic tac toe, piškvorky 3x3 pro 2 hráče, piškvorky s kamarádem",
+  "steps": [
+    "Vyberte soupeře: počítač, kamaráda u tohoto telefonu, nebo kamaráda přes odkaz.",
+    "X začíná na libovolné malé desce. Zvolené pole určí, kde bude soupeř hrát příště: pravé horní pole ho pošle na pravou horní desku. Na dotykové obrazovce klepnutím na pole zobrazte danou desku a pak klepněte znovu nebo klepněte na „Položit“.",
+    "Tři v řadě vyhrávají malou desku. Celou hru vyhrajete, když získáte tři malé desky v řadě."
+  ],
+  "example": "Zahrajete-li na prostřední pole kterékoli malé desky, soupeř musí hrát na prostřední desce. Pokud už je vyhraná nebo plná, může hrát na kterékoli otevřené desce.",
+  "faqs": [
+    {
+      "q": "Co když mě tah pošle na desku, která je už vyhraná nebo plná?",
+      "a": "Pak můžete hrát na kterékoli desce, která je ještě otevřená. Všechny otevřené desky se rozsvítí. Malá deska zaplněná bez vítěze se nepočítá nikomu."
+    },
+    {
+      "q": "Co se stane, když nikdo nezíská tři desky v řadě?",
+      "a": "Hra skončí remízou. Pokud před hrou zapnete „Více desek vyhrává při remíze“, vyhraje hráč, který získal více malých desek."
+    },
+    {
+      "q": "Jak hrát s kamarádem přes odkaz?",
+      "a": "Udělejte tah, klepněte na „Poslat tah“ a sdílejte odkaz. Kamarád ho otevře, zahraje a pošle zpět nový. Tahy se přenášejí přímo v odkazu, takže nepotřebujete účty ani být online ve stejnou chvíli."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Jen vaše nastavení a série výher proti počítači, a to v tomto prohlížeči. Když začnete novou hru poté, co jste udělali pět nebo více vlastních tahů, aktuální série výher skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "processedLocally": "Hra zůstává v tomto zařízení.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Tah",
+    "winner": "Vyhrává:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Ultimátní piškvorky",
+    "boardLabel": "Devět malých desek piškvorek 3 × 3",
+    "opponent": "Soupeř",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Přes odkaz",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "place": "Položit",
+    "undo": "Zpět",
+    "you": "Vy",
+    "friend": "Kamarád",
+    "sendMove": "Poslat tah",
+    "waiting": "Pošlete tento tah a počkejte na kamarádův odkaz.",
+    "streak": "Série výher",
+    "best": "Rekord",
+    "tieRule": "Více desek vyhrává při remíze",
+    "litBoard": "Hraje se na rozsvícené desce.",
+    "anyBoard": "Hrát lze na kterékoli otevřené desce.",
+    "nextBoard": "Příští deska",
+    "nextAny": "Dál: libovolná otevřená deska"
+  }
+}

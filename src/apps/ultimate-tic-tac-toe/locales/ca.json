@@ -1,0 +1,74 @@
+{
+  "name": "Súper tres en ratlla",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Súper tres en ratlla | Contra l'ordinador o amb un amic",
+  "summary": "Nou taulers petits i un de gran: contra l'ordinador, en un mòbil o amb un enllaç.",
+  "description": "Guanya tres taulers petits en ratlla, sabent que cada jugada decideix on jugarà el rival. Juga contra l'ordinador en tres nivells, compartiu un mòbil o envia les jugades a un amic amb enllaços. No cal compte.",
+  "keywords": "súper tres en ratlla, tres en ratlla 9x9, súper tres en ratlla 2 jugadors, tres en ratlla amb amics, ultimate tic tac toe",
+  "steps": [
+    "Tria un rival: l'ordinador, un amic en aquest mòbil o un amic mitjançant un enllaç.",
+    "La X comença en qualsevol tauler petit. La casella que triïs decideix on jugarà després el rival: la casella de dalt a la dreta l'envia al tauler de dalt a la dreta. En una pantalla tàctil, toca una casella per veure aquell tauler i després torna-la a tocar o toca «Posa».",
+    "Tres en ratlla guanyen un tauler petit. Guanya tres taulers petits en ratlla per guanyar la partida."
+  ],
+  "example": "Si jugues a la casella central de qualsevol tauler petit, el rival ha de jugar al tauler del centre. Si aquell tauler ja està guanyat o ple, pot jugar a qualsevol tauler obert.",
+  "faqs": [
+    {
+      "q": "Què passa si m'envien a un tauler ja guanyat o ple?",
+      "a": "Aleshores pots jugar a qualsevol tauler que encara estigui obert. Tots els taulers oberts s'il·luminen per indicar-ho. Un tauler petit que s'omple sense guanyador no compta per a ningú."
+    },
+    {
+      "q": "Què passa si ningú aconsegueix tres taulers en ratlla?",
+      "a": "La partida acaba en empat. Si abans de començar actives «En cas d'empat, guanya qui té més taulers», guanya el jugador que hagi guanyat més taulers petits."
+    },
+    {
+      "q": "Com puc jugar amb un amic mitjançant un enllaç?",
+      "a": "Fes la jugada, toca «Envia jugada» i comparteix l'enllaç. El teu amic l'obre, juga i te'n torna un de nou. Les jugades viatgen dins de l'enllaç, així que no cal tenir compte ni estar connectats alhora."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l'ordinador, en aquest navegador. Si comences una nova partida després d'haver fet cinc jugades teves o més, la ratxa actual s'acaba."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "draw": "Empat.",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Súper tres en ratlla",
+    "boardLabel": "Nou taulers petits de tres en ratlla",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "byLink": "Per enllaç",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "place": "Posa",
+    "undo": "Desfés",
+    "you": "Tu",
+    "friend": "Amic",
+    "sendMove": "Envia jugada",
+    "waiting": "Envia aquesta jugada i espera l'enllaç del teu amic.",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "tieRule": "En cas d'empat, guanya qui té més taulers",
+    "litBoard": "Jugada al tauler il·luminat.",
+    "anyBoard": "Val qualsevol tauler obert.",
+    "nextBoard": "Tauler següent",
+    "nextAny": "Següent: qualsevol tauler obert"
+  }
+}

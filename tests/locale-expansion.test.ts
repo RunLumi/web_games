@@ -50,6 +50,7 @@ const gameSlugs = [
   'hex-path-blocker',
   'mental-math-sprint',
   'secret-word-party',
+  'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
   'word-group-maker',
 ] as const;

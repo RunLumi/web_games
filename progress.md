@@ -9,6 +9,13 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - In 19 languages the answer to “Do players need separate phones?” began with “Number” instead of “No”; others left “No.” in English or ran two sentences together. All are corrected, as are summaries that read “pass” as passing an exam or walking past.
 - Unit tests cover title length, search terms and the “No” answers. All copy is still a machine draft that needs native review.
 
+## 2026-12-23 — Ultimate tic-tac-toe, the eighth game
+
+- Added `ultimate-tic-tac-toe` (G109): nine small boards against the computer (three levels), on one phone, or turn by turn through links. Aiming at a square shows the board it sends the opponent to. An optional rule lets the side with more boards win a tie; it is off by default.
+- Turns, links, streaks, the worker and the controls moved from Gomoku to `src/lib/game/` (`turn-game.tsx` and the modules it uses). Gomoku keeps its storage key, link format and browser tests unchanged.
+- The computer searches a fixed number of positions, so a move depends only on board, level and seed. In local matches medium beat easy 40 of 40 and hard beat medium 31 of 32 with one tie, at most about 0.15 s a move on a desktop Mac. Its strength against people and its speed on phones are not measured.
+- Copy exists for all 122 locale routes as machine drafts. No real-phone playtests yet.
+
 ## 2026-12-23 — Gomoku, the seventh game
 
 - Added `gomoku` (G106): five in a row on 15 × 15 against the computer (three levels), on one phone, or turn by turn through links. An optional rule ignores a five closed at both ends, as many Vietnamese caro players expect; it is on by default on Vietnamese pages.

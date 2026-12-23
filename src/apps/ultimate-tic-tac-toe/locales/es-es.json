@@ -1,0 +1,74 @@
+{
+  "name": "Súper tres en raya",
+  "categoryName": "Juegos para dos",
+  "title": "Súper tres en raya online | Contra la máquina o un amigo",
+  "summary": "Nueve tableros pequeños, uno grande: contra la máquina, en un móvil o por enlace.",
+  "description": "Gana tres tableros pequeños en raya, sabiendo que cada jugada decide dónde juega tu rival. Juega contra el ordenador en tres niveles, compartid un móvil o envía las jugadas a un amigo en enlaces. No hace falta cuenta.",
+  "keywords": "súper tres en raya, tres en raya 9x9, súper tres en raya 2 jugadores, tres en raya con amigos, ultimate tic tac toe",
+  "steps": [
+    "Elige rival: el ordenador, un amigo en este móvil o un amigo por enlace.",
+    "X empieza en cualquier tablero pequeño. La casilla que elijas decide dónde juega después tu rival: la casilla de arriba a la derecha lo envía al tablero de arriba a la derecha. En pantalla táctil, pulsa una casilla para ver ese tablero y después púlsala otra vez o pulsa Poner.",
+    "Tres en raya ganan un tablero pequeño. Gana tres tableros pequeños en raya para ganar la partida."
+  ],
+  "example": "Si juegas en la casilla central de cualquier tablero pequeño, tu rival tiene que jugar en el tablero del centro. Si ese tablero ya está ganado o lleno, puede jugar en cualquier tablero abierto.",
+  "faqs": [
+    {
+      "q": "¿Qué pasa si me envían a un tablero ya ganado o lleno?",
+      "a": "Entonces puedes jugar en cualquier tablero que siga abierto. Todos los tableros abiertos se iluminan para indicarlo. Un tablero pequeño que se llena sin ganador no cuenta para nadie."
+    },
+    {
+      "q": "¿Qué pasa si nadie consigue tres tableros en raya?",
+      "a": "La partida acaba en empate. Si antes de empezar activas «En caso de empate, gana quien tenga más tableros», gana quien haya conseguido más tableros pequeños."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, pulsa Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas van dentro del enlace, así que no necesitáis cuentas ni estar conectados a la vez."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Únicamente tus ajustes y tus rachas de victorias contra el ordenador, en este navegador. Si empiezas una nueva partida después de haber hecho cinco o más movimientos tuyos, se termina la racha de victorias actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Nueva partida",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Súper tres en raya",
+    "boardLabel": "Nueve tableros pequeños de tres en raya",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móvil",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "place": "Poner",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha de victorias",
+    "best": "Récord",
+    "tieRule": "En caso de empate, gana quien tenga más tableros",
+    "litBoard": "Jugada en el tablero iluminado.",
+    "anyBoard": "Vale cualquier tablero abierto.",
+    "nextBoard": "Siguiente tablero",
+    "nextAny": "Siguiente: cualquier tablero abierto"
+  }
+}

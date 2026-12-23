@@ -1,0 +1,74 @@
+{
+  "name": "Super Tic-Tac-Toe",
+  "categoryName": "Logħob għal tnejn",
+  "title": "Super Tic-Tac-Toe | Kontra l-kompjuter jew ħabib",
+  "summary": "Disa' bordijiet żgħar, wieħed kbir: kontra l-kompjuter, mowbajl jew link.",
+  "description": "Irbaħ tliet bordijiet żgħar f'linja, filwaqt li kull mossa tiddeċiedi fejn jilgħab l-avversarju wara. Ilgħab kontra l-kompjuter fuq tliet livelli, aqsmu mowbajl wieħed, jew ibgħat il-mossi lil ħabib bħala links. M'hemmx bżonn kont.",
+  "keywords": "super tic tac toe, ultimate tic tac toe bil-malti, tic tac toe 9x9, tic tac toe għal tnejn, tic tac toe mal-ħbieb",
+  "steps": [
+    "Agħżel avversarju: il-kompjuter, ħabib fuq dan il-mowbajl, jew ħabib permezz ta' link.",
+    "X jibda fi kwalunkwe bord żgħir. Il-kaxxa li tagħżel tiddeċiedi fejn jilgħab l-avversarju wara: il-kaxxa ta' fuq fuq il-lemin tibagħtu fil-bord ta' fuq fuq il-lemin. Fuq skrin tal-mess, mess kaxxa biex tara dak il-bord, imbagħad messha mill-ġdid jew agħfas Poġġi.",
+    "Tlieta f'linja jirbħu bord żgħir. Biex tirbaħ il-logħba, irbaħ tliet bordijiet żgħar f'linja."
+  ],
+  "example": "Jekk tilgħab il-kaxxa tan-nofs ta' kwalunkwe bord żgħir, l-avversarju jrid jilgħab fil-bord tan-nofs. Jekk dak il-bord diġà ntrebaħ jew imtela, jista' jilgħab fi kwalunkwe bord miftuħ.",
+  "faqs": [
+    {
+      "q": "X'jiġri jekk nintbagħat f'bord li diġà ntrebaħ jew imtela?",
+      "a": "Imbagħad tista' tilgħab fi kwalunkwe bord li għadu miftuħ. Il-bordijiet miftuħa kollha jixegħlu biex juru dan. Bord żgħir li jimtela mingħajr rebbieħ ma jgħoddx għal ħadd."
+    },
+    {
+      "q": "X'jiġri meta ħadd ma jġib tliet bordijiet f'linja?",
+      "a": "Il-logħba tispiċċa draw. Jekk tixgħel “L-aktar bordijiet jirbħu d-draw” qabel il-logħba, jirbaħ il-plejer li jkun rebaħ l-aktar bordijiet żgħar."
+    },
+    {
+      "q": "Kif nilgħab ma' ħabib permezz ta' link?",
+      "a": "Agħmel il-mossa tiegħek, agħfas Ibgħat il-mossa u aqsam il-link. Il-ħabib tiegħek jiftħu, jilgħab u jibgħatlek link ġdid. Il-mossi jivvjaġġaw ġewwa l-link, għalhekk m'għandkomx bżonn kontijiet jew li tkunu online fl-istess ħin."
+    },
+    {
+      "q": "X'jissejvja l-logħba?",
+      "a": "Is-settings tiegħek u s-sensiliet ta' rebħ kontra l-kompjuter biss, f'dan il-browser. Jekk tibda logħba ġdida wara li tkun għamilt ħames mossi jew aktar tiegħek, is-sensiela ta' rebħ wara xulxin attwali tintemm."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "processedLocally": "Il-logħba tibqa' fuq dan it-tagħmir.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "turn": "Dawra",
+    "winner": "Jirbaħ:",
+    "draw": "Draw.",
+    "newGame": "Logħba ġdida",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "gameName": "Super Tic-Tac-Toe",
+    "boardLabel": "Disa' bordijiet żgħar tat-tic-tac-toe",
+    "opponent": "Avversarju",
+    "computer": "Kompjuter",
+    "onePhone": "Fuq mowbajl",
+    "byLink": "B'link",
+    "level": "Livell",
+    "easy": "Faċli",
+    "medium": "Medju",
+    "hard": "Iebes",
+    "place": "Poġġi",
+    "undo": "Annulla",
+    "you": "Int",
+    "friend": "Ħabib",
+    "sendMove": "Ibgħat il-mossa",
+    "waiting": "Ibgħat din il-mossa, imbagħad stenna l-link ta' ħabibek.",
+    "streak": "Rebħ wara xulxin",
+    "best": "L-aħjar",
+    "tieRule": "L-aktar bordijiet jirbħu d-draw",
+    "litBoard": "Il-mossa ssir fil-bord mixgħul.",
+    "anyBoard": "Il-mossa ssir fi kwalunkwe bord miftuħ.",
+    "nextBoard": "Il-bord li jmiss",
+    "nextAny": "Li jmiss: kwalunkwe bord miftuħ"
+  }
+}

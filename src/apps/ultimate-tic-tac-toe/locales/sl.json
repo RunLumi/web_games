@@ -1,0 +1,74 @@
+{
+  "name": "Super križci in krožci",
+  "categoryName": "Igre za dva",
+  "title": "Super križci in krožci | Proti računalniku ali prijatelju",
+  "summary": "Devet malih plošč in ena velika: proti računalniku, na telefonu ali s povezavo.",
+  "description": "Osvoji tri male plošče v vrsto, pri čemer vsaka poteza določi, kje nasprotnik igra naslednji. Igraj proti računalniku na treh stopnjah, na enem telefonu ali pošiljaj poteze prijatelju kot povezave. Račun ni potreben.",
+  "keywords": "super križci in krožci, križci in krožci 9x9, križci in krožci za dva, križci in krožci s prijateljem, ultimate tic tac toe",
+  "steps": [
+    "Izberi nasprotnika: računalnik, prijatelja na tem telefonu ali prijatelja prek povezave.",
+    "X začne na kateri koli mali plošči. Izbrano polje določi, kje nasprotnik igra naslednji: zgornje desno polje ga pošlje na zgornjo desno ploščo. Na zaslonu na dotik tapni polje, da vidiš to ploščo, nato ga tapni še enkrat ali tapni »Postavi«.",
+    "Trije znaki v vrsto osvojijo malo ploščo. Za zmago v igri osvoji tri male plošče v vrsto."
+  ],
+  "example": "Če igraš na srednje polje katere koli male plošče, mora nasprotnik igrati na srednji plošči. Če je ta že osvojena ali polna, lahko igra na kateri koli odprti plošči.",
+  "faqs": [
+    {
+      "q": "Kaj če me pošlje na ploščo, ki je že osvojena ali polna?",
+      "a": "Takrat lahko igraš na kateri koli plošči, ki je še odprta. Vse odprte plošče zasvetijo. Mala plošča, ki se napolni brez zmagovalca, ne šteje nikomur."
+    },
+    {
+      "q": "Kaj se zgodi, če nihče ne dobi treh plošč v vrsto?",
+      "a": "Igra je neodločena. Če pred igro vklopiš »Ob izenačenju zmaga tisti z več ploščami«, namesto tega zmaga igralec, ki je osvojil več malih plošč."
+    },
+    {
+      "q": "Kako igram s prijateljem prek povezave?",
+      "a": "Naredi potezo, tapni »Pošlji potezo« in deli povezavo. Prijatelj jo odpre, odigra in ti pošlje nazaj novo povezavo. Poteze potujejo v povezavi, zato ne potrebujeta računov in ni treba, da sta na spletu hkrati."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Samo tvoje nastavitve in nize zmag proti računalniku, v tem brskalniku. Če po petih ali več svojih potezah začneš novo igro, se trenutni niz zmag konča."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "processedLocally": "Igra ostane v tej napravi.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "turn": "Poteza",
+    "winner": "Zmaga:",
+    "draw": "Neodločeno.",
+    "newGame": "Nova igra",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "gameName": "Super križci in krožci",
+    "boardLabel": "Devet malih plošč za križce in krožce",
+    "opponent": "Nasprotnik",
+    "computer": "Računalnik",
+    "onePhone": "En telefon",
+    "byLink": "Povezava",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "place": "Postavi",
+    "undo": "Razveljavi",
+    "you": "Ti",
+    "friend": "Prijatelj",
+    "sendMove": "Pošlji potezo",
+    "waiting": "Pošlji to potezo in počakaj na prijateljevo povezavo.",
+    "streak": "Niz zmag",
+    "best": "Rekord",
+    "tieRule": "Ob izenačenju zmaga tisti z več ploščami",
+    "litBoard": "Poteza na osvetljeni plošči.",
+    "anyBoard": "Poteza na kateri koli odprti plošči.",
+    "nextBoard": "Naslednja plošča",
+    "nextAny": "Sledi: katera koli odprta plošča"
+  }
+}

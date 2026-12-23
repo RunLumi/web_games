@@ -1,0 +1,74 @@
+{
+  "name": "Ultimate Tic Tac Toe (OX Super)",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Ultimate Tic Tac Toe | Lawan Komputer atau Kawan",
+  "summary": "Sembilan papan kecil, satu besar: lawan komputer, satu telefon atau pautan.",
+  "description": "Menangi tiga papan kecil sebaris, dan setiap gerakan menentukan tempat lawan bermain seterusnya. Lawan komputer pada tiga tahap, kongsi satu telefon, atau hantar gerakan kepada kawan sebagai pautan. Akaun tidak diperlukan.",
+  "keywords": "ultimate tic tac toe, super tic tac toe, permainan OX dalam talian, tic tac toe 9x9, permainan OX 2 pemain",
+  "steps": [
+    "Pilih lawan: komputer, kawan pada telefon ini atau kawan melalui pautan.",
+    "X bermula di mana-mana papan kecil. Petak yang anda pilih menentukan tempat lawan bermain seterusnya: petak kanan atas menghantar lawan ke papan kanan atas. Pada skrin sentuh, ketik petak untuk melihat papan itu, kemudian ketik sekali lagi atau ketik Letak.",
+    "Tiga tanda sebaris memenangi satu papan kecil. Menangi tiga papan kecil sebaris untuk memenangi permainan."
+  ],
+  "example": "Jika anda bermain di petak tengah mana-mana papan kecil, lawan mesti bermain di papan tengah. Jika papan itu sudah dimenangi atau penuh, lawan boleh bermain di mana-mana papan yang masih terbuka.",
+  "faqs": [
+    {
+      "q": "Bagaimana jika saya dihantar ke papan yang sudah dimenangi atau penuh?",
+      "a": "Anda boleh bermain di mana-mana papan yang masih terbuka. Semua papan terbuka akan menyala untuk menunjukkannya. Papan kecil yang penuh tanpa pemenang tidak dikira untuk sesiapa."
+    },
+    {
+      "q": "Apakah yang berlaku jika tiada sesiapa mendapat tiga papan sebaris?",
+      "a": "Permainan berakhir seri. Jika anda menghidupkan “Jika seri, papan terbanyak menang” sebelum bermain, pemain yang memenangi lebih banyak papan kecil akan menang."
+    },
+    {
+      "q": "Bagaimana hendak bermain dengan kawan melalui pautan?",
+      "a": "Buat gerakan anda, ketik Hantar gerakan dan kongsikan pautan itu. Kawan anda membukanya, bermain dan menghantar pautan baharu kembali. Gerakan dibawa di dalam pautan, jadi anda tidak perlu akaun atau berada dalam talian pada masa yang sama."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Hanya tetapan anda dan rentetan kemenangan lawan komputer, dalam pelayar ini. Memulakan permainan baharu selepas anda membuat lima gerakan atau lebih akan menamatkan rentetan menang berturut semasa."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan kekal pada peranti ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "draw": "Seri.",
+    "newGame": "Permainan baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "gameName": "Ultimate Tic Tac Toe (OX Super)",
+    "boardLabel": "Sembilan papan tic-tac-toe kecil",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu telefon",
+    "byLink": "Guna pautan",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "place": "Letak",
+    "undo": "Buat asal",
+    "you": "Anda",
+    "friend": "Kawan",
+    "sendMove": "Hantar gerakan",
+    "waiting": "Hantar gerakan ini, kemudian tunggu pautan kawan anda.",
+    "streak": "Menang berturut",
+    "best": "Terbaik",
+    "tieRule": "Jika seri, papan terbanyak menang",
+    "litBoard": "Main di papan yang menyala.",
+    "anyBoard": "Main di mana-mana papan terbuka.",
+    "nextBoard": "Papan seterusnya",
+    "nextAny": "Seterusnya: mana-mana papan terbuka"
+  }
+}

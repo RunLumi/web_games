@@ -1,0 +1,74 @@
+{
+  "name": "Súper Gato (tres en raya)",
+  "categoryName": "Juegos para dos",
+  "title": "Súper Gato (tres en raya) | Contra la computadora o un amigo",
+  "summary": "Nueve tableros chicos, uno grande: contra la computadora, en un teléfono o por enlace.",
+  "description": "Gana tres tableros chicos en línea, sabiendo que cada jugada decide dónde juega tu rival. Juega contra la computadora en tres niveles, comparte un teléfono o envía las jugadas a un amigo como enlaces. No necesitas cuenta.",
+  "keywords": "súper gato, super tres en raya, gato 9x9, súper gato 2 jugadores, gato con amigos, ultimate tic tac toe",
+  "steps": [
+    "Elige un rival: la computadora, un amigo en este teléfono o un amigo por enlace.",
+    "X empieza en cualquier tablero chico. La casilla que elijas decide dónde juega después tu rival: la casilla de arriba a la derecha lo manda al tablero de arriba a la derecha. En pantalla táctil, toca una casilla para ver ese tablero y luego tócala otra vez o toca Colocar.",
+    "Tres en línea ganan un tablero chico. Gana tres tableros chicos en línea para ganar la partida."
+  ],
+  "example": "Si juegas en la casilla central de cualquier tablero chico, tu rival debe jugar en el tablero del centro. Si ese tablero ya está ganado o lleno, puede jugar en cualquier tablero abierto.",
+  "faqs": [
+    {
+      "q": "¿Qué pasa si me mandan a un tablero ya ganado o lleno?",
+      "a": "Entonces puedes jugar en cualquier tablero que siga abierto. Todos los tableros abiertos se iluminan para mostrarlo. Un tablero chico que se llena sin ganador no cuenta para nadie."
+    },
+    {
+      "q": "¿Qué pasa si nadie consigue tres tableros en línea?",
+      "a": "La partida termina en empate. Si antes de jugar activas «En empate, gana quien tenga más tableros», gana quien haya ganado más tableros chicos."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, toca Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas viajan dentro del enlace, así que no necesitan cuentas ni estar conectados al mismo tiempo."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tus ajustes y tus rachas de victorias contra la computadora, en este navegador. Si empiezas un juego nuevo después de haber hecho cinco o más jugadas propias, se termina tu racha ganadora actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Súper Gato (tres en raya)",
+    "boardLabel": "Nueve tableros chicos de gato",
+    "opponent": "Rival",
+    "computer": "Computadora",
+    "onePhone": "Un teléfono",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "place": "Colocar",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha ganadora",
+    "best": "Récord",
+    "tieRule": "En empate, gana quien tenga más tableros",
+    "litBoard": "Jugada en el tablero iluminado.",
+    "anyBoard": "Vale cualquier tablero abierto.",
+    "nextBoard": "Siguiente tablero",
+    "nextAny": "Siguiente: cualquier tablero abierto"
+  }
+}

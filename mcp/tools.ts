@@ -16,6 +16,11 @@ import {
 } from '../src/apps/hex-path-blocker/rules.ts';
 import { chooseMove as chooseGomokuMove } from '../src/apps/gomoku/computer.ts';
 import { CELLS as GOMOKU_CELLS, replay as replayGomoku } from '../src/apps/gomoku/rules.ts';
+import { chooseMove as chooseUltimateMove } from '../src/apps/ultimate-tic-tac-toe/computer.ts';
+import {
+  CELLS as ULTIMATE_CELLS,
+  replay as replayUltimate,
+} from '../src/apps/ultimate-tic-tac-toe/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -382,6 +387,62 @@ export function createServer(remote = false) {
           isError: true,
           content: [
             { type: 'text', text: error instanceof Error ? error.message : 'Invalid gomoku request.' },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'ultimate-tic-tac-toe',
+    {
+      title: 'Ultimate tic-tac-toe rules',
+      description:
+        'Replay a bounded list of moves on nine small tic-tac-toe boards and return the boards, the board the next move must go to and the result, or suggest one move for the side to move at the easy or medium level. X moves first. The majority rule gives a game without three boards in a row to the side that won more boards. This tool does not connect players or save games.',
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        rule: z.enum(['classic', 'majority']).default('classic'),
+        moves: z
+          .array(
+            z
+              .number()
+              .int()
+              .min(0)
+              .max(ULTIMATE_CELLS - 1),
+          )
+          .max(ULTIMATE_CELLS)
+          .default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, moves, level, seed }) => {
+      try {
+        const state = replayUltimate(rule, moves);
+        const marks = state.squares.map((square) => '.XO'[square]).join('');
+        const result = {
+          coordinateSystem:
+            'square = small board × 9 + place, both from 0 at the top left, row by row; a place sends the other side to the small board with the same number',
+          status: state.status,
+          turn: state.status === 'playing' ? (moves.length % 2 === 0 ? 'X' : 'O') : null,
+          winner: state.winner ? ' XO'[state.winner] : null,
+          moves: moves.length,
+          nextBoard: state.nextBoard,
+          boards: marks.match(/.{9}/g)!.map((squares, board) => ({
+            squares,
+            result: ['open', 'X', 'O', 'tied'][state.boards[board]],
+          })),
+          line: state.line,
+          ...(action === 'suggest' ? { suggestion: chooseUltimateMove(state, level, seed) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid ultimate tic-tac-toe request.',
+            },
           ],
         };
       }

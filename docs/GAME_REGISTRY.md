@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 7 |
+| Games enabled for static builds | 8 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -74,6 +74,7 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 | G479 | Hex Path Blocker, one-player hex path puzzle | [hex-path-blocker](../src/apps/hex-path-blocker/meta.ts) | [Beacon Trace](../src/apps/hex-path-blocker/DESIGN.md) | 122 | Machine-draft; tester review pending | Original seeded pathfinding rules; no external board or word data | Deployed; 122 locale routes read back; MCP rules previously verified |
 | G093 | Vietnamese daily word guess, six Vietnamese letters | [vietnamese-daily-word-guess](../src/apps/vietnamese-daily-word-guess/meta.ts) | [Cedar Grid](../src/apps/vietnamese-daily-word-guess/DESIGN.md) | 122 | Machine-draft; native word-list review pending | GPL-2.0 source pinned in `content/SOURCES.md`; 87 daily answer candidates | Deployed; 122 locale routes read back; Vietnamese word-list review pending |
 | G106 | Gomoku (five in a row, cờ caro): computer, one phone or link | [gomoku](../src/apps/gomoku/meta.ts) | [Jade Court](../src/apps/gomoku/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/gomoku/rules.ts) and [computer.ts](../src/apps/gomoku/computer.ts); no external content | Deployed; 122 locale routes |
+| G109 | Ultimate tic-tac-toe (super tic-tac-toe, nine boards): computer, one phone or link | [ultimate-tic-tac-toe](../src/apps/ultimate-tic-tac-toe/meta.ts) | [Nine Courtyards](../src/apps/ultimate-tic-tac-toe/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/ultimate-tic-tac-toe/rules.ts) and [computer.ts](../src/apps/ultimate-tic-tac-toe/computer.ts); no external content | In source; deploys when merged |
 
 ## Legacy utility source
 
@@ -137,7 +138,7 @@ All 72 ideas scoring 90 or more, in registry rank order. The full list of 500, w
 | 39 | G175 | Trivia 4-Corner Buzzer | Party & Pass-and-Play | Zero-Install Social | None | Medium | 91 | 1-2 | Idea |
 | 40 | G090 | Đoán Biển Số Xe Việt Nam Daily | Daily Niche Puzzles | Niche Daily Habit | None | Low (VN only) | 91 | 1-2 | Idea |
 | 41 | G091 | Đoán Tỉnh Thành Việt Nam (Bản Đồ) | Daily Niche Puzzles | Niche Daily Habit | None | Low (VN only) | 91 | 1-2 | Idea |
-| 42 | G109 | Ultimate Tic-Tac-Toe | 2-Player Same-Screen | Zero-Install Social | None | Very High | 91 | 1-2 | Idea |
+| 42 | G109 | Ultimate Tic-Tac-Toe | 2-Player Same-Screen | Zero-Install Social | None | Very High | 91 | 1-2 | Published |
 | 43 | G093 | Wordle Tiếng Việt (6 Chữ Cái) | Daily Niche Puzzles | Niche Daily Habit | None | Low (VN only) | 91 | 1-2 | Pilot |
 | 44 | G414 | Screw Pin Jam Unscrew | Sorting, Cozy & Low-Stress | HTML5 Portal | None | Very High | 90 | 3-4 | Idea |
 | 45 | G163 | Bầu Cua Tôm Cá Party | Party & Pass-and-Play | Zero-Install Social | None | Low (VN only) | 90 | 2-3 | Idea |

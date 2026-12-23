@@ -60,6 +60,7 @@ for (const mode of ['stdio', 'http'])
         'hex-path-blocker',
         'vietnamese-daily-word-guess',
         'gomoku',
+        'ultimate-tic-tac-toe',
       ],
     );
     const played = await client.callTool({
@@ -265,5 +266,29 @@ for (const mode of ['stdio', 'http'])
     assert.equal(blocked.status, 'playing');
     for (const bad of [{ moves: [7, 7] }, { moves: [225] }, { level: 'hard' }, { rule: 'renju' }]) {
       assert.equal((await gomoku(bad)).isError, true, JSON.stringify(bad));
+    }
+    const ultimate = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'ultimate-tic-tac-toe', arguments: args });
+    const example = examples['ultimate-tic-tac-toe'];
+    const reply = JSON.parse(textContent(await ultimate(example)));
+    assert.equal(reply.status, 'playing');
+    assert.equal(reply.turn, 'O');
+    assert.equal(reply.nextBoard, 0);
+    assert.equal(Math.floor(reply.suggestion / 9), 0, 'the suggestion obeys the forced board');
+    assert.ok(!example.moves.includes(reply.suggestion));
+    const xWins = [80, 72, 4, 36, 5, 49, 42, 58, 43, 63, 3, 35, 79, 67, 44, 76, 78];
+    const ended = JSON.parse(textContent(await ultimate({ moves: xWins })));
+    assert.equal(ended.status, 'won');
+    assert.equal(ended.winner, 'X');
+    assert.deepEqual(ended.line, [0, 4, 8]);
+    assert.deepEqual(ended.boards[0], { squares: '...XXX...', result: 'X' });
+    for (const bad of [
+      { moves: [40, 0] },
+      { moves: [40, 40] },
+      { moves: [81] },
+      { level: 'hard' },
+      { rule: 'misere' },
+    ]) {
+      assert.equal((await ultimate(bad)).isError, true, JSON.stringify(bad));
     }
   });
