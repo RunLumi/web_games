@@ -212,12 +212,27 @@ const searchTerms: Record<string, RegExp> = {
   ru: /шпион/i,
   tr: /imposter/i,
   vi: /ai là gián điệp/i,
+  bn: /ইম্পোস্টার/,
+  cs: /impostor/i,
+  da: /imposter/i,
+  he: /המתחזה/,
+  hr: /impostor/i,
+  hu: /imposztor/i,
+  nl: /imposter/i,
+  pl: /impostor/i,
+  ro: /impostor/i,
+  sv: /imposter/i,
+  ta: /இம்போஸ்டர்/,
+  te: /ఇంపోస్టర్/,
+  uk: /шпигун/i,
+  ur: /امپوسٹر/,
+  mr: /इम्पोस्टर/,
   'zh-hans': /谁是卧底/,
   'zh-hant': /誰是臥底/,
 };
 /** "No." translated as the abbreviation of "number", which once opened the answer in 19 languages. */
 const NUMBER_INSTEAD_OF_NO =
-  /^(?:ቁጥር|Zenbakia|شماره|Uimh|નંબર|№|бр\.|നമ്പർ|क्र\.|နံပါတ်|नम्बर|ਨੰਬਰ|شمیره|నం\.|نمبر|Nr\.)/u;
+  /^(?:ቁጥር|Zenbakia|شماره|Uimh|નંબર|№|бр\.|നമ്പർ|क्र\.|နံပါတ်|नम्बर|ਨੰਬਰ|شمیره|నం\.|نمبر|নং|Nr\.)/u;
 const ENGLISH_NO_LOCALES = ['ca', 'en', 'es-419', 'es-es', 'it', 'pcm'];
 
 test('every page title is a short name, not the whole summary', () => {
@@ -246,6 +261,7 @@ test('the separate-phones answer says no, not "number"', () => {
       assert.doesNotMatch(answer, /^No\./, `${locale} leaves "No." in English`);
     }
     assert.equal(copy.ui.faqAnswer, answer, `${locale} shows two different answers`);
+    assert.equal(copy.ui.summary, copy.summary, `${locale} shows two different summaries`);
     assert.equal(copy.ui.gameName, copy.name, `${locale} shows two different game names`);
   }
 });
