@@ -135,29 +135,56 @@ async function checkPage(expected) {
   return [lastError];
 }
 
-async function verifyLivePages() {
-  const pages = discoverLivePages();
-  const failures = [];
+/**
+ * A new page can answer 404, and a changed one can still be the old version, for some seconds after a
+ * deploy. Pages that fail are checked again after each of these pauses; the last answer decides.
+ */
+const RECHECK_AFTER_MS = [15_000, 30_000, 60_000];
+const CONCURRENCY = 8;
+const pauseFor = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/** Check every page once. Returns the pages that failed, with their errors, in page order. */
+async function checkAll(pages, check, log) {
+  const results = new Array(pages.length);
   let next = 0;
   let checked = 0;
-  const concurrency = 8;
-
-  console.log(`Reading back ${pages.length} production pages across locale, category, and game routes.`);
   await Promise.all(
-    Array.from({ length: Math.min(concurrency, pages.length) }, async () => {
-      while (true) {
+    Array.from({ length: Math.min(CONCURRENCY, pages.length) }, async () => {
+      while (next < pages.length) {
         const index = next++;
-        if (index >= pages.length) return;
-        const page = pages[index];
-        const errors = await checkPage(page);
-        if (errors.length) failures.push({ url: page.canonical, errors });
+        results[index] = await check(pages[index]);
         checked++;
         if (checked % 250 === 0 || checked === pages.length) {
-          console.log(`Read back ${checked}/${pages.length}.`);
+          log(`Read back ${checked}/${pages.length}.`);
         }
       }
     }),
   );
+  return pages.flatMap((page, index) =>
+    results[index].length ? [{ page, errors: results[index] }] : [],
+  );
+}
+
+/** Returns the pages that are still wrong after every recheck. */
+export async function readBack(pages, { check = checkPage, pause = pauseFor, log = console.log } = {}) {
+  let failures = await checkAll(pages, check, log);
+  for (const ms of RECHECK_AFTER_MS) {
+    if (!failures.length) break;
+    log(`${failures.length} pages failed. Checking them again in ${ms / 1000} s.`);
+    await pause(ms);
+    failures = await checkAll(
+      failures.map(({ page }) => page),
+      check,
+      log,
+    );
+  }
+  return failures.map(({ page, errors }) => ({ url: page.canonical, errors }));
+}
+
+async function verifyLivePages() {
+  const pages = discoverLivePages();
+  console.log(`Reading back ${pages.length} production pages across locale, category, and game routes.`);
+  const failures = await readBack(pages);
 
   if (failures.length) {
     console.error(`Production readback failed for ${failures.length}/${pages.length} pages.`);
