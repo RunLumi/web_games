@@ -1,12 +1,12 @@
 {
   "name": "Tečky a čtverce",
   "categoryName": "Hry pro dva",
-  "title": "Tečky a čtverce online | Hra zdarma pro dva",
-  "summary": "Rychlá hra pro dva na jednom telefonu.",
-  "description": "Střídejte se v kreslení čar. Uzavřený čtverec přinese bod a další tah. Vyhrává hráč s více čtverci. Účet ani internet nejsou potřeba.",
-  "keywords": "tečky a čtverce, hra pro dva na mřížce, kreslení čtverců na telefonu",
+  "title": "Tečky a čtverce online | Proti počítači nebo pro dva hráče",
+  "summary": "Tečky a čtverce: s počítačem, na jednom telefonu nebo přes odkaz.",
+  "description": "Střídejte se v kreslení čar. Uzavřený čtverec přinese bod a další tah. Vyhrává hráč s více čtverci. Hrajte proti počítači ve třech úrovních, na jednom telefonu nebo s kamarádem přes odkaz. Účet není potřeba.",
+  "keywords": "tečky a čtverce, hra pro dva na mřížce, kreslení čtverců na telefonu, Tečky a čtverce proti počítači, Tečky a čtverce s kamarádem",
   "steps": [
-    "Klepněte na Nová hra. Začíná hráč 1.",
+    "Vyberte soupeře: počítač, kamaráda u tohoto telefonu, nebo kamaráda přes odkaz.",
     "Nakreslete volnou čáru. Uzavřený čtverec dá bod a další tah.",
     "Až budou obsazené všechny čtverce, vyhrává vyšší skóre."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Mohou hrát dva lidé na jednom telefonu?",
       "a": "Ano. Střídejte se na stejné obrazovce. Hra běží v prohlížeči bez účtu a serveru."
+    },
+    {
+      "q": "Jak hrát s kamarádem přes odkaz?",
+      "a": "Udělejte tah, klepněte na „Poslat tah“ a sdílejte odkaz. Kamarád ho otevře, zahraje a pošle zpět nový. Tahy se přenášejí přímo v odkazu, takže nepotřebujete účty ani být online ve stejnou chvíli."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Jen vaše nastavení a série výher proti počítači, a to v tomto prohlížeči. Když opustíte nedohranou hru po pěti nebo více vlastních tazích, aktuální série výher skončí."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Remíza.",
     "newGame": "Nová hra",
     "share": "Sdílet výsledek",
-    "resultTitle": "Výsledek",
     "resultShared": "Výsledek je připraven ke sdílení.",
     "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
     "fullscreen": "Celá obrazovka",
-    "gameName": "Tečky a čtverce"
+    "gameName": "Tečky a čtverce",
+    "opponent": "Soupeř",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Přes odkaz",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "undo": "Zpět",
+    "you": "Vy",
+    "friend": "Kamarád",
+    "sendMove": "Poslat tah",
+    "waiting": "Pošlete tento tah a počkejte na kamarádův odkaz.",
+    "streak": "Série výher",
+    "best": "Rekord",
+    "largeBoard": "Velká deska (4 × 4)"
   }
 }

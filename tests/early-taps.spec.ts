@@ -2,6 +2,8 @@ import { test, expect, type Page } from '@playwright/test';
 import { challengeFragment } from '../src/apps/mental-math-sprint/link.ts';
 import { createGame as createHexGame } from '../src/apps/hex-path-blocker/rules.ts';
 import type {} from '../src/lib/game/early-taps.ts';
+import { moveFragment } from '../src/apps/dots-and-boxes/link.ts';
+import { replay } from '../src/apps/dots-and-boxes/match.ts';
 import { createSprint } from '../src/apps/mental-math-sprint/rules.ts';
 
 const root = '/webgames';
@@ -25,19 +27,22 @@ async function openBeforeHydration(page: Page, path: string) {
 const state = (page: Page) => page.evaluate(() => JSON.parse(window.render_game_to_text?.() ?? 'null'));
 
 test('taps made before Dots and Boxes has loaded are played in order', async ({ page }) => {
-  const hydrate = await openBeforeHydration(page, '/dots-and-boxes');
-  const edges = page.locator('.dots-edge');
-  await edges.nth(0).click();
-  await edges.nth(1).click();
+  // A friend left the top left box one line short. Closing it gives another turn, so both taps count.
+  const linked = [0, 3, 12, 23];
+  const path = '/dots-and-boxes' + moveFragment(replay('standard', linked));
+  const hydrate = await openBeforeHydration(page, path);
+  const line = (index: number) => page.locator(`[data-line="${index}"]`);
+  await line(13).click();
+  await line(1).click();
   // An impatient second tap on the same line is still one move.
-  await edges.nth(1).click();
+  await line(1).click();
   await hydrate();
-  await expect(edges.nth(0)).toHaveAttribute('aria-pressed', 'true');
-  await expect(edges.nth(1)).toHaveAttribute('aria-pressed', 'true');
-  expect((await state(page)).moves).toBe(2);
+  await expect.poll(async () => (await state(page)).moves).toEqual([...linked, 13, 1]);
+  await expect(line(13)).toHaveAttribute('aria-pressed', 'true');
   // Later taps go straight to the game.
-  await edges.nth(2).click();
-  await expect.poll(async () => (await state(page)).moves).toBe(3);
+  await page.getByRole('button', { name: 'Undo', exact: true }).click();
+  await line(2).click();
+  await expect.poll(async () => (await state(page)).moves).toEqual([...linked, 13, 2]);
 });
 
 test('an early Start tap begins the linked Mental Math Sprint challenge', async ({ page }) => {

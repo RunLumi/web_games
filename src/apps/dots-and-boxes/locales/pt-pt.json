@@ -1,12 +1,12 @@
 {
   "name": "Pontos e quadrados",
   "categoryName": "Jogos para dois",
-  "title": "Pontos e quadrados online | Jogo grátis para dois",
-  "summary": "Um jogo rápido para duas pessoas no mesmo telemóvel.",
-  "description": "À vez, desenhem um lado. Fechar um quadrado vale um ponto e dá direito a jogar outra vez. Ganha quem conseguir mais quadrados. Não é necessária conta nem ligação à Internet.",
-  "keywords": "pontos e quadrados, jogo de grelha para dois, desenhar quadrados no telemóvel",
+  "title": "Pontos e quadrados online | Contra o computador ou a dois",
+  "summary": "Pontos e quadrados: contra o computador, num telemóvel ou por link.",
+  "description": "À vez, desenhem um lado. Fechar um quadrado vale um ponto e dá direito a jogar outra vez. Ganha quem conseguir mais quadrados. Jogue contra o computador em três níveis, partilhem um telemóvel ou jogue por link. Sem conta.",
+  "keywords": "pontos e quadrados, jogo de grelha para dois, desenhar quadrados no telemóvel, Pontos e quadrados online",
   "steps": [
-    "Toque em Novo jogo. O jogador 1 começa.",
+    "Escolha o adversário: o computador, um amigo neste telemóvel ou um amigo por link.",
     "Desenhe um lado livre. Fechar um quadrado vale um ponto e dá outra jogada.",
     "Quando todos os quadrados forem ocupados, ganha quem tiver mais pontos."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Duas pessoas podem jogar no mesmo telemóvel?",
       "a": "Sim. Joguem à vez no mesmo ecrã. O jogo funciona neste navegador, sem conta nem servidor."
+    },
+    {
+      "q": "Como jogo com um amigo por link?",
+      "a": "Faça a sua jogada, toque em Enviar jogada e partilhe o link. O seu amigo abre-o, joga e devolve um novo link. As jogadas seguem dentro do link, por isso não precisam de contas nem de estar online ao mesmo tempo."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Apenas as suas definições e as séries de vitórias contra o computador, neste navegador. Abandonar um jogo inacabado depois de ter feito cinco ou mais jogadas suas termina a série atual."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Empate.",
     "newGame": "Novo jogo",
     "share": "Partilhar resultado",
-    "resultTitle": "Resultado",
     "resultShared": "Resultado pronto a partilhar.",
     "shareUnavailable": "Não é possível partilhar neste navegador.",
     "fullscreen": "Ecrã inteiro",
-    "gameName": "Pontos e quadrados"
+    "gameName": "Pontos e quadrados",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "1 telemóvel",
+    "byLink": "Por link",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "undo": "Anular",
+    "you": "Você",
+    "friend": "Amigo",
+    "sendMove": "Enviar jogada",
+    "waiting": "Envie esta jogada e aguarde o link do seu amigo.",
+    "streak": "Série de vitórias",
+    "best": "Recorde",
+    "largeBoard": "Tabuleiro grande (4 × 4)"
   }
 }

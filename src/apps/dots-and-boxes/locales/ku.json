@@ -1,12 +1,12 @@
 {
   "name": "Xal û qutî",
   "categoryName": "Lîstikên du kesan",
-  "title": "Xal û qutî li ser înternetê | Lîstika belaş ji bo du kesan",
-  "summary": "Lîstikeke bilez ji bo du kesan li ser yek têlefonê.",
-  "description": "Bi dorê xêzekê xêz bikin. Girtina qutiyekê puan û dareke din dide. Kesê ku zêdetir qutî bistîne, ser dikeve. Hesab an înternet ne pêwîst e.",
-  "keywords": "xal û qutî, lîstika torê ji bo du kesan, li ser têlefonê qutî xêz bike",
+  "title": "Xal û qutî serhêl | Li dijî komputer an ji bo du kesan",
+  "summary": "Xal û qutî: bi komputerê re, li ser têlefonekê an bi lînkê.",
+  "description": "Bi dorê xêzekê xêz bikin. Girtina qutiyekê puan û dareke din dide. Kesê ku zêdetir qutî bistîne, ser dikeve. Di sê astan de bi komputerê re bilîze, li ser têlefonekê an bi lînkê bi hevalekî re. Hesab ne pêwîst e.",
+  "keywords": "xal û qutî, lîstika torê ji bo du kesan, li ser têlefonê qutî xêz bike, Xal û qutî li dijî komputer, Xal û qutî bi hevalan re",
   "steps": [
-    "Li Lîstika nû bitikînin. Lîstikvanê 1 dest pê dike.",
+    "Hevrikekî hilbijêre: komputer, hevalek li ser vê têlefonê, an hevalek bi lînkê.",
     "Aliyekî vala xêz bike. Girtina qutiyê puan û dareke din dide.",
     "Dema hemû qutî hatin girtin, puana bilindtir ser dikeve."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Ma du kes dikarin bi yek têlefonê bilîzin?",
       "a": "Erê. Li heman ekranê bi dorê bilîzin. Lîstik di gerokê de bê hesab an pêşkêşkar dixebite."
+    },
+    {
+      "q": "Ez çawa bi lînkê bi hevalekî re bilîzim?",
+      "a": "Tevgera xwe bike, li “Tevgerê bişîne” bitikîne û lînkê parve bike. Hevalê te wê vedike, dilîze û lînkeke nû vedişîne. Tevger di nav lînkê de diçin, loma ne hesab ne jî di heman demê de serhêlbûn pêwîst e."
+    },
+    {
+      "q": "Lîstik çi tomar dike?",
+      "a": "Tenê mîhengên te û rêzeserketinên te yên li dijî komputerê, di vê gerokê de. Ger tu piştî pênc an zêdetir tevgerên xwe ji lîstikeke neqediyayî derkevî, rêzeserketina heyî diqede."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Wekhevî.",
     "newGame": "Lîstika nû",
     "share": "Encamê parve bike",
-    "resultTitle": "Encam",
     "resultShared": "Encam ji bo parvekirinê amade ye.",
     "shareUnavailable": "Parvekirin di vê gerokê de tune ye.",
     "fullscreen": "Dîmender tevahî",
-    "gameName": "Xal û qutî"
+    "gameName": "Xal û qutî",
+    "opponent": "Hevrik",
+    "computer": "Komputer",
+    "onePhone": "Yek têlefon",
+    "byLink": "Bi lînkê",
+    "level": "Ast",
+    "easy": "Hêsan",
+    "medium": "Navîn",
+    "hard": "Dijwar",
+    "undo": "Vegerîne",
+    "you": "Tu",
+    "friend": "Heval",
+    "sendMove": "Tevgerê bişîne",
+    "waiting": "Vê tevgerê bişîne, paşê li benda lînka hevalê xwe bimîne.",
+    "streak": "Rêzeserketin",
+    "best": "Rekor",
+    "largeBoard": "Tabloya mezin (4 × 4)"
   }
 }

@@ -1,12 +1,12 @@
 {
   "name": "Punkt- und Kastlspiel",
   "categoryName": "Spiele für zwoa",
-  "title": "Punkt- und Kastlspiel online | Gratis Spiel für zwoa",
-  "summary": "A schnells Spiel für zwoa auf am Handy.",
-  "description": "Zeigts abwechselnd a Seitn ein. Wenn a Kastl fertig is, kriagst an Punkt und derfst no amoi. Wer die meisten Kastln hod, gwinnt. Koan Konto und koa Internet nötig.",
+  "title": "Punkt- und Kastlspiel | Geng an Rechner oder zu zwoat",
+  "summary": "Punkt- und Kastlspiel: geng an Rechner, auf oam Handy oder per Link.",
+  "description": "Zeigts abwechselnd a Seitn ein. Wenn a Kastl fertig is, kriagst an Punkt und derfst no amoi. Wer die meisten Kastln hod, gwinnt. Spui geng an Rechner auf drei Stufn, teilts eich a Handy oder schick Züg ois Links. Ohne Konto.",
   "keywords": "Punkt- und Kastlspiel, Kastlspiel für zwoa, Linien auf am Handy zeichnen",
   "steps": [
-    "Druck auf „Neies Spiel“. Spieler 1 fangt o.",
+    "Such da an Gegner aus: an Rechner, an Spezl an dem Handy oder an Spezl per Link.",
     "Zeichn a Linie auf a freie Seitn. Wennst a Kastl zumachst, kriagst an Punkt und bist no amoi dran.",
     "Wenn alle Kastln vergeben san, gwinnt, wer mehr Punkte hod."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Könna zwoa Leit auf am Handy spieln?",
       "a": "Ja. Spielts abwechselnd aufm gleichen Bildschirm. Des Spiel lafft in dem Browser; koan Konto und koan Server nötig."
+    },
+    {
+      "q": "Wia spui i mit am Spezl per Link?",
+      "a": "Mach dein Zug, tipp auf Zug schicka und teil an Link. Dei Spezl macht'n auf, spuit und schickt da an neia Link zruck. De Züg fahrn im Link mit, drum braucht's koa Konten und ihr miassts ned gleichzeitig online sei."
+    },
+    {
+      "q": "Wos speichert des Spiel?",
+      "a": "Bloß deine Einstellunga und deine Siegesserien geng an Rechner, in dem Browser. Wennst aus am Spiel, des wo no ned fertig is, nach fümf oder mehra eigne Züg aussteigst, is de laffade Siegesserie vorbei."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Unentschieden.",
     "newGame": "Neies Spiel",
     "share": "Ergebnis teilen",
-    "resultTitle": "Ergebnis",
     "resultShared": "Ergebnis is zum Teilen bereit.",
     "shareUnavailable": "Der Browser kann ned teilen.",
     "fullscreen": "Vollbild",
-    "gameName": "Punkt- und Kastlspiel"
+    "gameName": "Punkt- und Kastlspiel",
+    "opponent": "Gegner",
+    "computer": "Rechner",
+    "onePhone": "Oa Handy",
+    "byLink": "Per Link",
+    "level": "Stufn",
+    "easy": "Leicht",
+    "medium": "Mittl",
+    "hard": "Schwaar",
+    "undo": "Zrucknehma",
+    "you": "Du",
+    "friend": "Spezl",
+    "sendMove": "Zug schicka",
+    "waiting": "Schick den Zug und wart dann auf an Link vo deim Spezl.",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "largeBoard": "Großes Brett (4 × 4)"
   }
 }

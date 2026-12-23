@@ -1,12 +1,12 @@
 {
   "name": "Xay yu Gàtt yi",
   "categoryName": "Xay ñaar nit",
-  "title": "Xay yu Gàtt ci Internet | Xay ñaar nit bu am",
-  "summary": "Xay gaaw ñaar nit ci benn telefon.",
-  "description": "Ñaar nit yi ñu joxante, ku bind benn wet. Bu nga noppee benn kaar, nga jot benn poñ te nga man a kontine xay. Ki am kaar yu gën bari moo daan. Amul kont walla internet.",
-  "keywords": "xay yu gàtt, xay kaar ñaar nit, bind lëkk ci benn telefon",
+  "title": "Xay yu Gàtt yi | Ak ordinatër walla ñaari nit",
+  "summary": "Xay yu Gàtt yi: ordinatër, benn telefon walla lëkkaay.",
+  "description": "Ñaar nit yi ñu joxante, ku bind benn wet. Bu nga noppee benn kaar, nga jot benn poñ te nga man a kontine xay. Ki am kaar yu gën bari moo daan. Foal ak ordinatër ci ñetti tolluwaay, bokkleen benn telefon, walla nga yónnee sa xarit yoon yi ci lëkkaay.",
+  "keywords": "xay yu gàtt, xay kaar ñaar nit, bind lëkk ci benn telefon, po Xay yu Gàtt yi",
   "steps": [
-    "Bës “Xay bu bees”. Xaykat 1 moo njëkk.",
+    "Tànnal ki ngay xayal: ordinatër bi, xarit ci telefon bii, walla xarit ci lëkkaay.",
     "Bindal benn wet bu nekk wu amul lëkk. Bu nga noppee benn kaar, nga jot poñ te nga kontine.",
     "Bu ñu jëlé kaar yi yépp, xaykat bi am poñ yu ëpp moo daan."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Ñaar nit man nañu xay ci benn telefon?",
       "a": "Waaw. Joxanteleen seen turn ci benn écran. Xay bi dafay dox ci browser bii; amul kont walla server."
+    },
+    {
+      "q": "Naka laay xayeek xarit ci lëkkaay?",
+      "a": "Defal sa yoon, bësal Yónnee yoon wi te séddoo lëkkaay bi. Sa xarit ubbi ko, xay, yónnee la lëkkaay bu bees. Yoon yi ci biir lëkkaay bi lañuy dem, kon soxlawuleen kont walla ngeen nekk ci internet ci jenn waxtu."
+    },
+    {
+      "q": "Lan la xay bi di denc?",
+      "a": "Say tànneef ak say ndam yu toftaloo ci ordinatër bi rek, ci browser bii. Soo bàyyee po mu jeexul ginnaaw boo defee juróomi yoon walla lu ko ëpp, say ndam yu toftaloo yi fi nekk dañuy dog."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Ñu tolloo.",
     "newGame": "Xay bu bees",
     "share": "Séddale tontu bi",
-    "resultTitle": "Tontu",
     "resultShared": "Tontu bi jekk na ngir séddale.",
     "shareUnavailable": "Browser bii manula séddale.",
     "fullscreen": "Écran bu fees",
-    "gameName": "Xay yu Gàtt yi"
+    "gameName": "Xay yu Gàtt yi",
+    "opponent": "Kiy xaye ak yaw",
+    "computer": "Ordinatër",
+    "onePhone": "Benn telefon",
+    "byLink": "Ci lëkkaay",
+    "level": "Tolluwaay",
+    "easy": "Yomb",
+    "medium": "Diggdóomu",
+    "hard": "Jafe",
+    "undo": "Delloo",
+    "you": "Yaw",
+    "friend": "Xarit",
+    "sendMove": "Yónnee yoon wi",
+    "waiting": "Yónneel yoon wii, nga xaar lëkkaayu sa xarit.",
+    "streak": "Ndam yu toftaloo",
+    "best": "Li gëna kawe",
+    "largeBoard": "Tabal bu mag (4 × 4)"
   }
 }

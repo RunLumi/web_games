@@ -1,12 +1,12 @@
 {
   "name": "Nöqtələr və kvadratlar",
   "categoryName": "İki nəfərlik oyunlar",
-  "title": "Nöqtələr və kvadratlar onlayn | İki nəfərə pulsuz oyun",
-  "summary": "Bir telefonda iki nəfər üçün sürətli oyun.",
-  "description": "Növbə ilə xətt çəkin. Kvadratı tamamlamaq xal və əlavə gediş verir. Daha çox kvadrat alan qalib gəlir. Hesab və internet lazım deyil.",
-  "keywords": "nöqtələr və kvadratlar, iki nəfərlik tor oyunu, telefonda kvadrat çəkmək",
+  "title": "Nöqtələr və kvadratlar | Kompüterə qarşı və ya iki nəfərlik",
+  "summary": "Nöqtələr və kvadratlar: kompüterlə, bir telefonda və ya linklə.",
+  "description": "Növbə ilə xətt çəkin. Kvadratı tamamlamaq xal və əlavə gediş verir. Daha çox kvadrat alan qalib gəlir. Kompüterə qarşı üç səviyyədə, bir telefonda iki nəfər və ya dostunuzla linklə oynayın. Hesab lazım deyil.",
+  "keywords": "nöqtələr və kvadratlar, iki nəfərlik tor oyunu, telefonda kvadrat çəkmək, Nöqtələr və kvadratlar kompüterə qarşı, dostla Nöqtələr və kvadratlar",
   "steps": [
-    "Yeni oyun düyməsinə toxunun. Oyunçu 1 başlayır.",
+    "Rəqib seçin: kompüter, bu telefonda dostunuz və ya linklə dostunuz.",
     "Boş tərəfə xətt çəkin. Kvadrat tamamlamaq xal və əlavə gediş verir.",
     "Bütün kvadratlar tutulanda daha çox xal alan qalib gəlir."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "İki nəfər bir telefonda oynaya bilər?",
       "a": "Bəli. Eyni ekranda növbə ilə oynayın. Oyun brauzerdə işləyir, hesab və server tələb etmir."
+    },
+    {
+      "q": "Dostumla linklə necə oynayım?",
+      "a": "Gedişinizi edin, Gedişi göndər düyməsinə toxunun və linki paylaşın. Dostunuz onu açır, oynayır və sizə yeni link göndərir. Gedişlər linkin içində ötürülür, ona görə nə hesab, nə də eyni vaxtda onlayn olmaq lazımdır."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yalnız ayarlarınızı və kompüterə qarşı qələbə seriyalarınızı, bu brauzerdə. Özünüz beş və ya daha çox gediş etdikdən sonra bitməmiş oyundan çıxsanız, cari qələbə seriyası bitir."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Heç-heçə.",
     "newGame": "Yeni oyun",
     "share": "Nəticəni paylaş",
-    "resultTitle": "Nəticə",
     "resultShared": "Nəticə paylaşmağa hazırdır.",
     "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
     "fullscreen": "Tam ekran",
-    "gameName": "Nöqtələr və kvadratlar"
+    "gameName": "Nöqtələr və kvadratlar",
+    "opponent": "Rəqib",
+    "computer": "Kompüter",
+    "onePhone": "Bir telefon",
+    "byLink": "Linklə",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "undo": "Geri al",
+    "you": "Siz",
+    "friend": "Dost",
+    "sendMove": "Gedişi göndər",
+    "waiting": "Bu gedişi göndərin, sonra dostunuzun linkini gözləyin.",
+    "streak": "Qələbə seriyası",
+    "best": "Rekord",
+    "largeBoard": "Böyük lövhə (4 × 4)"
   }
 }

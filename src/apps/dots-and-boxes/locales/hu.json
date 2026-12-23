@@ -1,12 +1,12 @@
 {
   "name": "Pontok és négyzetek",
   "categoryName": "Kétszemélyes játékok",
-  "title": "Pontok és négyzetek online | Ingyenes játék két főnek",
-  "summary": "Gyors kétszemélyes játék egy telefonon.",
-  "description": "Felváltva rajzoljatok vonalat. A négyzet lezárása pontot és újabb lépést ér. A több négyzetet szerző játékos nyer. Fiók és internet nem kell.",
-  "keywords": "pontok és négyzetek, rácsjáték két főnek, négyzetrajzolás telefonon",
+  "title": "Pontok és négyzetek online | A gép ellen vagy két játékosnak",
+  "summary": "Pontok és négyzetek: gép ellen, telefonon vagy linkkel.",
+  "description": "Felváltva rajzoljatok vonalat. A négyzet lezárása pontot és újabb lépést ér. A több négyzetet szerző játékos nyer. Játssz a gép ellen három szinten, osztozzatok egy telefonon, vagy küldj linket. Fiók nem kell.",
+  "keywords": "pontok és négyzetek, rácsjáték két főnek, négyzetrajzolás telefonon, Pontok és négyzetek online, Pontok és négyzetek gép ellen",
   "steps": [
-    "Koppints az Új játék gombra. Az 1. játékos kezd.",
+    "Válassz ellenfelet: a gépet, egy barátot ezen a telefonon, vagy egy barátot linken keresztül.",
     "Rajzolj egy szabad vonalat. A négyzet lezárása pontot és újabb lépést ér.",
     "Ha minden négyzet foglalt, a több pontot szerző nyer."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Játszhat két ember egy telefonon?",
       "a": "Igen. Felváltva játszhattok ugyanazon a képernyőn. A játék böngészőben fut, fiók és szerver nélkül."
+    },
+    {
+      "q": "Hogyan játszhatok egy baráttal linken keresztül?",
+      "a": "Lépj, koppints a Lépés küldése gombra, és oszd meg a linket. A barátod megnyitja, lép, és visszaküld egy új linket. A lépések a linkben utaznak, így nem kell fiók, és nem kell egyszerre online lennetek."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Csak a beállításaidat és a gép elleni győzelmi szériáidat, ebben a böngészőben. Ha legalább öt saját lépés után otthagysz egy befejezetlen játékot, az aktuális győzelmi széria véget ér."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Döntetlen.",
     "newGame": "Új játék",
     "share": "Eredmény megosztása",
-    "resultTitle": "Eredmény",
     "resultShared": "Az eredmény megosztásra kész.",
     "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
     "fullscreen": "Teljes képernyő",
-    "gameName": "Pontok és négyzetek"
+    "gameName": "Pontok és négyzetek",
+    "opponent": "Ellenfél",
+    "computer": "Gép",
+    "onePhone": "Egy telefon",
+    "byLink": "Linkkel",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "undo": "Visszavonás",
+    "you": "Te",
+    "friend": "Barát",
+    "sendMove": "Lépés küldése",
+    "waiting": "Küldd el ezt a lépést, majd várd a barátod linkjét.",
+    "streak": "Győzelmi széria",
+    "best": "Legjobb",
+    "largeBoard": "Nagy tábla (4 × 4)"
   }
 }

@@ -1,12 +1,12 @@
 {
   "name": "Lalao Teboka sy Efamira",
   "categoryName": "Lalao ho an’ny mpilalao roa",
-  "title": "Lalao Teboka sy Efamira An-tserasera | Lalao Maimaim-poana ho an’olona Roa",
-  "summary": "Lalao fohy ho an’ny mpilalao roa amin’ny finday iray.",
-  "description": "Mifandimby manao sisiny iray. Rehefa vita ny efamira iray dia mahazo isa iray ary afaka milalao indray. Izay manana efamira betsaka indrindra no mandresy. Tsy mila kaonty na aterineto.",
-  "keywords": "lalao teboka sy efamira, lalao efamira ho an’olona roa, manao tsipika amin’ny finday iray",
+  "title": "Lalao Teboka sy Efamira | Amin’ny solosaina na olona roa",
+  "summary": "Lalao Teboka sy Efamira: solosaina, finday iray na rohy.",
+  "description": "Mifandimby manao sisiny iray. Rehefa vita ny efamira iray dia mahazo isa iray ary afaka milalao indray. Izay manana efamira betsaka indrindra no mandresy. Milalaova amin’ny solosaina amin’ny ambaratonga telo, mizarà finday iray, na alefaso amin’ny rohy ny fihetsika.",
+  "keywords": "lalao teboka sy efamira, lalao efamira ho an’olona roa, manao tsipika amin’ny finday iray, lalao Lalao Teboka sy Efamira, Lalao Teboka sy Efamira ho an’ny roa, Lalao Teboka sy Efamira amin’ny solosaina, Lalao Teboka sy Efamira amin’ny namana",
   "steps": [
-    "Tsindrio “Lalao vaovao”. Ny Mpilalao 1 no manomboka.",
+    "Safidio ny mpifanandrina: ny solosaina, namana eto amin’ity finday ity, na namana amin’ny alalan’ny rohy.",
     "Manaova tsipika amin’izay sisiny mbola foana. Rehefa mahafeno efamira ianao dia mahazo isa iray sy fahafahana milalao indray.",
     "Rehefa voazara avokoa ny efamira dia izay manana isa ambony kokoa no mandresy."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Afaka milalao amin’ny finday iray ve ny olona roa?",
       "a": "Eny. Mifandimby milalao eo amin’ny efijery iray ihany ianareo. Mandeha ato amin’ity mpitety tranonkala ity ny lalao; tsy mila kaonty na mpizara."
+    },
+    {
+      "q": "Ahoana no filalaovana amin’ny namana amin’ny alalan’ny rohy?",
+      "a": "Ataovy ny fihetsikao, tsindrio “Alefaso” ary zarao ny rohy. Sokafan’ny namanao izy, milalao izy, dia mandefa rohy vaovao. Ao anatin’ny rohy ny fihetsika, ka tsy mila kaonty na miara-misokatra an-tserasera."
+    },
+    {
+      "q": "Inona no tehirizin’ny lalao?",
+      "a": "Ny safidinao sy ny fandresenao misesy amin’ny solosaina ihany, ato amin’ity mpitety tranonkala ity. Ny mandao lalao tsy vita rehefa avy nanao fihetsika dimy na mihoatra ianao dia mamarana ny fandresena misesy ankehitriny."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Mitovy isa.",
     "newGame": "Lalao vaovao",
     "share": "Zarao ny vokatra",
-    "resultTitle": "Vokatra",
     "resultShared": "Vonona hozaraina ny vokatra.",
     "shareUnavailable": "Tsy afaka mizara amin’ity mpitety tranonkala ity.",
     "fullscreen": "Efijery feno",
-    "gameName": "Lalao Teboka sy Efamira"
+    "gameName": "Lalao Teboka sy Efamira",
+    "opponent": "Mpifanandrina",
+    "computer": "Solosaina",
+    "onePhone": "Finday iray",
+    "byLink": "Amin’ny rohy",
+    "level": "Ambaratonga",
+    "easy": "Mora",
+    "medium": "Antonony",
+    "hard": "Sarotra",
+    "undo": "Averina",
+    "you": "Ianao",
+    "friend": "Namana",
+    "sendMove": "Alefaso",
+    "waiting": "Alefaso ity fihetsika ity, dia andraso ny rohin’ny namanao.",
+    "streak": "Fandresena misesy",
+    "best": "Tsara indrindra",
+    "largeBoard": "Solaitrabe lehibe (4 × 4)"
   }
 }

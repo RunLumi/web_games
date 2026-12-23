@@ -1,12 +1,12 @@
 {
   "name": "Punkte und Kästchen",
   "categoryName": "Zwei-Spieler-Spiele",
-  "title": "Punkte und Kästchen online | Kostenloses Spiel für zwei",
-  "summary": "Ein schnelles Spiel für zwei auf einem Handy.",
-  "description": "Zeichnet abwechselnd eine Linie. Wer ein Kästchen schließt, erhält einen Punkt und ist noch einmal dran. Wer die meisten Kästchen hat, gewinnt. Kein Konto und keine Internetverbindung nötig.",
-  "keywords": "Punkte und Kästchen, Gitterspiel für zwei, Kästchen zeichnen",
+  "title": "Punkte und Kästchen online | Gegen Computer oder zu zweit",
+  "summary": "Punkte und Kästchen: gegen Computer, an einem Handy oder per Link.",
+  "description": "Zeichnet abwechselnd eine Linie. Wer ein Kästchen schließt, erhält einen Punkt und ist noch einmal dran. Wer die meisten Kästchen hat, gewinnt. Spiele in drei Stufen gegen den Computer, spiele zu zweit an einem Handy oder schicke Züge als Links. Ohne Konto.",
+  "keywords": "Punkte und Kästchen, Gitterspiel für zwei, Kästchen zeichnen, Punkte und Kästchen gegen computer, Punkte und Kästchen mit freunden",
   "steps": [
-    "Tippe auf Neues Spiel. Spieler 1 beginnt.",
+    "Wähle einen Gegner: den Computer, einen Freund an diesem Handy oder einen Freund per Link.",
     "Zeichne eine freie Linie. Ein geschlossenes Kästchen bringt einen Punkt und einen weiteren Zug.",
     "Sind alle Kästchen vergeben, gewinnt der höhere Punktestand."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Können zwei Personen auf einem Handy spielen?",
       "a": "Ja. Ihr spielt abwechselnd auf demselben Bildschirm. Das Spiel läuft im Browser und braucht weder Konto noch Server."
+    },
+    {
+      "q": "Wie spiele ich per Link gegen einen Freund?",
+      "a": "Mach deinen Zug, tippe auf Zug senden und teile den Link. Dein Freund öffnet ihn, zieht und schickt einen neuen Link zurück. Die Züge stecken im Link, ihr braucht also keine Konten und müsst nicht gleichzeitig online sein."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien gegen den Computer, und zwar in diesem Browser. Wenn du ein unfertiges Spiel nach fünf oder mehr eigenen Zügen verlässt, endet deine aktuelle Siegesserie."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Unentschieden.",
     "newGame": "Neues Spiel",
     "share": "Ergebnis teilen",
-    "resultTitle": "Ergebnis",
     "resultShared": "Ergebnis zum Teilen bereit.",
     "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
     "fullscreen": "Vollbild",
-    "gameName": "Punkte und Kästchen"
+    "gameName": "Punkte und Kästchen",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "byLink": "Per Link",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "undo": "Rückgängig",
+    "you": "Du",
+    "friend": "Freund",
+    "sendMove": "Zug senden",
+    "waiting": "Sende diesen Zug und warte dann auf den Link deines Freundes.",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "largeBoard": "Großes Brett (4 × 4)"
   }
 }

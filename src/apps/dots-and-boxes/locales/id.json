@@ -1,12 +1,12 @@
 {
   "name": "Titik dan kotak",
   "categoryName": "Permainan untuk dua orang",
-  "title": "Titik dan Kotak Online | Gim Gratis untuk Dua Orang",
-  "summary": "Gim cepat untuk dua orang di satu ponsel.",
-  "description": "Bergiliran menggambar garis. Menutup kotak memberi satu poin dan giliran tambahan. Pemain dengan kotak terbanyak menang. Tidak perlu akun atau internet.",
-  "keywords": "titik dan kotak, gim kisi dua pemain, gambar kotak di ponsel",
+  "title": "Titik dan kotak Online | Lawan Komputer atau 2 Pemain",
+  "summary": "Titik dan kotak: lawan komputer, satu ponsel, atau tautan.",
+  "description": "Bergiliran menggambar garis. Menutup kotak memberi satu poin dan giliran tambahan. Pemain dengan kotak terbanyak menang. Lawan komputer dalam tiga tingkat, berbagi satu ponsel, atau kirim langkah ke teman lewat tautan. Tanpa akun.",
+  "keywords": "titik dan kotak, gim kisi dua pemain, gambar kotak di ponsel, game Titik dan kotak, Titik dan kotak lawan komputer",
   "steps": [
-    "Ketuk Gim baru. Pemain 1 mulai.",
+    "Pilih lawan: komputer, teman di ponsel ini, atau teman lewat tautan.",
     "Gambar sisi yang kosong. Kotak yang selesai memberi poin dan giliran tambahan.",
     "Setelah semua kotak terisi, skor tertinggi menang."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Bisakah dua orang bermain di satu ponsel?",
       "a": "Bisa. Bermainlah bergantian di layar yang sama. Gim berjalan di browser tanpa akun atau server."
+    },
+    {
+      "q": "Bagaimana cara bermain dengan teman lewat tautan?",
+      "a": "Jalankan langkah Anda, ketuk Kirim langkah, lalu bagikan tautannya. Teman Anda membukanya, bermain, dan mengirim balik tautan baru. Langkah dibawa di dalam tautan, jadi tidak perlu akun atau online pada waktu yang sama."
+    },
+    {
+      "q": "Apa yang disimpan gim ini?",
+      "a": "Hanya pengaturan dan rentetan kemenangan Anda melawan komputer, di browser ini. Meninggalkan gim yang belum selesai setelah Anda melakukan lima langkah atau lebih akan mengakhiri rentetan kemenangan saat ini."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Seri.",
     "newGame": "Gim baru",
     "share": "Bagikan hasil",
-    "resultTitle": "Hasil",
     "resultShared": "Hasil siap dibagikan.",
     "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
     "fullscreen": "Layar penuh",
-    "gameName": "Titik dan kotak"
+    "gameName": "Titik dan kotak",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu ponsel",
+    "byLink": "Via tautan",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit",
+    "undo": "Urungkan",
+    "you": "Anda",
+    "friend": "Teman",
+    "sendMove": "Kirim langkah",
+    "waiting": "Kirim langkah ini, lalu tunggu tautan dari teman Anda.",
+    "streak": "Menang beruntun",
+    "best": "Terbaik",
+    "largeBoard": "Papan besar (4 × 4)"
   }
 }

@@ -15,7 +15,18 @@ import { NextGames } from './next-games';
 import { platform } from './platform';
 import { buildShareMessage, shareResultLines } from './share';
 import { emptyRecord, parseRecord, recordResult, type TurnRecord } from './turn-record';
-import { levels, markOf, sideToMove, type Level, type Side, type Turns } from './turns';
+import {
+  lastMoveOf,
+  lastSide,
+  levels,
+  markOf,
+  moveCountOf,
+  otherSide,
+  turnOf,
+  type Level,
+  type Side,
+  type Turns,
+} from './turns';
 import { useComputer } from './use-computer';
 import { useGameFullscreen } from './use-game-fullscreen';
 import { XoMark } from './xo-mark';
@@ -33,6 +44,8 @@ export type TurnEngine<R extends string, G extends Turns<R>> = {
   replay: (rule: R, moves: readonly number[]) => G;
   /** Only asked for a won game. */
   winnerOf: (game: G) => Side;
+  /** Points per side, for games won on points. */
+  scoreOf?: (game: G) => readonly [number, number];
   chooseMove: (game: G, level: Level, seed: number) => number;
   startWorker: () => Worker;
   moveFragment: (game: G) => string;
@@ -46,6 +59,7 @@ export type BoardView<G> = {
   /** A square picked by touch and not yet played. */
   aim: number | null;
   format: (value: number) => string;
+  nameOf: (side: Side) => string;
   onAim: (cell: number) => void;
   onPlay: (cell: number) => void;
 };
@@ -62,6 +76,10 @@ type TurnGameProps<R extends string, G extends Turns<R>> = Pick<AppProps, 'lang'
   hint?: (game: G) => ReactNode;
   /** Extra fields for `render_game_to_text`. */
   describe: (game: G) => Record<string, unknown>;
+  /** What two people on one phone are called. X and O unless the game has other names. */
+  sideName?: (side: Side) => string;
+  /** The small picture of a side beside the status. */
+  sideMark?: (side: Side, className: string) => ReactNode;
   /** False when a touch plays at once, so there is no aimed square to confirm. */
   hasPlaceButton?: boolean;
   children: (view: BoardView<G>) => ReactNode;
@@ -80,8 +98,7 @@ type Match<G> = {
 /** From here on, walking away from the computer counts as a loss. */
 const MOVES_THAT_COMMIT = 5;
 
-const ownMoveCount = (moveCount: number, side: Side) =>
-  Math.floor((moveCount + (side === 1 ? 1 : 0)) / 2);
+const drawXoMark = (side: Side, className: string) => <XoMark side={side} className={className} />;
 
 const randomSeed = () => crypto.getRandomValues(new Uint32Array(1))[0];
 
@@ -100,6 +117,8 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   boardNews,
   hint,
   describe,
+  sideName = markOf,
+  sideMark = drawXoMark,
   hasPlaceButton = true,
   children,
 }: TurnGameProps<R, G>) {
@@ -113,7 +132,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   const linkedMatch = (game: G): Match<G> => ({
     mode: 'byLink',
     game,
-    mySide: sideToMove(game.moves.length),
+    mySide: game.status === 'playing' ? turnOf(game) : otherSide(lastSide(game)),
     received: game.moves.length,
     seed: 0,
   });
@@ -132,11 +151,12 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   const { level } = record;
   const format = gameNumberFormatter(lang).format;
   const playing = game.status === 'playing';
-  const turn = sideToMove(game.moves.length);
+  const turn = turnOf(game);
   const isMyTurn = playing && (mode === 'onePhone' || turn === mySide);
   const myMoves = game.moves.length - received;
   const isUnderway = playing && (mode === 'computer' ? game.moves.length > 1 : game.moves.length > 0);
-  const mustSend = mode === 'byLink' && myMoves > 0;
+  // A move that keeps the turn is not sent yet: the friend could not answer it.
+  const mustSend = mode === 'byLink' && myMoves > 0 && !isMyTurn;
   const streak = record.streaks[level];
   /** Take turns going first against the computer, but only after a finished game. */
   const nextSide: Side = mode !== 'computer' ? 1 : playing ? mySide : mySide === 1 ? 2 : 1;
@@ -157,7 +177,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   const isCommitted = (changed: G) =>
     mode === 'computer' &&
     changed.status === 'playing' &&
-    ownMoveCount(changed.moves.length, mySide) >= MOVES_THAT_COMMIT;
+    moveCountOf(changed, mySide) >= MOVES_THAT_COMMIT;
 
   /** Store a committed game as lost until it ends, so closing or reloading the page also leaves it. */
   function storeWhilePlaying(changed: G) {
@@ -223,8 +243,8 @@ export function TurnGame<R extends string, G extends Turns<R>>({
         opponent: mode,
         level,
         rule: game.rule,
-        turn: markOf(turn),
-        mySide: markOf(mySide),
+        turn: sideName(turn),
+        mySide: sideName(mySide),
         moves: game.moves,
         ...describe(game),
         aim,
@@ -236,7 +256,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
       delete window.render_game_to_text;
       delete window.advanceTime;
     };
-  }, [game, mode, level, turn, mySide, aim, streak, fullScreen.active, describe]);
+  }, [game, mode, level, turn, mySide, aim, streak, fullScreen.active, describe, sideName]);
 
   function play(cell: number) {
     const changed = engine.playMove(game, cell);
@@ -268,18 +288,15 @@ export function TurnGame<R extends string, G extends Turns<R>>({
 
   function undo() {
     // Against the computer, take back its reply too, so it is the player's turn again.
-    const steps = mode === 'computer' && turn === mySide ? 2 : 1;
-    const changed = engine.replay(game.rule, game.moves.slice(0, -steps));
+    const kept = mode === 'computer' ? lastMoveOf(game, mySide) : game.moves.length - 1;
+    const changed = engine.replay(game.rule, game.moves.slice(0, kept));
     setMatch({ ...match, game: changed });
     storeWhilePlaying(changed);
     clearTurn();
   }
 
   const canUndo =
-    playing &&
-    (mode === 'computer'
-      ? turn === mySide && game.moves.length >= 2 + (mySide === 2 ? 1 : 0)
-      : myMoves > 0);
+    playing && (mode === 'computer' ? turn === mySide && lastMoveOf(game, mySide) >= 0 : myMoves > 0);
 
   function newGame() {
     if (isCommitted(game)) {
@@ -309,8 +326,12 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   }
 
   async function shareResult() {
-    const score = game.status === 'draw' ? '½–½' : engine.winnerOf(game) === 1 ? '1–0' : '0–1';
-    const mine = game.status === 'draw' || mySide === 1 ? score : [...score].reverse().join('');
+    const half = game.status === 'draw' ? '½' : null;
+    const [first, second] = engine.scoreOf?.(game).map(format) ?? [
+      half ?? (engine.winnerOf(game) === 1 ? '1' : '0'),
+      half ?? (engine.winnerOf(game) === 2 ? '1' : '0'),
+    ];
+    const mine = mySide === 1 ? `${first}–${second}` : `${second}–${first}`;
     const lines =
       mode === 'computer'
         ? [
@@ -318,12 +339,17 @@ export function TurnGame<R extends string, G extends Turns<R>>({
             `${ui.computer} (${ui[level]}): ${mine}`,
             ...(streak.now > 1 ? [`${ui.streak}: ${format(streak.now)}`] : []),
           ]
-        : [ui.gameName, `X ${score} O`];
+        : [
+            ui.gameName,
+            engine.scoreOf
+              ? `${sideName(1)}: ${first} · ${sideName(2)}: ${second}`
+              : `${sideName(1)} ${first}–${second} ${sideName(2)}`,
+          ];
     setNotice(await shareResultLines(lines, ui));
   }
 
   function nameOf(side: Side) {
-    if (mode === 'onePhone') return markOf(side);
+    if (mode === 'onePhone') return sideName(side);
     if (side === mySide) return ui.you;
     return mode === 'computer' ? ui.computer : ui.friend;
   }
@@ -340,6 +366,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
     canPlay: isMyTurn,
     aim,
     format,
+    nameOf,
     onAim: setAim,
     onPlay: play,
   };
@@ -366,9 +393,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
       </fieldset>
 
       <p className={`${prefix}-status`} role="status">
-        {game.status !== 'draw' && (
-          <XoMark side={playing ? turn : engine.winnerOf(game)} className={`${prefix}-mark`} />
-        )}
+        {game.status !== 'draw' && sideMark(playing ? turn : engine.winnerOf(game), `${prefix}-mark`)}
         <span>{statusText()}</span>
         {hintNow && <span className={`${prefix}-hint`}>{hintNow}</span>}
         <span className="sr-only">{boardNews(view)}</span>

@@ -23,6 +23,7 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     slug: 'dots-and-boxes',
     replay: 'New game',
     finish: async (page) => {
+      await press(page, 'One phone');
       for (const edge of await page.locator('.dots-grid button').all()) await edge.click();
     },
   },

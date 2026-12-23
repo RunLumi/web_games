@@ -1,12 +1,12 @@
 {
   "name": "Kropki i kwadraty",
   "categoryName": "Gry dla dwóch osób",
-  "title": "Kropki i kwadraty online | Darmowa gra dla dwóch",
-  "summary": "Szybka gra dla dwóch osób na jednym telefonie.",
-  "description": "Rysujcie linie na zmianę. Zamknięcie kwadratu daje punkt i dodatkowy ruch. Wygrywa osoba, która zdobędzie więcej kwadratów. Konto i internet nie są potrzebne.",
-  "keywords": "kropki i kwadraty, gra planszowa dla dwóch, rysowanie kwadratów na telefonie",
+  "title": "Kropki i kwadraty online | Z komputerem lub dla 2 graczy",
+  "summary": "Kropki i kwadraty: z komputerem, na telefonie lub przez link.",
+  "description": "Rysujcie linie na zmianę. Zamknięcie kwadratu daje punkt i dodatkowy ruch. Wygrywa osoba, która zdobędzie więcej kwadratów. Graj z komputerem na trzech poziomach, we dwoje na jednym telefonie lub wysyłaj znajomemu ruchy jako linki. Bez konta.",
+  "keywords": "kropki i kwadraty, gra planszowa dla dwóch, rysowanie kwadratów na telefonie, Kropki i kwadraty z komputerem, Kropki i kwadraty ze znajomym",
   "steps": [
-    "Dotknij Nowa gra. Zaczyna gracz 1.",
+    "Wybierz przeciwnika: komputer, znajomego przy tym telefonie lub znajomego przez link.",
     "Narysuj wolną linię. Zamknięcie kwadratu daje punkt i dodatkowy ruch.",
     "Gdy wszystkie kwadraty są zajęte, wygrywa wyższy wynik."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Czy dwie osoby mogą grać na jednym telefonie?",
       "a": "Tak. Grajcie na zmianę na tym samym ekranie. Gra działa w przeglądarce, bez konta i serwera."
+    },
+    {
+      "q": "Jak grać ze znajomym przez link?",
+      "a": "Wykonaj ruch, dotknij Wyślij ruch i udostępnij link. Znajomy otwiera go, gra i odsyła nowy link. Ruchy są zapisane w linku, więc nie potrzebujecie kont ani nie musicie być online w tym samym czasie."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko Twoje ustawienia i serie zwycięstw z komputerem, w tej przeglądarce. Opuszczenie nieukończonej gry po wykonaniu co najmniej pięciu własnych ruchów przerywa bieżącą serię zwycięstw."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Remis.",
     "newGame": "Nowa gra",
     "share": "Udostępnij wynik",
-    "resultTitle": "Wynik",
     "resultShared": "Wynik jest gotowy do udostępnienia.",
     "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
     "fullscreen": "Pełny ekran",
-    "gameName": "Kropki i kwadraty"
+    "gameName": "Kropki i kwadraty",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "byLink": "Przez link",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "undo": "Cofnij",
+    "you": "Ty",
+    "friend": "Znajomy",
+    "sendMove": "Wyślij ruch",
+    "waiting": "Wyślij ten ruch i poczekaj na link od znajomego.",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord",
+    "largeBoard": "Duża plansza (4 × 4)"
   }
 }

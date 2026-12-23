@@ -1,12 +1,12 @@
 {
   "name": "Pika dhe katrorë",
   "categoryName": "Lojëra për dy veta",
-  "title": "Pika dhe katrorë online | Lojë falas për dy",
-  "summary": "Lojë e shpejtë për dy veta në një telefon.",
-  "description": "Vizatoni me radhë një vijë. Mbyllja e katrorit jep pikë dhe një radhë tjetër. Fiton ai që merr më shumë katrorë. Nuk duhet llogari ose internet.",
-  "keywords": "pika dhe katrorë, lojë rrjete për dy, vizato katrorë në telefon",
+  "title": "Pika dhe katrorë online | Me kompjuterin ose për dy lojtarë",
+  "summary": "Pika dhe katrorë: me kompjuterin, një telefon ose lidhje.",
+  "description": "Vizatoni me radhë një vijë. Mbyllja e katrorit jep pikë dhe një radhë tjetër. Fiton ai që merr më shumë katrorë. Luaj me kompjuterin në tre nivele, ndani një telefon ose dërgo lëvizjet si lidhje. Pa llogari.",
+  "keywords": "pika dhe katrorë, lojë rrjete për dy, vizato katrorë në telefon, Pika dhe katrorë me kompjuterin, Pika dhe katrorë me shokë",
   "steps": [
-    "Shtyp Lojë e re. Fillon lojtari 1.",
+    "Zgjidh kundërshtarin: kompjuterin, një mik në këtë telefon ose një mik me lidhje.",
     "Vizato një anë të lirë. Mbyllja e katrorit jep pikë dhe një radhë tjetër.",
     "Kur të gjithë katrorët merren, fiton rezultati më i lartë."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "A mund të luajnë dy veta në një telefon?",
       "a": "Po. Luani me radhë në të njëjtin ekran. Loja punon në shfletues pa llogari ose server."
+    },
+    {
+      "q": "Si të luaj me një mik me lidhje?",
+      "a": "Bëj lëvizjen, prek „Dërgo lëvizjen“ dhe ndaje lidhjen. Miku e hap, luan dhe të kthen një lidhje të re. Lëvizjet udhëtojnë brenda lidhjes, ndaj nuk ju duhen llogari e as të jeni online në të njëjtën kohë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Vetëm cilësimet e tua dhe seritë e fitoreve kundër kompjuterit, në këtë shfletues. Nëse largohesh nga një lojë e papërfunduar pasi ke bërë pesë ose më shumë lëvizje të tuat, seria aktuale përfundon."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Barazim.",
     "newGame": "Lojë e re",
     "share": "Ndaj rezultatin",
-    "resultTitle": "Rezultati",
     "resultShared": "Rezultati është gati për t'u ndarë.",
     "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
     "fullscreen": "Ekran i plotë",
-    "gameName": "Pika dhe katrorë"
+    "gameName": "Pika dhe katrorë",
+    "opponent": "Kundërshtari",
+    "computer": "Kompjuteri",
+    "onePhone": "Një telefon",
+    "byLink": "Me lidhje",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "medium": "Mesatar",
+    "hard": "Vështirë",
+    "undo": "Zhbëj",
+    "you": "Ti",
+    "friend": "Miku",
+    "sendMove": "Dërgo lëvizjen",
+    "waiting": "Dërgoje këtë lëvizje, pastaj prit lidhjen e mikut.",
+    "streak": "Fitore radhazi",
+    "best": "Rekordi",
+    "largeBoard": "Tabelë e madhe (4 × 4)"
   }
 }

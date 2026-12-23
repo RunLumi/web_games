@@ -1,12 +1,12 @@
 {
   "name": "Bodky a štvorce",
   "categoryName": "Hry pre dvoch",
-  "title": "Bodky a štvorce online | Bezplatná hra pre dvoch",
-  "summary": "Rýchla hra pre dvoch na jednom telefóne.",
-  "description": "Striedajte sa v kreslení čiar. Uzavretý štvorec prinesie bod a ďalší ťah. Vyhráva hráč s väčším počtom štvorcov. Účet ani internet netreba.",
-  "keywords": "bodky a štvorce, mriežková hra pre dvoch, kreslenie štvorcov v mobile",
+  "title": "Bodky a štvorce online | Proti počítaču alebo pre dvoch hráčov",
+  "summary": "Bodky a štvorce: s počítačom, na telefóne alebo cez odkaz.",
+  "description": "Striedajte sa v kreslení čiar. Uzavretý štvorec prinesie bod a ďalší ťah. Vyhráva hráč s väčším počtom štvorcov. Hrajte proti počítaču na troch úrovniach, na jednom telefóne alebo s priateľom cez odkaz. Účet netreba.",
+  "keywords": "bodky a štvorce, mriežková hra pre dvoch, kreslenie štvorcov v mobile, Bodky a štvorce proti počítaču, Bodky a štvorce s priateľom",
   "steps": [
-    "Ťuknite na Nová hra. Začína hráč 1.",
+    "Vyberte si súpera: počítač, priateľa pri tomto telefóne alebo priateľa cez odkaz.",
     "Nakreslite voľnú čiaru. Uzavretý štvorec dá bod a ďalší ťah.",
     "Keď sú všetky štvorce obsadené, vyhráva vyššie skóre."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Môžu hrať dvaja ľudia na jednom telefóne?",
       "a": "Áno. Striedajte sa na tej istej obrazovke. Hra beží v prehliadači bez účtu a servera."
+    },
+    {
+      "q": "Ako hrať s priateľom cez odkaz?",
+      "a": "Urobte ťah, ťuknite na „Poslať ťah“ a zdieľajte odkaz. Priateľ ho otvorí, zahrá a pošle späť nový odkaz. Ťahy sa prenášajú priamo v odkaze, takže nepotrebujete účty ani byť online v rovnakom čase."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Iba vaše nastavenia a série výhier proti počítaču, v tomto prehliadači. Ak opustíte nedohranú hru po piatich alebo viacerých vlastných ťahoch, aktuálna séria výhier sa skončí."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Remíza.",
     "newGame": "Nová hra",
     "share": "Zdieľať výsledok",
-    "resultTitle": "Výsledok",
     "resultShared": "Výsledok je pripravený na zdieľanie.",
     "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
     "fullscreen": "Celá obrazovka",
-    "gameName": "Bodky a štvorce"
+    "gameName": "Bodky a štvorce",
+    "opponent": "Súper",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Cez odkaz",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "undo": "Späť",
+    "you": "Vy",
+    "friend": "Priateľ",
+    "sendMove": "Poslať ťah",
+    "waiting": "Pošlite tento ťah a počkajte na odkaz od priateľa.",
+    "streak": "Séria výhier",
+    "best": "Rekord",
+    "largeBoard": "Veľká plocha (4 × 4)"
   }
 }

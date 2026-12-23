@@ -57,7 +57,7 @@ export function createServer(remote = false) {
     {
       title: 'Dots and Boxes rules',
       description:
-        'Replay a bounded list of legal same-screen Dots and Boxes moves and return the board, scores and next player. This tool does not connect players or save game state.',
+        'Replay a bounded list of legal Dots and Boxes moves and return the board, scores and next player. This tool does not connect players or save game state.',
       inputSchema: {
         rows: z.number().int().min(1).max(6).default(3),
         cols: z.number().int().min(1).max(6).default(3),

@@ -1,12 +1,12 @@
 {
   "name": "Prikker og felter",
   "categoryName": "Spil for to",
-  "title": "Prikker og felter online | Gratis spil for to",
-  "summary": "Et hurtigt spil for to på én telefon.",
-  "description": "Tegn en streg på skift. Lukker du et felt, får du et point og en ekstra tur. Den, der får flest felter, vinder. Konto og internet er ikke nødvendigt.",
-  "keywords": "prikker og felter, ternespil for to, tegn felter på mobilen",
+  "title": "Prikker og felter online | Mod computeren eller 2 spillere",
+  "summary": "Prikker og felter: mod computeren, på én telefon eller via link.",
+  "description": "Tegn en streg på skift. Lukker du et felt, får du et point og en ekstra tur. Den, der får flest felter, vinder. Spil mod computeren i tre niveauer, del én telefon, eller send træk til en ven som links. Ingen konto.",
+  "keywords": "prikker og felter, ternespil for to, tegn felter på mobilen, Prikker og felter mod computeren, Prikker og felter med venner",
   "steps": [
-    "Tryk på Nyt spil. Spiller 1 begynder.",
+    "Vælg en modstander: computeren, en ven på denne telefon eller en ven via link.",
     "Tegn en ledig streg. Et lukket felt giver et point og en ekstra tur.",
     "Når alle felter er taget, vinder den med flest point."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Kan to personer spille på én telefon?",
       "a": "Ja. Skiftes til at spille på samme skærm. Spillet kører i browseren uden konto eller server."
+    },
+    {
+      "q": "Hvordan spiller jeg med en ven via link?",
+      "a": "Lav dit træk, tryk på »Send træk«, og del linket. Din ven åbner det, spiller og sender et nyt link tilbage. Trækkene ligger i linket, så I behøver hverken konti eller at være online samtidig."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Kun dine indstillinger og dine sejrsstimer mod computeren, i denne browser. Forlader du et uafsluttet spil, efter at du selv har lavet fem eller flere træk, slutter den aktuelle sejrsstime."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Uafgjort.",
     "newGame": "Nyt spil",
     "share": "Del resultat",
-    "resultTitle": "Resultat",
     "resultShared": "Resultatet er klar til deling.",
     "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
     "fullscreen": "Fuld skærm",
-    "gameName": "Prikker og felter"
+    "gameName": "Prikker og felter",
+    "opponent": "Modstander",
+    "computer": "Computeren",
+    "onePhone": "Én telefon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "undo": "Fortryd",
+    "you": "Du",
+    "friend": "Ven",
+    "sendMove": "Send træk",
+    "waiting": "Send dette træk, og vent så på din vens link.",
+    "streak": "Sejrsstime",
+    "best": "Rekord",
+    "largeBoard": "Stort bræt (4 × 4)"
   }
 }

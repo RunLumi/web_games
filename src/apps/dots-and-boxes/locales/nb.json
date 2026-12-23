@@ -1,12 +1,12 @@
 {
   "name": "Prikker og ruter",
   "categoryName": "Spill for to",
-  "title": "Prikker og ruter på nett | Gratis spill for to",
-  "summary": "Et raskt spill for to på én telefon.",
-  "description": "Tegn en linje annenhver gang. Når du lukker en rute, får du poeng og en ekstra tur. Den som tar flest ruter, vinner. Konto og internett er ikke nødvendig.",
-  "keywords": "prikker og ruter, rutenettspill for to, tegn ruter på mobilen",
+  "title": "Prikker og ruter på nett | Mot datamaskinen eller 2 spillere",
+  "summary": "Prikker og ruter: mot datamaskinen, på én telefon eller via lenke.",
+  "description": "Tegn en linje annenhver gang. Når du lukker en rute, får du poeng og en ekstra tur. Den som tar flest ruter, vinner. Spill mot datamaskinen på tre nivåer, del én telefon, eller send trekk til en venn som lenker. Uten konto.",
+  "keywords": "prikker og ruter, rutenettspill for to, tegn ruter på mobilen, Prikker og ruter mot datamaskinen, Prikker og ruter med venner",
   "steps": [
-    "Trykk på Nytt spill. Spiller 1 begynner.",
+    "Velg motstander: datamaskinen, en venn på denne telefonen eller en venn via lenke.",
     "Tegn en ledig linje. En lukket rute gir poeng og en ekstra tur.",
     "Når alle rutene er tatt, vinner den med flest poeng."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Kan to personer spille på én telefon?",
       "a": "Ja. Bytt på å spille på samme skjerm. Spillet kjører i nettleseren uten konto eller server."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn via lenke?",
+      "a": "Gjør trekket ditt, trykk på Send trekk og del lenken. Vennen din åpner den, spiller og sender en ny lenke tilbake. Trekkene følger med i lenken, så dere trenger ikke kontoer eller å være på nett samtidig."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bare innstillingene dine og seiersrekkene mot datamaskinen, i denne nettleseren. Forlater du et uferdig spill etter fem eller flere egne trekk, brytes den nåværende seiersrekken."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Uavgjort.",
     "newGame": "Nytt spill",
     "share": "Del resultat",
-    "resultTitle": "Resultat",
     "resultShared": "Resultatet er klart til å deles.",
     "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
     "fullscreen": "Fullskjerm",
-    "gameName": "Prikker og ruter"
+    "gameName": "Prikker og ruter",
+    "opponent": "Motstander",
+    "computer": "Datamaskin",
+    "onePhone": "Én telefon",
+    "byLink": "Via lenke",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "undo": "Angre",
+    "you": "Du",
+    "friend": "Venn",
+    "sendMove": "Send trekk",
+    "waiting": "Send dette trekket, og vent så på lenken fra vennen din.",
+    "streak": "Seiersrekke",
+    "best": "Rekord",
+    "largeBoard": "Stort brett (4 × 4)"
   }
 }

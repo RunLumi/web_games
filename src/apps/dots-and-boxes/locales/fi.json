@@ -1,12 +1,12 @@
 {
   "name": "Pisteet ja ruudut",
   "categoryName": "Kahden pelaajan pelit",
-  "title": "Pisteet ja ruudut verkossa | Ilmainen kahden pelaajan peli",
-  "summary": "Nopea kahden pelaajan peli yhdellä puhelimella.",
-  "description": "Piirtäkää viivoja vuorotellen. Ruudun sulkeminen tuo pisteen ja uuden vuoron. Eniten ruutuja kerännyt voittaa. Tiliä tai verkkoyhteyttä ei tarvita.",
-  "keywords": "pisteet ja ruudut, kahden pelaajan ruutupeli, ruutujen piirtäminen puhelimella",
+  "title": "Pisteet ja ruudut netissä | Tietokonetta vastaan tai kaksinpeli",
+  "summary": "Pisteet ja ruudut: konetta vastaan, puhelimella tai linkillä.",
+  "description": "Piirtäkää viivoja vuorotellen. Ruudun sulkeminen tuo pisteen ja uuden vuoron. Eniten ruutuja kerännyt voittaa. Pelaa tietokonetta vastaan kolmella tasolla, jakakaa puhelin tai lähetä siirrot linkkeinä. Ei tiliä.",
+  "keywords": "pisteet ja ruudut, kahden pelaajan ruutupeli, ruutujen piirtäminen puhelimella, Pisteet ja ruudut peli, Pisteet ja ruudut kaksinpeli, Pisteet ja ruudut kaverin kanssa",
   "steps": [
-    "Napauta Uusi peli. Pelaaja 1 aloittaa.",
+    "Valitse vastustaja: tietokone, kaveri tällä puhelimella tai kaveri linkin kautta.",
     "Piirrä vapaa viiva. Ruudun sulkeminen tuo pisteen ja lisävuoron.",
     "Kun kaikki ruudut on täytetty, suurempi pistemäärä voittaa."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Voiko kaksi ihmistä pelata yhdellä puhelimella?",
       "a": "Kyllä. Pelatkaa vuorotellen samalla näytöllä. Peli toimii selaimessa ilman tiliä tai palvelinta."
+    },
+    {
+      "q": "Miten pelaan kaverin kanssa linkillä?",
+      "a": "Tee siirtosi, napauta ”Lähetä siirto” ja jaa linkki. Kaverisi avaa sen, pelaa ja lähettää takaisin uuden linkin. Siirrot kulkevat linkin mukana, joten tilejä ei tarvita eikä teidän tarvitse olla verkossa samaan aikaan."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi tietokonetta vastaan, tähän selaimeen. Keskeneräisen pelin jättäminen sen jälkeen, kun olet tehnyt vähintään viisi omaa siirtoa, katkaisee nykyisen voittoputken."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Tasapeli.",
     "newGame": "Uusi peli",
     "share": "Jaa tulos",
-    "resultTitle": "Tulos",
     "resultShared": "Tulos on valmis jaettavaksi.",
     "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
     "fullscreen": "Koko näyttö",
-    "gameName": "Pisteet ja ruudut"
+    "gameName": "Pisteet ja ruudut",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "byLink": "Linkillä",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "undo": "Kumoa",
+    "you": "Sinä",
+    "friend": "Kaveri",
+    "sendMove": "Lähetä siirto",
+    "waiting": "Lähetä tämä siirto ja odota sitten kaverisi linkkiä.",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "largeBoard": "Iso lauta (4 × 4)"
   }
 }

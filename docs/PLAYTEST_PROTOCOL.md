@@ -15,7 +15,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 
 | Game                        | Give only this task                                                               |
 | --------------------------- | --------------------------------------------------------------------------------- |
-| Dots and Boxes              | Play a round with the other person beside you.                                    |
+| Dots and Boxes              | Play a round against the computer or the person beside you.                       |
 | Mental Math Sprint          | Start a round and answer until it ends.                                           |
 | Custom Word Group Puzzle    | Create a puzzle, open its link on another phone and solve it.                     |
 | Secret Word Party           | Set up three players, pass the phone, then finish the discussion and reveal.      |

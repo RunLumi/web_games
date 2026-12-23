@@ -1,12 +1,12 @@
 {
   "name": "Punktid ja ruudud",
   "categoryName": "Kahe mängija mängud",
-  "title": "Punktid ja ruudud veebis | Tasuta mäng kahele",
-  "summary": "Kiire mäng kahele ühes telefonis.",
-  "description": "Joonistage kordamööda joon. Ruudu sulgemine annab punkti ja lisakäigu. Võidab mängija, kes saab rohkem ruute. Kontot ega internetti pole vaja.",
-  "keywords": "punktid ja ruudud, kahe mängija ruudustikumäng, ruutude joonistamine telefonis",
+  "title": "Punktid ja ruudud võrgus | Arvuti vastu või kahele mängijale",
+  "summary": "Punktid ja ruudud: arvuti vastu, ühes telefonis või lingiga.",
+  "description": "Joonistage kordamööda joon. Ruudu sulgemine annab punkti ja lisakäigu. Võidab mängija, kes saab rohkem ruute. Mängi arvuti vastu kolmel tasemel, jagage üht telefoni või saada käigud sõbrale linkidena. Kontot pole vaja.",
+  "keywords": "punktid ja ruudud, kahe mängija ruudustikumäng, ruutude joonistamine telefonis, Punktid ja ruudud sõbraga",
   "steps": [
-    "Vajuta Uus mäng. Alustab mängija 1.",
+    "Vali vastane: arvuti, sõber selles telefonis või sõber lingi kaudu.",
     "Joonista vaba külg. Ruudu sulgemine annab punkti ja lisakäigu.",
     "Kui kõik ruudud on võetud, võidab suurema punktisummaga mängija."
   ],
@@ -15,6 +15,14 @@
     {
       "q": "Kas kaks inimest saavad mängida ühes telefonis?",
       "a": "Jah. Mängige samal ekraanil kordamööda. Mäng töötab brauseris ega vaja kontot ega serverit."
+    },
+    {
+      "q": "Kuidas mängida sõbraga lingi kaudu?",
+      "a": "Tee oma käik, vajuta „Saada käik“ ja jaga linki. Sõber avab selle, mängib ja saadab uue lingi tagasi. Käigud liiguvad lingi sees, nii et kontosid pole vaja ega pea ka korraga võrgus olema."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu seaded ja võiduseeriad arvuti vastu, siinses brauseris. Pooleli mängust lahkumine pärast seda, kui oled teinud vähemalt viis oma käiku, lõpetab käimasoleva võiduseeria."
     }
   ],
   "ui": {
@@ -37,10 +45,25 @@
     "draw": "Viik.",
     "newGame": "Uus mäng",
     "share": "Jaga tulemust",
-    "resultTitle": "Tulemus",
     "resultShared": "Tulemus on jagamiseks valmis.",
     "shareUnavailable": "Selles brauseris ei saa jagada.",
     "fullscreen": "Täisekraan",
-    "gameName": "Punktid ja ruudud"
+    "gameName": "Punktid ja ruudud",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "byLink": "Lingiga",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "undo": "Võta tagasi",
+    "you": "Sina",
+    "friend": "Sõber",
+    "sendMove": "Saada käik",
+    "waiting": "Saada see käik ja oota siis sõbra linki.",
+    "streak": "Võiduseeria",
+    "best": "Parim",
+    "largeBoard": "Suur laud (4 × 4)"
   }
 }
