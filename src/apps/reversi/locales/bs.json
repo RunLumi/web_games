@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Igre za dvoje",
+  "title": "Reversi online | Protiv računara ili udvoje",
+  "summary": "Opkolite žetone i okrenite ih: protiv računara, na jednom telefonu ili putem linka.",
+  "description": "Opkolite protivnikove žetone s dva svoja da ih okrenete i na kraju ih imajte najviše. Igrajte protiv računara na tri nivoa, na jednom telefonu ili šaljite poteze prijatelju kao linkove. Nalog nije potreban.",
+  "keywords": "reversi, reversi online, reversi protiv računara, reversi za dvoje, reversi s prijateljem",
+  "steps": [
+    "Izaberite protivnika: računar, prijatelja na ovom telefonu ili prijatelja putem linka.",
+    "Tamni igra prvi. Postavite žeton tako da se jedan ili više protivničkih žetona nađu u ravnoj liniji između njega i drugog vašeg žetona. Ti se žetoni okreću u vašu boju. Tačke označavaju polja koja možete koristiti.",
+    "Strana koja nema takvo polje preskače potez. Kada nijedna strana ne može igrati, pobjeđuje ona s više žetona."
+  ],
+  "example": "Tamni ima jedan žeton u redu, zatim slijede dva svijetla žetona i prazno polje. Tamni igra na prazno polje i oba svijetla žetona postaju tamna.",
+  "faqs": [
+    {
+      "q": "Koja je dobra strategija?",
+      "a": "Zauzmite uglove, jer se žeton u uglu više nikada ne može okrenuti. Izbjegavajte polja pored praznog ugla, jer često prepuštaju ugao protivniku. Na početku igre važnije je imati mnogo polja za izbor nego mnogo žetona."
+    },
+    {
+      "q": "Mogu li vidjeti koji će se žetoni okrenuti?",
+      "a": "Da. Pokažite mišem na označeno polje ili zadržite prst na njemu i ti će žetoni biti uokvireni. Zadržavanje ih samo prikazuje; brzi dodir igra potez."
+    },
+    {
+      "q": "Šta mijenja mala ploča?",
+      "a": "Ima 6 × 6 polja umjesto 8 × 8, pa je igra kraća. Pravila su ista."
+    },
+    {
+      "q": "Kako da igram s prijateljem putem linka?",
+      "a": "Odigrajte potez, dodirnite „Pošalji potez“ i podijelite link. Prijatelj ga otvori, odigra i pošalje novi link nazad. Potezi putuju unutar linka, pa vam ne trebaju nalozi niti da budete na mreži u isto vrijeme."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo vaše postavke i nizove pobjeda protiv računara, u ovom pregledniku. Ako napustite nezavršenu igru nakon pet ili više svojih poteza, trenutni niz pobjeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobjeđuje:",
+    "draw": "Neriješeno.",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "gameName": "Reversi",
+    "boardLabel": "Ploča za reversi",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan tel.",
+    "byLink": "Putem linka",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "undo": "Vrati",
+    "you": "Vi",
+    "friend": "Prijatelj",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošaljite ovaj potez, pa sačekajte prijateljev link.",
+    "streak": "Niz pobjeda",
+    "best": "Rekord",
+    "dark": "Tamni",
+    "light": "Svijetli",
+    "pass": "nema poteza, red se preskače",
+    "smallBoard": "Mala ploča (6 × 6)"
+  }
+}

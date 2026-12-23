@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Mga dula para sa duha",
+  "title": "Reversi Online | Batok sa Kompyuter o Duha ka Magdudula",
+  "summary": "Ipiton ang mga disk aron mabali: vs kompyuter, usa ka telepono, o link.",
+  "description": "Ipiton ang mga disk sa kontra tali sa duha nimo aron mabali, ug taposa nga mas daghan ang imo. Dulaa ang kompyuter sa tulo ka lebel, mag-ambit sa usa ka telepono, o ipadala ang lihok isip link. Walay account.",
+  "keywords": "reversi, reversi online, reversi batok sa kompyuter, reversi duha ka magdudula, reversi uban sa higala",
+  "steps": [
+    "Pagpili og kontra: ang kompyuter, higala niining teleponoha, o higala pinaagi sa link.",
+    "Ang Itom ang mag-una. Ibutang ang disk aron ang usa o daghan pang disk sa kontra maipit sa tul-id nga linya tali niini ug sa lain nimong disk. Mabali kadtong mga disk ngadto sa imong kolor. Ang mga tulbok nagtimaan sa mga kuwadrado nga mahimo nimong gamiton.",
+    "Ang kiliran nga walay ingon niana nga kuwadrado molaktaw sa turno. Kon wala nay makalihok sa duha, modaog ang kiliran nga mas daghag disk."
+  ],
+  "example": "Ang Itom adunay usa ka disk sa laray, gisundan sa duha ka puti nga disk ug usa ka bakanteng kuwadrado. Modula ang Itom sa bakanteng kuwadrado, ug mahimong itom ang duha ka puti nga disk.",
+  "faqs": [
+    {
+      "q": "Unsay maayong estratehiya?",
+      "a": "Kuhaa ang mga kanto, kay ang disk sa kanto dili na gayod mabali. Likayi ang mga kuwadrado tapad sa bakanteng kanto, kay kasagaran ikahatag niini ang kanto sa kontra. Sa sinugdanan sa dula, mas importante ang daghang kuwadrado nga kapilian kaysa daghang disk."
+    },
+    {
+      "q": "Makita ba nako kon unsang mga disk ang mabali?",
+      "a": "Oo. Itudlo ang mouse sa gimarkahang kuwadrado, o ipabilin ang tudlo niini, ug malinyahan ang palibot sa maong mga disk. Ang pagpislit og dugay nagpakita lang niini; ang kusog nga tapik molihok."
+    },
+    {
+      "q": "Unsay mausab sa gamayng tabla?",
+      "a": "Aduna kini 6 × 6 ka kuwadrado imbes nga 8 × 8, busa mas mubo ang dula. Parehas ra ang mga lagda."
+    },
+    {
+      "q": "Unsaon pagdula uban sa higala pinaagi sa link?",
+      "a": "Himoa ang imong lihok, tapika ang “Ipadala” ug ipaambit ang link. Ablihan kini sa imong higala, modula siya ug ipadala pagbalik ang bag-ong link. Ang mga lihok anaa sulod sa link, busa dili kinahanglan og account o dungan nga online."
+    },
+    {
+      "q": "Unsay i-save sa dula?",
+      "a": "Ang imong mga setting ug sunodsunod nga daog batok sa kompyuter lamang, niining browser. Ang pagbiya sa dula nga wala pa mahuman, human ka makahimo og lima o sobra pa nga kaugalingong lihok, motapos sa kasamtangang sunodsunod nga daog."
+    }
+  ],
+  "ui": {
+    "allGames": "Tanang dula",
+    "languageLabel": "Pinulongan",
+    "skipToContent": "Adto sa dula",
+    "machineDraftNotice": "Burador nga gihubad sa makina. Dawaton ang pagsusi ug mga komento.",
+    "enableJs": "Kinahanglan ang JavaScript aron makadula.",
+    "processedLocally": "Magpabilin ang dula niini nga device.",
+    "howToPlay": "Paagi sa pagdula",
+    "exampleLabel": "Pananglitan",
+    "relatedGames": "Susamang dula",
+    "turn": "Turno",
+    "winner": "Modaog:",
+    "draw": "Tabla.",
+    "newGame": "Bag-ong dula",
+    "share": "Ipaambit ang resulta",
+    "resultShared": "Andam na ipaambit ang resulta.",
+    "shareUnavailable": "Dili mahimo ang pagpaambit niini nga browser.",
+    "fullscreen": "Tibuok screen",
+    "gameName": "Reversi",
+    "boardLabel": "Tabla sa reversi",
+    "opponent": "Kontra",
+    "computer": "Kompyuter",
+    "onePhone": "Usa ka phone",
+    "byLink": "Sa link",
+    "level": "Lebel",
+    "easy": "Sayon",
+    "medium": "Kasarangan",
+    "hard": "Lisod",
+    "undo": "Bawia",
+    "you": "Ikaw",
+    "friend": "Higala",
+    "sendMove": "Ipadala",
+    "waiting": "Ipadala kini nga lihok, dayon hulata ang link sa imong higala.",
+    "streak": "Sunodsunod nga daog",
+    "best": "Labing taas",
+    "dark": "Itom",
+    "light": "Puti",
+    "pass": "walay lihok, nalaktawan ang turno",
+    "smallBoard": "Gamayng tabla (6 × 6)"
+  }
+}

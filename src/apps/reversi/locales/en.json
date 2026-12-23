@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Two-player games",
+  "title": "Reversi Online | vs Computer or 2 Players",
+  "summary": "Trap discs to turn them over: play the computer, one phone or by link.",
+  "description": "Trap your opponent's discs between two of yours to turn them over, and finish with the most. Play the computer at three levels, share one phone, or send moves to a friend as links. No account is needed.",
+  "keywords": "reversi, reversi online, reversi vs computer, reversi 2 player, reversi with friends",
+  "steps": [
+    "Choose an opponent: the computer, a friend on this phone, or a friend by link.",
+    "Dark goes first. Place a disc so that one or more of the other side's discs lie in a straight line between it and another of your discs. Those discs turn over to your color. Dots mark the squares you can use.",
+    "A side that has no such square misses its turn. When neither side can move, the side with more discs wins."
+  ],
+  "example": "Dark has one disc in a row, followed by two light discs and an empty square. Dark plays on the empty square, and both light discs turn dark.",
+  "faqs": [
+    {
+      "q": "What is a good strategy?",
+      "a": "Take the corners, because a disc in a corner can never be turned over. Avoid the squares next to an empty corner, because they often give it away. Early in the game, having many squares to choose from matters more than having many discs."
+    },
+    {
+      "q": "Can I see which discs will turn over?",
+      "a": "Yes. Point at a marked square with the mouse, or hold a finger on it, and those discs are outlined. Holding only shows them; a quick tap plays."
+    },
+    {
+      "q": "What does the small board change?",
+      "a": "It has 6 × 6 squares instead of 8 × 8, so a game is shorter. The rules are the same."
+    },
+    {
+      "q": "How do I play a friend by link?",
+      "a": "Make your move, tap Send move and share the link. Your friend opens it, plays and sends a new link back. The moves travel inside the link, so you do not need accounts or to be online at the same time."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks against the computer, in this browser. Leaving an unfinished game after five or more of your own moves ends the current streak."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "turn": "Turn",
+    "winner": "Wins:",
+    "draw": "The game is a tie.",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "gameName": "Reversi",
+    "boardLabel": "Reversi board",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "byLink": "By link",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "undo": "Undo",
+    "you": "You",
+    "friend": "Friend",
+    "sendMove": "Send move",
+    "waiting": "Send this move, then wait for your friend's link.",
+    "streak": "Win streak",
+    "best": "Best",
+    "dark": "Dark",
+    "light": "Light",
+    "pass": "no move, turn skipped",
+    "smallBoard": "Small board (6 × 6)"
+  }
+}

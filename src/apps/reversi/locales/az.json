@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "İki nəfərlik oyunlar",
+  "title": "Reversi oyunu | Kompüterə qarşı və ya iki nəfərlik",
+  "summary": "Fişkaları araya alıb çevirin: kompüterlə, bir telefonda və ya linklə oynayın.",
+  "description": "Rəqibin fişkalarını öz iki fişkanızın arasına alıb çevirin və oyunu daha çox fişka ilə bitirin. Kompüterə qarşı üç səviyyədə, bir telefonda iki nəfər və ya dostunuzla linklə oynayın. Hesab lazım deyil.",
+  "keywords": "reversi, reversi oyunu onlayn, reversi kompüterə qarşı, iki nəfərlik reversi, dostla reversi",
+  "steps": [
+    "Rəqib seçin: kompüter, bu telefonda dostunuz və ya linklə dostunuz.",
+    "Birinci tünd tərəf oynayır. Fişkanı elə qoyun ki, onunla başqa bir fişkanız arasında düz xətt üzrə rəqibin bir və ya bir neçə fişkası qalsın. Həmin fişkalar çevrilib sizin rənginizə keçir. Nöqtələr gediş edə biləcəyiniz xanaları göstərir.",
+    "Belə xanası olmayan tərəf gedişini buraxır. Heç bir tərəf gediş edə bilmədikdə fişkası çox olan qalib gəlir."
+  ],
+  "example": "Bir sırada bir tünd fişka, ardınca iki açıq fişka və boş xana var. Tünd tərəf boş xanaya oynayır və hər iki açıq fişka tündə çevrilir.",
+  "faqs": [
+    {
+      "q": "Yaxşı strategiya hansıdır?",
+      "a": "Küncləri tutun, çünki küncdəki fişka heç vaxt çevrilə bilməz. Boş küncün yanındakı xanalardan çəkinin, çünki onlar çox vaxt küncü rəqibə verir. Oyunun əvvəlində seçmək üçün çox xananızın olması çox fişkanızın olmasından daha vacibdir."
+    },
+    {
+      "q": "Hansı fişkaların çevriləcəyini görə bilərəmmi?",
+      "a": "Bəli. Siçanı işarəli xananın üzərinə gətirin və ya barmağınızı orada basıb saxlayın, həmin fişkalar haşiyəyə alınacaq. Basıb saxlamaq yalnız göstərir; qısa toxunuş isə gediş edir."
+    },
+    {
+      "q": "Kiçik lövhə nəyi dəyişir?",
+      "a": "Burada 8 × 8 əvəzinə 6 × 6 xana var, ona görə oyun daha qısa olur. Qaydalar eynidir."
+    },
+    {
+      "q": "Dostumla linklə necə oynayım?",
+      "a": "Gedişinizi edin, Gedişi göndər düyməsinə toxunun və linki paylaşın. Dostunuz onu açır, oynayır və sizə yeni link göndərir. Gedişlər linkin içində ötürülür, ona görə nə hesab, nə də eyni vaxtda onlayn olmaq lazımdır."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yalnız ayarlarınızı və kompüterə qarşı qələbə seriyalarınızı, bu brauzerdə. Özünüz beş və ya daha çox gediş etdikdən sonra bitməmiş oyundan çıxsanız, cari qələbə seriyası bitir."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "processedLocally": "Oyun bu cihazda qalır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "turn": "Növbə",
+    "winner": "Qalib:",
+    "draw": "Heç-heçə.",
+    "newGame": "Yeni oyun",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Reversi",
+    "boardLabel": "Reversi lövhəsi",
+    "opponent": "Rəqib",
+    "computer": "Kompüter",
+    "onePhone": "Bir telefon",
+    "byLink": "Linklə",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "undo": "Geri al",
+    "you": "Siz",
+    "friend": "Dost",
+    "sendMove": "Gedişi göndər",
+    "waiting": "Bu gedişi göndərin, sonra dostunuzun linkini gözləyin.",
+    "streak": "Qələbə seriyası",
+    "best": "Rekord",
+    "dark": "Tünd",
+    "light": "Açıq",
+    "pass": "gediş yoxdur, növbə buraxıldı",
+    "smallBoard": "Kiçik lövhə (6 × 6)"
+  }
+}

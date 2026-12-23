@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Reversi online | Cu calculatorul sau în doi jucători",
+  "summary": "Prinde discurile și întoarce-le: cu calculatorul, pe un telefon sau prin link.",
+  "description": "Prinde discurile adversarului între două de-ale tale ca să le întorci și termină cu cele mai multe. Joacă împotriva calculatorului pe trei niveluri, folosiți un telefon sau trimite mutări prin link. Fără cont.",
+  "keywords": "reversi, reversi online, reversi cu calculatorul, reversi în doi, reversi cu prietenii",
+  "steps": [
+    "Alege adversarul: calculatorul, un prieten pe acest telefon sau un prieten prin link.",
+    "Negru începe. Pune un disc astfel încât unul sau mai multe discuri adverse să fie în linie dreaptă între el și alt disc al tău. Acele discuri se întorc și capătă culoarea ta. Punctele arată pătratele pe care poți juca.",
+    "Cine nu are un asemenea pătrat își pierde rândul. Când niciun jucător nu mai poate muta, câștigă cel cu mai multe discuri."
+  ],
+  "example": "Pe un rând, Negru are un disc, urmat de două discuri albe și un pătrat liber. Negru joacă pe pătratul liber și ambele discuri albe devin negre.",
+  "faqs": [
+    {
+      "q": "Care este o strategie bună?",
+      "a": "Ia colțurile, pentru că un disc din colț nu mai poate fi întors niciodată. Evită pătratele de lângă un colț liber, pentru că adesea îi oferă colțul adversarului. La începutul jocului, contează mai mult să ai multe mutări posibile decât multe discuri."
+    },
+    {
+      "q": "Pot vedea ce discuri se vor întoarce?",
+      "a": "Da. Du mouse-ul peste un pătrat marcat sau ține degetul pe el și acele discuri vor fi conturate. Ținând apăsat doar le vezi; o atingere scurtă face mutarea."
+    },
+    {
+      "q": "Ce schimbă tabla mică?",
+      "a": "Are 6 × 6 pătrate în loc de 8 × 8, așa că jocul este mai scurt. Regulile sunt aceleași."
+    },
+    {
+      "q": "Cum joc cu un prieten prin link?",
+      "a": "Fă mutarea, apasă „Trimite mutarea” și distribuie linkul. Prietenul îl deschide, mută și îți trimite înapoi un link nou. Mutările circulă în link, deci nu aveți nevoie de conturi sau să fiți online în același timp."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile de victorii contra calculatorului, în acest browser. Dacă părăsești un joc neterminat după cinci sau mai multe mutări proprii, seria actuală se încheie."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "turn": "Tură",
+    "winner": "Câștigă:",
+    "draw": "Egalitate.",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "gameName": "Reversi",
+    "boardLabel": "Tablă de reversi",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "byLink": "Prin link",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "undo": "Anulează",
+    "you": "Tu",
+    "friend": "Prieten",
+    "sendMove": "Trimite mutarea",
+    "waiting": "Trimite mutarea, apoi așteaptă linkul prietenului.",
+    "streak": "Victorii la rând",
+    "best": "Record",
+    "dark": "Negru",
+    "light": "Alb",
+    "pass": "nicio mutare, rândul e sărit",
+    "smallBoard": "Tablă mică (6 × 6)"
+  }
+}

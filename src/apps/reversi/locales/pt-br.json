@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Jogos para duas pessoas",
+  "title": "Reversi online | Contra o computador ou para 2 jogadores",
+  "summary": "Cerque fichas para virá-las: contra o computador, em um celular ou por link.",
+  "description": "Cerque as fichas do adversário entre duas suas para virá-las e termine com mais fichas. Jogue contra o computador em três níveis, dividam um celular ou envie jogadas a um amigo por link. Sem conta.",
+  "keywords": "reversi, reversi online, reversi contra o computador, jogo reversi 2 jogadores, reversi com amigos",
+  "steps": [
+    "Escolha o adversário: o computador, um amigo neste celular ou um amigo por link.",
+    "As pretas começam. Coloque uma ficha de modo que uma ou mais fichas do adversário fiquem em linha reta entre ela e outra ficha sua. Essas fichas viram para a sua cor. Os pontos marcam as casas que você pode usar.",
+    "Quem não tem uma casa assim perde a vez. Quando nenhum dos lados pode jogar, vence quem tiver mais fichas."
+  ],
+  "example": "Em uma linha há uma ficha preta, seguida de duas fichas brancas e uma casa vazia. As pretas jogam na casa vazia, e as duas fichas brancas viram pretas.",
+  "faqs": [
+    {
+      "q": "Qual é uma boa estratégia?",
+      "a": "Conquiste os cantos, porque uma ficha no canto nunca pode ser virada. Evite as casas ao lado de um canto vazio, porque elas costumam entregar o canto ao adversário. No começo do jogo, ter muitas casas para escolher importa mais do que ter muitas fichas."
+    },
+    {
+      "q": "Posso ver quais fichas vão virar?",
+      "a": "Sim. Aponte o mouse para uma casa marcada ou mantenha o dedo sobre ela, e essas fichas ficam contornadas. Segurar apenas as mostra; um toque rápido faz a jogada."
+    },
+    {
+      "q": "O que muda com o tabuleiro pequeno?",
+      "a": "Ele tem 6 × 6 casas em vez de 8 × 8, então a partida é mais curta. As regras são as mesmas."
+    },
+    {
+      "q": "Como jogar com um amigo por link?",
+      "a": "Faça sua jogada, toque em Enviar jogada e compartilhe o link. Seu amigo abre, joga e manda um novo link de volta. As jogadas vão dentro do link, então vocês não precisam de conta nem estar on-line ao mesmo tempo."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Apenas suas configurações e suas sequências de vitórias contra o computador, neste navegador. Sair de uma partida inacabada depois de fazer cinco ou mais jogadas suas encerra a sequência atual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "processedLocally": "A partida fica neste dispositivo.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "turn": "Vez",
+    "winner": "Vence:",
+    "draw": "Empate.",
+    "newGame": "Novo jogo",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "gameName": "Reversi",
+    "boardLabel": "Tabuleiro de Reversi",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "Um celular",
+    "byLink": "Por link",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "undo": "Desfazer",
+    "you": "Você",
+    "friend": "Amigo",
+    "sendMove": "Enviar jogada",
+    "waiting": "Envie esta jogada e espere o link do seu amigo.",
+    "streak": "Vitórias seguidas",
+    "best": "Recorde",
+    "dark": "Pretas",
+    "light": "Brancas",
+    "pass": "sem jogada, perdeu a vez",
+    "smallBoard": "Tabuleiro pequeno (6 × 6)"
+  }
+}

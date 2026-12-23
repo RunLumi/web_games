@@ -2,6 +2,15 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-23 — Reversi, the tenth game
+
+- Added `reversi` (G111 and G317): against the computer (three levels), on one phone, or turn by turn through links, on 8 × 8 or 6 × 6. Dots mark the playable squares; pointing at one, or holding a finger on it, outlines the discs it turns over.
+- Squares are 39 px at 320 px, so a tap reaches the nearest playable square within 22 px of its center instead of making the board scroll. Two playable squares side by side still share that space.
+- A side without a move misses its turn. The shared turn game already followed turns that do not alternate.
+- The move generator matches the usual move counts for the first six moves (4, 12, 56, 244, 1396, 8200). The computer searches a fixed number of positions. In local matches on the 8 × 8 board medium beat easy 60 of 60 and hard beat medium 23 of 24, at most about 0.3 s a move on a desktop Mac. Its strength against people and its speed on phones are not measured.
+- CI runs the browser suite in three parts beside the other checks, and a deploy needs all of them. One job had used up to 13 of its 15 minutes.
+- Copy in all 122 locales is a machine draft, and a test keeps the brand name out. No real-phone playtests yet.
+
 ## 2026-12-23 — Dots and Boxes against the computer and by link
 
 - The live game worked only for two people on one phone. On 2026-12-23 Google suggested “dots and boxes vs computer”, “dots and boxes against computer”, “dots and boxes online 2 player” and “dots and boxes online with friends”. These show wording, not volume.

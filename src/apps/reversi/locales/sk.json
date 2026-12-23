@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Hry pre dvoch",
+  "title": "Reversi online | Proti počítaču alebo pre dvoch hráčov",
+  "summary": "Obkľúčte a otočte žetóny: s počítačom, na jednom telefóne alebo cez odkaz.",
+  "description": "Zovrite súperove žetóny medzi dva svoje, otočte ich a na konci ich majte najviac. Hrajte proti počítaču na troch úrovniach, na jednom telefóne alebo s priateľom cez odkaz. Účet netreba.",
+  "keywords": "reversi, reversi online, reversi proti počítaču, reversi pre dvoch, reversi s priateľom",
+  "steps": [
+    "Vyberte si súpera: počítač, priateľa pri tomto telefóne alebo priateľa cez odkaz.",
+    "Začína čierny. Položte žetón tak, aby jeden alebo viac súperových žetónov ležalo v priamke medzi ním a iným vaším žetónom. Tieto žetóny sa otočia na vašu farbu. Bodky označujú polia, na ktoré môžete hrať.",
+    "Kto také pole nemá, vynechá ťah. Keď už nemôže ťahať ani jedna strana, vyhráva tá, ktorá má viac žetónov."
+  ],
+  "example": "V rade má čierny jeden žetón, za ním sú dva biele žetóny a prázdne pole. Čierny zahrá na prázdne pole a oba biele žetóny sa zmenia na čierne.",
+  "faqs": [
+    {
+      "q": "Aká je dobrá stratégia?",
+      "a": "Obsadzujte rohy, lebo žetón v rohu sa už nedá otočiť. Vyhýbajte sa poliam vedľa prázdneho rohu, lebo nimi roh často prenecháte súperovi. Na začiatku hry je dôležitejšie mať na výber veľa polí než veľa žetónov."
+    },
+    {
+      "q": "Dá sa vopred vidieť, ktoré žetóny sa otočia?",
+      "a": "Áno. Ukážte myšou na označené pole alebo na ňom podržte prst a tieto žetóny sa zvýraznia obrysom. Podržanie ich iba ukáže; krátke ťuknutie vykoná ťah."
+    },
+    {
+      "q": "Čo zmení malá plocha?",
+      "a": "Má 6 × 6 polí namiesto 8 × 8, takže hra je kratšia. Pravidlá sú rovnaké."
+    },
+    {
+      "q": "Ako hrať s priateľom cez odkaz?",
+      "a": "Urobte ťah, ťuknite na „Poslať ťah“ a zdieľajte odkaz. Priateľ ho otvorí, zahrá a pošle späť nový odkaz. Ťahy sa prenášajú priamo v odkaze, takže nepotrebujete účty ani byť online v rovnakom čase."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Iba vaše nastavenia a série výhier proti počítaču, v tomto prehliadači. Ak opustíte nedohranú hru po piatich alebo viacerých vlastných ťahoch, aktuálna séria výhier sa skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "processedLocally": "Hra zostáva v tomto zariadení.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Ťah",
+    "winner": "Vyhráva:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Reversi",
+    "boardLabel": "Plocha hry Reversi",
+    "opponent": "Súper",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Cez odkaz",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "undo": "Späť",
+    "you": "Vy",
+    "friend": "Priateľ",
+    "sendMove": "Poslať ťah",
+    "waiting": "Pošlite tento ťah a počkajte na odkaz od priateľa.",
+    "streak": "Séria výhier",
+    "best": "Rekord",
+    "dark": "Čierny",
+    "light": "Biely",
+    "pass": "bez možného ťahu, ťah prepadá",
+    "smallBoard": "Malá plocha (6 × 6)"
+  }
+}

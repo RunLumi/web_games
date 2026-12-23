@@ -27,6 +27,14 @@ import {
   replay as replayFourInARow,
   sizes as fourInARowSizes,
 } from '../src/apps/four-in-a-row/rules.ts';
+import { chooseMove as chooseReversiMove } from '../src/apps/reversi/computer.ts';
+import {
+  legalMoves as reversiMoves,
+  replay as replayReversi,
+  scoreOf as reversiScores,
+  sizes as reversiSizes,
+  winnerOf as reversiWinner,
+} from '../src/apps/reversi/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -506,6 +514,61 @@ export function createServer(remote = false) {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid four-in-a-row request.',
             },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'reversi',
+    {
+      title: 'Reversi rules',
+      description:
+        'Replay a bounded list of squares in a reversi game and return the board, the scores, the legal moves and the result, or suggest one square for the side to move at the easy or medium level. Dark (D) moves first and light is L. A side without a move misses its turn and is not in the list. The standard board is 8 by 8, the small one 6 by 6. This tool does not connect players or save games.',
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        board: z.enum(['standard', 'small']).default('standard'),
+        moves: z
+          .array(
+            z
+              .number()
+              .int()
+              .min(0)
+              .max(reversiSizes.standard ** 2 - 1),
+          )
+          .max(reversiSizes.standard ** 2 - 4)
+          .default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, board, moves, level, seed }) => {
+      try {
+        const state = replayReversi(board, moves);
+        const size = reversiSizes[board];
+        const letters = state.board.map((square) => '.DL'[square]).join('');
+        const [dark, light] = reversiScores(state);
+        const result = {
+          coordinateSystem:
+            'moves, legalMoves, flipped and suggestion are row × size + column, both from 0 at the top left; board lists the rows from the top',
+          size,
+          status: state.status,
+          turn: state.status === 'playing' ? 'DL'[state.turn - 1] : null,
+          winner: state.status === 'won' ? 'DL'[reversiWinner(state) - 1] : null,
+          missedTurn: state.passed ? 'DL'[state.passed - 1] : null,
+          scores: { dark, light },
+          moves: moves.length,
+          board: Array.from({ length: size }, (_, row) => letters.slice(row * size, (row + 1) * size)),
+          flipped: state.flipped,
+          legalMoves: reversiMoves(state),
+          ...(action === 'suggest' ? { suggestion: chooseReversiMove(state, level, seed) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid reversi request.' },
           ],
         };
       }

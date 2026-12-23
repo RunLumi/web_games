@@ -1,0 +1,76 @@
+{
+  "name": "Cờ lật (Reversi)",
+  "categoryName": "Trò chơi hai người",
+  "title": "Cờ lật online | Đấu với máy hoặc 2 người chơi",
+  "summary": "Kẹp quân để lật: đấu với máy, chơi chung một điện thoại hoặc qua liên kết.",
+  "description": "Kẹp quân đối thủ giữa hai quân của bạn để lật chúng, và kết thúc ván với nhiều quân nhất. Chơi cờ lật miễn phí với máy ở ba cấp độ, chơi chung một điện thoại, hoặc gửi nước đi cho bạn bằng liên kết. Không cần tài khoản.",
+  "keywords": "cờ lật, cờ lật online, cờ lật online 2 người, cờ lật miễn phí, cờ lật reversi",
+  "steps": [
+    "Chọn đối thủ: máy tính, bạn chơi chung điện thoại này, hoặc bạn chơi qua liên kết.",
+    "Quân đen đi trước. Đặt một quân sao cho một hay nhiều quân của đối thủ nằm trên đường thẳng giữa quân đó và một quân khác của bạn. Những quân bị kẹp sẽ lật sang màu của bạn. Các chấm đánh dấu những ô bạn được đi.",
+    "Bên nào không có ô như vậy thì mất lượt. Khi cả hai bên đều không đi được, bên có nhiều quân hơn sẽ thắng."
+  ],
+  "example": "Trên một hàng có một quân đen, tiếp theo là hai quân trắng và một ô trống. Bên đen đi vào ô trống, và cả hai quân trắng lật thành đen.",
+  "faqs": [
+    {
+      "q": "Chiến thuật nào hay?",
+      "a": "Hãy chiếm các góc, vì quân ở góc không bao giờ bị lật. Tránh các ô cạnh một góc còn trống, vì đi vào đó thường để đối thủ chiếm mất góc. Đầu ván, có nhiều ô để chọn quan trọng hơn có nhiều quân."
+    },
+    {
+      "q": "Tôi có xem trước được quân nào sẽ bị lật không?",
+      "a": "Có. Trỏ chuột vào một ô được đánh dấu, hoặc giữ ngón tay trên ô đó, các quân ấy sẽ được viền lại. Giữ chỉ để xem; chạm nhanh là đi."
+    },
+    {
+      "q": "Bàn nhỏ có gì khác?",
+      "a": "Bàn nhỏ có 6 × 6 ô thay vì 8 × 8, nên ván ngắn hơn. Luật chơi vẫn vậy."
+    },
+    {
+      "q": "Làm sao chơi với bạn qua liên kết?",
+      "a": "Đi nước của bạn, nhấn Gửi nước đi rồi chia sẻ liên kết. Bạn của bạn mở ra, đi một nước và gửi lại liên kết mới. Các nước đi nằm ngay trong liên kết, nên hai người không cần tài khoản hay phải trực tuyến cùng lúc."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Chỉ lưu cài đặt và chuỗi thắng của bạn trước máy tính, ngay trong trình duyệt này. Bỏ dở một ván sau khi bạn đã đi từ năm nước trở lên sẽ kết thúc chuỗi thắng hiện tại."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "processedLocally": "Ván chơi chỉ nằm trên thiết bị này.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "turn": "Lượt",
+    "winner": "Người thắng:",
+    "draw": "Hòa.",
+    "newGame": "Ván mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "gameName": "Cờ lật (Reversi)",
+    "boardLabel": "Bàn cờ lật",
+    "opponent": "Đối thủ",
+    "computer": "Máy tính",
+    "onePhone": "Chung máy",
+    "byLink": "Qua liên kết",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "undo": "Đi lại",
+    "you": "Bạn",
+    "friend": "Bạn bè",
+    "sendMove": "Gửi nước đi",
+    "waiting": "Hãy gửi nước đi này rồi chờ liên kết của bạn mình.",
+    "streak": "Chuỗi thắng",
+    "best": "Kỷ lục",
+    "dark": "Đen",
+    "light": "Trắng",
+    "pass": "không có nước đi, mất lượt",
+    "smallBoard": "Bàn nhỏ (6 × 6)"
+  }
+}

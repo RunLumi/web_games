@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Wasanni na mutane biyu",
+  "title": "Wasan Reversi | Wasa da Kwamfuta ko na Mutane Biyu",
+  "summary": "Kewaye faifai don juya su: yi wasa da kwamfuta, waya ɗaya ko mahaɗi.",
+  "description": "Kewaye faifan abokin wasanka tsakanin guda biyu naka don juya su, ka gama da mafi yawa. Yi wasa da kwamfuta a matakai uku, ku raba waya ɗaya, ko ka tura wa aboki motsi ta mahaɗi. Ba a buƙatar asusu.",
+  "keywords": "reversi, wasan reversi, reversi da kwamfuta, reversi na mutane biyu, reversi da abokai",
+  "steps": [
+    "Zaɓi abokin wasa: kwamfuta, aboki a wannan waya, ko aboki ta mahaɗi.",
+    "Baƙi ne yake fara wasa. Ajiye faifai yadda faifai ɗaya ko fiye na ɗayan ɓangaren za su kasance a layi madaidaici tsakaninsa da wani faifanka. Waɗannan faifan za su juya zuwa launinka. Ɗigo suna nuna gidajen da za ka iya amfani da su.",
+    "Ɓangaren da ba shi da irin wannan gida ya rasa damarsa. Idan babu ɓangaren da zai iya motsi, mai faifai mafi yawa ne ya ci."
+  ],
+  "example": "A layi ɗaya akwai faifan Baƙi ɗaya, sai faifan Fari biyu da gida mara komai. Baƙi ya ajiye a gidan da babu komai, sai duka faifan Fari biyun su koma baƙi.",
+  "faqs": [
+    {
+      "q": "Wace dabara ce mai kyau?",
+      "a": "Ka kama kusurwoyi, domin faifan da ke kusurwa ba za a taɓa juya shi ba. Ka guji gidajen da ke kusa da kusurwar da babu komai, domin sau da yawa suna bai wa abokin wasanka kusurwar. A farkon wasa, samun gidaje da yawa da za ka zaɓa ya fi samun faifai da yawa muhimmanci."
+    },
+    {
+      "q": "Zan iya ganin faifan da za su juya?",
+      "a": "Eh. Nuna gida mai alama da linzami, ko ka riƙe yatsa a kai, sai a zagaye waɗannan faifan da layi. Riƙewa yana nuna su ne kawai; taɓawa da sauri ce take yin motsi."
+    },
+    {
+      "q": "Me ƙaramin allo yake canzawa?",
+      "a": "Yana da gidaje 6 × 6 maimakon 8 × 8, don haka wasan ya fi gajarta. Dokokin iri ɗaya ne."
+    },
+    {
+      "q": "Yaya zan yi wasa da aboki ta mahaɗi?",
+      "a": "Yi motsinka, taɓa Tura motsi kuma ka raba mahaɗin. Abokinka zai buɗe shi, ya yi wasa, ya turo maka sabon mahaɗi. Motsin yana tafiya a cikin mahaɗin, don haka ba kwa buƙatar asusu ko kasancewa a kan layi a lokaci ɗaya."
+    },
+    {
+      "q": "Me wasan yake adanawa?",
+      "a": "Saitunanka da jerin nasarorinka a kan kwamfuta kawai, a cikin wannan burauza. Barin wasan da ba a gama ba bayan ka yi motsi biyar ko fiye da kanka yana kawo ƙarshen jerin nasarorin da kake kai."
+    }
+  ],
+  "ui": {
+    "allGames": "Duk wasanni",
+    "languageLabel": "Harshe",
+    "skipToContent": "Je zuwa wasa",
+    "machineDraftNotice": "Daftarin fassarar na'ura. Ana maraba da dubawa da gyara.",
+    "enableJs": "Ana buƙatar JavaScript don wasa.",
+    "processedLocally": "Wasan yana nan a wannan na'ura.",
+    "howToPlay": "Yadda ake wasa",
+    "exampleLabel": "Misali",
+    "relatedGames": "Wasanni masu kama",
+    "turn": "Dama",
+    "winner": "Mai nasara:",
+    "draw": "An tashi kunnen doki.",
+    "newGame": "Sabon wasa",
+    "share": "Raba sakamako",
+    "resultShared": "Sakamakon ya shirya a raba.",
+    "shareUnavailable": "Ba a iya rabawa a wannan burauzar.",
+    "fullscreen": "Cikakken allo",
+    "gameName": "Reversi",
+    "boardLabel": "Allon Reversi",
+    "opponent": "Abokin wasa",
+    "computer": "Kwamfuta",
+    "onePhone": "Waya ɗaya",
+    "byLink": "Ta mahaɗi",
+    "level": "Mataki",
+    "easy": "Sauƙi",
+    "medium": "Matsakaici",
+    "hard": "Wuya",
+    "undo": "Janye",
+    "you": "Kai",
+    "friend": "Aboki",
+    "sendMove": "Tura motsi",
+    "waiting": "Tura wannan motsi, sannan ka jira mahaɗin abokinka.",
+    "streak": "Nasarori a jere",
+    "best": "Mafi kyau",
+    "dark": "Baƙi",
+    "light": "Fari",
+    "pass": "babu motsi, an tsallake damarsa",
+    "smallBoard": "Ƙaramin allo (6 × 6)"
+  }
+}

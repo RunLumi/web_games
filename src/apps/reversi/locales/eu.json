@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Bi lagunentzako jokoak",
+  "title": "Reversi sarean | Ordenagailuaren aurka edo bi jokalari",
+  "summary": "Harrapatu fitxak eta irauli: ordenagailuaren aurka, mugikor batean edo estekaz.",
+  "description": "Harrapatu aurkariaren fitxak zure biren artean iraultzeko, eta amaitu fitxa gehienekin. Jokatu ordenagailuaren aurka hiru mailatan, partekatu mugikorra edo bidali jokaldiak lagunari esteka gisa. Konturik gabe.",
+  "keywords": "reversi, reversi sarean, reversi jokoa, reversi ordenagailuaren aurka, reversi bi jokalari",
+  "steps": [
+    "Aukeratu aurkaria: ordenagailua, telefono honetako lagun bat edo esteka bidezko lagun bat.",
+    "Ilunak hasten dira. Jarri fitxa bat aurkariaren fitxa bat edo gehiago lerro zuzenean geratzeko fitxa horren eta zure beste fitxa baten artean. Fitxa horiek irauli eta zure koloreko bihurtzen dira. Puntuek erabil ditzakezun laukiak adierazten dituzte.",
+    "Horrelako laukirik ez duen aldeak txanda galtzen du. Bi aldeetako batek ere jokatu ezin duenean, fitxa gehien dituenak irabazten du."
+  ],
+  "example": "Errenkada batean fitxa ilun bat dago, gero bi fitxa argi eta lauki huts bat. Ilunek lauki hutsean jokatzen dute, eta bi fitxa argiak ilun bihurtzen dira.",
+  "faqs": [
+    {
+      "q": "Zein da estrategia on bat?",
+      "a": "Hartu izkinak, izkinako fitxa bat ezin baita inoiz irauli. Saihestu izkina huts baten ondoko laukiak, askotan aurkariari izkina hartzen uzten diotelako. Partidaren hasieran, aukeratzeko lauki asko izatea fitxa asko izatea baino garrantzitsuagoa da."
+    },
+    {
+      "q": "Ikus dezaket zein fitxa irauliko diren?",
+      "a": "Bai. Seinalatu markatutako lauki bat saguarekin, edo eduki hatza haren gainean, eta fitxa horiek inguru-marra batekin agertuko dira. Sakatuta edukitzeak erakutsi besterik ez du egiten; ukitu azkar batek jokatzen du."
+    },
+    {
+      "q": "Zer aldatzen du taula txikiak?",
+      "a": "6 × 6 lauki ditu 8 × 8 izan beharrean; beraz, partida laburragoa da. Arauak berberak dira."
+    },
+    {
+      "q": "Nola jokatu lagun batekin esteka bidez?",
+      "a": "Egin zure jokaldia, sakatu «Bidali jokaldia» eta partekatu esteka. Zure lagunak ireki, jokatu eta esteka berri bat bidaliko dizu. Jokaldiak estekaren barruan doaz; beraz, ez duzue konturik behar, ez aldi berean konektatuta egon beharrik."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure ezarpenak eta ordenagailuaren aurkako garaipen-boladak soilik, nabigatzaile honetan. Zure bost jokaldi edo gehiago egin ondoren amaitu gabeko partida bat uzten baduzu, uneko bolada amaitu egiten da."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "processedLocally": "Jokoa gailu honetan geratzen da.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "turn": "Txanda",
+    "winner": "Irabazlea:",
+    "draw": "Berdinketa.",
+    "newGame": "Joko berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "gameName": "Reversi",
+    "boardLabel": "Reversi taula",
+    "opponent": "Aurkaria",
+    "computer": "Ordenagailua",
+    "onePhone": "Mugikor bat",
+    "byLink": "Estekaz",
+    "level": "Maila",
+    "easy": "Erraza",
+    "medium": "Ertaina",
+    "hard": "Zaila",
+    "undo": "Desegin",
+    "you": "Zu",
+    "friend": "Laguna",
+    "sendMove": "Bidali jokaldia",
+    "waiting": "Bidali jokaldi hau eta itxaron lagunaren esteka.",
+    "streak": "Garaipen-bolada",
+    "best": "Onena",
+    "dark": "Ilunak",
+    "light": "Argiak",
+    "pass": "jokaldirik ez, txanda galdu du",
+    "smallBoard": "Taula txikia (6 × 6)"
+  }
+}

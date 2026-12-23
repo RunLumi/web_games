@@ -30,14 +30,37 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run verify
-      - run: ./node_modules/.bin/playwright install --with-deps chromium --only-shell
-      - run: npm run test:e2e
       - if: github.event_name == 'workflow_dispatch'
         run: npm run test:scale
 
+  # The browser suite takes longer with every game, so it runs in parts beside the other checks.
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3]
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+      WRANGLER_SEND_METRICS: 'false'
+      WRANGLER_HIDE_BANNER: 'true'
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: ./node_modules/.bin/playwright install --with-deps chromium --only-shell
+      - run: npm run test:e2e -- --shard=${{ matrix.part }}/3
+
   deploy:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
-    needs: verify
+    needs: [verify, browser]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     concurrency:

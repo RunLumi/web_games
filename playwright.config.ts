@@ -9,6 +9,8 @@ const testOrigin = `http://127.0.0.1:${testPort}`;
 export default defineConfig({
   testDir: 'tests',
   testMatch: '**/*.spec.ts',
+  // Every test opens its own page, so CI can split them evenly between machines.
+  fullyParallel: true,
   workers: 2,
   reporter: 'list',
   timeout: 60000,

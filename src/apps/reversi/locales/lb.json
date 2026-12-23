@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Spiller fir zwee",
+  "title": "Reversi online | Géint de Computer oder zu zwee",
+  "summary": "Schléisst Scheiwen an, fir se ëmzedréinen: Computer, een Telefon oder per Link.",
+  "description": "Schléisst géigneresch Scheiwen tëscht zwou vun Ären an, fir se ëmzedréinen, a hutt um Enn déi meescht. Spillt géint de Computer an dräi Niveauen, deelt en Telefon oder schéckt Zich als Link. Ouni Kont.",
+  "keywords": "reversi, reversi online, reversi géint de computer, reversi fir zwee, reversi mat frënn",
+  "steps": [
+    "Wielt e Géigner: de Computer, e Frënd op dësem Telefon oder e Frënd per Link.",
+    "Schwaarz fänkt un. Leet eng Scheif sou, datt eng oder méi Scheiwe vun der anerer Säit an enger riichter Linn tëscht hir an enger anerer vun Äre Scheiwe leien. Dës Scheiwen dréinen sech op Är Faarf. Punkte weisen d'Felder, déi Dir benotze kënnt.",
+    "Eng Säit ouni esou e Feld muss aussetzen. Wa keng Säit méi zéie kann, gewënnt déi mat méi Scheiwen."
+  ],
+  "example": "An enger Rei läit eng schwaarz Scheif, dono zwou wäiss Scheiwen an en eidelt Feld. Schwaarz spillt op dat eidelt Feld, a béid wäiss Scheiwe gi schwaarz.",
+  "faqs": [
+    {
+      "q": "Wat ass eng gutt Strategie?",
+      "a": "Huelt d'Ecken, well eng Scheif an enger Eck ni méi ëmgedréint ka ginn. Vermeit d'Felder nieft enger eideler Eck, well domat kritt dacks de Géigner d'Eck. Am Ufank vum Spill ass et méi wichteg, vill Felder zur Auswiel ze hunn, wéi vill Scheiwen."
+    },
+    {
+      "q": "Kann ech gesinn, wéi eng Scheiwe sech dréinen?",
+      "a": "Jo. Weist mat der Maus op e markéiert Feld oder haalt e Fanger drop, an déi Scheiwe ginn ëmrandt. Halen weist se just; e kuerzen Tipp spillt den Zuch."
+    },
+    {
+      "q": "Wat ännert dat klengt Spillfeld?",
+      "a": "Et huet 6 × 6 Felder amplaz 8 × 8, also dauert eng Partie méi kuerz. D'Reegele sinn déi selwecht."
+    },
+    {
+      "q": "Wéi spillen ech per Link géint e Frënd?",
+      "a": "Maacht Ären Zuch, tippt op „Zuch schécken“ an deelt de Link. Äre Frënd mécht en op, spillt a schéckt en neie Link zréck. D'Zich reesen am Link mat, dir braucht also weder Konten nach musst dir gläichzäiteg online sinn."
+    },
+    {
+      "q": "Wat späichert d'Spill?",
+      "a": "Nëmmen Är Astellungen an Är Victoiresserie géint de Computer, an dësem Browser. Wann Dir en net fäerdegt Spill no fënnef oder méi eegenen Zich verloosst, ass déi aktuell Victoiresserie eriwwer."
+    }
+  ],
+  "ui": {
+    "allGames": "All Spiller",
+    "languageLabel": "Sprooch",
+    "skipToContent": "Zum Spill sprangen",
+    "machineDraftNotice": "Maschinell iwwersate Brouillon. Feedback ass wëllkomm.",
+    "enableJs": "JavaScript ass néideg fir ze spillen.",
+    "processedLocally": "D'Spill bleift op dësem Apparat.",
+    "howToPlay": "Wéi gespillt gëtt",
+    "exampleLabel": "Beispill",
+    "relatedGames": "Änlech Spiller",
+    "turn": "Tour",
+    "winner": "Gewënnt:",
+    "draw": "Gläichspill.",
+    "newGame": "Neit Spill",
+    "share": "Resultat deelen",
+    "resultShared": "D'Resultat ass prett fir ze deelen.",
+    "shareUnavailable": "Deelen ass an dësem Browser net verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Reversi",
+    "boardLabel": "Reversi-Spillfeld",
+    "opponent": "Géigner",
+    "computer": "De Computer",
+    "onePhone": "Een Telefon",
+    "byLink": "Per Link",
+    "level": "Niveau",
+    "easy": "Liicht",
+    "medium": "Mëttel",
+    "hard": "Schwéier",
+    "undo": "Zréck",
+    "you": "Dir",
+    "friend": "Frënd",
+    "sendMove": "Zuch schécken",
+    "waiting": "Schéckt dësen Zuch a waart dann op de Link vun Ärem Frënd.",
+    "streak": "Victoiresserie",
+    "best": "Rekord",
+    "dark": "Schwaarz",
+    "light": "Wäiss",
+    "pass": "keen Zuch méiglech, muss aussetzen",
+    "smallBoard": "Klengt Spillfeld (6 × 6)"
+  }
+}

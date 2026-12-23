@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Lalao ho an’ny mpilalao roa",
+  "title": "Reversi an-tserasera | Amin’ny solosaina na olona roa",
+  "summary": "Ahidio ny kapila dia avadiho: solosaina, finday iray na rohy.",
+  "description": "Ahidio eo anelanelan’ny kapilanao roa ny kapilan’ny mpifanandrina mba hivadika, ary ataovy be indrindra ny anao amin’ny farany. Milalaova amin’ny solosaina amin’ny ambaratonga telo, mizarà finday iray, na alefaso amin’ny rohy ny fihetsika.",
+  "keywords": "reversi, lalao reversi an-tserasera, reversi amin’ny solosaina, reversi ho an’ny roa, reversi amin’ny namana",
+  "steps": [
+    "Safidio ny mpifanandrina: ny solosaina, namana eto amin’ity finday ity, na namana amin’ny alalan’ny rohy.",
+    "Ny mainty no manomboka. Apetraho ny kapila iray mba hisy kapilan’ny andaniny iray hafa, iray na maromaro, eo amin’ny tsipika mahitsy eo anelanelany sy ny kapilanao hafa. Mivadika ho lokonao ireo kapila ireo. Ny teboka no manondro ny efajoro azonao ampiasaina.",
+    "Ny andaniny tsy manana efajoro toy izany dia tsy mahazo anjara. Rehefa samy tsy afaka mihetsika intsony ny roa tonta, dia mandresy izay manana kapila betsaka kokoa."
+  ],
+  "example": "Misy kapila mainty iray amin’ny andalana iray, arahin’ny kapila fotsy roa sy efajoro tsy misy. Mametraka eo amin’ny efajoro tsy misy ny mainty, dia lasa mainty ny kapila fotsy roa.",
+  "faqs": [
+    {
+      "q": "Inona ny paikady tsara?",
+      "a": "Alaivo ny zoro, satria tsy azo avadika mihitsy ny kapila eo amin’ny zoro. Halaviro ny efajoro akaikin’ny zoro tsy misy, satria matetika izy ireo no manome ny zoro ho an’ny mpifanandrina. Amin’ny fanombohan’ny lalao, ny fananana efajoro maro azo isafidianana no zava-dehibe kokoa noho ny fananana kapila maro."
+    },
+    {
+      "q": "Azoko jerena ve hoe kapila iza no hivadika?",
+      "a": "Eny. Atondroy amin’ny totozy ny efajoro misy marika, na tsindrio maharitra amin’ny rantsan-tanana, dia hasiana tsipika manodidina ireo kapila ireo. Ny fihazonana dia mampiseho azy fotsiny; ny kasika haingana no manao ny fihetsika."
+    },
+    {
+      "q": "Inona no ovain’ny solaitrabe kely?",
+      "a": "Manana efajoro 6 × 6 izy fa tsy 8 × 8, ka fohy kokoa ny lalao. Mitovy ihany ny fitsipika."
+    },
+    {
+      "q": "Ahoana no filalaovana amin’ny namana amin’ny alalan’ny rohy?",
+      "a": "Ataovy ny fihetsikao, tsindrio “Alefaso” ary zarao ny rohy. Sokafan’ny namanao izy, milalao izy, dia mandefa rohy vaovao. Ao anatin’ny rohy ny fihetsika, ka tsy mila kaonty na miara-misokatra an-tserasera."
+    },
+    {
+      "q": "Inona no tehirizin’ny lalao?",
+      "a": "Ny safidinao sy ny fandresenao misesy amin’ny solosaina ihany, ato amin’ity mpitety tranonkala ity. Ny mandao lalao tsy vita rehefa avy nanao fihetsika dimy na mihoatra ianao dia mamarana ny fandresena misesy ankehitriny."
+    }
+  ],
+  "ui": {
+    "allGames": "Lalao rehetra",
+    "languageLabel": "Fiteny",
+    "skipToContent": "Mankanesa amin’ny lalao",
+    "machineDraftNotice": "Drafitra voadika amin’ny milina; raisina ny fanitsiana.",
+    "enableJs": "Alefaso ny JavaScript raha te hilalao.",
+    "processedLocally": "Mijanona amin’ity fitaovana ity ny lalaonao.",
+    "howToPlay": "Fomba filalaovana",
+    "exampleLabel": "Ohatra",
+    "relatedGames": "Lalao mifandray",
+    "turn": "Anjara",
+    "winner": "Mpandresy:",
+    "draw": "Mitovy isa.",
+    "newGame": "Lalao vaovao",
+    "share": "Zarao ny vokatra",
+    "resultShared": "Vonona hozaraina ny vokatra.",
+    "shareUnavailable": "Tsy afaka mizara amin’ity mpitety tranonkala ity.",
+    "fullscreen": "Efijery feno",
+    "gameName": "Reversi",
+    "boardLabel": "Solaitrabe reversi",
+    "opponent": "Mpifanandrina",
+    "computer": "Solosaina",
+    "onePhone": "Finday iray",
+    "byLink": "Amin’ny rohy",
+    "level": "Ambaratonga",
+    "easy": "Mora",
+    "medium": "Antonony",
+    "hard": "Sarotra",
+    "undo": "Averina",
+    "you": "Ianao",
+    "friend": "Namana",
+    "sendMove": "Alefaso",
+    "waiting": "Alefaso ity fihetsika ity, dia andraso ny rohin’ny namanao.",
+    "streak": "Fandresena misesy",
+    "best": "Tsara indrindra",
+    "dark": "Mainty",
+    "light": "Fotsy",
+    "pass": "tsy misy fihetsika, dingana ny anjara",
+    "smallBoard": "Solaitrabe kely (6 × 6)"
+  }
+}

@@ -62,6 +62,7 @@ for (const mode of ['stdio', 'http'])
         'gomoku',
         'ultimate-tic-tac-toe',
         'four-in-a-row',
+        'reversi',
       ],
     );
     const played = await client.callTool({
@@ -313,5 +314,30 @@ for (const mode of ['stdio', 'http'])
       { board: 'huge' },
     ]) {
       assert.equal((await fourInARow(bad)).isError, true, JSON.stringify(bad));
+    }
+    const reversi = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'reversi', arguments: args });
+    const reversiMove = JSON.parse(textContent(await reversi(examples.reversi)));
+    assert.equal(reversiMove.turn, 'L');
+    assert.ok(reversiMove.legalMoves.includes(reversiMove.suggestion));
+    const opened = JSON.parse(textContent(await reversi({ moves: [19] })));
+    assert.deepEqual(opened.scores, { dark: 4, light: 1 });
+    assert.deepEqual(opened.flipped, [27]);
+    assert.equal(opened.board[2], '...D....');
+    const swept = [44, 29, 20, 45, 38, 43, 52, 37, 34];
+    const over = JSON.parse(textContent(await reversi({ moves: swept })));
+    assert.equal(over.winner, 'D');
+    assert.deepEqual(over.scores, { dark: 13, light: 0 });
+    const small = JSON.parse(textContent(await reversi({ board: 'small' })));
+    assert.deepEqual(small.legalMoves, [8, 13, 22, 27]);
+    for (const bad of [
+      { moves: [0] },
+      { moves: [64] },
+      { moves: [...swept, 0] },
+      { action: 'suggest', moves: swept },
+      { level: 'hard' },
+      { board: 'large' },
+    ]) {
+      assert.equal((await reversi(bad)).isError, true, JSON.stringify(bad));
     }
   });

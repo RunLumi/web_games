@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Spil for to",
+  "title": "Reversi online | Mod computeren eller 2 spillere",
+  "summary": "Fang brikker og vend dem: mod computeren, på én telefon eller via link.",
+  "description": "Fang modstanderens brikker mellem to af dine for at vende dem, og slut med flest. Spil mod computeren i tre niveauer, del én telefon, eller send træk til en ven som links. Ingen konto nødvendig.",
+  "keywords": "reversi, reversi online, reversi mod computeren, reversi 2 spillere, reversi med venner",
+  "steps": [
+    "Vælg en modstander: computeren, en ven på denne telefon eller en ven via link.",
+    "Mørk begynder. Læg en brik, så en eller flere af modstanderens brikker ligger på en lige linje mellem den og en anden af dine brikker. De brikker vendes til din farve. Prikker viser de felter, du kan bruge.",
+    "En side uden et sådant felt må springe sin tur over. Når ingen af siderne kan trække, vinder den med flest brikker."
+  ],
+  "example": "Mørk har én brik i en række, efterfulgt af to lyse brikker og et tomt felt. Mørk spiller på det tomme felt, og begge lyse brikker bliver mørke.",
+  "faqs": [
+    {
+      "q": "Hvad er en god strategi?",
+      "a": "Tag hjørnerne, for en brik i et hjørne kan aldrig blive vendt. Undgå felterne ved siden af et tomt hjørne, for de giver ofte hjørnet væk til modstanderen. Tidligt i spillet er det vigtigere at have mange felter at vælge imellem end at have mange brikker."
+    },
+    {
+      "q": "Kan jeg se, hvilke brikker der bliver vendt?",
+      "a": "Ja. Peg på et markeret felt med musen, eller hold fingeren på det, så får de brikker en kant omkring sig. At holde viser dem kun; et hurtigt tryk spiller trækket."
+    },
+    {
+      "q": "Hvad ændrer det lille bræt?",
+      "a": "Det har 6 × 6 felter i stedet for 8 × 8, så spillet er kortere. Reglerne er de samme."
+    },
+    {
+      "q": "Hvordan spiller jeg med en ven via link?",
+      "a": "Lav dit træk, tryk på »Send træk«, og del linket. Din ven åbner det, spiller og sender et nyt link tilbage. Trækkene ligger i linket, så I behøver hverken konti eller at være online samtidig."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Kun dine indstillinger og dine sejrsstimer mod computeren, i denne browser. Forlader du et uafsluttet spil, efter at du selv har lavet fem eller flere træk, slutter den aktuelle sejrsstime."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "processedLocally": "Spillet bliver på denne enhed.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "turn": "Tur",
+    "winner": "Vinder:",
+    "draw": "Uafgjort.",
+    "newGame": "Nyt spil",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "gameName": "Reversi",
+    "boardLabel": "Reversibræt",
+    "opponent": "Modstander",
+    "computer": "Computeren",
+    "onePhone": "Én telefon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "undo": "Fortryd",
+    "you": "Du",
+    "friend": "Ven",
+    "sendMove": "Send træk",
+    "waiting": "Send dette træk, og vent så på din vens link.",
+    "streak": "Sejrsstime",
+    "best": "Rekord",
+    "dark": "Mørk",
+    "light": "Lys",
+    "pass": "intet muligt træk, springes over",
+    "smallBoard": "Lille bræt (6 × 6)"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Speletjies vir twee",
+  "title": "Reversi aanlyn | Teen die rekenaar of vir 2 spelers",
+  "summary": "Keer skywe vas en draai hulle om: speel teen die rekenaar, op een foon of per skakel.",
+  "description": "Keer jou teenstander se skywe tussen twee van joune vas om hulle om te draai, en eindig met die meeste. Speel teen die rekenaar op drie vlakke, deel een foon, of stuur skuiwe as skakels aan 'n vriend. Geen rekening is nodig nie.",
+  "keywords": "reversi, reversi aanlyn, reversi teen rekenaar, reversi vir 2 spelers, reversi met vriende",
+  "steps": [
+    "Kies 'n teenstander: die rekenaar, 'n vriend op hierdie foon, of 'n vriend per skakel.",
+    "Donker begin. Plaas 'n skyf sodat een of meer van die ander kant se skywe in 'n reguit lyn tussen dit en nog een van jou skywe lê. Daardie skywe draai om na jou kleur. Kolletjies wys die blokkies wat jy kan gebruik.",
+    "'n Kant wat nie so 'n blokkie het nie, verloor sy beurt. Wanneer nie een van die kante kan skuif nie, wen die kant met die meeste skywe."
+  ],
+  "example": "Donker het een skyf in 'n ry, gevolg deur twee ligte skywe en 'n leë blokkie. Donker speel op die leë blokkie, en albei ligte skywe word donker.",
+  "faqs": [
+    {
+      "q": "Wat is 'n goeie strategie?",
+      "a": "Vat die hoeke, want 'n skyf in 'n hoek kan nooit omgedraai word nie. Vermy die blokkies langs 'n leë hoek, want hulle laat dikwels die teenstander die hoek vat. Vroeg in die spel is dit belangriker om baie blokkies te hê om van te kies as om baie skywe te hê."
+    },
+    {
+      "q": "Kan ek sien watter skywe gaan omdraai?",
+      "a": "Ja. Wys met die muis na 'n gemerkte blokkie, of hou 'n vinger daarop, en daardie skywe word omlyn. Vashou wys hulle net; 'n vinnige tik speel die skuif."
+    },
+    {
+      "q": "Wat verander die klein bord?",
+      "a": "Dit het 6 × 6 blokkies in plaas van 8 × 8, so 'n spel is korter. Die reëls is dieselfde."
+    },
+    {
+      "q": "Hoe speel ek teen 'n vriend per skakel?",
+      "a": "Maak jou skuif, tik Stuur skuif en deel die skakel. Jou vriend maak dit oop, speel en stuur 'n nuwe skakel terug. Die skuiwe reis binne-in die skakel, so julle het nie rekeninge nodig nie en hoef nie tegelyk aanlyn te wees nie."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Net jou instellings en jou wenreekse teen die rekenaar, in hierdie blaaier. As jy 'n onvoltooide speletjie verlaat nadat jy self vyf of meer skuiwe gemaak het, eindig die huidige wenreeks."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "processedLocally": "Die speletjie bly op hierdie toestel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "turn": "Beurt",
+    "winner": "Wen:",
+    "draw": "Gelykop.",
+    "newGame": "Nuwe speletjie",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "gameName": "Reversi",
+    "boardLabel": "Reversi-bord",
+    "opponent": "Teenstander",
+    "computer": "Rekenaar",
+    "onePhone": "Een foon",
+    "byLink": "Per skakel",
+    "level": "Vlak",
+    "easy": "Maklik",
+    "medium": "Gemiddeld",
+    "hard": "Moeilik",
+    "undo": "Ontdoen",
+    "you": "Jy",
+    "friend": "Vriend",
+    "sendMove": "Stuur skuif",
+    "waiting": "Stuur hierdie skuif en wag dan vir jou vriend se skakel.",
+    "streak": "Wenreeks",
+    "best": "Rekord",
+    "dark": "Donker",
+    "light": "Lig",
+    "pass": "geen skuif nie, beurt oorgeslaan",
+    "smallBoard": "Klein bord (6 × 6)"
+  }
+}

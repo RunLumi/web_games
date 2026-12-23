@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Reversi online | Gegen Computer oder zu zweit",
+  "summary": "Scheiben einschließen und umdrehen: gegen Computer, an einem Handy oder per Link.",
+  "description": "Schließe gegnerische Scheiben zwischen zwei eigenen ein, um sie umzudrehen, und habe am Ende die meisten. Spiele in drei Stufen gegen den Computer, zu zweit an einem Handy oder schicke Züge als Links. Ohne Konto.",
+  "keywords": "reversi, reversi online, reversi gegen computer, reversi zu zweit, reversi mit freunden",
+  "steps": [
+    "Wähle einen Gegner: den Computer, einen Freund an diesem Handy oder einen Freund per Link.",
+    "Dunkel beginnt. Setze eine Scheibe so, dass eine oder mehrere gegnerische Scheiben in gerader Linie zwischen ihr und einer anderen deiner Scheiben liegen. Diese Scheiben werden auf deine Farbe umgedreht. Punkte zeigen die Felder, auf die du setzen kannst.",
+    "Eine Seite ohne ein solches Feld setzt aus. Kann keine Seite mehr ziehen, gewinnt die Seite mit mehr Scheiben."
+  ],
+  "example": "In einer Reihe liegt eine dunkle Scheibe, dann folgen zwei helle und ein leeres Feld. Dunkel setzt auf das leere Feld, und beide hellen Scheiben werden dunkel.",
+  "faqs": [
+    {
+      "q": "Was ist eine gute Strategie?",
+      "a": "Besetze die Ecken, denn eine Scheibe in der Ecke kann nie umgedreht werden. Meide die Felder neben einer leeren Ecke, denn oft schenkst du damit dem Gegner die Ecke. Am Anfang zählt eine große Auswahl an Feldern mehr als viele Scheiben."
+    },
+    {
+      "q": "Kann ich sehen, welche Scheiben umgedreht werden?",
+      "a": "Ja. Zeige mit der Maus auf ein markiertes Feld oder halte den Finger darauf, dann werden diese Scheiben umrandet. Gedrückthalten zeigt sie nur; kurzes Tippen setzt."
+    },
+    {
+      "q": "Was ändert das kleine Brett?",
+      "a": "Es hat 6 × 6 statt 8 × 8 Felder, deshalb ist eine Partie kürzer. Die Regeln sind dieselben."
+    },
+    {
+      "q": "Wie spiele ich per Link gegen einen Freund?",
+      "a": "Mach deinen Zug, tippe auf Zug senden und teile den Link. Dein Freund öffnet ihn, zieht und schickt einen neuen Link zurück. Die Züge stecken im Link, ihr braucht also keine Konten und müsst nicht gleichzeitig online sein."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien gegen den Computer, und zwar in diesem Browser. Wenn du ein unfertiges Spiel nach fünf oder mehr eigenen Zügen verlässt, endet deine aktuelle Siegesserie."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "turn": "Zug",
+    "winner": "Gewonnen:",
+    "draw": "Unentschieden.",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Reversi",
+    "boardLabel": "Reversi-Spielbrett",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "byLink": "Per Link",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "undo": "Rückgängig",
+    "you": "Du",
+    "friend": "Freund",
+    "sendMove": "Zug senden",
+    "waiting": "Sende diesen Zug und warte dann auf den Link deines Freundes.",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "dark": "Dunkel",
+    "light": "Hell",
+    "pass": "kein Zug möglich, setzt aus",
+    "smallBoard": "Kleines Brett (6 × 6)"
+  }
+}

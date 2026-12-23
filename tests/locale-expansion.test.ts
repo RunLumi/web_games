@@ -50,6 +50,7 @@ const gameSlugs = [
   'gomoku',
   'hex-path-blocker',
   'mental-math-sprint',
+  'reversi',
   'secret-word-party',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
@@ -132,6 +133,8 @@ const allowedSharedTerms = new Set([
   'Cloudflare',
   'Lumi Web Games',
   'Lumi',
+  // The usual name of the game in most languages with a Latin script.
+  'Reversi',
   'Google',
   '/webgames/',
   '4×4',

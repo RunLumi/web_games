@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Reversi võrgus | Arvuti vastu või kahele mängijale",
+  "summary": "Piira kettad sisse ja pööra ümber: arvuti vastu, ühes telefonis või lingiga.",
+  "description": "Piira vastase kettad kahe oma ketta vahele, et need ümber pöörata, ja lõpeta suurema ketaste arvuga. Mängi arvuti vastu kolmel tasemel, jagage üht telefoni või saada käigud sõbrale linkidena. Kontot pole vaja.",
+  "keywords": "reversi, reversi mäng, reversi võrgus, reversi arvuti vastu, reversi kahele",
+  "steps": [
+    "Vali vastane: arvuti, sõber selles telefonis või sõber lingi kaudu.",
+    "Alustab tume. Aseta ketas nii, et üks või mitu vastase ketast jäävad sirgjoonel selle ja sinu teise ketta vahele. Need kettad pööratakse sinu värvi. Punktid näitavad ruute, kuhu saad käia.",
+    "Pool, kellel sellist ruutu pole, jätab käigu vahele. Kui kumbki pool käia ei saa, võidab see, kellel on rohkem kettaid."
+  ],
+  "example": "Reas on üks tume ketas, selle järel kaks heledat ketast ja tühi ruut. Tume käib tühjale ruudule ning mõlemad heledad kettad muutuvad tumedaks.",
+  "faqs": [
+    {
+      "q": "Milline on hea strateegia?",
+      "a": "Võta nurgad, sest nurgas olevat ketast ei saa enam kunagi ümber pöörata. Väldi tühja nurga kõrval olevaid ruute, sest sageli loovutavad need nurga vastasele. Mängu alguses on tähtsam, et sul oleks palju ruute, mille vahel valida, kui et sul oleks palju kettaid."
+    },
+    {
+      "q": "Kas ma näen, millised kettad ümber pööratakse?",
+      "a": "Jah. Vii hiir märgitud ruudule või hoia sellel sõrme ja need kettad saavad ümber piirjoone. Hoidmine ainult näitab neid; kiire puudutus teeb käigu."
+    },
+    {
+      "q": "Mida väike laud muudab?",
+      "a": "Sellel on 8 × 8 ruudu asemel 6 × 6 ruutu, nii et mäng on lühem. Reeglid on samad."
+    },
+    {
+      "q": "Kuidas mängida sõbraga lingi kaudu?",
+      "a": "Tee oma käik, vajuta „Saada käik“ ja jaga linki. Sõber avab selle, mängib ja saadab uue lingi tagasi. Käigud liiguvad lingi sees, nii et kontosid pole vaja ega pea ka korraga võrgus olema."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu seaded ja võiduseeriad arvuti vastu, siinses brauseris. Pooleli mängust lahkumine pärast seda, kui oled teinud vähemalt viis oma käiku, lõpetab käimasoleva võiduseeria."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "turn": "Käik",
+    "winner": "Võidab:",
+    "draw": "Viik.",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "gameName": "Reversi",
+    "boardLabel": "Reversi mängulaud",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "byLink": "Lingiga",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "undo": "Võta tagasi",
+    "you": "Sina",
+    "friend": "Sõber",
+    "sendMove": "Saada käik",
+    "waiting": "Saada see käik ja oota siis sõbra linki.",
+    "streak": "Võiduseeria",
+    "best": "Parim",
+    "dark": "Tume",
+    "light": "Hele",
+    "pass": "käiku pole, kord jääb vahele",
+    "smallBoard": "Väike laud (6 × 6)"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Juegos para dos",
+  "title": "Reversi online | Contra el ordenador o 2 jugadores",
+  "summary": "Encierra fichas para darles la vuelta: contra el ordenador, en un móvil o por enlace.",
+  "description": "Encierra las fichas del rival entre dos tuyas para darles la vuelta y acaba con más que él. Juega contra el ordenador en tres niveles, compartid un móvil o envía jugadas a un amigo por enlace. Sin cuenta.",
+  "keywords": "reversi, reversi online, reversi contra el ordenador, reversi 2 jugadores, reversi con amigos",
+  "steps": [
+    "Elige rival: el ordenador, un amigo en este móvil o un amigo por enlace.",
+    "Empiezan las oscuras. Coloca una ficha de forma que una o más fichas del rival queden en línea recta entre ella y otra ficha tuya. Esas fichas se dan la vuelta y pasan a tu color. Los puntos marcan las casillas que puedes usar.",
+    "El bando que no tiene una casilla así pierde el turno. Cuando ninguno puede mover, gana el que tiene más fichas."
+  ],
+  "example": "En una fila hay una ficha oscura, seguida de dos fichas claras y una casilla vacía. Las oscuras juegan en la casilla vacía y las dos fichas claras pasan a ser oscuras.",
+  "faqs": [
+    {
+      "q": "¿Cuál es una buena estrategia?",
+      "a": "Hazte con las esquinas, porque a una ficha en una esquina nunca se le puede dar la vuelta. Evita las casillas junto a una esquina vacía, porque a menudo le regalan la esquina al rival. Al principio de la partida, tener muchas casillas donde elegir importa más que tener muchas fichas."
+    },
+    {
+      "q": "¿Puedo ver a qué fichas se les dará la vuelta?",
+      "a": "Sí. Señala con el ratón una casilla marcada, o mantén el dedo sobre ella, y esas fichas aparecen con un contorno. Mantener pulsado solo las muestra; un toque rápido hace la jugada."
+    },
+    {
+      "q": "¿Qué cambia en el tablero pequeño?",
+      "a": "Tiene 6 × 6 casillas en vez de 8 × 8, así que la partida es más corta. Las reglas son las mismas."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, pulsa Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas van dentro del enlace, así que no necesitáis cuentas ni estar conectados a la vez."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Únicamente tus ajustes y tus rachas de victorias contra el ordenador, en este navegador. Si abandonas una partida sin terminar después de haber hecho cinco o más jugadas tuyas, se acaba la racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Nueva partida",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Reversi",
+    "boardLabel": "Tablero de reversi",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móvil",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha de victorias",
+    "best": "Récord",
+    "dark": "Oscuras",
+    "light": "Claras",
+    "pass": "sin jugada, pierde el turno",
+    "smallBoard": "Tablero pequeño (6 × 6)"
+  }
+}
