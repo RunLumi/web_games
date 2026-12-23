@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Spill for to",
+  "title": "Reversi på nett | Mot datamaskinen eller 2 spillere",
+  "summary": "Fang brikker og snu dem: spill mot datamaskinen, på én telefon eller via lenke.",
+  "description": "Fang motstanderens brikker mellom to av dine for å snu dem, og ha flest til slutt. Spill mot datamaskinen på tre nivåer, del én telefon, eller send trekk til en venn som lenker. Uten konto.",
+  "keywords": "reversi, reversi på nett, reversi mot datamaskinen, reversi for to, reversi med venner",
+  "steps": [
+    "Velg motstander: datamaskinen, en venn på denne telefonen eller en venn via lenke.",
+    "Svart begynner. Legg en brikke slik at én eller flere av motstanderens brikker ligger på rett linje mellom den og en annen av dine. De brikkene snus til din farge. Prikker viser rutene du kan bruke.",
+    "Den som ikke har en slik rute, mister turen. Når ingen av sidene kan flytte, vinner den med flest brikker."
+  ],
+  "example": "Svart har én brikke på en rad, etterfulgt av to hvite brikker og en tom rute. Svart legger på den tomme ruten, og begge de hvite brikkene blir svarte.",
+  "faqs": [
+    {
+      "q": "Hva er en god strategi?",
+      "a": "Ta hjørnene, for en brikke i et hjørne kan aldri snus. Unngå rutene ved siden av et tomt hjørne, for de gir ofte motstanderen hjørnet. Tidlig i spillet er det viktigere å ha mange ruter å velge mellom enn å ha mange brikker."
+    },
+    {
+      "q": "Kan jeg se hvilke brikker som blir snudd?",
+      "a": "Ja. Pek på en markert rute med musen, eller hold fingeren på den, så får brikkene en ramme. Når du holder, vises de bare; et raskt trykk gjør trekket."
+    },
+    {
+      "q": "Hva endrer det lille brettet?",
+      "a": "Det har 6 × 6 ruter i stedet for 8 × 8, så spillet blir kortere. Reglene er de samme."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn via lenke?",
+      "a": "Gjør trekket ditt, trykk på Send trekk og del lenken. Vennen din åpner den, spiller og sender en ny lenke tilbake. Trekkene følger med i lenken, så dere trenger ikke kontoer eller å være på nett samtidig."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bare innstillingene dine og seiersrekkene mot datamaskinen, i denne nettleseren. Forlater du et uferdig spill etter fem eller flere egne trekk, brytes den nåværende seiersrekken."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "processedLocally": "Spillet blir på denne enheten.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Uavgjort.",
+    "newGame": "Nytt spill",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "gameName": "Reversi",
+    "boardLabel": "Reversibrett",
+    "opponent": "Motstander",
+    "computer": "Datamaskin",
+    "onePhone": "Én telefon",
+    "byLink": "Via lenke",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "undo": "Angre",
+    "you": "Du",
+    "friend": "Venn",
+    "sendMove": "Send trekk",
+    "waiting": "Send dette trekket, og vent så på lenken fra vennen din.",
+    "streak": "Seiersrekke",
+    "best": "Rekord",
+    "dark": "Svart",
+    "light": "Hvit",
+    "pass": "ingen trekk, turen går videre",
+    "smallBoard": "Lite brett (6 × 6)"
+  }
+}

@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 9 |
+| Games enabled for static builds | 10 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -78,6 +78,7 @@ The 23 December main deployment after PR #59 passed production readback for all 
 | G106 | Gomoku (five in a row, cờ caro): computer, one phone or link | [gomoku](../src/apps/gomoku/meta.ts) | [Jade Court](../src/apps/gomoku/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/gomoku/rules.ts) and [computer.ts](../src/apps/gomoku/computer.ts); no external content | Deployed; 122 locale routes |
 | G109 | Ultimate tic-tac-toe (super tic-tac-toe, nine boards): computer, one phone or link | [ultimate-tic-tac-toe](../src/apps/ultimate-tic-tac-toe/meta.ts) | [Nine Courtyards](../src/apps/ultimate-tic-tac-toe/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/ultimate-tic-tac-toe/rules.ts) and [computer.ts](../src/apps/ultimate-tic-tac-toe/computer.ts); no external content | Deployed; 122 locale routes |
 | G108, G316 | Four in a row (drop discs, 7 × 6 or 9 × 7): computer, one phone or link | [four-in-a-row](../src/apps/four-in-a-row/meta.ts) | [Biscuit Tray](../src/apps/four-in-a-row/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/four-in-a-row/rules.ts) and [computer.ts](../src/apps/four-in-a-row/computer.ts); no external content; brand names are kept out by a test | Deployed; 122 locale routes |
+| G111, G317 | Reversi (8 × 8 or 6 × 6): computer, one phone or link | [reversi](../src/apps/reversi/meta.ts) | [Night and Day](../src/apps/reversi/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/reversi/rules.ts) and [computer.ts](../src/apps/reversi/computer.ts); no external content; the brand name is kept out by a test | In source; deploys when merged |
 
 ## Legacy utility source
 

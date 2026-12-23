@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Žaidimai dviem",
+  "title": "Reversi internete | Prieš kompiuterį ar dviem",
+  "summary": "Apsupk diskelius ir juos apversk: su kompiuteriu, viename telefone ar nuoroda.",
+  "description": "Įsprausk varžovo diskelius tarp dviejų savųjų, kad juos apverstum, ir pabaik turėdamas daugiau. Žaisk prieš kompiuterį trimis lygiais, dalinkitės telefonu arba siųsk ėjimus draugui nuorodomis. Paskyros nereikia.",
+  "keywords": "reversi, reversi žaidimas internete, reversi prieš kompiuterį, reversi dviem, reversi su draugu",
+  "steps": [
+    "Pasirink varžovą: kompiuterį, draugą šiame telefone arba draugą per nuorodą.",
+    "Pradeda juodieji. Padėk diskelį taip, kad vienas ar keli varžovo diskeliai atsidurtų tiesioje linijoje tarp jo ir kito tavo diskelio. Tie diskeliai apsiverčia į tavo spalvą. Taškai žymi langelius, į kuriuos galima eiti.",
+    "Pusė, neturinti tokio langelio, praleidžia ėjimą. Kai nė viena pusė nebegali eiti, laimi turinti daugiau diskelių."
+  ],
+  "example": "Eilėje yra vienas juodas diskelis, po jo du balti ir tuščias langelis. Juodieji deda į tuščią langelį, ir abu balti diskeliai tampa juodi.",
+  "faqs": [
+    {
+      "q": "Kokia gera strategija?",
+      "a": "Užimk kampus, nes kampe esančio diskelio niekada neįmanoma apversti. Venk langelių šalia tuščio kampo, nes per juos kampas dažnai atitenka varžovui. Žaidimo pradžioje turėti daug galimų ėjimų svarbiau nei turėti daug diskelių."
+    },
+    {
+      "q": "Ar galiu pamatyti, kurie diskeliai apsivers?",
+      "a": "Taip. Užvesk pelę ant pažymėto langelio arba palaikyk ant jo pirštą, ir tie diskeliai bus apibrėžti. Laikymas juos tik parodo; greitas bakstelėjimas atlieka ėjimą."
+    },
+    {
+      "q": "Ką keičia maža lenta?",
+      "a": "Joje yra 6 × 6 langeliai vietoj 8 × 8, todėl partija trumpesnė. Taisyklės tos pačios."
+    },
+    {
+      "q": "Kaip žaisti su draugu per nuorodą?",
+      "a": "Atlik ėjimą, paliesk „Siųsti ėjimą“ ir pasidalink nuoroda. Draugas ją atveria, padaro ėjimą ir atsiunčia naują nuorodą. Ėjimai keliauja pačioje nuorodoje, todėl nereikia nei paskyrų, nei būti prisijungus tuo pačiu metu."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Tik tavo nustatymus ir pergalių serijas prieš kompiuterį, šioje naršyklėje. Jei paliksi nebaigtą žaidimą po penkių ar daugiau savo ėjimų, dabartinė pergalių serija nutrūks."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "processedLocally": "Žaidimas lieka šiame įrenginyje.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "turn": "Ėjimas",
+    "winner": "Laimi:",
+    "draw": "Lygiosios.",
+    "newGame": "Naujas žaidimas",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "gameName": "Reversi",
+    "boardLabel": "Reversi lenta",
+    "opponent": "Varžovas",
+    "computer": "Kompiuteris",
+    "onePhone": "1 telefonas",
+    "byLink": "Nuoroda",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "undo": "Atšaukti",
+    "you": "Tu",
+    "friend": "Draugas",
+    "sendMove": "Siųsti ėjimą",
+    "waiting": "Nusiųsk šį ėjimą ir lauk draugo nuorodos.",
+    "streak": "Pergalių serija",
+    "best": "Rekordas",
+    "dark": "Juodieji",
+    "light": "Baltieji",
+    "pass": "nėra ėjimo, ėjimas praleidžiamas",
+    "smallBoard": "Maža lenta (6 × 6)"
+  }
+}

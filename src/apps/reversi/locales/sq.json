@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Lojëra për dy veta",
+  "title": "Reversi online | Me kompjuterin ose për dy lojtarë",
+  "summary": "Rretho disqet dhe ktheji: me kompjuterin, në një telefon ose me lidhje.",
+  "description": "Zëri disqet e kundërshtarit mes dy disqeve të tua që t'i kthesh dhe përfundo me më shumë. Luaj me kompjuterin në tre nivele, ndani një telefon ose dërgoji një miku lëvizjet si lidhje. Pa llogari.",
+  "keywords": "reversi, reversi online, reversi me kompjuterin, reversi për dy lojtarë, reversi me shokë",
+  "steps": [
+    "Zgjidh kundërshtarin: kompjuterin, një mik në këtë telefon ose një mik me lidhje.",
+    "I zi luan i pari. Vendos një disk që një ose më shumë disqe të kundërshtarit të mbeten në vijë të drejtë mes tij dhe një disku tjetër tëndin. Ata disqe kthehen në ngjyrën tënde. Pikat tregojnë kutitë ku mund të luash.",
+    "Kush nuk ka një kuti të tillë, e humbet radhën. Kur asnjëra palë nuk mund të lëvizë, fiton ajo me më shumë disqe."
+  ],
+  "example": "Në një rresht, i ziu ka një disk, pas tij vijnë dy disqe të bardha dhe një kuti bosh. I ziu luan në kutinë bosh dhe të dy disqet e bardha bëhen të zeza.",
+  "faqs": [
+    {
+      "q": "Cila është një strategji e mirë?",
+      "a": "Merr qoshet, sepse një disk në qoshe nuk mund të kthehet kurrë. Shmang kutitë pranë një qosheje bosh, sepse shpesh ia japin atë kundërshtarit. Në fillim të lojës, të kesh shumë kuti për të zgjedhur ka më shumë rëndësi sesa të kesh shumë disqe."
+    },
+    {
+      "q": "A mund t'i shoh disqet që do të kthehen?",
+      "a": "Po. Vendos miun mbi një kuti të shënuar ose mbaje gishtin mbi të dhe ata disqe rrethohen me vijë. Mbajtja vetëm i tregon; një prekje e shpejtë luan lëvizjen."
+    },
+    {
+      "q": "Çfarë ndryshon me tabelën e vogël?",
+      "a": "Ka 6 × 6 kuti në vend të 8 × 8, ndaj loja është më e shkurtër. Rregullat janë të njëjta."
+    },
+    {
+      "q": "Si të luaj me një mik me lidhje?",
+      "a": "Bëj lëvizjen, prek „Dërgo lëvizjen“ dhe ndaje lidhjen. Miku e hap, luan dhe të kthen një lidhje të re. Lëvizjet udhëtojnë brenda lidhjes, ndaj nuk ju duhen llogari e as të jeni online në të njëjtën kohë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Vetëm cilësimet e tua dhe seritë e fitoreve kundër kompjuterit, në këtë shfletues. Nëse largohesh nga një lojë e papërfunduar pasi ke bërë pesë ose më shumë lëvizje të tuat, seria aktuale përfundon."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "processedLocally": "Loja mbetet në këtë pajisje.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "turn": "Radha",
+    "winner": "Fiton:",
+    "draw": "Barazim.",
+    "newGame": "Lojë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "gameName": "Reversi",
+    "boardLabel": "Tabela e lojës reversi",
+    "opponent": "Kundërshtari",
+    "computer": "Kompjuteri",
+    "onePhone": "Një telefon",
+    "byLink": "Me lidhje",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "medium": "Mesatar",
+    "hard": "Vështirë",
+    "undo": "Zhbëj",
+    "you": "Ti",
+    "friend": "Miku",
+    "sendMove": "Dërgo lëvizjen",
+    "waiting": "Dërgoje këtë lëvizje, pastaj prit lidhjen e mikut.",
+    "streak": "Fitore radhazi",
+    "best": "Rekordi",
+    "dark": "I zi",
+    "light": "I bardhë",
+    "pass": "s'ka lëvizje, radha humbet",
+    "smallBoard": "Tabelë e vogël (6 × 6)"
+  }
+}

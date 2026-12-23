@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Reversi online | Z komputerem lub dla 2 graczy",
+  "summary": "Otaczaj krążki i odwracaj je: z komputerem, na jednym telefonie lub przez link.",
+  "description": "Zamknij krążki przeciwnika między dwoma swoimi, aby je odwrócić, i zakończ z największą ich liczbą. Graj z komputerem na trzech poziomach, we dwoje na jednym telefonie lub wysyłaj znajomemu ruchy jako linki. Bez konta.",
+  "keywords": "reversi, reversi online, reversi z komputerem, reversi dla 2 graczy, gra reversi ze znajomym",
+  "steps": [
+    "Wybierz przeciwnika: komputer, znajomego przy tym telefonie lub znajomego przez link.",
+    "Zaczynają czarne. Połóż krążek tak, aby jeden lub więcej krążków przeciwnika leżało w linii prostej między nim a innym Twoim krążkiem. Te krążki odwracają się na Twój kolor. Kropki wskazują pola, na których możesz zagrać.",
+    "Strona, która nie ma takiego pola, traci kolejkę. Gdy żadna ze stron nie może się ruszyć, wygrywa ta, która ma więcej krążków."
+  ],
+  "example": "W rzędzie leży jeden czarny krążek, za nim dwa białe i puste pole. Czarne grają na puste pole i oba białe krążki stają się czarne.",
+  "faqs": [
+    {
+      "q": "Jaka jest dobra strategia?",
+      "a": "Zajmuj rogi, bo krążka w rogu nie da się już odwrócić. Unikaj pól obok pustego rogu, bo często pozwalają przeciwnikowi ten róg zająć. Na początku gry ważniejsze jest mieć wiele pól do wyboru niż wiele krążków."
+    },
+    {
+      "q": "Czy mogę zobaczyć, które krążki się odwrócą?",
+      "a": "Tak. Wskaż myszą oznaczone pole albo przytrzymaj na nim palec, a te krążki zostaną obrysowane. Przytrzymanie tylko je pokazuje; szybkie dotknięcie wykonuje ruch."
+    },
+    {
+      "q": "Co zmienia mała plansza?",
+      "a": "Ma 6 × 6 pól zamiast 8 × 8, więc partia jest krótsza. Zasady są takie same."
+    },
+    {
+      "q": "Jak grać ze znajomym przez link?",
+      "a": "Wykonaj ruch, dotknij Wyślij ruch i udostępnij link. Znajomy otwiera go, gra i odsyła nowy link. Ruchy są zapisane w linku, więc nie potrzebujecie kont ani nie musicie być online w tym samym czasie."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko Twoje ustawienia i serie zwycięstw z komputerem, w tej przeglądarce. Opuszczenie nieukończonej gry po wykonaniu co najmniej pięciu własnych ruchów przerywa bieżącą serię zwycięstw."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "turn": "Ruch",
+    "winner": "Wygrywa:",
+    "draw": "Remis.",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "gameName": "Reversi",
+    "boardLabel": "Plansza do gry reversi",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "byLink": "Przez link",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "undo": "Cofnij",
+    "you": "Ty",
+    "friend": "Znajomy",
+    "sendMove": "Wyślij ruch",
+    "waiting": "Wyślij ten ruch i poczekaj na link od znajomego.",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord",
+    "dark": "Czarne",
+    "light": "Białe",
+    "pass": "brak ruchu, kolejka przepada",
+    "smallBoard": "Mała plansza (6 × 6)"
+  }
+}

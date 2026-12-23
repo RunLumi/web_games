@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Kaulinan dua pamaén",
+  "title": "Reversi Online | Lawan Komputer atawa Duaan",
+  "summary": "Apit keping tuluy balikkeun: lawan komputer, hiji telepon, atawa tautan.",
+  "description": "Apit keping lawan ku dua keping anjeun pikeun malikkeunana, sarta réngsékeun kalawan keping panglobana. Lawan komputer dina tilu tingkat, maén duaan dina hiji telepon, atawa kirim léngkah ka babaturan liwat tautan.",
+  "keywords": "reversi, reversi online, reversi lawan komputer, reversi dua pamaén, reversi jeung babaturan",
+  "steps": [
+    "Pilih lawan: komputer, babaturan dina telepon ieu, atawa babaturan liwat tautan.",
+    "Hideung jalan ti heula. Teundeun keping sangkan hiji atawa sababaraha keping lawan aya dina garis lempeng antara éta keping jeung keping anjeun nu séjén. Keping-keping éta malik jadi warna anjeun. Titik nunjukkeun kotak nu bisa dipaké.",
+    "Pihak nu teu boga kotak kitu kaliwat gilirannana. Lamun dua pihak teu bisa jalan deui, pihak nu kepingna leuwih loba nu meunang."
+  ],
+  "example": "Dina hiji baris, Hideung boga hiji keping, dituturkeun ku dua keping bodas jeung hiji kotak kosong. Hideung jalan dina kotak kosong, sarta dua keping bodas jadi hideung.",
+  "faqs": [
+    {
+      "q": "Kumaha strategi nu alus?",
+      "a": "Rebut juru, sabab keping di juru moal bisa dibalikkeun. Jauhan kotak gigireun juru nu kosong, sabab sering méré juru éta ka lawan. Dina awal kaulinan, boga loba kotak pikeun dipilih leuwih penting batan boga loba keping."
+    },
+    {
+      "q": "Naha bisa katempo keping mana nu bakal malik?",
+      "a": "Bisa. Tunjuk kotak nu ditandaan maké mouse, atawa tahan ramo di dinya, keping-keping éta bakal digarisan. Nahan ngan saukur némbongkeun; toél gancang nu ngajalankeun léngkah."
+    },
+    {
+      "q": "Naon bédana papan leutik?",
+      "a": "Kotakna 6 × 6, lain 8 × 8, jadi kaulinanana leuwih pondok. Aturanana sarua."
+    },
+    {
+      "q": "Kumaha cara maén jeung babaturan liwat tautan?",
+      "a": "Jalankeun léngkah anjeun, ketok Kirim léngkah, tuluy bagikeun tautanna. Babaturan muka tautan éta, jalan, lajeng ngirim tautan anyar. Léngkah-léngkah aya di jero tautan, jadi teu kudu akun atawa online babarengan."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Ngan setélan anjeun jeung runtuyan kameunangan ngalawan komputer, dina panyungsi ieu. Ninggalkeun kaulinan nu can réngsé sanggeus anjeun ngalakukeun lima léngkah atawa leuwih bakal mungkas runtuyan kameunangan nu ayeuna."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "processedLocally": "Kaulinan anjeun tetep dina alat ieu.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "turn": "Giliran",
+    "winner": "Juara:",
+    "draw": "Sarua.",
+    "newGame": "Kaulinan anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "gameName": "Reversi",
+    "boardLabel": "Papan reversi",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Hiji telepon",
+    "byLink": "Ku tautan",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "medium": "Sedeng",
+    "hard": "Hésé",
+    "undo": "Bolaykeun",
+    "you": "Anjeun",
+    "friend": "Babaturan",
+    "sendMove": "Kirim léngkah",
+    "waiting": "Kirimkeun léngkah ieu, tuluy antosan tautan ti babaturan.",
+    "streak": "Meunang terus",
+    "best": "Pangalusna",
+    "dark": "Hideung",
+    "light": "Bodas",
+    "pass": "teu aya léngkah, giliran kaliwat",
+    "smallBoard": "Papan leutik (6 × 6)"
+  }
+}

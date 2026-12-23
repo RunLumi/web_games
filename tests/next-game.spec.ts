@@ -55,6 +55,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'reversi',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'One phone');
+      for (const cell of [44, 29, 20, 45, 38, 43, 52, 37, 34])
+        await page.locator(`[data-cell="${cell}"]`).click();
+    },
+  },
+  {
     slug: 'hex-path-blocker',
     replay: 'New game',
     finish: async (page) => {

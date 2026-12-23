@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Ikki kishilik o‘yinlar",
+  "title": "Reversi onlayn | Kompyuterga qarshi yoki ikki kishilik",
+  "summary": "Fishkalarni qamab ag‘daring: kompyuter bilan, bitta telefonda yoki havolada o‘ynang.",
+  "description": "Raqib fishkalarini ikkita fishkangiz orasiga qamab ag‘daring va oxirida ko‘proq fishkaga ega bo‘ling. Kompyuterga qarshi uch darajada, bitta telefonda o‘ynang yoki do‘stingizga yurishlarni havolada yuboring. Hisob kerak emas.",
+  "keywords": "reversi, reversi onlayn, reversi o‘yini, reversi kompyuterga qarshi, ikki kishilik reversi",
+  "steps": [
+    "Raqibni tanlang: kompyuter, shu telefondagi do‘st yoki havola orqali do‘st.",
+    "Birinchi bo‘lib qoralar yuradi. Fishkani shunday qo‘yingki, raqibning bir yoki bir nechta fishkasi u bilan boshqa fishkangiz orasida to‘g‘ri chiziqda qolsin. O‘sha fishkalar ag‘darilib, sizning rangingizga o‘tadi. Nuqtalar yurish mumkin bo‘lgan kataklarni ko‘rsatadi.",
+    "Bunday katagi yo‘q tomon yurishini o‘tkazib yuboradi. Ikkala tomon ham yura olmasa, fishkasi ko‘p tomon yutadi."
+  ],
+  "example": "Bir qatorda bitta qora fishka, undan keyin ikkita oq fishka va bo‘sh katak bor. Qoralar bo‘sh katakka yuradi va ikkala oq fishka qoraga aylanadi.",
+  "faqs": [
+    {
+      "q": "Qanday strategiya yaxshi?",
+      "a": "Burchaklarni egallang, chunki burchakdagi fishkani hech qachon ag‘darib bo‘lmaydi. Bo‘sh burchak yonidagi kataklardan saqlaning, chunki ular ko‘pincha burchakni raqibga berib qo‘yadi. O‘yin boshida ko‘p fishkaga ega bo‘lishdan ko‘ra, yurish uchun kataklar ko‘p bo‘lishi muhimroq."
+    },
+    {
+      "q": "Qaysi fishkalar ag‘darilishini ko‘ra olamanmi?",
+      "a": "Ha. Belgilangan katak ustiga sichqonchani olib boring yoki barmog‘ingizni unda bosib turing, o‘sha fishkalar chiziq bilan o‘raladi. Bosib turish faqat ko‘rsatadi; tez bir bosish esa yurishni bajaradi."
+    },
+    {
+      "q": "Kichik taxta nimani o‘zgartiradi?",
+      "a": "Unda 8 × 8 o‘rniga 6 × 6 katak bor, shuning uchun o‘yin qisqaroq. Qoidalar bir xil."
+    },
+    {
+      "q": "Do‘stim bilan havola orqali qanday o‘ynayman?",
+      "a": "Yurishingizni qiling, “Yurishni yuborish” tugmasini bosing va havolani ulashing. Do‘stingiz uni ochib yuradi va yangi havolani qaytarib yuboradi. Yurishlar havola ichida boradi, shuning uchun hisob ham, bir vaqtda onlayn bo‘lish ham kerak emas."
+    },
+    {
+      "q": "O‘yin nimani saqlaydi?",
+      "a": "Faqat sozlamalaringiz va kompyuterga qarshi ketma-ket g‘alabalaringizni, shu brauzerda. O‘zingiz beshta yoki undan ko‘p yurish qilgach tugamagan o‘yindan chiqsangiz, joriy ketma-ket g‘alaba uziladi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "processedLocally": "O‘yin shu qurilmada qoladi.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "turn": "Navbat",
+    "winner": "G‘olib:",
+    "draw": "Durang.",
+    "newGame": "Yangi o‘yin",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "gameName": "Reversi",
+    "boardLabel": "Reversi taxtasi",
+    "opponent": "Raqib",
+    "computer": "Kompyuter",
+    "onePhone": "Bir telefon",
+    "byLink": "Havolada",
+    "level": "Daraja",
+    "easy": "Oson",
+    "medium": "O‘rtacha",
+    "hard": "Qiyin",
+    "undo": "Qaytarish",
+    "you": "Siz",
+    "friend": "Do‘st",
+    "sendMove": "Yurishni yuborish",
+    "waiting": "Bu yurishni yuboring, so‘ng do‘stingizning havolasini kuting.",
+    "streak": "Ketma-ket g‘alaba",
+    "best": "Eng yaxshi",
+    "dark": "Qoralar",
+    "light": "Oqlar",
+    "pass": "yurish yo‘q, navbat o‘tkazildi",
+    "smallBoard": "Kichik taxta (6 × 6)"
+  }
+}

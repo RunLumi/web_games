@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Reversi Online | Lawan Komputer atau 2 Pemain",
+  "summary": "Apit keping untuk membaliknya: lawan komputer, satu ponsel, atau tautan.",
+  "description": "Apit keping lawan di antara dua keping Anda untuk membaliknya, dan akhiri dengan keping terbanyak. Lawan komputer dalam tiga tingkat, berbagi satu ponsel, atau kirim langkah ke teman lewat tautan. Tanpa akun.",
+  "keywords": "reversi, game reversi online, reversi lawan komputer, reversi 2 pemain, main reversi bareng teman",
+  "steps": [
+    "Pilih lawan: komputer, teman di ponsel ini, atau teman lewat tautan.",
+    "Hitam jalan lebih dulu. Letakkan keping sehingga satu atau beberapa keping lawan berada dalam garis lurus di antara keping itu dan keping Anda yang lain. Keping-keping tersebut berbalik menjadi warna Anda. Titik menandai kotak yang bisa Anda pakai.",
+    "Pihak yang tidak punya kotak seperti itu kehilangan giliran. Jika kedua pihak tidak bisa melangkah, pihak dengan keping lebih banyak menang."
+  ],
+  "example": "Dalam satu baris ada satu keping hitam, diikuti dua keping putih dan satu kotak kosong. Hitam melangkah di kotak kosong, dan kedua keping putih berubah menjadi hitam.",
+  "faqs": [
+    {
+      "q": "Apa strategi yang bagus?",
+      "a": "Rebut sudut, karena keping di sudut tidak akan pernah bisa dibalik. Hindari kotak di sebelah sudut yang masih kosong, karena sering kali sudut itu jadi jatuh ke tangan lawan. Di awal permainan, punya banyak pilihan kotak lebih penting daripada punya banyak keping."
+    },
+    {
+      "q": "Bisakah saya melihat keping mana yang akan berbalik?",
+      "a": "Bisa. Arahkan tetikus ke kotak bertanda, atau tahan jari di atasnya, dan keping tersebut diberi garis tepi. Menahan hanya menampilkannya; ketukan cepat menjalankan langkah."
+    },
+    {
+      "q": "Apa bedanya papan kecil?",
+      "a": "Papan ini punya 6 × 6 kotak, bukan 8 × 8, jadi permainannya lebih singkat. Aturannya sama."
+    },
+    {
+      "q": "Bagaimana cara bermain dengan teman lewat tautan?",
+      "a": "Jalankan langkah Anda, ketuk Kirim langkah, lalu bagikan tautannya. Teman Anda membukanya, bermain, dan mengirim balik tautan baru. Langkah dibawa di dalam tautan, jadi tidak perlu akun atau online pada waktu yang sama."
+    },
+    {
+      "q": "Apa yang disimpan gim ini?",
+      "a": "Hanya pengaturan dan rentetan kemenangan Anda melawan komputer, di browser ini. Meninggalkan gim yang belum selesai setelah Anda melakukan lima langkah atau lebih akan mengakhiri rentetan kemenangan saat ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan tetap di perangkat ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "draw": "Seri.",
+    "newGame": "Gim baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "gameName": "Reversi",
+    "boardLabel": "Papan Reversi",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu ponsel",
+    "byLink": "Via tautan",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit",
+    "undo": "Urungkan",
+    "you": "Anda",
+    "friend": "Teman",
+    "sendMove": "Kirim langkah",
+    "waiting": "Kirim langkah ini, lalu tunggu tautan dari teman Anda.",
+    "streak": "Menang beruntun",
+    "best": "Terbaik",
+    "dark": "Hitam",
+    "light": "Putih",
+    "pass": "tak ada langkah, giliran dilewati",
+    "smallBoard": "Papan kecil (6 × 6)"
+  }
+}

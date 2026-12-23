@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Reversi netissä | Tietokonetta vastaan tai kaksinpeli",
+  "summary": "Saarra kiekot ja käännä ne: konetta vastaan, yhdellä puhelimella tai linkillä.",
+  "description": "Saarra vastustajan kiekkoja kahden omasi väliin, käännä ne ja kerää lopuksi enemmän. Pelaa tietokonetta vastaan kolmella tasolla, jakakaa puhelin tai lähetä siirrot kaverille linkkeinä. Tiliä ei tarvita.",
+  "keywords": "reversi, reversi netissä, reversi tietokonetta vastaan, reversi kaksinpeli, reversi kaverin kanssa",
+  "steps": [
+    "Valitse vastustaja: tietokone, kaveri tällä puhelimella tai kaveri linkin kautta.",
+    "Tumma aloittaa. Aseta kiekko niin, että yksi tai useampi vastustajan kiekko jää suorassa linjassa sen ja toisen oman kiekkosi väliin. Nämä kiekot kääntyvät sinun värisiksesi. Pisteet näyttävät ruudut, joihin voit pelata.",
+    "Puoli, jolla ei ole tällaista ruutua, jättää vuoron väliin. Kun kumpikaan ei voi siirtää, enemmän kiekkoja omistava voittaa."
+  ],
+  "example": "Rivissä on yksi tumma kiekko, sitten kaksi vaaleaa ja tyhjä ruutu. Tumma pelaa tyhjään ruutuun, ja molemmat vaaleat kiekot muuttuvat tummiksi.",
+  "faqs": [
+    {
+      "q": "Mikä on hyvä strategia?",
+      "a": "Valtaa kulmat, sillä kulmassa olevaa kiekkoa ei voi koskaan kääntää. Vältä tyhjän kulman viereisiä ruutuja, koska ne antavat usein kulman vastustajalle. Pelin alussa on tärkeämpää, että valittavia ruutuja on paljon, kuin että kiekkoja on paljon."
+    },
+    {
+      "q": "Näenkö, mitkä kiekot kääntyvät?",
+      "a": "Kyllä. Osoita merkittyä ruutua hiirellä tai pidä sormea sen päällä, niin kyseiset kiekot saavat ääriviivan. Painettuna pitäminen vain näyttää ne; nopea napautus tekee siirron."
+    },
+    {
+      "q": "Mitä pieni lauta muuttaa?",
+      "a": "Siinä on 6 × 6 ruutua eikä 8 × 8, joten peli on lyhyempi. Säännöt ovat samat."
+    },
+    {
+      "q": "Miten pelaan kaverin kanssa linkillä?",
+      "a": "Tee siirtosi, napauta ”Lähetä siirto” ja jaa linkki. Kaverisi avaa sen, pelaa ja lähettää takaisin uuden linkin. Siirrot kulkevat linkin mukana, joten tilejä ei tarvita eikä teidän tarvitse olla verkossa samaan aikaan."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi tietokonetta vastaan, tähän selaimeen. Keskeneräisen pelin jättäminen sen jälkeen, kun olet tehnyt vähintään viisi omaa siirtoa, katkaisee nykyisen voittoputken."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "draw": "Tasapeli.",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Reversi",
+    "boardLabel": "Reversin pelilauta",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "byLink": "Linkillä",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "undo": "Kumoa",
+    "you": "Sinä",
+    "friend": "Kaveri",
+    "sendMove": "Lähetä siirto",
+    "waiting": "Lähetä tämä siirto ja odota sitten kaverisi linkkiä.",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "dark": "Tumma",
+    "light": "Vaalea",
+    "pass": "ei siirtoa, vuoro jää väliin",
+    "smallBoard": "Pieni lauta (6 × 6)"
+  }
+}

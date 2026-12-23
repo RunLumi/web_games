@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Reversi Dalam Talian | Lawan Komputer atau 2 Pemain",
+  "summary": "Kepung keping untuk membaliknya: lawan komputer, satu telefon atau pautan.",
+  "description": "Kepung keping lawan antara dua keping anda untuk membaliknya, dan tamatkan dengan keping terbanyak. Lawan komputer pada tiga tahap, kongsi satu telefon, atau hantar gerakan kepada kawan melalui pautan. Tanpa akaun.",
+  "keywords": "reversi, reversi dalam talian, reversi lawan komputer, permainan reversi 2 pemain, reversi dengan kawan",
+  "steps": [
+    "Pilih lawan: komputer, kawan pada telefon ini atau kawan melalui pautan.",
+    "Hitam bermula dahulu. Letakkan keping supaya satu atau lebih keping lawan berada dalam garisan lurus antara keping itu dengan keping anda yang lain. Keping tersebut berbalik menjadi warna anda. Titik menandakan petak yang boleh anda gunakan.",
+    "Pihak yang tiada petak seperti itu terlepas gilirannya. Apabila kedua-dua pihak tidak boleh bergerak, pihak yang mempunyai lebih banyak keping menang."
+  ],
+  "example": "Dalam satu baris, Hitam ada satu keping, diikuti dua keping Putih dan satu petak kosong. Hitam bermain di petak kosong itu, lalu kedua-dua keping Putih menjadi hitam.",
+  "faqs": [
+    {
+      "q": "Apakah strategi yang baik?",
+      "a": "Rebut penjuru, kerana keping di penjuru tidak boleh dibalikkan. Elakkan petak di sebelah penjuru yang kosong, kerana petak itu sering membolehkan lawan mendapat penjuru tersebut. Pada awal permainan, mempunyai banyak pilihan petak lebih penting daripada mempunyai banyak keping."
+    },
+    {
+      "q": "Bolehkah saya melihat keping yang akan dibalikkan?",
+      "a": "Boleh. Halakan tetikus pada petak bertanda, atau tekan dan tahan jari padanya, dan keping itu akan digariskan. Menahan hanya menunjukkannya; ketikan pantas membuat gerakan."
+    },
+    {
+      "q": "Apakah yang berbeza pada papan kecil?",
+      "a": "Papan kecil ada 6 × 6 petak, bukan 8 × 8, jadi permainan lebih singkat. Peraturannya sama."
+    },
+    {
+      "q": "Bagaimana hendak bermain dengan kawan melalui pautan?",
+      "a": "Buat gerakan anda, ketik Hantar gerakan dan kongsikan pautan itu. Kawan anda membukanya, bermain dan menghantar pautan baharu kembali. Gerakan dibawa di dalam pautan, jadi anda tidak perlu akaun atau berada dalam talian pada masa yang sama."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Hanya tetapan anda dan rentetan kemenangan lawan komputer, dalam pelayar ini. Meninggalkan permainan yang belum tamat selepas anda membuat lima gerakan atau lebih akan menamatkan rentetan kemenangan semasa."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan kekal pada peranti ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "draw": "Seri.",
+    "newGame": "Permainan baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "gameName": "Reversi",
+    "boardLabel": "Papan permainan Reversi",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu telefon",
+    "byLink": "Guna pautan",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "undo": "Buat asal",
+    "you": "Anda",
+    "friend": "Kawan",
+    "sendMove": "Hantar gerakan",
+    "waiting": "Hantar gerakan ini, kemudian tunggu pautan kawan anda.",
+    "streak": "Menang berturut",
+    "best": "Terbaik",
+    "dark": "Hitam",
+    "light": "Putih",
+    "pass": "tiada gerakan, giliran dilangkau",
+    "smallBoard": "Papan kecil (6 × 6)"
+  }
+}

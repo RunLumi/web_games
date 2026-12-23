@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Eré fún ènìyàn méjì",
+  "title": "Reversi Lórí Ayélujára | Kọ̀ǹpútà tàbí Ẹni Méjì",
+  "summary": "Há díìsìkì mọ́ àárín láti yí wọn padà: bá kọ̀ǹpútà ṣeré, fóònù kan tàbí ìjápọ̀.",
+  "description": "Há àwọn díìsìkì alátakò rẹ sáàárín méjì tìrẹ láti yí wọn padà, kí o sì parí pẹ̀lú èyí tó pọ̀ jù. Bá kọ̀ǹpútà ṣeré ní ìpele mẹ́ta, ẹ pín fóònù kan lò, tàbí kí o fi ìgbésẹ̀ ránṣẹ́ sí ọ̀rẹ́ nípa ìjápọ̀. Kò nílò àkáǹtì.",
+  "keywords": "reversi, eré reversi, reversi lórí ayélujára, reversi pẹ̀lú kọ̀ǹpútà, reversi ẹni méjì",
+  "steps": [
+    "Yan alátakò: kọ̀ǹpútà, ọ̀rẹ́ lórí fóònù yìí, tàbí ọ̀rẹ́ nípa ìjápọ̀.",
+    "Dúdú ló máa kọ́kọ́ ṣeré. Gbé díìsìkì kan sílẹ̀ kí díìsìkì alátakò kan tàbí jù bẹ́ẹ̀ lọ lè wà ní ìlà tààrà láàárín rẹ̀ àti díìsìkì rẹ mìíràn. Àwọn díìsìkì náà yóò yí padà sí àwọ̀ rẹ. Àwọn àmì róbótó ń fi àwọn àyè tí o lè lò hàn.",
+    "Ẹni tí kò bá ní irú àyè bẹ́ẹ̀ yóò pàdánù ìgbà rẹ̀. Nígbà tí kò sí ẹni tó lè ṣeré mọ́, ẹni tí díìsìkì rẹ̀ pọ̀ jù ló borí."
+  ],
+  "example": "Díìsìkì dúdú kan wà ní ìlà kan, lẹ́yìn náà díìsìkì funfun méjì àti àyè kan tó ṣófo. Dúdú ṣeré sí àyè tó ṣófo náà, àwọn díìsìkì funfun méjèèjì sì di dúdú.",
+  "faqs": [
+    {
+      "q": "Ọgbọ́n eré wo ló dára?",
+      "a": "Gba àwọn igun, nítorí díìsìkì tó bá wà ní igun kò ṣeé yí padà láé. Yẹra fún àwọn àyè tó wà lẹ́gbẹ̀ẹ́ igun tó ṣófo, nítorí wọ́n sábà máa ń jẹ́ kí alátakò gba igun náà. Ní ìbẹ̀rẹ̀ eré, níní ọ̀pọ̀ àyè láti yàn ṣe pàtàkì ju níní ọ̀pọ̀ díìsìkì lọ."
+    },
+    {
+      "q": "Ṣé mo lè rí àwọn díìsìkì tí yóò yí padà?",
+      "a": "Bẹ́ẹ̀ni. Na máòsì sí àyè tí a sàmì sí, tàbí tẹ ìka rẹ mọ́ ọn, a ó sì fa ìlà yí àwọn díìsìkì náà ká. Títẹ̀ mọ́lẹ̀ kàn ń fi wọ́n hàn ni; fífọwọ́kàn kíákíá ló máa ṣeré."
+    },
+    {
+      "q": "Kí ni pátákó kékeré yí padà?",
+      "a": "Ó ní àyè 6 × 6 dípò 8 × 8, nítorí náà eré kúrú sí i. Àwọn òfin kan náà ni."
+    },
+    {
+      "q": "Báwo ni mo ṣe lè bá ọ̀rẹ́ ṣeré nípa ìjápọ̀?",
+      "a": "Ṣe ìgbésẹ̀ rẹ, tẹ Fi ìgbésẹ̀ ránṣẹ́, kí o sì pín ìjápọ̀ náà. Ọ̀rẹ́ rẹ yóò ṣí i, ṣeré, yóò sì fi ìjápọ̀ tuntun ránṣẹ́ padà. Àwọn ìgbésẹ̀ ń rìn nínú ìjápọ̀ náà, nítorí náà ẹ kò nílò àkáǹtì tàbí láti wà lórí ayélujára lẹ́ẹ̀kan náà."
+    },
+    {
+      "q": "Kí ni eré yìí ń fi pamọ́?",
+      "a": "Ètò rẹ àti ìṣẹ́gun rẹ tó tẹ̀léra lórí kọ̀ǹpútà nìkan, nínú ẹ̀rọ aṣàwákiri yìí. Fífi eré tí kò tíì parí sílẹ̀ lẹ́yìn tí o bá ti ṣe ìgbésẹ̀ márùn-ún tàbí jù bẹ́ẹ̀ lọ ti ara rẹ yóò fòpin sí ìṣẹ́gun tẹ̀léra tó ń lọ lọ́wọ́."
+    }
+  ],
+  "ui": {
+    "allGames": "Gbogbo eré",
+    "languageLabel": "Èdè",
+    "skipToContent": "Lọ sí eré",
+    "machineDraftNotice": "Àkọsílẹ̀ ìtumọ̀ ẹ̀rọ ni. A kí àtúnyẹ̀wò àti àbá káàbọ̀.",
+    "enableJs": "JavaScript ṣe pàtàkì láti ṣeré.",
+    "processedLocally": "Eré náà wà lórí ẹ̀rọ yìí.",
+    "howToPlay": "Bí a ṣe ń ṣeré",
+    "exampleLabel": "Àpẹẹrẹ",
+    "relatedGames": "Àwọn eré tó jọra",
+    "turn": "Ìgbà",
+    "winner": "Olùṣẹ́gun:",
+    "draw": "Ìdọ́gba.",
+    "newGame": "Eré tuntun",
+    "share": "Pín àbájáde",
+    "resultShared": "Àbájáde ti ṣetán láti pín.",
+    "shareUnavailable": "Kò ṣeé pín nínú ẹ̀rọ aṣàwákiri yìí.",
+    "fullscreen": "Gbogbo ojú ibojú",
+    "gameName": "Reversi",
+    "boardLabel": "Pátákó reversi",
+    "opponent": "Alátakò",
+    "computer": "Kọ̀ǹpútà",
+    "onePhone": "Fóònù kan",
+    "byLink": "Ìjápọ̀",
+    "level": "Ìpele",
+    "easy": "Rọrùn",
+    "medium": "Àárín",
+    "hard": "Le",
+    "undo": "Dá padà",
+    "you": "Ìwọ",
+    "friend": "Ọ̀rẹ́",
+    "sendMove": "Fi ìgbésẹ̀ ránṣẹ́",
+    "waiting": "Fi ìgbésẹ̀ yìí ránṣẹ́, kí o sì dúró de ìjápọ̀ ọ̀rẹ́ rẹ.",
+    "streak": "Ìṣẹ́gun tẹ̀léra",
+    "best": "Tó ga jù",
+    "dark": "Dúdú",
+    "light": "Funfun",
+    "pass": "kò sí ìgbésẹ̀, a fo ìgbà rẹ̀",
+    "smallBoard": "Pátákó kékeré (6 × 6)"
+  }
+}

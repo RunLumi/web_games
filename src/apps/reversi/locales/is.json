@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Leikir fyrir tvo",
+  "title": "Reversi á netinu | Gegn tölvunni eða fyrir tvo",
+  "summary": "Króaðu skífur af og snúðu þeim: gegn tölvunni, á einum síma eða með tengli.",
+  "description": "Króaðu skífur mótherjans af milli tveggja þinna til að snúa þeim og endaðu með flestar. Spilaðu við tölvuna á þremur stigum, deilið síma eða sendu vini leiki sem tengla. Enginn reikningur.",
+  "keywords": "reversi, reversi á netinu, reversi gegn tölvu, reversi fyrir tvo, reversi með vinum",
+  "steps": [
+    "Veldu mótherja: tölvuna, vin á þessum síma eða vin í gegnum tengil.",
+    "Svartur byrjar. Leggðu skífu þannig að ein eða fleiri skífur mótherjans liggi í beinni línu milli hennar og annarrar skífu frá þér. Þær skífur snúast yfir í þinn lit. Punktar sýna reitina sem þú getur notað.",
+    "Sá sem á engan slíkan reit missir úr umferð. Þegar hvorugur getur leikið vinnur sá sem á fleiri skífur."
+  ],
+  "example": "Í röð er ein svört skífa, síðan tvær hvítar og tómur reitur. Svartur leikur á tóma reitinn og báðar hvítu skífurnar verða svartar.",
+  "faqs": [
+    {
+      "q": "Hver er góð leikaðferð?",
+      "a": "Náðu hornunum, því aldrei er hægt að snúa skífu í horni. Forðastu reitina við hliðina á tómu horni, því þeir færa mótherjanum oft hornið. Snemma í leiknum skiptir meira máli að hafa marga reiti að velja úr en að eiga margar skífur."
+    },
+    {
+      "q": "Get ég séð hvaða skífur snúast?",
+      "a": "Já. Bentu á merktan reit með músinni eða haltu fingri á honum og þá fá þær skífur útlínu. Að halda inni sýnir þær aðeins; snögg snerting leikur leiknum."
+    },
+    {
+      "q": "Hverju breytir litla borðið?",
+      "a": "Það er með 6 × 6 reiti í stað 8 × 8, svo leikurinn er styttri. Reglurnar eru þær sömu."
+    },
+    {
+      "q": "Hvernig spila ég við vin með tengli?",
+      "a": "Leiktu þinn leik, ýttu á „Senda leik“ og deildu tenglinum. Vinur þinn opnar hann, leikur og sendir nýjan tengil til baka. Leikirnir ferðast í tenglinum, svo þið þurfið hvorki reikninga né að vera á netinu samtímis."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Aðeins stillingarnar þínar og sigurgöngur þínar gegn tölvunni, í þessum vafra. Ef þú hættir í ókláruðum leik eftir að hafa leikið fimm sinnum eða oftar lýkur núverandi sigurgöngu."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "processedLocally": "Leikurinn helst á þessu tæki.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "turn": "Leikur",
+    "winner": "Sigrar:",
+    "draw": "Jafntefli.",
+    "newGame": "Nýr leikur",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "gameName": "Reversi",
+    "boardLabel": "Reversi-borð",
+    "opponent": "Mótherji",
+    "computer": "Tölva",
+    "onePhone": "Einn sími",
+    "byLink": "Með tengli",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "medium": "Miðlungs",
+    "hard": "Erfitt",
+    "undo": "Afturkalla",
+    "you": "Þú",
+    "friend": "Vinur",
+    "sendMove": "Senda leik",
+    "waiting": "Sendu þennan leik og bíddu svo eftir tengli frá vini þínum.",
+    "streak": "Sigurganga",
+    "best": "Met",
+    "dark": "Svartur",
+    "light": "Hvítur",
+    "pass": "enginn leikur í boði, umferð fellur niður",
+    "smallBoard": "Lítið borð (6 × 6)"
+  }
+}

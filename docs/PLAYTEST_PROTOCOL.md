@@ -24,6 +24,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Gomoku                      | Play a game of Gomoku against the computer or another person on one phone.        |
 | Ultimate Tic-Tac-Toe        | Play a game of Ultimate Tic-Tac-Toe against the computer or another person.       |
 | Four in a Row               | Play the standard board to a result; then try a few moves on the large board.     |
+| Reversi                     | Play the small board to a result against the computer or another person.         |
 
 ## Phone checks
 

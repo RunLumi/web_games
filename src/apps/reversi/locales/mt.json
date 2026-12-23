@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Logħob għal tnejn",
+  "title": "Reversi online | Kontra l-kompjuter jew għal żewġ plejers",
+  "summary": "Agħlaq id-diski biex iddawwarhom: kontra l-kompjuter, fuq mowbajl wieħed jew b'link.",
+  "description": "Agħlaq id-diski tal-avversarju bejn tnejn tiegħek biex iddawwarhom, u spiċċa bl-aktar diski. Ilgħab kontra l-kompjuter fuq tliet livelli, aqsmu mowbajl jew ibgħat il-mossi lil ħabib b'links. Bla kont.",
+  "keywords": "reversi, reversi online, reversi kontra l-kompjuter, logħba reversi għal tnejn, reversi mal-ħbieb",
+  "steps": [
+    "Agħżel avversarju: il-kompjuter, ħabib fuq dan il-mowbajl, jew ħabib permezz ta' link.",
+    "L-Iswed jibda. Qiegħed diska b'tali mod li diska waħda jew aktar tal-avversarju jkunu f'linja dritta bejnha u diska oħra tiegħek. Dawk id-diski jinqalbu għall-kulur tiegħek. It-tikek juru l-kaxxi li tista' tuża.",
+    "Naħa li ma jkollhiex kaxxa bħal din titlef id-dawra tagħha. Meta l-ebda naħa ma tkun tista' tiċċaqlaq, tirbaħ in-naħa bl-aktar diski."
+  ],
+  "example": "F'ringiela, l-Iswed għandu diska waħda, warajha żewġ diski bojod u kaxxa vojta. L-Iswed jilgħab fil-kaxxa vojta, u ż-żewġ diski bojod isiru suwed.",
+  "faqs": [
+    {
+      "q": "X'inhi strateġija tajba?",
+      "a": "Ħu l-kantunieri, għax diska f'kantuniera qatt ma tista' tinqaleb. Evita l-kaxxi ħdejn kantuniera vojta, għax spiss iħallu lill-avversarju jieħu dik il-kantuniera. Fil-bidu tal-logħba, li jkollok ħafna kaxxi x'tagħżel minnhom jgħodd aktar milli jkollok ħafna diski."
+    },
+    {
+      "q": "Nista' nara liema diski se jinqalbu?",
+      "a": "Iva. Ipponta l-maws fuq kaxxa mmarkata, jew żomm subgħajk fuqha, u dawk id-diski jiġu mdawra b'linja. Jekk iżżomm magħfus jidhru biss; tektika ħafifa tilgħab il-mossa."
+    },
+    {
+      "q": "X'jibdel il-bord iż-żgħir?",
+      "a": "Għandu 6 × 6 kaxxi minflok 8 × 8, għalhekk il-logħba tkun iqsar. Ir-regoli huma l-istess."
+    },
+    {
+      "q": "Kif nilgħab ma' ħabib permezz ta' link?",
+      "a": "Agħmel il-mossa tiegħek, agħfas Ibgħat il-mossa u aqsam il-link. Il-ħabib tiegħek jiftħu, jilgħab u jibgħatlek link ġdid. Il-mossi jivvjaġġaw ġewwa l-link, għalhekk m'għandkomx bżonn kontijiet jew li tkunu online fl-istess ħin."
+    },
+    {
+      "q": "X'jissejvja l-logħba?",
+      "a": "Is-settings tiegħek u s-sensiliet ta' rebħ kontra l-kompjuter biss, f'dan il-browser. Jekk titlaq minn logħba mhux mitmuma wara li tkun għamilt ħames mossi jew aktar tiegħek, is-sensiela attwali tintemm."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "processedLocally": "Il-logħba tibqa' fuq dan it-tagħmir.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "turn": "Dawra",
+    "winner": "Jirbaħ:",
+    "draw": "Draw.",
+    "newGame": "Logħba ġdida",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "gameName": "Reversi",
+    "boardLabel": "Bord tar-Reversi",
+    "opponent": "Avversarju",
+    "computer": "Kompjuter",
+    "onePhone": "Fuq mowbajl",
+    "byLink": "B'link",
+    "level": "Livell",
+    "easy": "Faċli",
+    "medium": "Medju",
+    "hard": "Iebes",
+    "undo": "Annulla",
+    "you": "Int",
+    "friend": "Ħabib",
+    "sendMove": "Ibgħat il-mossa",
+    "waiting": "Ibgħat din il-mossa, imbagħad stenna l-link ta' ħabibek.",
+    "streak": "Rebħ wara xulxin",
+    "best": "L-aħjar",
+    "dark": "Iswed",
+    "light": "Abjad",
+    "pass": "l-ebda mossa, id-dawra tinqabeż",
+    "smallBoard": "Bord żgħir (6 × 6)"
+  }
+}

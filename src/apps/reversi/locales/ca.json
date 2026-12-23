@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Reversi en línia | Contra l'ordinador o 2 jugadors",
+  "summary": "Envolta fitxes per girar-les: contra l'ordinador, en un sol mòbil o per enllaç.",
+  "description": "Envolta les fitxes del rival entre dues de teves per girar-les i acaba amb més fitxes. Juga contra l'ordinador en tres nivells, compartiu un mòbil o envia jugades a un amic amb enllaços. Sense compte.",
+  "keywords": "reversi, reversi en línia, reversi contra l'ordinador, reversi 2 jugadors, reversi amb amics",
+  "steps": [
+    "Tria un rival: l'ordinador, un amic en aquest mòbil o un amic mitjançant un enllaç.",
+    "Comencen les fosques. Col·loca una fitxa de manera que una o més fitxes del rival quedin en línia recta entre aquesta i una altra fitxa teva. Aquestes fitxes es giren i passen al teu color. Els punts marquen les caselles que pots fer servir.",
+    "El bàndol que no té cap casella així perd el torn. Quan cap dels dos no pot jugar, guanya el que té més fitxes."
+  ],
+  "example": "En una fila hi ha una fitxa fosca, seguida de dues fitxes clares i una casella buida. Les fosques juguen a la casella buida i les dues fitxes clares passen a ser fosques.",
+  "faqs": [
+    {
+      "q": "Quina és una bona estratègia?",
+      "a": "Ocupa les cantonades, perquè una fitxa en una cantonada ja no es pot girar mai. Evita les caselles del costat d'una cantonada buida, perquè sovint la regalen al rival. A l'inici de la partida, tenir moltes caselles per triar importa més que tenir moltes fitxes."
+    },
+    {
+      "q": "Puc veure quines fitxes es giraran?",
+      "a": "Sí. Apunta amb el ratolí a una casella marcada, o mantén-hi el dit, i aquelles fitxes es ressaltaran amb un contorn. Mantenir el dit només les mostra; un toc ràpid fa la jugada."
+    },
+    {
+      "q": "Què canvia amb el tauler petit?",
+      "a": "Té 6 × 6 caselles en lloc de 8 × 8, així que la partida és més curta. Les regles són les mateixes."
+    },
+    {
+      "q": "Com puc jugar amb un amic mitjançant un enllaç?",
+      "a": "Fes la jugada, toca «Envia jugada» i comparteix l'enllaç. El teu amic l'obre, juga i te'n torna un de nou. Les jugades viatgen dins de l'enllaç, així que no cal tenir compte ni estar connectats alhora."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l'ordinador, en aquest navegador. Si abandones una partida sense acabar després d'haver fet cinc jugades teves o més, la ratxa actual s'acaba."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "draw": "Empat.",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Reversi",
+    "boardLabel": "Tauler de reversi",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "byLink": "Per enllaç",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "undo": "Desfés",
+    "you": "Tu",
+    "friend": "Amic",
+    "sendMove": "Envia jugada",
+    "waiting": "Envia aquesta jugada i espera l'enllaç del teu amic.",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "dark": "Fosques",
+    "light": "Clares",
+    "pass": "sense jugada, perd el torn",
+    "smallBoard": "Tauler petit (6 × 6)"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Mga larong pang-dalawahan",
+  "title": "Reversi Online | Laban sa Computer o Dalawang Manlalaro",
+  "summary": "Ipitin ang mga disk para mabaligtad: vs computer, isang telepono, o link.",
+  "description": "Ipitin ang mga disk ng kalaban sa pagitan ng dalawa mo para mabaligtad, at tapusin nang mas marami ang sa iyo. Labanan ang computer sa tatlong antas, maghiraman ng telepono, o magpadala ng tira bilang link. Walang account.",
+  "keywords": "reversi, reversi online, reversi laban sa computer, reversi dalawang manlalaro, reversi kasama ang kaibigan",
+  "steps": [
+    "Pumili ng kalaban: ang computer, kaibigan sa teleponong ito, o kaibigan gamit ang link.",
+    "Itim ang mauuna. Maglagay ng disk para ang isa o higit pang disk ng kalaban ay nasa tuwid na linya sa pagitan nito at ng isa mo pang disk. Babaligtad ang mga disk na iyon at magiging kulay mo. Ipinapakita ng mga tuldok ang mga parisukat na puwede mong tirahan.",
+    "Ang panig na walang ganoong parisukat ay lalaktawan. Kapag wala nang makatira sa dalawa, panalo ang panig na mas maraming disk."
+  ],
+  "example": "May isang itim na disk sa isang hilera, kasunod ang dalawang puting disk at isang bakanteng parisukat. Titira ang Itim sa bakanteng parisukat, at magiging itim ang dalawang puting disk.",
+  "faqs": [
+    {
+      "q": "Ano ang magandang diskarte?",
+      "a": "Kunin ang mga sulok, dahil hindi na kailanman mababaligtad ang disk na nasa sulok. Iwasan ang mga parisukat sa tabi ng bakanteng sulok, dahil madalas na naibibigay nito ang sulok sa kalaban. Sa simula ng laro, mas mahalaga ang maraming parisukat na mapagpipilian kaysa sa maraming disk."
+    },
+    {
+      "q": "Makikita ko ba kung aling mga disk ang mababaligtad?",
+      "a": "Oo. Itapat ang mouse sa may markang parisukat, o idiin at panatilihin dito ang daliri, at magkakaroon ng guhit sa paligid ang mga disk na iyon. Ang pagdiin nang matagal ay nagpapakita lang; ang mabilis na tap ang tumitira."
+    },
+    {
+      "q": "Ano ang nababago sa maliit na board?",
+      "a": "Mayroon itong 6 × 6 na parisukat sa halip na 8 × 8, kaya mas maikli ang laro. Pareho ang mga patakaran."
+    },
+    {
+      "q": "Paano makipaglaro sa kaibigan gamit ang link?",
+      "a": "Tumira, i-tap ang “Ipadala” at ibahagi ang link. Bubuksan ito ng kaibigan mo, titira siya at magpapadala pabalik ng bagong link. Nasa loob ng link ang mga tira, kaya hindi kailangan ng account o sabay na pagiging online."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga setting mo at sunod-sunod mong panalo laban sa computer lang, sa browser na ito. Kapag iniwan mo ang isang hindi pa tapos na laro pagkatapos ng lima o higit pang sarili mong tira, matatapos ang kasalukuyan mong sunod na panalo."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "processedLocally": "Nananatili sa device na ito ang laro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "turn": "Tira",
+    "winner": "Panalo:",
+    "draw": "Tabla.",
+    "newGame": "Bagong laro",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "gameName": "Reversi",
+    "boardLabel": "Board ng reversi",
+    "opponent": "Kalaban",
+    "computer": "Kompyuter",
+    "onePhone": "Isang phone",
+    "byLink": "Sa link",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "undo": "Bawiin",
+    "you": "Ikaw",
+    "friend": "Kaibigan",
+    "sendMove": "Ipadala",
+    "waiting": "Ipadala ang tirang ito, saka hintayin ang link ng kaibigan mo.",
+    "streak": "Sunod na panalo",
+    "best": "Pinakamataas",
+    "dark": "Itim",
+    "light": "Puti",
+    "pass": "walang matitira, laktaw ang turno",
+    "smallBoard": "Maliit na board (6 × 6)"
+  }
+}

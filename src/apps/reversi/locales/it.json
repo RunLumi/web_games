@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Giochi per due",
+  "title": "Reversi online | Contro il computer o in 2 giocatori",
+  "summary": "Intrappola i gettoni per capovolgerli: col computer, su un telefono o via link.",
+  "description": "Chiudi i gettoni avversari tra due dei tuoi per capovolgerli e finisci con più gettoni. Sfida il computer su tre livelli, condividete un telefono o manda le mosse a un amico via link. Non serve un account.",
+  "keywords": "reversi, reversi online, reversi contro il computer, reversi per 2 giocatori, reversi con amici",
+  "steps": [
+    "Scegli l’avversario: il computer, un amico su questo telefono o un amico via link.",
+    "Inizia il Nero. Posiziona un gettone in modo che uno o più gettoni avversari si trovino in linea retta tra quello e un altro dei tuoi. Quei gettoni si capovolgono e diventano del tuo colore. I puntini indicano le caselle che puoi usare.",
+    "Chi non ha nessuna casella di questo tipo salta il turno. Quando nessuno dei due può muovere, vince chi ha più gettoni."
+  ],
+  "example": "In una riga il Nero ha un gettone, seguito da due gettoni bianchi e una casella vuota. Il Nero gioca nella casella vuota ed entrambi i gettoni bianchi diventano neri.",
+  "faqs": [
+    {
+      "q": "Qual è una buona strategia?",
+      "a": "Conquista gli angoli, perché un gettone in un angolo non può più essere capovolto. Evita le caselle accanto a un angolo vuoto, perché spesso regalano l’angolo all’avversario. All’inizio della partita conta di più avere molte caselle tra cui scegliere che avere molti gettoni."
+    },
+    {
+      "q": "Posso vedere quali gettoni si capovolgeranno?",
+      "a": "Sì. Punta il mouse su una casella segnata, o tienici sopra il dito, e quei gettoni vengono contornati. Tenendo premuto li vedi soltanto; un tocco rapido fa la mossa."
+    },
+    {
+      "q": "Che cosa cambia con la scacchiera piccola?",
+      "a": "Ha 6 × 6 caselle invece di 8 × 8, quindi la partita è più breve. Le regole sono le stesse."
+    },
+    {
+      "q": "Come si gioca con un amico via link?",
+      "a": "Fai la tua mossa, tocca Invia mossa e condividi il link. Il tuo amico lo apre, gioca e ti rimanda un nuovo link. Le mosse viaggiano dentro il link, quindi non servono account né essere online nello stesso momento."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Solo le tue impostazioni e le serie di vittorie contro il computer, in questo browser. Abbandonare una partita non finita dopo aver fatto cinque o più mosse tue interrompe la serie in corso."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "processedLocally": "La partita resta su questo dispositivo.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "turn": "Turno",
+    "winner": "Vince:",
+    "draw": "Pareggio.",
+    "newGame": "Nuova partita",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "gameName": "Reversi",
+    "boardLabel": "Scacchiera di Reversi",
+    "opponent": "Avversario",
+    "computer": "PC",
+    "onePhone": "Un telefono",
+    "byLink": "Via link",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "undo": "Annulla",
+    "you": "Tu",
+    "friend": "Amico",
+    "sendMove": "Invia mossa",
+    "waiting": "Invia questa mossa, poi aspetta il link del tuo amico.",
+    "streak": "Serie di vittorie",
+    "best": "Record",
+    "dark": "Nero",
+    "light": "Bianco",
+    "pass": "nessuna mossa, turno saltato",
+    "smallBoard": "Scacchiera piccola (6 × 6)"
+  }
+}

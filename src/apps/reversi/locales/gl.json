@@ -1,0 +1,76 @@
+{
+  "name": "Reversi",
+  "categoryName": "Xogos para dous",
+  "title": "Reversi en liña | Contra o ordenador ou 2 xogadores",
+  "summary": "Encerra fichas para darlles a volta: ordenador, un móbil ou por ligazón.",
+  "description": "Encerra as fichas do rival entre dúas das túas para darlles a volta e remata con máis ca el. Xoga contra o ordenador en tres niveis, compartide un móbil ou envía as xogadas a un amigo por ligazón. Non fai falta conta.",
+  "keywords": "reversi, reversi en liña, reversi contra o ordenador, reversi para dous, reversi con amigos",
+  "steps": [
+    "Escolle rival: o ordenador, un amigo neste móbil ou un amigo por ligazón.",
+    "Comezan as negras. Coloca unha ficha de maneira que unha ou máis fichas do outro bando queden en liña recta entre ela e outra das túas. Esas fichas dan a volta e pasan á túa cor. Os puntos sinalan os cadros que podes usar.",
+    "O bando que non ten ningún cadro así perde a quenda. Cando ningún dos dous pode mover, gaña o que teña máis fichas."
+  ],
+  "example": "Nunha fila hai unha ficha negra, seguida de dúas brancas e un cadro baleiro. As negras xogan no cadro baleiro e as dúas fichas brancas vólvense negras.",
+  "faqs": [
+    {
+      "q": "Cal é unha boa estratexia?",
+      "a": "Toma as esquinas, porque unha ficha nunha esquina non se pode voltear nunca. Evita os cadros pegados a unha esquina baleira, porque moitas veces lle entregan a esquina ao rival. Ao principio da partida, importa máis ter moitos cadros onde escoller ca ter moitas fichas."
+    },
+    {
+      "q": "Podo ver que fichas van dar a volta?",
+      "a": "Si. Apunta co rato a un cadro marcado, ou mantén un dedo sobre el, e esas fichas aparecen contornadas. Manter o dedo só as amosa; un toque rápido fai a xogada."
+    },
+    {
+      "q": "Que cambia co taboleiro pequeno?",
+      "a": "Ten 6 × 6 cadros en lugar de 8 × 8, así que a partida é máis curta. As regras son as mesmas."
+    },
+    {
+      "q": "Como xogo cun amigo por ligazón?",
+      "a": "Fai a túa xogada, toca Enviar xogada e comparte a ligazón. O teu amigo ábrea, xoga e mándache unha ligazón nova. As xogadas viaxan dentro da ligazón, así que non precisades contas nin estar conectados ao mesmo tempo."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Só os teus axustes e as túas series de vitorias contra o ordenador, neste navegador. Abandonar unha partida sen rematar despois de facer cinco ou máis xogadas túas pon fin á serie actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "processedLocally": "A partida queda neste dispositivo.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "turn": "Quenda",
+    "winner": "Gaña:",
+    "draw": "Empate.",
+    "newGame": "Nova partida",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Reversi",
+    "boardLabel": "Taboleiro de reversi",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móbil",
+    "byLink": "Por ligazón",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Desfacer",
+    "you": "Ti",
+    "friend": "Amigo",
+    "sendMove": "Enviar xogada",
+    "waiting": "Envía esta xogada e agarda a ligazón do teu amigo.",
+    "streak": "Vitorias seguidas",
+    "best": "Marca",
+    "dark": "Negras",
+    "light": "Brancas",
+    "pass": "sen xogada posible, perde a quenda",
+    "smallBoard": "Taboleiro pequeno (6 × 6)"
+  }
+}
