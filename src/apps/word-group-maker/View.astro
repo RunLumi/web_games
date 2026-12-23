@@ -1,6 +1,10 @@
 ---
 import App from './App';
+import dailyCopy from './daily-copy.json';
+import type { DailyCopy } from './daily';
 import type { AppProps as Props } from '../../lib/model';
+
+const daily = (dailyCopy as Partial<Record<string, DailyCopy>>)[Astro.props.lang];
 ---
 
 <App
@@ -8,5 +12,6 @@ import type { AppProps as Props } from '../../lib/model';
   ui={Astro.props.ui}
   common={Astro.props.common}
   next={Astro.props.next}
+  dailyUi={daily}
   client:load
 />

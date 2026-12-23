@@ -21,6 +21,14 @@ Puzzle Post treats a custom puzzle like a bright printed postcard. It differs fr
 - The pack loads when the player asks for a puzzle, so the page source never holds its answers.
 - A finished round offers a new puzzle, a link to this puzzle, and the maker.
 
+## Daily puzzle
+
+- English, German, Spanish and Portuguese have a daily puzzle, in `daily-packs/<locale>.json`. A language gets one only with at least 30 hand-made puzzles, so nobody meets a repeat within a month. They are separate from the ready puzzles, so a ready one never spoils a day.
+- The puzzles follow each other in file order, one per calendar day on the player's own clock. Everyone with the same date and language gets the same board. Add new puzzles at the end; each addition also changes which puzzle belongs to the current day, and unfinished guesses of that day start again.
+- In every daily puzzle some words seem to fit two groups, but only one full solution exists. Check this for each new puzzle.
+- The daily puzzle is the first button where it exists, and the ready puzzle becomes the second. After the round the first button shares the result: one row of coloured squares per guess, with no words and no link to the answers.
+- `lumi.webgames.word-group-maker.daily.v1.<locale>` keeps the day's guesses, whether the round is finished, the last solved day, the days in a row and the best run. A loss or a missed day ends the run. Nothing is sent.
+
 ## Creation and play
 
 - The maker has four clear group panels. Each contains a short title and one four-line word field; touch targets are at least 44 × 44 px.
@@ -46,4 +54,4 @@ In a custom puzzle, the creator provides all 16 words and four group labels in t
 
 ## Performance budget
 
-Use DOM and CSS only. No image, account, database, storage, or game server. Keep link state under 8 KB before compression and validate it before rendering.
+Use DOM and CSS only. No image, account, database, or game server. Only the daily puzzle uses local storage. Keep link state under 8 KB before compression and validate it before rendering.
