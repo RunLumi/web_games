@@ -253,9 +253,9 @@ export function createServer(remote = false) {
   server.registerTool(
     'hex-path-blocker',
     {
-      title: 'Hex path blocker rules',
+      title: 'Trap the cat hex puzzle rules',
       description:
-        'Create the seeded hex board, whose starting walls always leave a winning play, or replay a bounded list of player blocks through the same shortest-path rules as the browser game. The tool does not store a board or connect players.',
+        'Trap the cat on a hex board. Create the seeded board, whose starting walls always leave a winning play, or replay a bounded list of player blocks through the same shortest-path rules as the browser game. In the result, state.runner is the cell of the cat. The tool does not store a board or connect players.',
       inputSchema: {
         action: z.enum(['start', 'simulate']).default('start'),
         seed: z.number().int().min(0).max(0xffff_ffff),

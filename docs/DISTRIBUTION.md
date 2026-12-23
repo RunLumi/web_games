@@ -4,7 +4,7 @@ Checked 23 December 2026. This plan separates five kinds of reach. It does not a
 
 ## Current state
 
-The repository has **500 scored ideas and six first-wave game implementations**: same-phone Dots and Boxes, a 60-second mental-math sprint, a custom word-group puzzle maker, Secret Word Party, Hex Path Blocker and Vietnamese Daily Word Guess. The source holds machine-draft game, directory and category copy across 122 locale routes covering the adopted top 86 by total speaker estimate. After PR #47, live production readback passed for all 1,586 canonical pages across 122 locales. The deploy workflow now repeats that check on every main push. Native language and word-list review, plus five unassisted phone playtests per game, remain open. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
+The repository has **500 scored ideas and six first-wave game implementations**: same-phone Dots and Boxes, a 60-second mental-math sprint, a custom word-group puzzle maker, Secret Word Party, Trap the Cat Hex Puzzle and Vietnamese Daily Word Guess. The source holds machine-draft game, directory and category copy across 122 locale routes covering the adopted top 86 by total speaker estimate. After PR #47, live production readback passed for all 1,586 canonical pages across 122 locales. The deploy workflow now repeats that check on every main push. Native language and word-list review, plus five unassisted phone playtests per game, remain open. The eight inherited utility tools are not in the game catalog. No portal build, vendor SDK integration or external submission exists yet.
 
 ## Five channel groups
 

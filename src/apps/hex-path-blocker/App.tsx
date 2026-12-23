@@ -2,11 +2,12 @@ import { useEffect, useRef, useState } from 'react';
 import {
   IconArrowsMaximize,
   IconArrowsMinimize,
+  IconCat,
+  IconDoorExit,
   IconHexagon,
   IconRefresh,
   IconRoute,
   IconShare3,
-  IconSparkles,
   IconX,
 } from '@tabler/icons-react';
 import { useEarlyTaps } from '../../lib/game/early-taps';
@@ -142,9 +143,9 @@ export default function App({
           {game.status === 'playing' ? (
             <IconRoute size={17} aria-hidden="true" />
           ) : game.status === 'won' ? (
-            <IconHexagon size={17} aria-hidden="true" />
+            <IconCat size={17} aria-hidden="true" />
           ) : (
-            <IconSparkles size={17} aria-hidden="true" />
+            <IconDoorExit size={17} aria-hidden="true" />
           )}
           {statusLabel}
         </span>
@@ -177,7 +178,7 @@ export default function App({
                   onClick={() => blockCell(index)}
                 >
                   {runner ? (
-                    <IconSparkles size={21} stroke={1.9} aria-hidden="true" />
+                    <IconCat size={26} stroke={2} aria-hidden="true" />
                   ) : isBlocked ? (
                     <IconX size={19} stroke={2.2} aria-hidden="true" />
                   ) : null}

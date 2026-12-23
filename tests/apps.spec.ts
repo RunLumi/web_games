@@ -111,7 +111,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Custom Word Group Puzzle');
   await expect(page.locator('.card').nth(3)).toContainText('Imposter word game');
-  await expect(page.locator('.card').nth(4)).toContainText('Hex Path Blocker');
+  await expect(page.locator('.card').nth(4)).toContainText('Trap the Cat Hex Puzzle');
   await expect(page.locator('.card').nth(5)).toContainText('Vietnamese Daily Word Guess');
   await expect(page.locator('.card').nth(6)).toContainText('Gomoku Five in a Row');
   await expect(page.locator('.card').nth(7)).toContainText('Ultimate Tic-Tac-Toe');
@@ -134,7 +134,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
   await expect(page.locator('.card').nth(2)).toContainText('Câu đố ghép nhóm từ');
   await expect(page.locator('.card').nth(3)).toContainText('Ai là gián điệp');
-  await expect(page.locator('.card').nth(4)).toContainText('Chặn đường lục giác');
+  await expect(page.locator('.card').nth(4)).toContainText('Nhốt mèo');
   await expect(page.locator('.card').nth(5)).toContainText('Đoán từ tiếng Việt hằng ngày');
   await expect(page.locator('.card').nth(6)).toContainText('Cờ caro');
   await expect(page.locator('.card').nth(7)).toContainText('Tic Tac Toe');
@@ -675,7 +675,7 @@ test('Word Group Maker first input is visible on a narrow phone screen', async (
   expect(bottom).toBeLessThanOrEqual(640);
 });
 
-test('Hex Path Blocker blocks cells, moves the runner, and ends a round', async ({ page }) => {
+test('Trap the Cat blocks cells, moves the cat, and ends a round', async ({ page }) => {
   const requests: { url: string; method: string; postData: string | null }[] = [];
   const errors: string[] = [];
   page.on('request', (request) =>
@@ -702,6 +702,8 @@ test('Hex Path Blocker blocks cells, moves the runner, and ends a round', async 
   expect(walls).toHaveLength(8);
   await expect(page.locator('.hex-cell.is-blocked').first()).toHaveCSS('opacity', '1');
   await expect(page.locator('.hex-cell.is-runner')).toHaveCSS('opacity', '1');
+  await expect(page.locator('.hex-cell.is-runner')).toHaveAccessibleName('Cat 19');
+  await expect(page.locator('.hex-cell.is-runner svg.tabler-icon-cat')).toBeVisible();
   const first = [0, 1, 2, 3, 4, 5, 6, 7, 8].find((index) => !walls.includes(index))!;
   const firstCell = page.locator(`[data-cell-index="${first}"]`);
   const cellBox = await firstCell.boundingBox();
@@ -727,7 +729,7 @@ test('Hex Path Blocker blocks cells, moves the runner, and ends a round', async 
   }
   expect(['won', 'lost']).toContain(state.mode);
   await expect(page.locator('.hex-status')).toContainText(
-    state.mode === 'won' ? 'The runner has no route' : 'The runner reached the edge',
+    state.mode === 'won' ? 'You trapped the cat' : 'The cat escaped',
   );
   await page.getByRole('button', { name: 'New game' }).click();
   state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
@@ -737,7 +739,7 @@ test('Hex Path Blocker blocks cells, moves the runner, and ends a round', async 
   expect(errors).toEqual([]);
 });
 
-test('Hex Path Blocker can be won in the browser, round after round', async ({ page }) => {
+test('Trap the Cat can be won in the browser, round after round', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
   page.on('console', (message) => {
@@ -756,7 +758,7 @@ test('Hex Path Blocker can be won in the browser, round after round', async ({ p
     for (const cell of findWinningBlocks(start)!) {
       await page.locator(`[data-cell-index="${cell}"]`).click();
     }
-    await expect(page.locator('.hex-status')).toContainText('The runner has no route');
+    await expect(page.locator('.hex-status')).toContainText('You trapped the cat');
     await page.getByRole('button', { name: 'New game' }).click();
   }
   expect(errors).toEqual([]);
