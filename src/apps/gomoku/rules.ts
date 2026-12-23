@@ -1,12 +1,16 @@
+import { sideToMove } from '../../lib/game/turns.ts';
+
+export { lastSide, sideToMove, type Side } from '../../lib/game/turns.ts';
+
 export const SIZE = 15;
 export const CELLS = SIZE * SIZE;
 export const WIN_LENGTH = 5;
 
 /** `free`: five or more wins. `blocked`: exactly five closed at both ends by the opponent does not. */
 export type Rule = 'free' | 'blocked';
+export const rules: readonly Rule[] = ['free', 'blocked'];
 /** 0 is an empty square, 1 is X (moves first) and 2 is O. */
 export type Square = 0 | 1 | 2;
-export type Side = 1 | 2;
 
 export type GameState = {
   rule: Rule;
@@ -29,13 +33,8 @@ export const cellAt = (row: number, col: number): number => row * SIZE + col;
 export const onBoard = (row: number, col: number): boolean =>
   row >= 0 && row < SIZE && col >= 0 && col < SIZE;
 
-export const isRule = (value: unknown): value is Rule => value === 'free' || value === 'blocked';
-
-/** Whose turn it is after this many moves. */
-export const sideToMove = (moveCount: number): Side => (moveCount % 2 === 0 ? 1 : 2);
-
 export function createGame(rule: Rule): GameState {
-  if (!isRule(rule)) throw new RangeError('The rule must be free or blocked.');
+  if (!rules.includes(rule)) throw new RangeError('The rule must be free or blocked.');
   return { rule, board: Array<Square>(CELLS).fill(0), moves: [], status: 'playing', line: [] };
 }
 
@@ -84,6 +83,3 @@ export function playMove(state: GameState, cell: number): GameState {
 export function replay(rule: Rule, moves: readonly number[]): GameState {
   return moves.reduce(playMove, createGame(rule));
 }
-
-/** Who made the last move, which is the winner of a won game. */
-export const lastSide = (state: GameState): Side => sideToMove(state.moves.length - 1);

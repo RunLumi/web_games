@@ -1,0 +1,74 @@
+{
+  "name": "Szuper amőba",
+  "categoryName": "Kétszemélyes játékok",
+  "title": "Szuper amőba online | A gép vagy egy barát ellen",
+  "summary": "Kilenc kis tábla, egy nagy: gép ellen, egy telefonon vagy linkkel.",
+  "description": "Nyerj meg három kis táblát egy sorban, miközben minden lépés eldönti, hol léphet legközelebb az ellenfél. Játssz a gép ellen három szinten, osztozzatok egy telefonon, vagy küldd a lépéseket linkként egy barátnak. Fiók nem kell.",
+  "keywords": "szuper amőba, ultimate tic tac toe, amőba 9x9, 3x3 amőba két játékos, szuper amőba online, amőba barátokkal",
+  "steps": [
+    "Válassz ellenfelet: a gépet, egy barátot ezen a telefonon, vagy egy barátot linken keresztül.",
+    "X bármelyik kis táblán kezdhet. A választott mező dönti el, hol léphet legközelebb az ellenfél: a jobb felső mező a jobb felső táblára küldi. Érintőképernyőn koppints egy mezőre a tábla megtekintéséhez, majd koppints rá újra, vagy a Lerakás gombra.",
+    "Három egy sorban megnyeri a kis táblát. A játék megnyeréséhez nyerj meg három kis táblát egy sorban."
+  ],
+  "example": "Ha bármelyik kis tábla középső mezőjére lépsz, az ellenfélnek a középső táblán kell lépnie. Ha az a tábla már eldőlt vagy betelt, bármelyik nyitott táblán léphet.",
+  "faqs": [
+    {
+      "q": "Mi van, ha olyan táblára küldenek, amelyet már megnyertek, vagy betelt?",
+      "a": "Ilyenkor bármelyik még nyitott táblán léphetsz. Ezt jelzi, hogy minden nyitott tábla kivilágosodik. A győztes nélkül betelt kis tábla senkinek sem számít."
+    },
+    {
+      "q": "Mi történik, ha senki sem szerez három táblát egy sorban?",
+      "a": "A játék döntetlen. Ha a játék előtt bekapcsolod a „Döntetlennél a több tábla nyer” szabályt, az nyer, aki több kis táblát szerzett."
+    },
+    {
+      "q": "Hogyan játszhatok egy baráttal linken keresztül?",
+      "a": "Lépj, koppints a Lépés küldése gombra, és oszd meg a linket. A barátod megnyitja, lép, és visszaküld egy új linket. A lépések a linkben utaznak, így nem kell fiók, és nem kell egyszerre online lennetek."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Csak a beállításaidat és a gép elleni győzelmi sorozataidat, ebben a böngészőben. Ha legalább öt saját lépés után kezdesz új játékot, az aktuális győzelmi széria véget ér."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "processedLocally": "A játék ezen az eszközön marad.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "turn": "Kör",
+    "winner": "Nyertes:",
+    "draw": "Döntetlen.",
+    "newGame": "Új játék",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "gameName": "Szuper amőba",
+    "boardLabel": "Kilenc kis 3 × 3-as amőbatábla",
+    "opponent": "Ellenfél",
+    "computer": "Gép",
+    "onePhone": "Egy telefon",
+    "byLink": "Linkkel",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "place": "Lerakás",
+    "undo": "Visszavonás",
+    "you": "Te",
+    "friend": "Barát",
+    "sendMove": "Lépés küldése",
+    "waiting": "Küldd el ezt a lépést, majd várd a barátod linkjét.",
+    "streak": "Győzelmi széria",
+    "best": "Legjobb",
+    "tieRule": "Döntetlennél a több tábla nyer",
+    "litBoard": "A kivilágított táblán lehet lépni.",
+    "anyBoard": "Bármelyik nyitott táblán lehet lépni.",
+    "nextBoard": "Következő tábla",
+    "nextAny": "Következő: bármely nyitott tábla"
+  }
+}

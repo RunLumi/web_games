@@ -1,0 +1,74 @@
+{
+  "name": "Super Jogo da Velha",
+  "categoryName": "Jogos para duas pessoas",
+  "title": "Super Jogo da Velha | Contra o computador ou um amigo",
+  "summary": "Nove tabuleiros pequenos e um grande: contra o computador, no celular ou por link.",
+  "description": "Vença três tabuleiros pequenos em linha, sabendo que cada jogada decide onde o adversário joga em seguida. Jogue contra o computador em três níveis, dividam um celular ou envie as jogadas a um amigo por link. Não precisa de conta.",
+  "keywords": "super jogo da velha, jogo da velha 9x9, super jogo da velha 2 jogadores, jogo da velha com amigos, ultimate tic tac toe",
+  "steps": [
+    "Escolha o adversário: o computador, um amigo neste celular ou um amigo por link.",
+    "X começa em qualquer tabuleiro pequeno. A casa que você escolhe decide onde o adversário joga em seguida: a casa do canto superior direito o manda para o tabuleiro do canto superior direito. Na tela de toque, toque em uma casa para ver esse tabuleiro e depois toque nela de novo ou em Colocar.",
+    "Três em linha vencem um tabuleiro pequeno. Vença três tabuleiros pequenos em linha para ganhar o jogo."
+  ],
+  "example": "Se você jogar na casa do meio de qualquer tabuleiro pequeno, o adversário precisa jogar no tabuleiro do centro. Se esse tabuleiro já estiver vencido ou cheio, ele pode jogar em qualquer tabuleiro aberto.",
+  "faqs": [
+    {
+      "q": "E se eu for mandado para um tabuleiro já vencido ou cheio?",
+      "a": "Aí você pode jogar em qualquer tabuleiro que ainda esteja aberto. Todos os tabuleiros abertos se acendem para mostrar. Um tabuleiro pequeno que enche sem vencedor não conta para ninguém."
+    },
+    {
+      "q": "O que acontece se ninguém fizer três tabuleiros em linha?",
+      "a": "O jogo dá empate. Se você ativar “No empate, vence quem tiver mais tabuleiros” antes da partida, vence quem tiver ganhado mais tabuleiros pequenos."
+    },
+    {
+      "q": "Como jogar com um amigo por link?",
+      "a": "Faça sua jogada, toque em Enviar jogada e compartilhe o link. Seu amigo abre, joga e manda um novo link de volta. As jogadas vão dentro do link, então vocês não precisam de conta nem estar on-line ao mesmo tempo."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Apenas suas configurações e suas sequências de vitórias contra o computador, neste navegador. Começar um novo jogo depois de fazer cinco ou mais jogadas suas encerra a sequência atual de vitórias seguidas."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "processedLocally": "A partida fica neste dispositivo.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "turn": "Vez",
+    "winner": "Vence:",
+    "draw": "Empate.",
+    "newGame": "Novo jogo",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "gameName": "Super Jogo da Velha",
+    "boardLabel": "Nove tabuleiros pequenos de jogo da velha",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "Um celular",
+    "byLink": "Por link",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "place": "Colocar",
+    "undo": "Desfazer",
+    "you": "Você",
+    "friend": "Amigo",
+    "sendMove": "Enviar jogada",
+    "waiting": "Envie esta jogada e espere o link do seu amigo.",
+    "streak": "Vitórias seguidas",
+    "best": "Recorde",
+    "tieRule": "No empate, vence quem tiver mais tabuleiros",
+    "litBoard": "Jogada no tabuleiro aceso.",
+    "anyBoard": "Vale qualquer tabuleiro aberto.",
+    "nextBoard": "Próximo tabuleiro",
+    "nextAny": "Próximo: qualquer tabuleiro aberto"
+  }
+}

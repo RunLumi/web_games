@@ -1,0 +1,74 @@
+{
+  "name": "Super kryžiukai-nuliukai",
+  "categoryName": "Žaidimai dviem",
+  "title": "Super kryžiukai-nuliukai | Prieš kompiuterį ar draugą",
+  "summary": "Devynios mažos lentos, viena didelė: su kompiuteriu, telefone ar nuoroda.",
+  "description": "Laimėk tris mažas lentas iš eilės, o kiekvienas ėjimas nulemia, kur varžovas žais toliau. Žaisk prieš kompiuterį trimis lygiais, dalinkitės vienu telefonu arba siųsk ėjimus draugui kaip nuorodas. Paskyros nereikia.",
+  "keywords": "super kryžiukai nuliukai, kryžiukai nuliukai 9x9, ultimate tic tac toe, kryžiukai nuliukai dviem, kryžiukai nuliukai su draugu",
+  "steps": [
+    "Pasirink varžovą: kompiuterį, draugą šiame telefone arba draugą per nuorodą.",
+    "X pradeda bet kurioje mažoje lentoje. Pasirinktas langelis nulemia, kur varžovas žais toliau: viršutinis dešinysis langelis nusiunčia varžovą į viršutinę dešiniąją lentą. Jutikliniame ekrane paliesk langelį, kad pamatytum tą lentą, tada paliesk dar kartą arba spausk „Dėti“.",
+    "Trys iš eilės laimi mažą lentą. Kad laimėtum žaidimą, laimėk tris mažas lentas iš eilės."
+  ],
+  "example": "Jei dedi ženklą į bet kurios mažos lentos vidurinį langelį, varžovas turi žaisti vidurinėje lentoje. Jei ji jau laimėta arba pilna, varžovas gali žaisti bet kurioje atviroje lentoje.",
+  "faqs": [
+    {
+      "q": "Kas, jei mane nusiunčia į jau laimėtą arba pilną lentą?",
+      "a": "Tada gali žaisti bet kurioje dar atviroje lentoje. Visos atviros lentos nušvinta, kad tai parodytų. Maža lenta, užpildyta be nugalėtojo, neįskaitoma niekam."
+    },
+    {
+      "q": "Kas nutinka, kai niekas nesurenka trijų lentų iš eilės?",
+      "a": "Žaidimas baigiasi lygiosiomis. Jei prieš žaidimą įjungsi „Daugiau lentų laimi lygiąsias“, laimės tas, kuris laimėjo daugiau mažų lentų."
+    },
+    {
+      "q": "Kaip žaisti su draugu per nuorodą?",
+      "a": "Atlik ėjimą, paliesk „Siųsti ėjimą“ ir pasidalink nuoroda. Draugas ją atveria, padaro ėjimą ir atsiunčia naują nuorodą. Ėjimai keliauja pačioje nuorodoje, todėl nereikia nei paskyrų, nei būti prisijungus tuo pačiu metu."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Tik tavo nustatymus ir pergalių iš eilės serijas prieš kompiuterį, šioje naršyklėje. Jei pradėsi naują žaidimą po penkių ar daugiau savo ėjimų, dabartinė pergalių serija nutrūks."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "processedLocally": "Žaidimas lieka šiame įrenginyje.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "turn": "Ėjimas",
+    "winner": "Laimi:",
+    "draw": "Lygiosios.",
+    "newGame": "Naujas žaidimas",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "gameName": "Super kryžiukai-nuliukai",
+    "boardLabel": "Devynios mažos kryžiukų-nuliukų lentos",
+    "opponent": "Varžovas",
+    "computer": "Kompiuteris",
+    "onePhone": "1 telefonas",
+    "byLink": "Nuoroda",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "place": "Dėti",
+    "undo": "Atšaukti",
+    "you": "Tu",
+    "friend": "Draugas",
+    "sendMove": "Siųsti ėjimą",
+    "waiting": "Nusiųsk šį ėjimą ir lauk draugo nuorodos.",
+    "streak": "Pergalių serija",
+    "best": "Rekordas",
+    "tieRule": "Daugiau lentų laimi lygiąsias",
+    "litBoard": "Ėjimas daromas apšviestoje lentoje.",
+    "anyBoard": "Galima žaisti bet kurioje atviroje lentoje.",
+    "nextBoard": "Kita lenta",
+    "nextAny": "Toliau: bet kuri atvira lenta"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Super iks-oks",
+  "categoryName": "Igre za dvoje",
+  "title": "Super iks-oks | Protiv računara ili drugara",
+  "summary": "Devet malih tabli i jedna velika: protiv računara, na jednom telefonu ili linkom.",
+  "description": "Osvoji tri male table u nizu, a svaki potez određuje gde protivnik igra sledeći. Igraj protiv računara na tri nivoa, na jednom telefonu ili šalji poteze drugaru preko linkova. Nalog nije potreban.",
+  "keywords": "super iks oks, iks oks 9x9, iks oks za dvoje, iks oks sa drugarom, ultimate tic tac toe",
+  "steps": [
+    "Izaberi protivnika: računar, drugara na ovom telefonu ili drugara preko linka.",
+    "X počinje na bilo kojoj maloj tabli. Polje koje izabereš određuje gde protivnik igra sledeći: gornje desno polje šalje ga na gornju desnu tablu. Na ekranu na dodir dodirni polje da vidiš tu tablu, pa ga dodirni ponovo ili dodirni „Postavi“.",
+    "Tri znaka u nizu osvajaju malu tablu. Osvoji tri male table u nizu da pobediš u igri."
+  ],
+  "example": "Ako odigraš srednje polje bilo koje male table, protivnik mora da igra na srednjoj tabli. Ako je ta tabla već osvojena ili puna, može da igra na bilo kojoj otvorenoj tabli.",
+  "faqs": [
+    {
+      "q": "Šta ako me pošalju na tablu koja je već osvojena ili puna?",
+      "a": "Tada možeš da igraš na bilo kojoj tabli koja je još otvorena. Sve otvorene table zasvetle. Mala tabla koja se popuni bez pobednika ne računa se nikome."
+    },
+    {
+      "q": "Šta se dešava kada niko ne spoji tri table u nizu?",
+      "a": "Igra je nerešena. Ako pre igre uključiš „Kod nerešenog pobeđuje ko ima više tabli“, pobeđuje igrač koji je osvojio više malih tabli."
+    },
+    {
+      "q": "Kako da igram sa drugarom preko linka?",
+      "a": "Odigraj potez, dodirni „Pošalji potez“ i podeli link. Drugar ga otvori, odigra i vrati ti novi link. Potezi putuju unutar linka, pa vam ne trebaju nalozi niti da budete na mreži u isto vreme."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo tvoja podešavanja i nizove pobeda protiv računara, u ovom pregledaču. Ako započneš novu igru posle pet ili više svojih poteza, trenutni niz pobeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobeđuje:",
+    "draw": "Nerešeno.",
+    "newGame": "Nova igra",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "gameName": "Super iks-oks",
+    "boardLabel": "Devet malih tabli za iks-oks",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan telefon",
+    "byLink": "Preko linka",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "place": "Postavi",
+    "undo": "Opozovi",
+    "you": "Ti",
+    "friend": "Drugar",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošalji ovaj potez, pa sačekaj drugarov link.",
+    "streak": "Niz pobeda",
+    "best": "Rekord",
+    "tieRule": "Kod nerešenog pobeđuje ko ima više tabli",
+    "litBoard": "Potez na osvetljenoj tabli.",
+    "anyBoard": "Potez na bilo kojoj otvorenoj tabli.",
+    "nextBoard": "Sledeća tabla",
+    "nextAny": "Sledi: bilo koja otvorena tabla"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Super Tic-Tac-Toe",
+  "categoryName": "Mga larong pang-dalawahan",
+  "title": "Super Tic-Tac-Toe | Laban sa Computer o Kaibigan",
+  "summary": "Siyam na maliit na board, isang malaki: vs computer, isang telepono, o link.",
+  "description": "Manalo ng tatlong maliit na board na magkakahanay, habang bawat tira ang nagpapasya kung saan titira ang kalaban. Labanan ang computer sa tatlong antas, maghiraman sa iisang telepono, o ipadala ang mga tira sa kaibigan bilang link. Walang account na kailangan.",
+  "keywords": "super tic tac toe, ultimate tic tac toe, tic tac toe 9x9, tic tac toe pang-dalawahan, tic tac toe kasama ang kaibigan",
+  "steps": [
+    "Pumili ng kalaban: ang computer, kaibigan sa teleponong ito, o kaibigan gamit ang link.",
+    "Unang titira ang X sa kahit aling maliit na board. Ang pipiliin mong parisukat ang magpapasya kung saan titira ang kalaban: ang parisukat sa kanang itaas ay magdadala sa kanya sa board sa kanang itaas. Sa touch screen, i-tap ang parisukat para makita ang board na iyon, saka i-tap ulit o i-tap ang “Ilagay”.",
+    "Panalo sa maliit na board ang tatlong magkakahanay. Manalo ng tatlong maliit na board na magkakahanay para manalo sa laro."
+  ],
+  "example": "Kung titira ka sa gitnang parisukat ng kahit aling maliit na board, sa gitnang board dapat tumira ang kalaban. Kung may nanalo na o puno na ang board na iyon, puwede siyang tumira sa kahit aling bukas na board.",
+  "faqs": [
+    {
+      "q": "Paano kung mapunta ako sa board na may nanalo na o puno na?",
+      "a": "Puwede kang tumira sa kahit aling board na bukas pa. Iilaw ang lahat ng bukas na board para ipakita ito. Ang maliit na board na napuno nang walang nanalo ay hindi bilang para kanino man."
+    },
+    {
+      "q": "Ano ang mangyayari kung walang makabuo ng tatlong board na magkakahanay?",
+      "a": "Tabla ang laro. Kung in-on mo bago maglaro ang “Sa tabla, panalo ang mas maraming board”, ang manlalarong mas maraming napanalunang maliit na board ang mananalo."
+    },
+    {
+      "q": "Paano makipaglaro sa kaibigan gamit ang link?",
+      "a": "Tumira, i-tap ang “Ipadala” at ibahagi ang link. Bubuksan ito ng kaibigan mo, titira siya at magpapadala pabalik ng bagong link. Nasa loob ng link ang mga tira, kaya hindi kailangan ng account o sabay na pagiging online."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga setting mo at sunod-sunod mong panalo laban sa computer lang, sa browser na ito. Kapag nagsimula ka ng bagong laro pagkatapos ng lima o higit pang sarili mong tira, matatapos ang kasalukuyan mong sunod na panalo."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "processedLocally": "Nananatili sa device na ito ang laro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "turn": "Tira",
+    "winner": "Panalo:",
+    "draw": "Tabla.",
+    "newGame": "Bagong laro",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "gameName": "Super Tic-Tac-Toe",
+    "boardLabel": "Siyam na maliit na tic-tac-toe board",
+    "opponent": "Kalaban",
+    "computer": "Kompyuter",
+    "onePhone": "Isang phone",
+    "byLink": "Sa link",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "place": "Ilagay",
+    "undo": "Bawiin",
+    "you": "Ikaw",
+    "friend": "Kaibigan",
+    "sendMove": "Ipadala",
+    "waiting": "Ipadala ang tirang ito, saka hintayin ang link ng kaibigan mo.",
+    "streak": "Sunod na panalo",
+    "best": "Pinakamataas",
+    "tieRule": "Sa tabla, panalo ang mas maraming board",
+    "litBoard": "Titirahan: ang nakailaw na board.",
+    "anyBoard": "Puwede sa kahit aling bukas na board.",
+    "nextBoard": "Susunod na board",
+    "nextAny": "Susunod: kahit aling bukas na board"
+  }
+}

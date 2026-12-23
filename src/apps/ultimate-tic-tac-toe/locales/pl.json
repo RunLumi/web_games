@@ -1,0 +1,74 @@
+{
+  "name": "Super kółko i krzyżyk",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Super kółko i krzyżyk | Z komputerem lub znajomym",
+  "summary": "Dziewięć małych plansz, jedna duża: z komputerem, na telefonie lub linkiem.",
+  "description": "Wygraj trzy małe plansze w rzędzie, pamiętając, że każdy ruch decyduje, gdzie przeciwnik zagra dalej. Graj z komputerem na trzech poziomach, we dwoje na jednym telefonie lub wysyłaj znajomemu ruchy jako linki. Bez konta.",
+  "keywords": "super kółko i krzyżyk, kółko i krzyżyk 9x9, ultimate tic tac toe, kółko i krzyżyk dla 2 graczy, kółko i krzyżyk ze znajomym",
+  "steps": [
+    "Wybierz przeciwnika: komputer, znajomego przy tym telefonie lub znajomego przez link.",
+    "X zaczyna na dowolnej małej planszy. Wybrane pole decyduje, gdzie przeciwnik zagra dalej: prawe górne pole wysyła go na prawą górną planszę. Na ekranie dotykowym dotknij pola, aby zobaczyć tę planszę, a potem dotknij go ponownie lub dotknij Postaw.",
+    "Trzy w rzędzie wygrywają małą planszę. Aby wygrać grę, wygraj trzy małe plansze w rzędzie."
+  ],
+  "example": "Jeśli zagrasz na środkowym polu dowolnej małej planszy, przeciwnik musi zagrać na środkowej planszy. Jeśli jest ona już wygrana lub pełna, może zagrać na dowolnej otwartej planszy.",
+  "faqs": [
+    {
+      "q": "Co, jeśli trafię na planszę już wygraną lub pełną?",
+      "a": "Wtedy możesz zagrać na dowolnej planszy, która jest jeszcze otwarta. Wszystkie otwarte plansze się podświetlają. Mała plansza zapełniona bez zwycięzcy nie liczy się dla nikogo."
+    },
+    {
+      "q": "Co się dzieje, gdy nikt nie zdobędzie trzech plansz w rzędzie?",
+      "a": "Gra kończy się remisem. Jeśli przed grą włączysz opcję „Więcej plansz wygrywa przy remisie”, wygra gracz, który zdobył więcej małych plansz."
+    },
+    {
+      "q": "Jak grać ze znajomym przez link?",
+      "a": "Wykonaj ruch, dotknij Wyślij ruch i udostępnij link. Znajomy otwiera go, gra i odsyła nowy link. Ruchy są zapisane w linku, więc nie potrzebujecie kont ani nie musicie być online w tym samym czasie."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko Twoje ustawienia i serie zwycięstw z komputerem, w tej przeglądarce. Rozpoczęcie nowej gry po wykonaniu co najmniej pięciu własnych ruchów przerywa bieżącą serię zwycięstw."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "turn": "Ruch",
+    "winner": "Wygrywa:",
+    "draw": "Remis.",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "gameName": "Super kółko i krzyżyk",
+    "boardLabel": "Dziewięć małych plansz do gry w kółko i krzyżyk",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "byLink": "Przez link",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "place": "Postaw",
+    "undo": "Cofnij",
+    "you": "Ty",
+    "friend": "Znajomy",
+    "sendMove": "Wyślij ruch",
+    "waiting": "Wyślij ten ruch i poczekaj na link od znajomego.",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord",
+    "tieRule": "Więcej plansz wygrywa przy remisie",
+    "litBoard": "Ruch na podświetlonej planszy.",
+    "anyBoard": "Ruch na dowolnej otwartej planszy.",
+    "nextBoard": "Następna plansza",
+    "nextAny": "Następna: dowolna otwarta"
+  }
+}

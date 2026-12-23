@@ -1,0 +1,74 @@
+{
+  "name": "Ultimate tre i rad",
+  "categoryName": "Spel för två",
+  "title": "Ultimate tre i rad | Mot datorn eller en kompis",
+  "summary": "Nio små bräden, ett stort: mot datorn, på en mobil eller via länk.",
+  "description": "Vinn tre små bräden i rad medan varje drag avgör var motståndaren får spela härnäst. Spela mot datorn på tre nivåer, dela på en mobil eller skicka dragen till en kompis som länkar. Inget konto behövs.",
+  "keywords": "ultimate tre i rad, super tre i rad, tre i rad 9x9, ultimate tic tac toe, tre i rad 2 spelare, tre i rad med kompisar",
+  "steps": [
+    "Välj motståndare: datorn, en kompis vid samma mobil eller en kompis via länk.",
+    "X börjar på valfritt litet bräde. Rutan du väljer avgör var motståndaren måste spela härnäst: rutan uppe till höger skickar motståndaren till brädet uppe till höger. På pekskärm trycker du på en ruta för att se det brädet och sedan en gång till, eller på Placera.",
+    "Tre i rad vinner ett litet bräde. Vinn tre små bräden i rad för att vinna spelet."
+  ],
+  "example": "Spelar du mittenrutan på något av de små brädena måste motståndaren spela på mittenbrädet. Om det brädet redan är vunnet eller fullt får motståndaren spela på vilket öppet bräde som helst.",
+  "faqs": [
+    {
+      "q": "Vad händer om jag skickas till ett bräde som redan är vunnet eller fullt?",
+      "a": "Då får du spela på vilket bräde som helst som fortfarande är öppet. Alla öppna bräden lyser upp för att visa det. Ett litet bräde som fylls utan vinnare räknas inte för någon."
+    },
+    {
+      "q": "Vad händer om ingen får tre bräden i rad?",
+      "a": "Då blir det oavgjort. Om du slår på ”Flest bräden vinner vid oavgjort” före partiet vinner i stället den spelare som har vunnit flest små bräden."
+    },
+    {
+      "q": "Hur spelar jag mot en kompis via länk?",
+      "a": "Gör ditt drag, tryck på Skicka drag och dela länken. Din kompis öppnar den, gör sitt drag och skickar tillbaka en ny länk. Dragen följer med i länken, så ni behöver varken konton eller vara uppkopplade samtidigt."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Bara dina inställningar och dina segersviter mot datorn, i den här webbläsaren. Om du startar ett nytt spel efter fem eller fler egna drag bryts din nuvarande segersvit."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "processedLocally": "Spelet stannar på den här enheten.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Oavgjort.",
+    "newGame": "Nytt spel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "gameName": "Ultimate tre i rad",
+    "boardLabel": "Nio små tre i rad-bräden",
+    "opponent": "Motståndare",
+    "computer": "Datorn",
+    "onePhone": "En mobil",
+    "byLink": "Via länk",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "place": "Placera",
+    "undo": "Ångra",
+    "you": "Du",
+    "friend": "Kompis",
+    "sendMove": "Skicka drag",
+    "waiting": "Skicka draget och vänta sedan på kompisens länk.",
+    "streak": "Segersvit",
+    "best": "Bästa",
+    "tieRule": "Flest bräden vinner vid oavgjort",
+    "litBoard": "Spela på det upplysta brädet.",
+    "anyBoard": "Spela på valfritt öppet bräde.",
+    "nextBoard": "Nästa bräde",
+    "nextAny": "Nästa: valfritt öppet bräde"
+  }
+}

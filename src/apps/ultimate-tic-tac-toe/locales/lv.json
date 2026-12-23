@@ -1,0 +1,74 @@
+{
+  "name": "Super krustiņi un nullītes",
+  "categoryName": "Spēles diviem",
+  "title": "Super krustiņi un nullītes | Pret datoru vai draugu",
+  "summary": "Deviņi mazi laukumi, viens liels: pret datoru, vienā tālrunī vai ar saiti.",
+  "description": "Uzvari trīs mazos laukumus rindā, turklāt katrs gājiens nosaka, kur pretiniekam jāliek nākamais. Spēlē pret datoru trīs līmeņos, izmantojiet vienu tālruni vai sūti gājienus draugam kā saites. Konts nav vajadzīgs.",
+  "keywords": "super krustiņi un nullītes, krustiņi nullītes 9x9, ultimate tic tac toe, krustiņi un nullītes diviem, krustiņi un nullītes ar draugu",
+  "steps": [
+    "Izvēlies pretinieku: datoru, draugu šajā tālrunī vai draugu ar saiti.",
+    "X sāk jebkurā mazajā laukumā. Izvēlētais lauciņš nosaka, kur pretiniekam jāliek nākamais: augšējais labais lauciņš nosūta pretinieku uz augšējo labo laukumu. Skārienekrānā pieskaries lauciņam, lai redzētu šo laukumu, tad pieskaries vēlreiz vai nospied “Likt”.",
+    "Trīs rindā uzvar mazo laukumu. Lai uzvarētu spēlē, uzvari trīs mazos laukumus rindā."
+  ],
+  "example": "Ja ieliec zīmi jebkura mazā laukuma centrā, pretiniekam jāliek vidējā laukumā. Ja tas jau ir uzvarēts vai pilns, pretinieks var likt jebkurā atvērtā laukumā.",
+  "faqs": [
+    {
+      "q": "Ko darīt, ja mani nosūta uz laukumu, kas jau ir uzvarēts vai pilns?",
+      "a": "Tad vari likt jebkurā laukumā, kas vēl ir atvērts. Visi atvērtie laukumi iegaismojas, lai to parādītu. Mazais laukums, kas piepildās bez uzvarētāja, neskaitās nevienam."
+    },
+    {
+      "q": "Kas notiek, ja neviens neiegūst trīs laukumus rindā?",
+      "a": "Spēle beidzas neizšķirti. Ja pirms spēles ieslēdz “Vairāk laukumu uzvar neizšķirtā”, uzvar tas, kurš uzvarējis vairāk mazo laukumu."
+    },
+    {
+      "q": "Kā spēlēt ar draugu, izmantojot saiti?",
+      "a": "Izdari gājienu, nospied “Sūtīt gājienu” un kopīgo saiti. Draugs to atver, izspēlē savu gājienu un atsūta jaunu saiti. Gājieni ceļo pašā saitē, tāpēc nav vajadzīgi ne konti, ne vienlaicīga būšana tiešsaistē."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tikai tavus iestatījumus un uzvaru sērijas pret datoru, šajā pārlūkā. Sākot jaunu spēli pēc pieciem vai vairāk saviem gājieniem, pašreizējā uzvaru sērija beidzas."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "processedLocally": "Spēle paliek šajā ierīcē.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "turn": "Gājiens",
+    "winner": "Uzvar:",
+    "draw": "Neizšķirts.",
+    "newGame": "Jauna spēle",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "gameName": "Super krustiņi un nullītes",
+    "boardLabel": "Deviņi mazi krustiņu un nullīšu laukumi",
+    "opponent": "Pretinieks",
+    "computer": "Dators",
+    "onePhone": "1 tālrunis",
+    "byLink": "Ar saiti",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "place": "Likt",
+    "undo": "Atsaukt",
+    "you": "Tu",
+    "friend": "Draugs",
+    "sendMove": "Sūtīt gājienu",
+    "waiting": "Nosūti šo gājienu un gaidi drauga saiti.",
+    "streak": "Uzvaru sērija",
+    "best": "Rekords",
+    "tieRule": "Vairāk laukumu uzvar neizšķirtā",
+    "litBoard": "Gājiens jāizdara iegaismotajā laukumā.",
+    "anyBoard": "Var likt jebkurā atvērtā laukumā.",
+    "nextBoard": "Nākamais laukums",
+    "nextAny": "Nākamais: jebkurš atvērtais"
+  }
+}

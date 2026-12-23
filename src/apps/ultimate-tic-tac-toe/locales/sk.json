@@ -1,0 +1,74 @@
+{
+  "name": "Ultimátne piškvorky",
+  "categoryName": "Hry pre dvoch",
+  "title": "Ultimátne piškvorky | Proti počítaču alebo s priateľom",
+  "summary": "Deväť malých plôch, jedna veľká: s počítačom, na telefóne alebo cez odkaz.",
+  "description": "Vyhrajte tri malé plochy v rade, pričom každý ťah určuje, kde bude súper hrať nabudúce. Hrajte proti počítaču na troch úrovniach, striedajte sa na jednom telefóne alebo posielajte ťahy priateľovi ako odkazy. Účet netreba.",
+  "keywords": "ultimátne piškvorky, super piškvorky, piškvorky 9x9, ultimate tic tac toe, piškvorky 3x3 pre dvoch, piškvorky s priateľom",
+  "steps": [
+    "Vyberte si súpera: počítač, priateľa pri tomto telefóne alebo priateľa cez odkaz.",
+    "X začína na ľubovoľnej malej ploche. Zvolené políčko určí, kde bude súper hrať nabudúce: pravé horné políčko ho pošle na pravú hornú plochu. Na dotykovej obrazovke ťuknutím na políčko zobrazte danú plochu a potom ťuknite znova alebo ťuknite na „Položiť“.",
+    "Tri v rade vyhrávajú malú plochu. Celú hru vyhráte, keď získate tri malé plochy v rade."
+  ],
+  "example": "Ak zahráte na stredné políčko ktorejkoľvek malej plochy, súper musí hrať na strednej ploche. Ak je už vyhratá alebo plná, môže hrať na ktorejkoľvek otvorenej ploche.",
+  "faqs": [
+    {
+      "q": "Čo ak ma ťah pošle na plochu, ktorá je už vyhratá alebo plná?",
+      "a": "Vtedy môžete hrať na ktorejkoľvek ploche, ktorá je ešte otvorená. Všetky otvorené plochy sa rozsvietia. Malá plocha zaplnená bez víťaza sa nepočíta nikomu."
+    },
+    {
+      "q": "Čo sa stane, keď nikto nezíska tri plochy v rade?",
+      "a": "Hra sa skončí remízou. Ak pred hrou zapnete „Viac plôch vyhráva pri remíze“, vyhrá hráč, ktorý získal viac malých plôch."
+    },
+    {
+      "q": "Ako hrať s priateľom cez odkaz?",
+      "a": "Urobte ťah, ťuknite na „Poslať ťah“ a zdieľajte odkaz. Priateľ ho otvorí, zahrá a pošle späť nový odkaz. Ťahy sa prenášajú priamo v odkaze, takže nepotrebujete účty ani byť online v rovnakom čase."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Iba vaše nastavenia a série výhier proti počítaču, v tomto prehliadači. Ak začnete novú hru po piatich alebo viacerých vlastných ťahoch, aktuálna séria výhier sa skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "processedLocally": "Hra zostáva v tomto zariadení.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Ťah",
+    "winner": "Vyhráva:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Ultimátne piškvorky",
+    "boardLabel": "Deväť malých plôch piškvoriek 3 × 3",
+    "opponent": "Súper",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Cez odkaz",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "place": "Položiť",
+    "undo": "Späť",
+    "you": "Vy",
+    "friend": "Priateľ",
+    "sendMove": "Poslať ťah",
+    "waiting": "Pošlite tento ťah a počkajte na odkaz od priateľa.",
+    "streak": "Séria výhier",
+    "best": "Rekord",
+    "tieRule": "Viac plôch vyhráva pri remíze",
+    "litBoard": "Hrá sa na rozsvietenej ploche.",
+    "anyBoard": "Hrať možno na ktorejkoľvek otvorenej ploche.",
+    "nextBoard": "Ďalšia plocha",
+    "nextAny": "Ďalej: ľubovoľná otvorená plocha"
+  }
+}

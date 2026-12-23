@@ -1,0 +1,74 @@
+{
+  "name": "Ultimate kryds og bolle",
+  "categoryName": "Spil for to",
+  "title": "Ultimate kryds og bolle | Mod computeren eller en ven",
+  "summary": "Ni små brætter, ét stort: mod computeren, på én telefon eller via link.",
+  "description": "Vind tre små brætter på stribe, mens hvert træk bestemmer, hvor modstanderen skal spille næste gang. Spil mod computeren i tre niveauer, del én telefon, eller send dine træk til en ven som links. Du behøver ingen konto.",
+  "keywords": "ultimate kryds og bolle, super kryds og bolle, kryds og bolle 9x9, ultimate tic tac toe, kryds og bolle for 2, kryds og bolle med venner",
+  "steps": [
+    "Vælg en modstander: computeren, en ven på denne telefon eller en ven via link.",
+    "X begynder på et hvilket som helst lille bræt. Feltet, du vælger, bestemmer, hvor modstanderen skal spille næste gang: Feltet øverst til højre sender modstanderen til brættet øverst til højre. På en berøringsskærm trykker du på et felt for at se det bræt og derefter på det igen eller på »Placer«.",
+    "Tre på stribe vinder et lille bræt. Vind tre små brætter på stribe for at vinde spillet."
+  ],
+  "example": "Spiller du det midterste felt på et af de små brætter, skal modstanderen spille på det midterste bræt. Er det bræt allerede vundet eller fyldt, må modstanderen spille på et hvilket som helst åbent bræt.",
+  "faqs": [
+    {
+      "q": "Hvad nu, hvis jeg bliver sendt til et bræt, der allerede er vundet eller fyldt?",
+      "a": "Så må du spille på et hvilket som helst bræt, der stadig er åbent. Alle åbne brætter lyser op for at vise det. Et lille bræt, der bliver fyldt uden en vinder, tæller ikke for nogen."
+    },
+    {
+      "q": "Hvad sker der, når ingen får tre brætter på stribe?",
+      "a": "Spillet ender uafgjort. Slår du »Flest brætter vinder ved uafgjort« til før spillet, vinder i stedet den spiller, der har vundet flest små brætter."
+    },
+    {
+      "q": "Hvordan spiller jeg med en ven via link?",
+      "a": "Lav dit træk, tryk på »Send træk«, og del linket. Din ven åbner det, spiller og sender et nyt link tilbage. Trækkene ligger i linket, så I behøver hverken konti eller at være online samtidig."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Kun dine indstillinger og dine sejrsstimer mod computeren, i denne browser. Starter du et nyt spil, efter at du selv har lavet fem eller flere træk, slutter den aktuelle sejrsstime."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "processedLocally": "Spillet bliver på denne enhed.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "turn": "Tur",
+    "winner": "Vinder:",
+    "draw": "Uafgjort.",
+    "newGame": "Nyt spil",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "gameName": "Ultimate kryds og bolle",
+    "boardLabel": "Ni små brætter til kryds og bolle",
+    "opponent": "Modstander",
+    "computer": "Computeren",
+    "onePhone": "Én telefon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "place": "Placer",
+    "undo": "Fortryd",
+    "you": "Du",
+    "friend": "Ven",
+    "sendMove": "Send træk",
+    "waiting": "Send dette træk, og vent så på din vens link.",
+    "streak": "Sejrsstime",
+    "best": "Rekord",
+    "tieRule": "Flest brætter vinder ved uafgjort",
+    "litBoard": "Spil på det oplyste bræt.",
+    "anyBoard": "Spil på et hvilket som helst åbent bræt.",
+    "nextBoard": "Næste bræt",
+    "nextAny": "Næste: et åbent bræt"
+  }
+}

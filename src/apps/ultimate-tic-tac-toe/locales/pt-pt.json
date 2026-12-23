@@ -1,0 +1,74 @@
+{
+  "name": "Super Jogo do Galo",
+  "categoryName": "Jogos para dois",
+  "title": "Super Jogo do Galo | Contra o computador ou um amigo",
+  "summary": "Nove tabuleiros pequenos, um grande: contra o computador, num telemóvel ou por link.",
+  "description": "Ganhe três tabuleiros pequenos em linha, sabendo que cada jogada decide onde o adversário joga a seguir. Jogue contra o computador em três níveis, partilhem um telemóvel ou envie as jogadas a um amigo em links. Não é preciso conta.",
+  "keywords": "super jogo do galo, jogo do galo 9x9, super jogo do galo 2 jogadores, jogo do galo com amigos, ultimate tic tac toe",
+  "steps": [
+    "Escolha o adversário: o computador, um amigo neste telemóvel ou um amigo por link.",
+    "O X começa em qualquer tabuleiro pequeno. A casa que escolher decide onde o adversário joga a seguir: a casa do canto superior direito envia-o para o tabuleiro do canto superior direito. Num ecrã tátil, toque numa casa para ver esse tabuleiro e depois toque nela outra vez ou em Colocar.",
+    "Três em linha ganham um tabuleiro pequeno. Ganhe três tabuleiros pequenos em linha para vencer o jogo."
+  ],
+  "example": "Se jogar na casa do meio de qualquer tabuleiro pequeno, o adversário tem de jogar no tabuleiro do centro. Se esse tabuleiro já estiver ganho ou cheio, pode jogar em qualquer tabuleiro aberto.",
+  "faqs": [
+    {
+      "q": "E se eu for enviado para um tabuleiro já ganho ou cheio?",
+      "a": "Então pode jogar em qualquer tabuleiro que ainda esteja aberto. Todos os tabuleiros abertos acendem-se para o mostrar. Um tabuleiro pequeno que fica cheio sem vencedor não conta para ninguém."
+    },
+    {
+      "q": "O que acontece se ninguém fizer três tabuleiros em linha?",
+      "a": "O jogo termina empatado. Se ativar «Em caso de empate, ganha quem tiver mais tabuleiros» antes do jogo, vence quem tiver ganho mais tabuleiros pequenos."
+    },
+    {
+      "q": "Como jogo com um amigo por link?",
+      "a": "Faça a sua jogada, toque em Enviar jogada e partilhe o link. O seu amigo abre-o, joga e devolve um novo link. As jogadas seguem dentro do link, por isso não precisam de contas nem de estar online ao mesmo tempo."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Apenas as suas definições e as séries de vitórias contra o computador, neste navegador. Começar um novo jogo depois de ter feito cinco ou mais jogadas suas termina a série de vitórias atual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "processedLocally": "A partida fica neste dispositivo.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "turn": "Vez",
+    "winner": "Ganha:",
+    "draw": "Empate.",
+    "newGame": "Novo jogo",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "gameName": "Super Jogo do Galo",
+    "boardLabel": "Nove tabuleiros pequenos de jogo do galo",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "1 telemóvel",
+    "byLink": "Por link",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "place": "Colocar",
+    "undo": "Anular",
+    "you": "Você",
+    "friend": "Amigo",
+    "sendMove": "Enviar jogada",
+    "waiting": "Envie esta jogada e aguarde o link do seu amigo.",
+    "streak": "Série de vitórias",
+    "best": "Recorde",
+    "tieRule": "Em caso de empate, ganha quem tiver mais tabuleiros",
+    "litBoard": "Jogada no tabuleiro aceso.",
+    "anyBoard": "Vale qualquer tabuleiro aberto.",
+    "nextBoard": "Próximo tabuleiro",
+    "nextAny": "A seguir: qualquer tabuleiro aberto"
+  }
+}

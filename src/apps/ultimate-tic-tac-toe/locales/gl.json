@@ -1,0 +1,74 @@
+{
+  "name": "Súper tres en raia",
+  "categoryName": "Xogos para dous",
+  "title": "Súper tres en raia | Contra o ordenador ou un amigo",
+  "summary": "Nove taboleiros pequenos e un grande: contra o ordenador, nun móbil ou por ligazón.",
+  "description": "Gaña tres taboleiros pequenos en raia, sabendo que cada xogada decide onde xoga despois o rival. Xoga contra o ordenador en tres niveis, compartide un móbil ou envía as xogadas a un amigo como ligazóns. Non fai falta conta.",
+  "keywords": "súper tres en raia, tres en raia 9x9, súper tres en raia para dous, tres en raia con amigos, ultimate tic tac toe",
+  "steps": [
+    "Escolle rival: o ordenador, un amigo neste móbil ou un amigo por ligazón.",
+    "X comeza en calquera taboleiro pequeno. A casa que escollas decide onde xoga despois o rival: a casa de arriba á dereita mándao ao taboleiro de arriba á dereita. En pantalla táctil, toca unha casa para ver ese taboleiro e logo tócaa outra vez ou toca Colocar.",
+    "Tres en raia gañan un taboleiro pequeno. Gaña tres taboleiros pequenos en raia para gañar a partida."
+  ],
+  "example": "Se xogas na casa central de calquera taboleiro pequeno, o rival ten que xogar no taboleiro do centro. Se ese taboleiro xa está gañado ou cheo, pode xogar en calquera taboleiro aberto.",
+  "faqs": [
+    {
+      "q": "Que pasa se me mandan a un taboleiro xa gañado ou cheo?",
+      "a": "Entón podes xogar en calquera taboleiro que siga aberto. Todos os taboleiros abertos ilumínanse para indicalo. Un taboleiro pequeno que se enche sen gañador non conta para ninguén."
+    },
+    {
+      "q": "Que pasa se ninguén consegue tres taboleiros en raia?",
+      "a": "A partida remata en empate. Se antes de comezar activas «En caso de empate, gaña quen teña máis taboleiros», gaña o xogador que levase máis taboleiros pequenos."
+    },
+    {
+      "q": "Como xogo cun amigo por ligazón?",
+      "a": "Fai a túa xogada, toca Enviar xogada e comparte a ligazón. O teu amigo ábrea, xoga e mándache unha ligazón nova. As xogadas viaxan dentro da ligazón, así que non precisades contas nin estar conectados ao mesmo tempo."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Só os teus axustes e as túas series de vitorias contra o ordenador, neste navegador. Comezar unha nova partida despois de facer cinco ou máis xogadas túas remata a serie actual de vitorias seguidas."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "processedLocally": "A partida queda neste dispositivo.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "turn": "Quenda",
+    "winner": "Gaña:",
+    "draw": "Empate.",
+    "newGame": "Nova partida",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Súper tres en raia",
+    "boardLabel": "Nove taboleiros pequenos de tres en raia",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móbil",
+    "byLink": "Por ligazón",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "place": "Colocar",
+    "undo": "Desfacer",
+    "you": "Ti",
+    "friend": "Amigo",
+    "sendMove": "Enviar xogada",
+    "waiting": "Envía esta xogada e agarda a ligazón do teu amigo.",
+    "streak": "Vitorias seguidas",
+    "best": "Marca",
+    "tieRule": "En caso de empate, gaña quen teña máis taboleiros",
+    "litBoard": "Xogada no taboleiro iluminado.",
+    "anyBoard": "Vale calquera taboleiro aberto.",
+    "nextBoard": "Seguinte taboleiro",
+    "nextAny": "Seguinte: calquera taboleiro aberto"
+  }
+}

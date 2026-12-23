@@ -6,7 +6,7 @@ A person should land on a game, understand it in seconds, finish a round and wan
 
 Do this before the first deployment to `runlumi.app/webgames`.
 
-The old utility manifests are excluded from the game catalog, the 12 game categories are in place, and per-game initial transfer budgets are enforced. Six game pilots and Gomoku are published and each exposes its pure rules through MCP; no inherited utility tools are exposed. The legacy source is retained for reversible migration work.
+The old utility manifests are excluded from the game catalog, the 12 game categories are in place, and per-game initial transfer budgets are enforced. Six game pilots, Gomoku and ultimate tic-tac-toe are published and each exposes its pure rules through MCP; no inherited utility tools are exposed. The legacy source is retained for reversible migration work.
 
 | Change                                                                                                                                                                                                                          | Done when                                                                                                                     |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
@@ -43,6 +43,8 @@ Other drafts can begin in English and Vietnamese. A game stays unpublished until
 ## Phase 2 — Learn and expand to about 25 games
 
 The first addition is G106, Gomoku (five in a row, cờ caro), on 23 December 2026: a computer opponent at three levels, two players on one phone, and turn-by-turn play through links. It was chosen on search suggestions seen that day (“cờ caro 2 người offline”, “cờ caro online với máy”, “cờ caro chặn 2 đầu”, “gomoku online 2 player”), which show what people type but not how many. Its real-phone playtests are still to be done, as for the first six.
+
+The second is G109, ultimate tic-tac-toe, on the same day, with the same three ways to play. Google suggested “ultimate tic tac toe online”, “2 player” and “with friends” that day, and local names such as “super tres en raya online”, “super morpion en ligne” and “супер крестики нолики онлайн”; these show what people type but not how many. Of five competitor pages read (Poki, Foony, CrazyGames, tictactoefree.com and one on itch.io), none states turn-by-turn play by link, undo, or a preview of the board a move leads to. Its real-phone playtests are also still to be done.
 
 - Add games in the engine that performed best, taking the next-highest registry ideas in that engine. Prefer a variant of a game that works (a new board size, a daily mode, a link duel) over a new mechanic.
 - Complete all registered locale route packs before publishing a game. Use native tester feedback to correct machine-draft copy; zero-text games come first because their review load is lower.

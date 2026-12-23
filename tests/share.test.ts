@@ -10,6 +10,7 @@ const sharingGames = [
   'gomoku',
   'hex-path-blocker',
   'mental-math-sprint',
+  'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];
 

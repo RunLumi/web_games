@@ -1,0 +1,74 @@
+{
+  "name": "Ultimate-ristinolla",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Ultimate-ristinolla | Konetta tai kaveria vastaan",
+  "summary": "Yhdeksän pientä lautaa, yksi iso: konetta vastaan, puhelimella tai linkillä.",
+  "description": "Voita kolme pientä lautaa rivissä. Jokainen siirto päättää, mihin vastustaja pelaa seuraavaksi. Pelaa tietokonetta vastaan kolmella tasolla, jakakaa yksi puhelin tai lähetä siirrot kaverille linkkeinä. Tiliä ei tarvita.",
+  "keywords": "ultimate ristinolla, super ristinolla, ristinolla 9x9, ultimate tic tac toe, ristinolla kaksinpeli, ristinolla kaverin kanssa",
+  "steps": [
+    "Valitse vastustaja: tietokone, kaveri tällä puhelimella tai kaveri linkin kautta.",
+    "X aloittaa miltä tahansa pieneltä laudalta. Valitsemasi ruutu päättää, mihin vastustaja pelaa seuraavaksi: oikean yläkulman ruutu lähettää vastustajan oikean yläkulman laudalle. Kosketusnäytöllä napauta ruutua nähdäksesi kyseisen laudan ja napauta sitten uudelleen tai valitse ”Aseta”.",
+    "Kolmen suora voittaa pienen laudan. Voita pelaamalla kolme pientä lautaa riviin."
+  ],
+  "example": "Jos pelaat minkä tahansa pienen laudan keskiruutuun, vastustajan täytyy pelata keskimmäiselle laudalle. Jos se lauta on jo voitettu tai täynnä, vastustaja saa pelata mille tahansa avoimelle laudalle.",
+  "faqs": [
+    {
+      "q": "Entä jos minut lähetetään laudalle, joka on jo voitettu tai täynnä?",
+      "a": "Silloin saat pelata mille tahansa vielä avoimelle laudalle. Kaikki avoimet laudat korostuvat. Pientä lautaa, joka täyttyy ilman voittajaa, ei lasketa kenellekään."
+    },
+    {
+      "q": "Mitä tapahtuu, jos kukaan ei saa kolmea lautaa riviin?",
+      "a": "Peli päättyy tasan. Jos otat ennen peliä käyttöön asetuksen ”Useampi lauta ratkaisee tasapelin”, voittaja on se, joka on voittanut enemmän pieniä lautoja."
+    },
+    {
+      "q": "Miten pelaan kaverin kanssa linkillä?",
+      "a": "Tee siirtosi, napauta ”Lähetä siirto” ja jaa linkki. Kaverisi avaa sen, pelaa ja lähettää takaisin uuden linkin. Siirrot kulkevat linkin mukana, joten tilejä ei tarvita eikä teidän tarvitse olla verkossa samaan aikaan."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi tietokonetta vastaan, tähän selaimeen. Uuden pelin aloittaminen sen jälkeen, kun olet tehnyt vähintään viisi omaa siirtoa, katkaisee nykyisen voittoputken."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "draw": "Tasapeli.",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Ultimate-ristinolla",
+    "boardLabel": "Yhdeksän pientä ristinollalautaa",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "byLink": "Linkillä",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "place": "Aseta",
+    "undo": "Kumoa",
+    "you": "Sinä",
+    "friend": "Kaveri",
+    "sendMove": "Lähetä siirto",
+    "waiting": "Lähetä tämä siirto ja odota sitten kaverisi linkkiä.",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "tieRule": "Useampi lauta ratkaisee tasapelin",
+    "litBoard": "Siirto tehdään korostetulle laudalle.",
+    "anyBoard": "Mikä tahansa avoin lauta käy.",
+    "nextBoard": "Seuraava lauta",
+    "nextAny": "Seuraavaksi: mikä tahansa avoin lauta"
+  }
+}

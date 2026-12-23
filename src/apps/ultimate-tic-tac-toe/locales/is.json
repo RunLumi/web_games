@@ -1,0 +1,74 @@
+{
+  "name": "Ofur-mylla",
+  "categoryName": "Leikir fyrir tvo",
+  "title": "Ofur-mylla á netinu | Gegn tölvunni eða vini",
+  "summary": "Níu lítil borð, eitt stórt: gegn tölvunni, á einum síma eða með tengli.",
+  "description": "Vinndu þrjú lítil borð í röð, en hver leikur ræður því hvar mótherjinn leikur næst. Spilaðu við tölvuna á þremur styrkleikastigum, deilið einum síma eða sendu vini leikina sem tengla. Enginn reikningur nauðsynlegur.",
+  "keywords": "ofur mylla, mylla á netinu, mylla 9x9, ultimate tic tac toe, mylla fyrir tvo, mylla með vinum",
+  "steps": [
+    "Veldu mótherja: tölvuna, vin á þessum síma eða vin í gegnum tengil.",
+    "X byrjar á hvaða litla borði sem er. Reiturinn sem þú velur ræður því hvar mótherjinn leikur næst: reiturinn efst til hægri sendir hann á borðið efst til hægri. Á snertiskjá ýtirðu á reit til að sjá borðið og svo aftur á hann eða á „Setja“.",
+    "Þrjú í röð vinna lítið borð. Vinndu þrjú lítil borð í röð til að vinna leikinn."
+  ],
+  "example": "Ef þú leikur í miðjureit á einhverju litlu borði verður mótherjinn að leika á miðjuborðinu. Ef það borð er þegar unnið eða fullt má hann leika á hvaða opna borði sem er.",
+  "faqs": [
+    {
+      "q": "Hvað ef ég er send(ur) á borð sem er þegar unnið eða fullt?",
+      "a": "Þá máttu leika á hvaða borði sem enn er opið. Öll opin borð lýsast upp til að sýna það. Lítið borð sem fyllist án sigurvegara telst hvorugum í vil."
+    },
+    {
+      "q": "Hvað gerist ef enginn nær þremur borðum í röð?",
+      "a": "Þá verður jafntefli. Ef þú kveikir á „Fleiri borð ráða í jafntefli“ áður en leikurinn hefst vinnur í staðinn sá sem hefur unnið fleiri lítil borð."
+    },
+    {
+      "q": "Hvernig spila ég við vin með tengli?",
+      "a": "Leiktu þinn leik, ýttu á „Senda leik“ og deildu tenglinum. Vinur þinn opnar hann, leikur og sendir nýjan tengil til baka. Leikirnir ferðast í tenglinum, svo þið þurfið hvorki reikninga né að vera á netinu samtímis."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Aðeins stillingarnar þínar og sigurgöngur þínar gegn tölvunni, í þessum vafra. Ef þú byrjar nýjan leik eftir að hafa leikið fimm eða fleiri eigin leiki lýkur núverandi sigurgöngu."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "processedLocally": "Leikurinn helst á þessu tæki.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "turn": "Leikur",
+    "winner": "Sigrar:",
+    "draw": "Jafntefli.",
+    "newGame": "Nýr leikur",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "gameName": "Ofur-mylla",
+    "boardLabel": "Níu lítil myllu-borð",
+    "opponent": "Mótherji",
+    "computer": "Tölva",
+    "onePhone": "Einn sími",
+    "byLink": "Með tengli",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "medium": "Miðlungs",
+    "hard": "Erfitt",
+    "place": "Setja",
+    "undo": "Afturkalla",
+    "you": "Þú",
+    "friend": "Vinur",
+    "sendMove": "Senda leik",
+    "waiting": "Sendu þennan leik og bíddu svo eftir tengli frá vini þínum.",
+    "streak": "Sigurganga",
+    "best": "Met",
+    "tieRule": "Fleiri borð ráða í jafntefli",
+    "litBoard": "Leikið á upplýsta borðinu.",
+    "anyBoard": "Leikið á hvaða opna borði sem er.",
+    "nextBoard": "Næsta borð",
+    "nextAny": "Næst: hvaða opið borð sem er"
+  }
+}

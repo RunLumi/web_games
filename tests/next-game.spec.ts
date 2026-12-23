@@ -14,6 +14,9 @@ const gameState = async (page: Page) =>
 
 const press = (page: Page, name: string) => page.getByRole('button', { name, exact: true }).click();
 
+/** X wins the boards on the falling diagonal. */
+const ULTIMATE_WIN = [80, 72, 4, 36, 5, 49, 42, 58, 43, 63, 3, 35, 79, 67, 44, 76, 78];
+
 /** Plays one round to its end. The replay button is absent where the next round is tomorrow. */
 const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: string }[] = [
   {
@@ -31,6 +34,14 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
       for (const cell of [0, 210, 1, 212, 2, 214, 3, 216, 4]) {
         await page.locator(`[data-cell="${cell}"]`).click();
       }
+    },
+  },
+  {
+    slug: 'ultimate-tic-tac-toe',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'One phone');
+      for (const cell of ULTIMATE_WIN) await page.locator(`[data-cell="${cell}"]`).click();
     },
   },
   {

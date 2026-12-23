@@ -1,0 +1,74 @@
+{
+  "name": "Ultimate tre på rad",
+  "categoryName": "Spill for to",
+  "title": "Ultimate tre på rad | Mot datamaskinen eller en venn",
+  "summary": "Ni små brett, ett stort: mot datamaskinen, på én telefon eller via lenke.",
+  "description": "Vinn tre små brett på rad, mens hvert trekk avgjør hvor motstanderen må spille neste gang. Spill mot datamaskinen på tre nivåer, del én telefon, eller send trekkene til en venn som lenker. Ingen konto trengs.",
+  "keywords": "ultimate tre på rad, super tre på rad, bondesjakk 9x9, ultimate tic tac toe, tre på rad for to, tre på rad med venner",
+  "steps": [
+    "Velg motstander: datamaskinen, en venn på denne telefonen eller en venn via lenke.",
+    "X begynner på et valgfritt lite brett. Ruten du velger, avgjør hvor motstanderen må spille neste gang: Ruten øverst til høyre sender motstanderen til brettet øverst til høyre. På berøringsskjerm trykker du på en rute for å se det brettet, og trykker så på den igjen eller på Sett.",
+    "Tre på rad vinner et lite brett. Vinn tre små brett på rad for å vinne spillet."
+  ],
+  "example": "Spiller du midtruten på et av de små brettene, må motstanderen spille på det midterste brettet. Er det brettet allerede vunnet eller fullt, kan motstanderen spille på et hvilket som helst åpent brett.",
+  "faqs": [
+    {
+      "q": "Hva om jeg blir sendt til et brett som allerede er vunnet eller fullt?",
+      "a": "Da kan du spille på et hvilket som helst brett som fortsatt er åpent. Alle åpne brett lyser opp for å vise det. Et lite brett som fylles uten vinner, teller ikke for noen."
+    },
+    {
+      "q": "Hva skjer når ingen får tre brett på rad?",
+      "a": "Spillet blir uavgjort. Slår du på «Flest brett vinner ved uavgjort» før spillet, vinner i stedet den som har vunnet flest små brett."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn via lenke?",
+      "a": "Gjør trekket ditt, trykk på Send trekk og del lenken. Vennen din åpner den, spiller og sender en ny lenke tilbake. Trekkene følger med i lenken, så dere trenger ikke kontoer eller å være på nett samtidig."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bare innstillingene dine og seiersrekkene mot datamaskinen, i denne nettleseren. Starter du et nytt spill etter fem eller flere egne trekk, brytes den nåværende seiersrekken."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "processedLocally": "Spillet blir på denne enheten.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Uavgjort.",
+    "newGame": "Nytt spill",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "gameName": "Ultimate tre på rad",
+    "boardLabel": "Ni små brett for tre på rad",
+    "opponent": "Motstander",
+    "computer": "Datamaskin",
+    "onePhone": "Én telefon",
+    "byLink": "Via lenke",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "place": "Sett",
+    "undo": "Angre",
+    "you": "Du",
+    "friend": "Venn",
+    "sendMove": "Send trekk",
+    "waiting": "Send dette trekket, og vent så på lenken fra vennen din.",
+    "streak": "Seiersrekke",
+    "best": "Rekord",
+    "tieRule": "Flest brett vinner ved uavgjort",
+    "litBoard": "Spill på det opplyste brettet.",
+    "anyBoard": "Spill på et hvilket som helst åpent brett.",
+    "nextBoard": "Neste brett",
+    "nextAny": "Neste: valgfritt åpent brett"
+  }
+}

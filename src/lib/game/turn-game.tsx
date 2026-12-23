@@ -1,0 +1,470 @@
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import {
+  IconArrowBackUp,
+  IconArrowsMaximize,
+  IconArrowsMinimize,
+  IconCheck,
+  IconRefresh,
+  IconSend,
+  IconShare3,
+} from '@tabler/icons-react';
+import type { AppProps } from '../model';
+import { gameNumberFormatter } from '../i18n/format';
+import { useEarlyTaps } from './early-taps';
+import { NextGames } from './next-games';
+import { platform } from './platform';
+import { buildShareMessage, shareResultLines } from './share';
+import { emptyRecord, parseRecord, recordResult, type TurnRecord } from './turn-record';
+import { levels, markOf, sideToMove, type Level, type Side, type Turns } from './turns';
+import { useComputer } from './use-computer';
+import { useGameFullscreen } from './use-game-fullscreen';
+import { XoMark } from './xo-mark';
+
+const modes = ['computer', 'onePhone', 'byLink'] as const;
+type Mode = (typeof modes)[number];
+
+/** The rules, links and computer opponent of one game. Keep it outside the component. */
+export type TurnEngine<R extends string, G extends Turns<R>> = {
+  storageKey: string;
+  /** The usual rule first, then the one the checkbox turns on. */
+  rules: readonly [R, R];
+  createGame: (rule: R) => G;
+  playMove: (game: G, cell: number) => G;
+  replay: (rule: R, moves: readonly number[]) => G;
+  /** Only asked for a won game. */
+  winnerOf: (game: G) => Side;
+  chooseMove: (game: G, level: Level, seed: number) => number;
+  startWorker: () => Worker;
+  moveFragment: (game: G) => string;
+  readMoves: (fragment: string) => G | null;
+};
+
+export type BoardView<G> = {
+  game: G;
+  /** False while someone else is to move or the game is over. */
+  canPlay: boolean;
+  /** A square picked by touch and not yet played. */
+  aim: number | null;
+  format: (value: number) => string;
+  onAim: (cell: number) => void;
+  onPlay: (cell: number) => void;
+};
+
+type TurnGameProps<R extends string, G extends Turns<R>> = Pick<AppProps, 'lang' | 'ui' | 'next'> & {
+  engine: TurnEngine<R, G>;
+  defaultRule: R;
+  ruleLabel: string;
+  /** Starts every class name, so each game keeps its own look. */
+  prefix: string;
+  /** What sighted players see on the board: the aimed square, the last move and the winning row. */
+  boardNews: (view: BoardView<G>) => string;
+  /** One more visible sentence for the player who is to move. */
+  hint?: (game: G) => ReactNode;
+  /** Extra fields for `render_game_to_text`. */
+  describe: (game: G) => Record<string, unknown>;
+  children: (view: BoardView<G>) => ReactNode;
+};
+
+type Match<G> = {
+  mode: Mode;
+  game: G;
+  /** The side of the person holding this phone. Both people share it in `onePhone`. */
+  mySide: Side;
+  /** How many moves arrived in a friend's link. They cannot be undone. */
+  received: number;
+  seed: number;
+};
+
+/** From here on, walking away from the computer counts as a loss. */
+const MOVES_THAT_COMMIT = 5;
+
+const randomSeed = () => crypto.getRandomValues(new Uint32Array(1))[0];
+
+/**
+ * A game of alternating moves against the computer, on one phone or by link. It owns the turns,
+ * streaks, links, sharing and controls; the game supplies its rules and draws its board.
+ */
+export function TurnGame<R extends string, G extends Turns<R>>({
+  lang,
+  ui,
+  next,
+  engine,
+  defaultRule,
+  ruleLabel,
+  prefix,
+  boardNews,
+  hint,
+  describe,
+  children,
+}: TurnGameProps<R, G>) {
+  const newMatch = (mode: Mode, rule: R, mySide: Side = 1): Match<G> => ({
+    mode,
+    game: engine.createGame(rule),
+    mySide,
+    received: 0,
+    seed: 0,
+  });
+  const linkedMatch = (game: G): Match<G> => ({
+    mode: 'byLink',
+    game,
+    mySide: sideToMove(game.moves.length),
+    received: game.moves.length,
+    seed: 0,
+  });
+
+  const [record, setRecord] = useState<TurnRecord<R>>(() => emptyRecord(defaultRule));
+  const [match, setMatch] = useState<Match<G>>(() => newMatch('computer', defaultRule));
+  const [aim, setAim] = useState<number | null>(null);
+  const [notice, setNotice] = useState('');
+  /** Shown only when the browser can neither share nor copy. */
+  const [linkToCopy, setLinkToCopy] = useState('');
+  const openedLink = useRef('');
+  const fullScreen = useGameFullscreen();
+  useEarlyTaps();
+
+  const { mode, game, mySide, received, seed } = match;
+  const { level } = record;
+  const format = gameNumberFormatter(lang).format;
+  const playing = game.status === 'playing';
+  const turn = sideToMove(game.moves.length);
+  const isMyTurn = playing && (mode === 'onePhone' || turn === mySide);
+  const myMoves = game.moves.length - received;
+  const isUnderway = playing && (mode === 'computer' ? game.moves.length > 1 : game.moves.length > 0);
+  const mustSend = mode === 'byLink' && myMoves > 0;
+  const streak = record.streaks[level];
+  const ownMoves = Math.floor((game.moves.length + (mySide === 1 ? 1 : 0)) / 2);
+  /** Take turns going first against the computer, but only after a finished game. */
+  const nextSide: Side = mode !== 'computer' ? 1 : playing ? mySide : mySide === 1 ? 2 : 1;
+
+  function saveRecord(changed: TurnRecord<R>) {
+    setRecord(changed);
+    try {
+      window.localStorage.setItem(engine.storageKey, JSON.stringify(changed));
+    } catch {
+      // The streak then lasts only as long as this page.
+    }
+  }
+
+  function clearTurn() {
+    setAim(null);
+    setNotice('');
+    setLinkToCopy('');
+  }
+
+  function start(changed: Match<G>) {
+    // Leaving a friend's game also leaves its link, so a reload does not bring it back.
+    if (!changed.received && engine.readMoves(window.location.hash)) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+    if (!changed.received) openedLink.current = '';
+    setMatch({ ...changed, seed: randomSeed() });
+    clearTurn();
+  }
+
+  useEffect(() => {
+    void platform.gameReady();
+    let saved: string | null = null;
+    try {
+      saved = window.localStorage.getItem(engine.storageKey);
+    } catch {
+      // Storage is optional.
+    }
+    const loaded = parseRecord(saved, engine.rules, defaultRule);
+    setRecord(loaded);
+
+    const openLink = () => {
+      const { hash } = window.location;
+      // Back past the skip link repeats the fragment and must not drop moves made since.
+      if (hash && hash === openedLink.current) return true;
+      const linked = engine.readMoves(hash);
+      if (linked) {
+        start(linkedMatch(linked));
+        openedLink.current = hash;
+      }
+      return Boolean(linked);
+    };
+    if (!openLink()) start(newMatch('computer', loaded.rule));
+    window.addEventListener('hashchange', openLink);
+    return () => {
+      window.removeEventListener('hashchange', openLink);
+      void platform.gameplayStop();
+    };
+  }, [engine, defaultRule]);
+
+  useEffect(() => {
+    window.render_game_to_text = () =>
+      JSON.stringify({
+        mode: game.status,
+        opponent: mode,
+        level,
+        rule: game.rule,
+        turn: markOf(turn),
+        mySide: markOf(mySide),
+        moves: game.moves,
+        ...describe(game),
+        aim,
+        streak,
+        fullScreen: fullScreen.active,
+      });
+    window.advanceTime = () => undefined;
+    return () => {
+      delete window.render_game_to_text;
+      delete window.advanceTime;
+    };
+  }, [game, mode, level, turn, mySide, aim, streak, fullScreen.active, describe]);
+
+  function play(cell: number) {
+    const changed = engine.playMove(game, cell);
+    if (!game.moves.length) void platform.gameplayStart();
+    setMatch({ ...match, game: changed });
+    clearTurn();
+    if (changed.status === 'playing') return;
+    void platform.gameplayStop();
+    if (mode !== 'computer') return;
+    const outcome =
+      changed.status === 'draw' ? 'draw' : engine.winnerOf(changed) === mySide ? 'won' : 'lost';
+    saveRecord(recordResult(record, level, outcome));
+  }
+
+  useComputer({
+    active: mode === 'computer' && playing && turn !== mySide && seed !== 0,
+    game,
+    level,
+    seed,
+    startWorker: engine.startWorker,
+    chooseMove: engine.chooseMove,
+    onMove: (askedFor, cell) => {
+      if (askedFor === game) play(cell);
+    },
+  });
+
+  function undo() {
+    // Against the computer, take back its reply too, so it is the player's turn again.
+    const steps = mode === 'computer' && turn === mySide ? 2 : 1;
+    setMatch({ ...match, game: engine.replay(game.rule, game.moves.slice(0, -steps)) });
+    clearTurn();
+  }
+
+  const canUndo =
+    playing &&
+    (mode === 'computer'
+      ? turn === mySide && game.moves.length >= 2 + (mySide === 2 ? 1 : 0)
+      : myMoves > 0);
+
+  function newGame() {
+    if (mode === 'computer' && playing && ownMoves >= MOVES_THAT_COMMIT) {
+      saveRecord(recordResult(record, level, 'lost'));
+    }
+    // A link game keeps the rule both players just used.
+    start(newMatch(mode, game.rule, nextSide));
+  }
+
+  function changeRule(rule: R) {
+    saveRecord({ ...record, rule });
+    start(newMatch(mode, rule, nextSide));
+  }
+
+  function changeLevel(changed: Level) {
+    saveRecord({ ...record, level: changed });
+    start(newMatch(mode, record.rule, nextSide));
+  }
+
+  async function sendMove() {
+    const fragment = engine.moveFragment(game);
+    const outcome = await shareResultLines([ui.gameName], ui, fragment);
+    setNotice(outcome);
+    if (outcome === ui.shareUnavailable) {
+      setLinkToCopy(buildShareMessage([], window.location.href, fragment));
+    }
+  }
+
+  async function shareResult() {
+    const score = game.status === 'draw' ? '½–½' : engine.winnerOf(game) === 1 ? '1–0' : '0–1';
+    const mine = game.status === 'draw' || mySide === 1 ? score : [...score].reverse().join('');
+    const lines =
+      mode === 'computer'
+        ? [
+            ui.gameName,
+            `${ui.computer} (${ui[level]}): ${mine}`,
+            ...(streak.now > 1 ? [`${ui.streak}: ${format(streak.now)}`] : []),
+          ]
+        : [ui.gameName, `X ${score} O`];
+    setNotice(await shareResultLines(lines, ui));
+  }
+
+  function nameOf(side: Side) {
+    if (mode === 'onePhone') return markOf(side);
+    if (side === mySide) return ui.you;
+    return mode === 'computer' ? ui.computer : ui.friend;
+  }
+
+  function statusText() {
+    if (game.status === 'draw') return ui.draw;
+    if (game.status === 'won') return `${ui.winner} ${nameOf(engine.winnerOf(game))}`;
+    if (mustSend) return ui.waiting;
+    return `${ui.turn}: ${nameOf(turn)}`;
+  }
+
+  const view: BoardView<G> = {
+    game,
+    canPlay: isMyTurn,
+    aim,
+    format,
+    onAim: setAim,
+    onPlay: play,
+  };
+  const hintNow = isMyTurn && hint?.(game);
+
+  return (
+    <section
+      ref={fullScreen.ref}
+      className={`${prefix}-game${fullScreen.fallback ? ' game-fullscreen-fallback' : ''}`}
+      aria-label={ui.boardLabel}
+    >
+      <fieldset className={`${prefix}-choice`} disabled={isUnderway} data-early-tap="ignore">
+        <legend className="sr-only">{ui.opponent}</legend>
+        {modes.map((id) => (
+          <button
+            key={id}
+            type="button"
+            aria-pressed={mode === id}
+            onClick={() => mode !== id && start(newMatch(id, record.rule))}
+          >
+            {ui[id]}
+          </button>
+        ))}
+      </fieldset>
+
+      <p className={`${prefix}-status`} role="status">
+        {game.status !== 'draw' && (
+          <XoMark side={playing ? turn : engine.winnerOf(game)} className={`${prefix}-mark`} />
+        )}
+        <span>{statusText()}</span>
+        {hintNow && <span className={`${prefix}-hint`}>{hintNow}</span>}
+        <span className="sr-only">{boardNews(view)}</span>
+      </p>
+
+      {children(view)}
+
+      <div className={`${prefix}-actions`}>
+        <button
+          className={`${prefix}-button ${prefix}-place`}
+          type="button"
+          disabled={aim === null}
+          onClick={() => aim !== null && play(aim)}
+        >
+          <IconCheck size={20} aria-hidden="true" />
+          {ui.place}
+        </button>
+        {mustSend && (
+          <button
+            className={`${prefix}-button ${prefix}-main`}
+            type="button"
+            data-early-tap="ignore"
+            onClick={() => void sendMove()}
+          >
+            <IconSend size={20} className="rtl-flip" aria-hidden="true" />
+            {ui.sendMove}
+          </button>
+        )}
+        {!playing && mode !== 'byLink' && (
+          <button
+            className={`${prefix}-button ${prefix}-share`}
+            type="button"
+            data-early-tap="ignore"
+            onClick={() => void shareResult()}
+          >
+            <IconShare3 size={20} aria-hidden="true" />
+            {ui.share}
+          </button>
+        )}
+        <button
+          className={`${prefix}-button`}
+          type="button"
+          disabled={!canUndo}
+          data-early-tap="ignore"
+          onClick={undo}
+        >
+          <IconArrowBackUp size={20} className="rtl-flip" aria-hidden="true" />
+          {ui.undo}
+        </button>
+        <button
+          className={`${prefix}-button${playing ? '' : ` ${prefix}-main`}`}
+          type="button"
+          data-early-tap="ignore"
+          onClick={newGame}
+        >
+          <IconRefresh size={20} aria-hidden="true" />
+          {ui.newGame}
+        </button>
+        <button
+          className={`${prefix}-button ${prefix}-fullscreen`}
+          type="button"
+          data-fullscreen-toggle
+          aria-label={ui.fullscreen}
+          title={ui.fullscreen}
+          aria-pressed={fullScreen.active}
+          onClick={() => void fullScreen.toggle()}
+        >
+          {fullScreen.active ? (
+            <IconArrowsMinimize size={20} aria-hidden="true" />
+          ) : (
+            <IconArrowsMaximize size={20} aria-hidden="true" />
+          )}
+        </button>
+      </div>
+      {notice && (
+        <p className={`${prefix}-notice`} role="status">
+          {notice}
+        </p>
+      )}
+      {linkToCopy && (
+        <input
+          className={`${prefix}-link`}
+          type="text"
+          readOnly
+          dir="ltr"
+          aria-label={ui.byLink}
+          value={linkToCopy}
+          onFocus={(event) => event.target.select()}
+        />
+      )}
+      {!playing && <NextGames label={ui.relatedGames} games={next} />}
+
+      {mode === 'computer' && (
+        <>
+          <fieldset className={`${prefix}-choice`} disabled={isUnderway} data-early-tap="ignore">
+            <legend className="sr-only">{ui.level}</legend>
+            {levels.map((id) => (
+              <button
+                key={id}
+                type="button"
+                aria-pressed={level === id}
+                onClick={() => level !== id && changeLevel(id)}
+              >
+                {ui[id]}
+              </button>
+            ))}
+          </fieldset>
+          <p className={`${prefix}-streak`}>
+            <span>
+              {ui.streak}: <strong>{format(streak.now)}</strong>
+            </span>
+            <span>
+              {ui.best}: <strong>{format(streak.best)}</strong>
+            </span>
+          </p>
+        </>
+      )}
+      <label className={`${prefix}-rule`}>
+        <input
+          type="checkbox"
+          checked={game.rule === engine.rules[1]}
+          disabled={isUnderway}
+          onChange={(event) => changeRule(engine.rules[event.target.checked ? 1 : 0])}
+        />
+        <span>{ruleLabel}</span>
+      </label>
+    </section>
+  );
+}

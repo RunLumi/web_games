@@ -1,0 +1,74 @@
+{
+  "name": "Ultimate trips-traps-trull",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Ultimate trips-traps-trull | Arvuti või sõbra vastu",
+  "summary": "Üheksa väikest lauda, üks suur: arvuti vastu, ühes telefonis või lingiga.",
+  "description": "Võida kolm väikest lauda reas, kusjuures iga käik määrab, kuhu vastane järgmisena käib. Mängi arvuti vastu kolmel tasemel, jagage üht telefoni või saada käigud sõbrale linkidena. Kontot pole vaja.",
+  "keywords": "ultimate trips traps trull, super trips traps trull, trips traps trull 9x9, ultimate tic tac toe, trips traps trull kahele, trips traps trull sõbraga",
+  "steps": [
+    "Vali vastane: arvuti, sõber selles telefonis või sõber lingi kaudu.",
+    "X alustab ükskõik millisel väikesel laual. Sinu valitud ruut määrab, kuhu vastane järgmisena käib: ülemine parempoolne ruut saadab vastase ülemisele parempoolsele lauale. Puuteekraanil puuduta ruutu, et seda lauda näha, ja siis puuduta uuesti või vajuta „Pane“.",
+    "Kolm reas võidab väikese laua. Mängu võitmiseks võida kolm väikest lauda reas."
+  ],
+  "example": "Kui käid mõne väikese laua keskmisele ruudule, peab vastane käima keskmisel laual. Kui see laud on juba võidetud või täis, võib vastane käia ükskõik millisel avatud laual.",
+  "faqs": [
+    {
+      "q": "Mis siis, kui mind saadetakse lauale, mis on juba võidetud või täis?",
+      "a": "Siis võid käia ükskõik millisel veel avatud laual. Kõik avatud lauad süttivad, et seda näidata. Väike laud, mis saab täis ilma võitjata, ei lähe kellelegi arvesse."
+    },
+    {
+      "q": "Mis juhtub, kui keegi ei saa kolme lauda ritta?",
+      "a": "Mäng jääb viiki. Kui lülitad enne mängu sisse valiku „Rohkem laudu võidab viigi korral“, võidab hoopis see, kes on võitnud rohkem väikesi laudu."
+    },
+    {
+      "q": "Kuidas mängida sõbraga lingi kaudu?",
+      "a": "Tee oma käik, vajuta „Saada käik“ ja jaga linki. Sõber avab selle, mängib ja saadab uue lingi tagasi. Käigud liiguvad lingi sees, nii et kontosid pole vaja ega pea ka korraga võrgus olema."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu seaded ja võiduseeriad arvuti vastu, siinses brauseris. Uue mängu alustamine pärast seda, kui oled teinud vähemalt viis oma käiku, lõpetab käimasoleva võiduseeria."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "turn": "Käik",
+    "winner": "Võidab:",
+    "draw": "Viik.",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "gameName": "Ultimate trips-traps-trull",
+    "boardLabel": "Üheksa väikest trips-traps-trulli lauda",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "byLink": "Lingiga",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "place": "Pane",
+    "undo": "Võta tagasi",
+    "you": "Sina",
+    "friend": "Sõber",
+    "sendMove": "Saada käik",
+    "waiting": "Saada see käik ja oota siis sõbra linki.",
+    "streak": "Võiduseeria",
+    "best": "Parim",
+    "tieRule": "Rohkem laudu võidab viigi korral",
+    "litBoard": "Käik käib valgustatud laual.",
+    "anyBoard": "Käia võib ükskõik millisel avatud laual.",
+    "nextBoard": "Järgmine laud",
+    "nextAny": "Järgmine: mis tahes avatud laud"
+  }
+}

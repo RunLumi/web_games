@@ -1,0 +1,74 @@
+{
+  "name": "Super X-O",
+  "categoryName": "İki nəfərlik oyunlar",
+  "title": "Super X-O | Kompüterə və ya dosta qarşı",
+  "summary": "Doqquz kiçik, bir böyük lövhə: kompüterlə, bir telefonda və ya linklə.",
+  "description": "Üç kiçik lövhəni bir sırada udun; hər gediş rəqibin növbəti dəfə harada oynayacağını müəyyən edir. Kompüterə qarşı üç səviyyədə oynayın, bir telefonu bölüşün və ya dostunuza gedişləri linklə göndərin. Hesab lazım deyil.",
+  "keywords": "super x o oyunu, x o oyunu 9x9, iki nəfərlik x o oyunu, dostla x o oyunu, ultimate tic tac toe",
+  "steps": [
+    "Rəqib seçin: kompüter, bu telefonda dostunuz və ya linklə dostunuz.",
+    "X istənilən kiçik lövhədən başlayır. Seçdiyiniz xana rəqibin növbəti dəfə harada oynayacağını müəyyən edir: yuxarı sağ xana onu yuxarı sağ lövhəyə göndərir. Sensor ekranda həmin lövhəni görmək üçün xanaya toxunun, sonra ona yenidən toxunun və ya Qoy düyməsinə toxunun.",
+    "Bir sırada üç işarə kiçik lövhəni qazanır. Oyunu udmaq üçün üç kiçik lövhəni bir sırada qazanın."
+  ],
+  "example": "İstənilən kiçik lövhənin mərkəz xanasına oynasanız, rəqib mərkəz lövhədə oynamalıdır. Həmin lövhə artıq udulub və ya doludursa, o istənilən açıq lövhədə oynaya bilər.",
+  "faqs": [
+    {
+      "q": "Artıq udulmuş və ya dolu lövhəyə göndərilsəm nə olur?",
+      "a": "Onda hələ açıq olan istənilən lövhədə oynaya bilərsiniz. Bütün açıq lövhələr işıqlanır. Qalibsiz dolan kiçik lövhə heç kimə sayılmır."
+    },
+    {
+      "q": "Heç kim üç lövhəni bir sıraya düzə bilməsə nə olur?",
+      "a": "Oyun heç-heçə bitir. Oyundan əvvəl “Heç-heçədə çox lövhə udan qalibdir” qaydasını açsanız, daha çox kiçik lövhə udan oyunçu qalib gəlir."
+    },
+    {
+      "q": "Dostumla linklə necə oynayım?",
+      "a": "Gedişinizi edin, Gedişi göndər düyməsinə toxunun və linki paylaşın. Dostunuz onu açır, oynayır və sizə yeni link göndərir. Gedişlər linkin içində ötürülür, ona görə nə hesab, nə də eyni vaxtda onlayn olmaq lazımdır."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yalnız ayarlarınızı və kompüterə qarşı qələbə seriyalarınızı, bu brauzerdə. Özünüz beş və ya daha çox gediş etdikdən sonra yeni oyuna başlamaq cari qələbə seriyasını bitirir."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "processedLocally": "Oyun bu cihazda qalır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "turn": "Növbə",
+    "winner": "Qalib:",
+    "draw": "Heç-heçə.",
+    "newGame": "Yeni oyun",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Super X-O",
+    "boardLabel": "Doqquz kiçik X-O lövhəsi",
+    "opponent": "Rəqib",
+    "computer": "Kompüter",
+    "onePhone": "Bir telefon",
+    "byLink": "Linklə",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "place": "Qoy",
+    "undo": "Geri al",
+    "you": "Siz",
+    "friend": "Dost",
+    "sendMove": "Gedişi göndər",
+    "waiting": "Bu gedişi göndərin, sonra dostunuzun linkini gözləyin.",
+    "streak": "Qələbə seriyası",
+    "best": "Rekord",
+    "tieRule": "Heç-heçədə çox lövhə udan qalibdir",
+    "litBoard": "Gediş işıqlanan lövhədə.",
+    "anyBoard": "Gediş istənilən açıq lövhədə.",
+    "nextBoard": "Növbəti lövhə",
+    "nextAny": "Sonrakı: istənilən açıq lövhə"
+  }
+}
