@@ -2,6 +2,11 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-23 — every game links to the other games
+
+- Dots and Boxes and Mental Math Sprint linked to no other game, and no game linked to them, because `relatedGames()` dropped games without a shared category or tag. The other four were linked mainly through the technical tag `no-backend`.
+- Real matches still come first; other games now fill the free slots, up to six links. The build check and a 320 px browser test cover it.
+
 ## 2026-12-23 — full site locale packs and screenshot regression coverage
 
 - Added full directory and category packs for all 122 routes, including a localized analytics disclosure used on every route. `npm run i18n:status` reports 122/122 site packs and 122/122 game packs for each of the six pilots; all remain marked `machine-draft` for tester review.

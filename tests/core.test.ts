@@ -135,6 +135,18 @@ test('related games rank same-category and shared-tag candidates first', () => {
   );
 });
 
+test('related games fill free slots with games that share nothing, after every real match', () => {
+  const pool = [
+    { slug: 'a', category: 'logic' as const, tags: ['grid'], order: 5 },
+    { slug: 'unrelated-late', category: 'party' as const, tags: ['roles'], order: 4 },
+    { slug: 'unrelated-early', category: 'daily' as const, tags: ['words'], order: 1 },
+    { slug: 'match', category: 'logic' as const, tags: ['tiles'], order: 9 },
+  ];
+  const slugs = (limit: number) => relatedGames(pool[0], pool, limit).map((game) => game.slug);
+  assert.deepEqual(slugs(6), ['match', 'unrelated-early', 'unrelated-late']);
+  assert.deepEqual(slugs(1), ['match']);
+});
+
 test('multilingual search handles Vietnamese diacritics, CJK, and Arabic normalization', () => {
   const wordGame = {
     slug: 'viet-word-chain',

@@ -1,5 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import { localeIds, locales } from '../src/lib/i18n/locales.ts';
+import { relatedLimit } from '../src/lib/model.ts';
 import { MAX_DIFFICULTY_LEVEL } from '../src/apps/mental-math-sprint/rules.ts';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import { createGame as createHexGame, findWinningBlocks } from '../src/apps/hex-path-blocker/rules.ts';
@@ -171,6 +172,35 @@ test('all locale directories and category hubs render full site UI at 320px', as
   }
 
   expect(pageErrors).toEqual([]);
+});
+
+test('every game page links to other games at 320px', async ({ page, request }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  for (const lang of ['en', 'vi', 'ar', 'de']) {
+    const prefix = lang === 'en' ? '' : `/${lang}`;
+    const catalog: { slug: string }[] = await (await request.get(`${root}/catalog-${lang}.json`)).json();
+    expect(catalog.length).toBeGreaterThan(1);
+    for (const { slug } of catalog) {
+      const label = `${prefix}/${slug}`;
+      const others = catalog
+        .filter((game) => game.slug !== slug)
+        .map((game) => `${root}${prefix}/${game.slug}`);
+      await open(page, label);
+      const hrefs = await page
+        .locator('.related a')
+        .evaluateAll((anchors) => anchors.map((anchor) => anchor.getAttribute('href') ?? ''));
+      expect(new Set(hrefs).size, label).toBe(Math.min(relatedLimit, others.length));
+      expect(others, label).toEqual(expect.arrayContaining(hrefs));
+      await expectNoHorizontalOverflow(page, `${label} related games`);
+    }
+  }
+
+  await open(page, '/dots-and-boxes');
+  const next = page.locator('.related a').first();
+  const href = await next.getAttribute('href');
+  await next.click();
+  await expect(page).toHaveURL(localOrigin + href);
+  await expect(page.locator('h1')).toBeVisible();
 });
 
 test('landing analytics disclosure stays single and fits the reported desktop and phone sizes', async ({

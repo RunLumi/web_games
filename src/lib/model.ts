@@ -206,12 +206,16 @@ export function directories<T extends { category: CategoryId }>(games: T[]): Dir
   });
 }
 
+/** Most links to other games shown on one game page. */
+export const relatedLimit = 6;
+
 /**
- * Computes related games using category match and shared tag overlap.
+ * Ranks other games by category match and shared tags. Games that share nothing
+ * come last and only fill free slots, so no game page is a dead end.
  */
 export function relatedGames<
   T extends { slug: string; category: CategoryId; tags: string[]; order: number },
->(game: T, all: readonly T[], limit = 6): T[] {
+>(game: T, all: readonly T[], limit = relatedLimit): T[] {
   const tagSet = new Set(game.tags);
   return all
     .filter((candidate) => candidate.slug !== game.slug)
@@ -222,7 +226,6 @@ export function relatedGames<
       }
       return { candidate, score };
     })
-    .filter(({ score }) => score > 0)
     .sort(
       (a, b) =>
         b.score - a.score ||

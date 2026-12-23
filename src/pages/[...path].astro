@@ -124,7 +124,7 @@ const views = import.meta.glob<AstroInstance['default']>('../apps/*/View.astro',
   import: 'default',
 });
 const View = game ? await views[`../apps/${game.slug}/View.astro`]() : null;
-const related = game ? relatedGames(game, localizedGames, 6) : [];
+const related = game ? relatedGames(game, localizedGames) : [];
 const gameChrome = shellCopy
   ? {
       homeHref: url(lang),
