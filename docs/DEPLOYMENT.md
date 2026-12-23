@@ -2,13 +2,13 @@
 
 The main RunLumi site has its own Worker on `runlumi.app/*`. This repository configures a separate Worker named `runlumi-web-games`. Only `/webgames/mcp` runs the [public MCP handler](MCP.md) before assets. Other paths retain static routing. Keep the ASSETS and MCP_LIMIT bindings, HTTPS enforcement and disabled Worker observability. Verify a clean GET returns 405 with no-store, then confirm `tools/list` is empty until a game is published. GitHub Actions validates changes and deploys pushes to `main` after validation passes.
 
-| Entry | Expected behavior |
-| --- | --- |
-| `runlumi.app/webgames` | Exact English directory |
-| `runlumi.app/webgames/*` | Games, localized routes, category pages, scoped sitemap and static assets |
-| `runlumi.app/webgames/` | Redirect to the no-slash canonical address |
-| `runlumi.app/webgames/unknown` | Real 404 and noindex |
-| `runlumi.app/`, `/vi`, `/workspace`, `/robots.txt` and other paths | Existing site remains responsible |
+| Entry                                                              | Expected behavior                                                         |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------------- |
+| `runlumi.app/webgames`                                             | Exact English directory                                                   |
+| `runlumi.app/webgames/*`                                           | Games, localized routes, category pages, scoped sitemap and static assets |
+| `runlumi.app/webgames/`                                            | Redirect to the no-slash canonical address                                |
+| `runlumi.app/webgames/unknown`                                     | Real 404 and noindex                                                      |
+| `runlumi.app/`, `/vi`, `/workspace`, `/robots.txt` and other paths | Existing site remains responsible                                         |
 
 Astro uses `base: '/webgames'` and writes to `dist/webgames`. Wrangler serves **dist** so the prefix is retained. The build places `_headers` at the asset root. Keep `html_handling` set to `drop-trailing-slash`. Do not add the root wildcard, a zone-wide custom domain, a SPA fallback or a root service worker.
 
@@ -18,7 +18,7 @@ Astro uses `base: '/webgames'` and writes to `dist/webgames`. Wrangler serves **
 
 - This checkout configures a separate `runlumi-web-games` Worker for the two `/webgames` routes. Before any production deploy, verify the intended Cloudflare account, current route owners and deployed Worker version; this repository does not prove those external facts.
 - Verify the eight inherited utility manifests remain excluded from the game catalog ([roadmap phase 0](ROADMAP.md#phase-0--reset-the-repository-for-games)). Their live `/webapps` routes must not be duplicated under `/webgames`.
-- After each deployment, read back the directory and every published game route in its supported locales, finish a browser round, and check `tools/list` plus the game examples over HTTPS.
+- After each deployment, the workflow runs `npm run verify:live`. It reads back every canonical directory, category and game page generated for the active locales and checks for HTTP 200, a non-empty title, matching `lang`/`dir`, canonical URL, exactly one analytics disclosure, and the complete footer language list. The earlier production smoke test separately checks the English directory, sitemap index, a real 404, and MCP's 405 boundary. Browser rounds remain covered in Playwright against the preview worker; real-device playtests still need people.
 
 ## Portal builds
 
