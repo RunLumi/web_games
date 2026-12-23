@@ -193,6 +193,63 @@ test('secret-word party has complete copy and word pairs in every locale route',
   }
 });
 
+const MAX_TITLE_LENGTH = 65;
+/** Languages whose players search for this game by the name of the odd one out (suggestions, 2026-12-23). */
+const searchTerms: Record<string, RegExp> = {
+  ar: /الجاسوس/,
+  de: /imposter/i,
+  en: /imposter/i,
+  'es-419': /impostor/i,
+  'es-es': /impostor/i,
+  fa: /جاسوس/,
+  fr: /imposteur/i,
+  hi: /इम्पोस्टर/,
+  id: /impostor/i,
+  it: /impostore/i,
+  ja: /ワードウルフ/,
+  ko: /라이어 게임/,
+  'pt-br': /impostor/i,
+  ru: /шпион/i,
+  tr: /imposter/i,
+  vi: /ai là gián điệp/i,
+  'zh-hans': /谁是卧底/,
+  'zh-hant': /誰是臥底/,
+};
+/** "No." translated as the abbreviation of "number", which once opened the answer in 19 languages. */
+const NUMBER_INSTEAD_OF_NO =
+  /^(?:ቁጥር|Zenbakia|شماره|Uimh|નંબર|№|бр\.|നമ്പർ|क्र\.|နံပါတ်|नम्बर|ਨੰਬਰ|شمیره|నం\.|نمبر|Nr\.)/u;
+const ENGLISH_NO_LOCALES = ['ca', 'en', 'es-419', 'es-es', 'it', 'pcm'];
+
+test('every page title is a short name, not the whole summary', () => {
+  for (const locale of localeIds) {
+    const { title, summary, name } = copyFor(locale);
+    assert.ok([...title].length <= MAX_TITLE_LENGTH, `${locale} title is too long: ${title}`);
+    assert.ok(!title.includes(summary), `${locale} repeats the summary in its title`);
+    assert.ok(title.startsWith(`${name} | `), `${locale} title does not start with the game name`);
+  }
+});
+
+test('titles and descriptions use the words players search for', () => {
+  for (const [locale, term] of Object.entries(searchTerms)) {
+    const copy = copyFor(locale);
+    assert.match(copy.title, term, `${locale} title`);
+    assert.match(copy.description, term, `${locale} description`);
+  }
+});
+
+test('the separate-phones answer says no, not "number"', () => {
+  for (const locale of localeIds) {
+    const copy = copyFor(locale);
+    const answer = copy.faqs[0].a;
+    assert.doesNotMatch(answer, NUMBER_INSTEAD_OF_NO, `${locale}: ${answer}`);
+    if (!ENGLISH_NO_LOCALES.includes(locale)) {
+      assert.doesNotMatch(answer, /^No\./, `${locale} leaves "No." in English`);
+    }
+    assert.equal(copy.ui.faqAnswer, answer, `${locale} shows two different answers`);
+    assert.equal(copy.ui.gameName, copy.name, `${locale} shows two different game names`);
+  }
+});
+
 test('large languages have 20 more playable pairs, and no word is in two pairs', () => {
   assert.deepEqual(
     readdirSync(wordPackDir).sort(),

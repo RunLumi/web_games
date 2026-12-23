@@ -2,6 +2,13 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-23 — Secret Word Party uses the words players search for
+
+- No locale used the usual name of this game. Google suggestions read that day include “imposter word game online”, “juego del impostor palabras online gratis”, “谁是卧底线上玩”, “ワードウルフ ブラウザ” and “ai là gián điệp web”; they show wording, not volume. 40 locales now use that name, or the closest natural one where no suggestion was found, in the name, title and description. The slug is unchanged.
+- 114 titles were the name plus the whole summary, and 110 were longer than 65 characters. Every title is now a name and a short phrase.
+- In 19 languages the answer to “Do players need separate phones?” began with “Number” instead of “No”; others left “No.” in English or ran two sentences together. All are corrected, as are summaries that read “pass” as passing an exam or walking past.
+- Unit tests cover title length, search terms and the “No” answers. All copy is still a machine draft that needs native review.
+
 ## 2026-12-23 — Gomoku, the seventh game
 
 - Added `gomoku` (G106): five in a row on 15 × 15 against the computer (three levels), on one phone, or turn by turn through links. An optional rule ignores a five closed at both ends, as many Vietnamese caro players expect; it is on by default on Vietnamese pages.
