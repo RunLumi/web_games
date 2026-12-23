@@ -20,6 +20,7 @@ import {
   abs,
   base,
   browse,
+  nextGames,
   relatedGames,
   routeParam,
   url,
@@ -125,6 +126,10 @@ const views = import.meta.glob<AstroInstance['default']>('../apps/*/View.astro',
 });
 const View = game ? await views[`../apps/${game.slug}/View.astro`]() : null;
 const related = game ? relatedGames(game, localizedGames) : [];
+const next = nextGames(related, lang).map((t) => ({
+  href: url(lang, t.slug),
+  name: getGameCopy(t, lang).name,
+}));
 const gameChrome = shellCopy
   ? {
       homeHref: url(lang),
@@ -202,7 +207,7 @@ const gameChrome = shellCopy
       <noscript>{copy.ui.enableJs}</noscript>
       <script is:inline set:html={earlyTapScript} />
       <section class="workbench" aria-label={copy.name}>
-        <View lang={lang} ui={copy.ui} common={copy.ui} />
+        <View lang={lang} ui={copy.ui} common={copy.ui} next={next} />
       </section>
       <div class="local">
         <IconLock size={17} aria-hidden />

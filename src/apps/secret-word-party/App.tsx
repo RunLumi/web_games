@@ -12,6 +12,7 @@ import {
 } from '@tabler/icons-react';
 import { PassAndPlay } from '../../lib/game/pass-and-play';
 import { useEarlyTaps } from '../../lib/game/early-taps';
+import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import { gameNumberFormatter } from '../../lib/i18n/format';
@@ -60,7 +61,11 @@ function newSeed() {
   return values[0];
 }
 
-export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
+export default function App({
+  lang,
+  ui,
+  next,
+}: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
   useEarlyTaps();
   const [screen, setScreen] = useState<Screen>('setup');
@@ -338,6 +343,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
             <IconRefresh size={18} aria-hidden="true" />
             {ui.newGame}
           </button>
+          <NextGames label={ui.relatedGames} games={next} />
         </div>
       )}
     </section>

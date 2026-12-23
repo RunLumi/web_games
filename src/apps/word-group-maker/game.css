@@ -390,6 +390,9 @@
   color: var(--post-teal);
   text-align: center;
 }
+.word-finish .next-games {
+  color: var(--post-ink);
+}
 .word-finish strong {
   color: var(--post-ink);
   font-size: 1.3rem;

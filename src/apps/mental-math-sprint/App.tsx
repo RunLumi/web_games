@@ -13,6 +13,7 @@ import {
   IconX,
 } from '@tabler/icons-react';
 import { useEarlyTaps } from '../../lib/game/early-taps';
+import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
@@ -42,7 +43,11 @@ function roundSeed() {
   return values[0];
 }
 
-export default function App({ lang, ui }: AppProps<Record<string, string>, Record<string, string>>) {
+export default function App({
+  lang,
+  ui,
+  next,
+}: AppProps<Record<string, string>, Record<string, string>>) {
   const [game, setGame] = useState(() => createSprint(0x4c554d49));
   const [challenge, setChallenge] = useState<Challenge | null>(null);
   const [notice, setNotice] = useState('');
@@ -366,6 +371,7 @@ export default function App({ lang, ui }: AppProps<Record<string, string>, Recor
               {notice}
             </p>
           )}
+          <NextGames label={ui.relatedGames} games={next} />
         </div>
       )}
     </section>

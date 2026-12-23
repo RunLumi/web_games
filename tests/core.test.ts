@@ -9,6 +9,7 @@ import {
   hasFullLocaleCoverage,
   isGameMeta,
   localeIds,
+  nextGames,
   relatedGames,
   reservedSlugs,
   searchCards,
@@ -145,6 +146,13 @@ test('related games fill free slots with games that share nothing, after every r
   const slugs = (limit: number) => relatedGames(pool[0], pool, limit).map((game) => game.slug);
   assert.deepEqual(slugs(6), ['match', 'unrelated-early', 'unrelated-late']);
   assert.deepEqual(slugs(1), ['match']);
+});
+
+test('a game that needs one language is offered only to readers of that language', () => {
+  const related = [{ slug: 'viet', playableIn: ['vi' as const] }, { slug: 'a' }, { slug: 'b' }];
+  const slugs = (lang: 'vi' | 'en') => nextGames(related, lang, 2).map((game) => game.slug);
+  assert.deepEqual(slugs('vi'), ['viet', 'a']);
+  assert.deepEqual(slugs('en'), ['a', 'b']);
 });
 
 test('multilingual search handles Vietnamese diacritics, CJK, and Arabic normalization', () => {

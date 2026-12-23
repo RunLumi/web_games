@@ -5,7 +5,13 @@ import type { AppProps as Props } from '../../lib/model';
 ---
 
 <div class="vietnamese-word-view">
-  <App lang={Astro.props.lang} ui={Astro.props.ui} common={Astro.props.common} client:load />
+  <App
+    lang={Astro.props.lang}
+    ui={Astro.props.ui}
+    common={Astro.props.common}
+    next={Astro.props.next}
+    client:load
+  />
   <p class="vietnamese-word-source">
     <a href={base + '/notices.txt'}>{Astro.props.ui.sourceNotice}</a>
   </p>

@@ -10,6 +10,7 @@ import {
   IconX,
 } from '@tabler/icons-react';
 import { useEarlyTaps } from '../../lib/game/early-taps';
+import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
@@ -54,7 +55,7 @@ function loadDailyGame(dateKey: string) {
   }
 }
 
-export default function App({ ui }: AppProps<Record<string, string>, Record<string, string>>) {
+export default function App({ ui, next }: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
   useEarlyTaps();
   const [game, setGame] = useState(() => createDailyGame(utcDateKey(), wordBank));
@@ -274,6 +275,7 @@ export default function App({ ui }: AppProps<Record<string, string>, Record<stri
           );
         })}
       </div>
+      {game.status !== 'playing' && <NextGames label={ui.relatedGames} games={next} />}
     </section>
   );
 }
