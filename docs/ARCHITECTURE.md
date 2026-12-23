@@ -102,6 +102,7 @@ The shared kit lives under `src/lib/game/`. The modules marked as implemented ex
 - **Structured data (`src/lib/seo.ts`):** game pages emit `WebPage`, `WebApplication` with an accurate `applicationCategory` (`GameApplication` for games), `BreadcrumbList` and `FAQPage`. Hubs emit `CollectionPage`, `ItemList` and `BreadcrumbList`. Never add ratings, reviews or player counts that are not real.
 - **OG images (`scripts/pack.mjs`):** one 1200×630 PNG per canonical route, not per locale. That is about 513 images at 500 games instead of 43,000+.
 - **Capacity evidence:** `npm run test:scale` passed with 500 synthetic games plus the six current pilots across all 122 locale routes: 67,345 HTML files, 67,344 canonical URLs and 519 shared OG PNGs in 371.8 seconds. The fixture uses synthetic copy and does not prove translation quality or production deployment capacity.
+- **Production readback:** the post-merge workflow fetched all 1,586 canonical pages across 122 locales and checked HTTP status, page title, `lang`/`dir`, canonical URL, one analytics disclosure and 122 footer language links. The same check runs after each deployment.
 - **RTL and multiple scripts:** `site.css` and `games.css` use CSS logical properties and `[dir="rtl"] .rtl-flip`. Boards that encode direction (for example, the side a player sits on) must be checked in RTL rather than mirrored automatically.
 
 ## 8. Adding a game or a locale
