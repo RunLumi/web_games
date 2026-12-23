@@ -61,11 +61,13 @@ The game-facing adapter at `src/lib/game/platform.ts` has four calls: `gameReady
 
 ## Measuring 1,000 MAU honestly
 
-The site has no visitor identifiers or event tracker, so it cannot count monthly active players today. Before claiming MAU, decide:
+The game code sends no account-based `user_id` and no game-start, finish or state events. The GA4 web tag still uses its default pseudonymous browser client ID in a first-party `_ga` cookie to distinguish browser instances and sessions. That is not a verified person count across devices, and a pageview does not prove someone played. This setup cannot measure player MAU. Google documents the [GA4 client ID and data collection](https://support.google.com/analytics/answer/11593727?hl=en) and [first-party cookie use](https://support.google.com/analytics/answer/11397207).
+
+Before claiming MAU, decide:
 
 - **The active event.** A finished round is better than a page load.
 - **The source.** Options include request counts per game path from Cloudflare (no client script), Search Console clicks and impressions per game and locale, portal dashboards, and opens of challenge links.
-- **The privacy approach.** No personal identifiers, and no payload logging.
+- **The privacy approach.** No account IDs, game state, raw inputs or payload logging. The current pageview tag's browser cookie is disclosed; adding game events needs a separate privacy review.
 
 Report page loads, search clicks, portal plays and challenge-link opens as separate numbers. None of them is MAU on its own. Google Analytics pageviews run across the `/webgames/` routes and measure site visits, not player MAU. Game telemetry remains a separate first-party product feature.
 
