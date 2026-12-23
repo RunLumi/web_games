@@ -193,3 +193,67 @@ test('game copy and controls are complete in every locale pack', () => {
     }
   }
 });
+
+const localeDir = new URL('../src/apps/hex-path-blocker/locales/', import.meta.url);
+const packs = localeIds.map((locale) => ({
+  locale,
+  copy: JSON.parse(readFileSync(new URL(`${locale}.json`, localeDir), 'utf8')),
+}));
+const MAX_TITLE_LENGTH = 65;
+/** Languages where Google suggested a "trap the cat" wording on 2026-12-23. */
+const searchTerms: Record<string, RegExp> = {
+  de: /katze/i,
+  en: /trap the cat/i,
+  'es-419': /gato/i,
+  'es-es': /gato/i,
+  fr: /chat/i,
+  id: /kucing/i,
+  it: /gatto/i,
+  ja: /猫/,
+  ko: /고양이/,
+  nl: /\bkat\b/i,
+  pl: /kota/i,
+  'pt-br': /gato/i,
+  'pt-pt': /gato/i,
+  ru: /кота/i,
+  sv: /katten/i,
+  tr: /kedi/i,
+  uk: /кота/i,
+};
+/** "Hex" once came out as the number system instead of the six-sided shape. */
+const HEXADECIMAL =
+  /hexade[cs]im|hexadets|heksadec|heksadets|хексадец|хексадет|шестнадесет|шестнадцатер|шістнадцятк|เลขฐานสิบหก|heicsidheach|十六进制|十六進制|16進/iu;
+/** Titles of specific games, which this one must not borrow. */
+const OTHER_GAME_TITLES = /神经猫|神經貓|chat noir/iu;
+
+test('every title is the game name and a short phrase', () => {
+  for (const { locale, copy } of packs) {
+    assert.ok([...copy.title].length <= MAX_TITLE_LENGTH, `${locale} title is too long: ${copy.title}`);
+    assert.ok(copy.title.startsWith(`${copy.name} | `), `${locale} title does not start with its name`);
+    assert.equal(copy.ui.gameName, copy.name, `${locale} shows two different game names`);
+    assert.equal(copy.ui.summary, copy.summary, `${locale} shows two different summaries`);
+    assert.deepEqual(
+      [copy.ui.stepStart, copy.ui.stepBlock, copy.ui.stepFinish],
+      copy.steps,
+      `${locale} shows two different sets of steps`,
+    );
+  }
+});
+
+test('titles and descriptions use the words players search for', () => {
+  for (const { locale, copy } of packs) {
+    const term = searchTerms[locale];
+    if (!term) continue;
+    assert.match(copy.title, term, `${locale} title`);
+    assert.match(copy.description, term, `${locale} description`);
+  }
+});
+
+test('hexagons are shapes, and no other game title is borrowed', () => {
+  for (const { locale, copy } of packs) {
+    const text = JSON.stringify(copy);
+    assert.doesNotMatch(text, HEXADECIMAL, `${locale} calls a hexagon a hexadecimal number`);
+    assert.doesNotMatch(text, OTHER_GAME_TITLES, `${locale} uses the title of another game`);
+    assert.ok(copy.description.length <= 170, `${locale} description is too long`);
+  }
+});

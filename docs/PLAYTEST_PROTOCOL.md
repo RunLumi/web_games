@@ -19,7 +19,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Mental Math Sprint          | Start a round and answer until it ends.                                           |
 | Custom Word Group Puzzle    | Create a puzzle, open its link on another phone and solve it.                     |
 | Secret Word Party           | Set up three players, pass the phone, then finish the discussion and reveal.      |
-| Hex Path Blocker            | Block the runner until the round ends.                                            |
+| Trap the Cat Hex Puzzle     | Block the cat until the round ends.                                               |
 | Vietnamese Daily Word Guess | Make guesses without help. After play, check the answer list as a native speaker. |
 
 For Vietnamese word review, check every answer candidate in the [review queue](../src/apps/vietnamese-daily-word-guess/content/answer-review.csv) for commonness, natural spelling and fairness. Mark rejects with a short reason. Do not treat the accepted-guess list as an answer list.

@@ -63,9 +63,7 @@ test('early player-count taps in Secret Word Party all count', async ({ page }) 
   await expect(page.locator('.secret-player-count strong')).toHaveText('6');
 });
 
-test('an early tap never blocks a Hex Path Blocker cell before its walls are drawn', async ({
-  page,
-}) => {
+test('an early tap never blocks a Trap the Cat cell before its walls are drawn', async ({ page }) => {
   // A fixed seed, so the tapped cell is known to be open on the real board.
   await page.addInitScript(() => {
     crypto.getRandomValues = (values) => {

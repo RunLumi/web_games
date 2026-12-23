@@ -2,6 +2,13 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-23 — Hex Path Blocker becomes Trap the Cat Hex Puzzle
+
+- Google suggests nothing for “hex path blocker”. On 2026-12-23 it suggested “trap the cat hexagon game”, “circle the cat game online”, “encierra al gato juego”, “cercar o gato jogo”, “поймай кота онлайн”, “vang de kat spel” and “고양이 가두기 게임”. These show wording, not volume. The rules were already this puzzle, so the runner is now a cat and every locale uses that name. The slug, seeds, rules and MCP input are unchanged.
+- This replaces the earlier “no cat character” note in the G479 spec. “Trap the cat” describes the mechanic and unrelated sites use it; no trademark search beyond the web was made. The titles Chat Noir and 围住神经猫 belong to specific games and are not used.
+- The old copy was a poor machine draft: several languages called a hexagon a hexadecimal number, some left “Quick hex path” in English, and 37 titles were over 65 characters. All 122 packs are rewritten, still as machine drafts that need native review.
+- Unit tests cover title length, search terms, the hexadecimal mistake and borrowed titles.
+
 ## 2026-12-23 — Secret Word Party uses the words players search for
 
 - No locale used the usual name of this game. Google suggestions read that day include “imposter word game online”, “juego del impostor palabras online gratis”, “谁是卧底线上玩”, “ワードウルフ ブラウザ” and “ai là gián điệp web”; they show wording, not volume. 40 locales now use that name, or the closest natural one where no suggestion was found, in the name, title and description. The slug is unchanged.

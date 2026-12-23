@@ -44,7 +44,7 @@ async function shareAndFollow(page: Page, buttonName: string, path: string) {
 
 test.beforeEach(({ page }) => page.setViewportSize({ width: 320, height: 640 }));
 
-test('a finished Hex Path Blocker round can be shared with a link to the game', async ({ page }) => {
+test('a finished Trap the Cat round can be shared with a link to the game', async ({ page }) => {
   await openWithoutShareSheet(page, '/hex-path-blocker');
   await expect(page.locator('.hex-share')).toHaveCount(0);
   await expect(page.locator('.hex-cell.is-blocked')).toHaveCount(8);
@@ -57,7 +57,7 @@ test('a finished Hex Path Blocker round can be shared with a link to the game', 
     state = await gameState(page);
   }
   const text = await shareAndFollow(page, 'Share result', '/hex-path-blocker');
-  expect(text).toContain('Hex Path Blocker\n');
+  expect(text).toContain('Trap the Cat Hex Puzzle\n');
   expect(text).toContain(`Moves: ${state.moves}\n`);
   await page.getByRole('button', { name: 'New game' }).click();
   await expect(page.locator('.hex-share, .hex-notice')).toHaveCount(0);
