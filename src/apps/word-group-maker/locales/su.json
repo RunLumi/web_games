@@ -1,14 +1,14 @@
 {
-  "name": "Puzzle Grup Kecap Sorangan",
+  "name": "Kaulinan Ngagolongkeun Kecap",
   "categoryName": "Tantangan kecap",
-  "title": "Puzzle Grup Kecap Sorangan | Jieun Puzzle Kecap 4×4",
-  "summary": "Jieun opat grup tina kecap sorangan, tuluy bagikeun hiji tautan.",
-  "description": "Jieun puzzle 4×4 tina kecap sorangan. Bagikeun hiji tautan supaya babaturan bisa ngajawab. Tautan ngandung sakabéh kecap jeung opat jawaban; saha waé nu boga tautan bisa ningali jawaban.",
-  "keywords": "puzzle grup kecap, jieun puzzle kecap 4×4, bagikeun puzzle kecap",
+  "title": "Kaulinan Ngagolongkeun Kecap: Maén Online atawa Jieun Sorangan",
+  "summary": "Susun 16 kecap jadi opat grup, atawa jieun soal tina kecap sorangan.",
+  "description": "Susun 16 kecap nu pacampur jadi opat grup eusi opat. Maénkeun soal nu geus aya sacara online tanpa akun, atawa jieun tina kecap sorangan tuluy kirim maké tautan.",
+  "keywords": "kaulinan ngagolongkeun kecap, game golongan kecap online, 16 kecap 4 grup, jieun tatarucingan kecap",
   "steps": [
-    "Golongan 16 kecap jadi opat grup, unggal grup opat kecap nu patali.",
-    "Jieun tuluy bagikeun tautan puzzle. Tautan ngandung jawaban.",
-    "Pilih opat kecap nu patali, tuluy pariksa grupna."
+    "Maénkeun soal nu geus aya, atawa jieun maké kecap sorangan.",
+    "Pilih opat kecap nu patali, tuluy pariksa grupna. Salah opat kali, babakna réngsé.",
+    "Kirim soal maké tautan. Dina tautan éta aya jawabanana."
   ],
   "example": "Ucing, anjing, manuk, jeung lauk bisa jadi hiji grup.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Tatarucingan",
     "resultShared": "Tautan siap dibagikeun.",
     "shareUnavailable": "Browser ieu teu bisa ngabagikeunana.",
-    "gameName": "Puzzle Grup Kecap Sorangan",
-    "summary": "Jieun opat grup tina kecap sorangan, tuluy bagikeun hiji tautan.",
+    "gameName": "Kaulinan Ngagolongkeun Kecap",
+    "summary": "Susun 16 kecap jadi opat grup, atawa jieun soal tina kecap sorangan.",
     "groupLabel": "Grup",
     "wordsLabel": "Kecap",
     "createLink": "Jieun tautan",
@@ -43,10 +43,13 @@
     "mistakes": "Kasalahan",
     "solved": "Réngsé",
     "invalidPuzzle": "Béré unggal grup judul jeung opat kecap nu béda.",
-    "stepCreate": "Golongan 16 kecap jadi opat grup, unggal grup opat kecap nu patali.",
-    "stepShare": "Jieun tuluy bagikeun tautan puzzle. Tautan ngandung jawaban.",
-    "stepSolve": "Pilih opat kecap nu patali, tuluy pariksa grupna.",
+    "stepCreate": "Maénkeun soal nu geus aya, atawa jieun maké kecap sorangan.",
+    "stepShare": "Kirim soal maké tautan. Dina tautan éta aya jawabanana.",
+    "stepSolve": "Pilih opat kecap nu patali, tuluy pariksa grupna. Salah opat kali, babakna réngsé.",
     "example": "Ucing, anjing, manuk, jeung lauk bisa jadi hiji grup.",
-    "faqQuestion": "Eusi tautan puzzle téh naon?"
+    "faqQuestion": "Eusi tautan puzzle téh naon?",
+    "playReady": "Maén ayeuna",
+    "makeOwn": "Jieun soal sorangan",
+    "packError": "Pakét kecap lokal teu bisa dimuat."
   }
 }

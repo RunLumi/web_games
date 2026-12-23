@@ -1,14 +1,14 @@
 {
-  "name": "Eget ordgruppspussel",
+  "name": "Ordgruppsspel",
   "categoryName": "Eget ordgruppspussel",
-  "title": "Eget ordgruppspussel | Skapa länk",
-  "summary": "Skapa fyra ordgrupper och dela pussellänken.",
-  "description": "Skapa fyra ordgrupper och dela pussellänken. Länken innehåller orden och alla fyra svar. Alla med länken kan se dem.",
-  "keywords": "Eget ordgruppspussel",
+  "title": "Ordgruppsspel: spela online eller gör ett eget",
+  "summary": "Sortera 16 ord i fyra grupper, eller gör ett pussel med egna ord.",
+  "description": "Sortera 16 blandade ord i fyra grupper om fyra. Spela ett färdigt pussel online utan konto, eller gör ett med egna ord och skicka det med en länk.",
+  "keywords": "ordgruppsspel, sortera ord online, 4 grupper med 4 ord, gör eget ordpussel",
   "steps": [
-    "Skapa fyra grupper med fyra ord som hör ihop i varje.",
-    "Dela länken. Svaren finns i den.",
-    "Välj fyra ord som hör ihop och kontrollera gruppen."
+    "Spela ett färdigt pussel eller gör ett med egna ord.",
+    "Välj fyra ord som hör ihop och kontrollera gruppen. Fyra misstag avslutar omgången.",
+    "Skicka ett pussel med en länk. Länken innehåller svaren."
   ],
   "example": "En grupp kan innehålla fyra djurnamn.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Resultat",
     "resultShared": "Pussellänken är redo att delas.",
     "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
-    "gameName": "Eget ordgruppspussel",
-    "summary": "Skapa fyra ordgrupper och dela pussellänken.",
+    "gameName": "Ordgruppsspel",
+    "summary": "Sortera 16 ord i fyra grupper, eller gör ett pussel med egna ord.",
     "groupLabel": "Grupp",
     "wordsLabel": "Ord",
     "createLink": "Skapa länk",
@@ -43,10 +43,13 @@
     "mistakes": "Misstag",
     "solved": "Löst",
     "invalidPuzzle": "Ge varje grupp en rubrik och fyra olika ord.",
-    "stepCreate": "Skapa fyra grupper med fyra ord som hör ihop i varje.",
-    "stepShare": "Dela länken. Svaren finns i den.",
-    "stepSolve": "Välj fyra ord som hör ihop och kontrollera gruppen.",
+    "stepCreate": "Spela ett färdigt pussel eller gör ett med egna ord.",
+    "stepShare": "Skicka ett pussel med en länk. Länken innehåller svaren.",
+    "stepSolve": "Välj fyra ord som hör ihop och kontrollera gruppen. Fyra misstag avslutar omgången.",
     "example": "En grupp kan innehålla fyra djurnamn.",
-    "faqQuestion": "Vad finns i pussellänken?"
+    "faqQuestion": "Vad finns i pussellänken?",
+    "playReady": "Spela ett pussel",
+    "makeOwn": "Gör ett eget pussel",
+    "packError": "Det lokala ordpaketet kunde inte laddas."
   }
 }

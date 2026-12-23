@@ -1,4 +1,5 @@
 .word-game {
+  scroll-margin-top: 8px;
   --post-bg: #fff7df;
   --post-ink: #18323c;
   --post-teal: #007f79;
@@ -69,6 +70,7 @@
 }
 .word-maker-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 16px;
   padding: 14px 16px;
@@ -92,6 +94,25 @@
 .word-ready p {
   color: #50655f;
   line-height: 1.45;
+}
+.word-maker-head p {
+  flex: 1 1 12rem;
+}
+.word-play-ready {
+  flex: none;
+}
+.word-maker-title {
+  color: var(--post-ink);
+  font-size: 1.15rem;
+}
+.word-make-own {
+  justify-self: center;
+}
+.word-finish-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
 }
 .word-group-editor {
   display: grid;
@@ -266,12 +287,15 @@
   background: #fffdf5;
 }
 .word-metric span {
+  min-width: 0;
+  overflow-wrap: anywhere;
   color: #53665f;
   font-size: 0.85rem;
 }
 .word-metric strong {
   color: var(--post-ink);
   font: 650 1rem var(--mono);
+  white-space: nowrap;
 }
 .word-metric-mistakes strong {
   color: var(--post-coral);
@@ -327,8 +351,10 @@
   gap: 8px;
   width: min(100%, 48rem);
   margin-inline: auto;
+  container-type: inline-size;
 }
 .word-tile {
+  --tile-text: clamp(0.75rem, 2.5vw, 1rem);
   min-width: 0;
   min-height: 60px;
   padding: 8px 5px;
@@ -337,10 +363,12 @@
   border-bottom-width: 3px;
   border-radius: 12px;
   background: #fffdf5;
-  font-size: clamp(0.75rem, 2.5vw, 1rem);
+  /* Shrink a long word until it fits a quarter of the board, but not below 10px. */
+  font-size: max(10px, min(var(--tile-text), calc((25cqi - 16px) / (var(--letters, 1) * 0.6))));
   font-weight: 650;
   line-height: 1.2;
   overflow-wrap: anywhere;
+  hyphens: auto;
   touch-action: manipulation;
 }
 .word-tile:hover {
@@ -424,7 +452,7 @@
 .word-game:fullscreen .word-tile,
 .word-game.game-fullscreen-fallback .word-tile {
   min-height: clamp(60px, 11vh, 100px);
-  font-size: clamp(1rem, 2vw, 1.4rem);
+  --tile-text: clamp(0.9rem, 2vw, 1.4rem);
 }
 @media (max-width: 620px) {
   .word-game {
@@ -437,22 +465,44 @@
     grid-template-columns: minmax(0, 1fr);
   }
   .word-maker {
-    gap: 14px;
+    gap: 10px;
   }
   .word-maker-head {
     gap: 10px;
     padding: 10px;
   }
+  /* The top bar already shows this icon, and the text needs the width. */
   .word-maker-icon {
-    width: 46px;
-    height: 46px;
+    display: none;
   }
-  .word-tile-grid {
+  .word-play-ready {
+    width: 100%;
+  }
+  .word-game {
+    padding: 10px;
+  }
+  .word-tile-grid,
+  .word-game:fullscreen .word-tile-grid,
+  .word-game.game-fullscreen-fallback .word-tile-grid {
+    gap: 5px;
+  }
+  .word-play-metrics {
     gap: 6px;
+  }
+  .word-metric {
+    padding: 8px 10px;
+  }
+  .word-metric span {
+    font-size: 0.78rem;
+  }
+  .word-metric strong,
+  .word-selection-bar > span {
+    font-family: inherit;
+    white-space: nowrap;
   }
   .word-tile {
     min-height: 54px;
-    padding-inline: 3px;
+    padding-inline: 1px;
     border-radius: 10px;
   }
   .word-solved-groups {

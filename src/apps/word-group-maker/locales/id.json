@@ -1,14 +1,14 @@
 {
-  "name": "Teka-teki kelompok kata kustom",
+  "name": "Game Mengelompokkan Kata",
   "categoryName": "Teka-teki kelompok kata kustom",
-  "title": "Teka-teki kelompok kata kustom | Buat tautan",
-  "summary": "Buat empat kelompok yang masing-masing berisi empat kata, lalu bagikan tautan teka-teki.",
-  "description": "Buat empat kelompok yang masing-masing berisi empat kata, lalu bagikan tautan teka-teki. Tautan berisi kata dan jawabannya. Siapa pun yang memiliki tautan dapat melihatnya.",
-  "keywords": "Teka-teki kelompok kata kustom",
+  "title": "Game Mengelompokkan Kata: Main Online atau Buat Sendiri",
+  "summary": "Susun 16 kata menjadi empat kelompok, atau buat soal dari katamu sendiri.",
+  "description": "Susun 16 kata acak menjadi empat kelompok berisi empat kata. Mainkan soal siap pakai secara online tanpa akun, atau buat dari katamu sendiri dan kirim lewat tautan.",
+  "keywords": "game mengelompokkan kata, game klasifikasi kata online, game 16 kata 4 kelompok, buat teka-teki kata sendiri",
   "steps": [
-    "Buat empat kelompok yang masing-masing berisi empat kata terkait.",
-    "Bagikan tautannya. Jawaban ada di dalamnya.",
-    "Pilih empat kata terkait dan periksa kelompoknya."
+    "Mainkan soal yang sudah ada, atau buat dengan katamu sendiri.",
+    "Pilih empat kata yang berkaitan lalu periksa kelompoknya. Empat kesalahan mengakhiri permainan.",
+    "Kirim soal lewat tautan. Tautan itu memuat jawabannya."
   ],
   "example": "Satu kelompok dapat berisi empat nama hewan.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Hasil",
     "resultShared": "Tautan teka-tekimu siap.",
     "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
-    "gameName": "Teka-teki kelompok kata kustom",
-    "summary": "Buat empat kelompok yang masing-masing berisi empat kata, lalu bagikan tautan teka-teki.",
+    "gameName": "Game Mengelompokkan Kata",
+    "summary": "Susun 16 kata menjadi empat kelompok, atau buat soal dari katamu sendiri.",
     "groupLabel": "Kelompok",
     "wordsLabel": "Kata",
     "createLink": "Buat tautan",
@@ -43,10 +43,13 @@
     "mistakes": "Kesalahan",
     "solved": "Terpecahkan",
     "invalidPuzzle": "Beri setiap kelompok judul dan empat kata yang berbeda.",
-    "stepCreate": "Buat empat kelompok yang masing-masing berisi empat kata terkait.",
-    "stepShare": "Bagikan tautannya. Jawaban ada di dalamnya.",
-    "stepSolve": "Pilih empat kata terkait dan periksa kelompoknya.",
+    "stepCreate": "Mainkan soal yang sudah ada, atau buat dengan katamu sendiri.",
+    "stepShare": "Kirim soal lewat tautan. Tautan itu memuat jawabannya.",
+    "stepSolve": "Pilih empat kata yang berkaitan lalu periksa kelompoknya. Empat kesalahan mengakhiri permainan.",
     "example": "Satu kelompok dapat berisi empat nama hewan.",
-    "faqQuestion": "Bisakah orang lain membaca jawaban dari tautan?"
+    "faqQuestion": "Bisakah orang lain membaca jawaban dari tautan?",
+    "playReady": "Mainkan",
+    "makeOwn": "Buat soal sendiri",
+    "packError": "Paket kata lokal tidak dapat dimuat."
   }
 }

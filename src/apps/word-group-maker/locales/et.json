@@ -1,14 +1,14 @@
 {
-  "name": "Kohandatud sõnarühmade mõistatus",
+  "name": "Sõnade rühmitamise mäng",
   "categoryName": "Kohandatud sõnarühmade mõistatus",
-  "title": "Kohandatud sõnarühmade mõistatus | Loo link",
-  "summary": "Loo neli neljast sõnast koosnevat rühma ja jaga mõistatuse linki.",
-  "description": "Loo neli neljast sõnast koosnevat rühma ja jaga mõistatuse linki. Link sisaldab sõnu ja vastuseid. Igaüks, kellel on link, saab neid näha.",
-  "keywords": "Kohandatud sõnarühmade mõistatus",
+  "title": "Sõnade rühmitamise mäng: mängi veebis või loo oma",
+  "summary": "Jaota 16 sõna nelja rühma või loo mäng oma sõnadest.",
+  "description": "Jaota 16 segamini sõna nelja neljasesse rühma. Mängi valmis mängu veebis ilma kontota või loo oma sõnadest mäng ja saada see lingiga.",
+  "keywords": "sõnade rühmitamise mäng, sõnade sorteerimine veebis, 4 rühma 4 sõnaga, loo oma sõnamäng",
   "steps": [
-    "Loo neli seotud sõnade rühma, igas neli sõna.",
-    "Jaga linki. See sisaldab vastuseid.",
-    "Vali neli seotud sõna ja kontrolli rühma."
+    "Mängi valmis mängu või loo oma sõnadega uus.",
+    "Vali neli seotud sõna ja kontrolli rühma. Neli viga lõpetavad vooru.",
+    "Saada mäng lingiga. Link sisaldab vastuseid."
   ],
   "example": "Ühes rühmas võivad olla nelja looma nimed.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Tulemus",
     "resultShared": "Sinu mõistatuse link on valmis.",
     "shareUnavailable": "Selles brauseris ei saa jagada.",
-    "gameName": "Kohandatud sõnarühmade mõistatus",
-    "summary": "Loo neli neljast sõnast koosnevat rühma ja jaga mõistatuse linki.",
+    "gameName": "Sõnade rühmitamise mäng",
+    "summary": "Jaota 16 sõna nelja rühma või loo mäng oma sõnadest.",
     "groupLabel": "Rühm",
     "wordsLabel": "Sõnad",
     "createLink": "Loo link",
@@ -43,10 +43,13 @@
     "mistakes": "Vead",
     "solved": "Lahendatud",
     "invalidPuzzle": "Lisa igale rühmale pealkiri ja neli erinevat sõna.",
-    "stepCreate": "Loo neli seotud sõnade rühma, igas neli sõna.",
-    "stepShare": "Jaga linki. See sisaldab vastuseid.",
-    "stepSolve": "Vali neli seotud sõna ja kontrolli rühma.",
+    "stepCreate": "Mängi valmis mängu või loo oma sõnadega uus.",
+    "stepShare": "Saada mäng lingiga. Link sisaldab vastuseid.",
+    "stepSolve": "Vali neli seotud sõna ja kontrolli rühma. Neli viga lõpetavad vooru.",
     "example": "Ühes rühmas võivad olla nelja looma nimed.",
-    "faqQuestion": "Kas keegi saab lingist vastuseid lugeda?"
+    "faqQuestion": "Kas keegi saab lingist vastuseid lugeda?",
+    "playReady": "Mängi",
+    "makeOwn": "Loo oma mäng",
+    "packError": "Kohalikku sõnapaketti ei saanud laadida."
   }
 }

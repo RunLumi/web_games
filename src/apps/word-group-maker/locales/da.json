@@ -1,14 +1,14 @@
 {
-  "name": "Tilpasset ordgruppepuslespil",
+  "name": "Ordgruppespil",
   "categoryName": "Tilpasset ordgruppepuslespil",
-  "title": "Tilpasset ordgruppepuslespil | Opret link",
-  "summary": "Lav fire grupper med fire ord i hver, og del linket til puslespillet.",
-  "description": "Lav fire grupper med fire ord i hver, og del linket til puslespillet. Linket indeholder ordene og svarene. Alle med linket kan se dem.",
-  "keywords": "Tilpasset ordgruppepuslespil",
+  "title": "Ordgruppespil: spil online, eller lav dit eget",
+  "summary": "Sortér 16 ord i fire grupper, eller lav en opgave med dine egne ord.",
+  "description": "Sortér 16 blandede ord i fire grupper med fire. Spil en færdig opgave online uden konto, eller lav en med dine egne ord, og send den med et link.",
+  "keywords": "ordgruppespil, sortér ord online, 4 grupper med 4 ord, lav dit eget ordspil",
   "steps": [
-    "Lav fire grupper med fire relaterede ord i hver.",
-    "Del linket. Det indeholder svarene.",
-    "Vælg fire relaterede ord, og tjek gruppen."
+    "Spil en færdig opgave, eller lav en med dine egne ord.",
+    "Vælg fire ord, der hører sammen, og tjek gruppen. Fire fejl afslutter runden.",
+    "Send en opgave med et link. Linket indeholder svarene."
   ],
   "example": "En gruppe kan indeholde fire dyrenavne.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Resultat",
     "resultShared": "Dit puslespilslink er klar.",
     "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
-    "gameName": "Tilpasset ordgruppepuslespil",
-    "summary": "Lav fire grupper med fire ord i hver, og del linket til puslespillet.",
+    "gameName": "Ordgruppespil",
+    "summary": "Sortér 16 ord i fire grupper, eller lav en opgave med dine egne ord.",
     "groupLabel": "Gruppe",
     "wordsLabel": "Ord",
     "createLink": "Opret link",
@@ -43,10 +43,13 @@
     "mistakes": "Fejl",
     "solved": "Løst",
     "invalidPuzzle": "Giv hver gruppe en titel og fire forskellige ord.",
-    "stepCreate": "Lav fire grupper med fire relaterede ord i hver.",
-    "stepShare": "Del linket. Det indeholder svarene.",
-    "stepSolve": "Vælg fire relaterede ord, og tjek gruppen.",
+    "stepCreate": "Spil en færdig opgave, eller lav en med dine egne ord.",
+    "stepShare": "Send en opgave med et link. Linket indeholder svarene.",
+    "stepSolve": "Vælg fire ord, der hører sammen, og tjek gruppen. Fire fejl afslutter runden.",
     "example": "En gruppe kan indeholde fire dyrenavne.",
-    "faqQuestion": "Kan andre læse svarene fra linket?"
+    "faqQuestion": "Kan andre læse svarene fra linket?",
+    "playReady": "Spil en opgave",
+    "makeOwn": "Lav dit egen opgave",
+    "packError": "Den lokale ordpakke kunne ikke indlæses."
   }
 }

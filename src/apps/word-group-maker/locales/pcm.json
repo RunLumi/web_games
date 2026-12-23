@@ -1,14 +1,14 @@
 {
-  "name": "Puzzle wey you make from your own words",
+  "name": "Game to group words",
   "categoryName": "Word wahala",
-  "title": "Puzzle wey you make from your own words | 4×4 word puzzle wey you fit share by link",
-  "summary": "Make four word groups with your own words and share one puzzle link.",
-  "description": "Make a 4×4 puzzle with your own words. Share one link make your friend solve am. The link carry all the words and the four answers; anybody wey get am fit see the answers.",
-  "keywords": "custom word group puzzle, 4×4 word puzzle maker, share word puzzle",
+  "title": "Game to group words: play am online abi make your own",
+  "summary": "Arrange 16 words inside four groups, abi make puzzle with your own words.",
+  "description": "Arrange 16 mix-up words inside four groups of four. Play ready puzzle online without account, abi make one with your own words and send am by link.",
+  "keywords": "game to group words, online word game, 4 groups of 4 words, make your own word game",
   "steps": [
-    "Arrange 16 words into four groups, four related words for each group.",
-    "Make the puzzle link and share am. The link get the answers.",
-    "Pick four words wey connect, then check the group."
+    "Play puzzle wey don ready, abi make one with your own words.",
+    "Pick four words wey connect and check the group. Four mistake go end the round.",
+    "Send puzzle by link. The answers dey inside the link."
   ],
   "example": "Cat, dog, bird and fish fit be one group.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "The puzzle",
     "resultShared": "Link don ready to share.",
     "shareUnavailable": "This browser no fit share.",
-    "gameName": "Puzzle wey you make from your own words",
-    "summary": "Make four word groups with your own words and share one puzzle link.",
+    "gameName": "Game to group words",
+    "summary": "Arrange 16 words inside four groups, abi make puzzle with your own words.",
     "groupLabel": "One set",
     "wordsLabel": "Word dem",
     "createLink": "Make link",
@@ -43,10 +43,13 @@
     "mistakes": "Wrong tries",
     "solved": "You don solve am",
     "invalidPuzzle": "Give every group one title and four different words.",
-    "stepCreate": "Arrange 16 words into four groups, four related words for each group.",
-    "stepShare": "Make the puzzle link and share am. The link get the answers.",
-    "stepSolve": "Pick four words wey connect, then check the group.",
+    "stepCreate": "Play puzzle wey don ready, abi make one with your own words.",
+    "stepShare": "Send puzzle by link. The answers dey inside the link.",
+    "stepSolve": "Pick four words wey connect and check the group. Four mistake go end the round.",
     "example": "Cat, dog, bird and fish fit be one group.",
-    "faqQuestion": "Wetín dey inside the puzzle link?"
+    "faqQuestion": "Wetín dey inside the puzzle link?",
+    "playReady": "Play puzzle",
+    "makeOwn": "Make puzzle wey be your own",
+    "packError": "Local word pack no load."
   }
 }

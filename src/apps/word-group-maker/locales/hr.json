@@ -1,14 +1,14 @@
 {
-  "name": "Prilagođena zagonetka s grupama riječi",
+  "name": "Igra grupiranja riječi",
   "categoryName": "Prilagođena zagonetka s grupama riječi",
-  "title": "Prilagođena zagonetka s grupama riječi | Stvori poveznicu",
-  "summary": "Stvorite četiri grupe od po četiri riječi i podijelite poveznicu.",
-  "description": "Stvorite četiri grupe od po četiri riječi i podijelite poveznicu. Poveznica sadrži riječi i odgovore. Svatko tko je ima može ih vidjeti.",
-  "keywords": "Prilagođena zagonetka s grupama riječi",
+  "title": "Igra grupiranja riječi: igrajte online ili izradite svoju",
+  "summary": "Rasporedite 16 riječi u četiri skupine ili izradite igru od svojih riječi.",
+  "description": "Rasporedite 16 izmiješanih riječi u četiri grupe po četiri. Igrajte gotovu igru online bez računa ili izradite svoju i pošaljite je poveznicom.",
+  "keywords": "igra grupiranja riječi, razvrstavanje riječi online, 4 grupe po 4 riječi, izradi svoju igru riječima",
   "steps": [
-    "Stvorite četiri grupe od po četiri povezane riječi.",
-    "Podijelite poveznicu. Sadrži odgovore.",
-    "Odaberite četiri povezane riječi i provjerite grupu."
+    "Odigrajte gotovu igru ili izradite svoju od vlastitih riječi.",
+    "Odaberite četiri povezane riječi i provjerite grupu. Nakon četiri pogreške runda završava.",
+    "Pošaljite igru poveznicom. Poveznica sadrži odgovore."
   ],
   "example": "Jedna grupa može sadržavati četiri naziva životinja.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Rezultat",
     "resultShared": "Poveznica zagonetke je spremna.",
     "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
-    "gameName": "Prilagođena zagonetka s grupama riječi",
-    "summary": "Stvorite četiri grupe od po četiri riječi i podijelite poveznicu.",
+    "gameName": "Igra grupiranja riječi",
+    "summary": "Rasporedite 16 riječi u četiri skupine ili izradite igru od svojih riječi.",
     "groupLabel": "Grupa",
     "wordsLabel": "Riječi",
     "createLink": "Stvori poveznicu",
@@ -43,10 +43,13 @@
     "mistakes": "Pogreške",
     "solved": "Riješeno",
     "invalidPuzzle": "Svakoj grupi dodajte naslov i četiri različite riječi.",
-    "stepCreate": "Stvorite četiri grupe od po četiri povezane riječi.",
-    "stepShare": "Podijelite poveznicu. Sadrži odgovore.",
-    "stepSolve": "Odaberite četiri povezane riječi i provjerite grupu.",
+    "stepCreate": "Odigrajte gotovu igru ili izradite svoju od vlastitih riječi.",
+    "stepShare": "Pošaljite igru poveznicom. Poveznica sadrži odgovore.",
+    "stepSolve": "Odaberite četiri povezane riječi i provjerite grupu. Nakon četiri pogreške runda završava.",
     "example": "Jedna grupa može sadržavati četiri naziva životinja.",
-    "faqQuestion": "Može li netko pročitati odgovore iz poveznice?"
+    "faqQuestion": "Može li netko pročitati odgovore iz poveznice?",
+    "playReady": "Igraj",
+    "makeOwn": "Izradite svoju igru",
+    "packError": "Lokalni paket riječi nije mogao biti učitan."
   }
 }

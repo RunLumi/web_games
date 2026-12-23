@@ -1,14 +1,14 @@
 {
-  "name": "Custom Word Group Puzzle",
+  "name": "Word Grouping Game",
   "categoryName": "Word challenges",
-  "title": "Custom Word Group Puzzle | Create a 4×4 Word Puzzle",
-  "summary": "Create four word groups and share one puzzle link.",
-  "description": "Create a custom 4×4 word puzzle from your own words. Share one link so a friend can solve it. The link contains the words and all four answers, so anyone who has it can inspect them.",
-  "keywords": "custom word group puzzle, 4×4 word puzzle maker, share a word puzzle",
+  "title": "Word Grouping Game: Play Online or Make Your Own",
+  "summary": "Sort 16 words into four groups, or make a puzzle from your own words.",
+  "description": "Sort 16 mixed words into four groups of four. Play a ready puzzle online with no account, or make one from your own words and send it by link.",
+  "keywords": "word grouping game, word sorting game online, 4 groups of 4 words game, make your own word puzzle",
   "steps": [
-    "Make four groups with four related words each.",
-    "Create and share the puzzle link. It includes the answers.",
-    "Select four related words and check each group."
+    "Play a ready puzzle, or make one with your own words.",
+    "Choose four related words and check the group. Four mistakes end the round.",
+    "Send a puzzle by link. The link includes the answers."
   ],
   "example": "Cat, dog, bird, and fish make one group.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Puzzle",
     "resultShared": "Link ready to share.",
     "shareUnavailable": "Sharing is unavailable in this browser.",
-    "gameName": "Custom Word Group Puzzle",
-    "summary": "Create four word groups and share one puzzle link.",
+    "gameName": "Word Grouping Game",
+    "summary": "Sort 16 words into four groups, or make a puzzle from your own words.",
     "groupLabel": "Group",
     "wordsLabel": "Words",
     "createLink": "Create link",
@@ -43,10 +43,13 @@
     "mistakes": "Mistakes",
     "solved": "Solved",
     "invalidPuzzle": "Give each group a title and four different words.",
-    "stepCreate": "Create four groups of four related words.",
-    "stepShare": "Share the link. It contains the answers.",
-    "stepSolve": "Choose four related words and check the group.",
+    "stepCreate": "Play a ready puzzle, or make one with your own words.",
+    "stepShare": "Send a puzzle by link. The link includes the answers.",
+    "stepSolve": "Choose four related words and check the group. Four mistakes end the round.",
     "example": "Cat, dog, bird, and fish make one group.",
-    "faqQuestion": "What does the puzzle link contain?"
+    "faqQuestion": "What does the puzzle link contain?",
+    "playReady": "Play a puzzle",
+    "makeOwn": "Make your own puzzle",
+    "packError": "The local word pack could not be loaded."
   }
 }

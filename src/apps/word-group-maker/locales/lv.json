@@ -1,14 +1,14 @@
 {
-  "name": "Paša vārdu grupu mīkla",
+  "name": "Vārdu grupēšanas spēle",
   "categoryName": "Paša vārdu grupu mīkla",
-  "title": "Paša vārdu grupu mīkla | Izveidot saiti",
-  "summary": "Izveidojiet četras vārdu grupas un kopīgojiet mīklas saiti.",
-  "description": "Izveidojiet četras vārdu grupas un kopīgojiet mīklas saiti. Saite satur vārdus un visas četras atbildes. Ikviens, kam ir saite, var tās apskatīt.",
-  "keywords": "Paša vārdu grupu mīkla",
+  "title": "Vārdu grupēšanas spēle: spēlējiet tiešsaistē vai izveidojiet savu",
+  "summary": "Sadaliet 16 vārdus četrās grupās vai izveidojiet spēli no saviem vārdiem.",
+  "description": "Sadaliet 16 sajauktus vārdus četrās grupās pa četriem. Spēlējiet gatavu spēli tiešsaistē bez konta vai izveidojiet savu un nosūtiet to ar saiti.",
+  "keywords": "vārdu grupēšanas spēle, vārdu šķirošana tiešsaistē, 4 grupas pa 4 vārdiem, izveidot savu vārdu spēli",
   "steps": [
-    "Izveidojiet četras grupas, katrā pa četriem saistītiem vārdiem.",
-    "Kopīgojiet saiti. Tajā ir atbildes.",
-    "Izvēlieties četrus saistītus vārdus un pārbaudiet grupu."
+    "Izspēlējiet gatavu spēli vai izveidojiet savu no saviem vārdiem.",
+    "Izvēlieties četrus saistītus vārdus un pārbaudiet grupu. Pēc četrām kļūdām raunds beidzas.",
+    "Nosūtiet spēli ar saiti. Saitē ir iekļautas atbildes."
   ],
   "example": "Vienā grupā var būt četri dzīvnieku nosaukumi.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Rezultāts",
     "resultShared": "Mīklas saite ir gatava kopīgošanai.",
     "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
-    "gameName": "Paša vārdu grupu mīkla",
-    "summary": "Izveidojiet četras vārdu grupas un kopīgojiet mīklas saiti.",
+    "gameName": "Vārdu grupēšanas spēle",
+    "summary": "Sadaliet 16 vārdus četrās grupās vai izveidojiet spēli no saviem vārdiem.",
     "groupLabel": "Grupa",
     "wordsLabel": "Vārdi",
     "createLink": "Izveidot saiti",
@@ -43,10 +43,13 @@
     "mistakes": "Kļūdas",
     "solved": "Atrisināts",
     "invalidPuzzle": "Katrai grupai pievienojiet nosaukumu un četrus atšķirīgus vārdus.",
-    "stepCreate": "Izveidojiet četras grupas, katrā pa četriem saistītiem vārdiem.",
-    "stepShare": "Kopīgojiet saiti. Tajā ir atbildes.",
-    "stepSolve": "Izvēlieties četrus saistītus vārdus un pārbaudiet grupu.",
+    "stepCreate": "Izspēlējiet gatavu spēli vai izveidojiet savu no saviem vārdiem.",
+    "stepShare": "Nosūtiet spēli ar saiti. Saitē ir iekļautas atbildes.",
+    "stepSolve": "Izvēlieties četrus saistītus vārdus un pārbaudiet grupu. Pēc četrām kļūdām raunds beidzas.",
     "example": "Vienā grupā var būt četri dzīvnieku nosaukumi.",
-    "faqQuestion": "Kas ir mīklas saitē?"
+    "faqQuestion": "Kas ir mīklas saitē?",
+    "playReady": "Spēlēt",
+    "makeOwn": "Izveidojiet savu spēli",
+    "packError": "Vietējo vārdu pakotni nevarēja ielādēt."
   }
 }

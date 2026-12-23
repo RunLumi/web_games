@@ -1,14 +1,14 @@
 {
-  "name": "Eigene Wortgruppen-Rätsel",
+  "name": "Wortgruppn-Spui",
   "categoryName": "Worträtsel",
-  "title": "Eigene Wortgruppen-Rätsel | 4×4-Worträtsel per Link teilen",
-  "summary": "Bilde vier Wortgruppen mit deinen Wörtern und teile einen Rätsellink.",
-  "description": "Erstelle aus eigenen Wörtern ein 4×4-Rätsel. Teile einen Link, damit Freunde es lösen können. Der Link enthält alle Wörter und vier Lösungen; wer ihn hat, kann die Lösungen ansehen.",
-  "keywords": "Wortgruppen-Rätsel, 4×4-Worträtsel erstellen, Worträtsel teilen",
+  "title": "Wortgruppn-Spui: online spuin oder söiba macha",
+  "summary": "Sortier 16 Wörter in vier Gruppn oder mach a Rätsl mit deine eignen Wörter.",
+  "description": "Sortier 16 gmischte Wörter in vier Gruppn zu je vier. Spui a fertigs Rätsl online ohne Konto oder mach oans mit eigne Wörter und schick’s per Link.",
+  "keywords": "Wortgruppn-Spui, Wörter sortiern online, 4 Gruppn mit 4 Wörter, eigns Worträtsl macha",
   "steps": [
-    "Teile 16 Wörter in vier Gruppen mit je vier zusammengehörigen Wörtern.",
-    "Erstelle und teile den Rätsellink. Er enthält die Lösungen.",
-    "Wähle vier zusammengehörige Wörter und prüfe die Gruppe."
+    "Spui a fertigs Rätsl oder mach oans mit deine eignen Wörter.",
+    "Suach vier Wörter aus, de zammghern, und prüf d’Gruppn. Nach vier Fehler is de Rundn aus.",
+    "Schick a Rätsl per Link. Im Link san de Lösunga mit drin."
   ],
   "example": "Katze, Hund, Vogel und Fisch können eine Gruppe bilden.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Rätsel",
     "resultShared": "Link ist bereit zum Teilen.",
     "shareUnavailable": "Dieser Browser kann nicht teilen.",
-    "gameName": "Eigene Wortgruppen-Rätsel",
-    "summary": "Bilde vier Wortgruppen mit deinen Wörtern und teile einen Rätsellink.",
+    "gameName": "Wortgruppn-Spui",
+    "summary": "Sortier 16 Wörter in vier Gruppn oder mach a Rätsl mit deine eignen Wörter.",
     "groupLabel": "Gruppe",
     "wordsLabel": "Wörter",
     "createLink": "Link erstellen",
@@ -43,10 +43,13 @@
     "mistakes": "Fehler",
     "solved": "Gelöst",
     "invalidPuzzle": "Gib jeder Gruppe einen Titel und vier verschiedene Wörter.",
-    "stepCreate": "Teile 16 Wörter in vier Gruppen mit je vier zusammengehörigen Wörtern.",
-    "stepShare": "Erstelle und teile den Rätsellink. Er enthält die Lösungen.",
-    "stepSolve": "Wähle vier zusammengehörige Wörter und prüfe die Gruppe.",
+    "stepCreate": "Spui a fertigs Rätsl oder mach oans mit deine eignen Wörter.",
+    "stepShare": "Schick a Rätsl per Link. Im Link san de Lösunga mit drin.",
+    "stepSolve": "Suach vier Wörter aus, de zammghern, und prüf d’Gruppn. Nach vier Fehler is de Rundn aus.",
     "example": "Katze, Hund, Vogel und Fisch können eine Gruppe bilden.",
-    "faqQuestion": "Was steht im Rätsellink?"
+    "faqQuestion": "Was steht im Rätsellink?",
+    "playReady": "A Rätsl spuin",
+    "makeOwn": "Eigns Rätsl macha",
+    "packError": "Da lokale Wortpack hod ned ladn kinna."
   }
 }

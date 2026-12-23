@@ -1,14 +1,14 @@
 {
-  "name": "Eigen woordgroep-puzzel",
+  "name": "Woordgroepenspel",
   "categoryName": "Eigen woordgroep-puzzel",
-  "title": "Eigen woordgroep-puzzel | Link maken",
-  "summary": "Maak vier woordgroepen en deel de puzzellink.",
-  "description": "Maak vier woordgroepen en deel de puzzellink. De link bevat de woorden en alle vier antwoorden. Iedereen met de link kan ze bekijken.",
-  "keywords": "Eigen woordgroep-puzzel",
+  "title": "Woordgroepenspel: speel online of maak er zelf een",
+  "summary": "Verdeel 16 woorden in vier groepen, of maak een puzzel met je eigen woorden.",
+  "description": "Verdeel 16 gemengde woorden in vier groepen van vier. Speel online een kant-en-klare puzzel zonder account, of maak er een met eigen woorden en stuur hem via een link.",
+  "keywords": "woordgroepenspel, woorden sorteren online, 4 groepen van 4 woorden, zelf woordpuzzel maken",
   "steps": [
-    "Maak vier groepen met telkens vier woorden die bij elkaar horen.",
-    "Deel de link. De antwoorden staan erin.",
-    "Kies vier woorden die bij elkaar horen en controleer de groep."
+    "Speel een kant-en-klare puzzel, of maak er een met je eigen woorden.",
+    "Kies vier woorden die bij elkaar horen en controleer de groep. Na vier fouten is de ronde voorbij.",
+    "Stuur een puzzel via een link. De antwoorden staan in de link."
   ],
   "example": "Vier dierennamen kunnen één groep vormen.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Resultaat",
     "resultShared": "De puzzellink is klaar om te delen.",
     "shareUnavailable": "Delen kan niet in deze browser.",
-    "gameName": "Eigen woordgroep-puzzel",
-    "summary": "Maak vier woordgroepen en deel de puzzellink.",
+    "gameName": "Woordgroepenspel",
+    "summary": "Verdeel 16 woorden in vier groepen, of maak een puzzel met je eigen woorden.",
     "groupLabel": "Groep",
     "wordsLabel": "Woorden",
     "createLink": "Link maken",
@@ -43,10 +43,13 @@
     "mistakes": "Fouten",
     "solved": "Opgelost",
     "invalidPuzzle": "Geef elke groep een titel en vier verschillende woorden.",
-    "stepCreate": "Maak vier groepen met telkens vier woorden die bij elkaar horen.",
-    "stepShare": "Deel de link. De antwoorden staan erin.",
-    "stepSolve": "Kies vier woorden die bij elkaar horen en controleer de groep.",
+    "stepCreate": "Speel een kant-en-klare puzzel, of maak er een met je eigen woorden.",
+    "stepShare": "Stuur een puzzel via een link. De antwoorden staan in de link.",
+    "stepSolve": "Kies vier woorden die bij elkaar horen en controleer de groep. Na vier fouten is de ronde voorbij.",
     "example": "Vier dierennamen kunnen één groep vormen.",
-    "faqQuestion": "Wat staat er in de puzzellink?"
+    "faqQuestion": "Wat staat er in de puzzellink?",
+    "playReady": "Speel een puzzel",
+    "makeOwn": "Maak je eigen puzzel",
+    "packError": "Het lokale woordpakket kan niet worden geladen."
   }
 }

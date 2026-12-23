@@ -1,14 +1,14 @@
 {
-  "name": "O‘z so‘z guruhlari boshqotirmangiz",
+  "name": "So‘z guruhlash o‘yini",
   "categoryName": "O‘z so‘z guruhlari boshqotirmangiz",
-  "title": "O‘z so‘z guruhlari boshqotirmangiz | Havola yaratish",
-  "summary": "To‘rtta so‘z guruhi tuzing va boshqotirma havolasini ulashing.",
-  "description": "To‘rtta so‘z guruhi tuzing va boshqotirma havolasini ulashing. Havolada so‘zlar va to‘rtta javobning hammasi bor. Havolasi bor har kim ularni ko‘ra oladi.",
-  "keywords": "O‘z so‘z guruhlari boshqotirmangiz",
+  "title": "So‘z guruhlash o‘yini: onlayn o‘ynang yoki o‘zingiz tuzing",
+  "summary": "16 ta so‘zni to‘rt guruhga ajrating yoki o‘z so‘zlaringizdan boshqotirma tuzing.",
+  "description": "16 ta aralash so‘zni to‘rttadan to‘rt guruhga ajrating. Tayyor o‘yinni hisobsiz onlayn o‘ynang yoki o‘z so‘zlaringizdan tuzib, havola orqali yuboring.",
+  "keywords": "so‘z guruhlash o‘yini, onlayn so‘z saralash o‘yini, 4 guruh 4 so‘z o‘yini, o‘z so‘z boshqotirmangizni tuzing",
   "steps": [
-    "Har birida to‘rttadan bog‘liq so‘z bo‘lgan to‘rtta guruh tuzing.",
-    "Havolani ulashing. Javoblar uning ichida.",
-    "Bog‘liq to‘rtta so‘zni tanlang va guruhni tekshiring."
+    "Tayyor boshqotirmani o‘ynang yoki o‘z so‘zlaringizdan yangisini tuzing.",
+    "Bog‘liq to‘rtta so‘zni tanlab, guruhni tekshiring. To‘rtta xato raundni tugatadi.",
+    "Boshqotirmani havola orqali yuboring. Havolada javoblar ham bor."
   ],
   "example": "Bir guruhda hayvonlarning to‘rtta nomi bo‘lishi mumkin.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Natija",
     "resultShared": "Boshqotirma havolasi ulashishga tayyor.",
     "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
-    "gameName": "O‘z so‘z guruhlari boshqotirmangiz",
-    "summary": "To‘rtta so‘z guruhi tuzing va boshqotirma havolasini ulashing.",
+    "gameName": "So‘z guruhlash o‘yini",
+    "summary": "16 ta so‘zni to‘rt guruhga ajrating yoki o‘z so‘zlaringizdan boshqotirma tuzing.",
     "groupLabel": "Guruh",
     "wordsLabel": "So‘zlar",
     "createLink": "Havola yaratish",
@@ -43,10 +43,13 @@
     "mistakes": "Xatolar",
     "solved": "Yechildi",
     "invalidPuzzle": "Har bir guruhga sarlavha va to‘rtta turli so‘z kiriting.",
-    "stepCreate": "Har birida to‘rttadan bog‘liq so‘z bo‘lgan to‘rtta guruh tuzing.",
-    "stepShare": "Havolani ulashing. Javoblar uning ichida.",
-    "stepSolve": "Bog‘liq to‘rtta so‘zni tanlang va guruhni tekshiring.",
+    "stepCreate": "Tayyor boshqotirmani o‘ynang yoki o‘z so‘zlaringizdan yangisini tuzing.",
+    "stepShare": "Boshqotirmani havola orqali yuboring. Havolada javoblar ham bor.",
+    "stepSolve": "Bog‘liq to‘rtta so‘zni tanlab, guruhni tekshiring. To‘rtta xato raundni tugatadi.",
     "example": "Bir guruhda hayvonlarning to‘rtta nomi bo‘lishi mumkin.",
-    "faqQuestion": "Boshqotirma havolasida nima bor?"
+    "faqQuestion": "Boshqotirma havolasida nima bor?",
+    "playReady": "O‘yinni boshlash",
+    "makeOwn": "O‘z boshqotirmangizni tuzing",
+    "packError": "Mahalliy soʻz toʻplamini yuklab boʻlmadi."
   }
 }

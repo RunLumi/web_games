@@ -1,14 +1,14 @@
 {
-  "name": "Puzzle de grupos de palavras",
+  "name": "Jogo de grupos de palavras",
   "categoryName": "Puzzle de grupos de palavras",
-  "title": "Puzzle de grupos de palavras | Criar ligação",
-  "summary": "Crie quatro grupos de palavras e partilhe a ligação do puzzle.",
-  "description": "Crie quatro grupos de palavras e partilhe a ligação do puzzle. A ligação contém as palavras e as quatro respostas. Qualquer pessoa com a ligação pode vê-las.",
-  "keywords": "Puzzle de grupos de palavras",
+  "title": "Jogo de grupos de palavras: jogar online ou criar o seu",
+  "summary": "Separe 16 palavras em quatro grupos ou crie um jogo com as suas palavras.",
+  "description": "Separe 16 palavras misturadas em quatro grupos de quatro. Jogue online um desafio pronto, sem conta, ou crie um com as suas palavras e envie-o por ligação.",
+  "keywords": "jogo de grupos de palavras, agrupar palavras online, 4 grupos de 4 palavras, criar jogo de palavras",
   "steps": [
-    "Crie quatro grupos com quatro palavras relacionadas em cada um.",
-    "Partilhe a ligação. As respostas estão incluídas.",
-    "Escolha quatro palavras relacionadas e verifique o grupo."
+    "Jogue um desafio pronto ou crie um com as suas palavras.",
+    "Escolha quatro palavras relacionadas e verifique o grupo. Quatro erros terminam a ronda.",
+    "Envie um desafio por ligação. A ligação inclui as respostas."
   ],
   "example": "Um grupo pode conter quatro nomes de animais.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Resultado",
     "resultShared": "A ligação do puzzle está pronta para partilhar.",
     "shareUnavailable": "Não é possível partilhar neste navegador.",
-    "gameName": "Puzzle de grupos de palavras",
-    "summary": "Crie quatro grupos de palavras e partilhe a ligação do puzzle.",
+    "gameName": "Jogo de grupos de palavras",
+    "summary": "Separe 16 palavras em quatro grupos ou crie um jogo com as suas palavras.",
     "groupLabel": "Grupo",
     "wordsLabel": "Palavras",
     "createLink": "Criar ligação",
@@ -43,10 +43,13 @@
     "mistakes": "Erros",
     "solved": "Resolvido",
     "invalidPuzzle": "Dê um título a cada grupo e inclua quatro palavras diferentes.",
-    "stepCreate": "Crie quatro grupos com quatro palavras relacionadas em cada um.",
-    "stepShare": "Partilhe a ligação. As respostas estão incluídas.",
-    "stepSolve": "Escolha quatro palavras relacionadas e verifique o grupo.",
+    "stepCreate": "Jogue um desafio pronto ou crie um com as suas palavras.",
+    "stepShare": "Envie um desafio por ligação. A ligação inclui as respostas.",
+    "stepSolve": "Escolha quatro palavras relacionadas e verifique o grupo. Quatro erros terminam a ronda.",
     "example": "Um grupo pode conter quatro nomes de animais.",
-    "faqQuestion": "O que contém a ligação do puzzle?"
+    "faqQuestion": "O que contém a ligação do puzzle?",
+    "playReady": "Jogar um desafio",
+    "makeOwn": "Crie o seu próprio jogo",
+    "packError": "O pacote de palavras local não pôde ser carregado."
   }
 }

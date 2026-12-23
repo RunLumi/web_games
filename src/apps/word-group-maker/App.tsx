@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import {
   IconArrowsMaximize,
   IconArrowsMinimize,
@@ -6,6 +6,8 @@ import {
   IconGridDots,
   IconInfoCircle,
   IconLink,
+  IconPencil,
+  IconPlayerPlay,
   IconShare3,
   IconTrophy,
   IconX,
@@ -17,6 +19,7 @@ import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import { decodePuzzleFragment, encodePuzzleFragment } from './link';
+import { nextReadyPuzzle, type WordPack } from './ready';
 import {
   checkSelection,
   createGame,
@@ -38,6 +41,27 @@ declare global {
 
 type EditorGroup = { label: string; lines: string };
 type Screen = 'maker' | 'ready' | 'play';
+
+const wordPackLoaders = import.meta.glob<{ default: WordPack }>('./word-packs/*.json');
+
+function puzzleUrl(puzzle: Puzzle) {
+  return `${window.location.origin}${window.location.pathname}#${encodePuzzleFragment(puzzle)}`;
+}
+
+function clearFragment() {
+  window.history.replaceState(null, '', window.location.pathname + window.location.search);
+}
+
+/** Letters in the longest part of a tile that cannot wrap. Marks on a letter take no width. */
+function longestPart(text: string) {
+  return Math.max(...text.split(/[\s-]+/).map((part) => [...part.replace(/\p{M}/gu, '')].length));
+}
+
+function hasKeyboardFocus() {
+  return (
+    document.activeElement instanceof HTMLElement && document.activeElement.matches(':focus-visible')
+  );
+}
 
 function emptyGroups(): EditorGroup[] {
   return Array.from({ length: 4 }, () => ({ label: '', lines: '' }));
@@ -63,10 +87,14 @@ export default function App({
   const [game, setGame] = useState<GameState | null>(null);
   const [shareUrl, setShareUrl] = useState('');
   const [notice, setNotice] = useState('');
+  const [isReadyPuzzle, setIsReadyPuzzle] = useState(false);
   const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(null);
   const number = gameNumberFormatter(lang);
   const stateRef = useRef({ screen, game, groups, shareUrl, fullScreen: fullScreen.active });
   const newPuzzleButton = useRef<HTMLButtonElement | null>(null);
+  const playedPuzzles = useRef<readonly number[]>([]);
+  const packRequest = useRef(0);
+  const restoreMakerFocus = useRef(false);
   const restoreTileFocus = useRef(false);
   const restoreNewPuzzleFocus = useRef(false);
 
@@ -151,6 +179,20 @@ export default function App({
   }, [game?.status, game?.solvedGroups.length]);
 
   useEffect(() => {
+    if (screen !== 'maker' || !restoreMakerFocus.current) return;
+    document.querySelector<HTMLInputElement>('.word-group-input input')?.focus();
+    restoreMakerFocus.current = false;
+  }, [screen]);
+
+  // On a phone the board is taller than the space left under the page heading.
+  useEffect(() => {
+    const section = fullScreen.ref.current;
+    if (!isReadyPuzzle || !section) return;
+    const { top, bottom } = section.getBoundingClientRect();
+    if (top < 0 || bottom > window.innerHeight) section.scrollIntoView({ block: 'start' });
+  }, [isReadyPuzzle, puzzle, fullScreen.ref]);
+
+  useEffect(() => {
     if (!feedback) return;
     const timeout = window.setTimeout(() => setFeedback(null), 360);
     return () => window.clearTimeout(timeout);
@@ -164,14 +206,14 @@ export default function App({
   }
 
   function makePuzzleLink() {
+    packRequest.current++;
     try {
       const nextPuzzle = createPuzzle(
         createSeed(),
         groups.map((group) => ({ label: group.label, words: group.lines.split(/\r?\n/) })),
       );
-      const fragment = encodePuzzleFragment(nextPuzzle);
+      setShareUrl(puzzleUrl(nextPuzzle));
       setPuzzle(nextPuzzle);
-      setShareUrl(`${window.location.origin}${window.location.pathname}#${fragment}`);
       setScreen('ready');
       setNotice('');
     } catch {
@@ -179,14 +221,38 @@ export default function App({
     }
   }
 
-  async function shareChallenge() {
-    if (!shareUrl) return;
+  async function playReadyPuzzle() {
+    const request = ++packRequest.current;
+    const keyboardFocus = hasKeyboardFocus();
+    try {
+      const pack = (await wordPackLoaders[`./word-packs/${lang}.json`]()).default;
+      // The player may have done something else while the words were loading.
+      if (request !== packRequest.current) return;
+      const ready = nextReadyPuzzle(pack, createSeed(), playedPuzzles.current);
+      playedPuzzles.current = ready.played;
+      restoreTileFocus.current = keyboardFocus;
+      clearFragment();
+      setPuzzle(ready.puzzle);
+      setGame(createGame(ready.puzzle));
+      setIsReadyPuzzle(true);
+      setShareUrl('');
+      setNotice('');
+      setFeedback(null);
+      setScreen('play');
+      void platform.gameplayStart();
+    } catch {
+      if (request === packRequest.current) setNotice(ui.packError);
+    }
+  }
+
+  async function shareChallenge(url: string) {
+    if (!url) return;
     try {
       if (navigator.share) {
-        await navigator.share({ title: ui.gameName, text: ui.linkWarning, url: shareUrl });
+        await navigator.share({ title: ui.gameName, text: ui.linkWarning, url });
         setNotice(ui.resultShared);
       } else if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(shareUrl);
+        await navigator.clipboard.writeText(url);
         setNotice(ui.resultShared);
       } else {
         setNotice(ui.shareUnavailable);
@@ -195,7 +261,7 @@ export default function App({
       if (error instanceof Error && error.name === 'AbortError') return;
       if (navigator.clipboard?.writeText) {
         try {
-          await navigator.clipboard.writeText(shareUrl);
+          await navigator.clipboard.writeText(url);
           setNotice(ui.resultShared);
           return;
         } catch {
@@ -207,8 +273,13 @@ export default function App({
   }
 
   function startOver() {
-    window.history.replaceState(null, '', window.location.pathname + window.location.search);
-    setGroups(emptyGroups());
+    packRequest.current++;
+    void platform.gameplayStop();
+    clearFragment();
+    restoreMakerFocus.current = hasKeyboardFocus();
+    // A draft that never became a link is still there after a ready puzzle.
+    if (screen === 'ready') setGroups(emptyGroups());
+    setIsReadyPuzzle(false);
     setPuzzle(null);
     setGame(null);
     setShareUrl('');
@@ -229,9 +300,7 @@ export default function App({
     if (!game) return;
     try {
       const result = checkSelection(game);
-      const keyboardFocus =
-        document.activeElement instanceof HTMLElement &&
-        document.activeElement.matches(':focus-visible');
+      const keyboardFocus = hasKeyboardFocus();
       restoreTileFocus.current = keyboardFocus && result.correct && result.state.status === 'playing';
       restoreNewPuzzleFocus.current = keyboardFocus && result.state.status !== 'playing';
       setGame(result.state);
@@ -281,7 +350,21 @@ export default function App({
               <IconGridDots size={32} stroke={1.7} />
             </span>
             <p>{ui.summary}</p>
+            <button
+              className="word-primary word-play-ready"
+              type="button"
+              onClick={() => void playReadyPuzzle()}
+            >
+              <IconPlayerPlay size={19} aria-hidden="true" />
+              {ui.playReady}
+            </button>
+            {notice === ui.packError && (
+              <p className="word-notice" role="alert">
+                {notice}
+              </p>
+            )}
           </div>
+          <h2 className="word-maker-title">{ui.makeOwn}</h2>
           <div className="word-group-editor">
             {groups.map((group, index) => (
               <fieldset className={`word-group-input word-group-input-${index}`} key={index}>
@@ -328,7 +411,7 @@ export default function App({
             <IconLink size={19} aria-hidden="true" />
             {ui.createLink}
           </button>
-          {notice && (
+          {notice && notice !== ui.packError && (
             <p className="word-notice" role="alert">
               {notice}
             </p>
@@ -351,7 +434,7 @@ export default function App({
             value={shareUrl}
             onFocus={(event) => event.currentTarget.select()}
           />
-          <button className="word-primary" type="button" onClick={() => void shareChallenge()}>
+          <button className="word-primary" type="button" onClick={() => void shareChallenge(shareUrl)}>
             <IconShare3 size={19} aria-hidden="true" />
             {ui.shareLink}
           </button>
@@ -406,6 +489,7 @@ export default function App({
                       className={`word-tile${selected ? ' selected' : ''}`}
                       type="button"
                       aria-pressed={selected}
+                      style={{ '--letters': longestPart(tile.text) } as CSSProperties}
                       onClick={() => selectWord(position)}
                     >
                       {tile.text}
@@ -434,6 +518,12 @@ export default function App({
                   {notice}
                 </p>
               )}
+              {isReadyPuzzle && (
+                <button className="word-secondary word-make-own" type="button" onClick={startOver}>
+                  <IconPencil size={18} aria-hidden="true" />
+                  {ui.makeOwn}
+                </button>
+              )}
             </>
           ) : (
             <div className="word-finish">
@@ -443,9 +533,44 @@ export default function App({
                 <IconX size={32} aria-hidden="true" />
               )}
               <strong>{game.status === 'won' ? ui.solved : ui.mistakes}</strong>
-              <button ref={newPuzzleButton} className="word-secondary" type="button" onClick={startOver}>
-                {ui.newGame}
-              </button>
+              <div className="word-finish-actions">
+                <button
+                  ref={newPuzzleButton}
+                  className="word-primary"
+                  type="button"
+                  onClick={() => void playReadyPuzzle()}
+                >
+                  <IconPlayerPlay size={19} aria-hidden="true" />
+                  {ui.newGame}
+                </button>
+                <button
+                  className="word-secondary"
+                  type="button"
+                  onClick={() => void shareChallenge(puzzleUrl(puzzle))}
+                >
+                  <IconShare3 size={18} aria-hidden="true" />
+                  {ui.shareLink}
+                </button>
+                <button className="word-secondary" type="button" onClick={startOver}>
+                  <IconPencil size={18} aria-hidden="true" />
+                  {ui.makeOwn}
+                </button>
+              </div>
+              {notice && (
+                <p className="word-notice" role="status">
+                  {notice}
+                </p>
+              )}
+              {notice === ui.shareUnavailable && (
+                <input
+                  className="word-share-url"
+                  type="url"
+                  aria-label={ui.shareLink}
+                  readOnly
+                  value={puzzleUrl(puzzle)}
+                  onFocus={(event) => event.currentTarget.select()}
+                />
+              )}
               <NextGames label={ui.relatedGames} games={next} />
             </div>
           )}

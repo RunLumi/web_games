@@ -1,14 +1,14 @@
 {
-  "name": "Puzzle propriu cu grupuri de cuvinte",
+  "name": "Joc de grupare a cuvintelor",
   "categoryName": "Puzzle propriu cu grupuri de cuvinte",
-  "title": "Puzzle propriu cu grupuri de cuvinte | Creează link",
-  "summary": "Creează patru grupuri de cuvinte și distribuie linkul puzzle-ului.",
-  "description": "Creează patru grupuri de cuvinte și distribuie linkul puzzle-ului. Linkul conține cuvintele și toate cele patru răspunsuri. Oricine are linkul le poate vedea.",
-  "keywords": "Puzzle propriu cu grupuri de cuvinte",
+  "title": "Joc de grupare a cuvintelor: joacă online sau creează unul",
+  "summary": "Sortează 16 cuvinte în patru grupuri sau creează un joc cu propriile cuvinte.",
+  "description": "Sortează 16 cuvinte amestecate în patru grupuri de câte patru. Joacă online un joc gata făcut, fără cont, sau creează unul cu cuvintele tale și trimite-l printr-un link.",
+  "keywords": "joc de grupare a cuvintelor, sortare cuvinte online, 4 grupuri de 4 cuvinte, creează joc de cuvinte",
   "steps": [
-    "Creează patru grupuri, fiecare cu câte patru cuvinte înrudite.",
-    "Distribuie linkul. Răspunsurile sunt incluse.",
-    "Alege patru cuvinte înrudite și verifică grupul."
+    "Joacă un joc gata făcut sau creează unul cu cuvintele tale.",
+    "Alege patru cuvinte înrudite și verifică grupul. După patru greșeli, runda se încheie.",
+    "Trimite un joc printr-un link. Linkul include răspunsurile."
   ],
   "example": "Un grup poate conține patru nume de animale.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Rezultat",
     "resultShared": "Linkul puzzle-ului este gata de distribuit.",
     "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
-    "gameName": "Puzzle propriu cu grupuri de cuvinte",
-    "summary": "Creează patru grupuri de cuvinte și distribuie linkul puzzle-ului.",
+    "gameName": "Joc de grupare a cuvintelor",
+    "summary": "Sortează 16 cuvinte în patru grupuri sau creează un joc cu propriile cuvinte.",
     "groupLabel": "Grup",
     "wordsLabel": "Cuvinte",
     "createLink": "Creează link",
@@ -43,10 +43,13 @@
     "mistakes": "Greșeli",
     "solved": "Rezolvat",
     "invalidPuzzle": "Dă fiecărui grup un titlu și patru cuvinte diferite.",
-    "stepCreate": "Creează patru grupuri, fiecare cu câte patru cuvinte înrudite.",
-    "stepShare": "Distribuie linkul. Răspunsurile sunt incluse.",
-    "stepSolve": "Alege patru cuvinte înrudite și verifică grupul.",
+    "stepCreate": "Joacă un joc gata făcut sau creează unul cu cuvintele tale.",
+    "stepShare": "Trimite un joc printr-un link. Linkul include răspunsurile.",
+    "stepSolve": "Alege patru cuvinte înrudite și verifică grupul. După patru greșeli, runda se încheie.",
     "example": "Un grup poate conține patru nume de animale.",
-    "faqQuestion": "Ce conține linkul puzzle-ului?"
+    "faqQuestion": "Ce conține linkul puzzle-ului?",
+    "playReady": "Joacă acum",
+    "makeOwn": "Creează propriul joc",
+    "packError": "Pachetul de cuvinte local nu a putut fi încărcat."
   }
 }

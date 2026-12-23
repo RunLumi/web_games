@@ -1,14 +1,14 @@
 {
-  "name": "Puzzle personalizzato di gruppi di parole",
+  "name": "Gioco dei gruppi di parole",
   "categoryName": "Puzzle personalizzato di gruppi di parole",
-  "title": "Puzzle personalizzato di gruppi di parole | Crea link",
-  "summary": "Crea quattro gruppi di quattro parole e condividi il link del puzzle.",
-  "description": "Crea quattro gruppi di quattro parole e condividi il link del puzzle. Il link contiene le parole e le risposte. Chiunque lo abbia può vederle.",
-  "keywords": "Puzzle personalizzato di gruppi di parole",
+  "title": "Gioco dei gruppi di parole: gioca online o crea il tuo",
+  "summary": "Ordina 16 parole in quattro gruppi o crea un gioco con le tue parole.",
+  "description": "Ordina 16 parole mescolate in quattro gruppi da quattro. Gioca online a uno schema pronto, senza account, o creane uno con parole tue e invialo con un link.",
+  "keywords": "gioco dei gruppi di parole, raggruppare parole online, 4 gruppi da 4 parole, crea un gioco di parole",
   "steps": [
-    "Crea quattro gruppi di quattro parole collegate.",
-    "Condividi il link. Contiene le risposte.",
-    "Scegli quattro parole collegate e controlla il gruppo."
+    "Gioca a uno schema pronto o creane uno con le tue parole.",
+    "Scegli quattro parole collegate e controlla il gruppo. Con quattro errori la partita finisce.",
+    "Invia uno schema con un link. Il link include le risposte."
   ],
   "example": "Un gruppo può contenere quattro nomi di animali.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Risultato",
     "resultShared": "Il link del puzzle è pronto.",
     "shareUnavailable": "La condivisione non è disponibile in questo browser.",
-    "gameName": "Puzzle personalizzato di gruppi di parole",
-    "summary": "Crea quattro gruppi di quattro parole e condividi il link del puzzle.",
+    "gameName": "Gioco dei gruppi di parole",
+    "summary": "Ordina 16 parole in quattro gruppi o crea un gioco con le tue parole.",
     "groupLabel": "Gruppo",
     "wordsLabel": "Parole",
     "createLink": "Crea link",
@@ -43,10 +43,13 @@
     "mistakes": "Errori",
     "solved": "Risolto",
     "invalidPuzzle": "Dai un titolo e quattro parole diverse a ogni gruppo.",
-    "stepCreate": "Crea quattro gruppi di quattro parole collegate.",
-    "stepShare": "Condividi il link. Contiene le risposte.",
-    "stepSolve": "Scegli quattro parole collegate e controlla il gruppo.",
+    "stepCreate": "Gioca a uno schema pronto o creane uno con le tue parole.",
+    "stepShare": "Invia uno schema con un link. Il link include le risposte.",
+    "stepSolve": "Scegli quattro parole collegate e controlla il gruppo. Con quattro errori la partita finisce.",
     "example": "Un gruppo può contenere quattro nomi di animali.",
-    "faqQuestion": "Qualcuno può leggere le risposte dal link?"
+    "faqQuestion": "Qualcuno può leggere le risposte dal link?",
+    "playReady": "Gioca una partita",
+    "makeOwn": "Crea il tuo gioco",
+    "packError": "Impossibile caricare il pacchetto di parole locale."
   }
 }
