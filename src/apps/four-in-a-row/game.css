@@ -87,9 +87,17 @@
   background: var(--berry);
 }
 /* Columns keep their order in right-to-left languages. */
+.fourrow-board-scroll {
+  width: min(100%, 34rem);
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  -webkit-overflow-scrolling: touch;
+}
 .fourrow-board {
   direction: ltr;
-  width: min(100%, 34rem);
+  width: 100%;
+  max-width: 34rem;
   aspect-ratio: var(--columns) / var(--rows);
   display: grid;
   grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
@@ -102,6 +110,14 @@
   user-select: none;
   -webkit-user-select: none;
   -webkit-tap-highlight-color: transparent;
+}
+.fourrow-board-scroll.is-large .fourrow-board {
+  width: max(100%, var(--touch-width));
+  max-width: none;
+}
+.fourrow-board.is-large {
+  /* The narrow large board uses its own horizontal scroller. */
+  touch-action: pan-x pan-y pinch-zoom;
 }
 .fourrow-column {
   position: relative;
@@ -255,13 +271,13 @@
 }
 .fourrow-game:fullscreen .fourrow-board,
 .fourrow-game.game-fullscreen-fallback .fourrow-board {
-  width: min(100%, max(18rem, (100dvh - 19rem) * var(--columns) / var(--rows)));
+  width: max(var(--touch-width), min(100%, max(18rem, (100dvh - 19rem) * var(--columns) / var(--rows))));
 }
 /* On a phone the game fills its frame, because every pixel makes the columns easier to hit. */
 @media (max-width: 480px) {
   .fourrow-game:not(:fullscreen, .game-fullscreen-fallback) {
-    width: calc(100% + 2rem);
-    margin-inline: -1rem;
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
   }
   .fourrow-game {
     padding: 0.5rem 0.125rem 0.75rem;

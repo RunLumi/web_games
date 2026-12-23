@@ -19,7 +19,7 @@ Use the supplied Geist face.
 
 ## Board and touch
 
-A whole column is one target, about 39 × 235 px on a 320 px phone and wider in full screen. A touch shows a pale disc where the move would land. Sliding moves it to another column, letting go drops it, and moving well away from the board cancels. Up and down swipes still scroll the page, and a second finger on the board cancels the move. A mouse shows the same pale disc and drops on click. Left and right arrows move between columns; Enter and Space drop. The board is one Tab stop. On the large board a column is about 30 px wide on that phone, which is why sliding matters.
+Each column is at least 44 × 44 px on a 320 px phone. The seven-column board fits; the nine-column board scrolls sideways inside its own frame. On that board, a tap drops one disc and a horizontal swipe only scrolls. A touch on the fitting board shows a pale disc where the move will land; sliding chooses another column, letting go drops it, and moving well away cancels. Up and down swipes still scroll the page, and a second finger cancels a slide. A mouse shows the same pale disc and drops on click. Left and right arrows move between columns; Enter and Space drop. The board is one Tab stop.
 
 ## Controls
 
@@ -31,7 +31,7 @@ A disc falls behind the tray in 185 to 455 ms, longer for a lower space. The com
 
 ## Full-screen
 
-The board grows to the space left by the other rows and never drops below 18 rem. The game scrolls when a short screen cannot hold every row. Escape and the same button leave full screen; a CSS viewport mode covers browsers that refuse it.
+The board grows to the space left by the other rows while each column stays at least 44 px wide. The game scrolls when a short screen cannot hold every row. Escape and the same button leave full screen; a CSS viewport mode covers browsers that refuse it.
 
 ## Copy, access and review
 
