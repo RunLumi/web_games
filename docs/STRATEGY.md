@@ -61,7 +61,7 @@ The game-facing adapter at `src/lib/game/platform.ts` has four calls: `gameReady
 
 ## Measuring 1,000 MAU honestly
 
-The game code sends no account-based `user_id` and no game-start, finish or state events. The GA4 web tag still uses its default pseudonymous browser client ID in a first-party `_ga` cookie to distinguish browser instances and sessions. That is not a verified person count across devices, and a pageview does not prove someone played. This setup cannot measure player MAU. Google documents the [GA4 client ID and data collection](https://support.google.com/analytics/answer/11593727?hl=en) and [first-party cookie use](https://support.google.com/analytics/answer/11397207).
+The game code sends no account-based `user_id` and no game-start, finish or state events. The GA4 web tag uses its default pseudonymous browser client ID in a first-party `_ga` cookie to distinguish browser instances and sessions. It can report browser-level user activity, but cannot distinguish a player from someone who only viewed the page or count one person across devices. Treat those numbers as a traffic proxy, not player MAU. Google documents [GA4 client IDs and data collection](https://support.google.com/analytics/answer/11593727?hl=en), [first-party cookie use](https://support.google.com/analytics/answer/11397207) and [user metrics](https://support.google.com/analytics/answer/12253918?hl=en).
 
 Before claiming MAU, decide:
 
