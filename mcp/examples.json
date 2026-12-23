@@ -54,5 +54,12 @@
     "moves": [40, 37, 12, 31, 36],
     "level": "medium",
     "seed": 1
+  },
+  "four-in-a-row": {
+    "action": "suggest",
+    "board": "standard",
+    "moves": [3, 0, 3, 1, 3],
+    "level": "medium",
+    "seed": 1
   }
 }

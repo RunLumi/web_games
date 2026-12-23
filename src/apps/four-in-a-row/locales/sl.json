@@ -1,0 +1,70 @@
+{
+  "name": "Štiri v vrsto",
+  "categoryName": "Igre za dva",
+  "title": "Štiri v vrsto na spletu | Proti računalniku ali za dva",
+  "summary": "Spuščaj žetone in poveži štiri: proti računalniku, na telefonu ali s povezavo.",
+  "description": "Spuščaj žetone v stolpce in prvi poveži štiri vodoravno, navpično ali diagonalno. Igraj proti računalniku na treh stopnjah, na enem telefonu ali s prijateljem prek povezave. Račun ni potreben.",
+  "keywords": "štiri v vrsto, 4 v vrsto igra, štiri v vrsto proti računalniku, 4 v vrsto za dva, štiri v vrsto s prijateljem",
+  "steps": [
+    "Izberi nasprotnika: računalnik, prijatelja na tem telefonu ali prijatelja prek povezave.",
+    "Prvi je na potezi X. Tapni stolpec, da spustiš žeton: pade na najnižje prosto mesto. Na zaslonu na dotik lahko tudi pridržiš prst, ga povlečeš na drug stolpec in spustiš.",
+    "Za zmago postavi štiri svoje žetone v vrsto vodoravno, navpično ali diagonalno."
+  ],
+  "example": "Če imaš v spodnji vrstici tri žetone drug ob drugem in sta oba konca prosta, zmagaš z naslednjo potezo, ker lahko nasprotnik zapre samo en konec.",
+  "faqs": [
+    {
+      "q": "Ali vedno zmaga tisti, ki začne?",
+      "a": "Samo ob popolni igri. Na običajni plošči s 7 stolpci in 6 vrsticami si lahko prvi igralec zagotovi zmago, če začne v srednjem stolpcu, vendar ljudje redko igrajo popolno. Proti računalniku se po vsaki končani igri izmenjujeta, kdo začne."
+    },
+    {
+      "q": "Kaj spremeni velika plošča?",
+      "a": "Ima 9 stolpcev in 7 vrstic namesto 7 stolpcev in 6 vrstic, zato je več prostora za postavljanje in zapiranje. Še vedno zmagajo štirje v vrsto."
+    },
+    {
+      "q": "Kako igram s prijateljem prek povezave?",
+      "a": "Naredi potezo, tapni »Pošlji potezo« in deli povezavo. Prijatelj jo odpre, odigra in ti pošlje nazaj novo povezavo. Poteze potujejo v povezavi, zato ne potrebujeta računov in ni treba, da sta na spletu hkrati."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Samo tvoje nastavitve in nize zmag proti računalniku, v tem brskalniku. Če po petih ali več svojih potezah zapustiš nedokončano igro, se trenutni niz zmag konča."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "processedLocally": "Igra ostane v tej napravi.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "turn": "Poteza",
+    "winner": "Zmaga:",
+    "draw": "Neodločeno.",
+    "newGame": "Nova igra",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "gameName": "Štiri v vrsto",
+    "boardLabel": "Plošča za štiri v vrsto",
+    "opponent": "Nasprotnik",
+    "computer": "Računalnik",
+    "onePhone": "En telefon",
+    "byLink": "Povezava",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "undo": "Razveljavi",
+    "you": "Ti",
+    "friend": "Prijatelj",
+    "sendMove": "Pošlji potezo",
+    "waiting": "Pošlji to potezo in počakaj na prijateljevo povezavo.",
+    "streak": "Niz zmag",
+    "best": "Rekord",
+    "largeBoard": "Velika plošča (9 × 7)",
+    "column": "Stolpec"
+  }
+}

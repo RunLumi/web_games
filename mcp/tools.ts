@@ -21,6 +21,12 @@ import {
   CELLS as ULTIMATE_CELLS,
   replay as replayUltimate,
 } from '../src/apps/ultimate-tic-tac-toe/rules.ts';
+import { chooseMove as chooseFourInARowMove } from '../src/apps/four-in-a-row/computer.ts';
+import {
+  MAX_CELLS as FOUR_IN_A_ROW_CELLS,
+  replay as replayFourInARow,
+  sizes as fourInARowSizes,
+} from '../src/apps/four-in-a-row/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -442,6 +448,63 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid ultimate tic-tac-toe request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'four-in-a-row',
+    {
+      title: 'Four in a row rules',
+      description:
+        'Replay a bounded list of columns in a drop-disc four-in-a-row game and return the board and the result, or suggest one column for the side to move at the easy or medium level. X moves first. The standard board has 7 columns and 6 rows, the large one 9 columns and 7 rows. This tool does not connect players or save games.',
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        board: z.enum(['standard', 'large']).default('standard'),
+        moves: z
+          .array(
+            z
+              .number()
+              .int()
+              .min(0)
+              .max(fourInARowSizes.large.columns - 1),
+          )
+          .max(FOUR_IN_A_ROW_CELLS)
+          .default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, board, moves, level, seed }) => {
+      try {
+        const state = replayFourInARow(board, moves);
+        const { columns, rows } = fourInARowSizes[board];
+        const marks = state.board.map((space) => '.XO'[space]).join('');
+        const result = {
+          coordinateSystem:
+            'moves and suggestion are columns from 0 at the left; board lists the rows from the top; line holds row × columns + column, from 0 at the top left',
+          columns,
+          rows,
+          status: state.status,
+          turn: state.status === 'playing' ? (moves.length % 2 === 0 ? 'X' : 'O') : null,
+          winner: state.status === 'won' ? (moves.length % 2 === 0 ? 'O' : 'X') : null,
+          moves: moves.length,
+          board: Array.from({ length: rows }, (_, row) =>
+            marks.slice(row * columns, (row + 1) * columns),
+          ),
+          line: state.line,
+          ...(action === 'suggest' ? { suggestion: chooseFourInARowMove(state, level, seed) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid four-in-a-row request.',
             },
           ],
         };

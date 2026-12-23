@@ -1,0 +1,70 @@
+{
+  "name": "Četiri u nizu",
+  "categoryName": "Igre za dvoje",
+  "title": "Četiri u nizu | Igraj protiv računara ili sa drugarom",
+  "summary": "Ubacuj žetone i složi četiri: protiv računara, na jednom telefonu ili linkom.",
+  "description": "Ubacuj žetone u kolone i prvi složi četiri vodoravno, uspravno ili dijagonalno. Igraj protiv računara na tri nivoa, udvoje na jednom telefonu ili sa drugarom preko linka. Nalog nije potreban.",
+  "keywords": "četiri u nizu, 4 u nizu igrica, četiri u nizu protiv računara, 4 u nizu za dvoje, četiri u nizu sa drugarom",
+  "steps": [
+    "Izaberi protivnika: računar, drugara na ovom telefonu ili drugara preko linka.",
+    "X igra prvi. Dodirni kolonu da ubaciš žeton: on pada na najniže slobodno mesto. Na ekranu na dodir možeš i da zadržiš prst, prevučeš ga do druge kolone i pustiš.",
+    "Za pobedu složi četiri svoja žetona vodoravno, uspravno ili dijagonalno."
+  ],
+  "example": "Ako imaš tri žetona jedan do drugog u donjem redu, a oba kraja su slobodna, pobeđuješ sledećim potezom jer protivnik može da blokira samo jedan kraj.",
+  "faqs": [
+    {
+      "q": "Da li uvek pobeđuje onaj ko igra prvi?",
+      "a": "Samo uz savršenu igru. Na uobičajenoj tabli sa 7 kolona i 6 redova prvi igrač može sebi da obezbedi pobedu ako počne u srednjoj koloni, ali ljudi retko igraju savršeno. Protiv računara se posle svake završene igre smenjujete u tome ko igra prvi."
+    },
+    {
+      "q": "Šta menja velika tabla?",
+      "a": "Ima 9 kolona i 7 redova umesto 7 kolona i 6 redova, pa ima više mesta za slaganje i blokiranje. I dalje pobeđuju četiri u nizu."
+    },
+    {
+      "q": "Kako da igram sa drugarom preko linka?",
+      "a": "Odigraj potez, dodirni „Pošalji potez“ i podeli link. Drugar ga otvori, odigra i vrati ti novi link. Potezi putuju unutar linka, pa vam ne trebaju nalozi niti da budete na mreži u isto vreme."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo tvoja podešavanja i nizove pobeda protiv računara, u ovom pregledaču. Ako napustiš nezavršenu igru posle pet ili više svojih poteza, trenutni niz pobeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobeđuje:",
+    "draw": "Nerešeno.",
+    "newGame": "Nova igra",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "gameName": "Četiri u nizu",
+    "boardLabel": "Tabla za četiri u nizu",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan telefon",
+    "byLink": "Preko linka",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "undo": "Opozovi",
+    "you": "Ti",
+    "friend": "Drugar",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošalji ovaj potez, pa sačekaj drugarov link.",
+    "streak": "Niz pobeda",
+    "best": "Rekord",
+    "largeBoard": "Velika tabla (9 × 7)",
+    "column": "Kolona"
+  }
+}

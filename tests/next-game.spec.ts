@@ -45,6 +45,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'four-in-a-row',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'One phone');
+      for (const column of [3, 0, 3, 0, 3, 0, 3])
+        await page.locator(`[data-column="${column}"]`).click();
+    },
+  },
+  {
     slug: 'hex-path-blocker',
     replay: 'New game',
     finish: async (page) => {

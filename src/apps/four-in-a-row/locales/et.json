@@ -1,0 +1,70 @@
+{
+  "name": "Neli reas",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Neli reas võrgus | Arvuti vastu või kahele mängijale",
+  "summary": "Lase kettad alla ja saa neli ritta: arvuti vastu, ühes telefonis või lingiga.",
+  "description": "Lase kettaid ruudustikku ja saa esimesena neli ritta: rõhtsalt, püsti või diagonaalis. Mängi arvuti vastu kolmel tasemel, jagage üht telefoni või saada käigud sõbrale linkidena. Kontot pole vaja.",
+  "keywords": "neli reas, 4 reas mäng, neli ritta arvuti vastu, 4 reas kahele mängijale, neli reas sõbraga",
+  "steps": [
+    "Vali vastane: arvuti, sõber selles telefonis või sõber lingi kaudu.",
+    "X alustab. Puuduta veergu, et ketas alla lasta; see maandub kõige alumisele vabale kohale. Puuteekraanil võid ka sõrme all hoida, teisele veerule libistada ja lahti lasta.",
+    "Võitmiseks saa neli oma ketast ritta kas rõhtsalt, püsti või diagonaalis."
+  ],
+  "example": "Kui sul on alumises reas kolm ketast kõrvuti ja mõlemad otsad on vabad, võidad järgmise käiguga, sest vastane saab sulgeda ainult ühe otsa.",
+  "faqs": [
+    {
+      "q": "Kas alustaja võidab alati?",
+      "a": "Ainult täiusliku mänguga. Tavalisel laual, kus on 7 veergu ja 6 rida, saab esimene mängija võidu kindlustada, kui alustab keskmisest veerust, kuid inimesed mängivad harva täiuslikult. Arvuti vastu alustate pärast iga lõpetatud mängu kordamööda."
+    },
+    {
+      "q": "Mida suur laud muudab?",
+      "a": "Sellel on 7 veeru ja 6 rea asemel 9 veergu ja 7 rida, nii et ehitamiseks ja blokeerimiseks on rohkem ruumi. Võidab endiselt neli reas."
+    },
+    {
+      "q": "Kuidas mängida sõbraga lingi kaudu?",
+      "a": "Tee oma käik, vajuta „Saada käik“ ja jaga linki. Sõber avab selle, mängib ja saadab uue lingi tagasi. Käigud liiguvad lingi sees, nii et kontosid pole vaja ega pea ka korraga võrgus olema."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu seaded ja võiduseeriad arvuti vastu, siinses brauseris. Pooleli mängust lahkumine pärast seda, kui oled teinud vähemalt viis oma käiku, lõpetab käimasoleva võiduseeria."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "turn": "Käik",
+    "winner": "Võidab:",
+    "draw": "Viik.",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "gameName": "Neli reas",
+    "boardLabel": "Neli reas mängulaud",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "byLink": "Lingiga",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "undo": "Võta tagasi",
+    "you": "Sina",
+    "friend": "Sõber",
+    "sendMove": "Saada käik",
+    "waiting": "Saada see käik ja oota siis sõbra linki.",
+    "streak": "Võiduseeria",
+    "best": "Parim",
+    "largeBoard": "Suur laud (9 × 7)",
+    "column": "Veerg"
+  }
+}

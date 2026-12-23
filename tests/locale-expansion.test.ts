@@ -46,6 +46,7 @@ const addedLocaleIds = [
 
 const gameSlugs = [
   'dots-and-boxes',
+  'four-in-a-row',
   'gomoku',
   'hex-path-blocker',
   'mental-math-sprint',

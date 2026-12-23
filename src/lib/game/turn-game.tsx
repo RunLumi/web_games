@@ -62,6 +62,8 @@ type TurnGameProps<R extends string, G extends Turns<R>> = Pick<AppProps, 'lang'
   hint?: (game: G) => ReactNode;
   /** Extra fields for `render_game_to_text`. */
   describe: (game: G) => Record<string, unknown>;
+  /** False when a touch plays at once, so there is no aimed square to confirm. */
+  hasPlaceButton?: boolean;
   children: (view: BoardView<G>) => ReactNode;
 };
 
@@ -77,6 +79,9 @@ type Match<G> = {
 
 /** From here on, walking away from the computer counts as a loss. */
 const MOVES_THAT_COMMIT = 5;
+
+const ownMoveCount = (moveCount: number, side: Side) =>
+  Math.floor((moveCount + (side === 1 ? 1 : 0)) / 2);
 
 const randomSeed = () => crypto.getRandomValues(new Uint32Array(1))[0];
 
@@ -95,6 +100,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   boardNews,
   hint,
   describe,
+  hasPlaceButton = true,
   children,
 }: TurnGameProps<R, G>) {
   const newMatch = (mode: Mode, rule: R, mySide: Side = 1): Match<G> => ({
@@ -132,17 +138,31 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   const isUnderway = playing && (mode === 'computer' ? game.moves.length > 1 : game.moves.length > 0);
   const mustSend = mode === 'byLink' && myMoves > 0;
   const streak = record.streaks[level];
-  const ownMoves = Math.floor((game.moves.length + (mySide === 1 ? 1 : 0)) / 2);
   /** Take turns going first against the computer, but only after a finished game. */
   const nextSide: Side = mode !== 'computer' ? 1 : playing ? mySide : mySide === 1 ? 2 : 1;
 
-  function saveRecord(changed: TurnRecord<R>) {
-    setRecord(changed);
+  function store(changed: TurnRecord<R>) {
     try {
       window.localStorage.setItem(engine.storageKey, JSON.stringify(changed));
     } catch {
       // The streak then lasts only as long as this page.
     }
+  }
+
+  function saveRecord(changed: TurnRecord<R>) {
+    setRecord(changed);
+    store(changed);
+  }
+
+  const isCommitted = (changed: G) =>
+    mode === 'computer' &&
+    changed.status === 'playing' &&
+    ownMoveCount(changed.moves.length, mySide) >= MOVES_THAT_COMMIT;
+
+  /** Store a committed game as lost until it ends, so closing or reloading the page also leaves it. */
+  function storeWhilePlaying(changed: G) {
+    if (mode !== 'computer') return;
+    store(isCommitted(changed) ? recordResult(record, level, 'lost') : record);
   }
 
   function clearTurn() {
@@ -163,14 +183,17 @@ export function TurnGame<R extends string, G extends Turns<R>>({
 
   useEffect(() => {
     void platform.gameReady();
-    let saved: string | null = null;
-    try {
-      saved = window.localStorage.getItem(engine.storageKey);
-    } catch {
-      // Storage is optional.
-    }
-    const loaded = parseRecord(saved, engine.rules, defaultRule);
-    setRecord(loaded);
+    const readRecord = () => {
+      let saved: string | null = null;
+      try {
+        saved = window.localStorage.getItem(engine.storageKey);
+      } catch {
+        // Storage is optional.
+      }
+      const loaded = parseRecord(saved, engine.rules, defaultRule);
+      setRecord(loaded);
+      return loaded;
+    };
 
     const openLink = () => {
       const { hash } = window.location;
@@ -178,12 +201,14 @@ export function TurnGame<R extends string, G extends Turns<R>>({
       if (hash && hash === openedLink.current) return true;
       const linked = engine.readMoves(hash);
       if (linked) {
+        // Opening a link leaves the game on the page, which is stored as lost once it counts.
+        readRecord();
         start(linkedMatch(linked));
         openedLink.current = hash;
       }
       return Boolean(linked);
     };
-    if (!openLink()) start(newMatch('computer', loaded.rule));
+    if (!openLink()) start(newMatch('computer', readRecord().rule));
     window.addEventListener('hashchange', openLink);
     return () => {
       window.removeEventListener('hashchange', openLink);
@@ -218,7 +243,10 @@ export function TurnGame<R extends string, G extends Turns<R>>({
     if (!game.moves.length) void platform.gameplayStart();
     setMatch({ ...match, game: changed });
     clearTurn();
-    if (changed.status === 'playing') return;
+    if (changed.status === 'playing') {
+      storeWhilePlaying(changed);
+      return;
+    }
     void platform.gameplayStop();
     if (mode !== 'computer') return;
     const outcome =
@@ -241,7 +269,9 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   function undo() {
     // Against the computer, take back its reply too, so it is the player's turn again.
     const steps = mode === 'computer' && turn === mySide ? 2 : 1;
-    setMatch({ ...match, game: engine.replay(game.rule, game.moves.slice(0, -steps)) });
+    const changed = engine.replay(game.rule, game.moves.slice(0, -steps));
+    setMatch({ ...match, game: changed });
+    storeWhilePlaying(changed);
     clearTurn();
   }
 
@@ -252,7 +282,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
       : myMoves > 0);
 
   function newGame() {
-    if (mode === 'computer' && playing && ownMoves >= MOVES_THAT_COMMIT) {
+    if (isCommitted(game)) {
       saveRecord(recordResult(record, level, 'lost'));
     }
     // A link game keeps the rule both players just used.
@@ -347,15 +377,17 @@ export function TurnGame<R extends string, G extends Turns<R>>({
       {children(view)}
 
       <div className={`${prefix}-actions`}>
-        <button
-          className={`${prefix}-button ${prefix}-place`}
-          type="button"
-          disabled={aim === null}
-          onClick={() => aim !== null && play(aim)}
-        >
-          <IconCheck size={20} aria-hidden="true" />
-          {ui.place}
-        </button>
+        {hasPlaceButton && (
+          <button
+            className={`${prefix}-button ${prefix}-place`}
+            type="button"
+            disabled={aim === null}
+            onClick={() => aim !== null && play(aim)}
+          >
+            <IconCheck size={20} aria-hidden="true" />
+            {ui.place}
+          </button>
+        )}
         {mustSend && (
           <button
             className={`${prefix}-button ${prefix}-main`}

@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 8 |
+| Games enabled for static builds | 9 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -74,7 +74,8 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 | G479 | Trap the cat, one-player hexagon puzzle | [hex-path-blocker](../src/apps/hex-path-blocker/meta.ts) | [Beacon Trace](../src/apps/hex-path-blocker/DESIGN.md) | 122 | Machine-draft; tester review pending | Original seeded pathfinding rules; no external board or word data | Deployed; 122 locale routes read back; MCP rules previously verified |
 | G093 | Vietnamese daily word guess, six Vietnamese letters | [vietnamese-daily-word-guess](../src/apps/vietnamese-daily-word-guess/meta.ts) | [Cedar Grid](../src/apps/vietnamese-daily-word-guess/DESIGN.md) | 122 | Machine-draft; native word-list review pending | GPL-2.0 source pinned in `content/SOURCES.md`; 87 daily answer candidates | Deployed; 122 locale routes read back; Vietnamese word-list review pending |
 | G106 | Gomoku (five in a row, cờ caro): computer, one phone or link | [gomoku](../src/apps/gomoku/meta.ts) | [Jade Court](../src/apps/gomoku/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/gomoku/rules.ts) and [computer.ts](../src/apps/gomoku/computer.ts); no external content | Deployed; 122 locale routes |
-| G109 | Ultimate tic-tac-toe (super tic-tac-toe, nine boards): computer, one phone or link | [ultimate-tic-tac-toe](../src/apps/ultimate-tic-tac-toe/meta.ts) | [Nine Courtyards](../src/apps/ultimate-tic-tac-toe/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/ultimate-tic-tac-toe/rules.ts) and [computer.ts](../src/apps/ultimate-tic-tac-toe/computer.ts); no external content | In source; deploys when merged |
+| G109 | Ultimate tic-tac-toe (super tic-tac-toe, nine boards): computer, one phone or link | [ultimate-tic-tac-toe](../src/apps/ultimate-tic-tac-toe/meta.ts) | [Nine Courtyards](../src/apps/ultimate-tic-tac-toe/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/ultimate-tic-tac-toe/rules.ts) and [computer.ts](../src/apps/ultimate-tic-tac-toe/computer.ts); no external content | Deployed; 122 locale routes |
+| G108, G316 | Four in a row (drop discs, 7 × 6 or 9 × 7): computer, one phone or link | [four-in-a-row](../src/apps/four-in-a-row/meta.ts) | [Biscuit Tray](../src/apps/four-in-a-row/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/four-in-a-row/rules.ts) and [computer.ts](../src/apps/four-in-a-row/computer.ts); no external content; brand names are kept out by a test | In source; deploys when merged |
 
 ## Legacy utility source
 
