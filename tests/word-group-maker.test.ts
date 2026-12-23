@@ -13,6 +13,20 @@ import {
   toggleWord,
   wordAt,
 } from '../src/apps/word-group-maker/rules.ts';
+import {
+  currentStreak,
+  dailyPuzzle,
+  dayNumber,
+  emptyDailyRecord,
+  parseDailyRecord,
+  puzzleNumber,
+  recordGuess,
+  resultRows,
+  resumeDaily,
+  type DailyCopy,
+  type DailyPack,
+  type DailyRecord,
+} from '../src/apps/word-group-maker/daily.ts';
 import { nextReadyPuzzle, type WordPack } from '../src/apps/word-group-maker/ready.ts';
 
 const groups = [
@@ -31,6 +45,13 @@ const packDir = new URL('../src/apps/word-group-maker/word-packs/', import.meta.
 
 function packFor(locale: string): WordPack {
   return JSON.parse(readFileSync(new URL(`${locale}.json`, packDir), 'utf8'));
+}
+
+const dailyDir = new URL('../src/apps/word-group-maker/daily-packs/', import.meta.url);
+const dailyLocales = readdirSync(dailyDir).map((file) => file.replace('.json', ''));
+
+function dailyFor(locale: string): DailyPack {
+  return JSON.parse(readFileSync(new URL(`${locale}.json`, dailyDir), 'utf8'));
 }
 
 const normalized = (word: string) => word.normalize('NFKC').trim().toLowerCase();
@@ -232,4 +253,155 @@ test('the page is named and titled as a game people can play', () => {
     );
   }
   assert.match(copyFor('en').title, /^Word Grouping Game/);
+});
+
+const DAY = dayNumber(new Date(2026, 11, 24, 12));
+
+/** Three words of one open group and one of another. */
+function chooseWrong(state: ReturnType<typeof createGame>) {
+  const open = state.wordOrder.map((_, position) => position);
+  const [first, second] = [0, 1, 2, 3]
+    .filter((group) => !state.solvedGroups.includes(group))
+    .map((group) => open.filter((position) => wordAt(state, position).groupIndex === group));
+  return [...first.slice(0, 3), second[0]].reduce(toggleWord, state);
+}
+
+/** Play a day. Each step is a group index, or -1 for a wrong group. */
+function playDay(record: DailyRecord, day: number, steps: number[], pack = dailyFor('en')) {
+  let game = resumeDaily(pack, day, record);
+  for (const step of steps) {
+    game = step < 0 ? chooseWrong(game) : chooseGroup(game, step);
+    const { selected } = game;
+    game = checkSelection(game).state;
+    record = recordGuess(record, day, pack.puzzles.length, selected, game);
+  }
+  return { record, game };
+}
+
+test('daily puzzles exist only where a month of them is ready, and none repeats in that month', () => {
+  assert.deepEqual(dailyLocales.sort(), ['de', 'en', 'es-419', 'es-es', 'pt-br', 'pt-pt']);
+  const copy = JSON.parse(
+    readFileSync(new URL('../src/apps/word-group-maker/daily-copy.json', import.meta.url), 'utf8'),
+  ) as Record<string, DailyCopy>;
+  assert.deepEqual(Object.keys(copy).sort(), dailyLocales);
+  for (const locale of dailyLocales) {
+    assert.deepEqual(Object.keys(copy[locale]), Object.keys(copy.en), `${locale} label keys`);
+    assert.ok(
+      Object.values(copy[locale]).every((label) => label.trim()),
+      `${locale} has no label`,
+    );
+    const { puzzles } = dailyFor(locale);
+    assert.ok(puzzles.length >= 30, `${locale} needs at least 30 daily puzzles`);
+    const ready = (packFor(locale).puzzles ?? []).map((puzzle) =>
+      puzzle.map(({ words }) => [...words].sort().join()).sort(),
+    );
+    const groupKeys = new Set<string>();
+    for (const [index, puzzle] of puzzles.entries()) {
+      createPuzzle(1, puzzle);
+      const words = puzzle.flatMap((group) => group.words);
+      for (const word of words) {
+        assert.ok([...word].length <= 13, `${locale} ${index + 1}: ${word} is too long`);
+      }
+      for (const { label, words: groupWords } of puzzle) {
+        groupKeys.add(groupWords.map(normalized).sort().join());
+        const parts = normalized(label).split(/[^\p{L}]+/u);
+        for (const word of words) {
+          assert.ok(!parts.includes(normalized(word)), `${locale} ${index + 1}: ${label} has ${word}`);
+        }
+      }
+      const key = puzzle.map(({ words: own }) => [...own].sort().join()).sort();
+      assert.ok(!ready.some((other) => other.join('|') === key.join('|')), `${locale} ${index + 1}`);
+    }
+    assert.equal(groupKeys.size, puzzles.length * 4, `${locale} repeats a group`);
+  }
+});
+
+test('a daily puzzle is fixed by its date and changes at local midnight', () => {
+  const pack = dailyFor('en');
+  assert.equal(dayNumber(new Date(2026, 11, 24, 0, 0)), DAY);
+  assert.equal(dayNumber(new Date(2026, 11, 24, 23, 59)), DAY);
+  assert.equal(dayNumber(new Date(2026, 11, 25, 0, 0)), DAY + 1);
+  assert.equal(puzzleNumber(DAY), 1);
+  assert.equal(puzzleNumber(DAY + 40), 41);
+  assert.equal(puzzleNumber(DAY - 3), 1);
+  assert.deepEqual(dailyPuzzle(pack, DAY), dailyPuzzle(pack, DAY));
+  const month = Array.from({ length: 30 }, (_, day) =>
+    dailyPuzzle(pack, DAY + day).groups[0].words.join(),
+  );
+  assert.equal(new Set(month).size, 30);
+  const orders = Array.from({ length: 30 }, (_, day) =>
+    createGame(dailyPuzzle(pack, DAY + day)).wordOrder.join(),
+  );
+  assert.equal(new Set(orders).size, 30);
+  dailyPuzzle(pack, DAY - 45); // A clock set in the past still gets a puzzle.
+});
+
+test('the daily round continues after a reload and cannot be played twice', () => {
+  const started = playDay(emptyDailyRecord, DAY, [2, -1]);
+  const saved = parseDailyRecord(JSON.stringify(started.record));
+  assert.deepEqual(saved, started.record);
+  assert.deepEqual(resumeDaily(dailyFor('en'), DAY, saved), started.game);
+  assert.equal(saved.finished, false);
+
+  const done = playDay(saved, DAY, [0, 1, 3]);
+  assert.equal(done.game.status, 'won');
+  assert.equal(done.record.finished, true);
+  assert.equal(resumeDaily(dailyFor('en'), DAY, done.record).status, 'won');
+  assert.equal(resumeDaily(dailyFor('en'), DAY + 1, done.record).status, 'playing');
+  assert.equal(resumeDaily(dailyFor('en'), DAY, { ...done.record, size: 31 }).status, 'playing');
+});
+
+test('the streak counts solved days in a row and ends with a loss or a missed day', () => {
+  const win = [0, 1, 2, 3];
+  let record = playDay(emptyDailyRecord, DAY, win).record;
+  record = playDay(record, DAY + 1, [-1, ...win]).record;
+  record = playDay(record, DAY + 2, win).record;
+  assert.equal(currentStreak(record, DAY + 2), 3);
+  assert.equal(currentStreak(record, DAY + 3), 3, 'today can still be played');
+  assert.equal(currentStreak(record, DAY + 4), 0, 'a day was missed');
+  const late = playDay(record, DAY + 4, win).record;
+  assert.deepEqual([late.streak, late.best], [1, 3]);
+  const lost = playDay(record, DAY + 3, [0, -1, -1, 1, -1, -1]);
+  assert.equal(lost.game.status, 'lost');
+  assert.equal(lost.record.finished, true);
+  assert.deepEqual([currentStreak(lost.record, DAY + 3), lost.record.best], [0, 3]);
+  // New puzzles added on the same day must not count that day twice or take it back.
+  const { game } = playDay(emptyDailyRecord, DAY + 2, win);
+  assert.equal(recordGuess(record, DAY + 2, 31, [0, 1, 2, 3], game).streak, 3);
+  const { game: lostGame } = playDay(emptyDailyRecord, DAY + 2, [-1, -1, -1, -1]);
+  assert.equal(recordGuess(record, DAY + 2, 31, [0, 1, 2, 3], lostGame).streak, 3);
+});
+
+test('the shared result shows the round without any words', () => {
+  const { record, game } = playDay(emptyDailyRecord, DAY, [1, -1, 0, 3, 2]);
+  const rows = resultRows(game, record.guesses);
+  assert.deepEqual(rows[0], '🟪🟪🟪🟪');
+  assert.equal(rows[1].length, rows[0].length);
+  assert.equal(new Set(rows[1]).size, new Set('🟩🟧').size);
+  assert.deepEqual(rows.slice(2), ['🟩🟩🟩🟩', '🟦🟦🟦🟦', '🟧🟧🟧🟧']);
+});
+
+test('damaged daily storage gives a clean record', () => {
+  const { record } = playDay(emptyDailyRecord, DAY, [0, -1]);
+  for (const saved of [
+    null,
+    '',
+    '{',
+    '[]',
+    '7',
+    JSON.stringify({ ...record, guesses: [[0, 1, 2, 16]] }),
+    JSON.stringify({ ...record, guesses: [[0, 0, 1, 2]] }),
+    JSON.stringify({ ...record, guesses: Array(8).fill([0, 1, 2, 3]) }),
+    JSON.stringify({ ...record, streak: 2, best: 1 }),
+    JSON.stringify({ ...record, day: -1 }),
+    JSON.stringify({ ...record, finished: 'yes' }),
+  ]) {
+    assert.deepEqual(parseDailyRecord(saved), emptyDailyRecord, String(saved));
+  }
+  // Well-formed guesses that no round allows: five times the same solved group.
+  const guess = record.guesses[0];
+  const impossible = { ...record, guesses: [guess, guess] };
+  const resumed = resumeDaily(dailyFor('en'), DAY, impossible);
+  assert.equal(resumed.status, 'playing');
+  assert.ok(resumed.solvedGroups.length <= 1);
 });
