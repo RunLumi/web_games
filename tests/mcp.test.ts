@@ -180,6 +180,44 @@ for (const mode of ['stdio', 'http'])
     const privateText = JSON.parse(textContent(privateCard));
     assert.deepEqual(Object.keys(privateText).sort(), ['playerNumber', 'role', 'word']);
     assert.equal(privateText.playerNumber, 2);
+    const blankCards = await Promise.all(
+      Array.from({ length: 12 }, (_, index) =>
+        client.callTool({
+          name: 'secret-word-party',
+          arguments: {
+            action: 'reveal-player',
+            seed: 42,
+            playerCount: 12,
+            imposterMode: 'none',
+            playerNumber: index + 1,
+            wordPair: ['tea', 'coffee'],
+          },
+        }),
+      ),
+    );
+    const cardFor = async (imposterMode?: string) =>
+      Promise.all(
+        [1, 2, 3].map(async (playerNumber) =>
+          JSON.parse(
+            textContent(
+              await client.callTool({
+                name: 'secret-word-party',
+                arguments: {
+                  action: 'reveal-player',
+                  seed: 42,
+                  playerCount: 3,
+                  playerNumber,
+                  wordPair: ['tea', 'coffee'],
+                  ...(imposterMode && { imposterMode }),
+                },
+              }),
+            ),
+          ),
+        ),
+      );
+    assert.deepEqual(await cardFor('hint'), await cardFor());
+    const blankWords = blankCards.map((card) => JSON.parse(textContent(card)).word);
+    assert.equal(blankWords.filter((word) => word === '').length, 1);
     const missingPair = await client.callTool({
       name: 'secret-word-party',
       arguments: { action: 'reveal-player', seed: 42, playerCount: 5, playerNumber: 2 },

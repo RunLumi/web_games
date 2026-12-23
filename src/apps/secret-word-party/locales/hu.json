@@ -3,10 +3,10 @@
   "categoryName": "Partijátékok és továbbadós játékok",
   "title": "Imposztor játék szavakkal | Ingyen, egy telefonon",
   "summary": "Adjátok körbe a telefont: mindenki ugyanazt a szót látja, az imposztor viszont egy hasonlót.",
-  "description": "Ingyenes imposztor játék szavakkal 3–8 játékosnak, egyetlen telefonon. Mindenki titokban látja a szavát, az imposztor hasonlót kap. Beszéljétek meg, szavazzatok, majd fedjétek fel a kártyákat.",
+  "description": "Ingyenes imposztor játék szavakkal 3–12 játékosnak, egyetlen telefonon. Mindenki titokban látja a szavát, az imposztor hasonlót kap. Beszéljétek meg, szavazzatok, majd fedjétek fel a kártyákat.",
   "keywords": "imposztor játék szavakkal, imposztor játék, partijáték egy telefonon",
   "steps": [
-    "Válassz ki 3-8 játékost, és kezdd el a kört.",
+    "Válassz ki 3-12 játékost, és kezdd el a kört.",
     "Add át a telefont, hogy minden játékos privátban lásson egy szót.",
     "Beszéljétek meg, szavazzatok hangosan, majd fedjétek fel a kártyákat."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "A játékosoknak külön telefonra van szükségük?",
       "a": "Nem. Az egész kör egy telefonon marad; nem használ fiókot vagy szervert."
+    },
+    {
+      "q": "Mit lát az imposztor?",
+      "a": "Minden kör előtt ti választotok: hasonló szó anélkül, hogy tudná a szerepét, csak egy támpont, vagy semmilyen szó."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "A szerepek felfedése",
     "undercover": "Különböző szavak",
     "pairPackError": "A helyi szócsomag betöltése nem sikerült.",
-    "stepStart": "Válassz ki 3-8 játékost, és kezdd el a kört.",
+    "stepStart": "Válassz ki 3-12 játékost, és kezdd el a kört.",
     "stepPass": "Add át a telefont, hogy minden játékos privátban lásson egy szót.",
     "stepDiscuss": "Beszéljétek meg, szavazzatok hangosan, majd fedjétek fel a kártyákat.",
     "faqAnswer": "Nem. Az egész kör egy telefonon marad; nem használ fiókot vagy szervert.",
     "faqQuestion": "A játékosoknak külön telefonra van szükségük?",
     "example": "A legtöbb játékos teát lát; az egyik játékos kávét lát.",
-    "start": "Indítás"
+    "start": "Indítás",
+    "imposterSees": "Mit lát az imposztor?",
+    "modeSimilar": "Hasonló szó",
+    "modeHint": "Támpont",
+    "modeNone": "Nincs szó",
+    "imposter": "Imposztor",
+    "youAreImposter": "Te vagy az imposztor"
   },
   "wordPairs": [
     ["macska", "kutya"],

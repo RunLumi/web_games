@@ -6,7 +6,7 @@
   "description": "Ẹ máa gbé fóònù kan yí ká: ọ̀pọ̀ òṣèré gba ọ̀rọ̀ kan, ẹnì kan sì gba ọ̀rọ̀ tó jọ ọ́. jiroro, dibo jade, lẹhinna ṣafihan awọn kaadi naa.",
   "keywords": "Ere party ọrọ asiri",
   "steps": [
-    "Yan awọn oṣere 3 si 8 ki o bẹrẹ yika.",
+    "Yan awọn oṣere 3 si 12 ki o bẹrẹ yika.",
     "Fi foonu si ayika ki ẹrọ orin kọọkan le rii ọrọ kan ni ikọkọ.",
     "jiroro, dibo jade, lẹhinna ṣafihan awọn kaadi naa."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Ṣe awọn ẹrọ orin nilo awọn foonu lọtọ bi?",
       "a": "Bẹẹkọ. Gbogbo yika duro lori foonu kan; ko si iroyin tabi olupin ti a lo."
+    },
+    {
+      "q": "Kí ni ẹlẹ́tàn rí?",
+      "a": "Ẹ máa yàn kí ìpele kọ̀ọ̀kan tó bẹ̀rẹ̀: ọ̀rọ̀ tó jọra láìsọ fún un, àmì nìkan, tàbí kò sí ọ̀rọ̀ rárá."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Ṣafihan awọn ipa",
     "undercover": "Ọrọ oriṣiriṣi",
     "pairPackError": "Ọrọ agbegbe ko le ṣe kojọpọ.",
-    "stepStart": "Yan awọn oṣere 3 si 8 ki o bẹrẹ yika.",
+    "stepStart": "Yan awọn oṣere 3 si 12 ki o bẹrẹ yika.",
     "stepPass": "Fi foonu si ayika ki ẹrọ orin kọọkan le rii ọrọ kan ni ikọkọ.",
     "stepDiscuss": "jiroro, dibo jade, lẹhinna ṣafihan awọn kaadi naa.",
     "faqAnswer": "Bẹẹkọ. Gbogbo yika duro lori foonu kan; ko si iroyin tabi olupin ti a lo.",
     "faqQuestion": "Ṣe awọn ẹrọ orin nilo awọn foonu lọtọ bi?",
     "example": "Ọpọlọpọ awọn ẹrọ orin wo tii; ọkan player ri kofi.",
-    "start": "Bẹ̀rẹ̀"
+    "start": "Bẹ̀rẹ̀",
+    "imposterSees": "Kí ni ẹlẹ́tàn rí?",
+    "modeSimilar": "Ọ̀rọ̀ tó jọra",
+    "modeHint": "Àmì",
+    "modeNone": "Kò sí ọ̀rọ̀",
+    "imposter": "Ẹlẹ́tàn",
+    "youAreImposter": "Ìwọ ni ẹlẹ́tàn náà"
   },
   "wordPairs": [
     ["ologbo", "aja"],

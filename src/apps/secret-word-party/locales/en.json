@@ -3,10 +3,10 @@
   "categoryName": "Party and pass-and-play",
   "title": "Imposter word game | Free Party Game on One Phone",
   "summary": "Pass one phone around: everyone sees the same word, except the imposter, who sees a related one.",
-  "description": "Free imposter word game for 3 to 8 players on one phone. Everyone privately sees a word, but the imposter gets a related one. Discuss, vote, then reveal. No app or account.",
+  "description": "Free imposter word game for 3 to 12 players on one phone. The imposter gets a similar word, only a hint, or no word at all. Discuss, vote, then reveal. No app or account.",
   "keywords": "imposter word game, impostor word game, imposter word game online, secret word party game, pass and play party game",
   "steps": [
-    "Choose 3 to 8 players and start the round.",
+    "Choose 3 to 12 players and start the round.",
     "Pass the phone so each player can privately see one word.",
     "Discuss, vote out loud, then reveal the cards."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Do players need separate phones?",
       "a": "No. The whole round stays on one phone; no account or server is used."
+    },
+    {
+      "q": "What does the imposter see?",
+      "a": "You choose before each round: a similar word without being told, only a hint, or no word at all."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Reveal the roles",
     "undercover": "Different word",
     "pairPackError": "The local word pack could not be loaded.",
-    "stepStart": "Choose 3 to 8 players and start the round.",
+    "stepStart": "Choose 3 to 12 players and start the round.",
     "stepPass": "Hand the phone around so each player can privately see one word.",
     "stepDiscuss": "Discuss, vote out loud, then reveal the cards.",
     "faqAnswer": "No. The whole round stays on one phone; no account or server is used.",
     "faqQuestion": "Do players need separate phones?",
-    "example": "Most players see tea; one player sees coffee."
+    "example": "Most players see tea; one player sees coffee.",
+    "imposterSees": "What does the imposter see?",
+    "modeSimilar": "Similar word",
+    "modeHint": "Hint",
+    "modeNone": "No word",
+    "imposter": "Imposter",
+    "youAreImposter": "You are the imposter"
   },
   "wordPairs": [
     ["cat", "dog"],

@@ -6,7 +6,7 @@
   "description": "Nododiet vienu tālruni: lielākā daļa spēlētāju saņem vienu vārdu, bet viens saņem saistītu vārdu. Apspriediet, balsojiet skaļi un pēc tam atklājiet kārtis.",
   "keywords": "Slepeno vārdu ballīšu spēle",
   "steps": [
-    "Izvēlieties 3 līdz 8 spēlētājus un sāciet kārtu.",
+    "Izvēlieties 3 līdz 12 spēlētājus un sāciet kārtu.",
     "Novietojiet tālruni, lai katrs spēlētājs varētu privāti redzēt vienu vārdu.",
     "Apspriediet, balsojiet skaļi un pēc tam atklājiet kārtis."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Vai spēlētājiem ir nepieciešami atsevišķi tālruņi?",
       "a": "Nē. Visa kārta paliek vienā tālrunī; netiek izmantots neviens konts vai serveris."
+    },
+    {
+      "q": "Ko redz viltvārdis?",
+      "a": "Pirms katras kārtas izvēlaties: līdzīgs vārds, viņam to nepasakot, tikai mājiens vai vispār nekāda vārda."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Atklājiet lomas",
     "undercover": "Atšķirīgs vārds",
     "pairPackError": "Vietējo vārdu pakotni nevarēja ielādēt.",
-    "stepStart": "Izvēlieties 3 līdz 8 spēlētājus un sāciet kārtu.",
+    "stepStart": "Izvēlieties 3 līdz 12 spēlētājus un sāciet kārtu.",
     "stepPass": "Novietojiet tālruni, lai katrs spēlētājs varētu privāti redzēt vienu vārdu.",
     "stepDiscuss": "Apspriediet, balsojiet skaļi un pēc tam atklājiet kārtis.",
     "faqAnswer": "Nē. Visa kārta paliek vienā tālrunī; netiek izmantots neviens konts vai serveris.",
     "faqQuestion": "Vai spēlētājiem ir nepieciešami atsevišķi tālruņi?",
     "example": "Lielākā daļa spēlētāju redz tēju; viens spēlētājs redz kafiju.",
-    "start": "Sākt"
+    "start": "Sākt",
+    "imposterSees": "Ko redz viltvārdis?",
+    "modeSimilar": "Līdzīgs vārds",
+    "modeHint": "Mājiens",
+    "modeNone": "Bez vārda",
+    "imposter": "Viltvārdis",
+    "youAreImposter": "Tu esi viltvārdis"
   },
   "wordPairs": [
     ["kaķis", "suns"],

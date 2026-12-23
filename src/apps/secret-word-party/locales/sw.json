@@ -6,7 +6,7 @@
   "description": "Pokezaneni simu moja: wachezaji wengi hupata neno moja na mmoja hupata neno linalohusiana. Jadilini, pigeni kura kwa sauti, kisha mfichue kadi.",
   "keywords": "Mchezo wa neno la siri",
   "steps": [
-    "Chagua wachezaji 3 hadi 8 na uanze raundi.",
+    "Chagua wachezaji 3 hadi 12 na uanze raundi.",
     "Peana simu ili kila mchezaji aweze kuona neno moja kwa faragha.",
     "Jadilini, pigeni kura kwa sauti, kisha mfichue kadi."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Je, wachezaji wanahitaji simu tofauti?",
       "a": "Hapana. Duru nzima inakaa kwenye simu moja; hakuna akaunti au seva inatumika."
+    },
+    {
+      "q": "Tapeli anaona nini?",
+      "a": "Mnachagua kabla ya kila raundi: neno linalofanana bila kumwambia, dokezo tu, au hakuna neno kabisa."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Fichua majukumu",
     "undercover": "Neno tofauti",
     "pairPackError": "Pakiti ya maneno ya ndani haikuweza kupakiwa.",
-    "stepStart": "Chagua wachezaji 3 hadi 8 na uanze raundi.",
+    "stepStart": "Chagua wachezaji 3 hadi 12 na uanze raundi.",
     "stepPass": "Peana simu ili kila mchezaji aweze kuona neno moja kwa faragha.",
     "stepDiscuss": "Jadilini, pigeni kura kwa sauti, kisha mfichue kadi.",
     "faqAnswer": "Hapana. Duru nzima inakaa kwenye simu moja; hakuna akaunti au seva inatumika.",
     "faqQuestion": "Je, wachezaji wanahitaji simu tofauti?",
     "example": "Wachezaji wengi wanaona chai; mchezaji mmoja anaona kahawa.",
-    "start": "Anza"
+    "start": "Anza",
+    "imposterSees": "Tapeli anaona nini?",
+    "modeSimilar": "Neno linalofanana",
+    "modeHint": "Dokezo",
+    "modeNone": "Hakuna neno",
+    "imposter": "Tapeli",
+    "youAreImposter": "Wewe ndiye tapeli"
   },
   "wordPairs": [
     ["paka", "mbwa"],

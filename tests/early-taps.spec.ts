@@ -64,8 +64,11 @@ test('early player-count taps in Secret Word Party all count', async ({ page }) 
   await plus.click();
   await plus.click();
   await minus.click();
+  const modes = page.locator('.secret-modes button');
+  for (const index of [1, 2, 1]) await modes.nth(index).click();
   await hydrate();
   await expect(page.locator('.secret-player-count strong')).toHaveText('6');
+  await expect(modes.nth(1)).toHaveAttribute('aria-pressed', 'true');
 });
 
 test('an early tap never blocks a Trap the Cat cell before its walls are drawn', async ({ page }) => {

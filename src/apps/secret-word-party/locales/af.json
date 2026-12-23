@@ -6,7 +6,7 @@
   "description": "Gee een foon aan: die meeste spelers kry een woord en een speler kry 'n verwante woord. Bespreek, stem hardop en onthul dan die kaarte.",
   "keywords": "Geheime woordpartytjiespeletjie",
   "steps": [
-    "Kies 3 tot 8 spelers en begin die rondte.",
+    "Kies 3 tot 12 spelers en begin die rondte.",
     "Gee die foon rond sodat elke speler privaat een woord kan sien.",
     "Bespreek, stem hardop en onthul dan die kaarte."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Het spelers aparte fone nodig?",
       "a": "Nee. Die hele rondte bly op een foon; geen rekening of bediener word gebruik nie."
+    },
+    {
+      "q": "Wat sien die bedrieër?",
+      "a": "Julle kies voor elke rondte: 'n soortgelyke woord sonder om dit te weet, net 'n leidraad, of glad geen woord nie."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Onthul die rolle",
     "undercover": "Verskillende woord",
     "pairPackError": "Die plaaslike woordpak kon nie gelaai word nie.",
-    "stepStart": "Kies 3 tot 8 spelers en begin die rondte.",
+    "stepStart": "Kies 3 tot 12 spelers en begin die rondte.",
     "stepPass": "Gee die foon rond sodat elke speler privaat een woord kan sien.",
     "stepDiscuss": "Bespreek, stem hardop en onthul dan die kaarte.",
     "faqAnswer": "Nee. Die hele rondte bly op een foon; geen rekening of bediener word gebruik nie.",
     "faqQuestion": "Het spelers aparte fone nodig?",
     "example": "Die meeste spelers sien tee; een speler sien koffie.",
-    "start": "Begin"
+    "start": "Begin",
+    "imposterSees": "Wat sien die bedrieër?",
+    "modeSimilar": "Soortgelyke woord",
+    "modeHint": "Leidraad",
+    "modeNone": "Geen woord",
+    "imposter": "Bedrieër",
+    "youAreImposter": "Jy is die bedrieër"
   },
   "wordPairs": [
     ["kat", "hond"],

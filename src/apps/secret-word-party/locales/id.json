@@ -3,10 +3,10 @@
   "categoryName": "Game pesta dan oper perangkat",
   "title": "Game impostor kata | Gratis, cukup satu HP",
   "summary": "Oper satu HP: semua melihat kata yang sama, kecuali impostor yang melihat kata mirip.",
-  "description": "Game impostor kata gratis untuk 3 sampai 8 pemain dengan satu HP. Setiap orang melihat katanya secara rahasia; impostor mendapat kata yang mirip. Diskusi, voting, lalu buka kartunya.",
+  "description": "Game impostor kata gratis untuk 3 sampai 12 pemain dengan satu HP. Setiap orang melihat katanya secara rahasia; impostor mendapat kata yang mirip. Diskusi, voting, lalu buka kartunya.",
   "keywords": "game impostor kata, game impostor kata indonesia, game tebak kata impostor, permainan kata rahasia",
   "steps": [
-    "Pilih 3 hingga 8 pemain dan mulai putaran.",
+    "Pilih 3 hingga 12 pemain dan mulai putaran.",
     "Serahkan telepon sehingga setiap pemain dapat melihat satu kata secara pribadi.",
     "Diskusikan, berikan suara dengan lantang, lalu buka kartunya."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Apakah pemain memerlukan ponsel terpisah?",
       "a": "Tidak. Seluruh putaran tetap di satu telepon; tidak ada akun atau server yang digunakan."
+    },
+    {
+      "q": "Apa yang dilihat impostor?",
+      "a": "Kalian memilih sebelum tiap ronde: kata mirip tanpa diberi tahu, hanya petunjuk, atau tanpa kata sama sekali."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Mengungkapkan peran",
     "undercover": "Kata yang berbeda",
     "pairPackError": "Paket kata lokal tidak dapat dimuat.",
-    "stepStart": "Pilih 3 hingga 8 pemain dan mulai putaran.",
+    "stepStart": "Pilih 3 hingga 12 pemain dan mulai putaran.",
     "stepPass": "Serahkan telepon sehingga setiap pemain dapat melihat satu kata secara pribadi.",
     "stepDiscuss": "Diskusikan, berikan suara dengan lantang, lalu buka kartunya.",
     "faqAnswer": "Tidak. Seluruh putaran tetap di satu telepon; tidak ada akun atau server yang digunakan.",
     "faqQuestion": "Apakah pemain memerlukan ponsel terpisah?",
     "example": "Kebanyakan pemain melihat teh; satu pemain melihat kopi.",
-    "start": "Mulai"
+    "start": "Mulai",
+    "imposterSees": "Apa yang dilihat impostor?",
+    "modeSimilar": "Kata mirip",
+    "modeHint": "Petunjuk",
+    "modeNone": "Tanpa kata",
+    "imposter": "Sang impostor",
+    "youAreImposter": "Kamu impostornya"
   },
   "wordPairs": [
     ["kucing", "anjing"],

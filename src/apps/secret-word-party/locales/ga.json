@@ -6,7 +6,7 @@
   "description": "Pas guthán amháin: faigheann formhór na n-imreoirí focal amháin agus faigheann duine focal gaolmhar. Pléigh, vótáil os ard, ansin nocht na cártaí.",
   "keywords": "Cluiche cóisire focal rúnda",
   "steps": [
-    "Roghnaigh 3 go 8 imreoirí agus cuir tús leis an mbabhta.",
+    "Roghnaigh 3 go 12 imreoirí agus cuir tús leis an mbabhta.",
     "Tabhair an fón thart ionas gur féidir le gach imreoir focal amháin a fheiceáil go príobháideach.",
     "Pléigh, vótáil os ard, ansin nocht na cártaí."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "An bhfuil fóin ar leith de dhíth ar imreoirí?",
       "a": "Níl. Fanann an babhta iomlán ar aon ghuthán amháin; ní úsáidtear cuntas nó freastalaí."
+    },
+    {
+      "q": "Cad a fheiceann an caimiléir?",
+      "a": "Roghnaíonn sibh roimh gach babhta: focal cosúil gan a fhios a bheith aige, leid amháin, nó gan focal ar bith."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Nocht na róil",
     "undercover": "Focal difriúil",
     "pairPackError": "Níorbh fhéidir an pacáiste focal áitiúil a luchtú.",
-    "stepStart": "Roghnaigh 3 go 8 imreoirí agus cuir tús leis an mbabhta.",
+    "stepStart": "Roghnaigh 3 go 12 imreoirí agus cuir tús leis an mbabhta.",
     "stepPass": "Tabhair an fón thart ionas gur féidir le gach imreoir focal amháin a fheiceáil go príobháideach.",
     "stepDiscuss": "Pléigh, vótáil os ard, ansin nocht na cártaí.",
     "faqAnswer": "Níl. Fanann an babhta iomlán ar aon ghuthán amháin; ní úsáidtear cuntas nó freastalaí.",
     "faqQuestion": "An bhfuil fóin ar leith de dhíth ar imreoirí?",
     "example": "An chuid is mó imreoirí a fheiceáil tae; feiceann imreoir amháin caife.",
-    "start": "Tosaigh"
+    "start": "Tosaigh",
+    "imposterSees": "Cad a fheiceann an caimiléir?",
+    "modeSimilar": "Focal cosúil",
+    "modeHint": "Leid",
+    "modeNone": "Gan focal",
+    "imposter": "Caimiléir",
+    "youAreImposter": "Is tusa an caimiléir"
   },
   "wordPairs": [
     ["cat", "madra"],

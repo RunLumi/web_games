@@ -5,6 +5,7 @@ import { localeIds } from '../src/lib/i18n/locales.ts';
 import {
   createDeal,
   getPlayerCard,
+  imposterModes,
   MAX_PLAYERS,
   MIN_PLAYERS,
   recordPlayedPair,
@@ -106,6 +107,63 @@ test('every pair is played once before any pair returns, and none is played twic
   assert.equal(createDeal(7, 4, 1, [0]).pairIndex, 0);
 });
 
+test('the imposter gets a similar word, a hint or no word, and nobody else is affected', () => {
+  for (let seed = 0; seed < 200; seed++) {
+    const similar = revealDeal(createDeal(seed, MAX_PLAYERS, pairs.length), pairs);
+    for (const mode of imposterModes) {
+      const deal = createDeal(seed, MAX_PLAYERS, pairs.length, [], mode);
+      const cards = revealDeal(deal, pairs);
+      assert.equal(cards.length, 12);
+      const [imposter] = cards.filter((card) => card.role === 'undercover');
+      const others = cards.filter((card) => card.role === 'player');
+      assert.equal(others.length, 11);
+      assert.deepEqual(
+        others,
+        similar.filter((card) => card.role === 'player'),
+      );
+      assert.equal(imposter.word === '', mode === 'none');
+      assert.notEqual(imposter.word, others[0].word);
+    }
+  }
+  assert.throws(() => createDeal(1, 4, 1, [], 'all' as never), RangeError);
+  const deal = createDeal(1, 4, pairs.length);
+  assert.throws(() => revealDeal({ ...deal, imposterMode: 'all' as never }, pairs), RangeError);
+});
+
+test('every locale explains the three rounds and names the same player limit', () => {
+  const digits = '0٠۰०০੦૦୦௦౦೦൦๐໐၀០';
+  const english = copyFor('en');
+  for (const locale of localeIds) {
+    const { ui, faqs, steps, description } = copyFor(locale);
+    const labels = [ui.modeSimilar, ui.modeHint, ui.modeNone];
+    assert.equal(new Set(labels).size, 3, `${locale} has two equal round labels`);
+    for (const label of [...labels, ui.imposter]) {
+      assert.ok(label.trim() && [...label].length <= 24, `${locale} label is empty or long: ${label}`);
+    }
+    assert.ok(ui.youAreImposter.trim(), `${locale} does not tell the imposter`);
+    assert.equal(faqs[1].q, ui.imposterSees, `${locale} asks two different questions`);
+    if (locale !== 'en') {
+      for (const key of ['imposterSees', 'modeSimilar', 'modeNone', 'youAreImposter']) {
+        assert.notEqual(ui[key], english.ui[key], `${locale} leaves ui.${key} in English`);
+      }
+      assert.notEqual(faqs[1].a, english.faqs[1].a, `${locale} leaves the answer in English`);
+    }
+    const toAscii = (text: string) =>
+      text.replace(/\p{Nd}/gu, (digit) => {
+        const zero = [...digits].find((z) => {
+          const offset = digit.codePointAt(0)! - z.codePointAt(0)!;
+          return offset >= 0 && offset <= 9;
+        });
+        assert.ok(zero, `${locale} uses an unknown digit ${digit}`);
+        return String(digit.codePointAt(0)! - zero.codePointAt(0)!);
+      });
+    for (const text of [steps[0], ui.stepStart]) {
+      assert.match(toAscii(text), /3\D+12(?!\d)/, `${locale}: ${text}`);
+    }
+    assert.doesNotMatch(toAscii(description), /8/, `${locale} still limits the group to eight`);
+  }
+});
+
 test('player reveal returns only one card', () => {
   const deal = createDeal(99, 4, pairs.length);
   const card = getPlayerCard(deal, 2, pairs);
@@ -151,7 +209,7 @@ test('secret-word party has complete copy and word pairs in every locale route',
       assert.ok(copy[field].trim(), `${locale} has empty ${field}`);
     }
     assert.equal(copy.steps.length, 3, `${locale} needs three play steps`);
-    assert.equal(copy.faqs.length, 1, `${locale} needs one FAQ`);
+    assert.equal(copy.faqs.length, 2, `${locale} needs two FAQs`);
     assert.deepEqual(Object.keys(copy.ui).sort(), uiKeys, `${locale} UI keys differ from English`);
     assert.ok(copy.ui.fullscreen, `${locale} lacks a full-screen label`);
     assert.equal('passPhone' in copy.ui, false, `${locale} retains a split handoff fragment`);

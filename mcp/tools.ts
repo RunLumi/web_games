@@ -8,7 +8,13 @@ import {
   visibleQuestion,
 } from '../src/apps/mental-math-sprint/rules.ts';
 import { checkGroupGuess, createPuzzle } from '../src/apps/word-group-maker/rules.ts';
-import { createDeal, getPlayerCard } from '../src/apps/secret-word-party/rules.ts';
+import {
+  createDeal,
+  getPlayerCard,
+  imposterModes,
+  MAX_PLAYERS,
+  MIN_PLAYERS,
+} from '../src/apps/secret-word-party/rules.ts';
 import {
   applyBlock as applyHexBlock,
   createGame as createHexGame,
@@ -239,19 +245,26 @@ export function createServer(remote = false) {
     {
       title: 'Secret word party deal rules',
       description:
-        'Prepare a bounded same-phone party round without revealing its assignments, or explicitly reveal one requested player card when given a word pair. The tool never stores words or connects phones.',
+        'Prepare a bounded same-phone party round without revealing its assignments, or explicitly reveal one requested player card when given a word pair. imposterMode sets what the undercover player gets: a similar word without being told (default), a hint, or no word, which returns an empty word. In a similar round, do not show the returned role to that player. The tool never stores words or connects phones.',
       inputSchema: {
         action: z.enum(['prepare', 'reveal-player']).default('prepare'),
         seed: z.number().int().min(0).max(0xffff_ffff),
-        playerCount: z.number().int().min(3).max(8),
+        playerCount: z.number().int().min(MIN_PLAYERS).max(MAX_PLAYERS),
+        imposterMode: z.enum(imposterModes).default('similar'),
         pairCount: z.number().int().min(1).max(1_000).default(1),
-        playerNumber: z.number().int().min(1).max(8).optional(),
+        playerNumber: z.number().int().min(1).max(MAX_PLAYERS).optional(),
         wordPair: z.array(z.string().min(1).max(48)).length(2).optional(),
       },
     },
-    ({ action, seed, playerCount, pairCount, playerNumber, wordPair }) => {
+    ({ action, seed, playerCount, imposterMode, pairCount, playerNumber, wordPair }) => {
       try {
-        const deal = createDeal(seed, playerCount, action === 'prepare' ? pairCount : 1);
+        const deal = createDeal(
+          seed,
+          playerCount,
+          action === 'prepare' ? pairCount : 1,
+          [],
+          imposterMode,
+        );
         if (action === 'prepare') {
           return {
             content: [

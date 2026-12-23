@@ -3,10 +3,10 @@
   "categoryName": "Párty hry na odovzdávanie",
   "title": "Impostor: hra so slovami | Zadarmo na jednom mobile",
   "summary": "Podávajte si jeden mobil: všetci vidia rovnaké slovo, len impostor vidí podobné.",
-  "description": "Hra impostor so slovami zadarmo pre 3 až 8 hráčov na jednom mobile. Každý tajne uvidí slovo, impostor dostane podobné. Diskutujte, hlasujte a odkryte karty.",
+  "description": "Hra impostor so slovami zadarmo pre 3 až 12 hráčov na jednom mobile. Každý tajne uvidí slovo, impostor dostane podobné. Diskutujte, hlasujte a odkryte karty.",
   "keywords": "impostor hra slova, hra impostor, párty hra na jednom mobile",
   "steps": [
-    "Vyberte si 3 až 8 hráčov a začnite kolo.",
+    "Vyberte si 3 až 12 hráčov a začnite kolo.",
     "Dajte si telefón, aby každý hráč mohol súkromne vidieť jedno slovo.",
     "Diskutujte, hlasujte nahlas a potom odkryte karty."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Potrebujú hráči samostatné telefóny?",
       "a": "Nie. Celé kolo zostáva na jednom telefóne; nepoužíva sa žiadny účet ani server."
+    },
+    {
+      "q": "Čo vidí impostor?",
+      "a": "Vyberiete si pred každým kolom: podobné slovo bez toho, aby to vedel, len nápoveda alebo vôbec žiadne slovo."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Odhaliť roly",
     "undercover": "Iné slovo",
     "pairPackError": "Miestny balík slov sa nepodarilo načítať.",
-    "stepStart": "Vyberte si 3 až 8 hráčov a začnite kolo.",
+    "stepStart": "Vyberte si 3 až 12 hráčov a začnite kolo.",
     "stepPass": "Dajte si telefón, aby každý hráč mohol súkromne vidieť jedno slovo.",
     "stepDiscuss": "Diskutujte, hlasujte nahlas a potom odkryte karty.",
     "faqAnswer": "Nie. Celé kolo zostáva na jednom telefóne; nepoužíva sa žiadny účet ani server.",
     "faqQuestion": "Potrebujú hráči samostatné telefóny?",
     "example": "Väčšina hráčov vidí čaj; jeden hráč vidí kávu.",
-    "start": "Štart"
+    "start": "Štart",
+    "imposterSees": "Čo vidí impostor?",
+    "modeSimilar": "Podobné slovo",
+    "modeHint": "Nápoveda",
+    "modeNone": "Žiadne slovo",
+    "imposter": "Impostor",
+    "youAreImposter": "Si impostor"
   },
   "wordPairs": [
     ["mačka", "pes"],

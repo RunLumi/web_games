@@ -2,7 +2,7 @@
 
 ## Player promise
 
-Deal one private word to each person on a shared phone. One player receives a related word. Everyone describes their word, talks, votes in person, and reveals the cards together.
+Deal one private word to each person on a shared phone. One player, the imposter, receives a related word, only a hint, or no word. Everyone describes their word, talks, votes in person, and reveals the cards together.
 
 ## Visual identity
 
@@ -15,7 +15,8 @@ Lantern Room feels like a warm after-hours card table. It is distinct from Paper
 
 ## Pass-and-play flow
 
-- A round has 3–8 players. Deal the same word to every player except one, who receives a related word.
+- A round has 3–12 players. Deal the same word to every player except one.
+- The group chooses what that player sees. **Similar word** (the start setting): the other word of the pair, and the card must not show that it is different. **Hint**: the card says “You are the imposter” and gives the other word as a hint. **No word**: the same card without a hint. These cards keep the lilac face, so a glance from the side does not give the role away. The choice stays until the page closes.
 - Either word of a pair can go to the undercover player, so remembering a pair never gives the role away.
 - A group plays every pair once before any pair returns, and the last pair of one pass is left out of the next. The played list stays in memory and is gone when the page closes.
 - Large languages carry 24 pairs, the others four. Prefer everyday things that are clear when read alone: avoid a word with a second common meaning, and never use a word in two pairs.

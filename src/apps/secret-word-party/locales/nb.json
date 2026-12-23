@@ -3,10 +3,10 @@
   "categoryName": "Festspill på rundgang",
   "title": "Imposter-spill med ord | Gratis på én telefon",
   "summary": "Send én telefon rundt: alle ser det samme ordet, unntatt imposteren, som ser et lignende.",
-  "description": "Gratis imposter-spill med ord for 3 til 8 spillere på én telefon. Alle ser ordet sitt i hemmelighet, imposteren får et lignende. Diskuter, stem og vis kortene.",
+  "description": "Gratis imposter-spill med ord for 3 til 12 spillere på én telefon. Alle ser ordet sitt i hemmelighet, imposteren får et lignende. Diskuter, stem og vis kortene.",
   "keywords": "imposter spill ord, imposter ordspill, festspill på én telefon",
   "steps": [
-    "Velg 3 til 8 spillere og start runden.",
+    "Velg 3 til 12 spillere og start runden.",
     "Gi telefonen rundt slik at hver spiller privat kan se ett ord.",
     "Diskuter, stem høyt, og avslør deretter kortene."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Trenger spillere separate telefoner?",
       "a": "Nei. Hele runden forblir på én telefon; ingen konto eller server brukes."
+    },
+    {
+      "q": "Hva ser imposteren?",
+      "a": "Dere velger før hver runde: et lignende ord uten å få vite det, bare et hint eller ikke noe ord i det hele tatt."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Avslør rollene",
     "undercover": "Ulike ord",
     "pairPackError": "Den lokale ordpakken kunne ikke lastes.",
-    "stepStart": "Velg 3 til 8 spillere og start runden.",
+    "stepStart": "Velg 3 til 12 spillere og start runden.",
     "stepPass": "Gi telefonen rundt slik at hver spiller privat kan se ett ord.",
     "stepDiscuss": "Diskuter, stem høyt, og avslør deretter kortene.",
     "faqAnswer": "Nei. Hele runden forblir på én telefon; ingen konto eller server brukes.",
     "faqQuestion": "Trenger spillere separate telefoner?",
     "example": "De fleste spillere ser te; en spiller ser kaffe.",
-    "start": "Start"
+    "start": "Start",
+    "imposterSees": "Hva ser imposteren?",
+    "modeSimilar": "Lignende ord",
+    "modeHint": "Hint",
+    "modeNone": "Ikke noe ord",
+    "imposter": "Imposter",
+    "youAreImposter": "Du er imposteren"
   },
   "wordPairs": [
     ["katt", "hund"],

@@ -3,10 +3,10 @@
   "categoryName": "Lalao fety sy mifandimby",
   "title": "Lalaon-teny miafina ho an’ny fety | Finday iray",
   "summary": "Ampitao ny finday iray: mahazo teny iray ny ankamaroan’ny mpilalao, ary mahazo teny mifandray aminy ny iray.",
-  "description": "Mifidiana mpilalao 3 ka hatramin’ny 8, dia atombohy ny fihodinana. Ampitao ny finday mba hahitan’ny tsirairay irery ny teniny. Miresaha, mifidiana amin’ny feo, dia asehoy ny karatra.",
+  "description": "Mifidiana mpilalao 3 ka hatramin’ny 12, dia atombohy ny fihodinana. Ampitao ny finday mba hahitan’ny tsirairay irery ny teniny. Miresaha, mifidiana amin’ny feo, dia asehoy ny karatra.",
   "keywords": "Lalaon-teny miafina ho an’ny fety, Ampitao ny finday iray: mahazo teny iray ny ankamaroan’ny mpilalao, ary mahazo teny mifandray aminy ny iray.",
   "steps": [
-    "Mifidiana mpilalao 3 ka hatramin’ny 8, dia atombohy ny fihodinana.",
+    "Mifidiana mpilalao 3 ka hatramin’ny 12, dia atombohy ny fihodinana.",
     "Ampitao ny finday mba hahitan’ny tsirairay irery ny teniny.",
     "Miresaha, mifidiana amin’ny feo, dia asehoy ny karatra."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Mila finday samy hafa ve ny mpilalao?",
       "a": "Tsia. Finday iray ihany no ilaina mandritra ny lalao; tsy mila kaonty na mpizara."
+    },
+    {
+      "q": "Inona no hitan'ny mpisandoka?",
+      "a": "Misafidy ianareo alohan'ny fihodinana tsirairay: teny mitovitovy nefa tsy ilazana azy, tondro fotsiny, na tsy misy teny mihitsy."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Asehoy ny andraikitra",
     "undercover": "Teny hafa",
     "pairPackError": "Tsy voasokatra ny fonosam-teny eto an-toerana.",
-    "stepStart": "Mifidiana mpilalao 3 ka hatramin’ny 8, dia atombohy ny fihodinana.",
+    "stepStart": "Mifidiana mpilalao 3 ka hatramin’ny 12, dia atombohy ny fihodinana.",
     "stepPass": "Ampitao ny finday mba hahitan’ny tsirairay irery ny teniny.",
     "stepDiscuss": "Miresaha, mifidiana amin’ny feo, dia asehoy ny karatra.",
     "faqAnswer": "Tsia. Finday iray ihany no ilaina mandritra ny lalao; tsy mila kaonty na mpizara.",
     "faqQuestion": "Mila finday samy hafa ve ny mpilalao?",
-    "example": "Mahita saka ny ankamaroan’ny mpilalao; mahita alika ny iray."
+    "example": "Mahita saka ny ankamaroan’ny mpilalao; mahita alika ny iray.",
+    "imposterSees": "Inona no hitan'ny mpisandoka?",
+    "modeSimilar": "Teny mitovitovy",
+    "modeHint": "Tondro",
+    "modeNone": "Tsy misy teny",
+    "imposter": "Mpisandoka",
+    "youAreImposter": "Ianao no mpisandoka"
   },
   "wordPairs": [
     ["saka", "alika"],

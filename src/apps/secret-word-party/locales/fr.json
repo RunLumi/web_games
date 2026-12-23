@@ -3,10 +3,10 @@
   "categoryName": "Jeux de groupe à se passer",
   "title": "Jeu de l'imposteur | Mots secrets, gratuit sur un téléphone",
   "summary": "Faites passer un téléphone : tout le monde voit le même mot, sauf l'imposteur, qui en voit un proche.",
-  "description": "Jeu de l'imposteur gratuit pour 3 à 8 joueurs sur un seul téléphone. Chacun voit son mot en secret ; l'imposteur reçoit un mot proche. Discutez, votez, puis révélez les cartes.",
+  "description": "Jeu de l'imposteur gratuit pour 3 à 12 joueurs sur un seul téléphone. Chacun voit son mot en secret ; l'imposteur reçoit un mot proche. Discutez, votez, puis révélez les cartes.",
   "keywords": "jeu de l'imposteur, jeu imposteur mots, jeu de l'imposteur en ligne gratuit, jeu de mots secrets",
   "steps": [
-    "Choisissez 3 à 8 joueurs et commencez la partie.",
+    "Choisissez 3 à 12 joueurs et commencez la partie.",
     "Remettez le téléphone pour que chaque joueur puisse voir un mot en privé.",
     "Discutez, votez à voix haute, puis révélez les cartes."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Les joueurs ont-ils besoin de téléphones séparés ?",
       "a": "Non. L'ensemble du cycle reste sur un seul téléphone ; aucun compte ou serveur n'est utilisé."
+    },
+    {
+      "q": "Que voit l'imposteur ?",
+      "a": "Vous choisissez avant chaque manche : un mot proche sans savoir qu'il est l'imposteur, un simple indice ou aucun mot."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Révélez les rôles",
     "undercover": "Mot différent",
     "pairPackError": "Le pack de mots local n'a pas pu être chargé.",
-    "stepStart": "Choisissez 3 à 8 joueurs et commencez la partie.",
+    "stepStart": "Choisissez 3 à 12 joueurs et commencez la partie.",
     "stepPass": "Remettez le téléphone pour que chaque joueur puisse voir un mot en privé.",
     "stepDiscuss": "Discutez, votez à voix haute, puis révélez les cartes.",
     "faqAnswer": "Non. L'ensemble du cycle reste sur un seul téléphone ; aucun compte ou serveur n'est utilisé.",
     "faqQuestion": "Les joueurs ont-ils besoin de téléphones séparés ?",
     "example": "La plupart des joueurs voient du thé ; un joueur voit du café.",
-    "start": "Démarrer"
+    "start": "Démarrer",
+    "imposterSees": "Que voit l'imposteur ?",
+    "modeSimilar": "Mot proche",
+    "modeHint": "Indice",
+    "modeNone": "Aucun mot",
+    "imposter": "Imposteur",
+    "youAreImposter": "Vous êtes l'imposteur"
   },
   "wordPairs": [
     ["chat", "chien"],

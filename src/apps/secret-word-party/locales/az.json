@@ -6,7 +6,7 @@
   "description": "Bir telefon keçirin: əksər oyunçular bir söz, digəri isə əlaqəli söz alır. Müzakirə edin, yüksək səslə səs verin, sonra kartları açın.",
   "keywords": "Gizli söz oyunu",
   "steps": [
-    "3-dən 8-ə qədər oyunçu seçin və dövrəyə başlayın.",
+    "3-dən 12-yə qədər oyunçu seçin və dövrəyə başlayın.",
     "Telefonu ətrafa təhvil verin ki, hər bir oyunçu fərdi olaraq bir sözü görə bilsin.",
     "Müzakirə edin, yüksək səslə səs verin, sonra kartları açın."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Oyunçulara ayrıca telefon lazımdırmı?",
       "a": "Xeyr. Bütün dövr bir telefonda qalır; heç bir hesab və ya server istifadə edilmir."
+    },
+    {
+      "q": "Casus nə görür?",
+      "a": "Hər raunddan əvvəl seçirsiniz: casus olduğu deyilmədən oxşar söz, yalnız ipucu və ya heç bir söz."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Rolları açıqlayın",
     "undercover": "Fərqli söz",
     "pairPackError": "Yerli söz paketini yükləmək mümkün olmadı.",
-    "stepStart": "3-dən 8-ə qədər oyunçu seçin və dövrəyə başlayın.",
+    "stepStart": "3-dən 12-yə qədər oyunçu seçin və dövrəyə başlayın.",
     "stepPass": "Telefonu ətrafa təhvil verin ki, hər bir oyunçu fərdi olaraq bir sözü görə bilsin.",
     "stepDiscuss": "Müzakirə edin, yüksək səslə səs verin, sonra kartları açın.",
     "faqAnswer": "Xeyr. Bütün dövr bir telefonda qalır; heç bir hesab və ya server istifadə edilmir.",
     "faqQuestion": "Oyunçulara ayrıca telefon lazımdırmı?",
     "example": "Əksər oyunçular çay görür; bir oyunçu qəhvə görür.",
-    "start": "Başla"
+    "start": "Başla",
+    "imposterSees": "Casus nə görür?",
+    "modeSimilar": "Oxşar söz",
+    "modeHint": "İpucu",
+    "modeNone": "Söz yoxdur",
+    "imposter": "Casus",
+    "youAreImposter": "Casus sizsiniz"
   },
   "wordPairs": [
     ["pişik", "it"],

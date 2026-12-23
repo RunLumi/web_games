@@ -3,10 +3,10 @@
   "categoryName": "Seurapelit vuorotellen",
   "title": "Salainen sana -juhlapeli | Yksi puhelin",
   "summary": "Useimmat pelaajat saavat saman sanan, ja yksi saa siihen liittyvän sanan.",
-  "description": "Valitse 3–8 pelaajaa, anna puhelin pelaajalta toiselle ja näytä jokaiselle sana yksityisesti. Keskustelkaa sitten siitä, kuka sai eri sanan. Yksi puhelin riittää; tiliä tai pelipalvelinta ei tarvita.",
+  "description": "Valitse 3–12 pelaajaa, anna puhelin pelaajalta toiselle ja näytä jokaiselle sana yksityisesti. Keskustelkaa sitten siitä, kuka sai eri sanan. Yksi puhelin riittää; tiliä tai pelipalvelinta ei tarvita.",
   "keywords": "salainen sana juhlapeli, sanapeli yhdellä puhelimella, seurapeli",
   "steps": [
-    "Valitse 3–8 pelaajaa ja aloita kierros.",
+    "Valitse 3–12 pelaajaa ja aloita kierros.",
     "Anna puhelin ympärillesi, jotta jokainen pelaaja näkee yksityisesti yhden sanan.",
     "Keskustele, äänestä ääneen ja paljasta sitten kortit."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Tarvitsevatko pelaajat erilliset puhelimet?",
       "a": "Ei. Koko kierros pysyy yhdellä puhelimella; tiliä tai palvelinta ei käytetä."
+    },
+    {
+      "q": "Mitä huijari näkee?",
+      "a": "Valitsette ennen jokaista kierrosta: samantapainen sana hänen tietämättään, pelkkä vihje tai ei sanaa lainkaan."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Paljasta roolit",
     "undercover": "Eri sana",
     "pairPackError": "Paikallista sanapakettia ei voitu ladata.",
-    "stepStart": "Valitse 3–8 pelaajaa ja aloita kierros.",
+    "stepStart": "Valitse 3–12 pelaajaa ja aloita kierros.",
     "stepPass": "Anna puhelin ympärillesi, jotta jokainen pelaaja näkee yksityisesti yhden sanan.",
     "stepDiscuss": "Keskustele, äänestä ääneen ja paljasta sitten kortit.",
     "faqAnswer": "Ei. Koko kierros pysyy yhdellä puhelimella; tiliä tai palvelinta ei käytetä.",
     "faqQuestion": "Tarvitsevatko pelaajat erilliset puhelimet?",
     "example": "Useimmat pelaajat näkevät teetä; yksi pelaaja näkee kahvia.",
-    "start": "Aloita"
+    "start": "Aloita",
+    "imposterSees": "Mitä huijari näkee?",
+    "modeSimilar": "Samantapainen sana",
+    "modeHint": "Vihje",
+    "modeNone": "Ei sanaa",
+    "imposter": "Huijari",
+    "youAreImposter": "Sinä olet huijari"
   },
   "wordPairs": [
     ["kissa", "koira"],

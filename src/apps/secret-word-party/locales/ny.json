@@ -3,10 +3,10 @@
   "categoryName": "Masewera a phwando ndi kusinthana",
   "title": "Masewera a phwando a mawu obisika | Foni imodzi",
   "summary": "Perekesani foni imodzi: osewera ambiri amalandira mawu amodzi, wosewera mmodzi amalandira mawu ogwirizana nawo.",
-  "description": "Sankhani osewera 3 mpaka 8, kenako yambani ulendo. Perekesani foni kuti wosewera aliyense aone mawu ake mwachinsinsi. Kambiranani, votani mokweza, kenako sonyezani makadi.",
+  "description": "Sankhani osewera 3 mpaka 12, kenako yambani ulendo. Perekesani foni kuti wosewera aliyense aone mawu ake mwachinsinsi. Kambiranani, votani mokweza, kenako sonyezani makadi.",
   "keywords": "Masewera a phwando a mawu obisika, Perekesani foni imodzi: osewera ambiri amalandira mawu amodzi, wosewera mmodzi amalandira mawu ogwirizana nawo.",
   "steps": [
-    "Sankhani osewera 3 mpaka 8, kenako yambani ulendo.",
+    "Sankhani osewera 3 mpaka 12, kenako yambani ulendo.",
     "Perekesani foni kuti wosewera aliyense aone mawu ake mwachinsinsi.",
     "Kambiranani, votani mokweza, kenako sonyezani makadi."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Kodi wosewera aliyense amafunikira foni yake?",
       "a": "Ayi. Ulendo wonse umaseweredwa pa foni imodzi; palibe akaunti kapena seva."
+    },
+    {
+      "q": "Kodi wachinyengo amaona chiyani?",
+      "a": "Mumasankha gawo lililonse lisanayambe: mawu ofanana popanda kumuuza, chizindikiro chokha, kapena palibe mawu alionse."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Onetsani maudindo",
     "undercover": "Mawu ena",
     "pairPackError": "Mawu a m’chipangizochi sanatseguke.",
-    "stepStart": "Sankhani osewera 3 mpaka 8, kenako yambani ulendo.",
+    "stepStart": "Sankhani osewera 3 mpaka 12, kenako yambani ulendo.",
     "stepPass": "Perekesani foni kuti wosewera aliyense aone mawu ake mwachinsinsi.",
     "stepDiscuss": "Kambiranani, votani mokweza, kenako sonyezani makadi.",
     "faqAnswer": "Ayi. Ulendo wonse umaseweredwa pa foni imodzi; palibe akaunti kapena seva.",
     "faqQuestion": "Kodi wosewera aliyense amafunikira foni yake?",
-    "example": "Osewera ambiri amaona mphaka; wosewera mmodzi amaona galu."
+    "example": "Osewera ambiri amaona mphaka; wosewera mmodzi amaona galu.",
+    "imposterSees": "Kodi wachinyengo amaona chiyani?",
+    "modeSimilar": "Mawu ofanana",
+    "modeHint": "Chizindikiro",
+    "modeNone": "Palibe mawu",
+    "imposter": "Wachinyengo",
+    "youAreImposter": "Wachinyengo ndinu"
   },
   "wordPairs": [
     ["mphaka", "galu"],
