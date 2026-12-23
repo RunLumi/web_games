@@ -16,6 +16,11 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - In 19 languages the answer to “Do players need separate phones?” began with “Number” instead of “No”; others left “No.” in English or ran two sentences together. All are corrected, as are summaries that read “pass” as passing an exam or walking past.
 - Unit tests cover title length, search terms and the “No” answers. All copy is still a machine draft that needs native review.
 
+## 2026-12-23 — Production readback waits for new pages
+
+- The deploy of Four in a Row published every page, but the readback saw 404 on 14 of its new pages within seconds and failed the run, so IndexNow was not told. All 122 pages answered 200 a few minutes later.
+- `scripts/verify-live.mjs` now checks failed pages again after 15, 30 and 60 seconds. A page that is still wrong after that fails the deploy, as before.
+
 ## 2026-12-23 — Four in a row, the ninth game
 
 - Added `four-in-a-row` (G108 and G316): drop discs against the computer (three levels), on one phone, or turn by turn through links. A pale disc shows where a move lands; a finger can slide to another column before letting go. A 9 × 7 board is optional.
