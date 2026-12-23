@@ -12,6 +12,11 @@ declare global {
 
 async function open(page: Page, path: string) {
   await page.addInitScript(() => {
+    // The computer's moves depend on a random seed; a fixed one makes every run the same game.
+    crypto.getRandomValues = (values) => {
+      if (values instanceof Uint32Array) values.fill(7);
+      return values;
+    };
     Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
     Object.defineProperty(navigator, 'clipboard', {
       configurable: true,
@@ -314,8 +319,10 @@ test('leaving a started game ends the streak, and the players still take turns t
       })
       .toBe(true);
   }
+  expect(await state(page), 'the round is still open').toMatchObject({ mode: 'playing', mySide: 'X' });
   await press(page, 'New game');
   await expect(streak).toHaveText('0');
+  expect((await state(page)).mySide, 'an abandoned round does not change who opens').toBe('X');
 
   await playToTheEnd(page);
   await press(page, 'Hard');
