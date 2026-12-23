@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku Lima Sebaris",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Gomoku Online | Lima Sebaris Lawan Komputer atau Teman",
+  "summary": "Susun lima sebaris lawan komputer, di satu ponsel, atau lewat tautan.",
+  "description": "Susun lima tanda sebaris di papan 15 × 15. Lawan komputer dalam tiga tingkat, berbagi satu ponsel, atau kirim tiap langkah ke teman sebagai tautan. Tidak perlu akun.",
+  "keywords": "gomoku online, lima sebaris, gomoku lawan komputer, gomoku 2 pemain, gomoku lewat tautan",
+  "steps": [
+    "Pilih lawan: komputer, teman di ponsel ini, atau teman lewat tautan.",
+    "Bergiliran menaruh satu tanda di kotak kosong. X jalan dulu. Di layar sentuh, ketuk kotak untuk membidik, lalu ketuk lagi atau ketuk Taruh.",
+    "Buat barisan lima atau lebih secara mendatar, tegak, atau diagonal untuk menang."
+  ],
+  "example": "Dengan empat tanda sebaris dan kedua ujungnya terbuka, Anda menang pada langkah berikutnya, karena lawan hanya bisa menutup satu ujung. Jika lima terblokir tidak dihitung, tanda lawan tidak boleh berada di kotak tepat setelah kedua ujung tersebut.",
+  "faqs": [
+    {
+      "q": "Apa yang diubah aturan “Lima terblokir tidak dihitung”?",
+      "a": "Saat aktif, tepat lima sebaris tidak menang jika tanda lawan menutup kedua ujungnya. Tepi papan tidak dianggap blokir, dan enam atau lebih sebaris selalu menang. Caro Vietnam sering dimainkan dengan aturan seperti ini."
+    },
+    {
+      "q": "Bagaimana cara bermain dengan teman lewat tautan?",
+      "a": "Jalankan langkah Anda, ketuk Kirim langkah, lalu bagikan tautannya. Teman Anda membukanya, bermain, dan mengirim balik tautan baru. Langkah dibawa di dalam tautan, jadi tidak perlu akun atau online pada waktu yang sama."
+    },
+    {
+      "q": "Apa yang disimpan gim ini?",
+      "a": "Hanya pengaturan dan rentetan kemenangan Anda melawan komputer, di browser ini. Memulai gim baru setelah Anda melakukan lima langkah atau lebih akan mengakhiri rentetan menang beruntun saat ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan tetap di perangkat ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "draw": "Seri.",
+    "newGame": "Gim baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "gameName": "Gomoku Lima Sebaris",
+    "boardLabel": "Papan lima sebaris",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu ponsel",
+    "byLink": "Via tautan",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit",
+    "blockedRule": "Lima terblokir tidak dihitung",
+    "place": "Taruh",
+    "undo": "Urungkan",
+    "you": "Anda",
+    "friend": "Teman",
+    "sendMove": "Kirim langkah",
+    "waiting": "Kirim langkah ini, lalu tunggu tautan dari teman Anda.",
+    "streak": "Menang beruntun",
+    "best": "Terbaik"
+  }
+}

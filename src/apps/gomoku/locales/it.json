@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: cinque in fila",
+  "categoryName": "Giochi per due",
+  "title": "Gomoku online | Cinque in fila contro il computer o un amico",
+  "summary": "Fai cinque in fila contro il computer, su un telefono o via link.",
+  "description": "Metti cinque segni in fila su una griglia 15 × 15. Sfida il computer su tre livelli, condividete un telefono o manda ogni mossa a un amico con un link. Non serve un account.",
+  "keywords": "gomoku online, cinque in fila, gomoku contro il computer, gomoku per 2 giocatori, gomoku via link",
+  "steps": [
+    "Scegli l’avversario: il computer, un amico su questo telefono o un amico via link.",
+    "A turno, mettete un segno in una casella vuota. Comincia X. Su touch screen, tocca una casella per mirare, poi toccala di nuovo o tocca Piazza.",
+    "Vince chi forma una fila di cinque o più in orizzontale, verticale o diagonale."
+  ],
+  "example": "Con quattro segni in fila e le due estremità libere, vinci alla mossa successiva, perché l’avversario può chiuderne solo una. Se il cinque chiuso non vale, i segni dell’avversario non devono trovarsi nelle caselle subito oltre quelle due estremità.",
+  "faqs": [
+    {
+      "q": "Cosa cambia con la regola «Il cinque chiuso non vale»?",
+      "a": "Se è attiva, esattamente cinque in fila non vincono quando i segni avversari chiudono entrambe le estremità. Il bordo della griglia non blocca, e sei o più in fila vincono sempre. Il caro vietnamita si gioca spesso con una regola simile."
+    },
+    {
+      "q": "Come si gioca con un amico via link?",
+      "a": "Fai la tua mossa, tocca Invia mossa e condividi il link. Il tuo amico lo apre, gioca e ti rimanda un nuovo link. Le mosse viaggiano dentro il link, quindi non servono account né essere online nello stesso momento."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Solo le tue impostazioni e le serie di vittorie contro il computer, in questo browser. Iniziare una nuova partita dopo aver fatto cinque o più mosse tue interrompe la serie di vittorie in corso."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "processedLocally": "La partita resta su questo dispositivo.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "turn": "Turno",
+    "winner": "Vince:",
+    "draw": "Pareggio.",
+    "newGame": "Nuova partita",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "gameName": "Gomoku: cinque in fila",
+    "boardLabel": "Griglia di cinque in fila",
+    "opponent": "Avversario",
+    "computer": "PC",
+    "onePhone": "Un telefono",
+    "byLink": "Via link",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "blockedRule": "Il cinque chiuso non vale",
+    "place": "Piazza",
+    "undo": "Annulla",
+    "you": "Tu",
+    "friend": "Amico",
+    "sendMove": "Invia mossa",
+    "waiting": "Invia questa mossa, poi aspetta il link del tuo amico.",
+    "streak": "Serie di vittorie",
+    "best": "Record"
+  }
+}

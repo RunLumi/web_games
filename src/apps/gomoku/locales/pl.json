@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku – pięć w rzędzie",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Gomoku online | Pięć w rzędzie z komputerem lub znajomym",
+  "summary": "Ułóż pięć w rzędzie: z komputerem, na jednym telefonie lub przez link.",
+  "description": "Ułóż pięć znaków w rzędzie na planszy 15 × 15. Graj z komputerem na trzech poziomach, we dwoje na jednym telefonie lub wysyłaj znajomemu każdy ruch jako link. Bez konta.",
+  "keywords": "gomoku online, pięć w rzędzie, kółko i krzyżyk 5 w rzędzie, gomoku z komputerem, gomoku dla 2 graczy, gomoku przez link",
+  "steps": [
+    "Wybierz przeciwnika: komputer, znajomego przy tym telefonie lub znajomego przez link.",
+    "Na zmianę stawiajcie po jednym znaku na pustym polu. Zaczyna X. Na ekranie dotykowym dotknij pola, aby wycelować, a potem dotknij go ponownie lub dotknij Postaw.",
+    "Wygrywa rząd pięciu lub więcej znaków w poziomie, w pionie lub po skosie."
+  ],
+  "example": "Mając cztery w rzędzie i oba końce wolne, wygrasz następnym ruchem, bo przeciwnik może zablokować tylko jeden koniec. Jeśli zablokowana piątka się nie liczy, znaki przeciwnika nie mogą stać na polach tuż za tymi dwoma końcami.",
+  "faqs": [
+    {
+      "q": "Co zmienia zasada „Zablokowana piątka się nie liczy”?",
+      "a": "Gdy jest włączona, dokładnie pięć w rzędzie nie wygrywa, jeśli znaki przeciwnika zamykają oba końce. Krawędź planszy nie blokuje, a sześć lub więcej w rzędzie zawsze wygrywa. W wietnamskie caro często gra się z podobną zasadą."
+    },
+    {
+      "q": "Jak grać ze znajomym przez link?",
+      "a": "Wykonaj ruch, dotknij Wyślij ruch i udostępnij link. Znajomy otwiera go, gra i odsyła nowy link. Ruchy są zapisane w linku, więc nie potrzebujecie kont ani nie musicie być online w tym samym czasie."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko Twoje ustawienia i serie zwycięstw z komputerem, w tej przeglądarce. Rozpoczęcie nowej gry po wykonaniu co najmniej pięciu własnych ruchów przerywa bieżącą serię zwycięstw."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "turn": "Ruch",
+    "winner": "Wygrywa:",
+    "draw": "Remis.",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "gameName": "Gomoku – pięć w rzędzie",
+    "boardLabel": "Plansza do gry w pięć w rzędzie",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "byLink": "Przez link",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "blockedRule": "Zablokowana piątka się nie liczy",
+    "place": "Postaw",
+    "undo": "Cofnij",
+    "you": "Ty",
+    "friend": "Znajomy",
+    "sendMove": "Wyślij ruch",
+    "waiting": "Wyślij ten ruch i poczekaj na link od znajomego.",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord"
+  }
+}

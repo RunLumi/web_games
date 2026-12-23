@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku – fem på stribe",
+  "categoryName": "Spil for to",
+  "title": "Fem på stribe online | Gomoku mod computeren eller en ven",
+  "summary": "Få fem på stribe mod computeren, på én telefon eller via link.",
+  "description": "Sæt fem tegn på stribe på et bræt med 15 × 15 felter. Spil mod computeren i tre niveauer, del én telefon, eller send hvert træk til en ven som et link. Du behøver ingen konto.",
+  "keywords": "fem på stribe online, gomoku, fem på stribe mod computer, gomoku for 2 spillere, fem på stribe via link",
+  "steps": [
+    "Vælg en modstander: computeren, en ven på denne telefon eller en ven via link.",
+    "Sæt på skift ét tegn i et tomt felt. X begynder. På en berøringsskærm trykker du på et felt for at sigte og derefter på det igen eller på »Placer«.",
+    "Lav en række på fem eller flere vandret, lodret eller diagonalt for at vinde."
+  ],
+  "example": "Har du fire tegn på stribe med begge ender åbne, vinder du i næste træk, for modstanderen kan kun blokere den ene ende. Hvis blokerede femmere ikke tæller, må modstanderens tegn ikke stå på felterne lige uden for de to ender.",
+  "faqs": [
+    {
+      "q": "Hvad ændrer reglen »Blokerede femmere tæller ikke«?",
+      "a": "Når den er slået til, vinder præcis fem på stribe ikke, hvis modstanderens tegn lukker begge ender. Kanten af brættet tæller ikke som blokering, og seks eller flere på stribe vinder altid. Vietnamesisk caro spilles ofte med en regel som denne."
+    },
+    {
+      "q": "Hvordan spiller jeg med en ven via link?",
+      "a": "Lav dit træk, tryk på »Send træk«, og del linket. Din ven åbner det, spiller og sender et nyt link tilbage. Trækkene ligger i linket, så I behøver hverken konti eller at være online samtidig."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Kun dine indstillinger og dine sejrsstimer mod computeren, i denne browser. Starter du et nyt spil, efter at du selv har lavet fem eller flere træk, slutter den aktuelle sejrsstime."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "processedLocally": "Spillet bliver på denne enhed.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "turn": "Tur",
+    "winner": "Vinder:",
+    "draw": "Uafgjort.",
+    "newGame": "Nyt spil",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "gameName": "Gomoku – fem på stribe",
+    "boardLabel": "Spilleplade til fem på stribe",
+    "opponent": "Modstander",
+    "computer": "Computeren",
+    "onePhone": "Én telefon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "blockedRule": "Blokerede femmere tæller ikke",
+    "place": "Placer",
+    "undo": "Fortryd",
+    "you": "Du",
+    "friend": "Ven",
+    "sendMove": "Send træk",
+    "waiting": "Send dette træk, og vent så på din vens link.",
+    "streak": "Sejrsstime",
+    "best": "Rekord"
+  }
+}

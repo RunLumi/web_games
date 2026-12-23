@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku – pet u nizu",
+  "categoryName": "Igre za dvoje",
+  "title": "Gomoku na mreži | Pet u nizu protiv računara ili prijatelja",
+  "summary": "Spojite pet u nizu protiv računara, na jednom telefonu ili putem linka.",
+  "description": "Poredajte pet znakova u niz na ploči 15 × 15. Igrajte protiv računara na tri nivoa, dijelite jedan telefon ili svaki potez pošaljite prijatelju kao link. Nalog nije potreban.",
+  "keywords": "gomoku na mreži, pet u nizu, gomoku protiv računara, gomoku za dvoje, gomoku putem linka",
+  "steps": [
+    "Izaberite protivnika: računar, prijatelja na ovom telefonu ili prijatelja putem linka.",
+    "Naizmjenično stavljajte po jedan znak na prazno polje. X igra prvi. Na ekranu osjetljivom na dodir dodirnite polje da nanišanite, pa ga dodirnite ponovo ili dodirnite „Postavi“.",
+    "Za pobjedu napravite niz od pet ili više znakova vodoravno, uspravno ili dijagonalno."
+  ],
+  "example": "Kada imate četiri znaka u nizu i oba kraja su otvorena, pobjeđujete sljedećim potezom, jer protivnik može zatvoriti samo jedan kraj. Ako blokirane petice ne važe, protivnikovi znakovi ne smiju biti na poljima odmah iza ta dva kraja.",
+  "faqs": [
+    {
+      "q": "Šta mijenja pravilo „Blokirane petice ne važe“?",
+      "a": "Kada je uključeno, tačno pet u nizu ne pobjeđuje ako protivnikovi znakovi zatvaraju oba kraja. Ivica ploče se ne računa kao blokada, a šest ili više u nizu uvijek pobjeđuje. Vijetnamski karo često se igra s ovakvim pravilom."
+    },
+    {
+      "q": "Kako da igram s prijateljem putem linka?",
+      "a": "Odigrajte potez, dodirnite „Pošalji potez“ i podijelite link. Prijatelj ga otvori, odigra i pošalje novi link nazad. Potezi putuju unutar linka, pa vam ne trebaju nalozi niti da budete na mreži u isto vrijeme."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo vaše postavke i nizove pobjeda protiv računara, u ovom pregledniku. Ako započnete novu igru nakon pet ili više svojih poteza, trenutni niz pobjeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobjeđuje:",
+    "draw": "Neriješeno.",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "gameName": "Gomoku – pet u nizu",
+    "boardLabel": "Ploča za pet u nizu",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan tel.",
+    "byLink": "Putem linka",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "blockedRule": "Blokirane petice ne važe",
+    "place": "Postavi",
+    "undo": "Vrati",
+    "you": "Vi",
+    "friend": "Prijatelj",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošaljite ovaj potez, pa sačekajte prijateljev link.",
+    "streak": "Niz pobjeda",
+    "best": "Rekord"
+  }
+}

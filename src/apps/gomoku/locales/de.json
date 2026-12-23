@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku – Fünf gewinnt",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Gomoku online | Fünf in einer Reihe gegen PC oder Freunde",
+  "summary": "Fünf in einer Reihe: gegen den PC, an einem Handy oder per Link.",
+  "description": "Setze fünf Zeichen in eine Reihe auf einem Brett mit 15 × 15 Feldern. Spiele in drei Stufen gegen den Computer, teilt euch ein Handy oder schicke jeden Zug als Link. Ohne Konto.",
+  "keywords": "gomoku online, fünf in einer reihe, 5 gewinnt, gomoku gegen computer, gomoku für 2 spieler, gomoku per link",
+  "steps": [
+    "Wähle einen Gegner: den Computer, einen Freund an diesem Handy oder einen Freund per Link.",
+    "Setzt abwechselnd ein Zeichen auf ein leeres Feld. X beginnt. Auf dem Touchscreen tippst du ein Feld zum Zielen an und dann noch einmal darauf oder auf Setzen.",
+    "Wer waagerecht, senkrecht oder diagonal fünf oder mehr in eine Reihe bringt, gewinnt."
+  ],
+  "example": "Hast du vier in einer Reihe und beide Enden sind frei, gewinnst du mit deinem nächsten Zug, denn dein Gegner kann nur ein Ende blockieren. Wenn „Blockierte Fünf zählt nicht“ gilt, dürfen die Zeichen deines Gegners nicht auf den Feldern direkt hinter diesen beiden Enden liegen.",
+  "faqs": [
+    {
+      "q": "Was ändert die Regel „Blockierte Fünf zählt nicht“?",
+      "a": "Ist sie eingeschaltet, gewinnen genau fünf in einer Reihe nicht, wenn gegnerische Zeichen beide Enden schließen. Der Brettrand blockiert nicht, und sechs oder mehr in einer Reihe gewinnen immer. Vietnamesisches Caro wird oft mit einer solchen Regel gespielt."
+    },
+    {
+      "q": "Wie spiele ich per Link gegen einen Freund?",
+      "a": "Mach deinen Zug, tippe auf Zug senden und teile den Link. Dein Freund öffnet ihn, zieht und schickt einen neuen Link zurück. Die Züge stecken im Link, ihr braucht also keine Konten und müsst nicht gleichzeitig online sein."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien gegen den Computer, und zwar in diesem Browser. Wenn du nach fünf oder mehr eigenen Zügen ein neues Spiel startest, endet deine aktuelle Siegesserie."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "turn": "Zug",
+    "winner": "Gewonnen:",
+    "draw": "Unentschieden.",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Gomoku – Fünf gewinnt",
+    "boardLabel": "Spielbrett für Fünf in einer Reihe",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "byLink": "Per Link",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "blockedRule": "Blockierte Fünf zählt nicht",
+    "place": "Setzen",
+    "undo": "Rückgängig",
+    "you": "Du",
+    "friend": "Freund",
+    "sendMove": "Zug senden",
+    "waiting": "Sende diesen Zug und warte dann auf den Link deines Freundes.",
+    "streak": "Siegesserie",
+    "best": "Rekord"
+  }
+}

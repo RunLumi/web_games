@@ -1,0 +1,66 @@
+{
+  "name": "Piškvorky – pět v řadě",
+  "categoryName": "Hry pro dva",
+  "title": "Piškvorky online | Proti počítači nebo s kamarádem",
+  "summary": "Udělejte pět v řadě proti počítači, na jednom telefonu nebo přes odkaz.",
+  "description": "Dejte pět značek do řady na desce 15 × 15. Hrajte proti počítači ve třech úrovních, střídejte se na jednom telefonu nebo posílejte tahy kamarádovi jako odkaz. Účet není potřeba.",
+  "keywords": "piškvorky online, pět v řadě, piškvorky proti počítači, piškvorky pro 2 hráče, piškvorky přes odkaz",
+  "steps": [
+    "Vyberte soupeře: počítač, kamaráda u tohoto telefonu, nebo kamaráda přes odkaz.",
+    "Střídavě umisťujte po jedné značce na volné pole. Začíná X. Na dotykové obrazovce klepnutím na pole zamiřte a pak na něj klepněte znovu nebo klepněte na „Položit“.",
+    "Vyhrajete, když vytvoříte řadu pěti nebo více značek vodorovně, svisle nebo šikmo."
+  ],
+  "example": "Máte-li čtyři značky v řadě a oba konce volné, dalším tahem vyhrajete, protože soupeř může zablokovat jen jeden konec. Pokud blokované pětky neplatí, nesmí být soupeřovy značky na polích hned za těmito dvěma konci.",
+  "faqs": [
+    {
+      "q": "Co mění pravidlo „Blokované pětky neplatí“?",
+      "a": "Když je zapnuté, přesně pět v řadě nevyhrává, pokud soupeřovy značky uzavírají oba konce. Okraj desky se za blok nepočítá a šest nebo více v řadě vyhrává vždy. Vietnamské caro se často hraje s podobným pravidlem."
+    },
+    {
+      "q": "Jak hrát s kamarádem přes odkaz?",
+      "a": "Udělejte tah, klepněte na „Poslat tah“ a sdílejte odkaz. Kamarád ho otevře, zahraje a pošle zpět nový. Tahy se přenášejí přímo v odkazu, takže nepotřebujete účty ani být online ve stejnou chvíli."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Jen vaše nastavení a série výher proti počítači, a to v tomto prohlížeči. Když začnete novou hru poté, co jste udělali pět nebo více vlastních tahů, aktuální série výher skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "processedLocally": "Hra zůstává v tomto zařízení.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Tah",
+    "winner": "Vyhrává:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Piškvorky – pět v řadě",
+    "boardLabel": "Hrací plocha piškvorek",
+    "opponent": "Soupeř",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Přes odkaz",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "blockedRule": "Blokované pětky neplatí",
+    "place": "Položit",
+    "undo": "Zpět",
+    "you": "Vy",
+    "friend": "Kamarád",
+    "sendMove": "Poslat tah",
+    "waiting": "Pošlete tento tah a počkejte na kamarádův odkaz.",
+    "streak": "Série výher",
+    "best": "Rekord"
+  }
+}

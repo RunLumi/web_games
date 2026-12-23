@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: cúig as a chéile",
+  "categoryName": "Cluichí do bheirt",
+  "title": "Gomoku ar líne | Cúig as a chéile in aghaidh ríomhaire nó carad",
+  "summary": "Faigh cúig as a chéile: vs ríomhaire, ar aon fhón nó trí nasc.",
+  "description": "Cuir cúig mharc i líne ar chlár 15 × 15. Imir in aghaidh an ríomhaire ar thrí leibhéal, roinnigí aon fhón amháin, nó seol gach beart chuig cara mar nasc. Níl cuntas de dhíth.",
+  "keywords": "gomoku ar líne, cúig as a chéile, gomoku in aghaidh ríomhaire, gomoku do bheirt, gomoku trí nasc",
+  "steps": [
+    "Roghnaigh céile comhraic: an ríomhaire, cara ar an bhfón seo, nó cara trí nasc.",
+    "Cuirigí marc ar chearnóg fholamh ar bhur seal. Tosaíonn X. Ar scáileán tadhaill, tapáil cearnóg chun díriú uirthi, ansin tapáil arís í nó tapáil Cuir.",
+    "Déan líne de chúig cinn nó níos mó trasna, síos nó go fiartha chun an bua a fháil."
+  ],
+  "example": "Má tá ceithre mharc i líne agat agus an dá cheann oscailte, buann tú ar an gcéad bheart eile, mar ní féidir le do chéile comhraic ach ceann amháin a bhlocáil. Mura n-áirítear cúig bhlocáilte, ní mór gan marcanna do chéile comhraic a bheith ar na cearnóga díreach taobh amuigh den dá cheann sin.",
+  "faqs": [
+    {
+      "q": "Cad a athraíonn an riail “Ní áirítear cúig bhlocáilte”?",
+      "a": "Nuair atá sí ar siúl, ní bhuann cúig cinn go díreach i líne má dhúnann marcanna an chéile comhraic an dá cheann. Ní bhloc é imeall an chláir, agus buann sé cinn nó níos mó i líne i gcónaí. Is minic a imrítear caro Vítneam le riail mar seo."
+    },
+    {
+      "q": "Conas a imrím le cara trí nasc?",
+      "a": "Déan do bheart, tapáil Seol beart agus comhroinn an nasc. Osclaíonn do chara é, imríonn sé agus seolann sé nasc nua ar ais. Taistealaíonn na bearta laistigh den nasc, mar sin ní gá cuntais a bheith agaibh ná a bheith ar líne ag an am céanna."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Do shocruithe agus do shraitheanna bua in aghaidh an ríomhaire amháin, sa bhrabhsálaí seo. Má thosaíonn tú cluiche nua tar éis cúig bheart nó níos mó de do chuid féin, cuirtear deireadh leis an tsraith bua reatha."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "processedLocally": "Fanann an cluiche ar an ngléas seo.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "turn": "Seal",
+    "winner": "Buaiteoir:",
+    "draw": "Comhscór.",
+    "newGame": "Cluiche nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "gameName": "Gomoku: cúig as a chéile",
+    "boardLabel": "Clár cúig as a chéile",
+    "opponent": "Céile comhraic",
+    "computer": "Ríomhaire",
+    "onePhone": "Aon fhón",
+    "byLink": "Trí nasc",
+    "level": "Leibhéal",
+    "easy": "Éasca",
+    "medium": "Meánach",
+    "hard": "Deacair",
+    "blockedRule": "Ní áirítear cúig bhlocáilte",
+    "place": "Cuir",
+    "undo": "Cealaigh",
+    "you": "Tusa",
+    "friend": "Cara",
+    "sendMove": "Seol beart",
+    "waiting": "Seol an beart seo, ansin fan le nasc ó do chara.",
+    "streak": "Sraith bua",
+    "best": "Is fearr"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: viis ritta",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Gomoku veebis | Viis ritta arvuti või sõbra vastu",
+  "summary": "Saa viis ritta arvuti vastu, ühes telefonis või lingi kaudu.",
+  "description": "Pane 15 × 15 laual viis märki ritta. Mängi arvuti vastu kolmel tasemel, jagage üht telefoni või saada iga käik sõbrale lingina. Kontot pole vaja.",
+  "keywords": "gomoku veebis, viis ritta, gomoku arvuti vastu, gomoku kahele mängijale, gomoku lingiga",
+  "steps": [
+    "Vali vastane: arvuti, sõber selles telefonis või sõber lingi kaudu.",
+    "Pange kordamööda üks märk tühjale ruudule. Alustab X. Puuteekraanil puuduta ruutu, et sihtida, ja siis puuduta seda uuesti või vajuta „Pane“.",
+    "Võitmiseks tee vähemalt viiest märgist rida rõhtsalt, püstiselt või diagonaalis."
+  ],
+  "example": "Kui sul on neli märki reas ja mõlemad otsad on lahti, võidad järgmise käiguga, sest vastane saab sulgeda ainult ühe otsa. Kui suletud viisikud ei loe, ei tohi vastase märgid olla ruutudel, mis jäävad vahetult nende kahe otsa taha.",
+  "faqs": [
+    {
+      "q": "Mida muudab reegel „Suletud viisikud ei loe“?",
+      "a": "Kui see on sees, ei võida täpselt viiene rida, mille mõlemad otsad on vastase märkidega suletud. Laua serv ei loe tõkkena ning kuus või enam reas võidab alati. Vietnami caro't mängitakse sageli sellise reegliga."
+    },
+    {
+      "q": "Kuidas mängida sõbraga lingi kaudu?",
+      "a": "Tee oma käik, vajuta „Saada käik“ ja jaga linki. Sõber avab selle, mängib ja saadab uue lingi tagasi. Käigud liiguvad lingi sees, nii et kontosid pole vaja ega pea ka korraga võrgus olema."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu seaded ja võiduseeriad arvuti vastu, siinses brauseris. Uue mängu alustamine pärast seda, kui oled teinud vähemalt viis oma käiku, lõpetab käimasoleva võiduseeria."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "turn": "Käik",
+    "winner": "Võidab:",
+    "draw": "Viik.",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "gameName": "Gomoku: viis ritta",
+    "boardLabel": "Viis ritta mängulaud",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "byLink": "Lingiga",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "blockedRule": "Suletud viisikud ei loe",
+    "place": "Pane",
+    "undo": "Võta tagasi",
+    "you": "Sina",
+    "friend": "Sõber",
+    "sendMove": "Saada käik",
+    "waiting": "Saada see käik ja oota siis sõbra linki.",
+    "streak": "Võiduseeria",
+    "best": "Parim"
+  }
+}

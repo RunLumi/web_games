@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: cinco en raia",
+  "categoryName": "Xogos para dous",
+  "title": "Gomoku en liña | Cinco en raia contra o ordenador ou un amigo",
+  "summary": "Fai cinco en raia contra o ordenador, nun móbil ou por ligazón.",
+  "description": "Coloca cinco marcas en raia nun taboleiro de 15 × 15. Xoga contra o ordenador en tres niveis, compartide un móbil ou envía cada xogada a un amigo como ligazón. Non fai falta conta.",
+  "keywords": "gomoku en liña, cinco en raia, gomoku contra o ordenador, gomoku para dous, gomoku por ligazón",
+  "steps": [
+    "Escolle rival: o ordenador, un amigo neste móbil ou un amigo por ligazón.",
+    "Colocade unha marca por quenda nunha casa baleira. Comeza X. En pantalla táctil, toca unha casa para apuntar e logo tócaa outra vez ou toca Colocar.",
+    "Fai unha raia de cinco ou máis en horizontal, vertical ou diagonal para gañar."
+  ],
+  "example": "Con catro marcas en raia e os dous extremos abertos, gañas na seguinte xogada, porque o rival só pode tapar un extremo. Se os cincos bloqueados non valen, as marcas do rival non deben estar nas casas situadas xusto máis alá deses dous extremos.",
+  "faqs": [
+    {
+      "q": "Que cambia a regra «Os cincos bloqueados non valen»?",
+      "a": "Cando está activada, cinco en raia xustos non gañan se as marcas do rival pechan os dous extremos. O bordo do taboleiro non conta como bloqueo, e seis ou máis en raia sempre gañan. O caro vietnamita adoita xogarse cunha regra así."
+    },
+    {
+      "q": "Como xogo cun amigo por ligazón?",
+      "a": "Fai a túa xogada, toca Enviar xogada e comparte a ligazón. O teu amigo ábrea, xoga e mándache unha ligazón nova. As xogadas viaxan dentro da ligazón, así que non precisades contas nin estar conectados ao mesmo tempo."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Só os teus axustes e as túas series de vitorias contra o ordenador, neste navegador. Comezar unha nova partida despois de facer cinco ou máis xogadas túas remata a serie actual de vitorias seguidas."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "processedLocally": "A partida queda neste dispositivo.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "turn": "Quenda",
+    "winner": "Gaña:",
+    "draw": "Empate.",
+    "newGame": "Nova partida",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Gomoku: cinco en raia",
+    "boardLabel": "Taboleiro de cinco en raia",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móbil",
+    "byLink": "Por ligazón",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "blockedRule": "Os cincos bloqueados non valen",
+    "place": "Colocar",
+    "undo": "Desfacer",
+    "you": "Ti",
+    "friend": "Amigo",
+    "sendMove": "Enviar xogada",
+    "waiting": "Envía esta xogada e agarda a ligazón do teu amigo.",
+    "streak": "Vitorias seguidas",
+    "best": "Marca"
+  }
+}

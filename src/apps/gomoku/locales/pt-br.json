@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: cinco em linha",
+  "categoryName": "Jogos para duas pessoas",
+  "title": "Gomoku online | Cinco em linha contra o computador ou um amigo",
+  "summary": "Faça cinco em linha contra o computador, em um celular ou por link.",
+  "description": "Coloque cinco marcas em sequência em um tabuleiro 15 × 15. Jogue contra o computador em três níveis, dividam um celular ou envie cada jogada a um amigo por link. Não precisa de conta.",
+  "keywords": "gomoku online, cinco em linha, gomoku contra o computador, gomoku 2 jogadores, gomoku por link",
+  "steps": [
+    "Escolha o adversário: o computador, um amigo neste celular ou um amigo por link.",
+    "Cada um coloca uma marca em uma casa vazia na sua vez. X começa. Na tela de toque, toque em uma casa para mirar e depois toque nela de novo ou em Colocar.",
+    "Vence quem formar uma fileira de cinco ou mais na horizontal, vertical ou diagonal."
+  ],
+  "example": "Com quatro marcas seguidas e as duas pontas livres, você vence na próxima jogada, pois o adversário só consegue fechar uma ponta. Se cinco bloqueado não vale, as marcas do adversário não podem estar nas casas logo depois dessas duas pontas.",
+  "faqs": [
+    {
+      "q": "O que muda com a regra “Cinco bloqueado não vale”?",
+      "a": "Com ela ativada, exatamente cinco em linha não vence se as marcas do adversário fecharem as duas pontas. A borda do tabuleiro não conta como bloqueio, e seis ou mais em linha sempre vencem. O caro vietnamita costuma ser jogado com uma regra parecida."
+    },
+    {
+      "q": "Como jogar com um amigo por link?",
+      "a": "Faça sua jogada, toque em Enviar jogada e compartilhe o link. Seu amigo abre, joga e manda um novo link de volta. As jogadas vão dentro do link, então vocês não precisam de conta nem estar on-line ao mesmo tempo."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Apenas suas configurações e suas sequências de vitórias contra o computador, neste navegador. Começar um novo jogo depois de fazer cinco ou mais jogadas suas encerra a sequência atual de vitórias seguidas."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "processedLocally": "A partida fica neste dispositivo.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "turn": "Vez",
+    "winner": "Vence:",
+    "draw": "Empate.",
+    "newGame": "Novo jogo",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "gameName": "Gomoku: cinco em linha",
+    "boardLabel": "Tabuleiro de cinco em linha",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "Um celular",
+    "byLink": "Por link",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "blockedRule": "Cinco bloqueado não vale",
+    "place": "Colocar",
+    "undo": "Desfazer",
+    "you": "Você",
+    "friend": "Amigo",
+    "sendMove": "Enviar jogada",
+    "waiting": "Envie esta jogada e espere o link do seu amigo.",
+    "streak": "Vitórias seguidas",
+    "best": "Recorde"
+  }
+}

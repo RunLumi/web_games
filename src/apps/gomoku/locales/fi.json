@@ -1,0 +1,66 @@
+{
+  "name": "Ristinolla – viiden suora",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Ristinolla netissä | Jätkänshakki konetta tai kaveria vastaan",
+  "summary": "Tee viiden suora tietokonetta vastaan, yhdellä puhelimella tai linkillä.",
+  "description": "Laita viisi merkkiä riviin 15 × 15 -laudalla. Pelaa tietokonetta vastaan kolmella tasolla, jakakaa yksi puhelin tai lähetä jokainen siirto kaverille linkkinä. Tiliä ei tarvita.",
+  "keywords": "ristinolla netissä, jätkänshakki, ristinolla tietokonetta vastaan, ristinolla kaksinpeli, gomoku linkillä",
+  "steps": [
+    "Valitse vastustaja: tietokone, kaveri tällä puhelimella tai kaveri linkin kautta.",
+    "Laittakaa vuorotellen yksi merkki tyhjään ruutuun. X aloittaa. Kosketusnäytöllä tähtää napauttamalla ruutua ja napauta sitten sitä uudelleen tai valitse ”Aseta”.",
+    "Voitat tekemällä vähintään viiden merkin rivin vaakaan, pystyyn tai vinoon."
+  ],
+  "example": "Kun sinulla on neljä merkkiä rivissä ja molemmat päät ovat auki, voitat seuraavalla siirrolla, koska vastustaja voi tukkia vain toisen pään. Jos suljetut vitoset eivät kelpaa, vastustajan merkkejä ei saa olla ruuduissa, jotka ovat heti näiden kahden pään takana.",
+  "faqs": [
+    {
+      "q": "Mitä sääntö ”Suljetut vitoset eivät kelpaa” muuttaa?",
+      "a": "Kun se on päällä, tasan viiden rivi ei voita, jos vastustajan merkit sulkevat sen molemmat päät. Laudan reuna ei ole este, ja kuuden tai pidempi rivi voittaa aina. Vietnamilaista caroa pelataan usein tällaisella säännöllä."
+    },
+    {
+      "q": "Miten pelaan kaverin kanssa linkillä?",
+      "a": "Tee siirtosi, napauta ”Lähetä siirto” ja jaa linkki. Kaverisi avaa sen, pelaa ja lähettää takaisin uuden linkin. Siirrot kulkevat linkin mukana, joten tilejä ei tarvita eikä teidän tarvitse olla verkossa samaan aikaan."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi tietokonetta vastaan, tähän selaimeen. Uuden pelin aloittaminen sen jälkeen, kun olet tehnyt vähintään viisi omaa siirtoa, katkaisee nykyisen voittoputken."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "draw": "Tasapeli.",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Ristinolla – viiden suora",
+    "boardLabel": "Viiden suoran pelilauta",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "byLink": "Linkillä",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "blockedRule": "Suljetut vitoset eivät kelpaa",
+    "place": "Aseta",
+    "undo": "Kumoa",
+    "you": "Sinä",
+    "friend": "Kaveri",
+    "sendMove": "Lähetä siirto",
+    "waiting": "Lähetä tämä siirto ja odota sitten kaverisi linkkiä.",
+    "streak": "Voittoputki",
+    "best": "Ennätys"
+  }
+}

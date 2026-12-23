@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: cinc en ratlla",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Cinc en ratlla en línia | Gomoku contra l'ordinador o amb amics",
+  "summary": "Fes cinc en ratlla contra l'ordinador, en un sol mòbil o amb un enllaç.",
+  "description": "Posa cinc fitxes en ratlla en un tauler de 15 × 15. Juga contra l'ordinador en tres nivells, compartiu un mòbil o envia cada jugada a un amic amb un enllaç. No cal compte.",
+  "keywords": "cinc en ratlla en línia, gomoku, gomoku contra l'ordinador, gomoku 2 jugadors, cinc en ratlla amb enllaç",
+  "steps": [
+    "Tria un rival: l'ordinador, un amic en aquest mòbil o un amic mitjançant un enllaç.",
+    "Per torns, poseu una marca en una casella buida. Comença la X. En una pantalla tàctil, toca una casella per apuntar i després torna-la a tocar o toca «Posa».",
+    "Per guanyar, fes una ratlla de cinc o més en horitzontal, vertical o diagonal."
+  ],
+  "example": "Si tens quatre marques en ratlla amb els dos extrems lliures, guanyes a la jugada següent, perquè el rival només en pot tapar un. Si els cincs tancats no valen, les marques del rival no han de ser a les caselles just més enllà d'aquests dos extrems.",
+  "faqs": [
+    {
+      "q": "Què canvia la regla «Els cincs tancats no valen»?",
+      "a": "Quan està activada, una ratlla d'exactament cinc no guanya si les marques del rival en tanquen els dos extrems. La vora del tauler no compta com a bloqueig, i sis o més en ratlla sempre guanyen. El caro vietnamita sovint es juga amb una regla així."
+    },
+    {
+      "q": "Com puc jugar amb un amic mitjançant un enllaç?",
+      "a": "Fes la jugada, toca «Envia jugada» i comparteix l'enllaç. El teu amic l'obre, juga i te'n torna un de nou. Les jugades viatgen dins de l'enllaç, així que no cal tenir compte ni estar connectats alhora."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l'ordinador, en aquest navegador. Si comences una nova partida després d'haver fet cinc jugades teves o més, la ratxa actual s'acaba."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "draw": "Empat.",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Gomoku: cinc en ratlla",
+    "boardLabel": "Tauler de cinc en ratlla",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "byLink": "Per enllaç",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "blockedRule": "Els cincs tancats no valen",
+    "place": "Posa",
+    "undo": "Desfés",
+    "you": "Tu",
+    "friend": "Amic",
+    "sendMove": "Envia jugada",
+    "waiting": "Envia aquesta jugada i espera l'enllaç del teu amic.",
+    "streak": "Ratxa",
+    "best": "Rècord"
+  }
+}

@@ -14,6 +14,8 @@ import {
   createGame as createHexGame,
   getBoardCells as getHexBoardCells,
 } from '../src/apps/hex-path-blocker/rules.ts';
+import { chooseMove as chooseGomokuMove } from '../src/apps/gomoku/computer.ts';
+import { CELLS as GOMOKU_CELLS, replay as replayGomoku } from '../src/apps/gomoku/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -333,6 +335,53 @@ export function createServer(remote = false) {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid daily word request.',
             },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'gomoku',
+    {
+      title: 'Gomoku five in a row rules',
+      description:
+        'Replay a bounded list of moves on a 15 × 15 five-in-a-row board and return the board, turn and result, or suggest one move for the side to move at the easy or medium level. X moves first. The blocked rule means exactly five closed at both ends by the opponent does not win. This tool does not connect players or save games.',
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        rule: z.enum(['free', 'blocked']).default('free'),
+        moves: z
+          .array(
+            z
+              .number()
+              .int()
+              .min(0)
+              .max(GOMOKU_CELLS - 1),
+          )
+          .max(GOMOKU_CELLS)
+          .default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, moves, level, seed }) => {
+      try {
+        const state = replayGomoku(rule, moves);
+        const marks = state.board.map((square) => '.XO'[square]).join('');
+        const result = {
+          coordinateSystem: 'square = row × 15 + column, both from 0; row 0 is at the top',
+          status: state.status,
+          turn: state.status === 'playing' ? (moves.length % 2 === 0 ? 'X' : 'O') : null,
+          moves: moves.length,
+          line: state.line,
+          board: marks.match(/.{15}/g),
+          ...(action === 'suggest' ? { suggestion: chooseGomokuMove(state, level, seed) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid gomoku request.' },
           ],
         };
       }

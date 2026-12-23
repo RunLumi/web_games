@@ -40,5 +40,12 @@
   "vietnamese-daily-word-guess": {
     "action": "start",
     "dateKey": "2026-12-21"
+  },
+  "gomoku": {
+    "action": "suggest",
+    "rule": "free",
+    "moves": [112, 113, 98, 97],
+    "level": "medium",
+    "seed": 1
   }
 }

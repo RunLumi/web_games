@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku – fimm í röð",
+  "categoryName": "Leikir fyrir tvo",
+  "title": "Fimm í röð á netinu | Gomoku gegn tölvu eða vini",
+  "summary": "Náðu fimm í röð gegn tölvunni, á einum síma eða með tengli.",
+  "description": "Raðaðu fimm táknum í röð á 15 × 15 borði. Spilaðu við tölvuna á þremur styrkleikastigum, deilið einum síma eða sendu vini hvern leik sem tengil. Enginn reikningur nauðsynlegur.",
+  "keywords": "fimm í röð, gomoku á netinu, fimm í röð við tölvu, gomoku fyrir tvo, gomoku með tengli",
+  "steps": [
+    "Veldu mótherja: tölvuna, vin á þessum síma eða vin í gegnum tengil.",
+    "Setjið til skiptis eitt tákn á auðan reit. X byrjar. Á snertiskjá ýtirðu á reit til að miða og svo aftur á hann eða á „Setja“.",
+    "Myndaðu fimm eða fleiri í röð lárétt, lóðrétt eða á ská til að vinna."
+  ],
+  "example": "Ef þú ert með fjögur í röð og báðir endar eru opnir vinnur þú í næsta leik, því mótherjinn getur aðeins lokað öðrum endanum. Ef lokaðar fimmur gilda ekki mega merki mótherjans ekki vera á reitunum rétt handan við þessa tvo enda.",
+  "faqs": [
+    {
+      "q": "Hverju breytir reglan „Lokaðar fimmur gilda ekki“?",
+      "a": "Þegar kveikt er á henni vinna nákvæmlega fimm í röð ekki ef tákn mótherjans loka báðum endum. Brún borðsins telst ekki lokun og sex eða fleiri í röð vinna alltaf. Víetnamskt caro er oft spilað með svipaðri reglu."
+    },
+    {
+      "q": "Hvernig spila ég við vin með tengli?",
+      "a": "Leiktu þinn leik, ýttu á „Senda leik“ og deildu tenglinum. Vinur þinn opnar hann, leikur og sendir nýjan tengil til baka. Leikirnir ferðast í tenglinum, svo þið þurfið hvorki reikninga né að vera á netinu samtímis."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Aðeins stillingarnar þínar og sigurgöngur þínar gegn tölvunni, í þessum vafra. Ef þú byrjar nýjan leik eftir að hafa leikið fimm eða fleiri eigin leiki lýkur núverandi sigurgöngu."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "processedLocally": "Leikurinn helst á þessu tæki.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "turn": "Leikur",
+    "winner": "Sigrar:",
+    "draw": "Jafntefli.",
+    "newGame": "Nýr leikur",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "gameName": "Gomoku – fimm í röð",
+    "boardLabel": "Borð fyrir fimm í röð",
+    "opponent": "Mótherji",
+    "computer": "Tölva",
+    "onePhone": "Einn sími",
+    "byLink": "Með tengli",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "medium": "Miðlungs",
+    "hard": "Erfitt",
+    "blockedRule": "Lokaðar fimmur gilda ekki",
+    "place": "Setja",
+    "undo": "Afturkalla",
+    "you": "Þú",
+    "friend": "Vinur",
+    "sendMove": "Senda leik",
+    "waiting": "Sendu þennan leik og bíddu svo eftir tengli frá vini þínum.",
+    "streak": "Sigurganga",
+    "best": "Met"
+  }
+}

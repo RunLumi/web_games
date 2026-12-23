@@ -37,6 +37,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'secret-word-party',
       'hex-path-blocker',
       'vietnamese-daily-word-guess',
+      'gomoku',
     ]);
     const result = await client.callTool({
       name: 'dots-and-boxes',

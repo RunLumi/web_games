@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: Yan Yana Beş",
+  "categoryName": "İki kişilik oyunlar",
+  "title": "Gomoku Online | Bilgisayara veya Arkadaşa Karşı Yan Yana Beş",
+  "summary": "Bilgisayara karşı, tek telefonda veya bağlantıyla beşi yan yana diz.",
+  "description": "15 × 15 tahtada beş işareti yan yana diz. Üç seviyede bilgisayara karşı oyna, tek telefonu paylaşın veya her hamleyi arkadaşına bağlantı olarak gönder. Hesap gerekmez.",
+  "keywords": "gomoku online, 5 li xox, yan yana beş, bilgisayara karşı gomoku, 2 kişilik gomoku, bağlantıyla gomoku",
+  "steps": [
+    "Rakip seç: bilgisayar, bu telefondaki bir arkadaşın veya bağlantıyla bir arkadaşın.",
+    "Sırayla boş bir kareye birer işaret koyun. X başlar. Dokunmatik ekranda nişan almak için bir kareye dokun, sonra aynı kareye tekrar ya da Koy düğmesine dokun.",
+    "Yatay, dikey veya çapraz olarak beş ya da daha fazlasını dizen kazanır."
+  ],
+  "example": "Yan yana dört işaretin varsa ve iki uç da boşsa, sonraki hamlende kazanırsın; çünkü rakibin yalnızca bir ucu kapatabilir. Kapalı beşli sayılmıyorsa, rakibinin işaretleri bu iki ucun hemen ötesindeki karelerde bulunmamalıdır.",
+  "faqs": [
+    {
+      "q": "“Kapalı beşli sayılmaz” kuralı neyi değiştirir?",
+      "a": "Kural açıkken, iki ucu da rakibin işaretleriyle kapatılmış tam beşli kazandırmaz. Tahtanın kenarı engel sayılmaz; altı veya daha uzun dizi her zaman kazanır. Vietnam caro oyunu çoğunlukla buna benzer bir kuralla oynanır."
+    },
+    {
+      "q": "Arkadaşımla bağlantıyla nasıl oynarım?",
+      "a": "Hamleni yap, Hamleyi gönder düğmesine dokun ve bağlantıyı paylaş. Arkadaşın bağlantıyı açar, oynar ve sana yeni bir bağlantı yollar. Hamleler bağlantının içinde taşınır; hesap açmanız veya aynı anda çevrimiçi olmanız gerekmez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yalnızca ayarlarını ve bilgisayara karşı galibiyet serilerini, bu tarayıcıda. Kendi beş veya daha fazla hamlenden sonra yeni oyun başlatmak, mevcut galibiyet serisini sona erdirir."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "turn": "Sıra",
+    "winner": "Kazanan:",
+    "draw": "Berabere.",
+    "newGame": "Yeni oyun",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Gomoku: Yan Yana Beş",
+    "boardLabel": "Yan yana beş tahtası",
+    "opponent": "Rakip",
+    "computer": "Bilgisayar",
+    "onePhone": "Tek telefon",
+    "byLink": "Bağlantıyla",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "blockedRule": "Kapalı beşli sayılmaz",
+    "place": "Koy",
+    "undo": "Geri al",
+    "you": "Sen",
+    "friend": "Arkadaş",
+    "sendMove": "Hamleyi gönder",
+    "waiting": "Bu hamleyi gönder, sonra arkadaşının bağlantısını bekle.",
+    "streak": "Galibiyet serisi",
+    "best": "En iyi"
+  }
+}

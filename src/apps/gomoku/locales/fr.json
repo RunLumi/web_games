@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku : morpion à 5",
+  "categoryName": "Jeux à deux",
+  "title": "Gomoku en ligne | Morpion 5 alignés contre l’ordinateur ou un ami",
+  "summary": "Alignez-en cinq contre l’ordinateur, sur un téléphone ou par lien.",
+  "description": "Alignez cinq symboles sur une grille de 15 × 15. Affrontez l’ordinateur sur trois niveaux, partagez un téléphone ou envoyez chaque coup à un ami sous forme de lien. Aucun compte requis.",
+  "keywords": "gomoku en ligne, morpion 5 en ligne, cinq alignés, gomoku contre ordinateur, gomoku à 2 joueurs, gomoku par lien",
+  "steps": [
+    "Choisissez un adversaire : l’ordinateur, un ami sur ce téléphone ou un ami par lien.",
+    "Placez à tour de rôle un symbole sur une case vide. X commence. Sur écran tactile, touchez une case pour viser, puis touchez-la de nouveau ou touchez Placer.",
+    "Alignez cinq symboles ou plus à l’horizontale, à la verticale ou en diagonale pour gagner."
+  ],
+  "example": "Avec quatre symboles alignés et les deux extrémités libres, vous gagnez au coup suivant, car l’adversaire ne peut en bloquer qu’une. Si les cinq bloqués ne comptent pas, les symboles de l’adversaire ne doivent pas occuper les cases situées juste au-delà de ces deux extrémités.",
+  "faqs": [
+    {
+      "q": "Que change la règle « Cinq bloqués ne comptent pas » ?",
+      "a": "Quand elle est activée, un alignement d’exactement cinq ne gagne pas si les symboles adverses ferment les deux extrémités. Le bord de la grille ne bloque pas, et six symboles alignés ou plus gagnent toujours. Le caro vietnamien se joue souvent avec une règle de ce genre."
+    },
+    {
+      "q": "Comment jouer avec un ami par lien ?",
+      "a": "Jouez votre coup, touchez Envoyer le coup et partagez le lien. Votre ami l’ouvre, joue et vous renvoie un nouveau lien. Les coups voyagent dans le lien : pas besoin de compte ni d’être connectés en même temps."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Uniquement vos réglages et vos séries de victoires contre l’ordinateur, dans ce navigateur. Commencer une nouvelle partie après avoir joué cinq coups ou plus met fin à la série de victoires en cours."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "turn": "Tour",
+    "winner": "Gagne :",
+    "draw": "Égalité.",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "gameName": "Gomoku : morpion à 5",
+    "boardLabel": "Grille de cinq alignés",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "byLink": "Par lien",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "blockedRule": "Cinq bloqués ne comptent pas",
+    "place": "Placer",
+    "undo": "Annuler",
+    "you": "Vous",
+    "friend": "Ami",
+    "sendMove": "Envoyer le coup",
+    "waiting": "Envoyez ce coup, puis attendez le lien de votre ami.",
+    "streak": "Série de victoires",
+    "best": "Record"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku – pieci rindā",
+  "categoryName": "Spēles diviem",
+  "title": "Pieci rindā tiešsaistē | Gomoku pret datoru vai draugu",
+  "summary": "Saliec piecus rindā pret datoru, vienā tālrunī vai ar saiti.",
+  "description": "Novieto piecas zīmes rindā 15 × 15 laukumā. Spēlē pret datoru trīs līmeņos, izmantojiet vienu tālruni vai sūti draugam katru gājienu kā saiti. Konts nav vajadzīgs.",
+  "keywords": "pieci rindā, gomoku tiešsaistē, gomoku pret datoru, gomoku diviem, gomoku ar saiti",
+  "steps": [
+    "Izvēlies pretinieku: datoru, draugu šajā tālrunī vai draugu ar saiti.",
+    "Pārmaiņus lieciet pa vienai zīmei tukšā lauciņā. X sāk pirmais. Skārienekrānā pieskaries lauciņam, lai tēmētu, tad pieskaries tam vēlreiz vai nospied “Likt”.",
+    "Lai uzvarētu, izveido piecu vai vairāk zīmju rindu horizontāli, vertikāli vai pa diagonāli."
+  ],
+  "example": "Ja tev ir četri rindā un abi gali ir brīvi, nākamajā gājienā uzvarēsi, jo pretinieks var nobloķēt tikai vienu galu. Ja bloķēti piecnieki neskaitās, pretinieka zīmes nedrīkst būt lauciņos uzreiz aiz šiem abiem galiem.",
+  "faqs": [
+    {
+      "q": "Ko maina noteikums “Bloķēti piecnieki neskaitās”?",
+      "a": "Kad tas ieslēgts, tieši pieci rindā neuzvar, ja pretinieka zīmes noslēdz abus galus. Laukuma mala nav bloks, un seši vai vairāk rindā uzvar vienmēr. Vjetnamiešu caro bieži spēlē ar līdzīgu noteikumu."
+    },
+    {
+      "q": "Kā spēlēt ar draugu, izmantojot saiti?",
+      "a": "Izdari gājienu, nospied “Sūtīt gājienu” un kopīgo saiti. Draugs to atver, izspēlē savu gājienu un atsūta jaunu saiti. Gājieni ceļo pašā saitē, tāpēc nav vajadzīgi ne konti, ne vienlaicīga būšana tiešsaistē."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tikai tavus iestatījumus un uzvaru sērijas pret datoru, šajā pārlūkā. Sākot jaunu spēli pēc pieciem vai vairāk saviem gājieniem, pašreizējā uzvaru sērija beidzas."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "processedLocally": "Spēle paliek šajā ierīcē.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "turn": "Gājiens",
+    "winner": "Uzvar:",
+    "draw": "Neizšķirts.",
+    "newGame": "Jauna spēle",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "gameName": "Gomoku – pieci rindā",
+    "boardLabel": "Spēles “Pieci rindā” laukums",
+    "opponent": "Pretinieks",
+    "computer": "Dators",
+    "onePhone": "1 tālrunis",
+    "byLink": "Ar saiti",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "blockedRule": "Bloķēti piecnieki neskaitās",
+    "place": "Likt",
+    "undo": "Atsaukt",
+    "you": "Tu",
+    "friend": "Draugs",
+    "sendMove": "Sūtīt gājienu",
+    "waiting": "Nosūti šo gājienu un gaidi drauga saiti.",
+    "streak": "Uzvaru sērija",
+    "best": "Rekords"
+  }
+}

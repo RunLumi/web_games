@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: cinci în linie",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Gomoku online | Cinci în linie cu calculatorul sau un prieten",
+  "summary": "Fă cinci în linie contra calculatorului, pe un telefon sau prin link.",
+  "description": "Așază cinci semne în linie pe o tablă de 15 × 15. Joacă împotriva calculatorului pe trei niveluri, folosiți un singur telefon sau trimite fiecare mutare unui prieten ca link. Nu ai nevoie de cont.",
+  "keywords": "gomoku online, cinci în linie, x și 0 în 5, gomoku cu calculatorul, gomoku în doi, gomoku prin link",
+  "steps": [
+    "Alege adversarul: calculatorul, un prieten pe acest telefon sau un prieten prin link.",
+    "Puneți pe rând câte un semn într-o căsuță liberă. X mută primul. Pe ecran tactil, atinge o căsuță ca să țintești, apoi atinge-o din nou sau apasă „Pune”.",
+    "Câștigi dacă faci un șir de cinci sau mai multe pe orizontală, verticală sau diagonală."
+  ],
+  "example": "Cu patru semne în linie și ambele capete libere, câștigi la următoarea mutare, fiindcă adversarul poate bloca un singur capăt. Dacă cinciul blocat nu contează, semnele adversarului nu trebuie să fie în pătrățelele aflate imediat dincolo de aceste două capete.",
+  "faqs": [
+    {
+      "q": "Ce schimbă regula „Cinciul blocat nu contează”?",
+      "a": "Când e activă, exact cinci în linie nu câștigă dacă semnele adversarului închid ambele capete. Marginea tablei nu blochează, iar șase sau mai multe în linie câștigă mereu. Caro vietnamez se joacă adesea cu o regulă de acest fel."
+    },
+    {
+      "q": "Cum joc cu un prieten prin link?",
+      "a": "Fă mutarea, apasă „Trimite mutarea” și distribuie linkul. Prietenul îl deschide, mută și îți trimite înapoi un link nou. Mutările circulă în link, deci nu aveți nevoie de conturi sau să fiți online în același timp."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile de victorii contra calculatorului, în acest browser. Dacă începi un joc nou după cinci sau mai multe mutări proprii, seria actuală de victorii la rând se încheie."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "turn": "Tură",
+    "winner": "Câștigă:",
+    "draw": "Egalitate.",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "gameName": "Gomoku: cinci în linie",
+    "boardLabel": "Tablă de cinci în linie",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "byLink": "Prin link",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "blockedRule": "Cinciul blocat nu contează",
+    "place": "Pune",
+    "undo": "Anulează",
+    "you": "Tu",
+    "friend": "Prieten",
+    "sendMove": "Trimite mutarea",
+    "waiting": "Trimite mutarea, apoi așteaptă linkul prietenului.",
+    "streak": "Victorii la rând",
+    "best": "Record"
+  }
+}

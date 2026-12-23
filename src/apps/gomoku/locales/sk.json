@@ -1,0 +1,66 @@
+{
+  "name": "Piškvorky na päť v rade",
+  "categoryName": "Hry pre dvoch",
+  "title": "Piškvorky online | Päť v rade proti počítaču alebo s priateľom",
+  "summary": "Spojte päť v rade proti počítaču, na jednom telefóne alebo cez odkaz.",
+  "description": "Umiestnite päť značiek do radu na ploche 15 × 15. Hrajte proti počítaču na troch úrovniach, striedajte sa na jednom telefóne alebo posielajte každý ťah priateľovi ako odkaz. Účet netreba.",
+  "keywords": "piškvorky online, päť v rade, piškvorky proti počítaču, piškvorky pre dvoch, piškvorky cez odkaz, gomoku",
+  "steps": [
+    "Vyberte si súpera: počítač, priateľa pri tomto telefóne alebo priateľa cez odkaz.",
+    "Striedavo dávajte po jednej značke na voľné políčko. Začína X. Na dotykovej obrazovke ťuknutím na políčko zamierte a potom naň ťuknite znova alebo ťuknite na „Položiť“.",
+    "Vyhráte, ak vytvoríte rad piatich alebo viacerých vodorovne, zvisle alebo šikmo."
+  ],
+  "example": "Keď máte štyri značky v rade a oba konce voľné, ďalším ťahom vyhráte, pretože súper dokáže zablokovať len jeden koniec. Ak blokovaná päťka neplatí, súperove značky nesmú byť na políčkach hneď za týmito dvoma koncami.",
+  "faqs": [
+    {
+      "q": "Čo mení pravidlo „Blokovaná päťka neplatí“?",
+      "a": "Keď je zapnuté, presne päť v rade nevyhráva, ak súperove značky uzatvárajú oba konce. Okraj plochy neblokuje a šesť alebo viac v rade vyhráva vždy. Podobným pravidlom sa často hrá vietnamské caro."
+    },
+    {
+      "q": "Ako hrať s priateľom cez odkaz?",
+      "a": "Urobte ťah, ťuknite na „Poslať ťah“ a zdieľajte odkaz. Priateľ ho otvorí, zahrá a pošle späť nový odkaz. Ťahy sa prenášajú priamo v odkaze, takže nepotrebujete účty ani byť online v rovnakom čase."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Iba vaše nastavenia a série výhier proti počítaču, v tomto prehliadači. Ak začnete novú hru po piatich alebo viacerých vlastných ťahoch, aktuálna séria výhier sa skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "processedLocally": "Hra zostáva v tomto zariadení.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Ťah",
+    "winner": "Vyhráva:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Piškvorky na päť v rade",
+    "boardLabel": "Hracia plocha piškvoriek",
+    "opponent": "Súper",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Cez odkaz",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "blockedRule": "Blokovaná päťka neplatí",
+    "place": "Položiť",
+    "undo": "Späť",
+    "you": "Vy",
+    "friend": "Priateľ",
+    "sendMove": "Poslať ťah",
+    "waiting": "Pošlite tento ťah a počkajte na odkaz od priateľa.",
+    "streak": "Séria výhier",
+    "best": "Rekord"
+  }
+}

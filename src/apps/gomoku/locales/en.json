@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku Five in a Row",
+  "categoryName": "Two-player games",
+  "title": "Gomoku Online | Five in a Row vs Computer or a Friend",
+  "summary": "Get five in a row against the computer, on one phone or by link.",
+  "description": "Place five marks in a row on a 15 × 15 board. Play the computer at three levels, share one phone, or send each move to a friend as a link. No account is needed.",
+  "keywords": "gomoku online, five in a row, gomoku vs computer, gomoku 2 player, gomoku by link",
+  "steps": [
+    "Choose an opponent: the computer, a friend on this phone, or a friend by link.",
+    "Take turns placing one mark on an empty square. X moves first. On a touch screen, tap a square to aim, then tap it again or tap Place.",
+    "Make a row of five or more across, down or diagonally to win."
+  ],
+  "example": "With four marks in a row and both ends open, you win on your next move, because your opponent can block only one end. If blocked fives don't count, your opponent's marks must not be on the squares just beyond those two ends.",
+  "faqs": [
+    {
+      "q": "What does the rule “Blocked fives don't count” change?",
+      "a": "When it is on, exactly five in a row does not win if the opponent's marks close both ends. The edge of the board is not a block, and six or more in a row always wins. Vietnamese caro is often played with a rule like this."
+    },
+    {
+      "q": "How do I play a friend by link?",
+      "a": "Make your move, tap Send move and share the link. Your friend opens it, plays and sends a new link back. The moves travel inside the link, so you do not need accounts or to be online at the same time."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks against the computer, in this browser. Starting a new game after five or more of your own moves ends the current streak."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "turn": "Turn",
+    "winner": "Wins:",
+    "draw": "The game is a tie.",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "gameName": "Gomoku Five in a Row",
+    "boardLabel": "Five in a row board",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "byLink": "By link",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "blockedRule": "Blocked fives don't count",
+    "place": "Place",
+    "undo": "Undo",
+    "you": "You",
+    "friend": "Friend",
+    "sendMove": "Send move",
+    "waiting": "Send this move, then wait for your friend's link.",
+    "streak": "Win streak",
+    "best": "Best"
+  }
+}

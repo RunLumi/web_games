@@ -1,0 +1,66 @@
+{
+  "name": "Gomoku: Lima sa Hanay",
+  "categoryName": "Mga larong pang-dalawahan",
+  "title": "Gomoku Online | Lima sa Hanay Laban sa Computer o Kaibigan",
+  "summary": "Bumuo ng lima sa hanay laban sa computer, sa iisang telepono, o gamit ang link.",
+  "description": "Maglagay ng limang marka nang magkakahanay sa 15 × 15 na board. Labanan ang computer sa tatlong antas, maghiraman sa iisang telepono, o ipadala ang bawat tira sa kaibigan bilang link. Walang account na kailangan.",
+  "keywords": "gomoku online, lima sa hanay, gomoku laban sa computer, gomoku pang-dalawahan, gomoku gamit ang link",
+  "steps": [
+    "Pumili ng kalaban: ang computer, kaibigan sa teleponong ito, o kaibigan gamit ang link.",
+    "Salitan kayong maglagay ng isang marka sa bakanteng parisukat. Unang titira ang X. Sa touch screen, i-tap ang parisukat para itutok, saka i-tap ito ulit o i-tap ang “Ilagay”.",
+    "Para manalo, bumuo ng hanay na lima o higit pa nang pahalang, patayo, o pahilis."
+  ],
+  "example": "Kapag may apat kang marka sa hanay at bukas ang magkabilang dulo, panalo ka sa susunod mong tira, dahil isang dulo lang ang mahaharangan ng kalaban. Kung di bilang ang harang na lima, dapat walang marka ang kalaban sa mga kahong kasunod mismo ng dalawang dulong iyon.",
+  "faqs": [
+    {
+      "q": "Ano ang binabago ng tuntuning “Di bilang ang harang na lima”?",
+      "a": "Kapag naka-on ito, hindi panalo ang eksaktong lima sa hanay kung sarado ng marka ng kalaban ang magkabilang dulo. Hindi itinuturing na harang ang gilid ng board, at laging panalo ang anim o higit pa. Madalas laruin ang caro ng Vietnam na may ganitong tuntunin."
+    },
+    {
+      "q": "Paano makipaglaro sa kaibigan gamit ang link?",
+      "a": "Tumira, i-tap ang “Ipadala” at ibahagi ang link. Bubuksan ito ng kaibigan mo, titira siya at magpapadala pabalik ng bagong link. Nasa loob ng link ang mga tira, kaya hindi kailangan ng account o sabay na pagiging online."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga setting mo at sunod-sunod mong panalo laban sa computer lang, sa browser na ito. Kapag nagsimula ka ng bagong laro pagkatapos ng lima o higit pang sarili mong tira, matatapos ang kasalukuyan mong sunod na panalo."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "processedLocally": "Nananatili sa device na ito ang laro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "turn": "Tira",
+    "winner": "Panalo:",
+    "draw": "Tabla.",
+    "newGame": "Bagong laro",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "gameName": "Gomoku: Lima sa Hanay",
+    "boardLabel": "Board ng lima sa hanay",
+    "opponent": "Kalaban",
+    "computer": "Kompyuter",
+    "onePhone": "Isang phone",
+    "byLink": "Sa link",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "blockedRule": "Di bilang ang harang na lima",
+    "place": "Ilagay",
+    "undo": "Bawiin",
+    "you": "Ikaw",
+    "friend": "Kaibigan",
+    "sendMove": "Ipadala",
+    "waiting": "Ipadala ang tirang ito, saka hintayin ang link ng kaibigan mo.",
+    "streak": "Sunod na panalo",
+    "best": "Pinakamataas"
+  }
+}

@@ -6,7 +6,7 @@ A person should land on a game, understand it in seconds, finish a round and wan
 
 Do this before the first deployment to `runlumi.app/webgames`.
 
-The old utility manifests are excluded from the game catalog, the 12 game categories are in place, and per-game initial transfer budgets are enforced. Six game pilots are published and each exposes its pure rules through MCP; no inherited utility tools are exposed. The legacy source is retained for reversible migration work.
+The old utility manifests are excluded from the game catalog, the 12 game categories are in place, and per-game initial transfer budgets are enforced. Six game pilots and Gomoku are published and each exposes its pure rules through MCP; no inherited utility tools are exposed. The legacy source is retained for reversible migration work.
 
 | Change                                                                                                                                                                                                                          | Done when                                                                                                                     |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
@@ -41,6 +41,8 @@ Other drafts can begin in English and Vietnamese. A game stays unpublished until
 **Signals from weeks 4–12 (traffic).** Record Search Console impressions and clicks per game and locale, challenge-link opens, and indie and portal plays. These are leading indicators, not monthly unique players. The two-to-nine-month range in earlier planning notes is unverified and should not be used as a forecast. Do not judge a search-led game on week-two traffic.
 
 ## Phase 2 — Learn and expand to about 25 games
+
+The first addition is G106, Gomoku (five in a row, cờ caro), on 23 December 2026: a computer opponent at three levels, two players on one phone, and turn-by-turn play through links. It was chosen on search suggestions seen that day (“cờ caro 2 người offline”, “cờ caro online với máy”, “cờ caro chặn 2 đầu”, “gomoku online 2 player”), which show what people type but not how many. Its real-phone playtests are still to be done, as for the first six.
 
 - Add games in the engine that performed best, taking the next-highest registry ideas in that engine. Prefer a variant of a game that works (a new board size, a daily mode, a link duel) over a new mechanic.
 - Complete all registered locale route packs before publishing a game. Use native tester feedback to correct machine-draft copy; zero-text games come first because their review load is lower.
