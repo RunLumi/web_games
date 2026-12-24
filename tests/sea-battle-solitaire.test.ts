@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { encodeLinkState } from '../src/lib/game/link-state.ts';
-import { dailyNumber, dailyPuzzleOf, solvedOn } from '../src/apps/sea-battle-solitaire/daily.ts';
+import { solvedOn } from '../src/lib/game/days.ts';
+import { dailyNumber, dailyPuzzleOf } from '../src/apps/sea-battle-solitaire/daily.ts';
 import { challengeFragment, readChallenge } from '../src/apps/sea-battle-solitaire/link.ts';
 import {
   bestTime,

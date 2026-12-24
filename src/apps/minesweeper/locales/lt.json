@@ -1,0 +1,94 @@
+{
+  "name": "Išminuotojas",
+  "categoryName": "Loginiai ir tinklelio galvosūkiai",
+  "title": "Išminuotojas be spėliojimo – nemokamai internete",
+  "summary": "Išvalyk lauką vien logika. Spėlioti niekada nereikia.",
+  "description": "Žaisk Išminuotoją nemokamai ir be spėliojimo: užtenka logikos. Keturi dydžiai, trys lygiai, dienos laukas, paaiškintos užuominos ir varžybos su draugu.",
+  "keywords": "išminuotojas, išminuotojas be spėliojimo, išminuotojas internete, dienos išminuotojas, žaidimas su minomis, išminuotojas su draugais",
+  "steps": [
+    "Skaičius rodo, keliuose iš aplinkinių langelių (jų būna iki aštuonių) slypi mina. Pirmasis plotas jau atvertas.",
+    "Bakstelėk langelį, kad jį atvertum. Palaikyk jį paspaudęs arba pasirink „Vėliava“, kad pažymėtum miną. Pele vėliava dedama dešiniuoju mygtuku.",
+    "Atverk visus langelius, kuriuose nėra minų. Bakstelėk skaičių, prie kurio jau yra visos vėliavos, ir atsivers likę langeliai aplink jį."
+  ],
+  "example": "Skaičius 1 liečia tik vieną neatvertą langelį, tad jame yra mina. Kitas 1 šalia liečia tą pačią miną, tad visi kiti neatverti langeliai aplink jį yra saugūs.",
+  "faqs": [
+    {
+      "q": "Ar kada nors reikia spėlioti?",
+      "a": "Ne. Prieš tau pamatant lauką, žaidimas jį išsprendžia vien logika. Laukas, kuriame reikėtų spėlioti, keičiamas tol, kol to nebereikia."
+    },
+    {
+      "q": "Kas nutinka, kai atveriu miną?",
+      "a": "Žaidimas parodo, ką buvo galima suprasti iš skaičių. Tada gali grįžti ir žaisti toliau. Klaida įskaičiuojama ir rodoma šalia tavo laiko."
+    },
+    {
+      "q": "Kuo skiriasi lygiai?",
+      "a": "Lengvame lygyje užtenka žiūrėti po vieną skaičių. Vidutiniame reikia palyginti du skaičius. Sunkiame dar tikrini, kas nutiktų, arba skaičiuoji likusias minas."
+    },
+    {
+      "q": "Kaip žaisti prieš draugą?",
+      "a": "Išvalyk lauką ir paspausk „Bendrinti rezultatą“. Nuoroda atveria tą patį lauką su ta pačia pradžia, o draugas gali bandyti pagerinti tavo laiką."
+    },
+    {
+      "q": "Kas yra dienos laukas?",
+      "a": "Tai 9 × 16 laukas, visiems vienodas ir keičiamas vidurnaktį. Pirmadienį ir antradienį jis lengvas, iki penktadienio vidutinis, o savaitgalį sunkus."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Geriausius laikus be užuominų ir klaidų, dienų iš eilės skaičių, šios dienos lauką ir paskutinius nustatymus – tik šioje naršyklėje."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "newGame": "Naujas laukas",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "you": "Tu",
+    "best": "Rekordas",
+    "size": "Dydis",
+    "friend": "Draugas",
+    "newBest": "Naujas geriausias laikas!",
+    "processedLocally": "Pažanga lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
+    "gameName": "Išminuotojas",
+    "boardLabel": "Išminuotojas",
+    "daily": "Dienos laukas",
+    "solved": "Išminuota!",
+    "time": "Laikas",
+    "hint": "Užuomina",
+    "hints": "Panaudotos užuominos",
+    "fillIn": "Atlikti",
+    "dayStreak": "Dienos iš eilės",
+    "nextDaily": "Kitas dienos laukas pasirodys vidurnaktį.",
+    "row": "Eilutė",
+    "column": "Stulpelis",
+    "minesLeft": "Liko minų",
+    "mistakes": "Klaidos",
+    "tool": "Ką daro bakstelėjimas",
+    "open": "Atverti",
+    "flag": "Vėliava",
+    "closed": "neatvertas",
+    "mine": "mina",
+    "safe": "saugus",
+    "tapHint": "Bakstelėk, kad atvertum langelį. Palaikyk, kad padėtum vėliavą.",
+    "boom": "Tai buvo mina.",
+    "goBack": "Grįžti atgal",
+    "whyFull": "Visos šio skaičiaus minos jau rastos. Kiti langeliai aplink jį yra saugūs.",
+    "whyNeed": "Šiam skaičiui reikia minos kiekviename neatvertame langelyje aplink jį.",
+    "whyPair": "Palygink du apibrėžtus skaičius: langelius, kurie jiems nėra bendri, galima užpildyti tik vienaip.",
+    "whyTry": "Bet kas kita čia padarytų kurį nors skaičių neteisingą.",
+    "whyCount": "Suskaičiuok likusias minas. Čia jos telpa tik vienu būdu.",
+    "whyWrong": "Ši vėliava neteisinga. Minos čia nėra."
+  }
+}

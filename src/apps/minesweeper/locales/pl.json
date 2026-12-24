@@ -1,0 +1,94 @@
+{
+  "name": "Saper",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Saper bez zgadywania | Za darmo online, codziennie nowy",
+  "summary": "Oczyść planszę samą logiką. Nigdy nie musisz zgadywać.",
+  "description": "Saper za darmo i bez zgadywania: każdą planszę rozwiążesz logiką. 4 rozmiary, 3 poziomy, plansza dnia, podpowiedzi z wyjaśnieniem i link dla znajomego.",
+  "keywords": "saper, saper online, saper bez zgadywania, gra saper, saper za darmo, saper ze znajomymi",
+  "steps": [
+    "Liczba mówi, na ilu z maksymalnie ośmiu pól wokół niej są miny. Pierwszy obszar jest już odkryty.",
+    "Stuknij pole, aby je odkryć. Aby oznaczyć minę, przytrzymaj pole albo wybierz „Flaga”. Myszą postawisz flagę prawym przyciskiem.",
+    "Odkryj wszystkie pola bez min. Stuknij liczbę, która ma już wszystkie flagi, aby odkryć resztę pól wokół niej."
+  ],
+  "example": "Jedynka styka się tylko z jednym zakrytym polem, więc jest na nim mina. Druga jedynka obok styka się z tą samą miną, więc wszystkie jej pozostałe zakryte pola są bezpieczne.",
+  "faqs": [
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Zanim zobaczysz planszę, gra sama rozwiązuje ją czystą logiką. Plansza, która wymagałaby zgadywania, jest zmieniana, aż przestanie go wymagać."
+    },
+    {
+      "q": "Co się stanie, gdy odkryję minę?",
+      "a": "Gra pokaże, co można było wywnioskować z liczb. Potem możesz wrócić i grać dalej. Liczbę błędów widać obok twojego czasu."
+    },
+    {
+      "q": "Czym różnią się poziomy?",
+      "a": "Na łatwym wystarczy patrzeć na jedną liczbę naraz. Na średnim porównujesz dwie liczby. Na trudnym sprawdzasz też, do czego prowadzi dany wybór, albo liczysz pozostałe miny."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Oczyść planszę i naciśnij „Udostępnij wynik”. Link otworzy tę samą planszę z tym samym początkiem i twoim czasem do pobicia."
+    },
+    {
+      "q": "Czym jest plansza dnia?",
+      "a": "To plansza 9 × 16, taka sama dla wszystkich, zmieniana o północy. W poniedziałek i wtorek jest łatwa, do piątku średnia, a w weekend trudna."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Najlepsze czasy bez podpowiedzi i błędów, liczbę dni z rzędu, dzisiejszą planszę dnia i ostatnie ustawienia – tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa plansza",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "gameName": "Saper",
+    "boardLabel": "Saper",
+    "daily": "Plansza dnia",
+    "solved": "Oczyszczone!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa plansza dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "minesLeft": "Pozostałe miny",
+    "mistakes": "Błędy",
+    "tool": "Co robi stuknięcie",
+    "open": "Odkryj",
+    "flag": "Flaga",
+    "closed": "zakryte",
+    "mine": "mina",
+    "safe": "bezpieczne",
+    "tapHint": "Stuknij pole, aby je odkryć. Przytrzymaj, aby postawić flagę.",
+    "boom": "To była mina.",
+    "goBack": "Wróć",
+    "whyFull": "Ta liczba ma już wszystkie swoje miny. Pozostałe pola wokół niej są bezpieczne.",
+    "whyNeed": "Ta liczba potrzebuje miny na każdym zakrytym polu wokół siebie.",
+    "whyPair": "Porównaj dwie obramowane liczby: pola, które nie są wspólne, da się wypełnić tylko w jeden sposób.",
+    "whyTry": "Każdy inny wybór w tym miejscu sprawi, że jedna z liczb nie będzie się zgadzać.",
+    "whyCount": "Policz pozostałe miny. Mieszczą się tu tylko w jeden sposób.",
+    "whyWrong": "Ta flaga jest błędna. Tu nie ma miny."
+  }
+}

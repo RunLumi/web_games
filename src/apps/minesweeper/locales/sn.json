@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Mitambo yepfungwa nemagrid",
+  "title": "Minesweeper Pasina Kufembera | Mahara Online Zuva Nezuva",
+  "summary": "Pedza bhodhi nenjere chete. Haumbofaniri kufembera.",
+  "description": "Tamba Minesweeper mahara pasina kufembera: njere dzinopedza bhodhi rimwe nerimwe. Saizi ina, matanho matatu, bhodhi rezuva, mazano nemakwikwi neshamwari.",
+  "keywords": "minesweeper, minesweeper pasina kufembera, minesweeper online, mutambo wekutsvaga mabhomba, minesweeper yezuva nezuva, minesweeper neshamwari",
+  "steps": [
+    "Nhamba inotaura kuti zvikwere zvingani pane zvakaipoteredza (zvinosvika zvisere) zvakaviga bhomba. Nzvimbo yekutanga yatovhurwa kare.",
+    "Bata chikwere kuti uchivhure. Chidzvanyirire, kana kuti sarudza “Mureza”, kuti umake bhomba. Nemausi, dzvanya kurudyi kuti uise mureza.",
+    "Vhura zvikwere zvose zvisina bhomba. Bata nhamba ine mireza yayo yose kuti uvhure zvimwe zvakaipoteredza."
+  ],
+  "example": "Imwe 1 inobata chikwere chimwe chete chakavharwa, saka chikwere ichocho ibhomba. Imwe 1 iri parutivi payo inobata bhomba rimwe chetero, saka zvimwe zvikwere zvose zvakavharwa zvakaipoteredza hazvina njodzi.",
+  "faqs": [
+    {
+      "q": "Pane pandinofanira kufembera here?",
+      "a": "Kwete. Usati waona bhodhi, mutambo unorigadzirisa nenjere chete. Bhodhi raizoda kufembera rinochinjwa kusvika risisadi."
+    },
+    {
+      "q": "Chii chinoitika kana ndikavhura bhomba?",
+      "a": "Mutambo unokuratidza zvawaigona kuona kubva panhamba. Wobva wagona kudzokera shure woenderera mberi uchitamba. Kukanganisa kwacho kunoverengwa parutivi penguva yako."
+    },
+    {
+      "q": "Matanho anosiyana papi?",
+      "a": "Pane riri nyore, kutarisa nhamba imwe chete panguva kunokwana. Pane repakati, unoenzanisa nhamba mbiri. Pane rakaoma, unoedzawo kuona zvaizoitika, kana kuti unoverenga mabhomba asara."
+    },
+    {
+      "q": "Ndingakwikwidza sei neshamwari?",
+      "a": "Pedza bhodhi wobva wadzvanya “Govera zvabuda”. Rinki racho rinovhura bhodhi rimwe chetero kubva pakutanga pamwe chetepo, pamwe nenguva yako yaanofanira kukunda."
+    },
+    {
+      "q": "Bhodhi rezuva chii?",
+      "a": "Ibhodhi re9 × 16 rakafanana kune munhu wese uye rinochinja pakati peusiku. Riri nyore muvhuro nechipiri, riri pakati kusvika chishanu, robva raoma kupera kwevhiki."
+    },
+    {
+      "q": "Mutambo unochengetei?",
+      "a": "Nguva dzako dzakanakisa usina mazano kana zvikanganiso, mazuva ako akatevedzana, bhodhi ranhasi nemasetingi ako ekupedzisira, mubhurawuza rino chete."
+    }
+  ],
+  "ui": {
+    "allGames": "Mitambo yose",
+    "languageLabel": "Mutauro",
+    "skipToContent": "Enda kumutambo",
+    "machineDraftNotice": "Chinyorwa chakashandurwa nemuchina; mazano ekugadzirisa anogamuchirwa.",
+    "enableJs": "Batidza JavaScript kuti utambe.",
+    "howToPlay": "Matambirwo",
+    "exampleLabel": "Muenzaniso",
+    "relatedGames": "Mitambo inoenderana",
+    "newGame": "Bhodhi idzva",
+    "share": "Govera zvabuda",
+    "resultShared": "Zvabuda zvagadzirira kugoverwa.",
+    "shareUnavailable": "Browser iyi haigoni kugovera.",
+    "fullscreen": "Chidzitiro chose",
+    "level": "Danho",
+    "easy": "Nyore",
+    "medium": "Pakati",
+    "hard": "Yakaoma",
+    "you": "Iwe",
+    "best": "Chepamusoro",
+    "size": "Saizi",
+    "friend": "Shamwari",
+    "newBest": "Nguva yepamusoro itsva!",
+    "processedLocally": "Zvawaita zvinoramba zviri pamudziyo uyu kunze kwekuti wagovera rinki.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Bhodhi rezuva",
+    "solved": "Wapedza!",
+    "time": "Nguva",
+    "hint": "Zano",
+    "hints": "Mazano ashandiswa",
+    "fillIn": "Zviite",
+    "dayStreak": "Mazuva akatevedzana",
+    "nextDaily": "Bhodhi rezuva rinotevera rinouya pakati peusiku.",
+    "row": "Mutsara",
+    "column": "Mbiru",
+    "minesLeft": "Mabhomba asara",
+    "mistakes": "Zvikanganiso",
+    "tool": "Basa rekubata",
+    "open": "Vhura",
+    "flag": "Mureza",
+    "closed": "chakavharwa",
+    "mine": "bhomba",
+    "safe": "hachina njodzi",
+    "tapHint": "Bata kuti uvhure chikwere. Dzvanyirira kuti uise mureza.",
+    "boom": "Iro raiva bhomba.",
+    "goBack": "Dzokera shure",
+    "whyFull": "Mabhomba ose enhamba iyi awanikwa. Zvimwe zvikwere zvakaipoteredza hazvina njodzi.",
+    "whyNeed": "Nhamba iyi inoda bhomba muchikwere chimwe nechimwe chakavharwa chakaipoteredza.",
+    "whyPair": "Enzanisa nhamba mbiri dzakakomberedzwa: zvikwere zvadzisingagovani zvine mhinduro imwe chete.",
+    "whyTry": "Chero chimwe chinhu pano chaizoita kuti imwe yenhamba ikanganise.",
+    "whyCount": "Verenga mabhomba asara. Anogona kukwana pano nenzira imwe chete.",
+    "whyWrong": "Mureza uyu hausiriwo. Hapana bhomba pano."
+  }
+}

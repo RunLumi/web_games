@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Minesweeper fără ghicit | Gratuit online, nou în fiecare zi",
+  "summary": "Curăță tabla doar prin logică. Nu trebuie să ghicești niciodată.",
+  "description": "Joacă Minesweeper gratuit, fără ghicit: ajunge logica. Patru mărimi, trei niveluri, provocarea zilei, indicii explicate și link ca să provoci un prieten.",
+  "keywords": "minesweeper, minesweeper fără ghicit, minesweeper online gratis, joc cu mine, minesweeper zilnic, minesweeper cu prietenii",
+  "steps": [
+    "Fiecare număr arată câte dintre pătratele din jurul lui, cel mult opt, ascund o mină. Prima zonă este deja deschisă.",
+    "Atinge un pătrat ca să-l deschizi. Ține apăsat sau alege „Steag” ca să marchezi o mină. Cu mouse-ul, dă clic dreapta ca să pui un steag.",
+    "Deschide toate pătratele fără mină. Atinge un număr care are deja toate steagurile ca să deschizi restul pătratelor din jurul lui."
+  ],
+  "example": "Un 1 atinge un singur pătrat închis, deci acolo este o mină. Alt 1 de lângă el atinge aceeași mină, deci toate celelalte pătrate închise ale lui sunt sigure.",
+  "faqs": [
+    {
+      "q": "Trebuie să ghicesc vreodată?",
+      "a": "Nu. Înainte să-ți arate o tablă, jocul o rezolvă doar prin logică. Dacă la o tablă ar trebui să ghicești, jocul o schimbă până când nu mai e nevoie."
+    },
+    {
+      "q": "Ce se întâmplă când deschid o mină?",
+      "a": "Jocul îți arată ce puteai deduce din numere. Apoi poți să te întorci și să joci mai departe. Greșeala se numără lângă timpul tău."
+    },
+    {
+      "q": "Prin ce diferă nivelurile?",
+      "a": "La nivelul ușor ajunge să te uiți la câte un număr. La mediu compari două numere. La greu încerci și ce s-ar întâmpla sau numeri minele rămase."
+    },
+    {
+      "q": "Cum joc împotriva unui prieten?",
+      "a": "Rezolvă o tablă și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă, cu același început și cu timpul tău de bătut."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "O tablă 9 × 16, aceeași pentru toți, care se schimbă la miezul nopții. E ușoară lunea și marțea, medie până vineri și grea în weekend."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Cei mai buni timpi fără indicii sau greșeli, zilele la rând, provocarea de azi și ultimele setări, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Mărime",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Provocarea zilei",
+    "solved": "Ai reușit!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "row": "Rândul",
+    "column": "Coloana",
+    "minesLeft": "Mine rămase",
+    "mistakes": "Greșeli",
+    "tool": "Ce face o atingere",
+    "open": "Deschide",
+    "flag": "Steag",
+    "closed": "închis",
+    "mine": "mină",
+    "safe": "sigur",
+    "tapHint": "Atinge ca să deschizi un pătrat. Ține apăsat ca să pui un steag.",
+    "boom": "Aceea era o mină.",
+    "goBack": "Înapoi",
+    "whyFull": "Acest număr are deja toate minele. Celelalte pătrate din jurul lui sunt sigure.",
+    "whyNeed": "Acest număr are nevoie de o mină în fiecare pătrat închis din jurul lui.",
+    "whyPair": "Compară cele două numere încadrate: pătratele pe care nu le au în comun au o singură soluție.",
+    "whyTry": "Orice altă alegere aici ar face ca unul dintre numere să fie greșit.",
+    "whyCount": "Numără minele rămase. Aici încap într-un singur fel.",
+    "whyWrong": "Acest steag este greșit. Aici nu este nicio mină."
+  }
+}

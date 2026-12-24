@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Minesweeper Tanpa Meneka | Percuma Dalam Talian, Setiap Hari",
+  "summary": "Selesaikan papan dengan logik sahaja. Anda langsung tidak perlu meneka.",
+  "description": "Main Minesweeper percuma tanpa meneka: logik sahaja sudah cukup. Empat saiz, tiga tahap, papan harian, petunjuk bersama sebabnya, dan pautan cabar rakan.",
+  "keywords": "minesweeper, minesweeper dalam talian, minesweeper tanpa meneka, permainan periuk api, minesweeper harian, minesweeper dengan rakan",
+  "steps": [
+    "Nombor menunjukkan berapa banyak daripada maksimum lapan petak di sekelilingnya yang menyembunyikan periuk api. Kawasan pertama sudah dibuka.",
+    "Ketik petak untuk membukanya. Tekan lama, atau pilih “Bendera”, untuk menanda periuk api. Dengan tetikus, klik kanan untuk meletakkan bendera.",
+    "Buka semua petak yang tiada periuk api. Ketik nombor yang sudah cukup benderanya untuk membuka baki petak di sekelilingnya."
+  ],
+  "example": "Satu nombor 1 menyentuh hanya satu petak tertutup, jadi petak itu periuk api. Satu lagi nombor 1 di sebelahnya menyentuh periuk api yang sama, jadi semua petak tertutup lain di sekelilingnya selamat.",
+  "faqs": [
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum anda melihat sesuatu papan, permainan ini menyelesaikannya dahulu dengan logik sahaja. Papan yang memerlukan tekaan akan diubah sehingga tidak perlu lagi."
+    },
+    {
+      "q": "Apa yang berlaku jika saya membuka periuk api?",
+      "a": "Permainan menunjukkan apa yang boleh anda simpulkan daripada nombor-nombor itu. Kemudian anda boleh kembali dan terus bermain. Kesilapan itu dikira di sebelah masa anda."
+    },
+    {
+      "q": "Apakah perbezaan antara tahap?",
+      "a": "Pada tahap mudah, lihat satu nombor pada satu masa sudah cukup. Pada tahap sederhana, anda membandingkan dua nombor. Pada tahap sukar, anda juga menguji apa yang akan berlaku, atau mengira baki periuk api."
+    },
+    {
+      "q": "Bagaimana berlawan dengan rakan?",
+      "a": "Selesaikan papan dan tekan “Kongsi keputusan”. Pautan itu membuka papan yang sama dari permulaan yang sama, dan rakan anda perlu mengatasi masa anda."
+    },
+    {
+      "q": "Apakah papan harian?",
+      "a": "Papan 9 × 16 yang sama untuk semua orang dan bertukar pada tengah malam. Mudah pada Isnin dan Selasa, sederhana hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Masa terbaik anda tanpa petunjuk atau kesilapan, bilangan hari berturut-turut, papan hari ini dan tetapan terakhir anda, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Papan baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Papan harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Papan harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "minesLeft": "Baki periuk api",
+    "mistakes": "Kesilapan",
+    "tool": "Fungsi ketikan",
+    "open": "Buka",
+    "flag": "Bendera",
+    "closed": "tertutup",
+    "mine": "periuk api",
+    "safe": "selamat",
+    "tapHint": "Ketik untuk membuka petak. Tekan lama untuk meletakkan bendera.",
+    "boom": "Itu periuk api.",
+    "goBack": "Kembali",
+    "whyFull": "Semua periuk api nombor ini sudah ditemui. Petak lain di sekelilingnya selamat.",
+    "whyNeed": "Setiap petak tertutup di sekeliling nombor ini mesti periuk api.",
+    "whyPair": "Bandingkan dua nombor berbingkai: petak yang menyentuh hanya satu nombor ada satu jawapan sahaja.",
+    "whyTry": "Pilihan lain di sini akan menjadikan salah satu nombor tidak betul.",
+    "whyCount": "Kira baki periuk api. Di sini hanya ada satu susunan yang sesuai.",
+    "whyWrong": "Bendera ini salah. Tiada periuk api di sini."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Hľadanie mín",
+  "categoryName": "Logické a mriežkové hádanky",
+  "title": "Hľadanie mín bez hádania | Zadarmo online, každý deň nové",
+  "summary": "Vyčistite pole čistou logikou. Nikdy nemusíte hádať.",
+  "description": "Hľadanie mín zadarmo a bez hádania: každú úlohu vyrieši logika. 4 veľkosti, 3 úrovne, denná úloha, nápovede s vysvetlením a odkaz pre kamaráta.",
+  "keywords": "hľadanie mín, hľadanie mín online, míny hra, hľadanie mín zadarmo, minesweeper po slovensky, hľadanie mín bez hádania",
+  "steps": [
+    "Číslo hovorí, na koľkých z najviac ôsmich políčok okolo neho je mína. Prvá oblasť je už odkrytá.",
+    "Ťuknutím políčko odkryjete. Mínu označíte podržaním políčka alebo voľbou „Vlajka“. Myšou umiestnite vlajku pravým tlačidlom.",
+    "Odkryte všetky políčka bez mín. Keď má číslo už všetky vlajky, ťuknutím naň odkryjete zvyšné políčka okolo."
+  ],
+  "example": "Jednotka sa dotýka len jedného zakrytého políčka, takže je na ňom mína. Iná jednotka vedľa nej sa dotýka tej istej míny, takže všetky jej ostatné zakryté políčka sú bezpečné.",
+  "faqs": [
+    {
+      "q": "Musím niekedy hádať?",
+      "a": "Nie. Skôr ako úlohu uvidíte, hra ju sama vyrieši čistou logikou. Úloha, pri ktorej by bolo treba hádať, sa upraví tak, aby to nutné nebolo."
+    },
+    {
+      "q": "Čo sa stane, keď odkryjem mínu?",
+      "a": "Hra ukáže, čo sa dalo z čísel vyvodiť. Potom sa môžete vrátiť a hrať ďalej. Počet chýb vidíte vedľa svojho času."
+    },
+    {
+      "q": "Ako sa líšia úrovne?",
+      "a": "Na ľahkej stačí vždy jedno číslo. Na strednej porovnávate dve čísla. Na ťažkej navyše skúšate, čo by sa stalo, alebo počítate zvyšné míny."
+    },
+    {
+      "q": "Ako si zahrám proti kamarátovi?",
+      "a": "Vyriešte úlohu a stlačte „Zdieľať výsledok“. Odkaz otvorí rovnakú úlohu s rovnakým začiatkom a s vaším časom, ktorý treba prekonať."
+    },
+    {
+      "q": "Čo je denná úloha?",
+      "a": "Úloha 9 × 16, rovnaká pre všetkých, ktorá sa mení o polnoci. V pondelok a utorok je ľahká, do piatka stredná a cez víkend ťažká."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Najlepšie časy bez nápovedí a chýb, počet dní za sebou, dnešnú dennú úlohu a posledné nastavenia – iba v tomto prehliadači."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Veľkosť",
+    "friend": "Kamarát",
+    "newBest": "Nový najlepší čas!",
+    "processedLocally": "Váš postup zostáva v tomto zariadení, kým nezdieľate odkaz.",
+    "gameName": "Hľadanie mín",
+    "boardLabel": "Hľadanie mín",
+    "daily": "Denná úloha",
+    "solved": "Vyčistené!",
+    "time": "Čas",
+    "hint": "Nápoveda",
+    "hints": "Použité nápovede",
+    "fillIn": "Vykonať",
+    "dayStreak": "Dni za sebou",
+    "nextDaily": "Ďalšia denná úloha príde o polnoci.",
+    "row": "Riadok",
+    "column": "Stĺpec",
+    "minesLeft": "Zostáva mín",
+    "mistakes": "Chyby",
+    "tool": "Čo urobí ťuknutie",
+    "open": "Odkryť",
+    "flag": "Vlajka",
+    "closed": "zakryté",
+    "mine": "mína",
+    "safe": "bezpečné",
+    "tapHint": "Ťuknutím políčko odkryjete. Podržaním umiestnite vlajku.",
+    "boom": "To bola mína.",
+    "goBack": "Vrátiť sa",
+    "whyFull": "Toto číslo už má všetky svoje míny. Ostatné políčka okolo neho sú bezpečné.",
+    "whyNeed": "Toto číslo potrebuje mínu na každom zakrytom políčku okolo seba.",
+    "whyPair": "Porovnajte dve orámované čísla: políčka, ktoré nemajú spoločné, sa dajú vyplniť len jedným spôsobom.",
+    "whyTry": "Pri akejkoľvek inej voľbe by tu jedno z čísel nesedelo.",
+    "whyCount": "Spočítajte zvyšné míny. Zmestia sa sem len jedným spôsobom.",
+    "whyWrong": "Táto vlajka je chybná. Žiadna mína tu nie je."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Minesweeper Walang Hulaan | Libre Online, Bago Araw-araw",
+  "summary": "Tapusin ang board gamit lang ang lohika. Hindi mo kailangang manghula.",
+  "description": "Maglaro ng Minesweeper nang libre at walang hulaan: apat na laki, tatlong antas, board ng araw, pahiwatig na may dahilan, at link para sa kaibigan.",
+  "keywords": "minesweeper, minesweeper online, minesweeper walang hulaan, libreng minesweeper, minesweeper araw-araw, minesweeper kasama ang kaibigan",
+  "steps": [
+    "Sinasabi ng numero kung ilan sa hanggang walong parisukat sa paligid nito ang may nakatagong mina. Bukas na ang unang bahagi.",
+    "I-tap ang parisukat para buksan. Pindutin ito nang matagal, o piliin ang “Bandera”, para markahan ang mina. Sa mouse, mag-right-click para sa bandera.",
+    "Buksan ang lahat ng parisukat na walang mina. I-tap ang numerong kumpleto na ang bandera para buksan ang natitira sa paligid nito."
+  ],
+  "example": "May 1 na isang saradong parisukat lang ang katabi, kaya mina iyon. Katabi rin ng isa pang 1 ang minang iyon, kaya ligtas ang lahat ng iba pang saradong parisukat sa paligid nito.",
+  "faqs": [
+    {
+      "q": "Kailangan ko bang manghula kailanman?",
+      "a": "Hindi. Bago mo makita ang isang board, nilulutas muna ito ng laro gamit lang ang lohika. Kapag kailangan ng hula, binabago ang board hanggang hindi na."
+    },
+    {
+      "q": "Ano ang mangyayari kapag nakabukas ako ng mina?",
+      "a": "Ipapakita ng laro kung ano ang puwede mo sanang nalaman mula sa mga numero. Pagkatapos, puwede kang bumalik at magpatuloy. Binibilang ang pagkakamali sa tabi ng oras mo."
+    },
+    {
+      "q": "Ano ang pagkakaiba ng mga antas?",
+      "a": "Sa madali, sapat nang tumingin sa isang numero sa bawat pagkakataon. Sa katamtaman, naghahambing ka ng dalawang numero. Sa mahirap, sinusubukan mo rin kung ano ang mangyayari, o binibilang ang natitirang mina."
+    },
+    {
+      "q": "Paano ako makikipaglaban sa kaibigan?",
+      "a": "Tapusin ang isang board at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang parehong board mula sa parehong simula, at ang oras mo ang kailangang talunin."
+    },
+    {
+      "q": "Ano ang board ng araw?",
+      "a": "Isang 9 × 16 na board na pareho para sa lahat at nagpapalit tuwing hatinggabi. Madali ito kapag Lunes at Martes, katamtaman hanggang Biyernes, at mahirap sa Sabado't Linggo."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang pinakamabibilis mong oras nang walang pahiwatig o pagkakamali, sunod-sunod mong araw, ang board ngayong araw, at huli mong setting, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong board",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "size": "Laki",
+    "friend": "Kaibigan",
+    "newBest": "Bagong pinakamabilis na oras!",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Board ngayon",
+    "solved": "Natapos!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Gawin na",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na board ng araw.",
+    "row": "Hanay",
+    "column": "Kolum",
+    "minesLeft": "Natitirang mina",
+    "mistakes": "Mga mali",
+    "tool": "Ano ang gagawin ng tap",
+    "open": "Buksan",
+    "flag": "Bandera",
+    "closed": "sarado",
+    "mine": "mina",
+    "safe": "ligtas",
+    "tapHint": "I-tap para buksan ang parisukat. Pindutin nang matagal para sa bandera.",
+    "boom": "Mina iyon.",
+    "goBack": "Bumalik",
+    "whyFull": "Nahanap na ang lahat ng mina ng numerong ito. Ligtas ang iba pang parisukat sa paligid nito.",
+    "whyNeed": "Dapat may mina sa bawat saradong parisukat sa paligid ng numerong ito.",
+    "whyPair": "Ihambing ang dalawang naka-outline na numero: iisa ang solusyon sa mga katabi ng isa lang sa kanila.",
+    "whyTry": "Kung iba ang pipiliin dito, magiging mali ang isa sa mga numero.",
+    "whyCount": "Bilangin ang natitirang mina. Iisa lang ang paraan para magkasya ang mga iyon dito.",
+    "whyWrong": "Mali ang banderang ito. Walang mina rito."
+  }
+}

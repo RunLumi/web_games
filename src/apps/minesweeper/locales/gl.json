@@ -1,0 +1,94 @@
+{
+  "name": "Buscaminas",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Buscaminas sen adiviñar | Gratis en liña, novo cada día",
+  "summary": "Limpa o taboleiro só coa lóxica. Nunca tes que adiviñar.",
+  "description": "Xoga gratis ao buscaminas sen adiviñar: abonda coa lóxica. Catro tamaños, tres niveis, reto diario, pistas razoadas e ligazón para retar amizades.",
+  "keywords": "buscaminas, buscaminas sen adiviñar, buscaminas en liña, buscaminas diario, buscaminas en galego, xogo de minas",
+  "steps": [
+    "Cada número di cantos dos cadros que o rodean, oito como moito, agochan unha mina. A primeira zona xa está aberta.",
+    "Toca un cadro para abrilo. Mantéñeo premido, ou escolle «Bandeira», para marcar unha mina. Co rato, fai clic dereito para poñer unha bandeira.",
+    "Abre todos os cadros sen mina. Toca un número que xa teña todas as súas bandeiras para abrir os demais cadros que o rodean."
+  ],
+  "example": "Un 1 toca un só cadro pechado, así que aí hai unha mina. Outro 1 ao seu carón toca a mesma mina, así que todos os seus demais cadros pechados son seguros.",
+  "faqs": [
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Antes de amosarche un taboleiro, o xogo resólveo só coa lóxica. Se nalgún houbese que adiviñar, cámbiao ata que xa non faga falta."
+    },
+    {
+      "q": "Que pasa se abro unha mina?",
+      "a": "O xogo amosa o que podías deducir dos números. Despois podes volver atrás e seguir xogando. O erro cóntase a carón do teu tempo."
+    },
+    {
+      "q": "En que se diferencian os niveis?",
+      "a": "En fácil abonda con mirar un número de cada vez. En medio comparas dous números. En difícil tamén probas que pasaría, ou contas as minas que quedan."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co mesmo comezo e co teu tempo para superar."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un taboleiro de 9 × 16 igual para todos que cambia á medianoite. É fácil o luns e o martes, medio ata o venres e difícil na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Os teus mellores tempos sen pistas nin erros, os días seguidos, o reto de hoxe e os últimos axustes, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "gameName": "Buscaminas",
+    "boardLabel": "Buscaminas",
+    "daily": "Reto diario",
+    "solved": "Todo limpo!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "minesLeft": "Minas restantes",
+    "mistakes": "Erros",
+    "tool": "Que fai un toque",
+    "open": "Abrir",
+    "flag": "Bandeira",
+    "closed": "pechado",
+    "mine": "mina",
+    "safe": "seguro",
+    "tapHint": "Toca para abrir un cadro. Mantén premido para poñer unha bandeira.",
+    "boom": "Iso era unha mina.",
+    "goBack": "Volver atrás",
+    "whyFull": "Este número xa ten todas as súas minas. Os demais cadros que o rodean son seguros.",
+    "whyNeed": "Este número precisa unha mina en cada cadro pechado que o rodea.",
+    "whyPair": "Compara os dous números resaltados: os cadros que non comparten só teñen unha solución.",
+    "whyTry": "Calquera outra opción aquí faría que un dos números fose incorrecto.",
+    "whyCount": "Conta as minas que quedan. Aquí só caben dun xeito.",
+    "whyWrong": "Esta bandeira está mal. Aquí non hai ningunha mina."
+  }
+}

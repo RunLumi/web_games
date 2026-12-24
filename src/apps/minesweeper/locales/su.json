@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Minesweeper Tanpa Nebak | Gratis Online, Unggal Poé Anyar",
+  "summary": "Réngsékeun papan ku logika waé. Anjeun teu kedah nebak.",
+  "description": "Maén Minesweeper gratis tanpa nebak: cekap ku logika. Opat ukuran, tilu tingkat, papan poéan, pituduh sareng alesanana, sarta tautan pikeun balap waktos.",
+  "keywords": "minesweeper, minesweeper online, minesweeper tanpa nebak, kaulinan ranjau, minesweeper poéan, minesweeper sareng babaturan",
+  "steps": [
+    "Angka nuduhkeun sabaraha tina pangseueurna dalapan kotak di sabudeureunana anu nyumputkeun ranjau. Bagian kahiji tos kabuka.",
+    "Toél kotak pikeun muka. Toél lami, atawa pilih “Bandéra”, pikeun nandaan ranjau. Upami nganggo mouse, klik katuhu pikeun masang bandéra.",
+    "Buka sadaya kotak anu teu aya ranjauna. Toél angka anu bandérana tos lengkep pikeun muka sésa kotak di sabudeureunana."
+  ],
+  "example": "Hiji angka 1 ngan antel ka hiji kotak anu katutup, janten kotak éta ranjau. Angka 1 séjén di gigireunana antel ka ranjau anu sami, janten sadaya kotak katutup séjénna di sabudeureunana aman.",
+  "faqs": [
+    {
+      "q": "Naha kantos kedah nebak?",
+      "a": "Henteu. Saméméh anjeun ningali papanna, kaulinan ieu ngaréngsékeun heula ku logika waé. Papan anu peryogi tebakan dirobah dugi ka teu peryogi deui."
+    },
+    {
+      "q": "Kumaha upami abdi muka ranjau?",
+      "a": "Kaulinan némbongkeun naon anu saleresna tiasa disimpulkeun tina angka-angkana. Teras anjeun tiasa balik deui sareng neraskeun maén. Kasalahanana diitung di gigireun waktos anjeun."
+    },
+    {
+      "q": "Naon bédana unggal tingkat?",
+      "a": "Dina tingkat gampang, cekap ningali hiji angka sakali. Dina tingkat sedeng, anjeun ngabandingkeun dua angka. Dina tingkat hésé, anjeun ogé nguji naon anu bakal kajadian, atawa ngitung ranjau anu nyésa."
+    },
+    {
+      "q": "Kumaha carana tanding sareng babaturan?",
+      "a": "Réngsékeun papan teras pencét “Bagikeun hasil”. Tautanana muka papan anu sami ti mimiti anu sami, sareng waktos anjeun anu kedah diéléhkeun."
+    },
+    {
+      "q": "Naon ari papan poéan?",
+      "a": "Papan 9 × 16 anu sami pikeun sadaya jalma sareng gentos tengah wengi. Gampang dina Senén sareng Salasa, sedeng dugi ka Jumaah, sareng hésé dina akhir minggu."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Waktos pangsaéna anjeun tanpa pituduh atawa kasalahan, jumlah dinten padeukeut, papan dinten ieu sareng setélan pamungkas anjeun, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Papan anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "medium": "Sedeng",
+    "hard": "Hésé",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Papan poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Papan poé salajengna sumping tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "minesLeft": "Sésa ranjau",
+    "mistakes": "Kasalahan",
+    "tool": "Gunana toél",
+    "open": "Buka",
+    "flag": "Bandéra",
+    "closed": "katutup",
+    "mine": "ranjau",
+    "safe": "aman",
+    "tapHint": "Toél pikeun muka kotak. Toél lami pikeun masang bandéra.",
+    "boom": "Éta ranjau.",
+    "goBack": "Balik deui",
+    "whyFull": "Sadaya ranjau angka ieu geus kapanggih. Kotak séjénna di sabudeureunana aman.",
+    "whyNeed": "Sakabéh kotak katutup di sabudeureun angka ieu pasti ranjau.",
+    "whyPair": "Bandingkeun dua angka anu dibingkéy: kotak anu ngan antel ka salah sahijina boga hiji jawaban.",
+    "whyTry": "Pilihan séjén di dieu bakal ngajadikeun salah sahiji angka salah.",
+    "whyCount": "Itung ranjau anu nyésa. Di dieu ngan aya hiji susunan anu cocog.",
+    "whyWrong": "Bandéra ieu salah. Teu aya ranjau di dieu."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Saper",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "Saper təxminsiz | Pulsuz onlayn mina oyunu",
+  "summary": "Sahəni təkcə məntiqlə aç. Heç vaxt təxmin etməli olmursan.",
+  "description": "Saper oyununu pulsuz və təxminsiz oyna: hər sahə məntiqlə həll olunur. Dörd ölçü, üç səviyyə, günün sahəsi, izahlı ipucular və dostunla yarış.",
+  "keywords": "saper, saper oyunu, mina oyunu, saper onlayn, təxminsiz saper, dostla saper",
+  "steps": [
+    "Rəqəm ətrafındakı ən çoxu səkkiz xananın neçəsində mina gizləndiyini göstərir. İlk hissə əvvəldən açıqdır.",
+    "Açmaq üçün xanaya toxun. Minanı işarələmək üçün basıb saxla və ya “Bayraq” seç. Siçanla sağ klik bayraq qoyur.",
+    "Minasız bütün xanaları aç. Bütün bayraqları qoyulmuş rəqəmə toxunsan, ətrafındakı qalan xanalar açılar."
+  ],
+  "example": "1 rəqəmi cəmi bir bağlı xanaya toxunur, deməli, həmin xanada mina var. Yanındakı başqa 1 də eyni minaya toxunur, deməli, onun qalan bağlı xanaları təhlükəsizdir.",
+  "faqs": [
+    {
+      "q": "Nə vaxtsa təxmin etməli olacağam?",
+      "a": "Xeyr. Sən sahəni görməzdən əvvəl oyun onu təkcə məntiqlə həll edir. Təxmin tələb edən sahə buna ehtiyac qalmayana qədər dəyişdirilir."
+    },
+    {
+      "q": "Mina açsam, nə olur?",
+      "a": "Oyun rəqəmlərdən nəyi tapa biləcəyini göstərir. Sonra geri qayıdıb davam edə bilərsən. Səhv vaxtının yanında sayılır."
+    },
+    {
+      "q": "Səviyyələr nə ilə fərqlənir?",
+      "a": "Asan səviyyədə hər dəfə bir rəqəmə baxmaq bəsdir. Orta səviyyədə iki rəqəmi müqayisə edirsən. Çətin səviyyədə həm də nə baş verəcəyini yoxlayır və ya qalan minaları sayırsan."
+    },
+    {
+      "q": "Dostuma qarşı necə oynayım?",
+      "a": "Sahəni bitir və “Nəticəni paylaş” düyməsini bas. Keçid eyni sahəni eyni başlanğıcdan açır, dostun isə sənin vaxtını keçməyə çalışır."
+    },
+    {
+      "q": "Günün sahəsi nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən 9 × 16 sahə. Bazar ertəsi və çərşənbə axşamı asan, çərşənbədən cüməyə qədər orta, həftə sonu çətin olur."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "İpucusuz və səhvsiz ən yaxşı vaxtlarını, ardıcıl günlərini, bu günün sahəsini və son ayarlarını, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni sahə",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "you": "Siz",
+    "best": "Rekord",
+    "size": "Ölçü",
+    "friend": "Dost",
+    "newBest": "Yeni rekord!",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "gameName": "Saper",
+    "boardLabel": "Saper",
+    "daily": "Günün sahəsi",
+    "solved": "Təmizləndi!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Yerinə yetir",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik sahə gecə yarısı gəlir.",
+    "row": "Sətir",
+    "column": "Sütun",
+    "minesLeft": "Qalan minalar",
+    "mistakes": "Səhvlər",
+    "tool": "Toxunuş nə edir",
+    "open": "Aç",
+    "flag": "Bayraq",
+    "closed": "bağlı",
+    "mine": "mina",
+    "safe": "təhlükəsiz",
+    "tapHint": "Xananı açmaq üçün toxun. Bayraq üçün basıb saxla.",
+    "boom": "Bu, mina idi.",
+    "goBack": "Geri qayıt",
+    "whyFull": "Bu rəqəmin bütün minaları tapılıb. Ətrafındakı digər bağlı xanalar təhlükəsizdir.",
+    "whyNeed": "Bu rəqəmin ətrafındakı hər bağlı xanada mina olmalıdır.",
+    "whyPair": "Çərçivəli iki rəqəmi müqayisə et: ortaq olmayan xanaların yalnız bir həlli var.",
+    "whyTry": "Burada başqa istənilən seçim rəqəmlərdən birini səhv edir.",
+    "whyCount": "Qalan minaları say. Onlar bura yalnız bir cür yerləşir.",
+    "whyWrong": "Bu bayraq səhvdir. Burada mina yoxdur."
+  }
+}

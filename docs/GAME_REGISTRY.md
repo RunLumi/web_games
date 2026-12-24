@@ -87,6 +87,7 @@ The 23 December main deployment after PR #63 passed production readback for all 
 | G294 | Backgammon (classic, long nardy, plakoto, or three checkers): computer, or two on one phone; challenge link with the same dice | [backgammon](../src/apps/backgammon/meta.ts) | [Evening Inlay](../src/apps/backgammon/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/backgammon/rules.ts) and [computer.ts](../src/apps/backgammon/computer.ts); no external content | Deployed; 122 locale routes |
 | G021 | Sea battle solitaire, or Bimaru (6 × 6, 8 × 8 or 10 × 10, three levels): daily puzzle, hints with reasons, challenge link with a time to beat | [sea-battle-solitaire](../src/apps/sea-battle-solitaire/meta.ts) | [Lantern Harbour](../src/apps/sea-battle-solitaire/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules, puzzle maker and solver in [rules.ts](../src/apps/sea-battle-solitaire/rules.ts) and [solver.ts](../src/apps/sea-battle-solitaire/solver.ts); no external content | Deployed; 122 locale routes |
 | G198 | Sequence memory (2 × 2, 3 × 3 or 4 × 4 lights; forwards or backwards): alone, or two on one phone adding a light in turns; challenge link with the same sequence | [sequence-memory](../src/apps/sequence-memory/meta.ts) | [Stained Glass](../src/apps/sequence-memory/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/sequence-memory/rules.ts); no external content | Deployed; 122 locale routes |
+| G001, G484 | Minesweeper that never needs a guess (9 × 9, 9 × 16, 16 × 16 or 16 × 30, three levels): daily board, hints with reasons, a way back after a mine, challenge link with the same board and a time to beat | [minesweeper](../src/apps/minesweeper/meta.ts) | [Leaf Fall](../src/apps/minesweeper/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules, board maker and solver in [rules.ts](../src/apps/minesweeper/rules.ts) and [solver.ts](../src/apps/minesweeper/solver.ts); no external content | In source; deploys when merged |
 
 ## Legacy utility source
 
@@ -197,7 +198,7 @@ These need more than a static page. Review them against [the backend levels](STR
 | G491 | Turn-by-Turn Gomoku via Link | State in link | Tier S |
 | G483 | Custom Mini Crossword Maker | State in link | Tier A |
 | G489 | Custom 5-Question Friend Quiz | State in link | Tier A |
-| G484 | Shared-Seed 60s Minesweeper Duel | State in link | Tier A |
+| G484 | Shared-Seed 60s Minesweeper Duel | State in link | Published as a mode of `minesweeper` |
 | G191 | Party Room Spyfall (4-Char Code) | Optional room server | Tier A |
 | G192 | Party Room Codenames (4-Char Code) | Optional room server | Tier A |
 | G195 | Party Room Drawing Guess Lite | Optional room server | Tier A |

@@ -1,0 +1,94 @@
+{
+  "name": "Miinaharava",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Miinaharava ilman arvaamista | Ilmainen netissä",
+  "summary": "Raivaa kenttä pelkällä päättelyllä. Koskaan ei tarvitse arvata.",
+  "description": "Pelaa miinaharavaa ilmaiseksi ilman arvaamista: päättely riittää aina. Neljä kokoa, kolme tasoa, päivän kenttä, perustellut vihjeet ja kaverihaaste.",
+  "keywords": "miinaharava, miinaharava ilman arvaamista, miinaharava netissä, päivän miinaharava, miinaharava kaverin kanssa, miinaharava ilmainen",
+  "steps": [
+    "Numero kertoo, kuinka monessa sitä ympäröivistä enintään kahdeksasta ruudusta on miina. Ensimmäinen alue on jo auki.",
+    "Avaa ruutu napauttamalla. Merkitse miina pitämällä ruutua painettuna tai valitsemalla ”Lippu”. Hiirellä lipun saa oikealla painikkeella.",
+    "Avaa kaikki ruudut, joissa ei ole miinaa. Kun numerolla on kaikki lippunsa, napauta sitä, niin loput ruudut sen ympärillä avautuvat."
+  ],
+  "example": "Ykkönen koskettaa vain yhtä suljettua ruutua, joten siinä on miina. Viereinen ykkönen koskettaa samaa miinaa, joten sen kaikki muut suljetut ruudut ovat turvallisia.",
+  "faqs": [
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Ennen kuin näet kentän, peli ratkaisee sen pelkällä päättelyllä. Jos kenttä vaatisi arvaamista, sitä muutetaan, kunnes se ei enää vaadi."
+    },
+    {
+      "q": "Mitä tapahtuu, kun avaan miinan?",
+      "a": "Peli näyttää, mitä numeroista olisi voinut päätellä. Sitten voit palata takaisin ja jatkaa peliä. Virhe lasketaan ja näkyy aikasi vieressä."
+    },
+    {
+      "q": "Miten tasot eroavat toisistaan?",
+      "a": "Helpolla tasolla riittää yksi numero kerrallaan. Keskitasolla vertaat kahta numeroa. Vaikealla kokeilet myös, mitä tapahtuisi, tai lasket jäljellä olevat miinat."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Raivaa kenttä ja paina ”Jaa tulos”. Linkki avaa saman kentän samasta alusta, ja kaverisi yrittää alittaa aikasi."
+    },
+    {
+      "q": "Mikä on päivän kenttä?",
+      "a": "9 × 16 ruudun kenttä, joka on kaikille sama ja vaihtuu keskiyöllä. Maanantaina ja tiistaina se on helppo, perjantaihin asti keskitasoa ja viikonloppuna vaikea."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Parhaat aikasi ilman vihjeitä ja virheitä, peräkkäiset päiväsi, tämän päivän kentän ja viimeisimmät asetukset, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi kenttä",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "gameName": "Miinaharava",
+    "boardLabel": "Miinaharava",
+    "daily": "Päivän kenttä",
+    "solved": "Raivattu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän kenttä tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "minesLeft": "Miinoja jäljellä",
+    "mistakes": "Virheet",
+    "tool": "Mitä napautus tekee",
+    "open": "Avaa",
+    "flag": "Lippu",
+    "closed": "suljettu",
+    "mine": "miina",
+    "safe": "turvallinen",
+    "tapHint": "Avaa ruutu napauttamalla. Aseta lippu pitämällä painettuna.",
+    "boom": "Se oli miina.",
+    "goBack": "Palaa takaisin",
+    "whyFull": "Tämän numeron kaikki miinat on jo löydetty. Muut ruudut sen ympärillä ovat turvallisia.",
+    "whyNeed": "Tämä numero vaatii miinan jokaiseen suljettuun ruutuun ympärillään.",
+    "whyPair": "Vertaa kahta kehystettyä numeroa: ruuduille, jotka eivät ole yhteisiä, on vain yksi ratkaisu.",
+    "whyTry": "Mikä tahansa muu tässä tekisi jostakin numerosta väärän.",
+    "whyCount": "Laske jäljellä olevat miinat. Ne sopivat tähän vain yhdellä tavalla.",
+    "whyWrong": "Tämä lippu on väärin. Tässä ei ole miinaa."
+  }
+}

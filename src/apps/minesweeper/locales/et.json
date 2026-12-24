@@ -1,0 +1,94 @@
+{
+  "name": "Miiniväli",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Miiniväli ilma arvamata | Tasuta veebis, iga päev uus",
+  "summary": "Puhasta väli ainult loogikaga. Arvama ei pea kunagi.",
+  "description": "Mängi miinivälja tasuta ja ilma arvamata: loogika lahendab iga välja. Neli suurust, kolm taset, päeva väli, põhjendatud vihjed ja link sõbrale.",
+  "keywords": "miiniväli, miiniväli mäng, minesweeper eesti keeles, miiniväli ilma arvamata, miinimäng veebis, päeva miiniväli",
+  "steps": [
+    "Number näitab, mitmes seda ümbritsevast kuni kaheksast ruudust on miin. Esimene ala on juba avatud.",
+    "Puuduta ruutu, et see avada. Miini märkimiseks hoia ruutu all või vali „Lipp“. Hiirega saab lipu panna paremklõpsuga.",
+    "Ava kõik ruudud, kus miini ei ole. Kui numbril on kõik lipud olemas, puuduta seda, et avada ülejäänud ruudud selle ümber."
+  ],
+  "example": "Number 1 puutub kokku ainult ühe suletud ruuduga, seega on seal miin. Teine 1 selle kõrval puutub kokku sama miiniga, seega on kõik selle teised suletud ruudud ohutud.",
+  "faqs": [
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui sa välja näed, lahendab mäng selle ainult loogikaga. Välja, mis nõuaks arvamist, muudetakse seni, kuni see enam ei nõua."
+    },
+    {
+      "q": "Mis juhtub, kui avan miini?",
+      "a": "Mäng näitab, mida oleksid saanud numbrite põhjal järeldada. Siis saad tagasi minna ja edasi mängida. Viga läheb arvesse ja on näha sinu aja kõrval."
+    },
+    {
+      "q": "Mille poolest tasemed erinevad?",
+      "a": "Kergel tasemel piisab ühest numbrist korraga. Keskmisel võrdled kaht numbrit. Raskel proovid ka läbi, mis juhtuks, või loed üle allesjäänud miinid."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Puhasta väli ja vajuta „Jaga tulemust“. Link avab sama välja sama algusega ning sõber saab püüda sinu aega lüüa."
+    },
+    {
+      "q": "Mis on päeva väli?",
+      "a": "9 × 16 väli, mis on kõigil sama ja vahetub keskööl. Esmaspäeval ja teisipäeval on see kerge, reedeni keskmine ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu parimad ajad ilma vihjete ja vigadeta, päevad järjest, tänase päeva välja ja viimased seaded, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus väli",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "gameName": "Miiniväli",
+    "boardLabel": "Miiniväli",
+    "daily": "Päeva väli",
+    "solved": "Puhastatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva väli tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "minesLeft": "Miine jäänud",
+    "mistakes": "Vead",
+    "tool": "Mida puudutus teeb",
+    "open": "Ava",
+    "flag": "Lipp",
+    "closed": "suletud",
+    "mine": "miin",
+    "safe": "ohutu",
+    "tapHint": "Puuduta, et ruut avada. Hoia all, et panna lipp.",
+    "boom": "See oli miin.",
+    "goBack": "Mine tagasi",
+    "whyFull": "Sellel numbril on kõik miinid juba leitud. Teised ruudud selle ümber on ohutud.",
+    "whyNeed": "See number vajab miini igas suletud ruudus enda ümber.",
+    "whyPair": "Võrdle kaht raamitud numbrit: ruute, mis pole neil ühised, saab täita ainult ühel viisil.",
+    "whyTry": "Kõik muu siin muudaks mõne numbri valeks.",
+    "whyCount": "Loe üle allesjäänud miinid. Need sobivad siia ainult ühel viisil.",
+    "whyWrong": "See lipp on vale. Siin ei ole miini."
+  }
+}

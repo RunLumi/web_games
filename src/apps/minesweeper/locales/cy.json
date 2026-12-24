@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Logic a phosau grid",
+  "title": "Minesweeper heb ddyfalu | Am ddim ar-lein, newydd bob dydd",
+  "summary": "Cliriwch y bwrdd drwy resymeg yn unig. Does dim rhaid dyfalu byth.",
+  "description": "Chwaraewch Minesweeper am ddim heb ddyfalu: mae rhesymeg yn ddigon. Pedwar maint, tair lefel, bwrdd dyddiol, awgrymiadau â rhesymau a ras â ffrind.",
+  "keywords": "minesweeper cymraeg, minesweeper heb ddyfalu, minesweeper ar-lein, gêm ffrwydron, minesweeper dyddiol, minesweeper gyda ffrindiau",
+  "steps": [
+    "Mae rhif yn dweud faint o’r sgwariau o’i gwmpas, hyd at wyth ohonynt, sy’n cuddio ffrwydryn. Mae’r ardal gyntaf ar agor yn barod.",
+    "Tapiwch sgwâr i’w agor. Daliwch ef, neu dewiswch ‘Baner’, i farcio ffrwydryn. Gyda llygoden, de-gliciwch i osod baner.",
+    "Agorwch bob sgwâr heb ffrwydryn. Tapiwch rif sydd â’i faneri i gyd i agor y gweddill o’i gwmpas."
+  ],
+  "example": "Dim ond un sgwâr caeedig y mae 1 yn ei gyffwrdd, felly ffrwydryn yw’r sgwâr hwnnw. Mae 1 arall wrth ei ymyl yn cyffwrdd â’r un ffrwydryn, felly mae ei holl sgwariau caeedig eraill yn ddiogel.",
+  "faqs": [
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld bwrdd, mae’r gêm yn ei ddatrys drwy resymeg yn unig. Mae bwrdd a fyddai’n gofyn am ddyfalu yn cael ei newid nes nad oes angen."
+    },
+    {
+      "q": "Beth sy’n digwydd pan fydda i’n agor ffrwydryn?",
+      "a": "Mae’r gêm yn dangos beth y gallech fod wedi’i weithio allan o’r rhifau. Yna gallwch fynd yn ôl a dal ati i chwarae. Mae’r camgymeriad yn cael ei gyfrif wrth ymyl eich amser."
+    },
+    {
+      "q": "Sut mae’r lefelau’n wahanol?",
+      "a": "Ar Hawdd, mae un rhif ar y tro yn ddigon. Ar Canolig, rydych yn cymharu dau rif. Ar Anodd, rydych hefyd yn profi beth fyddai’n digwydd, neu’n cyfrif y ffrwydron sydd ar ôl."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Cliriwch fwrdd a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un bwrdd o’r un man cychwyn, gyda’ch amser chi i’w guro."
+    },
+    {
+      "q": "Beth yw’r bwrdd dyddiol?",
+      "a": "Bwrdd 9 × 16 sydd yr un fath i bawb ac yn newid am hanner nos. Mae’n hawdd ddydd Llun a dydd Mawrth, yn ganolig tan ddydd Gwener ac yn anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Eich amserau gorau heb awgrymiadau na chamgymeriadau, eich dyddiau yn olynol, bwrdd dyddiol heddiw a’ch gosodiadau diwethaf, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Bwrdd newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Bwrdd dyddiol",
+    "solved": "Wedi’i glirio!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r bwrdd dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "minesLeft": "Ffrwydron ar ôl",
+    "mistakes": "Camgymeriadau",
+    "tool": "Beth mae tap yn ei wneud",
+    "open": "Agor",
+    "flag": "Baner",
+    "closed": "ar gau",
+    "mine": "ffrwydryn",
+    "safe": "diogel",
+    "tapHint": "Tapiwch i agor sgwâr. Daliwch i osod baner.",
+    "boom": "Ffrwydryn oedd hwnna.",
+    "goBack": "Mynd yn ôl",
+    "whyFull": "Mae gan y rhif hwn ei ffrwydron i gyd. Mae’r sgwariau eraill o’i gwmpas yn ddiogel.",
+    "whyNeed": "Mae angen ffrwydryn ym mhob sgwâr caeedig o gwmpas y rhif hwn.",
+    "whyPair": "Cymharwch y ddau rif mewn ffrâm: dim ond un ffordd sydd o lenwi’r sgwariau nad ydynt yn eu rhannu.",
+    "whyTry": "Byddai unrhyw beth arall yma’n gwneud un o’r rhifau’n anghywir.",
+    "whyCount": "Cyfrwch y ffrwydron sydd ar ôl. Dim ond mewn un ffordd y maent yn ffitio yma.",
+    "whyWrong": "Mae’r faner hon yn anghywir. Does dim ffrwydryn yma."
+  }
+}

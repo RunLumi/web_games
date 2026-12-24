@@ -1,0 +1,94 @@
+{
+  "name": "Démineur",
+  "categoryName": "Logique et grilles",
+  "title": "Démineur sans deviner | En ligne et gratuit, chaque jour",
+  "summary": "Déminez la grille par la seule logique. Vous n’avez jamais à deviner.",
+  "description": "Démineur gratuit, sans deviner : la logique suffit toujours. Quatre tailles, trois niveaux, grille du jour, indices expliqués et lien pour défier un ami.",
+  "keywords": "démineur, démineur sans deviner, démineur en ligne, démineur gratuit, démineur du jour, démineur entre amis",
+  "steps": [
+    "Chaque nombre indique combien des cases qui l’entourent, huit au maximum, cachent une mine. La première zone est déjà ouverte.",
+    "Touchez une case pour l’ouvrir. Maintenez l’appui, ou choisissez « Drapeau », pour marquer une mine. À la souris, faites un clic droit pour poser un drapeau.",
+    "Ouvrez toutes les cases sans mine. Touchez un nombre qui a déjà tous ses drapeaux pour ouvrir les autres cases autour de lui."
+  ],
+  "example": "Un 1 ne touche qu’une seule case fermée : c’est donc une mine. Un autre 1 à côté touche la même mine : toutes ses autres cases fermées sont donc sûres.",
+  "faqs": [
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout par la seule logique. Si une grille oblige à deviner, il la modifie jusqu’à ce que ce ne soit plus le cas."
+    },
+    {
+      "q": "Que se passe-t-il si j’ouvre une mine ?",
+      "a": "Le jeu montre ce que vous pouviez déduire des nombres. Vous pouvez ensuite revenir en arrière et continuer. L’erreur est comptée à côté de votre temps."
+    },
+    {
+      "q": "Quelle est la différence entre les niveaux ?",
+      "a": "En facile, il suffit de regarder un nombre à la fois. En moyen, on compare deux nombres. En difficile, on teste aussi ce qui se passerait, ou on compte les mines restantes."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec le même départ, et votre temps à battre."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille 9 × 16, la même pour tous, qui change à minuit. Elle est facile le lundi et le mardi, moyenne jusqu’au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Vos meilleurs temps sans indice ni erreur, vos jours d’affilée, la grille du jour et vos derniers réglages, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "gameName": "Démineur",
+    "boardLabel": "Démineur",
+    "daily": "Grille du jour",
+    "solved": "Déminé !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "minesLeft": "Mines restantes",
+    "mistakes": "Erreurs",
+    "tool": "Effet d’un appui",
+    "open": "Ouvrir",
+    "flag": "Drapeau",
+    "closed": "fermée",
+    "mine": "minée",
+    "safe": "sûre",
+    "tapHint": "Touchez pour ouvrir une case. Maintenez pour poser un drapeau.",
+    "boom": "C’était une mine.",
+    "goBack": "Revenir",
+    "whyFull": "Ce nombre a déjà toutes ses mines. Les autres cases autour de lui sont sûres.",
+    "whyNeed": "Ce nombre a besoin d’une mine dans chaque case fermée autour de lui.",
+    "whyPair": "Comparez les deux nombres encadrés : leurs cases non communes n’ont qu’une solution.",
+    "whyTry": "Tout autre choix ici rendrait l’un des nombres faux.",
+    "whyCount": "Comptez les mines restantes. Ici, il n’y a qu’une façon de les placer.",
+    "whyWrong": "Ce drapeau est faux. Il n’y a pas de mine ici."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Dò mìn",
+  "categoryName": "Đố logic và ô lưới",
+  "title": "Dò mìn không cần đoán | Chơi online miễn phí mỗi ngày",
+  "summary": "Mở hết bàn chỉ bằng suy luận. Bạn không bao giờ phải đoán.",
+  "description": "Chơi dò mìn miễn phí, không cần đoán: bàn nào cũng giải được bằng suy luận. Bốn cỡ, ba cấp độ, bàn hằng ngày, gợi ý có lý do và link đua với bạn bè.",
+  "keywords": "dò mìn, game dò mìn, dò mìn online, dò mìn không cần đoán, dò mìn miễn phí, dò mìn với bạn bè",
+  "steps": [
+    "Mỗi số cho biết có bao nhiêu quả mìn trong tối đa tám ô xung quanh. Vùng đầu tiên đã được mở sẵn.",
+    "Chạm vào ô để mở. Nhấn giữ ô, hoặc chọn “Cờ”, để đánh dấu mìn. Nếu dùng chuột, bấm chuột phải để cắm cờ.",
+    "Mở mọi ô không có mìn. Khi một số đã đủ cờ, chạm vào số đó để mở các ô còn lại xung quanh."
+  ],
+  "example": "Một số 1 chỉ chạm một ô chưa mở, vậy ô đó là mìn. Một số 1 khác bên cạnh cũng chạm quả mìn ấy, nên mọi ô chưa mở còn lại quanh nó đều an toàn.",
+  "faqs": [
+    {
+      "q": "Có khi nào tôi phải đoán không?",
+      "a": "Không. Trước khi bạn thấy bàn chơi, trò chơi tự giải nó chỉ bằng suy luận. Bàn nào cần đoán sẽ được sửa cho đến khi không cần nữa."
+    },
+    {
+      "q": "Mở trúng mìn thì sao?",
+      "a": "Trò chơi chỉ ra điều bạn có thể suy ra từ các con số. Sau đó bạn có thể quay lại và chơi tiếp. Số lỗi được ghi bên cạnh thời gian."
+    },
+    {
+      "q": "Các cấp độ khác nhau thế nào?",
+      "a": "Ở mức dễ, chỉ cần xét từng số một. Ở mức vừa, bạn so sánh hai số. Ở mức khó, bạn còn phải thử xem điều gì sẽ xảy ra, hoặc đếm số mìn còn lại."
+    },
+    {
+      "q": "Làm sao để thi với bạn bè?",
+      "a": "Mở hết một bàn rồi bấm “Chia sẻ kết quả”. Liên kết mở đúng bàn đó với cùng điểm bắt đầu, và bạn của bạn phải vượt thời gian của bạn."
+    },
+    {
+      "q": "Bàn hằng ngày là gì?",
+      "a": "Một bàn 9 × 16 giống nhau cho mọi người và đổi lúc nửa đêm. Thứ Hai và thứ Ba dễ, đến thứ Sáu thì vừa, cuối tuần thì khó."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Thời gian tốt nhất không dùng gợi ý và không mắc lỗi, chuỗi ngày liên tiếp, bàn hôm nay và cài đặt gần nhất của bạn, chỉ trong trình duyệt này."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "newGame": "Bàn mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "you": "Bạn",
+    "best": "Kỷ lục",
+    "size": "Kích cỡ",
+    "friend": "Bạn bè",
+    "newBest": "Kỷ lục thời gian mới!",
+    "processedLocally": "Tiến độ chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
+    "gameName": "Dò mìn",
+    "boardLabel": "Dò mìn",
+    "daily": "Bàn hôm nay",
+    "solved": "Đã mở hết!",
+    "time": "Thời gian",
+    "hint": "Gợi ý",
+    "hints": "Gợi ý đã dùng",
+    "fillIn": "Làm giúp",
+    "dayStreak": "Ngày liên tiếp",
+    "nextDaily": "Bàn hằng ngày tiếp theo có lúc nửa đêm.",
+    "row": "Hàng",
+    "column": "Cột",
+    "minesLeft": "Mìn còn lại",
+    "mistakes": "Lỗi",
+    "tool": "Khi chạm vào ô",
+    "open": "Mở",
+    "flag": "Cờ",
+    "closed": "chưa mở",
+    "mine": "mìn",
+    "safe": "an toàn",
+    "tapHint": "Chạm để mở ô. Nhấn giữ để cắm cờ.",
+    "boom": "Đó là mìn.",
+    "goBack": "Quay lại",
+    "whyFull": "Số này đã đủ mìn. Các ô khác xung quanh nó đều an toàn.",
+    "whyNeed": "Mọi ô chưa mở quanh số này đều phải là mìn.",
+    "whyPair": "So sánh hai số được viền: các ô không chung của chúng chỉ có một cách điền.",
+    "whyTry": "Chọn khác đi ở đây sẽ làm một con số bị sai.",
+    "whyCount": "Hãy đếm số mìn còn lại. Ở đây chỉ có một cách đặt vừa.",
+    "whyWrong": "Cờ này sai. Ở đây không có mìn."
+  }
+}

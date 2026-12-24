@@ -149,6 +149,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'minesweeper',
+    replay: 'New board',
+    finish: async (page) => {
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.leaf-button.is-main').click();
+      }
+    },
+  },
+  {
     slug: 'sequence-memory',
     replay: 'New game',
     finish: async (page) => {

@@ -1,0 +1,94 @@
+{
+  "name": "Sprengjuleit",
+  "categoryName": "Rök- og grindarþrautir",
+  "title": "Sprengjuleit án ágiskana | Frítt á netinu, nýtt daglega",
+  "summary": "Hreinsaðu borðið með rökhugsun einni. Þú þarft aldrei að giska.",
+  "description": "Spilaðu Sprengjuleit frítt án ágiskana: rökhugsun leysir öll borð. Fjórar stærðir, þrjú stig, borð dagsins, útskýrðar vísbendingar og keppni við vin.",
+  "keywords": "sprengjuleit, sprengjuleit án ágiskana, sprengjuleit á netinu, minesweeper á íslensku, sprengjuleit dagsins, sprengjuleit með vinum",
+  "steps": [
+    "Tala segir hve margir af allt að átta reitum í kringum hana fela sprengju. Fyrsta svæðið er þegar opið.",
+    "Ýttu á reit til að opna hann. Haltu inni, eða veldu „Fáni“, til að merkja sprengju. Með mús hægrismellirðu til að setja fána.",
+    "Opnaðu alla reiti sem eru ekki með sprengju. Ýttu á tölu sem er komin með alla fánana sína til að opna hina reitina í kringum hana."
+  ],
+  "example": "Talan 1 snertir aðeins einn lokaðan reit, svo þar er sprengja. Önnur tala 1 við hliðina snertir sömu sprengju, svo allir aðrir lokaðir reitir hennar eru öruggir.",
+  "faqs": [
+    {
+      "q": "Þarf ég einhvern tímann að giska?",
+      "a": "Nei. Áður en þú sérð borð leysir leikurinn það með rökhugsun einni. Borði sem krefðist ágiskunar er breytt þar til þess þarf ekki."
+    },
+    {
+      "q": "Hvað gerist þegar ég opna sprengju?",
+      "a": "Leikurinn sýnir hvað þú hefðir getað lesið úr tölunum. Síðan geturðu farið til baka og spilað áfram. Mistökin eru talin og sýnd við hliðina á tímanum þínum."
+    },
+    {
+      "q": "Hver er munurinn á stigunum?",
+      "a": "Á Létt nægir ein tala í einu. Á Miðlungs berðu saman tvær tölur. Á Erfitt prófarðu líka hvað myndi gerast, eða telur sprengjurnar sem eru eftir."
+    },
+    {
+      "q": "Hvernig spila ég á móti vini?",
+      "a": "Hreinsaðu borð og ýttu á „Deila úrslitum“. Hlekkurinn opnar sama borð með sömu byrjun, og tímann þinn þarf að slá."
+    },
+    {
+      "q": "Hvað er borð dagsins?",
+      "a": "Borð í stærðinni 9 × 16 sem er eins hjá öllum og skiptist á miðnætti. Það er létt á mánudag og þriðjudag, miðlungs fram á föstudag og erfitt um helgar."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Bestu tímana þína án vísbendinga og mistaka, daga í röð, borð dagsins og síðustu stillingarnar þínar, aðeins í þessum vafra."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "newGame": "Nýtt borð",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "medium": "Miðlungs",
+    "hard": "Erfitt",
+    "you": "Þú",
+    "best": "Met",
+    "size": "Stærð",
+    "friend": "Vinur",
+    "newBest": "Nýtt met!",
+    "processedLocally": "Framvindan þín helst á þessu tæki nema þú deilir hlekk.",
+    "gameName": "Sprengjuleit",
+    "boardLabel": "Sprengjuleit",
+    "daily": "Borð dagsins",
+    "solved": "Hreinsað!",
+    "time": "Tími",
+    "hint": "Vísbending",
+    "hints": "Notaðar vísbendingar",
+    "fillIn": "Gera það",
+    "dayStreak": "Dagar í röð",
+    "nextDaily": "Næsta borð dagsins kemur á miðnætti.",
+    "row": "Röð",
+    "column": "Dálkur",
+    "minesLeft": "Sprengjur eftir",
+    "mistakes": "Mistök",
+    "tool": "Hvað gerist við að ýta",
+    "open": "Opna",
+    "flag": "Fáni",
+    "closed": "lokaður",
+    "mine": "sprengja",
+    "safe": "öruggur",
+    "tapHint": "Ýttu til að opna reit. Haltu inni til að setja fána.",
+    "boom": "Þetta var sprengja.",
+    "goBack": "Fara til baka",
+    "whyFull": "Þessi tala er þegar með allar sprengjurnar sínar. Hinir reitirnir í kringum hana eru öruggir.",
+    "whyNeed": "Þessi tala þarf sprengju í hvern einasta lokaðan reit í kringum sig.",
+    "whyPair": "Berðu saman tölurnar tvær í römmunum: reitina sem þær deila ekki má aðeins fylla út á einn veg.",
+    "whyTry": "Allt annað hér myndi gera eina af tölunum ranga.",
+    "whyCount": "Teldu sprengjurnar sem eru eftir. Þær passa aðeins á einn veg hér.",
+    "whyWrong": "Þessi fáni er rangur. Hér er engin sprengja."
+  }
+}

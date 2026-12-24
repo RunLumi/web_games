@@ -1,0 +1,94 @@
+{
+  "name": "Mina bilatzailea",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Mina bilatzailea zoriz asmatu gabe | Doan online",
+  "summary": "Garbitu taula logika hutsez. Ez duzu inoiz zoriz asmatu behar.",
+  "description": "Jokatu Mina bilatzailea doan, zoriz asmatu gabe: logika nahikoa da. Lau tamaina, hiru maila, eguneko taula, pista arrazoituak eta lagunen arteko lehia.",
+  "keywords": "mina bilatzailea, mina bilatzailea online, minak aurkitzeko jokoa, buscaminas euskaraz, eguneko mina bilatzailea, logika jokoa minekin",
+  "steps": [
+    "Zenbaki batek dio inguruko laukietatik (zortzi gehienez) zenbatek ezkutatzen duten mina bat. Lehen eremua irekita dago hasieratik.",
+    "Ukitu lauki bat irekitzeko. Eduki sakatuta, edo aukeratu «Bandera», mina bat markatzeko. Saguarekin, egin klik eskuineko botoiaz bandera jartzeko.",
+    "Ireki minarik gabeko lauki guztiak. Ukitu bandera guztiak dituen zenbaki bat inguruko gainerako laukiak irekitzeko."
+  ],
+  "example": "1 batek lauki itxi bakarra ukitzen du, beraz lauki hori mina da. Ondoko beste 1 batek mina bera ukitzen du, beraz haren gainerako lauki itxi guztiak seguruak dira.",
+  "faqs": [
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Taula bat ikusi aurretik, jokoak logika hutsez ebazten du. Zoriz asmatzea eskatuko lukeen taula aldatu egiten da, horren beharrik ez izan arte."
+    },
+    {
+      "q": "Zer gertatzen da mina bat irekitzean?",
+      "a": "Jokoak zenbakietatik zer ondoriozta zenezakeen erakusten du. Gero atzera egin eta jokatzen jarrai dezakezu. Akatsa zenbatu egiten da, eta zure denboraren ondoan agertzen da."
+    },
+    {
+      "q": "Zertan dira desberdinak mailak?",
+      "a": "Maila errazean, aski da zenbaki bati aldiko begiratzea. Ertainean, bi zenbaki alderatzen dituzu. Zailean, zer gertatuko litzatekeen ere probatzen duzu, edo geratzen diren minak zenbatzen dituzu."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Garbitu taula bat eta sakatu «Partekatu emaitza». Estekak taula bera irekitzen du, hasiera berarekin, eta zure denbora da gainditu beharrekoa."
+    },
+    {
+      "q": "Zer da eguneko taula?",
+      "a": "Guztientzat berdina den 9 × 16 taula bat, gauerdian aldatzen dena. Erraza da astelehen eta asteartean, ertaina ostiralera arte eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Pistarik eta akatsik gabeko denbora onenak, jarraian egindako egunak, gaurko taula eta azken ezarpenak, nabigatzaile honetan soilik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Taula berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "level": "Maila",
+    "easy": "Erraza",
+    "medium": "Ertaina",
+    "hard": "Zaila",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "gameName": "Mina bilatzailea",
+    "boardLabel": "Mina bilatzailea",
+    "daily": "Eguneko taula",
+    "solved": "Garbituta!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko taula gauerdian dator.",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "minesLeft": "Falta diren minak",
+    "mistakes": "Akatsak",
+    "tool": "Zer egiten duen ukituak",
+    "open": "Ireki",
+    "flag": "Bandera",
+    "closed": "itxita",
+    "mine": "mina",
+    "safe": "segurua",
+    "tapHint": "Ukitu lauki bat irekitzeko. Eduki sakatuta bandera jartzeko.",
+    "boom": "Mina bat zen.",
+    "goBack": "Atzera",
+    "whyFull": "Zenbaki honek baditu bere mina guztiak. Inguruko beste laukiak seguruak dira.",
+    "whyNeed": "Zenbaki honek mina bat behar du inguruko lauki itxi guztietan.",
+    "whyPair": "Alderatu markatutako bi zenbakiak: komunak ez dituzten laukiak modu bakarrean bete daitezke.",
+    "whyTry": "Hemen beste edozerk zenbakiren bat okertuko luke.",
+    "whyCount": "Zenbatu geratzen diren minak. Modu bakarrean sartzen dira hemen.",
+    "whyWrong": "Bandera hau okerra da. Hemen ez dago minarik."
+  }
+}

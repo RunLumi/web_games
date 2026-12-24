@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Egwuregwu uche na grid",
+  "title": "Minesweeper na-enweghị Ịkọ Nkọ | N'efu n'Ịntanetị Kwa Ụbọchị",
+  "summary": "Jiri naanị uche gị mechaa bọọdụ. Ọ dịghị mgbe ị ga-akọ nkọ.",
+  "description": "Gwuo Minesweeper n'efu, na-akọghị nkọ: iche echiche na-edozi bọọdụ niile. Nha 4, ọkwa 3, bọọdụ ụbọchị, ndụmọdụ nwere ihe kpatara ya, gị na enyi asọọ mpi.",
+  "keywords": "minesweeper, minesweeper na-enweghị ịkọ nkọ, minesweeper n'ịntanetị, egwuregwu ịchọta ogbunigwe, minesweeper kwa ụbọchị, minesweeper gị na enyi",
+  "steps": [
+    "Nọmba na-ekwu akụkụ anọ ole zoro ogbunigwe n'ime ndị gbara ya gburugburu, nke nwere ike iru asatọ. E meghelarị ebe mbụ.",
+    "Pịa akụkụ anọ iji mepee ya. Pịgide ya, ma ọ bụ họrọ “Ọkọlọtọ”, iji kaa ogbunigwe akara. Ọ bụrụ na ị na-eji òké, pịa aka nri iji tinye ọkọlọtọ.",
+    "Mepee akụkụ anọ ọ bụla na-enweghị ogbunigwe. Pịa nọmba nwetala ọkọlọtọ ya niile iji mepee ndị fọdụrụ gbara ya gburugburu."
+  ],
+  "example": "Otu 1 na-emetụ naanị otu akụkụ anọ mechiri emechi, ya mere akụkụ ahụ bụ ogbunigwe. 1 ọzọ dị n'akụkụ ya na-emetụ otu ogbunigwe ahụ, ya mere akụkụ ndị ọzọ niile mechiri emechi gbara ya gburugburu enweghị ihe egwu.",
+  "faqs": [
+    {
+      "q": "Ọ dị mgbe m ga-akọ nkọ?",
+      "a": "Mba. Tupu ị hụ bọọdụ, egwuregwu a na-eji naanị iche echiche edozi ya. A na-agbanwe bọọdụ chọrọ ịkọ nkọ ruo mgbe ọ na-achọkwaghị ya."
+    },
+    {
+      "q": "Gịnị na-eme ma m mepee ogbunigwe?",
+      "a": "Egwuregwu a na-egosi gị ihe ị gaara achọpụta site na nọmba ndị ahụ. Mgbe ahụ ị nwere ike ịlaghachi azụ ma gaa n'ihu na-egwu. A na-agụ mmejọ ahụ n'akụkụ oge gị."
+    },
+    {
+      "q": "Kedu ihe dị iche n'ọkwa ndị a?",
+      "a": "N'ọkwa dị mfe, ilele otu nọmba n'otu oge zuru. N'ọkwa etiti, ị ga-atụnyere nọmba abụọ. N'ọkwa siri ike, ị ga-anwalekwa ihe gaara eme, ma ọ bụ gụọ ogbunigwe fọdụrụ."
+    },
+    {
+      "q": "Kedu ka mụ na enyi ga-esi asọ mpi?",
+      "a": "Mechaa bọọdụ wee pịa “Kekọrịta nsonaazụ”. Njikọ ahụ na-emepe otu bọọdụ ahụ site n'otu mmalite ahụ, ya na oge gị ọ ga-agba mbọ imeri."
+    },
+    {
+      "q": "Gịnị bụ bọọdụ ụbọchị?",
+      "a": "Bọọdụ 9 × 16 nke bụ otu maka onye ọ bụla ma na-agbanwe n'etiti abalị. Ọ dị mfe na Mọnde na Tuzdee, dị n'etiti ruo Fraịde, sie ike na ngwụsị izu."
+    },
+    {
+      "q": "Gịnị ka egwuregwu a na-echekwa?",
+      "a": "Oge gị kacha mma na-enweghị ndụmọdụ ma ọ bụ mmejọ, ụbọchị gị n'usoro, bọọdụ nke taa na ntọala gị ikpeazụ, naanị na ihe nchọgharị a."
+    }
+  ],
+  "ui": {
+    "allGames": "Egwuregwu niile",
+    "languageLabel": "Asụsụ",
+    "skipToContent": "Gaa n'egwuregwu",
+    "machineDraftNotice": "Ntụgharị igwe nke a bụ. Nyocha na aro dị mma.",
+    "enableJs": "JavaScript dị mkpa iji gwuo egwu.",
+    "howToPlay": "Otu esi egwu egwu",
+    "exampleLabel": "Ihe atụ",
+    "relatedGames": "Egwuregwu yiri ya",
+    "newGame": "Bọọdụ ọhụrụ",
+    "share": "Kekọrịta nsonaazụ",
+    "resultShared": "Nsonaazụ dị njikere ikekọrịta.",
+    "shareUnavailable": "Ịkekọrịta adịghị na ihe nchọgharị a.",
+    "fullscreen": "Ihuenyo zuru ezu",
+    "level": "Ọkwa",
+    "easy": "Dị mfe",
+    "medium": "Etiti",
+    "hard": "Siri ike",
+    "you": "Gị",
+    "best": "Kacha elu",
+    "size": "Nha",
+    "friend": "Enyi",
+    "newBest": "Oge kacha mma ọhụrụ!",
+    "processedLocally": "Ọganihu gị na-anọ na ngwaọrụ a ma ọ bụrụ na ị kesaghị njikọ.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Bọọdụ taa",
+    "solved": "I mechaala!",
+    "time": "Oge",
+    "hint": "Ndụmọdụ",
+    "hints": "Ndụmọdụ ejiri",
+    "fillIn": "Mee ya",
+    "dayStreak": "Ụbọchị n'usoro",
+    "nextDaily": "Bọọdụ ụbọchị na-esote ga-abịa n'etiti abalị.",
+    "row": "Ahịrị",
+    "column": "Kọlụm",
+    "minesLeft": "Ogbunigwe fọdụrụ",
+    "mistakes": "Mmejọ",
+    "tool": "Ihe ịpị na-eme",
+    "open": "Mepee",
+    "flag": "Ọkọlọtọ",
+    "closed": "mechiri emechi",
+    "mine": "ogbunigwe",
+    "safe": "enweghị ihe egwu",
+    "tapHint": "Pịa iji mepee akụkụ anọ. Pịgide iji tinye ọkọlọtọ.",
+    "boom": "Nke ahụ bụ ogbunigwe.",
+    "goBack": "Laghachi azụ",
+    "whyFull": "Achọtala ogbunigwe niile nke nọmba a. Akụkụ ndị ọzọ gbara ya gburugburu enweghị ihe egwu.",
+    "whyNeed": "Akụkụ anọ ọ bụla mechiri emechi gbara nọmba a gburugburu ga-abụrịrị ogbunigwe.",
+    "whyPair": "Tụnyere nọmba abụọ e gosiri: akụkụ ndị ha na-ekekọrịtaghị nwere naanị otu azịza.",
+    "whyTry": "Ihe ọzọ ọ bụla ebe a ga-eme ka otu n'ime nọmba ndị ahụ ghara ịdị mma.",
+    "whyCount": "Gụọ ogbunigwe fọdụrụ. Ọ bụ naanị otu ụzọ ka ha ga-esi baa ebe a.",
+    "whyWrong": "Ọkọlọtọ a ezighi ezi. Enweghị ogbunigwe ebe a."
+  }
+}

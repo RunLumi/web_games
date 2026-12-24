@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Mga puzzle sa lohika ug grid",
+  "title": "Minesweeper Walay Tag-an | Libre Online, Bag-o Kada Adlaw",
+  "summary": "Humana ang board gamit lang ang lohika. Dili ka kinahanglang motag-an.",
+  "description": "Pagdula og Minesweeper nga libre ug walay tag-an: upat ka gidak-on, tulo ka lebel, board kada adlaw, tabang nga may hinungdan, ug link sa higala.",
+  "keywords": "minesweeper, minesweeper online, minesweeper walay tag-an, libre nga minesweeper, minesweeper kada adlaw, minesweeper uban sa higala",
+  "steps": [
+    "Ang numero nagsulti kon pila sa hangtod walo ka kuwadrado sa palibot niini ang may natagong mina. Abli na ang unang bahin.",
+    "Tapika ang kuwadrado aron ablihan. Pislita kini og dugay, o pilia ang “Bandera”, aron markahan ang mina. Sa mouse, pag-right-click para sa bandera.",
+    "Ablihi ang tanang kuwadrado nga walay mina. Tapika ang numero nga kompleto na ang bandera aron ablihan ang nahabilin sa palibot niini."
+  ],
+  "example": "Ang usa ka 1 may usa ra ka sirado nga kuwadrado sa tapad, busa mina kana. Ang laing 1 sa kiliran tapad usab sa maong mina, busa luwas ang tanang uban pang sirado nga kuwadrado sa palibot niini.",
+  "faqs": [
+    {
+      "q": "Kinahanglan ba gyod ko motag-an?",
+      "a": "Dili. Sa dili pa nimo makita ang board, sulbaron una kini sa dula gamit lang ang lohika. Kon ang board nagkinahanglan og tag-an, usbon kini hangtod nga dili na."
+    },
+    {
+      "q": "Unsa ang mahitabo kon makaabli ko og mina?",
+      "a": "Ipakita sa dula kon unsa untay imong nahibaloan gikan sa mga numero. Dayon makabalik ka ug makapadayon sa pagdula. Ang sayop iphon tapad sa imong oras."
+    },
+    {
+      "q": "Unsay kalainan sa mga lebel?",
+      "a": "Sa sayon, igo na ang pagtan-aw sa usa ka numero matag higayon. Sa kasarangan, magtandi ka og duha ka numero. Sa lisod, sulayan usab nimo kon unsay mahitabo, o ihapon ang nahabiling mga mina."
+    },
+    {
+      "q": "Unsaon nako pagpakiglumba sa higala?",
+      "a": "Humana ang usa ka board ug pinduta ang “Ipaambit ang resulta”. Ang link moabli sa samang board gikan sa samang sinugdanan, ug ang imong oras ang kinahanglang pildihon."
+    },
+    {
+      "q": "Unsa ang board kada adlaw?",
+      "a": "Usa ka 9 × 16 nga board nga parehas alang sa tanan ug mausab inig tungang gabii. Sayon kini sa Lunes ug Martes, kasarangan hangtod Biyernes, ug lisod sa hinapos sa semana."
+    },
+    {
+      "q": "Unsa ang i-save sa dula?",
+      "a": "Ang imong labing paspas nga oras nga walay tabang o sayop, sunodsunod nimong adlaw, ang board karong adlawa, ug ang katapusan nimong setting, niining browser lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Tanang dula",
+    "languageLabel": "Pinulongan",
+    "skipToContent": "Adto sa dula",
+    "machineDraftNotice": "Burador nga gihubad sa makina. Dawaton ang pagsusi ug mga komento.",
+    "enableJs": "Kinahanglan ang JavaScript aron makadula.",
+    "howToPlay": "Paagi sa pagdula",
+    "exampleLabel": "Pananglitan",
+    "relatedGames": "Susamang dula",
+    "newGame": "Bag-ong board",
+    "share": "Ipaambit ang resulta",
+    "resultShared": "Andam na ipaambit ang resulta.",
+    "shareUnavailable": "Dili mahimo ang pagpaambit niini nga browser.",
+    "fullscreen": "Tibuok screen",
+    "level": "Lebel",
+    "easy": "Sayon",
+    "medium": "Kasarangan",
+    "hard": "Lisod",
+    "you": "Ikaw",
+    "best": "Labing paspas",
+    "size": "Gidak-on",
+    "friend": "Higala",
+    "newBest": "Bag-ong labing paspas nga oras!",
+    "processedLocally": "Magpabilin ang imong progreso niining device gawas kon mopaambit ka ug link.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Board karon",
+    "solved": "Nahuman!",
+    "time": "Oras",
+    "hint": "Tabang",
+    "hints": "Gigamit nga tabang",
+    "fillIn": "Buhata",
+    "dayStreak": "Sunodsunod nga adlaw",
+    "nextDaily": "Ang sunod nga board moabot inig tungang gabii.",
+    "row": "Laray",
+    "column": "Kolum",
+    "minesLeft": "Nahabiling mina",
+    "mistakes": "Mga sayop",
+    "tool": "Unsay buhaton sa tapik",
+    "open": "Ablihi",
+    "flag": "Bandera",
+    "closed": "sirado",
+    "mine": "mina",
+    "safe": "luwas",
+    "tapHint": "Tapika aron ablihan ang kuwadrado. Pislita og dugay para sa bandera.",
+    "boom": "Mina kadto.",
+    "goBack": "Balik",
+    "whyFull": "Nakit-an na ang tanang mina niining numeroha. Luwas ang ubang kuwadrado sa palibot niini.",
+    "whyNeed": "Kinahanglang may mina ang matag sirado nga kuwadrado sa palibot niining numeroha.",
+    "whyPair": "Itandi ang duha ka naka-outline nga numero: usa ra ang solusyon sa mga tapad sa usa ra nila.",
+    "whyTry": "Kon lain ang pilion dinhi, masayop ang usa sa mga numero.",
+    "whyCount": "Ihapa ang nahabiling mga mina. Usa ra ang paagi nga mohaom sila dinhi.",
+    "whyWrong": "Sayop kining banderaha. Walay mina dinhi."
+  }
+}

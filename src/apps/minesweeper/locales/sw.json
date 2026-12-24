@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Mafumbo ya mantiki na gridi",
+  "title": "Minesweeper Bila Kubahatisha | Bure Mtandaoni, Kila Siku",
+  "summary": "Maliza ubao kwa mantiki peke yake. Huhitaji kubahatisha kamwe.",
+  "description": "Cheza Minesweeper bure bila kubahatisha: mantiki inatatua kila ubao. Saizi nne, viwango vitatu, ubao wa kila siku, vidokezo na mashindano na rafiki.",
+  "keywords": "minesweeper, minesweeper bila kubahatisha, minesweeper mtandaoni, mchezo wa kutafuta mabomu, minesweeper ya kila siku, minesweeper na marafiki",
+  "steps": [
+    "Namba inaonyesha ni miraba mingapi kati ya ile inayoizunguka (hadi minane) imeficha bomu. Eneo la kwanza tayari limefunguliwa.",
+    "Gusa mraba kuufungua. Ushikilie, au chagua “Bendera”, kuweka alama ya bomu. Kwa kipanya, bofya kulia kuweka bendera.",
+    "Fungua kila mraba usio na bomu. Gusa namba yenye bendera zake zote ili kufungua miraba iliyobaki kuizunguka."
+  ],
+  "example": "Namba 1 inagusa mraba mmoja tu uliofungwa, kwa hivyo mraba huo ni bomu. Namba 1 nyingine kando yake inagusa bomu hilohilo, kwa hivyo miraba yake mingine yote iliyofungwa ni salama.",
+  "faqs": [
+    {
+      "q": "Je, kuna wakati lazima nibahatishe?",
+      "a": "Hapana. Kabla hujaona ubao, mchezo huutatua kwa mantiki peke yake. Ubao ambao ungehitaji kubahatisha hubadilishwa hadi usihitaji tena."
+    },
+    {
+      "q": "Nini hutokea nikifungua bomu?",
+      "a": "Mchezo unakuonyesha ulichoweza kugundua kutokana na namba. Kisha unaweza kurudi nyuma na kuendelea kucheza. Kosa linahesabiwa kando ya muda wako."
+    },
+    {
+      "q": "Viwango vinatofautianaje?",
+      "a": "Kwenye rahisi, kutazama namba moja kwa wakati kunatosha. Kwenye wastani, unalinganisha namba mbili. Kwenye ngumu, pia unajaribu kuona nini kingetokea, au unahesabu mabomu yaliyobaki."
+    },
+    {
+      "q": "Nitashindanaje na rafiki?",
+      "a": "Maliza ubao kisha bonyeza “Shiriki matokeo”. Kiungo kinafungua ubao uleule kuanzia mwanzo uleule, pamoja na muda wako wa kushinda."
+    },
+    {
+      "q": "Ubao wa kila siku ni nini?",
+      "a": "Ubao wa 9 × 16 ambao ni uleule kwa kila mtu na hubadilika usiku wa manane. Ni rahisi Jumatatu na Jumanne, wa wastani hadi Ijumaa na mgumu wikendi."
+    },
+    {
+      "q": "Mchezo unahifadhi nini?",
+      "a": "Muda wako bora bila vidokezo wala makosa, siku zako mfululizo, ubao wa leo na mipangilio yako ya mwisho, kwenye kivinjari hiki tu."
+    }
+  ],
+  "ui": {
+    "allGames": "Michezo yote",
+    "languageLabel": "Lugha",
+    "skipToContent": "Nenda kwenye mchezo",
+    "machineDraftNotice": "Rasimu iliyotafsiriwa na mashine. Tunakaribisha ukaguzi na maoni.",
+    "enableJs": "JavaScript inahitajika kucheza.",
+    "howToPlay": "Jinsi ya kucheza",
+    "exampleLabel": "Mfano",
+    "relatedGames": "Michezo inayohusiana",
+    "newGame": "Ubao mpya",
+    "share": "Shiriki matokeo",
+    "resultShared": "Matokeo yako tayari kushirikiwa.",
+    "shareUnavailable": "Kushiriki hakupatikani kwenye kivinjari hiki.",
+    "fullscreen": "Skrini nzima",
+    "level": "Kiwango",
+    "easy": "Rahisi",
+    "medium": "Wastani",
+    "hard": "Ngumu",
+    "you": "Wewe",
+    "best": "Rekodi",
+    "size": "Ukubwa",
+    "friend": "Rafiki",
+    "newBest": "Rekodi mpya ya muda!",
+    "processedLocally": "Maendeleo yako yanabaki kwenye kifaa hiki isipokuwa ukishiriki kiungo.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Ubao wa leo",
+    "solved": "Umemaliza!",
+    "time": "Muda",
+    "hint": "Kidokezo",
+    "hints": "Vidokezo vilivyotumika",
+    "fillIn": "Fanya hivyo",
+    "dayStreak": "Siku mfululizo",
+    "nextDaily": "Ubao wa kila siku unaofuata unakuja usiku wa manane.",
+    "row": "Safu mlalo",
+    "column": "Safu wima",
+    "minesLeft": "Mabomu yaliyobaki",
+    "mistakes": "Makosa",
+    "tool": "Kazi ya kugusa",
+    "open": "Fungua",
+    "flag": "Bendera",
+    "closed": "umefungwa",
+    "mine": "bomu",
+    "safe": "salama",
+    "tapHint": "Gusa kufungua mraba. Shikilia kuweka bendera.",
+    "boom": "Hilo lilikuwa bomu.",
+    "goBack": "Rudi nyuma",
+    "whyFull": "Mabomu yote ya namba hii yamepatikana. Miraba mingine inayoizunguka ni salama.",
+    "whyNeed": "Namba hii inahitaji bomu katika kila mraba uliofungwa unaoizunguka.",
+    "whyPair": "Linganisha namba mbili zilizozungushiwa mstari: miraba ambayo hazishiriki ina suluhisho moja tu.",
+    "whyTry": "Chaguo jingine lolote hapa lingefanya mojawapo ya namba iwe na kosa.",
+    "whyCount": "Hesabu mabomu yaliyobaki. Yanaweza kukaa hapa kwa njia moja tu.",
+    "whyWrong": "Bendera hii si sahihi. Hakuna bomu hapa."
+  }
+}

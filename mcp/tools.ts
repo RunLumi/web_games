@@ -113,6 +113,16 @@ import {
   sequenceOf,
   type Board as MemoryBoard,
 } from '../src/apps/sequence-memory/rules.ts';
+import { packSeen, unpackSeen } from '../src/apps/minesweeper/saved.ts';
+import {
+  applyHint as applySweepHint,
+  createPuzzle as createMinefield,
+  hintFor as sweepHint,
+  isCleared as isFieldCleared,
+  levels as sweepLevels,
+  sizes as sweepSizes,
+  startSeen as startSweep,
+} from '../src/apps/minesweeper/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -1085,6 +1095,65 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid sequence memory request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'minesweeper',
+    {
+      title: 'Minesweeper rules, without guessing',
+      description:
+        'Make a minesweeper board from a seed that logic alone can clear, show what the player sees, and get the next deduction with its reason. size is columns x rows: 9x9, 9x16, 16x16 or 16x30; levels are easy, medium and hard. Squares are numbered row by row from the top left, from 0. squares is one digit for each square in that order: 0 closed, 1 open, 2 flag; leave it out for a new board, whose first area is already open. An open square with a mine is refused. In board, a digit is an open square, # a closed one and F a flag. The mines are returned only when solve is true. The same seed gives the same board as a game link. It measures no time and saves nothing.',
+      inputSchema: {
+        size: z.enum(sweepSizes).default('9x9'),
+        level: z.enum(sweepLevels).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        squares: z.string().max(480).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, squares, solve }) => {
+      try {
+        const puzzle = createMinefield({ size, level }, seed);
+        const { rows, columns, mines, isMine } = puzzle;
+        if (squares && isMine.some((mine, cell) => mine && squares[cell] === '1')) {
+          throw new RangeError('One of the open squares holds a mine.');
+        }
+        const seen = squares === undefined ? startSweep(puzzle) : unpackSeen(puzzle, squares);
+        if (!seen) throw new RangeError(`squares needs ${rows * columns} digits from 0 to 2.`);
+        const signs = seen.map((value) => (value >= 0 ? String(value) : value === -2 ? 'F' : '#'));
+        const hint = sweepHint(puzzle, seen);
+        const result = {
+          coordinateSystem: `squares are numbered row by row from the top left; square = row × ${columns} + column, both from 0`,
+          size,
+          level,
+          seed,
+          mines,
+          board: Array.from({ length: rows }, (_, row) =>
+            signs.slice(row * columns, (row + 1) * columns).join(''),
+          ),
+          squares: packSeen(seen),
+          cleared: isFieldCleared(puzzle, seen),
+          next: hint && {
+            reason: hint.reason,
+            safe: hint.isSafe,
+            at: hint.cells,
+            because: hint.because,
+            squares: packSeen(applySweepHint(puzzle, seen, hint)),
+          },
+          ...(solve ? { minesAt: isMine.flatMap((mine, cell) => (mine ? [cell] : [])) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid minesweeper request.',
             },
           ],
         };

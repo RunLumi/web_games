@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Teka-teki logika lan kothak",
+  "title": "Minesweeper Tanpa Ngira-ira | Online Gratis, Saben Dina",
+  "summary": "Rampungna papan nganggo nalar wae. Kowe ora perlu ngira-ira.",
+  "description": "Dolanan Minesweeper gratis tanpa ngira-ira: cukup nganggo nalar. Patang ukuran, telung tingkat, papan saben dina, pituduh lan alesane, uga adu cepet.",
+  "keywords": "minesweeper, minesweeper online, minesweeper tanpa ngira-ira, dolanan ranjau, minesweeper saben dina, minesweeper karo kanca",
+  "steps": [
+    "Angka nuduhake pira saka paling akeh wolung kothak ing sakubenge sing ndhelikake ranjau. Bagean kapisan wis kabukak.",
+    "Tutul kothak kanggo mbukak. Tutul suwe, utawa pilih “Gendera”, kanggo menehi tandha ranjau. Nganggo mouse, klik tengen kanggo masang gendera.",
+    "Bukaken kabeh kothak sing ora ana ranjaune. Tutul angka sing genderane wis jangkep kanggo mbukak sisa kothak ing sakubenge."
+  ],
+  "example": "Ana angka 1 sing mung nyenggol siji kothak ketutup, dadi kothak iku ranjau. Angka 1 liyane ing jejere nyenggol ranjau sing padha, dadi kabeh kothak ketutup liyane ing sakubenge aman.",
+  "faqs": [
+    {
+      "q": "Apa aku kudu tau ngira-ira?",
+      "a": "Ora. Sadurunge kowe weruh papane, dolanan iki wis ngrampungake dhisik nganggo nalar wae. Papan sing isih butuh ngira-ira diowahi nganti ora butuh maneh."
+    },
+    {
+      "q": "Piye yen aku mbukak ranjau?",
+      "a": "Dolanan iki nuduhake apa sing sejatine bisa koksimpulake saka angka-angkane. Banjur kowe bisa bali lan nerusake dolanan. Kaluputane dietung ing jejere wektumu."
+    },
+    {
+      "q": "Apa bedane saben tingkat?",
+      "a": "Ing tingkat gampang, cukup ndeleng siji angka saben wektu. Ing tingkat sedheng, kowe mbandhingake rong angka. Ing tingkat angel, kowe uga nyoba apa sing bakal kedadeyan, utawa ngetung ranjau sing isih ana."
+    },
+    {
+      "q": "Piye carane tandhing karo kanca?",
+      "a": "Rampungna papan banjur pencet “Nuduhake asil”. Tautane mbukak papan sing padha saka wiwitan sing padha, lan wektumu sing kudu dikalahake."
+    },
+    {
+      "q": "Apa iku papan saben dina?",
+      "a": "Papan 9 × 16 sing padha kanggo kabeh wong lan ganti ing tengah wengi. Gampang dina Senin lan Selasa, sedheng nganti Jumuah, lan angel ing akhir minggu."
+    },
+    {
+      "q": "Apa sing disimpen dolanan iki?",
+      "a": "Wektu paling apikmu tanpa pituduh utawa kaluputan, cacahe dina urut, papan dina iki lan setelan pungkasanmu, mung ing browser iki."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabeh dolanan",
+    "languageLabel": "Basa",
+    "skipToContent": "Menyang dolanan",
+    "machineDraftNotice": "Draf terjemahan mesin. Umpan balik lan koreksi ditampa.",
+    "enableJs": "JavaScript dibutuhake kanggo main.",
+    "howToPlay": "Cara main",
+    "exampleLabel": "Tuladha",
+    "relatedGames": "Dolanan sing gegandhengan",
+    "newGame": "Papan anyar",
+    "share": "Nuduhake asil",
+    "resultShared": "Asil wis siap dienggo bareng.",
+    "shareUnavailable": "Ora bisa nuduhake ing browser iki.",
+    "fullscreen": "Layar wutuh",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "medium": "Sedheng",
+    "hard": "Angel",
+    "you": "Kowe",
+    "best": "Rekor",
+    "size": "Ukuran",
+    "friend": "Kanca",
+    "newBest": "Rekor wektu anyar!",
+    "processedLocally": "Kemajuanmu tetep ing piranti iki, kejaba kowe mbagekake tautan.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Papan dina iki",
+    "solved": "Rampung!",
+    "time": "Wektu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dienggo",
+    "fillIn": "Tindakna",
+    "dayStreak": "Dina urut",
+    "nextDaily": "Papan dina sabanjure teka ing tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "minesLeft": "Sisa ranjau",
+    "mistakes": "Kaluputan",
+    "tool": "Gunane tutulan",
+    "open": "Bukak",
+    "flag": "Gendera",
+    "closed": "ketutup",
+    "mine": "ranjau",
+    "safe": "aman",
+    "tapHint": "Tutul kanggo mbukak kothak. Tutul suwe kanggo masang gendera.",
+    "boom": "Iku ranjau.",
+    "goBack": "Bali",
+    "whyFull": "Kabeh ranjau angka iki wis ketemu. Kothak liyane ing sakubenge aman.",
+    "whyNeed": "Kabeh kothak ketutup ing sakubenge angka iki mesthi ranjau.",
+    "whyPair": "Bandhingna rong angka sing dikothaki: kothak sing mung nyenggol salah sijine duwe siji wangsulan.",
+    "whyTry": "Pilihan liya ing kene bakal nggawe salah siji angka dadi kleru.",
+    "whyCount": "Etungen ranjau sing isih ana. Ing kene mung ana siji cara sing cocog.",
+    "whyWrong": "Gendera iki salah. Ora ana ranjau ing kene."
+  }
+}

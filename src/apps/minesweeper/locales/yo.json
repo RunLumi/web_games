@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Àwọn eré ọgbọ́n àti àkójọ sẹẹli",
+  "title": "Minesweeper Láìsí Ìméfò | Ọ̀fẹ́ Lórí Ayélujára Lójoojúmọ́",
+  "summary": "Fi ọgbọ́n nìkan parí pátákó náà. O kò ní láti méfò láé.",
+  "description": "Ṣeré Minesweeper lọ́fẹ̀ẹ́ láìsí ìméfò: ọgbọ́n ń yanjú gbogbo pátákó. Ìwọ̀n 4, ìpele 3, pátákó ojoojúmọ́, ìtọ́ni pẹ̀lú ìdí, àti ìdíje pẹ̀lú ọ̀rẹ́.",
+  "keywords": "minesweeper, minesweeper láìsí ìméfò, minesweeper lórí ayélujára, eré wíwá bọ́ǹbù, minesweeper ojoojúmọ́, minesweeper pẹ̀lú ọ̀rẹ́",
+  "steps": [
+    "Nọ́ńbà ń sọ iye onígun tó fi bọ́ǹbù pamọ́ nínú àwọn tó yí i ká, tí wọ́n lè tó mẹ́jọ. Agbègbè àkọ́kọ́ ti ṣí sílẹ̀ tẹ́lẹ̀.",
+    "Tẹ onígun láti ṣí i. Tẹ̀ ẹ́ mọ́lẹ̀, tàbí yan “Àsíá”, láti sàmì sí bọ́ǹbù. Pẹ̀lú asin, tẹ bọ́tìnì ọ̀tún láti fi àsíá sí i.",
+    "Ṣí gbogbo onígun tí kò ní bọ́ǹbù. Tẹ nọ́ńbà tí àsíá rẹ̀ ti pé láti ṣí ìyókù tó yí i ká."
+  ],
+  "example": "Nọ́ńbà 1 kan kan onígun kan ṣoṣo tó wà ní títì, nítorí náà bọ́ǹbù ni onígun yẹn. Nọ́ńbà 1 mìíràn lẹ́gbẹ̀ẹ́ rẹ̀ kan bọ́ǹbù kan náà, nítorí náà gbogbo onígun yòókù tó wà ní títì ní àyíká rẹ̀ kò léwu.",
+  "faqs": [
+    {
+      "q": "Ṣé mo ní láti méfò nígbà kankan?",
+      "a": "Rárá. Kí o tó rí pátákó kan, eré náà ti fi ọgbọ́n nìkan yanjú rẹ̀. A máa ń yí pátákó tó bá nílò ìméfò padà títí kò fi ní nílò rẹ̀ mọ́."
+    },
+    {
+      "q": "Kí ni yóò ṣẹlẹ̀ tí mo bá ṣí bọ́ǹbù?",
+      "a": "Eré náà yóò fi ohun tí o lè ti mọ̀ láti inú àwọn nọ́ńbà hàn ọ́. Lẹ́yìn náà o lè padà sẹ́yìn kí o máa ṣeré lọ. A ó ka àṣìṣe náà sẹ́gbẹ̀ẹ́ àkókò rẹ."
+    },
+    {
+      "q": "Báwo ni àwọn ìpele ṣe yàtọ̀ síra?",
+      "a": "Ní ìpele tó rọrùn, wíwo nọ́ńbà kan lẹ́ẹ̀kan ti tó. Ní ìpele àárín, o máa fi nọ́ńbà méjì wéra. Ní ìpele tó le, o tún máa dán ohun tó lè ṣẹlẹ̀ wò, tàbí kí o ka bọ́ǹbù tó kù."
+    },
+    {
+      "q": "Báwo ni mo ṣe lè bá ọ̀rẹ́ mi díje?",
+      "a": "Parí pátákó kan kí o tẹ “Pín àbájáde”. Líǹkì náà yóò ṣí pátákó kan náà láti ìbẹ̀rẹ̀ kan náà, pẹ̀lú àkókò rẹ tí ọ̀rẹ́ rẹ gbọ́dọ̀ borí."
+    },
+    {
+      "q": "Kí ni pátákó ojoojúmọ́?",
+      "a": "Pátákó 9 × 16 tó jẹ́ ọ̀kan náà fún gbogbo ènìyàn, tó sì ń yí padà ní ọ̀gànjọ́ òru. Ó rọrùn ní Ọjọ́ Ajé àti Ìṣẹ́gun, ó wà láàárín títí di Ọjọ́ Ẹtì, ó sì le ní òpin ọ̀sẹ̀."
+    },
+    {
+      "q": "Kí ni eré náà ń fipamọ́?",
+      "a": "Àwọn àkókò rẹ tó dára jù láìsí ìtọ́ni tàbí àṣìṣe, àwọn ọjọ́ rẹ tẹ̀léra, pátákó òní àti àwọn ètò rẹ tó kẹ́yìn, nínú aṣàwákiri yìí nìkan."
+    }
+  ],
+  "ui": {
+    "allGames": "Gbogbo eré",
+    "languageLabel": "Èdè",
+    "skipToContent": "Lọ sí eré",
+    "machineDraftNotice": "Àkọsílẹ̀ ìtumọ̀ ẹ̀rọ ni. A kí àtúnyẹ̀wò àti àbá káàbọ̀.",
+    "enableJs": "JavaScript ṣe pàtàkì láti ṣeré.",
+    "howToPlay": "Bí a ṣe ń ṣeré",
+    "exampleLabel": "Àpẹẹrẹ",
+    "relatedGames": "Àwọn eré tó jọra",
+    "newGame": "Pátákó tuntun",
+    "share": "Pín àbájáde",
+    "resultShared": "Àbájáde ti ṣetán láti pín.",
+    "shareUnavailable": "Kò ṣeé pín nínú ẹ̀rọ aṣàwákiri yìí.",
+    "fullscreen": "Gbogbo ojú ibojú",
+    "level": "Ìpele",
+    "easy": "Rọrùn",
+    "medium": "Àárín",
+    "hard": "Le",
+    "you": "Ìwọ",
+    "best": "Tó dára jù",
+    "size": "Ìwọ̀n",
+    "friend": "Ọ̀rẹ́",
+    "newBest": "Àkókò tó dára jù tuntun!",
+    "processedLocally": "Ìlọsíwájú rẹ wà lórí ẹ̀rọ yìí àfi tí o bá pín líǹkì.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Pátákó òní",
+    "solved": "O ti parí rẹ̀!",
+    "time": "Àkókò",
+    "hint": "Ìtọ́ni",
+    "hints": "Ìtọ́ni tí o lò",
+    "fillIn": "Ṣe é",
+    "dayStreak": "Ọjọ́ tẹ̀léra",
+    "nextDaily": "Pátákó ojoojúmọ́ tó kàn yóò dé ní ọ̀gànjọ́ òru.",
+    "row": "Ìlà",
+    "column": "Òpó",
+    "minesLeft": "Bọ́ǹbù tó kù",
+    "mistakes": "Àṣìṣe",
+    "tool": "Iṣẹ́ títẹ̀",
+    "open": "Ṣí i",
+    "flag": "Àsíá",
+    "closed": "ó wà ní títì",
+    "mine": "bọ́ǹbù",
+    "safe": "kò léwu",
+    "tapHint": "Tẹ onígun láti ṣí i. Tẹ̀ ẹ́ mọ́lẹ̀ láti fi àsíá sí i.",
+    "boom": "Bọ́ǹbù nìyẹn.",
+    "goBack": "Padà sẹ́yìn",
+    "whyFull": "A ti rí gbogbo bọ́ǹbù nọ́ńbà yìí. Àwọn onígun yòókù tó yí i ká kò léwu.",
+    "whyNeed": "Bọ́ǹbù gbọ́dọ̀ wà nínú gbogbo onígun tó wà ní títì ní àyíká nọ́ńbà yìí.",
+    "whyPair": "Fi nọ́ńbà méjì tí a yí ká wéra: ojútùú kan ṣoṣo ni àwọn onígun tí wọn kò jọ ní ní.",
+    "whyTry": "Ohunkóhun mìíràn níbí yóò mú kí ọ̀kan nínú àwọn nọ́ńbà ṣìnà.",
+    "whyCount": "Ka bọ́ǹbù tó kù. Ọ̀nà kan ṣoṣo ni wọ́n lè gbà wà níbí.",
+    "whyWrong": "Àsíá yìí kò tọ́. Kò sí bọ́ǹbù níbí."
+  }
+}

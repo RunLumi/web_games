@@ -1,0 +1,94 @@
+{
+  "name": "Aknakereső",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Aknakereső találgatás nélkül | Ingyen online, naponta új",
+  "summary": "Tisztítsd meg a pályát pusztán logikával. Sosem kell találgatnod.",
+  "description": "Aknakereső ingyen, találgatás nélkül: minden pálya megoldható logikával. Négy méret, három szint, napi pálya, indokolt tippek és verseny egy baráttal.",
+  "keywords": "aknakereső, aknakereső találgatás nélkül, aknakereső online, napi aknakereső, aknakereső barátokkal, ingyenes aknakereső",
+  "steps": [
+    "A szám megmutatja, hogy a körülötte lévő legfeljebb nyolc mező közül hány rejt aknát. Az első terület már fel van fedve.",
+    "Koppints egy mezőre a felfedéséhez. Akna jelöléséhez tartsd nyomva, vagy válaszd a „Zászló” gombot. Egérrel jobb kattintással tehetsz le zászlót.",
+    "Fedj fel minden mezőt, amelyen nincs akna. Ha egy szám mellett már minden zászló megvan, koppints rá, és a többi mező is felfedődik körülötte."
+  ],
+  "example": "Egy 1-es csak egyetlen fedett mezővel érintkezik, tehát ott akna van. A mellette lévő másik 1-es ugyanazzal az aknával érintkezik, tehát az összes többi fedett szomszédja biztonságos.",
+  "faqs": [
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy pályát, a játék pusztán logikával megoldja. Ha egy pályán találgatni kellene, addig módosítja, amíg már nem kell."
+    },
+    {
+      "q": "Mi történik, ha aknára lépek?",
+      "a": "A játék megmutatja, mire jöhettél volna rá a számokból. Ezután visszaléphetsz, és folytathatod. A hiba számít, és az időd mellett látszik."
+    },
+    {
+      "q": "Miben különböznek a szintek?",
+      "a": "Könnyű szinten elég egyszerre egy számot nézni. Közepesen két számot hasonlítasz össze. Nehéz szinten azt is kipróbálod, mi történne, vagy megszámolod a maradék aknákat."
+    },
+    {
+      "q": "Hogyan játszhatok egy barátom ellen?",
+      "a": "Tisztíts meg egy pályát, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a pályát nyitja meg ugyanazzal a kezdéssel, és a te idődet kell megdönteni."
+    },
+    {
+      "q": "Mi a napi pálya?",
+      "a": "Egy 9 × 16-os pálya, amely mindenkinek ugyanaz, és éjfélkor cserélődik. Hétfőn és kedden könnyű, péntekig közepes, hétvégén pedig nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A tippek és hibák nélküli legjobb idődet, az egymást követő napjaidat, a mai napi pályát és a legutóbbi beállításaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új pálya",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "gameName": "Aknakereső",
+    "boardLabel": "Aknakereső",
+    "daily": "Napi pálya",
+    "solved": "Megtisztítva!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi pálya éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "minesLeft": "Maradék aknák",
+    "mistakes": "Hibák",
+    "tool": "Mit tesz a koppintás",
+    "open": "Felfedés",
+    "flag": "Zászló",
+    "closed": "fedett",
+    "mine": "akna",
+    "safe": "biztonságos",
+    "tapHint": "Koppints egy mező felfedéséhez. Tartsd nyomva a zászlóhoz.",
+    "boom": "Ez akna volt.",
+    "goBack": "Vissza",
+    "whyFull": "Ennek a számnak már minden aknája megvan. A többi mező körülötte biztonságos.",
+    "whyNeed": "Ennek a számnak minden körülötte lévő fedett mezőn akna kell.",
+    "whyPair": "Hasonlítsd össze a két bekeretezett számot: a nem közös mezőik csak egyféleképpen tölthetők ki.",
+    "whyTry": "Itt bármi más hibássá tenné valamelyik számot.",
+    "whyCount": "Számold meg a maradék aknákat. Itt csak egyféleképpen férnek el.",
+    "whyWrong": "Ez a zászló hibás. Itt nincs akna."
+  }
+}
