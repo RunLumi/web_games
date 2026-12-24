@@ -1,0 +1,92 @@
+{
+  "name": "Gamão",
+  "categoryName": "Jogos para duas pessoas",
+  "title": "Gamão online | Contra o computador ou 2 em um celular",
+  "summary": "Leve suas peças para casa com dados honestos: contra o computador ou um amigo.",
+  "description": "Gamão grátis: contra o computador em três níveis ou dois em um celular. Clássico, nardi longo, plakoto ou partida rápida. Não precisa de conta.",
+  "keywords": "gamão, gamão online, gamão contra o computador, gamão 2 jogadores, nardi longo, plakoto",
+  "steps": [
+    "Escolha um adversário: o computador ou um amigo neste celular. Os dados são lançados para você e também decidem quem começa.",
+    "Toque em uma das suas peças e depois em uma casa marcada. Cada dado move uma peça esse número de casas; uma dupla dá quatro movimentos. Você não pode parar onde o rival tem duas ou mais peças. Dá para desfazer até você encerrar a vez.",
+    "Leve todas as suas peças para o seu campo interno, as últimas seis casas, e depois retire-as do tabuleiro. Vence quem retirar todas as peças primeiro."
+  ],
+  "example": "Você tira 3 e 1. Mova uma peça da casa 8 para a casa 5 e outra da casa 6 para a casa 5. Agora há duas peças juntas, então ninguém pode capturá-las.",
+  "faqs": [
+    {
+      "q": "O computador trapaceia nos dados?",
+      "a": "Não. Todas as jogadas de dados de uma partida são definidas por um único número aleatório antes do primeiro lance. Elas não dependem de quem joga nem de como, e o computador nunca olha um lance que ainda vai sair."
+    },
+    {
+      "q": "O que acontece quando uma peça é capturada?",
+      "a": "Uma peça sozinha em uma casa pode ser capturada. Ela vai para a barra no meio e precisa voltar pelo campo interno do rival antes de você mover qualquer outra. Se os dados não permitirem, a vez é perdida."
+    },
+    {
+      "q": "Quais são os quatro conjuntos de regras?",
+      "a": "Clássico: gamão com 15 peças. Nardi longo: ninguém é capturado, uma única peça já bloqueia a casa, e só uma peça pode sair do início a cada vez. Plakoto: uma peça sozinha não volta ao começo, mas fica presa até o rival sair. Rápido: regras clássicas com 3 peças."
+    },
+    {
+      "q": "Quais regras especiais têm o nardi longo e o plakoto?",
+      "a": "Nardi longo: na sua primeira vez, uma dupla de 3, 4 ou 6 permite que duas peças saiam do início. Você não pode ocupar seis casas seguidas, a não ser que uma peça do rival já tenha passado por elas. Plakoto: uma peça presa no seu início perde a partida assim que o rival tiver saído do início dele. Se os dois lados estiverem presos ali, a partida empata."
+    },
+    {
+      "q": "Quando posso retirar as peças?",
+      "a": "Quando todas as suas peças estiverem no seu campo interno. Um dado retira uma peça da casa com esse número. Se o número for maior que a sua peça mais distante, retire essa."
+    },
+    {
+      "q": "O que vai em um desafio compartilhado?",
+      "a": "Depois de vencer o computador, você pode compartilhar um link. Seu amigo recebe as mesmas regras, o mesmo nível e os mesmos dados e tenta vencer em menos vezes. O link não leva nomes nem nenhum dos seus lances."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Apenas suas configurações e suas sequências de vitórias contra o computador, neste navegador. Sair de uma partida inacabada depois de fazer cinco ou mais jogadas suas encerra a sequência atual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "processedLocally": "A partida fica neste dispositivo.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "turn": "Vez",
+    "winner": "Vence:",
+    "draw": "Empate.",
+    "newGame": "Novo jogo",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "gameName": "Gamão",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "Um celular",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "you": "Você",
+    "streak": "Vitórias seguidas",
+    "best": "Recorde",
+    "rules": "Regras",
+    "player": "Jogador",
+    "undo": "Desfazer",
+    "boardLabel": "Tabuleiro de gamão",
+    "classic": "Clássico",
+    "long": "Nardi longo",
+    "pin": "Plakoto (prender)",
+    "quick": "Rápido, 3 peças",
+    "endTurn": "Encerrar a vez",
+    "noMove": "Sem lance possível",
+    "stepsLeft": "Passos restantes",
+    "turns": "Vezes",
+    "turnsToBeat": "Vezes a bater",
+    "dice": "Dados",
+    "point": "Casa",
+    "bar": "Barra",
+    "off": "Retiradas",
+    "pinned": "preso"
+  }
+}

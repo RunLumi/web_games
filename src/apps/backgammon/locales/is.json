@@ -1,0 +1,92 @@
+{
+  "name": "Kotra",
+  "categoryName": "Leikir fyrir tvo",
+  "title": "Kotra á netinu | Gegn tölvunni eða tveir á einum síma",
+  "summary": "Komdu steinunum heim með heiðarlegum teningum: gegn tölvunni eða vini á sama síma.",
+  "description": "Spilaðu kotru frítt: gegn tölvunni á þremur styrkleikum eða við vin á einum síma. Klassísk, löng nardí, plakoto eða hraðleikur. Enginn aðgangur nauðsynlegur.",
+  "keywords": "kotra, kotra á netinu, kotra gegn tölvu, kotra fyrir tvo, backgammon á netinu, plakoto",
+  "steps": [
+    "Veldu andstæðing: tölvuna eða vin á þessum síma. Teningunum er kastað fyrir þig og þeir ráða líka hver byrjar.",
+    "Ýttu á einn af steinunum þínum og svo á merktan reit. Hvor teningur færir einn stein um jafnmarga reiti; tvenna gefur fjórar færslur. Þú mátt ekki lenda þar sem hinn á tvo eða fleiri steina. Hægt er að afturkalla þar til þú lýkur leiknum þínum.",
+    "Komdu öllum steinunum þínum heim, á síðustu sex reitina, og taktu þá svo af borðinu. Sá sem fyrstur tekur alla steinana af vinnur."
+  ],
+  "example": "Þú færð 3 og 1. Færðu einn stein af reit 8 á reit 5 og einn af reit 6 á reit 5. Nú standa tveir steinar saman og enginn getur slegið þá.",
+  "faqs": [
+    {
+      "q": "Svindlar tölvan með teningana?",
+      "a": "Nei. Öll köst leiksins ráðast af einni slembitölu fyrir fyrstu færslu. Þau fara ekki eftir því hver spilar eða hvernig, og tölvan skoðar aldrei ókomið kast."
+    },
+    {
+      "q": "Hvað gerist þegar steinn er sleginn?",
+      "a": "Stein sem stendur einn á reit má slá. Hann fer á miðjuslána og verður að komast aftur inn á heimasvæði hins áður en þú færir nokkuð annað. Ef kastið hleypir honum ekki inn missir þú leikinn."
+    },
+    {
+      "q": "Hverjar eru reglurnar fjórar?",
+      "a": "Klassísk: kotra með 15 steinum. Löng nardí: enginn er sleginn, einn steinn lokar reit og aðeins einn steinn má fara af upphafsreitnum í hverjum leik. Plakoto: stakur steinn er ekki sendur til baka heldur festur þar til hinn fer. Hraðleikur: klassískar reglur með 3 steinum."
+    },
+    {
+      "q": "Hvaða sérreglur gilda í langri nardí og plakoto?",
+      "a": "Löng nardí: í fyrsta leiknum þínum mega tveir steinar fara af upphafsreitnum ef þú færð tvennu með 3, 4 eða 6. Þú mátt ekki halda sex reitum í röð nema steinn frá hinum sé þegar kominn fram hjá þeim. Plakoto: steinn sem er festur á upphafsreit sínum tapar skákinni um leið og hinn er farinn af sínum eigin upphafsreit. Ef báðir eru festir þar endar leikurinn með jafntefli."
+    },
+    {
+      "q": "Hvenær má ég taka steina af?",
+      "a": "Þegar allir steinarnir þínir eru heima. Teningur tekur af stein á reitnum með þeirri tölu. Ef talan er hærri en fjarlægasti steinninn þinn tekurðu hann af."
+    },
+    {
+      "q": "Hvað felst í deildri áskorun?",
+      "a": "Eftir sigur á tölvunni geturðu deilt hlekk. Vinur þinn fær sömu reglur, sama styrkleika og sömu teningaköst og reynir að vinna í færri leikjum. Í hlekknum eru engin nöfn og engar af færslunum þínum."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Aðeins stillingarnar þínar og sigurgöngur þínar gegn tölvunni, í þessum vafra. Ef þú hættir í ókláruðum leik eftir að hafa leikið fimm sinnum eða oftar lýkur núverandi sigurgöngu."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "processedLocally": "Leikurinn helst á þessu tæki.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "turn": "Leikur",
+    "winner": "Sigrar:",
+    "draw": "Jafntefli.",
+    "newGame": "Nýr leikur",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "gameName": "Kotra",
+    "opponent": "Mótherji",
+    "computer": "Tölva",
+    "onePhone": "Einn sími",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "medium": "Miðlungs",
+    "hard": "Erfitt",
+    "you": "Þú",
+    "streak": "Sigurganga",
+    "best": "Met",
+    "rules": "Reglur",
+    "player": "Leikmaður",
+    "undo": "Afturkalla",
+    "boardLabel": "Kotra, spilaborð",
+    "classic": "Klassísk",
+    "long": "Löng nardí",
+    "pin": "Plakoto (festing)",
+    "quick": "Hraðleikur, 3 steinar",
+    "endTurn": "Ljúka leik",
+    "noMove": "Engin færsla möguleg",
+    "stepsLeft": "Skref eftir",
+    "turns": "Leikir",
+    "turnsToBeat": "Leikir til að slá",
+    "dice": "Teningar",
+    "point": "Reitur",
+    "bar": "Miðsláin",
+    "off": "Af borðinu",
+    "pinned": "festur"
+  }
+}

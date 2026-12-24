@@ -1,0 +1,92 @@
+{
+  "name": "Vrhcáby",
+  "categoryName": "Hry pre dvoch",
+  "title": "Vrhcáby online: proti počítaču alebo dvaja na telefóne",
+  "summary": "Doveďte kamene domov s poctivými kockami: počítač alebo kamarát na telefóne.",
+  "description": "Vrhcáby zadarmo: proti počítaču na troch úrovniach alebo s kamarátom na jednom telefóne. Klasické, dlhé nardy, plakoto aj rýchla hra. Bez účtu.",
+  "keywords": "vrhcáby, vrhcáby online, vrhcáby proti počítaču, vrhcáby pre dvoch, dlhé nardy, plakoto",
+  "steps": [
+    "Vyberte si súpera: počítač alebo kamaráta na tomto telefóne. Kocky sa hodia za vás a zároveň rozhodnú, kto začína.",
+    "Ťuknite na svoj kameň a potom na označené pole. Každá kocka posunie jeden kameň o toľko polí; dve rovnaké čísla dávajú štyri ťahy. Nemôžete vstúpiť na pole, kde má súper dva a viac kameňov. Ťah sa dá vrátiť, kým ho neukončíte.",
+    "Dostaňte všetky svoje kamene do svojho domova, na posledných šesť polí, a potom ich vyvádzajte z dosky. Vyhráva, kto prvý vyvedie všetky kamene."
+  ],
+  "example": "Hodíte 3 a 1. Posuňte jeden kameň z poľa 8 na pole 5 a jeden z poľa 6 na pole 5. Teraz stoja dva kamene spolu a nikto ich nemôže vyhodiť.",
+  "faqs": [
+    {
+      "q": "Podvádza počítač s kockami?",
+      "a": "Nie. Všetky hody v partii určí jedno náhodné číslo ešte pred prvým ťahom. Nezávisia od toho, kto hrá a ako, a počítač sa na budúce hody nikdy nepozerá."
+    },
+    {
+      "q": "Čo sa stane, keď je kameň vyhodený?",
+      "a": "Kameň, ktorý stojí na poli sám, možno vyhodiť. Ide na bar v strede a musí sa vrátiť do hry cez súperov domov, skôr než pohnete čímkoľvek iným. Ak mu hod vstup nedovolí, ťah prepadá."
+    },
+    {
+      "q": "Aké sú štyri sady pravidiel?",
+      "a": "Klasické vrhcáby: hra s 15 kameňmi. Dlhé nardy: nikto sa nevyhadzuje, už jeden kameň blokuje pole a v jednom ťahu smie štart opustiť len jeden kameň. Plakoto: osamotený kameň sa nevracia, ale je prišpendlený, kým súper neodíde. Rýchla hra: klasické pravidlá s 3 kameňmi."
+    },
+    {
+      "q": "Aké osobitné pravidlá majú dlhé nardy a plakoto?",
+      "a": "Dlhé nardy: vo svojom prvom ťahu smiete pri dvojici 3, 4 alebo 6 zo štartu vyviesť dva kamene. Nesmiete držať šesť polí za sebou, ak za nimi ešte nie je žiadny súperov kameň. Plakoto: ak je kameň prišpendlený na svojom štarte, jeho majiteľ prehráva, len čo súper opustí svoj štart. Ak sú tam prišpendlené obe strany, partia sa končí remízou."
+    },
+    {
+      "q": "Kedy smiem vyvádzať kamene?",
+      "a": "Keď sú všetky vaše kamene doma. Kocka vyvedie kameň z poľa s týmto číslom. Ak je číslo vyššie ako pole vášho najvzdialenejšieho kameňa, vyveďte práve ten."
+    },
+    {
+      "q": "Čo obsahuje zdieľaná výzva?",
+      "a": "Po výhre nad počítačom môžete zdieľať odkaz. Kamarát dostane rovnaké pravidlá, rovnakú úroveň aj rovnaké kocky a skúsi vyhrať na menej ťahov. Odkaz neobsahuje mená ani žiadny z vašich ťahov."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Iba vaše nastavenia a série výhier proti počítaču, v tomto prehliadači. Ak opustíte nedohranú hru po piatich alebo viacerých vlastných ťahoch, aktuálna séria výhier sa skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "processedLocally": "Hra zostáva v tomto zariadení.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Ťah",
+    "winner": "Vyhráva:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Vrhcáby",
+    "opponent": "Súper",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "you": "Vy",
+    "streak": "Séria výhier",
+    "best": "Rekord",
+    "rules": "Pravidlá",
+    "player": "Hráč",
+    "undo": "Späť",
+    "boardLabel": "Vrhcáby: hracia doska",
+    "classic": "Klasické vrhcáby",
+    "long": "Dlhé nardy",
+    "pin": "Plakoto (prišpendlenie)",
+    "quick": "Rýchla hra, 3 kamene",
+    "endTurn": "Ukončiť ťah",
+    "noMove": "Žiadny možný ťah",
+    "stepsLeft": "Zostáva krokov",
+    "turns": "Ťahy",
+    "turnsToBeat": "Ťahy na prekonanie",
+    "dice": "Kocky",
+    "point": "Pole",
+    "bar": "Bar",
+    "off": "Mimo dosky",
+    "pinned": "prišpendlený"
+  }
+}

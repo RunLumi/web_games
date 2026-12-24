@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Trò chơi hai người",
+  "title": "Backgammon online | Đấu máy hoặc 2 người 1 điện thoại",
+  "summary": "Đưa quân về nhà với xúc xắc trung thực: đấu máy hoặc bạn bè trên một điện thoại.",
+  "description": "Chơi backgammon miễn phí: đấu máy 3 cấp độ hoặc với bạn trên một điện thoại. Cổ điển, nardy dài, plakoto hay ván nhanh. Không cần tài khoản.",
+  "keywords": "backgammon, backgammon online, cờ tào cáo, backgammon đấu máy, backgammon 2 người, nardy dài",
+  "steps": [
+    "Chọn đối thủ: máy, hoặc một người bạn dùng chung điện thoại này. Xúc xắc được gieo sẵn cho bạn và cũng quyết định ai đi trước.",
+    "Chạm vào một quân của bạn, rồi chạm vào một điểm được đánh dấu. Mỗi viên xúc xắc đi một quân đúng số điểm đó; đổ đôi được đi bốn lần. Không được đáp vào điểm có từ hai quân đối phương trở lên. Bạn có thể đi lại cho đến khi kết thúc lượt.",
+    "Đưa hết quân về nhà, tức sáu điểm cuối, rồi nhấc ra khỏi bàn. Ai nhấc hết quân trước thì thắng."
+  ],
+  "example": "Bạn đổ được 3 và 1. Đi một quân từ điểm 8 đến điểm 5 và một quân từ điểm 6 đến điểm 5. Giờ hai quân đứng cùng nhau nên không ai đá được.",
+  "faqs": [
+    {
+      "q": "Máy có gian lận xúc xắc không?",
+      "a": "Không. Mọi lần gieo của một ván được định sẵn bởi một số ngẫu nhiên trước nước đi đầu tiên. Chúng không phụ thuộc ai chơi hay chơi thế nào, và máy không bao giờ xem trước lần gieo chưa đến."
+    },
+    {
+      "q": "Quân bị đá thì sao?",
+      "a": "Quân đứng một mình trên một điểm có thể bị đá. Nó ra thanh giữa và phải vào lại từ nhà của đối phương trước khi bạn được đi quân khác. Nếu số đổ ra không cho quân vào thì bạn mất lượt."
+    },
+    {
+      "q": "Bốn bộ luật chơi là gì?",
+      "a": "Cổ điển: backgammon với 15 quân. Nardy dài: không đá quân, chỉ một quân đã chặn được điểm, và mỗi lượt chỉ một quân được rời vạch xuất phát. Plakoto: quân đứng một mình không bị đá về mà bị ghim cho đến khi đối phương rời đi. Ván nhanh: luật cổ điển với 3 quân."
+    },
+    {
+      "q": "Nardy dài và Plakoto có những luật đặc biệt nào?",
+      "a": "Nardy dài: ở lượt đầu tiên của bạn, đổ đôi 3, 4 hoặc 6 cho phép hai quân rời vạch xuất phát. Bạn không được giữ sáu điểm liền nhau, trừ khi đã có một quân của đối phương đi qua các điểm đó. Plakoto: quân bị ghim ở vạch xuất phát của mình sẽ thua ván ngay khi đối phương đã rời hết vạch xuất phát của họ. Nếu cả hai bên đều bị ghim ở đó, ván đấu hòa."
+    },
+    {
+      "q": "Khi nào được nhấc quân ra?",
+      "a": "Khi tất cả quân của bạn đã ở trong nhà. Một viên xúc xắc nhấc một quân ở điểm mang đúng số đó. Nếu số lớn hơn điểm của quân xa nhất, hãy nhấc quân ấy."
+    },
+    {
+      "q": "Thử thách được chia sẻ gồm những gì?",
+      "a": "Sau khi thắng máy, bạn có thể chia sẻ một liên kết. Bạn của bạn nhận cùng luật, cùng cấp độ, cùng xúc xắc và cố thắng với ít lượt hơn. Liên kết không chứa tên hay nước đi nào của bạn."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Chỉ lưu cài đặt và chuỗi thắng của bạn trước máy tính, ngay trong trình duyệt này. Bỏ dở một ván sau khi bạn đã đi từ năm nước trở lên sẽ kết thúc chuỗi thắng hiện tại."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "processedLocally": "Ván chơi chỉ nằm trên thiết bị này.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "turn": "Lượt",
+    "winner": "Người thắng:",
+    "draw": "Hòa.",
+    "newGame": "Ván mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "gameName": "Backgammon",
+    "opponent": "Đối thủ",
+    "computer": "Máy tính",
+    "onePhone": "Chung máy",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "you": "Bạn",
+    "streak": "Chuỗi thắng",
+    "best": "Kỷ lục",
+    "rules": "Luật",
+    "player": "Người chơi",
+    "undo": "Đi lại",
+    "boardLabel": "Bàn backgammon",
+    "classic": "Cổ điển",
+    "long": "Nardy dài",
+    "pin": "Plakoto (ghim quân)",
+    "quick": "Ván nhanh, 3 quân",
+    "endTurn": "Kết thúc lượt",
+    "noMove": "Không đi được",
+    "stepsLeft": "Số bước còn lại",
+    "turns": "Số lượt",
+    "turnsToBeat": "Lượt cần phá",
+    "dice": "Xúc xắc",
+    "point": "Điểm",
+    "bar": "Thanh giữa",
+    "off": "Đã ra",
+    "pinned": "bị ghim"
+  }
+}

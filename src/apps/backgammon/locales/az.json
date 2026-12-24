@@ -1,0 +1,92 @@
+{
+  "name": "Nərd",
+  "categoryName": "İki nəfərlik oyunlar",
+  "title": "Nərd onlayn | Kompüterə qarşı və ya 1 telefonda 2 nəfər",
+  "summary": "Dürüst zərlərlə daşlarını evə gətir: kompüterə və ya bir telefonda dosta qarşı.",
+  "description": "Pulsuz nərd oyna: üç səviyyədə kompüterə qarşı və ya bir telefonda dostla. Klassik, uzun nərd, plakoto və ya sürətli oyun. Hesab lazım deyil.",
+  "keywords": "nərd, nərd onlayn, kompüterə qarşı nərd, 2 nəfərlik nərd, uzun nərd, plakoto",
+  "steps": [
+    "Rəqib seç: kompüter və ya bu telefonda bir dost. Zərlər sənin üçün atılır və kimin başlayacağını da həll edir.",
+    "Daşlarından birinə, sonra işarələnmiş xanaya toxun. Hər zər bir daşı o qədər xana aparır; qoşa zər dörd hərəkət verir. Rəqibin iki və ya daha çox daşı olan xanaya gedə bilməzsən. Gedişi bitirənə qədər geri qaytara bilərsən.",
+    "Bütün daşlarını evinə, son altı xanaya gətir, sonra lövhədən çıxar. Bütün daşlarını birinci çıxaran qalib gəlir."
+  ],
+  "example": "3 və 1 atdın. Bir daşı 8-ci xanadan 5-ci xanaya, birini də 6-cı xanadan 5-ci xanaya apar. İndi iki daş yanaşıdır, onları heç kim vura bilməz.",
+  "faqs": [
+    {
+      "q": "Kompüter zərdə fırıldaq edir?",
+      "a": "Xeyr. Oyunun bütün zərləri ilk hərəkətdən əvvəl bir təsadüfi ədədlə müəyyən olunur. Kimin necə oynadığından asılı deyil və kompüter gələcək zərə heç vaxt baxmır."
+    },
+    {
+      "q": "Daş vurulanda nə olur?",
+      "a": "Xanada tək dayanan daş vurula bilər. O, ortadakı bara gedir və başqa daşı tərpətməzdən əvvəl rəqibin evindən oyuna qayıtmalıdır. Zər onu buraxmasa, gediş itir."
+    },
+    {
+      "q": "Dörd qayda dəsti hansılardır?",
+      "a": "Klassik: 15 daşla nərd. Uzun nərd: daş vurulmur, tək daş da xananı bağlayır və hər gedişdə başlanğıcdan yalnız bir daş çıxa bilər. Plakoto: tək daş geri göndərilmir, rəqib gedənə qədər sıxılıb qalır. Sürətli: 3 daşla klassik qaydalar."
+    },
+    {
+      "q": "Uzun nərd və Plakotonun hansı xüsusi qaydaları var?",
+      "a": "Uzun nərd: ilk gedişində 3, 4 və ya 6 qoşa zər iki daşın başlanğıcdan çıxmasına imkan verir. Rəqibin bir daşı artıq onları keçməyibsə, ardıcıl altı xananı tuta bilməzsən. Plakoto: öz başlanğıcında sıxılan daşın sahibi, rəqib öz başlanğıcını tərk edən kimi oyunu uduzur. Hər iki tərəf orada sıxılıbsa, oyun heç-heçə bitir."
+    },
+    {
+      "q": "Daşları nə vaxt çıxara bilərəm?",
+      "a": "Bütün daşların evində olanda. Zər həmin nömrəli xanadan bir daş çıxarır. Rəqəm ən uzaq daşından böyükdürsə, həmin daşı çıxarırsan."
+    },
+    {
+      "q": "Paylaşılan çağırışda nə var?",
+      "a": "Kompüterə qalib gəldikdən sonra keçid paylaşa bilərsən. Dostun eyni qaydaları, eyni səviyyəni və eyni zərləri alır və daha az gedişə udmağa çalışır. Keçiddə nə ad, nə də sənin hərəkətlərin var."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yalnız ayarlarınızı və kompüterə qarşı qələbə seriyalarınızı, bu brauzerdə. Özünüz beş və ya daha çox gediş etdikdən sonra bitməmiş oyundan çıxsanız, cari qələbə seriyası bitir."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "processedLocally": "Oyun bu cihazda qalır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "turn": "Növbə",
+    "winner": "Qalib:",
+    "draw": "Heç-heçə.",
+    "newGame": "Yeni oyun",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Nərd",
+    "opponent": "Rəqib",
+    "computer": "Kompüter",
+    "onePhone": "Bir telefon",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "you": "Siz",
+    "streak": "Qələbə seriyası",
+    "best": "Rekord",
+    "rules": "Qaydalar",
+    "player": "Oyunçu",
+    "undo": "Geri al",
+    "boardLabel": "Nərd lövhəsi",
+    "classic": "Klassik",
+    "long": "Uzun nərd",
+    "pin": "Plakoto (sıxma)",
+    "quick": "Sürətli, 3 daş",
+    "endTurn": "Gedişi bitir",
+    "noMove": "Hərəkət yoxdur",
+    "stepsLeft": "Qalan addım",
+    "turns": "Gedişlər",
+    "turnsToBeat": "Keçiləcək gediş",
+    "dice": "Zərlər",
+    "point": "Xana",
+    "bar": "Bar",
+    "off": "Çıxarılan",
+    "pinned": "sıxılıb"
+  }
+}

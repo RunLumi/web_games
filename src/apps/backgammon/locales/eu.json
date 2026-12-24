@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Bi lagunentzako jokoak",
+  "title": "Backgammon online | Ordenagailuaren aurka edo 2 mugikorrean",
+  "summary": "Eraman fitxak etxera dado zintzoekin: ordenagailuaren edo lagun baten aurka.",
+  "description": "Backgammon doan: ordenagailuaren aurka hiru mailatan edo bi mugikor batean. Klasikoa, nardi luzea, plakoto edo partida azkarra. Konturik gabe.",
+  "keywords": "backgammon, backgammon online, backgammon ordenagailuaren aurka, backgammon 2 jokalari, nardi luzea, plakoto",
+  "steps": [
+    "Aukeratu aurkaria: ordenagailua, edo lagun bat mugikor honetan. Dadoak zure ordez botatzen dira, eta nor hasten den ere erabakitzen dute.",
+    "Ukitu zure fitxa bat eta gero markatutako punta bat. Dado bakoitzak fitxa bat beste horrenbeste punta mugitzen du; bikoitzak lau mugimendu ematen ditu. Ezin zara aurkariak bi fitxa edo gehiago dituen lekuan geratu. Desegin dezakezu zure txanda amaitu arte.",
+    "Eraman fitxa guztiak zure etxera, azken sei puntetara, eta gero atera taulatik. Fitxa guztiak lehenik ateratzen dituenak irabazten du."
+  ],
+  "example": "3 eta 1 atera zaizkizu. Mugitu fitxa bat 8. puntatik 5. puntara eta beste bat 6. puntatik 5. puntara. Orain bi fitxa elkarrekin daude, beraz inork ezin ditu jo.",
+  "faqs": [
+    {
+      "q": "Ordenagailuak tranpa egiten du dadoekin?",
+      "a": "Ez. Partida bateko jaurtiketa guztiak ausazko zenbaki bakar batek finkatzen ditu lehen jokaldiaren aurretik. Ez daude nork edo nola jokatzen duenaren mende, eta ordenagailuak ez du inoiz etorkizuneko jaurtiketarik begiratzen."
+    },
+    {
+      "q": "Zer gertatzen da fitxa bat jotzen dutenean?",
+      "a": "Punta batean bakarrik dagoen fitxa jo daiteke. Erdiko barrara doa, eta aurkariaren etxetik sartu behar du berriro beste ezer mugitu aurretik. Jaurtiketak uzten ez badu, txanda galtzen da."
+    },
+    {
+      "q": "Zein dira lau arau multzoak?",
+      "a": "Klasikoa: backgammon 15 fitxarekin. Nardi luzea: ez da inor jotzen, fitxa bakar batek punta blokeatzen du, eta txanda bakoitzean fitxa bakar bat atera daiteke irteeratik. Plakoto: bakarrik dagoen fitxa ez da atzera bidaltzen, harrapatuta geratzen da aurkaria joan arte. Azkarra: arau klasikoak 3 fitxarekin."
+    },
+    {
+      "q": "Zein arau berezi dituzte nardi luzeak eta plakotok?",
+      "a": "Nardi luzea: zure lehen txandan, 3, 4 edo 6ko bikoitzarekin bi fitxa atera daitezke irteeratik. Ezin dituzu jarraian dauden sei punta hartu, aurkariaren fitxa bat dagoeneko haiek pasatuta ez badago. Plakoto: bere irteeran harrapatuta dagoen fitxak partida galtzen du aurkariak bere irteera utzi bezain laster. Bi aldeak han harrapatuta badaude, partida berdinketan amaitzen da."
+    },
+    {
+      "q": "Noiz atera ditzaket fitxak?",
+      "a": "Zure fitxa guztiak zure etxean daudenean. Dado batek zenbaki hori duen puntatik ateratzen du fitxa bat. Zenbakia zure fitxa urrunena baino handiagoa bada, atera hori."
+    },
+    {
+      "q": "Zer dago partekatutako erronka batean?",
+      "a": "Ordenagailuari irabazi ondoren, esteka bat parteka dezakezu. Zure lagunak arau berak, maila bera eta dado berak jasotzen ditu, eta txanda gutxiagotan irabazten saiatzen da. Estekak ez du izenik, ezta zure jokaldirik ere."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure ezarpenak eta ordenagailuaren aurkako garaipen-boladak soilik, nabigatzaile honetan. Zure bost jokaldi edo gehiago egin ondoren amaitu gabeko partida bat uzten baduzu, uneko bolada amaitu egiten da."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "processedLocally": "Jokoa gailu honetan geratzen da.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "turn": "Txanda",
+    "winner": "Irabazlea:",
+    "draw": "Berdinketa.",
+    "newGame": "Joko berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "gameName": "Backgammon",
+    "opponent": "Aurkaria",
+    "computer": "Ordenagailua",
+    "onePhone": "Mugikor bat",
+    "level": "Maila",
+    "easy": "Erraza",
+    "medium": "Ertaina",
+    "hard": "Zaila",
+    "you": "Zu",
+    "streak": "Garaipen-bolada",
+    "best": "Onena",
+    "rules": "Arauak",
+    "player": "Jokalaria",
+    "undo": "Desegin",
+    "boardLabel": "Backgammon taula",
+    "classic": "Klasikoa",
+    "long": "Nardi luzea",
+    "pin": "Plakoto (harrapatu)",
+    "quick": "Azkarra, 3 fitxa",
+    "endTurn": "Amaitu txanda",
+    "noMove": "Ez dago jokaldirik",
+    "stepsLeft": "Urratsak falta",
+    "turns": "Txandak",
+    "turnsToBeat": "Gainditzeko txandak",
+    "dice": "Dadoak",
+    "point": "Punta",
+    "bar": "Barra",
+    "off": "Kanpoan",
+    "pinned": "harrapatuta"
+  }
+}

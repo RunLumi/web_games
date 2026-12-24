@@ -91,6 +91,13 @@ import {
   orders as schulteOrders,
   tapSquare as tapSchulteSquare,
 } from '../src/apps/schulte-table/rules.ts';
+import { chooseMove as chooseBackgammonMove } from '../src/apps/backgammon/computer.ts';
+import {
+  replay as replayBackgammon,
+  rules as backgammonRules,
+  stepsLeft as backgammonStepsLeft,
+  stepsOf as backgammonSteps,
+} from '../src/apps/backgammon/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -902,6 +909,55 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid Schulte table request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'backgammon',
+    {
+      title: 'Backgammon rules',
+      description:
+        'Replay a backgammon game from its seed and moves, list the legal steps for the roll on the table, and suggest the next one. Four rule sets: classic, long (long nardy: no hitting, one checker blocks a point, one checker leaves the start per turn), pin (plakoto: a lone checker is pinned) and quick (classic with 3 checkers). The seed fixes every roll of the game, as in a shared challenge. A move is from × 10 + die, counted by the side to move: 24 is its furthest point, 1 to 6 its home, 25 the bar; 0 ends the turn once no step is left. Rolls to come are never returned. It saves nothing.',
+      inputSchema: {
+        rule: z.enum(backgammonRules).default('classic'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        moves: z.array(z.number().int().min(0).max(256)).max(1_000).default([]),
+        level: z.enum(['easy', 'medium', 'hard']).default('hard'),
+      },
+    },
+    ({ rule, seed, moves, level }) => {
+      try {
+        const game = replayBackgammon(rule, seed, moves);
+        const isPlaying = game.status === 'playing';
+        const row = (side: number) => game.board.slice((side - 1) * 26, side * 26);
+        const result = {
+          coordinateSystem:
+            'places are counted by each side from its own end: 0 is off the board, 1 to 6 home, 24 the furthest point, 25 the bar; pinned lists, by the point numbers of side 1, the side whose checker is held',
+          rule,
+          seed,
+          status: game.status,
+          winner: game.winner,
+          turn: game.turn,
+          dice: game.dice,
+          left: game.left,
+          checkers: { side1: row(1), side2: row(2) },
+          pinned: game.board.slice(52),
+          stepsLeft: [backgammonStepsLeft(game.board, 1), backgammonStepsLeft(game.board, 2)],
+          steps: backgammonSteps(game).map(({ from, die, to, code }) => ({ from, die, to, code })),
+          suggestion: isPlaying ? chooseBackgammonMove(game, level, seed) : null,
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid backgammon request.',
             },
           ],
         };

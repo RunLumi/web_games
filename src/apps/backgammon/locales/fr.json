@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Jeux à deux",
+  "title": "Backgammon en ligne | Contre l’ordi ou à 2 sur un téléphone",
+  "summary": "Ramenez vos pions avec des dés honnêtes : contre l’ordinateur ou à deux.",
+  "description": "Backgammon gratuit : contre l’ordinateur à trois niveaux ou à deux sur un téléphone. Classique, long nardi, plakoto ou partie rapide. Sans compte.",
+  "keywords": "backgammon, backgammon en ligne, backgammon contre ordinateur, backgammon 2 joueurs, long nardi, plakoto",
+  "steps": [
+    "Choisissez un adversaire : l’ordinateur, ou un ami sur ce téléphone. Les dés sont lancés pour vous et décident aussi de qui commence.",
+    "Touchez l’un de vos pions, puis une flèche marquée. Chaque dé avance un pion d’autant de flèches ; un double donne quatre déplacements. Impossible de vous poser là où l’adversaire a deux pions ou plus. Vous pouvez annuler jusqu’à la fin de votre tour.",
+    "Amenez tous vos pions dans votre jan intérieur, les six dernières flèches, puis sortez-les du plateau. Le premier qui a sorti tous ses pions gagne."
+  ],
+  "example": "Vous faites 3 et 1. Déplacez un pion de la flèche 8 à la flèche 5 et un autre de la flèche 6 à la flèche 5. Deux pions sont maintenant ensemble : personne ne peut les frapper.",
+  "faqs": [
+    {
+      "q": "L’ordinateur triche-t-il avec les dés ?",
+      "a": "Non. Tous les lancers d’une partie sont fixés par un seul nombre aléatoire avant le premier coup. Ils ne dépendent ni de qui joue ni de la façon de jouer, et l’ordinateur ne regarde jamais un lancer à venir."
+    },
+    {
+      "q": "Que se passe-t-il quand un pion est frappé ?",
+      "a": "Un pion seul sur une flèche peut être frappé. Il va sur la barre au milieu et doit rentrer par le jan intérieur adverse avant que vous déplaciez autre chose. Si le lancer ne le permet pas, le tour est perdu."
+    },
+    {
+      "q": "Quelles sont les quatre variantes de règles ?",
+      "a": "Classique : le backgammon à 15 pions. Long nardi : on ne frappe pas, un seul pion bloque déjà une flèche, et un seul pion peut quitter le départ à chaque tour. Plakoto : un pion seul n’est pas renvoyé mais bloqué jusqu’à ce que l’adversaire parte. Rapide : les règles classiques avec 3 pions."
+    },
+    {
+      "q": "Quelles règles particulières ont le long nardi et le plakoto ?",
+      "a": "Long nardi : à votre premier tour, un double 3, 4 ou 6 permet à deux pions de quitter le départ. Vous ne pouvez pas occuper six flèches d’affilée, sauf si un pion adverse les a déjà dépassées. Plakoto : un pion bloqué sur son départ fait perdre la partie dès que l’adversaire a quitté son propre départ. Si les deux camps y sont bloqués, la partie est nulle."
+    },
+    {
+      "q": "Quand puis-je sortir mes pions ?",
+      "a": "Quand tous vos pions sont dans votre jan intérieur. Un dé sort un pion de la flèche qui porte ce numéro. Si le nombre dépasse votre pion le plus éloigné, sortez celui-là."
+    },
+    {
+      "q": "Que contient un défi partagé ?",
+      "a": "Après une victoire contre l’ordinateur, vous pouvez partager un lien. Votre ami reçoit les mêmes règles, le même niveau et les mêmes dés, et essaie de gagner en moins de tours. Le lien ne contient aucun nom et aucun de vos coups."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Uniquement vos réglages et vos séries de victoires contre l’ordinateur, dans ce navigateur. Quitter une partie inachevée après avoir joué cinq coups ou plus met fin à la série en cours."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "turn": "Tour",
+    "winner": "Gagne :",
+    "draw": "Égalité.",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "gameName": "Backgammon",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "you": "Vous",
+    "streak": "Série de victoires",
+    "best": "Record",
+    "rules": "Règles",
+    "player": "Joueur",
+    "undo": "Annuler",
+    "boardLabel": "Plateau de backgammon",
+    "classic": "Classique",
+    "long": "Long nardi",
+    "pin": "Plakoto (blocage)",
+    "quick": "Rapide, 3 pions",
+    "endTurn": "Finir le tour",
+    "noMove": "Aucun coup possible",
+    "stepsLeft": "Cases à parcourir",
+    "turns": "Tours",
+    "turnsToBeat": "Tours à battre",
+    "dice": "Dés",
+    "point": "Flèche",
+    "bar": "Barre",
+    "off": "Pions sortis",
+    "pinned": "bloqué"
+  }
+}

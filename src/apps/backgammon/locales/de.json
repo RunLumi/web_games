@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Backgammon online | Gegen Computer oder zu zweit am Handy",
+  "summary": "Bring deine Steine mit ehrlichen Würfeln heim: gegen den Computer oder zu zweit.",
+  "description": "Backgammon gratis: gegen den Computer in drei Stufen oder zu zweit am Handy. Klassisch, Langes Nardi, Plakoto oder schnelle Partie. Ohne Konto.",
+  "keywords": "backgammon, backgammon online, backgammon gegen computer, backgammon zu zweit, langes nardi, plakoto",
+  "steps": [
+    "Wähle einen Gegner: den Computer oder eine zweite Person an diesem Handy. Gewürfelt wird für dich, und die Würfel entscheiden auch, wer beginnt.",
+    "Tipp auf einen deiner Steine und dann auf ein markiertes Feld. Jeder Würfel zieht einen Stein so viele Felder weit; ein Pasch gibt vier Züge. Auf ein Feld mit zwei oder mehr gegnerischen Steinen darfst du nicht. Rückgängig geht, bis du deinen Zug beendest.",
+    "Bring alle deine Steine in dein Heimfeld, die letzten sechs Felder, und würfle sie dann aus. Wer zuerst alle Steine vom Brett hat, gewinnt."
+  ],
+  "example": "Du würfelst 3 und 1. Zieh einen Stein von Feld 8 auf Feld 5 und einen von Feld 6 auf Feld 5. Jetzt stehen zwei Steine zusammen, also kann sie niemand schlagen.",
+  "faqs": [
+    {
+      "q": "Schummelt der Computer beim Würfeln?",
+      "a": "Nein. Alle Würfe einer Partie stehen schon vor dem ersten Zug durch eine einzige Zufallszahl fest. Sie hängen nicht davon ab, wer spielt oder wie, und der Computer schaut nie auf einen künftigen Wurf."
+    },
+    {
+      "q": "Was passiert, wenn ein Stein geschlagen wird?",
+      "a": "Ein Stein, der allein auf einem Feld steht, kann geschlagen werden. Er kommt auf die Bar in der Mitte und muss im Heimfeld des Gegners wieder ins Spiel, bevor du etwas anderes ziehst. Lässt der Wurf das nicht zu, verfällt der Zug."
+    },
+    {
+      "q": "Welche vier Regelvarianten gibt es?",
+      "a": "Klassisch: Backgammon mit 15 Steinen. Langes Nardi: Es wird nicht geschlagen, schon ein Stein blockiert ein Feld, und pro Zug darf nur ein Stein den Start verlassen. Plakoto: Ein einzelner Stein wird nicht zurückgeschickt, sondern festgesetzt, bis der Gegner wegzieht. Schnell: klassische Regeln mit 3 Steinen."
+    },
+    {
+      "q": "Welche Sonderregeln gelten für Langes Nardi und Plakoto?",
+      "a": "Langes Nardi: In deinem ersten Zug dürfen bei einem Pasch 3, 4 oder 6 zwei Steine den Start verlassen. Du darfst nicht sechs Felder in Folge besetzen, solange noch kein gegnerischer Stein daran vorbei ist. Plakoto: Ein Stein, der auf seinem Start festgesetzt ist, verliert die Partie, sobald der Gegner seinen eigenen Start verlassen hat. Sind beide Seiten dort festgesetzt, endet die Partie unentschieden."
+    },
+    {
+      "q": "Wann darf ich Steine auswürfeln?",
+      "a": "Wenn alle deine Steine in deinem Heimfeld sind. Ein Würfel nimmt einen Stein vom Feld mit dieser Zahl. Ist die Zahl höher als dein hinterster Stein, nimmst du diesen vom Brett."
+    },
+    {
+      "q": "Was steckt in einer geteilten Herausforderung?",
+      "a": "Nach einem Sieg gegen den Computer kannst du einen Link teilen. Wer ihn öffnet, bekommt dieselben Regeln, dieselbe Stufe und dieselben Würfe und versucht, in weniger Zügen zu gewinnen. Der Link enthält keine Namen und keinen deiner Züge."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien gegen den Computer, und zwar in diesem Browser. Wenn du ein unfertiges Spiel nach fünf oder mehr eigenen Zügen verlässt, endet deine aktuelle Siegesserie."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "turn": "Zug",
+    "winner": "Gewonnen:",
+    "draw": "Unentschieden.",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Backgammon",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "you": "Du",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "rules": "Regeln",
+    "player": "Spieler",
+    "undo": "Rückgängig",
+    "boardLabel": "Backgammon-Brett",
+    "classic": "Klassisch",
+    "long": "Langes Nardi",
+    "pin": "Plakoto (Festsetzen)",
+    "quick": "Schnell, 3 Steine",
+    "endTurn": "Zug beenden",
+    "noMove": "Kein Zug möglich",
+    "stepsLeft": "Noch zu ziehen",
+    "turns": "Züge",
+    "turnsToBeat": "Züge zu schlagen",
+    "dice": "Würfel",
+    "point": "Feld",
+    "bar": "Bar",
+    "off": "Ausgewürfelt",
+    "pinned": "festgesetzt"
+  }
+}

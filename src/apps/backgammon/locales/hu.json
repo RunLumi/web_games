@@ -1,0 +1,92 @@
+{
+  "name": "Ostábla",
+  "categoryName": "Kétszemélyes játékok",
+  "title": "Ostábla online | Gép ellen vagy ketten egy telefonon",
+  "summary": "Vidd haza a korongjaidat tisztességes kockákkal: gép vagy barát ellen egy telefonon.",
+  "description": "Ostábla (backgammon) ingyen: gép ellen három szinten vagy barát ellen egy telefonon. Klasszikus, hosszú nardi, plakoto vagy gyors játék. Fiók nem kell.",
+  "keywords": "ostábla, ostábla online, backgammon gép ellen, backgammon kétszemélyes, hosszú nardi, plakoto",
+  "steps": [
+    "Válassz ellenfelet: a gépet, vagy egy barátot ezen a telefonon. A kockákat a játék dobja el helyetted, és azok döntik el azt is, ki kezd.",
+    "Koppints az egyik korongodra, majd egy megjelölt mezőre. Mindkét kocka egy korongot mozgat annyi mezővel; dupla dobásnál négy lépés jár. Nem léphetsz oda, ahol az ellenfélnek két vagy több korongja áll. A kör lezárásáig visszavonhatod a lépést.",
+    "Vidd be minden korongodat a házadba, az utolsó hat mezőre, aztán szedd le őket a tábláról. Az nyer, aki elsőként szedi le az összes korongját."
+  ],
+  "example": "3-ast és 1-est dobsz. Lépj egy koronggal a 8. mezőről az 5.-re, egy másikkal a 6.-ról az 5.-re. Most két korong áll együtt, így egyiket sem lehet kiütni.",
+  "faqs": [
+    {
+      "q": "Csal a gép a kockákkal?",
+      "a": "Nem. A játszma összes dobását egyetlen véletlenszám rögzíti az első lépés előtt. Nem függenek attól, ki játszik vagy hogyan, és a gép sosem néz meg eljövendő dobást."
+    },
+    {
+      "q": "Mi történik, ha kiütnek egy korongot?",
+      "a": "A mezőn egyedül álló korong kiüthető. A középső lécre kerül, és az ellenfél házában kell visszahoznod, mielőtt bármi mást léphetnél. Ha a dobás nem engedi be, a köröd elvész."
+    },
+    {
+      "q": "Mi a négy szabályváltozat?",
+      "a": "Klasszikus: ostábla 15 koronggal. Hosszú nardi: nincs kiütés, már egyetlen korong lezár egy mezőt, és körönként csak egy korong hagyhatja el a kezdőmezőt. Plakoto: az egyedül álló korong nem kerül vissza, hanem leszorítva marad, amíg az ellenfél el nem lép. Gyors: klasszikus szabályok 3 koronggal."
+    },
+    {
+      "q": "Milyen különleges szabályai vannak a hosszú nardinak és a plakotónak?",
+      "a": "Hosszú nardi: az első körödben a dupla 3, 4 vagy 6 esetén két korong is elhagyhatja a kezdőmezőt. Nem tarthatsz hat egymás melletti mezőt, hacsak az ellenfél valamelyik korongja már túl nem jutott rajtuk. Plakoto: a saját kezdőmezőjén leszorított korong elveszíti a játszmát, amint az ellenfél elhagyta a saját kezdőmezőjét. Ha mindkét fél le van ott szorítva, a játszma döntetlen."
+    },
+    {
+      "q": "Mikor szedhetek le korongot?",
+      "a": "Ha minden korongod a házadban van. A kocka az adott számú mezőről vesz le korongot. Ha a szám nagyobb, mint a legtávolabbi korongod helye, azt veheted le."
+    },
+    {
+      "q": "Mi van a megosztott kihívásban?",
+      "a": "Ha legyőzöd a gépet, megoszthatsz egy linket. A barátod ugyanazokat a szabályokat, szintet és kockadobásokat kapja, és kevesebb körből próbál nyerni. A linkben nincsenek nevek, sem a lépéseid."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Csak a beállításaidat és a gép elleni győzelmi szériáidat, ebben a böngészőben. Ha legalább öt saját lépés után otthagysz egy befejezetlen játékot, az aktuális győzelmi széria véget ér."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "processedLocally": "A játék ezen az eszközön marad.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "turn": "Kör",
+    "winner": "Nyertes:",
+    "draw": "Döntetlen.",
+    "newGame": "Új játék",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "gameName": "Ostábla",
+    "opponent": "Ellenfél",
+    "computer": "Gép",
+    "onePhone": "Egy telefon",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "you": "Te",
+    "streak": "Győzelmi széria",
+    "best": "Legjobb",
+    "rules": "Szabályok",
+    "player": "Játékos",
+    "undo": "Visszavonás",
+    "boardLabel": "Ostábla tábla",
+    "classic": "Klasszikus",
+    "long": "Hosszú nardi",
+    "pin": "Plakoto (leszorítás)",
+    "quick": "Gyors, 3 korong",
+    "endTurn": "Kör vége",
+    "noMove": "Nincs lépés",
+    "stepsLeft": "Hátralévő lépés",
+    "turns": "Körök",
+    "turnsToBeat": "Megdöntendő körök",
+    "dice": "Kockák",
+    "point": "Mező",
+    "bar": "Középléc",
+    "off": "Leszedve",
+    "pinned": "leszorítva"
+  }
+}

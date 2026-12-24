@@ -1,0 +1,92 @@
+{
+  "name": "Table",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Table online | Contra calculatorului sau în 2 pe un telefon",
+  "summary": "Du-ți pulurile acasă cu zaruri corecte: contra calculatorului sau cu un prieten.",
+  "description": "Joacă table gratis: contra calculatorului pe trei niveluri sau în doi pe un telefon. Clasic, table lungi, Plakoto sau joc rapid. Fără cont.",
+  "keywords": "table, table online, table contra calculatorului, table în 2, table lungi, plakoto",
+  "steps": [
+    "Alege un adversar: calculatorul sau un prieten pe acest telefon. Zarurile se aruncă pentru tine și tot ele decid cine începe.",
+    "Atinge unul dintre pulurile tale, apoi o săgeată marcată. Fiecare zar mută un pul cu atâtea săgeți; o dublă dă patru mutări. Nu te poți opri unde adversarul are două puluri sau mai multe. Poți anula până îți închei tura.",
+    "Adu toate pulurile în casa ta, ultimele șase săgeți, apoi scoate-le de pe tablă. Câștigă cine scoate primul toate pulurile."
+  ],
+  "example": "Dai 3 și 1. Mută un pul de pe săgeata 8 pe săgeata 5 și unul de pe săgeata 6 pe săgeata 5. Acum două puluri stau împreună, așa că nimeni nu le poate lovi.",
+  "faqs": [
+    {
+      "q": "Trișează calculatorul la zaruri?",
+      "a": "Nu. Toate aruncările unei partide sunt stabilite de un singur număr aleatoriu înainte de prima mutare. Nu depind de cine joacă sau cum, iar calculatorul nu se uită niciodată la o aruncare viitoare."
+    },
+    {
+      "q": "Ce se întâmplă când un pul este lovit?",
+      "a": "Un pul singur pe o săgeată poate fi lovit. Ajunge pe bara din mijloc și trebuie să reintre prin casa adversarului înainte să muți altceva. Dacă zarurile nu îi permit să intre, tura se pierde."
+    },
+    {
+      "q": "Care sunt cele patru seturi de reguli?",
+      "a": "Clasic: table cu 15 puluri. Table lungi: nu se lovește, un singur pul blochează deja o săgeată și doar un pul poate pleca de la start la fiecare tură. Plakoto: un pul singur nu este trimis înapoi, ci rămâne blocat până pleacă adversarul. Rapid: regulile clasice cu 3 puluri."
+    },
+    {
+      "q": "Ce reguli speciale au tablele lungi și plakoto?",
+      "a": "Table lungi: la prima ta tură, o dublă de 3, 4 sau 6 permite ca două puluri să plece de la start. Nu poți ocupa șase săgeți la rând decât dacă un pul al adversarului a trecut deja de ele. Plakoto: un pul blocat la startul lui pierde partida imediat ce adversarul a plecat de la propriul start. Dacă ambele părți sunt blocate acolo, partida este remiză."
+    },
+    {
+      "q": "Când pot scoate pulurile?",
+      "a": "Când toate pulurile tale sunt în casa ta. Un zar scoate un pul de pe săgeata cu acel număr. Dacă numărul este mai mare decât cel mai îndepărtat pul al tău, îl scoți pe acela."
+    },
+    {
+      "q": "Ce conține o provocare distribuită?",
+      "a": "După o victorie contra calculatorului poți distribui un link. Prietenul tău primește aceleași reguli, același nivel și aceleași zaruri și încearcă să câștige în mai puține ture. Linkul nu conține nume și nicio mutare de-a ta."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile de victorii contra calculatorului, în acest browser. Dacă părăsești un joc neterminat după cinci sau mai multe mutări proprii, seria actuală se încheie."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "turn": "Tură",
+    "winner": "Câștigă:",
+    "draw": "Egalitate.",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "gameName": "Table",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "you": "Tu",
+    "streak": "Victorii la rând",
+    "best": "Record",
+    "rules": "Reguli",
+    "player": "Jucător",
+    "undo": "Anulează",
+    "boardLabel": "Tablă de table",
+    "classic": "Clasic",
+    "long": "Table lungi",
+    "pin": "Plakoto (blocare)",
+    "quick": "Rapid, 3 puluri",
+    "endTurn": "Încheie tura",
+    "noMove": "Nicio mutare",
+    "stepsLeft": "Pași rămași",
+    "turns": "Ture",
+    "turnsToBeat": "Ture de bătut",
+    "dice": "Zaruri",
+    "point": "Săgeată",
+    "bar": "Bara",
+    "off": "Scoase",
+    "pinned": "blocat"
+  }
+}

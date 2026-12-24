@@ -107,7 +107,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(15);
+  await expect(page.locator('.card')).toHaveCount(16);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
@@ -123,6 +123,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(12)).toContainText("Nine Men's Morris");
   await expect(page.locator('.card').nth(13)).toContainText('Sea Battle');
   await expect(page.locator('.card').nth(14)).toContainText('Schulte Table');
+  await expect(page.locator('.card').nth(15)).toContainText('Backgammon');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await expect(page.locator('.foot-badge').nth(2)).toHaveText(`${locales.length} language options`);
   await page.keyboard.press('/');
@@ -137,7 +138,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await footerLanguages.locator('details summary').click();
   await footerLanguages.getByRole('link', { name: /Tiếng Việt/ }).click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.card')).toHaveCount(15);
+  await expect(page.locator('.card')).toHaveCount(16);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
   await expect(page.locator('.card').nth(2)).toContainText('Trò chơi ghép nhóm từ');
@@ -175,7 +176,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(15);
+    await expect(page.locator('.card')).toHaveCount(16);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -185,7 +186,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await open(page, `${prefix}/category/two-player`);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(9);
+    await expect(page.locator('.card')).toHaveCount(10);
     await expectNoHorizontalOverflow(page, `${locale.id} two-player category hub`);
   }
 
@@ -303,6 +304,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
     'nine-mens-morris',
     'sea-battle',
     'schulte-table',
+    'backgammon',
   ];
   // The games of one language are asked for together: one by one, over 1,800 pages outlast the limit.
   for (const locale of localeIds.filter((id) => id !== 'en')) {
@@ -428,6 +430,7 @@ for (const slug of [
   'nine-mens-morris',
   'sea-battle',
   'schulte-table',
+  'backgammon',
 ]) {
   // Two halves, so that a slow machine has time for every language.
   for (const half of [0, 1]) {
@@ -1195,6 +1198,7 @@ for (const slug of [
   'nine-mens-morris',
   'sea-battle',
   'schulte-table',
+  'backgammon',
 ]) {
   test(`${slug} fits fullscreen at phone, tablet and desktop widths`, async ({ page }) => {
     const errors: string[] = [];
@@ -1240,7 +1244,7 @@ for (const slug of [
   });
 }
 
-test('all fifteen games accept phone touch input', async ({ browser }) => {
+test('all sixteen games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
     baseURL: localOrigin,
     viewport: { width: 320, height: 640 },
@@ -1356,6 +1360,17 @@ test('all fifteen games accept phone touch input', async ({ browser }) => {
     await page.locator(`[data-square="${state.steps.indexOf(0)}"]`).tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state).toMatchObject({ found: 1, misses: 0 });
+
+    await open(page, '/backgammon');
+    await page.getByRole('button', { name: 'One phone', exact: true }).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    const from = Math.floor(state.steps[0] / 10);
+    await page.locator(`[data-place="${state.turn === 1 ? from : 25 - from}"]`).tap();
+    // A checker with one way to go has moved already.
+    const target = page.locator('.backgammon-board .is-target').first();
+    if (await target.count()) await target.tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.moves.length).toBeGreaterThan(0);
     expect(errors).toEqual([]);
   } finally {
     await context.close();
