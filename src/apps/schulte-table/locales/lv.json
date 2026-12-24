@@ -1,0 +1,67 @@
+{
+  "name": "Šultes tabula",
+  "categoryName": "Prasmju testi",
+  "title": "Šultes tabula tiešsaistē | no 3×3 līdz 7×7, rekordi, sacīkste",
+  "summary": "Pēc iespējas ātrāk atrodi sajauktos skaitļus pēc kārtas.",
+  "description": "Šultes tabula bez maksas: meklē skaitļus pēc kārtas uz laiku. No 3×3 līdz 7×7, augoši, dilstoši vai sarkanmelnā. Sacenties ar savu rekordu vai draugu.",
+  "keywords": "Šultes tabula, Šultes tabulas, Šultes tabula tiešsaistē, Šultes tests, Šultes tabula 5x5",
+  "steps": [
+    "Izvēlies izmēru un secību un spied „Sākt”. Laiks sāk ritēt, tiklīdz parādās skaitļi.",
+    "Pieskaries skaitļiem pēc kārtas. Rindiņa virs tabulas vienmēr rāda, kurš jāmeklē nākamais.",
+    "Tavs ātrākais mēģinājums tiek saglabāts. Nākamreiz josla rāda tā tempu, un tu sacenties pats ar sevi."
+  ],
+  "example": "Tabulā 5 × 5 no 1 līdz 25 pieskaries 1, tad 2, tad 3, lai kur tie būtu. Laiks apstājas pie 25.",
+  "faqs": [
+    {
+      "q": "Kāds laiks ir labs 5 × 5 tabulai?",
+      "a": "Dažādiem cilvēkiem tas ļoti atšķiras, tāpēc salīdzini ar sevi. Spēle saglabā tavu ātrāko mēģinājumu katram izmēram un secībai."
+    },
+    {
+      "q": "Kā darbojas sarkanmelnā tabula?",
+      "a": "Divas skaitīšanas mijas: melnā iet no 1 uz augšu, sarkanā no lielākā sarkanā skaitļa uz leju. Tabulā 3 × 3 pieskaries melnajam 1, sarkanajam 4, melnajam 2, sarkanajam 3 un tā tālāk. To sauc arī par Gorbova tabulu."
+    },
+    {
+      "q": "Kā sacensties ar draugu?",
+      "a": "Pabeidz tabulu un spied „Kopīgot rezultātu”. Saite atver to pašu tabulu, un josla rāda, cik ātri tev gāja katrā solī. Tā nekad neparāda, kur atrodas kāds skaitlis."
+    },
+    {
+      "q": "Ko maksā nepareizs pieskāriens?",
+      "a": "Tikai zaudēto laiku. Kļūdas tiek skaitītas un parādītas blakus tavam laikam."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tavu ātrāko mēģinājumu katram izmēram un secībai un pēdējos iestatījumus, tikai šajā pārlūkā. Mēģinājumi drauga tabulā netiek saglabāti. Kopīgotā saitē ir tabula un katra soļa laiks, bet nav vārda."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna spēle",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "you": "Tu",
+    "best": "Rekords",
+    "start": "Sākt",
+    "processedLocally": "Tavi laiki paliek šajā ierīcē, ja vien nekopīgo saiti.",
+    "size": "Izmērs",
+    "order": "Secība",
+    "redBlack": "Sarkanmelnā",
+    "find": "Atrodi",
+    "black": "Melns",
+    "red": "Sarkans",
+    "seconds": "Sekundes",
+    "misses": "Kļūdas",
+    "friend": "Draugs",
+    "newBest": "Jauns labākais laiks!",
+    "gameName": "Šultes tabula",
+    "boardLabel": "Šultes tabula"
+  }
+}

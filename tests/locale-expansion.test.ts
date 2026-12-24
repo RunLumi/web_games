@@ -48,6 +48,7 @@ const gameSlugs = [
   'checkers',
   'nine-mens-morris',
   'sea-battle',
+  'schulte-table',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',

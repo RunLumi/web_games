@@ -1,0 +1,67 @@
+{
+  "name": "Schulte tabel",
+  "categoryName": "Oskustestid",
+  "title": "Schulte tabel veebis | 3×3 kuni 7×7, rekordid, võidujooks",
+  "summary": "Leia segamini aetud arvud järjekorras nii kiiresti, kui suudad.",
+  "description": "Schulte tabel tasuta: otsi arve järjekorras aja peale. 3×3 kuni 7×7, kasvavalt, kahanevalt või punane ja must. Võistle oma rekordi või sõbraga.",
+  "keywords": "Schulte tabel, Schulte tabelid, Schulte tabel veebis, Schulte test, Schulte tabel 5x5",
+  "steps": [
+    "Vali suurus ja järjekord ning vajuta „Alusta“. Aeg hakkab jooksma kohe, kui arvud ilmuvad.",
+    "Puuduta arve järjekorras. Rida tabeli kohal näitab alati, millist tuleb järgmisena otsida.",
+    "Sinu kiireim katse salvestatakse. Järgmisel korral näitab riba selle tempot ja sa võistled iseendaga."
+  ],
+  "example": "5 × 5 tabelis 1-st 25-ni puuduta 1, siis 2, siis 3, ükskõik kus need on. Aeg peatub arvu 25 juures.",
+  "faqs": [
+    {
+      "q": "Milline aeg on 5 × 5 tabeli puhul hea?",
+      "a": "See on inimeseti väga erinev, seega võrdle iseendaga. Mäng jätab meelde sinu kiireima katse iga suuruse ja järjekorra kohta."
+    },
+    {
+      "q": "Kuidas käib punane ja must tabel?",
+      "a": "Kaks loendust vahelduvad: must läheb 1-st ülespoole, punane suurimast punasest arvust allapoole. 3 × 3 tabelis puudutad musta 1, punast 4, musta 2, punast 3 ja nii edasi. Seda nimetatakse ka Gorbovi tabeliks."
+    },
+    {
+      "q": "Kuidas sõbraga võistelda?",
+      "a": "Lõpeta tabel ja vajuta „Jaga tulemust“. Link avab sama tabeli ning riba näitab, kui kiiresti sa iga sammu läbisid. See ei näita kunagi, kus mõni arv asub."
+    },
+    {
+      "q": "Mida maksab vale puudutus?",
+      "a": "Ainult kulunud aja. Eksimused loetakse kokku ja näidatakse sinu aja kõrval."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu kiireima katse iga suuruse ja järjekorra kohta ning viimased seaded, ainult selles brauseris. Katseid sõbra tabelil ei salvestata. Jagatud link sisaldab tabelit ja iga sammu aega, kuid mitte nime."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "start": "Alusta",
+    "processedLocally": "Sinu ajad jäävad sellesse seadmesse, kui sa linki ei jaga.",
+    "size": "Suurus",
+    "order": "Järjekord",
+    "redBlack": "Punane ja must",
+    "find": "Leia",
+    "black": "Must",
+    "red": "Punane",
+    "seconds": "Sekundid",
+    "misses": "Eksimused",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "gameName": "Schulte tabel",
+    "boardLabel": "Schulte tabel"
+  }
+}

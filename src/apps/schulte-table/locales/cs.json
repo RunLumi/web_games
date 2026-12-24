@@ -1,0 +1,67 @@
+{
+  "name": "Schulteho tabulka",
+  "categoryName": "Testy dovedností",
+  "title": "Schulteho tabulka online | 3×3–7×7, rekordy, souboj s kamarádem",
+  "summary": "Najděte zamíchaná čísla ve správném pořadí co nejrychleji.",
+  "description": "Schulteho tabulka zdarma: hledejte čísla po pořadí na čas. Od 3×3 do 7×7, vzestupně, sestupně nebo červeno-černá. Překonejte svůj rekord či kamaráda.",
+  "keywords": "Schulteho tabulka, Schulteho tabulky, Schulteho tabulka online, Schulteho test, Schulteho tabulka 5x5",
+  "steps": [
+    "Vyberte velikost a pořadí a stiskněte „Start“. Čas běží, jakmile se objeví čísla.",
+    "Klepejte na čísla po pořadí. Řádek nad tabulkou vždy ukazuje, které máte hledat jako další.",
+    "Váš nejrychlejší pokus se uloží. Příště proužek ukazuje jeho tempo, takže závodíte sami se sebou."
+  ],
+  "example": "V tabulce 5 × 5 od 1 do 25 klepněte na 1, pak na 2, pak na 3, ať jsou kdekoli. Čas se zastaví na 25.",
+  "faqs": [
+    {
+      "q": "Jaký čas je dobrý pro tabulku 5 × 5?",
+      "a": "U každého se hodně liší, proto se porovnávejte sami se sebou. Hra si pamatuje váš nejrychlejší pokus pro každou velikost a pořadí."
+    },
+    {
+      "q": "Jak funguje červeno-černá tabulka?",
+      "a": "Střídají se dvě počítání: černé jde od 1 nahoru, červené od nejvyššího červeného čísla dolů. U 3 × 3 klepnete na černou 1, červenou 4, černou 2, červenou 3 a tak dále. Říká se jí také Gorbovova tabulka."
+    },
+    {
+      "q": "Jak závodit s kamarádem?",
+      "a": "Dokončete tabulku a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou tabulku a proužek ukazuje, jak rychle jste zvládli každý krok. Nikdy neprozradí, kde se nějaké číslo nachází."
+    },
+    {
+      "q": "Co stojí špatné klepnutí?",
+      "a": "Jen ztracený čas. Chyby se počítají a zobrazují vedle vašeho času."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Váš nejrychlejší pokus pro každou velikost a pořadí a poslední nastavení, jen v tomto prohlížeči. Pokusy na kamarádově tabulce se neukládají. Sdílený odkaz obsahuje tabulku a čas každého kroku, ale žádné jméno."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová hra",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "start": "Start",
+    "processedLocally": "Vaše časy zůstávají v tomto zařízení, dokud nesdílíte odkaz.",
+    "size": "Velikost",
+    "order": "Pořadí",
+    "redBlack": "Červeno-černá",
+    "find": "Najděte",
+    "black": "Černá",
+    "red": "Červená",
+    "seconds": "Sekundy",
+    "misses": "Chyby",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "gameName": "Schulteho tabulka",
+    "boardLabel": "Schulteho tabulka"
+  }
+}

@@ -68,6 +68,7 @@ for (const mode of ['stdio', 'http'])
         'checkers',
         'nine-mens-morris',
         'sea-battle',
+        'schulte-table',
       ],
     );
     const played = await client.callTool({
@@ -508,5 +509,34 @@ for (const mode of ['stdio', 'http'])
       { seed: -1 },
     ]) {
       assert.equal((await sea(bad)).isError, true, JSON.stringify(bad));
+    }
+    const schulte = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'schulte-table', arguments: args });
+    const schulteTable = JSON.parse(textContent(await schulte(examples['schulte-table'])));
+    assert.deepEqual(schulteTable.rows.flat().sort(), ['1', '2', '3', '4', '5', 'r1', 'r2', 'r3', 'r4']);
+    assert.equal(schulteTable.next, '1');
+    const walked = JSON.parse(
+      textContent(
+        await schulte({
+          ...examples['schulte-table'],
+          solve: false,
+          taps: [schulteTable.path[1], ...schulteTable.path],
+        }),
+      ),
+    );
+    assert.deepEqual(
+      [walked.finished, walked.misses, walked.next, 'path' in walked],
+      [true, 1, null, false],
+    );
+    const largest = JSON.parse(textContent(await schulte({ size: 7, order: 'down', taps: [] })));
+    assert.deepEqual([largest.rows.flat().length, largest.next], [49, '49']);
+    for (const bad of [
+      { size: 8 },
+      { size: 3, taps: [9] },
+      { order: 'sideways' },
+      { seed: -1 },
+      { taps: Array.from({ length: 201 }, () => 0) },
+    ]) {
+      assert.equal((await schulte(bad)).isError, true, JSON.stringify(bad));
     }
   });

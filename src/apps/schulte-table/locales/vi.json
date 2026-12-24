@@ -1,0 +1,67 @@
+{
+  "name": "Bảng Schulte",
+  "categoryName": "Bài kiểm tra kỹ năng",
+  "title": "Bảng Schulte online | 3×3 đến 7×7, kỷ lục, đua với bạn bè",
+  "summary": "Tìm các số bị xáo trộn theo đúng thứ tự, càng nhanh càng tốt.",
+  "description": "Chơi bảng Schulte miễn phí: tìm số theo thứ tự và đua với đồng hồ. 3×3 đến 7×7, xuôi, ngược hoặc đỏ và đen xen kẽ. Đua với kỷ lục của bạn hoặc với bạn bè.",
+  "keywords": "bảng schulte, trò chơi bảng schulte, bảng schulte online, bài test lưới schulte, bảng schulte 5x5",
+  "steps": [
+    "Chọn kích cỡ và thứ tự, rồi bấm Bắt đầu. Đồng hồ chạy ngay khi các số hiện ra.",
+    "Chạm vào các số theo đúng thứ tự. Dòng phía trên bảng luôn cho biết số tiếp theo cần tìm.",
+    "Lượt nhanh nhất của bạn được lưu lại. Lần sau, một thanh sẽ cho thấy nhịp độ của lượt đó, để bạn đua với chính mình."
+  ],
+  "example": "Với bảng 5 × 5 từ 1 đến 25, hãy chạm số 1, rồi 2, rồi 3, dù chúng nằm ở đâu. Đồng hồ dừng ở số 25.",
+  "faqs": [
+    {
+      "q": "Thời gian bao nhiêu là tốt với bảng 5 × 5?",
+      "a": "Mỗi người mỗi khác rất nhiều, nên hãy so với chính mình. Trò chơi lưu lượt nhanh nhất của bạn cho từng kích cỡ và thứ tự."
+    },
+    {
+      "q": "Bảng đỏ và đen chơi thế nào?",
+      "a": "Hai dãy số luân phiên nhau: số đen đếm tăng từ 1, số đỏ đếm giảm từ số lớn nhất. Với bảng 3 × 3, bạn chạm đen 1, đỏ 4, đen 2, đỏ 3, cứ thế tiếp tục. Bảng này còn gọi là bảng Gorbov."
+    },
+    {
+      "q": "Làm sao để đua với bạn bè?",
+      "a": "Chơi xong một bảng rồi bấm “Chia sẻ kết quả”. Liên kết sẽ mở đúng bảng đó, và một thanh cho thấy bạn đã nhanh thế nào ở từng bước. Liên kết không bao giờ cho biết số nằm ở đâu."
+    },
+    {
+      "q": "Chạm sai thì bị gì?",
+      "a": "Chỉ mất phần thời gian đó. Số lần bấm sai được đếm và hiện bên cạnh thời gian của bạn."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Lượt nhanh nhất của bạn cho từng kích cỡ và thứ tự, cùng cài đặt gần nhất, chỉ trong trình duyệt này. Lượt chơi trên bảng của bạn bè không được lưu. Liên kết chia sẻ chứa bảng và thời gian của từng bước, nhưng không có tên."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "newGame": "Ván mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "you": "Bạn",
+    "best": "Kỷ lục",
+    "start": "Bắt đầu",
+    "processedLocally": "Thời gian của bạn chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
+    "size": "Kích cỡ",
+    "order": "Thứ tự",
+    "redBlack": "Đỏ và đen",
+    "find": "Tìm",
+    "black": "Đen",
+    "red": "Đỏ",
+    "seconds": "Giây",
+    "misses": "Bấm sai",
+    "friend": "Bạn bè",
+    "newBest": "Kỷ lục thời gian mới!",
+    "gameName": "Bảng Schulte",
+    "boardLabel": "Bảng Schulte"
+  }
+}

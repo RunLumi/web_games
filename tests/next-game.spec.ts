@@ -118,6 +118,18 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'schulte-table',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, '3×3');
+      await press(page, 'Start');
+      const { steps } = await gameState(page);
+      for (let step = 0; step < steps.length; step++) {
+        await page.locator(`[data-square="${steps.indexOf(step)}"]`).click();
+      }
+    },
+  },
+  {
     slug: 'hex-path-blocker',
     replay: 'New game',
     finish: async (page) => {
