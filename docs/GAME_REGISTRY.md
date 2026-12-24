@@ -6,12 +6,12 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 16 |
+| Games enabled for static builds | 18 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
-| Ideas mapped to published games | 10 |
-| Duplicate idea rows merged into a published game | 2 |
-| Unbuilt ideas remaining | 488 |
+| Ideas mapped to published games | 18 |
+| Duplicate idea rows merged into a published game | 6 |
+| Unbuilt ideas remaining | 476 |
 | Tier S ideas | 72 |
 | Tier A ideas | 174 |
 | Tier B ideas | 196 |
@@ -68,7 +68,7 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 
 ## Published games
 
-The 23 December main deployment after PR #63 passed production readback for all 2,074 canonical pages across 122 locales, including the ten game routes of that time ([run 51372580013](https://github.com/RunLumi/web_games/actions/runs/51372580013)).
+The 24 December main deployment after PR #79 passed production readback for all 3,050 canonical pages across 122 locales, including all eighteen published games. Each page returned HTTP 200 with the correct locale and direction, canonical URL, one analytics disclosure and 122 footer language links ([run 51577639035](https://github.com/RunLumi/web_games/actions/runs/51577639035)).
 
 | Registry ID | Generic name | Manifest | Design | Locales | Copy status | Content source | Production deploy |
 | --- | --- | --- | --- | ---: | --- | --- | --- |
@@ -160,7 +160,7 @@ All 72 ideas scoring 90 or more, in registry rank order. The full list of 500, w
 | 46 | G156 | Heads Up! (Đoán Từ Trên Trán) | Party & Pass-and-Play | Zero-Install Social | None | Medium | 90 | 2-3 | Idea |
 | 47 | G204 | Hue Sorting Test (Color Arranger) | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 90 | 2-3 | Idea |
 | 48 | G162 | Lô Tô Kêu Số (Vietnamese Bingo) | Party & Pass-and-Play | Zero-Install Social | None | High | 90 | 2-3 | Idea |
-| 49 | G137 | Pass-Screen Battleship | 2-Player Same-Screen | Zero-Install Social | None | Very High | 90 | 2-3 | Idea |
+| 49 | G137 | Pass-Screen Battleship | 2-Player Same-Screen | Zero-Install Social | None | Very High | 90 | 2-3 | Published |
 | 50 | G127 | Split-Screen Air Hockey | 2-Player Same-Screen | Zero-Install Social | None | Very High | 90 | 2-3 | Idea |
 | 51 | G155 | Wavelength (Spectrum Dial) | Party & Pass-and-Play | Zero-Install Social | None | Medium | 90 | 2-3 | Idea |
 | 52 | G359 | Đố Vui Dân Gian & Mẹo Việt Nam | Word, Language & Trivia | Evergreen SEO | None | Low (VN only) | 90 | 1-2 | Idea |
