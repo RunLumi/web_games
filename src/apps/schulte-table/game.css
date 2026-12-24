@@ -389,6 +389,12 @@
     padding-inline: 0.5rem;
   }
 }
+/* Four short lines still fit the row, also with a font of unusually wide letters. */
+@media (max-width: 360px) {
+  .schulte-words {
+    font-size: 0.75rem;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .schulte-square.is-missed {
     animation: none;
