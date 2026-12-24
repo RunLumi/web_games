@@ -18,7 +18,7 @@ import { earlyTapScript } from '../src/lib/game/early-taps.ts';
 import { linkedStyles, readGameStyles } from './game-styles.mjs';
 import { moduleGraph } from './preload.mjs';
 
-const read = (path) => readFileSync(path, 'utf8');
+const read = (path) => readFileSync(path, 'utf8').replace(/\r\n/gu, '\n');
 const hasSiteLocale = (lang) =>
   existsSync(`src/i18n/ui/${lang}.json`) && existsSync(`src/i18n/categories/${lang}.json`);
 const dist = 'dist' + base;

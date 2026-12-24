@@ -136,18 +136,17 @@ test('the GPL-2.0 word bank is reproducible from the pinned, checksummed source 
   const answerSource = readFileSync(new URL('Viet39K.txt', sourceDir));
   const guessSource = readFileSync(new URL('Viet74K.txt', sourceDir));
   const license = readFileSync(new URL('LICENSE-GPL-2.0.txt', sourceDir));
+  const sourceHash = (content: Buffer) =>
+    createHash('sha256').update(content.toString('utf8').replace(/\r\n/gu, '\n')).digest('hex');
   assert.equal(
-    createHash('sha256').update(answerSource).digest('hex'),
+    sourceHash(answerSource),
     '5c139a85964bf8980c6659418007e2ba5e3e5cc0098fe16c08f1bf5a6dd91ec5',
   );
   assert.equal(
-    createHash('sha256').update(guessSource).digest('hex'),
+    sourceHash(guessSource),
     '48970e124c3fa451c404a88167a270369547e9f6132f8f24b3af8b1bcac2901d',
   );
-  assert.equal(
-    createHash('sha256').update(license).digest('hex'),
-    'db296f2f7f35bca3a174efb0eb392b3b17bd94b341851429a3dff411b1c2fc73',
-  );
+  assert.equal(sourceHash(license), 'db296f2f7f35bca3a174efb0eb392b3b17bd94b341851429a3dff411b1c2fc73');
   assert.match(license.toString('utf8'), /GNU GENERAL PUBLIC LICENSE/i);
   assert.deepEqual(
     buildWordBank(new URL('Viet39K.txt', sourceDir), new URL('Viet74K.txt', sourceDir)),
