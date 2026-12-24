@@ -26,7 +26,7 @@ With a saved run, or a table from a friend, two bars show how many numbers each 
 
 ## Settings
 
-Size and order sit below the table and the row above it has a fixed height, so the table does not move during a round. The number to find is drawn like the square it is on. They lock while it runs. Changing them leaves a friend's table.
+Size and order sit below the table and the row above it has a fixed height, so the table does not move during a round. The number to find is drawn like the square it is on. Misses are a cross and a number there, because a word leaves too little room for the labels in many languages. Size and order lock while the clock runs. Changing them leaves a friend's table.
 
 ## Motion
 

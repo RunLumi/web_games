@@ -5,6 +5,7 @@ import {
   IconPlayerPlay,
   IconRefresh,
   IconShare3,
+  IconX,
 } from '@tabler/icons-react';
 import { useEarlyTaps } from '../../lib/game/early-taps';
 import { NextGames } from '../../lib/game/next-games';
@@ -323,8 +324,9 @@ export default function App({ lang, ui, next }: AppProps) {
             <span className="schulte-time" role="timer" aria-label={ui.seconds}>
               {formatTime(time)}
             </span>
-            <span className="schulte-misses">
-              {ui.misses} <strong>{format(round.misses)}</strong>
+            <span className="schulte-misses" title={ui.misses}>
+              <span className="sr-only">{ui.misses}</span>
+              <IconX size={16} stroke={2.5} aria-hidden="true" /> <strong>{format(round.misses)}</strong>
             </span>
           </p>
         )}
