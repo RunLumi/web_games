@@ -1,0 +1,76 @@
+{
+  "name": "Paměťová hra na pořadí",
+  "categoryName": "Testy dovedností",
+  "title": "Paměťová hra na pořadí | Zopakujte vzor a vyzvěte kamaráda",
+  "summary": "Sledujte světla a pak zopakujte vzor, který se stále prodlužuje.",
+  "description": "Paměťová hra na pořadí zdarma: sledujte světla a zopakujte vzor popředu nebo pozpátku. Pošlete stejnou řadu kamarádovi, nebo se střídejte na jednom telefonu.",
+  "keywords": "paměťová hra na pořadí, test paměti na pořadí, hra opakuj vzor, paměťová hra se světly, paměťová hra pro dva",
+  "steps": [
+    "Stiskněte „Start“ a sledujte, která políčka se rozsvěcují a v jakém pořadí.",
+    "Až políčka zhasnou, klepněte na ně ve stejném pořadí. Pokud jste zvolili pozpátku, začněte posledním.",
+    "Po každém správném pokusu se řada prodlouží o jeden krok. Jediná chyba hru ukončí."
+  ],
+  "example": "Políčka se rozsvítí v pořadí 3, 7, 1. Popředu klepnete na 3, 7, 1. Pozpátku klepnete na 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Jak mohou hrát dva lidé na jednom telefonu?",
+      "a": "Zvolte „Dva hráči“. První hráč klepne na libovolné políčko. Druhý to zopakuje a přidá další, a tak se střídáte. Kdo udělá chybu, prohrává."
+    },
+    {
+      "q": "Jak vyzvu kamaráda?",
+      "a": "Dohrajte hru a stiskněte „Sdílet výsledek“. Odkaz otevře úplně stejnou řadu a ukáže, kolika kroků jste dosáhli."
+    },
+    {
+      "q": "Jaké skóre je dobré?",
+      "a": "U každého je to jiné, takže se porovnávejte sami se sebou. Hra si pro každou desku pamatuje vaši nejdelší řadu popředu i pozpátku."
+    },
+    {
+      "q": "Jak si zapamatovat delší řadu?",
+      "a": "Zkuste ji vidět jako cestu přes okno nebo ji rozdělte na trojice či čtveřice. Můžete si také zapnout zvuk: každé políčko má svůj tón."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Vaše nejdelší řady a poslední nastavení, a to jen v tomto prohlížeči. Hry s řadou od kamaráda se neukládají. Sdílený odkaz obsahuje řadu a vaše skóre, ale žádné jméno."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová hra",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "friend": "Kamarád",
+    "start": "Start",
+    "size": "Velikost",
+    "order": "Pořadí",
+    "winner": "Vyhrává:",
+    "player": "Hráč",
+    "processedLocally": "Vaše výsledky zůstávají v tomto zařízení, dokud nesdílíte odkaz.",
+    "gameName": "Paměťová hra na pořadí",
+    "boardLabel": "Paměťová hra na pořadí",
+    "steps": "Kroky",
+    "watch": "Sledujte",
+    "repeat": "Zopakujte",
+    "repeatBack": "Zopakujte pozpátku",
+    "addOne": "Přidejte jeden krok",
+    "watchAgain": "Ukázat znovu",
+    "newRecord": "Nový rekord!",
+    "forward": "Popředu",
+    "backward": "Pozpátku",
+    "onePlayer": "Jeden hráč",
+    "twoPlayers": "Dva hráči",
+    "sound": "Zvuk",
+    "wrong": "Špatně",
+    "right": "Správně"
+  }
+}

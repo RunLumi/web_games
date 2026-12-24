@@ -1,0 +1,76 @@
+{
+  "name": "Mémoire de séquence",
+  "categoryName": "Tests d’aptitude",
+  "title": "Mémoire de séquence | Répétez le motif et défiez un ami",
+  "summary": "Regardez les lumières, puis répétez la séquence qui s’allonge.",
+  "description": "Jeu de mémoire gratuit : regardez les lumières et répétez la séquence, à l’endroit ou à l’envers. Envoyez-la à un ami ou jouez à tour de rôle sur un seul téléphone.",
+  "keywords": "jeu de mémoire de séquence, test de mémoire séquentielle, jeu répéter la séquence, jeu de mémoire lumineux, jeu de mémoire à deux",
+  "steps": [
+    "Appuyez sur « Démarrer » et regardez quelles cases s’allument, et dans quel ordre.",
+    "Quand les cases s’éteignent, touchez-les dans le même ordre. Si vous avez choisi à l’envers, commencez par la dernière.",
+    "À chaque réussite, la séquence s’allonge d’une étape. Une seule erreur met fin à la partie."
+  ],
+  "example": "Les cases s’allument dans l’ordre 3, 7, 1. À l’endroit, vous touchez 3, 7, 1. À l’envers, vous touchez 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Comment jouer à deux sur un seul téléphone ?",
+      "a": "Choisissez « Deux joueurs ». Le premier joueur touche une case au choix. L’autre la répète et en ajoute une, et ainsi de suite à tour de rôle. La première erreur fait perdre."
+    },
+    {
+      "q": "Comment défier un ami ?",
+      "a": "Terminez une partie et appuyez sur « Partager le résultat ». Le lien ouvre exactement la même séquence et indique le nombre d’étapes que vous avez atteint."
+    },
+    {
+      "q": "Qu’est-ce qu’un bon score ?",
+      "a": "Cela varie d’une personne à l’autre : comparez-vous à vous-même. Le jeu garde votre plus longue séquence pour chaque grille, à l’endroit et à l’envers."
+    },
+    {
+      "q": "Comment retenir une séquence plus longue ?",
+      "a": "Essayez de la voir comme un trajet à travers la fenêtre, ou découpez-la en groupes de trois ou quatre. Vous pouvez aussi activer le son : chaque case a sa note."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Vos plus longues séquences et vos derniers réglages, uniquement dans ce navigateur. Les parties sur la séquence d’un ami ne sont pas enregistrées. Un lien partagé contient la séquence et votre score, mais aucun nom."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "friend": "Ami",
+    "start": "Démarrer",
+    "size": "Taille",
+    "order": "Ordre",
+    "winner": "Gagne :",
+    "player": "Joueur",
+    "processedLocally": "Vos scores restent sur cet appareil, sauf si vous partagez un lien.",
+    "gameName": "Mémoire de séquence",
+    "boardLabel": "Mémoire de séquence",
+    "steps": "Étapes",
+    "watch": "Regardez",
+    "repeat": "Répétez",
+    "repeatBack": "Répétez à l’envers",
+    "addOne": "Ajoutez une étape",
+    "watchAgain": "Revoir",
+    "newRecord": "Nouveau record !",
+    "forward": "À l’endroit",
+    "backward": "À l’envers",
+    "onePlayer": "Un joueur",
+    "twoPlayers": "Deux joueurs",
+    "sound": "Son",
+    "wrong": "Faux",
+    "right": "Juste"
+  }
+}

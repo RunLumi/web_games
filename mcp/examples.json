@@ -155,5 +155,13 @@
     "size": 6,
     "level": "easy",
     "seed": 4
+  },
+  "sequence-memory": {
+    "board": 9,
+    "order": "backward",
+    "seed": 7,
+    "length": 4,
+    "taps": [5, 8, 1, 0],
+    "solve": true
   }
 }

@@ -107,6 +107,12 @@ import {
   mark as markFleet,
   startMarks as startFleet,
 } from '../src/apps/sea-battle-solitaire/rules.ts';
+import {
+  MAX_STEPS as MAX_MEMORY_STEPS,
+  orders as memoryOrders,
+  sequenceOf,
+  type Board as MemoryBoard,
+} from '../src/apps/sequence-memory/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -1031,6 +1037,54 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid ship puzzle request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'sequence-memory',
+    {
+      title: 'Sequence memory rules',
+      description:
+        'Make a sequence of lights from a seed, for example to play a repeat-the-pattern game in another medium, or check taps against it. board is the number of lights: 4 (2 × 2), 9 (3 × 3) or 16 (4 × 4). Lights are numbered row by row from the top left, from 0. order is forward (repeat as shown) or backward (last light first). length is how many steps are shown. The sequence itself is returned only when solve is true. The same seed gives the same sequence as a game link, and a longer sequence starts with the shorter one. It measures no time and saves nothing.',
+      inputSchema: {
+        board: z.union([z.literal(4), z.literal(9), z.literal(16)]).default(9),
+        order: z.enum(memoryOrders).default('forward'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        length: z.number().int().min(1).max(MAX_MEMORY_STEPS).default(4),
+        taps: z.array(z.number().int().min(0).max(15)).max(MAX_MEMORY_STEPS).default([]),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ board, order, seed, length, taps, solve }) => {
+      try {
+        if (taps.some((tap) => tap >= board)) throw new RangeError(`Lights go from 0 to ${board - 1}.`);
+        if (taps.length > length) throw new RangeError(`There are more taps than ${length} steps.`);
+        const sequence = sequenceOf(board as MemoryBoard, seed, length);
+        const answer = order === 'forward' ? sequence : sequence.toReversed();
+        const wrongAt = taps.findIndex((tap, at) => tap !== answer[at]);
+        const result = {
+          coordinateSystem: `lights are numbered row by row from the top left; light = row × ${Math.sqrt(board)} + column, both from 0`,
+          board,
+          order,
+          seed,
+          length,
+          correct: wrongAt < 0 ? taps.length : wrongAt,
+          mistakeAt: wrongAt < 0 ? null : wrongAt,
+          complete: wrongAt < 0 && taps.length === length,
+          ...(solve ? { sequence, answer } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid sequence memory request.',
             },
           ],
         };

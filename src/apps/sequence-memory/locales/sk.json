@@ -1,0 +1,76 @@
+{
+  "name": "Pamäťová hra na poradie",
+  "categoryName": "Testy zručností",
+  "title": "Pamäťová hra na poradie | Zopakujte vzor, vyzvite kamaráta",
+  "summary": "Sledujte svetlá a potom zopakujte vzor, ktorý sa predlžuje.",
+  "description": "Pamäťová hra zadarmo: sledujte svetlá a zopakujte vzor, dopredu alebo dozadu. Pošlite kamarátovi rovnakú postupnosť alebo sa striedajte na jednom telefóne.",
+  "keywords": "pamäťová hra na poradie, zapamätaj si poradie, hra na zapamätanie postupnosti, pamäťová hra so svetlami, pamäťová hra pre dvoch",
+  "steps": [
+    "Stlačte „Štart“ a sledujte, ktoré políčka sa rozsvietia a v akom poradí.",
+    "Keď políčka zhasnú, ťuknite na ne v rovnakom poradí. Ak ste si vybrali „dozadu“, začnite posledným.",
+    "Po každom správnom zopakovaní sa postupnosť predĺži o jeden krok. Jedna chyba hru ukončí."
+  ],
+  "example": "Políčka sa rozsvietia v poradí 3, 7, 1. Dopredu ťuknete 3, 7, 1. Dozadu ťuknete 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Ako hrajú dvaja na jednom telefóne?",
+      "a": "Vyberte „Dvaja hráči“. Prvý hráč ťukne na ľubovoľné políčko. Druhý to zopakuje, pridá jedno ďalšie a takto sa striedajú. Kto urobí chybu, prehráva."
+    },
+    {
+      "q": "Ako vyzvem kamaráta?",
+      "a": "Dohrajte hru a stlačte „Zdieľať výsledok“. Odkaz otvorí presne tú istú postupnosť a ukáže, koľko krokov ste dosiahli."
+    },
+    {
+      "q": "Aké skóre je dobré?",
+      "a": "U každého je to iné, preto sa porovnávajte sami so sebou. Hra si pamätá vašu najdlhšiu postupnosť pre každú hraciu plochu, dopredu aj dozadu."
+    },
+    {
+      "q": "Ako si zapamätať dlhšiu postupnosť?",
+      "a": "Skúste ju vnímať ako cestu cez okno alebo si ju rozdeľte na skupiny po troch či štyroch. Môžete si zapnúť aj zvuk: každé políčko má vlastný tón."
+    },
+    {
+      "q": "Čo hra ukladá?",
+      "a": "Vaše najdlhšie postupnosti a posledné nastavenia, len v tomto prehliadači. Hry s kamarátovou postupnosťou sa neukladajú. Zdieľaný odkaz obsahuje postupnosť a vaše skóre, ale žiadne meno."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová hra",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "friend": "Kamarát",
+    "start": "Štart",
+    "size": "Veľkosť",
+    "order": "Poradie",
+    "winner": "Vyhráva:",
+    "player": "Hráč",
+    "processedLocally": "Vaše výsledky zostávajú v tomto zariadení, kým nezdieľate odkaz.",
+    "gameName": "Pamäťová hra na poradie",
+    "boardLabel": "Pamäťová hra na poradie",
+    "steps": "Kroky",
+    "watch": "Pozerajte",
+    "repeat": "Zopakujte",
+    "repeatBack": "Zopakujte odzadu",
+    "addOne": "Pridajte jeden krok",
+    "watchAgain": "Pozrieť znova",
+    "newRecord": "Nový rekord!",
+    "forward": "Dopredu",
+    "backward": "Dozadu",
+    "onePlayer": "Jeden hráč",
+    "twoPlayers": "Dvaja hráči",
+    "sound": "Zvuk",
+    "wrong": "Nesprávne",
+    "right": "Správne"
+  }
+}

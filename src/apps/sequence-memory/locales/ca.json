@@ -1,0 +1,76 @@
+{
+  "name": "Memòria de seqüències",
+  "categoryName": "Proves d’habilitat",
+  "title": "Memòria de seqüències | Repeteix el patró i reta un amic",
+  "summary": "Mira els llums i repeteix el patró, que cada cop és més llarg.",
+  "description": "Joc gratuït de memòria de seqüències: mira els llums i repeteix el patró, endavant o enrere. Envia la mateixa seqüència a un amic o jugueu per torns en un mòbil.",
+  "keywords": "joc de memòria de seqüències, test de memòria de seqüències, joc de repetir el patró, joc de memòria amb llums, joc de memòria per a dos",
+  "steps": [
+    "Prem «Comença» i mira quins quadres s’il·luminen i en quin ordre.",
+    "Quan els quadres s’apaguin, toca’ls en el mateix ordre. Si has triat enrere, comença per l’últim.",
+    "Cada vegada que l’encertes, la seqüència creix un pas. Un sol error acaba la partida."
+  ],
+  "example": "Els quadres s’il·luminen així: 3, 7, 1. Endavant has de tocar 3, 7, 1. Enrere has de tocar 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Com hi juguen dues persones en un sol mòbil?",
+      "a": "Trieu «Dos jugadors». El primer jugador toca un quadre qualsevol. L’altre el repeteix i n’afegeix un més, i així per torns. Qui s’equivoca perd."
+    },
+    {
+      "q": "Com puc reptar un amic?",
+      "a": "Acaba una partida i prem «Comparteix el resultat». L’enllaç obre exactament la mateixa seqüència i mostra a quants passos has arribat."
+    },
+    {
+      "q": "Què és una bona puntuació?",
+      "a": "Depèn de cada persona, així que compara’t amb tu mateix. El joc desa la teva seqüència més llarga per a cada tauler, endavant i enrere."
+    },
+    {
+      "q": "Com puc recordar una seqüència més llarga?",
+      "a": "Prova de veure-la com un camí per la finestra, o divideix-la en grups de tres o quatre. També pots activar el so: cada quadre té la seva nota."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Les teves seqüències més llargues i l’última configuració, només en aquest navegador. Les partides amb la seqüència d’un amic no es desen. Un enllaç compartit conté la seqüència i la teva puntuació, però cap nom."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "friend": "Amic",
+    "start": "Comença",
+    "size": "Mida",
+    "order": "Ordre",
+    "winner": "Guanya:",
+    "player": "Jugador",
+    "processedLocally": "Les teves puntuacions es queden en aquest dispositiu, tret que comparteixis un enllaç.",
+    "gameName": "Memòria de seqüències",
+    "boardLabel": "Memòria de seqüències",
+    "steps": "Passos",
+    "watch": "Mira",
+    "repeat": "Repeteix-ho",
+    "repeatBack": "Repeteix-ho a l’inrevés",
+    "addOne": "Afegeix un pas",
+    "watchAgain": "Torna-ho a veure",
+    "newRecord": "Nou rècord!",
+    "forward": "Endavant",
+    "backward": "Enrere",
+    "onePlayer": "Un jugador",
+    "twoPlayers": "Dos jugadors",
+    "sound": "So",
+    "wrong": "Incorrecte",
+    "right": "Correcte"
+  }
+}

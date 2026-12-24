@@ -1,0 +1,76 @@
+{
+  "name": "Memoria de secuencias",
+  "categoryName": "Pruebas de habilidad",
+  "title": "Memoria de secuencias | Repite la secuencia y reta a un amigo",
+  "summary": "Fíjate en las luces y repite el patrón, cada vez más largo.",
+  "description": "Juego gratis de memoria de secuencias: mira las luces y repite el patrón, del derecho o al revés. Manda la misma secuencia a un amigo o jugad por turnos en un móvil.",
+  "keywords": "juego de memoria de secuencias, test de memoria secuencial, juego de repetir la secuencia, juego de memoria de luces, juego de memoria para dos",
+  "steps": [
+    "Pulsa «Empezar» y fíjate en qué casillas se encienden y en qué orden.",
+    "Cuando las casillas se apaguen, tócalas en el mismo orden. Si has elegido al revés, empieza por la última.",
+    "Cada vez que aciertas, la secuencia crece un paso. Un solo fallo termina la partida."
+  ],
+  "example": "Las casillas se encienden así: 3, 7, 1. Del derecho tocas 3, 7, 1. Al revés tocas 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "¿Cómo juegan dos personas en un mismo móvil?",
+      "a": "Elegid «Dos jugadores». El primer jugador toca cualquier casilla. El otro la repite y añade una más, y así por turnos. Quien se equivoca, pierde."
+    },
+    {
+      "q": "¿Cómo reto a un amigo?",
+      "a": "Termina una partida y pulsa «Compartir resultado». El enlace abre exactamente la misma secuencia y muestra a cuántos pasos has llegado."
+    },
+    {
+      "q": "¿Qué es una buena puntuación?",
+      "a": "Depende de cada persona, así que compárate contigo. El juego guarda tu secuencia más larga en cada tablero, del derecho y al revés."
+    },
+    {
+      "q": "¿Cómo puedo recordar una secuencia más larga?",
+      "a": "Prueba a verla como un recorrido por la ventana o divídela en grupos de tres o cuatro. También puedes activar el sonido: cada casilla tiene su propia nota."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Tus secuencias más largas y los últimos ajustes, solo en este navegador. Las partidas con la secuencia de un amigo no se guardan. Un enlace compartido lleva la secuencia y tu puntuación, pero ningún nombre."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Nueva partida",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "friend": "Amigo",
+    "start": "Empezar",
+    "size": "Tamaño",
+    "order": "Orden",
+    "winner": "Gana:",
+    "player": "Jugador",
+    "processedLocally": "Tus puntuaciones no salen de este dispositivo, salvo que compartas un enlace.",
+    "gameName": "Memoria de secuencias",
+    "boardLabel": "Memoria de secuencias",
+    "steps": "Pasos",
+    "watch": "Mira",
+    "repeat": "Repítela",
+    "repeatBack": "Repítela al revés",
+    "addOne": "Añade un paso",
+    "watchAgain": "Ver otra vez",
+    "newRecord": "¡Nuevo récord!",
+    "forward": "Del derecho",
+    "backward": "Al revés",
+    "onePlayer": "Un jugador",
+    "twoPlayers": "Dos jugadores",
+    "sound": "Sonido",
+    "wrong": "Incorrecto",
+    "right": "Correcto"
+  }
+}

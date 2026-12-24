@@ -1,0 +1,76 @@
+{
+  "name": "Husk rekkefølgen",
+  "categoryName": "Ferdighetstester",
+  "title": "Husk rekkefølgen | Gjenta mønsteret, utfordre en venn",
+  "summary": "Følg med på lysene, og gjenta mønsteret som vokser.",
+  "description": "Gratis huskespill: se hvilke ruter som lyser, og gjenta mønsteret forlengs eller baklengs. Send en venn samme rekkefølge, eller bytt på å spille på én mobil.",
+  "keywords": "huskespill, husk rekkefølgen, huskelek med lys, gjenta mønsteret spill, test av sekvenshukommelse, huskespill for to",
+  "steps": [
+    "Trykk på Start og følg med på hvilke ruter som lyser, og i hvilken rekkefølge.",
+    "Når rutene slukner, trykker du på dem i samme rekkefølge. Har du valgt baklengs, begynner du med den siste.",
+    "Hver gang du får det til, blir rekken ett trinn lengre. Én feil, og spillet er over."
+  ],
+  "example": "Rutene lyser 3, 7, 1. Forlengs trykker du 3, 7, 1. Baklengs trykker du 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Hvordan spiller to på én mobil?",
+      "a": "Velg «To spillere». Den første trykker på en valgfri rute. Den andre gjentar den og legger til én til, og slik bytter dere på. Den som gjør feil, taper."
+    },
+    {
+      "q": "Hvordan utfordrer jeg en venn?",
+      "a": "Spill ferdig og trykk på «Del resultat». Lenken åpner nøyaktig samme rekkefølge og viser hvor mange trinn du klarte."
+    },
+    {
+      "q": "Hva er et godt resultat?",
+      "a": "Det varierer fra person til person, så sammenlign med deg selv. Spillet tar vare på den lengste rekken din for hvert brett, både forlengs og baklengs."
+    },
+    {
+      "q": "Hvordan kan jeg huske en lengre rekke?",
+      "a": "Prøv å se den som en vei bortover brettet, eller del den opp i grupper på tre eller fire. Du kan også slå på lyden: hver rute har sin egen tone."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "De lengste rekkene dine og de siste innstillingene, bare i denne nettleseren. Spill på en venns rekkefølge lagres ikke. En delt lenke inneholder rekkefølgen og resultatet ditt, men ikke noe navn."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Nytt spill",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "friend": "Venn",
+    "start": "Start",
+    "size": "Størrelse",
+    "order": "Rekkefølge",
+    "winner": "Vinner:",
+    "player": "Spiller",
+    "processedLocally": "Resultatene dine blir på denne enheten med mindre du deler en lenke.",
+    "gameName": "Husk rekkefølgen",
+    "boardLabel": "Husk rekkefølgen",
+    "steps": "Trinn",
+    "watch": "Følg med",
+    "repeat": "Gjenta",
+    "repeatBack": "Gjenta baklengs",
+    "addOne": "Legg til ett trinn",
+    "watchAgain": "Se en gang til",
+    "newRecord": "Ny rekord!",
+    "forward": "Forlengs",
+    "backward": "Baklengs",
+    "onePlayer": "Én spiller",
+    "twoPlayers": "To spillere",
+    "sound": "Lyd",
+    "wrong": "Feil",
+    "right": "Riktig"
+  }
+}

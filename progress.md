@@ -2,6 +2,13 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Sequence memory, the eighteenth game
+
+- Added `sequence-memory` (G198): watch lights and repeat them on 2 × 2, 3 × 3 or 4 × 4 panes, forwards or backwards; two players on one phone repeat and add a light in turns; a link gives a friend the same sequence.
+- A light never shows three times in a row, and never twice on 9 or 16 panes. The playback stays below three flashes a second at every length.
+- Changing how sequences are made changes every link already sent; a fixture in `tests/fixtures/sequence-memory.json` guards it.
+- Scores on a friend's sequence are not saved as a best, because the same link can be opened again. Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
 ## 2026-12-24 — Sea battle solitaire, the seventeenth game
 
 - Added `sea-battle-solitaire` (G021), the puzzle also known as Bimaru: 6 × 6, 8 × 8 or 10 × 10 at three levels, a daily puzzle with a run of days, hints that give the reason for a step, and a link with a time to beat.

@@ -1,0 +1,76 @@
+{
+  "name": "Memorja tas-sekwenzi",
+  "categoryName": "Testijiet tal-ħiliet",
+  "title": "Memorja tas-sekwenzi | Irrepeti l-mudell, sfida ħabib",
+  "summary": "Ara d-dwal, imbagħad irrepeti s-sekwenza li dejjem titwal.",
+  "description": "Logħba b'xejn tal-memorja: ara d-dwal u rrepetihom, 'il quddiem jew lura. Ibgħat l-istess sekwenza lil ħabib, jew ilagħbu bin-nifs fuq mowbajl wieħed.",
+  "keywords": "logħba tal-memorja, logħba tal-memorja tas-sekwenzi, test tal-memorja tas-sekwenzi, irrepeti l-mudell, logħba tal-memorja għal tnejn",
+  "steps": [
+    "Agħfas Ibda u ara liema kaxex jixegħlu, u f'liema ordni.",
+    "Meta l-kaxex jintfew, agħfashom fl-istess ordni. Jekk għażilt lura, ibda mill-aħħar waħda.",
+    "Kull darba li ġġibha sew, is-sekwenza titwal b'pass. Żball wieħed itemm il-logħba."
+  ],
+  "example": "Il-kaxex jixegħlu 3, 7, 1. 'Il quddiem tagħfas 3, 7, 1. Lura tagħfas 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Kif jilagħbu tnejn fuq mowbajl wieħed?",
+      "a": "Agħżel “Żewġ plejers”. L-ewwel plejer jagħfas kwalunkwe kaxxa. L-ieħor jirrepetiha u jżid oħra, u jibqgħu sejrin hekk wieħed wara l-ieħor. Min jiżbalja jitlef."
+    },
+    {
+      "q": "Kif nisfida ħabib?",
+      "a": "Lesti logħba u agħfas “Aqsam ir-riżultat”. Il-link tiftaħ eżatt l-istess sekwenza u turi kemm-il pass laħaqt."
+    },
+    {
+      "q": "X'inhu riżultat tajjeb?",
+      "a": "Ivarja minn persuna għal oħra, għalhekk qabbel miegħek innifsek. Il-logħba żżomm l-itwal sekwenza tiegħek għal kull tabella, 'il quddiem u lura."
+    },
+    {
+      "q": "Kif nista' niftakar sekwenza itwal?",
+      "a": "Ipprova araha bħala triq minn naħa għal oħra tat-tabella, jew aqsamha fi gruppi ta' tlieta jew erbgħa. Tista' wkoll tixgħel il-ħoss: kull kaxxa għandha n-nota tagħha."
+    },
+    {
+      "q": "X'tissejvja l-logħba?",
+      "a": "L-itwal sekwenzi tiegħek u l-aħħar settings, f'dan il-browser biss. Il-logħob fuq is-sekwenza ta' ħabib ma jiġix issejvjat. Link maqsuma fiha s-sekwenza u r-riżultat tiegħek, iżda l-ebda isem."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Logħba ġdida",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "friend": "Ħabib",
+    "start": "Ibda",
+    "size": "Daqs",
+    "order": "Ordni",
+    "winner": "Jirbaħ:",
+    "player": "Plejer",
+    "processedLocally": "Ir-riżultati tiegħek jibqgħu fuq dan l-apparat sakemm ma taqsamx link.",
+    "gameName": "Memorja tas-sekwenzi",
+    "boardLabel": "Memorja tas-sekwenzi",
+    "steps": "Passi",
+    "watch": "Ara",
+    "repeat": "Irrepeti",
+    "repeatBack": "Irrepeti bil-maqlub",
+    "addOne": "Żid pass wieħed",
+    "watchAgain": "Erġa' ara",
+    "newRecord": "Rekord ġdid!",
+    "forward": "'Il quddiem",
+    "backward": "Lura",
+    "onePlayer": "Plejer wieħed",
+    "twoPlayers": "Żewġ plejers",
+    "sound": "Ħoss",
+    "wrong": "Ħażin",
+    "right": "Tajjeb"
+  }
+}

@@ -18,6 +18,7 @@ const sharingGames = [
   'sea-battle',
   'schulte-table',
   'backgammon',
+  'sequence-memory',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

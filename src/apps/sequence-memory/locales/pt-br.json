@@ -1,0 +1,76 @@
+{
+  "name": "Memória de sequência",
+  "categoryName": "Testes de habilidade",
+  "title": "Memória de sequência | Repita o padrão, desafie um amigo",
+  "summary": "Veja as luzes e repita a sequência que vai crescendo.",
+  "description": "Jogo de memória grátis: veja as luzes e repita a sequência, na ordem ou ao contrário. Mande a mesma sequência a um amigo ou joguem em turnos no mesmo celular.",
+  "keywords": "jogo de memória de sequência, teste de memória sequencial, jogo de repetir a sequência, jogo da memória com luzes, jogo de memória para duas pessoas",
+  "steps": [
+    "Aperte “Começar” e veja quais quadrados acendem, e em que ordem.",
+    "Quando os quadrados apagarem, toque neles na mesma ordem. Se você escolheu ao contrário, comece pelo último.",
+    "Cada vez que você acerta, a sequência ganha mais um passo. Um erro encerra o jogo."
+  ],
+  "example": "Os quadrados acendem 3, 7, 1. Na ordem, você toca 3, 7, 1. Ao contrário, você toca 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Como duas pessoas jogam no mesmo celular?",
+      "a": "Escolha “Dois jogadores”. O primeiro toca em qualquer quadrado. O outro repete e acrescenta mais um, e assim vocês vão se revezando. Quem errar perde."
+    },
+    {
+      "q": "Como desafio um amigo?",
+      "a": "Termine uma partida e aperte “Compartilhar resultado”. O link abre exatamente a mesma sequência e mostra a quantos passos você chegou."
+    },
+    {
+      "q": "Qual é uma boa pontuação?",
+      "a": "Varia de pessoa para pessoa, então compare com você mesmo. O jogo guarda sua sequência mais longa em cada tabuleiro, na ordem e ao contrário."
+    },
+    {
+      "q": "Como lembrar uma sequência mais longa?",
+      "a": "Tente enxergá-la como um caminho pelo tabuleiro ou divida em grupos de três ou quatro. Você também pode ligar o som: cada quadrado tem sua própria nota."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Suas sequências mais longas e os últimos ajustes, só neste navegador. Partidas com a sequência de um amigo não são salvas. O link compartilhado leva a sequência e a sua pontuação, mas nenhum nome."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo jogo",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "best": "Recorde",
+    "friend": "Amigo",
+    "start": "Começar",
+    "size": "Tamanho",
+    "order": "Ordem",
+    "winner": "Vence:",
+    "player": "Jogador",
+    "processedLocally": "Suas pontuações ficam neste aparelho, a não ser que você compartilhe um link.",
+    "gameName": "Memória de sequência",
+    "boardLabel": "Memória de sequência",
+    "steps": "Passos",
+    "watch": "Observe",
+    "repeat": "Repita",
+    "repeatBack": "Repita ao contrário",
+    "addOne": "Acrescente um passo",
+    "watchAgain": "Ver de novo",
+    "newRecord": "Novo recorde!",
+    "forward": "Na ordem",
+    "backward": "Ao contrário",
+    "onePlayer": "Um jogador",
+    "twoPlayers": "Dois jogadores",
+    "sound": "Som",
+    "wrong": "Errado",
+    "right": "Certo"
+  }
+}

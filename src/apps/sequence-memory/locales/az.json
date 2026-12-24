@@ -1,0 +1,76 @@
+{
+  "name": "Ardıcıllıq yaddaş oyunu",
+  "categoryName": "Bacarıq testləri",
+  "title": "Ardıcıllıq yaddaş oyunu | Naxışı təkrarla, dostunu yarışa çağır",
+  "summary": "İşıqlara bax, sonra getdikcə uzanan ardıcıllığı təkrarla.",
+  "description": "Pulsuz ardıcıllıq yaddaş oyunu: işıqlara bax və düz, ya da tərs sıra ilə təkrarla. Dostuna eyni ardıcıllığı göndər və ya bir telefonda növbə ilə oynayın.",
+  "keywords": "ardıcıllıq yaddaş oyunu, ardıcıllıq yaddaş testi, ardıcıllığı təkrarla oyunu, işıq yaddaş oyunu, iki nəfərlik yaddaş oyunu",
+  "steps": [
+    "Başla düyməsini bas və hansı xanaların hansı sıra ilə yandığına bax.",
+    "Xanalar sönəndə onlara eyni sıra ilə toxun. Tərs sıranı seçmisənsə, sonuncudan başla.",
+    "Hər düz cavabda ardıcıllıq bir addım uzanır. Bir səhv oyunu bitirir."
+  ],
+  "example": "Xanalar 3, 7, 1 sırası ilə yanır. Düz sırada 3, 7, 1 xanalarına, tərs sırada 1, 7, 3 xanalarına toxunursan.",
+  "faqs": [
+    {
+      "q": "İki nəfər bir telefonda necə oynayır?",
+      "a": "“İki oyunçu” seçin. Birinci oyunçu istənilən xanaya toxunur. O biri onu təkrarlayıb daha birini əlavə edir və beləcə növbə ilə davam edir. Səhv edən uduzur."
+    },
+    {
+      "q": "Dostumu necə yarışa çağırım?",
+      "a": "Oyunu bitir və “Nəticəni paylaş” düyməsini bas. Keçid tam eyni ardıcıllığı açır və neçə addıma çatdığını göstərir."
+    },
+    {
+      "q": "Yaxşı nəticə neçədir?",
+      "a": "Adamdan adama fərqlənir, ona görə özünlə müqayisə et. Oyun hər lövhə üçün düz və tərs sırada ən uzun ardıcıllığını saxlayır."
+    },
+    {
+      "q": "Daha uzun ardıcıllığı necə yadda saxlayım?",
+      "a": "Onu pəncərə üzərində bir yol kimi görməyə çalış və ya üç-dörd xanalıq qruplara böl. Səsi də aça bilərsən: hər xananın öz notu var."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Ən uzun ardıcıllıqlarını və son ayarlarını, yalnız bu brauzerdə. Dostun ardıcıllığı ilə oynanan oyunlar saxlanılmır. Paylaşılan keçiddə ardıcıllıq və nəticən var, ad isə yoxdur."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni oyun",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "best": "Rekord",
+    "friend": "Dost",
+    "start": "Başla",
+    "size": "Ölçü",
+    "order": "Sıralama",
+    "winner": "Qalib:",
+    "player": "Oyunçu",
+    "processedLocally": "Keçid paylaşmasan, nəticələrin bu cihazda qalır.",
+    "gameName": "Ardıcıllıq yaddaş oyunu",
+    "boardLabel": "Ardıcıllıq yaddaş oyunu",
+    "steps": "Addımlar",
+    "watch": "Bax",
+    "repeat": "Təkrarla",
+    "repeatBack": "Tərsinə təkrarla",
+    "addOne": "Bir addım əlavə et",
+    "watchAgain": "Yenə bax",
+    "newRecord": "Yeni rekord!",
+    "forward": "Düz sıra",
+    "backward": "Tərs sıra",
+    "onePlayer": "Bir oyunçu",
+    "twoPlayers": "İki oyunçu",
+    "sound": "Səs",
+    "wrong": "Səhv",
+    "right": "Düzgün"
+  }
+}

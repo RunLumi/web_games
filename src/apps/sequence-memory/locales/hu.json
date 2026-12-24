@@ -1,0 +1,76 @@
+{
+  "name": "Sorozatmemória",
+  "categoryName": "Képességtesztek",
+  "title": "Sorozatmemória | Ismételd a mintát, hívd ki a barátod",
+  "summary": "Figyeld a fényeket, majd ismételd meg az egyre hosszabb mintát.",
+  "description": "Ingyenes sorozatmemória-játék: figyeld a fényeket, és ismételd meg a mintát előre vagy visszafelé. Küldd el ugyanazt egy barátnak, vagy játsszatok egy telefonon.",
+  "keywords": "sorozatmemória játék, sorozatmemória teszt, ismételd a mintát játék, fényes memóriajáték, memóriajáték két személyre",
+  "steps": [
+    "Nyomd meg az Indítás gombot, és figyeld, mely mezők villannak fel, és milyen sorrendben.",
+    "Amikor a mezők elsötétülnek, koppints rájuk ugyanabban a sorrendben. Ha a visszafelé sorrendet választottad, az utolsóval kezdd.",
+    "Minden jó megoldás után egy lépéssel hosszabb lesz a sorozat. Egyetlen hiba véget vet a játéknak."
+  ],
+  "example": "A mezők így villannak fel: 3, 7, 1. Előre ezt koppintod: 3, 7, 1. Visszafelé ezt: 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Hogyan játszhat két ember egy telefonon?",
+      "a": "Válaszd a „Két játékos” lehetőséget. Az első játékos rákoppint egy tetszőleges mezőre. A másik megismétli, és hozzátesz még egyet, és így tovább felváltva. Aki hibázik, veszít."
+    },
+    {
+      "q": "Hogyan hívhatom ki egy barátomat?",
+      "a": "Fejezz be egy játékot, és nyomd meg az „Eredmény megosztása” gombot. A link pontosan ugyanazt a sorozatot nyitja meg, és megmutatja, hány lépésig jutottál."
+    },
+    {
+      "q": "Mi számít jó eredménynek?",
+      "a": "Ez emberenként eltér, ezért magadhoz mérd. A játék minden táblához megőrzi a leghosszabb sorozatodat, előre és visszafelé is."
+    },
+    {
+      "q": "Hogyan jegyezhetek meg hosszabb sorozatot?",
+      "a": "Próbáld útvonalként látni az ablakon, vagy oszd hármas-négyes csoportokra. A hangot is bekapcsolhatod: minden mezőnek saját hangja van."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A leghosszabb sorozataidat és az utolsó beállításaidat, csak ebben a böngészőben. A barátod sorozatán játszott játékok nem mentődnek. A megosztott link a sorozatot és az eredményedet tartalmazza, nevet nem."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új játék",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "friend": "Barát",
+    "start": "Indítás",
+    "size": "Méret",
+    "order": "Sorrend",
+    "winner": "Nyertes:",
+    "player": "Játékos",
+    "processedLocally": "Az eredményeid ezen az eszközön maradnak, hacsak nem osztasz meg linket.",
+    "gameName": "Sorozatmemória",
+    "boardLabel": "Sorozatmemória",
+    "steps": "Lépések",
+    "watch": "Figyelj",
+    "repeat": "Ismételd meg",
+    "repeatBack": "Ismételd meg visszafelé",
+    "addOne": "Adj hozzá egy lépést",
+    "watchAgain": "Nézd meg újra",
+    "newRecord": "Új rekord!",
+    "forward": "Előre",
+    "backward": "Visszafelé",
+    "onePlayer": "Egy játékos",
+    "twoPlayers": "Két játékos",
+    "sound": "Hang",
+    "wrong": "Hibás",
+    "right": "Helyes"
+  }
+}
