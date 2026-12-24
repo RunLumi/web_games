@@ -159,6 +159,8 @@ test('two people on one phone never see the other ships', async ({ page }) => {
     'background-color',
     'rgba(0, 0, 0, 0)',
   );
+  // The cover used to borrow this from another game's styles, which are no longer on the page.
+  await expect(page.locator('.sea-pass strong')).toHaveCSS('font-weight', '700');
   await secret();
   await press(page, 'Show my ships');
   await expect(status(page)).toContainText('Player 2');

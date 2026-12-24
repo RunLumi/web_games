@@ -86,6 +86,7 @@ The shared kit lives under `src/lib/game/`. The modules marked as implemented ex
 - **Motion and sound:** respect `prefers-reduced-motion`. Sound is off until the player turns it on, and starts only after a user gesture.
 - **Budgets:** first interaction in under two seconds on a mid-range phone; initial transfer under 3 MB per game; no layout shift while the board loads. `scripts/verify.mjs` enforces a 500 KB initial JavaScript ceiling and 3 MB initial transfer ceiling for every published game route.
 - **Loading:** `scripts/pack.mjs` lists every script an island needs as `modulepreload` in the page head, and `scripts/verify.mjs` fails when one is missing.
+- **Styles:** one page file renders every game, so Astro links every game's `game.css` on every page. The build records which stylesheet belongs to which game (`scripts/game-styles.mjs`), `scripts/pack.mjs` drops the others, and `scripts/verify.mjs` fails when a page loads another game's styles. A game must therefore style everything it shows, including shared parts such as the pass-and-play cover. `npm run dev` still loads them all, so check looks on a build.
 - **Lifecycle:** pause timers and audio on `visibilitychange`; keep state when the page is backgrounded, because the phone gets passed around.
 
 ## 6. Backend levels and builds

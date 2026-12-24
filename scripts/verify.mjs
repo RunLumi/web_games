@@ -15,6 +15,7 @@ import {
   url,
 } from '../src/lib/model.ts';
 import { earlyTapScript } from '../src/lib/game/early-taps.ts';
+import { linkedStyles, readGameStyles } from './game-styles.mjs';
 import { moduleGraph } from './preload.mjs';
 
 const read = (path) => readFileSync(path, 'utf8');
@@ -68,6 +69,10 @@ function fileBytes(files) {
   return [...files].reduce((total, file) => total + statSync(file).size, 0);
 }
 
+const gameStyles = readGameStyles();
+// The 404 page shows no game, so it links the site's own styles only.
+const siteStyles = linkedStyles(read(dist + '/404.html'));
+assert(siteStyles.length > 0, 'the site styles are missing');
 const scripts = new Map();
 function readScript(path) {
   if (!scripts.has(path)) scripts.set(path, read('dist' + path));
@@ -276,6 +281,12 @@ for (const lang of activeLocales) {
       assert.equal(graph[1].itemListElement.length, expectedItems, canonical + ' wrong item count');
     }
 
+    assert.deepEqual(
+      linkedStyles(html),
+      [...siteStyles, ...(gameSlugs.has(path) ? gameStyles[path] : [])],
+      canonical + ' must load the site styles, those of its own game and no others',
+    );
+
     if (gameSlugs.has(path)) {
       if (!checkedDesigns.has(path)) {
         const designPath = `src/apps/${path}/DESIGN.md`;
@@ -346,30 +357,18 @@ for (const lang of activeLocales) {
       assert(initialBytes <= 3_000_000, canonical + ` initial transfer exceeds 3 MB (${initialBytes})`);
     }
 
-    assert(
-      html.includes('/landing-analytics.js'),
-      canonical + ' must load site analytics',
-    );
+    assert(html.includes('/landing-analytics.js'), canonical + ' must load site analytics');
     const landingNotes = nodes.filter((node) =>
       (node.attrs.class ?? '').split(/\s+/).includes('landing-note'),
     );
-    assert.equal(
-      landingNotes.length,
-      1,
-      canonical + ' must show exactly one site analytics disclosure',
-    );
+    assert.equal(landingNotes.length, 1, canonical + ' must show exactly one site analytics disclosure');
 
     const linked = [];
     for (const { tag, attrs } of nodes) {
       for (const key of ['href', 'src', 'component-url', 'renderer-url']) {
         const ref = attrs[key];
         if (!ref || ref.startsWith('#') || ref === origin) continue;
-        if (
-          tag === 'a' &&
-          key === 'href' &&
-          ref === 'https://policies.google.com/privacy'
-        )
-          continue;
+        if (tag === 'a' && key === 'href' && ref === 'https://policies.google.com/privacy') continue;
         const target = new URL(ref, canonical);
         assert(
           target.origin === origin &&
