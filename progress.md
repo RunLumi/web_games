@@ -2,6 +2,19 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Perfect Circle, game twenty-one
+
+- Added G207 as a five-stroke precision challenge with mouse, touch and keyboard drawing, geometric scoring for radial consistency, closure and full-circle coverage, fullscreen play, a local best and result-only sharing.
+- Gave it the Ink Observatory visual system: vellum on deep plum, lime scoring, a crosshair drawing surface and responsive compact layouts. Its dedicated `DESIGN.md` is registry-checked against every published game's design document.
+- Added machine-draft title, summary and control copy for all 122 locale routes and exposed bounded circle assessment through MCP and its example resource. The fullscreen design spec records safe-area, portrait, landscape and fallback behavior.
+- Final checks: 329/329 Node tests; all 301 Playwright cases passed across the serial full run and one focused rerun after raising a locale-sweep timeout to 180 seconds; Astro check had 0 errors and 0 warnings (2 existing unused-variable hints); build emitted 3,417 pages and verified 3,416 canonical URLs across 122 locales; Wrangler dry run bundled 1,685.36 KiB (305.07 KiB gzip).
+
+## 2026-12-24 — Mobile Aim Trainer, game twenty
+
+- Added G202 as a 30-target touch aim run with seeded placement, hit and miss tracking, accuracy, average and total time, a local best, result sharing, keyboard reticle controls, and native or fallback full screen.
+- Its Neon Cartography art direction has an original radar field, citron ring target, keyboard keycap cue, responsive landscape layout, reduced-motion behavior, and no audio or game-state network requests.
+- Added concise machine-draft copy and translated controls for all 122 locale routes, including the adopted top 86 speaker-language targets. Its bounded scoring rules are exposed as an MCP tool and example.
+
 ## 2026-12-24 — Minesweeper without guessing, the nineteenth game
 
 - Added `minesweeper` (G001 and G484): 9 × 9, 9 × 16, 16 × 16 or 16 × 30 at three levels, a daily board with a run of days, hints that give the reason for a step, a way back after a mine, and a link with the same board and a time to beat.

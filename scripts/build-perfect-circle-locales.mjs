@@ -171,7 +171,7 @@ for (const lang of localeIds) {
   const copy = {
     name,
     categoryName: shared.categoryName,
-    title: `${name} · ${summary}`,
+    title: name,
     summary,
     description: summary,
     keywords: `${name}, ${summary}`,

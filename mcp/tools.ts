@@ -123,6 +123,14 @@ import {
   sizes as sweepSizes,
   startSeen as startSweep,
 } from '../src/apps/minesweeper/rules.ts';
+import {
+  accuracyOf as aimAccuracy,
+  createRun as createAimRun,
+  isFinished as isAimFinished,
+  TARGET_COUNT as AIM_TARGET_COUNT,
+  tapTarget as tapAimTarget,
+} from '../src/apps/mobile-aim-trainer/rules.ts';
+import { assessCircle, MAX_POINTS as MAX_CIRCLE_POINTS } from '../src/apps/perfect-circle/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -1159,6 +1167,94 @@ export function createServer(remote = false) {
         };
       }
     },
+  );
+  server.registerTool(
+    'mobile-aim-trainer',
+    {
+      title: 'Mobile aim trainer rules',
+      description:
+        'Generate a seeded 30-target practice layout or replay normalized taps against it. x and y range from 0 to 1 with the top-left as (0, 0); each tap time is milliseconds since the round began. Results include hits, misses, accuracy, elapsed time and completion. Target locations are returned only when solve is explicitly true. No score is saved.',
+      inputSchema: {
+        action: z.enum(['generate', 'replay']).default('replay'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        taps: z
+          .array(
+            z
+              .object({
+                x: z.number().min(0).max(1),
+                y: z.number().min(0).max(1),
+                at: z.number().int().min(0).max(3_600_000),
+              })
+              .strict(),
+          )
+          .max(1_000)
+          .default([]),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ action, seed, taps, solve }) => {
+      try {
+        const initial = createAimRun(seed);
+        if (action === 'generate') {
+          const result = {
+            seed,
+            targetCount: AIM_TARGET_COUNT,
+            coordinateSystem: 'normalized square; top-left is (0, 0), bottom-right is (1, 1)',
+            ...(solve ? { targets: initial.targets } : {}),
+          };
+          return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+        }
+        const run = taps.reduce(
+          (current, tap) => tapAimTarget(current, { x: tap.x, y: tap.y }, tap.at).run,
+          initial,
+        );
+        const result = {
+          seed,
+          targetCount: AIM_TARGET_COUNT,
+          hits: run.hits,
+          misses: run.misses,
+          accuracy: aimAccuracy(run),
+          elapsedMs: run.elapsedMs,
+          finished: isAimFinished(run),
+          ...(solve ? { targets: run.targets } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid aim trainer request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'perfect-circle',
+    {
+      title: 'Perfect circle drawing score',
+      description:
+        'Score one bounded drawing stroke using radial consistency, loop closure and angular coverage. Coordinates are normalized from 0 to 1 with the top-left as (0, 0). Partial arcs, tiny marks and open paths are rejected. The tool does not store a stroke or a score.',
+      inputSchema: {
+        points: z
+          .array(
+            z
+              .object({
+                x: z.number().min(0).max(1),
+                y: z.number().min(0).max(1),
+              })
+              .strict(),
+          )
+          .max(MAX_CIRCLE_POINTS)
+          .default([]),
+      },
+    },
+    ({ points }) => ({
+      content: [{ type: 'text', text: JSON.stringify(assessCircle(points)) }],
+    }),
   );
   server.registerResource(
     'examples',

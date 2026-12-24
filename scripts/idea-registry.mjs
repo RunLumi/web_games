@@ -5,6 +5,7 @@ import { pathToFileURL } from 'node:url';
 const csvPath = 'docs/idea_registry.csv';
 const lifecycle = {
   published: {
+    G001: 'minesweeper',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',
@@ -27,6 +28,7 @@ const lifecycle = {
     G482: 'word-group-maker',
   },
   merged: {
+    G484: 'minesweeper',
     G296: 'checkers',
     G302: 'sea-battle',
     G316: 'four-in-a-row',
