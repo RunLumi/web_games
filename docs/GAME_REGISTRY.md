@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 15 |
+| Games enabled for static builds | 16 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -83,7 +83,8 @@ The 23 December main deployment after PR #59 passed production readback for all 
 | G110, G296 | Checkers (American, international 10 × 10, Brazilian, Russian, Spanish or Turkish rules): computer, one phone or link | [checkers](../src/apps/checkers/meta.ts) | [Picnic Cloth](../src/apps/checkers/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/checkers/rules.ts) and [computer.ts](../src/apps/checkers/computer.ts); no external content | Deployed; 122 locale routes |
 | G115, G319 | Nine men's morris (9 pieces with or without flying, 6 pieces, or 12 with diagonals): computer, one phone or link | [nine-mens-morris](../src/apps/nine-mens-morris/meta.ts) | [Mill Yard](../src/apps/nine-mens-morris/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/nine-mens-morris/rules.ts) and [computer.ts](../src/apps/nine-mens-morris/computer.ts); no external content | Deployed; 122 locale routes |
 | G137, G302 | Sea battle (5 ships, 10 ships that never touch, salvo, or a small sea): computer, or two on one phone; challenge link | [sea-battle](../src/apps/sea-battle/meta.ts) | [Squared Paper](../src/apps/sea-battle/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/sea-battle/rules.ts) and [computer.ts](../src/apps/sea-battle/computer.ts); no external content | Deployed; 122 locale routes |
-| G219 | Schulte table (3 × 3 to 7 × 7; counting up, down, or red and black): against the clock, your best run or a friend's run on the same table | [schulte-table](../src/apps/schulte-table/meta.ts) | [Light Box](../src/apps/schulte-table/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/schulte-table/rules.ts); no external content | In source; deploys when merged |
+| G219 | Schulte table (3 × 3 to 7 × 7; counting up, down, or red and black): against the clock, your best run or a friend's run on the same table | [schulte-table](../src/apps/schulte-table/meta.ts) | [Light Box](../src/apps/schulte-table/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/schulte-table/rules.ts); no external content | Deployed; 122 locale routes |
+| G294 | Backgammon (classic, long nardy, plakoto, or three checkers): computer, or two on one phone; challenge link with the same dice | [backgammon](../src/apps/backgammon/meta.ts) | [Evening Inlay](../src/apps/backgammon/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/backgammon/rules.ts) and [computer.ts](../src/apps/backgammon/computer.ts); no external content | In source; deploys when merged |
 
 ## Legacy utility source
 

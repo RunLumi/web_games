@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Backgammon en línia | Contra l’ordinador o 2 en un mòbil",
+  "summary": "Porta les fitxes a casa amb daus honestos: contra l’ordinador o un amic.",
+  "description": "Backgammon gratis: contra l’ordinador en tres nivells o dos en un mòbil. Clàssic, nardi llarg, plakoto o partida ràpida. No cal cap compte.",
+  "keywords": "backgammon, backgammon en línia, backgammon contra l’ordinador, backgammon 2 jugadors, nardi llarg, plakoto",
+  "steps": [
+    "Tria un rival: l’ordinador o un amic en aquest mòbil. Els daus es tiren per tu i també decideixen qui comença.",
+    "Toca una de les teves fitxes i després una punta marcada. Cada dau mou una fitxa tantes puntes; un doble dona quatre moviments. No pots caure on el rival té dues fitxes o més. Pots desfer fins que acabis el torn.",
+    "Porta totes les fitxes a casa teva, les últimes sis puntes, i després treu-les del tauler. Guanya qui primer treu totes les fitxes."
+  ],
+  "example": "Treus un 3 i un 1. Mou una fitxa de la punta 8 a la punta 5 i una altra de la punta 6 a la punta 5. Ara hi ha dues fitxes juntes, així que ningú les pot matar.",
+  "faqs": [
+    {
+      "q": "L’ordinador fa trampes amb els daus?",
+      "a": "No. Totes les tirades d’una partida queden fixades per un sol nombre aleatori abans de la primera jugada. No depenen de qui juga ni de com, i l’ordinador no mira mai una tirada que encara ha de sortir."
+    },
+    {
+      "q": "Què passa quan et maten una fitxa?",
+      "a": "Una fitxa sola en una punta es pot matar. Va a la barra del mig i ha de tornar a entrar per la casa del rival abans que moguis res més. Si la tirada no ho permet, es perd el torn."
+    },
+    {
+      "q": "Quines són les quatre modalitats de regles?",
+      "a": "Clàssic: backgammon amb 15 fitxes. Nardi llarg: no es mata, una sola fitxa ja bloqueja una punta i a cada torn només una fitxa pot sortir de l’inici. Plakoto: una fitxa sola no torna enrere, sinó que queda atrapada fins que el rival marxa. Ràpid: regles clàssiques amb 3 fitxes."
+    },
+    {
+      "q": "Quines regles especials tenen el nardi llarg i el plakoto?",
+      "a": "Nardi llarg: en el teu primer torn, un doble 3, 4 o 6 permet que dues fitxes surtin de l’inici. No pots ocupar sis puntes seguides, si no és que una fitxa del rival ja les ha passades. Plakoto: una fitxa atrapada al seu inici perd la partida tan bon punt el rival ha sortit del seu. Si tots dos bàndols hi estan atrapats, la partida acaba en empat."
+    },
+    {
+      "q": "Quan puc treure fitxes?",
+      "a": "Quan totes les teves fitxes són a casa teva. Un dau treu una fitxa de la punta amb aquell número. Si el número és més alt que la teva fitxa més allunyada, treu aquella."
+    },
+    {
+      "q": "Què conté un repte compartit?",
+      "a": "Després de guanyar l’ordinador pots compartir un enllaç. El teu amic rep les mateixes regles, el mateix nivell i els mateixos daus, i intenta guanyar en menys torns. L’enllaç no porta noms ni cap de les teves jugades."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l'ordinador, en aquest navegador. Si abandones una partida sense acabar després d'haver fet cinc jugades teves o més, la ratxa actual s'acaba."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "draw": "Empat.",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Backgammon",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "you": "Tu",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "rules": "Regles",
+    "player": "Jugador",
+    "undo": "Desfés",
+    "boardLabel": "Tauler de backgammon",
+    "classic": "Clàssic",
+    "long": "Nardi llarg",
+    "pin": "Plakoto (atrapar)",
+    "quick": "Ràpid, 3 fitxes",
+    "endTurn": "Acaba el torn",
+    "noMove": "Cap jugada possible",
+    "stepsLeft": "Passos restants",
+    "turns": "Torns",
+    "turnsToBeat": "Torns a superar",
+    "dice": "Daus",
+    "point": "Punta",
+    "bar": "Barra",
+    "off": "Fitxes fora",
+    "pinned": "atrapat"
+  }
+}

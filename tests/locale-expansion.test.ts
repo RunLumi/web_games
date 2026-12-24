@@ -49,6 +49,7 @@ const gameSlugs = [
   'nine-mens-morris',
   'sea-battle',
   'schulte-table',
+  'backgammon',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',
@@ -141,6 +142,7 @@ const allowedSharedTerms = new Set([
   // The usual name of the game in most languages with a Latin script.
   'Reversi',
   'Mancala',
+  'Backgammon',
   'Google',
   '/webgames/',
   '4×4',

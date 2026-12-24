@@ -1,0 +1,92 @@
+{
+  "name": "Tavla",
+  "categoryName": "Igre za dvoje",
+  "title": "Tavla online: s kompjuterom ili udvoje na telefonu",
+  "summary": "Dovedi pulove kući uz poštene kockice: protiv kompjutera ili prijatelja na telefonu.",
+  "description": "Besplatna tavla: protiv kompjutera na tri nivoa ili s prijateljem na jednom telefonu. Klasična, duga tavla, plakoto ili brza partija. Bez računa.",
+  "keywords": "tavla, tavla online, tavla protiv kompjutera, tavla za dva igrača, duga tavla, plakoto",
+  "steps": [
+    "Izaberi protivnika: kompjuter ili prijatelja na istom telefonu. Kockice se bacaju umjesto vas i ujedno odlučuju ko počinje.",
+    "Dodirni svoj pul, pa označeno polje. Svaka kockica pomjera jedan pul za toliko polja; par daje četiri poteza. Ne možeš stati na polje gdje protivnik ima dva ili više pulova. Potez možeš poništiti dok ga ne završiš.",
+    "Dovedi sve svoje pulove u svoju kuću, posljednjih šest polja, pa ih iznosi s table. Pobjeđuje ko prvi iznese sve pulove."
+  ],
+  "example": "Padnu 3 i 1. Pomjeri jedan pul s polja 8 na polje 5 i jedan s polja 6 na polje 5. Sada dva pula stoje zajedno i niko ih ne može udariti.",
+  "faqs": [
+    {
+      "q": "Da li kompjuter vara na kockicama?",
+      "a": "Ne. Sva bacanja u partiji određena su jednim slučajnim brojem prije prvog poteza. Ne zavise od toga ko igra i kako, a kompjuter nikad ne gleda buduća bacanja."
+    },
+    {
+      "q": "Šta se dešava kad je pul udaren?",
+      "a": "Pul koji stoji sam na polju može biti udaren. Ide na bar u sredini i mora ponovo ući kroz protivnikovu kuću prije nego što pomjeriš išta drugo. Ako mu bacanje ne dozvoli da uđe, potez propada."
+    },
+    {
+      "q": "Koja su četiri skupa pravila?",
+      "a": "Klasična tavla: backgammon sa 15 pulova. Duga tavla: niko se ne udara, jedan pul već zauzima polje i po potezu samo jedan pul smije napustiti početak. Plakoto: usamljeni pul se ne vraća, nego je prikovan dok protivnik ne ode. Brza partija: klasična pravila s 3 pula."
+    },
+    {
+      "q": "Koja posebna pravila imaju duga tavla i plakoto?",
+      "a": "Duga tavla: u tvom prvom potezu par 3, 4 ili 6 dozvoljava da dva pula napuste početak. Ne smiješ držati šest polja zaredom, osim ako je neki protivnikov pul već prošao iza njih. Plakoto: ako je pul prikovan na svom početku, njegov vlasnik gubi partiju čim protivnik napusti svoj početak. Ako su obje strane tu prikovane, partija je neriješena."
+    },
+    {
+      "q": "Kada smijem iznositi pulove?",
+      "a": "Kad su svi tvoji pulovi u kući. Kockica iznosi pul s polja s tim brojem. Ako je broj veći od polja tvog najudaljenijeg pula, iznesi njega."
+    },
+    {
+      "q": "Šta je u podijeljenom izazovu?",
+      "a": "Nakon pobjede nad kompjuterom možeš podijeliti link. Tvoj prijatelj dobija ista pravila, isti nivo i iste kockice i pokušava pobijediti u manje poteza. Link ne sadrži imena ni tvoje poteze."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo vaše postavke i nizove pobjeda protiv računara, u ovom pregledniku. Ako napustite nezavršenu igru nakon pet ili više svojih poteza, trenutni niz pobjeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobjeđuje:",
+    "draw": "Neriješeno.",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "gameName": "Tavla",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan tel.",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "you": "Vi",
+    "streak": "Niz pobjeda",
+    "best": "Rekord",
+    "rules": "Pravila",
+    "player": "Igrač",
+    "undo": "Vrati",
+    "boardLabel": "Tavla: tabla",
+    "classic": "Klasična tavla",
+    "long": "Duga tavla",
+    "pin": "Plakoto (prikivanje)",
+    "quick": "Brza partija, 3 pula",
+    "endTurn": "Završi potez",
+    "noMove": "Nema poteza",
+    "stepsLeft": "Preostali koraci",
+    "turns": "Potezi",
+    "turnsToBeat": "Poteza za oboriti",
+    "dice": "Kockice",
+    "point": "Polje",
+    "bar": "Bar",
+    "off": "Izneseno",
+    "pinned": "prikovan"
+  }
+}

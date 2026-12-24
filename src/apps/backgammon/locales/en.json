@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Two-player games",
+  "title": "Backgammon Online | vs Computer or 2 Players on 1 Phone",
+  "summary": "Race your checkers home with honest dice: the computer or a friend on one phone.",
+  "description": "Play backgammon free: against the computer at three levels or with a friend on one phone. Classic, long nardy, plakoto or a quick game. No account needed.",
+  "keywords": "backgammon, backgammon online, backgammon vs computer, backgammon 2 player, long nardy, plakoto",
+  "steps": [
+    "Choose an opponent: the computer, or a friend on this phone. The dice are thrown for you and also decide who starts.",
+    "Tap one of your checkers, then tap a marked point. Each die moves one checker that many points; a double gives four moves. You cannot land where the other side has two or more checkers. Undo works until you end your turn.",
+    "Bring all your checkers into your home, the last six points, then take them off the board. The first to take off every checker wins."
+  ],
+  "example": "You throw 3 and 1. Move one checker from point 8 to point 5 and one from point 6 to point 5. Now two checkers stand together, so nobody can hit them.",
+  "faqs": [
+    {
+      "q": "Does the computer cheat with the dice?",
+      "a": "No. All rolls of a game are fixed by one random number before the first move. They do not depend on who plays or how, and the computer never looks at a roll to come."
+    },
+    {
+      "q": "What happens when a checker is hit?",
+      "a": "A checker alone on a point can be hit. It goes to the bar in the middle and must come back in on the other side's home before you move anything else. If the roll does not let it in, the turn is lost."
+    },
+    {
+      "q": "What are the four sets of rules?",
+      "a": "Classic: backgammon with 15 checkers. Long nardy: nobody is hit, one checker already blocks a point, and only one checker may leave the start each turn. Plakoto: a checker alone is not sent back but pinned until the other side leaves. Quick: classic rules with 3 checkers."
+    },
+    {
+      "q": "Which special rules do long nardy and plakoto have?",
+      "a": "Long nardy: on your first turn a double 3, 4 or 6 lets two checkers leave the start. You may not hold six points in a row unless a checker of the other side is already past them. Plakoto: a checker pinned on its start loses the game as soon as the other side has left its own start. If both sides are pinned there, the game is a draw."
+    },
+    {
+      "q": "When may I take checkers off?",
+      "a": "When all your checkers are in your home. A die takes off a checker from the point with that number. If the number is higher than your furthest checker, take off that one."
+    },
+    {
+      "q": "What is in a shared challenge?",
+      "a": "After a win against the computer you can share a link. Your friend gets the same rules, the same level and the same dice, and tries to win in fewer turns. The link holds no names and none of your moves."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks against the computer, in this browser. Leaving an unfinished game after five or more of your own moves ends the current streak."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "turn": "Turn",
+    "winner": "Wins:",
+    "draw": "The game is a tie.",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "gameName": "Backgammon",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "you": "You",
+    "streak": "Win streak",
+    "best": "Best",
+    "rules": "Rules",
+    "player": "Player",
+    "undo": "Undo",
+    "boardLabel": "Backgammon board",
+    "classic": "Classic",
+    "long": "Long nardy",
+    "pin": "Plakoto (pinning)",
+    "quick": "Quick, 3 checkers",
+    "endTurn": "End turn",
+    "noMove": "No move possible",
+    "stepsLeft": "Steps left",
+    "turns": "Turns",
+    "turnsToBeat": "Turns to beat",
+    "dice": "Dice",
+    "point": "Point",
+    "bar": "Bar",
+    "off": "Off the board",
+    "pinned": "pinned"
+  }
+}

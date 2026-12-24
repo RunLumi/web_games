@@ -1,6 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
+import { playBackgammon } from './backgammon-play.ts';
 
 const dailyWordBank = dailyWordBankJson as WordBank;
 
@@ -127,6 +128,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
       for (let step = 0; step < steps.length; step++) {
         await page.locator(`[data-square="${steps.indexOf(step)}"]`).click();
       }
+    },
+  },
+  {
+    slug: 'backgammon',
+    replay: 'New game',
+    finish: async (page) => {
+      await page.getByRole('combobox', { name: 'Rules' }).selectOption('quick');
+      await press(page, 'One phone');
+      await playBackgammon(page);
     },
   },
   {

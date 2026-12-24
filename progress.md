@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Backgammon, the sixteenth game
+
+- Added `backgammon` (G294): classic, long nardy, plakoto or three checkers, against the computer (three levels) or for two on one phone. Pages in Russian, Ukrainian, Kazakh, Armenian and other languages where that is the usual game start with long nardy.
+- One number fixes every roll before the first move, so the computer cannot bend the dice and a shared challenge repeats them. Challenge games do not count for the streak.
+- Below 700 px the board is turned on its side: each point is a wide row instead of a strip of 24 px.
+- Removed `@huggingface/transformers`: nothing imported it, and downloading its native part stopped two deploys.
+- Not offered: the doubling cube, double wins, matches, Fevga, online rooms. Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
 ## 2026-12-24 — Schulte table, the fifteenth game
 
 - Added `schulte-table` (G219): find the shuffled numbers in order, 3 × 3 to 7 × 7, counting up, down, or red and black in turns (the Gorbov table).

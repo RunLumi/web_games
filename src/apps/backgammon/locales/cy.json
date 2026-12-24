@@ -1,0 +1,92 @@
+{
+  "name": "Bacgamon",
+  "categoryName": "Gemau i ddau",
+  "title": "Bacgamon ar-lein | Yn erbyn y cyfrifiadur neu 2 ar 1 ffôn",
+  "summary": "Rasiwch eich darnau adref gyda disiau teg: y cyfrifiadur neu ffrind ar un ffôn.",
+  "description": "Chwaraewch bacgamon am ddim: yn erbyn y cyfrifiadur ar dair lefel neu gyda ffrind ar un ffôn. Clasurol, nardi hir, plakoto neu gêm gyflym. Dim cyfrif.",
+  "keywords": "bacgamon, bacgamon ar-lein, bacgamon yn erbyn cyfrifiadur, bacgamon i 2, nardi hir, plakoto",
+  "steps": [
+    "Dewiswch wrthwynebydd: y cyfrifiadur, neu ffrind ar y ffôn hwn. Caiff y disiau eu taflu drosoch, ac maent hefyd yn penderfynu pwy sy’n dechrau.",
+    "Tapiwch un o’ch darnau, yna tapiwch bwynt wedi’i farcio. Mae pob dis yn symud un darn hynny o bwyntiau; mae dwbl yn rhoi pedwar symudiad. Ni allwch lanio lle mae gan yr ochr arall ddau ddarn neu fwy. Gallwch ddadwneud nes i chi orffen eich tro.",
+    "Dewch â’ch darnau i gyd adref, i’r chwe phwynt olaf, yna tynnwch nhw oddi ar y bwrdd. Y cyntaf i dynnu pob darn sy’n ennill."
+  ],
+  "example": "Rydych yn taflu 3 ac 1. Symudwch un darn o bwynt 8 i bwynt 5 ac un o bwynt 6 i bwynt 5. Nawr mae dau ddarn gyda’i gilydd, felly ni all neb eu taro.",
+  "faqs": [
+    {
+      "q": "A yw’r cyfrifiadur yn twyllo gyda’r disiau?",
+      "a": "Nac ydy. Mae un rhif ar hap yn pennu holl dafliadau’r gêm cyn y symudiad cyntaf. Nid ydynt yn dibynnu ar bwy sy’n chwarae na sut, ac nid yw’r cyfrifiadur byth yn edrych ar dafliad sydd i ddod."
+    },
+    {
+      "q": "Beth sy’n digwydd pan gaiff darn ei daro?",
+      "a": "Gellir taro darn sydd ar ei ben ei hun ar bwynt. Mae’n mynd i’r bar yn y canol a rhaid iddo ddod yn ôl i mewn yng nghartref yr ochr arall cyn i chi symud dim arall. Os nad yw’r tafliad yn gadael iddo ddod i mewn, collir y tro."
+    },
+    {
+      "q": "Beth yw’r pedair set o reolau?",
+      "a": "Clasurol: bacgamon gyda 15 darn. Nardi hir: does neb yn cael ei daro, mae un darn yn ddigon i gau pwynt, a dim ond un darn a gaiff adael y man cychwyn bob tro. Plakoto: nid yw darn unigol yn cael ei anfon yn ôl ond ei binio nes i’r ochr arall adael. Cyflym: rheolau clasurol gyda 3 darn."
+    },
+    {
+      "q": "Pa reolau arbennig sydd gan Nardi hir a Plakoto?",
+      "a": "Nardi hir: ar eich tro cyntaf, mae dwbl 3, 4 neu 6 yn gadael i ddau ddarn adael y man cychwyn. Ni chewch ddal chwe phwynt yn olynol oni bai bod darn o’r ochr arall eisoes wedi mynd heibio iddynt. Plakoto: os caiff darn ei binio ar ei fan cychwyn ei hun, mae ei berchennog yn colli’r gêm cyn gynted ag y bydd yr ochr arall wedi gadael ei man cychwyn hithau. Os yw’r ddwy ochr wedi’u pinio yno, mae’r gêm yn gyfartal."
+    },
+    {
+      "q": "Pryd y caf dynnu darnau oddi ar y bwrdd?",
+      "a": "Pan fydd eich darnau i gyd yn eich cartref. Mae dis yn tynnu darn o’r pwynt â’r rhif hwnnw. Os yw’r rhif yn uwch na’ch darn pellaf, tynnwch hwnnw."
+    },
+    {
+      "q": "Beth sydd mewn her a rennir?",
+      "a": "Ar ôl curo’r cyfrifiadur gallwch rannu dolen. Mae eich ffrind yn cael yr un rheolau, yr un lefel a’r un disiau, ac yn ceisio ennill mewn llai o droeon. Nid oes enwau na’ch symudiadau yn y ddolen."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Dim ond eich gosodiadau a'ch rhediadau ennill yn erbyn y cyfrifiadur, yn y porwr hwn. Mae gadael gêm heb ei gorffen ar ôl pump neu ragor o'ch symudiadau eich hun yn dod â'r rhediad presennol i ben."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "processedLocally": "Mae'r gêm yn aros ar y ddyfais hon.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "turn": "Tro",
+    "winner": "Enillydd:",
+    "draw": "Gêm gyfartal.",
+    "newGame": "Gêm newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "gameName": "Bacgamon",
+    "opponent": "Gwrthwynebydd",
+    "computer": "Cyfrifiadur",
+    "onePhone": "Un ffôn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "you": "Chi",
+    "streak": "Rhediad ennill",
+    "best": "Gorau",
+    "rules": "Rheolau",
+    "player": "Chwaraewr",
+    "undo": "Dadwneud",
+    "boardLabel": "Bwrdd bacgamon",
+    "classic": "Clasurol",
+    "long": "Nardi hir",
+    "pin": "Plakoto (pinio)",
+    "quick": "Cyflym, 3 darn",
+    "endTurn": "Gorffen y tro",
+    "noMove": "Dim symudiad posibl",
+    "stepsLeft": "Camau ar ôl",
+    "turns": "Troeon",
+    "turnsToBeat": "Troeon i’w curo",
+    "dice": "Disiau",
+    "point": "Pwynt",
+    "bar": "Bar",
+    "off": "Oddi ar y bwrdd",
+    "pinned": "wedi’i binio"
+  }
+}

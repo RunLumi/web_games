@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Igre za dvoje",
+  "title": "Backgammon online: protiv računala ili udvoje na mobitelu",
+  "summary": "Dovedi figure kući uz poštene kockice: protiv računala ili prijatelja na mobitelu.",
+  "description": "Besplatni backgammon (tavla): protiv računala na tri razine ili s prijateljem na mobitelu. Klasični, dugi nardi, plakoto ili brza partija. Bez računa.",
+  "keywords": "backgammon, backgammon online, tavla igra, backgammon protiv računala, dugi nardi, plakoto",
+  "steps": [
+    "Odaberi protivnika: računalo ili prijatelja na istom mobitelu. Kockice se bacaju umjesto vas i ujedno odlučuju tko počinje.",
+    "Dodirni svoju figuru, pa označeno polje. Svaka kockica pomiče jednu figuru za toliko polja; par daje četiri poteza. Ne možeš stati na polje na kojem protivnik ima dvije ili više figura. Potez možeš poništiti dok ga ne završiš.",
+    "Dovedi sve svoje figure u svoju kuću, posljednjih šest polja, pa ih iznosi s ploče. Pobjeđuje tko prvi iznese sve figure."
+  ],
+  "example": "Padnu 3 i 1. Pomakni jednu figuru s polja 8 na polje 5 i jednu s polja 6 na polje 5. Sada dvije figure stoje zajedno i nitko ih ne može izbaciti.",
+  "faqs": [
+    {
+      "q": "Vara li računalo na kockicama?",
+      "a": "Ne. Sva bacanja u partiji određena su jednim nasumičnim brojem prije prvog poteza. Ne ovise o tome tko igra i kako, a računalo nikad ne gleda buduća bacanja."
+    },
+    {
+      "q": "Što se događa kad figuru izbace?",
+      "a": "Figura koja stoji sama na polju može biti izbačena. Ide na bar u sredini i mora ponovno ući kroz protivnikovu kuću prije nego što pomakneš išta drugo. Ako joj bacanje ne dopušta ulazak, potez propada."
+    },
+    {
+      "q": "Koja su četiri skupa pravila?",
+      "a": "Klasični backgammon: igra s 15 figura. Dugi nardi: nitko se ne izbacuje, jedna figura već zauzima polje i po potezu samo jedna figura smije napustiti početak. Plakoto: usamljena figura ne vraća se, nego je prikliještena dok protivnik ne ode. Brza partija: klasična pravila s 3 figure."
+    },
+    {
+      "q": "Koja posebna pravila imaju dugi nardi i plakoto?",
+      "a": "Dugi nardi: u tvom prvom potezu par 3, 4 ili 6 dopušta da dvije figure napuste početak. Ne smiješ držati šest polja zaredom, osim ako je neka protivnikova figura već prošla iza njih. Plakoto: ako je figura prikliještena na svom početku, njezin vlasnik gubi partiju čim protivnik napusti svoj početak. Ako su obje strane ondje prikliještene, partija je neriješena."
+    },
+    {
+      "q": "Kada smijem iznositi figure?",
+      "a": "Kad su sve tvoje figure u kući. Kockica iznosi figuru s polja s tim brojem. Ako je broj veći od polja tvoje najudaljenije figure, iznesi nju."
+    },
+    {
+      "q": "Što sadrži podijeljeni izazov?",
+      "a": "Nakon pobjede nad računalom možeš podijeliti poveznicu. Tvoj prijatelj dobiva ista pravila, istu razinu i iste kockice te pokušava pobijediti u manje poteza. Poveznica ne sadrži imena ni tvoje poteze."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Samo tvoje postavke i nizove pobjeda protiv računala, u ovom pregledniku. Ako napustiš nedovršenu igru nakon pet ili više vlastitih poteza, trenutni niz pobjeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobjeđuje:",
+    "draw": "Neriješeno.",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "gameName": "Backgammon",
+    "opponent": "Protivnik",
+    "computer": "Računalo",
+    "onePhone": "Jedan mobitel",
+    "level": "Razina",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "you": "Ti",
+    "streak": "Niz pobjeda",
+    "best": "Najbolji",
+    "rules": "Pravila",
+    "player": "Igrač",
+    "undo": "Poništi",
+    "boardLabel": "Backgammon ploča",
+    "classic": "Klasični backgammon",
+    "long": "Dugi nardi",
+    "pin": "Plakoto (priklještenje)",
+    "quick": "Brza partija, 3 figure",
+    "endTurn": "Završi potez",
+    "noMove": "Nema poteza",
+    "stepsLeft": "Preostali koraci",
+    "turns": "Potezi",
+    "turnsToBeat": "Poteza za pobjedu",
+    "dice": "Kockice",
+    "point": "Polje",
+    "bar": "Bar",
+    "off": "Izneseno",
+    "pinned": "prikliještena"
+  }
+}

@@ -69,6 +69,7 @@ for (const mode of ['stdio', 'http'])
         'nine-mens-morris',
         'sea-battle',
         'schulte-table',
+        'backgammon',
       ],
     );
     const played = await client.callTool({
@@ -538,5 +539,23 @@ for (const mode of ['stdio', 'http'])
       { taps: Array.from({ length: 201 }, () => 0) },
     ]) {
       assert.equal((await schulte(bad)).isError, true, JSON.stringify(bad));
+    }
+    const backgammon = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'backgammon', arguments: args });
+    const startingRoll = JSON.parse(textContent(await backgammon(examples.backgammon)));
+    assert.equal(startingRoll.status, 'playing');
+    assert.ok(startingRoll.steps.some(({ code }: { code: number }) => code === startingRoll.suggestion));
+    const moved = JSON.parse(
+      textContent(await backgammon({ ...examples.backgammon, moves: [startingRoll.suggestion] })),
+    );
+    assert.equal(moved.left.length, startingRoll.left.length - 1);
+    for (const bad of [
+      { rule: 'gammon' },
+      { moves: [0] },
+      { moves: [256] },
+      { seed: -1 },
+      { moves: Array.from({ length: 1_001 }, () => 0) },
+    ]) {
+      assert.equal((await backgammon(bad)).isError, true, JSON.stringify(bad));
     }
   });

@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Giochi per due",
+  "title": "Backgammon online | Contro il computer o in 2 su 1 telefono",
+  "summary": "Porta a casa le pedine con dadi onesti: contro il computer o un amico.",
+  "description": "Backgammon gratis: contro il computer a tre livelli o con un amico su un telefono. Classico, nardi lungo, plakoto o partita veloce. Senza account.",
+  "keywords": "backgammon, backgammon online, backgammon contro computer, backgammon 2 giocatori, nardi lungo, plakoto",
+  "steps": [
+    "Scegli un avversario: il computer o un amico su questo telefono. I dadi vengono lanciati per te e decidono anche chi inizia.",
+    "Tocca una tua pedina, poi una punta segnata. Ogni dado muove una pedina di altrettante punte; un doppio dà quattro mosse. Non puoi fermarti dove l’avversario ha due o più pedine. Puoi annullare finché non chiudi il turno.",
+    "Porta tutte le pedine nella tua casa, le ultime sei punte, poi toglile dal tavoliere. Vince chi toglie per primo tutte le pedine."
+  ],
+  "example": "Fai 3 e 1. Muovi una pedina dalla punta 8 alla punta 5 e una dalla punta 6 alla punta 5. Ora ci sono due pedine insieme, quindi nessuno può colpirle.",
+  "faqs": [
+    {
+      "q": "Il computer bara con i dadi?",
+      "a": "No. Tutti i lanci di una partita sono fissati da un unico numero casuale prima della prima mossa. Non dipendono da chi gioca o da come, e il computer non guarda mai un lancio futuro."
+    },
+    {
+      "q": "Cosa succede quando una pedina viene colpita?",
+      "a": "Una pedina da sola su una punta può essere colpita. Va sulla barra al centro e deve rientrare dalla casa avversaria prima che tu muova altro. Se il lancio non lo permette, il turno è perso."
+    },
+    {
+      "q": "Quali sono i quattro tipi di regole?",
+      "a": "Classico: backgammon con 15 pedine. Nardi lungo: non si colpisce, basta una pedina per bloccare una punta e a ogni turno solo una pedina può lasciare la partenza. Plakoto: una pedina da sola non torna indietro ma resta bloccata finché l’avversario non se ne va. Veloce: regole classiche con 3 pedine."
+    },
+    {
+      "q": "Quali regole speciali hanno il nardi lungo e il plakoto?",
+      "a": "Nardi lungo: nel tuo primo turno un doppio 3, 4 o 6 permette a due pedine di lasciare la partenza. Non puoi occupare sei punte di fila, a meno che una pedina avversaria le abbia già superate. Plakoto: una pedina bloccata sulla propria partenza perde la partita non appena l’avversario ha lasciato la sua partenza. Se entrambi sono bloccati lì, la partita è patta."
+    },
+    {
+      "q": "Quando posso togliere le pedine?",
+      "a": "Quando tutte le tue pedine sono nella tua casa. Un dado toglie una pedina dalla punta con quel numero. Se il numero è più alto della tua pedina più lontana, togli quella."
+    },
+    {
+      "q": "Cosa contiene una sfida condivisa?",
+      "a": "Dopo una vittoria contro il computer puoi condividere un link. Il tuo amico riceve le stesse regole, lo stesso livello e gli stessi dadi e prova a vincere in meno turni. Il link non contiene nomi né le tue mosse."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Solo le tue impostazioni e le serie di vittorie contro il computer, in questo browser. Abbandonare una partita non finita dopo aver fatto cinque o più mosse tue interrompe la serie in corso."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "processedLocally": "La partita resta su questo dispositivo.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "turn": "Turno",
+    "winner": "Vince:",
+    "draw": "Pareggio.",
+    "newGame": "Nuova partita",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "gameName": "Backgammon",
+    "opponent": "Avversario",
+    "computer": "PC",
+    "onePhone": "Un telefono",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "you": "Tu",
+    "streak": "Serie di vittorie",
+    "best": "Record",
+    "rules": "Regole",
+    "player": "Giocatore",
+    "undo": "Annulla",
+    "boardLabel": "Tavoliere del backgammon",
+    "classic": "Classico",
+    "long": "Nardi lungo",
+    "pin": "Plakoto (blocco)",
+    "quick": "Veloce, 3 pedine",
+    "endTurn": "Fine turno",
+    "noMove": "Nessuna mossa",
+    "stepsLeft": "Passi rimasti",
+    "turns": "Turni",
+    "turnsToBeat": "Turni da battere",
+    "dice": "Dadi",
+    "point": "Punta",
+    "bar": "Barra",
+    "off": "Pedine uscite",
+    "pinned": "bloccato"
+  }
+}

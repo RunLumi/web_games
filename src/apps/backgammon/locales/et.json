@@ -1,0 +1,92 @@
+{
+  "name": "Nardid",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Nardid veebis: arvuti vastu või kahekesi ühes telefonis",
+  "summary": "Vii nupud koju ausate täringutega: arvuti või sõbra vastu samas telefonis.",
+  "description": "Nardid tasuta: kolme tasemega arvuti vastu või sõbraga ühes telefonis. Lühikesed ja pikad nardid, plakoto või kiirmäng. Kontot pole vaja.",
+  "keywords": "nardid, nardid veebis, backgammon, nardid arvuti vastu, pikad nardid, plakoto",
+  "steps": [
+    "Vali vastane: arvuti või sõber selles samas telefonis. Täringud visatakse teie eest ja need otsustavad ka, kes alustab.",
+    "Puuduta oma nuppu, siis märgitud välja. Iga täring liigutab üht nuppu nii mitme välja võrra; paar annab neli käiku. Sa ei saa peatuda väljal, kus vastasel on kaks või enam nuppu. Käiku saab tagasi võtta, kuni sa pole seda lõpetanud.",
+    "Too kõik oma nupud koju, viimasele kuuele väljale, ja vii need siis laualt ära. Võidab see, kes viib esimesena ära kõik nupud."
+  ],
+  "example": "Viskad 3 ja 1. Liiguta üks nupp väljalt 8 väljale 5 ja üks väljalt 6 väljale 5. Nüüd seisavad kaks nuppu koos ja keegi ei saa neid lüüa.",
+  "faqs": [
+    {
+      "q": "Kas arvuti teeb täringutega sohki?",
+      "a": "Ei. Kõik mängu visked määrab üks juhuslik arv juba enne esimest käiku. Need ei sõltu sellest, kes ja kuidas mängib, ning arvuti ei vaata kunagi tulevasi viskeid."
+    },
+    {
+      "q": "Mis juhtub, kui nupp lüüakse?",
+      "a": "Väljal üksi seisvat nuppu saab lüüa. See läheb keskel asuvale keskpiirdele ja peab tagasi mängu tulema vastase kodu kaudu, enne kui saad midagi muud liigutada. Kui vise seda ei luba, läheb käik kaotsi."
+    },
+    {
+      "q": "Millised on neli reeglistikku?",
+      "a": "Lühikesed nardid: bäkgämmon 15 nupuga. Pikad nardid: kedagi ei lööda, juba üks nupp hõivab välja ja käigu jooksul võib algusest lahkuda ainult üks nupp. Plakoto: üksikut nuppu tagasi ei saadeta, vaid see on kinni, kuni vastane lahkub. Kiirmäng: lühikeste nardide reeglid 3 nupuga."
+    },
+    {
+      "q": "Millised erireeglid on pikkadel nardidel ja Plakotol?",
+      "a": "Pikad nardid: sinu esimesel käigul lubab paar 3, 4 või 6 viia algusest välja kaks nuppu. Kuut järjestikust välja ei tohi hõivata, kui ükski vastase nupp pole neist veel mööda jõudnud. Plakoto: kui nupp on kinni oma alguses, kaotab selle omanik kohe, kui vastane on oma algusest lahkunud. Kui mõlemad pooled on seal kinni, jääb mäng viiki."
+    },
+    {
+      "q": "Millal tohib nuppe laualt ära viia?",
+      "a": "Kui kõik sinu nupud on kodus. Täring viib ära nupu selle numbriga väljalt. Kui arv on suurem kui sinu kõige kaugema nupu väli, vii ära just see."
+    },
+    {
+      "q": "Mida sisaldab jagatud väljakutse?",
+      "a": "Pärast võitu arvuti üle saad jagada linki. Sõber saab samad reeglid, sama taseme ja samad täringud ning püüab võita vähemate käikudega. Lingis pole nimesid ega ühtegi sinu käiku."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu seaded ja võiduseeriad arvuti vastu, siinses brauseris. Pooleli mängust lahkumine pärast seda, kui oled teinud vähemalt viis oma käiku, lõpetab käimasoleva võiduseeria."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "turn": "Käik",
+    "winner": "Võidab:",
+    "draw": "Viik.",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "gameName": "Nardid",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "you": "Sina",
+    "streak": "Võiduseeria",
+    "best": "Parim",
+    "rules": "Reeglid",
+    "player": "Mängija",
+    "undo": "Võta tagasi",
+    "boardLabel": "Nardid: mängulaud",
+    "classic": "Lühikesed nardid",
+    "long": "Pikad nardid",
+    "pin": "Plakoto (kinnihoidmine)",
+    "quick": "Kiirmäng, 3 nuppu",
+    "endTurn": "Lõpeta käik",
+    "noMove": "Käiku pole",
+    "stepsLeft": "Samme jäänud",
+    "turns": "Käigud",
+    "turnsToBeat": "Ületatav käiguarv",
+    "dice": "Täringud",
+    "point": "Väli",
+    "bar": "Keskpiire",
+    "off": "Laualt väljas",
+    "pinned": "kinni"
+  }
+}

@@ -41,7 +41,6 @@ Several packages were pinned for inherited utilities. Those source folders are e
 | `tone` | Audio scheduling and synthesis | Load after user action; handle browser audio permissions, cleanup and safe volume. Measure timing and accessibility on target devices. |
 | `katex` | Render mathematical notation | Prefer static rendering when possible. Keep untrusted input in safe mode, limit macros and expansion, and self-host required CSS and fonts. |
 | `@duckdb/duckdb-wasm` | Analyze local tabular data | Load only on relevant routes; self-host and test matched worker and WASM assets. Limit data, memory and execution, and disclose any persistent storage. |
-| `@huggingface/transformers` | Run supported models in the browser | No app integration yet. Assess model provenance, licensing, download size, local hosting, caching, browser support and memory before use. Do not contact model CDNs or upload user input without an explicitly approved privacy design. |
 
 | `konva`, `react-konva` | Interactive canvas tools | Load only on editor routes; provide keyboard-accessible alternatives, bound canvas dimensions and test image export and memory on mobile. |
 | `@dnd-kit/core`, `sortable`, `utilities` | Reordering and drag-and-drop | Use only where needed. Provide keyboard operation, clear announcements and a non-drag alternative; test touch and screen readers. |

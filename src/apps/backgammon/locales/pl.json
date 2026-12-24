@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Backgammon online: z komputerem lub we dwoje na telefonie",
+  "summary": "Sprowadź piony do domu przy uczciwych kościach: komputer lub znajomy na telefonie.",
+  "description": "Darmowy backgammon: z komputerem na trzech poziomach lub ze znajomym na jednym telefonie. Klasyczny, długie nardy, plakoto i szybka gra. Bez konta.",
+  "keywords": "backgammon, backgammon online, backgammon z komputerem, backgammon na dwóch, długie nardy, plakoto",
+  "steps": [
+    "Wybierz przeciwnika: komputer albo znajomego przy tym telefonie. Kości rzucane są za ciebie i rozstrzygają też, kto zaczyna.",
+    "Stuknij swój pion, a potem zaznaczone pole. Każda kość przesuwa jeden pion o tyle pól; dublet daje cztery ruchy. Nie możesz stanąć na polu, na którym rywal ma dwa lub więcej pionów. Ruch można cofnąć, dopóki nie zakończysz tury.",
+    "Sprowadź wszystkie swoje piony do domu, czyli na ostatnie sześć pól, a potem zdejmuj je z planszy. Wygrywa ten, kto pierwszy zdejmie wszystkie piony."
+  ],
+  "example": "Wypada 3 i 1. Przesuń jeden pion z pola 8 na pole 5 i jeden z pola 6 na pole 5. Teraz dwa piony stoją razem i nikt nie może ich zbić.",
+  "faqs": [
+    {
+      "q": "Czy komputer oszukuje przy kościach?",
+      "a": "Nie. Wszystkie rzuty w partii wyznacza jedna liczba losowa jeszcze przed pierwszym ruchem. Nie zależą od tego, kto gra i jak, a komputer nigdy nie zagląda w przyszłe rzuty."
+    },
+    {
+      "q": "Co się dzieje, gdy pion zostanie zbity?",
+      "a": "Pion stojący samotnie na polu można zbić. Trafia na bandę pośrodku i musi wrócić do gry przez dom rywala, zanim ruszysz cokolwiek innego. Jeśli rzut nie pozwala mu wejść, tura przepada."
+    },
+    {
+      "q": "Jakie są cztery zestawy zasad?",
+      "a": "Klasyczny: backgammon z 15 pionami. Długie nardy: nikogo się nie zbija, już jeden pion blokuje pole, a w turze tylko jeden pion może opuścić start. Plakoto: samotny pion nie wraca, lecz jest przygwożdżony, dopóki rywal nie odejdzie. Szybka gra: klasyczne zasady z 3 pionami."
+    },
+    {
+      "q": "Jakie specjalne zasady mają długie nardy i plakoto?",
+      "a": "Długie nardy: w twojej pierwszej turze dublet 3, 4 lub 6 pozwala wyprowadzić ze startu dwa piony. Nie możesz zajmować sześciu pól z rzędu, chyba że jakiś pion rywala już je minął. Plakoto: jeśli pion zostanie przygwożdżony na własnym starcie, jego właściciel przegrywa, gdy tylko rywal opuści swój start. Jeśli obie strony są tam przygwożdżone, partia kończy się remisem."
+    },
+    {
+      "q": "Kiedy mogę zdejmować piony?",
+      "a": "Gdy wszystkie twoje piony są w domu. Kość zdejmuje pion z pola o tym numerze. Jeśli liczba jest większa niż pole twojego najdalszego piona, zdejmij właśnie ten."
+    },
+    {
+      "q": "Co zawiera udostępnione wyzwanie?",
+      "a": "Po wygranej z komputerem możesz udostępnić link. Znajomy dostaje te same zasady, ten sam poziom i te same kości i próbuje wygrać w mniejszej liczbie tur. Link nie zawiera imion ani twoich ruchów."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko Twoje ustawienia i serie zwycięstw z komputerem, w tej przeglądarce. Opuszczenie nieukończonej gry po wykonaniu co najmniej pięciu własnych ruchów przerywa bieżącą serię zwycięstw."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "turn": "Ruch",
+    "winner": "Wygrywa:",
+    "draw": "Remis.",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "gameName": "Backgammon",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "you": "Ty",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord",
+    "rules": "Zasady",
+    "player": "Gracz",
+    "undo": "Cofnij",
+    "boardLabel": "Plansza Backgammon",
+    "classic": "Klasyczny",
+    "long": "Długie nardy",
+    "pin": "Plakoto (przygważdżanie)",
+    "quick": "Szybka gra, 3 piony",
+    "endTurn": "Zakończ turę",
+    "noMove": "Brak ruchu",
+    "stepsLeft": "Zostało kroków",
+    "turns": "Tury",
+    "turnsToBeat": "Tury do pobicia",
+    "dice": "Kości",
+    "point": "Pole",
+    "bar": "Banda",
+    "off": "Zdjęte z planszy",
+    "pinned": "przygwożdżony"
+  }
+}
