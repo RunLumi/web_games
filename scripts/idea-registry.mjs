@@ -19,6 +19,7 @@ const lifecycle = {
     G151: 'secret-word-party',
     G198: 'sequence-memory',
     G202: 'mobile-aim-trainer',
+    G207: 'perfect-circle',
     G216: 'mental-math-sprint',
     G219: 'schulte-table',
     G294: 'backgammon',
@@ -167,7 +168,23 @@ export function validateIdeaRegistry(text, apps = publishedManifests()) {
   for (const slug of apps) {
     if (!published.has(slug)) throw new Error(`Published app ${slug} has no published idea row.`);
   }
-  return { counts, published: published.size, apps: appSet.size, total: rows.length };
+  const designSystems = new Set();
+  for (const slug of published.keys()) {
+    const path = `src/apps/${slug}/DESIGN.md`;
+    if (!existsSync(path)) throw new Error(`Published app ${slug} is missing its DESIGN.md.`);
+    const design = readFileSync(path, 'utf8').trim();
+    if (!design) throw new Error(`Published app ${slug} has an empty DESIGN.md.`);
+    if (designSystems.has(design))
+      throw new Error(`Published app ${slug} duplicates another DESIGN.md.`);
+    designSystems.add(design);
+  }
+  return {
+    counts,
+    published: published.size,
+    apps: appSet.size,
+    designs: designSystems.size,
+    total: rows.length,
+  };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
