@@ -1,0 +1,90 @@
+{
+  "name": "Halma",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Halma online | Sternhalma gegen den Computer, 2–6 Spieler",
+  "summary": "Spring mit deinen Kugeln über den Stern: gegen den Computer, an einem Handy oder per Link.",
+  "description": "Spiele Sternhalma zu 2, 3, 4 oder 6 gegen den Computer oder an einem Handy, oder schicke Züge als Link an Freunde. Auch kurze Partien und weite Sprünge. Ohne Konto.",
+  "keywords": "halma online, sternhalma online, halma gegen computer, halma zu zweit, halma spielen, chinesisches halma",
+  "steps": [
+    "Wähle, wie viele spielen: zwei gegeneinander oder drei, vier oder sechs rund um den Stern. Der Computer kann jeden freien Platz übernehmen.",
+    "Tippe eine deiner Kugeln an und dann ein markiertes Loch. Eine Kugel geht einen Schritt in ein Nachbarloch oder springt über eine Kugel direkt neben ihr in das freie Loch unmittelbar dahinter. Im selben Zug kann sie in jede Richtung weiterspringen.",
+    "Bring alle deine Kugeln in die Ecke gegenüber deiner eigenen. Wer diese Ecke zuerst füllt, gewinnt."
+  ],
+  "example": "Neben deiner Kugel liegt eine andere, und das Loch dahinter ist frei, also kann sie springen. Landet sie neben einer dritten Kugel mit freiem Loch dahinter, kann sie noch einmal springen. Eine Reihe von Kugeln mit Lücken dazwischen wirkt wie eine Leiter und kann eine Kugel über den ganzen Stern tragen.",
+  "faqs": [
+    {
+      "q": "Darf ich über meine eigenen Kugeln springen?",
+      "a": "Ja, über deine eigenen und über alle anderen. Geschlagen wird nichts: Jede Kugel bleibt auf dem Brett."
+    },
+    {
+      "q": "Was sind weite Sprünge?",
+      "a": "Mit weiten Sprüngen darf eine Kugel auch über eine Kugel springen, die in gerader Linie weiter entfernt liegt. Sie landet genauso weit dahinter, und alle anderen Löcher auf dem Weg müssen frei sein. Die Partien sind schneller und die Züge schwerer vorauszusehen."
+    },
+    {
+      "q": "Was ist das kurze Spiel?",
+      "a": "Es wird auf einem kleineren Stern mit je 6 statt 10 Kugeln gespielt. Es braucht etwa halb so viele Züge, und auf einem kleinen Handy sind die Löcher größer."
+    },
+    {
+      "q": "Was, wenn jemand eine Kugel in meiner Zielecke stehen lässt?",
+      "a": "Ab Zug 31 (im kurzen Spiel ab Zug 21) gewinnst du auch, wenn deine Zielecke voll ist und mindestens eine Kugel darin dir gehört. So kann dich niemand blockieren, indem er zu Hause bleibt."
+    },
+    {
+      "q": "Wie spiele ich per Link gegen einen Freund?",
+      "a": "Wähle zwei Spieler und Per Link. Mach deinen Zug, tippe auf Zug senden und teile den Link. Dein Freund öffnet ihn, zieht und schickt einen neuen Link zurück. Die Züge stecken im Link, ihr braucht also keine Konten und müsst nicht gleichzeitig online sein."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien aus Partien zu zweit gegen den Computer, und zwar in diesem Browser. Wenn du eine unfertige Partie zu zweit nach fünf oder mehr eigenen Zügen verlässt, endet die aktuelle Siegesserie."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "turn": "Zug",
+    "winner": "Gewonnen:",
+    "draw": "Unentschieden.",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Halma",
+    "boardLabel": "Sternhalma-Brett",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "byLink": "Per Link",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "undo": "Rückgängig",
+    "you": "Du",
+    "friend": "Freund",
+    "sendMove": "Zug senden",
+    "waiting": "Sende diesen Zug und warte dann auf den Link deines Freundes.",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "players": "Spieler",
+    "people": "Personen an diesem Handy",
+    "red": "Rot",
+    "blue": "Blau",
+    "yellow": "Gelb",
+    "green": "Grün",
+    "purple": "Lila",
+    "white": "Weiß",
+    "rules": "Regeln",
+    "standard": "10 Kugeln",
+    "quick": "Kurzes Spiel, 6 Kugeln",
+    "leap": "10 Kugeln, weite Sprünge",
+    "hopHint": "Geh einen Schritt oder springe über Kugeln",
+    "leapHint": "Geh einen Schritt oder springe über eine Kugel in beliebigem Abstand"
+  }
+}

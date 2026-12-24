@@ -1,0 +1,90 @@
+{
+  "name": "Kinaschack",
+  "categoryName": "Spel för två",
+  "title": "Kinaschack online | Mot datorn eller för 2–6 spelare",
+  "summary": "Hoppa med dina kulor över stjärnan: mot datorn, på en mobil eller via länk.",
+  "description": "Spela kinaschack 2, 3, 4 eller 6 spelare mot datorn eller på en mobil, eller skicka dragen till en kompis som länkar. Även korta partier och långa hopp. Inget konto.",
+  "keywords": "kinaschack, kinaschack online, kinaschack 2 spelare, kinaschack mot datorn, spela kinaschack",
+  "steps": [
+    "Välj hur många som spelar: två mot varandra, eller tre, fyra eller sex runt stjärnan. Datorn kan ta vilken ledig plats som helst.",
+    "Tryck på en av dina kulor och sedan på ett markerat hål. En kula går ett steg till ett hål intill, eller hoppar över en kula bredvid till det tomma hålet precis bakom. Den kan fortsätta hoppa under samma tur, i alla riktningar.",
+    "Flytta alla dina kulor till hörnet mitt emot ditt eget. Den som först fyller det hörnet vinner."
+  ],
+  "example": "Din kula har en annan kula bredvid sig och ett tomt hål bakom den, så den kan hoppa. Hamnar den intill en tredje kula med ett tomt hål bakom kan den hoppa igen. En rad kulor med luckor emellan fungerar som en stege och kan föra en kula över hela stjärnan.",
+  "faqs": [
+    {
+      "q": "Får jag hoppa över mina egna kulor?",
+      "a": "Ja, över dina egna och alla andras. Inga kulor slås ut: varje kula stannar kvar på brädet."
+    },
+    {
+      "q": "Vad är långa hopp?",
+      "a": "Med långa hopp kan en kula även hoppa över en kula längre bort i rak linje. Den landar lika långt bakom den kulan, och alla andra hål på vägen måste vara tomma. Partierna går snabbare och dragen är svårare att förutse."
+    },
+    {
+      "q": "Vad är det korta spelet?",
+      "a": "Det spelas på en mindre stjärna med 6 kulor var i stället för 10. Det tar ungefär hälften så många drag, och hålen blir större på en liten mobil."
+    },
+    {
+      "q": "Vad händer om någon lämnar en kula i mitt hörn?",
+      "a": "Från tur 31 (tur 21 i det korta spelet) vinner du också när ditt målhörn är fullt och minst en kula där är din. Då kan ingen blockera dig genom att stanna hemma."
+    },
+    {
+      "q": "Hur spelar jag mot en kompis via länk?",
+      "a": "Välj två spelare och Via länk. Gör ditt drag, tryck på Skicka drag och dela länken. Din kompis öppnar den, gör sitt drag och skickar tillbaka en ny länk. Dragen följer med i länken, så ni behöver varken konton eller vara uppkopplade samtidigt."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Bara dina inställningar och dina segersviter i partier för två mot datorn, i den här webbläsaren. Om du lämnar ett oavslutat parti för två efter fem eller fler egna drag bryts den nuvarande segersviten."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "processedLocally": "Spelet stannar på den här enheten.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Oavgjort.",
+    "newGame": "Nytt spel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "gameName": "Kinaschack",
+    "boardLabel": "Bräde för kinaschack",
+    "opponent": "Motståndare",
+    "computer": "Datorn",
+    "onePhone": "En mobil",
+    "byLink": "Via länk",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "undo": "Ångra",
+    "you": "Du",
+    "friend": "Kompis",
+    "sendMove": "Skicka drag",
+    "waiting": "Skicka draget och vänta sedan på kompisens länk.",
+    "streak": "Segersvit",
+    "best": "Bästa",
+    "players": "Spelare",
+    "people": "Personer vid den här mobilen",
+    "red": "Röd",
+    "blue": "Blå",
+    "yellow": "Gul",
+    "green": "Grön",
+    "purple": "Lila",
+    "white": "Vit",
+    "rules": "Regler",
+    "standard": "10 kulor",
+    "quick": "Kort spel, 6 kulor",
+    "leap": "10 kulor, långa hopp",
+    "hopHint": "Gå ett steg eller hoppa över kulor",
+    "leapHint": "Gå ett steg eller hoppa över en kula på valfritt avstånd"
+  }
+}

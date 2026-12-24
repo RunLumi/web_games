@@ -273,7 +273,8 @@ test('two phones finish a small game by sending links', async ({ browser, baseUR
       dark === light ? 'tie' : side === winnerOf(game) ? 'Wins: You' : 'Wins: Friend';
     await expect(status(phones[last - 1].page)).toContainText(resultFor(last));
     await expect(status(other)).toContainText(resultFor(3 - last));
-    expect(requests.filter((sent) => sent.includes('v1.'))).toEqual([]);
+    // A game in a request. A script whose hashed name ends in v1 is not one.
+    expect(requests.filter((sent) => /v1\.(?!js|css)/.test(sent))).toEqual([]);
     expect(errors.flat()).toEqual([]);
   } finally {
     for (const { context } of phones) await context.close();

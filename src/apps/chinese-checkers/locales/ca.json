@@ -1,0 +1,90 @@
+{
+  "name": "Dames xineses",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Dames xineses en línia | Contra l'ordinador, 2–6 jugadors",
+  "summary": "Salta amb les peces per l'estrella: contra l'ordinador, en un mòbil o per enllaç.",
+  "description": "Juga a les dames xineses amb 2, 3, 4 o 6 jugadors contra l'ordinador o en un sol mòbil, o envia jugades a un amic amb enllaços. Partides curtes i salts llargs. Sense compte.",
+  "keywords": "dames xineses, dames xineses en línia, dames xineses contra l'ordinador, dames xineses 2 jugadors, joc de les dames xineses",
+  "steps": [
+    "Trieu quants jugueu: dos cara a cara, o tres, quatre o sis al voltant de l'estrella. L'ordinador pot ocupar qualsevol lloc lliure.",
+    "Toca una de les teves peces i després un forat marcat. La peça fa un pas fins a un forat del costat, o salta per damunt d'una peça veïna fins al forat buit que hi ha just darrere. Pot continuar saltant en el mateix torn, en qualsevol direcció.",
+    "Porta totes les teves peces a la punta oposada a la teva. Guanya el primer jugador que ompli aquesta punta."
+  ],
+  "example": "La teva peça en té una altra al costat i un forat buit al darrere d'aquesta, així que pot saltar. Si cau al costat d'una tercera peça amb un forat buit darrere, pot tornar a saltar. Una filera de peces amb espais entremig fa d'escala i pot portar una peça d'una banda a l'altra de l'estrella.",
+  "faqs": [
+    {
+      "q": "Puc saltar per damunt de les meves pròpies peces?",
+      "a": "Sí, per damunt de les teves i de les de tothom. No es captura res: totes les peces continuen al tauler."
+    },
+    {
+      "q": "Què són els salts llargs?",
+      "a": "Amb els salts llargs, una peça també pot saltar per damunt d'una altra que sigui més lluny en línia recta. Cau a la mateixa distància a l'altra banda, i tots els altres forats del recorregut han d'estar buits. Les partides són més ràpides i les jugades, més difícils de preveure."
+    },
+    {
+      "q": "Què és la partida curta?",
+      "a": "Fa servir una estrella més petita, amb 6 peces per jugador en lloc de 10. Dura més o menys la meitat de jugades i els forats es veuen més grans en un mòbil petit."
+    },
+    {
+      "q": "Què passa si algú deixa una peça a la meva punta?",
+      "a": "A partir del torn 31 (torn 21 a la partida curta), també guanyes quan la teva punta de destinació és plena i almenys una de les peces que hi ha és teva. Així ningú no et pot bloquejar quedant-se a casa."
+    },
+    {
+      "q": "Com puc jugar amb un amic mitjançant un enllaç?",
+      "a": "Tria dos jugadors i «Per enllaç». Fes la jugada, toca «Envia jugada» i comparteix l'enllaç. El teu amic l'obre, juga i te'n torna un de nou. Les jugades viatgen dins de l'enllaç, així que no cal tenir compte ni estar connectats alhora."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries a les partides de dos contra l'ordinador, en aquest navegador. Si abandones una partida de dos sense acabar després d'haver fet cinc jugades teves o més, la ratxa actual s'acaba."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "draw": "Empat.",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Dames xineses",
+    "boardLabel": "Tauler de dames xineses",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "byLink": "Per enllaç",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "undo": "Desfés",
+    "you": "Tu",
+    "friend": "Amic",
+    "sendMove": "Envia jugada",
+    "waiting": "Envia aquesta jugada i espera l'enllaç del teu amic.",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "players": "Jugadors",
+    "people": "Persones en aquest mòbil",
+    "red": "Vermell",
+    "blue": "Blau",
+    "yellow": "Groc",
+    "green": "Verd",
+    "purple": "Lila",
+    "white": "Blanc",
+    "rules": "Regles",
+    "standard": "10 peces",
+    "quick": "Partida curta, 6 peces",
+    "leap": "10 peces, salts llargs",
+    "hopHint": "Fes un pas o salta per damunt de peces",
+    "leapHint": "Fes un pas o salta una peça a qualsevol distància"
+  }
+}

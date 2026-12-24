@@ -1,0 +1,90 @@
+{
+  "name": "Damas chinas",
+  "categoryName": "Juegos para dos",
+  "title": "Damas chinas online | Contra la computadora y de 2 a 6 jugadores",
+  "summary": "Cruza la estrella saltando con tus canicas: con la computadora, en un teléfono o por enlace.",
+  "description": "Juega damas chinas de 2, 3, 4 o 6 jugadores contra la computadora o en un solo teléfono, o manda jugadas a un amigo por enlace. Hay juego corto y saltos largos. Sin cuenta.",
+  "keywords": "damas chinas, damas chinas online, damas chinas contra la computadora, damas chinas 2 jugadores, juego de damas chinas gratis",
+  "steps": [
+    "Elijan cuántos juegan: dos frente a frente, o tres, cuatro o seis alrededor de la estrella. La computadora puede tomar cualquier lugar libre.",
+    "Toca una de tus canicas y luego un hoyo marcado. Una canica da un paso al hoyo de al lado, o salta sobre una canica vecina y cae en el hoyo vacío que está justo detrás. Puede seguir saltando en el mismo turno, en cualquier dirección.",
+    "Lleva todas tus canicas al pico opuesto al tuyo. Gana el primer jugador que llene ese pico."
+  ],
+  "example": "Tu canica tiene otra al lado y un hoyo vacío detrás de esa, así que puede saltar. Si cae junto a una tercera canica con un hoyo vacío detrás, puede saltar otra vez. Una fila de canicas con huecos entre ellas sirve como escalera y puede llevar una canica por toda la estrella.",
+  "faqs": [
+    {
+      "q": "¿Puedo saltar sobre mis propias canicas?",
+      "a": "Sí, sobre las tuyas y sobre las de los demás. No se captura nada: todas las canicas se quedan en el tablero."
+    },
+    {
+      "q": "¿Qué son los saltos largos?",
+      "a": "Con saltos largos, una canica también puede saltar sobre otra que esté más lejos en línea recta. Cae a la misma distancia del otro lado, y todos los demás hoyos del camino deben estar vacíos. Los juegos son más rápidos y las jugadas, más difíciles de anticipar."
+    },
+    {
+      "q": "¿Qué es el juego corto?",
+      "a": "Usa una estrella más chica, con 6 canicas por jugador en vez de 10. Toma más o menos la mitad de jugadas y los hoyos se ven más grandes en un teléfono pequeño."
+    },
+    {
+      "q": "¿Qué pasa si alguien deja una canica en mi pico?",
+      "a": "A partir del turno 31 (turno 21 en el juego corto), también ganas cuando tu pico de meta está lleno y al menos una de esas canicas es tuya. Así nadie puede bloquearte quedándose en casa."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Elige dos jugadores y Por enlace. Haz tu jugada, toca Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas viajan dentro del enlace, así que no necesitan cuentas ni estar conectados al mismo tiempo."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tus ajustes y tus rachas ganadoras en los juegos de dos contra la computadora, en este navegador. Si dejas sin terminar un juego de dos después de haber hecho cinco o más jugadas propias, se termina tu racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Damas chinas",
+    "boardLabel": "Tablero de damas chinas",
+    "opponent": "Rival",
+    "computer": "Computadora",
+    "onePhone": "Un teléfono",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha ganadora",
+    "best": "Récord",
+    "players": "Jugadores",
+    "people": "Personas en este teléfono",
+    "red": "Rojo",
+    "blue": "Azul",
+    "yellow": "Amarillo",
+    "green": "Verde",
+    "purple": "Morado",
+    "white": "Blanco",
+    "rules": "Reglas",
+    "standard": "10 canicas",
+    "quick": "Juego corto, 6 canicas",
+    "leap": "10 canicas, saltos largos",
+    "hopHint": "Da un paso o salta sobre canicas",
+    "leapHint": "Da un paso o salta una canica a cualquier distancia"
+  }
+}

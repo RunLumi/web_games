@@ -1,0 +1,90 @@
+{
+  "name": "Dames chinoises",
+  "categoryName": "Jeux à deux",
+  "title": "Dames chinoises en ligne | Contre l’ordinateur, 2 à 6 joueurs",
+  "summary": "Faites sauter vos pions à travers l’étoile : contre l’ordinateur, sur un téléphone ou par lien.",
+  "description": "Jouez aux dames chinoises à 2, 3, 4 ou 6, contre l’ordinateur ou sur un seul téléphone, ou par lien avec un ami. Partie courte et sauts longs aussi. Sans compte.",
+  "keywords": "dames chinoises, dames chinoises en ligne, dames chinoises contre l’ordinateur, dames chinoises à 2, jeu de dames chinoises gratuit",
+  "steps": [
+    "Choisissez le nombre de joueurs : deux face à face, ou trois, quatre ou six autour de l’étoile. L’ordinateur peut prendre n’importe quelle place libre.",
+    "Touchez l’un de vos pions, puis un trou marqué. Un pion avance d’un pas vers un trou voisin, ou saute par-dessus un pion voisin pour atterrir dans le trou vide juste derrière. Il peut continuer à sauter pendant le même tour, dans n’importe quelle direction.",
+    "Amenez tous vos pions dans la branche opposée à la vôtre. Le premier joueur qui la remplit gagne."
+  ],
+  "example": "Votre pion a un autre pion à côté de lui et un trou vide derrière celui-ci : il peut donc sauter. S’il atterrit près d’un troisième pion suivi d’un trou vide, il peut sauter de nouveau. Une rangée de pions espacés fonctionne comme une échelle et peut faire traverser toute l’étoile à un pion.",
+  "faqs": [
+    {
+      "q": "Puis-je sauter par-dessus mes propres pions ?",
+      "a": "Oui, par-dessus les vôtres comme par-dessus ceux des autres. Rien n’est pris : tous les pions restent sur le plateau."
+    },
+    {
+      "q": "Que sont les sauts longs ?",
+      "a": "Avec les sauts longs, un pion peut aussi sauter par-dessus un pion plus éloigné en ligne droite. Il atterrit à la même distance de l’autre côté, et tous les autres trous du trajet doivent être vides. Les parties sont plus rapides et les coups plus difficiles à prévoir."
+    },
+    {
+      "q": "Qu’est-ce que la partie courte ?",
+      "a": "Elle utilise une étoile plus petite, avec 6 pions chacun au lieu de 10. Elle demande environ deux fois moins de coups, et les trous sont plus grands sur un petit téléphone."
+    },
+    {
+      "q": "Et si quelqu’un laisse un pion dans ma branche ?",
+      "a": "À partir du tour 31 (tour 21 en partie courte), vous gagnez aussi quand votre branche d’arrivée est pleine et qu’au moins un des pions qui s’y trouvent est à vous. Personne ne peut donc vous bloquer en restant chez soi."
+    },
+    {
+      "q": "Comment jouer avec un ami par lien ?",
+      "a": "Choisissez deux joueurs et Par lien. Jouez votre coup, touchez Envoyer le coup et partagez le lien. Votre ami l’ouvre, joue et vous renvoie un nouveau lien. Les coups voyagent dans le lien : pas besoin de compte ni d’être connectés en même temps."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Uniquement vos réglages et vos séries de victoires dans les parties à deux contre l’ordinateur, dans ce navigateur. Quitter une partie à deux inachevée après avoir joué cinq coups ou plus met fin à la série en cours."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "turn": "Tour",
+    "winner": "Gagne :",
+    "draw": "Égalité.",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "gameName": "Dames chinoises",
+    "boardLabel": "Plateau de dames chinoises",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "byLink": "Par lien",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "undo": "Annuler",
+    "you": "Vous",
+    "friend": "Ami",
+    "sendMove": "Envoyer le coup",
+    "waiting": "Envoyez ce coup, puis attendez le lien de votre ami.",
+    "streak": "Série de victoires",
+    "best": "Record",
+    "players": "Joueurs",
+    "people": "Personnes sur ce téléphone",
+    "red": "Rouge",
+    "blue": "Bleu",
+    "yellow": "Jaune",
+    "green": "Vert",
+    "purple": "Violet",
+    "white": "Blanc",
+    "rules": "Règles",
+    "standard": "10 pions",
+    "quick": "Partie courte, 6 pions",
+    "leap": "10 pions, sauts longs",
+    "hopHint": "Avancez d’un pas ou sautez des pions",
+    "leapHint": "Avancez d’un pas ou sautez un pion à n’importe quelle distance"
+  }
+}

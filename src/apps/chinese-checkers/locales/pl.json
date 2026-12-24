@@ -1,0 +1,90 @@
+{
+  "name": "Chińskie warcaby",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Chińskie warcaby online | Z komputerem lub dla 2–6 graczy",
+  "summary": "Skacz pionkami przez gwiazdę: z komputerem, na jednym telefonie lub przez link.",
+  "description": "Chińskie warcaby dla 2, 3, 4 lub 6 graczy: z komputerem, na jednym telefonie albo ruchami w linkach. Jest też krótka gra i dalekie skoki. Bez konta.",
+  "keywords": "chińskie warcaby, chińskie warcaby online, chińskie warcaby dla 2 osób, chińskie warcaby z komputerem, halma online",
+  "steps": [
+    "Wybierz liczbę graczy: dwóch naprzeciw siebie albo trzech, czterech lub sześciu wokół gwiazdy. Komputer może zająć każde wolne miejsce.",
+    "Dotknij swojego pionka, a potem zaznaczonego dołka. Pionek robi krok do sąsiedniego dołka albo przeskakuje sąsiedni pionek do pustego dołka tuż za nim. W tej samej kolejce może skakać dalej, w dowolnym kierunku.",
+    "Przeprowadź wszystkie swoje pionki do rogu naprzeciwko własnego. Wygrywa ten, kto pierwszy zapełni ten róg."
+  ],
+  "example": "Obok Twojego pionka stoi inny, a dołek za nim jest pusty, więc możesz skoczyć. Jeśli po skoku obok stoi trzeci pionek z pustym dołkiem za nim, możesz skoczyć znowu. Rząd pionków z przerwami działa jak drabina i może przenieść pionek przez całą gwiazdę.",
+  "faqs": [
+    {
+      "q": "Czy mogę przeskakiwać własne pionki?",
+      "a": "Tak, własne i cudze. Nic nie jest zbijane: wszystkie pionki zostają na planszy."
+    },
+    {
+      "q": "Czym są dalekie skoki?",
+      "a": "Przy dalekich skokach pionek może przeskoczyć także pionek stojący dalej w linii prostej. Ląduje tak samo daleko za nim, a wszystkie pozostałe dołki po drodze muszą być puste. Gry są szybsze, a ruchy trudniej przewidzieć."
+    },
+    {
+      "q": "Czym jest krótka gra?",
+      "a": "Toczy się na mniejszej gwieździe, z 6 pionkami zamiast 10. Wymaga około dwa razy mniej ruchów, a dołki są większe na małym telefonie."
+    },
+    {
+      "q": "Co, jeśli ktoś zostawi pionek w moim rogu?",
+      "a": "Od 31. ruchu (w krótkiej grze od 21.) wygrywasz także wtedy, gdy Twój docelowy róg jest pełny i co najmniej jeden pionek w nim jest Twój. Nikt więc nie zablokuje Cię, zostając w domu."
+    },
+    {
+      "q": "Jak grać ze znajomym przez link?",
+      "a": "Wybierz dwóch graczy i Przez link. Wykonaj ruch, dotknij Wyślij ruch i udostępnij link. Znajomy otwiera go, gra i odsyła nowy link. Ruchy są zapisane w linku, więc nie potrzebujecie kont ani nie musicie być online w tym samym czasie."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko Twoje ustawienia i serie zwycięstw w grach we dwoje z komputerem, w tej przeglądarce. Opuszczenie nieukończonej gry dla dwóch po wykonaniu co najmniej pięciu własnych ruchów przerywa bieżącą serię zwycięstw."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "turn": "Ruch",
+    "winner": "Wygrywa:",
+    "draw": "Remis.",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "gameName": "Chińskie warcaby",
+    "boardLabel": "Plansza do chińskich warcabów",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "byLink": "Przez link",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "undo": "Cofnij",
+    "you": "Ty",
+    "friend": "Znajomy",
+    "sendMove": "Wyślij ruch",
+    "waiting": "Wyślij ten ruch i poczekaj na link od znajomego.",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord",
+    "players": "Gracze",
+    "people": "Osoby przy tym telefonie",
+    "red": "Czerwone",
+    "blue": "Niebieskie",
+    "yellow": "Żółte",
+    "green": "Zielone",
+    "purple": "Fioletowe",
+    "white": "Białe",
+    "rules": "Zasady",
+    "standard": "10 pionków",
+    "quick": "Krótka gra, 6 pionków",
+    "leap": "10 pionków, dalekie skoki",
+    "hopHint": "Zrób krok albo przeskakuj pionki",
+    "leapHint": "Zrób krok albo przeskocz pionek w dowolnej odległości"
+  }
+}

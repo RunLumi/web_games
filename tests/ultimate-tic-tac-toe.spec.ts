@@ -207,7 +207,8 @@ test('two phones finish a game by sending links', async ({ browser, baseURL }) =
     await second.page.goto('about:blank');
     await open(second.page, path + hash);
     await expect(status(second.page)).toContainText('Wins: Friend');
-    expect(requests.filter((sent) => sent.includes('v1.'))).toEqual([]);
+    // A game in a request. A script whose hashed name ends in v1 is not one.
+    expect(requests.filter((sent) => /v1\.(?!js|css)/.test(sent))).toEqual([]);
     expect(errors.flat()).toEqual([]);
   } finally {
     await first.context.close();

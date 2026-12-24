@@ -1,0 +1,90 @@
+{
+  "name": "Čínská dáma",
+  "categoryName": "Hry pro dva",
+  "title": "Čínská dáma online | Proti počítači nebo pro 2–6 hráčů",
+  "summary": "Skákejte kuličkami přes hvězdu: s počítačem, na jednom telefonu nebo přes odkaz.",
+  "description": "Čínská dáma pro 2, 3, 4 nebo 6 hráčů: proti počítači, na jednom telefonu nebo tahy přes odkazy. Nabízí i krátkou hru a dlouhé skoky. Bez účtu.",
+  "keywords": "čínská dáma, čínská dáma online, čínská dáma pro dva, čínská dáma proti počítači, halma online",
+  "steps": [
+    "Vyberte, kolik vás bude hrát: dva proti sobě, nebo tři, čtyři či šest kolem hvězdy. Kterékoli volné místo může obsadit počítač.",
+    "Klepněte na svou kuličku a potom na vyznačený důlek. Kulička udělá krok do sousedního důlku, nebo přeskočí sousední kuličku do volného důlku hned za ní. V témže tahu může skákat dál, kterýmkoli směrem.",
+    "Dostaňte všechny své kuličky do rohu naproti vlastnímu. Vyhrává hráč, který tento roh zaplní jako první."
+  ],
+  "example": "Vedle vaší kuličky stojí další a důlek za ní je volný, takže můžete skočit. Pokud po skoku stojíte vedle třetí kuličky s volným důlkem za ní, můžete skočit znovu. Řada kuliček s mezerami funguje jako žebřík a může přenést kuličku přes celou hvězdu.",
+  "faqs": [
+    {
+      "q": "Smím přeskakovat vlastní kuličky?",
+      "a": "Ano, vlastní i cizí. Nic se nebere: všechny kuličky zůstávají na desce."
+    },
+    {
+      "q": "Co jsou dlouhé skoky?",
+      "a": "Při dlouhých skocích může kulička přeskočit i kuličku, která je dál v přímém směru. Dopadne stejně daleko za ni a všechny ostatní důlky po cestě musí být volné. Hry jsou rychlejší a tahy se hůř předvídají."
+    },
+    {
+      "q": "Co je krátká hra?",
+      "a": "Hraje se na menší hvězdě se 6 kuličkami místo 10. Zabere zhruba o polovinu méně tahů a důlky jsou na malém telefonu větší."
+    },
+    {
+      "q": "Co když někdo nechá kuličku v mém rohu?",
+      "a": "Od 31. tahu (v krátké hře od 21.) vyhrajete i tehdy, když je váš cílový roh plný a aspoň jedna kulička v něm je vaše. Nikdo vás tedy nezablokuje tím, že zůstane doma."
+    },
+    {
+      "q": "Jak hrát s kamarádem přes odkaz?",
+      "a": "Vyberte dva hráče a „Přes odkaz“. Udělejte tah, klepněte na „Poslat tah“ a sdílejte odkaz. Kamarád ho otevře, zahraje a pošle zpět nový. Tahy se přenášejí přímo v odkazu, takže nepotřebujete účty ani být online ve stejnou chvíli."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Jen vaše nastavení a série výher ve hrách dvou hráčů proti počítači, a to v tomto prohlížeči. Když opustíte nedohranou hru pro dva po pěti nebo více vlastních tazích, aktuální série výher skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "processedLocally": "Hra zůstává v tomto zařízení.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Tah",
+    "winner": "Vyhrává:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Čínská dáma",
+    "boardLabel": "Deska na čínskou dámu",
+    "opponent": "Soupeř",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Přes odkaz",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "undo": "Zpět",
+    "you": "Vy",
+    "friend": "Kamarád",
+    "sendMove": "Poslat tah",
+    "waiting": "Pošlete tento tah a počkejte na kamarádův odkaz.",
+    "streak": "Série výher",
+    "best": "Rekord",
+    "players": "Hráči",
+    "people": "Lidé u tohoto telefonu",
+    "red": "Červení",
+    "blue": "Modří",
+    "yellow": "Žlutí",
+    "green": "Zelení",
+    "purple": "Fialoví",
+    "white": "Bílí",
+    "rules": "Pravidla",
+    "standard": "10 kuliček",
+    "quick": "Krátká hra, 6 kuliček",
+    "leap": "10 kuliček, dlouhé skoky",
+    "hopHint": "Udělejte krok, nebo přeskakujte kuličky",
+    "leapHint": "Udělejte krok, nebo přeskočte kuličku v libovolné vzdálenosti"
+  }
+}
