@@ -1,0 +1,91 @@
+{
+  "name": "Laivų mūšis",
+  "categoryName": "Žaidimai dviem",
+  "title": "Laivų mūšis internete: prieš kompiuterį ar dviese telefone",
+  "summary": "Paslėpk laivus ir nuskandink priešo laivyną: prieš kompiuterį ar draugą viename telefone.",
+  "description": "Žaisk laivų mūšį nemokamai: paslėpk laivus ir nuskandink priešo laivyną. Trys kompiuterio lygiai arba dviese telefone. 5 ar 10 laivų, salvė, maža lenta.",
+  "keywords": "laivų mūšis, laivų mūšis internete, laivų mūšis dviese, laivų mūšis prieš kompiuterį, jūrų mūšis žaidimas",
+  "steps": [
+    "Pasirink varžovą: kompiuterį arba draugą šiame telefone.",
+    "Tavo laivai jau išdėstyti. Vilk laivą, kad perkeltum, bakstelėk, kad pasuktum, arba sumaišyk visus. Tada spausk „Pradėti“.",
+    "Bakstelėk priešo jūros langelį ir šauk. Kryžiukas reiškia pataikymą, taškas – šūvį pro šalį. Laimi tas, kas pirmas nuskandina visus laivus."
+  ],
+  "example": "Pataikei į laivą 4 eilutės 5 stulpelyje, o 4 eilutės 6 stulpelyje prašovei. Laivas turi tęstis nuo pataikymo į kairę, aukštyn arba žemyn, tad šaudyk ten, kol jį nuskandinsi.",
+  "faqs": [
+    {
+      "q": "Kokie yra keturi taisyklių rinkiniai?",
+      "a": "5 laivai: vienas šūvis per ėjimą. 10 laivų: pataikius šaunama dar kartą, o laivai nesiliečia. Salvė: po šūvį už kiekvieną dar nenuskandintą tavo laivą. Maža lenta: 8 × 8 langelių, 4 laivai, pataikius šaunama dar kartą."
+    },
+    {
+      "q": "Ar laivai gali liestis?",
+      "a": "Žaidžiant 10 laivų, jie negali liestis net kampais, todėl langeliai aplink nuskandintą laivą pažymimi kaip tušti. Pagal kitas taisykles liestis galima."
+    },
+    {
+      "q": "Kaip dviese žaisti viename telefone?",
+      "a": "Kiekvienas žaidėjas slapta išdėsto laivus. Po kiekvieno ėjimo spausk „Paslėpti ir perduoti“. Ekrane laivų nematyti, kol kitas žaidėjas nepasiruošęs."
+    },
+    {
+      "q": "Ar kompiuteris sukčiauja?",
+      "a": "Ne. Jis žino tik tai, ką jo vietoje žinotum tu: savo pataikymus, šūvius pro šalį ir nuskandintus laivus. Lygiu „Sunkus“ jis šaudo ten, kur dar gali būti daugiausia laivų."
+    },
+    {
+      "q": "Kas yra bendrinamame iššūkyje?",
+      "a": "Įveikęs kompiuterį gali pasidalyti nuoroda. Draugas ieško to paties paslėpto kompiuterio laivyno ir bando apsieiti mažesniu šūvių skaičiumi. Nuorodoje yra taisyklės, tavo šūvių skaičius ir to laivyno kodas, bet niekada ne tavo laivai."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Tik nustatymus ir pergalių prieš kompiuterį serijas šioje naršyklėje. Palikus nebaigtą partiją po penkių ar daugiau savo šūvių, dabartinė serija nutrūksta."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "processedLocally": "Žaidimas lieka šiame įrenginyje.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "turn": "Ėjimas",
+    "winner": "Laimi:",
+    "newGame": "Naujas žaidimas",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "gameName": "Laivų mūšis",
+    "boardLabel": "Laivų mūšis",
+    "opponent": "Varžovas",
+    "computer": "Kompiuteris",
+    "onePhone": "1 telefonas",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "you": "Tu",
+    "streak": "Pergalių serija",
+    "best": "Rekordas",
+    "rules": "Taisyklės",
+    "start": "Pradėti",
+    "player": "Žaidėjas",
+    "hideAndPass": "Paslėpti ir perduoti",
+    "enemySea": "Priešo jūra",
+    "mySea": "Mano laivai",
+    "five": "5 laivai",
+    "ten": "10 laivų, pataikei – dar šūvis",
+    "salvo": "5 laivai, salvė",
+    "small": "4 laivai, maža lenta",
+    "shuffle": "Maišyti",
+    "placeHint": "Vilk – perkelsi, bakstelėk – pasuksi",
+    "fireHint": "Bakstelėk langelį",
+    "hit": "Pataikyta!",
+    "miss": "Pro šalį",
+    "sunk": "Nuskandinta!",
+    "shots": "Šūviai",
+    "shotsLeft": "Liko šūvių",
+    "target": "Reikia viršyti",
+    "passTo": "Perduok telefoną:",
+    "showSea": "Rodyti laivus"
+  }
+}

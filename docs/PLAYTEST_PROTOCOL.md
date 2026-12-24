@@ -28,6 +28,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Mancala                     | Play one game to a result; then try a few moves in avalanche mode.               |
 | Checkers                    | Play one game to a result with the rules you know; say if a rule surprised you.  |
 | Nine Men's Morris           | Play one game to a result; say when you first understood what a mill does.       |
+| Sea Battle                  | Two people share one phone to a result; say if you ever saw the other ships.     |
 
 ## Phone checks
 

@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Sea battle, the fourteenth game
+
+- Added `sea-battle` (G137 and G302): against the computer (three levels) or for two on one phone behind a privacy screen, with 5 ships, 10 ships that never touch, a salvo, or a small 8 × 8 sea. Pages in Russian, Ukrainian, Polish and other languages where that is the usual game start with 10 ships.
+- The computer is given only what a player in its place can see. A test shows that two fleets the shots have missed look the same to it.
+- There are no turn-by-turn links: a link would show the sender's ships. After a win a link carries the rules, the seed of the computer's fleet and the number of shots.
+- On a 320 px phone a square of the 10 × 10 sea is about 31 px wide, below the 44 px target.
+- Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
 ## 2026-12-24 — Nine men's morris, the thirteenth game
 
 - Added `nine-mens-morris` (G115 and G319): against the computer (three levels), on one phone, or turn by turn through links, with 9 pieces (with or without flying), 6 pieces on a small board, or 12 pieces with diagonal lines, as in Morabaraba. The Zulu page starts with 12 pieces.

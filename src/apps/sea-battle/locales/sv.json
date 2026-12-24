@@ -1,0 +1,91 @@
+{
+  "name": "Sänka skepp",
+  "categoryName": "Spel för två",
+  "title": "Sänka skepp online | Mot datorn eller två på en mobil",
+  "summary": "Göm dina skepp och sänk den andra flottan: mot datorn eller en vän på samma mobil.",
+  "description": "Spela Sänka skepp gratis: göm dina skepp och sänk den andra flottan. Möt datorn på tre nivåer eller dela en mobil. 5 eller 10 skepp, salva eller liten plan.",
+  "keywords": "sänka skepp, sänka skepp online, sänka skepp 2 spelare, sänka skepp mot datorn, sänka skepp spel",
+  "steps": [
+    "Välj motståndare: datorn eller en vän på den här mobilen.",
+    "Dina skepp är redan utplacerade. Dra ett skepp för att flytta det, tryck på det för att vrida det eller blanda om alla. Tryck sedan på Starta.",
+    "Tryck på en ruta i det andra havet för att skjuta. Ett kryss är en träff, en prick är en miss. Den som först sänker alla skepp vinner."
+  ],
+  "example": "Du träffar ett skepp på rad 4, kolumn 5, och missar på rad 4, kolumn 6. Skeppet måste fortsätta åt vänster, uppåt eller nedåt från träffen, så skjut där härnäst tills det sjunker.",
+  "faqs": [
+    {
+      "q": "Vilka är de fyra regelvarianterna?",
+      "a": "5 skepp: ett skott per tur. 10 skepp: en träff ger ett nytt skott och skeppen rör aldrig vid varandra. Salva: ett skott för vart och ett av dina skepp som ännu flyter. Liten plan: 8 × 8 rutor, 4 skepp och en träff ger ett nytt skott."
+    },
+    {
+      "q": "Får skeppen ligga intill varandra?",
+      "a": "Med 10 skepp får de inte röra vid varandra, inte ens i ett hörn, så rutorna runt ett sänkt skepp markeras som tomma åt dig. Med de andra reglerna får de ligga intill varandra."
+    },
+    {
+      "q": "Hur spelar två personer på en mobil?",
+      "a": "Varje spelare placerar ut sina skepp i hemlighet. Efter varje tur trycker du på ”Göm och skicka”. Då visar skärmen inga skepp förrän den andra spelaren är redo."
+    },
+    {
+      "q": "Fuskar datorn?",
+      "a": "Nej. Den vet bara det du skulle veta i dess ställe: sina egna träffar, missar och sänkta skepp. På Svår skjuter den där flest skepp fortfarande kan ligga."
+    },
+    {
+      "q": "Vad finns i en delad utmaning?",
+      "a": "Efter en vinst mot datorn kan du dela en länk. Din vän letar efter samma gömda datorflotta och försöker klara det på färre skott. Länken innehåller reglerna, antalet skott och koden för den flottan, aldrig dina egna skepp."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Bara dina inställningar och dina segersviter mot datorn, i den här webbläsaren. Om du lämnar ett oavslutat parti efter fem eller fler egna skott bryts den pågående sviten."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "processedLocally": "Spelet stannar på den här enheten.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "newGame": "Nytt spel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "gameName": "Sänka skepp",
+    "boardLabel": "Sänka skepp",
+    "opponent": "Motståndare",
+    "computer": "Datorn",
+    "onePhone": "En mobil",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "you": "Du",
+    "streak": "Segersvit",
+    "best": "Bästa",
+    "rules": "Regler",
+    "start": "Starta",
+    "player": "Spelare",
+    "hideAndPass": "Göm och skicka",
+    "enemySea": "Andra havet",
+    "mySea": "Mina skepp",
+    "five": "5 skepp",
+    "ten": "10 skepp, träff ger nytt skott",
+    "salvo": "5 skepp, salva",
+    "small": "4 skepp, liten plan",
+    "shuffle": "Blanda",
+    "placeHint": "Dra för att flytta, tryck för att vrida",
+    "fireHint": "Tryck på en ruta för att skjuta",
+    "hit": "Träff!",
+    "miss": "Bom",
+    "sunk": "Sänkt!",
+    "shots": "Skott",
+    "shotsLeft": "Skott kvar",
+    "target": "Skott att slå",
+    "passTo": "Ge mobilen till:",
+    "showSea": "Visa mina skepp"
+  }
+}

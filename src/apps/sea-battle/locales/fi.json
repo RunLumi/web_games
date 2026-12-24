@@ -1,0 +1,91 @@
+{
+  "name": "Laivanupotus",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Laivanupotus netissä: tietokonetta vastaan tai kaksin",
+  "summary": "Piilota laivasi ja upota vastustajan laivasto: tietokonetta tai kaveria vastaan.",
+  "description": "Pelaa laivanupotusta ilmaiseksi: piilota laivat ja upota vastustajan laivasto. Kolme tasoa tai kaksin yhdellä puhelimella. 5 tai 10 laivaa, yhteislaukaus.",
+  "keywords": "laivanupotus, laivanupotus netissä, laivanupotus kahdelle, laivanupotus tietokonetta vastaan, laivanupotus peli",
+  "steps": [
+    "Valitse vastustaja: tietokone tai kaveri tällä puhelimella.",
+    "Laivasi on jo sijoitettu. Siirrä laivaa vetämällä, käännä napauttamalla tai sekoita kaikki. Paina sitten ”Aloita”.",
+    "Ammu napauttamalla vastustajan meren ruutua. Rasti on osuma, piste on huti. Voittaja on se, joka upottaa ensin kaikki laivat."
+  ],
+  "example": "Osut laivaan rivillä 4, sarakkeessa 5 ja ammut hudin rivillä 4, sarakkeessa 6. Laivan täytyy jatkua osumasta vasemmalle, ylös tai alas, joten ammu sinne, kunnes se uppoaa.",
+  "faqs": [
+    {
+      "q": "Mitkä ovat neljä sääntövaihtoa?",
+      "a": "5 laivaa: yksi laukaus vuorolla. 10 laivaa: osumasta saa uuden laukauksen, eivätkä laivat kosketa toisiaan. Yhteislaukaus: laukaus jokaista pinnalla olevaa laivaasi kohti. Pieni lauta: 8 × 8 ruutua, 4 laivaa ja osumasta uusi laukaus."
+    },
+    {
+      "q": "Saavatko laivat koskettaa toisiaan?",
+      "a": "Kun laivoja on 10, ne eivät saa koskettaa edes kulmasta, joten upotetun laivan ympärillä olevat ruudut merkitään tyhjiksi. Muilla säännöillä kosketus on sallittu."
+    },
+    {
+      "q": "Miten kaksi pelaa yhdellä puhelimella?",
+      "a": "Kumpikin pelaaja sijoittaa laivat salassa. Paina jokaisen vuoron jälkeen ”Piilota ja siirrä eteenpäin”. Näytöllä ei näy laivoja ennen kuin toinen pelaaja on valmis."
+    },
+    {
+      "q": "Huijaako tietokone?",
+      "a": "Ei. Se tietää vain sen, minkä sinä tietäisit sen paikalla: omat osumansa, hutinsa ja upottamansa laivat. Tasolla ”Vaikea” se ampuu sinne, missä voi vielä olla eniten laivoja."
+    },
+    {
+      "q": "Mitä jaettu haaste sisältää?",
+      "a": "Voitettuasi tietokoneen voit jakaa linkin. Kaverisi etsii samaa piilotettua tietokoneen laivastoa ja yrittää selvitä vähemmillä laukauksilla. Linkissä ovat säännöt, laukaustesi määrä ja laivaston koodi, ei koskaan omia laivojasi."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetukset ja voittoputket tietokonetta vastaan tässä selaimessa. Jos jätät pelin kesken, kun olet ampunut vähintään viisi laukausta, nykyinen putki katkeaa."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Laivanupotus",
+    "boardLabel": "Laivanupotus",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "you": "Sinä",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "rules": "Säännöt",
+    "start": "Aloita",
+    "player": "Pelaaja",
+    "hideAndPass": "Piilota ja siirrä eteenpäin",
+    "enemySea": "Toinen meri",
+    "mySea": "Omat laivat",
+    "five": "5 laivaa",
+    "ten": "10 laivaa, osumasta uusi",
+    "salvo": "5 laivaa, yhteislaukaus",
+    "small": "4 laivaa, pieni lauta",
+    "shuffle": "Sekoita",
+    "placeHint": "Siirrä vetämällä, käännä napauttamalla",
+    "fireHint": "Napauta ruutua",
+    "hit": "Osuma!",
+    "miss": "Huti",
+    "sunk": "Upposi!",
+    "shots": "Laukaukset",
+    "shotsLeft": "Jäljellä",
+    "target": "Ennätys",
+    "passTo": "Anna puhelin:",
+    "showSea": "Näytä laivat"
+  }
+}

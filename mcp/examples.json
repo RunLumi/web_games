@@ -89,5 +89,13 @@
     "moves": [{ "to": 9 }, { "to": 12 }],
     "level": "medium",
     "seed": 1
+  },
+  "sea-battle": {
+    "action": "suggest",
+    "rule": "classic",
+    "misses": [0, 45],
+    "hits": [44],
+    "level": "hard",
+    "seed": 1
   }
 }

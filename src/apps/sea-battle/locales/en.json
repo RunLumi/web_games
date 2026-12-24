@@ -1,0 +1,91 @@
+{
+  "name": "Sea Battle",
+  "categoryName": "Two-player games",
+  "title": "Sea Battle Online | vs Computer or 2 Players on 1 Phone",
+  "summary": "Hide your ships and sink the other fleet: the computer or a friend on one phone.",
+  "description": "Play Sea Battle free: hide your ships and sink the other fleet. Play the computer at three levels or share one phone. 5 or 10 ships, salvo or small board.",
+  "keywords": "sea battle, sea battle online, sea battle game 2 player, sea battle vs computer, sink the ships game",
+  "steps": [
+    "Choose an opponent: the computer, or a friend on this phone.",
+    "Your ships are already placed. Drag a ship to move it, tap it to turn it, or shuffle them all. Then press Start.",
+    "Tap a square of the other sea to shoot. A cross is a hit, a dot is a miss. The first to sink every ship wins."
+  ],
+  "example": "You hit a ship at row 4, column 5, and miss at row 4, column 6. The ship must go left, up or down from the hit, so shoot there next until it sinks.",
+  "faqs": [
+    {
+      "q": "What are the four sets of rules?",
+      "a": "5 ships: one shot per turn. 10 ships: a hit gives another shot, and ships never touch. Salvo: one shot for each of your ships still afloat. Small board: 8 × 8 squares, 4 ships, and a hit gives another shot."
+    },
+    {
+      "q": "Can ships touch each other?",
+      "a": "With 10 ships they may not touch, not even at a corner, so the squares around a sunk ship are marked as empty for you. With the other rules they may touch."
+    },
+    {
+      "q": "How do two people play on one phone?",
+      "a": "Each player places ships in secret. After each turn, press “Hide and pass”. The screen then shows no ships until the other player is ready."
+    },
+    {
+      "q": "Does the computer cheat?",
+      "a": "No. It knows only what you would know in its place: its own hits, misses and sunk ships. On Hard it shoots where the most ships could still be."
+    },
+    {
+      "q": "What is in a shared challenge?",
+      "a": "After a win against the computer you can share a link. Your friend looks for the same hidden computer fleet and tries to need fewer shots. The link holds the rules, your number of shots and the code for that fleet, never your own ships."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks against the computer, in this browser. Leaving an unfinished game after five or more of your own shots ends the current streak."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "turn": "Turn",
+    "winner": "Wins:",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "gameName": "Sea Battle",
+    "boardLabel": "Sea Battle",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "you": "You",
+    "streak": "Win streak",
+    "best": "Best",
+    "rules": "Rules",
+    "start": "Start",
+    "player": "Player",
+    "hideAndPass": "Hide and pass",
+    "enemySea": "Other sea",
+    "mySea": "My ships",
+    "five": "5 ships",
+    "ten": "10 ships, a hit shoots again",
+    "salvo": "5 ships, salvo",
+    "small": "4 ships, small board",
+    "shuffle": "Shuffle",
+    "placeHint": "Drag a ship to move it, tap to turn it",
+    "fireHint": "Tap a square to shoot",
+    "hit": "Hit!",
+    "miss": "Miss",
+    "sunk": "Sunk!",
+    "shots": "Shots",
+    "shotsLeft": "Shots left",
+    "target": "Shots to beat",
+    "passTo": "Pass the phone to:",
+    "showSea": "Show my ships"
+  }
+}

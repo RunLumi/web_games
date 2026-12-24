@@ -67,6 +67,7 @@ for (const mode of ['stdio', 'http'])
         'mancala',
         'checkers',
         'nine-mens-morris',
+        'sea-battle',
       ],
     );
     const played = await client.callTool({
@@ -480,5 +481,32 @@ for (const mode of ['stdio', 'http'])
       { rule: 'house' },
     ]) {
       assert.equal((await morris(bad)).isError, true, JSON.stringify(bad));
+    }
+    const sea = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'sea-battle', arguments: args });
+    const seaShot = JSON.parse(textContent(await sea(examples['sea-battle'])));
+    assert.deepEqual(seaShot.afloat, [5, 4, 3, 3, 2]);
+    assert.ok([34, 43, 54].includes(seaShot.suggestion));
+    assert.ok(seaShot.best.includes(seaShot.suggestion));
+    const seaFleet = JSON.parse(textContent(await sea({ action: 'fleet', rule: 'again', seed: 5 })));
+    assert.deepEqual(
+      seaFleet.fleet.map((ship: number[]) => ship.length),
+      [4, 3, 3, 2, 2, 2, 1, 1, 1, 1],
+    );
+    const afterSinking = JSON.parse(
+      textContent(await sea({ rule: 'small', sunk: [[0, 1, 2, 3]], level: 'medium' })),
+    );
+    assert.deepEqual(afterSinking.afloat, [3, 3, 2]);
+    for (const bad of [
+      { misses: [100] },
+      { rule: 'small', misses: [64] },
+      { misses: [4], hits: [4] },
+      { sunk: [[0, 2]] },
+      { rule: 'again', hits: [10], sunk: [[0]] },
+      { misses: Array.from({ length: 100 }, (_, cell) => cell) },
+      { rule: 'house' },
+      { seed: -1 },
+    ]) {
+      assert.equal((await sea(bad)).isError, true, JSON.stringify(bad));
     }
   });

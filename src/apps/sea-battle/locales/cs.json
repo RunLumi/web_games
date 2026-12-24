@@ -1,0 +1,91 @@
+{
+  "name": "Lodě",
+  "categoryName": "Hry pro dva",
+  "title": "Lodě online: proti počítači nebo ve dvou na jednom telefonu",
+  "summary": "Ukryjte lodě a potopte cizí flotilu: proti počítači nebo kamarádovi na jednom telefonu.",
+  "description": "Hrajte lodě zdarma: ukryjte lodě a potopte soupeřovu flotilu. Tři úrovně počítače nebo dva hráči na telefonu. 5 či 10 lodí, salva nebo malé pole.",
+  "keywords": "lodě, lodě online, hra lodě pro dva, lodě proti počítači, námořní bitva hra",
+  "steps": [
+    "Vyberte soupeře: počítač, nebo kamaráda na tomto telefonu.",
+    "Vaše lodě už jsou rozmístěné. Přetažením loď posunete, klepnutím otočíte, nebo je všechny zamíchejte. Pak stiskněte „Start“.",
+    "Klepnutím na pole cizího moře vystřelíte. Křížek je zásah, tečka je voda. Vyhrává, kdo první potopí všechny lodě."
+  ],
+  "example": "Zasáhli jste loď v řádku 4, sloupci 5 a v řádku 4, sloupci 6 je voda. Loď musí od zásahu pokračovat doleva, nahoru nebo dolů, střílejte tedy tam, dokud se nepotopí.",
+  "faqs": [
+    {
+      "q": "Jaké jsou čtyři sady pravidel?",
+      "a": "5 lodí: jeden výstřel za tah. 10 lodí: po zásahu střílíte znovu a lodě se nedotýkají. Salva: jeden výstřel za každou vaši nepotopenou loď. Malé pole: 8 × 8 polí, 4 lodě a po zásahu střílíte znovu."
+    },
+    {
+      "q": "Mohou se lodě dotýkat?",
+      "a": "Při 10 lodích se nesmějí dotýkat ani rohem, proto se vám pole kolem potopené lodě označí jako prázdná. V ostatních pravidlech se dotýkat mohou."
+    },
+    {
+      "q": "Jak hrají dva na jednom telefonu?",
+      "a": "Každý hráč rozmístí lodě tajně. Po každém tahu stiskněte „Skrýt a předat“. Obrazovka pak neukazuje žádné lodě, dokud druhý hráč není připraven."
+    },
+    {
+      "q": "Podvádí počítač?",
+      "a": "Ne. Ví jen to, co byste na jeho místě věděli vy: své zásahy, střely do vody a potopené lodě. Na úrovni „Těžká“ střílí tam, kde ještě může být nejvíc lodí."
+    },
+    {
+      "q": "Co obsahuje sdílená výzva?",
+      "a": "Po výhře nad počítačem můžete sdílet odkaz. Kamarád hledá stejnou skrytou flotilu počítače a snaží se ji potopit na méně výstřelů. Odkaz obsahuje pravidla, počet vašich výstřelů a kód té flotily, nikdy vaše vlastní lodě."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Jen nastavení a série výher proti počítači, v tomto prohlížeči. Když opustíte nedohranou partii po pěti nebo více vlastních výstřelech, aktuální série skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "processedLocally": "Hra zůstává v tomto zařízení.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Tah",
+    "winner": "Vyhrává:",
+    "newGame": "Nová hra",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Lodě",
+    "boardLabel": "Lodě",
+    "opponent": "Soupeř",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "you": "Vy",
+    "streak": "Série výher",
+    "best": "Rekord",
+    "rules": "Pravidla",
+    "start": "Start",
+    "player": "Hráč",
+    "hideAndPass": "Skrýt a předat",
+    "enemySea": "Cizí moře",
+    "mySea": "Moje lodě",
+    "five": "5 lodí",
+    "ten": "10 lodí, po zásahu znovu",
+    "salvo": "5 lodí, salva",
+    "small": "4 lodě, malé pole",
+    "shuffle": "Zamíchat",
+    "placeHint": "Tahem posunete, klepnutím otočíte",
+    "fireHint": "Klepněte na pole",
+    "hit": "Zásah!",
+    "miss": "Voda",
+    "sunk": "Potopena!",
+    "shots": "Výstřely",
+    "shotsLeft": "Zbývá",
+    "target": "K překonání",
+    "passTo": "Předejte telefon:",
+    "showSea": "Ukázat lodě"
+  }
+}

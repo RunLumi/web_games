@@ -1,0 +1,91 @@
+{
+  "name": "Brwydr y môr",
+  "categoryName": "Gemau i ddau",
+  "title": "Brwydr y môr ar-lein | Yn erbyn y cyfrifiadur neu 2 ar 1 ffôn",
+  "summary": "Cuddiwch eich llongau a suddwch y llynges arall: y cyfrifiadur neu ffrind ar un ffôn.",
+  "description": "Chwaraewch Brwydr y môr am ddim: cuddiwch eich llongau a suddwch y llynges arall. Cyfrifiadur ar dair lefel neu un ffôn i ddau. 5 neu 10 llong, neu fwrdd bach.",
+  "keywords": "brwydr y môr, brwydr llongau ar-lein, gêm llongau i 2, brwydr llongau yn erbyn y cyfrifiadur, suddo llongau",
+  "steps": [
+    "Dewiswch wrthwynebydd: y cyfrifiadur, neu ffrind ar y ffôn hwn.",
+    "Mae eich llongau wedi’u gosod yn barod. Llusgwch long i’w symud, tapiwch hi i’w throi, neu cymysgwch nhw i gyd. Yna pwyswch Dechrau.",
+    "Tapiwch sgwâr yn y môr arall i saethu. Mae croes yn golygu trawiad, a dot yn golygu methiant. Y cyntaf i suddo pob llong sy’n ennill."
+  ],
+  "example": "Rydych yn taro llong yn rhes 4, colofn 5, ac yn methu yn rhes 4, colofn 6. Rhaid bod y llong yn mynd i’r chwith, i fyny neu i lawr o’r trawiad, felly saethwch yno nesaf nes iddi suddo.",
+  "faqs": [
+    {
+      "q": "Beth yw’r pedair set o reolau?",
+      "a": "5 llong: un ergyd bob tro. 10 llong: mae trawiad yn rhoi ergyd arall, a dydy llongau byth yn cyffwrdd. Salvo: un ergyd am bob un o’ch llongau sy’n dal i arnofio. Bwrdd bach: 8 × 8 sgwâr, 4 llong, ac mae trawiad yn rhoi ergyd arall."
+    },
+    {
+      "q": "A all llongau gyffwrdd â’i gilydd?",
+      "a": "Gyda 10 llong chân nhw ddim cyffwrdd, ddim hyd yn oed wrth gornel, felly caiff y sgwariau o amgylch llong sydd wedi suddo eu nodi’n wag i chi. Gyda’r rheolau eraill cânt gyffwrdd."
+    },
+    {
+      "q": "Sut mae dau berson yn chwarae ar un ffôn?",
+      "a": "Mae pob chwaraewr yn gosod ei longau’n gyfrinachol. Ar ôl pob tro, pwyswch ‘Cuddio a phasio’. Ni fydd y sgrin yn dangos llongau nes bod y chwaraewr arall yn barod."
+    },
+    {
+      "q": "Ydy’r cyfrifiadur yn twyllo?",
+      "a": "Nac ydy. Dim ond yr hyn y byddech chi’n ei wybod yn ei le y mae’n ei wybod: ei drawiadau, ei fethiannau a’r llongau a suddodd. Ar Anodd mae’n saethu lle gallai’r nifer fwyaf o longau fod o hyd."
+    },
+    {
+      "q": "Beth sydd mewn her wedi’i rhannu?",
+      "a": "Ar ôl curo’r cyfrifiadur gallwch rannu dolen. Mae eich ffrind yn chwilio am yr un llynges gudd ac yn ceisio defnyddio llai o ergydion. Mae’r ddolen yn cynnwys y rheolau, nifer eich ergydion a chod y llynges honno, byth eich llongau chi."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Dim ond eich gosodiadau a’ch rhediadau buddugol yn erbyn y cyfrifiadur, yn y porwr hwn. Os gadewch gêm heb ei gorffen ar ôl pump neu ragor o’ch ergydion, daw’r rhediad presennol i ben."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "processedLocally": "Mae'r gêm yn aros ar y ddyfais hon.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "turn": "Tro",
+    "winner": "Enillydd:",
+    "newGame": "Gêm newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "gameName": "Brwydr y môr",
+    "boardLabel": "Brwydr y môr",
+    "opponent": "Gwrthwynebydd",
+    "computer": "Cyfrifiadur",
+    "onePhone": "Un ffôn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "you": "Chi",
+    "streak": "Rhediad ennill",
+    "best": "Gorau",
+    "rules": "Rheolau",
+    "start": "Dechrau",
+    "player": "Chwaraewr",
+    "hideAndPass": "Cuddio a phasio",
+    "enemySea": "Môr arall",
+    "mySea": "Fy llongau",
+    "five": "5 llong",
+    "ten": "10 llong, trawiad = eto",
+    "salvo": "5 llong, salvo",
+    "small": "4 llong, bwrdd bach",
+    "shuffle": "Cymysgu",
+    "placeHint": "Llusgwch i symud, tapiwch i droi",
+    "fireHint": "Tapiwch sgwâr i saethu",
+    "hit": "Trawiad!",
+    "miss": "Methu",
+    "sunk": "Suddwyd!",
+    "shots": "Ergydion",
+    "shotsLeft": "Ergydion ar ôl",
+    "target": "I’w curo",
+    "passTo": "Rhowch y ffôn i:",
+    "showSea": "Dangos fy llongau"
+  }
+}
