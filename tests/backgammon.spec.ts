@@ -211,6 +211,17 @@ test('points are wide rows on a phone and flat on wide screens', async ({ page }
   const last = (await place(page, 24).locator('.backgammon-checker').last().boundingBox())!;
   expect(last.x + last.width).toBeLessThanOrEqual(head.x + head.width + 0.5);
   await expect(place(page, 24)).toContainText('15');
+  // A machine without the font of a language draws one full box per digit.
+  const wide = await page.locator('.backgammon-number').evaluateAll(
+    (numbers) =>
+      numbers.filter((number) => {
+        number.textContent = '口口';
+        return number.scrollWidth > number.clientWidth;
+      }).length,
+  );
+  expect(wide).toBe(0);
+  const pushed = (await place(page, 24).locator('.backgammon-checker').last().boundingBox())!;
+  expect(pushed.x + pushed.width).toBeLessThanOrEqual(head.x + head.width + 0.5);
 
   await page.setViewportSize({ width: 1024, height: 800 });
   const flat = (await place(page, 24).boundingBox())!;
