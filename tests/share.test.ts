@@ -12,6 +12,13 @@ const sharingGames = [
   'hex-path-blocker',
   'mental-math-sprint',
   'reversi',
+  'mancala',
+  'checkers',
+  'nine-mens-morris',
+  'sea-battle',
+  'schulte-table',
+  'backgammon',
+  'sequence-memory',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

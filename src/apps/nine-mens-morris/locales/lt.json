@@ -1,0 +1,89 @@
+{
+  "name": "Malūnas",
+  "categoryName": "Žaidimai dviem",
+  "title": "Malūnas internete | Prieš kompiuterį ar dviem",
+  "summary": "Sustatyk tris į eilę ir nuimk šaškę: su kompiuteriu, viename telefone ar nuoroda.",
+  "description": "Žaisk malūną 6, 9 ar 12 šaškėmis. Žaisk prieš kompiuterį trimis lygiais, dviese viename telefone arba siųsk ėjimus draugui nuorodomis. Paskyros nereikia.",
+  "keywords": "malūnas, malūnas žaidimas, malūnas internete, malūnas su kompiuteriu, morabaraba internete",
+  "steps": [
+    "Pasirink varžovą: kompiuterį, draugą šiame telefone arba draugą per nuorodą.",
+    "Paeiliui dėkite savo šaškes į tuščius taškus. Trys tavo šaškės iš eilės vienoje linijoje sudaro malūną, o už kiekvieną naują malūną gali nuimti vieną varžovo šaškę.",
+    "Kai visos šaškės padėtos, per ėjimą perkelk vieną šaškę linija į gretimą tuščią tašką. Laimi, kai varžovui lieka tik dvi šaškės arba jis negali eiti."
+  ],
+  "example": "Turi dvi šaškes vienoje linijoje, o trečias taškas tuščias. Padėk ten šaškę: susidaro malūnas ir nuimi šaškę. Vėliau išeik šaške iš malūno ir grįžk atgal, kad sudarytum naują malūną.",
+  "faqs": [
+    {
+      "q": "Kurias šaškes galiu nuimti?",
+      "a": "Bet kurią šaškę, kuri nėra malūno dalis. Jei visos varžovo šaškės yra malūnuose, gali nuimti bet kurią iš jų. Vienu ėjimu nuimama viena šaškė, net jei susidaro du malūnai."
+    },
+    {
+      "q": "Kas yra skraidymas?",
+      "a": "Žaidžiant 9 ar 12 šaškėmis, pusė, kuriai liko tik trys, gali perkelti šaškę į bet kurį tuščią tašką. Jei nori žaisti be to, pasirink „9 šaškės, be skraidymo“. Žaidime su 6 šaškėmis skraidymo nėra."
+    },
+    {
+      "q": "Kas keičiasi žaidžiant 6 ar 12 šaškėmis?",
+      "a": "Žaidimo su 6 šaškėmis lenta mažesnė ir jis baigiasi greičiau. Žaidime su 12 šaškių atsiranda įstrižos linijos, kaip Morabaraba žaidime, todėl malūną sudaryti galima daugiau būdų."
+    },
+    {
+      "q": "Kada būna lygiosios?",
+      "a": "Kai ta pati padėtis pasikartoja tris kartus, po 50 kiekvienos pusės ėjimų, per kuriuos nenuimta nė viena šaškė, arba kai šaškės užpildo visą lentą."
+    },
+    {
+      "q": "Kaip žaisti su draugu per nuorodą?",
+      "a": "Atlik ėjimą, paliesk „Siųsti ėjimą“ ir pasidalink nuoroda. Draugas ją atveria, padaro ėjimą ir atsiunčia naują nuorodą. Ėjimai keliauja pačioje nuorodoje, todėl nereikia nei paskyrų, nei būti prisijungus tuo pačiu metu."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Tik tavo nustatymus ir pergalių serijas prieš kompiuterį, šioje naršyklėje. Jei paliksi nebaigtą žaidimą po penkių ar daugiau savo ėjimų, dabartinė pergalių serija nutrūks."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "processedLocally": "Žaidimas lieka šiame įrenginyje.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "turn": "Ėjimas",
+    "winner": "Laimi:",
+    "draw": "Lygiosios.",
+    "newGame": "Naujas žaidimas",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "gameName": "Malūnas",
+    "boardLabel": "Malūno lenta",
+    "opponent": "Varžovas",
+    "computer": "Kompiuteris",
+    "onePhone": "1 telefonas",
+    "byLink": "Nuoroda",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "undo": "Atšaukti",
+    "you": "Tu",
+    "friend": "Draugas",
+    "sendMove": "Siųsti ėjimą",
+    "waiting": "Nusiųsk šį ėjimą ir lauk draugo nuorodos.",
+    "streak": "Pergalių serija",
+    "best": "Rekordas",
+    "dark": "Juodieji",
+    "light": "Baltieji",
+    "rules": "Taisyklės",
+    "nine": "9 šaškės",
+    "grounded": "9 šaškės, be skraidymo",
+    "six": "6 šaškės, maža lenta",
+    "twelve": "12 šaškių, su įstrižainėmis",
+    "placeHint": "Padėk šaškę į tuščią tašką",
+    "moveHint": "Perkelk šaškę linija",
+    "flyHint": "Perkelk šaškę į bet kurį tuščią tašką",
+    "takeHint": "Trys iš eilės! Nuimk šaškę",
+    "taken": "nuimta:",
+    "inHand": "Liko padėti"
+  }
+}

@@ -2,6 +2,76 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Sequence memory, the eighteenth game
+
+- Added `sequence-memory` (G198): watch lights and repeat them on 2 × 2, 3 × 3 or 4 × 4 panes, forwards or backwards; two players on one phone repeat and add a light in turns; a link gives a friend the same sequence.
+- A light never shows three times in a row, and never twice on 9 or 16 panes. The playback stays below three flashes a second at every length.
+- Changing how sequences are made changes every link already sent; a fixture in `tests/fixtures/sequence-memory.json` guards it.
+- Scores on a friend's sequence are not saved as a best, because the same link can be opened again. Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
+## 2026-12-24 — Sea battle solitaire, the seventeenth game
+
+- Added `sea-battle-solitaire` (G021), the puzzle also known as Bimaru: 6 × 6, 8 × 8 or 10 × 10 at three levels, a daily puzzle with a run of days, hints that give the reason for a step, and a link with a time to beat.
+- Every puzzle is made by the solver that gives the hints, so logic alone leads to its one answer. A test counts the answers with a search that shares nothing with that solver.
+- The round clock and the day and streak helpers moved to `src/lib/game/`, because a second game uses them.
+- Changing how puzzles are made changes every link already sent and the puzzle of the current day.
+- Squares on 8 × 8 and 10 × 10 are under 44 px at 320 px. Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
+## 2026-12-24 — Backgammon, the sixteenth game
+
+- Added `backgammon` (G294): classic, long nardy, plakoto or three checkers, against the computer (three levels) or for two on one phone. Pages in Russian, Ukrainian, Kazakh, Armenian and other languages where that is the usual game start with long nardy.
+- One number fixes every roll before the first move, so the computer cannot bend the dice and a shared challenge repeats them. Challenge games do not count for the streak.
+- Below 700 px the board is turned on its side: each point is a wide row instead of a strip of 24 px.
+- Removed `@huggingface/transformers`: nothing imported it, and downloading its native part stopped two deploys.
+- Not offered: the doubling cube, double wins, matches, Fevga, online rooms. Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
+## 2026-12-24 — Schulte table, the fifteenth game
+
+- Added `schulte-table` (G219): find the shuffled numbers in order, 3 × 3 to 7 × 7, counting up, down, or red and black in turns (the Gorbov table).
+- Every round is a race: against the saved best run for that size and order, or against a friend whose link holds the same table and the time of each step. The bars show progress only, never a place in the table.
+- A run on a friend's table is not saved as a best time, because the link can be opened again.
+- A 7 × 7 square is 44 px on a 320 px phone. Larger tables are left out for that reason.
+- Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
+## 2026-12-24 — Sea battle, the fourteenth game
+
+- Added `sea-battle` (G137 and G302): against the computer (three levels) or for two on one phone behind a privacy screen, with 5 ships, 10 ships that never touch, a salvo, or a small 8 × 8 sea. Pages in Russian, Ukrainian, Polish and other languages where that is the usual game start with 10 ships.
+- The computer is given only what a player in its place can see. A test shows that two fleets the shots have missed look the same to it.
+- There are no turn-by-turn links: a link would show the sender's ships. After a win a link carries the rules, the seed of the computer's fleet and the number of shots.
+- On a 320 px phone a square of the 10 × 10 sea is about 31 px wide, below the 44 px target.
+- Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
+## 2026-12-24 — Nine men's morris, the thirteenth game
+
+- Added `nine-mens-morris` (G115 and G319): against the computer (three levels), on one phone, or turn by turn through links, with 9 pieces (with or without flying), 6 pieces on a small board, or 12 pieces with diagonal lines, as in Morabaraba. The Zulu page starts with 12 pieces.
+- Making a mill and taking a piece are two steps by the same side, so links, undo and the computer needed no change in the shared turn game.
+- A test compares the legal moves of 240 random games with the rules written a second time from the drawing of the board.
+- In local matches hard scored 33 wins, 4 losses and 3 ties against medium, and medium beat easy 80 of 80 (all four sets of rules). Strength against people and speed on phones are not measured.
+- Copy in all 122 locales is a machine draft; many names in smaller languages are descriptive, not traditional. No real-phone playtests yet.
+
+## 2026-12-24 — Imposter word game: hint and no-word rounds, up to 12 players
+
+- The game only gave the imposter a similar word without telling them. Google suggests “imposter word game with hint” and “imposter word game online with hint” (read 2026-12-24; wording, not volume), and the store and browser listings found that day describe an imposter who does not get the word, for groups of up to 12 or 20. The group now chooses: a similar word, a hint, or no word.
+- The start setting is still the similar word, so the summaries and the names 谁是卧底 and ワードウルフ stay right. Seeds deal the same players and words as before.
+- The limit is 12 players instead of 8. All 122 locales have the new labels and a second question on the page; they are machine drafts.
+- The MCP tool takes `imposterMode`; without it the answers are unchanged.
+
+## 2026-12-24 — Checkers, the twelfth game
+
+- Added `checkers` (G110 and G296): against the computer (three levels), on one phone, or turn by turn through links, with American, international (10 × 10), Brazilian, Russian, Spanish or Turkish rules. Each language starts with its usual rules or the nearest set; the choice is remembered.
+- Each jump of a longer capture is its own move in the list, so links, undo and the computer needed no new format. The shared turn game now offers a list of rules when a game has more than two, and passes the rules to side names, because dark opens only in the American game.
+- The American move generator matches the published move counts for the first six moves (7, 49, 302, 1469, 7361, 36768). The counts of the other sets are kept in a test to guard against changes; they were not compared with a published source.
+- In local matches hard beat medium 24 of 24 (four games per rule set) and medium beat easy 60 of 60 (American, international and Turkish). Strength against people and speed on phones are not measured.
+- Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
+## 2026-12-24 — Mancala, the eleventh game
+
+- Added `mancala` (G112 and G318): against the computer (three levels), on one phone, or turn by turn through links, with the usual capture rule or avalanche mode. Pointing at a pit, or holding a finger on it, outlines where the last stone will land, and every move is shown stone by stone.
+- On a phone the stores lie above and below the pits, so all twelve pits are at least 44 px wide at 320 px. The player's own pits are always the near row; for that the shared turn game now tells a board which side holds the phone.
+- In avalanche mode a deep search took 35 to 38 of the 48 stones before the other player had moved. Both upper levels therefore look only two moves ahead there and take at most 17 in 600 measured openings.
+- In local matches medium beat easy 38 of 40 and hard beat medium 9 of 10 with captures, and 69% and 77% of 400 games in avalanche mode. A move took at most about 0.1 s on a desktop Mac. Strength against people and speed on phones are not measured.
+- Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
 ## 2026-12-23 — Reversi, the tenth game
 
 - Added `reversi` (G111 and G317): against the computer (three levels), on one phone, or turn by turn through links, on 8 × 8 or 6 × 6. Dots mark the playable squares; pointing at one, or holding a finger on it, outlines the discs it turns over.
@@ -268,3 +338,4 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 - Expanded the manual playtest protocol with per-game route, viewport, fullscreen, touch, keyboard, RTL, reduced-motion, privacy and visual checks.
 - Local `npm` is absent, so verification ran through GitHub Actions. Manual workflow run 51396332377 passed `npm run verify`, all three browser shards and the 500-game scale fixture with 510 games × 122 locale targets: 67,833 HTML files, 67,832 canonical URLs and 523 shared OG images in 604.6 seconds. The run on the preceding commit exposed a brittle Reversi assertion comparing gzip bytes with different timestamps; the test now validates decoded move state. Its other failed shard hit a transient `onnxruntime-node` download timeout; both issues were cleared by the fresh green run.
 - Native review of the 122 locale packs and five unassisted phone sessions per game are still open. The portfolio is 10/500, not complete.
+- 24 December: merged main into this change. The catalog had grown to eighteen games, so the current counts in the docs say eighteen (18/500). The entries above and the scale run describe the ten games of 23 December.

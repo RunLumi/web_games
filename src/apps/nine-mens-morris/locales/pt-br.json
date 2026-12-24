@@ -1,0 +1,89 @@
+{
+  "name": "Trilha",
+  "categoryName": "Jogos para duas pessoas",
+  "title": "Trilha online | Contra o computador ou para 2 jogadores",
+  "summary": "Faça três em linha e capture: com o computador, no mesmo celular ou por link.",
+  "description": "Jogue Trilha com 6, 9 ou 12 peças. Enfrente o computador em três níveis, dividam um celular ou envie jogadas a um amigo por link. Sem conta.",
+  "keywords": "trilha online, jogo de trilha, trilha contra o computador, trilha 2 jogadores, jogar trilha grátis",
+  "steps": [
+    "Escolha o adversário: o computador, um amigo neste celular ou um amigo por link.",
+    "Coloquem, um de cada vez, as peças em pontos vazios. Três peças suas seguidas em uma linha formam uma trilha, e cada nova trilha permite capturar uma peça do adversário.",
+    "Depois que todas as peças forem colocadas, mova uma peça por vez ao longo de uma linha até o próximo ponto vazio. Você vence quando o outro lado fica com só duas peças ou não consegue mexer."
+  ],
+  "example": "Você tem duas peças em uma linha e o terceiro ponto está vazio. Coloque uma peça ali: isso é uma trilha, e você captura uma peça. Mais tarde, tire uma peça da trilha e volte com ela para formar uma nova.",
+  "faqs": [
+    {
+      "q": "Quais peças posso capturar?",
+      "a": "Qualquer peça que não faça parte de uma trilha. Se todas as peças do adversário estiverem em trilhas, você pode capturar qualquer uma delas. Uma jogada captura uma peça só, mesmo que forme duas trilhas."
+    },
+    {
+      "q": "O que é voar?",
+      "a": "Com 9 ou 12 peças, o lado que tem só três pode mover uma peça para qualquer ponto vazio. Escolha “9 peças, sem voar” para jogar sem essa regra. No jogo com 6 peças não dá para voar."
+    },
+    {
+      "q": "O que muda com 6 ou 12 peças?",
+      "a": "O jogo com 6 peças usa um tabuleiro menor e acaba mais rápido. O jogo com 12 peças ganha linhas diagonais, como no Morabaraba, então há mais jeitos de formar uma trilha."
+    },
+    {
+      "q": "Quando o jogo termina empatado?",
+      "a": "Quando a mesma posição aparece três vezes, após 50 jogadas de cada lado sem nenhuma peça capturada, ou quando as peças enchem o tabuleiro inteiro."
+    },
+    {
+      "q": "Como jogar com um amigo por link?",
+      "a": "Faça sua jogada, toque em Enviar jogada e compartilhe o link. Seu amigo abre, joga e manda um novo link de volta. As jogadas vão dentro do link, então vocês não precisam de conta nem estar on-line ao mesmo tempo."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Apenas suas configurações e suas sequências de vitórias contra o computador, neste navegador. Sair de uma partida inacabada depois de fazer cinco ou mais jogadas suas encerra a sequência atual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "processedLocally": "A partida fica neste dispositivo.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "turn": "Vez",
+    "winner": "Vence:",
+    "draw": "Empate.",
+    "newGame": "Novo jogo",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "gameName": "Trilha",
+    "boardLabel": "Tabuleiro de Trilha",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "Um celular",
+    "byLink": "Por link",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "undo": "Desfazer",
+    "you": "Você",
+    "friend": "Amigo",
+    "sendMove": "Enviar jogada",
+    "waiting": "Envie esta jogada e espere o link do seu amigo.",
+    "streak": "Vitórias seguidas",
+    "best": "Recorde",
+    "dark": "Pretas",
+    "light": "Brancas",
+    "rules": "Regras",
+    "nine": "9 peças",
+    "grounded": "9 peças, sem voar",
+    "six": "6 peças, tabuleiro pequeno",
+    "twelve": "12 peças, com diagonais",
+    "placeHint": "Coloque uma peça em um ponto vazio",
+    "moveHint": "Mova uma peça ao longo de uma linha",
+    "flyHint": "Voe para qualquer ponto vazio",
+    "takeHint": "Trilha! Capture uma peça",
+    "taken": "capturadas:",
+    "inHand": "Falta colocar"
+  }
+}

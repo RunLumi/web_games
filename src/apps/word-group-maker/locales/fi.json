@@ -1,14 +1,14 @@
 {
-  "name": "Mukautettu sanaryhmäpulma",
+  "name": "Sanojen ryhmittelypeli",
   "categoryName": "Mukautettu sanaryhmäpulma",
-  "title": "Mukautettu sanaryhmäpulma | Luo linkki",
-  "summary": "Luo neljä neljän sanan ryhmää ja jaa pulman linkki.",
-  "description": "Luo neljä neljän sanan ryhmää ja jaa pulman linkki. Linkki sisältää sanat ja vastaukset. Jokainen linkin saanut voi nähdä ne.",
-  "keywords": "Mukautettu sanaryhmäpulma",
+  "title": "Sanojen ryhmittelypeli: pelaa netissä tai tee oma",
+  "summary": "Lajittele 16 sanaa neljään ryhmään tai tee peli omista sanoistasi.",
+  "description": "Lajittele 16 sekoitettua sanaa neljään neljän sanan ryhmään. Pelaa valmista peliä netissä ilman tiliä tai tee oma peli omista sanoista ja lähetä se linkkinä.",
+  "keywords": "sanojen ryhmittelypeli, sanojen lajittelu netissä, 4 ryhmää 4 sanasta, tee oma sanapeli",
   "steps": [
-    "Luo neljä ryhmää, joissa jokaisessa on neljä aiheeseen liittyvää sanaa.",
-    "Jaa linkki. Se sisältää vastaukset.",
-    "Valitse neljä aiheeseen liittyvää sanaa ja tarkista ryhmä."
+    "Pelaa valmista peliä tai tee oma peli omista sanoistasi.",
+    "Valitse neljä toisiinsa liittyvää sanaa ja tarkista ryhmä. Neljä virhettä päättää kierroksen.",
+    "Lähetä peli linkkinä. Linkki sisältää vastaukset."
   ],
   "example": "Yksi ryhmä voi sisältää neljän eläimen nimet.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Tulos",
     "resultShared": "Pulman linkki on valmis.",
     "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
-    "gameName": "Mukautettu sanaryhmäpulma",
-    "summary": "Luo neljä neljän sanan ryhmää ja jaa pulman linkki.",
+    "gameName": "Sanojen ryhmittelypeli",
+    "summary": "Lajittele 16 sanaa neljään ryhmään tai tee peli omista sanoistasi.",
     "groupLabel": "Ryhmä",
     "wordsLabel": "Sanat",
     "createLink": "Luo linkki",
@@ -43,10 +43,13 @@
     "mistakes": "Virheet",
     "solved": "Ratkaistu",
     "invalidPuzzle": "Anna jokaiselle ryhmälle otsikko ja neljä eri sanaa.",
-    "stepCreate": "Luo neljä ryhmää, joissa jokaisessa on neljä aiheeseen liittyvää sanaa.",
-    "stepShare": "Jaa linkki. Se sisältää vastaukset.",
-    "stepSolve": "Valitse neljä aiheeseen liittyvää sanaa ja tarkista ryhmä.",
+    "stepCreate": "Pelaa valmista peliä tai tee oma peli omista sanoistasi.",
+    "stepShare": "Lähetä peli linkkinä. Linkki sisältää vastaukset.",
+    "stepSolve": "Valitse neljä toisiinsa liittyvää sanaa ja tarkista ryhmä. Neljä virhettä päättää kierroksen.",
     "example": "Yksi ryhmä voi sisältää neljän eläimen nimet.",
-    "faqQuestion": "Voiko joku lukea vastaukset linkistä?"
+    "faqQuestion": "Voiko joku lukea vastaukset linkistä?",
+    "playReady": "Pelaa",
+    "makeOwn": "Tee oma peli",
+    "packError": "Paikallista sanapakettia ei voitu ladata."
   }
 }

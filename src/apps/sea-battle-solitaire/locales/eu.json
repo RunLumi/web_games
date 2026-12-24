@@ -1,0 +1,86 @@
+{
+  "name": "Itsas gudua puzzlea",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Itsas gudua puzzlea | Bimaru online, egunero berria",
+  "summary": "Aurkitu ezkutuko ontzidia itsasoaren ertzeko zenbakien bidez.",
+  "description": "Itsas gudua puzzlea (Bimaru) doan: aurkitu ontziak logikaz. 6×6, 8×8 edo 10×10, hiru maila, eguneko erronka eta urrats bakoitza azaltzen duten pistak.",
+  "keywords": "itsas gudua puzzlea, bimaru, bimaru online, ontziak aurkitzeko jokoa, eguneko bimaru, logika jokoa ontziekin",
+  "steps": [
+    "Errenkada bakoitzaren ondoko eta zutabe bakoitzaren gaineko zenbakiak dio zenbat laukitan dagoen ontzi zati bat. Ontziek ez dute inoiz elkar ukitzen, ezta izkinetan ere.",
+    "Ukitu lauki bat ontzia jartzeko, berriro ura jartzeko. Arrastatu hainbat lauki markatzeko. Ukitu zenbaki bat lerroko gainerakoa urez betetzeko.",
+    "Aurkitu itsasoaren azpiko zerrendako ontzi guztiak. Trabatuta? Pista batek hurrengo urratsa eta arrazoia erakusten ditu."
+  ],
+  "example": "Errenkada batek 0 dio, beraz bere lauki guztiak ura dira. Zutabe batek 3 dio eta hiru lauki baino ez ditu libre, beraz hirurak ontziak dira.",
+  "faqs": [
+    {
+      "q": "Bimaru bera al da?",
+      "a": "Bai. Puzzleak hainbat izen ditu, hala nola Bimaru, Yubotu eta ontzien puzzlea. Arauak berdinak dira: ezkutuko ontzidi bat eta zenbakiak errenkada eta zutabeetan."
+    },
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bakoitzak soluzio bakarra du, eta logika hutsez iristen da hara. Maila zailean, batzuetan urrats batzuk aurretik pentsatu behar dira: zer gertatuko litzateke lauki hau ura balitz?"
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den 8 × 8 puzzle bat, gauerdian aldatzen dena. Erraza da astelehen eta asteartean, ertaina ostiralera arte eta zaila asteburuan."
+    },
+    {
+      "q": "Nola erronkatu lagun bat?",
+      "a": "Ebatzi puzzle bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du eta zure denbora eta erabilitako pista kopurua erakusten ditu. Ez du soluzioa erakusten."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Pistarik gabeko denbora onenak, jarraian egindako egunak, gaurko erronka eta azken ezarpenak, nabigatzaile honetan soilik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "level": "Maila",
+    "easy": "Erraza",
+    "medium": "Ertaina",
+    "hard": "Zaila",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "gameName": "Itsas gudua puzzlea",
+    "boardLabel": "Itsas gudua puzzlea",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Bete",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "tapHint": "Ukitu ontzia jartzeko, berriro ura jartzeko.",
+    "fleet": "Bilatzeko ontziak",
+    "ship": "ontzia",
+    "water": "ura",
+    "empty": "hutsik",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "whyFull": "Lerro honek baditu ontzi-lauki guztiak. Gainerakoa ura da.",
+    "whyNeed": "Lerro honetako lauki libre guztiak ontziak izan behar dira.",
+    "whyCorner": "Ontziek ez dute inoiz elkar ukitzen, ezta izkinetan ere.",
+    "whyShape": "Zati honen formak ondoan zer duen erakusten du.",
+    "whyFleet": "Falta diren ontziek ez dute beste aukerarik uzten hemen.",
+    "whyTry": "Hemen beste edozein markak arauak hausten ditu urrats batzuk geroago.",
+    "whyWrong": "Marka hau okerra da."
+  }
+}

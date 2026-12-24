@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Spellen voor twee",
+  "title": "Backgammon online | Tegen computer of met 2 op 1 mobiel",
+  "summary": "Breng je stenen thuis met eerlijke dobbelstenen: tegen de computer of een vriend.",
+  "description": "Speel gratis backgammon: tegen de computer op drie niveaus of samen op één mobiel. Klassiek, lange nardi, Plakoto of een snel potje. Geen account nodig.",
+  "keywords": "backgammon, backgammon online, backgammon tegen de computer, backgammon 2 spelers, lange nardi, plakoto",
+  "steps": [
+    "Kies een tegenstander: de computer, of een vriend op deze telefoon. Er wordt voor je gegooid, en de dobbelstenen bepalen ook wie begint.",
+    "Tik op een van je stenen en dan op een gemarkeerd punt. Elke dobbelsteen verzet één steen zoveel punten; een dubbel geeft vier zetten. Je mag niet landen waar de ander twee of meer stenen heeft. Ongedaan maken kan tot je je beurt beëindigt.",
+    "Breng al je stenen in je thuisveld, de laatste zes punten, en haal ze dan van het bord. Wie als eerste alle stenen eraf heeft, wint."
+  ],
+  "example": "Je gooit 3 en 1. Zet één steen van punt 8 naar punt 5 en één van punt 6 naar punt 5. Nu staan er twee stenen samen, dus niemand kan ze slaan.",
+  "faqs": [
+    {
+      "q": "Speelt de computer vals met de dobbelstenen?",
+      "a": "Nee. Alle worpen van een spel liggen vóór de eerste zet vast door één willekeurig getal. Ze hangen niet af van wie er speelt of hoe, en de computer kijkt nooit naar een worp die nog moet komen."
+    },
+    {
+      "q": "Wat gebeurt er als een steen geslagen wordt?",
+      "a": "Een steen die alleen op een punt staat, kan geslagen worden. Hij gaat naar de bar in het midden en moet in het thuisveld van de ander weer het bord op voordat je iets anders verzet. Lukt dat niet met je worp, dan is je beurt voorbij."
+    },
+    {
+      "q": "Wat zijn de vier soorten regels?",
+      "a": "Klassiek: backgammon met 15 stenen. Lange nardi: er wordt niet geslagen, één steen blokkeert al een punt, en per beurt mag maar één steen de start verlaten. Plakoto: een losse steen wordt niet teruggestuurd maar vastgezet tot de ander vertrekt. Snel: klassieke regels met 3 stenen."
+    },
+    {
+      "q": "Welke bijzondere regels hebben lange nardi en plakoto?",
+      "a": "Lange nardi: in je eerste beurt mogen bij een dubbel 3, 4 of 6 twee stenen de start verlaten. Je mag geen zes punten op een rij bezetten zolang er nog geen steen van de ander voorbij is. Plakoto: een steen die op zijn start is vastgezet, verliest het spel zodra de ander de eigen start heeft verlaten. Zijn beide kanten daar vastgezet, dan is het spel gelijk."
+    },
+    {
+      "q": "Wanneer mag ik stenen van het bord halen?",
+      "a": "Als al je stenen in je thuisveld staan. Een dobbelsteen haalt een steen weg van het punt met dat getal. Is het getal hoger dan je verste steen, haal dan die weg."
+    },
+    {
+      "q": "Wat zit er in een gedeelde uitdaging?",
+      "a": "Na een overwinning op de computer kun je een link delen. Je vriend krijgt dezelfde regels, hetzelfde niveau en dezelfde worpen en probeert in minder beurten te winnen. De link bevat geen namen en geen van je zetten."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Alleen je instellingen en je winstreeksen tegen de computer, in deze browser. Een onafgemaakt spel verlaten nadat je zelf vijf of meer zetten hebt gedaan, beëindigt je huidige winstreeks."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "processedLocally": "Het spel blijft op dit apparaat.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "turn": "Beurt",
+    "winner": "Wint:",
+    "draw": "Gelijkspel.",
+    "newGame": "Nieuw spel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "gameName": "Backgammon",
+    "opponent": "Tegenstander",
+    "computer": "De computer",
+    "onePhone": "Eén telefoon",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "medium": "Gemiddeld",
+    "hard": "Moeilijk",
+    "you": "Jij",
+    "streak": "Winstreeks",
+    "best": "Record",
+    "rules": "Regels",
+    "player": "Speler",
+    "undo": "Terugnemen",
+    "boardLabel": "Backgammonbord",
+    "classic": "Klassiek",
+    "long": "Lange nardi",
+    "pin": "Plakoto (vastzetten)",
+    "quick": "Snel, 3 stenen",
+    "endTurn": "Beurt beëindigen",
+    "noMove": "Geen zet mogelijk",
+    "stepsLeft": "Nog te gaan",
+    "turns": "Beurten",
+    "turnsToBeat": "Te verslaan",
+    "dice": "Dobbelstenen",
+    "point": "Punt",
+    "bar": "Bar",
+    "off": "Van het bord",
+    "pinned": "vastgezet"
+  }
+}

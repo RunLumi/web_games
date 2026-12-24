@@ -1,0 +1,86 @@
+{
+  "name": "Enfonsar la flota solitari",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Enfonsar la flota solitari | Bimaru en línia cada dia",
+  "summary": "Troba la flota amagada amb els nombres del costat del mar.",
+  "description": "Enfonsar la flota solitari (Bimaru) gratis: troba els vaixells amb lògica. 6×6, 8×8 o 10×10, tres nivells, repte diari i pistes que expliquen cada pas.",
+  "keywords": "enfonsar la flota solitari, bimaru, bimaru en línia, trencaclosques de vaixells, bimaru diari, joc de lògica de vaixells",
+  "steps": [
+    "El nombre al costat de cada fila i damunt de cada columna diu quantes caselles tenen un tros de vaixell. Els vaixells no es toquen mai, ni tan sols per les cantonades.",
+    "Toca una casella per posar-hi vaixell i torna-hi per posar-hi aigua. Arrossega per marcar-ne diverses. Toca un nombre per omplir d’aigua la resta de la línia.",
+    "Troba tots els vaixells de la llista sota el mar. T’has encallat? Una pista mostra el pas següent i per què."
+  ],
+  "example": "Una fila diu 0, així que totes les seves caselles són aigua. Una columna diu 3 i només li queden tres caselles lliures, així que totes tres són vaixells.",
+  "faqs": [
+    {
+      "q": "És el mateix que el Bimaru?",
+      "a": "Sí. El trencaclosques té diversos noms, com ara Bimaru, Yubotu i trencaclosques de vaixells. Les regles són les mateixes: una flota amagada i nombres a files i columnes."
+    },
+    {
+      "q": "Cal endevinar alguna vegada?",
+      "a": "No. Cada tauler té una sola solució i s’hi arriba només amb lògica. En difícil, a vegades cal pensar uns quants passos endavant: què passaria si aquesta casella fos aigua?"
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Un tauler de 8 × 8 igual per a tothom que canvia a mitjanit. És fàcil dilluns i dimarts, mitjà fins divendres i difícil el cap de setmana."
+    },
+    {
+      "q": "Com puc reptar un amic?",
+      "a": "Resol un tauler i prem «Comparteix el resultat». L’enllaç obre el mateix tauler i mostra el teu temps i quantes pistes has fet servir. No mostra la solució."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Els teus millors temps sense pistes, els dies seguits, el repte d’avui i l’última configuració, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "you": "Tu",
+    "best": "Rècord",
+    "size": "Mida",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "undo": "Desfés",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "gameName": "Enfonsar la flota solitari",
+    "boardLabel": "Enfonsar la flota solitari",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Omple-ho",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "tapHint": "Toca per a vaixell, torna-hi per a aigua.",
+    "fleet": "Vaixells per trobar",
+    "ship": "vaixell",
+    "water": "aigua",
+    "empty": "buida",
+    "row": "Fila",
+    "column": "Columna",
+    "whyFull": "Aquesta línia ja té totes les caselles de vaixell. La resta és aigua.",
+    "whyNeed": "Totes les caselles lliures d’aquesta línia han de ser vaixells.",
+    "whyCorner": "Els vaixells no es toquen mai, ni tan sols per les cantonades.",
+    "whyShape": "La forma d’aquesta peça mostra què té al costat.",
+    "whyFleet": "Els vaixells que falten no deixen cap altra opció aquí.",
+    "whyTry": "Qualsevol altra marca aquí trenca les regles uns passos després.",
+    "whyWrong": "Aquesta marca és errònia."
+  }
+}

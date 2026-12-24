@@ -1,0 +1,86 @@
+{
+  "name": "Teka-Teki Perang Kapal",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Teka-Teki Perang Kapal | Bimaru Online, Baru Tiap Hari",
+  "summary": "Temukan armada tersembunyi dari angka di tepi laut.",
+  "description": "Main teka-teki perang kapal (Bimaru) gratis: temukan kapal dengan logika. 6×6, 8×8, atau 10×10, tiga level, soal harian, dan petunjuk yang menjelaskan.",
+  "keywords": "teka-teki perang kapal, bimaru, bimaru online, puzzle cari kapal, perang kapal 1 pemain, teka-teki logika kapal",
+  "steps": [
+    "Angka di samping tiap baris dan di atas tiap kolom menunjukkan berapa kotak di situ yang berisi bagian kapal. Kapal tidak pernah bersentuhan, bahkan di sudut.",
+    "Ketuk kotak untuk kapal, ketuk lagi untuk air. Seret untuk menandai beberapa kotak. Ketuk angka untuk mengisi sisa baris atau kolomnya dengan air.",
+    "Temukan semua kapal pada daftar di bawah laut. Buntu? Petunjuk menunjukkan langkah berikutnya beserta alasannya."
+  ],
+  "example": "Sebuah baris berangka 0, jadi semua kotaknya air. Sebuah kolom berangka 3 dan hanya tiga kotaknya yang masih terbuka, jadi ketiganya kapal.",
+  "faqs": [
+    {
+      "q": "Apakah ini sama dengan Bimaru?",
+      "a": "Ya. Teka-teki ini punya beberapa nama, di antaranya Bimaru, Yubotu, dan teka-teki kapal. Aturannya sama: satu armada tersembunyi serta angka untuk baris dan kolom."
+    },
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Setiap teka-teki hanya punya satu jawaban, dan logika saja cukup untuk menemukannya. Di level sulit, kadang kamu harus berpikir beberapa langkah ke depan: bagaimana jika kotak ini air?"
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Teka-teki 8 × 8 yang sama untuk semua orang dan berganti tengah malam. Senin dan Selasa mudah, lalu sedang sampai Jumat, dan sulit di akhir pekan."
+    },
+    {
+      "q": "Bagaimana cara menantang teman?",
+      "a": "Selesaikan teka-teki lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dan menampilkan waktumu serta jumlah petunjuk yang dipakai. Jawabannya tidak ditampilkan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Waktu terbaikmu tanpa petunjuk, jumlah hari beruntun, teka-teki hari ini, dan pengaturan terakhir, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "undo": "Urungkan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "gameName": "Teka-Teki Perang Kapal",
+    "boardLabel": "Teka-Teki Perang Kapal",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Isikan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "tapHint": "Ketuk untuk kapal, ketuk lagi untuk air.",
+    "fleet": "Kapal dicari",
+    "ship": "kapal",
+    "water": "air",
+    "empty": "kosong",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyFull": "Lajur ini sudah punya semua kotak kapalnya. Sisanya air.",
+    "whyNeed": "Semua kotak terbuka di lajur ini pasti kapal.",
+    "whyCorner": "Kapal tidak pernah bersentuhan, bahkan di sudut.",
+    "whyShape": "Bentuk bagian kapal ini menunjukkan isi kotak di sebelahnya.",
+    "whyFleet": "Kapal yang belum ditemukan tidak memberi pilihan lain di sini.",
+    "whyTry": "Tanda lain di sini akan melanggar aturan beberapa langkah kemudian.",
+    "whyWrong": "Tanda ini salah."
+  }
+}

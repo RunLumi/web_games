@@ -1,14 +1,14 @@
 {
-  "name": "Pos geiriau personol",
+  "name": "Gêm grwpio geiriau",
   "categoryName": "Pos geiriau personol",
-  "title": "Pos geiriau personol | Creu dolen",
-  "summary": "Crëwch bedwar grŵp o bedwar gair a rhannwch ddolen y pos.",
-  "description": "Crëwch bedwar grŵp o bedwar gair a rhannwch ddolen y pos. Mae’r ddolen yn cynnwys y geiriau a’r atebion. Gall unrhyw un sydd â’r ddolen eu gweld.",
-  "keywords": "Pos geiriau personol",
+  "title": "Gêm grwpio geiriau: chwaraewch ar-lein neu crëwch eich un chi",
+  "summary": "Trefnwch 16 gair yn bedwar grŵp, neu crëwch bos o'ch geiriau eich hun.",
+  "description": "Trefnwch 16 gair cymysg yn bedwar grŵp o bedwar. Chwaraewch bos parod ar-lein heb gyfrif, neu crëwch un o'ch geiriau eich hun a'i anfon drwy ddolen.",
+  "keywords": "gêm grwpio geiriau, gêm eiriau ar-lein, 4 grŵp o 4 gair, creu eich pos geiriau eich hun",
   "steps": [
-    "Crëwch bedwar grŵp o bedwar gair cysylltiedig.",
-    "Rhannwch y ddolen. Mae’n cynnwys yr atebion.",
-    "Dewiswch bedwar gair cysylltiedig a gwiriwch y grŵp."
+    "Chwaraewch bos parod, neu crëwch un gyda'ch geiriau eich hun.",
+    "Dewiswch bedwar gair cysylltiedig a gwiriwch y grŵp. Mae pedwar camgymeriad yn dod â'r rownd i ben.",
+    "Anfonwch bos drwy ddolen. Mae'r ddolen yn cynnwys yr atebion."
   ],
   "example": "Gall un grŵp gynnwys pedwar enw anifail.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Canlyniad",
     "resultShared": "Mae dolen eich pos yn barod.",
     "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
-    "gameName": "Pos geiriau personol",
-    "summary": "Crëwch bedwar grŵp o bedwar gair a rhannwch ddolen y pos.",
+    "gameName": "Gêm grwpio geiriau",
+    "summary": "Trefnwch 16 gair yn bedwar grŵp, neu crëwch bos o'ch geiriau eich hun.",
     "groupLabel": "Grŵp",
     "wordsLabel": "Geiriau",
     "createLink": "Creu dolen",
@@ -43,10 +43,13 @@
     "mistakes": "Camgymeriadau",
     "solved": "Wedi’i ddatrys",
     "invalidPuzzle": "Rhowch deitl a phedwar gair gwahanol ym mhob grŵp.",
-    "stepCreate": "Crëwch bedwar grŵp o bedwar gair cysylltiedig.",
-    "stepShare": "Rhannwch y ddolen. Mae’n cynnwys yr atebion.",
-    "stepSolve": "Dewiswch bedwar gair cysylltiedig a gwiriwch y grŵp.",
+    "stepCreate": "Chwaraewch bos parod, neu crëwch un gyda'ch geiriau eich hun.",
+    "stepShare": "Anfonwch bos drwy ddolen. Mae'r ddolen yn cynnwys yr atebion.",
+    "stepSolve": "Dewiswch bedwar gair cysylltiedig a gwiriwch y grŵp. Mae pedwar camgymeriad yn dod â'r rownd i ben.",
     "example": "Gall un grŵp gynnwys pedwar enw anifail.",
-    "faqQuestion": "A all rhywun ddarllen yr atebion o’r ddolen?"
+    "faqQuestion": "A all rhywun ddarllen yr atebion o’r ddolen?",
+    "playReady": "Chwarae pos",
+    "makeOwn": "Crëwch eich pos eich hun",
+    "packError": "Ni ellid llwytho'r pecyn geiriau lleol."
   }
 }

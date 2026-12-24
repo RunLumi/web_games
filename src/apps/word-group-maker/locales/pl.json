@@ -1,14 +1,14 @@
 {
-  "name": "Własna łamigłówka z grupami słów",
+  "name": "Gra w grupowanie słów",
   "categoryName": "Własna łamigłówka z grupami słów",
-  "title": "Własna łamigłówka z grupami słów | Utwórz link",
-  "summary": "Utwórz cztery grupy słów i udostępnij link do łamigłówki.",
-  "description": "Utwórz cztery grupy słów i udostępnij link do łamigłówki. Link zawiera słowa i wszystkie cztery odpowiedzi. Każdy, kto go ma, może je zobaczyć.",
-  "keywords": "Własna łamigłówka z grupami słów",
+  "title": "Gra w grupowanie słów: graj online lub stwórz własną",
+  "summary": "Podziel 16 słów na cztery grupy albo stwórz grę z własnych słów.",
+  "description": "Podziel 16 wymieszanych słów na cztery grupy po cztery. Zagraj online w gotową grę bez konta lub stwórz swoją z własnych słów i wyślij ją linkiem.",
+  "keywords": "gra w grupowanie słów, sortowanie słów online, 4 grupy po 4 słowa, stwórz własną grę słowną",
   "steps": [
-    "Utwórz cztery grupy po cztery powiązane słowa.",
-    "Udostępnij link. Zawiera odpowiedzi.",
-    "Wybierz cztery powiązane słowa i sprawdź grupę."
+    "Zagraj w gotową grę albo stwórz własną ze swoich słów.",
+    "Wybierz cztery powiązane słowa i sprawdź grupę. Cztery błędy kończą rundę.",
+    "Wyślij grę linkiem. Link zawiera odpowiedzi."
   ],
   "example": "Jedną grupę mogą tworzyć cztery nazwy zwierząt.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Wynik",
     "resultShared": "Link do łamigłówki jest gotowy do udostępnienia.",
     "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
-    "gameName": "Własna łamigłówka z grupami słów",
-    "summary": "Utwórz cztery grupy słów i udostępnij link do łamigłówki.",
+    "gameName": "Gra w grupowanie słów",
+    "summary": "Podziel 16 słów na cztery grupy albo stwórz grę z własnych słów.",
     "groupLabel": "Grupa",
     "wordsLabel": "Słowa",
     "createLink": "Utwórz link",
@@ -43,10 +43,13 @@
     "mistakes": "Błędy",
     "solved": "Rozwiązano",
     "invalidPuzzle": "Każdej grupie nadaj tytuł i wpisz cztery różne słowa.",
-    "stepCreate": "Utwórz cztery grupy po cztery powiązane słowa.",
-    "stepShare": "Udostępnij link. Zawiera odpowiedzi.",
-    "stepSolve": "Wybierz cztery powiązane słowa i sprawdź grupę.",
+    "stepCreate": "Zagraj w gotową grę albo stwórz własną ze swoich słów.",
+    "stepShare": "Wyślij grę linkiem. Link zawiera odpowiedzi.",
+    "stepSolve": "Wybierz cztery powiązane słowa i sprawdź grupę. Cztery błędy kończą rundę.",
     "example": "Jedną grupę mogą tworzyć cztery nazwy zwierząt.",
-    "faqQuestion": "Co zawiera link do łamigłówki?"
+    "faqQuestion": "Co zawiera link do łamigłówki?",
+    "playReady": "Zagraj",
+    "makeOwn": "Stwórz własną grę",
+    "packError": "Nie można załadować lokalnego pakietu słów."
   }
 }

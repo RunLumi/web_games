@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Spel för två",
+  "title": "Backgammon online | Mot datorn eller två på en mobil",
+  "summary": "Kör hem dina brickor med ärliga tärningar: mot datorn eller en vän på en mobil.",
+  "description": "Spela backgammon gratis: mot datorn på tre nivåer eller med en vän på en mobil. Klassiskt, långt nardi, plakoto eller ett snabbt parti. Inget konto behövs.",
+  "keywords": "backgammon, backgammon online, backgammon mot datorn, backgammon 2 spelare, långt nardi, plakoto",
+  "steps": [
+    "Välj motståndare: datorn eller en vän på den här mobilen. Tärningarna kastas åt dig och avgör också vem som börjar.",
+    "Tryck på en av dina brickor och sedan på ett markerat fält. Varje tärning flyttar en bricka så många fält; dubbelt ger fyra drag. Du kan inte landa där motståndaren har två eller fler brickor. Du kan ångra tills du avslutar din tur.",
+    "Få in alla dina brickor i ditt hemmabräde, de sex sista fälten, och spela sedan ut dem. Den som först har spelat ut alla brickor vinner."
+  ],
+  "example": "Du slår 3 och 1. Flytta en bricka från fält 8 till fält 5 och en från fält 6 till fält 5. Nu står två brickor tillsammans, så ingen kan slå ut dem.",
+  "faqs": [
+    {
+      "q": "Fuskar datorn med tärningarna?",
+      "a": "Nej. Alla slag i ett parti bestäms av ett enda slumptal före första draget. De beror inte på vem som spelar eller hur, och datorn tittar aldrig på ett kommande slag."
+    },
+    {
+      "q": "Vad händer när en bricka blir slagen?",
+      "a": "En bricka som står ensam på ett fält kan slås ut. Den hamnar på baren i mitten och måste komma in igen i motståndarens hemmabräde innan du får flytta något annat. Släpper slaget inte in den går turen förlorad."
+    },
+    {
+      "q": "Vilka är de fyra regelvarianterna?",
+      "a": "Klassiskt: backgammon med 15 brickor. Långt nardi: ingen slås ut, en enda bricka spärrar ett fält och bara en bricka får lämna startfältet per tur. Plakoto: en ensam bricka skickas inte tillbaka utan låses fast tills motståndaren går därifrån. Snabbt: klassiska regler med 3 brickor."
+    },
+    {
+      "q": "Vilka specialregler har långt nardi och plakoto?",
+      "a": "Långt nardi: under din första tur får två brickor lämna startfältet om du slår dubbelt med 3, 4 eller 6. Du får inte hålla sex fält i rad om inte en av motståndarens brickor redan har kommit förbi dem. Plakoto: en bricka som är fastlåst på sitt startfält förlorar partiet så snart motståndaren har lämnat sitt eget startfält. Är båda sidor fastlåsta där blir partiet oavgjort."
+    },
+    {
+      "q": "När får jag spela ut brickor?",
+      "a": "När alla dina brickor är i ditt hemmabräde. En tärning spelar ut en bricka från fältet med det numret. Är talet högre än din bortersta bricka spelar du ut den."
+    },
+    {
+      "q": "Vad finns i en delad utmaning?",
+      "a": "Efter en vinst mot datorn kan du dela en länk. Din vän får samma regler, samma nivå och samma tärningar och försöker vinna på färre turer. Länken innehåller inga namn och inga av dina drag."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Bara dina inställningar och dina segersviter mot datorn, i den här webbläsaren. Om du lämnar ett oavslutat spel efter fem eller fler egna drag bryts din nuvarande segersvit."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "processedLocally": "Spelet stannar på den här enheten.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Oavgjort.",
+    "newGame": "Nytt spel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "gameName": "Backgammon",
+    "opponent": "Motståndare",
+    "computer": "Datorn",
+    "onePhone": "En mobil",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "you": "Du",
+    "streak": "Segersvit",
+    "best": "Bästa",
+    "rules": "Regler",
+    "player": "Spelare",
+    "undo": "Ångra",
+    "boardLabel": "Backgammonbräde",
+    "classic": "Klassiskt",
+    "long": "Långt nardi",
+    "pin": "Plakoto (fastlåsning)",
+    "quick": "Snabbt, 3 brickor",
+    "endTurn": "Avsluta turen",
+    "noMove": "Inget drag möjligt",
+    "stepsLeft": "Steg kvar",
+    "turns": "Turer",
+    "turnsToBeat": "Turer att slå",
+    "dice": "Tärningar",
+    "point": "Fält",
+    "bar": "Baren",
+    "off": "Utspelade",
+    "pinned": "fastlåst"
+  }
+}

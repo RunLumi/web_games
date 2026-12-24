@@ -3,10 +3,10 @@
   "categoryName": "Party game at salitan sa device",
   "title": "Larong imposter ng mga salita | Libreng party game sa isang phone",
   "summary": "Ipasa ang isang phone: iisang salita ang makikita ng lahat, pero kaugnay na salita ang sa imposter.",
-  "description": "Libreng imposter word game para sa 3 hanggang 8 manlalaro sa isang phone. Palihim na titingnan ng bawat isa ang salita niya; kaugnay na salita ang sa imposter. Mag-usap, bumoto, saka ibunyag.",
+  "description": "Libreng imposter word game para sa 3 hanggang 12 manlalaro sa isang phone. Palihim na titingnan ng bawat isa ang salita niya; kaugnay na salita ang sa imposter. Mag-usap, bumoto, saka ibunyag.",
   "keywords": "imposter game tagalog words, imposter word game tagalog, party game sa isang phone",
   "steps": [
-    "Pumili ng 3 hanggang 8 manlalaro at simulan ang round.",
+    "Pumili ng 3 hanggang 12 manlalaro at simulan ang round.",
     "Ibigay ang telepono sa paligid upang ang bawat manlalaro ay pribadong makakita ng isang salita.",
     "Talakayin, bumoto nang malakas, pagkatapos ay ibunyag ang mga kard."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Kailangan ba ng mga manlalaro ng hiwalay na mga telepono?",
       "a": "Hindi. Ang buong round ay nananatili sa isang telepono; walang account o server na ginagamit."
+    },
+    {
+      "q": "Ano ang nakikita ng imposter?",
+      "a": "Pipili kayo bago ang bawat round: kahawig na salita nang hindi niya alam, pahiwatig lang, o wala talagang salita."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Ipakita ang mga tungkulin",
     "undercover": "Iba't ibang salita",
     "pairPackError": "Hindi ma-load ang lokal na word pack.",
-    "stepStart": "Pumili ng 3 hanggang 8 manlalaro at simulan ang round.",
+    "stepStart": "Pumili ng 3 hanggang 12 manlalaro at simulan ang round.",
     "stepPass": "Ibigay ang telepono sa paligid upang ang bawat manlalaro ay pribadong makakita ng isang salita.",
     "stepDiscuss": "Talakayin, bumoto nang malakas, pagkatapos ay ibunyag ang mga kard.",
     "faqAnswer": "Hindi. Ang buong round ay nananatili sa isang telepono; walang account o server na ginagamit.",
     "faqQuestion": "Kailangan ba ng mga manlalaro ng hiwalay na mga telepono?",
     "example": "Karamihan sa mga manlalaro ay nakakakita ng tsaa; isang manlalaro ang nakakita ng kape.",
-    "start": "Simulan"
+    "start": "Simulan",
+    "imposterSees": "Ano ang nakikita ng imposter?",
+    "modeSimilar": "Kahawig na salita",
+    "modeHint": "Pahiwatig",
+    "modeNone": "Walang salita",
+    "imposter": "Ang imposter",
+    "youAreImposter": "Ikaw ang imposter"
   },
   "wordPairs": [
     ["pusa", "aso"],

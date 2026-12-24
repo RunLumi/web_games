@@ -1,0 +1,76 @@
+{
+  "name": "Memorya ng Pattern",
+  "categoryName": "Mga pagsubok sa kasanayan",
+  "title": "Memorya ng Pattern | Ulitin ito at hamunin ang kaibigan",
+  "summary": "Panoorin ang mga ilaw, saka ulitin ang humahabang pattern.",
+  "description": "Libreng laro sa memorya: panoorin ang mga ilaw at ulitin ang pattern, pasulong o paurong. Ipadala sa kaibigan ang parehong pattern, o magsalitan sa iisang telepono.",
+  "keywords": "larong pang-memorya, sequence memory game, larong ulitin ang pattern, memory game na may ilaw, memory game para sa dalawa",
+  "steps": [
+    "Pindutin ang “Simulan” at tingnan kung aling mga kahon ang iilaw, at sa anong pagkakasunod.",
+    "Kapag namatay na ang ilaw, i-tap ang mga kahon sa parehong pagkakasunod. Kung paurong ang pinili mo, magsimula sa huli.",
+    "Sa bawat tamang sagot, humahaba ang pattern nang isang hakbang. Isang mali lang at tapos na ang laro."
+  ],
+  "example": "Umiilaw ang mga kahon nang 3, 7, 1. Kapag pasulong, i-tap ang 3, 7, 1. Kapag paurong, i-tap ang 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Paano maglalaro ang dalawang tao sa iisang telepono?",
+      "a": "Piliin ang “Dalawang manlalaro”. Magta-tap ang unang manlalaro ng kahit aling kahon. Uulitin ito ng isa at magdadagdag ng isa pa, at salitan na. Talo ang unang magkamali."
+    },
+    {
+      "q": "Paano ko hahamunin ang kaibigan?",
+      "a": "Tapusin ang isang laro at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang mismong parehong pattern at ipapakita kung ilang hakbang ang naabot mo."
+    },
+    {
+      "q": "Ano ang magandang score?",
+      "a": "Iba-iba ito sa bawat tao, kaya sa sarili mo ikumpara. Itinatabi ng laro ang pinakamahaba mong pattern sa bawat board, pasulong at paurong."
+    },
+    {
+      "q": "Paano ko matatandaan ang mas mahabang pattern?",
+      "a": "Subukang tingnan ito bilang daan sa bintana, o hatiin sa mga grupong tig-tatlo o tig-apat. Puwede mo ring buksan ang tunog: may sariling nota ang bawat kahon."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang pinakamahahaba mong pattern at huling settings, sa browser na ito lang. Hindi sine-save ang mga laro sa pattern ng kaibigan. Laman ng ibinahaging link ang pattern at score mo, pero walang pangalan."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong laro",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "friend": "Kaibigan",
+    "start": "Simulan",
+    "size": "Laki",
+    "order": "Pagkakasunod",
+    "winner": "Panalo:",
+    "player": "Manlalaro",
+    "processedLocally": "Nananatili sa device na ito ang mga score mo maliban kung magbahagi ka ng link.",
+    "gameName": "Memorya ng Pattern",
+    "boardLabel": "Memorya ng Pattern",
+    "steps": "Hakbang",
+    "watch": "Manood",
+    "repeat": "Ulitin",
+    "repeatBack": "Ulitin nang paurong",
+    "addOne": "Magdagdag ng isang hakbang",
+    "watchAgain": "Panoorin ulit",
+    "newRecord": "Bagong rekord!",
+    "forward": "Pasulong",
+    "backward": "Paurong",
+    "onePlayer": "Isang manlalaro",
+    "twoPlayers": "Dalawang manlalaro",
+    "sound": "Tunog",
+    "wrong": "Mali",
+    "right": "Tama"
+  }
+}

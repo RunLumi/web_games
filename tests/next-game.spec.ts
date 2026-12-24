@@ -1,6 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
+import { playBackgammon } from './backgammon-play.ts';
 
 const dailyWordBank = dailyWordBankJson as WordBank;
 
@@ -16,6 +17,15 @@ const press = (page: Page, name: string) => page.getByRole('button', { name, exa
 
 /** X wins the boards on the falling diagonal. */
 const ULTIMATE_WIN = [80, 72, 4, 36, 5, 49, 42, 58, 43, 63, 3, 35, 79, 67, 44, 76, 78];
+
+/** A nine men's morris game in which the last move, 12 to 11, shuts the dark pieces in. */
+const MORRIS_WIN = [9, 15, 12, 10, 17, 8, 14, 1, 13, 1, 1, 23, 0, 2, 7, 6, 5, 3, 4, 12, 11];
+
+/** A short American checkers game. Each move is from-square × 64 + to-square. */
+const CHECKERS_WIN = [
+  2851, 1114, 2257, 538, 2721, 657, 2981, 1244, 2131, 794, 2387, 332, 1221, 1502, 343, 1509, 1697, 2586,
+  1672, 1374, 2391, 462, 1477, 74, 3178, 204, 339, 1217,
+];
 
 /** Plays one round to its end. The replay button is absent where the next round is tomorrow. */
 const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: string }[] = [
@@ -61,6 +71,91 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
       await press(page, 'One phone');
       for (const cell of [44, 29, 20, 45, 38, 43, 52, 37, 34])
         await page.locator(`[data-cell="${cell}"]`).click();
+    },
+  },
+  {
+    slug: 'mancala',
+    replay: 'New game',
+    finish: async (page) => {
+      // Without motion a move is final at once; otherwise the next click only skips the picture.
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await press(page, 'One phone');
+      for (const pit of [2, 5, 8, 9, 0, 10, 0, 11, 0, 12])
+        await page.locator(`[data-cell="${pit}"]`).click();
+    },
+  },
+  {
+    slug: 'checkers',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'One phone');
+      for (const step of CHECKERS_WIN) {
+        await page.locator(`[data-cell="${Math.floor(step / 64)}"]`).click();
+        await page.locator(`[data-cell="${step % 64}"]`).click();
+      }
+    },
+  },
+  {
+    slug: 'nine-mens-morris',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'One phone');
+      for (const cell of MORRIS_WIN) await page.locator(`[data-cell="${cell}"]`).click();
+    },
+  },
+  {
+    slug: 'sea-battle',
+    replay: 'New game',
+    finish: async (page) => {
+      // On the small board a hit shoots again, so knowing the fleet ends the game in one turn.
+      await page.getByRole('combobox').selectOption('small');
+      await press(page, 'One phone');
+      await press(page, 'Start');
+      await press(page, 'Show my ships');
+      const { ships } = await gameState(page);
+      await press(page, 'Start');
+      await press(page, 'Show my ships');
+      for (const cell of ships.flat()) await page.locator(`[data-cell="${cell}"]`).click();
+    },
+  },
+  {
+    slug: 'schulte-table',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, '3×3');
+      await press(page, 'Start');
+      const { steps } = await gameState(page);
+      for (let step = 0; step < steps.length; step++) {
+        await page.locator(`[data-square="${steps.indexOf(step)}"]`).click();
+      }
+    },
+  },
+  {
+    slug: 'backgammon',
+    replay: 'New game',
+    finish: async (page) => {
+      await page.getByRole('combobox', { name: 'Rules' }).selectOption('quick');
+      await press(page, 'One phone');
+      await playBackgammon(page);
+    },
+  },
+  {
+    slug: 'sea-battle-solitaire',
+    replay: 'New puzzle',
+    finish: async (page) => {
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.fleet-button.is-main').click();
+      }
+    },
+  },
+  {
+    slug: 'sequence-memory',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'Two players');
+      await press(page, 'Start');
+      await page.locator('[data-pane="0"]').click();
+      await page.locator('[data-pane="1"]').click();
     },
   },
   {

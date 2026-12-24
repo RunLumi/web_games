@@ -3,10 +3,10 @@
   "categoryName": "Tajna igra zabave s riječima",
   "title": "Impostor: igra riječima | Besplatno na jednom mobitelu",
   "summary": "Dodajte mobitel ukrug: svi vide istu riječ, osim impostora koji vidi sličnu.",
-  "description": "Besplatna igra riječima s impostorom za 3 do 8 igrača na jednom mobitelu. Svatko potajno vidi svoju riječ, a impostor dobiva sličnu. Raspravite, glasajte i otkrijte karte.",
+  "description": "Besplatna igra riječima s impostorom za 3 do 12 igrača na jednom mobitelu. Svatko potajno vidi svoju riječ, a impostor dobiva sličnu. Raspravite, glasajte i otkrijte karte.",
   "keywords": "impostor igra riječi, igra impostor, društvena igra na jednom mobitelu",
   "steps": [
-    "Odaberite 3 do 8 igrača i započnite rundu.",
+    "Odaberite 3 do 12 igrača i započnite rundu.",
     "Predajte telefon tako da svaki igrač može privatno vidjeti jednu riječ.",
     "Raspravljajte, glasajte naglas, a zatim otkrijte karte."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Trebaju li igrači zasebne telefone?",
       "a": "Ne. Cijeli krug ostaje na jednom telefonu; ne koristi se račun ili poslužitelj."
+    },
+    {
+      "q": "Što vidi impostor?",
+      "a": "Birate prije svake runde: slična riječ, a da ne zna da je impostor, samo nagovještaj ili nikakva riječ."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Otkrijte uloge",
     "undercover": "Drugačija riječ",
     "pairPackError": "Lokalni paket riječi nije mogao biti učitan.",
-    "stepStart": "Odaberite 3 do 8 igrača i započnite rundu.",
+    "stepStart": "Odaberite 3 do 12 igrača i započnite rundu.",
     "stepPass": "Predajte telefon tako da svaki igrač može privatno vidjeti jednu riječ.",
     "stepDiscuss": "Raspravljajte, glasajte naglas, a zatim otkrijte karte.",
     "faqAnswer": "Ne. Cijeli krug ostaje na jednom telefonu; ne koristi se račun ili poslužitelj.",
     "faqQuestion": "Trebaju li igrači zasebne telefone?",
     "example": "Većina igrača vidi čaj; jedan igrač vidi kavu.",
-    "start": "Počni"
+    "start": "Počni",
+    "imposterSees": "Što vidi impostor?",
+    "modeSimilar": "Slična riječ",
+    "modeHint": "Nagovještaj",
+    "modeNone": "Bez riječi",
+    "imposter": "Impostor",
+    "youAreImposter": "Ti si impostor"
   },
   "wordPairs": [
     ["mačka", "pas"],

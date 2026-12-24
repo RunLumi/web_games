@@ -8,7 +8,13 @@ import {
   visibleQuestion,
 } from '../src/apps/mental-math-sprint/rules.ts';
 import { checkGroupGuess, createPuzzle } from '../src/apps/word-group-maker/rules.ts';
-import { createDeal, getPlayerCard } from '../src/apps/secret-word-party/rules.ts';
+import {
+  createDeal,
+  getPlayerCard,
+  imposterModes,
+  MAX_PLAYERS,
+  MIN_PLAYERS,
+} from '../src/apps/secret-word-party/rules.ts';
 import {
   applyBlock as applyHexBlock,
   createGame as createHexGame,
@@ -35,6 +41,78 @@ import {
   sizes as reversiSizes,
   winnerOf as reversiWinner,
 } from '../src/apps/reversi/rules.ts';
+import { chooseMove as chooseMancalaMove } from '../src/apps/mancala/computer.ts';
+import { MAX_LINK_MOVES as MAX_MANCALA_MOVES } from '../src/apps/mancala/link.ts';
+import {
+  legalMoves as mancalaMoves,
+  replay as replayMancala,
+  scoreOf as mancalaScores,
+  winnerOf as mancalaWinner,
+} from '../src/apps/mancala/rules.ts';
+import { chooseMove as chooseCheckersMove } from '../src/apps/checkers/computer.ts';
+import { MAX_LINK_MOVES as MAX_CHECKERS_MOVES } from '../src/apps/checkers/link.ts';
+import {
+  legalMoves as checkersMoves,
+  mustCapture as mustCaptureInCheckers,
+  readStep as readCheckersStep,
+  replay as replayCheckers,
+  rules as checkersRules,
+  ruleSets as checkersRuleSets,
+  scoreOf as checkersPieces,
+  stepOf as checkersStep,
+  winnerOf as checkersWinner,
+} from '../src/apps/checkers/rules.ts';
+import { chooseMove as chooseMorrisMove } from '../src/apps/nine-mens-morris/computer.ts';
+import { MAX_LINK_MOVES as MAX_MORRIS_MOVES } from '../src/apps/nine-mens-morris/link.ts';
+import {
+  layouts as morrisLayouts,
+  legalMoves as morrisMoves,
+  ownerOf as morrisOwner,
+  phaseOf as morrisPhase,
+  readStep as readMorrisStep,
+  replay as replayMorris,
+  rules as morrisRules,
+  scoreOf as morrisPieces,
+  stepOf as morrisStep,
+  winnerOf as morrisWinner,
+} from '../src/apps/nine-mens-morris/rules.ts';
+import { chances as seaChances, chooseShot } from '../src/apps/sea-battle/computer.ts';
+import {
+  randomFleet,
+  ruleSets as seaRuleSets,
+  rules as seaRules,
+  viewFrom as seaViewFrom,
+} from '../src/apps/sea-battle/rules.ts';
+import {
+  createRound as createSchulteRound,
+  createTable as createSchulteTable,
+  isFinished as isSchulteFinished,
+  labelOf as schulteLabel,
+  orders as schulteOrders,
+  tapSquare as tapSchulteSquare,
+} from '../src/apps/schulte-table/rules.ts';
+import { chooseMove as chooseBackgammonMove } from '../src/apps/backgammon/computer.ts';
+import {
+  replay as replayBackgammon,
+  rules as backgammonRules,
+  stepsLeft as backgammonStepsLeft,
+  stepsOf as backgammonSteps,
+} from '../src/apps/backgammon/rules.ts';
+import { packMarks, unpackMarks } from '../src/apps/sea-battle-solitaire/saved.ts';
+import {
+  createPuzzle as createFleetPuzzle,
+  hintFor as fleetHint,
+  isSolved as isFleetSolved,
+  levels as fleetLevels,
+  mark as markFleet,
+  startMarks as startFleet,
+} from '../src/apps/sea-battle-solitaire/rules.ts';
+import {
+  MAX_STEPS as MAX_MEMORY_STEPS,
+  orders as memoryOrders,
+  sequenceOf,
+  type Board as MemoryBoard,
+} from '../src/apps/sequence-memory/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -218,19 +296,26 @@ export function createServer(remote = false) {
     {
       title: 'Secret word party deal rules',
       description:
-        'Prepare a bounded same-phone party round without revealing its assignments, or explicitly reveal one requested player card when given a word pair. The tool never stores words or connects phones.',
+        'Prepare a bounded same-phone party round without revealing its assignments, or explicitly reveal one requested player card when given a word pair. imposterMode sets what the undercover player gets: a similar word without being told (default), a hint, or no word, which returns an empty word. In a similar round, do not show the returned role to that player. The tool never stores words or connects phones.',
       inputSchema: {
         action: z.enum(['prepare', 'reveal-player']).default('prepare'),
         seed: z.number().int().min(0).max(0xffff_ffff),
-        playerCount: z.number().int().min(3).max(8),
+        playerCount: z.number().int().min(MIN_PLAYERS).max(MAX_PLAYERS),
+        imposterMode: z.enum(imposterModes).default('similar'),
         pairCount: z.number().int().min(1).max(1_000).default(1),
-        playerNumber: z.number().int().min(1).max(8).optional(),
+        playerNumber: z.number().int().min(1).max(MAX_PLAYERS).optional(),
         wordPair: z.array(z.string().min(1).max(48)).length(2).optional(),
       },
     },
-    ({ action, seed, playerCount, pairCount, playerNumber, wordPair }) => {
+    ({ action, seed, playerCount, imposterMode, pairCount, playerNumber, wordPair }) => {
       try {
-        const deal = createDeal(seed, playerCount, action === 'prepare' ? pairCount : 1);
+        const deal = createDeal(
+          seed,
+          playerCount,
+          action === 'prepare' ? pairCount : 1,
+          [],
+          imposterMode,
+        );
         if (action === 'prepare') {
           return {
             content: [
@@ -569,6 +654,438 @@ export function createServer(remote = false) {
           isError: true,
           content: [
             { type: 'text', text: error instanceof Error ? error.message : 'Invalid reversi request.' },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'mancala',
+    {
+      title: 'Mancala rules',
+      description:
+        'Replay a bounded list of pits in a mancala game and return the stones in every pit, both stores, the legal moves and the result, or suggest one pit for the side to move at the easy or medium level. Six pits a side, four stones in each. Player 1 owns pits 0 to 5 and store 6, player 2 owns pits 7 to 12 and store 13. A last stone in your own store gives another turn. With the capture rule a last stone in an empty pit of your own goes into your store together with the stones opposite, if there are any; with the avalanche rule a last stone in a filled pit picks that pit up and carries on. This tool does not connect players or save games.',
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        rule: z.enum(['capture', 'avalanche']).default('capture'),
+        moves: z.array(z.number().int().min(0).max(12)).max(MAX_MANCALA_MOVES).default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, moves, level, seed }) => {
+      try {
+        const state = replayMancala(rule, moves);
+        const [player1, player2] = mancalaScores(state);
+        const result = {
+          coordinateSystem:
+            'moves, legalMoves, landed and suggestion are places in the direction of play: pits 0 to 5 and store 6 of player 1, then pits 7 to 12 and store 13 of player 2',
+          rule,
+          status: state.status,
+          turn: state.status === 'playing' ? state.turn : null,
+          winner: state.status === 'won' ? mancalaWinner(state) : null,
+          anotherTurn: state.again,
+          scores: { player1, player2 },
+          moves: moves.length,
+          player1Pits: state.board.slice(0, 6),
+          player2Pits: state.board.slice(7, 13),
+          landed: state.landed,
+          legalMoves: mancalaMoves(state),
+          ...(action === 'suggest' ? { suggestion: chooseMancalaMove(state, level, seed) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid mancala request.' },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'checkers',
+    {
+      title: 'Checkers rules',
+      description:
+        'Replay a bounded list of moves in a checkers (draughts) game and return the board, the pieces left, the legal moves and the result, or suggest one move for the side to move at the easy or medium level. Six rule sets: american, international (10 x 10), brazilian, russian, spanish and turkish. Squares count from 0 at the top left, row by row; player 1 starts at the bottom and moves first. A capture must be made when there is one. Each jump of a longer capture is its own move, and the same player then moves again. This tool does not connect players or save games.',
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        rule: z.enum(checkersRules).default('american'),
+        moves: z
+          .array(
+            z.object({ from: z.number().int().min(0).max(99), to: z.number().int().min(0).max(99) }),
+          )
+          .max(MAX_CHECKERS_MOVES)
+          .default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, moves, level, seed }) => {
+      try {
+        const { size } = checkersRuleSets[rule];
+        if (moves.some(({ from, to }) => from >= size ** 2 || to >= size ** 2)) {
+          throw new RangeError(`Squares go from 0 to ${size ** 2 - 1} on this board.`);
+        }
+        const state = replayCheckers(
+          rule,
+          moves.map(({ from, to }) => checkersStep(rule, from, to)),
+        );
+        const [player1, player2] = checkersPieces(state);
+        const result = {
+          coordinateSystem:
+            'squares count from 0 at the top left, row by row; in rows, 1 and 2 are the plain pieces of each player and 3 and 4 their kings',
+          rule,
+          status: state.status,
+          turn: state.status === 'playing' ? state.turn : null,
+          winner: state.status === 'won' ? checkersWinner(state) : null,
+          mustCapture: mustCaptureInCheckers(state),
+          pieces: { player1, player2 },
+          moves: moves.length,
+          rows: Array.from({ length: size }, (_, row) =>
+            state.board.slice(row * size, (row + 1) * size).join(''),
+          ),
+          legalMoves: checkersMoves(state).map((step) => readCheckersStep(rule, step)),
+          ...(action === 'suggest'
+            ? { suggestion: readCheckersStep(rule, chooseCheckersMove(state, level, seed)) }
+            : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid checkers request.' },
+          ],
+        };
+      }
+    },
+  );
+
+  const morrisPoint = z.number().int().min(0).max(23).nullable().default(null);
+  server.registerTool(
+    'nine-mens-morris',
+    {
+      title: "Nine men's morris rules",
+      description:
+        "Replay a bounded list of moves in nine men's morris (mill, merels) and return the points, the pieces left, the legal moves and the result, or suggest one move for the side to move at the easy or medium level. Four rule sets: nine (9 pieces, a side with three flies), grounded (9 pieces, no flying), six (6 pieces, 16 points, no flying) and twelve (12 pieces with diagonal lines, as in Morabaraba, with flying). Points are numbered ring by ring from the outside, clockwise from the top left. A move with only `to` places a piece, one with `from` and `to` moves it, and one with only `from` takes a piece of the other side, which the same player must do right after making a mill. This tool does not connect players or save games.",
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        rule: z.enum(morrisRules).default('nine'),
+        moves: z
+          .array(z.object({ from: morrisPoint, to: morrisPoint }))
+          .max(MAX_MORRIS_MOVES)
+          .default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, moves, level, seed }) => {
+      try {
+        const state = replayMorris(rule, moves.map(morrisStep));
+        const [player1, player2] = morrisPieces(state);
+        const result = {
+          coordinateSystem:
+            'points are numbered ring by ring from the outside, clockwise from the top left; owners lists who stands on each point, 0 for nobody',
+          rule,
+          status: state.status,
+          turn: state.status === 'playing' ? state.turn : null,
+          phase: state.status === 'playing' ? morrisPhase(state) : null,
+          winner: state.status === 'won' ? morrisWinner(state) : null,
+          pieces: { player1, player2 },
+          inHand: { player1: state.hand[1], player2: state.hand[2] },
+          moves: moves.length,
+          owners: morrisLayouts[rule].points.map((_, point) => morrisOwner(state, point) ?? 0).join(''),
+          lines: morrisLayouts[rule].lines,
+          legalMoves: morrisMoves(state).map(readMorrisStep),
+          ...(action === 'suggest'
+            ? { suggestion: readMorrisStep(chooseMorrisMove(state, level, seed)) }
+            : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : "Invalid nine men's morris request.",
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  const seaSquare = z.number().int().min(0).max(99);
+  server.registerTool(
+    'sea-battle',
+    {
+      title: 'Sea battle rules',
+      description:
+        'For the paper game of hidden ships: suggest the next shot from what a player has seen (misses, open hits and sunk ships), with the best squares, or make a random legal fleet to copy onto paper. Four rule sets: classic (10 × 10; ships 5, 4, 3, 3, 2; one shot), again (10 × 10; ten ships 4, 3, 3, 2, 2, 2, 1, 1, 1, 1 that never touch; a hit shoots again), salvo (as classic, one shot for each own ship afloat) and small (8 × 8; ships 4, 3, 3, 2; a hit shoots again). Squares are numbered row by row from the top left, from 0. It never asks for, reads or returns the hidden ships of a running game, and saves nothing.',
+      inputSchema: {
+        action: z.enum(['suggest', 'fleet']).default('suggest'),
+        rule: z.enum(seaRules).default('classic'),
+        misses: z.array(seaSquare).max(100).default([]),
+        hits: z.array(seaSquare).max(20).default([]),
+        sunk: z.array(z.array(seaSquare).min(1).max(5)).max(10).default([]),
+        level: z.enum(['easy', 'medium', 'hard']).default('hard'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, misses, hits, sunk, level, seed }) => {
+      try {
+        const { size, ships } = seaRuleSets[rule];
+        const coordinateSystem = `squares are numbered row by row from the top left; square = row × ${size} + column, both from 0`;
+        if (action === 'fleet') {
+          const result = { coordinateSystem, rule, size, ships, fleet: randomFleet(rule, seed) };
+          return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+        }
+        const view = seaViewFrom(rule, { misses, hits, sunk });
+        const best = seaChances(view)
+          .map((weight, square) => ({ square, weight }))
+          .filter(({ weight }) => weight > 0)
+          .sort((a, b) => b.weight - a.weight || a.square - b.square)
+          .slice(0, 5)
+          .map(({ square }) => square);
+        if (!best.length) throw new RangeError('No ship that is still afloat fits these marks.');
+        const result = {
+          coordinateSystem,
+          rule,
+          size,
+          afloat: view.afloat,
+          best,
+          suggestion: chooseShot(view, level, seed),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid sea battle request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'schulte-table',
+    {
+      title: 'Schulte table rules',
+      description:
+        'Make a Schulte table (a grid of shuffled numbers to find in order) from a seed, for example to print, or check a list of tapped squares on it. Sizes 3 to 7. Three orders: up (1 to the last number), down (from the last number to 1) and redBlack (black goes up from 1 and red comes down from its highest number, in turns; a red number is written with an r, such as r4). Squares are numbered row by row from the top left, from 0. Set solve to true to get the square of every step. The same seed gives the same table as a game link. It measures no time and saves nothing.',
+      inputSchema: {
+        size: z.number().int().min(3).max(7).default(5),
+        order: z.enum(schulteOrders).default('up'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        taps: z.array(z.number().int().min(0).max(48)).max(200).default([]),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, order, seed, taps, solve }) => {
+      try {
+        const table = createSchulteTable({ size: size as 3 | 4 | 5 | 6 | 7, order }, seed);
+        const written = (step: number) => {
+          const { value, red } = schulteLabel(table, step);
+          return `${red ? 'r' : ''}${value}`;
+        };
+        const round = taps.reduce(
+          (current, square) => tapSchulteSquare(current, square, 0).round,
+          createSchulteRound(table),
+        );
+        const isFinished = isSchulteFinished(round);
+        const result = {
+          coordinateSystem: `squares are numbered row by row from the top left; square = row × ${size} + column, both from 0`,
+          size,
+          order,
+          seed,
+          rows: Array.from({ length: size }, (_, row) =>
+            table.steps.slice(row * size, (row + 1) * size).map(written),
+          ),
+          found: round.splits.length,
+          misses: round.misses,
+          finished: isFinished,
+          next: isFinished ? null : written(round.splits.length),
+          ...(solve ? { path: table.steps.map((_, step) => table.steps.indexOf(step)) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid Schulte table request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'backgammon',
+    {
+      title: 'Backgammon rules',
+      description:
+        'Replay a backgammon game from its seed and moves, list the legal steps for the roll on the table, and suggest the next one. Four rule sets: classic, long (long nardy: no hitting, one checker blocks a point, one checker leaves the start per turn), pin (plakoto: a lone checker is pinned) and quick (classic with 3 checkers). The seed fixes every roll of the game, as in a shared challenge. A move is from × 10 + die, counted by the side to move: 24 is its furthest point, 1 to 6 its home, 25 the bar; 0 ends the turn once no step is left. Rolls to come are never returned. It saves nothing.',
+      inputSchema: {
+        rule: z.enum(backgammonRules).default('classic'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        moves: z.array(z.number().int().min(0).max(256)).max(1_000).default([]),
+        level: z.enum(['easy', 'medium', 'hard']).default('hard'),
+      },
+    },
+    ({ rule, seed, moves, level }) => {
+      try {
+        const game = replayBackgammon(rule, seed, moves);
+        const isPlaying = game.status === 'playing';
+        const row = (side: number) => game.board.slice((side - 1) * 26, side * 26);
+        const result = {
+          coordinateSystem:
+            'places are counted by each side from its own end: 0 is off the board, 1 to 6 home, 24 the furthest point, 25 the bar; pinned lists, by the point numbers of side 1, the side whose checker is held',
+          rule,
+          seed,
+          status: game.status,
+          winner: game.winner,
+          turn: game.turn,
+          dice: game.dice,
+          left: game.left,
+          checkers: { side1: row(1), side2: row(2) },
+          pinned: game.board.slice(52),
+          stepsLeft: [backgammonStepsLeft(game.board, 1), backgammonStepsLeft(game.board, 2)],
+          steps: backgammonSteps(game).map(({ from, die, to, code }) => ({ from, die, to, code })),
+          suggestion: isPlaying ? chooseBackgammonMove(game, level, seed) : null,
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid backgammon request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'sea-battle-solitaire',
+    {
+      title: 'Sea battle solitaire (Bimaru) rules',
+      description:
+        'Make a one-player ship puzzle from a seed, for example to print, check marks on it, or get the next deduction with its reason. Sizes 6, 8 and 10; levels easy, medium and hard. Each puzzle has exactly one answer, and ships never touch, not even at a corner. Squares are numbered row by row from the top left, from 0. marks is one digit for each square in that order: 0 unknown, 1 water, 2 ship; leave it out for an untouched puzzle. The answer is returned only when solve is true. The same seed gives the same puzzle as a game link. It saves nothing.',
+      inputSchema: {
+        size: z.union([z.literal(6), z.literal(8), z.literal(10)]).default(6),
+        level: z.enum(fleetLevels).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        marks: z.string().max(100).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, marks, solve }) => {
+      try {
+        const puzzle = createFleetPuzzle({ size, level }, seed);
+        const read = marks === undefined ? startFleet(puzzle) : unpackMarks(marks, size * size);
+        if (!read) throw new RangeError(`marks needs ${size * size} digits from 0 to 2.`);
+        for (const { cell, piece } of puzzle.givens) {
+          if (read[cell] !== (piece === 'water' ? 1 : 2) && read[cell] !== 0) {
+            throw new RangeError(`Square ${cell} is shown from the start and cannot be changed.`);
+          }
+        }
+        const current = puzzle.givens.reduce(
+          (known, { cell, piece }) => known.with(cell, piece === 'water' ? 1 : 2),
+          read,
+        );
+        const hint = fleetHint(puzzle, current);
+        const result = {
+          coordinateSystem: `squares are numbered row by row from the top left; square = row × ${size} + column, both from 0`,
+          size,
+          level,
+          seed,
+          fleet: puzzle.fleet,
+          rows: puzzle.rows,
+          columns: puzzle.columns,
+          shown: puzzle.givens,
+          marks: packMarks(current),
+          solved: isFleetSolved(puzzle, current),
+          next: hint && {
+            reason: hint.reason,
+            squares: hint.cells,
+            mark: hint.mark,
+            because: hint.because,
+            marks: packMarks(markFleet(puzzle, current, hint.cells, hint.mark)),
+          },
+          ...(solve ? { answer: packMarks(puzzle.answer) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid ship puzzle request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'sequence-memory',
+    {
+      title: 'Sequence memory rules',
+      description:
+        'Make a sequence of lights from a seed, for example to play a repeat-the-pattern game in another medium, or check taps against it. board is the number of lights: 4 (2 × 2), 9 (3 × 3) or 16 (4 × 4). Lights are numbered row by row from the top left, from 0. order is forward (repeat as shown) or backward (last light first). length is how many steps are shown. The sequence itself is returned only when solve is true. The same seed gives the same sequence as a game link, and a longer sequence starts with the shorter one. It measures no time and saves nothing.',
+      inputSchema: {
+        board: z.union([z.literal(4), z.literal(9), z.literal(16)]).default(9),
+        order: z.enum(memoryOrders).default('forward'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        length: z.number().int().min(1).max(MAX_MEMORY_STEPS).default(4),
+        taps: z.array(z.number().int().min(0).max(15)).max(MAX_MEMORY_STEPS).default([]),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ board, order, seed, length, taps, solve }) => {
+      try {
+        if (taps.some((tap) => tap >= board)) throw new RangeError(`Lights go from 0 to ${board - 1}.`);
+        if (taps.length > length) throw new RangeError(`There are more taps than ${length} steps.`);
+        const sequence = sequenceOf(board as MemoryBoard, seed, length);
+        const answer = order === 'forward' ? sequence : sequence.toReversed();
+        const wrongAt = taps.findIndex((tap, at) => tap !== answer[at]);
+        const result = {
+          coordinateSystem: `lights are numbered row by row from the top left; light = row × ${Math.sqrt(board)} + column, both from 0`,
+          board,
+          order,
+          seed,
+          length,
+          correct: wrongAt < 0 ? taps.length : wrongAt,
+          mistakeAt: wrongAt < 0 ? null : wrongAt,
+          complete: wrongAt < 0 && taps.length === length,
+          ...(solve ? { sequence, answer } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid sequence memory request.',
+            },
           ],
         };
       }

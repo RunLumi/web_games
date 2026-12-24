@@ -1,0 +1,83 @@
+{
+  "name": "Tammi",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Tammi netissä | Tietokonetta vastaan tai kaksinpeli",
+  "summary": "Pelaa tammea tutuilla säännöillä: konetta vastaan, yhdellä puhelimella tai linkillä.",
+  "description": "Pelaa tammea amerikkalaisilla, kansainvälisillä, brasilialaisilla, venäläisillä, espanjalaisilla tai turkkilaisilla säännöillä. Kolme tasoa konetta vastaan, kaksinpeli samalla puhelimella tai siirrot kaverille linkkeinä. Ei tiliä.",
+  "keywords": "tammi, tammi netissä, tammi peli, tammi tietokonetta vastaan, tammi kaksinpeli",
+  "steps": [
+    "Valitse vastustaja: tietokone, kaveri tällä puhelimella tai kaveri linkin kautta.",
+    "Napauta omaa nappulaasi ja sitten ruutua, johon se siirtyy, tai vedä se sinne. Tavallinen nappula siirtyy yhden ruudun vinosti eteenpäin. Turkkilaisissa säännöissä se siirtyy sen sijaan yhden ruudun suoraan eteen tai sivulle.",
+    "Hyppää vastustajan nappulan yli sen takana olevaan tyhjään ruutuun, niin nappula poistuu laudalta. Jos voit syödä, sinun on pakko, ja yhdellä siirrolla voi syödä useita. Viimeiselle riville päässyt nappula muuttuu tammeksi. Voitat, kun vastapuolella ei ole nappuloita tai se ei voi siirtää."
+  ],
+  "example": "Vastustajan nappula on nappulasi edessä, ja sen takana oleva ruutu on tyhjä. Hyppää sen yli, niin se poistuu laudalta. Jos sama nappula voi hypätä uudesta ruudusta uudelleen, se jatkaa samalla vuorolla.",
+  "faqs": [
+    {
+      "q": "Mitkä säännöt voin valita?",
+      "a": "Amerikkalaiset: tavalliset nappulat syövät vain eteenpäin ja tammet siirtyvät yhden ruudun. Kansainväliset (10 × 10 ruutua) ja brasilialaiset (8 × 8): nappulat syövät myös taaksepäin, tammet kulkevat miten monen tyhjän ruudun yli tahansa ja on syötävä mahdollisimman monta. Venäläiset: kuten brasilialaiset, mutta saat valita minkä tahansa syönnin. Espanjalaiset: tavalliset nappulat syövät vain eteenpäin, tammet kulkevat pitkälle ja on syötävä mahdollisimman monta. Turkkilaiset: nappulat liikkuvat suoraan, eivät vinosti."
+    },
+    {
+      "q": "Miksi en voi siirtää haluamaani nappulaa?",
+      "a": "Kun syöminen on mahdollista, on pakko syödä, joten vain syömään pystyvät nappulat on korostettu. Kansainvälisissä, brasilialaisissa, espanjalaisissa ja turkkilaisissa säännöissä sallitaan vain ne syönnit, joissa poistuu eniten nappuloita."
+    },
+    {
+      "q": "Milloin peli päättyy tasan?",
+      "a": "Kun sama asema toistuu kolme kertaa tai kun kumpikin puoli on tehnyt 40 siirtoa, joiden aikana mitään ei ole syöty ja vain tammia on siirretty. Turkkilaisissa säännöissä peli on tasan myös, kun kummallakin on yksi nappula eikä kumpaakaan voi syödä."
+    },
+    {
+      "q": "Miten pelaan kaverin kanssa linkillä?",
+      "a": "Tee siirtosi, napauta ”Lähetä siirto” ja jaa linkki. Kaverisi avaa sen, pelaa ja lähettää takaisin uuden linkin. Siirrot kulkevat linkin mukana, joten tilejä ei tarvita eikä teidän tarvitse olla verkossa samaan aikaan."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi tietokonetta vastaan, tähän selaimeen. Keskeneräisen pelin jättäminen sen jälkeen, kun olet tehnyt vähintään viisi omaa siirtoa, katkaisee nykyisen voittoputken."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "draw": "Tasapeli.",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Tammi",
+    "boardLabel": "Tammilauta",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "byLink": "Linkillä",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "undo": "Kumoa",
+    "you": "Sinä",
+    "friend": "Kaveri",
+    "sendMove": "Lähetä siirto",
+    "waiting": "Lähetä tämä siirto ja odota sitten kaverisi linkkiä.",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "dark": "Tumma",
+    "light": "Vaalea",
+    "rules": "Säännöt",
+    "american": "Amerikkalaiset",
+    "international": "Kansainväliset (10 × 10)",
+    "brazilian": "Brasilialaiset",
+    "russian": "Venäläiset",
+    "spanish": "Espanjalaiset",
+    "turkish": "Turkkilaiset",
+    "mustCapture": "Sinun on pakko syödä",
+    "king": "tammi"
+  }
+}

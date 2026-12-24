@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { isDeepStrictEqual } from 'node:util';
 import { once } from 'node:events';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
@@ -63,6 +64,14 @@ for (const mode of ['stdio', 'http'])
         'ultimate-tic-tac-toe',
         'four-in-a-row',
         'reversi',
+        'mancala',
+        'checkers',
+        'nine-mens-morris',
+        'sea-battle',
+        'schulte-table',
+        'backgammon',
+        'sea-battle-solitaire',
+        'sequence-memory',
       ],
     );
     const played = await client.callTool({
@@ -177,6 +186,44 @@ for (const mode of ['stdio', 'http'])
     const privateText = JSON.parse(textContent(privateCard));
     assert.deepEqual(Object.keys(privateText).sort(), ['playerNumber', 'role', 'word']);
     assert.equal(privateText.playerNumber, 2);
+    const blankCards = await Promise.all(
+      Array.from({ length: 12 }, (_, index) =>
+        client.callTool({
+          name: 'secret-word-party',
+          arguments: {
+            action: 'reveal-player',
+            seed: 42,
+            playerCount: 12,
+            imposterMode: 'none',
+            playerNumber: index + 1,
+            wordPair: ['tea', 'coffee'],
+          },
+        }),
+      ),
+    );
+    const cardFor = async (imposterMode?: string) =>
+      Promise.all(
+        [1, 2, 3].map(async (playerNumber) =>
+          JSON.parse(
+            textContent(
+              await client.callTool({
+                name: 'secret-word-party',
+                arguments: {
+                  action: 'reveal-player',
+                  seed: 42,
+                  playerCount: 3,
+                  playerNumber,
+                  wordPair: ['tea', 'coffee'],
+                  ...(imposterMode && { imposterMode }),
+                },
+              }),
+            ),
+          ),
+        ),
+      );
+    assert.deepEqual(await cardFor('hint'), await cardFor());
+    const blankWords = blankCards.map((card) => JSON.parse(textContent(card)).word);
+    assert.equal(blankWords.filter((word) => word === '').length, 1);
     const missingPair = await client.callTool({
       name: 'secret-word-party',
       arguments: { action: 'reveal-player', seed: 42, playerCount: 5, playerNumber: 2 },
@@ -339,5 +386,234 @@ for (const mode of ['stdio', 'http'])
       { board: 'large' },
     ]) {
       assert.equal((await reversi(bad)).isError, true, JSON.stringify(bad));
+    }
+    const mancala = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'mancala', arguments: args });
+    const sown = JSON.parse(textContent(await mancala(examples.mancala)));
+    assert.equal(sown.turn, 1);
+    assert.equal(sown.anotherTurn, true);
+    assert.deepEqual(sown.player1Pits, [4, 4, 0, 5, 5, 5]);
+    assert.ok(sown.legalMoves.includes(sown.suggestion));
+    const shortGame = [2, 5, 8, 9, 0, 10, 0, 11, 0, 12];
+    const shortEnd = JSON.parse(textContent(await mancala({ moves: shortGame })));
+    assert.equal(shortEnd.winner, 1);
+    assert.deepEqual(shortEnd.scores, { player1: 41, player2: 7 });
+    const relay = JSON.parse(textContent(await mancala({ rule: 'avalanche', moves: [0] })));
+    assert.deepEqual(relay.player1Pits, [1, 4, 1, 10, 1, 1]);
+    assert.deepEqual(relay.player2Pits, [3, 0, 2, 9, 2, 9]);
+    for (const bad of [
+      { moves: [6] },
+      { moves: [7] },
+      { moves: [13] },
+      { moves: [...shortGame, 0] },
+      { action: 'suggest', moves: shortGame },
+      { level: 'hard' },
+      { rule: 'huge' },
+    ]) {
+      assert.equal((await mancala(bad)).isError, true, JSON.stringify(bad));
+    }
+    const checkers = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'checkers', arguments: args });
+    const checkersOpening = JSON.parse(textContent(await checkers(examples.checkers)));
+    assert.equal(checkersOpening.turn, 2);
+    assert.deepEqual(checkersOpening.pieces, { player1: 12, player2: 12 });
+    assert.ok(
+      checkersOpening.legalMoves.some((move: object) =>
+        isDeepStrictEqual(move, checkersOpening.suggestion),
+      ),
+    );
+    const checkersWin = [
+      2851, 1114, 2257, 538, 2721, 657, 2981, 1244, 2131, 794, 2387, 332, 1221, 1502, 343, 1509, 1697,
+      2586, 1672, 1374, 2391, 462, 1477, 74, 3178, 204, 339, 1217,
+    ].map((step) => ({ from: Math.floor(step / 64), to: step % 64 }));
+    const checkersEnd = JSON.parse(textContent(await checkers({ moves: checkersWin })));
+    assert.equal(checkersEnd.status, 'won');
+    assert.equal(checkersEnd.winner, 1);
+    const wideBoard = JSON.parse(textContent(await checkers({ rule: 'international' })));
+    assert.equal(wideBoard.rows.length, 10);
+    assert.equal(wideBoard.legalMoves.length, 9);
+    const opening = { from: 40, to: 33 };
+    for (const bad of [
+      { moves: [{ from: 40, to: 40 }] },
+      { moves: [opening, opening] },
+      { moves: [{ from: 40, to: 64 }] },
+      { moves: [{ from: 40, to: 100 }] },
+      { moves: [...checkersWin, opening] },
+      { action: 'suggest', moves: checkersWin },
+      { level: 'hard' },
+      { rule: 'house' },
+    ]) {
+      assert.equal((await checkers(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const morris = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'nine-mens-morris', arguments: args });
+    const morrisOpening = JSON.parse(textContent(await morris(examples['nine-mens-morris'])));
+    assert.equal(morrisOpening.turn, 1);
+    assert.equal(morrisOpening.phase, 'place');
+    assert.deepEqual(morrisOpening.inHand, { player1: 8, player2: 8 });
+    assert.equal(morrisOpening.legalMoves.length, 22);
+    assert.ok(
+      morrisOpening.legalMoves.some((move: object) => isDeepStrictEqual(move, morrisOpening.suggestion)),
+    );
+    const placing = [9, 15, 12, 10, 17, 8, 14, 1, 13].map((to) => ({ to }));
+    const morrisMill = JSON.parse(textContent(await morris({ moves: placing })));
+    assert.equal(morrisMill.phase, 'take');
+    assert.equal(morrisMill.turn, 1);
+    const morrisWin = [
+      ...placing,
+      { from: 1 },
+      ...[1, 23, 0, 2, 7, 6, 5, 3, 4].map((to) => ({ to })),
+      { from: 12, to: 11 },
+    ];
+    const morrisEnd = JSON.parse(textContent(await morris({ moves: morrisWin })));
+    assert.equal(morrisEnd.status, 'won');
+    assert.equal(morrisEnd.winner, 1);
+    assert.deepEqual(morrisEnd.pieces, { player1: 9, player2: 8 });
+    const smallBoard = JSON.parse(textContent(await morris({ rule: 'six' })));
+    assert.equal(smallBoard.owners, '0'.repeat(16));
+    for (const bad of [
+      { moves: [{}] },
+      { moves: [{ to: 24 }] },
+      { moves: [{ to: 3 }, { to: 3 }] },
+      { moves: [{ from: 0, to: 1 }] },
+      { moves: [...placing, { to: 5 }] },
+      { moves: [...morrisWin, { from: 11, to: 12 }] },
+      { action: 'suggest', moves: morrisWin },
+      { rule: 'six', moves: [{ to: 16 }] },
+      { level: 'hard' },
+      { rule: 'house' },
+    ]) {
+      assert.equal((await morris(bad)).isError, true, JSON.stringify(bad));
+    }
+    const sea = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'sea-battle', arguments: args });
+    const seaShot = JSON.parse(textContent(await sea(examples['sea-battle'])));
+    assert.deepEqual(seaShot.afloat, [5, 4, 3, 3, 2]);
+    assert.ok([34, 43, 54].includes(seaShot.suggestion));
+    assert.ok(seaShot.best.includes(seaShot.suggestion));
+    const seaFleet = JSON.parse(textContent(await sea({ action: 'fleet', rule: 'again', seed: 5 })));
+    assert.deepEqual(
+      seaFleet.fleet.map((ship: number[]) => ship.length),
+      [4, 3, 3, 2, 2, 2, 1, 1, 1, 1],
+    );
+    const afterSinking = JSON.parse(
+      textContent(await sea({ rule: 'small', sunk: [[0, 1, 2, 3]], level: 'medium' })),
+    );
+    assert.deepEqual(afterSinking.afloat, [3, 3, 2]);
+    for (const bad of [
+      { misses: [100] },
+      { rule: 'small', misses: [64] },
+      { misses: [4], hits: [4] },
+      { sunk: [[0, 2]] },
+      { rule: 'again', hits: [10], sunk: [[0]] },
+      { misses: Array.from({ length: 100 }, (_, cell) => cell) },
+      { rule: 'house' },
+      { seed: -1 },
+    ]) {
+      assert.equal((await sea(bad)).isError, true, JSON.stringify(bad));
+    }
+    const schulte = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'schulte-table', arguments: args });
+    const schulteTable = JSON.parse(textContent(await schulte(examples['schulte-table'])));
+    assert.deepEqual(schulteTable.rows.flat().sort(), ['1', '2', '3', '4', '5', 'r1', 'r2', 'r3', 'r4']);
+    assert.equal(schulteTable.next, '1');
+    const walked = JSON.parse(
+      textContent(
+        await schulte({
+          ...examples['schulte-table'],
+          solve: false,
+          taps: [schulteTable.path[1], ...schulteTable.path],
+        }),
+      ),
+    );
+    assert.deepEqual(
+      [walked.finished, walked.misses, walked.next, 'path' in walked],
+      [true, 1, null, false],
+    );
+    const largest = JSON.parse(textContent(await schulte({ size: 7, order: 'down', taps: [] })));
+    assert.deepEqual([largest.rows.flat().length, largest.next], [49, '49']);
+    for (const bad of [
+      { size: 8 },
+      { size: 3, taps: [9] },
+      { order: 'sideways' },
+      { seed: -1 },
+      { taps: Array.from({ length: 201 }, () => 0) },
+    ]) {
+      assert.equal((await schulte(bad)).isError, true, JSON.stringify(bad));
+    }
+    const memory = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'sequence-memory', arguments: args });
+    const repeated = JSON.parse(textContent(await memory(examples['sequence-memory'])));
+    assert.deepEqual(
+      [repeated.complete, repeated.correct, repeated.mistakeAt, repeated.sequence],
+      [true, 4, null, [0, 1, 8, 5]],
+    );
+    const slipped = JSON.parse(
+      textContent(await memory({ board: 9, order: 'forward', seed: 7, length: 4, taps: [0, 1, 7] })),
+    );
+    assert.deepEqual(
+      [slipped.complete, slipped.correct, slipped.mistakeAt, 'sequence' in slipped],
+      [false, 2, 2, false],
+    );
+    const longest = JSON.parse(textContent(await memory({ board: 16, length: 100, solve: true })));
+    assert.equal(longest.sequence.length, 100);
+    for (const bad of [
+      { board: 5 },
+      { board: 4, taps: [4] },
+      { length: 2, taps: [0, 1, 2] },
+      { length: 101 },
+      { length: 0 },
+      { order: 'sideways' },
+      { seed: -1 },
+    ]) {
+      assert.equal((await memory(bad)).isError, true, JSON.stringify(bad));
+    }
+    const backgammon = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'backgammon', arguments: args });
+    const startingRoll = JSON.parse(textContent(await backgammon(examples.backgammon)));
+    assert.equal(startingRoll.status, 'playing');
+    assert.ok(startingRoll.steps.some(({ code }: { code: number }) => code === startingRoll.suggestion));
+    const moved = JSON.parse(
+      textContent(await backgammon({ ...examples.backgammon, moves: [startingRoll.suggestion] })),
+    );
+    assert.equal(moved.left.length, startingRoll.left.length - 1);
+    for (const bad of [
+      { rule: 'gammon' },
+      { moves: [0] },
+      { moves: [256] },
+      { seed: -1 },
+      { moves: Array.from({ length: 1_001 }, () => 0) },
+    ]) {
+      assert.equal((await backgammon(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const fleet = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'sea-battle-solitaire', arguments: args });
+    const untouched = JSON.parse(textContent(await fleet(examples['sea-battle-solitaire'])));
+    assert.equal(untouched.solved, false);
+    assert.equal('answer' in untouched, false);
+    let puzzle = untouched;
+    for (let step = 0; puzzle.next && step < 36; step++) {
+      puzzle = JSON.parse(
+        textContent(await fleet({ ...examples['sea-battle-solitaire'], marks: puzzle.next.marks })),
+      );
+    }
+    assert.equal(puzzle.solved, true);
+    const solved = JSON.parse(
+      textContent(await fleet({ ...examples['sea-battle-solitaire'], solve: true })),
+    );
+    assert.match(solved.answer, /^[12]{36}$/);
+    const [{ cell, piece }] = untouched.shown;
+    const changed = Array.from({ length: 36 }, () => '0').with(cell, piece === 'water' ? '2' : '1');
+    for (const bad of [
+      { size: 7 },
+      { level: 'expert' },
+      { seed: -1 },
+      { marks: '012' },
+      { marks: '3'.repeat(36) },
+      { ...examples['sea-battle-solitaire'], marks: changed.join('') },
+    ]) {
+      assert.equal((await fleet(bad)).isError, true, JSON.stringify(bad));
     }
   });

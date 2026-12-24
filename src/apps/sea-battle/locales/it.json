@@ -1,0 +1,91 @@
+{
+  "name": "Battaglia navale",
+  "categoryName": "Giochi per due",
+  "title": "Battaglia navale online | Contro il computer o in 2 su 1 telefono",
+  "summary": "Nascondi le tue navi e affonda l’altra flotta: contro il computer o un amico.",
+  "description": "Battaglia navale gratis: nascondi le navi e affonda la flotta nemica. Computer a tre livelli o in due su un telefono. 5 o 10 navi, salva o griglia 8 × 8.",
+  "keywords": "battaglia navale, battaglia navale online, battaglia navale 2 giocatori, battaglia navale contro computer, gioco affonda le navi",
+  "steps": [
+    "Scegli un avversario: il computer o un amico su questo telefono.",
+    "Le tue navi sono già schierate. Trascina una nave per spostarla, toccala per ruotarla o mescolale tutte. Poi premi “Inizia”.",
+    "Tocca una casella dell’altro mare per sparare. Una croce è un colpo a segno, un punto è acqua. Vince chi affonda per primo tutte le navi."
+  ],
+  "example": "Colpisci una nave alla riga 4, colonna 5, e trovi acqua alla riga 4, colonna 6. La nave deve proseguire a sinistra, in alto o in basso rispetto al colpo, quindi spara lì finché non l’affondi.",
+  "faqs": [
+    {
+      "q": "Quali sono i quattro tipi di regole?",
+      "a": "5 navi: un colpo per turno. 10 navi: chi colpisce spara ancora, e le navi non si toccano mai. Salva: un colpo per ogni tua nave ancora a galla. Griglia piccola: 8 × 8 caselle, 4 navi, e chi colpisce spara ancora."
+    },
+    {
+      "q": "Le navi possono toccarsi?",
+      "a": "Con 10 navi non possono toccarsi, nemmeno per un angolo, perciò le caselle intorno a una nave affondata vengono segnate come vuote. Con le altre regole possono toccarsi."
+    },
+    {
+      "q": "Come si gioca in due su un solo telefono?",
+      "a": "Ogni giocatore schiera le navi in segreto. Dopo ogni turno, premi “Nascondi e passa”. Lo schermo non mostra navi finché l’altro giocatore non è pronto."
+    },
+    {
+      "q": "Il computer bara?",
+      "a": "No. Sa solo quello che sapresti tu al suo posto: i suoi colpi a segno, i colpi in acqua e le navi affondate. A livello “Difficile” spara dove potrebbero ancora esserci più navi."
+    },
+    {
+      "q": "Cosa contiene una sfida condivisa?",
+      "a": "Dopo una vittoria contro il computer puoi condividere un link. Il tuo amico cerca la stessa flotta nascosta del computer e prova a usare meno colpi. Il link contiene le regole, il tuo numero di colpi e il codice di quella flotta, mai le tue navi."
+    },
+    {
+      "q": "Cosa salva il gioco?",
+      "a": "Solo le impostazioni e le serie di vittorie contro il computer, in questo browser. Lasciare una partita non finita dopo cinque o più tuoi colpi interrompe la serie in corso."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "processedLocally": "La partita resta su questo dispositivo.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "turn": "Turno",
+    "winner": "Vince:",
+    "newGame": "Nuova partita",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "gameName": "Battaglia navale",
+    "boardLabel": "Battaglia navale",
+    "opponent": "Avversario",
+    "computer": "PC",
+    "onePhone": "Un telefono",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "you": "Tu",
+    "streak": "Serie di vittorie",
+    "best": "Record",
+    "rules": "Regole",
+    "start": "Inizia",
+    "player": "Giocatore",
+    "hideAndPass": "Nascondi e passa",
+    "enemySea": "Mare nemico",
+    "mySea": "Le mie navi",
+    "five": "5 navi",
+    "ten": "10 navi, se colpisci ripeti",
+    "salvo": "5 navi, salva",
+    "small": "4 navi, griglia piccola",
+    "shuffle": "Mescola",
+    "placeHint": "Trascina per spostare, tocca per girare",
+    "fireHint": "Tocca una casella",
+    "hit": "Colpito!",
+    "miss": "Acqua",
+    "sunk": "Affondato!",
+    "shots": "Colpi",
+    "shotsLeft": "Colpi rimasti",
+    "target": "Colpi da battere",
+    "passTo": "Passa il telefono a:",
+    "showSea": "Mostra le navi"
+  }
+}

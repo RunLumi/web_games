@@ -1,0 +1,91 @@
+{
+  "name": "Sænke slagskibe",
+  "categoryName": "Spil for to",
+  "title": "Sænke slagskibe online | Mod computeren eller 2 på én mobil",
+  "summary": "Skjul dine skibe og sænk den anden flåde: mod computeren eller en ven på samme mobil.",
+  "description": "Spil Sænke slagskibe gratis: skjul dine skibe og sænk den anden flåde. Mød computeren på tre niveauer eller del mobil. 5 eller 10 skibe, salve eller lille plade.",
+  "keywords": "sænke slagskibe, sænke slagskibe online, sænke skibe for 2, sænke slagskibe mod computer, sænke skibe spil",
+  "steps": [
+    "Vælg en modstander: computeren eller en ven på denne mobil.",
+    "Dine skibe er allerede placeret. Træk et skib for at flytte det, tryk på det for at dreje det, eller bland dem alle. Tryk så på Start.",
+    "Tryk på et felt i det andet hav for at skyde. Et kryds er en træffer, en prik er forbi. Den, der først sænker alle skibe, vinder."
+  ],
+  "example": "Du rammer et skib i række 4, kolonne 5, og skyder forbi i række 4, kolonne 6. Skibet må fortsætte til venstre, opad eller nedad fra træfferen, så skyd dér, indtil det synker.",
+  "faqs": [
+    {
+      "q": "Hvad er de fire regelsæt?",
+      "a": "5 skibe: ét skud pr. tur. 10 skibe: en træffer giver et skud mere, og skibene rører aldrig hinanden. Salve: ét skud for hvert af dine skibe, der stadig flyder. Lille plade: 8 × 8 felter, 4 skibe, og en træffer giver et skud mere."
+    },
+    {
+      "q": "Må skibene røre hinanden?",
+      "a": "Med 10 skibe må de ikke røre hinanden, heller ikke i et hjørne, så felterne omkring et sænket skib bliver markeret som tomme for dig. Med de andre regler må de gerne røre hinanden."
+    },
+    {
+      "q": "Hvordan spiller to på én mobil?",
+      "a": "Hver spiller placerer sine skibe i hemmelighed. Efter hver tur trykker du på ”Skjul og send”. Skærmen viser så ingen skibe, før den anden spiller er klar."
+    },
+    {
+      "q": "Snyder computeren?",
+      "a": "Nej. Den ved kun det, du ville vide i dens sted: sine egne træffere, forbiere og sænkede skibe. På Svær skyder den dér, hvor der stadig kan ligge flest skibe."
+    },
+    {
+      "q": "Hvad er der i en delt udfordring?",
+      "a": "Når du har vundet over computeren, kan du dele et link. Din ven leder efter den samme skjulte computerflåde og prøver at klare det med færre skud. Linket indeholder reglerne, dit antal skud og koden til den flåde, aldrig dine egne skibe."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Kun dine indstillinger og dine sejrsstimer mod computeren, i denne browser. Forlader du et uafsluttet spil efter fem eller flere af dine egne skud, slutter den aktuelle stime."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "processedLocally": "Spillet bliver på denne enhed.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "turn": "Tur",
+    "winner": "Vinder:",
+    "newGame": "Nyt spil",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "gameName": "Sænke slagskibe",
+    "boardLabel": "Sænke slagskibe",
+    "opponent": "Modstander",
+    "computer": "Computeren",
+    "onePhone": "Én telefon",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "you": "Du",
+    "streak": "Sejrsstime",
+    "best": "Rekord",
+    "rules": "Regler",
+    "start": "Start",
+    "player": "Spiller",
+    "hideAndPass": "Skjul og send",
+    "enemySea": "Andet hav",
+    "mySea": "Mine skibe",
+    "five": "5 skibe",
+    "ten": "10 skibe, træffer skyder igen",
+    "salvo": "5 skibe, salve",
+    "small": "4 skibe, lille plade",
+    "shuffle": "Bland",
+    "placeHint": "Træk for at flytte, tryk for at dreje",
+    "fireHint": "Tryk på et felt for at skyde",
+    "hit": "Ramt!",
+    "miss": "Forbi",
+    "sunk": "Sænket!",
+    "shots": "Skud",
+    "shotsLeft": "Skud tilbage",
+    "target": "Skud at slå",
+    "passTo": "Giv mobilen til:",
+    "showSea": "Vis mine skibe"
+  }
+}

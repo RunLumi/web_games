@@ -3,10 +3,10 @@
   "categoryName": "Parti ve sırayla oynanan oyunlar",
   "title": "Imposter kelime oyunu | Ücretsiz, tek telefonla",
   "summary": "Telefonu elden ele verin: herkes aynı kelimeyi görür, imposter ise benzer bir kelime görür.",
-  "description": "3-8 kişi için tek telefonla oynanan ücretsiz imposter kelime oyunu. Herkes kelimesine gizlice bakar, imposter benzer bir kelime alır. Tartışın, oylayın, sonra kartları açın.",
+  "description": "3-12 kişi için tek telefonla oynanan ücretsiz imposter kelime oyunu. Herkes kelimesine gizlice bakar, imposter benzer bir kelime alır. Tartışın, oylayın, sonra kartları açın.",
   "keywords": "imposter kelime oyunu, imposter kelime oyunu online, imposter kelime oyunu türkçe, köstebek kelime oyunu",
   "steps": [
-    "3 ila 8 oyuncu seçin ve tura başlayın.",
+    "3 ila 12 oyuncu seçin ve tura başlayın.",
     "Her oyuncunun tek bir kelimeyi özel olarak görebilmesi için telefonu verin.",
     "Tartışın, yüksek sesle oy verin ve ardından kartları açın."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Oyuncuların ayrı telefonlara ihtiyacı var mı?",
       "a": "Hayır. Tüm süreç tek bir telefonda kalır; hiçbir hesap veya sunucu kullanılmaz."
+    },
+    {
+      "q": "Imposter ne görür?",
+      "a": "Her turdan önce siz seçersiniz: rolü söylenmeden benzer bir kelime, yalnızca bir ipucu ya da hiç kelime yok."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Rolleri ortaya çıkar",
     "undercover": "Farklı kelime",
     "pairPackError": "Yerel kelime paketi yüklenemedi.",
-    "stepStart": "3 ila 8 oyuncu seçin ve tura başlayın.",
+    "stepStart": "3 ila 12 oyuncu seçin ve tura başlayın.",
     "stepPass": "Her oyuncunun tek bir kelimeyi özel olarak görebilmesi için telefonu verin.",
     "stepDiscuss": "Tartışın, yüksek sesle oy verin ve ardından kartları açın.",
     "faqAnswer": "Hayır. Tüm süreç tek bir telefonda kalır; hiçbir hesap veya sunucu kullanılmaz.",
     "faqQuestion": "Oyuncuların ayrı telefonlara ihtiyacı var mı?",
     "example": "Çoğu oyuncu çayı görür; bir oyuncu kahve görüyor.",
-    "start": "Başla"
+    "start": "Başla",
+    "imposterSees": "Imposter ne görür?",
+    "modeSimilar": "Benzer kelime",
+    "modeHint": "İpucu",
+    "modeNone": "Kelime yok",
+    "imposter": "Imposter",
+    "youAreImposter": "Imposter sensin"
   },
   "wordPairs": [
     ["kedi", "köpek"],

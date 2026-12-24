@@ -1,14 +1,14 @@
 {
-  "name": "Egen ordgruppeoppgave",
+  "name": "Ordgruppespill",
   "categoryName": "Egen ordgruppeoppgave",
-  "title": "Egen ordgruppeoppgave | Lag lenke",
-  "summary": "Lag fire ordgrupper og del lenken til oppgaven.",
-  "description": "Lag fire ordgrupper og del lenken til oppgaven. Lenken inneholder ordene og alle fire svarene. Alle med lenken kan se dem.",
-  "keywords": "Egen ordgruppeoppgave",
+  "title": "Ordgruppespill: spill på nett eller lag ditt eget",
+  "summary": "Sorter 16 ord i fire grupper, eller lag en oppgave med dine egne ord.",
+  "description": "Sorter 16 blandede ord i fire grupper på fire. Spill en ferdig oppgave på nett uten konto, eller lag en med egne ord og send den med en lenke.",
+  "keywords": "ordgruppespill, sortere ord på nett, 4 grupper med 4 ord, lag ditt eget ordspill",
   "steps": [
-    "Lag fire grupper med fire ord som hører sammen.",
-    "Del lenken. Svarene ligger i den.",
-    "Velg fire ord som hører sammen, og sjekk gruppen."
+    "Spill en ferdig oppgave, eller lag en med dine egne ord.",
+    "Velg fire ord som hører sammen, og sjekk gruppen. Fire feil avslutter runden.",
+    "Send en oppgave med lenke. Lenken inneholder svarene."
   ],
   "example": "Fire dyrenavn kan være én gruppe.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Resultat",
     "resultShared": "Oppgavelinken er klar til å deles.",
     "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
-    "gameName": "Egen ordgruppeoppgave",
-    "summary": "Lag fire ordgrupper og del lenken til oppgaven.",
+    "gameName": "Ordgruppespill",
+    "summary": "Sorter 16 ord i fire grupper, eller lag en oppgave med dine egne ord.",
     "groupLabel": "Gruppe",
     "wordsLabel": "Ord",
     "createLink": "Lag lenke",
@@ -43,10 +43,13 @@
     "mistakes": "Feil",
     "solved": "Løst",
     "invalidPuzzle": "Gi hver gruppe en tittel og fire ulike ord.",
-    "stepCreate": "Lag fire grupper med fire ord som hører sammen.",
-    "stepShare": "Del lenken. Svarene ligger i den.",
-    "stepSolve": "Velg fire ord som hører sammen, og sjekk gruppen.",
+    "stepCreate": "Spill en ferdig oppgave, eller lag en med dine egne ord.",
+    "stepShare": "Send en oppgave med lenke. Lenken inneholder svarene.",
+    "stepSolve": "Velg fire ord som hører sammen, og sjekk gruppen. Fire feil avslutter runden.",
     "example": "Fire dyrenavn kan være én gruppe.",
-    "faqQuestion": "Hva inneholder oppgavelinken?"
+    "faqQuestion": "Hva inneholder oppgavelinken?",
+    "playReady": "Spill en oppgave",
+    "makeOwn": "Lag din egen oppgave",
+    "packError": "Den lokale ordpakken kunne ikke lastes."
   }
 }

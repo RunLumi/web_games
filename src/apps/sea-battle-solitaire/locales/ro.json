@@ -1,0 +1,86 @@
+{
+  "name": "Vaporașe puzzle",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Vaporașe puzzle | Bimaru online, unul nou în fiecare zi",
+  "summary": "Găsește flota ascunsă cu ajutorul numerelor de lângă mare.",
+  "description": "Joacă vaporașe puzzle (Bimaru) gratuit: găsește navele prin logică. 6×6, 8×8 sau 10×10, trei niveluri, provocarea zilei și indicii explicate.",
+  "keywords": "vaporașe puzzle, bimaru, bimaru online, joc de logică cu nave, bimaru zilnic, găsește navele",
+  "steps": [
+    "Numărul de lângă fiecare rând și de deasupra fiecărei coloane arată câte pătrate conțin o parte dintr-o navă. Navele nu se ating niciodată, nici măcar la colțuri.",
+    "Atinge un pătrat pentru navă, atinge din nou pentru apă. Trage ca să marchezi mai multe. Atinge un număr ca să umpli cu apă restul liniei.",
+    "Găsește toate navele din lista de sub mare. Te-ai blocat? Un indiciu arată pasul următor și motivul."
+  ],
+  "example": "Un rând arată 0, deci toate pătratele lui sunt apă. O coloană arată 3 și mai are doar trei pătrate libere, deci toate trei sunt nave.",
+  "faqs": [
+    {
+      "q": "Este același lucru cu Bimaru?",
+      "a": "Da. Jocul are mai multe nume, printre care Bimaru, Yubotu și puzzle cu vaporașe. Regulile sunt aceleași: o flotă ascunsă și numere pentru rânduri și coloane."
+    },
+    {
+      "q": "Trebuie să ghicesc vreodată?",
+      "a": "Nu. Fiecare tablă are o singură soluție și se ajunge la ea doar prin logică. La nivelul greu, uneori trebuie să gândești câțiva pași înainte: ce s-ar întâmpla dacă pătratul ar fi apă?"
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "O tablă 8 × 8, aceeași pentru toți, care se schimbă la miezul nopții. E ușoară lunea și marțea, medie până vineri și grea în weekend."
+    },
+    {
+      "q": "Cum provoc un prieten?",
+      "a": "Rezolvă o tablă și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă și arată timpul tău și câte indicii ai folosit. Nu arată soluția."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Cei mai buni timpi fără indicii, zilele la rând, provocarea de azi și ultimele setări, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Mărime",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "undo": "Anulează",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "gameName": "Vaporașe puzzle",
+    "boardLabel": "Vaporașe puzzle",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Completează",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "tapHint": "Atinge pentru navă, din nou pentru apă.",
+    "fleet": "Nave de găsit",
+    "ship": "navă",
+    "water": "apă",
+    "empty": "gol",
+    "row": "Rândul",
+    "column": "Coloana",
+    "whyFull": "Linia are deja toate pătratele cu navă. Restul e apă.",
+    "whyNeed": "Toate pătratele libere din această linie trebuie să fie nave.",
+    "whyCorner": "Navele nu se ating niciodată, nici măcar la colțuri.",
+    "whyShape": "Forma acestei piese arată ce se află lângă ea.",
+    "whyFleet": "Navele rămase nu lasă altă variantă aici.",
+    "whyTry": "Orice alt semn aici încalcă regulile peste câțiva pași.",
+    "whyWrong": "Acest semn este greșit."
+  }
+}

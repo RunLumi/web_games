@@ -1,14 +1,14 @@
 {
-  "name": "Sopstvena zagonetka sa grupama reči",
+  "name": "Igra grupisanja reči",
   "categoryName": "Sopstvena zagonetka sa grupama reči",
-  "title": "Sopstvena zagonetka sa grupama reči | Napravi link",
-  "summary": "Napravite četiri grupe reči i podelite link zagonetke.",
-  "description": "Napravite četiri grupe reči i podelite link zagonetke. Link sadrži reči i sva četiri odgovora. Svako ko ima link može da ih vidi.",
-  "keywords": "Sopstvena zagonetka sa grupama reči",
+  "title": "Igra grupisanja reči: igrajte onlajn ili napravite svoju",
+  "summary": "Rasporedite 16 reči u četiri grupe ili napravite igru od svojih reči.",
+  "description": "Rasporedite 16 izmešanih reči u četiri grupe po četiri. Igrajte gotovu igru onlajn bez naloga ili napravite svoju i pošaljite je linkom.",
+  "keywords": "igra grupisanja reči, razvrstavanje reči onlajn, 4 grupe po 4 reči, napravi svoju igru rečima",
   "steps": [
-    "Napravite četiri grupe sa po četiri povezane reči.",
-    "Podelite link. Odgovori su u njemu.",
-    "Izaberite četiri povezane reči i proverite grupu."
+    "Odigrajte gotovu igru ili napravite svoju od sopstvenih reči.",
+    "Izaberite četiri povezane reči i proverite grupu. Posle četiri greške runda se završava.",
+    "Pošaljite igru linkom. Link sadrži odgovore."
   ],
   "example": "Jedna grupa može da sadrži četiri naziva životinja.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Rezultat",
     "resultShared": "Link zagonetke je spreman za deljenje.",
     "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
-    "gameName": "Sopstvena zagonetka sa grupama reči",
-    "summary": "Napravite četiri grupe reči i podelite link zagonetke.",
+    "gameName": "Igra grupisanja reči",
+    "summary": "Rasporedite 16 reči u četiri grupe ili napravite igru od svojih reči.",
     "groupLabel": "Grupa",
     "wordsLabel": "Reči",
     "createLink": "Napravi link",
@@ -43,10 +43,13 @@
     "mistakes": "Greške",
     "solved": "Rešeno",
     "invalidPuzzle": "Svakoj grupi dajte naslov i četiri različite reči.",
-    "stepCreate": "Napravite četiri grupe sa po četiri povezane reči.",
-    "stepShare": "Podelite link. Odgovori su u njemu.",
-    "stepSolve": "Izaberite četiri povezane reči i proverite grupu.",
+    "stepCreate": "Odigrajte gotovu igru ili napravite svoju od sopstvenih reči.",
+    "stepShare": "Pošaljite igru linkom. Link sadrži odgovore.",
+    "stepSolve": "Izaberite četiri povezane reči i proverite grupu. Posle četiri greške runda se završava.",
     "example": "Jedna grupa može da sadrži četiri naziva životinja.",
-    "faqQuestion": "Šta sadrži link zagonetke?"
+    "faqQuestion": "Šta sadrži link zagonetke?",
+    "playReady": "Igraj",
+    "makeOwn": "Napravite svoju igru",
+    "packError": "Lokalni paket reči nije mogao da se učita."
   }
 }

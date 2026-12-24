@@ -1,0 +1,76 @@
+{
+  "name": "Pamćenje niza",
+  "categoryName": "Testovi vještina",
+  "title": "Pamćenje niza | Ponovi uzorak i izazovi prijatelja",
+  "summary": "Gledaj svjetla pa ponovi uzorak koji je sve dulji.",
+  "description": "Besplatna igra pamćenja niza: gledaj svjetla i ponovi uzorak, unaprijed ili unatrag. Pošalji prijatelju isti niz ili igrajte naizmjence na jednom mobitelu.",
+  "keywords": "igra pamćenja niza, test pamćenja niza, igra ponovi uzorak, igra pamćenja sa svjetlima, igra pamćenja za dvoje",
+  "steps": [
+    "Pritisni „Počni“ i gledaj koja polja zasvijetle i kojim redom.",
+    "Kad se polja ugase, dodirni ih istim redom. Ako igraš unatrag, počni od zadnjeg.",
+    "Svaki put kad pogodiš, niz se produlji za jedan korak. Jedna pogreška završava igru."
+  ],
+  "example": "Polja zasvijetle ovako: 3, 7, 1. Unaprijed dodiruješ 3, 7, 1. Unatrag dodiruješ 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Kako dvoje igraju na jednom mobitelu?",
+      "a": "Odaberi „Dva igrača“. Prvi igrač dodirne bilo koje polje. Drugi to ponovi i doda još jedno, i tako naizmjence. Tko pogriješi, gubi."
+    },
+    {
+      "q": "Kako izazvati prijatelja?",
+      "a": "Završi igru i pritisni „Podijeli rezultat“. Poveznica otvara potpuno isti niz i pokazuje tvoj broj koraka."
+    },
+    {
+      "q": "Koji je rezultat dobar?",
+      "a": "Razlikuje se od osobe do osobe, zato se uspoređuj sa sobom. Igra čuva tvoj najdulji niz za svaku ploču, unaprijed i unatrag."
+    },
+    {
+      "q": "Kako zapamtiti dulji niz?",
+      "a": "Pokušaj ga vidjeti kao put po prozoru ili ga podijeli u skupine od tri ili četiri. Možeš uključiti i zvuk: svako polje ima svoj ton."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Tvoje najdulje nizove i zadnje postavke, samo u ovom pregledniku. Igre na prijateljevu nizu ne spremaju se. Podijeljena poveznica sadrži niz i tvoj rezultat, ali ne i ime."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "friend": "Prijatelj",
+    "start": "Počni",
+    "size": "Veličina",
+    "order": "Redoslijed",
+    "winner": "Pobjeđuje:",
+    "player": "Igrač",
+    "processedLocally": "Tvoji rezultati ostaju na ovom uređaju ako ne podijeliš poveznicu.",
+    "gameName": "Pamćenje niza",
+    "boardLabel": "Pamćenje niza",
+    "steps": "Koraci",
+    "watch": "Gledaj",
+    "repeat": "Ponovi",
+    "repeatBack": "Ponovi unatrag",
+    "addOne": "Dodaj jedan korak",
+    "watchAgain": "Pogledaj ponovno",
+    "newRecord": "Novi rekord!",
+    "forward": "Unaprijed",
+    "backward": "Unatrag",
+    "onePlayer": "Jedan igrač",
+    "twoPlayers": "Dva igrača",
+    "sound": "Zvuk",
+    "wrong": "Pogrešno",
+    "right": "Točno"
+  }
+}

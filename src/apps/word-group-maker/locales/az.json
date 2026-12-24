@@ -1,14 +1,14 @@
 {
-  "name": "Fərdi Söz Qrupları Tapmacası",
+  "name": "Söz Qruplaşdırma Oyunu",
   "categoryName": "Fərdi Söz Qrupları Tapmacası",
-  "title": "Fərdi Söz Qrupları Tapmacası | Link yarat",
-  "summary": "Dörd söz qrupu yaradın və tapmaca linkini paylaşın.",
-  "description": "Dörd söz qrupu yaradın və tapmaca linkini paylaşın. Linkdə sözlər və cavablar var. Linki olan hər kəs onları görə bilər.",
-  "keywords": "Fərdi Söz Qrupları Tapmacası",
+  "title": "Söz Qruplaşdırma Oyunu: onlayn oyna və ya özün yarat",
+  "summary": "16 sözü dörd qrupa ayırın və ya öz sözlərinizdən tapmaca düzəldin.",
+  "description": "16 qarışıq sözü hərəsində dörd söz olan dörd qrupa ayırın. Hazır tapmacanı hesabsız onlayn oynayın və ya öz sözlərinizdən düzəldib linklə göndərin.",
+  "keywords": "söz qruplaşdırma oyunu, onlayn söz seçmə oyunu, 4 söz 4 qrup oyunu, öz söz tapmacanı yarat",
   "steps": [
-    "Dörd əlaqəli sözdən ibarət dörd qrup yaradın.",
-    "Linki paylaşın. Cavablar linkdədir.",
-    "Dörd əlaqəli söz seçib qrupu yoxlayın."
+    "Hazır tapmaca oynayın və ya öz sözlərinizlə birini düzəldin.",
+    "Əlaqəli dörd söz seçib qrupu yoxlayın. Dörd səhv raundu bitirir.",
+    "Tapmacanı linklə göndərin. Linkdə cavablar da var."
   ],
   "example": "Bir qrupda dörd heyvan adı ola bilər.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Nəticə",
     "resultShared": "Tapmaca linkiniz hazırdır.",
     "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
-    "gameName": "Fərdi Söz Qrupları Tapmacası",
-    "summary": "Dörd söz qrupu yaradın və tapmaca linkini paylaşın.",
+    "gameName": "Söz Qruplaşdırma Oyunu",
+    "summary": "16 sözü dörd qrupa ayırın və ya öz sözlərinizdən tapmaca düzəldin.",
     "groupLabel": "Qrup",
     "wordsLabel": "Sözlər",
     "createLink": "Link yarat",
@@ -43,10 +43,13 @@
     "mistakes": "Səhvlər",
     "solved": "Həll edildi",
     "invalidPuzzle": "Hər qrupa başlıq və dörd fərqli söz yazın.",
-    "stepCreate": "Dörd əlaqəli sözdən ibarət dörd qrup yaradın.",
-    "stepShare": "Linki paylaşın. Cavablar linkdədir.",
-    "stepSolve": "Dörd əlaqəli söz seçib qrupu yoxlayın.",
+    "stepCreate": "Hazır tapmaca oynayın və ya öz sözlərinizlə birini düzəldin.",
+    "stepShare": "Tapmacanı linklə göndərin. Linkdə cavablar da var.",
+    "stepSolve": "Əlaqəli dörd söz seçib qrupu yoxlayın. Dörd səhv raundu bitirir.",
     "example": "Bir qrupda dörd heyvan adı ola bilər.",
-    "faqQuestion": "Linkdəki cavabları başqası oxuya bilər?"
+    "faqQuestion": "Linkdəki cavabları başqası oxuya bilər?",
+    "playReady": "Tapmaca oyna",
+    "makeOwn": "Öz tapmacanı yarat",
+    "packError": "Yerli söz paketini yükləmək mümkün olmadı."
   }
 }

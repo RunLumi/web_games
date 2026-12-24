@@ -45,10 +45,18 @@ const addedLocaleIds = [
 ] as const;
 
 const gameSlugs = [
+  'checkers',
+  'nine-mens-morris',
+  'sea-battle',
+  'schulte-table',
+  'backgammon',
+  'sea-battle-solitaire',
+  'sequence-memory',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',
   'hex-path-blocker',
+  'mancala',
   'mental-math-sprint',
   'reversi',
   'secret-word-party',
@@ -135,6 +143,8 @@ const allowedSharedTerms = new Set([
   'Lumi',
   // The usual name of the game in most languages with a Latin script.
   'Reversi',
+  'Mancala',
+  'Backgammon',
   'Google',
   '/webgames/',
   '4×4',

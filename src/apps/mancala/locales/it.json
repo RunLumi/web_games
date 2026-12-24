@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Giochi per due",
+  "title": "Mancala online | Contro il computer o in 2 giocatori",
+  "summary": "Semina le pietre sul tabellone: col computer, su un telefono o via link.",
+  "description": "Prendi le pietre da una delle tue buche e lasciale cadere una a una intorno al tabellone. Vince chi ha più pietre nel deposito. Sfida il computer su tre livelli, condividete un telefono o manda le mosse a un amico via link. Non serve un account.",
+  "keywords": "mancala, mancala online, mancala contro il computer, mancala 2 giocatori, gioco mancala",
+  "steps": [
+    "Scegli l’avversario: il computer, un amico su questo telefono o un amico via link.",
+    "Scegli una delle tue sei buche. Le sue pietre cadono una a una nelle buche successive, in senso antiorario. Anche il tuo deposito ne riceve una, ma quello dell’avversario si salta. Se l’ultima pietra finisce nel tuo deposito, giochi ancora.",
+    "Se l’ultima pietra finisce in una buca vuota dalla tua parte e la buca di fronte ha delle pietre, quella pietra e tutte quelle di fronte vanno nel tuo deposito. Quando una parte non ha più pietre nelle buche, l’altra tiene le pietre nelle proprie. Vince il giocatore con più pietre."
+  ],
+  "example": "All’inizio ogni buca ha quattro pietre. Gioca la tua terza buca: le pietre cadono nella quarta, nella quinta e nella sesta e poi nel tuo deposito. L’ultima finisce nel deposito, quindi giochi ancora.",
+  "faqs": [
+    {
+      "q": "Qual è una buona prima mossa?",
+      "a": "Se inizi tu, la terza buca: la sua ultima pietra finisce nel tuo deposito, quindi giochi ancora. Poi cerca altre mosse che finiscono nel deposito e quindi pietre da catturare. Occhio alle tue buche piene di fronte a una buca vuota, perché l’avversario potrebbe catturarle."
+    },
+    {
+      "q": "Che cos’è la modalità valanga?",
+      "a": "Se l’ultima pietra finisce in una buca che ha già delle pietre, da una parte o dall’altra, le raccogli tutte e continui. Il tuo turno finisce quando l’ultima pietra cade in una buca vuota. Se finisce nel tuo deposito, giochi ancora. Dalla buca di fronte non si prende nulla."
+    },
+    {
+      "q": "Posso vedere dove finirà l’ultima pietra?",
+      "a": "Sì. Punta il mouse su una delle tue buche, o tienici sopra il dito, e il punto in cui finisce la mossa viene contornato. Tenendo premuto lo vedi soltanto; un tocco rapido fa la mossa."
+    },
+    {
+      "q": "Come si gioca con un amico via link?",
+      "a": "Fai la tua mossa, tocca Invia mossa e condividi il link. Il tuo amico lo apre, gioca e ti rimanda un nuovo link. Le mosse viaggiano dentro il link, quindi non servono account né essere online nello stesso momento."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Solo le tue impostazioni e le serie di vittorie contro il computer, in questo browser. Abbandonare una partita non finita dopo aver fatto cinque o più mosse tue interrompe la serie in corso."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "processedLocally": "La partita resta su questo dispositivo.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "turn": "Turno",
+    "winner": "Vince:",
+    "draw": "Pareggio.",
+    "newGame": "Nuova partita",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "gameName": "Mancala",
+    "boardLabel": "Tabellone di Mancala",
+    "opponent": "Avversario",
+    "computer": "PC",
+    "onePhone": "Un telefono",
+    "byLink": "Via link",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "undo": "Annulla",
+    "you": "Tu",
+    "friend": "Amico",
+    "sendMove": "Invia mossa",
+    "waiting": "Invia questa mossa, poi aspetta il link del tuo amico.",
+    "streak": "Serie di vittorie",
+    "best": "Record",
+    "player": "Giocatore",
+    "again": "ancora un turno",
+    "avalanche": "Modalità valanga"
+  }
+}

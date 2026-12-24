@@ -1,0 +1,83 @@
+{
+  "name": "Dama",
+  "categoryName": "İki nəfərlik oyunlar",
+  "title": "Dama oyunu | Kompüterə qarşı və ya iki nəfərlik",
+  "summary": "Bildiyiniz qaydalarla dama: kompüterlə, bir telefonda və ya linklə oynayın.",
+  "description": "Amerika, beynəlxalq, Braziliya, rus, ispan və ya türk qaydaları ilə dama oynayın. Kompüterə qarşı üç səviyyədə, bir telefonda iki nəfər və ya dostunuzla linklə oynayın. Hesab lazım deyil.",
+  "keywords": "dama oyunu, onlayn dama, iki nəfərlik dama, kompüterə qarşı dama, pulsuz dama",
+  "steps": [
+    "Rəqib seçin: kompüter, bu telefonda dostunuz və ya linklə dostunuz.",
+    "Öz daşlarınızdan birinə, sonra onun gedəcəyi xanaya toxunun və ya daşı ora sürüşdürün. Adi daş diaqonal üzrə bir xana irəli gedir. Türk qaydalarında isə o, bir xana düz irəli və ya yana gedir.",
+    "Rəqib daşının üstündən onun arxasındakı boş xanaya tullanıb onu lövhədən çıxarın. Daş vura bilirsinizsə, vurmalısınız və bir gedişdə bir neçə daş vurmaq olar. Sonuncu cərgəyə çatan daş damka olur. Rəqibin daşı qalmadıqda və ya o, gediş edə bilmədikdə siz qalib gəlirsiniz."
+  ],
+  "example": "Rəqibin daşı sizin daşınızın qarşısında durur və onun arxasındakı xana boşdur. Üstündən tullanın, o, lövhədən çıxır. Həmin daş yeni xanasından yenə tullana bilirsə, eyni növbədə davam edir.",
+  "faqs": [
+    {
+      "q": "Hansı qaydaları seçə bilərəm?",
+      "a": "Amerika: adi daşlar yalnız irəli vurur, damka isə bir xana gedir. Beynəlxalq (10 × 10 xana) və Braziliya (8 × 8): daşlar geriyə də vurur, damkalar istənilən sayda boş xananı keçir və mümkün qədər çox daş vurmalısınız. Rus: Braziliya kimidir, amma istənilən vuruşu seçə bilərsiniz. İspan: adi daşlar yalnız irəli vurur, damkalar uzağa gedir və mümkün qədər çox daş vurmalısınız. Türk: daşlar diaqonal yox, düz xətt üzrə gedir."
+    },
+    {
+      "q": "İstədiyim daşı niyə oynada bilmirəm?",
+      "a": "Vurmaq mümkün olanda vurmalısınız, ona görə yalnız vura bilən daşlar haşiyəyə alınır. Beynəlxalq, Braziliya, ispan və türk qaydalarında yalnız ən çox daş vuran gedişlərə icazə verilir."
+    },
+    {
+      "q": "Oyun nə vaxt heç-heçə olur?",
+      "a": "Eyni mövqe üç dəfə təkrarlandıqda və ya hər tərəf 40 gediş edib heç nə vurulmadıqda və yalnız damkalar hərəkət etdikdə. Türk qaydalarında hər tərəfin bir daşı qalıb və heç biri vurula bilməyəndə də heç-heçə olur."
+    },
+    {
+      "q": "Dostumla linklə necə oynayım?",
+      "a": "Gedişinizi edin, Gedişi göndər düyməsinə toxunun və linki paylaşın. Dostunuz onu açır, oynayır və sizə yeni link göndərir. Gedişlər linkin içində ötürülür, ona görə nə hesab, nə də eyni vaxtda onlayn olmaq lazımdır."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yalnız ayarlarınızı və kompüterə qarşı qələbə seriyalarınızı, bu brauzerdə. Özünüz beş və ya daha çox gediş etdikdən sonra bitməmiş oyundan çıxsanız, cari qələbə seriyası bitir."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "processedLocally": "Oyun bu cihazda qalır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "turn": "Növbə",
+    "winner": "Qalib:",
+    "draw": "Heç-heçə.",
+    "newGame": "Yeni oyun",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Dama",
+    "boardLabel": "Dama lövhəsi",
+    "opponent": "Rəqib",
+    "computer": "Kompüter",
+    "onePhone": "Bir telefon",
+    "byLink": "Linklə",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "undo": "Geri al",
+    "you": "Siz",
+    "friend": "Dost",
+    "sendMove": "Gedişi göndər",
+    "waiting": "Bu gedişi göndərin, sonra dostunuzun linkini gözləyin.",
+    "streak": "Qələbə seriyası",
+    "best": "Rekord",
+    "dark": "Tünd",
+    "light": "Açıq",
+    "rules": "Qaydalar",
+    "american": "Amerika",
+    "international": "Beynəlxalq (10 × 10)",
+    "brazilian": "Braziliya",
+    "russian": "Rus",
+    "spanish": "İspan",
+    "turkish": "Türk",
+    "mustCapture": "Daş vurmaq məcburidir",
+    "king": "damka"
+  }
+}

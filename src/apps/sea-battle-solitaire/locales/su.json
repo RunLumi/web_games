@@ -1,0 +1,86 @@
+{
+  "name": "Teka-Teki Perang Kapal",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Teka-Teki Perang Kapal | Bimaru Online, Anyar Unggal Poé",
+  "summary": "Téangan armada anu nyumput tina angka di sisi laut.",
+  "description": "Ulin teka-teki perang kapal (Bimaru) haratis: téang kapal ku logika. 6×6, 8×8 atawa 10×10, tilu tingkat, soal unggal poé jeung pituduh anu ngajelaskeun.",
+  "keywords": "teka-teki perang kapal, bimaru, bimaru online, puzzle néangan kapal, perang kapal sorangan, teka-teki logika kapal",
+  "steps": [
+    "Angka di gigir unggal baris jeung di luhureun unggal kolom nuduhkeun sabaraha kotak di dinya anu eusina bagian kapal. Kapal tara antel, sanajan ngan juruna.",
+    "Toél kotak pikeun kapal, toél deui pikeun cai. Sérét pikeun nandaan sababaraha kotak. Toél angka pikeun ngeusian sésa jajaranana ku cai.",
+    "Panggihan sadaya kapal dina daptar di handapeun laut. Mentok? Pituduh némbongkeun léngkah salajengna sareng alesanana."
+  ],
+  "example": "Hiji baris angkana 0, janten sadaya kotakna cai. Hiji kolom angkana 3 sareng ngan tilu kotakna anu masih kosong, janten tilu-tiluna kapal.",
+  "faqs": [
+    {
+      "q": "Naha ieu sami sareng Bimaru?",
+      "a": "Sumuhun. Teka-teki ieu gaduh sababaraha nami, di antarana Bimaru, Yubotu sareng teka-teki kapal. Aturanana sami: hiji armada anu nyumput, sareng angka pikeun baris jeung kolom."
+    },
+    {
+      "q": "Naha kantos kedah nebak?",
+      "a": "Henteu. Unggal teka-teki ngan gaduh hiji jawaban, sareng logika waé tos cekap pikeun mendakanana. Dina tingkat hésé, sakapeung anjeun kedah mikir sababaraha léngkah ka payun: kumaha upami kotak ieu cai?"
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Teka-teki 8 × 8 anu sami pikeun sadaya jalma sareng gentos tengah wengi. Gampang dina Senén sareng Salasa, sedeng dugi ka Jumaah, sareng hésé dina akhir minggu."
+    },
+    {
+      "q": "Kumaha carana nangtang babaturan?",
+      "a": "Réngsékeun teka-teki teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng némbongkeun waktos anjeun sarta jumlah pituduh anu dianggo. Jawabanana henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Waktos pangsaéna anjeun tanpa pituduh, jumlah dinten padeukeut, teka-teki dinten ieu sareng setélan pamungkas anjeun, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "medium": "Sedeng",
+    "hard": "Hésé",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "undo": "Bolaykeun",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "gameName": "Teka-Teki Perang Kapal",
+    "boardLabel": "Teka-Teki Perang Kapal",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Eusian",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "tapHint": "Toél pikeun kapal, toél deui pikeun cai.",
+    "fleet": "Kapal ditéang",
+    "ship": "kapal",
+    "water": "cai",
+    "empty": "kosong",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyFull": "Jajaran ieu geus cukup kotak kapalna. Sésana cai.",
+    "whyNeed": "Sakabéh kotak kosong dina jajaran ieu pasti kapal.",
+    "whyCorner": "Kapal tara antel, sanajan ngan juruna.",
+    "whyShape": "Wangun bagian ieu nuduhkeun naon anu aya di gigireunana.",
+    "whyFleet": "Kapal anu can kapanggih teu méré pilihan séjén di dieu.",
+    "whyTry": "Tanda séjén di dieu bakal ngarempak aturan sababaraha léngkah ti dieu.",
+    "whyWrong": "Tanda ieu salah."
+  }
+}

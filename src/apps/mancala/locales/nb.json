@@ -1,0 +1,75 @@
+{
+  "name": "Kalaha",
+  "categoryName": "Spill for to",
+  "title": "Kalaha (Mancala) på nett | Mot datamaskin, 2 spillere",
+  "summary": "Så steiner rundt brettet: spill mot datamaskinen, på én telefon eller via lenke.",
+  "description": "Ta opp steinene fra en av gropene dine og slipp dem én og én rundt brettet. Flest steiner i lageret vinner. Spill mot datamaskinen på tre nivåer, del én telefon, eller send trekk til en venn som lenker. Uten konto.",
+  "keywords": "kalaha, mancala på nett, kalaha mot datamaskinen, kalaha for to, kalaha skred",
+  "steps": [
+    "Velg motstander: datamaskinen, en venn på denne telefonen eller en venn via lenke.",
+    "Velg en av dine seks groper. Steinene slippes én og én i de neste gropene, mot klokken. Ditt eget lager får også en, men motstanderens lager hoppes over. Havner den siste steinen i lageret ditt, får du spille igjen.",
+    "Havner den siste steinen i en tom grop på din side, og gropen rett overfor har steiner, går den steinen og alle steinene overfor til lageret ditt. Når den ene siden ikke har flere steiner i gropene, beholder den andre steinene i sine egne. Den med flest steiner vinner."
+  ],
+  "example": "I starten ligger det fire steiner i hver grop. Spill din tredje grop: steinene havner i fjerde, femte og sjette grop og så i lageret. Den siste havner i lageret, så du får spille igjen.",
+  "faqs": [
+    {
+      "q": "Hva er et godt første trekk?",
+      "a": "Begynner du, velg din tredje grop: den siste steinen havner i lageret, og du får spille igjen. Se deretter etter flere trekk som ender i lageret, og så etter steiner du kan ta. Pass på de fylte gropene dine som ligger overfor en tom grop, for motstanderen kan kanskje ta dem."
+    },
+    {
+      "q": "Hva er skredmodus?",
+      "a": "Havner den siste steinen i en grop som allerede har steiner, på hvilken som helst side, tar du opp alle og fortsetter. Turen er over når den siste steinen havner i en tom grop. Havner den i lageret ditt, får du spille igjen. Ingenting tas fra gropen overfor."
+    },
+    {
+      "q": "Kan jeg se hvor den siste steinen havner?",
+      "a": "Ja. Pek på en av gropene dine med musen, eller hold fingeren på den, så får stedet der trekket ender en ramme. Når du holder, vises det bare; et raskt trykk gjør trekket."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn via lenke?",
+      "a": "Gjør trekket ditt, trykk på Send trekk og del lenken. Vennen din åpner den, spiller og sender en ny lenke tilbake. Trekkene følger med i lenken, så dere trenger ikke kontoer eller å være på nett samtidig."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bare innstillingene dine og seiersrekkene mot datamaskinen, i denne nettleseren. Forlater du et uferdig spill etter fem eller flere egne trekk, brytes den nåværende seiersrekken."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "processedLocally": "Spillet blir på denne enheten.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Uavgjort.",
+    "newGame": "Nytt spill",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "gameName": "Kalaha",
+    "boardLabel": "Kalahabrett",
+    "opponent": "Motstander",
+    "computer": "Datamaskin",
+    "onePhone": "Én telefon",
+    "byLink": "Via lenke",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "undo": "Angre",
+    "you": "Du",
+    "friend": "Venn",
+    "sendMove": "Send trekk",
+    "waiting": "Send dette trekket, og vent så på lenken fra vennen din.",
+    "streak": "Seiersrekke",
+    "best": "Rekord",
+    "player": "Spiller",
+    "again": "ett trekk til",
+    "avalanche": "Skredmodus"
+  }
+}

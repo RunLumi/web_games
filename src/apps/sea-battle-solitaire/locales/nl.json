@@ -1,0 +1,86 @@
+{
+  "name": "Zeeslagpuzzel",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Zeeslagpuzzel | Bimaru online, elke dag een nieuwe",
+  "summary": "Vind de verborgen vloot met de cijfers naast de zee.",
+  "description": "Speel de Zeeslagpuzzel (Bimaru) gratis: vind de schepen met logica. 6×6, 8×8 of 10×10, drie niveaus, een dagpuzzel en hints met uitleg bij elke stap.",
+  "keywords": "zeeslagpuzzel, bimaru, bimaru online, zeeslag alleen spelen, dagelijkse bimaru, logische puzzel met schepen",
+  "steps": [
+    "Het cijfer naast elke rij en boven elke kolom zegt op hoeveel vakjes daar een deel van een schip ligt. Schepen raken elkaar nooit, ook niet op de hoeken.",
+    "Tik op een vakje voor een schip, tik nog eens voor water. Sleep om meer vakjes te markeren. Tik op een cijfer om de rest van die lijn met water te vullen.",
+    "Vind alle schepen uit de lijst onder de zee. Zit je vast? Een hint toont de volgende stap en waarom."
+  ],
+  "example": "Een rij heeft een 0, dus al haar vakjes zijn water. Een kolom heeft een 3 en er zijn nog maar drie vakjes open, dus dat zijn alle drie schepen.",
+  "faqs": [
+    {
+      "q": "Is dit hetzelfde als Bimaru?",
+      "a": "Ja. De puzzel heeft verschillende namen, waaronder Bimaru, Yubotu en schepenpuzzel. De regels zijn gelijk: één verborgen vloot en cijfers voor de rijen en kolommen."
+    },
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Elke puzzel heeft precies één oplossing en met logica alleen kom je er. Op ‘Moeilijk’ moet je soms een paar stappen vooruitdenken: wat als dit vakje water was?"
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Een puzzel van 8 × 8 die voor iedereen gelijk is en om middernacht wisselt. Op maandag en dinsdag is hij makkelijk, tot en met vrijdag gemiddeld en in het weekend moeilijk."
+    },
+    {
+      "q": "Hoe daag ik een vriend uit?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel en toont je tijd en hoeveel hints je gebruikte. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Je beste tijden zonder hints, je dagen op rij, de dagpuzzel van vandaag en je laatste instellingen, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "medium": "Gemiddeld",
+    "hard": "Moeilijk",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "undo": "Terugnemen",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "gameName": "Zeeslagpuzzel",
+    "boardLabel": "Zeeslagpuzzel",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Vul in",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "tapHint": "Tik voor een schip, tik nog eens voor water.",
+    "fleet": "Te vinden schepen",
+    "ship": "schip",
+    "water": "water",
+    "empty": "leeg",
+    "row": "Rij",
+    "column": "Kolom",
+    "whyFull": "Deze lijn heeft al haar scheepsvakjes. De rest is water.",
+    "whyNeed": "Alle open vakjes in deze lijn moeten schepen zijn.",
+    "whyCorner": "Schepen raken elkaar nooit, ook niet op de hoeken.",
+    "whyShape": "De vorm van dit stuk laat zien wat ernaast ligt.",
+    "whyFleet": "De ontbrekende schepen laten hier geen andere keus.",
+    "whyTry": "Elk ander teken hier breekt een paar stappen later de regels.",
+    "whyWrong": "Dit teken is fout."
+  }
+}

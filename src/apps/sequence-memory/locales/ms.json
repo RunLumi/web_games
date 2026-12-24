@@ -1,0 +1,76 @@
+{
+  "name": "Memori Urutan",
+  "categoryName": "Ujian kemahiran",
+  "title": "Permainan Memori Urutan | Ulang Corak, Cabar Rakan",
+  "summary": "Perhatikan lampu, kemudian ulang corak yang semakin panjang.",
+  "description": "Permainan memori urutan percuma: perhatikan lampu dan ulang coraknya, ikut depan atau terbalik. Hantar urutan sama kepada rakan, atau bergilir pada satu telefon.",
+  "keywords": "permainan memori urutan, ujian memori urutan, permainan ulang corak, permainan ingatan lampu, permainan ingatan untuk dua orang",
+  "steps": [
+    "Tekan Mula dan perhatikan petak yang menyala serta urutannya.",
+    "Apabila petak padam, ketik petak itu mengikut urutan yang sama. Jika anda pilih terbalik, mula dengan yang terakhir.",
+    "Setiap kali anda betul, urutan bertambah satu langkah. Satu kesilapan menamatkan permainan."
+  ],
+  "example": "Petak menyala mengikut 3, 7, 1. Ikut depan, anda ketik 3, 7, 1. Terbalik, anda ketik 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Bagaimanakah dua orang bermain pada satu telefon?",
+      "a": "Pilih “Dua pemain”. Pemain pertama mengetik mana-mana petak. Pemain kedua mengulanginya dan menambah satu lagi, begitulah seterusnya secara bergilir. Sesiapa yang tersilap akan kalah."
+    },
+    {
+      "q": "Bagaimana hendak mencabar rakan?",
+      "a": "Habiskan satu permainan dan tekan “Kongsi keputusan”. Pautan itu membuka urutan yang sama dan menunjukkan bilangan langkah yang anda capai."
+    },
+    {
+      "q": "Berapakah markah yang bagus?",
+      "a": "Ia berbeza antara seorang dengan seorang yang lain, jadi bandingkan dengan diri sendiri. Permainan ini menyimpan urutan terpanjang anda bagi setiap papan, ikut depan dan terbalik."
+    },
+    {
+      "q": "Bagaimana hendak mengingati urutan yang lebih panjang?",
+      "a": "Cuba bayangkannya sebagai satu laluan merentas papan, atau pecahkan kepada kumpulan tiga atau empat. Anda juga boleh menghidupkan bunyi: setiap petak ada notnya sendiri."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Urutan terpanjang dan tetapan terakhir anda, dalam pelayar ini sahaja. Permainan pada urutan rakan tidak disimpan. Pautan yang dikongsi mengandungi urutan dan markah anda, tetapi tiada nama."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Permainan baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "friend": "Rakan",
+    "start": "Mula",
+    "size": "Saiz",
+    "order": "Tertib",
+    "winner": "Menang:",
+    "player": "Pemain",
+    "processedLocally": "Markah anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "gameName": "Memori Urutan",
+    "boardLabel": "Memori Urutan",
+    "steps": "Langkah",
+    "watch": "Perhatikan",
+    "repeat": "Ulang",
+    "repeatBack": "Ulang secara terbalik",
+    "addOne": "Tambah satu langkah",
+    "watchAgain": "Tonton semula",
+    "newRecord": "Rekod baharu!",
+    "forward": "Ikut depan",
+    "backward": "Terbalik",
+    "onePlayer": "Seorang pemain",
+    "twoPlayers": "Dua pemain",
+    "sound": "Bunyi",
+    "wrong": "Salah",
+    "right": "Betul"
+  }
+}

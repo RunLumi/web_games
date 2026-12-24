@@ -1,0 +1,86 @@
+{
+  "name": "Dəniz döyüşü tapmacası",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "Dəniz döyüşü tapmacası | Bimaru onlayn, hər gün yeni",
+  "summary": "Dənizin kənarındakı rəqəmlərlə gizli donanmanı tap.",
+  "description": "Dəniz döyüşü tapmacasını (Bimaru) pulsuz oyna: gizli gəmiləri məntiqlə tap. 6×6, 8×8 və ya 10×10, üç səviyyə, gündəlik tapmaca və izahlı ipucular.",
+  "keywords": "dəniz döyüşü tapmacası, bimaru, bimaru onlayn, gəmiləri tap oyunu, gündəlik bimaru, gəmi məntiq tapmacası",
+  "steps": [
+    "Hər sətrin yanındakı və hər sütunun üstündəki rəqəm onun neçə xanasında gəmi hissəsi olduğunu göstərir. Gəmilər heç vaxt, hətta küncdən də toxunmur.",
+    "Gəmi üçün xanaya toxun, su üçün yenə toxun. Bir neçə xananı işarələmək üçün sürüşdür. Rəqəmə toxunsan, həmin xəttin qalanı su ilə dolar.",
+    "Dənizin altındakı siyahıda olan bütün gəmiləri tap. İlişib qalmısan? İpucu növbəti addımı və səbəbini göstərir."
+  ],
+  "example": "Sətirdə 0 yazılıb, deməli, bütün xanaları sudur. Sütunda 3 yazılıb və yalnız üç xanası hələ açıqdır, deməli, üçü də gəmidir.",
+  "faqs": [
+    {
+      "q": "Bu, Bimaru ilə eynidir?",
+      "a": "Bəli. Tapmacanın bir neçə adı var, o cümlədən Bimaru, Yubotu və gəmi tapmacası. Qaydalar eynidir: bir gizli donanma, sətir və sütunlar üçün rəqəmlər."
+    },
+    {
+      "q": "Nə vaxtsa təxmin etməli olacağam?",
+      "a": "Xeyr. Hər tapmacanın yalnız bir həlli var və ona təkcə məntiqlə çatmaq olur. Çətin səviyyədə bəzən bir neçə addım irəli düşünməlisən: bu xana su olsaydı, nə baş verərdi?"
+    },
+    {
+      "q": "Gündəlik tapmaca nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən 8 × 8 tapmaca. Bazar ertəsi və çərşənbə axşamı asan, çərşənbədən cüməyə qədər orta, həftə sonu çətin olur."
+    },
+    {
+      "q": "Dostumu necə yarışa çağırım?",
+      "a": "Tapmacanı həll et və “Nəticəni paylaş” düyməsini bas. Keçid eyni tapmacanı açır, vaxtını və neçə ipucu işlətdiyini göstərir. Həlli göstərmir."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "İpucusuz ən yaxşı vaxtlarını, ardıcıl günlərini, bu günün tapmacasını və son ayarlarını, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni tapmaca",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "you": "Siz",
+    "best": "Rekord",
+    "size": "Ölçü",
+    "friend": "Dost",
+    "newBest": "Yeni rekord!",
+    "undo": "Geri al",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "gameName": "Dəniz döyüşü tapmacası",
+    "boardLabel": "Dəniz döyüşü tapmacası",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Doldur",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "tapHint": "Gəmi üçün toxun, su üçün yenə toxun.",
+    "fleet": "Tapılacaq gəmilər",
+    "ship": "gəmi",
+    "water": "su",
+    "empty": "boş",
+    "row": "Sətir",
+    "column": "Sütun",
+    "whyFull": "Bu xətdə bütün gəmi xanaları artıq var. Qalanı sudur.",
+    "whyNeed": "Bu xətdəki bütün açıq xanalar gəmi olmalıdır.",
+    "whyCorner": "Gəmilər heç vaxt, hətta küncdən də toxunmur.",
+    "whyShape": "Bu hissənin forması yanında nə olduğunu göstərir.",
+    "whyFleet": "Çatışmayan gəmilər burada başqa seçim qoymur.",
+    "whyTry": "Burada başqa işarə bir neçə addım sonra qaydanı pozur.",
+    "whyWrong": "Bu işarə səhvdir."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Sıra hafıza oyunu",
+  "categoryName": "Beceri testleri",
+  "title": "Sıra hafıza oyunu | Deseni tekrarla, arkadaşına meydan oku",
+  "summary": "Işıkları izle, sonra giderek uzayan deseni tekrarla.",
+  "description": "Ücretsiz sıra hafıza oyunu: ışıkları izle ve deseni düz ya da tersten tekrarla. Arkadaşına aynı diziyi gönder ya da tek telefonda sırayla oynayın.",
+  "keywords": "sıra hafıza oyunu, sıra hafıza testi, deseni tekrarla oyunu, sıra ezberleme oyunu, iki kişilik hafıza oyunu",
+  "steps": [
+    "Başla düğmesine bas ve hangi karelerin hangi sırayla yandığını izle.",
+    "Kareler sönünce onlara aynı sırayla dokun. Tersten seçtiysen sonuncudan başla.",
+    "Her doğru tekrarda dizi bir adım uzar. Tek bir hata oyunu bitirir."
+  ],
+  "example": "Kareler 3, 7, 1 diye yanar. Düz sırada 3, 7, 1’e dokunursun. Tersten ise 1, 7, 3’e dokunursun.",
+  "faqs": [
+    {
+      "q": "İki kişi tek telefonda nasıl oynar?",
+      "a": "“İki oyuncu” seçeneğini seç. İlk oyuncu istediği bir kareye dokunur. Diğeri onu tekrarlayıp bir tane ekler ve böyle sırayla devam edilir. Hata yapan kaybeder."
+    },
+    {
+      "q": "Arkadaşıma nasıl meydan okurum?",
+      "a": "Bir oyunu bitir ve “Sonucu paylaş” düğmesine bas. Bağlantı tıpatıp aynı diziyi açar ve kaç adıma ulaştığını gösterir."
+    },
+    {
+      "q": "İyi bir skor kaçtır?",
+      "a": "Kişiden kişiye değişir, o yüzden kendinle karşılaştır. Oyun her tahta için düz ve tersten en uzun dizini saklar."
+    },
+    {
+      "q": "Daha uzun bir diziyi nasıl aklımda tutarım?",
+      "a": "Onu pencerede ilerleyen bir yol gibi görmeye çalış ya da üçlü, dörtlü gruplara böl. Sesi de açabilirsin: her karenin kendi notası vardır."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "En uzun dizilerini ve son ayarlarını, yalnızca bu tarayıcıda. Arkadaşının dizisiyle oynanan oyunlar kaydedilmez. Paylaşılan bağlantı diziyi ve skorunu içerir, ad içermez."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni oyun",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "friend": "Arkadaşın",
+    "start": "Başla",
+    "size": "Boyut",
+    "order": "Sıralama",
+    "winner": "Kazanan:",
+    "player": "Oyuncu",
+    "processedLocally": "Bağlantı paylaşmadığın sürece skorların bu cihazda kalır.",
+    "gameName": "Sıra hafıza oyunu",
+    "boardLabel": "Sıra hafıza oyunu",
+    "steps": "Adım",
+    "watch": "İzle",
+    "repeat": "Tekrarla",
+    "repeatBack": "Tersten tekrarla",
+    "addOne": "Bir adım ekle",
+    "watchAgain": "Tekrar izle",
+    "newRecord": "Yeni rekor!",
+    "forward": "Düz",
+    "backward": "Tersten",
+    "onePlayer": "Tek oyuncu",
+    "twoPlayers": "İki oyuncu",
+    "sound": "Ses",
+    "wrong": "Yanlış",
+    "right": "Doğru"
+  }
+}

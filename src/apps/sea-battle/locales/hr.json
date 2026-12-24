@@ -1,0 +1,91 @@
+{
+  "name": "Potapanje brodova",
+  "categoryName": "Igre za dvoje",
+  "title": "Potapanje brodova online: protiv računala ili udvoje na mobitelu",
+  "summary": "Sakrij brodove i potopi tuđu flotu: protiv računala ili prijatelja na jednom mobitelu.",
+  "description": "Igraj potapanje brodova besplatno: sakrij brodove i potopi tuđu flotu. Tri razine računala ili udvoje na mobitelu. 5 ili 10 brodova, salva, mala ploča.",
+  "keywords": "potapanje brodova, potapanje brodova online, potapanje brodova za dvoje, igra brodića, brodovi protiv računala",
+  "steps": [
+    "Odaberi protivnika: računalo ili prijatelja na istom mobitelu.",
+    "Tvoji su brodovi već postavljeni. Povuci brod da ga premjestiš, dodirni ga da ga okreneš ili ih sve promiješaj. Zatim pritisni „Počni“.",
+    "Dodirni polje tuđeg mora da pucaš. Križić je pogodak, točka je promašaj. Pobjeđuje tko prvi potopi sve brodove."
+  ],
+  "example": "Pogodio si brod u retku 4, stupcu 5, a promašio u retku 4, stupcu 6. Brod se mora pružati lijevo, gore ili dolje od pogotka, pa pucaj ondje dok ne potone.",
+  "faqs": [
+    {
+      "q": "Koja su četiri skupa pravila?",
+      "a": "5 brodova: jedan hitac po potezu. 10 brodova: pogodak donosi novi hitac, a brodovi se ne dodiruju. Salva: po jedan hitac za svaki tvoj nepotopljeni brod. Mala ploča: 8 × 8 polja, 4 broda i pogodak donosi novi hitac."
+    },
+    {
+      "q": "Smiju li se brodovi dodirivati?",
+      "a": "S 10 brodova ne smiju se dodirivati ni kutom, pa se polja oko potopljenog broda označavaju kao prazna. Po ostalim se pravilima smiju dodirivati."
+    },
+    {
+      "q": "Kako dvoje igra na jednom mobitelu?",
+      "a": "Svaki igrač potajno postavlja brodove. Nakon svakog poteza pritisni „Sakrij i prođite“. Zaslon ne prikazuje brodove dok drugi igrač nije spreman."
+    },
+    {
+      "q": "Vara li računalo?",
+      "a": "Ne. Zna samo ono što bi znao ti na njegovu mjestu: svoje pogotke, promašaje i potopljene brodove. Na razini „Teško“ puca ondje gdje još može biti najviše brodova."
+    },
+    {
+      "q": "Što sadrži podijeljeni izazov?",
+      "a": "Nakon pobjede nad računalom možeš podijeliti poveznicu. Prijatelj traži istu skrivenu flotu računala i pokušava to izvesti s manje hitaca. Poveznica sadrži pravila, broj tvojih hitaca i kod te flote, ali nikad tvoje brodove."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Samo postavke i nizove pobjeda nad računalom, u ovom pregledniku. Ako napustiš nedovršenu partiju nakon pet ili više vlastitih hitaca, trenutačni se niz prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobjeđuje:",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "gameName": "Potapanje brodova",
+    "boardLabel": "Potapanje brodova",
+    "opponent": "Protivnik",
+    "computer": "Računalo",
+    "onePhone": "Jedan mobitel",
+    "level": "Razina",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "you": "Ti",
+    "streak": "Niz pobjeda",
+    "best": "Najbolji",
+    "rules": "Pravila",
+    "start": "Počni",
+    "player": "Igrač",
+    "hideAndPass": "Sakrij i prođite",
+    "enemySea": "Tuđe more",
+    "mySea": "Moji brodovi",
+    "five": "5 brodova",
+    "ten": "10 brodova, pogodak – opet",
+    "salvo": "5 brodova, salva",
+    "small": "4 broda, mala ploča",
+    "shuffle": "Promiješaj",
+    "placeHint": "Povuci za pomicanje, dodirni za okret",
+    "fireHint": "Dodirni polje",
+    "hit": "Pogodak!",
+    "miss": "Promašaj",
+    "sunk": "Potopljen!",
+    "shots": "Hici",
+    "shotsLeft": "Preostalo",
+    "target": "Za nadmašiti",
+    "passTo": "Dodaj mobitel:",
+    "showSea": "Prikaži brodove"
+  }
+}

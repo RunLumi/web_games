@@ -1,14 +1,14 @@
 {
-  "name": "Pasgemaakte woordgroeppuzzel",
+  "name": "Woordgroepspeletjie",
   "categoryName": "Pasgemaakte woordgroeppuzzel",
-  "title": "Pasgemaakte woordgroeppuzzel | Skep skakel",
-  "summary": "Maak vier groepe van vier woorde en deel die legkaartskakel.",
-  "description": "Maak vier groepe van vier woorde en deel die legkaartskakel. Die skakel bevat die woorde en antwoorde. Enigiemand met die skakel kan dit sien.",
-  "keywords": "Pasgemaakte woordgroeppuzzel",
+  "title": "Woordgroepspeletjie: speel aanlyn of maak jou eie",
+  "summary": "Sorteer 16 woorde in vier groepe, of maak ’n raaisel met jou eie woorde.",
+  "description": "Sorteer 16 gemengde woorde in vier groepe van vier. Speel ’n klaar raaisel aanlyn sonder ’n rekening, of maak een met jou eie woorde en stuur dit per skakel.",
+  "keywords": "woordgroepspeletjie, woorde sorteer aanlyn, 4 groepe van 4 woorde, maak jou eie woordraaisel",
   "steps": [
-    "Maak vier groepe van vier verwante woorde.",
-    "Deel die skakel. Dit bevat die antwoorde.",
-    "Kies vier verwante woorde en kontroleer die groep."
+    "Speel ’n klaar raaisel, of maak een met jou eie woorde.",
+    "Kies vier verwante woorde en kontroleer die groep. Vier foute beëindig die rondte.",
+    "Stuur ’n raaisel per skakel. Die skakel bevat die antwoorde."
   ],
   "example": "Een groep kan vier diername bevat.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Uitslag",
     "resultShared": "Jou legkaartskakel is gereed.",
     "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
-    "gameName": "Pasgemaakte woordgroeppuzzel",
-    "summary": "Maak vier groepe van vier woorde en deel die legkaartskakel.",
+    "gameName": "Woordgroepspeletjie",
+    "summary": "Sorteer 16 woorde in vier groepe, of maak ’n raaisel met jou eie woorde.",
     "groupLabel": "Groep",
     "wordsLabel": "Woorde",
     "createLink": "Skep skakel",
@@ -43,10 +43,13 @@
     "mistakes": "Foute",
     "solved": "Opgelos",
     "invalidPuzzle": "Gee elke groep n titel en vier verskillende woorde.",
-    "stepCreate": "Maak vier groepe van vier verwante woorde.",
-    "stepShare": "Deel die skakel. Dit bevat die antwoorde.",
-    "stepSolve": "Kies vier verwante woorde en kontroleer die groep.",
+    "stepCreate": "Speel ’n klaar raaisel, of maak een met jou eie woorde.",
+    "stepShare": "Stuur ’n raaisel per skakel. Die skakel bevat die antwoorde.",
+    "stepSolve": "Kies vier verwante woorde en kontroleer die groep. Vier foute beëindig die rondte.",
     "example": "Een groep kan vier diername bevat.",
-    "faqQuestion": "Kan iemand die antwoorde in die skakel lees?"
+    "faqQuestion": "Kan iemand die antwoorde in die skakel lees?",
+    "playReady": "Speel ’n raaisel",
+    "makeOwn": "Maak jou eie raaisel",
+    "packError": "Die plaaslike woordpak kon nie gelaai word nie."
   }
 }

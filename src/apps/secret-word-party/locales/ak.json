@@ -3,10 +3,10 @@
   "categoryName": "Party ne pass-and-play agorɔ",
   "title": "Asɛmfua a wɔde sie agorɔ apontow | Fon baako",
   "summary": "Fa telefon baako ma obi: agorɔfo no mu dodoɔ nya asɛmfua baako, na obi nya asɛmfua foforɔ a ɛfa ho.",
-  "description": "Yi agorɔfo 3 kɔsi 8, na hyɛ agorɔ foforɔ ase. Fa telefon no ma wɔn sɛnea obiara bɛhwɛ n’asɛmfua kokoam. Mo nkasa, momma mo amanneɛ so, na monyi nkrataa no adi.",
+  "description": "Yi agorɔfo 3 kɔsi 12, na hyɛ agorɔ foforɔ ase. Fa telefon no ma wɔn sɛnea obiara bɛhwɛ n’asɛmfua kokoam. Mo nkasa, momma mo amanneɛ so, na monyi nkrataa no adi.",
   "keywords": "Asɛmfua a wɔde sie agorɔ apontow, Fa telefon baako ma obi: agorɔfo no mu dodoɔ nya asɛmfua baako, na obi nya asɛmfua foforɔ a ɛfa ho.",
   "steps": [
-    "Yi agorɔfo 3 kɔsi 8, na hyɛ agorɔ foforɔ ase.",
+    "Yi agorɔfo 3 kɔsi 12, na hyɛ agorɔ foforɔ ase.",
     "Fa telefon no ma wɔn sɛnea obiara bɛhwɛ n’asɛmfua kokoam.",
     "Mo nkasa, momma mo amanneɛ so, na monyi nkrataa no adi."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Ɛsɛ sɛ agorɔfo biara nya ne telefon?",
       "a": "Dabi. Wɔde telefon baako di agorɔ no nyinaa; akontaabu anaa server ho nhia."
+    },
+    {
+      "q": "Dɛn na ɔdaadaafoɔ no hunu?",
+      "a": "Mopaw ansa na agorɔ no ahyɛ aseɛ: asɛmfua a ɛsɛ a wɔnka nkyerɛ no, akwankyerɛ nko ara, anaa asɛmfua biara nni hɔ."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Da dwumadie adi",
     "undercover": "Asɛmfua foforo",
     "pairPackError": "Wɔantumi ankenkan asɛmfua no.",
-    "stepStart": "Yi agorɔfo 3 kɔsi 8, na hyɛ agorɔ foforɔ ase.",
+    "stepStart": "Yi agorɔfo 3 kɔsi 12, na hyɛ agorɔ foforɔ ase.",
     "stepPass": "Fa telefon no ma wɔn sɛnea obiara bɛhwɛ n’asɛmfua kokoam.",
     "stepDiscuss": "Mo nkasa, momma mo amanneɛ so, na monyi nkrataa no adi.",
     "faqAnswer": "Dabi. Wɔde telefon baako di agorɔ no nyinaa; akontaabu anaa server ho nhia.",
     "faqQuestion": "Ɛsɛ sɛ agorɔfo biara nya ne telefon?",
-    "example": "Agorɔfo dodoɔ no hunu ɔkra; obi hunu ɔkraman."
+    "example": "Agorɔfo dodoɔ no hunu ɔkra; obi hunu ɔkraman.",
+    "imposterSees": "Dɛn na ɔdaadaafoɔ no hunu?",
+    "modeSimilar": "Asɛmfua a ɛsɛ",
+    "modeHint": "Akwankyerɛ",
+    "modeNone": "Asɛmfua biara nni hɔ",
+    "imposter": "Ɔdaadaafoɔ",
+    "youAreImposter": "Wo ne ɔdaadaafoɔ no"
   },
   "wordPairs": [
     ["ɔkra", "kraman"],

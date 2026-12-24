@@ -1,11 +1,14 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import {
   IconArrowsMaximize,
   IconArrowsMinimize,
+  IconCalendar,
   IconCheck,
   IconGridDots,
   IconInfoCircle,
   IconLink,
+  IconPencil,
+  IconPlayerPlay,
   IconShare3,
   IconTrophy,
   IconX,
@@ -13,10 +16,25 @@ import {
 import { useEarlyTaps } from '../../lib/game/early-taps';
 import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
+import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { longestPart } from '../../lib/game/word-size';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
+import {
+  currentStreak,
+  dayNumber,
+  emptyDailyRecord,
+  parseDailyRecord,
+  puzzleNumber,
+  recordGuess,
+  resultRows,
+  resumeDaily,
+  type DailyCopy,
+  type DailyPack,
+} from './daily';
 import { decodePuzzleFragment, encodePuzzleFragment } from './link';
+import { nextReadyPuzzle, type WordPack } from './ready';
 import {
   checkSelection,
   createGame,
@@ -39,6 +57,37 @@ declare global {
 type EditorGroup = { label: string; lines: string };
 type Screen = 'maker' | 'ready' | 'play';
 
+const wordPackLoaders = import.meta.glob<{ default: WordPack }>('./word-packs/*.json');
+/** The languages with enough hand-made puzzles for a daily one. */
+const dailyPackLoaders = import.meta.glob<{ default: DailyPack }>('./daily-packs/*.json') as Partial<
+  Record<string, () => Promise<{ default: DailyPack }>>
+>;
+/** Each language has its own puzzles, so it also has its own guesses and streak. */
+const dailyKey = (lang: string) => `lumi.webgames.word-group-maker.daily.v1.${lang}`;
+
+function readDailyRecord(lang: string) {
+  try {
+    return parseDailyRecord(window.localStorage.getItem(dailyKey(lang)));
+  } catch {
+    // Storage is blocked. The streak then lasts only as long as this page.
+    return null;
+  }
+}
+
+function puzzleUrl(puzzle: Puzzle) {
+  return `${window.location.origin}${window.location.pathname}#${encodePuzzleFragment(puzzle)}`;
+}
+
+function clearFragment() {
+  window.history.replaceState(null, '', window.location.pathname + window.location.search);
+}
+
+function hasKeyboardFocus() {
+  return (
+    document.activeElement instanceof HTMLElement && document.activeElement.matches(':focus-visible')
+  );
+}
+
 function emptyGroups(): EditorGroup[] {
   return Array.from({ length: 4 }, () => ({ label: '', lines: '' }));
 }
@@ -54,7 +103,8 @@ export default function App({
   lang,
   ui,
   next,
-}: AppProps<Record<string, string>, Record<string, string>>) {
+  dailyUi,
+}: AppProps<Record<string, string>, Record<string, string>> & { dailyUi?: DailyCopy }) {
   const fullScreen = useGameFullscreen();
   useEarlyTaps();
   const [screen, setScreen] = useState<Screen>('maker');
@@ -63,10 +113,21 @@ export default function App({
   const [game, setGame] = useState<GameState | null>(null);
   const [shareUrl, setShareUrl] = useState('');
   const [notice, setNotice] = useState('');
+  const [isReadyPuzzle, setIsReadyPuzzle] = useState(false);
+  const loadDailyPack = dailyUi && dailyPackLoaders[`./daily-packs/${lang}.json`];
+  // The day on the board while the daily puzzle is open.
+  const [dailyDay, setDailyDay] = useState<number | null>(null);
+  const [dailySize, setDailySize] = useState(0);
+  const [daily, setDaily] = useState(emptyDailyRecord);
+  // Set in the browser only: the prerendered page does not know the player's date.
+  const [today, setToday] = useState<number | null>(null);
   const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(null);
   const number = gameNumberFormatter(lang);
-  const stateRef = useRef({ screen, game, groups, shareUrl, fullScreen: fullScreen.active });
+  const stateRef = useRef({ screen, game, groups, shareUrl, dailyDay, fullScreen: fullScreen.active });
   const newPuzzleButton = useRef<HTMLButtonElement | null>(null);
+  const playedPuzzles = useRef<readonly number[]>([]);
+  const packRequest = useRef(0);
+  const restoreMakerFocus = useRef(false);
   const restoreTileFocus = useRef(false);
   const restoreNewPuzzleFocus = useRef(false);
 
@@ -90,8 +151,21 @@ export default function App({
     };
   }, [ui.invalidPuzzle]);
 
+  // A tab can stay open past midnight, and another tab can play the same day.
   useEffect(() => {
-    stateRef.current = { screen, game, groups, shareUrl, fullScreen: fullScreen.active };
+    if (!loadDailyPack) return;
+    const refresh = () => {
+      if (document.visibilityState !== 'visible') return;
+      setToday(dayNumber(new Date()));
+      setDaily((current) => readDailyRecord(lang) ?? current);
+    };
+    refresh();
+    document.addEventListener('visibilitychange', refresh);
+    return () => document.removeEventListener('visibilitychange', refresh);
+  }, [loadDailyPack, lang]);
+
+  useEffect(() => {
+    stateRef.current = { screen, game, groups, shareUrl, dailyDay, fullScreen: fullScreen.active };
     window.render_game_to_text = () => {
       const current = stateRef.current;
       const visibleWords =
@@ -126,6 +200,7 @@ export default function App({
             : undefined,
         shareUrlReady: current.screen === 'ready' && Boolean(current.shareUrl),
         mistakes: current.game?.mistakes ?? 0,
+        dailyPuzzle: current.dailyDay === null ? null : puzzleNumber(current.dailyDay),
         fullScreen: current.fullScreen,
       });
     };
@@ -134,7 +209,7 @@ export default function App({
       delete window.render_game_to_text;
       delete window.advanceTime;
     };
-  }, [screen, game, groups, shareUrl, fullScreen.active]);
+  }, [screen, game, groups, shareUrl, dailyDay, fullScreen.active]);
 
   useEffect(() => {
     if (game?.status === 'won' || game?.status === 'lost') void platform.gameplayStop();
@@ -151,6 +226,20 @@ export default function App({
   }, [game?.status, game?.solvedGroups.length]);
 
   useEffect(() => {
+    if (screen !== 'maker' || !restoreMakerFocus.current) return;
+    document.querySelector<HTMLInputElement>('.word-group-input input')?.focus();
+    restoreMakerFocus.current = false;
+  }, [screen]);
+
+  // On a phone the board is taller than the space left under the page heading.
+  useEffect(() => {
+    const section = fullScreen.ref.current;
+    if (!isReadyPuzzle || !section) return;
+    const { top, bottom } = section.getBoundingClientRect();
+    if (top < 0 || bottom > window.innerHeight) section.scrollIntoView({ block: 'start' });
+  }, [isReadyPuzzle, puzzle, fullScreen.ref]);
+
+  useEffect(() => {
     if (!feedback) return;
     const timeout = window.setTimeout(() => setFeedback(null), 360);
     return () => window.clearTimeout(timeout);
@@ -164,14 +253,14 @@ export default function App({
   }
 
   function makePuzzleLink() {
+    packRequest.current++;
     try {
       const nextPuzzle = createPuzzle(
         createSeed(),
         groups.map((group) => ({ label: group.label, words: group.lines.split(/\r?\n/) })),
       );
-      const fragment = encodePuzzleFragment(nextPuzzle);
+      setShareUrl(puzzleUrl(nextPuzzle));
       setPuzzle(nextPuzzle);
-      setShareUrl(`${window.location.origin}${window.location.pathname}#${fragment}`);
       setScreen('ready');
       setNotice('');
     } catch {
@@ -179,14 +268,89 @@ export default function App({
     }
   }
 
-  async function shareChallenge() {
-    if (!shareUrl) return;
+  async function playReadyPuzzle() {
+    const request = ++packRequest.current;
+    const keyboardFocus = hasKeyboardFocus();
+    try {
+      const pack = (await wordPackLoaders[`./word-packs/${lang}.json`]()).default;
+      // The player may have done something else while the words were loading.
+      if (request !== packRequest.current) return;
+      const ready = nextReadyPuzzle(pack, createSeed(), playedPuzzles.current);
+      playedPuzzles.current = ready.played;
+      openPuzzle(createGame(ready.puzzle), keyboardFocus);
+      setDailyDay(null);
+    } catch {
+      if (request === packRequest.current) setNotice(ui.packError);
+    }
+  }
+
+  function openPuzzle(nextGame: GameState, keyboardFocus: boolean) {
+    const playing = nextGame.status === 'playing';
+    restoreTileFocus.current = keyboardFocus && playing;
+    restoreNewPuzzleFocus.current = keyboardFocus && !playing;
+    clearFragment();
+    setPuzzle(nextGame.puzzle);
+    setGame(nextGame);
+    setIsReadyPuzzle(true);
+    setShareUrl('');
+    setNotice('');
+    setFeedback(null);
+    setScreen('play');
+    if (playing) void platform.gameplayStart();
+  }
+
+  async function playDailyPuzzle() {
+    if (!loadDailyPack) return;
+    const request = ++packRequest.current;
+    const keyboardFocus = hasKeyboardFocus();
+    try {
+      const pack = (await loadDailyPack()).default;
+      if (request !== packRequest.current) return;
+      const day = dayNumber(new Date());
+      const record = readDailyRecord(lang) ?? daily;
+      setToday(day);
+      setDaily(record);
+      setDailySize(pack.puzzles.length);
+      openPuzzle(resumeDaily(pack, day, record), keyboardFocus);
+      setDailyDay(day);
+    } catch {
+      if (request === packRequest.current) setNotice(ui.packError);
+    }
+  }
+
+  function saveDailyGuess(day: number, selected: readonly number[], after: GameState) {
+    const record = recordGuess(readDailyRecord(lang) ?? daily, day, dailySize, selected, after);
+    setDaily(record);
+    try {
+      window.localStorage.setItem(dailyKey(lang), JSON.stringify(record));
+    } catch {
+      // Storage is blocked or full. The streak then lasts only as long as this page.
+    }
+  }
+
+  async function shareDailyResult() {
+    if (!dailyUi || !game || dailyDay === null) return;
+    const streak = currentStreak(daily, dailyDay);
+    setNotice(
+      await shareResultLines(
+        [
+          `${ui.gameName} #${number.format(puzzleNumber(dailyDay))}`,
+          ...(daily.day === dailyDay ? resultRows(game, daily.guesses) : []),
+          ...(streak > 1 ? [`${dailyUi.streak}: ${number.format(streak)}`] : []),
+        ],
+        { ...ui, resultShared: dailyUi.shared },
+      ),
+    );
+  }
+
+  async function shareChallenge(url: string) {
+    if (!url) return;
     try {
       if (navigator.share) {
-        await navigator.share({ title: ui.gameName, text: ui.linkWarning, url: shareUrl });
+        await navigator.share({ title: ui.gameName, text: ui.linkWarning, url });
         setNotice(ui.resultShared);
       } else if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(shareUrl);
+        await navigator.clipboard.writeText(url);
         setNotice(ui.resultShared);
       } else {
         setNotice(ui.shareUnavailable);
@@ -195,7 +359,7 @@ export default function App({
       if (error instanceof Error && error.name === 'AbortError') return;
       if (navigator.clipboard?.writeText) {
         try {
-          await navigator.clipboard.writeText(shareUrl);
+          await navigator.clipboard.writeText(url);
           setNotice(ui.resultShared);
           return;
         } catch {
@@ -207,8 +371,14 @@ export default function App({
   }
 
   function startOver() {
-    window.history.replaceState(null, '', window.location.pathname + window.location.search);
-    setGroups(emptyGroups());
+    packRequest.current++;
+    void platform.gameplayStop();
+    clearFragment();
+    restoreMakerFocus.current = hasKeyboardFocus();
+    // A draft that never became a link is still there after a ready puzzle.
+    if (screen === 'ready') setGroups(emptyGroups());
+    setIsReadyPuzzle(false);
+    setDailyDay(null);
     setPuzzle(null);
     setGame(null);
     setShareUrl('');
@@ -229,11 +399,10 @@ export default function App({
     if (!game) return;
     try {
       const result = checkSelection(game);
-      const keyboardFocus =
-        document.activeElement instanceof HTMLElement &&
-        document.activeElement.matches(':focus-visible');
+      const keyboardFocus = hasKeyboardFocus();
       restoreTileFocus.current = keyboardFocus && result.correct && result.state.status === 'playing';
       restoreNewPuzzleFocus.current = keyboardFocus && result.state.status !== 'playing';
+      if (dailyDay !== null) saveDailyGuess(dailyDay, game.selected, result.state);
       setGame(result.state);
       setFeedback(result.correct ? 'correct' : 'wrong');
       setNotice('');
@@ -241,6 +410,20 @@ export default function App({
       setNotice('');
     }
   }
+
+  const playedToday = daily.finished && daily.day === today;
+  const streakLine = dailyUi && today !== null && daily.best > 0 && (
+    <p className="word-streak">
+      <span>
+        {dailyUi.streak}: <strong>{number.format(currentStreak(daily, today))}</strong>
+      </span>
+      <span>
+        {dailyUi.best}: <strong>{number.format(daily.best)}</strong>
+      </span>
+    </p>
+  );
+  // On a finished daily puzzle, offer the next one only when its day has come.
+  const newDailyWaits = dailyDay !== null && today !== null && today > dailyDay;
 
   const visibleGroups = game ? (game.status === 'playing' ? game.solvedGroups : [0, 1, 2, 3]) : [];
 
@@ -281,7 +464,32 @@ export default function App({
               <IconGridDots size={32} stroke={1.7} />
             </span>
             <p>{ui.summary}</p>
+            {dailyUi && (
+              <button
+                className="word-primary word-play-daily"
+                type="button"
+                onClick={() => void playDailyPuzzle()}
+              >
+                <IconCalendar size={19} aria-hidden="true" />
+                {playedToday ? dailyUi.result : dailyUi.name}
+              </button>
+            )}
+            <button
+              className={`${dailyUi ? 'word-secondary' : 'word-primary'} word-play-ready`}
+              type="button"
+              onClick={() => void playReadyPuzzle()}
+            >
+              <IconPlayerPlay size={19} aria-hidden="true" />
+              {ui.playReady}
+            </button>
+            {streakLine}
+            {notice === ui.packError && (
+              <p className="word-notice" role="alert">
+                {notice}
+              </p>
+            )}
           </div>
+          <h2 className="word-maker-title">{ui.makeOwn}</h2>
           <div className="word-group-editor">
             {groups.map((group, index) => (
               <fieldset className={`word-group-input word-group-input-${index}`} key={index}>
@@ -328,7 +536,8 @@ export default function App({
             <IconLink size={19} aria-hidden="true" />
             {ui.createLink}
           </button>
-          {notice && (
+          {dailyUi && <p className="word-daily-about">{dailyUi.about}</p>}
+          {notice && notice !== ui.packError && (
             <p className="word-notice" role="alert">
               {notice}
             </p>
@@ -351,7 +560,7 @@ export default function App({
             value={shareUrl}
             onFocus={(event) => event.currentTarget.select()}
           />
-          <button className="word-primary" type="button" onClick={() => void shareChallenge()}>
+          <button className="word-primary" type="button" onClick={() => void shareChallenge(shareUrl)}>
             <IconShare3 size={19} aria-hidden="true" />
             {ui.shareLink}
           </button>
@@ -368,6 +577,11 @@ export default function App({
 
       {screen === 'play' && game && puzzle && (
         <div className={`word-play${feedback ? ` word-feedback-${feedback}` : ''}`}>
+          {dailyUi && dailyDay !== null && (
+            <h2 className="word-daily-title">
+              {dailyUi.name} <span>#{number.format(puzzleNumber(dailyDay))}</span>
+            </h2>
+          )}
           <div className="word-play-metrics" aria-live="polite">
             <div className="word-metric word-metric-mistakes">
               <span>{ui.mistakes}</span>
@@ -406,6 +620,7 @@ export default function App({
                       className={`word-tile${selected ? ' selected' : ''}`}
                       type="button"
                       aria-pressed={selected}
+                      style={{ '--letters': longestPart(tile.text) } as CSSProperties}
                       onClick={() => selectWord(position)}
                     >
                       {tile.text}
@@ -434,6 +649,13 @@ export default function App({
                   {notice}
                 </p>
               )}
+              {isReadyPuzzle && (
+                <button className="word-secondary word-make-own" type="button" onClick={startOver}>
+                  <IconPencil size={18} aria-hidden="true" />
+                  {ui.makeOwn}
+                </button>
+              )}
+              {dailyUi && dailyDay !== null && <p className="word-daily-about">{dailyUi.about}</p>}
             </>
           ) : (
             <div className="word-finish">
@@ -443,9 +665,67 @@ export default function App({
                 <IconX size={32} aria-hidden="true" />
               )}
               <strong>{game.status === 'won' ? ui.solved : ui.mistakes}</strong>
-              <button ref={newPuzzleButton} className="word-secondary" type="button" onClick={startOver}>
-                {ui.newGame}
-              </button>
+              {dailyUi && dailyDay !== null && (
+                <>
+                  {streakLine}
+                  <p className="word-daily-next">{dailyUi.next}</p>
+                </>
+              )}
+              <div className="word-finish-actions">
+                {!dailyUi || dailyDay === null ? null : newDailyWaits ? (
+                  <button className="word-primary" type="button" onClick={() => void playDailyPuzzle()}>
+                    <IconCalendar size={19} aria-hidden="true" />
+                    {dailyUi.name}
+                  </button>
+                ) : (
+                  <button
+                    className="word-primary word-share-result"
+                    type="button"
+                    onClick={() => void shareDailyResult()}
+                  >
+                    <IconShare3 size={19} aria-hidden="true" />
+                    {dailyUi.share}
+                  </button>
+                )}
+                <button
+                  ref={newPuzzleButton}
+                  className={dailyDay === null ? 'word-primary' : 'word-secondary'}
+                  type="button"
+                  onClick={() => void playReadyPuzzle()}
+                >
+                  <IconPlayerPlay size={19} aria-hidden="true" />
+                  {ui.newGame}
+                </button>
+                {dailyDay === null && (
+                  <button
+                    className="word-secondary"
+                    type="button"
+                    onClick={() => void shareChallenge(puzzleUrl(puzzle))}
+                  >
+                    <IconShare3 size={18} aria-hidden="true" />
+                    {ui.shareLink}
+                  </button>
+                )}
+                <button className="word-secondary" type="button" onClick={startOver}>
+                  <IconPencil size={18} aria-hidden="true" />
+                  {ui.makeOwn}
+                </button>
+              </div>
+              {notice && (
+                <p className="word-notice" role="status">
+                  {notice}
+                </p>
+              )}
+              {notice === ui.shareUnavailable && dailyDay === null && (
+                <input
+                  className="word-share-url"
+                  type="url"
+                  aria-label={ui.shareLink}
+                  readOnly
+                  value={puzzleUrl(puzzle)}
+                  onFocus={(event) => event.currentTarget.select()}
+                />
+              )}
               <NextGames label={ui.relatedGames} games={next} />
             </div>
           )}

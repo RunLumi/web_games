@@ -1,0 +1,86 @@
+{
+  "name": "Teka-Teki Perang Kapal Laut",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Teka-Teki Perang Kapal Laut | Bimaru Online, Baharu Harian",
+  "summary": "Cari armada tersembunyi berdasarkan nombor di tepi laut.",
+  "description": "Main teka-teki perang kapal laut (Bimaru) percuma: cari kapal dengan logik. 6×6, 8×8 atau 10×10, tiga tahap, teka-teki harian dan petunjuk berpenjelasan.",
+  "keywords": "teka-teki perang kapal laut, bimaru, bimaru online, puzzle cari kapal, teka-teki logik kapal, bimaru harian",
+  "steps": [
+    "Nombor di sisi setiap baris dan di atas setiap lajur menunjukkan bilangan petak yang mengandungi bahagian kapal. Kapal tidak pernah bersentuhan, walaupun di bucu.",
+    "Ketik petak untuk kapal, ketik lagi untuk air. Seret untuk menanda beberapa petak. Ketik nombor untuk mengisi baki barisan itu dengan air.",
+    "Cari semua kapal dalam senarai di bawah laut. Buntu? Petunjuk menunjukkan langkah seterusnya dan sebabnya."
+  ],
+  "example": "Satu baris bernombor 0, jadi semua petaknya air. Satu lajur bernombor 3 dan hanya tiga petaknya masih terbuka, jadi ketiga-tiganya kapal.",
+  "faqs": [
+    {
+      "q": "Adakah ini sama dengan Bimaru?",
+      "a": "Ya. Teka-teki ini mempunyai beberapa nama, antaranya Bimaru, Yubotu dan teka-teki kapal. Peraturannya sama: satu armada tersembunyi, serta nombor untuk baris dan lajur."
+    },
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Setiap teka-teki hanya ada satu jawapan, dan logik sahaja sudah membawa kepadanya. Pada tahap sukar, kadangkala anda perlu berfikir beberapa langkah ke depan: bagaimana jika petak ini air?"
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Teka-teki 8 × 8 yang sama untuk semua orang dan bertukar pada tengah malam. Mudah pada Isnin dan Selasa, sederhana hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Bagaimana mencabar rakan?",
+      "a": "Selesaikan teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dan menunjukkan masa anda serta bilangan petunjuk yang digunakan. Jawapannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Masa terbaik anda tanpa petunjuk, bilangan hari berturut-turut, teka-teki hari ini dan tetapan terakhir anda, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "gameName": "Teka-Teki Perang Kapal Laut",
+    "boardLabel": "Teka-Teki Perang Kapal Laut",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Isikan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "tapHint": "Ketik untuk kapal, ketik lagi untuk air.",
+    "fleet": "Kapal dicari",
+    "ship": "kapal",
+    "water": "air",
+    "empty": "kosong",
+    "row": "Baris",
+    "column": "Lajur",
+    "whyFull": "Barisan ini sudah cukup petak kapal. Selebihnya air.",
+    "whyNeed": "Semua petak terbuka dalam barisan ini mesti kapal.",
+    "whyCorner": "Kapal tidak pernah bersentuhan, walaupun di bucu.",
+    "whyShape": "Bentuk bahagian ini menunjukkan apa yang ada di sebelahnya.",
+    "whyFleet": "Kapal yang belum ditemui tidak memberi pilihan lain di sini.",
+    "whyTry": "Tanda lain di sini akan melanggar peraturan selepas beberapa langkah.",
+    "whyWrong": "Tanda ini salah."
+  }
+}

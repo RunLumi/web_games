@@ -1,0 +1,83 @@
+{
+  "name": "Dames",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Dames en línia | Contra l'ordinador o 2 jugadors",
+  "summary": "Juga a dames amb les regles que coneixes: amb l'ordinador, en un mòbil o per enllaç.",
+  "description": "Juga a dames amb les regles americanes, internacionals, brasileres, russes, espanyoles o turques. Repta l'ordinador en tres nivells, compartiu un mòbil o envia jugades a un amic amb enllaços. Sense compte.",
+  "keywords": "joc de dames, dames en línia, dames 2 jugadors, dames contra l'ordinador, jugar a dames gratis",
+  "steps": [
+    "Tria un rival: l'ordinador, un amic en aquest mòbil o un amic mitjançant un enllaç.",
+    "Toca una de les teves peces i després la casella on ha d'anar, o arrossega-la fins allà. Una fitxa normal avança una casella en diagonal. Amb les regles turques, en canvi, es mou una casella recta endavant o cap al costat.",
+    "Salta per sobre d'una peça rival fins a una casella buida del darrere per treure-la del tauler. Si pots capturar una peça, ho has de fer, i en una jugada en pots capturar diverses. Una peça que arriba a l'última fila es converteix en dama. Guanyes quan el rival no té cap peça o no es pot moure."
+  ],
+  "example": "Hi ha una peça rival davant de la teva i la casella del darrere és buida. Salta-hi per sobre i surt del tauler. Si la mateixa peça pot tornar a saltar des de la nova casella, continua en el mateix torn.",
+  "faqs": [
+    {
+      "q": "Quines regles puc triar?",
+      "a": "Americanes: les fitxes normals només capturen endavant i les dames es mouen una casella. Internacionals (10 × 10 caselles) i brasileres (8 × 8): les fitxes també capturen enrere, les dames travessen tantes caselles buides com vulguin i has de capturar el màxim de peces possible. Russes: com les brasileres, però pots triar qualsevol captura. Espanyoles: les fitxes normals només capturen endavant, les dames van lluny i has de capturar el màxim possible. Turques: les peces es mouen en línia recta, no en diagonal."
+    },
+    {
+      "q": "Per què no puc moure la peça que vull?",
+      "a": "Quan és possible capturar, ho has de fer, i per això només es ressalten les peces que poden capturar. Amb les regles internacionals, brasileres, espanyoles i turques, només es permeten les captures que prenen més peces."
+    },
+    {
+      "q": "Quan hi ha empat?",
+      "a": "Quan la mateixa posició apareix tres vegades, o després de 40 jugades de cada bàndol sense cap captura i en què només s'han mogut dames. Amb les regles turques també hi ha empat quan a cada bàndol li queda una peça i cap de les dues es pot capturar."
+    },
+    {
+      "q": "Com puc jugar amb un amic mitjançant un enllaç?",
+      "a": "Fes la jugada, toca «Envia jugada» i comparteix l'enllaç. El teu amic l'obre, juga i te'n torna un de nou. Les jugades viatgen dins de l'enllaç, així que no cal tenir compte ni estar connectats alhora."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l'ordinador, en aquest navegador. Si abandones una partida sense acabar després d'haver fet cinc jugades teves o més, la ratxa actual s'acaba."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "draw": "Empat.",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Dames",
+    "boardLabel": "Tauler de dames",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "byLink": "Per enllaç",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "undo": "Desfés",
+    "you": "Tu",
+    "friend": "Amic",
+    "sendMove": "Envia jugada",
+    "waiting": "Envia aquesta jugada i espera l'enllaç del teu amic.",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "dark": "Fosques",
+    "light": "Clares",
+    "rules": "Regles",
+    "american": "Americanes",
+    "international": "Internacionals (10 × 10)",
+    "brazilian": "Brasileres",
+    "russian": "Russes",
+    "spanish": "Espanyoles",
+    "turkish": "Turques",
+    "mustCapture": "Has de capturar una peça",
+    "king": "dama"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Kalaha",
+  "categoryName": "Spel för två",
+  "title": "Kalaha (Mancala) online | Mot datorn eller 2 spelare",
+  "summary": "Så stenar runt brädet: spela mot datorn, på en mobil eller via länk.",
+  "description": "Ta upp stenarna från en av dina gropar och lägg ut dem en i taget runt brädet. Flest stenar i förrådet vinner. Spela mot datorn på tre nivåer, dela på en mobil eller skicka dragen till en kompis som länkar. Inget konto behövs.",
+  "keywords": "kalaha, mancala online, kalaha mot datorn, kalaha 2 spelare, kalaha lavin",
+  "steps": [
+    "Välj motståndare: datorn, en kompis vid samma mobil eller en kompis via länk.",
+    "Välj en av dina sex gropar. Stenarna läggs en i taget i de följande groparna, motsols. Ditt eget förråd får också en, men motspelarens förråd hoppas över. Hamnar sista stenen i ditt förråd får du spela igen.",
+    "Hamnar sista stenen i en tom grop på din sida och gropen mittemot har stenar, går den stenen och alla stenarna mittemot till ditt förråd. När den ena sidan inte har några stenar kvar i sina gropar får den andra behålla stenarna i sina. Den med flest stenar vinner."
+  ],
+  "example": "Från början ligger det fyra stenar i varje grop. Spela din tredje grop: stenarna hamnar i din fjärde, femte och sjätte grop och sedan i förrådet. Den sista hamnar i förrådet, så du får spela igen.",
+  "faqs": [
+    {
+      "q": "Vad är ett bra första drag?",
+      "a": "Börjar du, ta din tredje grop: sista stenen hamnar i förrådet och du får spela igen. Leta sedan efter fler drag som slutar i förrådet, och därefter efter stenar du kan ta. Se upp med dina fyllda gropar mittemot en tom grop, för motspelaren kan kanske ta dem."
+    },
+    {
+      "q": "Vad är lavinläget?",
+      "a": "Hamnar sista stenen i en grop som redan har stenar, på vilken sida som helst, tar du upp alla och fortsätter. Turen är slut när sista stenen hamnar i en tom grop. Hamnar den i ditt förråd får du spela igen. Inget tas från gropen mittemot."
+    },
+    {
+      "q": "Kan jag se var sista stenen hamnar?",
+      "a": "Ja. Peka på en av dina gropar med musen eller håll ett finger på den, så markeras platsen där draget slutar med en kontur. Att hålla kvar visar det bara; ett snabbt tryck gör draget."
+    },
+    {
+      "q": "Hur spelar jag mot en kompis via länk?",
+      "a": "Gör ditt drag, tryck på Skicka drag och dela länken. Din kompis öppnar den, gör sitt drag och skickar tillbaka en ny länk. Dragen följer med i länken, så ni behöver varken konton eller vara uppkopplade samtidigt."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Bara dina inställningar och dina segersviter mot datorn, i den här webbläsaren. Om du lämnar ett oavslutat spel efter fem eller fler egna drag bryts din nuvarande segersvit."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "processedLocally": "Spelet stannar på den här enheten.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Oavgjort.",
+    "newGame": "Nytt spel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "gameName": "Kalaha",
+    "boardLabel": "Bräde för kalaha",
+    "opponent": "Motståndare",
+    "computer": "Datorn",
+    "onePhone": "En mobil",
+    "byLink": "Via länk",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "undo": "Ångra",
+    "you": "Du",
+    "friend": "Kompis",
+    "sendMove": "Skicka drag",
+    "waiting": "Skicka draget och vänta sedan på kompisens länk.",
+    "streak": "Segersvit",
+    "best": "Bästa",
+    "player": "Spelare",
+    "again": "ett drag till",
+    "avalanche": "Lavinläge"
+  }
+}

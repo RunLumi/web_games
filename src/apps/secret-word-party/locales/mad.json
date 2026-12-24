@@ -3,10 +3,10 @@
   "categoryName": "Game kumpulan ban gentian maèn",
   "title": "Kaulinan pesta kecap rahasia | 1 telepon",
   "summary": "Pasantennaghi sabengko telepon: kabânnya pemaèn olle settong kecap, settong pemaèn olle kecap sè nyambhung.",
-  "description": "Pèlè 3 sampek 8 pemaèn, laju molâè babak anyar. Pasantennaghi telepon sopajâ saben pemaèn bisa ngelihat kecabba dhibi’. Ngomong sareng, milè suara, laju buka kartu.",
+  "description": "Pèlè 3 sampek 12 pemaèn, laju molâè babak anyar. Pasantennaghi telepon sopajâ saben pemaèn bisa ngelihat kecabba dhibi’. Ngomong sareng, milè suara, laju buka kartu.",
   "keywords": "Kaulinan pesta kecap rahasia, Pasantennaghi sabengko telepon: kabânnya pemaèn olle settong kecap, settong pemaèn olle kecap sè nyambhung.",
   "steps": [
-    "Pèlè 3 sampek 8 pemaèn, laju molâè babak anyar.",
+    "Pèlè 3 sampek 12 pemaèn, laju molâè babak anyar.",
     "Pasantennaghi telepon sopajâ saben pemaèn bisa ngelihat kecabba dhibi’.",
     "Ngomong sareng, milè suara, laju buka kartu."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Apa saben pemaèn kodhu andi’ telepon dhibi’?",
       "a": "Ta’. Babak kabbi èmaènaghi è settong telepon; ta’ parlo akun atawa server."
+    },
+    {
+      "q": "Panyamar nèngalè ponapa?",
+      "a": "Bâ'na bân kanca mèlè sabellunna saban babak: kecap sè para' padâ tapè ta' èberri' tao, coma petunjuk, otabâ tadâ' kecap sakalè."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Tampilaghi peran",
     "undercover": "Kecap laèn",
     "pairPackError": "Paket kecap lokal ta’ bisa dimuat.",
-    "stepStart": "Pèlè 3 sampek 8 pemaèn, laju molâè babak anyar.",
+    "stepStart": "Pèlè 3 sampek 12 pemaèn, laju molâè babak anyar.",
     "stepPass": "Pasantennaghi telepon sopajâ saben pemaèn bisa ngelihat kecabba dhibi’.",
     "stepDiscuss": "Ngomong sareng, milè suara, laju buka kartu.",
     "faqAnswer": "Ta’. Babak kabbi èmaènaghi è settong telepon; ta’ parlo akun atawa server.",
     "faqQuestion": "Apa saben pemaèn kodhu andi’ telepon dhibi’?",
-    "example": "Kabânnya pemaèn ngelihat koceng; settong pemaèn ngelihat pateʔ."
+    "example": "Kabânnya pemaèn ngelihat koceng; settong pemaèn ngelihat pateʔ.",
+    "imposterSees": "Panyamar nèngalè ponapa?",
+    "modeSimilar": "Kecap sè para' padâ",
+    "modeHint": "Petunjuk",
+    "modeNone": "Tadâ' kecap",
+    "imposter": "Panyamar",
+    "youAreImposter": "Bâ'na panyamarra"
   },
   "wordPairs": [
     ["koceng", "pateʔ"],

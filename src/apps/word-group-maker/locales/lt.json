@@ -1,14 +1,14 @@
 {
-  "name": "Asmeninis žodžių grupių galvosūkis",
+  "name": "Žodžių grupavimo žaidimas",
   "categoryName": "Asmeninis žodžių grupių galvosūkis",
-  "title": "Asmeninis žodžių grupių galvosūkis | Kurti nuorodą",
-  "summary": "Sukurkite keturias žodžių grupes ir pasidalykite galvosūkio nuoroda.",
-  "description": "Sukurkite keturias žodžių grupes ir pasidalykite galvosūkio nuoroda. Nuorodoje yra žodžiai ir visi keturi atsakymai. Kiekvienas, turintis nuorodą, gali juos pamatyti.",
-  "keywords": "Asmeninis žodžių grupių galvosūkis",
+  "title": "Žodžių grupavimo žaidimas: žaiskite internete ar kurkite savo",
+  "summary": "Suskirstykite 16 žodžių į keturias grupes arba sukurkite žaidimą iš savo žodžių.",
+  "description": "Suskirstykite 16 sumaišytų žodžių į keturias grupes po keturis. Žaiskite paruoštą žaidimą internete be paskyros arba sukurkite savo ir nusiųskite nuorodą.",
+  "keywords": "žodžių grupavimo žaidimas, žodžių rūšiavimas internete, 4 grupės po 4 žodžius, sukurti savo žodžių žaidimą",
   "steps": [
-    "Sukurkite keturias grupes po keturis susijusius žodžius.",
-    "Pasidalykite nuoroda. Joje yra atsakymai.",
-    "Pasirinkite keturis susijusius žodžius ir patikrinkite grupę."
+    "Žaiskite paruoštą žaidimą arba sukurkite savo iš savų žodžių.",
+    "Pasirinkite keturis susijusius žodžius ir patikrinkite grupę. Po keturių klaidų raundas baigiasi.",
+    "Nusiųskite žaidimą nuoroda. Nuorodoje yra atsakymai."
   ],
   "example": "Vienoje grupėje gali būti keturi gyvūnų pavadinimai.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Rezultatas",
     "resultShared": "Galvosūkio nuoroda paruošta bendrinti.",
     "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
-    "gameName": "Asmeninis žodžių grupių galvosūkis",
-    "summary": "Sukurkite keturias žodžių grupes ir pasidalykite galvosūkio nuoroda.",
+    "gameName": "Žodžių grupavimo žaidimas",
+    "summary": "Suskirstykite 16 žodžių į keturias grupes arba sukurkite žaidimą iš savo žodžių.",
     "groupLabel": "Grupė",
     "wordsLabel": "Žodžiai",
     "createLink": "Kurti nuorodą",
@@ -43,10 +43,13 @@
     "mistakes": "Klaidos",
     "solved": "Išspręsta",
     "invalidPuzzle": "Kiekvienai grupei įrašykite pavadinimą ir keturis skirtingus žodžius.",
-    "stepCreate": "Sukurkite keturias grupes po keturis susijusius žodžius.",
-    "stepShare": "Pasidalykite nuoroda. Joje yra atsakymai.",
-    "stepSolve": "Pasirinkite keturis susijusius žodžius ir patikrinkite grupę.",
+    "stepCreate": "Žaiskite paruoštą žaidimą arba sukurkite savo iš savų žodžių.",
+    "stepShare": "Nusiųskite žaidimą nuoroda. Nuorodoje yra atsakymai.",
+    "stepSolve": "Pasirinkite keturis susijusius žodžius ir patikrinkite grupę. Po keturių klaidų raundas baigiasi.",
     "example": "Vienoje grupėje gali būti keturi gyvūnų pavadinimai.",
-    "faqQuestion": "Kas yra galvosūkio nuorodoje?"
+    "faqQuestion": "Kas yra galvosūkio nuorodoje?",
+    "playReady": "Žaisti",
+    "makeOwn": "Sukurkite savo žaidimą",
+    "packError": "Nepavyko įkelti vietinio žodžių paketo."
   }
 }

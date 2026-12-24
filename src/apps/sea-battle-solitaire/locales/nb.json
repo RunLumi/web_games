@@ -1,0 +1,86 @@
+{
+  "name": "Senke skip solitaire",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Senke skip solitaire | Bimaru på nett, ny hver dag",
+  "summary": "Finn den skjulte flåten ut fra tallene ved siden av havet.",
+  "description": "Spill Senke skip solitaire (Bimaru) gratis: finn skipene med logikk. 6×6, 8×8 eller 10×10, tre nivåer, dagens oppgave og hint som forklarer hvert steg.",
+  "keywords": "senke skip solitaire, bimaru, bimaru på nett, senke skip alene, daglig bimaru, logikkoppgave med skip",
+  "steps": [
+    "Tallet ved hver rad og over hver kolonne viser hvor mange av rutene som har en del av et skip. Skipene berører aldri hverandre, heller ikke i hjørnene.",
+    "Trykk på en rute for skip, trykk igjen for vann. Dra for å merke flere ruter. Trykk på et tall for å fylle resten av linjen med vann.",
+    "Finn alle skipene i listen under havet. Står du fast? Et hint viser neste steg og hvorfor."
+  ],
+  "example": "En rad viser 0, så alle rutene er vann. En kolonne viser 3, og bare tre av rutene er fortsatt åpne, så alle tre er skip.",
+  "faqs": [
+    {
+      "q": "Er dette det samme som Bimaru?",
+      "a": "Ja. Oppgaven har flere navn, blant annet Bimaru, Yubotu og skipsoppgave. Reglene er de samme: én skjult flåte og tall for radene og kolonnene."
+    },
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Hver oppgave har nøyaktig én løsning, og logikk alene fører deg dit. På Vanskelig må du av og til tenke noen steg fram: Hva ville skje hvis denne ruten var vann?"
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "En oppgave på 8 × 8 som er lik for alle og byttes ved midnatt. Den er lett mandag og tirsdag, middels til og med fredag og vanskelig i helgen."
+    },
+    {
+      "q": "Hvordan utfordrer jeg en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven og viser tiden din og hvor mange hint du brukte. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bestetidene dine uten hint, dager på rad, dagens oppgave og de siste innstillingene dine, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "undo": "Angre",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "gameName": "Senke skip solitaire",
+    "boardLabel": "Senke skip solitaire",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Fyll inn",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "tapHint": "Trykk for skip, trykk igjen for vann.",
+    "fleet": "Skip å finne",
+    "ship": "skip",
+    "water": "vann",
+    "empty": "tom",
+    "row": "Rad",
+    "column": "Kolonne",
+    "whyFull": "Linjen har allerede alle skipsrutene sine. Resten er vann.",
+    "whyNeed": "Alle åpne ruter i denne linjen må være skip.",
+    "whyCorner": "Skipene berører aldri hverandre, heller ikke i hjørnene.",
+    "whyShape": "Formen på denne delen viser hva som ligger ved siden av.",
+    "whyFleet": "Skipene som mangler, gir ikke noe annet valg her.",
+    "whyTry": "Ethvert annet merke her bryter reglene noen steg senere.",
+    "whyWrong": "Dette merket er feil."
+  }
+}

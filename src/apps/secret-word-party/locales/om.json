@@ -3,10 +3,10 @@
   "categoryName": "Taphoota garee fi dabarfachuu",
   "title": "Tapha jechoota iccitii | Bilbila tokko",
   "summary": "Bilbila tokko dabarsaa: irra caalaan jecha tokko argatu, namni tokko jecha isa waliin walqabatu argata.",
-  "description": "Taphattoota 3 hanga 8 filadhaa, marsaa jalqaba. Bilbila dabarsaa; taphataan hundi jecha isaa dhuunfaan haa argu. Mari’adhaa, sagalee ol kaasuun filadhaa, achiis kaardii mul’isaa.",
+  "description": "Taphattoota 3 hanga 12 filadhaa, marsaa jalqaba. Bilbila dabarsaa; taphataan hundi jecha isaa dhuunfaan haa argu. Mari’adhaa, sagalee ol kaasuun filadhaa, achiis kaardii mul’isaa.",
   "keywords": "Tapha jechoota iccitii, Bilbila tokko dabarsaa: irra caalaan jecha tokko argatu, namni tokko jecha isa waliin walqabatu argata.",
   "steps": [
-    "Taphattoota 3 hanga 8 filadhaa, marsaa jalqaba.",
+    "Taphattoota 3 hanga 12 filadhaa, marsaa jalqaba.",
     "Bilbila dabarsaa; taphataan hundi jecha isaa dhuunfaan haa argu.",
     "Mari’adhaa, sagalee ol kaasuun filadhaa, achiis kaardii mul’isaa."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Taphattoonni bilbila adda addaa barbaaduu?",
       "a": "Lakki. Marsaan guutuun bilbila tokko irratti taphatama; herrega yookaan sarvariin hin barbaachisu."
+    },
+    {
+      "q": "Fakkeessaan maal arga?",
+      "a": "Marsaa hunda dura ni filattu: jecha wal fakkaatu osoo itti hin himamin, akeeka qofa, yookaan jecha tokko illee hin qabu."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Gahee mul’isi",
     "undercover": "Jecha biraa",
     "pairPackError": "Tuuta jechootaa keessaa hin fe’amne.",
-    "stepStart": "Taphattoota 3 hanga 8 filadhaa, marsaa jalqaba.",
+    "stepStart": "Taphattoota 3 hanga 12 filadhaa, marsaa jalqaba.",
     "stepPass": "Bilbila dabarsaa; taphataan hundi jecha isaa dhuunfaan haa argu.",
     "stepDiscuss": "Mari’adhaa, sagalee ol kaasuun filadhaa, achiis kaardii mul’isaa.",
     "faqAnswer": "Lakki. Marsaan guutuun bilbila tokko irratti taphatama; herrega yookaan sarvariin hin barbaachisu.",
     "faqQuestion": "Taphattoonni bilbila adda addaa barbaaduu?",
-    "example": "Taphattoonni baay’een adurree argu; taphataan tokko saree arga."
+    "example": "Taphattoonni baay’een adurree argu; taphataan tokko saree arga.",
+    "imposterSees": "Fakkeessaan maal arga?",
+    "modeSimilar": "Jecha wal fakkaatu",
+    "modeHint": "Akeeka",
+    "modeNone": "Jecha hin qabu",
+    "imposter": "Fakkeessaa",
+    "youAreImposter": "Fakkeessaan si'i"
   },
   "wordPairs": [
     ["adurree", "saree"],

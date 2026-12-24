@@ -6,7 +6,7 @@
   "description": "Andke üht telefoni ringi: enamik mängijaid saab ühe sõna ja üks saab sarnase sõna. Arutage, hääletage valjusti, seejärel paljastage kaardid.",
   "keywords": "Salasõna peomäng",
   "steps": [
-    "Valige 3–8 mängijat ja alustage vooru.",
+    "Valige 3–12 mängijat ja alustage vooru.",
     "Andke telefon ümber, et iga mängija näeks privaatselt üht sõna.",
     "Arutage, hääletage valjusti, seejärel paljastage kaardid."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Kas mängijad vajavad eraldi telefone?",
       "a": "Ei. Kogu ring jääb ühele telefonile; kontot ega serverit ei kasutata."
+    },
+    {
+      "q": "Mida petis näeb?",
+      "a": "Valite enne iga vooru: sarnane sõna, ilma et ta seda teaks, ainult vihje või üldse mitte ühtegi sõna."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Rollide kuvamine",
     "undercover": "Erinev sõna",
     "pairPackError": "Kohalikku sõnapaketti ei saanud laadida.",
-    "stepStart": "Valige 3–8 mängijat ja alustage vooru.",
+    "stepStart": "Valige 3–12 mängijat ja alustage vooru.",
     "stepPass": "Andke telefon ümber, et iga mängija näeks privaatselt üht sõna.",
     "stepDiscuss": "Arutage, hääletage valjusti, seejärel paljastage kaardid.",
     "faqAnswer": "Ei. Kogu ring jääb ühele telefonile; kontot ega serverit ei kasutata.",
     "faqQuestion": "Kas mängijad vajavad eraldi telefone?",
     "example": "Enamik mängijaid näeb teed; üks mängija näeb kohvi.",
-    "start": "Alusta"
+    "start": "Alusta",
+    "imposterSees": "Mida petis näeb?",
+    "modeSimilar": "Sarnane sõna",
+    "modeHint": "Vihje",
+    "modeNone": "Sõna pole",
+    "imposter": "Petis",
+    "youAreImposter": "Sina oled petis"
   },
   "wordPairs": [
     ["kass", "koer"],

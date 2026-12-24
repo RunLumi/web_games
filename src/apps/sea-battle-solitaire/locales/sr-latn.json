@@ -1,0 +1,86 @@
+{
+  "name": "Potapanje brodova: zagonetka",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Potapanje brodova: zagonetka – Bimaru onlajn, svaki dan nova",
+  "summary": "Pronađi skrivenu flotu pomoću brojeva pored mora.",
+  "description": "Potapanje brodova za jednog (Bimaru) besplatno: logikom pronađi skrivene brodove. 6×6, 8×8 ili 10×10, tri nivoa, dnevna zagonetka i saveti s objašnjenjem.",
+  "keywords": "potapanje brodova zagonetka, bimaru, bimaru onlajn, potapanje brodova za jednog, logička igra sa brodovima, dnevni bimaru",
+  "steps": [
+    "Broj pored svakog reda i iznad svake kolone govori koliko polja u njima zauzimaju brodovi. Brodovi se nikad ne dodiruju, ni uglovima.",
+    "Dodirni polje za brod, dodirni opet za vodu. Prevuci da označiš više polja. Dodirni broj da ostatak linije popuniš vodom.",
+    "Pronađi sve brodove sa spiska ispod mora. Zapelo je? Savet pokazuje sledeći korak i razlog za njega."
+  ],
+  "example": "Pored reda piše 0, pa su sva njegova polja voda. Pored kolone piše 3, a u njoj su slobodna još samo tri polja, pa su na sva tri brodovi.",
+  "faqs": [
+    {
+      "q": "Da li je ovo isto što i Bimaru?",
+      "a": "Da. Zagonetka ima više imena, među njima Bimaru, Yubotu i zagonetka sa brodovima. Pravila su ista: jedna skrivena flota i brojevi uz redove i kolone."
+    },
+    {
+      "q": "Da li ikad moram da pogađam?",
+      "a": "Ne. Svaka zagonetka ima tačno jedno rešenje, a do njega vodi sama logika. Na teškom nivou ponekad treba misliti nekoliko koraka unapred: šta ako je na ovom polju voda?"
+    },
+    {
+      "q": "Šta je dnevna zagonetka?",
+      "a": "Zagonetka 8 × 8, ista za sve, koja se menja u ponoć. Ponedeljkom i utorkom je laka, do petka srednja, a vikendom teška."
+    },
+    {
+      "q": "Kako da izazovem druga?",
+      "a": "Reši zagonetku i pritisni „Podeli rezultat“. Link otvara istu zagonetku i pokazuje tvoje vreme i broj saveta. Rešenje ne otkriva."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Tvoja najbolja vremena bez saveta, niz dana, današnju dnevnu zagonetku i poslednja podešavanja, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Drug",
+    "newBest": "Novo najbolje vreme!",
+    "undo": "Opozovi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "gameName": "Potapanje brodova: zagonetka",
+    "boardLabel": "Potapanje brodova: zagonetka",
+    "daily": "Dnevna zagonetka",
+    "solved": "Rešeno!",
+    "time": "Vreme",
+    "hint": "Savet",
+    "hints": "Iskorišćeni saveti",
+    "fillIn": "Popuni",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "tapHint": "Dodir za brod, još jedan za vodu.",
+    "fleet": "Brodovi koje tražiš",
+    "ship": "brod",
+    "water": "voda",
+    "empty": "prazno",
+    "row": "Red",
+    "column": "Kolona",
+    "whyFull": "Ova linija već ima sva polja brodova. Ostalo je voda.",
+    "whyNeed": "Na svim slobodnim poljima ove linije moraju biti brodovi.",
+    "whyCorner": "Brodovi se nikad ne dodiruju, ni uglovima.",
+    "whyShape": "Oblik ovog dela pokazuje šta leži do njega.",
+    "whyFleet": "Brodovi koji nedostaju ovde ne ostavljaju drugi izbor.",
+    "whyTry": "Svaka druga oznaka ovde nekoliko koraka kasnije krši pravila.",
+    "whyWrong": "Ova oznaka je pogrešna."
+  }
+}

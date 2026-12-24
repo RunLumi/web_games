@@ -1,0 +1,83 @@
+{
+  "name": "Dam",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Dam Dalam Talian | Lawan Komputer atau 2 Pemain",
+  "summary": "Main dam ikut peraturan yang anda tahu: komputer, satu telefon atau pautan.",
+  "description": "Main dam (checkers) dengan peraturan Amerika, antarabangsa, Brazil, Rusia, Sepanyol atau Turki. Lawan komputer pada tiga tahap, kongsi satu telefon, atau hantar gerakan kepada kawan sebagai pautan. Tiada akaun diperlukan.",
+  "keywords": "dam, main dam online, dam 2 pemain, dam lawan komputer, permainan dam haji",
+  "steps": [
+    "Pilih lawan: komputer, kawan pada telefon ini atau kawan melalui pautan.",
+    "Ketik satu buah dam anda, kemudian petak yang hendak dituju, atau seret ke situ. Buah biasa bergerak satu petak secara serong ke hadapan. Dalam peraturan Turki, ia bergerak satu petak terus ke hadapan atau ke sisi.",
+    "Lompat buah lawan ke petak kosong di belakangnya untuk mengeluarkannya dari papan. Jika boleh makan, anda wajib makan, dan satu gerakan boleh makan beberapa buah. Buah yang sampai ke baris terakhir menjadi dam. Anda menang apabila lawan tiada buah lagi atau tidak boleh bergerak."
+  ],
+  "example": "Sebiji buah lawan berada di hadapan buah anda, dan petak di belakangnya kosong. Lompatinya dan ia keluar dari papan. Jika buah yang sama boleh melompat lagi dari petak barunya, ia meneruskan dalam giliran yang sama.",
+  "faqs": [
+    {
+      "q": "Peraturan mana yang boleh saya pilih?",
+      "a": "Amerika: buah biasa hanya makan ke hadapan dan dam bergerak satu petak. Antarabangsa (10 × 10 petak) dan Brazil (8 × 8): buah juga makan ke belakang, dam merentas seberapa banyak petak kosong, dan anda mesti makan sebanyak mungkin buah. Rusia: seperti Brazil, tetapi anda boleh memilih mana-mana cara makan. Sepanyol: buah biasa hanya makan ke hadapan, dam bergerak jauh, dan anda mesti makan sebanyak mungkin. Turki: buah bergerak mengikut garis lurus, bukan serong."
+    },
+    {
+      "q": "Mengapa saya tidak boleh gerakkan buah yang saya mahu?",
+      "a": "Apabila boleh makan, anda wajib makan, jadi hanya buah yang boleh makan diberi garis luar. Dalam peraturan antarabangsa, Brazil, Sepanyol dan Turki, hanya cara makan yang mengambil paling banyak buah dibenarkan."
+    },
+    {
+      "q": "Bilakah permainan berakhir seri?",
+      "a": "Apabila kedudukan yang sama berlaku tiga kali, atau selepas 40 gerakan oleh setiap pihak tanpa ada buah dimakan dan hanya dam bergerak. Dalam peraturan Turki, permainan juga seri apabila setiap pihak tinggal sebiji buah dan kedua-duanya tidak boleh dimakan."
+    },
+    {
+      "q": "Bagaimana hendak bermain dengan kawan melalui pautan?",
+      "a": "Buat gerakan anda, ketik Hantar gerakan dan kongsikan pautan itu. Kawan anda membukanya, bermain dan menghantar pautan baharu kembali. Gerakan dibawa di dalam pautan, jadi anda tidak perlu akaun atau berada dalam talian pada masa yang sama."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Hanya tetapan anda dan rentetan kemenangan lawan komputer, dalam pelayar ini. Meninggalkan permainan yang belum tamat selepas anda membuat lima gerakan atau lebih akan menamatkan rentetan kemenangan semasa."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan kekal pada peranti ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "draw": "Seri.",
+    "newGame": "Permainan baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "gameName": "Dam",
+    "boardLabel": "Papan dam",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu telefon",
+    "byLink": "Guna pautan",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "undo": "Buat asal",
+    "you": "Anda",
+    "friend": "Kawan",
+    "sendMove": "Hantar gerakan",
+    "waiting": "Hantar gerakan ini, kemudian tunggu pautan kawan anda.",
+    "streak": "Menang berturut",
+    "best": "Terbaik",
+    "dark": "Hitam",
+    "light": "Putih",
+    "rules": "Peraturan",
+    "american": "Amerika",
+    "international": "Antarabangsa (10 × 10)",
+    "brazilian": "Brazil",
+    "russian": "Rusia",
+    "spanish": "Sepanyol",
+    "turkish": "Turki",
+    "mustCapture": "Anda wajib makan buah",
+    "king": "dam"
+  }
+}

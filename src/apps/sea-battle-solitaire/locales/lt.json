@@ -1,0 +1,86 @@
+{
+  "name": "Laivų mūšis: galvosūkis",
+  "categoryName": "Loginiai ir tinklelio galvosūkiai",
+  "title": "Laivų mūšis: galvosūkis – Bimaru internete, kasdien naujas",
+  "summary": "Raskite paslėptą laivyną pagal skaičius šalia jūros.",
+  "description": "Laivų mūšis vienam (Bimaru) nemokamai: logika raskite laivus. 6×6, 8×8 arba 10×10, trys lygiai, dienos galvosūkis ir užuominos su paaiškinimais.",
+  "keywords": "laivų mūšis galvosūkis, bimaru, bimaru internete, laivų mūšis vienam, loginis žaidimas su laivais, dienos bimaru",
+  "steps": [
+    "Skaičius šalia kiekvienos eilutės ir virš kiekvieno stulpelio rodo, kiek jos langelių užima laivai. Laivai niekada nesiliečia, net kampais.",
+    "Bakstelėk langelį – bus laivas, dar kartą – vanduo. Braukdamas pažymėsi kelis langelius. Bakstelėk skaičių, kad likusią liniją užpildytum vandeniu.",
+    "Rask visus laivus iš sąrašo po jūra. Įstrigai? Užuomina parodys kitą žingsnį ir jo priežastį."
+  ],
+  "example": "Prie eilutės parašyta 0, tad visi jos langeliai yra vanduo. Prie stulpelio parašyta 3, o laisvi jame likę tik trys langeliai, tad visuose trijuose yra laivai.",
+  "faqs": [
+    {
+      "q": "Ar tai tas pats, kas Bimaru?",
+      "a": "Taip. Šis galvosūkis turi kelis pavadinimus, tarp jų Bimaru, Yubotu ir galvosūkis su laivais. Taisyklės tos pačios: vienas paslėptas laivynas ir skaičiai prie eilučių bei stulpelių."
+    },
+    {
+      "q": "Ar kada nors reikia spėlioti?",
+      "a": "Ne. Kiekvienas galvosūkis turi lygiai vieną sprendinį, ir prie jo veda vien logika. Sunkiame lygyje kartais tenka galvoti kelis žingsnius į priekį: kas būtų, jei čia vanduo?"
+    },
+    {
+      "q": "Kas yra dienos galvosūkis?",
+      "a": "Tai 8 × 8 galvosūkis, visiems vienodas ir keičiamas vidurnaktį. Pirmadienį ir antradienį jis lengvas, iki penktadienio vidutinis, o savaitgalį sunkus."
+    },
+    {
+      "q": "Kaip mesti iššūkį draugui?",
+      "a": "Išspręsk galvosūkį ir paspausk „Bendrinti rezultatą“. Nuoroda atveria tą patį galvosūkį ir parodo tavo laiką bei panaudotų užuominų skaičių. Atsakymo ji nerodo."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Geriausius laikus be užuominų, dienų iš eilės skaičių, šios dienos galvosūkį ir paskutinius nustatymus – tik šioje naršyklėje."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "newGame": "Naujas galvosūkis",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "you": "Tu",
+    "best": "Rekordas",
+    "size": "Dydis",
+    "friend": "Draugas",
+    "newBest": "Naujas geriausias laikas!",
+    "undo": "Atšaukti",
+    "processedLocally": "Pažanga lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
+    "gameName": "Laivų mūšis: galvosūkis",
+    "boardLabel": "Laivų mūšis: galvosūkis",
+    "daily": "Dienos galvosūkis",
+    "solved": "Išspręsta!",
+    "time": "Laikas",
+    "hint": "Užuomina",
+    "hints": "Panaudotos užuominos",
+    "fillIn": "Užpildyti",
+    "dayStreak": "Dienos iš eilės",
+    "nextDaily": "Kitas dienos galvosūkis pasirodys vidurnaktį.",
+    "tapHint": "Bakstelėk – laivas, dar kartą – vanduo.",
+    "fleet": "Ieškomi laivai",
+    "ship": "laivas",
+    "water": "vanduo",
+    "empty": "tuščia",
+    "row": "Eilutė",
+    "column": "Stulpelis",
+    "whyFull": "Šioje linijoje jau yra visi laivų langeliai. Kita – vanduo.",
+    "whyNeed": "Visuose laisvuose šios linijos langeliuose turi būti laivai.",
+    "whyCorner": "Laivai niekada nesiliečia, net kampais.",
+    "whyShape": "Šios dalies forma parodo, kas yra šalia jos.",
+    "whyFleet": "Trūkstami laivai čia nepalieka kito pasirinkimo.",
+    "whyTry": "Bet koks kitas žymuo čia po kelių žingsnių pažeistų taisykles.",
+    "whyWrong": "Šis žymuo neteisingas."
+  }
+}

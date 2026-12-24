@@ -3,10 +3,10 @@
   "categoryName": "Jeewte party e pass-and-play",
   "title": "Ciyaare jammirde konngol suuɗangol | Telefon go'o",
   "summary": "Neldu telefon gooto: ko ɓurɓe e ciyaarɓe ɓee heɓata konngol gootol, gooto heɓa konngol jokkuɗo.",
-  "description": "Suɓo ciyaarɓe 3 haa 8, tee fuɗɗo yaynirde. Neldu telefon ngal ngam kala ciyaaroowo yi’a konngol mum e suturo. Haalaɗee, votiɗee e sawtu, ɗoo ɓe hollu kaardeeji ɗee.",
+  "description": "Suɓo ciyaarɓe 3 haa 12, tee fuɗɗo yaynirde. Neldu telefon ngal ngam kala ciyaaroowo yi’a konngol mum e suturo. Haalaɗee, votiɗee e sawtu, ɗoo ɓe hollu kaardeeji ɗee.",
   "keywords": "Ciyaare jammirde konngol suuɗangol, Neldu telefon gooto: ko ɓurɓe e ciyaarɓe ɓee heɓata konngol gootol, gooto heɓa konngol jokkuɗo.",
   "steps": [
-    "Suɓo ciyaarɓe 3 haa 8, tee fuɗɗo yaynirde.",
+    "Suɓo ciyaarɓe 3 haa 12, tee fuɗɗo yaynirde.",
     "Neldu telefon ngal ngam kala ciyaaroowo yi’a konngol mum e suturo.",
     "Haalaɗee, votiɗee e sawtu, ɗoo ɓe hollu kaardeeji ɗee."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Kala ciyaaroowo ena sokli telefon mum?",
       "a": "Alaa. Yaynirde ndee fof ina waɗee e telefon gooto; alaa konte walla sarvari."
+    },
+    {
+      "q": "Ko janfotooɗo yi'ata?",
+      "a": "On cuɓat ado fijirde fuu: konngol nanndungol bila anditinde mo, tinndinol tan, walla walaa konngol fuu."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Hollu golle ɗee",
     "undercover": "Konngol goɗngol",
     "pairPackError": "Pakkere konngol ndee horiima loowde.",
-    "stepStart": "Suɓo ciyaarɓe 3 haa 8, tee fuɗɗo yaynirde.",
+    "stepStart": "Suɓo ciyaarɓe 3 haa 12, tee fuɗɗo yaynirde.",
     "stepPass": "Neldu telefon ngal ngam kala ciyaaroowo yi’a konngol mum e suturo.",
     "stepDiscuss": "Haalaɗee, votiɗee e sawtu, ɗoo ɓe hollu kaardeeji ɗee.",
     "faqAnswer": "Alaa. Yaynirde ndee fof ina waɗee e telefon gooto; alaa konte walla sarvari.",
     "faqQuestion": "Kala ciyaaroowo ena sokli telefon mum?",
-    "example": "Ciyaarɓe ɓurɓe ɓee ngi’ata fatuuru; gooto yi’a boosaaru."
+    "example": "Ciyaarɓe ɓurɓe ɓee ngi’ata fatuuru; gooto yi’a boosaaru.",
+    "imposterSees": "Ko janfotooɗo yi'ata?",
+    "modeSimilar": "Konngol nanndungol",
+    "modeHint": "Tinndinol",
+    "modeNone": "Walaa konngol",
+    "imposter": "Janfotooɗo",
+    "youAreImposter": "Aan woni janfotooɗo"
   },
   "wordPairs": [
     ["fatuuru", "boosaaru"],

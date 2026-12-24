@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Juegos para dos",
+  "title": "Mancala online | Contra la computadora o de 2 jugadores",
+  "summary": "Siembra piedras por el tablero: contra la computadora, en un teléfono o por enlace.",
+  "description": "Toma las piedras de uno de tus hoyos y déjalas una por una alrededor del tablero. Gana quien tenga más piedras en su almacén. Juega contra la computadora en tres niveles, comparte un teléfono o manda jugadas a un amigo por enlace. Sin cuenta.",
+  "keywords": "mancala, mancala online, mancala contra la computadora, mancala 2 jugadores, juego mancala",
+  "steps": [
+    "Elige un rival: la computadora, un amigo en este teléfono o un amigo por enlace.",
+    "Elige uno de tus seis hoyos. Sus piedras caen una por una en los hoyos siguientes, en sentido contrario a las manecillas del reloj. Tu almacén también recibe una, pero el del rival se salta. Si la última piedra cae en tu almacén, juegas otra vez.",
+    "Si la última piedra cae en un hoyo vacío de tu lado y el hoyo de enfrente tiene piedras, esa piedra y todas las de enfrente van a tu almacén. Cuando un lado se queda sin piedras en sus hoyos, el otro se queda con las piedras de los suyos. Gana el jugador que tenga más piedras."
+  ],
+  "example": "Al principio cada hoyo tiene cuatro piedras. Juega tu tercer hoyo: las piedras caen en el cuarto, el quinto y el sexto y luego en tu almacén. La última cae en tu almacén, así que juegas otra vez.",
+  "faqs": [
+    {
+      "q": "¿Cuál es una buena primera jugada?",
+      "a": "Si empiezas tú, el tercer hoyo: su última piedra cae en tu almacén y juegas otra vez. Después busca más jugadas que terminen en tu almacén y luego piedras que puedas capturar. Cuida tus hoyos llenos que tienen enfrente un hoyo vacío, porque el rival tal vez pueda capturarlos."
+    },
+    {
+      "q": "¿Qué es el modo avalancha?",
+      "a": "Si la última piedra cae en un hoyo que ya tiene piedras, de cualquier lado, las tomas todas y sigues. Tu turno termina cuando la última piedra cae en un hoyo vacío. Si cae en tu almacén, juegas otra vez. No se saca nada del hoyo de enfrente."
+    },
+    {
+      "q": "¿Puedo ver dónde va a caer la última piedra?",
+      "a": "Sí. Apunta con el mouse a uno de tus hoyos, o mantén el dedo sobre él, y el lugar donde termina la jugada se resalta con un contorno. Mantener presionado solo lo muestra; un toque rápido hace la jugada."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Haz tu jugada, toca Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas viajan dentro del enlace, así que no necesitan cuentas ni estar conectados al mismo tiempo."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tus ajustes y tus rachas ganadoras contra la computadora, en este navegador. Si dejas un juego sin terminar después de haber hecho cinco o más jugadas propias, se termina tu racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Mancala",
+    "boardLabel": "Tablero de mancala",
+    "opponent": "Rival",
+    "computer": "Computadora",
+    "onePhone": "Un teléfono",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha ganadora",
+    "best": "Récord",
+    "player": "Jugador",
+    "again": "otro turno",
+    "avalanche": "Modo avalancha"
+  }
+}

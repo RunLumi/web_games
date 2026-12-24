@@ -6,7 +6,7 @@
   "description": "Gitt een Telefon ronderëm: déi meescht Spiller kréien ee Wuert an ee Spiller kritt en änlecht Wuert. Diskutéieren, stëmmen haart, verroden dann d'Kaarte.",
   "keywords": "Geheimt Wuert: Partyspill",
   "steps": [
-    "Wielt 3 ze 8 Spiller a fänkt d'Ronn un.",
+    "Wielt 3 ze 12 Spiller a fänkt d'Ronn un.",
     "Hand den Telefon ronderëm sou datt all Spiller privat ee Wuert gesinn.",
     "Diskutéieren, stëmmen haart, verroden dann d'Kaarte."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Braucht Spiller separat Handyen?",
       "a": "Nee. Déi ganz Ronn bleift op engem Telefon; kee Kont oder Server gëtt benotzt."
+    },
+    {
+      "q": "Wat gesäit de Bedréier?",
+      "a": "Dir wielt virun all Ronn: en änlecht Wuert, ouni datt hien et weess, just en Tipp oder guer kee Wuert."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "D'Rollen opdecken",
     "undercover": "Anescht Wuert",
     "pairPackError": "De lokale Wuertpack konnt net geluede ginn.",
-    "stepStart": "Wielt 3 ze 8 Spiller a fänkt d'Ronn un.",
+    "stepStart": "Wielt 3 ze 12 Spiller a fänkt d'Ronn un.",
     "stepPass": "Hand den Telefon ronderëm sou datt all Spiller privat ee Wuert gesinn.",
     "stepDiscuss": "Diskutéieren, stëmmen haart, verroden dann d'Kaarte.",
     "faqAnswer": "Nee. Déi ganz Ronn bleift op engem Telefon; kee Kont oder Server gëtt benotzt.",
     "faqQuestion": "Braucht Spiller separat Handyen?",
     "example": "Déi meescht Spiller gesinn Téi; ee Spiller gesäit Kaffi.",
-    "start": "Start"
+    "start": "Start",
+    "imposterSees": "Wat gesäit de Bedréier?",
+    "modeSimilar": "Änlecht Wuert",
+    "modeHint": "Tipp",
+    "modeNone": "Kee Wuert",
+    "imposter": "Bedréier",
+    "youAreImposter": "Du bass de Bedréier"
   },
   "wordPairs": [
     ["Kaz", "Hond"],

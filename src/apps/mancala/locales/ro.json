@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Mancala online | Cu calculatorul sau în doi jucători",
+  "summary": "Seamănă pietrele pe tablă: cu calculatorul, pe un telefon sau prin link.",
+  "description": "Ia pietrele dintr-o gropiță a ta și pune-le una câte una în jurul tablei. Câștigă cine are mai multe pietre în depozit. Joacă împotriva calculatorului pe trei niveluri, folosiți un telefon sau trimite mutări unui prieten prin link. Fără cont.",
+  "keywords": "mancala, mancala online, mancala cu calculatorul, mancala în doi, joc mancala",
+  "steps": [
+    "Alege adversarul: calculatorul, un prieten pe acest telefon sau un prieten prin link.",
+    "Alege una dintre cele șase gropițe ale tale. Pietrele ei cad una câte una în gropițele următoare, în sens invers acelor de ceasornic. Și depozitul tău primește una, dar al adversarului este sărit. Dacă ultima piatră ajunge în depozitul tău, muți din nou.",
+    "Dacă ultima piatră ajunge într-o gropiță goală din partea ta și gropița din față are pietre, acea piatră și toate pietrele din față merg în depozitul tău. Când o parte nu mai are pietre în gropițe, cealaltă păstrează pietrele din gropițele ei. Câștigă jucătorul cu mai multe pietre."
+  ],
+  "example": "La început, fiecare gropiță are patru pietre. Joacă a treia gropiță: pietrele cad în a patra, a cincea și a șasea, apoi în depozitul tău. Ultima ajunge în depozit, deci muți din nou.",
+  "faqs": [
+    {
+      "q": "Care este o primă mutare bună?",
+      "a": "Dacă începi tu, a treia gropiță: ultima piatră ajunge în depozitul tău, deci muți din nou. Apoi caută alte mutări care se termină în depozit și pietre pe care le poți captura. Ai grijă la gropițele tale pline din fața unei gropițe goale, pentru că adversarul le-ar putea captura."
+    },
+    {
+      "q": "Ce este modul avalanșă?",
+      "a": "Dacă ultima piatră ajunge într-o gropiță care are deja pietre, de oricare parte, le iei pe toate și continui. Rândul tău se termină când ultima piatră cade într-o gropiță goală. Dacă ajunge în depozitul tău, muți din nou. Din gropița din față nu se ia nimic."
+    },
+    {
+      "q": "Pot vedea unde va ajunge ultima piatră?",
+      "a": "Da. Du mouse-ul peste o gropiță a ta sau ține degetul pe ea și locul unde se termină mutarea va fi conturat. Ținând apăsat doar îl vezi; o atingere scurtă face mutarea."
+    },
+    {
+      "q": "Cum joc cu un prieten prin link?",
+      "a": "Fă mutarea, apasă „Trimite mutarea” și distribuie linkul. Prietenul îl deschide, mută și îți trimite înapoi un link nou. Mutările circulă în link, deci nu aveți nevoie de conturi sau să fiți online în același timp."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile de victorii contra calculatorului, în acest browser. Dacă părăsești un joc neterminat după cinci sau mai multe mutări proprii, seria actuală se încheie."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "turn": "Tură",
+    "winner": "Câștigă:",
+    "draw": "Egalitate.",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "gameName": "Mancala",
+    "boardLabel": "Tablă de Mancala",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "byLink": "Prin link",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "undo": "Anulează",
+    "you": "Tu",
+    "friend": "Prieten",
+    "sendMove": "Trimite mutarea",
+    "waiting": "Trimite mutarea, apoi așteaptă linkul prietenului.",
+    "streak": "Victorii la rând",
+    "best": "Record",
+    "player": "Jucător",
+    "again": "încă o tură",
+    "avalanche": "Modul avalanșă"
+  }
+}

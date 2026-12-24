@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Backgammon netissä: tietokonetta vastaan tai kaksin",
+  "summary": "Juoksuta nappulasi kotiin rehellisillä nopilla: tietokonetta tai kaveria vastaan.",
+  "description": "Pelaa backgammonia ilmaiseksi: kolme tasoa tietokonetta vastaan tai kaveri samalla puhelimella. Klassinen, pitkä nardi, plakoto tai pikapeli. Ei tiliä.",
+  "keywords": "backgammon, backgammon netissä, backgammon tietokonetta vastaan, backgammon kahdelle, pitkä nardi, plakoto",
+  "steps": [
+    "Valitse vastustaja: tietokone tai kaveri tällä puhelimella. Nopat heitetään puolestasi, ja ne ratkaisevat myös, kuka aloittaa.",
+    "Napauta omaa nappulaasi ja sitten merkittyä kieltä. Kumpikin noppa siirtää yhtä nappulaa silmälukunsa verran; tuplasta saa neljä siirtoa. Et voi laskeutua kielelle, jolla vastustajalla on vähintään kaksi nappulaa. Voit perua siirtoja, kunnes lopetat vuorosi.",
+    "Tuo kaikki nappulasi kotialueelle eli viimeisille kuudelle kielelle ja poista ne sitten laudalta. Ensimmäisenä kaikki nappulansa poistanut voittaa."
+  ],
+  "example": "Heität 3 ja 1. Siirrä yksi nappula kieleltä 8 kielelle 5 ja yksi kieleltä 6 kielelle 5. Nyt kaksi nappulaa on yhdessä, eikä niitä voi lyödä.",
+  "faqs": [
+    {
+      "q": "Huijaako tietokone nopilla?",
+      "a": "Ei. Yksi satunnaisluku määrää pelin kaikki heitot ennen ensimmäistä siirtoa. Ne eivät riipu siitä, kuka pelaa tai miten, eikä tietokone koskaan katso tulevaa heittoa."
+    },
+    {
+      "q": "Mitä tapahtuu, kun nappula lyödään?",
+      "a": "Kielellä yksin olevan nappulan voi lyödä. Se siirtyy keskipalkille, ja se on tuotava takaisin peliin vastustajan kotialueelle ennen kuin voit siirtää mitään muuta. Jos heitto ei päästä sitä sisään, vuoro menetetään."
+    },
+    {
+      "q": "Mitkä ovat neljä sääntövaihtoa?",
+      "a": "Klassinen: backgammon 15 nappulalla. Pitkä nardi: ketään ei lyödä, yksikin nappula tukkii kielen ja lähtökieleltä saa lähteä vain yksi nappula vuorolla. Plakoto: yksinäistä nappulaa ei lähetetä takaisin, vaan se jää lukkoon, kunnes vastustaja lähtee. Pikapeli: klassiset säännöt 3 nappulalla."
+    },
+    {
+      "q": "Mitä erikoissääntöjä pitkässä nardissa ja plakotossa on?",
+      "a": "Pitkä nardi: ensimmäisellä vuorollasi tupla 3, 4 tai 6 antaa kahden nappulan lähteä lähtökieleltä. Et saa pitää hallussasi kuutta peräkkäistä kieltä, ellei jokin vastustajan nappula ole jo päässyt niiden ohi. Plakoto: omalle lähtökielelleen lukkoon jäänyt nappula häviää pelin heti, kun vastustaja on lähtenyt omalta lähtökieleltään. Jos molemmat osapuolet ovat siellä lukossa, peli päättyy tasan."
+    },
+    {
+      "q": "Milloin saan poistaa nappuloita?",
+      "a": "Kun kaikki nappulasi ovat kotialueellasi. Noppa poistaa nappulan sen numeroiselta kieleltä. Jos luku on suurempi kuin kauimmaisen nappulasi kieli, poista se nappula."
+    },
+    {
+      "q": "Mitä jaettu haaste sisältää?",
+      "a": "Voitettuasi tietokoneen voit jakaa linkin. Kaverisi saa samat säännöt, saman tason ja samat nopanheitot ja yrittää voittaa harvemmilla vuoroilla. Linkissä ei ole nimiä eikä yhtään siirtoasi."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi tietokonetta vastaan, tähän selaimeen. Keskeneräisen pelin jättäminen sen jälkeen, kun olet tehnyt vähintään viisi omaa siirtoa, katkaisee nykyisen voittoputken."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "draw": "Tasapeli.",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Backgammon",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "you": "Sinä",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "rules": "Säännöt",
+    "player": "Pelaaja",
+    "undo": "Kumoa",
+    "boardLabel": "Backgammon-lauta",
+    "classic": "Klassinen",
+    "long": "Pitkä nardi",
+    "pin": "Plakoto (lukitseminen)",
+    "quick": "Pikapeli, 3 nappulaa",
+    "endTurn": "Lopeta vuoro",
+    "noMove": "Ei siirtoja",
+    "stepsLeft": "Askelia jäljellä",
+    "turns": "Vuorot",
+    "turnsToBeat": "Voitettava määrä",
+    "dice": "Nopat",
+    "point": "Kieli",
+    "bar": "Keskipalkki",
+    "off": "Poistetut",
+    "pinned": "lukossa"
+  }
+}

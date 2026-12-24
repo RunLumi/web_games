@@ -1,0 +1,76 @@
+{
+  "name": "Sarjamuistipeli",
+  "categoryName": "Taitotestit",
+  "title": "Sarjamuistipeli | Toista kuvio ja haasta kaveri",
+  "summary": "Katso valoja ja toista sitten kuvio, joka pitenee koko ajan.",
+  "description": "Ilmainen sarjamuistipeli: katso valoja ja toista kuvio etu- tai takaperin. Lähetä kaverille sama sarja tai pelatkaa vuorotellen yhdellä puhelimella.",
+  "keywords": "sarjamuistipeli, sarjamuistitesti, toista kuvio -peli, muistipeli valoilla, muistipeli kahdelle",
+  "steps": [
+    "Paina ”Aloita” ja katso, mitkä ruudut syttyvät ja missä järjestyksessä.",
+    "Kun ruudut sammuvat, napauta niitä samassa järjestyksessä. Jos valitsit takaperin, aloita viimeisestä.",
+    "Aina kun onnistut, sarja pitenee yhdellä askeleella. Yksi virhe päättää pelin."
+  ],
+  "example": "Ruudut syttyvät järjestyksessä 3, 7, 1. Etuperin napautat 3, 7, 1. Takaperin napautat 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Miten kaksi pelaa yhdellä puhelimella?",
+      "a": "Valitkaa ”Kaksi pelaajaa”. Ensimmäinen pelaaja napauttaa mitä tahansa ruutua. Toinen toistaa sen ja lisää yhden, ja näin jatketaan vuorotellen. Virheen tekijä häviää."
+    },
+    {
+      "q": "Miten haastan kaverin?",
+      "a": "Pelaa peli loppuun ja paina ”Jaa tulos”. Linkki avaa täsmälleen saman sarjan ja näyttää, montako askelta saavutit."
+    },
+    {
+      "q": "Mikä on hyvä tulos?",
+      "a": "Se vaihtelee ihmisestä toiseen, joten vertaa itseesi. Peli tallentaa pisimmän sarjasi jokaiselle laudalle, sekä etu- että takaperin."
+    },
+    {
+      "q": "Miten muistan pidemmän sarjan?",
+      "a": "Yritä nähdä se reittinä ikkunan poikki tai jaa se kolmen tai neljän ryhmiin. Voit myös laittaa äänet päälle: jokaisella ruudulla on oma sävelensä."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Pisimmät sarjasi ja viimeisimmät asetukset, vain tähän selaimeen. Kaverin sarjalla pelattuja pelejä ei tallenneta. Jaettu linkki sisältää sarjan ja tuloksesi, mutta ei nimeä."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "friend": "Kaveri",
+    "start": "Aloita",
+    "size": "Koko",
+    "order": "Järjestys",
+    "winner": "Voittaja:",
+    "player": "Pelaaja",
+    "processedLocally": "Tuloksesi pysyvät tällä laitteella, ellet jaa linkkiä.",
+    "gameName": "Sarjamuistipeli",
+    "boardLabel": "Sarjamuistipeli",
+    "steps": "Askeleet",
+    "watch": "Katso",
+    "repeat": "Toista",
+    "repeatBack": "Toista takaperin",
+    "addOne": "Lisää yksi askel",
+    "watchAgain": "Katso uudelleen",
+    "newRecord": "Uusi ennätys!",
+    "forward": "Etuperin",
+    "backward": "Takaperin",
+    "onePlayer": "Yksi pelaaja",
+    "twoPlayers": "Kaksi pelaajaa",
+    "sound": "Äänet",
+    "wrong": "Väärin",
+    "right": "Oikein"
+  }
+}

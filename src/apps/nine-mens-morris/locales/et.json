@@ -1,0 +1,89 @@
+{
+  "name": "Veski",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Veski võrgus | Arvuti vastu või kahele mängijale",
+  "summary": "Saa kolm ritta ja võta nupp: arvuti vastu, ühes telefonis või lingiga.",
+  "description": "Mängi veskit 6, 9 või 12 nupuga. Mängi arvuti vastu kolmel tasemel, jagage üht telefoni või saada käigud sõbrale linkidena. Kontot pole vaja.",
+  "keywords": "veski, veskimäng, veski võrgus, veski arvuti vastu, morabaraba võrgus",
+  "steps": [
+    "Vali vastane: arvuti, sõber selles telefonis või sõber lingi kaudu.",
+    "Asetage kordamööda oma nuppe tühjadele punktidele. Kolm sinu nuppu järjest ühel joonel moodustavad veski ja iga uue veski eest saad võtta ühe vastase nupu.",
+    "Kui kõik nupud on lauale pandud, liiguta igal käigul üht nuppu mööda joont järgmisele tühjale punktile. Võidad, kui vastasel on alles vaid kaks nuppu või ta ei saa käia."
+  ],
+  "example": "Sul on kaks nuppu ühel joonel ja kolmas punkt on tühi. Pane nupp sinna: tekib veski ja sa võtad nupu. Hiljem liiguta nupp veskist välja ja jälle tagasi, et teha uus veski.",
+  "faqs": [
+    {
+      "q": "Milliseid nuppe tohin võtta?",
+      "a": "Ükskõik millise nupu, mis ei kuulu veskisse. Kui kõik vastase nupud on veskites, võid võtta ükskõik millise neist. Üks käik võtab ühe nupu, isegi kui sellega tekib kaks veskit."
+    },
+    {
+      "q": "Mis on lendamine?",
+      "a": "9 või 12 nupuga mängus võib pool, kellel on alles vaid kolm nuppu, viia nupu ükskõik millisele tühjale punktile. Vali „9 nuppu, lendamiseta“, kui tahad ilma selleta mängida. 6 nupuga mängus lendamist ei ole."
+    },
+    {
+      "q": "Mis muutub 6 või 12 nupuga?",
+      "a": "6 nupuga mäng käib väiksemal laual ja saab kiiremini läbi. 12 nupuga mängus lisanduvad diagonaaljooned nagu Morabarabas, nii et veski tegemiseks on rohkem võimalusi."
+    },
+    {
+      "q": "Millal on tulemuseks viik?",
+      "a": "Kui sama seis tekib kolm korda, kui kumbki pool on teinud 50 käiku, ilma et ühtki nuppu oleks võetud, või kui nupud täidavad kogu laua."
+    },
+    {
+      "q": "Kuidas mängida sõbraga lingi kaudu?",
+      "a": "Tee oma käik, vajuta „Saada käik“ ja jaga linki. Sõber avab selle, mängib ja saadab uue lingi tagasi. Käigud liiguvad lingi sees, nii et kontosid pole vaja ega pea ka korraga võrgus olema."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu seaded ja võiduseeriad arvuti vastu, siinses brauseris. Pooleli mängust lahkumine pärast seda, kui oled teinud vähemalt viis oma käiku, lõpetab käimasoleva võiduseeria."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "turn": "Käik",
+    "winner": "Võidab:",
+    "draw": "Viik.",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "gameName": "Veski",
+    "boardLabel": "Veskilaud",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "byLink": "Lingiga",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "undo": "Võta tagasi",
+    "you": "Sina",
+    "friend": "Sõber",
+    "sendMove": "Saada käik",
+    "waiting": "Saada see käik ja oota siis sõbra linki.",
+    "streak": "Võiduseeria",
+    "best": "Parim",
+    "dark": "Tume",
+    "light": "Hele",
+    "rules": "Reeglid",
+    "nine": "9 nuppu",
+    "grounded": "9 nuppu, lendamiseta",
+    "six": "6 nuppu, väike laud",
+    "twelve": "12 nuppu, diagonaalidega",
+    "placeHint": "Pane nupp tühjale punktile",
+    "moveHint": "Liiguta nuppu mööda joont",
+    "flyHint": "Vii nupp ükskõik mis tühjale punktile",
+    "takeHint": "Kolm reas! Võta nupp",
+    "taken": "võetud:",
+    "inHand": "Veel panna"
+  }
+}

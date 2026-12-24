@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Juegos para dos",
+  "title": "Backgammon online | Contra la computadora o 2 en un celular",
+  "summary": "Lleva tus fichas a casa con dados honestos: contra la computadora o con un amigo.",
+  "description": "Backgammon gratis: contra la computadora en tres niveles o dos en un celular. Clásico, nardi largo, plakoto o partida rápida. Sin cuenta.",
+  "keywords": "backgammon, backgammon en línea, backgammon contra la computadora, backgammon 2 jugadores, nardi largo, plakoto",
+  "steps": [
+    "Elige un rival: la computadora o un amigo en este celular. Los dados se tiran por ti y también deciden quién empieza.",
+    "Toca una de tus fichas y luego un punto marcado. Cada dado mueve una ficha esa cantidad de puntos; un doble da cuatro movimientos. No puedes caer donde el rival tiene dos o más fichas. Puedes deshacer hasta que termines tu turno.",
+    "Lleva todas tus fichas a tu casa, los últimos seis puntos, y luego sácalas del tablero. Gana quien primero saque todas sus fichas."
+  ],
+  "example": "Sacas 3 y 1. Mueve una ficha del punto 8 al punto 5 y otra del punto 6 al punto 5. Ahora hay dos fichas juntas, así que nadie puede comerlas.",
+  "faqs": [
+    {
+      "q": "¿La computadora hace trampa con los dados?",
+      "a": "No. Todas las tiradas de una partida quedan fijadas por un solo número aleatorio antes de la primera jugada. No dependen de quién juegue ni de cómo, y la computadora nunca mira una tirada por venir."
+    },
+    {
+      "q": "¿Qué pasa cuando te comen una ficha?",
+      "a": "Una ficha sola en un punto se puede comer. Va a la barra del centro y tiene que volver a entrar por la casa del rival antes de que muevas otra cosa. Si la tirada no lo permite, se pierde el turno."
+    },
+    {
+      "q": "¿Cuáles son los cuatro tipos de reglas?",
+      "a": "Clásico: backgammon con 15 fichas. Nardi largo: no se come, una sola ficha ya bloquea un punto y en cada turno solo una ficha puede dejar la salida. Plakoto: una ficha sola no vuelve atrás, sino que queda atrapada hasta que el rival se va. Rápido: reglas clásicas con 3 fichas."
+    },
+    {
+      "q": "¿Qué reglas especiales tienen el nardi largo y el plakoto?",
+      "a": "Nardi largo: en tu primer turno, un doble 3, 4 o 6 permite que dos fichas dejen la salida. No puedes ocupar seis puntos seguidos, a menos que una ficha del rival ya los haya pasado. Plakoto: una ficha atrapada en su salida pierde la partida en cuanto el rival haya dejado la suya. Si los dos bandos están atrapados allí, la partida queda en empate."
+    },
+    {
+      "q": "¿Cuándo puedo sacar fichas?",
+      "a": "Cuando todas tus fichas están en tu casa. Un dado saca una ficha del punto con ese número. Si el número es mayor que tu ficha más lejana, saca esa."
+    },
+    {
+      "q": "¿Qué incluye un reto compartido?",
+      "a": "Después de ganarle a la computadora puedes compartir un enlace. Tu amigo recibe las mismas reglas, el mismo nivel y los mismos dados e intenta ganar en menos turnos. El enlace no lleva nombres ni ninguna de tus jugadas."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tus ajustes y tus rachas ganadoras contra la computadora, en este navegador. Si dejas un juego sin terminar después de haber hecho cinco o más jugadas propias, se termina tu racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Backgammon",
+    "opponent": "Rival",
+    "computer": "Computadora",
+    "onePhone": "Un teléfono",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "you": "Tú",
+    "streak": "Racha ganadora",
+    "best": "Récord",
+    "rules": "Reglas",
+    "player": "Jugador",
+    "undo": "Deshacer",
+    "boardLabel": "Tablero de backgammon",
+    "classic": "Clásico",
+    "long": "Nardi largo",
+    "pin": "Plakoto (atrapar)",
+    "quick": "Rápido, 3 fichas",
+    "endTurn": "Terminar turno",
+    "noMove": "No hay jugada",
+    "stepsLeft": "Pasos restantes",
+    "turns": "Turnos",
+    "turnsToBeat": "Turnos a superar",
+    "dice": "Dados",
+    "point": "Punto",
+    "bar": "Barra",
+    "off": "Fichas fuera",
+    "pinned": "atrapado"
+  }
+}

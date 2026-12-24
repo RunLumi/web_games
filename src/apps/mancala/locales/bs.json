@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Igre za dvoje",
+  "title": "Mancala online igra | Protiv računara ili udvoje",
+  "summary": "Sijte kamenčiće po ploči: protiv računara, na jednom telefonu ili putem linka.",
+  "description": "Uzmite kamenčiće iz jedne svoje rupice i stavljajte ih jedan po jedan ukrug po ploči. Pobjeđuje ko ima više kamenčića u spremištu. Igrajte protiv računara na tri nivoa, na jednom telefonu ili šaljite poteze prijatelju kao linkove. Nalog nije potreban.",
+  "keywords": "mancala, mancala online, mancala protiv računara, mancala za dvoje, igra kalaha",
+  "steps": [
+    "Izaberite protivnika: računar, prijatelja na ovom telefonu ili prijatelja putem linka.",
+    "Izaberite jednu od svojih šest rupica. Kamenčići padaju jedan po jedan u sljedeće rupice, suprotno od kazaljke na satu. I vaše spremište dobija jedan, ali protivnikovo se preskače. Ako posljednji kamenčić padne u vaše spremište, igrate ponovo.",
+    "Ako posljednji kamenčić padne u praznu rupicu na vašoj strani, a u suprotnoj rupici ima kamenčića, taj kamenčić i svi suprotni idu u vaše spremište. Kada jedna strana više nema kamenčića u rupicama, drugoj ostaju oni u njenim rupicama. Pobjeđuje igrač s više kamenčića."
+  ],
+  "example": "Na početku su u svakoj rupici četiri kamenčića. Odigrajte treću rupicu: kamenčići padaju u četvrtu, petu i šestu rupicu, a zatim u spremište. Posljednji padne u spremište, pa igrate ponovo.",
+  "faqs": [
+    {
+      "q": "Koji je dobar prvi potez?",
+      "a": "Ako počinjete, izaberite treću rupicu: posljednji kamenčić padne u spremište i igrate ponovo. Zatim tražite još poteza koji završavaju u spremištu, pa kamenčiće koje možete uzeti. Pazite na svoje pune rupice nasuprot praznima, jer ih protivnik možda može uzeti."
+    },
+    {
+      "q": "Šta je lavina?",
+      "a": "Ako posljednji kamenčić padne u rupicu u kojoj već ima kamenčića, na bilo kojoj strani, uzimate ih sve i nastavljate. Potez završava kada posljednji kamenčić padne u praznu rupicu. Ako padne u vaše spremište, igrate ponovo. Iz suprotne rupice ne uzima se ništa."
+    },
+    {
+      "q": "Mogu li vidjeti gdje će pasti posljednji kamenčić?",
+      "a": "Da. Pokažite mišem na jednu od svojih rupica ili zadržite prst na njoj i mjesto na kojem potez završava bit će uokvireno. Zadržavanje ga samo prikazuje; brzi dodir igra potez."
+    },
+    {
+      "q": "Kako da igram s prijateljem putem linka?",
+      "a": "Odigrajte potez, dodirnite „Pošalji potez“ i podijelite link. Prijatelj ga otvori, odigra i pošalje novi link nazad. Potezi putuju unutar linka, pa vam ne trebaju nalozi niti da budete na mreži u isto vrijeme."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo vaše postavke i nizove pobjeda protiv računara, u ovom pregledniku. Ako napustite nezavršenu igru nakon pet ili više svojih poteza, trenutni niz pobjeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobjeđuje:",
+    "draw": "Neriješeno.",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "gameName": "Mancala",
+    "boardLabel": "Ploča za mancalu",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan tel.",
+    "byLink": "Putem linka",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "undo": "Vrati",
+    "you": "Vi",
+    "friend": "Prijatelj",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošaljite ovaj potez, pa sačekajte prijateljev link.",
+    "streak": "Niz pobjeda",
+    "best": "Rekord",
+    "player": "Igrač",
+    "again": "još jedan potez",
+    "avalanche": "Način lavine"
+  }
+}

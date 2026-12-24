@@ -3,10 +3,10 @@
   "categoryName": "Párty hry na předávání",
   "title": "Impostor: hra se slovy | Zdarma na jednom mobilu",
   "summary": "Podávejte si jeden mobil: všichni vidí stejné slovo, jen impostor vidí podobné.",
-  "description": "Hra impostor se slovy zdarma pro 3 až 8 hráčů na jednom mobilu. Každý tajně uvidí slovo, impostor dostane podobné. Diskutujte, hlasujte a odkryjte karty.",
+  "description": "Hra impostor se slovy zdarma pro 3 až 12 hráčů na jednom mobilu. Každý tajně uvidí slovo, impostor dostane podobné. Diskutujte, hlasujte a odkryjte karty.",
   "keywords": "impostor hra slova, hra impostor, párty hra na jednom mobilu",
   "steps": [
-    "Vyberte 3 až 8 hráčů a začněte kolo.",
+    "Vyberte 3 až 12 hráčů a začněte kolo.",
     "Dejte telefon tak, aby každý hráč mohl soukromě vidět jedno slovo.",
     "Diskutujte, hlasujte nahlas a poté odkryjte karty."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Potřebují hráči samostatné telefony?",
       "a": "Ne. Celé kolo zůstává na jednom telefonu; není použit žádný účet ani server."
+    },
+    {
+      "q": "Co vidí impostor?",
+      "a": "Vyberete si před každým kolem: podobné slovo, aniž by to věděl, jen nápověda, nebo vůbec žádné slovo."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Odhalit role",
     "undercover": "Jiné slovo",
     "pairPackError": "Místní soubor slov nelze načíst.",
-    "stepStart": "Vyberte 3 až 8 hráčů a začněte kolo.",
+    "stepStart": "Vyberte 3 až 12 hráčů a začněte kolo.",
     "stepPass": "Dejte telefon tak, aby každý hráč mohl soukromě vidět jedno slovo.",
     "stepDiscuss": "Diskutujte, hlasujte nahlas a poté odkryjte karty.",
     "faqAnswer": "Ne. Celé kolo zůstává na jednom telefonu; není použit žádný účet ani server.",
     "faqQuestion": "Potřebují hráči samostatné telefony?",
     "example": "Většina hráčů vidí čaj; jeden hráč vidí kávu.",
-    "start": "Start"
+    "start": "Start",
+    "imposterSees": "Co vidí impostor?",
+    "modeSimilar": "Podobné slovo",
+    "modeHint": "Nápověda",
+    "modeNone": "Žádné slovo",
+    "imposter": "Impostor",
+    "youAreImposter": "Jsi impostor"
   },
   "wordPairs": [
     ["kočka", "pes"],

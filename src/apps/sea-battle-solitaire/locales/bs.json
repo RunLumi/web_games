@@ -1,0 +1,86 @@
+{
+  "name": "Potapanje brodova: mozgalica",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Potapanje brodova: mozgalica – Bimaru online, nova svaki dan",
+  "summary": "Pronađi skrivenu flotu pomoću brojeva pored mora.",
+  "description": "Potapanje brodova za jednog (Bimaru) besplatno: logikom pronađi skrivene brodove. 6×6, 8×8 ili 10×10, tri nivoa, dnevna mozgalica i savjeti s objašnjenjem.",
+  "keywords": "potapanje brodova mozgalica, bimaru, bimaru online, potapanje brodova za jednog, logička igra s brodovima, dnevni bimaru",
+  "steps": [
+    "Broj pored svakog reda i iznad svake kolone govori koliko polja u njima zauzimaju brodovi. Brodovi se nikad ne dodiruju, ni uglovima.",
+    "Dodirni polje za brod, dodirni opet za vodu. Prevuci da označiš više polja. Dodirni broj da ostatak linije popuniš vodom.",
+    "Pronađi sve brodove sa spiska ispod mora. Zapelo je? Savjet pokazuje sljedeći korak i razlog za njega."
+  ],
+  "example": "Pored reda piše 0, pa su sva njegova polja voda. Pored kolone piše 3, a u njoj su slobodna još samo tri polja, pa su na sva tri brodovi.",
+  "faqs": [
+    {
+      "q": "Je li ovo isto što i Bimaru?",
+      "a": "Da. Mozgalica ima više imena, među njima Bimaru, Yubotu i mozgalica s brodovima. Pravila su ista: jedna skrivena flota te brojevi uz redove i kolone."
+    },
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Svaka mozgalica ima tačno jedno rješenje, a do njega vodi sama logika. Na teškom nivou ponekad treba misliti nekoliko koraka unaprijed: šta ako je na ovom polju voda?"
+    },
+    {
+      "q": "Šta je dnevna mozgalica?",
+      "a": "Mozgalica 8 × 8, ista za sve, koja se mijenja u ponoć. Ponedjeljkom i utorkom je laka, do petka srednja, a vikendom teška."
+    },
+    {
+      "q": "Kako da izazovem prijatelja?",
+      "a": "Riješi mozgalicu i pritisni „Podijeli rezultat“. Link otvara istu mozgalicu i pokazuje tvoje vrijeme i broj savjeta. Rješenje ne otkriva."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Tvoja najbolja vremena bez savjeta, niz dana, današnju dnevnu mozgalicu i zadnje postavke, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova mozgalica",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "you": "Vi",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Vrati",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš link.",
+    "gameName": "Potapanje brodova: mozgalica",
+    "boardLabel": "Potapanje brodova: mozgalica",
+    "daily": "Dnevna mozgalica",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Popuni",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna mozgalica stiže u ponoć.",
+    "tapHint": "Dodir za brod, još jedan za vodu.",
+    "fleet": "Brodovi za pronaći",
+    "ship": "brod",
+    "water": "voda",
+    "empty": "prazno",
+    "row": "Red",
+    "column": "Kolona",
+    "whyFull": "Ova linija već ima sva polja brodova. Ostalo je voda.",
+    "whyNeed": "Na svim slobodnim poljima ove linije moraju biti brodovi.",
+    "whyCorner": "Brodovi se nikad ne dodiruju, ni uglovima.",
+    "whyShape": "Oblik ovog dijela pokazuje šta leži do njega.",
+    "whyFleet": "Brodovi koji nedostaju ovdje ne ostavljaju drugi izbor.",
+    "whyTry": "Svaka druga oznaka ovdje nekoliko koraka kasnije krši pravila.",
+    "whyWrong": "Ova oznaka je pogrešna."
+  }
+}

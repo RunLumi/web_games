@@ -6,7 +6,7 @@
   "description": "Pasiwch un ffôn: mae'r rhan fwyaf o chwaraewyr yn cael un gair ac mae un yn cael gair cysylltiedig. Trafodwch, pleidleisiwch yn uchel, yna datguddio'r cardiau.",
   "keywords": "Gêm barti geiriau cyfrinachol",
   "steps": [
-    "Dewiswch 3 i 8 chwaraewr a dechrau'r rownd.",
+    "Dewiswch 3 i 12 chwaraewr a dechrau'r rownd.",
     "Rhowch y ffôn o gwmpas fel bod pob chwaraewr yn gallu gweld un gair yn breifat.",
     "Trafodwch, pleidleisiwch yn uchel, yna datguddio'r cardiau."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Oes angen ffonau ar wahân ar chwaraewyr?",
       "a": "Nac oes. Mae'r rownd gyfan yn aros ar un ffôn; ni ddefnyddir cyfrif na gweinydd."
+    },
+    {
+      "q": "Beth mae'r twyllwr yn ei weld?",
+      "a": "Chi sy'n dewis cyn pob rownd: gair tebyg heb gael gwybod, awgrym yn unig, neu ddim gair o gwbl."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Datgelwch y rolau",
     "undercover": "Gwahanol eiriau",
     "pairPackError": "Ni ellid llwytho'r pecyn geiriau lleol.",
-    "stepStart": "Dewiswch 3 i 8 chwaraewr a dechrau'r rownd.",
+    "stepStart": "Dewiswch 3 i 12 chwaraewr a dechrau'r rownd.",
     "stepPass": "Rhowch y ffôn o gwmpas fel bod pob chwaraewr yn gallu gweld un gair yn breifat.",
     "stepDiscuss": "Trafodwch, pleidleisiwch yn uchel, yna datguddio'r cardiau.",
     "faqAnswer": "Nac oes. Mae'r rownd gyfan yn aros ar un ffôn; ni ddefnyddir cyfrif na gweinydd.",
     "faqQuestion": "Oes angen ffonau ar wahân ar chwaraewyr?",
     "example": "Mae'r rhan fwyaf o chwaraewyr yn gweld te; mae un chwaraewr yn gweld coffi.",
-    "start": "Dechrau"
+    "start": "Dechrau",
+    "imposterSees": "Beth mae'r twyllwr yn ei weld?",
+    "modeSimilar": "Gair tebyg",
+    "modeHint": "Awgrym",
+    "modeNone": "Dim gair",
+    "imposter": "Twyllwr",
+    "youAreImposter": "Chi yw'r twyllwr"
   },
   "wordPairs": [
     ["cath", "ci"],

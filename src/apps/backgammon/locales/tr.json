@@ -1,0 +1,92 @@
+{
+  "name": "Tavla",
+  "categoryName": "İki kişilik oyunlar",
+  "title": "Tavla online | Bilgisayara karşı ya da tek telefonda 2",
+  "summary": "Dürüst zarla pullarını eve getir: bilgisayara ya da arkadaşına karşı, tek telefonda.",
+  "description": "Ücretsiz tavla oyna: üç seviyede bilgisayara karşı ya da tek telefonda arkadaşınla. Klasik, uzun tavla, Plakoto veya hızlı oyun. Hesap gerekmez.",
+  "keywords": "tavla, tavla online, bilgisayara karşı tavla, 2 kişilik tavla, uzun tavla, plakoto",
+  "steps": [
+    "Rakibini seç: bilgisayar ya da bu telefonda bir arkadaşın. Zarlar senin için atılır ve kimin başlayacağını da belirler.",
+    "Pullarından birine, sonra işaretli bir haneye dokun. Her zar bir pulu o kadar hane ilerletir; çift zar dört hamle verir. Rakibin iki veya daha fazla pulu olan haneye gidemezsin. Turunu bitirene kadar hamleni geri alabilirsin.",
+    "Tüm pullarını evine, son altı haneye getir, sonra tahtadan topla. Bütün pullarını ilk toplayan kazanır."
+  ],
+  "example": "3 ve 1 attın. Bir pulu 8. haneden 5. haneye, birini de 6. haneden 5. haneye götür. Artık iki pul yan yana, kimse onları kıramaz.",
+  "faqs": [
+    {
+      "q": "Bilgisayar zarda hile yapıyor mu?",
+      "a": "Hayır. Bir oyundaki tüm zarlar ilk hamleden önce tek bir rastgele sayıyla belirlenir. Kimin, nasıl oynadığına bağlı değildir ve bilgisayar gelecek zara asla bakmaz."
+    },
+    {
+      "q": "Bir pul kırılınca ne olur?",
+      "a": "Bir hanede tek başına duran pul kırılabilir. Ortadaki bara gider ve başka bir pulu oynatmadan önce rakibin evinden oyuna geri girmelidir. Zar girmesine izin vermezse tur boşa geçer."
+    },
+    {
+      "q": "Dört kural seti nedir?",
+      "a": "Klasik: 15 pulla tavla. Uzun tavla: pul kırılmaz, tek pul bile haneyi kapatır ve her turda başlangıçtan yalnızca bir pul çıkabilir. Plakoto: tek kalan pul geri gönderilmez, rakip ayrılana kadar kilitli kalır. Hızlı: 3 pulla klasik kurallar."
+    },
+    {
+      "q": "Uzun tavla ile Plakoto’nun özel kuralları neler?",
+      "a": "Uzun tavla: ilk turunda 3, 4 veya 6 çift zar, iki pulun başlangıçtan çıkmasına izin verir. Rakibin bir pulu onları çoktan geçmiş değilse art arda altı haneyi tutamazsın. Plakoto: kendi başlangıcında kilitlenen pulun sahibi, rakip kendi başlangıcından ayrılır ayrılmaz oyunu kaybeder. İki taraf da orada kilitlenmişse oyun berabere biter."
+    },
+    {
+      "q": "Pulları ne zaman toplayabilirim?",
+      "a": "Tüm pulların evindeyken. Zar, o numaralı hanedeki bir pulu toplar. Sayı en uzaktaki pulundan büyükse o pulu toplarsın."
+    },
+    {
+      "q": "Paylaşılan meydan okumada ne var?",
+      "a": "Bilgisayarı yendikten sonra bir bağlantı paylaşabilirsin. Arkadaşın aynı kuralları, aynı seviyeyi ve aynı zarları alır, daha az turda kazanmaya çalışır. Bağlantıda isim ya da hamlelerin bulunmaz."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yalnızca ayarlarını ve bilgisayara karşı galibiyet serilerini, bu tarayıcıda. Kendi beş veya daha fazla hamlenden sonra bitmemiş bir oyundan ayrılmak, mevcut galibiyet serisini sona erdirir."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "turn": "Sıra",
+    "winner": "Kazanan:",
+    "draw": "Berabere.",
+    "newGame": "Yeni oyun",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Tavla",
+    "opponent": "Rakip",
+    "computer": "Bilgisayar",
+    "onePhone": "Tek telefon",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "you": "Sen",
+    "streak": "Galibiyet serisi",
+    "best": "En iyi",
+    "rules": "Kurallar",
+    "player": "Oyuncu",
+    "undo": "Geri al",
+    "boardLabel": "Tavla tahtası",
+    "classic": "Klasik",
+    "long": "Uzun tavla",
+    "pin": "Plakoto (kilitleme)",
+    "quick": "Hızlı, 3 pul",
+    "endTurn": "Turu bitir",
+    "noMove": "Hamle yok",
+    "stepsLeft": "Kalan adım",
+    "turns": "Tur sayısı",
+    "turnsToBeat": "Geçilecek tur",
+    "dice": "Zarlar",
+    "point": "Hane",
+    "bar": "Bar",
+    "off": "Toplanan",
+    "pinned": "kilitli"
+  }
+}

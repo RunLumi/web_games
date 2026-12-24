@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Backgammon Dalam Talian | Lawan Komputer atau 2 Pemain",
+  "summary": "Bawa buah anda pulang dengan dadu yang jujur: komputer atau rakan pada satu telefon.",
+  "description": "Main backgammon percuma: lawan komputer 3 tahap atau rakan pada satu telefon. Klasik, nardy panjang, plakoto atau permainan pantas. Tanpa akaun.",
+  "keywords": "backgammon, backgammon online, backgammon lawan komputer, backgammon 2 pemain, nardy panjang, plakoto",
+  "steps": [
+    "Pilih lawan: komputer, atau rakan pada telefon ini. Dadu dilontar untuk anda dan turut menentukan siapa yang bermula.",
+    "Ketik salah satu buah anda, kemudian ketik mata yang ditanda. Setiap dadu menggerakkan satu buah sebanyak mata itu; nombor kembar memberi empat gerakan. Anda tidak boleh mendarat di mata yang ada dua atau lebih buah lawan. Gerakan boleh dibatalkan sehingga anda menamatkan giliran.",
+    "Bawa semua buah ke rumah anda, iaitu enam mata terakhir, kemudian keluarkan dari papan. Yang pertama mengeluarkan semua buah menang."
+  ],
+  "example": "Anda melontar 3 dan 1. Gerakkan satu buah dari mata 8 ke mata 5 dan satu lagi dari mata 6 ke mata 5. Kini dua buah berdiri bersama, jadi tiada siapa boleh memukulnya.",
+  "faqs": [
+    {
+      "q": "Adakah komputer menipu dengan dadu?",
+      "a": "Tidak. Semua lontaran dalam satu permainan ditetapkan oleh satu nombor rawak sebelum gerakan pertama. Ia tidak bergantung pada siapa yang bermain atau caranya, dan komputer tidak pernah melihat lontaran yang akan datang."
+    },
+    {
+      "q": "Apa berlaku apabila buah dipukul?",
+      "a": "Buah yang bersendirian di satu mata boleh dipukul. Ia pergi ke palang di tengah dan mesti masuk semula melalui rumah lawan sebelum anda menggerakkan buah lain. Jika lontaran tidak membenarkannya masuk, giliran anda hangus."
+    },
+    {
+      "q": "Apakah empat set peraturan itu?",
+      "a": "Klasik: backgammon dengan 15 buah. Nardy panjang: tiada buah dipukul, satu buah sudah menghalang mata, dan hanya satu buah boleh meninggalkan tempat mula setiap giliran. Plakoto: buah yang bersendirian tidak dihantar balik tetapi ditindih sehingga lawan beredar. Pantas: peraturan klasik dengan 3 buah."
+    },
+    {
+      "q": "Apakah peraturan khas Nardy panjang dan Plakoto?",
+      "a": "Nardy panjang: pada giliran pertama anda, nombor kembar 3, 4 atau 6 membolehkan dua buah meninggalkan tempat mula. Anda tidak boleh menguasai enam mata berturut-turut, melainkan sudah ada buah lawan yang melepasinya. Plakoto: buah yang ditindih di tempat mulanya sendiri kalah permainan sebaik sahaja lawan telah meninggalkan tempat mulanya sendiri. Jika kedua-dua pihak ditindih di situ, permainan seri."
+    },
+    {
+      "q": "Bilakah buah boleh dikeluarkan?",
+      "a": "Apabila semua buah anda berada di rumah. Satu dadu mengeluarkan buah dari mata bernombor itu. Jika nombornya lebih besar daripada mata buah anda yang paling jauh, keluarkan buah itu."
+    },
+    {
+      "q": "Apa kandungan cabaran yang dikongsi?",
+      "a": "Selepas menang melawan komputer, anda boleh berkongsi pautan. Rakan anda mendapat peraturan, tahap dan dadu yang sama, lalu cuba menang dengan giliran lebih sedikit. Pautan tidak mengandungi nama atau gerakan anda."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Hanya tetapan anda dan rentetan kemenangan lawan komputer, dalam pelayar ini. Meninggalkan permainan yang belum tamat selepas anda membuat lima gerakan atau lebih akan menamatkan rentetan kemenangan semasa."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan kekal pada peranti ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "draw": "Seri.",
+    "newGame": "Permainan baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "gameName": "Backgammon",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu telefon",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "you": "Anda",
+    "streak": "Menang berturut",
+    "best": "Terbaik",
+    "rules": "Peraturan",
+    "player": "Pemain",
+    "undo": "Buat asal",
+    "boardLabel": "Papan backgammon",
+    "classic": "Klasik",
+    "long": "Nardy panjang",
+    "pin": "Plakoto (tindih)",
+    "quick": "Pantas, 3 buah",
+    "endTurn": "Tamat giliran",
+    "noMove": "Tiada gerakan",
+    "stepsLeft": "Baki langkah",
+    "turns": "Giliran",
+    "turnsToBeat": "Sasaran giliran",
+    "dice": "Dadu",
+    "point": "Mata",
+    "bar": "Palang",
+    "off": "Sudah keluar",
+    "pinned": "ditindih"
+  }
+}

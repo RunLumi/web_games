@@ -1,0 +1,92 @@
+{
+  "name": "Backgammon",
+  "categoryName": "Mga larong pang-dalawahan",
+  "title": "Backgammon Online | Vs Computer o 2 Tao sa 1 Phone",
+  "summary": "Iuwi ang mga piyesa gamit ang patas na dais: computer o kaibigan sa isang phone.",
+  "description": "Libreng backgammon: vs computer na 3 antas o kaibigan sa isang phone. Klasiko, mahabang nardy, plakoto o mabilisan. Walang account na kailangan.",
+  "keywords": "backgammon, backgammon online, backgammon vs computer, backgammon 2 players, mahabang nardy, plakoto",
+  "steps": [
+    "Pumili ng kalaban: ang computer, o kaibigan sa phone na ito. Kusang inihahagis ang dais para sa inyo, at ang dais din ang nagpapasya kung sino ang mauuna.",
+    "I-tap ang isa sa mga piyesa mo, saka i-tap ang may markang punto. Bawat dais ay naglilipat ng isang piyesa nang ganoong karaming punto; apat na galaw ang doble. Hindi ka puwedeng lumapag kung may dalawa o higit pang piyesa ng kalaban. Puwedeng mag-undo hanggang tapusin mo ang turno.",
+    "Dalhin ang lahat ng piyesa mo sa iyong bahay, ang huling anim na punto, saka ilabas ang mga ito sa board. Panalo ang unang makapaglabas ng lahat ng piyesa."
+  ],
+  "example": "Lumabas ang 3 at 1. Ilipat ang isang piyesa mula punto 8 papuntang punto 5 at isa mula punto 6 papuntang punto 5. Magkasama na ngayon ang dalawang piyesa, kaya walang makakatira sa kanila.",
+  "faqs": [
+    {
+      "q": "Nandadaya ba ang computer sa dais?",
+      "a": "Hindi. Lahat ng hagis sa isang laro ay itinatakda ng isang random na numero bago ang unang galaw. Hindi ito nakadepende sa kung sino ang naglalaro o paano, at hindi kailanman tinitingnan ng computer ang hagis na darating pa."
+    },
+    {
+      "q": "Ano ang mangyayari kapag natamaan ang piyesa?",
+      "a": "Puwedeng tamaan ang piyesang nag-iisa sa isang punto. Pupunta ito sa bar sa gitna at kailangang pumasok muli sa bahay ng kalaban bago ka makagalaw ng iba. Kung hindi ito mapapasok ng hagis, sayang ang turno."
+    },
+    {
+      "q": "Ano ang apat na patakaran?",
+      "a": "Klasiko: backgammon na may 15 piyesa. Mahabang nardy: walang natatamaan, sapat na ang isang piyesa para harangan ang punto, at isang piyesa lang ang puwedeng umalis sa simula bawat turno. Plakoto: ang nag-iisang piyesa ay hindi pinababalik kundi iniipit hanggang umalis ang kalaban. Mabilisan: klasikong patakaran na may 3 piyesa."
+    },
+    {
+      "q": "Anong mga espesyal na patakaran mayroon ang Mahabang nardy at Plakoto?",
+      "a": "Mahabang nardy: sa una mong turno, ang dobleng 3, 4 o 6 ay nagpapahintulot na umalis sa simula ang dalawang piyesa. Hindi ka puwedeng humawak ng anim na magkakasunod na punto maliban kung may piyesa na ang kalaban na nakalampas sa mga iyon. Plakoto: ang piyesang naipit sa sarili nitong simula ay talo sa laro sa sandaling nakaalis na ang kalaban sa sarili nitong simula. Kung naipit doon ang magkabilang panig, tabla ang laro."
+    },
+    {
+      "q": "Kailan ako puwedeng maglabas ng piyesa?",
+      "a": "Kapag nasa bahay mo na ang lahat ng piyesa mo. Naglalabas ang dais ng isang piyesa mula sa puntong may ganoong numero. Kung mas mataas ang numero kaysa sa pinakamalayo mong piyesa, iyon ang ilabas."
+    },
+    {
+      "q": "Ano ang laman ng ibinahaging hamon?",
+      "a": "Pagkapanalo mo sa computer, puwede kang magbahagi ng link. Parehong patakaran, antas at dais ang makukuha ng kaibigan mo, at susubukan niyang manalo sa mas kaunting turno. Walang pangalan at wala sa mga galaw mo ang laman ng link."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga setting mo at sunod-sunod mong panalo laban sa computer lang, sa browser na ito. Kapag iniwan mo ang isang hindi pa tapos na laro pagkatapos ng lima o higit pang sarili mong tira, matatapos ang kasalukuyan mong sunod na panalo."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "processedLocally": "Nananatili sa device na ito ang laro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "turn": "Tira",
+    "winner": "Panalo:",
+    "draw": "Tabla.",
+    "newGame": "Bagong laro",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "gameName": "Backgammon",
+    "opponent": "Kalaban",
+    "computer": "Kompyuter",
+    "onePhone": "Isang phone",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "you": "Ikaw",
+    "streak": "Sunod na panalo",
+    "best": "Pinakamataas",
+    "rules": "Patakaran",
+    "player": "Manlalaro",
+    "undo": "Bawiin",
+    "boardLabel": "Board ng Backgammon",
+    "classic": "Klasiko",
+    "long": "Mahabang nardy",
+    "pin": "Plakoto (pang-iipit)",
+    "quick": "Mabilisan, 3 piyesa",
+    "endTurn": "Tapusin ang turno",
+    "noMove": "Walang magagalaw",
+    "stepsLeft": "Natitirang hakbang",
+    "turns": "Mga turno",
+    "turnsToBeat": "Turnong tatalunin",
+    "dice": "Dais",
+    "point": "Punto",
+    "bar": "Bar",
+    "off": "Nakalabas na",
+    "pinned": "naipit"
+  }
+}

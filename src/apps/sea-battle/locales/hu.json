@@ -1,0 +1,91 @@
+{
+  "name": "Torpedó",
+  "categoryName": "Kétszemélyes játékok",
+  "title": "Torpedó online | Gép ellen vagy ketten egy telefonon",
+  "summary": "Rejtsd el a hajóidat, és süllyeszd el az ellenfélét: gép vagy barát ellen egy telefonon.",
+  "description": "Játssz ingyen torpedót: rejtsd el a hajóidat és süllyeszd el az ellenfélét. Gép ellen három szinten vagy egy telefonon. 5 vagy 10 hajó, sortűz vagy kis tábla.",
+  "keywords": "torpedó játék, torpedó online, torpedó kétszemélyes, torpedó gép ellen, hajósüllyesztős játék",
+  "steps": [
+    "Válassz ellenfelet: a gépet, vagy egy barátot ezen a telefonon.",
+    "A hajóid már a helyükön vannak. Húzd a hajót az áthelyezéshez, koppints rá az elforgatáshoz, vagy keverd újra mindet. Aztán nyomd meg az Indítás gombot.",
+    "Koppints az ellenfél tengerének egy mezőjére a lövéshez. A kereszt találat, a pont mellé. Az nyer, aki előbb süllyeszt el minden hajót."
+  ],
+  "example": "Eltaláltál egy hajót a 4. sor 5. oszlopában, a 4. sor 6. oszlopában pedig mellé ment. A hajó a találattól csak balra, felfelé vagy lefelé folytatódhat, ezért arra lőj, amíg el nem süllyed.",
+  "faqs": [
+    {
+      "q": "Mi a négy szabályváltozat?",
+      "a": "5 hajó: körönként egy lövés. 10 hajó: találat után újra lőhetsz, és a hajók sosem érnek egymáshoz. Sortűz: annyi lövés, ahány hajód még a felszínen van. Kis tábla: 8 × 8 mező, 4 hajó, és találat után újra lőhetsz."
+    },
+    {
+      "q": "Összeérhetnek a hajók?",
+      "a": "10 hajónál nem érhetnek össze, még a sarkuknál sem, ezért az elsüllyedt hajó körüli mezőket a játék üresnek jelöli. A többi szabálynál összeérhetnek."
+    },
+    {
+      "q": "Hogyan játszhatnak ketten egy telefonon?",
+      "a": "Mindkét játékos titokban rakja le a hajóit. Minden kör után nyomd meg az „Elrejtés és átadás” gombot. A képernyőn ekkor nem látszik hajó, amíg a másik játékos fel nem készül."
+    },
+    {
+      "q": "Csal a gép?",
+      "a": "Nem. Csak azt tudja, amit te is tudnál a helyében: a saját találatait, mellélövéseit és az elsüllyesztett hajókat. Nehéz szinten oda lő, ahol a legtöbb hajó lehet még."
+    },
+    {
+      "q": "Mi van a megosztott kihívásban?",
+      "a": "Ha legyőzöd a gépet, megoszthatsz egy linket. A barátod ugyanazt a rejtett gépi flottát keresi, és kevesebb lövésből próbálja megtalálni. A link a szabályokat, a lövéseid számát és a flotta kódját tartalmazza, a te hajóidat soha."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Csak a beállításaidat és a gép elleni győzelmi sorozataidat, ebben a böngészőben. Ha legalább öt saját lövés után hagysz félbe egy játékot, az aktuális sorozat véget ér."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "processedLocally": "A játék ezen az eszközön marad.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "turn": "Kör",
+    "winner": "Nyertes:",
+    "newGame": "Új játék",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "gameName": "Torpedó",
+    "boardLabel": "Torpedó",
+    "opponent": "Ellenfél",
+    "computer": "Gép",
+    "onePhone": "Egy telefon",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "you": "Te",
+    "streak": "Győzelmi széria",
+    "best": "Legjobb",
+    "rules": "Szabályok",
+    "start": "Indítás",
+    "player": "Játékos",
+    "hideAndPass": "Elrejtés és átadás",
+    "enemySea": "Ellenfél",
+    "mySea": "Hajóim",
+    "five": "5 hajó",
+    "ten": "10 hajó, találat után újra",
+    "salvo": "5 hajó, sortűz",
+    "small": "4 hajó, kis tábla",
+    "shuffle": "Keverés",
+    "placeHint": "Húzd a hajót, koppints a forgatáshoz",
+    "fireHint": "Koppints egy mezőre a lövéshez",
+    "hit": "Talált!",
+    "miss": "Mellé",
+    "sunk": "Süllyedt!",
+    "shots": "Lövések",
+    "shotsLeft": "Hátralévő lövés",
+    "target": "Megdöntendő",
+    "passTo": "Add át a telefont neki:",
+    "showSea": "Hajóim mutatása"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Țintar",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Țintar online | Cu calculatorul sau în doi jucători",
+  "summary": "Fă trei în linie și ia o piesă: cu calculatorul, pe un telefon sau prin link.",
+  "description": "Joacă țintar cu 6, 9 sau 12 piese. Înfruntă calculatorul pe trei niveluri, folosiți un singur telefon sau trimite mutări unui prieten prin link. Fără cont.",
+  "keywords": "țintar, țintar online, joc de țintar, țintar cu calculatorul, morabaraba online",
+  "steps": [
+    "Alege adversarul: calculatorul, un prieten pe acest telefon sau un prieten prin link.",
+    "Puneți pe rând piesele pe puncte libere. Trei piese de-ale tale în șir pe aceeași linie formează o moară, iar fiecare moară nouă îți permite să iei una dintre piesele adversarului.",
+    "După ce toate piesele sunt puse, mută la fiecare tură o piesă de-a lungul unei linii, în punctul liber alăturat. Câștigi când adversarul mai are doar două piese sau nu poate muta."
+  ],
+  "example": "Ai două piese pe aceeași linie, iar al treilea punct este liber. Pune o piesă acolo: ai făcut o moară și iei o piesă. Mai târziu, scoate o piesă din moară și adu-o înapoi ca să faci o moară nouă.",
+  "faqs": [
+    {
+      "q": "Ce piese pot lua?",
+      "a": "Orice piesă care nu face parte dintr-o moară. Dacă toate piesele adversarului sunt în mori, poți lua oricare dintre ele. O mutare ia o singură piesă, chiar dacă formează două mori."
+    },
+    {
+      "q": "Ce înseamnă zborul?",
+      "a": "La jocul cu 9 sau 12 piese, partea care mai are doar trei poate muta o piesă în orice punct liber. Alege „9 piese, fără zbor” ca să joci fără această regulă. Jocul cu 6 piese nu are zbor."
+    },
+    {
+      "q": "Ce se schimbă cu 6 sau 12 piese?",
+      "a": "Jocul cu 6 piese folosește o tablă mai mică și se termină mai repede. Jocul cu 12 piese adaugă linii diagonale, ca în Morabaraba, deci există mai multe moduri de a face o moară."
+    },
+    {
+      "q": "Când este egalitate?",
+      "a": "Când aceeași poziție apare de trei ori, după 50 de mutări ale fiecărei părți fără să se ia vreo piesă sau când piesele umplu toată tabla."
+    },
+    {
+      "q": "Cum joc cu un prieten prin link?",
+      "a": "Fă mutarea, apasă „Trimite mutarea” și distribuie linkul. Prietenul îl deschide, mută și îți trimite înapoi un link nou. Mutările circulă în link, deci nu aveți nevoie de conturi sau să fiți online în același timp."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile de victorii contra calculatorului, în acest browser. Dacă părăsești un joc neterminat după cinci sau mai multe mutări proprii, seria actuală se încheie."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "turn": "Tură",
+    "winner": "Câștigă:",
+    "draw": "Egalitate.",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "gameName": "Țintar",
+    "boardLabel": "Tablă de țintar",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "byLink": "Prin link",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "undo": "Anulează",
+    "you": "Tu",
+    "friend": "Prieten",
+    "sendMove": "Trimite mutarea",
+    "waiting": "Trimite mutarea, apoi așteaptă linkul prietenului.",
+    "streak": "Victorii la rând",
+    "best": "Record",
+    "dark": "Negru",
+    "light": "Alb",
+    "rules": "Reguli",
+    "nine": "9 piese",
+    "grounded": "9 piese, fără zbor",
+    "six": "6 piese, tablă mică",
+    "twelve": "12 piese, cu diagonale",
+    "placeHint": "Pune o piesă într-un punct liber",
+    "moveHint": "Mută o piesă de-a lungul unei linii",
+    "flyHint": "Mută o piesă în orice punct liber",
+    "takeHint": "Trei în linie! Ia o piesă",
+    "taken": "luate:",
+    "inHand": "De pus"
+  }
+}

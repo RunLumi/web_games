@@ -1,0 +1,67 @@
+{
+  "name": "Tablice Schultego",
+  "categoryName": "Testy umiejętności",
+  "title": "Tablice Schultego online | 3×3–7×7, rekordy, wyścig",
+  "summary": "Znajdź po kolei wymieszane liczby, najszybciej jak potrafisz.",
+  "description": "Tablice Schultego za darmo: szukaj liczb po kolei na czas. Od 3×3 do 7×7, rosnąco, malejąco lub czerwono-czarne. Ścigaj się z rekordem lub znajomym.",
+  "keywords": "tablice Schultego, tablica Schultego, tablice Schultego online, test Schultego, tablica Schultego 5x5",
+  "steps": [
+    "Wybierz rozmiar i kolejność, a potem naciśnij „Start”. Czas płynie, gdy tylko pojawią się liczby.",
+    "Stukaj liczby po kolei. Wiersz nad tablicą zawsze pokazuje, której szukać teraz.",
+    "Twoja najszybsza próba zostaje zapisana. Następnym razem pasek pokazuje jej tempo, więc ścigasz się ze sobą."
+  ],
+  "example": "Na tablicy 5 × 5 od 1 do 25 stuknij 1, potem 2, potem 3, gdziekolwiek są. Czas zatrzymuje się na 25.",
+  "faqs": [
+    {
+      "q": "Jaki czas jest dobry dla tablicy 5 × 5?",
+      "a": "Bardzo różni się u różnych osób, więc porównuj się ze sobą. Gra przechowuje twoją najszybszą próbę dla każdego rozmiaru i kolejności."
+    },
+    {
+      "q": "Jak działa tablica czerwono-czarna?",
+      "a": "Dwa liczenia idą na zmianę: czarne od 1 w górę, a czerwone od najwyższej czerwonej liczby w dół. Na tablicy 3 × 3 stukasz czarną 1, czerwoną 4, czarną 2, czerwoną 3 i tak dalej. Nazywa się ją też tablicą Gorbowa."
+    },
+    {
+      "q": "Jak ścigać się ze znajomym?",
+      "a": "Ukończ tablicę i naciśnij „Udostępnij wynik”. Link otwiera tę samą tablicę, a pasek pokazuje, jak szybko ci szło na każdym kroku. Nigdy nie zdradza, gdzie jest jakaś liczba."
+    },
+    {
+      "q": "Ile kosztuje złe stuknięcie?",
+      "a": "Tylko stracony czas. Pomyłki są liczone i wyświetlane obok twojego czasu."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Twoją najszybszą próbę dla każdego rozmiaru i kolejności oraz ostatnie ustawienia, tylko w tej przeglądarce. Próby na tablicy od znajomego nie są zapisywane. Udostępniony link zawiera tablicę i czas każdego kroku, ale nie zawiera imienia."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "start": "Start",
+    "processedLocally": "Twoje czasy zostają na tym urządzeniu, dopóki nie udostępnisz linku.",
+    "size": "Rozmiar",
+    "order": "Kolejność",
+    "redBlack": "Czerwono-czarna",
+    "find": "Znajdź",
+    "black": "Czarna",
+    "red": "Czerwona",
+    "seconds": "Sekundy",
+    "misses": "Pomyłki",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "gameName": "Tablice Schultego",
+    "boardLabel": "Tablice Schultego"
+  }
+}

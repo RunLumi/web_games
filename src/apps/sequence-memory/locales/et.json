@@ -1,0 +1,76 @@
+{
+  "name": "Järjestuse mälumäng",
+  "categoryName": "Oskustestid",
+  "title": "Järjestuse mälumäng | Korda mustrit ja kutsu sõber võistlema",
+  "summary": "Vaata tulesid ja korda seejärel mustrit, mis läheb järjest pikemaks.",
+  "description": "Tasuta järjestuse mälumäng: vaata tulesid ja korda mustrit õigetpidi või tagurpidi. Saada sõbrale sama jada või mängige kordamööda ühes telefonis.",
+  "keywords": "järjestuse mälumäng, mustri kordamise mäng, mälumäng tuledega, mälumäng kahele, järjestuse mälu test",
+  "steps": [
+    "Vajuta „Alusta“ ja vaata, millised ruudud süttivad ja mis järjekorras.",
+    "Kui ruudud kustuvad, puuduta neid samas järjekorras. Kui valisid tagurpidi, alusta viimasest.",
+    "Iga kord, kui vastad õigesti, pikeneb jada ühe sammu võrra. Üks viga lõpetab mängu."
+  ],
+  "example": "Ruudud süttivad järjekorras 3, 7, 1. Õigetpidi puudutad 3, 7, 1. Tagurpidi puudutad 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Kuidas saavad kaks inimest ühes telefonis mängida?",
+      "a": "Valige „Kaks mängijat“. Esimene mängija puudutab suvalist ruutu. Teine kordab seda ja lisab ühe juurde ning nii kordamööda. Kes eksib, see kaotab."
+    },
+    {
+      "q": "Kuidas sõpra võistlema kutsuda?",
+      "a": "Lõpeta mäng ja vajuta „Jaga tulemust“. Link avab täpselt sama jada ja näitab, mitme sammuni sa jõudsid."
+    },
+    {
+      "q": "Mis on hea tulemus?",
+      "a": "See on igaühel erinev, seega võrdle iseendaga. Mäng jätab iga mängulaua kohta meelde sinu pikima jada, nii õigetpidi kui ka tagurpidi."
+    },
+    {
+      "q": "Kuidas pikemat jada meelde jätta?",
+      "a": "Proovi näha seda teekonnana üle akna või jaga see kolme- või neljakaupa rühmadesse. Võid ka heli sisse lülitada: igal ruudul on oma noot."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu pikimad jadad ja viimased seaded, ainult selles brauseris. Sõbra jadaga mänge ei salvestata. Jagatud link sisaldab jada ja sinu tulemust, kuid mitte nime."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "friend": "Sõber",
+    "start": "Alusta",
+    "size": "Suurus",
+    "order": "Järjekord",
+    "winner": "Võidab:",
+    "player": "Mängija",
+    "processedLocally": "Sinu tulemused jäävad sellesse seadmesse, kui sa linki ei jaga.",
+    "gameName": "Järjestuse mälumäng",
+    "boardLabel": "Järjestuse mälumäng",
+    "steps": "Samme",
+    "watch": "Vaata",
+    "repeat": "Korda",
+    "repeatBack": "Korda tagurpidi",
+    "addOne": "Lisa üks samm",
+    "watchAgain": "Vaata uuesti",
+    "newRecord": "Uus rekord!",
+    "forward": "Õigetpidi",
+    "backward": "Tagurpidi",
+    "onePlayer": "Üks mängija",
+    "twoPlayers": "Kaks mängijat",
+    "sound": "Heli",
+    "wrong": "Vale",
+    "right": "Õige"
+  }
+}

@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
+import { recordGameStyles } from './scripts/game-styles.mjs';
 
 export default defineConfig({
   site: 'https://runlumi.app',
@@ -9,7 +10,7 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'never',
   integrations: [react()],
-  vite: { plugins: [tailwindcss()] },
+  vite: { plugins: [tailwindcss(), recordGameStyles('/webgames')] },
   devToolbar: { enabled: false },
   markdown: { syntaxHighlight: false },
   security: {

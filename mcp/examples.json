@@ -3,10 +3,26 @@
     "rows": 1,
     "cols": 1,
     "moves": [
-      { "orientation": "horizontal", "row": 0, "col": 0 },
-      { "orientation": "horizontal", "row": 1, "col": 0 },
-      { "orientation": "vertical", "row": 0, "col": 0 },
-      { "orientation": "vertical", "row": 0, "col": 1 }
+      {
+        "orientation": "horizontal",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "orientation": "horizontal",
+        "row": 1,
+        "col": 0
+      },
+      {
+        "orientation": "vertical",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "orientation": "vertical",
+        "row": 0,
+        "col": 1
+      }
     ]
   },
   "mental-math-sprint": {
@@ -18,10 +34,22 @@
   "word-group-maker": {
     "action": "check",
     "groups": [
-      { "label": "Animals", "words": ["cat", "dog", "bird", "fish"] },
-      { "label": "Colors", "words": ["red", "blue", "green", "yellow"] },
-      { "label": "Drinks", "words": ["tea", "coffee", "water", "juice"] },
-      { "label": "Travel", "words": ["train", "bus", "plane", "boat"] }
+      {
+        "label": "Animals",
+        "words": ["cat", "dog", "bird", "fish"]
+      },
+      {
+        "label": "Colors",
+        "words": ["red", "blue", "green", "yellow"]
+      },
+      {
+        "label": "Drinks",
+        "words": ["tea", "coffee", "water", "juice"]
+      },
+      {
+        "label": "Travel",
+        "words": ["train", "bus", "plane", "boat"]
+      }
     ],
     "guess": ["cat", "dog", "bird", "fish"]
   },
@@ -68,5 +96,72 @@
     "moves": [19, 18, 17],
     "level": "medium",
     "seed": 1
+  },
+  "mancala": {
+    "action": "suggest",
+    "rule": "capture",
+    "moves": [2],
+    "level": "medium",
+    "seed": 1
+  },
+  "checkers": {
+    "action": "suggest",
+    "rule": "american",
+    "moves": [
+      {
+        "from": 40,
+        "to": 33
+      }
+    ],
+    "level": "medium",
+    "seed": 1
+  },
+  "nine-mens-morris": {
+    "action": "suggest",
+    "rule": "nine",
+    "moves": [
+      {
+        "to": 9
+      },
+      {
+        "to": 12
+      }
+    ],
+    "level": "medium",
+    "seed": 1
+  },
+  "sea-battle": {
+    "action": "suggest",
+    "rule": "classic",
+    "misses": [0, 45],
+    "hits": [44],
+    "level": "hard",
+    "seed": 1
+  },
+  "schulte-table": {
+    "size": 3,
+    "order": "redBlack",
+    "seed": 7,
+    "taps": [],
+    "solve": true
+  },
+  "backgammon": {
+    "rule": "classic",
+    "seed": 7,
+    "moves": [],
+    "level": "hard"
+  },
+  "sea-battle-solitaire": {
+    "size": 6,
+    "level": "easy",
+    "seed": 4
+  },
+  "sequence-memory": {
+    "board": 9,
+    "order": "backward",
+    "seed": 7,
+    "length": 4,
+    "taps": [5, 8, 1, 0],
+    "solve": true
   }
 }

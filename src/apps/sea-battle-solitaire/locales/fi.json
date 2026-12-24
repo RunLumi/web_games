@@ -1,0 +1,86 @@
+{
+  "name": "Laivanupotuspulma",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Laivanupotuspulma | Bimaru netissä, joka päivä uusi",
+  "summary": "Löydä piilotettu laivasto meren vieressä olevien numeroiden avulla.",
+  "description": "Pelaa laivanupotuspulmaa (Bimaru) ilmaiseksi: löydä laivat päättelemällä. 6×6, 8×8 tai 10×10, kolme tasoa, päivän pulma ja selittävät vihjeet.",
+  "keywords": "laivanupotuspulma, bimaru, bimaru netissä, laivanupotus yksin, päivän bimaru, laiva logiikkatehtävä",
+  "steps": [
+    "Jokaisen rivin vieressä ja sarakkeen yläpuolella oleva numero kertoo, kuinka monessa sen ruudussa on laivan osa. Laivat eivät koskaan kosketa, eivät edes kulmista.",
+    "Napauta ruutuun laiva, napauta uudelleen vedeksi. Merkitse monta ruutua vetämällä. Napauta numeroa, niin linjan loput ruudut täyttyvät vedellä.",
+    "Löydä kaikki meren alla luetellut laivat. Jumissa? Vihje näyttää seuraavan askeleen ja perustelee sen."
+  ],
+  "example": "Rivin luku on 0, joten kaikki sen ruudut ovat vettä. Sarakkeen luku on 3 ja vain kolme ruutua on vielä avoinna, joten kaikki kolme ovat laivaa.",
+  "faqs": [
+    {
+      "q": "Onko tämä sama kuin Bimaru?",
+      "a": "Kyllä. Pulmalla on monta nimeä, muun muassa Bimaru, Yubotu ja laivapulma. Säännöt ovat samat: yksi piilotettu laivasto sekä numerot riveille ja sarakkeille."
+    },
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Jokaisella pulmalla on täsmälleen yksi ratkaisu, ja pelkkä päättely johtaa siihen. Tasolla ”Vaikea” pitää joskus miettiä pari askelta eteenpäin: mitä jos tämä ruutu olisi vettä?"
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "8 × 8 ruudun pulma, joka on kaikille sama ja vaihtuu keskiyöllä. Maanantaina ja tiistaina se on helppo, perjantaihin asti keskitasoa ja viikonloppuna vaikea."
+    },
+    {
+      "q": "Miten haastan kaverin?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää aikasi ja käyttämiesi vihjeiden määrän. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Parhaat aikasi ilman vihjeitä, peräkkäiset päiväsi, tämän päivän pulman ja viimeisimmät asetukset, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "undo": "Kumoa",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "gameName": "Laivanupotuspulma",
+    "boardLabel": "Laivanupotuspulma",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Täytä",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "tapHint": "Napauta: laiva, napauta uudelleen: vesi.",
+    "fleet": "Etsittävät laivat",
+    "ship": "laiva",
+    "water": "vesi",
+    "empty": "tyhjä",
+    "row": "Rivi",
+    "column": "Sarake",
+    "whyFull": "Tällä linjalla on jo kaikki laivaruudut. Loput ovat vettä.",
+    "whyNeed": "Kaikkien tämän linjan avointen ruutujen on oltava laivaa.",
+    "whyCorner": "Laivat eivät koskaan kosketa, eivät edes kulmista.",
+    "whyShape": "Tämän osan muoto näyttää, mitä sen vieressä on.",
+    "whyFleet": "Puuttuvat laivat eivät jätä tässä muuta vaihtoehtoa.",
+    "whyTry": "Muu merkintä tässä rikkoo sääntöjä muutaman askeleen päästä.",
+    "whyWrong": "Tämä merkintä on väärä."
+  }
+}

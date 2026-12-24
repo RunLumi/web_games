@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Igre za dva",
+  "title": "Mancala na spletu | Proti računalniku ali za dva",
+  "summary": "Sej kamenčke po plošči: proti računalniku, na enem telefonu ali s povezavo.",
+  "description": "Vzemi kamenčke iz ene svoje jamice in jih enega za drugim polagaj naokrog po plošči. Zmaga, kdor ima v shrambi več kamenčkov. Igraj proti računalniku na treh stopnjah, na enem telefonu ali s prijateljem prek povezave. Račun ni potreben.",
+  "keywords": "mancala, mancala na spletu, mancala proti računalniku, mancala za dva, igra kalaha",
+  "steps": [
+    "Izberi nasprotnika: računalnik, prijatelja na tem telefonu ali prijatelja prek povezave.",
+    "Izberi eno od svojih šestih jamic. Kamenčki padajo eden za drugim v naslednje jamice, v nasprotni smeri urnega kazalca. Enega dobi tudi tvoja shramba, nasprotnikova pa se preskoči. Če zadnji kamenček pristane v tvoji shrambi, igraš znova.",
+    "Če zadnji kamenček pristane v prazni jamici na tvoji strani in so v nasprotni jamici kamenčki, gredo ta kamenček in vsi nasprotni v tvojo shrambo. Ko ena stran nima več kamenčkov v jamicah, druga obdrži tiste v svojih. Zmaga igralec z več kamenčki."
+  ],
+  "example": "Na začetku so v vsaki jamici štirje kamenčki. Odigraj tretjo jamico: kamenčki padejo v četrto, peto in šesto jamico ter nato v shrambo. Zadnji pristane v shrambi, zato igraš znova.",
+  "faqs": [
+    {
+      "q": "Kakšna je dobra prva poteza?",
+      "a": "Če začneš, izberi tretjo jamico: zadnji kamenček pristane v shrambi in igraš znova. Potem išči še druge poteze, ki se končajo v shrambi, nato kamenčke, ki jih lahko pobereš. Pazi na polne jamice nasproti praznih, ker jih nasprotnik morda lahko pobere."
+    },
+    {
+      "q": "Kaj je način plaz?",
+      "a": "Če zadnji kamenček pristane v jamici, kjer so že kamenčki, na katerikoli strani, pobereš vse in nadaljuješ. Poteza se konča, ko zadnji kamenček pristane v prazni jamici. Če pristane v tvoji shrambi, igraš znova. Iz nasprotne jamice se ne vzame nič."
+    },
+    {
+      "q": "Ali vidim, kje bo pristal zadnji kamenček?",
+      "a": "Da. Z miško pokaži na eno od svojih jamic ali na njej pridrži prst in mesto, kjer se poteza konča, bo obrobljeno. Pridržanje ga samo pokaže; kratek dotik odigra potezo."
+    },
+    {
+      "q": "Kako igram s prijateljem prek povezave?",
+      "a": "Naredi potezo, tapni »Pošlji potezo« in deli povezavo. Prijatelj jo odpre, odigra in ti pošlje nazaj novo povezavo. Poteze potujejo v povezavi, zato ne potrebujeta računov in ni treba, da sta na spletu hkrati."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Samo tvoje nastavitve in nize zmag proti računalniku, v tem brskalniku. Če po petih ali več svojih potezah zapustiš nedokončano igro, se trenutni niz zmag konča."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "processedLocally": "Igra ostane v tej napravi.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "turn": "Poteza",
+    "winner": "Zmaga:",
+    "draw": "Neodločeno.",
+    "newGame": "Nova igra",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "gameName": "Mancala",
+    "boardLabel": "Plošča za mancalo",
+    "opponent": "Nasprotnik",
+    "computer": "Računalnik",
+    "onePhone": "En telefon",
+    "byLink": "Povezava",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "undo": "Razveljavi",
+    "you": "Ti",
+    "friend": "Prijatelj",
+    "sendMove": "Pošlji potezo",
+    "waiting": "Pošlji to potezo in počakaj na prijateljevo povezavo.",
+    "streak": "Niz zmag",
+    "best": "Rekord",
+    "player": "Igralec",
+    "again": "še ena poteza",
+    "avalanche": "Način plaz"
+  }
+}

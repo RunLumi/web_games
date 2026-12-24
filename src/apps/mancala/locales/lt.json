@@ -1,0 +1,75 @@
+{
+  "name": "Mankala",
+  "categoryName": "Žaidimai dviem",
+  "title": "Mankala internete | Prieš kompiuterį ar dviem",
+  "summary": "Sėk akmenukus aplink lentą: su kompiuteriu, viename telefone ar nuoroda.",
+  "description": "Paimk akmenukus iš vienos savo duobutės ir mėtyk po vieną aplink lentą. Laimi tas, kurio aruode daugiau akmenukų. Žaisk prieš kompiuterį trimis lygiais, dalinkitės telefonu arba siųsk ėjimus draugui nuorodomis. Paskyros nereikia.",
+  "keywords": "mankala, mankala internete, mankala prieš kompiuterį, mankala dviem, mancala žaidimas",
+  "steps": [
+    "Pasirink varžovą: kompiuterį, draugą šiame telefone arba draugą per nuorodą.",
+    "Pasirink vieną iš šešių savo duobučių. Jos akmenukai po vieną krenta į kitas duobutes prieš laikrodžio rodyklę. Tavo aruodas irgi gauna vieną, o varžovo aruodas praleidžiamas. Jei paskutinis akmenukas patenka į tavo aruodą, eini dar kartą.",
+    "Jei paskutinis akmenukas patenka į tuščią duobutę tavo pusėje, o priešingoje duobutėje yra akmenukų, tas akmenukas ir visi priešingi akmenukai keliauja į tavo aruodą. Kai vienos pusės duobutėse akmenukų nebelieka, kita pusė pasilieka esančius savo duobutėse. Laimi turintis daugiau akmenukų."
+  ],
+  "example": "Pradžioje kiekvienoje duobutėje yra keturi akmenukai. Eik iš trečios duobutės: akmenukai krenta į ketvirtą, penktą ir šeštą duobutes, tada į aruodą. Paskutinis patenka į aruodą, todėl eini dar kartą.",
+  "faqs": [
+    {
+      "q": "Koks geras pirmas ėjimas?",
+      "a": "Jei pradedi, rinkis trečią duobutę: paskutinis akmenukas patenka į aruodą ir eini dar kartą. Toliau ieškok daugiau ėjimų, kurie baigiasi aruode, tada akmenukų, kuriuos gali paimti. Saugok pilnas duobutes priešais tuščią duobutę, nes varžovas gali jas paimti."
+    },
+    {
+      "q": "Kas yra lavinos režimas?",
+      "a": "Jei paskutinis akmenukas patenka į duobutę, kurioje jau yra akmenukų, bet kurioje pusėje, paimi juos visus ir tęsi. Ėjimas baigiasi, kai paskutinis akmenukas patenka į tuščią duobutę. Jei jis patenka į tavo aruodą, eini dar kartą. Iš priešingos duobutės nieko neimama."
+    },
+    {
+      "q": "Ar matyti, kur kris paskutinis akmenukas?",
+      "a": "Taip. Užvesk pelę ant vienos savo duobutės arba palaikyk ant jos pirštą, ir vieta, kur baigiasi ėjimas, bus apibrėžta. Laikymas ją tik parodo; greitas bakstelėjimas atlieka ėjimą."
+    },
+    {
+      "q": "Kaip žaisti su draugu per nuorodą?",
+      "a": "Atlik ėjimą, paliesk „Siųsti ėjimą“ ir pasidalink nuoroda. Draugas ją atveria, padaro ėjimą ir atsiunčia naują nuorodą. Ėjimai keliauja pačioje nuorodoje, todėl nereikia nei paskyrų, nei būti prisijungus tuo pačiu metu."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Tik tavo nustatymus ir pergalių serijas prieš kompiuterį, šioje naršyklėje. Jei paliksi nebaigtą žaidimą po penkių ar daugiau savo ėjimų, dabartinė pergalių serija nutrūks."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "processedLocally": "Žaidimas lieka šiame įrenginyje.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "turn": "Ėjimas",
+    "winner": "Laimi:",
+    "draw": "Lygiosios.",
+    "newGame": "Naujas žaidimas",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "gameName": "Mankala",
+    "boardLabel": "Mankalos lenta",
+    "opponent": "Varžovas",
+    "computer": "Kompiuteris",
+    "onePhone": "1 telefonas",
+    "byLink": "Nuoroda",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "undo": "Atšaukti",
+    "you": "Tu",
+    "friend": "Draugas",
+    "sendMove": "Siųsti ėjimą",
+    "waiting": "Nusiųsk šį ėjimą ir lauk draugo nuorodos.",
+    "streak": "Pergalių serija",
+    "best": "Rekordas",
+    "player": "Žaidėjas",
+    "again": "dar vienas ėjimas",
+    "avalanche": "Lavinos režimas"
+  }
+}

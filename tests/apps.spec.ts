@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { test, expect, type Page } from '@playwright/test';
 import { localeIds, locales } from '../src/lib/i18n/locales.ts';
 import { relatedLimit } from '../src/lib/model.ts';
@@ -106,10 +107,10 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(10);
+  await expect(page.locator('.card')).toHaveCount(18);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
-  await expect(page.locator('.card').nth(2)).toContainText('Custom Word Group Puzzle');
+  await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
   await expect(page.locator('.card').nth(3)).toContainText('Imposter word game');
   await expect(page.locator('.card').nth(4)).toContainText('Trap the Cat Hex Puzzle');
   await expect(page.locator('.card').nth(5)).toContainText('Vietnamese Daily Word Guess');
@@ -117,6 +118,14 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(7)).toContainText('Ultimate Tic-Tac-Toe');
   await expect(page.locator('.card').nth(8)).toContainText('Four in a Row');
   await expect(page.locator('.card').nth(9)).toContainText('Reversi');
+  await expect(page.locator('.card').nth(10)).toContainText('Mancala');
+  await expect(page.locator('.card').nth(11)).toContainText('Checkers');
+  await expect(page.locator('.card').nth(12)).toContainText("Nine Men's Morris");
+  await expect(page.locator('.card').nth(13)).toContainText('Sea Battle');
+  await expect(page.locator('.card').nth(14)).toContainText('Schulte Table');
+  await expect(page.locator('.card').nth(15)).toContainText('Backgammon');
+  await expect(page.locator('.card').nth(16)).toContainText('Sea Battle Solitaire');
+  await expect(page.locator('.card').nth(17)).toContainText('Sequence Memory');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await expect(page.locator('.foot-badge').nth(2)).toHaveText(`${locales.length} language options`);
   await page.keyboard.press('/');
@@ -131,10 +140,10 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await footerLanguages.locator('details summary').click();
   await footerLanguages.getByRole('link', { name: /Tiếng Việt/ }).click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.card')).toHaveCount(10);
+  await expect(page.locator('.card')).toHaveCount(18);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
-  await expect(page.locator('.card').nth(2)).toContainText('Câu đố ghép nhóm từ');
+  await expect(page.locator('.card').nth(2)).toContainText('Trò chơi ghép nhóm từ');
   await expect(page.locator('.card').nth(3)).toContainText('Ai là gián điệp');
   await expect(page.locator('.card').nth(4)).toContainText('Nhốt mèo');
   await expect(page.locator('.card').nth(5)).toContainText('Đoán từ tiếng Việt hằng ngày');
@@ -142,8 +151,12 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(7)).toContainText('Tic Tac Toe');
   await expect(page.locator('.card').nth(8)).toContainText('Cờ 4 quân');
   await expect(page.locator('.card').nth(9)).toContainText('Cờ lật');
+  await expect(page.locator('.card').nth(10)).toContainText('Mancala');
+  await expect(page.locator('.card').nth(11)).toContainText('Cờ đam');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await expect(page.locator('.foot-badge').nth(2)).toHaveText(`${locales.length} lựa chọn ngôn ngữ`);
+  // The link above opened a new page; the button works once its deferred script has run.
+  await page.waitForLoadState('load');
   await page.locator('footer [data-privacy]').click();
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
   await page.keyboard.press('Escape');
@@ -165,7 +178,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(10);
+    await expect(page.locator('.card')).toHaveCount(18);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -175,7 +188,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await open(page, `${prefix}/category/two-player`);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(5);
+    await expect(page.locator('.card')).toHaveCount(10);
     await expectNoHorizontalOverflow(page, `${locale.id} two-player category hub`);
   }
 
@@ -277,22 +290,34 @@ test('all game locales are indexed and inherited utility pages stay out', async 
   expect(english).toContain('/category/skill-tests</loc>');
   expect(english).not.toContain('image-compressor');
   expect(english).not.toContain('json-to-csv');
+  const slugs = [
+    'dots-and-boxes',
+    'mental-math-sprint',
+    'word-group-maker',
+    'secret-word-party',
+    'hex-path-blocker',
+    'vietnamese-daily-word-guess',
+    'gomoku',
+    'ultimate-tic-tac-toe',
+    'four-in-a-row',
+    'reversi',
+    'mancala',
+    'checkers',
+    'nine-mens-morris',
+    'sea-battle',
+    'schulte-table',
+    'backgammon',
+    'sea-battle-solitaire',
+    'sequence-memory',
+  ];
+  // The games of one language are asked for together: one by one, over 1,800 pages outlast the limit.
   for (const locale of localeIds.filter((id) => id !== 'en')) {
-    for (const slug of [
-      'dots-and-boxes',
-      'mental-math-sprint',
-      'word-group-maker',
-      'secret-word-party',
-      'hex-path-blocker',
-      'vietnamese-daily-word-guess',
-      'gomoku',
-      'ultimate-tic-tac-toe',
-      'four-in-a-row',
-      'reversi',
-    ]) {
-      const response = await request.get(root + '/' + locale + '/' + slug);
-      expect(response.status(), locale + '/' + slug).toBe(200);
-    }
+    await Promise.all(
+      slugs.map(async (slug) => {
+        const response = await request.get(root + '/' + locale + '/' + slug);
+        expect(response.status(), locale + '/' + slug).toBe(200);
+      }),
+    );
   }
 });
 
@@ -404,44 +429,57 @@ for (const slug of [
   'ultimate-tic-tac-toe',
   'four-in-a-row',
   'reversi',
+  'mancala',
+  'checkers',
+  'nine-mens-morris',
+  'sea-battle',
+  'schulte-table',
+  'backgammon',
+  'sea-battle-solitaire',
+  'sequence-memory',
 ]) {
-  test(`${slug} fits and exits fullscreen on all locale pages at 320px`, async ({ page }) => {
-    const pageErrors: string[] = [];
-    let activeLocale = '';
-    page.on('pageerror', (error) => pageErrors.push(`${activeLocale}: ${error.message}`));
-    page.on('console', (message) => {
-      if (message.type() === 'error') pageErrors.push(`${activeLocale}: ${message.text()}`);
+  // Two halves, so that a slow machine has time for every language.
+  for (const half of [0, 1]) {
+    test(`${slug} fits and exits fullscreen on all locale pages at 320px, part ${half + 1}`, async ({
+      page,
+    }) => {
+      const pageErrors: string[] = [];
+      let activeLocale = '';
+      page.on('pageerror', (error) => pageErrors.push(`${activeLocale}: ${error.message}`));
+      page.on('console', (message) => {
+        if (message.type() === 'error') pageErrors.push(`${activeLocale}: ${message.text()}`);
+      });
+      await page.setViewportSize({ width: 320, height: 640 });
+      for (const locale of locales.filter((_, index) => index % 2 === half)) {
+        activeLocale = locale.id;
+        const prefix = locale.urlPrefix ? `/${locale.urlPrefix}` : '';
+        await open(page, `${prefix}/${slug}`);
+        expect(
+          await page.evaluate(() => document.documentElement.scrollWidth),
+          `${locale.id} normal layout overflows at 320px`,
+        ).toBeLessThanOrEqual(320);
+        const fullScreenButton = page.locator('[data-fullscreen-toggle]');
+        const box = await fullScreenButton.boundingBox();
+        expect(box?.width, `${locale.id} fullscreen target is narrow`).toBeGreaterThanOrEqual(44);
+        expect(box?.height, `${locale.id} fullscreen target is short`).toBeGreaterThanOrEqual(44);
+        await fullScreenButton.click();
+        await expect(fullScreenButton, `${locale.id} fullscreen did not activate`).toHaveAttribute(
+          'aria-pressed',
+          'true',
+        );
+        expect(
+          await page.evaluate(() => document.documentElement.scrollWidth),
+          `${locale.id} fullscreen layout overflows at 320px`,
+        ).toBeLessThanOrEqual(320);
+        await page.keyboard.press('Escape');
+        await expect(fullScreenButton, `${locale.id} Escape did not exit fullscreen`).toHaveAttribute(
+          'aria-pressed',
+          'false',
+        );
+      }
+      expect(pageErrors).toEqual([]);
     });
-    await page.setViewportSize({ width: 320, height: 640 });
-    for (const locale of locales) {
-      activeLocale = locale.id;
-      const prefix = locale.urlPrefix ? `/${locale.urlPrefix}` : '';
-      await open(page, `${prefix}/${slug}`);
-      expect(
-        await page.evaluate(() => document.documentElement.scrollWidth),
-        `${locale.id} normal layout overflows at 320px`,
-      ).toBeLessThanOrEqual(320);
-      const fullScreenButton = page.locator('[data-fullscreen-toggle]');
-      const box = await fullScreenButton.boundingBox();
-      expect(box?.width, `${locale.id} fullscreen target is narrow`).toBeGreaterThanOrEqual(44);
-      expect(box?.height, `${locale.id} fullscreen target is short`).toBeGreaterThanOrEqual(44);
-      await fullScreenButton.click();
-      await expect(fullScreenButton, `${locale.id} fullscreen did not activate`).toHaveAttribute(
-        'aria-pressed',
-        'true',
-      );
-      expect(
-        await page.evaluate(() => document.documentElement.scrollWidth),
-        `${locale.id} fullscreen layout overflows at 320px`,
-      ).toBeLessThanOrEqual(320);
-      await page.keyboard.press('Escape');
-      await expect(fullScreenButton, `${locale.id} Escape did not exit fullscreen`).toHaveAttribute(
-        'aria-pressed',
-        'false',
-      );
-    }
-    expect(pageErrors).toEqual([]);
-  });
+  }
 }
 
 test('Dots and Boxes completes a full round and resets its local board', async ({ page }) => {
@@ -675,6 +713,91 @@ test('Word Group Maker shares an answer-in-link puzzle and solves it in a fresh 
   }
 });
 
+for (const path of ['/word-group-maker', '/tr/word-group-maker', '/ar/word-group-maker']) {
+  test(`a ready word puzzle at ${path} can be played, shared and replaced`, async ({ page }) => {
+    const requests: string[] = [];
+    const pageErrors: string[] = [];
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
+    });
+    await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+    page.on('pageerror', (error) => pageErrors.push(error.message));
+    page.on('request', (request) => requests.push(request.url()));
+    const state = async () =>
+      JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    await page.setViewportSize({ width: 320, height: 640 });
+    await open(page, path);
+    await page.locator('.word-play-ready').click();
+    await expect(page.locator('.word-tile')).toHaveCount(16);
+    const firstWords = (await state()).words.map(({ text }: { text: string }) => text);
+    expect(await state()).not.toHaveProperty('answers');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+
+    const pack = JSON.parse(
+      readFileSync(
+        `src/apps/word-group-maker/word-packs/${path.split('/').length > 2 ? path.split('/')[1] : 'en'}.json`,
+        'utf8',
+      ),
+    );
+    const candidates = [...(pack.puzzles ?? []), pack.groups];
+    const solution = candidates
+      .map((groups: { words: string[] }[]) =>
+        groups
+          .map(({ words }) => words.filter((word) => firstWords.includes(word)))
+          .filter((words) => words.length === 4),
+      )
+      .find((groups) => groups.length === 4)!;
+    for (const words of solution) {
+      for (const word of words) {
+        await page.locator('.word-tile').getByText(word, { exact: true }).click();
+      }
+      await page.locator('.word-check').click();
+    }
+    expect((await state()).status).toBe('won');
+    const actions = page.locator('.word-finish-actions button');
+    await actions.nth(1).click();
+    await expect(page.locator('.word-notice')).toBeVisible();
+    const link = await page.evaluate(() => navigator.clipboard.readText());
+    expect(new URL(link).hash).toMatch(/^#p=v1\./);
+
+    await actions.nth(0).click();
+    await expect(page.locator('.word-tile')).toHaveCount(16);
+    expect((await state()).words.map(({ text }: { text: string }) => text)).not.toEqual(firstWords);
+    await page.locator('.word-make-own').click();
+    await expect(page.locator('.word-group-input')).toHaveCount(4);
+    expect(requests.every((url) => !url.includes('p=v1.'))).toBe(true);
+
+    await page.goto('about:blank');
+    await page.goto(link);
+    await expect(page.locator('.word-tile')).toHaveCount(16);
+    expect((await state()).words.map(({ text }: { text: string }) => text)).toEqual(firstWords);
+    expect(pageErrors).toEqual([]);
+  });
+}
+
+test('ready puzzle words stay whole at 320px and a draft survives a ready puzzle', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await open(page, '/word-group-maker');
+  await page.locator('.word-group-input input').first().fill('My group');
+  for (let round = 0; round < 10; round++) {
+    await page.locator('.word-play-ready').click();
+    await expect(page.locator('.word-tile')).toHaveCount(16);
+    const broken = await page.locator('.word-tile').evaluateAll((tiles) =>
+      tiles
+        .filter((tile) => {
+          const range = document.createRange();
+          range.selectNodeContents(tile);
+          const lines = new Set([...range.getClientRects()].map(({ top }) => Math.round(top)));
+          return !/[\s-]/.test(tile.textContent) && lines.size > 1;
+        })
+        .map((tile) => tile.textContent),
+    );
+    expect(broken).toEqual([]);
+    await page.locator('.word-make-own').click();
+    await expect(page.locator('.word-group-input input').first()).toHaveValue('My group');
+  }
+});
+
 test('Word Group Maker first input is visible on a narrow phone screen', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
   await open(page, '/word-group-maker');
@@ -862,8 +985,9 @@ test('Secret Word Party keeps each word private until its player reveals it', as
 });
 
 for (const { path, pairCount } of [
-  { path: '/fi/secret-word-party', pairCount: 4 },
+  { path: '/eu/secret-word-party', pairCount: 4 },
   { path: '/de/secret-word-party', pairCount: 24 },
+  { path: '/ta/secret-word-party', pairCount: 24 },
 ]) {
   test(`Secret Word Party plays all ${pairCount} pairs of ${path} before one returns`, async ({
     page,
@@ -885,6 +1009,16 @@ for (const { path, pairCount } of [
             return left >= 0 && right <= innerWidth && element.scrollWidth <= element.clientWidth + 1;
           }),
         ).toBe(true);
+        // A word breaks only at a space, never in the middle.
+        expect(
+          await word.evaluate((element) => {
+            const range = document.createRange();
+            range.selectNodeContents(element);
+            const lines = new Set([...range.getClientRects()].map(({ top }) => Math.round(top)));
+            return lines.size - (element.textContent ?? '').split(/[\s-]+/).length;
+          }),
+          await word.innerText(),
+        ).toBeLessThanOrEqual(0);
         await page.locator('.secret-handoff button').click();
       }
       await page.locator('.secret-discussion .secret-primary').click();
@@ -898,6 +1032,65 @@ for (const { path, pairCount } of [
     expect(played[pairCount]).not.toBe(played[pairCount - 1]);
   });
 }
+
+for (const path of ['/secret-word-party', '/ar/secret-word-party', '/ta/secret-word-party']) {
+  test(`the imposter is told on ${path} in hint and no-word rounds only`, async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 640 });
+    await open(page, path);
+    await page.locator('.secret-player-count button').first().click();
+    const modes = page.locator('.secret-modes button');
+    await expect(modes).toHaveCount(3);
+    await expect(modes.first()).toHaveAttribute('aria-pressed', 'true');
+    for (const [index, mode] of ['similar', 'hint', 'none'].entries()) {
+      await modes.nth(index).click();
+      await expect(modes.nth(index)).toHaveAttribute('aria-pressed', 'true');
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+      expect(
+        await modes.evaluateAll((buttons) => buttons.every((b) => b.scrollWidth <= b.clientWidth + 1)),
+      ).toBe(true);
+      const start = page.locator('.secret-setup .secret-primary');
+      expect((await modes.nth(index).boundingBox())!.height).toBeGreaterThanOrEqual(44);
+      await start.click();
+      let told = 0;
+      let hint = '';
+      for (let player = 0; player < 3; player++) {
+        await page.locator('.secret-handoff button').click();
+        const card = page.locator('.secret-told');
+        if (await card.count()) {
+          told++;
+          await expect(card.locator('b')).toHaveCount(mode === 'hint' ? 1 : 0);
+          if (mode === 'hint') hint = await card.locator('b').innerText();
+        }
+        expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+        await page.locator('.secret-handoff button').click();
+      }
+      expect(told, mode).toBe(mode === 'similar' ? 0 : 1);
+      await page.locator('.secret-discussion .secret-primary').click();
+      await expect(page.locator('.secret-undercover')).toHaveCount(1);
+      await expect(page.locator('.secret-result-card b')).toHaveCount(mode === 'none' ? 2 : 3);
+      const others = page.locator('.secret-result-card:not(.secret-undercover) b');
+      expect(new Set(await others.allInnerTexts()).size).toBe(1);
+      if (mode === 'hint') {
+        expect(await others.first().innerText()).not.toBe(hint);
+        await expect(page.locator('.secret-undercover b')).toContainText(hint);
+      }
+      await page.locator('.secret-results .secret-secondary').click();
+      // The choice stays for the next round.
+      await expect(modes.nth(index)).toHaveAttribute('aria-pressed', 'true');
+    }
+  });
+}
+
+test('Secret Word Party deals to twelve players and no more', async ({ page }) => {
+  await open(page, '/secret-word-party');
+  const plus = page.locator('.secret-player-count button').last();
+  for (let count = 4; count < 12; count++) await plus.click();
+  await expect(plus).toBeDisabled();
+  await page.locator('.secret-setup .secret-primary').click();
+  for (let step = 0; step < 24; step++) await page.locator('.secret-handoff button').click();
+  await page.locator('.secret-discussion .secret-primary').click();
+  await expect(page.locator('.secret-result-card')).toHaveCount(12);
+});
 
 test('Secret Word Party still plays when the extra word pack cannot be downloaded', async ({ page }) => {
   let blockedPacks = 0;
@@ -1006,6 +1199,14 @@ for (const slug of [
   'ultimate-tic-tac-toe',
   'four-in-a-row',
   'reversi',
+  'mancala',
+  'checkers',
+  'nine-mens-morris',
+  'sea-battle',
+  'schulte-table',
+  'backgammon',
+  'sea-battle-solitaire',
+  'sequence-memory',
 ]) {
   test(`${slug} fits fullscreen at phone, tablet and desktop widths`, async ({ page }) => {
     const errors: string[] = [];
@@ -1051,7 +1252,7 @@ for (const slug of [
   });
 }
 
-test('all ten games accept phone touch input', async ({ browser }) => {
+test('all seventeen games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
     baseURL: localOrigin,
     viewport: { width: 320, height: 640 },
@@ -1138,6 +1339,62 @@ test('all ten games accept phone touch input', async ({ browser }) => {
     await page.locator('[data-cell="19"]').tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state.moves[0]).toBe(19);
+
+    await open(page, '/mancala');
+    await page.locator('[data-cell="2"]').tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.moves[0]).toBe(2);
+
+    await open(page, '/checkers');
+    await page.locator('[data-cell="40"]').tap();
+    await page.locator('[data-cell="33"]').tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.moves[0]).toBe(40 * 64 + 33);
+
+    await open(page, '/nine-mens-morris');
+    await page.locator('[data-cell="9"]').tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.moves[0]).toBe(9);
+
+    await open(page, '/sea-battle');
+    await page.getByRole('button', { name: 'Start', exact: true }).tap();
+    await page.locator('[data-cell="55"]').tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.shots[0]).toBe(1);
+
+    await open(page, '/schulte-table');
+    await page.getByRole('button', { name: 'Start', exact: true }).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    await page.locator(`[data-square="${state.steps.indexOf(0)}"]`).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state).toMatchObject({ found: 1, misses: 0 });
+
+    await open(page, '/backgammon');
+    await page.getByRole('button', { name: 'One phone', exact: true }).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    const from = Math.floor(state.steps[0] / 10);
+    await page.locator(`[data-place="${state.turn === 1 ? from : 25 - from}"]`).tap();
+    // A checker with one way to go has moved already.
+    const target = page.locator('.backgammon-board .is-target').first();
+    if (await target.count()) await target.tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.moves.length).toBeGreaterThan(0);
+
+    await open(page, '/sea-battle-solitaire');
+    const before = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    const open0 = before.marks.indexOf('0');
+    await page.locator(`[data-square="${open0}"]`).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.marks[open0]).toBe('2');
+
+    await open(page, '/sequence-memory');
+    await page.getByRole('button', { name: 'Start', exact: true }).tap();
+    await page.evaluate(() => window.advanceTime?.(5_000));
+    await expect(page.locator('[data-pane="0"]')).toHaveAttribute('aria-disabled', 'false');
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    await page.locator(`[data-pane="${state.steps[0]}"]`).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state).toMatchObject({ mode: 'watching', score: 1 });
     expect(errors).toEqual([]);
   } finally {
     await context.close();

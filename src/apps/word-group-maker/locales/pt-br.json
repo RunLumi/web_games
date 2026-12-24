@@ -1,14 +1,14 @@
 {
-  "name": "Quebra-cabeça de grupos de palavras",
+  "name": "Jogo de grupos de palavras",
   "categoryName": "Quebra-cabeça de grupos de palavras",
-  "title": "Quebra-cabeça de grupos de palavras | Criar link",
-  "summary": "Crie quatro grupos de palavras e compartilhe o link do desafio.",
-  "description": "Crie quatro grupos de palavras e compartilhe o link do desafio. O link contém as palavras e as quatro respostas. Quem tiver o link poderá vê-las.",
-  "keywords": "Quebra-cabeça de grupos de palavras",
+  "title": "Jogo de grupos de palavras: desafio diário ou crie o seu",
+  "summary": "Separe 16 palavras em quatro grupos ou crie um jogo com as suas palavras.",
+  "description": "Separe 16 palavras em quatro grupos de quatro. Jogue um desafio novo por dia e mantenha sua sequência, ou crie um com as suas palavras. Sem conta.",
+  "keywords": "jogo de grupos de palavras, jogo diário de agrupar palavras, 4 grupos de 4 palavras, criar jogo de palavras",
   "steps": [
-    "Crie quatro grupos com quatro palavras relacionadas em cada um.",
-    "Compartilhe o link. As respostas estão nele.",
-    "Escolha quatro palavras relacionadas e confira o grupo."
+    "Jogue o desafio do dia ou outro já pronto, ou crie um com as suas palavras.",
+    "Escolha quatro palavras relacionadas e confira o grupo. Quatro erros encerram a rodada.",
+    "Envie um desafio por link. O link inclui as respostas."
   ],
   "example": "Um grupo pode ter quatro nomes de animais.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Resultado",
     "resultShared": "O link do desafio está pronto para compartilhar.",
     "shareUnavailable": "Não é possível compartilhar neste navegador.",
-    "gameName": "Quebra-cabeça de grupos de palavras",
-    "summary": "Crie quatro grupos de palavras e compartilhe o link do desafio.",
+    "gameName": "Jogo de grupos de palavras",
+    "summary": "Separe 16 palavras em quatro grupos ou crie um jogo com as suas palavras.",
     "groupLabel": "Grupo",
     "wordsLabel": "Palavras",
     "createLink": "Criar link",
@@ -43,10 +43,13 @@
     "mistakes": "Erros",
     "solved": "Resolvido",
     "invalidPuzzle": "Dê um título a cada grupo e inclua quatro palavras diferentes.",
-    "stepCreate": "Crie quatro grupos com quatro palavras relacionadas em cada um.",
-    "stepShare": "Compartilhe o link. As respostas estão nele.",
-    "stepSolve": "Escolha quatro palavras relacionadas e confira o grupo.",
+    "stepCreate": "Jogue o desafio do dia ou outro já pronto, ou crie um com as suas palavras.",
+    "stepShare": "Envie um desafio por link. O link inclui as respostas.",
+    "stepSolve": "Escolha quatro palavras relacionadas e confira o grupo. Quatro erros encerram a rodada.",
     "example": "Um grupo pode ter quatro nomes de animais.",
-    "faqQuestion": "O que há no link do desafio?"
+    "faqQuestion": "O que há no link do desafio?",
+    "playReady": "Jogar um desafio",
+    "makeOwn": "Crie o seu próprio jogo",
+    "packError": "O pacote de palavras local não pôde ser carregado."
   }
 }

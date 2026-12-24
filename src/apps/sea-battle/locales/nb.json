@@ -1,0 +1,91 @@
+{
+  "name": "Senke skip",
+  "categoryName": "Spill for to",
+  "title": "Senke skip på nett | Mot maskinen eller to på én mobil",
+  "summary": "Gjem skipene dine og senk den andre flåten: mot maskinen eller en venn på samme mobil.",
+  "description": "Spill Senke skip gratis: gjem skipene dine og senk den andre flåten. Møt maskinen på tre nivåer eller del en mobil. 5 eller 10 skip, salve eller lite brett.",
+  "keywords": "senke skip, senke skip på nett, senke skip 2 spillere, senke skip mot maskinen, senke skip spill",
+  "steps": [
+    "Velg motstander: maskinen eller en venn på denne mobilen.",
+    "Skipene dine er allerede plassert. Dra et skip for å flytte det, trykk på det for å snu det, eller stokk om alle. Trykk så på Start.",
+    "Trykk på en rute i det andre havet for å skyte. Et kryss er treff, en prikk er bom. Den som først senker alle skipene, vinner."
+  ],
+  "example": "Du treffer et skip på rad 4, kolonne 5, og bommer på rad 4, kolonne 6. Skipet må fortsette mot venstre, opp eller ned fra treffet, så skyt der videre til det synker.",
+  "faqs": [
+    {
+      "q": "Hva er de fire regelsettene?",
+      "a": "5 skip: ett skudd per tur. 10 skip: treff gir et nytt skudd, og skipene berører aldri hverandre. Salve: ett skudd for hvert av skipene dine som fortsatt flyter. Lite brett: 8 × 8 ruter, 4 skip, og treff gir et nytt skudd."
+    },
+    {
+      "q": "Kan skipene ligge inntil hverandre?",
+      "a": "Med 10 skip får de ikke berøre hverandre, ikke engang i et hjørne, så rutene rundt et senket skip merkes som tomme for deg. Med de andre reglene kan de ligge inntil hverandre."
+    },
+    {
+      "q": "Hvordan spiller to på én mobil?",
+      "a": "Hver spiller plasserer skipene sine i hemmelighet. Etter hver tur trykker du på «Skjul og pass». Da viser skjermen ingen skip før den andre spilleren er klar."
+    },
+    {
+      "q": "Jukser maskinen?",
+      "a": "Nei. Den vet bare det du ville visst i dens sted: egne treff, bom og senkede skip. På Vanskelig skyter den der det fortsatt kan ligge flest skip."
+    },
+    {
+      "q": "Hva ligger i en delt utfordring?",
+      "a": "Etter en seier over maskinen kan du dele en lenke. Vennen din leter etter den samme skjulte maskinflåten og prøver å klare det med færre skudd. Lenken inneholder reglene, antall skudd og koden til flåten, aldri dine egne skip."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bare innstillingene dine og seiersrekkene mot maskinen, i denne nettleseren. Forlater du et uferdig spill etter fem eller flere egne skudd, brytes den pågående rekken."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "processedLocally": "Spillet blir på denne enheten.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "newGame": "Nytt spill",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "gameName": "Senke skip",
+    "boardLabel": "Senke skip",
+    "opponent": "Motstander",
+    "computer": "Datamaskin",
+    "onePhone": "Én telefon",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "you": "Du",
+    "streak": "Seiersrekke",
+    "best": "Rekord",
+    "rules": "Regler",
+    "start": "Start",
+    "player": "Spiller",
+    "hideAndPass": "Skjul og pass",
+    "enemySea": "Andre havet",
+    "mySea": "Mine skip",
+    "five": "5 skip",
+    "ten": "10 skip, treff skyter igjen",
+    "salvo": "5 skip, salve",
+    "small": "4 skip, lite brett",
+    "shuffle": "Stokk om",
+    "placeHint": "Dra for å flytte, trykk for å snu",
+    "fireHint": "Trykk på en rute for å skyte",
+    "hit": "Treff!",
+    "miss": "Bom",
+    "sunk": "Senket!",
+    "shots": "Skudd",
+    "shotsLeft": "Skudd igjen",
+    "target": "Skudd å slå",
+    "passTo": "Gi mobilen til:",
+    "showSea": "Vis mine skip"
+  }
+}

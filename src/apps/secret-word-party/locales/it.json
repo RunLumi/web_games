@@ -3,10 +3,10 @@
   "categoryName": "Giochi di gruppo da passare",
   "title": "Gioco dell'impostore con parole | Gratis, un solo telefono",
   "summary": "Passatevi il telefono: tutti vedono la stessa parola, l'impostore una simile.",
-  "description": "Gioco dell'impostore con parole, gratis, per 3-8 giocatori su un solo telefono. Ognuno vede in segreto la sua parola; l'impostore ne riceve una simile. Parlate, votate e scoprite chi è.",
+  "description": "Gioco dell'impostore con parole, gratis, per 3-12 giocatori su un solo telefono. Ognuno vede in segreto la sua parola; l'impostore ne riceve una simile. Parlate, votate e scoprite chi è.",
   "keywords": "gioco impostore parole, gioco impostore parole online, gioco dell'impostore gratis, gioco di parole segrete",
   "steps": [
-    "Scegli da 3 a 8 giocatori e inizia il round.",
+    "Scegli da 3 a 12 giocatori e inizia il round.",
     "Passa il telefono in modo che ogni giocatore possa vedere una parola in privato.",
     "Discuti, vota ad alta voce, poi rivela le carte."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "I giocatori hanno bisogno di telefoni separati?",
       "a": "No. L'intero round rimane su un telefono; non viene utilizzato alcun account o server."
+    },
+    {
+      "q": "Che cosa vede l'impostore?",
+      "a": "Scegliete prima di ogni round: una parola simile senza sapere di essere l'impostore, solo un indizio o nessuna parola."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Rivela i ruoli",
     "undercover": "Parola diversa",
     "pairPackError": "Impossibile caricare il pacchetto di parole locale.",
-    "stepStart": "Scegli da 3 a 8 giocatori e inizia il round.",
+    "stepStart": "Scegli da 3 a 12 giocatori e inizia il round.",
     "stepPass": "Passa il telefono in modo che ogni giocatore possa vedere una parola in privato.",
     "stepDiscuss": "Discuti, vota ad alta voce, poi rivela le carte.",
     "faqAnswer": "No. L'intero round rimane su un telefono; non viene utilizzato alcun account o server.",
     "faqQuestion": "I giocatori hanno bisogno di telefoni separati?",
     "example": "La maggior parte dei giocatori vede il tè; un giocatore vede il caffè.",
-    "start": "Inizia"
+    "start": "Inizia",
+    "imposterSees": "Che cosa vede l'impostore?",
+    "modeSimilar": "Parola simile",
+    "modeHint": "Indizio",
+    "modeNone": "Nessuna parola",
+    "imposter": "Impostore",
+    "youAreImposter": "L'impostore sei tu"
   },
   "wordPairs": [
     ["gatto", "cane"],

@@ -1,0 +1,76 @@
+{
+  "name": "Sequence Memory",
+  "categoryName": "Skill tests",
+  "title": "Sequence Memory Game | Repeat the Pattern, Challenge a Friend",
+  "summary": "Watch the lights, then repeat the growing pattern.",
+  "description": "Free sequence memory game: watch the lights and repeat the pattern, forwards or backwards. Send a friend the same sequence, or take turns on one phone.",
+  "keywords": "sequence memory game, sequence memory test, repeat the pattern game, memory light game, pattern memory game for two",
+  "steps": [
+    "Press Start and watch which panes light up, and in what order.",
+    "When the panes go dark, tap them in the same order. If you chose backwards, start with the last one.",
+    "Each time you get it right, the sequence grows by one step. One mistake ends the game."
+  ],
+  "example": "The panes light up as 3, 7, 1. Forwards you tap 3, 7, 1. Backwards you tap 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "How do two people play on one phone?",
+      "a": "Choose “Two players”. The first player taps any pane. The other repeats it and adds one more, and so on in turns. Whoever makes a mistake loses."
+    },
+    {
+      "q": "How do I challenge a friend?",
+      "a": "Finish a game and press “Share result”. The link opens the very same sequence and shows how many steps you reached."
+    },
+    {
+      "q": "What is a good score?",
+      "a": "It differs from person to person, so compare with yourself. The game keeps your longest sequence for each board, forwards and backwards."
+    },
+    {
+      "q": "How can I remember a longer sequence?",
+      "a": "Try to see it as a path across the window, or split it into groups of three or four. You can also turn on the sound: each pane has its own note."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Your longest sequences and last settings, only in this browser. Games on a friend's sequence are not saved. A shared link holds the sequence and your score, but no name."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "friend": "Friend",
+    "start": "Start",
+    "size": "Size",
+    "order": "Order",
+    "winner": "Wins:",
+    "player": "Player",
+    "processedLocally": "Your scores stay on this device unless you share a link.",
+    "gameName": "Sequence Memory",
+    "boardLabel": "Sequence Memory",
+    "steps": "Steps",
+    "watch": "Watch",
+    "repeat": "Repeat it",
+    "repeatBack": "Repeat it backwards",
+    "addOne": "Add one step",
+    "watchAgain": "Watch again",
+    "newRecord": "New best!",
+    "forward": "Forwards",
+    "backward": "Backwards",
+    "onePlayer": "One player",
+    "twoPlayers": "Two players",
+    "sound": "Sound",
+    "wrong": "Wrong",
+    "right": "Correct"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Mølle",
+  "categoryName": "Spil for to",
+  "title": "Mølle online | Mod computeren eller 2 spillere",
+  "summary": "Få tre på stribe og tag en brik: mod computeren, på én telefon eller via link.",
+  "description": "Spil mølle med 6, 9 eller 12 brikker. Spil mod computeren i tre niveauer, del én telefon, eller send dine træk til en ven som links. Ingen konto nødvendig.",
+  "keywords": "mølle, mølle online, møllespil, mølle mod computeren, morabaraba online",
+  "steps": [
+    "Vælg en modstander: computeren, en ven på denne telefon eller en ven via link.",
+    "Skiftes til at sætte jeres brikker på tomme punkter. Tre af dine brikker på stribe langs en linje danner en mølle, og for hver ny mølle må du tage en af modstanderens brikker.",
+    "Når alle brikker er sat, flytter du én brik pr. tur langs en linje til det næste tomme punkt. Du vinder, når den anden side kun har to brikker tilbage eller ikke kan flytte."
+  ],
+  "example": "Du har to brikker på samme linje, og det tredje punkt er tomt. Sæt en brik dér: det giver en mølle, og du tager en brik. Senere kan du flytte en brik ud af møllen og tilbage igen for at lave en ny mølle.",
+  "faqs": [
+    {
+      "q": "Hvilke brikker må jeg tage?",
+      "a": "Enhver brik, der ikke er en del af en mølle. Står alle modstanderens brikker i møller, må du tage en hvilken som helst af dem. Ét træk tager én brik, også selv om det danner to møller."
+    },
+    {
+      "q": "Hvad vil det sige at flyve?",
+      "a": "Med 9 eller 12 brikker må en side, der kun har tre tilbage, flytte en brik til et hvilket som helst tomt punkt. Vælg »9 brikker, uden at flyve« for at spille uden. Spillet med 6 brikker har ingen flyvning."
+    },
+    {
+      "q": "Hvad ændrer sig med 6 eller 12 brikker?",
+      "a": "Spillet med 6 brikker har et mindre bræt og er hurtigere slut. Spillet med 12 brikker har også diagonale linjer, som i Morabaraba, så der er flere måder at lave en mølle på."
+    },
+    {
+      "q": "Hvornår bliver det uafgjort?",
+      "a": "Når den samme stilling opstår tre gange, efter 50 træk af hver side, uden at en brik er taget, eller når brikkerne fylder hele brættet."
+    },
+    {
+      "q": "Hvordan spiller jeg med en ven via link?",
+      "a": "Lav dit træk, tryk på »Send træk«, og del linket. Din ven åbner det, spiller og sender et nyt link tilbage. Trækkene ligger i linket, så I behøver hverken konti eller at være online samtidig."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Kun dine indstillinger og dine sejrsstimer mod computeren, i denne browser. Forlader du et uafsluttet spil, efter at du selv har lavet fem eller flere træk, slutter den aktuelle sejrsstime."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "processedLocally": "Spillet bliver på denne enhed.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "turn": "Tur",
+    "winner": "Vinder:",
+    "draw": "Uafgjort.",
+    "newGame": "Nyt spil",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "gameName": "Mølle",
+    "boardLabel": "Møllebræt",
+    "opponent": "Modstander",
+    "computer": "Computeren",
+    "onePhone": "Én telefon",
+    "byLink": "Via link",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "undo": "Fortryd",
+    "you": "Du",
+    "friend": "Ven",
+    "sendMove": "Send træk",
+    "waiting": "Send dette træk, og vent så på din vens link.",
+    "streak": "Sejrsstime",
+    "best": "Rekord",
+    "dark": "Mørk",
+    "light": "Lys",
+    "rules": "Regler",
+    "nine": "9 brikker",
+    "grounded": "9 brikker, uden at flyve",
+    "six": "6 brikker, lille bræt",
+    "twelve": "12 brikker, med diagonaler",
+    "placeHint": "Sæt en brik på et tomt punkt",
+    "moveHint": "Flyt en brik langs en linje",
+    "flyHint": "Flyt en brik til et tomt punkt",
+    "takeHint": "Tre på stribe! Tag en brik",
+    "taken": "taget:",
+    "inHand": "Mangler at sætte"
+  }
+}

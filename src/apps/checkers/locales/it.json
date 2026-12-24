@@ -1,0 +1,83 @@
+{
+  "name": "Dama",
+  "categoryName": "Giochi per due",
+  "title": "Dama online | Contro il computer o in 2 giocatori",
+  "summary": "Gioca a dama con le regole che conosci: col computer, su un telefono o via link.",
+  "description": "Gioca a dama con le regole americane, internazionali, brasiliane, russe, spagnole o turche. Sfida il computer su tre livelli, condividete un telefono o manda le mosse a un amico via link. Non serve un account.",
+  "keywords": "dama, dama online, dama 2 giocatori, dama contro il computer, gioco della dama gratis",
+  "steps": [
+    "Scegli l’avversario: il computer, un amico su questo telefono o un amico via link.",
+    "Tocca un tuo pezzo e poi la casella dove deve andare, oppure trascinalo lì. Una pedina si muove di una casella in diagonale in avanti. Con le regole turche si muove invece di una casella dritto in avanti o di lato.",
+    "Salta un pezzo avversario fino a una casella vuota dietro di esso per toglierlo dalla damiera. Se puoi prendere un pezzo, devi farlo, e con una sola mossa puoi prenderne diversi. Un pezzo che raggiunge l’ultima riga diventa dama. Vinci quando l’avversario non ha più pezzi o non può muovere."
+  ],
+  "example": "Un pezzo avversario sta davanti al tuo e la casella dietro è vuota. Saltalo e viene tolto dalla damiera. Se lo stesso pezzo può saltare di nuovo dalla nuova casella, continua nello stesso turno.",
+  "faqs": [
+    {
+      "q": "Quali regole posso scegliere?",
+      "a": "Americane: le pedine prendono solo in avanti e le dame si muovono di una casella. Internazionali (10 × 10 caselle) e brasiliane (8 × 8): le pedine prendono anche all’indietro, le dame attraversano quante caselle vuote vogliono e devi prendere il maggior numero possibile di pezzi. Russe: come le brasiliane, ma puoi scegliere qualsiasi presa. Spagnole: le pedine prendono solo in avanti, le dame vanno lontano e devi prendere il maggior numero possibile. Turche: i pezzi si muovono in linea retta, non in diagonale."
+    },
+    {
+      "q": "Perché non posso muovere il pezzo che voglio?",
+      "a": "Quando una presa è possibile, devi farla, quindi sono evidenziati solo i pezzi che possono prendere. Con le regole internazionali, brasiliane, spagnole e turche sono permesse solo le prese che catturano più pezzi."
+    },
+    {
+      "q": "Quando la partita finisce in parità?",
+      "a": "Quando la stessa posizione si presenta tre volte, oppure dopo 40 mosse per parte in cui non è stato preso nulla e si sono mosse solo le dame. Con le regole turche è pari anche quando a ciascuno resta un solo pezzo e nessuno dei due può essere preso."
+    },
+    {
+      "q": "Come si gioca con un amico via link?",
+      "a": "Fai la tua mossa, tocca Invia mossa e condividi il link. Il tuo amico lo apre, gioca e ti rimanda un nuovo link. Le mosse viaggiano dentro il link, quindi non servono account né essere online nello stesso momento."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Solo le tue impostazioni e le serie di vittorie contro il computer, in questo browser. Abbandonare una partita non finita dopo aver fatto cinque o più mosse tue interrompe la serie in corso."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "processedLocally": "La partita resta su questo dispositivo.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "turn": "Turno",
+    "winner": "Vince:",
+    "draw": "Pareggio.",
+    "newGame": "Nuova partita",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "gameName": "Dama",
+    "boardLabel": "Damiera",
+    "opponent": "Avversario",
+    "computer": "PC",
+    "onePhone": "Un telefono",
+    "byLink": "Via link",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "undo": "Annulla",
+    "you": "Tu",
+    "friend": "Amico",
+    "sendMove": "Invia mossa",
+    "waiting": "Invia questa mossa, poi aspetta il link del tuo amico.",
+    "streak": "Serie di vittorie",
+    "best": "Record",
+    "dark": "Nero",
+    "light": "Bianco",
+    "rules": "Regole",
+    "american": "Americane",
+    "international": "Internazionali (10 × 10)",
+    "brazilian": "Brasiliane",
+    "russian": "Russe",
+    "spanish": "Spagnole",
+    "turkish": "Turche",
+    "mustCapture": "La presa è obbligatoria",
+    "king": "dama"
+  }
+}

@@ -1,0 +1,447 @@
+.morris-game {
+  --field: #f6bd4a;
+  --field-edge: #a86a0c;
+  --ink: #3a2203;
+  --day: #fffaf0;
+  --flour: #fff5dc;
+  --sack: #f7dfa9;
+  --poppy: #c2281d;
+  --leaf: #a8e05f;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  /* Rows keep their full height in full screen, where the game scrolls instead. */
+  grid-auto-rows: max-content;
+  gap: 0.625rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 2rem;
+  background: var(--flour);
+  color: var(--ink);
+}
+.morris-choice {
+  width: min(100%, 34rem);
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: 1.5rem;
+  background: #f7dfa9;
+}
+.morris-choice button {
+  min-height: 44px;
+  padding: 0.5rem 0.25rem;
+  border-radius: 1.25rem;
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 560;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.morris-choice button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--day);
+}
+.morris-choice button:not([aria-pressed='true']):hover:enabled {
+  background: #fff5dc;
+}
+/* Always two lines high, so the board stays put while the hint changes. */
+.morris-status {
+  min-height: 3.125rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: start;
+  align-items: center;
+  justify-content: center;
+  gap: 0.125rem 0.5rem;
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.125rem;
+  font-weight: 650;
+  line-height: 1.25;
+  text-align: center;
+}
+.morris-hint {
+  flex-basis: 100%;
+  color: #7a3d00;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.morris-mark {
+  display: flex;
+}
+.morris-piece {
+  flex: none;
+  width: 1.625rem;
+  aspect-ratio: 1;
+  display: block;
+  overflow: visible;
+}
+/* Grooves mark the dark side, so color is never the only cue. */
+.morris-piece.is-dark {
+  --top: #0f4c5c;
+  --edge: #06262e;
+  --detail: #9fe3ee;
+}
+.morris-piece.is-light {
+  --top: var(--day);
+  --edge: #8a5a14;
+  --detail: #8a5a14;
+}
+.morris-edge {
+  fill: var(--edge);
+}
+.morris-top {
+  fill: var(--top);
+  stroke: var(--edge);
+  stroke-width: 3;
+}
+.morris-grooves {
+  fill: none;
+  stroke: var(--detail);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.morris-eye {
+  fill: var(--detail);
+}
+.morris-score {
+  width: min(100%, 34rem);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+.morris-score > span {
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid transparent;
+  border-radius: 1.25rem;
+  background: #fff;
+  line-height: 1.2;
+}
+.morris-score > span.active {
+  border-color: var(--ink);
+}
+.morris-score > span > span:not(.morris-hand) {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.workbench .morris-score strong {
+  margin-inline-start: auto;
+  color: var(--ink);
+  font-size: 1.375rem;
+  font-variant-numeric: tabular-nums;
+}
+/* One dot for every piece that is still to be placed. */
+.morris-hand {
+  flex: 1 0 100%;
+  display: flex;
+  gap: 0.1875rem;
+}
+.morris-hand i {
+  width: 0.5rem;
+  aspect-ratio: 1;
+  border: 1.5px solid #8a5a14;
+  border-radius: 50%;
+  background: var(--day);
+}
+.morris-hand.is-dark i {
+  border-color: #0f4c5c;
+  background: #0f4c5c;
+}
+.morris-hand i.is-used {
+  border-color: #dccfae;
+  background: none;
+}
+/* Rows and columns keep their order in right-to-left languages. */
+.morris-board {
+  position: relative;
+  direction: ltr;
+  width: min(100%, 34rem);
+  aspect-ratio: 1;
+  display: grid;
+  grid-template: repeat(var(--size), minmax(0, 1fr)) / repeat(var(--size), minmax(0, 1fr));
+  border-radius: 1rem;
+  background: var(--field);
+  box-shadow: 0 6px 0 var(--field-edge);
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.morris-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.morris-lines line {
+  stroke: var(--ink);
+  stroke-width: 0.06;
+  stroke-linecap: round;
+}
+.morris-lines line.is-mill {
+  stroke: var(--poppy);
+  stroke-width: 0.2;
+}
+.morris-lines circle {
+  fill: var(--ink);
+}
+.morris-point {
+  position: relative;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  cursor: default;
+}
+.morris-point > * {
+  grid-area: 1 / 1;
+}
+.morris-point.is-movable,
+.morris-point.is-target,
+.morris-point.is-takeable {
+  cursor: pointer;
+}
+.morris-point.is-target::after {
+  content: '';
+  grid-area: 1 / 1;
+  width: 40%;
+  aspect-ratio: 1;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: var(--leaf);
+}
+.morris-point.is-target:hover::after {
+  width: 56%;
+}
+.morris-holder,
+.morris-ghost {
+  position: relative;
+  width: 84%;
+  display: block;
+  pointer-events: none;
+}
+.morris-holder .morris-piece,
+.morris-ghost .morris-piece {
+  width: 100%;
+}
+/* Pieces that can move wear a green rim inside a dark line; the chosen one is lifted. */
+.morris-point.is-movable .morris-top {
+  stroke: var(--leaf);
+  stroke-width: 9;
+}
+.morris-point.is-movable .morris-edge {
+  stroke: var(--ink);
+  stroke-width: 15;
+}
+.morris-point.is-chosen {
+  background: var(--ink);
+}
+.morris-point.is-chosen .morris-piece {
+  transform: scale(1.06);
+}
+/* A piece that may be taken carries a red ring and a cross. */
+.morris-point.is-takeable .morris-edge {
+  stroke: var(--poppy);
+  stroke-width: 18;
+}
+.morris-point.is-takeable::after {
+  content: '';
+  grid-area: 1 / 1;
+  z-index: 1;
+  width: 44%;
+  aspect-ratio: 1;
+  background: var(--poppy);
+  clip-path: polygon(
+    20% 0,
+    50% 30%,
+    80% 0,
+    100% 20%,
+    70% 50%,
+    100% 80%,
+    80% 100%,
+    50% 70%,
+    20% 100%,
+    0 80%,
+    30% 50%,
+    0 20%
+  );
+  filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff);
+}
+.morris-ghost {
+  opacity: 0.3;
+}
+.morris-point.is-last::before {
+  content: '';
+  grid-area: 1 / 1;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgb(58 34 3 / 0.28);
+}
+.morris-point:focus-visible {
+  z-index: 1;
+  outline: 3px solid var(--ink);
+  outline-offset: -2px;
+  box-shadow: inset 0 0 0 4px #fff;
+}
+.morris-holder.is-moved {
+  z-index: 2;
+  animation: morris-slide 240ms ease-out;
+}
+.morris-holder.is-placed {
+  animation: morris-drop 180ms ease-out;
+}
+@keyframes morris-slide {
+  from {
+    /* A piece is 84% of its grid cell wide. */
+    transform: translate(calc(var(--from-x) * 119.05%), calc(var(--from-y) * 119.05%));
+  }
+}
+@keyframes morris-drop {
+  from {
+    transform: scale(1.35);
+    opacity: 0.4;
+  }
+}
+.morris-actions {
+  width: min(100%, 34rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.375rem;
+}
+.morris-button {
+  min-width: 44px;
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  color: var(--ink);
+  font-weight: 600;
+}
+.morris-button:hover:enabled {
+  background: #f7dfa9;
+}
+.morris-button:active:enabled {
+  transform: translateY(1px);
+}
+.morris-main {
+  background: var(--ink);
+  color: var(--day);
+}
+.morris-main:hover:enabled {
+  background: #5e3a0b;
+}
+.morris-fullscreen {
+  padding: 0;
+}
+.workbench .morris-link {
+  width: min(100%, 34rem);
+  min-height: 44px;
+}
+.morris-notice,
+.morris-streak {
+  margin: 0;
+  color: var(--ink);
+  text-align: center;
+}
+.morris-streak {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.5rem;
+}
+.workbench .morris-streak strong {
+  color: var(--ink);
+}
+.workbench .morris-rule {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--ink);
+  cursor: pointer;
+}
+.morris-rule span {
+  flex: none;
+}
+.workbench .morris-rule select {
+  min-width: 0;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+}
+.workbench .morris-rule:has(select:disabled) {
+  opacity: 0.7;
+  cursor: default;
+}
+.morris-game:fullscreen,
+.morris-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-radius: 0;
+}
+.morris-game:fullscreen .morris-board,
+.morris-game.game-fullscreen-fallback .morris-board {
+  width: min(100%, max(19.5rem, 100dvh - 20rem));
+}
+/* On a phone the game fills its frame, so the points are as large as they can be. */
+@media (max-width: 480px) {
+  .morris-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .morris-game {
+    padding: 0.375rem 0 0.75rem;
+    border-radius: 1.5rem 1.5rem 0.75rem 0.75rem;
+  }
+  .morris-choice {
+    width: calc(100% - 0.75rem);
+  }
+  .morris-score {
+    padding-inline: 0.375rem;
+  }
+  .workbench .morris-rule {
+    max-width: 100%;
+    padding-inline: 0.75rem;
+  }
+  .morris-board {
+    border-radius: 0.5rem;
+  }
+}
+/* Long names such as "Computer" stay on one line beside the score. */
+@media (max-width: 400px) {
+  .morris-score > span {
+    gap: 0.375rem;
+    padding: 0.375rem 0.5rem;
+    font-size: 0.875rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .morris-holder.is-moved,
+  .morris-holder.is-placed {
+    animation: none;
+  }
+}

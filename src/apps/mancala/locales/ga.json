@@ -1,0 +1,75 @@
+{
+  "name": "Mancala",
+  "categoryName": "Cluichí do bheirt",
+  "title": "Mancala ar líne | In aghaidh an ríomhaire nó do bheirt",
+  "summary": "Cuir clocha timpeall an chláir: in aghaidh an ríomhaire, ar aon fhón nó trí nasc.",
+  "description": "Tóg na clocha as ceann de do phoill agus scaoil ceann ar cheann timpeall an chláir iad. Buann an té is mó clocha sa stór. Imir in aghaidh an ríomhaire ar thrí leibhéal, roinnigí fón nó seol bearta chuig cara mar naisc. Gan chuntas.",
+  "keywords": "mancala, mancala ar líne, mancala in aghaidh an ríomhaire, mancala do bheirt, mancala maidhm shneachta",
+  "steps": [
+    "Roghnaigh céile comhraic: an ríomhaire, cara ar an bhfón seo, nó cara trí nasc.",
+    "Roghnaigh ceann de do shé pholl. Titeann a chuid clocha ceann ar cheann sna chéad phoill eile, go tuathalach. Faigheann do stór féin ceann freisin, ach ní chuirtear aon chloch i stór an imreora eile. Má thiteann an chloch dheireanach i do stór, imríonn tú arís.",
+    "Má thiteann an chloch dheireanach i bpoll folamh ar do thaobh féin agus clocha sa pholl os a chomhair, téann an chloch sin agus na clocha go léir os a comhair i do stór. Nuair nach bhfuil cloch fágtha i bpoill thaobh amháin, coinníonn an taobh eile na clocha ina phoill féin. Buann an t-imreoir is mó clocha."
+  ],
+  "example": "Ag an tús bíonn ceithre chloch i ngach poll. Imir do thríú poll: titeann na clocha sa cheathrú, sa chúigiú agus sa séú poll agus ansin i do stór. Titeann an ceann deireanach i do stór, mar sin imríonn tú arís.",
+  "faqs": [
+    {
+      "q": "Cad é an chéad bheart maith?",
+      "a": "Más tusa a thosaíonn, do thríú poll: titeann an chloch dheireanach i do stór agus imríonn tú arís. Ina dhiaidh sin, lorg tuilleadh beart a chríochnaíonn i do stór, agus ansin clocha is féidir leat a ghabháil. Coinnigh súil ar do phoill lána atá os comhair poll folamh, mar d'fhéadfadh an taobh eile iad a ghabháil."
+    },
+    {
+      "q": "Cad é mód na maidhme sneachta?",
+      "a": "Má thiteann an chloch dheireanach i bpoll ina bhfuil clocha cheana, ar cheachtar taobh, tógann tú iad ar fad agus leanann tú ort. Críochnaíonn do sheal nuair a thiteann an chloch dheireanach i bpoll folamh. Má thiteann sí i do stór, imríonn tú arís. Ní thógtar aon rud as an bpoll os a chomhair."
+    },
+    {
+      "q": "An féidir liom a fheiceáil cá dtitfidh an chloch dheireanach?",
+      "a": "Is féidir. Dírigh an luch ar cheann de do phoill, nó coinnigh méar air, agus cuirfear imlíne ar an áit a gcríochnaíonn an beart. Ní dhéanann an choinneáil ach é a thaispeáint; imríonn tapáil thapa é."
+    },
+    {
+      "q": "Conas a imrím le cara trí nasc?",
+      "a": "Déan do bheart, tapáil Seol beart agus comhroinn an nasc. Osclaíonn do chara é, imríonn sé agus seolann sé nasc nua ar ais. Taistealaíonn na bearta laistigh den nasc, mar sin ní gá cuntais a bheith agaibh ná a bheith ar líne ag an am céanna."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Do shocruithe agus do shraitheanna bua in aghaidh an ríomhaire amháin, sa bhrabhsálaí seo. Má fhágann tú cluiche gan chríochnú tar éis cúig bheart nó níos mó de do chuid féin, cuirtear deireadh leis an tsraith bua reatha."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "processedLocally": "Fanann an cluiche ar an ngléas seo.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "turn": "Seal",
+    "winner": "Buaiteoir:",
+    "draw": "Comhscór.",
+    "newGame": "Cluiche nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "gameName": "Mancala",
+    "boardLabel": "Clár Mancala",
+    "opponent": "Céile comhraic",
+    "computer": "Ríomhaire",
+    "onePhone": "Aon fhón",
+    "byLink": "Trí nasc",
+    "level": "Leibhéal",
+    "easy": "Éasca",
+    "medium": "Meánach",
+    "hard": "Deacair",
+    "undo": "Cealaigh",
+    "you": "Tusa",
+    "friend": "Cara",
+    "sendMove": "Seol beart",
+    "waiting": "Seol an beart seo, ansin fan le nasc ó do chara.",
+    "streak": "Sraith bua",
+    "best": "Is fearr",
+    "player": "Imreoir",
+    "again": "beart amháin eile",
+    "avalanche": "Mód maidhme sneachta"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Kabe",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Kabe võrgus | Arvuti vastu või kahele mängijale",
+  "summary": "Mängi kabet tuttavate reeglitega: arvuti vastu, ühes telefonis või lingiga.",
+  "description": "Mängi kabet Ameerika, rahvusvaheliste, Brasiilia, Vene, Hispaania või Türgi reeglitega. Mängi arvuti vastu kolmel tasemel, jagage üht telefoni või saada käigud sõbrale linkidena. Kontot pole vaja.",
+  "keywords": "kabe, kabe võrgus, kabe arvuti vastu, kabe kahele, kabemäng netis",
+  "steps": [
+    "Vali vastane: arvuti, sõber selles telefonis või sõber lingi kaudu.",
+    "Puuduta üht oma nuppu ja siis ruutu, kuhu see peab minema, või lohista see sinna. Tavaline nupp liigub ühe ruudu võrra diagonaalis edasi. Türgi reeglite järgi liigub see hoopis ühe ruudu otse edasi või küljele.",
+    "Hüppa üle vastase nupu selle taga olevale tühjale ruudule, et see laualt maha võtta. Kui saad nuppu lüüa, pead seda tegema, ja ühe käiguga võib lüüa mitu nuppu. Viimasele reale jõudnud nupp saab tammiks. Võidad, kui vastasel pole enam nuppe või ta ei saa käia."
+  ],
+  "example": "Vastase nupp seisab sinu nupu ees ja selle taga olev ruut on tühi. Hüppa sellest üle ja see läheb laualt maha. Kui sama nupp saab uuelt ruudult jälle hüpata, jätkab see samal käigul.",
+  "faqs": [
+    {
+      "q": "Milliseid reegleid saab valida?",
+      "a": "Ameerika: tavalised nupud löövad ainult edasi ja tammid liiguvad ühe ruudu. Rahvusvahelised (10 × 10 ruutu) ja Brasiilia (8 × 8): nupud löövad ka tagasi, tammid liiguvad üle kui tahes paljude tühjade ruutude ja lüüa tuleb võimalikult palju nuppe. Vene: nagu Brasiilia, kuid valida võib ükskõik millise löögi. Hispaania: tavalised nupud löövad ainult edasi, tammid liiguvad kaugele ja lüüa tuleb võimalikult palju. Türgi: nupud liiguvad sirgjoontes, mitte diagonaalis."
+    },
+    {
+      "q": "Miks ma ei saa käia nupuga, millega tahan?",
+      "a": "Kui lüüa saab, siis tuleb lüüa, seepärast on esile tõstetud ainult need nupud, mis saavad lüüa. Rahvusvaheliste, Brasiilia, Hispaania ja Türgi reeglite järgi on lubatud ainult need löögid, mis võtavad kõige rohkem nuppe."
+    },
+    {
+      "q": "Millal jääb mäng viiki?",
+      "a": "Kui sama seis tekib kolm korda või pärast 40 käiku kummaltki poolelt, mille jooksul midagi ei löödud ja käidi ainult tammidega. Türgi reeglite järgi on viik ka siis, kui kummalgi poolel on alles üks nupp ja kumbagi ei saa lüüa."
+    },
+    {
+      "q": "Kuidas mängida sõbraga lingi kaudu?",
+      "a": "Tee oma käik, vajuta „Saada käik“ ja jaga linki. Sõber avab selle, mängib ja saadab uue lingi tagasi. Käigud liiguvad lingi sees, nii et kontosid pole vaja ega pea ka korraga võrgus olema."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu seaded ja võiduseeriad arvuti vastu, siinses brauseris. Pooleli mängust lahkumine pärast seda, kui oled teinud vähemalt viis oma käiku, lõpetab käimasoleva võiduseeria."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "turn": "Käik",
+    "winner": "Võidab:",
+    "draw": "Viik.",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "gameName": "Kabe",
+    "boardLabel": "Kabelaud",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "byLink": "Lingiga",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "undo": "Võta tagasi",
+    "you": "Sina",
+    "friend": "Sõber",
+    "sendMove": "Saada käik",
+    "waiting": "Saada see käik ja oota siis sõbra linki.",
+    "streak": "Võiduseeria",
+    "best": "Parim",
+    "dark": "Tume",
+    "light": "Hele",
+    "rules": "Reeglid",
+    "american": "Ameerika",
+    "international": "Rahvusvahelised (10 × 10)",
+    "brazilian": "Brasiilia",
+    "russian": "Vene",
+    "spanish": "Hispaania",
+    "turkish": "Türgi",
+    "mustCapture": "Pead nupu lööma",
+    "king": "tamm"
+  }
+}

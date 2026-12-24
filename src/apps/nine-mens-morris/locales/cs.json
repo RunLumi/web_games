@@ -1,0 +1,89 @@
+{
+  "name": "Mlýn",
+  "categoryName": "Hry pro dva",
+  "title": "Mlýn online | Proti počítači nebo pro dva hráče",
+  "summary": "Udělejte trojici a seberte kámen: s počítačem, na jednom telefonu nebo přes odkaz.",
+  "description": "Hrajte mlýn se 6, 9 nebo 12 kameny. Vyzvěte počítač ve třech úrovních, hrajte ve dvou na jednom telefonu nebo posílejte tahy kamarádovi jako odkazy. Bez účtu.",
+  "keywords": "mlýn, mlýn online, hra mlýn, mlýn proti počítači, morabaraba online",
+  "steps": [
+    "Vyberte soupeře: počítač, kamaráda u tohoto telefonu, nebo kamaráda přes odkaz.",
+    "Střídavě pokládejte své kameny na volné body. Tři vaše kameny v řadě na jedné linii tvoří mlýn a za každý nový mlýn smíte sebrat jeden soupeřův kámen.",
+    "Až budou všechny kameny na desce, posuňte v každém tahu jeden kámen po linii na sousední volný bod. Vyhrajete, když soupeři zbydou jen dva kameny nebo nemůže táhnout."
+  ],
+  "example": "Máte dva kameny na jedné linii a třetí bod je volný. Položte tam kámen: vznikne mlýn a vy seberete kámen. Později vytáhněte kámen z mlýna a vraťte ho zpět, a tím vytvoříte nový mlýn.",
+  "faqs": [
+    {
+      "q": "Které kameny smím sebrat?",
+      "a": "Kterýkoli kámen, který není součástí mlýna. Pokud jsou všechny soupeřovy kameny v mlýnech, smíte sebrat kterýkoli z nich. Jeden tah bere jeden kámen, i když vytvoří dva mlýny."
+    },
+    {
+      "q": "Co je skákání?",
+      "a": "Při hře s 9 nebo 12 kameny smí strana, které zbyly jen tři, přesunout kámen na kterýkoli volný bod. Chcete-li hrát bez toho, zvolte „9 kamenů, bez skákání“. Ve hře se 6 kameny se neskáče."
+    },
+    {
+      "q": "Co se změní se 6 nebo 12 kameny?",
+      "a": "Hra se 6 kameny má menší desku a skončí dříve. Hra s 12 kameny přidává úhlopříčné linie jako v Morabaraba, takže mlýn lze vytvořit více způsoby."
+    },
+    {
+      "q": "Kdy je remíza?",
+      "a": "Když se stejná pozice objeví třikrát, po 50 tazích každé strany bez sebrání kamene, nebo když kameny zaplní celou desku."
+    },
+    {
+      "q": "Jak hrát s kamarádem přes odkaz?",
+      "a": "Udělejte tah, klepněte na „Poslat tah“ a sdílejte odkaz. Kamarád ho otevře, zahraje a pošle zpět nový. Tahy se přenášejí přímo v odkazu, takže nepotřebujete účty ani být online ve stejnou chvíli."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Jen vaše nastavení a série výher proti počítači, a to v tomto prohlížeči. Když opustíte nedohranou hru po pěti nebo více vlastních tazích, aktuální série výher skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "processedLocally": "Hra zůstává v tomto zařízení.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Tah",
+    "winner": "Vyhrává:",
+    "draw": "Remíza.",
+    "newGame": "Nová hra",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Mlýn",
+    "boardLabel": "Deska na mlýn",
+    "opponent": "Soupeř",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "byLink": "Přes odkaz",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "undo": "Zpět",
+    "you": "Vy",
+    "friend": "Kamarád",
+    "sendMove": "Poslat tah",
+    "waiting": "Pošlete tento tah a počkejte na kamarádův odkaz.",
+    "streak": "Série výher",
+    "best": "Rekord",
+    "dark": "Tmaví",
+    "light": "Světlí",
+    "rules": "Pravidla",
+    "nine": "9 kamenů",
+    "grounded": "9 kamenů, bez skákání",
+    "six": "6 kamenů, malá deska",
+    "twelve": "12 kamenů, s úhlopříčkami",
+    "placeHint": "Položte kámen na volný bod",
+    "moveHint": "Posuňte kámen po linii",
+    "flyHint": "Přesuňte kámen na libovolný volný bod",
+    "takeHint": "Tři v řadě! Seberte kámen",
+    "taken": "sebráno:",
+    "inHand": "Zbývá položit"
+  }
+}

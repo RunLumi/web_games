@@ -3,10 +3,10 @@
   "categoryName": "Permainan parti dan giliran berganti",
   "title": "Permainan impostor kata | Percuma, satu telefon sahaja",
   "summary": "Edarkan satu telefon: semua melihat kata yang sama, kecuali impostor yang melihat kata serupa.",
-  "description": "Permainan impostor kata percuma untuk 3 hingga 8 pemain dengan satu telefon. Setiap orang melihat kata secara rahsia; impostor mendapat kata serupa. Bincang, undi, kemudian dedahkan kad.",
+  "description": "Permainan impostor kata percuma untuk 3 hingga 12 pemain dengan satu telefon. Setiap orang melihat kata secara rahsia; impostor mendapat kata serupa. Bincang, undi, kemudian dedahkan kad.",
   "keywords": "permainan impostor kata, permainan kata rahsia, permainan parti satu telefon",
   "steps": [
-    "Pilih 3 hingga 8 pemain dan mulakan pusingan.",
+    "Pilih 3 hingga 12 pemain dan mulakan pusingan.",
     "Serahkan telefon supaya setiap pemain boleh melihat satu perkataan secara peribadi.",
     "Berbincang, mengundi dengan kuat, kemudian mendedahkan kad."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Adakah pemain memerlukan telefon berasingan?",
       "a": "Tidak. Seluruh pusingan kekal pada satu telefon; tiada akaun atau pelayan digunakan."
+    },
+    {
+      "q": "Apa yang impostor nampak?",
+      "a": "Anda semua memilih sebelum setiap pusingan: kata serupa tanpa diberitahu, petunjuk sahaja, atau tiada kata langsung."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Mendedahkan peranan",
     "undercover": "Perkataan yang berbeza",
     "pairPackError": "Pek perkataan tempatan tidak dapat dimuatkan.",
-    "stepStart": "Pilih 3 hingga 8 pemain dan mulakan pusingan.",
+    "stepStart": "Pilih 3 hingga 12 pemain dan mulakan pusingan.",
     "stepPass": "Serahkan telefon supaya setiap pemain boleh melihat satu perkataan secara peribadi.",
     "stepDiscuss": "Berbincang, mengundi dengan kuat, kemudian mendedahkan kad.",
     "faqAnswer": "Tidak. Seluruh pusingan kekal pada satu telefon; tiada akaun atau pelayan digunakan.",
     "faqQuestion": "Adakah pemain memerlukan telefon berasingan?",
     "example": "Kebanyakan pemain melihat teh; seorang pemain melihat kopi.",
-    "start": "Mula"
+    "start": "Mula",
+    "imposterSees": "Apa yang impostor nampak?",
+    "modeSimilar": "Kata serupa",
+    "modeHint": "Petunjuk",
+    "modeNone": "Tiada kata",
+    "imposter": "Si impostor",
+    "youAreImposter": "Andalah impostor"
   },
   "wordPairs": [
     ["kucing", "anjing"],

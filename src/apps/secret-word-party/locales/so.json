@@ -3,10 +3,10 @@
   "categoryName": "Ciyaaraha xafladda iyo is-dhaafsiga",
   "title": "Ciyaarta xafladda erayada qarsoon | Hal telefoon",
   "summary": "Hal telefoon is dhaafiya: ciyaartoyda badankood hal eray ayay helaan, qof kalena eray la xiriira.",
-  "description": "Dooro 3 ilaa 8 ciyaartoy, dabadeed bilow wareegga. Telefoonka is dhaafiya si qof walba eraygiisa si gaar ah u arko. Wada hadla oo cod ku codeeya, ka dibna kaararka muujiya.",
+  "description": "Dooro 3 ilaa 12 ciyaartoy, dabadeed bilow wareegga. Telefoonka is dhaafiya si qof walba eraygiisa si gaar ah u arko. Wada hadla oo cod ku codeeya, ka dibna kaararka muujiya.",
   "keywords": "Ciyaarta xafladda erayada qarsoon, Hal telefoon is dhaafiya: ciyaartoyda badankood hal eray ayay helaan, qof kalena eray la xiriira.",
   "steps": [
-    "Dooro 3 ilaa 8 ciyaartoy, dabadeed bilow wareegga.",
+    "Dooro 3 ilaa 12 ciyaartoy, dabadeed bilow wareegga.",
     "Telefoonka is dhaafiya si qof walba eraygiisa si gaar ah u arko.",
     "Wada hadla oo cod ku codeeya, ka dibna kaararka muujiya."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Ciyaaryahan kastaa ma u baahan yahay telefoon u gaar ah?",
       "a": "Maya. Wareegga oo dhan hal telefoon ayaa lagu ciyaaraa; akoon ama server looma baahna."
+    },
+    {
+      "q": "Muxuu arkaa khaa'inku?",
+      "a": "Waxaad doorataan wareeg kasta ka hor: eray u eg isaga oo aan loo sheegin, tilmaan keliya, ama eray la'aan gebi ahaanba."
     }
   ],
   "ui": {
@@ -38,12 +42,18 @@
     "revealRoles": "Soo bandhig doorarka",
     "undercover": "Eray kale",
     "pairPackError": "Xirmada erayada maxalliga ah lama furi karin.",
-    "stepStart": "Dooro 3 ilaa 8 ciyaartoy, dabadeed bilow wareegga.",
+    "stepStart": "Dooro 3 ilaa 12 ciyaartoy, dabadeed bilow wareegga.",
     "stepPass": "Telefoonka is dhaafiya si qof walba eraygiisa si gaar ah u arko.",
     "stepDiscuss": "Wada hadla oo cod ku codeeya, ka dibna kaararka muujiya.",
     "faqAnswer": "Maya. Wareegga oo dhan hal telefoon ayaa lagu ciyaaraa; akoon ama server looma baahna.",
     "faqQuestion": "Ciyaaryahan kastaa ma u baahan yahay telefoon u gaar ah?",
-    "example": "Ciyaartoyda badankood waxay arkaan bisad; qof ayaa arka ey."
+    "example": "Ciyaartoyda badankood waxay arkaan bisad; qof ayaa arka ey.",
+    "imposterSees": "Muxuu arkaa khaa'inku?",
+    "modeSimilar": "Eray u eg",
+    "modeHint": "Tilmaan",
+    "modeNone": "Eray la'aan",
+    "imposter": "Khaa'in",
+    "youAreImposter": "Adigaa khaa'inka ah"
   },
   "wordPairs": [
     ["bisad", "ey"],

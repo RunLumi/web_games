@@ -1,14 +1,14 @@
 {
-  "name": "Câu đố ghép nhóm từ",
+  "name": "Trò chơi ghép nhóm từ",
   "categoryName": "Thử thách từ ngữ",
-  "title": "Câu đố ghép nhóm từ | Tạo câu đố 4×4 và chia sẻ qua liên kết",
-  "summary": "Tạo bốn nhóm từ rồi chia sẻ một liên kết câu đố.",
-  "description": "Tạo câu đố ghép nhóm từ 4×4 bằng những từ bạn chọn. Chia sẻ một liên kết để bạn bè giải. Liên kết chứa các từ và cả bốn đáp án, ai có liên kết đều có thể xem.",
-  "keywords": "tạo câu đố nhóm từ, trò chơi ghép từ 4×4, chia sẻ câu đố từ",
+  "title": "Trò chơi ghép nhóm từ: chơi trực tuyến hoặc tự tạo",
+  "summary": "Xếp 16 từ thành bốn nhóm, hoặc tạo câu đố từ những từ của bạn.",
+  "description": "Xếp 16 từ lẫn lộn thành bốn nhóm bốn từ. Chơi câu đố có sẵn trực tuyến không cần tài khoản, hoặc tạo bằng từ của bạn và gửi qua liên kết.",
+  "keywords": "trò chơi ghép nhóm từ, game phân loại từ online, trò chơi 16 từ chia 4 nhóm, tự tạo câu đố từ",
   "steps": [
-    "Tạo bốn nhóm, mỗi nhóm có bốn từ liên quan.",
-    "Tạo rồi chia sẻ liên kết. Liên kết có cả đáp án.",
-    "Chọn bốn từ liên quan và kiểm tra nhóm."
+    "Chơi một câu đố có sẵn hoặc tự tạo bằng từ của bạn.",
+    "Chọn bốn từ liên quan rồi kiểm tra nhóm. Sai bốn lần là hết ván.",
+    "Gửi câu đố bằng liên kết. Liên kết có chứa đáp án."
   ],
   "example": "Mèo, chó, chim và cá tạo thành một nhóm.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Câu đố",
     "resultShared": "Liên kết đã sẵn sàng chia sẻ.",
     "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
-    "gameName": "Trò chơi ghép nhóm từ tự tạo",
-    "summary": "Tạo bốn nhóm từ rồi chia sẻ một liên kết câu đố.",
+    "gameName": "Trò chơi ghép nhóm từ",
+    "summary": "Xếp 16 từ thành bốn nhóm, hoặc tạo câu đố từ những từ của bạn.",
     "groupLabel": "Nhóm",
     "wordsLabel": "Từ",
     "createLink": "Tạo liên kết",
@@ -43,10 +43,13 @@
     "mistakes": "Lượt sai",
     "solved": "Đã giải",
     "invalidPuzzle": "Mỗi nhóm cần có tiêu đề và bốn từ khác nhau.",
-    "stepCreate": "Tạo bốn nhóm, mỗi nhóm có bốn từ liên quan.",
-    "stepShare": "Chia sẻ liên kết. Liên kết có cả đáp án.",
-    "stepSolve": "Chọn bốn từ liên quan rồi kiểm tra nhóm.",
+    "stepCreate": "Chơi một câu đố có sẵn hoặc tự tạo bằng từ của bạn.",
+    "stepShare": "Gửi câu đố bằng liên kết. Liên kết có chứa đáp án.",
+    "stepSolve": "Chọn bốn từ liên quan rồi kiểm tra nhóm. Sai bốn lần là hết ván.",
     "example": "Mèo, chó, chim và cá tạo thành một nhóm.",
-    "faqQuestion": "Liên kết câu đố chứa gì?"
+    "faqQuestion": "Liên kết câu đố chứa gì?",
+    "playReady": "Chơi ngay",
+    "makeOwn": "Tự tạo câu đố",
+    "packError": "Không thể tải bộ từ trên thiết bị."
   }
 }

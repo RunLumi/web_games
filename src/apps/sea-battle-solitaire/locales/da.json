@@ -1,0 +1,86 @@
+{
+  "name": "Sænke slagskibe solitaire",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Sænke slagskibe solitaire | Bimaru online, ny hver dag",
+  "summary": "Find den skjulte flåde ud fra tallene ved siden af havet.",
+  "description": "Spil Sænke slagskibe solitaire (Bimaru) gratis: find skibene med logik. 6×6, 8×8 eller 10×10, tre niveauer, dagens opgave og hints med forklaring.",
+  "keywords": "sænke slagskibe solitaire, bimaru, bimaru online, sænke slagskibe alene, daglig bimaru, logikopgave med skibe",
+  "steps": [
+    "Tallet ved hver række og over hver kolonne viser, hvor mange af felterne der rummer en del af et skib. Skibene rører aldrig hinanden, heller ikke i hjørnerne.",
+    "Tryk på et felt for skib, tryk igen for vand. Træk for at markere flere felter. Tryk på et tal for at fylde resten af linjen med vand.",
+    "Find alle skibene på listen under havet. Sidder du fast? Et hint viser det næste træk og hvorfor."
+  ],
+  "example": "En række viser 0, så alle dens felter er vand. En kolonne viser 3, og kun tre af dens felter er stadig åbne, så alle tre er skibe.",
+  "faqs": [
+    {
+      "q": "Er det det samme som Bimaru?",
+      "a": "Ja. Opgaven har flere navne, blandt andet Bimaru, Yubotu og skibsopgave. Reglerne er de samme: én skjult flåde og tal for rækkerne og kolonnerne."
+    },
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Hver opgave har præcis én løsning, og logik alene fører dertil. På Svær skal du sommetider tænke et par træk frem: Hvad ville der ske, hvis dette felt var vand?"
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "En opgave på 8 × 8, som er ens for alle og skifter ved midnat. Den er let mandag og tirsdag, mellem til og med fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvordan udfordrer jeg en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave og viser din tid, og hvor mange hints du brugte. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Dine bedste tider uden hints, dine dage i træk, dagens opgave og dine seneste indstillinger, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "undo": "Fortryd",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "gameName": "Sænke slagskibe solitaire",
+    "boardLabel": "Sænke slagskibe solitaire",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Udfyld",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "tapHint": "Tryk for skib, tryk igen for vand.",
+    "fleet": "Skibe at finde",
+    "ship": "skib",
+    "water": "vand",
+    "empty": "tom",
+    "row": "Række",
+    "column": "Kolonne",
+    "whyFull": "Linjen har allerede alle sine skibsfelter. Resten er vand.",
+    "whyNeed": "Alle åbne felter i denne linje må være skibe.",
+    "whyCorner": "Skibene rører aldrig hinanden, heller ikke i hjørnerne.",
+    "whyShape": "Formen på dette stykke viser, hvad der ligger ved siden af.",
+    "whyFleet": "De manglende skibe giver ikke andet valg her.",
+    "whyTry": "Enhver anden markering her bryder reglerne et par træk senere.",
+    "whyWrong": "Denne markering er forkert."
+  }
+}

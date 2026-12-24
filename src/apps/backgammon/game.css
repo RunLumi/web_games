@@ -1,0 +1,506 @@
+.backgammon-game {
+  --plum: #3a1c3f;
+  --field: #f7ead0;
+  --saffron: #e5a03a;
+  --teal: #2b7f7b;
+  --ivory: #fffaf0;
+  --gold: #ffd34e;
+  --point: clamp(1.9rem, 4.6dvh, 2.5rem);
+  --checker: min(var(--point) - 3px, 7.6vw);
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  /* Rows keep their full height in full screen, where the game scrolls instead. */
+  grid-auto-rows: max-content;
+  gap: 0.625rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: radial-gradient(circle at 50% -10%, #7c3d5f, #4a2347 60%);
+  color: var(--ivory);
+}
+.backgammon-choice {
+  width: min(100%, 32rem);
+  min-width: 0;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: 1.5rem;
+  background: rgb(0 0 0 / 0.28);
+}
+.backgammon-choice button {
+  min-height: 44px;
+  padding: 0.375rem 0.5rem;
+  border-radius: 1.25rem;
+  color: var(--ivory);
+  font-size: 0.9375rem;
+  font-weight: 560;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.backgammon-choice button[aria-pressed='true'] {
+  background: var(--ivory);
+  color: var(--plum);
+}
+.backgammon-choice button:not([aria-pressed='true']):hover {
+  background: rgb(255 255 255 / 0.14);
+}
+.backgammon-game :is(button, select):focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+/* Always two lines high, so the board stays put while the words change. */
+.workbench .backgammon-status {
+  min-height: 3.125rem;
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  margin: 0;
+  color: var(--ivory);
+  font-size: 1.125rem;
+  font-weight: 650;
+  line-height: 1.3;
+  text-align: center;
+}
+.backgammon-news {
+  color: #f3d9b0;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.backgammon-mark {
+  width: 1rem;
+  height: 1rem;
+  display: inline-block;
+  margin-inline-end: 0.375rem;
+  border-radius: 50%;
+  vertical-align: -0.125rem;
+}
+.workbench :is(.backgammon-dare, .backgammon-race, .backgammon-streak, .backgammon-notice) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  color: var(--ivory);
+  text-align: center;
+}
+.workbench .backgammon-dare {
+  gap: 0.375rem;
+  padding: 0.25rem 0.875rem;
+  border: 2px solid var(--gold);
+  border-radius: 1.25rem;
+}
+.workbench .backgammon-game strong {
+  color: var(--ivory);
+}
+.backgammon-table {
+  width: min(100%, 30rem);
+  display: grid;
+  gap: 0.5rem;
+}
+/*
+ * On a phone the board is turned on its side: every point is a row half a screen wide instead of a
+ * strip 24 px wide. Points keep their places in right-to-left languages.
+ */
+.backgammon-board {
+  direction: ltr;
+  width: 100%;
+  display: grid;
+  grid-template: repeat(6, var(--point)) 2.625rem repeat(6, var(--point)) 2.75rem / repeat(
+      2,
+      minmax(0, 1fr)
+    );
+  border: 0.3125rem solid #24102a;
+  border-radius: 0.875rem;
+  background: var(--field);
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.backgammon-board button {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  touch-action: manipulation;
+  cursor: default;
+}
+.backgammon-board :is(.is-source, .is-target) {
+  cursor: pointer;
+}
+.backgammon-point {
+  grid-area: var(--phone-row) / var(--phone-column);
+  display: flex;
+  align-items: center;
+  color: var(--plum);
+}
+.backgammon-point.is-near {
+  flex-direction: row-reverse;
+}
+/* The inlaid point itself. */
+.backgammon-point::before {
+  content: '';
+  position: absolute;
+  inset: 2px 6% 2px 0;
+  background: var(--saffron);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.backgammon-point.is-near::before {
+  inset: 2px 0 2px 6%;
+  clip-path: polygon(100% 0, 0 50%, 100% 100%);
+}
+.backgammon-point.is-even::before {
+  background: var(--teal);
+}
+.backgammon-number {
+  position: relative;
+  flex: none;
+  /* Two digits fit even in a font that draws a full box for each. */
+  width: 1.375rem;
+  font-size: 0.625rem;
+  font-weight: 700;
+  text-align: center;
+}
+.is-even .backgammon-number {
+  color: #fff;
+}
+.backgammon-stack {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+.is-near .backgammon-stack {
+  flex-direction: row-reverse;
+}
+.backgammon-checker {
+  flex: none;
+  width: var(--checker);
+  height: var(--checker);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 0.875rem;
+  font-weight: 750;
+}
+/* The two sides differ by their rings as well as by color. */
+.backgammon-game .side-1:is(.backgammon-checker, .backgammon-mark) {
+  background: var(--ivory);
+  box-shadow:
+    inset 0 0 0 2px #8d6a3c,
+    0 1px 2px rgb(0 0 0 / 0.4);
+  color: var(--plum);
+}
+.backgammon-game .side-2:is(.backgammon-checker, .backgammon-mark) {
+  background: radial-gradient(circle, #5d2a5f 0 34%, #ffe3b3 36% 46%, #3a1c3f 48%);
+  box-shadow:
+    inset 0 0 0 2px #1d0c22,
+    0 1px 2px rgb(0 0 0 / 0.4);
+  color: #fff;
+}
+.backgammon-checker.side-2:not(:empty) {
+  background: #3a1c3f;
+}
+.is-source .backgammon-stack .backgammon-checker:last-child {
+  outline: 2.5px solid #1767d2;
+  outline-offset: -1px;
+}
+.backgammon-board .is-picked .backgammon-stack .backgammon-checker:last-child {
+  outline: 4px solid #1767d2;
+}
+.backgammon-board .is-target {
+  background: #ffe37a;
+  box-shadow: inset 0 0 0 3px #1767d2;
+}
+.backgammon-point.is-target::after {
+  content: '';
+  position: relative;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin: 0 0.375rem;
+  border-radius: 50%;
+  background: #1767d2;
+}
+.backgammon-board button:focus-visible {
+  z-index: 2;
+  outline: 3px solid #c2185b;
+  outline-offset: -3px;
+}
+.is-last .backgammon-stack .backgammon-checker:last-child {
+  animation: backgammon-land 220ms ease-out;
+}
+.is-last:not(.is-source, .is-target) .backgammon-stack .backgammon-checker:last-child {
+  outline: 2.5px dashed #c2185b;
+  outline-offset: -1px;
+}
+@keyframes backgammon-land {
+  from {
+    transform: scale(1.35);
+    opacity: 0.2;
+  }
+}
+.backgammon-bar {
+  grid-area: 7 / 1 / auto / span 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: #24102a;
+}
+.backgammon-board .backgammon-bar {
+  padding: 0 0.75rem;
+}
+.backgammon-off {
+  grid-area: 14 / 1 / auto / span 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  background: #24102a;
+  color: var(--ivory);
+  font-weight: 700;
+}
+.backgammon-tray {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0 0.625rem;
+}
+.backgammon-tray.side-1 {
+  flex-direction: row-reverse;
+}
+.backgammon-tray i {
+  display: flex;
+  gap: 1px;
+}
+.backgammon-tray b {
+  width: 0.375rem;
+  height: 1.375rem;
+  border-radius: 2px;
+  background: var(--ivory);
+}
+.backgammon-tray.side-2 b {
+  background: #9c5a9a;
+  box-shadow: inset 0 0 0 1px #ffe3b3;
+}
+.backgammon-off.is-target {
+  color: var(--plum);
+}
+.backgammon-off.is-target .backgammon-tray b {
+  background: var(--plum);
+}
+.backgammon-hand {
+  min-height: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.backgammon-dice {
+  min-width: 5rem;
+  display: flex;
+  gap: 0.25rem;
+}
+.backgammon-dice svg {
+  width: 2.25rem;
+  height: 2.25rem;
+  animation: backgammon-roll 260ms ease-out;
+}
+.backgammon-dice svg:nth-child(3),
+.backgammon-dice svg:nth-child(4),
+.backgammon-dice:has(svg:nth-child(3)) svg {
+  width: 1.625rem;
+  height: 1.625rem;
+}
+.backgammon-dice rect {
+  fill: var(--ivory);
+}
+.backgammon-dice circle {
+  fill: var(--plum);
+}
+.backgammon-dice.side-2 rect {
+  fill: #24102a;
+  stroke: #ffe3b3;
+  stroke-width: 2;
+}
+.backgammon-dice.side-2 circle {
+  fill: #ffe3b3;
+}
+.backgammon-dice .is-used {
+  opacity: 0.35;
+}
+@keyframes backgammon-roll {
+  from {
+    transform: rotate(-120deg) scale(0.6);
+  }
+}
+.backgammon-actions {
+  width: min(100%, 32rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.backgammon-button {
+  min-width: 46px;
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 1.5rem;
+  background: rgb(255 255 255 / 0.16);
+  color: var(--ivory);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.backgammon-button:hover {
+  background: rgb(255 255 255 / 0.26);
+}
+.backgammon-button:active {
+  transform: translateY(1px);
+}
+.backgammon-button[aria-disabled='true'] {
+  background: rgb(255 255 255 / 0.07);
+  color: #cdb4c8;
+  cursor: default;
+}
+.backgammon-main,
+.backgammon-main:hover {
+  background: var(--gold);
+  color: var(--plum);
+}
+.backgammon-icon {
+  padding: 0;
+}
+.workbench .backgammon-turns {
+  margin: 0;
+  color: var(--ivory);
+}
+.workbench .backgammon-rule {
+  max-width: 100%;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--ivory);
+}
+.backgammon-rule span {
+  flex: none;
+}
+.workbench .backgammon-rule select {
+  min-width: 0;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-radius: 1.25rem;
+  background: var(--ivory);
+  color: var(--plum);
+  font: inherit;
+  font-weight: 600;
+}
+.backgammon-game:fullscreen,
+.backgammon-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-radius: 0;
+}
+/* The usual board, lying flat, where there is room for twelve points side by side. */
+@media (min-width: 700px) {
+  .backgammon-game {
+    --checker: clamp(1.75rem, 4.6vw, 2.625rem);
+  }
+  .backgammon-table {
+    width: min(100%, 50rem);
+  }
+  .backgammon-board {
+    grid-template:
+      repeat(2, calc(var(--checker) * 5.6 + 1.25rem)) / repeat(6, minmax(0, 1fr)) 3.25rem repeat(
+        6,
+        minmax(0, 1fr)
+      )
+      4rem;
+  }
+  .backgammon-point {
+    grid-area: var(--wide-row) / var(--wide-column);
+    flex-direction: column;
+  }
+  .backgammon-point.is-near {
+    flex-direction: column-reverse;
+  }
+  .backgammon-point::before {
+    inset: 0 2px 8%;
+    clip-path: polygon(0 0, 50% 100%, 100% 0);
+  }
+  .backgammon-point.is-near::before {
+    inset: 8% 2px 0;
+    clip-path: polygon(0 100%, 50% 0, 100% 100%);
+  }
+  .backgammon-number {
+    width: auto;
+    font-size: 0.75rem;
+    line-height: 1.25rem;
+  }
+  .backgammon-stack {
+    flex-direction: column;
+  }
+  .is-near .backgammon-stack {
+    flex-direction: column-reverse;
+  }
+  .backgammon-point.is-target::after {
+    margin: 0.375rem 0;
+  }
+  .backgammon-bar {
+    grid-area: 1 / 7 / span 2 / auto;
+    flex-direction: column;
+  }
+  .backgammon-board .backgammon-bar {
+    padding: 0.75rem 0;
+  }
+  .backgammon-off {
+    grid-area: 1 / 14 / span 2 / auto;
+    grid-template: repeat(2, minmax(0, 1fr)) / 1fr;
+  }
+  .backgammon-tray {
+    height: 100%;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 0.625rem 0;
+  }
+  .backgammon-tray.side-1 {
+    flex-direction: column-reverse;
+  }
+  .backgammon-tray i {
+    flex-direction: column;
+  }
+  .backgammon-tray b {
+    width: 2rem;
+    height: 0.5rem;
+  }
+}
+@media (max-width: 480px) {
+  .backgammon-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .backgammon-game {
+    padding: 0.5rem 0.25rem 0.75rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .backgammon-dice svg,
+  .is-last .backgammon-stack .backgammon-checker:last-child {
+    animation: none;
+  }
+}

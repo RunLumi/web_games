@@ -1,0 +1,83 @@
+{
+  "name": "Dama",
+  "categoryName": "Igre za dvoje",
+  "title": "Dama online | Protiv računala ili udvoje",
+  "summary": "Igraj damu po pravilima koja znaš: s računalom, na jednom mobitelu ili poveznicom.",
+  "description": "Dama po američkim, međunarodnim, brazilskim, ruskim, španjolskim ili turskim pravilima. Igraj protiv računala na tri razine, udvoje na jednom mobitelu ili šalji poteze prijatelju poveznicama. Račun nije potreban.",
+  "keywords": "dama, dama online, igra dama, dama za dvoje, dama protiv računala",
+  "steps": [
+    "Odaberi protivnika: računalo, prijatelja na ovom telefonu ili prijatelja preko poveznice.",
+    "Dodirni svoju figuru, a zatim polje na koje treba ići, ili je povuci onamo. Obična figura pomiče se jedno polje dijagonalno naprijed. Po turskim pravilima umjesto toga ide jedno polje ravno naprijed ili u stranu.",
+    "Preskoči protivničku figuru na prazno polje iza nje kako bi je skinuo s ploče. Ako možeš jesti, moraš, a u jednom potezu možeš pojesti više figura. Figura koja stigne do zadnjeg reda postaje dama. Pobjeđuješ kad protivnik ostane bez figura ili ne može igrati."
+  ],
+  "example": "Ispred tvoje figure stoji protivnička, a polje iza nje je prazno. Preskoči je i ona se skida s ploče. Ako ista figura s novog polja može opet preskočiti, nastavlja u istom potezu.",
+  "faqs": [
+    {
+      "q": "Koja pravila mogu odabrati?",
+      "a": "Američka: obične figure jedu samo naprijed, a dame se pomiču jedno polje. Međunarodna (10 × 10 polja) i brazilska (8 × 8): figure jedu i unatrag, dame prelaze bilo koji broj praznih polja i moraš pojesti što više figura. Ruska: kao brazilska, ali možeš odabrati bilo koje jedenje. Španjolska: obične figure jedu samo naprijed, dame idu daleko i moraš pojesti što više. Turska: figure se kreću ravnim linijama, a ne dijagonalno."
+    },
+    {
+      "q": "Zašto ne mogu pomaknuti figuru koju želim?",
+      "a": "Kad je jedenje moguće, moraš jesti, pa su obrubljene samo figure koje to mogu. Po međunarodnim, brazilskim, španjolskim i turskim pravilima dopuštena su samo jedenja kojima se uzima najviše figura."
+    },
+    {
+      "q": "Kada je partija neriješena?",
+      "a": "Kad se ista pozicija pojavi tri puta ili nakon 40 poteza svake strane u kojima ništa nije pojedeno i micale su se samo dame. Po turskim pravilima neriješeno je i kad svakoj strani ostane po jedna figura i nijedna se ne može pojesti."
+    },
+    {
+      "q": "Kako igrati s prijateljem preko poveznice?",
+      "a": "Odigraj potez, dodirni Pošalji potez i podijeli poveznicu. Prijatelj je otvori, odigra i pošalje ti novu. Potezi putuju unutar poveznice, pa vam ne trebaju računi ni da budete na mreži u isto vrijeme."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Samo tvoje postavke i nizove pobjeda protiv računala, u ovom pregledniku. Ako napustiš nedovršenu igru nakon pet ili više vlastitih poteza, trenutni niz pobjeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobjeđuje:",
+    "draw": "Neriješeno.",
+    "newGame": "Nova igra",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "gameName": "Dama",
+    "boardLabel": "Ploča za damu",
+    "opponent": "Protivnik",
+    "computer": "Računalo",
+    "onePhone": "Jedan mobitel",
+    "byLink": "Poveznicom",
+    "level": "Razina",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "undo": "Poništi",
+    "you": "Ti",
+    "friend": "Prijatelj",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošalji ovaj potez, a zatim pričekaj prijateljevu poveznicu.",
+    "streak": "Niz pobjeda",
+    "best": "Najbolji",
+    "dark": "Crni",
+    "light": "Bijeli",
+    "rules": "Pravila",
+    "american": "američka",
+    "international": "međunarodna (10 × 10)",
+    "brazilian": "brazilska",
+    "russian": "ruska",
+    "spanish": "španjolska",
+    "turkish": "turska",
+    "mustCapture": "Moraš pojesti figuru",
+    "king": "dama"
+  }
+}

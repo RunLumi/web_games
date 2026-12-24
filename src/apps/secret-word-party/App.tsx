@@ -1,10 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import {
   IconArrowsMaximize,
   IconArrowsMinimize,
   IconCards,
   IconEye,
   IconEyeOff,
+  IconMasksTheater,
   IconMessageCircle,
   IconRefresh,
   IconUsers,
@@ -15,14 +16,19 @@ import { useEarlyTaps } from '../../lib/game/early-taps';
 import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { widestPart } from '../../lib/game/word-size';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import {
   createDeal,
   getPlayerCard,
+  imposterModes,
+  MAX_PLAYERS,
+  MIN_PLAYERS,
   recordPlayedPair,
   revealDeal,
   type Deal,
+  type ImposterMode,
   type PlayerCard,
   type WordPair,
 } from './rules';
@@ -36,6 +42,11 @@ declare global {
 }
 
 type Screen = 'setup' | 'handoff' | 'private' | 'discussion' | 'revealed';
+const modeLabels: Record<ImposterMode, string> = {
+  similar: 'modeSimilar',
+  hint: 'modeHint',
+  none: 'modeNone',
+};
 type WordPack = { default: { wordPairs: WordPair[] } };
 
 const wordPackLoaders = import.meta.glob<WordPack>('./locales/*.json');
@@ -70,6 +81,7 @@ export default function App({
   useEarlyTaps();
   const [screen, setScreen] = useState<Screen>('setup');
   const [playerCount, setPlayerCount] = useState(4);
+  const [imposterMode, setImposterMode] = useState<ImposterMode>('similar');
   const [deal, setDeal] = useState<Deal | null>(null);
   const [playerIndex, setPlayerIndex] = useState(0);
   const [privateCard, setPrivateCard] = useState<PlayerCard | null>(null);
@@ -80,6 +92,7 @@ export default function App({
   const stateRef = useRef({
     screen,
     playerCount,
+    imposterMode,
     deal,
     playerIndex,
     privateCard,
@@ -130,6 +143,7 @@ export default function App({
     stateRef.current = {
       screen,
       playerCount,
+      imposterMode,
       deal,
       playerIndex,
       privateCard,
@@ -145,6 +159,7 @@ export default function App({
       return JSON.stringify({
         mode: current.screen,
         playerCount: current.playerCount,
+        imposterMode: current.imposterMode,
         currentPlayerNumber:
           current.screen === 'handoff' || current.screen === 'private' ? current.playerIndex + 1 : null,
         privateWord: current.screen === 'private' ? current.privateCard?.word : undefined,
@@ -157,14 +172,20 @@ export default function App({
       delete window.render_game_to_text;
       delete window.advanceTime;
     };
-  }, [screen, playerCount, deal, playerIndex, privateCard, wordPairs, fullScreen.active]);
+  }, [screen, playerCount, imposterMode, deal, playerIndex, privateCard, wordPairs, fullScreen.active]);
 
   function startRound() {
     if (wordPairs.length === 0) {
       setPairError(true);
       return;
     }
-    const nextDeal = createDeal(newSeed(), playerCount, wordPairs.length, playedPairsRef.current);
+    const nextDeal = createDeal(
+      newSeed(),
+      playerCount,
+      wordPairs.length,
+      playedPairsRef.current,
+      imposterMode,
+    );
     playedPairsRef.current = recordPlayedPair(
       playedPairsRef.current,
       nextDeal.pairIndex,
@@ -207,6 +228,9 @@ export default function App({
     setScreen('setup');
   }
 
+  // In a round with a similar word the player must not learn that they are the odd one out.
+  const isToldRole = privateCard?.role === 'undercover' && deal?.imposterMode !== 'similar';
+
   return (
     <section
       ref={fullScreen.ref}
@@ -240,7 +264,7 @@ export default function App({
           <div className="secret-hero-icon" aria-hidden="true">
             <IconEyeOff size={34} stroke={1.7} />
           </div>
-          <h2>{ui.summary}</h2>
+          <h2>{imposterMode === 'similar' ? ui.summary : ui.stepStart}</h2>
           <div
             className="secret-player-count"
             role="group"
@@ -250,8 +274,8 @@ export default function App({
             <button
               type="button"
               aria-label={`${ui.player} −`}
-              disabled={playerCount <= 3}
-              onClick={() => setPlayerCount((count) => Math.max(3, count - 1))}
+              disabled={playerCount <= MIN_PLAYERS}
+              onClick={() => setPlayerCount((count) => Math.max(MIN_PLAYERS, count - 1))}
             >
               −
             </button>
@@ -262,12 +286,25 @@ export default function App({
             <button
               type="button"
               aria-label={`${ui.player} +`}
-              disabled={playerCount >= 8}
-              onClick={() => setPlayerCount((count) => Math.min(8, count + 1))}
+              disabled={playerCount >= MAX_PLAYERS}
+              onClick={() => setPlayerCount((count) => Math.min(MAX_PLAYERS, count + 1))}
             >
               +
             </button>
           </div>
+          <fieldset className="secret-modes" data-early-tap="repeat">
+            <legend>{ui.imposterSees}</legend>
+            {imposterModes.map((mode) => (
+              <button
+                key={mode}
+                type="button"
+                aria-pressed={imposterMode === mode}
+                onClick={() => setImposterMode(mode)}
+              >
+                {ui[modeLabels[mode]]}
+              </button>
+            ))}
+          </fieldset>
           <button
             className="secret-primary"
             type="button"
@@ -296,10 +333,24 @@ export default function App({
           onReveal={revealCurrentWord}
           onHide={hideAndPass}
         >
-          <div className="secret-private-card">
-            <IconEye size={22} aria-hidden="true" />
-            <strong>{privateCard?.word}</strong>
-          </div>
+          {isToldRole ? (
+            <div className="secret-private-card secret-told">
+              <IconMasksTheater size={22} aria-hidden="true" />
+              <strong>{ui.youAreImposter}</strong>
+              {privateCard?.word && (
+                <p>
+                  {ui.modeHint}: <b>{privateCard.word}</b>
+                </p>
+              )}
+            </div>
+          ) : (
+            <div className="secret-private-card">
+              <IconEye size={22} aria-hidden="true" />
+              <strong style={{ '--letters': widestPart(privateCard?.word ?? '') } as CSSProperties}>
+                {privateCard?.word}
+              </strong>
+            </div>
+          )}
         </PassAndPlay>
       )}
 
@@ -332,9 +383,16 @@ export default function App({
                   <strong>
                     {ui.player} {number.format(card.playerNumber)}
                   </strong>
-                  {card.role === 'undercover' && <span>{ui.undercover}</span>}
+                  {card.role === 'undercover' && (
+                    <span>{deal.imposterMode === 'similar' ? ui.undercover : ui.imposter}</span>
+                  )}
                 </div>
-                <b>{card.word}</b>
+                {card.word && (
+                  <b>
+                    {card.role === 'undercover' && deal.imposterMode === 'hint' && `${ui.modeHint}: `}
+                    {card.word}
+                  </b>
+                )}
                 {card.role === 'undercover' && <IconX size={20} aria-hidden="true" />}
               </article>
             ))}

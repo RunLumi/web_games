@@ -1,0 +1,89 @@
+{
+  "name": "Malom",
+  "categoryName": "Kétszemélyes játékok",
+  "title": "Malom online | A gép ellen vagy két játékosnak",
+  "summary": "Rakj ki hármat egy sorban, és vegyél le egy bábut: gép ellen, egy telefonon vagy linkkel.",
+  "description": "Malomozz 6, 9 vagy 12 bábuval. Játssz a gép ellen három szinten, osszatok meg egy telefont, vagy küldd el a lépéseidet egy barátnak linkként. Nem kell fiók.",
+  "keywords": "malom, malom online, malom játék, malom gép ellen, morabaraba online",
+  "steps": [
+    "Válassz ellenfelet: a gépet, egy barátot ezen a telefonon, vagy egy barátot linken keresztül.",
+    "Felváltva tegyétek a bábuitokat üres pontokra. Három saját bábu egy sorban, egy vonal mentén malmot alkot, és minden új malom után levehetsz egyet az ellenfél bábui közül.",
+    "Ha minden bábu a táblán van, körönként egy bábut léptess egy vonal mentén a szomszédos üres pontra. Akkor nyersz, ha a másik félnek csak két bábuja marad, vagy nem tud lépni."
+  ],
+  "example": "Két bábud van egy vonalon, a harmadik pont pedig üres. Tegyél oda egy bábut: ez malom, és leveszel egy bábut. Később lépj ki egy bábuval a malomból, majd vissza, hogy új malmot alkoss.",
+  "faqs": [
+    {
+      "q": "Melyik bábut vehetem le?",
+      "a": "Bármelyiket, amelyik nem része malomnak. Ha az ellenfél minden bábuja malomban áll, bármelyiket leveheted. Egy lépéssel egy bábu vehető le, akkor is, ha két malom jön létre."
+    },
+    {
+      "q": "Mi az az ugrálás?",
+      "a": "9 vagy 12 bábus játékban az a fél, amelyiknek már csak három bábuja van, bármelyik üres pontra áttehet egyet. Ha enélkül játszanál, válaszd a „9 bábu, ugrálás nélkül” lehetőséget. A 6 bábus játékban nincs ugrálás."
+    },
+    {
+      "q": "Mi változik 6 vagy 12 bábuval?",
+      "a": "A 6 bábus játék kisebb táblán zajlik, és hamarabb véget ér. A 12 bábus játékban átlós vonalak is vannak, mint a Morabarabában, így többféleképpen lehet malmot alkotni."
+    },
+    {
+      "q": "Mikor döntetlen a játék?",
+      "a": "Ha ugyanaz az állás háromszor előfordul, ha mindkét fél 50 lépést tesz bábu levétele nélkül, vagy ha a bábuk betöltik az egész táblát."
+    },
+    {
+      "q": "Hogyan játszhatok egy baráttal linken keresztül?",
+      "a": "Lépj, koppints a Lépés küldése gombra, és oszd meg a linket. A barátod megnyitja, lép, és visszaküld egy új linket. A lépések a linkben utaznak, így nem kell fiók, és nem kell egyszerre online lennetek."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Csak a beállításaidat és a gép elleni győzelmi szériáidat, ebben a böngészőben. Ha legalább öt saját lépés után otthagysz egy befejezetlen játékot, az aktuális győzelmi széria véget ér."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "processedLocally": "A játék ezen az eszközön marad.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "turn": "Kör",
+    "winner": "Nyertes:",
+    "draw": "Döntetlen.",
+    "newGame": "Új játék",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "gameName": "Malom",
+    "boardLabel": "Malomtábla",
+    "opponent": "Ellenfél",
+    "computer": "Gép",
+    "onePhone": "Egy telefon",
+    "byLink": "Linkkel",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "undo": "Visszavonás",
+    "you": "Te",
+    "friend": "Barát",
+    "sendMove": "Lépés küldése",
+    "waiting": "Küldd el ezt a lépést, majd várd a barátod linkjét.",
+    "streak": "Győzelmi széria",
+    "best": "Legjobb",
+    "dark": "Sötét",
+    "light": "Világos",
+    "rules": "Szabályok",
+    "nine": "9 bábu",
+    "grounded": "9 bábu, ugrálás nélkül",
+    "six": "6 bábu, kis tábla",
+    "twelve": "12 bábu, átlókkal",
+    "placeHint": "Tegyél egy bábut egy üres pontra",
+    "moveHint": "Léptess egy bábut egy vonal mentén",
+    "flyHint": "Tegyél át egy bábut bármely üres pontra",
+    "takeHint": "Malom! Vegyél le egy bábut",
+    "taken": "levéve:",
+    "inHand": "Még lerakandó"
+  }
+}

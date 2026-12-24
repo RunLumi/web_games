@@ -1,14 +1,14 @@
 {
-  "name": "Puzzle me grupe fjalësh të krijuar vetë",
+  "name": "Lojë me grupe fjalësh",
   "categoryName": "Puzzle me grupe fjalësh të krijuar vetë",
-  "title": "Puzzle me grupe fjalësh të krijuar vetë | Krijo lidhjen",
-  "summary": "Krijo katër grupe fjalësh dhe ndaj lidhjen e puzzle-it.",
-  "description": "Krijo katër grupe fjalësh dhe ndaj lidhjen e puzzle-it. Lidhja përmban fjalët dhe të katër përgjigjet. Kushdo që e ka lidhjen mund t’i shohë.",
-  "keywords": "Puzzle me grupe fjalësh të krijuar vetë",
+  "title": "Lojë me grupe fjalësh: luaj online ose krijo tënden",
+  "summary": "Ndaji 16 fjalë në katër grupe ose krijo një lojë me fjalët e tua.",
+  "description": "Ndaji 16 fjalë të përziera në katër grupe me nga katër. Luaj online një lojë të gatshme pa llogari ose krijo tënden me fjalët e tua dhe dërgoje me lidhje.",
+  "keywords": "lojë me grupe fjalësh, renditje fjalësh online, 4 grupe me 4 fjalë, krijo lojën tënde me fjalë",
   "steps": [
-    "Krijo katër grupe me nga katër fjalë të lidhura.",
-    "Ndaje lidhjen. Përgjigjet janë brenda saj.",
-    "Zgjidh katër fjalë të lidhura dhe kontrollo grupin."
+    "Luaj një lojë të gatshme ose krijo një me fjalët e tua.",
+    "Zgjidh katër fjalë të lidhura dhe kontrollo grupin. Katër gabime e mbyllin raundin.",
+    "Dërgoje lojën me lidhje. Lidhja përfshin përgjigjet."
   ],
   "example": "Një grup mund të ketë katër emra kafshësh.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Rezultati",
     "resultShared": "Lidhja e puzzle-it është gati për t’u ndarë.",
     "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
-    "gameName": "Puzzle me grupe fjalësh të krijuar vetë",
-    "summary": "Krijo katër grupe fjalësh dhe ndaj lidhjen e puzzle-it.",
+    "gameName": "Lojë me grupe fjalësh",
+    "summary": "Ndaji 16 fjalë në katër grupe ose krijo një lojë me fjalët e tua.",
     "groupLabel": "Grupi",
     "wordsLabel": "Fjalë",
     "createLink": "Krijo lidhjen",
@@ -43,10 +43,13 @@
     "mistakes": "Gabime",
     "solved": "Zgjidhur",
     "invalidPuzzle": "Jepi çdo grupi një titull dhe katër fjalë të ndryshme.",
-    "stepCreate": "Krijo katër grupe me nga katër fjalë të lidhura.",
-    "stepShare": "Ndaje lidhjen. Përgjigjet janë brenda saj.",
-    "stepSolve": "Zgjidh katër fjalë të lidhura dhe kontrollo grupin.",
+    "stepCreate": "Luaj një lojë të gatshme ose krijo një me fjalët e tua.",
+    "stepShare": "Dërgoje lojën me lidhje. Lidhja përfshin përgjigjet.",
+    "stepSolve": "Zgjidh katër fjalë të lidhura dhe kontrollo grupin. Katër gabime e mbyllin raundin.",
     "example": "Një grup mund të ketë katër emra kafshësh.",
-    "faqQuestion": "Çfarë përmban lidhja e puzzle-it?"
+    "faqQuestion": "Çfarë përmban lidhja e puzzle-it?",
+    "playReady": "Luaj",
+    "makeOwn": "Krijo lojën tënde",
+    "packError": "Paketa lokale e fjalëve nuk mund të ngarkohej."
   }
 }

@@ -1,14 +1,14 @@
 {
-  "name": "Vlastná slovná skupinová hádanka",
+  "name": "Hra na skupiny slov",
   "categoryName": "Vlastná slovná skupinová hádanka",
-  "title": "Vlastná slovná skupinová hádanka | Vytvoriť odkaz",
-  "summary": "Vytvorte štyri skupiny slov a zdieľajte odkaz na hádanku.",
-  "description": "Vytvorte štyri skupiny slov a zdieľajte odkaz na hádanku. Odkaz obsahuje slová aj všetky štyri odpovede. Každý, kto ho má, ich môže vidieť.",
-  "keywords": "Vlastná slovná skupinová hádanka",
+  "title": "Hra na skupiny slov: hrajte online alebo si vytvorte vlastnú",
+  "summary": "Roztrieďte 16 slov do štyroch skupín alebo si vytvorte hru z vlastných slov.",
+  "description": "Roztrieďte 16 pomiešaných slov do štyroch skupín po štyroch. Zahrajte si hotovú hru online bez účtu alebo vytvorte vlastnú a pošlite ju odkazom.",
+  "keywords": "hra na skupiny slov, triedenie slov online, 4 skupiny po 4 slovách, vytvoriť vlastnú slovnú hru",
   "steps": [
-    "Vytvorte štyri skupiny po štyroch súvisiacich slovách.",
-    "Zdieľajte odkaz. Odpovede sú v ňom.",
-    "Vyberte štyri súvisiace slová a skontrolujte skupinu."
+    "Zahrajte si hotovú hru alebo si vytvorte vlastnú zo svojich slov.",
+    "Vyberte štyri súvisiace slová a skontrolujte skupinu. Po štyroch chybách sa kolo končí.",
+    "Pošlite hru odkazom. Odkaz obsahuje odpovede."
   ],
   "example": "Jednu skupinu môžu tvoriť štyri názvy zvierat.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Výsledok",
     "resultShared": "Odkaz na hádanku je pripravený na zdieľanie.",
     "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
-    "gameName": "Vlastná slovná skupinová hádanka",
-    "summary": "Vytvorte štyri skupiny slov a zdieľajte odkaz na hádanku.",
+    "gameName": "Hra na skupiny slov",
+    "summary": "Roztrieďte 16 slov do štyroch skupín alebo si vytvorte hru z vlastných slov.",
     "groupLabel": "Skupina",
     "wordsLabel": "Slová",
     "createLink": "Vytvoriť odkaz",
@@ -43,10 +43,13 @@
     "mistakes": "Chyby",
     "solved": "Vyriešené",
     "invalidPuzzle": "Každú skupinu pomenujte a pridajte štyri odlišné slová.",
-    "stepCreate": "Vytvorte štyri skupiny po štyroch súvisiacich slovách.",
-    "stepShare": "Zdieľajte odkaz. Odpovede sú v ňom.",
-    "stepSolve": "Vyberte štyri súvisiace slová a skontrolujte skupinu.",
+    "stepCreate": "Zahrajte si hotovú hru alebo si vytvorte vlastnú zo svojich slov.",
+    "stepShare": "Pošlite hru odkazom. Odkaz obsahuje odpovede.",
+    "stepSolve": "Vyberte štyri súvisiace slová a skontrolujte skupinu. Po štyroch chybách sa kolo končí.",
     "example": "Jednu skupinu môžu tvoriť štyri názvy zvierat.",
-    "faqQuestion": "Čo obsahuje odkaz na hádanku?"
+    "faqQuestion": "Čo obsahuje odkaz na hádanku?",
+    "playReady": "Hrať",
+    "makeOwn": "Vytvorte si vlastnú hru",
+    "packError": "Miestny balík slov sa nepodarilo načítať."
   }
 }

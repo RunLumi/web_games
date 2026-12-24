@@ -1,0 +1,89 @@
+{
+  "name": "Jeu du moulin",
+  "categoryName": "Jeux à deux",
+  "title": "Jeu du moulin en ligne | Contre l’ordinateur ou à 2",
+  "summary": "Alignez trois pièces et prenez-en une : contre l’ordinateur, à deux ou par lien.",
+  "description": "Jouez au jeu du moulin avec 6, 9 ou 12 pièces : trois niveaux contre l’ordinateur, à deux sur un téléphone ou par lien avec un ami. Sans compte.",
+  "keywords": "jeu du moulin, jeu du moulin en ligne, jeu du moulin à 2, jeu du moulin contre l’ordinateur, jeu de la mérelle",
+  "steps": [
+    "Choisissez un adversaire : l’ordinateur, un ami sur ce téléphone ou un ami par lien.",
+    "Posez à tour de rôle vos pièces sur des points vides. Trois de vos pièces alignées le long d’une ligne forment un moulin, et chaque nouveau moulin vous permet de prendre une pièce adverse.",
+    "Quand toutes les pièces sont posées, déplacez à chaque tour une pièce le long d’une ligne jusqu’au point vide voisin. Vous gagnez quand l’adversaire n’a plus que deux pièces ou ne peut plus jouer."
+  ],
+  "example": "Vous avez deux pièces sur une ligne et le troisième point est vide. Posez-y une pièce : cela fait un moulin et vous prenez une pièce. Plus tard, sortez une pièce du moulin puis ramenez-la pour former un nouveau moulin.",
+  "faqs": [
+    {
+      "q": "Quelles pièces puis-je prendre ?",
+      "a": "N’importe quelle pièce qui ne fait pas partie d’un moulin. Si toutes les pièces adverses sont dans des moulins, vous pouvez prendre l’une d’elles. Un coup ne prend qu’une pièce, même s’il forme deux moulins."
+    },
+    {
+      "q": "Qu’est-ce que le saut ?",
+      "a": "Avec 9 ou 12 pièces, un camp qui n’en a plus que trois peut déplacer une pièce sur n’importe quel point vide. Choisissez « 9 pièces, sans saut » pour jouer sans cette règle. La partie à 6 pièces ne permet pas le saut."
+    },
+    {
+      "q": "Qu’est-ce qui change avec 6 ou 12 pièces ?",
+      "a": "La partie à 6 pièces utilise un plateau plus petit et se termine plus vite. La partie à 12 pièces ajoute des lignes diagonales, comme au Morabaraba, ce qui offre plus de façons de former un moulin."
+    },
+    {
+      "q": "Quand la partie est-elle nulle ?",
+      "a": "Quand la même position se présente trois fois, après 50 coups de chaque camp sans qu’aucune pièce soit prise, ou quand les pièces remplissent tout le plateau."
+    },
+    {
+      "q": "Comment jouer avec un ami par lien ?",
+      "a": "Jouez votre coup, touchez Envoyer le coup et partagez le lien. Votre ami l’ouvre, joue et vous renvoie un nouveau lien. Les coups voyagent dans le lien : pas besoin de compte ni d’être connectés en même temps."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Uniquement vos réglages et vos séries de victoires contre l’ordinateur, dans ce navigateur. Quitter une partie inachevée après avoir joué cinq coups ou plus met fin à la série en cours."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "turn": "Tour",
+    "winner": "Gagne :",
+    "draw": "Égalité.",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "gameName": "Jeu du moulin",
+    "boardLabel": "Plateau du jeu du moulin",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "byLink": "Par lien",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "undo": "Annuler",
+    "you": "Vous",
+    "friend": "Ami",
+    "sendMove": "Envoyer le coup",
+    "waiting": "Envoyez ce coup, puis attendez le lien de votre ami.",
+    "streak": "Série de victoires",
+    "best": "Record",
+    "dark": "Foncés",
+    "light": "Clairs",
+    "rules": "Règles",
+    "nine": "9 pièces",
+    "grounded": "9 pièces, sans saut",
+    "six": "6 pièces, petit plateau",
+    "twelve": "12 pièces, avec diagonales",
+    "placeHint": "Posez une pièce sur un point vide",
+    "moveHint": "Déplacez une pièce le long d’une ligne",
+    "flyHint": "Déplacez une pièce sur un point vide",
+    "takeHint": "Moulin ! Prenez une pièce",
+    "taken": "prises :",
+    "inHand": "Encore à poser"
+  }
+}

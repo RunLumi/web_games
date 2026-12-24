@@ -1,0 +1,83 @@
+{
+  "name": "Dame",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Dame online | Cu calculatorul sau în doi jucători",
+  "summary": "Joacă dame cu regulile pe care le știi: cu calculatorul, pe un telefon sau prin link.",
+  "description": "Joacă dame cu reguli americane, internaționale, braziliene, rusești, spaniole sau turcești. Înfruntă calculatorul pe trei niveluri, folosiți un singur telefon sau trimite mutări unui prieten prin link. Fără cont.",
+  "keywords": "dame, joc de dame online, dame în 2, dame cu calculatorul, joc de dame gratis",
+  "steps": [
+    "Alege adversarul: calculatorul, un prieten pe acest telefon sau un prieten prin link.",
+    "Atinge una dintre piesele tale, apoi pătratul în care trebuie să ajungă, sau trage-o acolo. O piesă simplă mută un pătrat în diagonală înainte. La regulile turcești, ea mută un pătrat drept înainte sau în lateral.",
+    "Sari peste o piesă adversă într-un pătrat liber din spatele ei ca să o scoți de pe tablă. Dacă poți captura o piesă, trebuie să o faci, iar o singură mutare poate captura mai multe. O piesă care ajunge pe ultimul rând devine damă. Câștigi când adversarul nu mai are piese sau nu mai poate muta."
+  ],
+  "example": "O piesă adversă stă în fața piesei tale, iar pătratul din spatele ei este liber. Sari peste ea și iese de pe tablă. Dacă aceeași piesă poate sări din nou din noul pătrat, continuă în același rând.",
+  "faqs": [
+    {
+      "q": "Ce reguli pot alege?",
+      "a": "Americane: piesele simple capturează doar înainte, iar damele mută un singur pătrat. Internaționale (10 × 10 pătrate) și braziliene (8 × 8): piesele capturează și înapoi, damele traversează oricâte pătrate libere și trebuie să capturezi cât mai multe piese. Rusești: ca cele braziliene, dar poți alege orice captură. Spaniole: piesele simple capturează doar înainte, damele merg departe și trebuie să capturezi cât mai multe. Turcești: piesele se mișcă în linie dreaptă, nu în diagonală."
+    },
+    {
+      "q": "De ce nu pot muta piesa pe care o vreau?",
+      "a": "Când o captură este posibilă, trebuie să o faci, așa că sunt conturate doar piesele care pot captura. La regulile internaționale, braziliene, spaniole și turcești sunt permise doar capturile care iau cele mai multe piese."
+    },
+    {
+      "q": "Când este remiză?",
+      "a": "Când aceeași poziție apare de trei ori sau după 40 de mutări ale fiecărei părți în care nu s-a capturat nimic și s-au mutat doar dame. La regulile turcești este remiză și când fiecare parte mai are o singură piesă și niciuna nu poate fi capturată."
+    },
+    {
+      "q": "Cum joc cu un prieten prin link?",
+      "a": "Fă mutarea, apasă „Trimite mutarea” și distribuie linkul. Prietenul îl deschide, mută și îți trimite înapoi un link nou. Mutările circulă în link, deci nu aveți nevoie de conturi sau să fiți online în același timp."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile de victorii contra calculatorului, în acest browser. Dacă părăsești un joc neterminat după cinci sau mai multe mutări proprii, seria actuală se încheie."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "turn": "Tură",
+    "winner": "Câștigă:",
+    "draw": "Egalitate.",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "gameName": "Dame",
+    "boardLabel": "Tablă de dame",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "byLink": "Prin link",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "undo": "Anulează",
+    "you": "Tu",
+    "friend": "Prieten",
+    "sendMove": "Trimite mutarea",
+    "waiting": "Trimite mutarea, apoi așteaptă linkul prietenului.",
+    "streak": "Victorii la rând",
+    "best": "Record",
+    "dark": "Negru",
+    "light": "Alb",
+    "rules": "Reguli",
+    "american": "Americane",
+    "international": "Internaționale (10 × 10)",
+    "brazilian": "Braziliene",
+    "russian": "Rusești",
+    "spanish": "Spaniole",
+    "turkish": "Turcești",
+    "mustCapture": "Trebuie să capturezi o piesă",
+    "king": "damă"
+  }
+}

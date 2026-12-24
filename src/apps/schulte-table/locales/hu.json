@@ -1,0 +1,67 @@
+{
+  "name": "Schulte-táblázat",
+  "categoryName": "Képességtesztek",
+  "title": "Schulte-táblázat online | 3×3-tól 7×7-ig, rekordok, verseny",
+  "summary": "Keresd meg sorban az összekevert számokat, amilyen gyorsan csak tudod.",
+  "description": "Schulte-táblázat ingyen: keresd a számokat sorban, időre. 3×3-tól 7×7-ig, előre, visszafelé vagy piros-fekete. Versenyezz a rekordoddal vagy egy baráttal.",
+  "keywords": "Schulte-táblázat, Schulte táblázat játék, Schulte-táblázat online, Schulte teszt, Schulte-táblázat 5x5",
+  "steps": [
+    "Válassz méretet és sorrendet, majd nyomd meg az Indítás gombot. Az idő indul, amint megjelennek a számok.",
+    "Koppints a számokra sorban. A táblázat feletti sor mindig mutatja, melyiket kell következőnek megkeresni.",
+    "A játék elmenti a leggyorsabb próbálkozásodat. Legközelebb egy sáv mutatja a tempóját, így önmagaddal versenyzel."
+  ],
+  "example": "Egy 5 × 5-ös, 1-től 25-ig számozott táblázaton koppints az 1-re, aztán a 2-re, majd a 3-ra, bárhol vannak. Az óra a 25-nél áll meg.",
+  "faqs": [
+    {
+      "q": "Mi számít jó időnek egy 5 × 5-ös táblázaton?",
+      "a": "Emberenként nagyon eltér, ezért magadhoz mérd. A játék minden mérethez és sorrendhez megőrzi a leggyorsabb próbálkozásodat."
+    },
+    {
+      "q": "Hogyan működik a piros-fekete táblázat?",
+      "a": "Két számolás váltja egymást: a fekete 1-től felfelé halad, a piros a legnagyobb piros számtól lefelé. A 3 × 3-ason így koppintasz: fekete 1, piros 4, fekete 2, piros 3 és így tovább. Gorbov-táblázatnak is nevezik."
+    },
+    {
+      "q": "Hogyan versenyezhetek egy baráttal?",
+      "a": "Fejezz be egy táblázatot, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a táblázatot nyitja meg, és egy sáv mutatja, milyen gyors voltál az egyes lépéseknél. Azt sosem árulja el, hol van egy szám."
+    },
+    {
+      "q": "Mibe kerül egy rossz koppintás?",
+      "a": "Csak az eltelt időbe. A tévesztéseket a játék számolja, és az időd mellett mutatja."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A leggyorsabb próbálkozásodat minden mérethez és sorrendhez, valamint az utolsó beállításaidat, csak ebben a böngészőben. A barátod táblázatán elért eredmények nem mentődnek. A megosztott link a táblázatot és az egyes lépések idejét tartalmazza, nevet nem."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új játék",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "start": "Indítás",
+    "processedLocally": "Az időid ezen az eszközön maradnak, hacsak nem osztasz meg linket.",
+    "size": "Méret",
+    "order": "Sorrend",
+    "redBlack": "Piros-fekete",
+    "find": "Keresd",
+    "black": "Fekete",
+    "red": "Piros",
+    "seconds": "Másodperc",
+    "misses": "Tévesztés",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "gameName": "Schulte-táblázat",
+    "boardLabel": "Schulte-táblázat"
+  }
+}

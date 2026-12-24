@@ -22,6 +22,13 @@ test('link state round-trips Unicode JSON in a versioned URL-safe fragment', () 
   assert.deepEqual(decodeLinkState(encoded), state);
 });
 
+test('the same state gives the same link at any time', (t) => {
+  t.mock.timers.enable({ apis: ['Date'], now: 1_000_000_000_000 });
+  const first = encodeLinkState({ version: 1, moves: [3, 4] });
+  t.mock.timers.setTime(1_000_000_005_000);
+  assert.equal(encodeLinkState({ version: 1, moves: [3, 4] }), first);
+});
+
 test('link state rejects oversize JSON before compression', () => {
   assert.throws(() => encodeLinkState({ word: 'x'.repeat(MAX_LINK_STATE_BYTES) }), RangeError);
 });

@@ -6,7 +6,7 @@
   "description": "Għaddi telefon wieħed: il-biċċa l-kbira tal-plejers jiksbu kelma waħda u wieħed jieħu kelma relatata. Iddiskuti, ivvota b'leħen għoli, imbagħad ikxef il-karti.",
   "keywords": "Logħba tal-kelma sigrieta",
   "steps": [
-    "Agħżel minn 3 sa 8 plejers u ibda r-rawnd.",
+    "Agħżel minn 3 sa 12 plejers u ibda r-rawnd.",
     "Agħti t-telefon biex kull plejer ikun jista' jara kelma waħda privatament.",
     "Iddiskuti, ivvota b'leħen għoli, imbagħad ikxef il-karti."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "Il-plejers għandhom bżonn telefowns separati?",
       "a": "Le. Ir-rawnd kollu jibqa’ fuq telefon wieħed; ma jintuża l-ebda kont jew server."
+    },
+    {
+      "q": "X'jara l-impostur?",
+      "a": "Tagħżlu qabel kull rawnd: kelma simili mingħajr ma jkun jaf, ħjiel biss, jew l-ebda kelma."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Ikxef ir-rwoli",
     "undercover": "Kelma differenti",
     "pairPackError": "Il-pakkett tal-kliem lokali ma setax jitgħabba.",
-    "stepStart": "Agħżel minn 3 sa 8 plejers u ibda r-rawnd.",
+    "stepStart": "Agħżel minn 3 sa 12 plejers u ibda r-rawnd.",
     "stepPass": "Agħti t-telefon biex kull plejer ikun jista' jara kelma waħda privatament.",
     "stepDiscuss": "Iddiskuti, ivvota b'leħen għoli, imbagħad ikxef il-karti.",
     "faqAnswer": "Le. Ir-rawnd kollu jibqa’ fuq telefon wieħed; ma jintuża l-ebda kont jew server.",
     "faqQuestion": "Il-plejers għandhom bżonn telefowns separati?",
     "example": "Ħafna plejers jaraw it-te; plejer wieħed jara l-kafè.",
-    "start": "Ibda"
+    "start": "Ibda",
+    "imposterSees": "X'jara l-impostur?",
+    "modeSimilar": "Kelma simili",
+    "modeHint": "Ħjiel",
+    "modeNone": "L-ebda kelma",
+    "imposter": "Impostur",
+    "youAreImposter": "Inti l-impostur"
   },
   "wordPairs": [
     ["qattus", "kelb"],

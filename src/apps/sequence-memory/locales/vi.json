@@ -1,0 +1,76 @@
+{
+  "name": "Trò chơi nhớ thứ tự",
+  "categoryName": "Bài kiểm tra kỹ năng",
+  "title": "Trò chơi nhớ thứ tự | Lặp lại chuỗi ô sáng, thách bạn bè",
+  "summary": "Nhìn các ô sáng, rồi lặp lại chuỗi ngày một dài hơn.",
+  "description": "Trò chơi nhớ thứ tự miễn phí: nhìn các ô sáng và lặp lại, xuôi hoặc ngược. Gửi bạn bè đúng chuỗi đó, hoặc thay phiên nhau chơi trên một điện thoại.",
+  "keywords": "trò chơi nhớ thứ tự, game nhớ chuỗi ô sáng, trò chơi lặp lại theo mẫu, game nhớ đèn sáng, trò chơi trí nhớ 2 người",
+  "steps": [
+    "Bấm Bắt đầu rồi xem những ô nào sáng lên, theo thứ tự nào.",
+    "Khi các ô tắt, hãy chạm vào chúng theo đúng thứ tự đó. Nếu bạn chọn chiều ngược, hãy bắt đầu từ ô cuối cùng.",
+    "Mỗi lần bạn làm đúng, chuỗi dài thêm một bước. Chỉ một lần sai là hết ván."
+  ],
+  "example": "Các ô sáng lần lượt 3, 7, 1. Chiều xuôi, bạn chạm 3, 7, 1. Chiều ngược, bạn chạm 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Hai người chơi trên một điện thoại thế nào?",
+      "a": "Chọn “Hai người chơi”. Người thứ nhất chạm một ô bất kỳ. Người kia lặp lại rồi thêm một ô, cứ thế thay phiên nhau. Ai làm sai thì thua."
+    },
+    {
+      "q": "Làm sao để thách bạn bè?",
+      "a": "Chơi xong một ván rồi bấm “Chia sẻ kết quả”. Liên kết sẽ mở đúng chuỗi đó và cho biết bạn đã đạt bao nhiêu bước."
+    },
+    {
+      "q": "Bao nhiêu điểm là tốt?",
+      "a": "Mỗi người mỗi khác, nên hãy so với chính mình. Trò chơi lưu chuỗi dài nhất của bạn cho từng bảng, cả xuôi lẫn ngược."
+    },
+    {
+      "q": "Làm sao để nhớ được chuỗi dài hơn?",
+      "a": "Hãy thử hình dung nó như một đường đi trên ô cửa sổ, hoặc chia thành nhóm ba hay bốn. Bạn cũng có thể bật âm thanh: mỗi ô có một nốt riêng."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Các chuỗi dài nhất của bạn và cài đặt gần nhất, chỉ trong trình duyệt này. Ván chơi trên chuỗi của bạn bè không được lưu. Liên kết chia sẻ chứa chuỗi và điểm của bạn, nhưng không có tên."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "newGame": "Ván mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "you": "Bạn",
+    "best": "Kỷ lục",
+    "friend": "Bạn bè",
+    "start": "Bắt đầu",
+    "size": "Kích cỡ",
+    "order": "Thứ tự",
+    "winner": "Người thắng:",
+    "player": "Người chơi",
+    "processedLocally": "Điểm của bạn chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
+    "gameName": "Trò chơi nhớ thứ tự",
+    "boardLabel": "Trò chơi nhớ thứ tự",
+    "steps": "Số bước",
+    "watch": "Hãy nhìn",
+    "repeat": "Lặp lại",
+    "repeatBack": "Lặp lại theo chiều ngược",
+    "addOne": "Thêm một bước",
+    "watchAgain": "Xem lại",
+    "newRecord": "Kỷ lục mới!",
+    "forward": "Xuôi",
+    "backward": "Ngược",
+    "onePlayer": "Một người chơi",
+    "twoPlayers": "Hai người chơi",
+    "sound": "Âm thanh",
+    "wrong": "Sai",
+    "right": "Đúng"
+  }
+}

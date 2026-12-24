@@ -1,0 +1,91 @@
+{
+  "name": "Bataille navale",
+  "categoryName": "Jeux à deux",
+  "title": "Bataille navale en ligne | Contre l’ordi ou à 2 sur un téléphone",
+  "summary": "Cachez vos navires et coulez la flotte adverse : contre l’ordinateur ou à deux.",
+  "description": "Bataille navale gratuite : cachez vos navires et coulez la flotte adverse. Ordinateur à trois niveaux ou à deux sur un téléphone. 5 ou 10 navires, salve.",
+  "keywords": "bataille navale, bataille navale en ligne, bataille navale 2 joueurs, bataille navale contre ordinateur, jeu touché coulé",
+  "steps": [
+    "Choisissez un adversaire : l’ordinateur, ou un ami sur ce téléphone.",
+    "Vos navires sont déjà placés. Faites glisser un navire pour le déplacer, touchez-le pour le tourner, ou mélangez-les tous. Appuyez ensuite sur « Démarrer ».",
+    "Touchez une case de la mer adverse pour tirer. Une croix signale un touché, un point un tir à l’eau. Le premier qui coule tous les navires gagne."
+  ],
+  "example": "Vous touchez un navire ligne 4, colonne 5, et tirez à l’eau ligne 4, colonne 6. Le navire continue forcément à gauche, en haut ou en bas de la case touchée : tirez là ensuite jusqu’à le couler.",
+  "faqs": [
+    {
+      "q": "Quelles sont les quatre variantes de règles ?",
+      "a": "5 navires : un tir par tour. 10 navires : un touché donne un tir de plus, et les navires ne se touchent jamais. Salve : un tir pour chacun de vos navires encore à flot. Petite grille : 8 × 8 cases, 4 navires, et un touché donne un tir de plus."
+    },
+    {
+      "q": "Les navires peuvent-ils se toucher ?",
+      "a": "Avec 10 navires, ils ne doivent pas se toucher, même par un coin : les cases autour d’un navire coulé sont donc marquées vides pour vous. Avec les autres règles, ils peuvent se toucher."
+    },
+    {
+      "q": "Comment jouer à deux sur un seul téléphone ?",
+      "a": "Chaque joueur place ses navires en secret. Après chaque tour, appuyez sur « Cachez et transmettez ». L’écran ne montre alors aucun navire tant que l’autre joueur n’est pas prêt."
+    },
+    {
+      "q": "L’ordinateur triche-t-il ?",
+      "a": "Non. Il ne sait que ce que vous sauriez à sa place : ses touchés, ses tirs à l’eau et les navires qu’il a coulés. En « Difficile », il tire là où le plus de navires peuvent encore se trouver."
+    },
+    {
+      "q": "Que contient un défi partagé ?",
+      "a": "Après une victoire contre l’ordinateur, vous pouvez partager un lien. Votre ami cherche la même flotte cachée de l’ordinateur et essaie d’utiliser moins de tirs. Le lien contient les règles, votre nombre de tirs et le code de cette flotte, jamais vos propres navires."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Seulement vos réglages et vos séries de victoires contre l’ordinateur, dans ce navigateur. Quitter une partie inachevée après au moins cinq de vos tirs met fin à la série en cours."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "turn": "Tour",
+    "winner": "Gagne :",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "gameName": "Bataille navale",
+    "boardLabel": "Bataille navale",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "you": "Vous",
+    "streak": "Série de victoires",
+    "best": "Record",
+    "rules": "Règles",
+    "start": "Démarrer",
+    "player": "Joueur",
+    "hideAndPass": "Cachez et transmettez",
+    "enemySea": "Mer adverse",
+    "mySea": "Mes navires",
+    "five": "5 navires",
+    "ten": "10 navires, touché = rejouer",
+    "salvo": "5 navires, salve",
+    "small": "4 navires, petite grille",
+    "shuffle": "Mélanger",
+    "placeHint": "Glissez pour bouger, touchez pour tourner",
+    "fireHint": "Touchez une case",
+    "hit": "Touché !",
+    "miss": "À l’eau",
+    "sunk": "Coulé !",
+    "shots": "Tirs",
+    "shotsLeft": "Tirs restants",
+    "target": "Tirs à battre",
+    "passTo": "Passez le téléphone à :",
+    "showSea": "Voir mes navires"
+  }
+}

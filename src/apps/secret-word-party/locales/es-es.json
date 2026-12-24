@@ -3,10 +3,10 @@
   "categoryName": "Fiesta y juegos para pasar el móvil",
   "title": "Juego del impostor con palabras | Gratis y con un solo móvil",
   "summary": "Pasad un móvil: todos ven la misma palabra, menos el impostor, que ve una parecida.",
-  "description": "Juego del impostor con palabras, gratis y para 3 a 8 jugadores con un solo móvil. Cada uno ve su palabra en privado; el impostor recibe una parecida. Hablad, votad y descubridlo.",
+  "description": "Juego del impostor con palabras, gratis y para 3 a 12 jugadores con un solo móvil. Cada uno ve su palabra en privado; el impostor recibe una parecida. Hablad, votad y descubridlo.",
   "keywords": "juego del impostor palabras, juego del impostor online, juego del impostor gratis, juego de palabras secretas",
   "steps": [
-    "Elegid de 3 a 8 jugadores y comenzad la ronda.",
+    "Elegid de 3 a 12 jugadores y comenzad la ronda.",
     "Pasad el móvil para que cada jugador pueda ver una palabra en privado.",
     "Hablad, votad en voz alta y luego revelad las cartas."
   ],
@@ -15,6 +15,10 @@
     {
       "q": "¿Los jugadores necesitan teléfonos separados?",
       "a": "No. Toda la ronda permanece en un teléfono; no se utiliza ninguna cuenta o servidor."
+    },
+    {
+      "q": "¿Qué ve el impostor?",
+      "a": "Lo elegís antes de cada ronda: una palabra parecida sin saber que es el impostor, solo una pista o ninguna palabra."
     }
   ],
   "ui": {
@@ -37,13 +41,19 @@
     "revealRoles": "Revelar los roles",
     "undercover": "Palabra diferente",
     "pairPackError": "No se pudo cargar el paquete de palabras local.",
-    "stepStart": "Elegid de 3 a 8 jugadores y comenzad la ronda.",
+    "stepStart": "Elegid de 3 a 12 jugadores y comenzad la ronda.",
     "stepPass": "Pasad el móvil para que cada jugador pueda ver una palabra en privado.",
     "stepDiscuss": "Hablad, votad en voz alta y luego revelad las cartas.",
     "faqAnswer": "No. Toda la ronda permanece en un teléfono; no se utiliza ninguna cuenta o servidor.",
     "faqQuestion": "¿Los jugadores necesitan teléfonos separados?",
     "example": "La mayoría de los jugadores ven té; un jugador ve café.",
-    "start": "Empezar"
+    "start": "Empezar",
+    "imposterSees": "¿Qué ve el impostor?",
+    "modeSimilar": "Palabra parecida",
+    "modeHint": "Pista",
+    "modeNone": "Sin palabra",
+    "imposter": "Impostor",
+    "youAreImposter": "Eres el impostor"
   },
   "wordPairs": [
     ["gato", "perro"],

@@ -31,6 +31,12 @@ export const lastSide = (game: TurnOrder): Side => moverOf(game, game.moves.leng
 export const moveCountOf = (game: TurnOrder, side: Side): number =>
   game.moves.filter((_, index) => moverOf(game, index) === side).length;
 
+/** How many turns this side has had, for games in which one turn can be several moves in the list. */
+export const turnCountOf = (game: TurnOrder, side: Side): number =>
+  game.moves.filter(
+    (_, index) => moverOf(game, index) === side && (index === 0 || moverOf(game, index - 1) !== side),
+  ).length;
+
 /** Where this side's latest move is in the list, or -1. */
 export const lastMoveOf = (game: TurnOrder, side: Side): number =>
   game.moves.findLastIndex((_, index) => moverOf(game, index) === side);

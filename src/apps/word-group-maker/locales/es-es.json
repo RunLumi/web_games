@@ -1,14 +1,14 @@
 {
-  "name": "Rompecabezas personalizado de grupos de palabras",
+  "name": "Juego de grupos de palabras",
   "categoryName": "Rompecabezas personalizado de grupos de palabras",
-  "title": "Rompecabezas personalizado de grupos de palabras | Crea un pasatiempo 4×4 y comparte el enlace",
-  "summary": "Crea cuatro grupos de cuatro palabras y comparte el enlace del rompecabezas.",
-  "description": "Crea cuatro grupos de cuatro palabras y comparte el enlace del rompecabezas. El enlace contiene las palabras y las respuestas. Cualquiera que lo tenga puede verlas.",
-  "keywords": "Rompecabezas personalizado de grupos de palabras",
+  "title": "Juego de grupos de palabras: reto diario o haz el tuyo",
+  "summary": "Ordena 16 palabras en cuatro grupos o crea un juego con tus propias palabras.",
+  "description": "Ordena 16 palabras en cuatro grupos de cuatro. Juega a un reto nuevo cada día y mantén tu racha, o crea uno con tus propias palabras. Sin cuenta.",
+  "keywords": "juego de grupos de palabras, juego diario de agrupar palabras, 4 grupos de 4 palabras, crear juego de palabras",
   "steps": [
-    "Crea cuatro grupos de cuatro palabras relacionadas.",
-    "Comparte el enlace. Incluye las respuestas.",
-    "Elige cuatro palabras relacionadas y comprueba el grupo."
+    "Juega al reto del día o a otro ya preparado, o crea uno con tus propias palabras.",
+    "Elige cuatro palabras relacionadas y comprueba el grupo. Con cuatro fallos termina la partida.",
+    "Envía un juego con un enlace. El enlace incluye las respuestas."
   ],
   "example": "Un grupo puede contener cuatro nombres de animales.",
   "faqs": [
@@ -32,8 +32,8 @@
     "resultTitle": "Resultado",
     "resultShared": "El enlace del rompecabezas está listo.",
     "shareUnavailable": "No se puede compartir en este navegador.",
-    "gameName": "Rompecabezas personalizado de grupos de palabras",
-    "summary": "Crea cuatro grupos de cuatro palabras y comparte el enlace del rompecabezas.",
+    "gameName": "Juego de grupos de palabras",
+    "summary": "Ordena 16 palabras en cuatro grupos o crea un juego con tus propias palabras.",
     "groupLabel": "Grupo",
     "wordsLabel": "Palabras",
     "createLink": "Crear enlace",
@@ -43,10 +43,13 @@
     "mistakes": "Errores",
     "solved": "Resuelto",
     "invalidPuzzle": "Pon un título y cuatro palabras distintas en cada grupo.",
-    "stepCreate": "Crea cuatro grupos de cuatro palabras relacionadas.",
-    "stepShare": "Comparte el enlace. Incluye las respuestas.",
-    "stepSolve": "Elige cuatro palabras relacionadas y comprueba el grupo.",
+    "stepCreate": "Juega al reto del día o a otro ya preparado, o crea uno con tus propias palabras.",
+    "stepShare": "Envía un juego con un enlace. El enlace incluye las respuestas.",
+    "stepSolve": "Elige cuatro palabras relacionadas y comprueba el grupo. Con cuatro fallos termina la partida.",
     "example": "Un grupo puede contener cuatro nombres de animales.",
-    "faqQuestion": "¿Se pueden leer las respuestas desde el enlace?"
+    "faqQuestion": "¿Se pueden leer las respuestas desde el enlace?",
+    "playReady": "Jugar una partida",
+    "makeOwn": "Crea tu propio juego",
+    "packError": "No se pudo cargar el paquete de palabras local."
   }
 }
