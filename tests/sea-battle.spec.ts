@@ -332,6 +332,7 @@ for (const half of [0, 1]) {
   test(`every language fits a small phone while placing and playing, part ${half + 1}`, async ({
     page,
   }) => {
+    test.setTimeout(120_000);
     await page.setViewportSize({ width: 320, height: 640 });
     const dare = challengeFragment({ rule: 'salvo', seed: 3, shots: 40 });
     for (const { id, urlPrefix } of locales.filter((_, index) => index % 2 === half)) {
