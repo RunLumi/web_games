@@ -964,8 +964,9 @@ test('Secret Word Party keeps each word private until its player reveals it', as
 });
 
 for (const { path, pairCount } of [
-  { path: '/fi/secret-word-party', pairCount: 4 },
+  { path: '/eu/secret-word-party', pairCount: 4 },
   { path: '/de/secret-word-party', pairCount: 24 },
+  { path: '/ta/secret-word-party', pairCount: 24 },
 ]) {
   test(`Secret Word Party plays all ${pairCount} pairs of ${path} before one returns`, async ({
     page,
@@ -987,6 +988,16 @@ for (const { path, pairCount } of [
             return left >= 0 && right <= innerWidth && element.scrollWidth <= element.clientWidth + 1;
           }),
         ).toBe(true);
+        // A word breaks only at a space, never in the middle.
+        expect(
+          await word.evaluate((element) => {
+            const range = document.createRange();
+            range.selectNodeContents(element);
+            const lines = new Set([...range.getClientRects()].map(({ top }) => Math.round(top)));
+            return lines.size - (element.textContent ?? '').split(/[\s-]+/).length;
+          }),
+          await word.innerText(),
+        ).toBeLessThanOrEqual(0);
         await page.locator('.secret-handoff button').click();
       }
       await page.locator('.secret-discussion .secret-primary').click();

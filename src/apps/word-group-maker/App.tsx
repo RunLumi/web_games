@@ -18,6 +18,7 @@ import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { longestPart } from '../../lib/game/word-size';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import {
@@ -79,11 +80,6 @@ function puzzleUrl(puzzle: Puzzle) {
 
 function clearFragment() {
   window.history.replaceState(null, '', window.location.pathname + window.location.search);
-}
-
-/** Letters in the longest part of a tile that cannot wrap. Marks on a letter take no width. */
-function longestPart(text: string) {
-  return Math.max(...text.split(/[\s-]+/).map((part) => [...part.replace(/\p{M}/gu, '')].length));
 }
 
 function hasKeyboardFocus() {
