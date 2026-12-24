@@ -47,7 +47,7 @@ The computer gets the same view as a player. Easy often forgets a ship it has hi
 
 ## Challenge
 
-After a win against the computer, the shared link holds the rules, the seed of the computer's fleet and the number of shots. The friend looks for the same fleet. A player's own ships are never in a link.
+After a win against the computer, the shared link holds the rules, the seed of the computer's fleet and the number of shots. The friend looks for the same fleet. A player's own ships are never in a link. Challenge games do not count for the win streak, because the link can be opened again once the fleet is known.
 
 ## Motion
 

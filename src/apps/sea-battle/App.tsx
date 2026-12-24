@@ -37,7 +37,7 @@ import {
   type GameState,
   type Rule,
 } from './rules';
-import { Sea } from './Sea';
+import { Sea, squareName } from './Sea';
 import './game.css';
 
 declare global {
@@ -109,6 +109,7 @@ export default function App({ lang, ui, next }: AppProps) {
   const [notice, setNotice] = useState('');
   const fullScreen = useGameFullscreen();
   const finished = useRef<GameState | null>(null);
+  const openedLink = useRef('');
   useEarlyTaps();
 
   const { mode, rule, screen, viewer, draft, game, shooter } = match;
@@ -135,14 +136,14 @@ export default function App({ lang, ui, next }: AppProps) {
     store(changed);
   }
 
+  // A challenge can be opened again with its fleet known, so it never counts for the streak.
+  const isCounted = mode === 'computer' && !challenge;
   const isCommitted = (changed: GameState | null) =>
-    mode === 'computer' &&
-    changed !== null &&
-    !changed.winner &&
-    changed.shots[0].length >= SHOTS_THAT_COMMIT;
+    isCounted && changed !== null && !changed.winner && changed.shots[0].length >= SHOTS_THAT_COMMIT;
 
   function leaveChallenge() {
     setChallenge(null);
+    openedLink.current = '';
     // A reload should not bring the challenge back.
     if (readChallenge(window.location.hash)) {
       window.history.replaceState(null, '', window.location.pathname + window.location.search);
@@ -168,6 +169,7 @@ export default function App({ lang, ui, next }: AppProps) {
       setRecord(loaded);
       const linked = readChallenge(window.location.hash);
       setChallenge(linked);
+      openedLink.current = linked ? window.location.hash : '';
       setNotice('');
       setMatch(
         newMatch('computer', linked?.rule ?? loaded.rule, 1, [
@@ -177,7 +179,9 @@ export default function App({ lang, ui, next }: AppProps) {
       );
     };
     const openLink = () => {
-      if (readChallenge(window.location.hash)) openPage();
+      const { hash } = window.location;
+      // Back past the skip link repeats the fragment and must not end the game being played.
+      if (hash !== openedLink.current && readChallenge(hash)) openPage();
     };
     openPage();
     window.addEventListener('hashchange', openLink);
@@ -191,7 +195,9 @@ export default function App({ lang, ui, next }: AppProps) {
   useEffect(() => {
     if (mode !== 'onePhone' || screen === 'pass' || winner) return;
     const hide = () => {
-      if (document.visibilityState !== 'visible') setMatch((now) => ({ ...now, screen: 'pass' }));
+      if (document.visibilityState === 'visible') return;
+      // After the last shot of a turn the phone already belongs to the other player.
+      setMatch((now) => ({ ...now, screen: 'pass', viewer: now.game?.turn ?? now.viewer }));
     };
     document.addEventListener('visibilitychange', hide);
     return () => document.removeEventListener('visibilitychange', hide);
@@ -201,10 +207,8 @@ export default function App({ lang, ui, next }: AppProps) {
     if (!game || winner) return;
     const changed = fire(game, cell);
     setMatch({ ...match, game: changed, shooter: game.turn });
-    if (mode !== 'computer') {
-      if (changed.winner) void platform.gameplayStop();
-      return;
-    }
+    if (changed.winner) void platform.gameplayStop();
+    if (!isCounted) return;
     if (!changed.winner) {
       // A committed game is stored as lost until it ends, so closing the page also leaves it.
       store(isCommitted(changed) ? recordResult(record, level, 'lost') : record);
@@ -212,7 +216,6 @@ export default function App({ lang, ui, next }: AppProps) {
     }
     if (finished.current === changed) return;
     finished.current = changed;
-    void platform.gameplayStop();
     saveRecord(recordResult(record, level, changed.winner === 1 ? 'won' : 'lost'));
   }
 
@@ -228,6 +231,21 @@ export default function App({ lang, ui, next }: AppProps) {
     }, COMPUTER_SHOT_MS);
     return () => window.clearTimeout(timer);
   }, [isComputerTurn, game, level, match.seed]);
+
+  // The button that changed the screen is gone; without this the keyboard starts at the top again.
+  const shownScreen = useRef(screen);
+  useEffect(() => {
+    if (shownScreen.current === screen) return;
+    shownScreen.current = screen;
+    const { activeElement } = document;
+    if (activeElement && activeElement !== document.body) return;
+    const target = {
+      pass: '.pass-handoff button',
+      place: '[data-ship]',
+      battle: '[data-cell][tabindex="0"]',
+    };
+    fullScreen.ref.current?.querySelector<HTMLElement>(target[screen])?.focus({ preventScroll: true });
+  }, [screen, fullScreen.ref]);
 
   function confirmShips() {
     if (mode === 'computer') {
@@ -277,7 +295,7 @@ export default function App({ lang, ui, next }: AppProps) {
             ui.gameName,
             `${opponent}: 1–0`,
             counted,
-            ...(streak.now > 1 ? [`${ui.streak}: ${format(streak.now)}`] : []),
+            ...(isCounted && streak.now > 1 ? [`${ui.streak}: ${format(streak.now)}`] : []),
           ]
         : [ui.gameName, `${opponent}: 0–1`];
     const fragment = winner === 1 ? challengeFragment({ rule, seed: match.seed, shots }) : '';
@@ -461,14 +479,16 @@ export default function App({ lang, ui, next }: AppProps) {
                   </button>
                 ))}
               </fieldset>
-              <p className="sea-streak">
-                <span>
-                  {ui.streak}: <strong>{format(streak.now)}</strong>
-                </span>
-                <span>
-                  {ui.best}: <strong>{format(streak.best)}</strong>
-                </span>
-              </p>
+              {isCounted && (
+                <p className="sea-streak">
+                  <span>
+                    {ui.streak}: <strong>{format(streak.now)}</strong>
+                  </span>
+                  <span>
+                    {ui.best}: <strong>{format(streak.best)}</strong>
+                  </span>
+                </p>
+              )}
             </>
           )}
           {!match.firstFleet && (
@@ -511,6 +531,9 @@ export default function App({ lang, ui, next }: AppProps) {
               )}
             </span>
             <span className={`sea-hint${lastFired ? ` is-${lastFired.result}` : ''}`}>{shotText}</span>
+            {lastFired && (
+              <span className="sr-only">{squareName(lastFired.cell, ruleSets[rule].size, format)}</span>
+            )}
           </p>
           {dare}
           <div className="sea-seas">

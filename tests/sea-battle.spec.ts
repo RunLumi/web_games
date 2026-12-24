@@ -96,6 +96,12 @@ test('a win against the computer is recorded and shared as a challenge that open
     for (const cell of fleet.flat()) await square(friend, cell).click();
     await expect(status(friend)).toContainText('Wins: You');
     await expect(friend.locator('.sea-count')).toHaveText('Shots: 12');
+    // The link can be opened again with the fleet known, so it does not count for the streak.
+    expect((await state(friend)).streak).toEqual({ now: 0, best: 0 });
+    await friend.reload();
+    await expect(friend.locator('.sea-dare')).toBeVisible();
+    await expect(friend.locator('.sea-streak')).toHaveCount(0);
+    await press(friend, 'Start');
     // The next game is a normal one, also after a reload.
     await press(friend, 'New game');
     await expect(friend.locator('.sea-dare')).toHaveCount(0);
@@ -178,11 +184,19 @@ test('two people on one phone never see the other ships', async ({ page }) => {
   await expect(page.locator('.sea-mine .is-hit')).toHaveCount(1);
 
   // Putting the phone away covers the ships again.
-  await page.evaluate(() => {
-    Object.defineProperty(document, 'visibilityState', { configurable: true, value: 'hidden' });
-    document.dispatchEvent(new Event('visibilitychange'));
-  });
+  const putAway = () =>
+    page.evaluate(() => {
+      Object.defineProperty(document, 'visibilityState', { configurable: true, value: 'hidden' });
+      document.dispatchEvent(new Event('visibilitychange'));
+    });
+  await putAway();
   await expect(page.getByText('Pass the phone to: Player 2')).toBeVisible();
+  await secret();
+  // After the shot the turn is the other player's, so the cover asks for them.
+  await press(page, 'Show my ships');
+  await square(page, target).click();
+  await putAway();
+  await expect(page.getByText('Pass the phone to: Player 1')).toBeVisible();
   await secret();
   expect(errors).toEqual([]);
 });
@@ -243,7 +257,8 @@ test('the keyboard walks along the sea and shoots', async ({ page }) => {
     await press(page, 'Start');
     await press(page, 'Show my ships');
   }
-  await square(page, 0).focus();
+  // Each new screen takes the keyboard along.
+  await expect(square(page, 0)).toBeFocused();
   await page.keyboard.press('ArrowLeft');
   await expect(square(page, 0)).toBeFocused();
   await page.keyboard.press('ArrowDown');
@@ -251,6 +266,7 @@ test('the keyboard walks along the sea and shoots', async ({ page }) => {
   await expect(square(page, 11)).toBeFocused();
   await page.keyboard.press('Enter');
   expect((await state(page)).otherSea.marks[11]).not.toBe('unknown');
+  await expect(page.locator('.sea-status .sr-only')).toHaveText('2, 2');
 });
 
 test('water around a sunk ship is marked where ships cannot touch', async ({ page }) => {
@@ -260,6 +276,48 @@ test('water around a sunk ship is marked where ships cannot touch', async ({ pag
   const single = randomFleet('again', SEED).at(-1)!;
   await square(page, single[0]).click();
   await expect(page.locator('.sea-theirs .is-clear')).toHaveCount(squaresAround('again', single).length);
+});
+
+test('the skip link and Back do not end a challenge that is being played', async ({ page }) => {
+  await open(page, path + challengeFragment({ rule: 'classic', seed: 3, shots: 40 }));
+  await press(page, 'Start');
+  await square(page, 0).click();
+  await page.evaluate(() => (window.location.hash = '#main'));
+  await page.goBack();
+  await expect.poll(() => new URL(page.url()).hash).toContain('#c=');
+  expect(await state(page)).toMatchObject({ mode: 'battle', toBeat: 40 });
+  expect((await state(page)).shots[0]).toBe(1);
+});
+
+test('losing to the computer shows its ships, ends the streak and shares no challenge', async ({
+  page,
+}) => {
+  test.setTimeout(120_000);
+  await page.addInitScript((key) => {
+    const none = { now: 0, best: 0 };
+    const streaks = { easy: none, medium: none, hard: { now: 3, best: 3 } };
+    localStorage.setItem(key, JSON.stringify({ rule: 'small', level: 'hard', streaks }));
+    // The computer waits before each shot; the test does not have to.
+    const { setTimeout } = window;
+    window.setTimeout = ((run: () => void, wait = 0) =>
+      setTimeout(run, wait / 50)) as typeof window.setTimeout;
+  }, storageKey);
+  await open(page, path);
+  await press(page, 'Start');
+  const taken = randomFleet('small', SEED).flat();
+  for (const cell of Array.from({ length: 64 }, (_, index) => index)) {
+    if (taken.includes(cell)) continue;
+    await waitForTurn(page);
+    if ((await state(page)).mode === 'won') break;
+    await square(page, cell).click();
+  }
+  await expect(status(page)).toContainText('Wins: Computer');
+  await expect(page.locator('.sea-theirs .sea-ship')).toHaveCount(4);
+  expect((await state(page)).streak).toEqual({ now: 0, best: 3 });
+  await press(page, 'Share result');
+  expect(await page.evaluate(() => window.copiedResult ?? '')).toMatch(
+    /^Sea Battle\nComputer \(Hard\): 0–1\nhttp[^#]*$/,
+  );
 });
 
 test('a damaged challenge starts a normal game', async ({ page }) => {

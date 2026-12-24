@@ -23,6 +23,12 @@ export function shipArea(ship: Ship, size: number): CSSProperties {
 export const squareName = (cell: number, size: number, format: (value: number) => string): string =>
   `${format(Math.floor(cell / size) + 1)}, ${format((cell % size) + 1)}`;
 
+/** The length of a ship and the squares at its two ends. */
+export function shipName(ship: Ship, size: number, format: (value: number) => string): string {
+  const ends = ship.length > 1 ? [ship[0], ship[ship.length - 1]] : [ship[0]];
+  return `${format(ship.length)}: ${ends.map((cell) => squareName(cell, size, format)).join(' – ')}`;
+}
+
 type SeaProps = {
   view: SeaView;
   label: string;
@@ -80,9 +86,12 @@ export function Sea({
   });
 
   if (!onFire) {
-    const seen = view.marks.flatMap((mark, cell) =>
-      mark === 'hit' || mark === 'sunk' ? [nameOf(cell)] : [],
-    );
+    const seen = [
+      ...ships.map((ship) => shipName(ship, size, format)),
+      ...view.marks.flatMap((mark, cell) =>
+        mark === 'unknown' || mark === 'clear' ? [] : [nameOf(cell)],
+      ),
+    ];
     return (
       <div className="sea-board" style={boardStyle} role="img" aria-label={[label, ...seen].join('. ')}>
         {shipShapes}

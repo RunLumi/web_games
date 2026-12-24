@@ -153,13 +153,9 @@ test('a salvo has one shot for each own ship afloat', () => {
 });
 
 test('a view tells nothing about ships that were not hit', () => {
-  const other = randomFleet('classic', 9);
   const shots = [0, 99, 5, 98, 7, 97];
   const viewAfter = (fleet: Fleet) =>
     seaView(shots.reduce(fire, createGame('classic', [ROWS, fleet])), 1);
-  const first = viewAfter(other);
-  const missed = randomFleet('classic', 9).map((ship) => [...ship]);
-  assert.deepEqual(first, viewAfter(missed));
   // Two different fleets that these shots all miss look the same.
   const quiet = Array.from({ length: 400 }, (_, seed) => randomFleet('classic', seed)).filter(
     (fleet) => ![0, 5, 7].some((cell) => fleet.flat().includes(cell)),
