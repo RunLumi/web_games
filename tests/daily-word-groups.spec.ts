@@ -95,7 +95,7 @@ test('the daily word puzzle survives a reload, shares without words, and builds 
   }
 });
 
-for (const locale of ['de', 'es-419', 'es-es', 'pt-br', 'pt-pt']) {
+for (const locale of ['de', 'es-419', 'es-es', 'fr', 'it', 'nl', 'pt-br', 'pt-pt', 'tr']) {
   test(`the daily word puzzle opens in ${locale} and is lost after four mistakes`, async ({ page }) => {
     const date = new Date(2027, 0, 5, 12);
     await page.clock.setFixedTime(date);
@@ -116,7 +116,7 @@ for (const locale of ['de', 'es-419', 'es-es', 'pt-br', 'pt-pt']) {
 }
 
 test('a language without daily puzzles offers only ready ones', async ({ page }) => {
-  await open(page, '/webgames/fr/word-group-maker');
+  await open(page, '/webgames/pl/word-group-maker');
   await expect(page.locator('.word-play-ready')).toBeVisible();
   await expect(page.locator('.word-play-daily')).toHaveCount(0);
 });
