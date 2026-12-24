@@ -1,0 +1,67 @@
+{
+  "name": "Tabl Schulte",
+  "categoryName": "Profion sgiliau",
+  "title": "Tabl Schulte ar-lein | 3×3 i 7×7, amseroedd gorau, rasio ffrind",
+  "summary": "Dewch o hyd i’r rhifau cymysg mewn trefn, mor gyflym ag y gallwch.",
+  "description": "Chwaraewch dabl Schulte am ddim: ffeindiwch y rhifau mewn trefn yn erbyn y cloc. 3×3 i 7×7, ymlaen, yn ôl neu goch a du. Rasiwch eich rownd orau neu ffrind.",
+  "keywords": "tabl schulte, gêm tabl schulte, tabl schulte ar-lein, prawf grid schulte, tabl schulte 5x5",
+  "steps": [
+    "Dewiswch faint a threfn, yna pwyswch Dechrau. Mae’r cloc yn rhedeg cyn gynted ag y mae’r rhifau’n ymddangos.",
+    "Tapiwch y rhifau mewn trefn. Mae’r llinell uwchben y tabl bob amser yn dangos yr un nesaf i’w ganfod.",
+    "Caiff eich rownd gyflymaf ei chadw. Y tro nesaf, mae bar yn dangos ei chyflymder, felly rydych yn rasio yn eich erbyn eich hun."
+  ],
+  "example": "Ar dabl 5 × 5 o 1 i 25, tapiwch 1, yna 2, yna 3, ble bynnag y bônt. Mae’r cloc yn stopio ar 25.",
+  "faqs": [
+    {
+      "q": "Beth yw amser da ar gyfer tabl 5 × 5?",
+      "a": "Mae’n amrywio’n fawr o berson i berson, felly cymharwch â chi’ch hun. Mae’r gêm yn cadw eich rownd gyflymaf ar gyfer pob maint a threfn."
+    },
+    {
+      "q": "Sut mae’r tabl coch a du yn gweithio?",
+      "a": "Mae dau gyfrif yn cymryd eu tro: mae’r du yn codi o 1, a’r coch yn disgyn o’i rif uchaf. Ar 3 × 3 rydych yn tapio du 1, coch 4, du 2, coch 3 ac yn y blaen. Fe’i gelwir hefyd yn dabl Gorbov."
+    },
+    {
+      "q": "Sut mae rasio yn erbyn ffrind?",
+      "a": "Gorffennwch dabl a phwyswch “Rhannu canlyniad”. Mae’r ddolen yn agor yr un tabl, ac mae bar yn dangos pa mor gyflym oeddech chi ar bob cam. Nid yw byth yn dangos ble mae rhif."
+    },
+    {
+      "q": "Beth yw cost tap anghywir?",
+      "a": "Dim ond yr amser a gymerodd. Caiff camgymeriadau eu cyfrif a’u dangos wrth ymyl eich amser."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Eich rownd gyflymaf ar gyfer pob maint a threfn, a’ch gosodiadau diwethaf, yn y porwr hwn yn unig. Ni chaiff rowndiau ar dabl ffrind eu cadw. Mae dolen a rennir yn dal y tabl ac amser pob cam, ond dim enw."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Gêm newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "start": "Dechrau",
+    "processedLocally": "Mae eich amseroedd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "size": "Maint",
+    "order": "Trefn",
+    "redBlack": "Coch a du",
+    "find": "Canfod",
+    "black": "Du",
+    "red": "Coch",
+    "seconds": "Eiliadau",
+    "misses": "Methiannau",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "gameName": "Tabl Schulte",
+    "boardLabel": "Tabl Schulte"
+  }
+}

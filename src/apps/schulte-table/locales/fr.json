@@ -1,0 +1,67 @@
+{
+  "name": "Table de Schulte",
+  "categoryName": "Tests d’aptitude",
+  "title": "Table de Schulte en ligne | 3×3 à 7×7, records, défi entre amis",
+  "summary": "Trouvez les nombres mélangés dans l’ordre, le plus vite possible.",
+  "description": "Table de Schulte gratuite : trouvez les nombres dans l’ordre, contre la montre. 3×3 à 7×7, à l’endroit, à l’envers ou rouge et noir. Défiez votre record ou un ami.",
+  "keywords": "table de schulte, jeu table de schulte, table de schulte en ligne, test grille de schulte, table de schulte 5x5",
+  "steps": [
+    "Choisissez une taille et un ordre, puis appuyez sur « Démarrer ». Le chrono part dès que les nombres apparaissent.",
+    "Touchez les nombres dans l’ordre. La ligne au-dessus de la table indique toujours le prochain à trouver.",
+    "Votre essai le plus rapide est enregistré. La fois suivante, une barre montre son allure : vous faites la course contre vous-même."
+  ],
+  "example": "Sur une table 5 × 5 de 1 à 25, touchez 1, puis 2, puis 3, où qu’ils soient. Le chrono s’arrête à 25.",
+  "faqs": [
+    {
+      "q": "Quel est un bon temps pour une table 5 × 5 ?",
+      "a": "Cela varie beaucoup d’une personne à l’autre : comparez-vous à vous-même. Le jeu garde votre essai le plus rapide pour chaque taille et chaque ordre."
+    },
+    {
+      "q": "Comment marche la table rouge et noir ?",
+      "a": "Deux comptes alternent : le noir monte à partir de 1, le rouge descend depuis son plus grand nombre. En 3 × 3, on touche 1 noir, 4 rouge, 2 noir, 3 rouge, et ainsi de suite. On l’appelle aussi table de Gorbov."
+    },
+    {
+      "q": "Comment défier un ami ?",
+      "a": "Terminez une table et appuyez sur « Partager le résultat ». Le lien ouvre la même table, et une barre montre votre vitesse à chaque étape. Il ne révèle jamais où se trouve un nombre."
+    },
+    {
+      "q": "Que coûte une mauvaise touche ?",
+      "a": "Seulement le temps qu’elle a pris. Les erreurs sont comptées et affichées à côté de votre temps."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Votre essai le plus rapide pour chaque taille et chaque ordre, et vos derniers réglages, uniquement dans ce navigateur. Les essais sur la table d’un ami ne sont pas enregistrés. Un lien partagé contient la table et le temps de chaque étape, mais aucun nom."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "start": "Démarrer",
+    "processedLocally": "Vos temps restent sur cet appareil, sauf si vous partagez un lien.",
+    "size": "Taille",
+    "order": "Ordre",
+    "redBlack": "Rouge et noir",
+    "find": "Trouvez",
+    "black": "Noir",
+    "red": "Rouge",
+    "seconds": "Secondes",
+    "misses": "Erreurs",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "gameName": "Table de Schulte",
+    "boardLabel": "Table de Schulte"
+  }
+}

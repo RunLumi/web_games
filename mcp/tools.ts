@@ -83,6 +83,14 @@ import {
   rules as seaRules,
   viewFrom as seaViewFrom,
 } from '../src/apps/sea-battle/rules.ts';
+import {
+  createRound as createSchulteRound,
+  createTable as createSchulteTable,
+  isFinished as isSchulteFinished,
+  labelOf as schulteLabel,
+  orders as schulteOrders,
+  tapSquare as tapSchulteSquare,
+} from '../src/apps/schulte-table/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -839,6 +847,61 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid sea battle request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'schulte-table',
+    {
+      title: 'Schulte table rules',
+      description:
+        'Make a Schulte table (a grid of shuffled numbers to find in order) from a seed, for example to print, or check a list of tapped squares on it. Sizes 3 to 7. Three orders: up (1 to the last number), down (from the last number to 1) and redBlack (black goes up from 1 and red comes down from its highest number, in turns; a red number is written with an r, such as r4). Squares are numbered row by row from the top left, from 0. Set solve to true to get the square of every step. The same seed gives the same table as a game link. It measures no time and saves nothing.',
+      inputSchema: {
+        size: z.number().int().min(3).max(7).default(5),
+        order: z.enum(schulteOrders).default('up'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        taps: z.array(z.number().int().min(0).max(48)).max(200).default([]),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, order, seed, taps, solve }) => {
+      try {
+        const table = createSchulteTable({ size: size as 3 | 4 | 5 | 6 | 7, order }, seed);
+        const written = (step: number) => {
+          const { value, red } = schulteLabel(table, step);
+          return `${red ? 'r' : ''}${value}`;
+        };
+        const round = taps.reduce(
+          (current, square) => tapSchulteSquare(current, square, 0).round,
+          createSchulteRound(table),
+        );
+        const isFinished = isSchulteFinished(round);
+        const result = {
+          coordinateSystem: `squares are numbered row by row from the top left; square = row × ${size} + column, both from 0`,
+          size,
+          order,
+          seed,
+          rows: Array.from({ length: size }, (_, row) =>
+            table.steps.slice(row * size, (row + 1) * size).map(written),
+          ),
+          found: round.splits.length,
+          misses: round.misses,
+          finished: isFinished,
+          next: isFinished ? null : written(round.splits.length),
+          ...(solve ? { path: table.steps.map((_, step) => table.steps.indexOf(step)) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid Schulte table request.',
             },
           ],
         };

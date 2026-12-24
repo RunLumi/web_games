@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Schulte table, the fifteenth game
+
+- Added `schulte-table` (G219): find the shuffled numbers in order, 3 × 3 to 7 × 7, counting up, down, or red and black in turns (the Gorbov table).
+- Every round is a race: against the saved best run for that size and order, or against a friend whose link holds the same table and the time of each step. The bars show progress only, never a place in the table.
+- A run on a friend's table is not saved as a best time, because the link can be opened again.
+- A 7 × 7 square is 44 px on a 320 px phone. Larger tables are left out for that reason.
+- Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
 ## 2026-12-24 — Sea battle, the fourteenth game
 
 - Added `sea-battle` (G137 and G302): against the computer (three levels) or for two on one phone behind a privacy screen, with 5 ships, 10 ships that never touch, a salvo, or a small 8 × 8 sea. Pages in Russian, Ukrainian, Polish and other languages where that is the usual game start with 10 ships.

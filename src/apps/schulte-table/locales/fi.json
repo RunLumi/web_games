@@ -1,0 +1,67 @@
+{
+  "name": "Schulten taulukko",
+  "categoryName": "Taitotestit",
+  "title": "Schulten taulukko netissä | 3×3–7×7, ennätykset, kaverikisa",
+  "summary": "Etsi sekoitetut numerot järjestyksessä niin nopeasti kuin pystyt.",
+  "description": "Schulten taulukko ilmaiseksi: etsi numerot järjestyksessä aikaa vastaan. 3×3–7×7, eteenpäin, taaksepäin tai puna-mustana. Kisaa itseäsi tai kaveria vastaan.",
+  "keywords": "Schulten taulukko, Schulte-taulukko, Schulten taulukko netissä, Schulte-testi, Schulten taulukko 5x5",
+  "steps": [
+    "Valitse koko ja järjestys ja paina sitten ”Aloita”. Aika käy heti, kun numerot tulevat näkyviin.",
+    "Napauta numeroita järjestyksessä. Taulukon yläpuolella oleva rivi näyttää aina seuraavaksi etsittävän.",
+    "Nopein suorituksesi tallennetaan. Seuraavalla kerralla palkki näyttää sen tahdin, joten kilpailet itseäsi vastaan."
+  ],
+  "example": "Napauta 5 × 5 -taulukossa, jossa on numerot 1–25, ensin 1, sitten 2 ja sitten 3, olivatpa ne missä tahansa. Kello pysähtyy numeroon 25.",
+  "faqs": [
+    {
+      "q": "Mikä on hyvä aika 5 × 5 -taulukolle?",
+      "a": "Se vaihtelee paljon ihmisestä toiseen, joten vertaa itseesi. Peli säilyttää nopeimman suorituksesi jokaiselle koolle ja järjestykselle."
+    },
+    {
+      "q": "Miten puna-musta taulukko toimii?",
+      "a": "Kaksi laskua vuorottelee: musta etenee ykkösestä ylöspäin ja punainen suurimmasta punaisesta numerosta alaspäin. 3 × 3 -taulukossa napautat musta 1, punainen 4, musta 2, punainen 3 ja niin edelleen. Sitä kutsutaan myös Gorbovin taulukoksi."
+    },
+    {
+      "q": "Miten kisaan kaveria vastaan?",
+      "a": "Ratkaise taulukko ja paina ”Jaa tulos”. Linkki avaa saman taulukon, ja palkki näyttää, kuinka nopea olit joka vaiheessa. Se ei koskaan paljasta, missä jokin numero on."
+    },
+    {
+      "q": "Mitä väärä napautus maksaa?",
+      "a": "Vain siihen kuluneen ajan. Hudit lasketaan ja näytetään aikasi vieressä."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Nopeimman suorituksesi jokaiselle koolle ja järjestykselle sekä viimeisimmät asetukset, vain tässä selaimessa. Suorituksia kaverin taulukossa ei tallenneta. Jaettu linkki sisältää taulukon ja kunkin vaiheen ajan, mutta ei nimeä."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "start": "Aloita",
+    "processedLocally": "Aikasi pysyvät tällä laitteella, ellet jaa linkkiä.",
+    "size": "Koko",
+    "order": "Järjestys",
+    "redBlack": "Puna-musta",
+    "find": "Etsi",
+    "black": "Musta",
+    "red": "Punainen",
+    "seconds": "Sekuntia",
+    "misses": "Hudit",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "gameName": "Schulten taulukko",
+    "boardLabel": "Schulten taulukko"
+  }
+}

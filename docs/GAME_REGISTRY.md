@@ -6,7 +6,7 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 | Measure | Count |
 | --- | ---: |
-| Games enabled for static builds | 14 |
+| Games enabled for static builds | 15 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
 | Tier S ideas | 72 |
@@ -82,7 +82,8 @@ The 23 December main deployment after PR #59 passed production readback for all 
 | G112, G318 | Mancala (six pits a side, four stones; capture or avalanche): computer, one phone or link | [mancala](../src/apps/mancala/meta.ts) | [Moss Garden](../src/apps/mancala/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/mancala/rules.ts) and [computer.ts](../src/apps/mancala/computer.ts); no external content | Deployed; 122 locale routes |
 | G110, G296 | Checkers (American, international 10 × 10, Brazilian, Russian, Spanish or Turkish rules): computer, one phone or link | [checkers](../src/apps/checkers/meta.ts) | [Picnic Cloth](../src/apps/checkers/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/checkers/rules.ts) and [computer.ts](../src/apps/checkers/computer.ts); no external content | Deployed; 122 locale routes |
 | G115, G319 | Nine men's morris (9 pieces with or without flying, 6 pieces, or 12 with diagonals): computer, one phone or link | [nine-mens-morris](../src/apps/nine-mens-morris/meta.ts) | [Mill Yard](../src/apps/nine-mens-morris/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/nine-mens-morris/rules.ts) and [computer.ts](../src/apps/nine-mens-morris/computer.ts); no external content | Deployed; 122 locale routes |
-| G137, G302 | Sea battle (5 ships, 10 ships that never touch, salvo, or a small sea): computer, or two on one phone; challenge link | [sea-battle](../src/apps/sea-battle/meta.ts) | [Squared Paper](../src/apps/sea-battle/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/sea-battle/rules.ts) and [computer.ts](../src/apps/sea-battle/computer.ts); no external content | In source; deploys when merged |
+| G137, G302 | Sea battle (5 ships, 10 ships that never touch, salvo, or a small sea): computer, or two on one phone; challenge link | [sea-battle](../src/apps/sea-battle/meta.ts) | [Squared Paper](../src/apps/sea-battle/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/sea-battle/rules.ts) and [computer.ts](../src/apps/sea-battle/computer.ts); no external content | Deployed; 122 locale routes |
+| G219 | Schulte table (3 × 3 to 7 × 7; counting up, down, or red and black): against the clock, your best run or a friend's run on the same table | [schulte-table](../src/apps/schulte-table/meta.ts) | [Light Box](../src/apps/schulte-table/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/schulte-table/rules.ts); no external content | In source; deploys when merged |
 
 ## Legacy utility source
 
@@ -111,7 +112,7 @@ All 72 ideas scoring 90 or more, in registry rank order. The full list of 500, w
 | 4 | G202 | Mobile Aim / Target Tap Trainer | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Idea |
 | 5 | G331 | Nối Từ Tiếng Việt vs AI | Word, Language & Trivia | Evergreen SEO | None | Low (VN only) | 93 | 1-2 | Idea |
 | 6 | G335 | Quordle / Octordle Unlimited | Word, Language & Trivia | Evergreen SEO | None | Medium | 93 | 1-2 | Idea |
-| 7 | G219 | Schulte Table Focus Grid | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Idea |
+| 7 | G219 | Schulte Table Focus Grid | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Published |
 | 8 | G198 | Sequence Memory (Simon Says) | Skill Benchmarks & Micro-Tests | Tool-Game Hybrid | None | Very High | 93 | 1-2 | Idea |
 | 9 | G479 | Trap the Cat (Hex Surround) | Logic & Grid Puzzles | HTML5 Portal | None | Very High | 93 | 1-2 | Published |
 | 10 | G486 | Shared-Seed Boggle 3-Min Battle | Async URL Challenges & Niche | Async URL Viral | State in link | Medium | 93 | 2-3 | Idea |
