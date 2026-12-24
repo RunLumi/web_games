@@ -1,7 +1,9 @@
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { basename, dirname } from 'node:path';
 import * as fontkit from 'fontkit';
 import sharp from 'sharp';
 import { abs, base, defaultLocale, getCategory, isCategoryId, url } from '../src/lib/model.ts';
+import { keepOwnStyles, readGameStyles } from './game-styles.mjs';
 import { addModulePreloads } from './preload.mjs';
 
 const read = (file) => readFileSync(file, 'utf8');
@@ -90,13 +92,16 @@ const readModule = (path) => {
   if (!modules.has(path)) modules.set(path, read('dist' + path));
   return modules.get(path);
 };
-let preloaded = 0;
+const gameStyles = readGameStyles();
+let packedPages = 0;
 for (const name of readdirSync(root, { recursive: true })) {
   if (!name.endsWith('.html')) continue;
   const html = read(root + '/' + name);
-  const packed = addModulePreloads(html, readModule);
+  // A game page is <slug>/index.html, below its locale when it has one.
+  const styled = keepOwnStyles(html, basename(dirname(name)), gameStyles);
+  const packed = addModulePreloads(styled, readModule);
   if (packed === html) continue;
   writeFileSync(root + '/' + name, packed);
-  preloaded++;
+  packedPages++;
 }
-console.log(`Listed script preloads on ${preloaded} pages.`);
+console.log(`Listed script preloads and dropped other games' styles on ${packedPages} pages.`);

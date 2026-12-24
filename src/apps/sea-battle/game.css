@@ -399,15 +399,12 @@ button.sea-ship.is-wrong {
   color: #fff;
 }
 .sea-pass .pass-handoff {
+  width: 100%;
   display: grid;
+  align-content: center;
   justify-items: center;
   gap: 1.25rem;
-  min-height: 0;
   padding: 1.5rem;
-  border: 0;
-  /* Styles of the other game with this cover are on every page. */
-  background: none;
-  box-shadow: none;
   color: #fff;
   text-align: center;
 }
@@ -417,6 +414,7 @@ button.sea-ship.is-wrong {
 .workbench .sea-pass strong {
   color: #fff;
   font-size: 1.375rem;
+  font-weight: 700;
   line-height: 1.3;
 }
 .sea-pass .pass-handoff button {
