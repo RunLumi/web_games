@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Wasannin dabaru da grid",
+  "title": "Minesweeper Ba Tare da Zato Ba | Kyauta Online, Sabo Kullum",
+  "summary": "Kammala wasan da tunani kaɗai. Ba ka buƙatar yin zato ko kaɗan.",
+  "description": "Buga Minesweeper kyauta ba tare da zato ba: tunani yana warware kowane wasa. Girma huɗu, matakai uku, wasan yau, shawarwari masu dalili da gasa da aboki.",
+  "keywords": "minesweeper, minesweeper ba tare da zato ba, minesweeper online, wasan nemo nakiya, minesweeper na yau, minesweeper da abokai",
+  "steps": [
+    "Lamba tana nuna murabba'ai nawa ne, cikin har takwas da ke kewaye da ita, suke ɓoye da nakiya. An riga an buɗe wurin farko.",
+    "Taɓa murabba'i don buɗe shi. Danne shi, ko zaɓi “Tuta”, don yi wa nakiya alama. Da linzamin kwamfuta, danna dama don sa tuta.",
+    "Buɗe kowane murabba'i da babu nakiya a ciki. Taɓa lambar da ta sami dukan tutocinta don buɗe sauran da ke kewaye da ita."
+  ],
+  "example": "Wata 1 tana taɓa murabba'i ɗaya kawai da ke rufe, don haka wannan murabba'in nakiya ne. Wata 1 da ke gefenta tana taɓa wannan nakiyar, don haka duk sauran rufaffun murabba'an da ke kewaye da ita lafiya suke.",
+  "faqs": [
+    {
+      "q": "Shin akwai lokacin da dole in yi zato?",
+      "a": "A'a. Kafin ka ga wasa, na'urar tana warware shi da tunani kaɗai. Wasan da zai buƙaci zato ana canja shi har sai ya daina buƙata."
+    },
+    {
+      "q": "Me zai faru idan na buɗe nakiya?",
+      "a": "Wasan yana nuna maka abin da za ka iya ganewa daga lambobin. Sannan za ka iya komawa baya ka ci gaba da wasa. Ana ƙirga kuskuren a gefen lokacinka."
+    },
+    {
+      "q": "Ta yaya matakan suka bambanta?",
+      "a": "A mataki mai sauƙi, duba lamba ɗaya a lokaci guda ya isa. A matsakaici, kana kwatanta lambobi biyu. A mataki mai wuya, kana kuma gwada abin da zai faru, ko ka ƙirga nakiyoyin da suka rage."
+    },
+    {
+      "q": "Yaya zan yi gasa da aboki?",
+      "a": "Kammala wasa sai ka danna “Raba sakamako”. Hanyar haɗin tana buɗe wannan wasan daga wurin farawa ɗaya, tare da lokacinka da zai yi ƙoƙarin dokewa."
+    },
+    {
+      "q": "Menene wasan yau?",
+      "a": "Wasa ne na 9 × 16 wanda yake iri ɗaya ga kowa kuma yana canjawa da tsakar dare. Yana da sauƙi ran Litinin da Talata, matsakaici har zuwa Juma'a, da wuya a ƙarshen mako."
+    },
+    {
+      "q": "Menene wasan ke adanawa?",
+      "a": "Mafi kyawun lokutanka ba tare da shawara ko kuskure ba, kwanakinka a jere, wasan yau da saitunanka na ƙarshe, a cikin wannan burauzar kawai."
+    }
+  ],
+  "ui": {
+    "allGames": "Duk wasanni",
+    "languageLabel": "Harshe",
+    "skipToContent": "Je zuwa wasa",
+    "machineDraftNotice": "Daftarin fassarar na'ura. Ana maraba da dubawa da gyara.",
+    "enableJs": "Ana buƙatar JavaScript don wasa.",
+    "howToPlay": "Yadda ake wasa",
+    "exampleLabel": "Misali",
+    "relatedGames": "Wasanni masu kama",
+    "newGame": "Sabon wasa",
+    "share": "Raba sakamako",
+    "resultShared": "Sakamakon ya shirya a raba.",
+    "shareUnavailable": "Ba a iya rabawa a wannan burauzar.",
+    "fullscreen": "Cikakken allo",
+    "level": "Mataki",
+    "easy": "Sauƙi",
+    "medium": "Matsakaici",
+    "hard": "Wuya",
+    "you": "Kai",
+    "best": "Mafi kyau",
+    "size": "Girma",
+    "friend": "Aboki",
+    "newBest": "Sabon lokaci mafi kyau!",
+    "processedLocally": "Ci gabanka yana nan a wannan na'ura sai dai idan ka raba hanyar haɗi.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Wasan yau",
+    "solved": "Ka kammala!",
+    "time": "Lokaci",
+    "hint": "Shawara",
+    "hints": "Shawarwarin da aka yi",
+    "fillIn": "Yi haka",
+    "dayStreak": "Kwanaki a jere",
+    "nextDaily": "Wasan yau na gaba yana zuwa da tsakar dare.",
+    "row": "Layi",
+    "column": "Shafi",
+    "minesLeft": "Sauran nakiyoyi",
+    "mistakes": "Kurakurai",
+    "tool": "Aikin taɓawa",
+    "open": "Buɗe",
+    "flag": "Tuta",
+    "closed": "a rufe",
+    "mine": "nakiya",
+    "safe": "lafiya",
+    "tapHint": "Taɓa don buɗe murabba'i. Danne don sa tuta.",
+    "boom": "Wannan nakiya ce.",
+    "goBack": "Koma baya",
+    "whyFull": "An gano dukan nakiyoyin wannan lambar. Sauran murabba'an da ke kewaye da ita lafiya suke.",
+    "whyNeed": "Wannan lambar tana buƙatar nakiya a kowane rufaffen murabba'i da ke kewaye da ita.",
+    "whyPair": "Kwatanta lambobi biyu da aka kewaye: murabba'an da ba su yi tarayya ba suna da mafita ɗaya tak.",
+    "whyTry": "Duk wani zaɓi daban a nan zai sa ɗaya daga cikin lambobin ta zama ba daidai ba.",
+    "whyCount": "Ƙirga nakiyoyin da suka rage. Hanya ɗaya kawai za su iya shiga nan.",
+    "whyWrong": "Wannan tutar ba daidai ba ce. Babu nakiya a nan."
+  }
+}

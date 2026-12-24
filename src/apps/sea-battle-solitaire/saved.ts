@@ -1,4 +1,4 @@
-import type { Streak } from './daily.ts';
+import type { Streak } from '../../lib/game/days.ts';
 import { isLevel, isSize, levels, sizes, type Setup } from './rules.ts';
 import type { Mark } from './solver.ts';
 

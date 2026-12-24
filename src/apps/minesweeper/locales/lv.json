@@ -1,0 +1,94 @@
+{
+  "name": "Mīnu meklētājs",
+  "categoryName": "Loģikas un režģa mīklas",
+  "title": "Mīnu meklētājs bez minēšanas – bez maksas tiešsaistē",
+  "summary": "Attīri laukumu tikai ar loģiku. Minēt nekad nevajag.",
+  "description": "Spēlē Mīnu meklētāju bez maksas un bez minēšanas: pietiek ar loģiku. Četri izmēri, trīs līmeņi, dienas laukums, pamatoti padomi un sacensība ar draugu.",
+  "keywords": "mīnu meklētājs, mīnu meklētājs bez minēšanas, mīnu meklētājs tiešsaistē, dienas mīnu meklētājs, spēle ar mīnām, minesweeper latviski",
+  "steps": [
+    "Skaitlis rāda, cik no apkārtējām rūtiņām (to ir līdz astoņām) slēpj mīnu. Pirmais apgabals jau ir atvērts.",
+    "Pieskaries rūtiņai, lai to atvērtu. Turi to piespiestu vai izvēlies „Karogs”, lai atzīmētu mīnu. Ar peli karogu liek ar labo klikšķi.",
+    "Atver visas rūtiņas, kurās nav mīnu. Pieskaries skaitlim, kuram jau ir visi karogi, lai atvērtu pārējās rūtiņas ap to."
+  ],
+  "example": "Skaitlis 1 saskaras tikai ar vienu aizvērtu rūtiņu, tātad tajā ir mīna. Otrs 1 tam blakus saskaras ar to pašu mīnu, tātad visas pārējās aizvērtās rūtiņas ap to ir drošas.",
+  "faqs": [
+    {
+      "q": "Vai kādreiz ir jāmin?",
+      "a": "Nē. Pirms tu ieraugi laukumu, spēle to atrisina tikai ar loģiku. Laukumu, kurā būtu jāmin, maina tik ilgi, līdz tas vairs nav vajadzīgs."
+    },
+    {
+      "q": "Kas notiek, ja atveru mīnu?",
+      "a": "Spēle parāda, ko varēja secināt no skaitļiem. Pēc tam vari atgriezties un spēlēt tālāk. Kļūda tiek ieskaitīta un redzama blakus tavam laikam."
+    },
+    {
+      "q": "Ar ko atšķiras līmeņi?",
+      "a": "Vieglajā līmenī pietiek ar vienu skaitli vienlaikus. Vidējā jāsalīdzina divi skaitļi. Grūtajā vēl jāpārbauda, kas notiktu, vai jāsaskaita atlikušās mīnas."
+    },
+    {
+      "q": "Kā spēlēt pret draugu?",
+      "a": "Attīri laukumu un spied „Kopīgot rezultātu”. Saite atver to pašu laukumu ar to pašu sākumu, un draugs var mēģināt pārspēt tavu laiku."
+    },
+    {
+      "q": "Kas ir dienas laukums?",
+      "a": "9 × 16 laukums, visiem vienāds, kas mainās pusnaktī. Pirmdien un otrdien tas ir viegls, līdz piektdienai vidējs, bet nedēļas nogalē grūts."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tavus labākos laikus bez padomiem un kļūdām, dienu sēriju, šodienas laukumu un pēdējos iestatījumus – tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauns laukums",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "you": "Tu",
+    "best": "Rekords",
+    "size": "Izmērs",
+    "friend": "Draugs",
+    "newBest": "Jauns labākais laiks!",
+    "processedLocally": "Progress paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "gameName": "Mīnu meklētājs",
+    "boardLabel": "Mīnu meklētājs",
+    "daily": "Dienas laukums",
+    "solved": "Attīrīts!",
+    "time": "Laiks",
+    "hint": "Padoms",
+    "hints": "Izmantotie padomi",
+    "fillIn": "Izdarīt",
+    "dayStreak": "Dienas pēc kārtas",
+    "nextDaily": "Nākamais dienas laukums būs pusnaktī.",
+    "row": "Rinda",
+    "column": "Kolonna",
+    "minesLeft": "Atlikušās mīnas",
+    "mistakes": "Kļūdas",
+    "tool": "Ko dara pieskāriens",
+    "open": "Atvērt",
+    "flag": "Karogs",
+    "closed": "aizvērta",
+    "mine": "mīna",
+    "safe": "droša",
+    "tapHint": "Pieskaries, lai atvērtu rūtiņu. Turi, lai liktu karogu.",
+    "boom": "Tā bija mīna.",
+    "goBack": "Atgriezties",
+    "whyFull": "Šim skaitlim jau ir visas mīnas. Pārējās rūtiņas ap to ir drošas.",
+    "whyNeed": "Šim skaitlim vajag mīnu katrā aizvērtajā rūtiņā ap to.",
+    "whyPair": "Salīdzini abus ierāmētos skaitļus: rūtiņas, kas tiem nav kopīgas, var aizpildīt tikai vienā veidā.",
+    "whyTry": "Jebkas cits šeit kādu no skaitļiem padarītu nepareizu.",
+    "whyCount": "Saskaiti atlikušās mīnas. Šeit tās var izvietot tikai vienā veidā.",
+    "whyWrong": "Šis karogs ir nepareizs. Šeit mīnas nav."
+  }
+}

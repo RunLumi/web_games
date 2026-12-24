@@ -1,0 +1,94 @@
+{
+  "name": "Mijnenveger",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Mijnenveger zonder gokken | Gratis online, elke dag nieuw",
+  "summary": "Maak het veld vrij met alleen logica. Gokken hoeft nooit.",
+  "description": "Speel Mijnenveger gratis en zonder gokken: logica is altijd genoeg. Vier formaten, drie niveaus, dagpuzzel, hints met uitleg en een link voor een vriend.",
+  "keywords": "mijnenveger, mijnenveger zonder gokken, mijnenveger online, minesweeper gratis, dagelijkse mijnenveger, mijnenveger met vrienden",
+  "steps": [
+    "Een cijfer zegt hoeveel van de hooguit acht vakjes eromheen een mijn verbergen. Het eerste stuk is al open.",
+    "Tik op een vakje om het te openen. Houd het ingedrukt, of kies ‘Vlag’, om een mijn te markeren. Met de muis zet je een vlag met een rechtsklik.",
+    "Open alle vakjes zonder mijn. Tik op een cijfer dat al zijn vlaggen heeft om de rest eromheen te openen."
+  ],
+  "example": "Een 1 raakt maar één gesloten vakje, dus daar ligt een mijn. Een andere 1 ernaast raakt dezelfde mijn, dus al zijn andere gesloten vakjes zijn veilig.",
+  "faqs": [
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Voordat je een puzzel ziet, lost het spel hem op met alleen logica. Zou je ergens moeten gokken, dan wordt de puzzel aangepast tot dat niet meer hoeft."
+    },
+    {
+      "q": "Wat gebeurt er als ik een mijn open?",
+      "a": "Het spel laat zien wat je uit de cijfers had kunnen afleiden. Daarna kun je teruggaan en verder spelen. De fout wordt naast je tijd geteld."
+    },
+    {
+      "q": "Wat is het verschil tussen de niveaus?",
+      "a": "Op ‘Makkelijk’ is één cijfer tegelijk genoeg. Op ‘Gemiddeld’ vergelijk je twee cijfers. Op ‘Moeilijk’ probeer je ook wat er zou gebeuren, of tel je de mijnen die over zijn."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met hetzelfde begin, en jouw tijd is de tijd om te verslaan."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Een puzzel van 9 × 16 die voor iedereen gelijk is en om middernacht wisselt. Op maandag en dinsdag is hij makkelijk, tot en met vrijdag gemiddeld en in het weekend moeilijk."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Je beste tijden zonder hints of fouten, je dagen op rij, de dagpuzzel van vandaag en je laatste instellingen, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "medium": "Gemiddeld",
+    "hard": "Moeilijk",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "gameName": "Mijnenveger",
+    "boardLabel": "Mijnenveger",
+    "daily": "Dagpuzzel",
+    "solved": "Alles vrij!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "minesLeft": "Mijnen over",
+    "mistakes": "Fouten",
+    "tool": "Wat een tik doet",
+    "open": "Openen",
+    "flag": "Vlag",
+    "closed": "gesloten",
+    "mine": "mijn",
+    "safe": "veilig",
+    "tapHint": "Tik om een vakje te openen. Houd ingedrukt om een vlag te zetten.",
+    "boom": "Dat was een mijn.",
+    "goBack": "Ga terug",
+    "whyFull": "Dit cijfer heeft zijn mijnen al allemaal. De andere vakjes eromheen zijn veilig.",
+    "whyNeed": "Dit cijfer heeft in elk gesloten vakje eromheen een mijn nodig.",
+    "whyPair": "Vergelijk de twee omlijnde cijfers: voor de vakjes die ze niet delen is er maar één oplossing.",
+    "whyTry": "Elke andere keuze hier zou een van de cijfers fout maken.",
+    "whyCount": "Tel de mijnen die over zijn. Ze passen hier maar op één manier.",
+    "whyWrong": "Deze vlag is fout. Hier ligt geen mijn."
+  }
+}

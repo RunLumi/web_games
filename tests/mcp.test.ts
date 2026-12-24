@@ -72,6 +72,7 @@ for (const mode of ['stdio', 'http'])
         'backgammon',
         'sea-battle-solitaire',
         'sequence-memory',
+        'minesweeper',
       ],
     );
     const played = await client.callTool({
@@ -568,6 +569,36 @@ for (const mode of ['stdio', 'http'])
       { seed: -1 },
     ]) {
       assert.equal((await memory(bad)).isError, true, JSON.stringify(bad));
+    }
+    const sweep = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'minesweeper', arguments: args });
+    const fresh = JSON.parse(textContent(await sweep(examples.minesweeper)));
+    assert.equal(fresh.cleared, false);
+    assert.equal('minesAt' in fresh, false);
+    assert.equal(fresh.board.length, 9);
+    let field = fresh;
+    for (let step = 0; field.next && step < 81; step++) {
+      field = JSON.parse(
+        textContent(await sweep({ ...examples.minesweeper, squares: field.next.squares })),
+      );
+    }
+    assert.equal(field.cleared, true);
+    const { minesAt } = JSON.parse(
+      textContent(await sweep({ ...examples.minesweeper, solve: true })),
+    ) as { minesAt: number[] };
+    assert.equal(minesAt.length, 10);
+    for (const bad of [
+      { size: '8x8' },
+      { level: 'expert' },
+      { seed: -1 },
+      { squares: '012' },
+      { squares: '3'.repeat(81) },
+      {
+        ...examples.minesweeper,
+        squares: fresh.squares.slice(0, minesAt[0]) + '1' + fresh.squares.slice(minesAt[0] + 1),
+      },
+    ]) {
+      assert.equal((await sweep(bad)).isError, true, JSON.stringify(bad));
     }
     const backgammon = async (args: Record<string, unknown>) =>
       client.callTool({ name: 'backgammon', arguments: args });

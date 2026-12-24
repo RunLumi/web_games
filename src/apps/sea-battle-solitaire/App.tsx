@@ -8,7 +8,7 @@ import {
   IconRefresh,
   IconShare3,
 } from '@tabler/icons-react';
-import { currentStreak, dayNumber } from '../../lib/game/days';
+import { currentStreak, dayNumber, solvedOn } from '../../lib/game/days';
 import { useEarlyTaps } from '../../lib/game/early-taps';
 import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
@@ -17,7 +17,7 @@ import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
 import { useRoundClock } from '../../lib/game/use-round-clock';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
-import { dailyNumber, dailyPuzzleOf, solvedOn } from './daily';
+import { dailyNumber, dailyPuzzleOf } from './daily';
 import { challengeFragment, readChallenge } from './link';
 import {
   createPuzzle,

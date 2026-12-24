@@ -1,0 +1,94 @@
+{
+  "name": "Minestryger",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Minestryger uden at gætte | Gratis online, ny hver dag",
+  "summary": "Ryd banen med ren logik. Du behøver aldrig at gætte.",
+  "description": "Spil Minestryger gratis uden at gætte: logik løser alle baner. Fire størrelser, tre niveauer, dagens bane, hints med forklaring og et link til en ven.",
+  "keywords": "minestryger, minestryger uden at gætte, minestryger online, daglig minestryger, minestryger med venner, minestryger logik",
+  "steps": [
+    "Et tal viser, hvor mange af de op til otte felter omkring det der skjuler en mine. Det første område er allerede åbent.",
+    "Tryk på et felt for at åbne det. Hold fingeren nede, eller vælg ”Mineflag”, for at markere en mine. Med mus højreklikker du for at sætte et flag.",
+    "Åbn alle felter uden en mine. Tryk på et tal, der har alle sine flag, for at åbne resten omkring det."
+  ],
+  "example": "Et 1-tal rører kun ét lukket felt, så det felt er en mine. Et andet 1-tal ved siden af rører den samme mine, så alle dets andre lukkede felter er sikre.",
+  "faqs": [
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Før du ser en bane, løser spillet den med logik alene. En bane, der ville kræve et gæt, bliver ændret, indtil den ikke gør det."
+    },
+    {
+      "q": "Hvad sker der, når jeg åbner en mine?",
+      "a": "Spillet viser, hvad du kunne have regnet ud fra tallene. Så kan du gå tilbage og spille videre. Fejlen tælles og vises ved siden af din tid."
+    },
+    {
+      "q": "Hvad er forskellen på niveauerne?",
+      "a": "På Let er ét tal ad gangen nok. På Mellem sammenligner du to tal. På Svær prøver du også, hvad der ville ske, eller tæller de miner, der er tilbage."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Ryd en bane og tryk på ”Del resultat”. Linket åbner den samme bane med samme start, og din tid er den, der skal slås."
+    },
+    {
+      "q": "Hvad er dagens bane?",
+      "a": "En bane på 9 × 16, som er ens for alle og skifter ved midnat. Den er let mandag og tirsdag, mellem til og med fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Dine bedste tider uden hints eller fejl, dine dage i træk, dagens bane og dine seneste indstillinger, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny bane",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "gameName": "Minestryger",
+    "boardLabel": "Minestryger",
+    "daily": "Dagens bane",
+    "solved": "Ryddet!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige bane kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "minesLeft": "Miner tilbage",
+    "mistakes": "Fejl",
+    "tool": "Hvad et tryk gør",
+    "open": "Åbn",
+    "flag": "Mineflag",
+    "closed": "lukket",
+    "mine": "en mine",
+    "safe": "sikkert",
+    "tapHint": "Tryk for at åbne et felt. Hold nede for at sætte et flag.",
+    "boom": "Det var en mine.",
+    "goBack": "Gå tilbage",
+    "whyFull": "Dette tal har allerede alle sine miner. De andre felter omkring det er sikre.",
+    "whyNeed": "Dette tal skal have en mine i hvert lukket felt omkring sig.",
+    "whyPair": "Sammenlign de to indrammede tal: De felter, de ikke deler, kan kun udfyldes på én måde.",
+    "whyTry": "Alt andet her ville gøre et af tallene forkert.",
+    "whyCount": "Tæl de miner, der er tilbage. De passer kun på én måde her.",
+    "whyWrong": "Dette flag er forkert. Der er ingen mine her."
+  }
+}

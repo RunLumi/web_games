@@ -1,0 +1,94 @@
+{
+  "name": "Minesveiper",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Minesveiper uten gjetting | Gratis på nett, nytt hver dag",
+  "summary": "Rydd brettet med ren logikk. Du trenger aldri å gjette.",
+  "description": "Spill Minesveiper gratis uten gjetting: logikk løser alle brett. Fire størrelser, tre nivåer, dagens brett, hint med forklaring og lenke til en venn.",
+  "keywords": "minesveiper, minesveiper uten gjetting, minesveiper på nett, daglig minesveiper, minesveiper med venner, minesveiper logikk",
+  "steps": [
+    "Et tall viser hvor mange av de opptil åtte rutene rundt som skjuler en mine. Det første området er allerede åpent.",
+    "Trykk på en rute for å åpne den. Hold inne, eller velg «Flagg», for å merke en mine. Med mus høyreklikker du for å sette flagg.",
+    "Åpne alle ruter uten mine. Trykk på et tall som har alle flaggene sine, for å åpne resten rundt det."
+  ],
+  "example": "Et 1-tall berører bare én lukket rute, så den ruten er en mine. Et annet 1-tall ved siden av berører den samme minen, så alle de andre lukkede rutene rundt det er trygge.",
+  "faqs": [
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Før du får se et brett, løser spillet det med logikk alene. Et brett som ville krevd gjetting, blir endret til det ikke gjør det."
+    },
+    {
+      "q": "Hva skjer når jeg åpner en mine?",
+      "a": "Spillet viser hva du kunne ha funnet ut fra tallene. Så kan du gå tilbake og spille videre. Feilen telles og vises ved siden av tiden din."
+    },
+    {
+      "q": "Hva er forskjellen på nivåene?",
+      "a": "På Lett holder det med ett tall om gangen. På Middels sammenligner du to tall. På Vanskelig prøver du også ut hva som ville skjedd, eller teller minene som er igjen."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Rydd et brett og trykk på «Del resultat». Lenken åpner det samme brettet med samme start, og med tiden din som skal slås."
+    },
+    {
+      "q": "Hva er dagens brett?",
+      "a": "Et brett på 9 × 16 som er likt for alle og byttes ved midnatt. Det er lett mandag og tirsdag, middels til og med fredag og vanskelig i helgen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bestetidene dine uten hint eller feil, dager på rad, dagens brett og de siste innstillingene dine, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Nytt brett",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "gameName": "Minesveiper",
+    "boardLabel": "Minesveiper",
+    "daily": "Dagens brett",
+    "solved": "Ryddet!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige brett kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "minesLeft": "Miner igjen",
+    "mistakes": "Feil",
+    "tool": "Hva et trykk gjør",
+    "open": "Åpne",
+    "flag": "Flagg",
+    "closed": "lukket",
+    "mine": "en mine",
+    "safe": "trygg",
+    "tapHint": "Trykk for å åpne en rute. Hold inne for å sette et flagg.",
+    "boom": "Det var en mine.",
+    "goBack": "Gå tilbake",
+    "whyFull": "Dette tallet har allerede alle minene sine. De andre rutene rundt det er trygge.",
+    "whyNeed": "Dette tallet trenger en mine i hver lukkede rute rundt seg.",
+    "whyPair": "Sammenlign de to innrammede tallene: Rutene de ikke deler, kan bare fylles ut på én måte.",
+    "whyTry": "Alt annet her ville gjort et av tallene feil.",
+    "whyCount": "Tell minene som er igjen. De passer bare på én måte her.",
+    "whyWrong": "Dette flagget er feil. Det er ingen mine her."
+  }
+}

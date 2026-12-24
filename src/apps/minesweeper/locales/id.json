@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Minesweeper Tanpa Menebak | Gratis Online, Baru Tiap Hari",
+  "summary": "Selesaikan papan dengan logika saja. Kamu tidak pernah perlu menebak.",
+  "description": "Main Minesweeper gratis tanpa menebak: logika saja cukup. Empat ukuran, tiga level, papan harian, petunjuk beserta alasannya, dan tautan untuk adu cepat.",
+  "keywords": "minesweeper, minesweeper online, minesweeper tanpa menebak, game ranjau, penyapu ranjau, minesweeper harian",
+  "steps": [
+    "Angka menunjukkan berapa dari maksimal delapan kotak di sekelilingnya yang menyembunyikan ranjau. Area pertama sudah terbuka.",
+    "Ketuk kotak untuk membukanya. Tahan kotak, atau pilih “Bendera”, untuk menandai ranjau. Dengan mouse, klik kanan untuk memasang bendera.",
+    "Buka semua kotak yang tidak berisi ranjau. Ketuk angka yang benderanya sudah lengkap untuk membuka sisa kotak di sekelilingnya."
+  ],
+  "example": "Sebuah angka 1 hanya menyentuh satu kotak tertutup, jadi kotak itu ranjau. Angka 1 lain di sebelahnya menyentuh ranjau yang sama, jadi semua kotak tertutup lain di sekelilingnya aman.",
+  "faqs": [
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Sebelum papan kamu lihat, game ini menyelesaikannya dulu dengan logika saja. Papan yang butuh tebakan diubah sampai tidak membutuhkannya lagi."
+    },
+    {
+      "q": "Apa yang terjadi kalau saya membuka ranjau?",
+      "a": "Game menunjukkan apa yang sebenarnya bisa kamu simpulkan dari angka-angkanya. Setelah itu kamu bisa kembali dan lanjut bermain. Kesalahannya dihitung di samping waktumu."
+    },
+    {
+      "q": "Apa beda tiap tingkat?",
+      "a": "Di tingkat mudah, cukup lihat satu angka setiap kali. Di tingkat sedang, kamu membandingkan dua angka. Di tingkat sulit, kamu juga menguji apa yang akan terjadi, atau menghitung ranjau yang tersisa."
+    },
+    {
+      "q": "Bagaimana cara bertanding dengan teman?",
+      "a": "Selesaikan papan lalu tekan “Bagikan hasil”. Tautannya membuka papan yang sama dari awal yang sama, dan waktumu yang harus dikalahkan."
+    },
+    {
+      "q": "Apa itu papan harian?",
+      "a": "Papan 9 × 16 yang sama untuk semua orang dan berganti tengah malam. Senin dan Selasa mudah, lalu sedang sampai Jumat, dan sulit di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Waktu terbaikmu tanpa petunjuk atau kesalahan, jumlah hari beruntun, papan hari ini, dan pengaturan terakhir, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Papan baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Papan harian",
+    "solved": "Beres!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Papan harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "minesLeft": "Sisa ranjau",
+    "mistakes": "Kesalahan",
+    "tool": "Fungsi ketukan",
+    "open": "Buka",
+    "flag": "Bendera",
+    "closed": "tertutup",
+    "mine": "ranjau",
+    "safe": "aman",
+    "tapHint": "Ketuk untuk membuka kotak. Tahan untuk memasang bendera.",
+    "boom": "Itu ranjau.",
+    "goBack": "Kembali",
+    "whyFull": "Semua ranjau angka ini sudah ditemukan. Kotak lain di sekelilingnya aman.",
+    "whyNeed": "Semua kotak tertutup di sekeliling angka ini pasti ranjau.",
+    "whyPair": "Bandingkan dua angka berbingkai: kotak yang hanya menyentuh salah satunya punya satu solusi saja.",
+    "whyTry": "Pilihan lain di sini akan membuat salah satu angka keliru.",
+    "whyCount": "Hitung ranjau yang tersisa. Di sini hanya ada satu susunan yang cocok.",
+    "whyWrong": "Bendera ini salah. Tidak ada ranjau di sini."
+  }
+}

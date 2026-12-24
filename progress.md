@@ -2,6 +2,15 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Minesweeper without guessing, the nineteenth game
+
+- Added `minesweeper` (G001 and G484): 9 × 9, 9 × 16, 16 × 16 or 16 × 30 at three levels, a daily board with a run of days, hints that give the reason for a step, a way back after a mine, and a link with the same board and a time to beat.
+- The solver that gives the hints also makes the boards: mines that would force a guess are moved until logic clears the board. A test proves every step with a search that shares nothing with that solver.
+- The first area is open from the start, so that a link and the daily board are the same for everyone.
+- Changing how boards are made changes every link already sent and the board of the current day; `tests/fixtures/minesweeper.json` guards it.
+- `solvedOn` and the streak type moved to `src/lib/game/days.ts`, because a second game uses them.
+- Boards that are 16 wide are moved sideways on a phone. Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
 ## 2026-12-24 — Sequence memory, the eighteenth game
 
 - Added `sequence-memory` (G198): watch lights and repeat them on 2 × 2, 3 × 3 or 4 × 4 panes, forwards or backwards; two players on one phone repeat and add a light in turns; a link gives a friend the same sequence.

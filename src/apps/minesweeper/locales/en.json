@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Minesweeper Without Guessing | Free Online, New Every Day",
+  "summary": "Clear the board by logic alone. You never have to guess.",
+  "description": "Play minesweeper free, with no guessing: logic clears every board. Four sizes, three levels, a daily board, hints with reasons, and a link to race a friend.",
+  "keywords": "minesweeper, minesweeper no guessing, minesweeper online, daily minesweeper, minesweeper with friends, logic minesweeper",
+  "steps": [
+    "A number tells how many of the up to eight squares around it hide a mine. The first area is already open.",
+    "Tap a square to open it. Hold it, or choose “Flag”, to mark a mine. With a mouse, right-click for a flag.",
+    "Open every square without a mine. Tap a number that has all its flags to open the rest around it."
+  ],
+  "example": "A 1 touches only one closed square, so that square is a mine. Another 1 beside it touches the same mine, so all its other closed squares are safe.",
+  "faqs": [
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Before you see a board, the game solves it by logic alone. A board that would need a guess is changed until it does not."
+    },
+    {
+      "q": "What happens when I open a mine?",
+      "a": "The game shows what you could have worked out from the numbers. Then you can go back and play on. The mistake is counted beside your time."
+    },
+    {
+      "q": "How do the levels differ?",
+      "a": "On easy, one number at a time is enough. On medium, you compare two numbers. On hard, you also test what would happen, or count the mines that are left."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Clear a board and press “Share result”. The link opens the same board from the same start, with your time to beat."
+    },
+    {
+      "q": "What is the daily board?",
+      "a": "A 9 × 16 board that is the same for everyone and changes at midnight. It is easy on Monday and Tuesday, medium until Friday and hard at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Your best times without hints or mistakes, your days in a row, today's daily board and your last settings, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New board",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Daily board",
+    "solved": "Cleared!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily board comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "minesLeft": "Mines left",
+    "mistakes": "Mistakes",
+    "tool": "What a tap does",
+    "open": "Open",
+    "flag": "Flag",
+    "closed": "closed",
+    "mine": "mine",
+    "safe": "safe",
+    "tapHint": "Tap to open a square. Hold to put a flag.",
+    "boom": "That was a mine.",
+    "goBack": "Go back",
+    "whyFull": "This number already has all its mines. The other squares around it are safe.",
+    "whyNeed": "This number needs a mine in every closed square around it.",
+    "whyPair": "Compare the two outlined numbers: the squares they do not share can only be filled in one way.",
+    "whyTry": "Anything else here would make one of the numbers wrong.",
+    "whyCount": "Count the mines that are left. They fit in only one way here.",
+    "whyWrong": "This flag is wrong. There is no mine here."
+  }
+}

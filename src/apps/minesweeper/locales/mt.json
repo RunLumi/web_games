@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Minesweeper bla ma taqta’ | B’xejn online, ġdid kuljum",
+  "summary": "Naddaf il-kaxxi bil-loġika biss. Qatt ma jkollok taqta’.",
+  "description": "Ilgħab Minesweeper b’xejn u bla ma taqta’: il-loġika biżżejjed. Erba’ daqsijiet, tliet livelli, puzzle ta’ kuljum, ħjiel spjegat u sfida ma’ ħabib.",
+  "keywords": "minesweeper bil-malti, minesweeper b’xejn, minesweeper bla ma taqta’, logħba tal-mini, minesweeper ta’ kuljum, minesweeper mal-ħbieb",
+  "steps": [
+    "Numru jgħid kemm mill-kaxxi ta’ madwaru, sa tmienja, jaħbu mina. L-ewwel parti diġà hija miftuħa.",
+    "Agħfas kaxxa biex tiftaħha. Żommha magħfusa, jew agħżel “Bandiera”, biex timmarka mina. Bil-maws, ikklikkja bil-lemin għal bandiera.",
+    "Iftaħ kull kaxxa li ma fihiex mina. Agħfas numru li għandu l-bnadar kollha tiegħu biex tiftaħ il-bqija ta’ madwaru."
+  ],
+  "example": "Numru 1 imiss ma’ kaxxa magħluqa waħda biss, allura dik il-kaxxa hija mina. 1 ieħor ħdejh imiss mal-istess mina, allura l-kaxxi magħluqa l-oħra kollha tiegħu huma siguri.",
+  "faqs": [
+    {
+      "q": "Qatt ikolli naqta’?",
+      "a": "Le. Qabel ma tara puzzle, il-logħba ssolvih bil-loġika biss. Puzzle li fih ikollok taqta’ jinbidel sakemm ma jkunx hemm bżonn."
+    },
+    {
+      "q": "X’jiġri meta niftaħ mina?",
+      "a": "Il-logħba turik x’stajt tasal għalih min-numri. Imbagħad tista’ tmur lura u tkompli tilgħab. L-iżball jingħadd ħdejn il-ħin tiegħek."
+    },
+    {
+      "q": "X’differenza hemm bejn il-livelli?",
+      "a": "Fil-livell faċli, numru wieħed kull darba huwa biżżejjed. F’dak medju, tqabbel żewġ numri. F’dak iebes, tipprova wkoll x’jiġri, jew tgħodd il-mini li fadal."
+    },
+    {
+      "q": "Kif nilgħab kontra ħabib?",
+      "a": "Lesti puzzle u agħfas “Aqsam ir-riżultat”. Il-link jiftaħ l-istess puzzle mill-istess bidu, bil-ħin tiegħek x’jingħeleb."
+    },
+    {
+      "q": "X’inhu l-puzzle ta’ kuljum?",
+      "a": "Puzzle 9 × 16 li huwa l-istess għal kulħadd u jinbidel f’nofsillejl. Huwa faċli t-Tnejn u t-Tlieta, medju sal-Ġimgħa u iebes fi tmiem il-ġimgħa."
+    },
+    {
+      "q": "X’taħżen il-logħba?",
+      "a": "L-aħjar ħinijiet tiegħek bla ħjiel u bla żbalji, il-jiem wara xulxin, il-puzzle tal-lum u l-aħħar settings tiegħek, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Puzzle ġdid",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "level": "Livell",
+    "easy": "Faċli",
+    "medium": "Medju",
+    "hard": "Iebes",
+    "you": "Int",
+    "best": "L-aħjar",
+    "size": "Daqs",
+    "friend": "Ħabib",
+    "newBest": "Rekord ġdid!",
+    "processedLocally": "Il-progress tiegħek jibqa’ fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Puzzle tal-jum",
+    "solved": "Lest!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "fillIn": "Agħmilha",
+    "dayStreak": "Jiem wara xulxin",
+    "nextDaily": "Il-puzzle ta’ kuljum li jmiss jasal f’nofsillejl.",
+    "row": "Ringiela",
+    "column": "Kolonna",
+    "minesLeft": "Mini li fadal",
+    "mistakes": "Żbalji",
+    "tool": "X’tagħmel għafsa",
+    "open": "Iftaħ",
+    "flag": "Bandiera",
+    "closed": "magħluqa",
+    "mine": "mina",
+    "safe": "sigura",
+    "tapHint": "Agħfas biex tiftaħ kaxxa. Żomm magħfus biex tpoġġi bandiera.",
+    "boom": "Dik kienet mina.",
+    "goBack": "Mur lura",
+    "whyFull": "Dan in-numru diġà għandu l-mini kollha tiegħu. Il-kaxxi l-oħra ta’ madwaru huma siguri.",
+    "whyNeed": "Dan in-numru jeħtieġ mina f’kull kaxxa magħluqa ta’ madwaru.",
+    "whyPair": "Qabbel iż-żewġ numri mmarkati: il-kaxxi li ma jaqsmux jistgħu jimtlew b’mod wieħed biss.",
+    "whyTry": "Kull ħaġa oħra hawn tagħmel wieħed min-numri ħażin.",
+    "whyCount": "Għodd il-mini li fadal. Hawn joqogħdu b’mod wieħed biss.",
+    "whyWrong": "Din il-bandiera hija ħażina. Hawn m’hemmx mina."
+  }
+}

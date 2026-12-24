@@ -1,0 +1,94 @@
+{
+  "name": "Fusha e minuar",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Fusha e minuar pa hamendësim | Falas online, e re çdo ditë",
+  "summary": "Pastroni fushën vetëm me logjikë. Nuk duhet të hamendësoni kurrë.",
+  "description": "Luani Fusha e minuar falas, pa hamendësim: mjafton logjika. Katër madhësi, tri nivele, fusha e ditës, ndihma me arsye dhe garë me një shok.",
+  "keywords": "fusha e minuar, fusha e minuar online, minesweeper shqip, lojë me mina, fusha e minuar falas, minesweeper pa hamendësim",
+  "steps": [
+    "Një numër tregon sa nga katrorët rreth tij, deri në tetë, fshehin një minë. Zona e parë është tashmë e hapur.",
+    "Prekni një katror për ta hapur. Mbajeni shtypur, ose zgjidhni “Flamur”, për të shënuar një minë. Me maus, klikoni me të djathtën për flamur.",
+    "Hapni çdo katror pa minë. Prekni një numër që i ka të gjithë flamujt për të hapur katrorët e tjerë rreth tij."
+  ],
+  "example": "Një 1 prek vetëm një katror të mbyllur, pra ai katror është minë. Një 1 tjetër pranë tij prek të njëjtën minë, pra të gjithë katrorët e tjerë të mbyllur rreth tij janë të sigurt.",
+  "faqs": [
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni një fushë, loja e zgjidh vetëm me logjikë. Një fushë që do të kërkonte hamendësim ndryshohet derisa të mos e kërkojë më."
+    },
+    {
+      "q": "Çfarë ndodh kur hap një minë?",
+      "a": "Loja tregon çfarë mund të kishit kuptuar nga numrat. Pastaj mund të ktheheni dhe të vazhdoni lojën. Gabimi numërohet pranë kohës suaj."
+    },
+    {
+      "q": "Si ndryshojnë nivelet?",
+      "a": "Në nivelin e lehtë mjafton një numër në çdo hap. Në atë mesatar krahasoni dy numra. Në të vështirin provoni edhe çfarë do të ndodhte, ose numëroni minat e mbetura."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Pastroni një fushë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën fushë me të njëjtin fillim, dhe koha juaj është ajo që duhet mundur."
+    },
+    {
+      "q": "Çfarë është fusha e ditës?",
+      "a": "Një fushë 9 × 16 që është e njëjtë për të gjithë dhe ndryshon në mesnatë. Është e lehtë të hënën dhe të martën, mesatare deri të premten dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Kohët tuaja më të mira pa ndihmë dhe pa gabime, ditët radhazi, fushën e sotme dhe cilësimet e fundit, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Fushë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "medium": "Mesatar",
+    "hard": "Vështirë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "gameName": "Fusha e minuar",
+    "boardLabel": "Fusha e minuar",
+    "daily": "Fusha e ditës",
+    "solved": "U pastrua!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Fusha tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "minesLeft": "Mina të mbetura",
+    "mistakes": "Gabime",
+    "tool": "Çfarë bën prekja",
+    "open": "Hap",
+    "flag": "Flamur",
+    "closed": "i mbyllur",
+    "mine": "minë",
+    "safe": "i sigurt",
+    "tapHint": "Prekni për të hapur një katror. Mbani shtypur për të vënë flamur.",
+    "boom": "Ajo ishte minë.",
+    "goBack": "Kthehu",
+    "whyFull": "Ky numër i ka tashmë të gjitha minat. Katrorët e tjerë rreth tij janë të sigurt.",
+    "whyNeed": "Ky numër kërkon një minë në çdo katror të mbyllur rreth tij.",
+    "whyPair": "Krahasoni dy numrat e rrethuar: katrorët që nuk i kanë të përbashkët plotësohen vetëm në një mënyrë.",
+    "whyTry": "Çdo gjë tjetër këtu do ta bënte të gabuar një nga numrat.",
+    "whyCount": "Numëroni minat e mbetura. Këtu ato vendosen vetëm në një mënyrë.",
+    "whyWrong": "Ky flamur është gabim. Këtu nuk ka minë."
+  }
+}

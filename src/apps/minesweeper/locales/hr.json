@@ -1,0 +1,94 @@
+{
+  "name": "Minolovac",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Minolovac bez pogađanja | Besplatno online, svaki dan nov",
+  "summary": "Očisti ploču samom logikom. Nikad ne moraš pogađati.",
+  "description": "Minolovac besplatno i bez pogađanja: svaku ploču rješava logika. 4 veličine, 3 razine, dnevna ploča, savjeti s objašnjenjem i poveznica za prijatelja.",
+  "keywords": "minolovac, minolovac online, minolovac bez pogađanja, igra minolovac, minesweeper besplatno, minolovac s prijateljima",
+  "steps": [
+    "Broj govori na koliko se od najviše osam polja oko njega krije mina. Prvo je područje već otvoreno.",
+    "Dodirni polje da ga otvoriš. Za oznaku mine zadrži prst na polju ili odaberi „Zastava“. Mišem zastavu postavljaš desnom tipkom.",
+    "Otvori sva polja bez mina. Dodirni broj koji već ima sve svoje zastave da otvoriš ostala polja oko njega."
+  ],
+  "example": "Jedinica dodiruje samo jedno zatvoreno polje, pa je na njemu mina. Druga jedinica pokraj nje dodiruje istu minu, pa su sva njezina ostala zatvorena polja sigurna.",
+  "faqs": [
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš ploču, igra je sama riješi čistom logikom. Ploča na kojoj bi trebalo pogađati mijenja se sve dok to više nije potrebno."
+    },
+    {
+      "q": "Što se događa kad otvorim minu?",
+      "a": "Igra pokazuje što se moglo zaključiti iz brojeva. Zatim se možeš vratiti i igrati dalje. Pogreška se bilježi uz tvoje vrijeme."
+    },
+    {
+      "q": "Po čemu se razlikuju razine?",
+      "a": "Na lakoj je dovoljan po jedan broj. Na srednjoj uspoređuješ dva broja. Na teškoj još provjeravaš što bi se dogodilo ili brojiš preostale mine."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Očisti ploču i pritisni „Podijeli rezultat“. Poveznica otvara istu ploču s istim početkom i tvojim vremenom koje treba nadmašiti."
+    },
+    {
+      "q": "Što je dnevna ploča?",
+      "a": "Ploča 9 × 16, ista za sve, koja se mijenja u ponoć. Ponedjeljkom i utorkom je laka, do petka srednja, a vikendom teška."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Tvoja najbolja vremena bez savjeta i pogrešaka, niz dana, današnju dnevnu ploču i zadnje postavke, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova ploča",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "level": "Razina",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "gameName": "Minolovac",
+    "boardLabel": "Minolovac",
+    "daily": "Dnevna ploča",
+    "solved": "Očišćeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna ploča stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "minesLeft": "Preostale mine",
+    "mistakes": "Pogreške",
+    "tool": "Što radi dodir",
+    "open": "Otvori",
+    "flag": "Zastava",
+    "closed": "zatvoreno",
+    "mine": "mina",
+    "safe": "sigurno",
+    "tapHint": "Dodirni polje da ga otvoriš. Zadrži za zastavu.",
+    "boom": "To je bila mina.",
+    "goBack": "Vrati se",
+    "whyFull": "Ovaj broj već ima sve svoje mine. Ostala polja oko njega su sigurna.",
+    "whyNeed": "Ovaj broj treba minu na svakom zatvorenom polju oko sebe.",
+    "whyPair": "Usporedi dva uokvirena broja: polja koja im nisu zajednička mogu se popuniti samo na jedan način.",
+    "whyTry": "Uz svaki drugi izbor ovdje jedan od brojeva ne bi bio točan.",
+    "whyCount": "Prebroji preostale mine. Ovdje stanu samo na jedan način.",
+    "whyWrong": "Ova je zastava pogrešna. Ovdje nema mine."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Sapyor",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Sapyor taxminsiz | Bepul onlayn mina o‘yini",
+  "summary": "Maydonni faqat mantiq bilan oching. Hech qachon taxmin qilish shart emas.",
+  "description": "Sapyor o‘yini bepul va taxminsiz: har maydon mantiq bilan yechiladi. To‘rt o‘lcham, uch daraja, kunlik maydon, izohli maslahatlar va do‘st bilan bellashuv.",
+  "keywords": "sapyor, sapyor o‘yini, mina o‘yini, sapyor onlayn, taxminsiz sapyor, do‘stlar bilan sapyor",
+  "steps": [
+    "Son atrofidagi ko‘pi bilan sakkizta katakning nechtasida mina yashiringanini bildiradi. Birinchi joy boshidan ochiq turadi.",
+    "Ochish uchun katakni bosing. Minani belgilash uchun bosib turing yoki “Bayroq”ni tanlang. Sichqonchaning o‘ng tugmasi bayroq qo‘yadi.",
+    "Minasiz kataklarning hammasini oching. Bayroqlari to‘liq qo‘yilgan sonni bossangiz, atrofidagi qolgan kataklar ochiladi."
+  ],
+  "example": "1 soni faqat bitta yopiq katakka tegib turibdi, demak, o‘sha katakda mina bor. Yonidagi boshqa 1 ham shu minaga tegib turibdi, demak, uning qolgan yopiq kataklari xavfsiz.",
+  "faqs": [
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz maydonni ko‘rishingizdan oldin o‘yin uni faqat mantiq bilan yechib chiqadi. Taxmin talab qiladigan maydon bunga hojat qolmaguncha o‘zgartiriladi."
+    },
+    {
+      "q": "Minani ochib qo‘ysam, nima bo‘ladi?",
+      "a": "O‘yin sonlardan nimani bilib olish mumkin bo‘lganini ko‘rsatadi. Keyin orqaga qaytib, davom etishingiz mumkin. Xato vaqtingiz yonida hisoblanadi."
+    },
+    {
+      "q": "Darajalar nimasi bilan farq qiladi?",
+      "a": "Oson darajada har safar bitta songa qarash yetadi. O‘rtacha darajada ikkita sonni solishtirasiz. Qiyin darajada nima bo‘lishini ham sinab ko‘rasiz yoki qolgan minalarni sanaysiz."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Maydonni tugatib, “Natijani ulashish” tugmasini bosing. Havola o‘sha maydonni o‘sha boshlanishdan ochadi, do‘stingiz esa vaqtingizdan o‘zishga urinadi."
+    },
+    {
+      "q": "Kunlik maydon nima?",
+      "a": "Hamma uchun bir xil 9 × 16 maydon, yarim tunda almashadi. Dushanba va seshanba oson, jumagacha o‘rtacha, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Maslahatsiz va xatosiz eng yaxshi vaqtlaringiz, ketma-ket kunlar, bugungi kunlik maydon va oxirgi sozlamalar faqat shu brauzerda saqlanadi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi maydon",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "level": "Daraja",
+    "easy": "Oson",
+    "medium": "O‘rtacha",
+    "hard": "Qiyin",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "gameName": "Sapyor",
+    "boardLabel": "Sapyor",
+    "daily": "Kunlik maydon",
+    "solved": "Tozalandi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik maydon yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "minesLeft": "Qolgan minalar",
+    "mistakes": "Xatolar",
+    "tool": "Bosganda nima bo‘ladi",
+    "open": "Ochish",
+    "flag": "Bayroq",
+    "closed": "yopiq",
+    "mine": "mina",
+    "safe": "xavfsiz",
+    "tapHint": "Katakni ochish uchun bosing. Bayroq uchun bosib turing.",
+    "boom": "Bu mina edi.",
+    "goBack": "Orqaga",
+    "whyFull": "Bu sonning hamma minalari topilgan. Atrofidagi boshqa yopiq kataklar xavfsiz.",
+    "whyNeed": "Bu son atrofidagi har bir yopiq katakda mina bo‘lishi kerak.",
+    "whyPair": "Ajratilgan ikki sonni solishtiring: umumiy bo‘lmagan kataklarning yechimi bitta.",
+    "whyTry": "Bu yerda boshqa har qanday tanlov sonlardan birini xato qiladi.",
+    "whyCount": "Qolgan minalarni sanang. Ular bu yerga faqat bir xil usulda joylashadi.",
+    "whyWrong": "Bu bayroq xato. Bu yerda mina yo‘q."
+  }
+}

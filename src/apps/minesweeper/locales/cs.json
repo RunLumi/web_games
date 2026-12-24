@@ -1,0 +1,94 @@
+{
+  "name": "Hledání min",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Hledání min bez hádání | Zdarma online, každý den nové",
+  "summary": "Vyčistěte pole pouhou logikou. Nikdy nemusíte hádat.",
+  "description": "Hledání min zdarma a bez hádání: každou úlohu vyřeší logika. 4 velikosti, 3 úrovně, denní úloha, nápovědy s vysvětlením a odkaz pro souboj s kamarádem.",
+  "keywords": "hledání min, hledání min online, miny hra, hledání min zdarma, minesweeper česky, hledání min bez hádání",
+  "steps": [
+    "Číslo říká, na kolika z nejvýše osmi políček kolem něj je mina. První oblast je už odkrytá.",
+    "Klepnutím políčko odkryjete. Minu označíte podržením políčka nebo volbou „Vlajka“. Myší umístíte vlajku pravým tlačítkem.",
+    "Odkryjte všechna políčka bez min. Když má číslo už všechny vlajky, klepnutím na něj odkryjete zbytek políček kolem."
+  ],
+  "example": "Jednička se dotýká jen jednoho zakrytého políčka, takže je na něm mina. Jiná jednička vedle ní se dotýká téže miny, takže všechna její ostatní zakrytá políčka jsou bezpečná.",
+  "faqs": [
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Než úlohu uvidíte, hra ji sama vyřeší pouhou logikou. Úloha, u které by bylo třeba hádat, se upraví tak, aby to nutné nebylo."
+    },
+    {
+      "q": "Co se stane, když odkryju minu?",
+      "a": "Hra ukáže, co se dalo z čísel vyvodit. Pak se můžete vrátit a hrát dál. Počet chyb vidíte vedle svého času."
+    },
+    {
+      "q": "Jak se liší úrovně?",
+      "a": "Na lehké stačí vždy jedno číslo. Na střední porovnáváte dvě čísla. Na těžké navíc zkoušíte, co by se stalo, nebo počítáte zbývající miny."
+    },
+    {
+      "q": "Jak si zahraju proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu se stejným začátkem a s vaším časem, který je třeba překonat."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Úloha 9 × 16, stejná pro všechny, která se mění o půlnoci. V pondělí a úterý je lehká, do pátku střední a o víkendu těžká."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Nejlepší časy bez nápověd a chyb, počet dní v řadě, dnešní denní úlohu a poslední nastavení – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "gameName": "Hledání min",
+    "boardLabel": "Hledání min",
+    "daily": "Denní úloha",
+    "solved": "Vyčištěno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "minesLeft": "Zbývá min",
+    "mistakes": "Chyby",
+    "tool": "Co udělá klepnutí",
+    "open": "Odkrýt",
+    "flag": "Vlajka",
+    "closed": "zakryté",
+    "mine": "mina",
+    "safe": "bezpečné",
+    "tapHint": "Klepnutím políčko odkryjete. Podržením umístíte vlajku.",
+    "boom": "To byla mina.",
+    "goBack": "Vrátit se",
+    "whyFull": "Toto číslo už má všechny své miny. Ostatní políčka kolem něj jsou bezpečná.",
+    "whyNeed": "Toto číslo potřebuje minu na každém zakrytém políčku kolem sebe.",
+    "whyPair": "Porovnejte dvě orámovaná čísla: políčka, která nemají společná, lze vyplnit jen jedním způsobem.",
+    "whyTry": "Při jakékoli jiné volbě by tu jedno z čísel nesedělo.",
+    "whyCount": "Spočítejte zbývající miny. Vejdou se sem jen jedním způsobem.",
+    "whyWrong": "Tato vlajka je chybná. Žádná mina tu není."
+  }
+}

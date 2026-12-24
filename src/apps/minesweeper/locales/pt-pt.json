@@ -1,0 +1,94 @@
+{
+  "name": "Campo minado",
+  "categoryName": "Lógica e grelhas",
+  "title": "Campo minado sem adivinhar | Grátis online, um novo por dia",
+  "summary": "Limpe o tabuleiro apenas com lógica. Nunca precisa de adivinhar.",
+  "description": "Jogue campo minado grátis, sem adivinhar: basta a lógica. Quatro tamanhos, três níveis, desafio diário, pistas explicadas e ligação para desafiar um amigo.",
+  "keywords": "campo minado, campo minado sem adivinhar, campo minado online, campo minado diário, jogo das minas, campo minado com amigos",
+  "steps": [
+    "Cada número indica quantas das quadrículas à sua volta, no máximo oito, escondem uma mina. A primeira zona já está aberta.",
+    "Toque numa quadrícula para a abrir. Mantenha o dedo premido, ou escolha “Bandeira”, para marcar uma mina. Com o rato, clique com o botão direito para pôr uma bandeira.",
+    "Abra todas as quadrículas sem mina. Toque num número que já tenha todas as bandeiras para abrir o resto à sua volta."
+  ],
+  "example": "Um 1 toca numa única quadrícula fechada, por isso ela é uma mina. Outro 1 ao lado toca na mesma mina, por isso todas as suas outras quadrículas fechadas são seguras.",
+  "faqs": [
+    {
+      "q": "Alguma vez é preciso adivinhar?",
+      "a": "Não. Antes de lhe mostrar um tabuleiro, o jogo resolve-o só com lógica. Se algum obrigasse a adivinhar, é alterado até isso deixar de ser preciso."
+    },
+    {
+      "q": "O que acontece quando abro uma mina?",
+      "a": "O jogo mostra o que podia ter deduzido a partir dos números. Depois pode voltar atrás e continuar a jogar. O erro é contado ao lado do seu tempo."
+    },
+    {
+      "q": "Qual é a diferença entre os níveis?",
+      "a": "No fácil, basta olhar para um número de cada vez. No médio, compara dois números. No difícil, também testa o que aconteceria ou conta as minas que restam."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro, com o mesmo início e o seu tempo para bater."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 9 × 16 igual para todos, que muda à meia-noite. É fácil à segunda e à terça, médio até sexta e difícil ao fim de semana."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Os seus melhores tempos sem pistas nem erros, os dias seguidos, o desafio de hoje e as últimas definições, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "gameName": "Campo minado",
+    "boardLabel": "Campo minado",
+    "daily": "Desafio diário",
+    "solved": "Tudo limpo!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "minesLeft": "Minas restantes",
+    "mistakes": "Erros",
+    "tool": "O que faz um toque",
+    "open": "Abrir",
+    "flag": "Bandeira",
+    "closed": "fechada",
+    "mine": "mina",
+    "safe": "segura",
+    "tapHint": "Toque para abrir uma quadrícula. Mantenha premido para pôr uma bandeira.",
+    "boom": "Era uma mina.",
+    "goBack": "Voltar atrás",
+    "whyFull": "Este número já tem todas as suas minas. As outras quadrículas à sua volta são seguras.",
+    "whyNeed": "Este número precisa de uma mina em cada quadrícula fechada à sua volta.",
+    "whyPair": "Compare os dois números destacados: as quadrículas que não partilham só têm uma solução.",
+    "whyTry": "Qualquer outra opção aqui deixaria um dos números errado.",
+    "whyCount": "Conte as minas que restam. Aqui só cabem de uma maneira.",
+    "whyWrong": "Esta bandeira está errada. Não há nenhuma mina aqui."
+  }
+}

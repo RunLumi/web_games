@@ -1,0 +1,94 @@
+{
+  "name": "Minröj",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Minröj utan att gissa | Gratis online, nytt varje dag",
+  "summary": "Röj banan med bara logik. Du behöver aldrig gissa.",
+  "description": "Spela Minröj gratis utan att gissa: logik löser varje bana. Fyra storlekar, tre nivåer, dagens bana, tips med förklaring och en länk för att utmana en vän.",
+  "keywords": "minröj, minröj utan att gissa, minröj online, dagens minröj, minröj med vänner, minröj logik",
+  "steps": [
+    "En siffra visar hur många av de upp till åtta rutorna runt den som döljer en mina. Det första området är redan öppet.",
+    "Tryck på en ruta för att öppna den. Håll kvar, eller välj ”Flagga”, för att märka ut en mina. Med mus sätter du flagga med högerklick.",
+    "Öppna alla rutor utan mina. Tryck på en siffra som har alla sina flaggor för att öppna resten runt den."
+  ],
+  "example": "En 1:a rör bara vid en stängd ruta, så den rutan är en mina. En annan 1:a bredvid rör vid samma mina, så alla dess andra stängda rutor är säkra.",
+  "faqs": [
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se en bana löser spelet den med enbart logik. En bana som skulle kräva en gissning ändras tills den inte gör det."
+    },
+    {
+      "q": "Vad händer när jag öppnar en mina?",
+      "a": "Spelet visar vad du hade kunnat räkna ut med hjälp av siffrorna. Sedan kan du gå tillbaka och spela vidare. Misstaget räknas och visas bredvid din tid."
+    },
+    {
+      "q": "Vad är det för skillnad på nivåerna?",
+      "a": "På Lätt räcker det med en siffra i taget. På Medel jämför du två siffror. På Svår prövar du också vad som skulle hända, eller räknar minorna som är kvar."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Röj en bana och tryck på ”Dela resultat”. Länken öppnar samma bana med samma start, och din tid är den som ska slås."
+    },
+    {
+      "q": "Vad är dagens bana?",
+      "a": "En bana på 9 × 16 som är likadan för alla och byts vid midnatt. Den är lätt måndag och tisdag, medelsvår till och med fredag och svår på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Dina bästa tider utan tips eller misstag, dina dagar i rad, dagens bana och dina senaste inställningar, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Ny bana",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "gameName": "Minröj",
+    "boardLabel": "Minröj",
+    "daily": "Dagens bana",
+    "solved": "Röjt!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga bana kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "minesLeft": "Minor kvar",
+    "mistakes": "Misstag",
+    "tool": "Vad ett tryck gör",
+    "open": "Öppna",
+    "flag": "Flagga",
+    "closed": "stängd",
+    "mine": "mina",
+    "safe": "säker",
+    "tapHint": "Tryck för att öppna en ruta. Håll kvar för att sätta en flagga.",
+    "boom": "Det var en mina.",
+    "goBack": "Gå tillbaka",
+    "whyFull": "Siffran har redan alla sina minor. De andra rutorna runt den är säkra.",
+    "whyNeed": "Siffran behöver en mina i varje stängd ruta runt sig.",
+    "whyPair": "Jämför de två inramade siffrorna: rutorna de inte delar kan bara fyllas i på ett sätt.",
+    "whyTry": "Allt annat här skulle göra någon av siffrorna fel.",
+    "whyCount": "Räkna minorna som är kvar. De får bara plats på ett sätt här.",
+    "whyWrong": "Den här flaggan är fel. Det finns ingen mina här."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Mayın Tarlası",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Mayın Tarlası: tahmin yok | Ücretsiz online oyna",
+  "summary": "Tahtayı yalnızca mantıkla aç. Hiçbir zaman tahmin etmen gerekmez.",
+  "description": "Mayın tarlası oyna, ücretsiz ve tahminsiz: her tahta mantıkla çözülür. Dört boyut, üç seviye, günün tahtası, nedenli ipuçları ve arkadaşınla yarış.",
+  "keywords": "mayın tarlası, mayın tarlası oyna, tahminsiz mayın tarlası, mayın tarlası online, günlük mayın tarlası, arkadaşla mayın tarlası",
+  "steps": [
+    "Sayı, çevresindeki en fazla sekiz karenin kaçında mayın saklı olduğunu gösterir. İlk bölge baştan açıktır.",
+    "Açmak için kareye dokun. Mayını işaretlemek için basılı tut ya da “Bayrak” seçeneğini seç. Fareyle sağ tıklayınca bayrak konur.",
+    "Mayınsız tüm kareleri aç. Bütün bayrakları konmuş bir sayıya dokunursan çevresindeki diğer kareler açılır."
+  ],
+  "example": "Bir 1 yalnızca tek bir kapalı kareye değiyor, demek ki o karede mayın var. Yanındaki başka bir 1 de aynı mayına değiyor, demek ki onun diğer kapalı kareleri güvenli.",
+  "faqs": [
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Sen tahtayı görmeden önce oyun onu yalnızca mantıkla çözer. Tahmin gerektiren bir tahta, gerektirmeyene kadar değiştirilir."
+    },
+    {
+      "q": "Mayın açarsam ne olur?",
+      "a": "Oyun, sayılardan neyi çıkarabileceğini gösterir. Sonra geri dönüp oynamaya devam edebilirsin. Hata, sürenin yanında sayılır."
+    },
+    {
+      "q": "Seviyeler arasındaki fark ne?",
+      "a": "Kolayda her seferinde tek bir sayıya bakmak yeter. Ortada iki sayıyı karşılaştırırsın. Zorda ayrıca ne olacağını denersin ya da kalan mayınları sayarsın."
+    },
+    {
+      "q": "Arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir tahtayı bitir ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı tahtayı aynı başlangıçtan açar, geçilecek süre de seninkidir."
+    },
+    {
+      "q": "Günün tahtası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 9 × 16 bir tahta. Pazartesi ve salı kolay, çarşambadan cumaya orta, hafta sonu zordur."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "İpucusuz ve hatasız en iyi sürelerini, art arda oynadığın günleri, bugünün tahtasını ve son ayarlarını, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni tahta",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "gameName": "Mayın Tarlası",
+    "boardLabel": "Mayın Tarlası",
+    "daily": "Günün tahtası",
+    "solved": "Temizlendi!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük tahta gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "minesLeft": "Kalan mayın",
+    "mistakes": "Hatalar",
+    "tool": "Dokununca ne olsun",
+    "open": "Aç",
+    "flag": "Bayrak",
+    "closed": "kapalı",
+    "mine": "mayın",
+    "safe": "güvenli",
+    "tapHint": "Kareyi açmak için dokun. Bayrak için basılı tut.",
+    "boom": "Bu bir mayındı.",
+    "goBack": "Geri dön",
+    "whyFull": "Bu sayının tüm mayınları bulundu. Çevresindeki diğer kapalı kareler güvenli.",
+    "whyNeed": "Bu sayı için çevresindeki her kapalı karede mayın olmalı.",
+    "whyPair": "Çerçeveli iki sayıyı karşılaştır: ortak olmayan karelerin tek bir çözümü var.",
+    "whyTry": "Buradaki başka her seçenek sayılardan birini yanlış yapar.",
+    "whyCount": "Kalan mayınları say. Buraya yalnızca tek bir şekilde sığıyorlar.",
+    "whyWrong": "Bu bayrak yanlış. Burada mayın yok."
+  }
+}

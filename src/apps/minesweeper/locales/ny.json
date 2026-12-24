@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Masewera a nzeru ndi gululi",
+  "title": "Minesweeper Yopanda Kungoganizira | Yaulere pa Intaneti",
+  "summary": "Malizani bolodi mwa nzeru zokha. Simufunika kungoganizira ngakhale pang'ono.",
+  "description": "Sewerani Minesweeper kwaulere, osangoganizira: nzeru zimathetsa bolodi lililonse. Makulidwe 4, magawo 3, bolodi la tsiku, malangizo, komanso mpikisano.",
+  "keywords": "minesweeper, minesweeper yopanda kungoganizira, minesweeper pa intaneti, masewera opeza mabomba, minesweeper ya tsiku, minesweeper ndi anzanu",
+  "steps": [
+    "Nambala imanena kuti ndi mabokosi angati mwa amene aizungulira (mpaka asanu ndi atatu) amene abisa bomba. Malo oyamba atsegulidwa kale.",
+    "Khudzani bokosi kuti mulitsegule. Ligwirizireni, kapena sankhani “Mbendera”, kuti mulembe bomba. Ndi mbewa, dinani kumanja kuti muike mbendera.",
+    "Tsegulani bokosi lililonse lopanda bomba. Khudzani nambala yomwe ili ndi mbendera zake zonse kuti mutsegule mabokosi otsala oizungulira."
+  ],
+  "example": "Nambala 1 ikukhudza bokosi limodzi lokha lotseka, choncho bokosilo ndi bomba. Nambala 1 ina pafupi nayo ikukhudza bomba lomwelo, choncho mabokosi ake ena onse otseka ndi otetezeka.",
+  "faqs": [
+    {
+      "q": "Kodi nthawi zina ndiyenera kungoganizira?",
+      "a": "Ayi. Musanaone bolodi, masewerawa amalithetsa mwa nzeru zokha. Bolodi lomwe lingafune kungoganizira limasinthidwa mpaka lisafunenso."
+    },
+    {
+      "q": "Chimachitika ndi chiyani ndikatsegula bomba?",
+      "a": "Masewerawa amakuonetsani zimene mukanatha kuzindikira kuchokera ku manambala. Kenako mungabwerere ndi kupitiriza kusewera. Cholakwikacho chimawerengedwa pafupi ndi nthawi yanu."
+    },
+    {
+      "q": "Kodi magawo amasiyana bwanji?",
+      "a": "Pa zosavuta, kuona nambala imodzi pa nthawi imodzi n'kokwanira. Pa zapakati, mumayerekeza manambala awiri. Pa zovuta, mumayesanso zimene zingachitike, kapena mumawerenga mabomba otsala."
+    },
+    {
+      "q": "Kodi ndingapikisane bwanji ndi mnzanga?",
+      "a": "Malizani bolodi ndipo dinani “Gawani zotsatira”. Ulalowo umatsegula bolodi lomwelo kuyambira poyambira pomwepo, ndi nthawi yanu yoti aigonjetse."
+    },
+    {
+      "q": "Kodi bolodi la tsiku ndi chiyani?",
+      "a": "Ndi bolodi la 9 × 16 lofanana kwa aliyense ndipo limasintha pakati pa usiku. Ndi losavuta Lolemba ndi Lachiwiri, lapakati mpaka Lachisanu, ndipo lovuta kumapeto kwa sabata."
+    },
+    {
+      "q": "Kodi masewerawa amasunga chiyani?",
+      "a": "Nthawi zanu zabwino kwambiri zopanda malangizo kapena zolakwika, masiku anu otsatizana, bolodi la lero ndi zosankha zanu zomaliza, mu msakatuli uno mokha."
+    }
+  ],
+  "ui": {
+    "allGames": "Masewero onse",
+    "languageLabel": "Chilankhulo",
+    "skipToContent": "Pitani kumasewero",
+    "machineDraftNotice": "Zolemba zomasuliridwa ndi makina; malingaliro owerengera ndiolandiridwa.",
+    "enableJs": "Yatsani JavaScript kuti musewere.",
+    "howToPlay": "Mmene mungasewere",
+    "exampleLabel": "Chitsanzo",
+    "relatedGames": "Masewero ogwirizana",
+    "newGame": "Bolodi latsopano",
+    "share": "Gawani zotsatira",
+    "resultShared": "Zotsatira zakonzeka kugawidwa.",
+    "shareUnavailable": "Msakatuliwu sungathe kugawana.",
+    "fullscreen": "Sikirini yonse",
+    "level": "Mulingo",
+    "easy": "Zosavuta",
+    "medium": "Zapakati",
+    "hard": "Zovuta",
+    "you": "Inu",
+    "best": "Zabwino koposa",
+    "size": "Kukula",
+    "friend": "Mnzanu",
+    "newBest": "Nthawi yabwino yatsopano!",
+    "processedLocally": "Zomwe mwachita zimakhala pa chipangizo ichi pokhapokha mutagawana ulalo.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Bolodi la lero",
+    "solved": "Mwamaliza!",
+    "time": "Nthawi",
+    "hint": "Langizo",
+    "hints": "Malangizo ogwiritsidwa",
+    "fillIn": "Chitani",
+    "dayStreak": "Masiku otsatizana",
+    "nextDaily": "Bolodi la tsiku lotsatira libwera pakati pa usiku.",
+    "row": "Mzere",
+    "column": "Ndime",
+    "minesLeft": "Mabomba otsala",
+    "mistakes": "Zolakwika",
+    "tool": "Ntchito ya kukhudza",
+    "open": "Tsegulani",
+    "flag": "Mbendera",
+    "closed": "lotseka",
+    "mine": "bomba",
+    "safe": "lotetezeka",
+    "tapHint": "Khudzani kuti mutsegule bokosi. Gwirizirani kuti muike mbendera.",
+    "boom": "Limenelo linali bomba.",
+    "goBack": "Bwererani",
+    "whyFull": "Mabomba onse a nambalayi apezeka kale. Mabokosi ena oizungulira ndi otetezeka.",
+    "whyNeed": "Nambalayi ikufuna bomba m'bokosi lililonse lotseka loizungulira.",
+    "whyPair": "Yerekezani manambala awiri ozunguliridwa: mabokosi amene sagawana ali ndi yankho limodzi lokha.",
+    "whyTry": "China chilichonse pano chingachititse kuti nambala imodzi ikhale yolakwika.",
+    "whyCount": "Werengani mabomba otsala. Angalowe pano m'njira imodzi yokha.",
+    "whyWrong": "Mbendera iyi ndi yolakwika. Palibe bomba pano."
+  }
+}

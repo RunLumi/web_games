@@ -1,0 +1,94 @@
+{
+  "name": "Minolovac",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Minolovac bez pogađanja | Besplatno onlajn, nov svakog dana",
+  "summary": "Očisti tablu samom logikom. Nikad ne moraš da pogađaš.",
+  "description": "Minolovac besplatno i bez pogađanja: svaku tablu rešava logika. 4 veličine, 3 nivoa, dnevna tabla, saveti s objašnjenjem i link za igru protiv druga.",
+  "keywords": "minolovac, minolovac onlajn, minolovac bez pogađanja, igrica minolovac, mine igrica, minolovac sa drugarima",
+  "steps": [
+    "Broj govori na koliko se od najviše osam polja oko njega krije mina. Prva oblast je već otvorena.",
+    "Dodirni polje da ga otvoriš. Da označiš minu, zadrži prst na polju ili izaberi „Zastava“. Mišem zastavu postavljaš desnim tasterom.",
+    "Otvori sva polja bez mina. Dodirni broj koji već ima sve svoje zastave da otvoriš ostala polja oko njega."
+  ],
+  "example": "Jedinica dodiruje samo jedno zatvoreno polje, pa je na njemu mina. Druga jedinica pored nje dodiruje istu minu, pa su sva njena ostala zatvorena polja bezbedna.",
+  "faqs": [
+    {
+      "q": "Da li ikad moram da pogađam?",
+      "a": "Ne. Pre nego što vidiš tablu, igra je sama reši čistom logikom. Tabla na kojoj bi moralo da se pogađa menja se sve dok to više nije potrebno."
+    },
+    {
+      "q": "Šta se dešava kad otvorim minu?",
+      "a": "Igra pokazuje šta je moglo da se zaključi iz brojeva. Zatim možeš da se vratiš i igraš dalje. Greška se beleži pored tvog vremena."
+    },
+    {
+      "q": "Po čemu se razlikuju nivoi?",
+      "a": "Na lakom je dovoljan po jedan broj. Na srednjem porediš dva broja. Na teškom još proveravaš šta bi se desilo ili brojiš preostale mine."
+    },
+    {
+      "q": "Kako da igram protiv druga?",
+      "a": "Očisti tablu i pritisni „Podeli rezultat“. Link otvara istu tablu sa istim početkom i tvojim vremenom koje treba oboriti."
+    },
+    {
+      "q": "Šta je dnevna tabla?",
+      "a": "Tabla 9 × 16, ista za sve, koja se menja u ponoć. Ponedeljkom i utorkom je laka, do petka srednja, a vikendom teška."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Tvoja najbolja vremena bez saveta i grešaka, niz dana, današnju dnevnu tablu i poslednja podešavanja, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova tabla",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Drug",
+    "newBest": "Novo najbolje vreme!",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "gameName": "Minolovac",
+    "boardLabel": "Minolovac",
+    "daily": "Dnevna tabla",
+    "solved": "Očišćeno!",
+    "time": "Vreme",
+    "hint": "Savet",
+    "hints": "Iskorišćeni saveti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna tabla stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "minesLeft": "Preostale mine",
+    "mistakes": "Greške",
+    "tool": "Šta radi dodir",
+    "open": "Otvori",
+    "flag": "Zastava",
+    "closed": "zatvoreno",
+    "mine": "mina",
+    "safe": "bezbedno",
+    "tapHint": "Dodirni polje da ga otvoriš. Zadrži za zastavu.",
+    "boom": "To je bila mina.",
+    "goBack": "Vrati se",
+    "whyFull": "Ovaj broj već ima sve svoje mine. Ostala polja oko njega su bezbedna.",
+    "whyNeed": "Ovom broju treba mina na svakom zatvorenom polju oko njega.",
+    "whyPair": "Uporedi dva uokvirena broja: polja koja im nisu zajednička mogu da se popune samo na jedan način.",
+    "whyTry": "Uz svaki drugi izbor ovde jedan od brojeva ne bi bio tačan.",
+    "whyCount": "Prebroj preostale mine. Ovde mogu da stanu samo na jedan način.",
+    "whyWrong": "Ova zastava je pogrešna. Ovde nema mine."
+  }
+}

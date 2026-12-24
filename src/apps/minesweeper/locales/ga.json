@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Míreanna mearaí loighic agus eangaí",
+  "title": "Minesweeper gan buille faoi thuairim | Saor in aisce ar líne",
+  "summary": "Glan an clár le loighic amháin. Ní gá buille faoi thuairim riamh.",
+  "description": "Imir Minesweeper saor in aisce gan buille faoi thuairim. Ceithre mhéid, trí leibhéal, clár an lae, leideanna le míniú agus rás in aghaidh carad.",
+  "keywords": "minesweeper as gaeilge, minesweeper ar líne, minesweeper saor in aisce, cluiche mianach, minesweeper laethúil, minesweeper le cairde",
+  "steps": [
+    "Insíonn uimhir cé mhéad de na cearnóga timpeall uirthi, suas le hocht gcinn, a bhfuil mianach i bhfolach iontu. Tá an chéad limistéar oscailte cheana.",
+    "Tapáil cearnóg chun í a oscailt. Coinnigh síos í, nó roghnaigh “Bratach”, chun mianach a mharcáil. Le luch, deaschliceáil chun bratach a chur.",
+    "Oscail gach cearnóg nach bhfuil mianach inti. Tapáil uimhir a bhfuil a bratacha go léir aici chun an chuid eile timpeall uirthi a oscailt."
+  ],
+  "example": "Níl ach cearnóg dhúnta amháin ag teagmháil le 1, mar sin is mianach í. Tá 1 eile taobh leis ag teagmháil leis an mianach céanna, mar sin tá na cearnóga dúnta eile go léir timpeall air sábháilte.",
+  "faqs": [
+    {
+      "q": "An mbeidh orm buille faoi thuairim a thabhairt riamh?",
+      "a": "Ní bheidh. Sula bhfeiceann tú clár, réitíonn an cluiche é le loighic amháin. Dá mbeadh buille faoi thuairim ag teastáil, d’athrófaí an clár go dtí nach mbeadh."
+    },
+    {
+      "q": "Cad a tharlaíonn nuair a osclaím mianach?",
+      "a": "Taispeánann an cluiche cad a d’fhéadfá a oibriú amach ó na huimhreacha. Ansin is féidir leat dul ar ais agus leanúint ort. Áirítear an botún in aice le d’am."
+    },
+    {
+      "q": "Cén difríocht atá idir na leibhéil?",
+      "a": "Ar Éasca, is leor uimhir amháin ag an am. Ar Meánach, cuireann tú dhá uimhir i gcomparáid. Ar Deacair, tástálann tú freisin cad a tharlódh, nó comhaireann tú na mianaigh atá fágtha."
+    },
+    {
+      "q": "Conas a imrím in aghaidh carad?",
+      "a": "Glan clár agus brúigh “Comhroinn toradh”. Osclaíonn an nasc an clár céanna ón tús céanna, agus d’am le sárú."
+    },
+    {
+      "q": "Cad é clár an lae?",
+      "a": "Clár 9 × 16 atá mar an gcéanna do chách agus a athraíonn ag meán oíche. Bíonn sé éasca Dé Luain agus Dé Máirt, meánach go dtí Dé hAoine agus deacair ag an deireadh seachtaine."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Na hamanna is fearr atá agat gan leideanna ná botúin, do laethanta as a chéile, clár an lae inniu agus do shocruithe deireanacha, sa bhrabhsálaí seo amháin."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "newGame": "Clár nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "level": "Leibhéal",
+    "easy": "Éasca",
+    "medium": "Meánach",
+    "hard": "Deacair",
+    "you": "Tusa",
+    "best": "Is fearr",
+    "size": "Méid",
+    "friend": "Cara",
+    "newBest": "Am is fearr nua!",
+    "processedLocally": "Fanann do dhul chun cinn ar an ngléas seo mura gcomhroinneann tú nasc.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Clár an lae",
+    "solved": "Glanta!",
+    "time": "Am",
+    "hint": "Leid",
+    "hints": "Leideanna úsáidte",
+    "fillIn": "Déan é",
+    "dayStreak": "Laethanta as a chéile",
+    "nextDaily": "Tiocfaidh an chéad chlár laethúil eile ag meán oíche.",
+    "row": "Ró",
+    "column": "Colún",
+    "minesLeft": "Mianaigh fágtha",
+    "mistakes": "Botúin",
+    "tool": "Cad a dhéanann tapáil",
+    "open": "Oscail",
+    "flag": "Bratach",
+    "closed": "dúnta",
+    "mine": "mianach",
+    "safe": "sábháilte",
+    "tapHint": "Tapáil chun cearnóg a oscailt. Coinnigh síos chun bratach a chur.",
+    "boom": "Mianach a bhí ansin.",
+    "goBack": "Téigh ar ais",
+    "whyFull": "Tá a mianaigh go léir ag an uimhir seo cheana. Tá na cearnóga eile timpeall uirthi sábháilte.",
+    "whyNeed": "Tá mianach de dhíth ar an uimhir seo i ngach cearnóg dhúnta timpeall uirthi.",
+    "whyPair": "Cuir an dá uimhir sa fhráma i gcomparáid: níl ach réiteach amháin ar na cearnóga neamhchoiteanna.",
+    "whyTry": "Dhéanfadh aon rud eile anseo ceann de na huimhreacha mícheart.",
+    "whyCount": "Comhair na mianaigh atá fágtha. Níl ach bealach amháin ann iad a chur anseo.",
+    "whyWrong": "Tá an bhratach seo mícheart. Níl aon mhianach anseo."
+  }
+}

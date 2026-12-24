@@ -1,0 +1,94 @@
+{
+  "name": "Buscamines",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Buscamines sense endevinar | Gratis en línia, cada dia un",
+  "summary": "Neteja el tauler només amb lògica. No has d’endevinar mai.",
+  "description": "Juga al buscamines gratis sense endevinar: n’hi ha prou amb la lògica. Quatre mides, tres nivells, repte diari, pistes raonades i enllaç per reptar amics.",
+  "keywords": "buscamines, buscamines sense endevinar, buscamines en línia, buscamines diari, buscamines amb amics, joc de mines",
+  "steps": [
+    "Cada nombre diu quantes de les caselles del voltant, vuit com a màxim, amaguen una mina. La primera zona ja està oberta.",
+    "Toca una casella per obrir-la. Mantén-la premuda, o tria «Bandera», per marcar una mina. Amb el ratolí, fes clic amb el botó dret per posar una bandera.",
+    "Obre totes les caselles sense mina. Toca un nombre que ja tingui totes les banderes per obrir la resta de caselles del voltant."
+  ],
+  "example": "Un 1 toca una sola casella tancada, així que allà hi ha una mina. Un altre 1 al costat toca la mateixa mina, així que totes les seves altres caselles tancades són segures.",
+  "faqs": [
+    {
+      "q": "Cal endevinar alguna vegada?",
+      "a": "No. Abans de mostrar-te un tauler, el joc el resol només amb lògica. Si en algun calgués endevinar, el canvia fins que ja no cal."
+    },
+    {
+      "q": "Què passa si obro una mina?",
+      "a": "El joc et mostra què podies deduir dels nombres. Després pots tornar enrere i continuar jugant. L’error es compta al costat del teu temps."
+    },
+    {
+      "q": "En què es diferencien els nivells?",
+      "a": "En fàcil n’hi ha prou de mirar un nombre cada vegada. En mitjà compares dos nombres. En difícil també proves què passaria, o comptes les mines que queden."
+    },
+    {
+      "q": "Com puc jugar contra un amic?",
+      "a": "Resol un tauler i prem «Comparteix el resultat». L’enllaç obre el mateix tauler amb el mateix començament i el teu temps per superar."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Un tauler de 9 × 16 igual per a tothom que canvia a mitjanit. És fàcil dilluns i dimarts, mitjà fins divendres i difícil el cap de setmana."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Els teus millors temps sense pistes ni errors, els dies seguits, el repte d’avui i l’última configuració, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "you": "Tu",
+    "best": "Rècord",
+    "size": "Mida",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "gameName": "Buscamines",
+    "boardLabel": "Buscamines",
+    "daily": "Repte diari",
+    "solved": "Tot net!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Fes-ho",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "row": "Fila",
+    "column": "Columna",
+    "minesLeft": "Mines restants",
+    "mistakes": "Errors",
+    "tool": "Què fa un toc",
+    "open": "Obre",
+    "flag": "Bandera",
+    "closed": "tancada",
+    "mine": "mina",
+    "safe": "segura",
+    "tapHint": "Toca per obrir una casella. Mantén premut per posar una bandera.",
+    "boom": "Això era una mina.",
+    "goBack": "Torna enrere",
+    "whyFull": "Aquest nombre ja té totes les mines. Les altres caselles del voltant són segures.",
+    "whyNeed": "Aquest nombre necessita una mina a cada casella tancada del voltant.",
+    "whyPair": "Compara els dos nombres ressaltats: les caselles que no comparteixen només tenen una solució.",
+    "whyTry": "Qualsevol altra opció aquí faria que un dels nombres fos incorrecte.",
+    "whyCount": "Compta les mines que queden. Aquí només hi caben d’una manera.",
+    "whyWrong": "Aquesta bandera és errònia. Aquí no hi ha cap mina."
+  }
+}

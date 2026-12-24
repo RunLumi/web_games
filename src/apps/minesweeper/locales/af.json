@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Logika- en roosterraaisels",
+  "title": "Minesweeper sonder raai | Gratis aanlyn, elke dag nuut",
+  "summary": "Maak die bord skoon met logika alleen. Jy hoef nooit te raai nie.",
+  "description": "Speel Minesweeper gratis en sonder raai: logika is altyd genoeg. Vier groottes, drie vlakke, ’n daaglikse bord, wenke met redes en ’n skakel vir ’n vriend.",
+  "keywords": "minesweeper, minesweeper sonder raai, minesweeper aanlyn, mynveër speletjie, daaglikse minesweeper, minesweeper met vriende",
+  "steps": [
+    "’n Syfer sê hoeveel van die hoogstens agt blokkies rondom dit ’n myn wegsteek. Die eerste gebied is reeds oop.",
+    "Tik op ’n blokkie om dit oop te maak. Hou dit in, of kies “Vlag”, om ’n myn te merk. Met ’n muis regskliek jy om ’n vlag te plaas.",
+    "Maak al die blokkies sonder ’n myn oop. Tik op ’n syfer wat reeds al sy vlae het om die res rondom dit oop te maak."
+  ],
+  "example": "’n 1 raak net aan een toe blokkie, dus is daar ’n myn. Nog ’n 1 langsaan raak aan dieselfde myn, dus is al sy ander toe blokkies veilig.",
+  "faqs": [
+    {
+      "q": "Moet ek ooit raai?",
+      "a": "Nee. Voordat jy ’n bord sien, los die speletjie dit met logika alleen op. ’n Bord waar jy sou moes raai, word verander totdat dit nie meer nodig is nie."
+    },
+    {
+      "q": "Wat gebeur as ek ’n myn oopmaak?",
+      "a": "Die speletjie wys wat jy uit die syfers kon aflei. Dan kan jy teruggaan en verder speel. Die fout word langs jou tyd getel."
+    },
+    {
+      "q": "Hoe verskil die vlakke?",
+      "a": "Op “Maklik” is een syfer op ’n slag genoeg. Op “Gemiddeld” vergelyk jy twee syfers. Op “Moeilik” toets jy ook wat sou gebeur, of tel jy die myne wat oor is."
+    },
+    {
+      "q": "Hoe speel ek teen ’n vriend?",
+      "a": "Los ’n bord op en druk “Deel uitslag”. Die skakel maak dieselfde bord met dieselfde begin oop, met jou tyd om te klop."
+    },
+    {
+      "q": "Wat is die daaglikse bord?",
+      "a": "’n Bord van 9 × 16 wat vir almal dieselfde is en om middernag verander. Maandag en Dinsdag is dit maklik, tot Vrydag gemiddeld en oor die naweek moeilik."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Jou beste tye sonder wenke of foute, jou dae na mekaar, vandag se daaglikse bord en jou laaste instellings, net in hierdie blaaier."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "newGame": "Nuwe bord",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "level": "Vlak",
+    "easy": "Maklik",
+    "medium": "Gemiddeld",
+    "hard": "Moeilik",
+    "you": "Jy",
+    "best": "Rekord",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nuwe beste tyd!",
+    "processedLocally": "Jou vordering bly op hierdie toestel, tensy jy ’n skakel deel.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Daaglikse bord",
+    "solved": "Skoongemaak!",
+    "time": "Tyd",
+    "hint": "Wenk",
+    "hints": "Wenke gebruik",
+    "fillIn": "Doen dit",
+    "dayStreak": "Dae na mekaar",
+    "nextDaily": "Die volgende daaglikse bord kom om middernag.",
+    "row": "Ry",
+    "column": "Kolom",
+    "minesLeft": "Myne oor",
+    "mistakes": "Foute",
+    "tool": "Wat ’n tik doen",
+    "open": "Maak oop",
+    "flag": "Vlag",
+    "closed": "toe",
+    "mine": "myn",
+    "safe": "veilig",
+    "tapHint": "Tik om ’n blokkie oop te maak. Hou in om ’n vlag te plaas.",
+    "boom": "Dit was ’n myn.",
+    "goBack": "Gaan terug",
+    "whyFull": "Hierdie syfer het reeds al sy myne. Die ander blokkies rondom dit is veilig.",
+    "whyNeed": "Hierdie syfer het ’n myn nodig in elke toe blokkie rondom dit.",
+    "whyPair": "Vergelyk die twee omlynde syfers: net een oplossing pas vir blokkies wat hulle nie deel nie.",
+    "whyTry": "Enigiets anders hier sou een van die syfers verkeerd maak.",
+    "whyCount": "Tel die myne wat oor is. Hulle pas net op een manier hier.",
+    "whyWrong": "Hierdie vlag is verkeerd. Hier is geen myn nie."
+  }
+}

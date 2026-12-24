@@ -1,0 +1,94 @@
+{
+  "name": "Minesweeper",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Minesweeper ohne Raten | Kostenlos online, täglich neu",
+  "summary": "Löse jedes Rätsel allein mit Logik. Raten musst du nie.",
+  "description": "Minesweeper gratis und ohne Raten: Logik löst jedes Rätsel. Vier Größen, drei Stufen, Tagesrätsel, Tipps mit Erklärung und ein Link zum Duell mit Freunden.",
+  "keywords": "minesweeper, minesweeper ohne raten, minesweeper online, minesweeper kostenlos, minesweeper täglich, minesweeper mit freunden",
+  "steps": [
+    "Eine Zahl sagt, wie viele der bis zu acht Felder um sie herum eine Mine verstecken. Der erste Bereich ist schon offen.",
+    "Tipp auf ein Feld, um es zu öffnen. Halt es gedrückt oder wähl „Flagge“, um eine Mine zu markieren. Mit der Maus setzt ein Rechtsklick eine Flagge.",
+    "Öffne alle Felder ohne Mine. Tipp auf eine Zahl, die schon alle ihre Flaggen hat, um die übrigen Felder um sie herum zu öffnen."
+  ],
+  "example": "Eine 1 berührt nur ein geschlossenes Feld, also liegt dort eine Mine. Eine andere 1 daneben berührt dieselbe Mine, also sind alle ihre anderen geschlossenen Felder sicher.",
+  "faqs": [
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es allein mit Logik. Müsste man irgendwo raten, wird es so lange geändert, bis das nicht mehr nötig ist."
+    },
+    {
+      "q": "Was passiert, wenn ich eine Mine öffne?",
+      "a": "Das Spiel zeigt dir, was du aus den Zahlen hättest ableiten können. Danach kannst du zurückgehen und weiterspielen. Der Fehler wird neben deiner Zeit gezählt."
+    },
+    {
+      "q": "Wie unterscheiden sich die Stufen?",
+      "a": "Auf „Leicht“ reicht es, eine Zahl nach der anderen anzusehen. Auf „Mittel“ vergleichst du zwei Zahlen. Auf „Schwer“ probierst du auch aus, was passieren würde, oder zählst die übrigen Minen."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit demselben Anfang, und deine Zeit ist zu schlagen."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein 9 × 16 Rätsel, das für alle gleich ist und um Mitternacht wechselt. Am Montag und Dienstag ist es leicht, bis Freitag mittel und am Wochenende schwer."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Deine Bestzeiten ohne Tipps und Fehler, deine Tage in Folge, das heutige Tagesrätsel und deine letzten Einstellungen, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "gameName": "Minesweeper",
+    "boardLabel": "Minesweeper",
+    "daily": "Tagesrätsel",
+    "solved": "Geräumt!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "minesLeft": "Übrige Minen",
+    "mistakes": "Fehler",
+    "tool": "Was Antippen macht",
+    "open": "Öffnen",
+    "flag": "Flagge",
+    "closed": "geschlossen",
+    "mine": "Mine",
+    "safe": "sicher",
+    "tapHint": "Tippen öffnet ein Feld. Gedrückt halten setzt eine Flagge.",
+    "boom": "Das war eine Mine.",
+    "goBack": "Zurück",
+    "whyFull": "Diese Zahl hat schon alle ihre Minen. Die anderen Felder um sie herum sind sicher.",
+    "whyNeed": "Diese Zahl braucht in jedem geschlossenen Feld um sie herum eine Mine.",
+    "whyPair": "Vergleich die zwei umrandeten Zahlen: Für die Felder, die sie nicht teilen, gibt es nur eine Lösung.",
+    "whyTry": "Alles andere hier würde eine der Zahlen falsch machen.",
+    "whyCount": "Zähl die übrigen Minen. Sie passen hier nur auf eine Art.",
+    "whyWrong": "Diese Flagge ist falsch. Hier liegt keine Mine."
+  }
+}

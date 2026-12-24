@@ -1,0 +1,94 @@
+{
+  "name": "Campo minato",
+  "categoryName": "Logica e griglie",
+  "title": "Campo minato senza indovinare | Gratis online, ogni giorno",
+  "summary": "Libera lo schema con la sola logica. Non devi mai tirare a indovinare.",
+  "description": "Gioca a campo minato gratis senza indovinare: basta la logica. Quattro misure, tre livelli, sfida del giorno, aiuti spiegati e link per sfidare un amico.",
+  "keywords": "campo minato, campo minato senza indovinare, campo minato online, campo minato gratis, prato fiorito, campo minato con amici",
+  "steps": [
+    "Ogni numero dice quante delle caselle intorno, al massimo otto, nascondono una mina. La prima zona è già aperta.",
+    "Tocca una casella per aprirla. Tieni premuto, o scegli “Bandiera”, per segnare una mina. Con il mouse, fai clic destro per mettere una bandiera.",
+    "Apri tutte le caselle senza mina. Tocca un numero che ha già tutte le sue bandiere per aprire le altre caselle intorno."
+  ],
+  "example": "Un 1 tocca una sola casella chiusa, quindi lì c’è una mina. Un altro 1 accanto tocca la stessa mina, quindi tutte le altre sue caselle chiuse sono sicure.",
+  "faqs": [
+    {
+      "q": "Bisogna mai tirare a indovinare?",
+      "a": "No. Prima di mostrarti uno schema, il gioco lo risolve con la sola logica. Se in uno schema bisognasse indovinare, viene cambiato finché non serve più."
+    },
+    {
+      "q": "Che cosa succede se apro una mina?",
+      "a": "Il gioco mostra che cosa potevi dedurre dai numeri. Poi puoi tornare indietro e continuare a giocare. L’errore viene contato accanto al tuo tempo."
+    },
+    {
+      "q": "In che cosa differiscono i livelli?",
+      "a": "Al livello facile basta guardare un numero alla volta. Al medio confronti due numeri. Al difficile provi anche che cosa succederebbe, o conti le mine rimaste."
+    },
+    {
+      "q": "Come gioco contro un amico?",
+      "a": "Risolvi uno schema e premi “Condividi risultato”. Il link apre lo stesso schema con lo stesso inizio e il tuo tempo da battere."
+    },
+    {
+      "q": "Che cos’è la sfida del giorno?",
+      "a": "Uno schema 9 × 16 uguale per tutti che cambia a mezzanotte. È facile lunedì e martedì, medio fino a venerdì e difficile nel fine settimana."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "I tuoi tempi migliori senza aiuti né errori, i giorni di fila, la sfida di oggi e le ultime impostazioni, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "newGame": "Nuovo schema",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Grandezza",
+    "friend": "Amico",
+    "newBest": "Nuovo tempo record!",
+    "processedLocally": "I tuoi progressi restano su questo dispositivo, salvo se condividi un link.",
+    "gameName": "Campo minato",
+    "boardLabel": "Campo minato",
+    "daily": "Sfida del giorno",
+    "solved": "Tutto libero!",
+    "time": "Tempo",
+    "hint": "Aiuto",
+    "hints": "Aiuti usati",
+    "fillIn": "Applica",
+    "dayStreak": "Giorni di fila",
+    "nextDaily": "La prossima sfida del giorno arriva a mezzanotte.",
+    "row": "Riga",
+    "column": "Colonna",
+    "minesLeft": "Mine rimaste",
+    "mistakes": "Errori",
+    "tool": "Che cosa fa un tocco",
+    "open": "Apri",
+    "flag": "Bandiera",
+    "closed": "chiusa",
+    "mine": "mina",
+    "safe": "sicura",
+    "tapHint": "Tocca per aprire una casella. Tieni premuto per mettere una bandiera.",
+    "boom": "Era una mina.",
+    "goBack": "Torna indietro",
+    "whyFull": "Questo numero ha già tutte le sue mine. Le altre caselle intorno sono sicure.",
+    "whyNeed": "Questo numero ha bisogno di una mina in ogni casella chiusa intorno.",
+    "whyPair": "Confronta i due numeri evidenziati: le caselle che non hanno in comune hanno una sola soluzione.",
+    "whyTry": "Qualsiasi altra scelta qui renderebbe sbagliato uno dei numeri.",
+    "whyCount": "Conta le mine rimaste. Qui possono stare in un solo modo.",
+    "whyWrong": "Questa bandiera è sbagliata. Qui non c’è nessuna mina."
+  }
+}
