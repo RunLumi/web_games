@@ -140,6 +140,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'sea-battle-solitaire',
+    replay: 'New puzzle',
+    finish: async (page) => {
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.fleet-button.is-main').click();
+      }
+    },
+  },
+  {
     slug: 'hex-path-blocker',
     replay: 'New game',
     finish: async (page) => {

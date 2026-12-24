@@ -1,0 +1,86 @@
+{
+  "name": "Beteja detare puzzle",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Beteja detare puzzle | Bimaru online, e re çdo ditë",
+  "summary": "Gjeni flotën e fshehur me ndihmën e numrave anës detit.",
+  "description": "Luani beteja detare puzzle (Bimaru) falas: gjeni anijet me logjikë. 6×6, 8×8 ose 10×10, tri nivele, enigma e ditës dhe ndihma që shpjegojnë çdo hap.",
+  "keywords": "beteja detare puzzle, bimaru, bimaru online, gjej anijet, lojë logjike me anije, enigma e ditës",
+  "steps": [
+    "Numri pranë çdo rreshti dhe mbi çdo kolonë tregon sa katrorë të saj kanë një pjesë anijeje. Anijet nuk preken kurrë, as në qoshe.",
+    "Prekni një katror për anije, prekeni sërish për ujë. Tërhiqni për të shënuar disa katrorë. Prekni një numër për të mbushur me ujë pjesën tjetër të vijës.",
+    "Gjeni çdo anije në listën poshtë detit. Keni ngecur? Një ndihmë tregon hapin tjetër dhe arsyen."
+  ],
+  "example": "Një rresht thotë 0, pra të gjithë katrorët e tij janë ujë. Një kolonë thotë 3 dhe ka vetëm tre katrorë ende të lirë, pra të tre janë anije.",
+  "faqs": [
+    {
+      "q": "A është njësoj si Bimaru?",
+      "a": "Po. Enigma ka disa emra, ndër ta Bimaru, Yubotu dhe enigma me anije. Rregullat janë të njëjta: një flotë e fshehur dhe numra për rreshtat dhe kolonat."
+    },
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Çdo enigmë ka vetëm një zgjidhje dhe logjika mjafton për ta gjetur. Në nivelin e vështirë, ndonjëherë duhet menduar disa hapa përpara: çfarë do të ndodhte nëse ky katror do të ishte ujë?"
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 8 × 8 që është e njëjtë për të gjithë dhe ndryshon në mesnatë. Është e lehtë të hënën dhe të martën, mesatare deri të premten dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Si ta sfidoj një shok?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë dhe tregon kohën tuaj dhe sa ndihma përdorët. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Kohët tuaja më të mira pa ndihmë, ditët radhazi, enigmën e sotme dhe cilësimet e fundit, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "medium": "Mesatar",
+    "hard": "Vështirë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "gameName": "Beteja detare puzzle",
+    "boardLabel": "Beteja detare puzzle",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Plotësoje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "tapHint": "Prek për anije, prek sërish për ujë.",
+    "fleet": "Anije për të gjetur",
+    "ship": "anije",
+    "water": "ujë",
+    "empty": "bosh",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "whyFull": "Kjo vijë i ka tashmë të gjithë katrorët me anije. Të tjerët janë ujë.",
+    "whyNeed": "Të gjithë katrorët e lirë në këtë vijë duhet të jenë anije.",
+    "whyCorner": "Anijet nuk preken kurrë, as në qoshe.",
+    "whyShape": "Forma e kësaj pjese tregon çfarë ka pranë saj.",
+    "whyFleet": "Anijet që mungojnë nuk lënë zgjidhje tjetër këtu.",
+    "whyTry": "Çdo shenjë tjetër këtu i shkel rregullat disa hapa më vonë.",
+    "whyWrong": "Kjo shenjë është gabim."
+  }
+}

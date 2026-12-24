@@ -1,0 +1,86 @@
+{
+  "name": "Bataille navale solitaire",
+  "categoryName": "Logique et grilles",
+  "title": "Bataille navale solitaire | Bimaru en ligne chaque jour",
+  "summary": "Trouvez la flotte cachée grâce aux nombres qui bordent la mer.",
+  "description": "Bataille navale solitaire (Bimaru) gratuite : trouvez les navires par la logique. 6×6, 8×8 ou 10×10, trois niveaux, grille du jour et indices expliqués.",
+  "keywords": "bataille navale solitaire, bimaru, bimaru en ligne, jeu de logique bateaux, bimaru du jour, casse-tête bataille navale",
+  "steps": [
+    "Le nombre à côté de chaque ligne et au-dessus de chaque colonne indique combien de ses cases contiennent un bout de navire. Les navires ne se touchent jamais, même par un coin.",
+    "Touchez une case pour un navire, encore une fois pour l’eau. Glissez pour marquer plusieurs cases. Touchez un nombre pour remplir d’eau le reste de sa ligne.",
+    "Trouvez tous les navires de la liste sous la mer. Bloqué ? Un indice montre le prochain coup et sa raison."
+  ],
+  "example": "Une ligne indique 0 : toutes ses cases sont de l’eau. Une colonne indique 3 et il ne lui reste que trois cases libres : les trois sont des navires.",
+  "faqs": [
+    {
+      "q": "Est-ce la même chose que le Bimaru ?",
+      "a": "Oui. Ce casse-tête porte plusieurs noms, dont Bimaru, Yubotu et grille de bataille navale. Les règles sont les mêmes : une flotte cachée et des nombres pour les lignes et les colonnes."
+    },
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Chaque grille a une seule solution et la logique suffit pour la trouver. En difficile, il faut parfois anticiper : que se passerait-il si cette case était de l’eau ?"
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille 8 × 8, la même pour tous, qui change à minuit. Elle est facile le lundi et le mardi, moyenne jusqu’au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Comment défier un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille et affiche votre temps et le nombre d’indices utilisés. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Vos meilleurs temps sans indice, vos jours d’affilée, la grille du jour et vos derniers réglages, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "gameName": "Bataille navale solitaire",
+    "boardLabel": "Bataille navale solitaire",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Remplir",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "tapHint": "Touchez pour un navire, encore pour l’eau.",
+    "fleet": "Navires à trouver",
+    "ship": "navire",
+    "water": "eau",
+    "empty": "vide",
+    "row": "Ligne",
+    "column": "Colonne",
+    "whyFull": "Cette ligne a déjà toutes ses cases de navire. Le reste est de l’eau.",
+    "whyNeed": "Toutes les cases libres de cette ligne sont forcément des navires.",
+    "whyCorner": "Les navires ne se touchent jamais, même par un coin.",
+    "whyShape": "La forme de ce morceau montre ce qu’il y a à côté.",
+    "whyFleet": "Les navires manquants ne laissent pas d’autre choix ici.",
+    "whyTry": "Toute autre marque ici enfreint les règles quelques coups plus loin.",
+    "whyWrong": "Cette marque est fausse."
+  }
+}

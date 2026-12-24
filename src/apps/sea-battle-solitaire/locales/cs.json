@@ -1,0 +1,86 @@
+{
+  "name": "Lodě: hlavolam",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Lodě: hlavolam – Bimaru online, každý den nový",
+  "summary": "Najděte skrytou flotilu podle čísel kolem moře.",
+  "description": "Lodě pro jednoho (Bimaru) zdarma: najděte skryté lodě logikou. 6×6, 8×8 i 10×10, tři úrovně, denní úloha a nápovědy s vysvětlením každého kroku.",
+  "keywords": "lodě hlavolam, bimaru, bimaru online, lodě pro jednoho, logická hra lodě, denní bimaru",
+  "steps": [
+    "Číslo u každého řádku a nad každým sloupcem říká, kolik polí v něm zabírají lodě. Lodě se nikdy nedotýkají, ani rohy.",
+    "Klepnutím na pole umístíte loď, dalším klepnutím vodu. Tažením označíte více polí. Klepnutím na číslo vyplníte zbytek řady vodou.",
+    "Najděte všechny lodě ze seznamu pod mořem. Nevíte si rady? Nápověda ukáže další krok i jeho důvod."
+  ],
+  "example": "U řádku je 0, takže všechna jeho pole jsou voda. U sloupce je 3 a volná jsou v něm jen tři pole, takže na všech třech je loď.",
+  "faqs": [
+    {
+      "q": "Je to totéž co Bimaru?",
+      "a": "Ano. Tento hlavolam má několik názvů, mezi nimi Bimaru, Yubotu a lodní křížovka. Pravidla jsou stejná: jedna skrytá flotila a čísla u řádků a sloupců."
+    },
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Každá úloha má právě jedno řešení a vede k němu pouhá logika. Na těžké úrovni je občas třeba myslet pár kroků dopředu: co kdyby na tomto poli byla voda?"
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Úloha 8 × 8, stejná pro všechny, která se mění o půlnoci. V pondělí a úterý je lehká, do pátku střední a o víkendu těžká."
+    },
+    {
+      "q": "Jak vyzvu kamaráda?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu a ukáže váš čas a počet nápověd. Řešení neprozradí."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Nejlepší časy bez nápověd, počet dní v řadě, dnešní denní úlohu a poslední nastavení – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "undo": "Zpět",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "gameName": "Lodě: hlavolam",
+    "boardLabel": "Lodě: hlavolam",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Vyplnit",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "tapHint": "Klepnutí: loď, další klepnutí: voda.",
+    "fleet": "Hledané lodě",
+    "ship": "loď",
+    "water": "voda",
+    "empty": "prázdné",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "whyFull": "V této řadě už jsou všechna pole lodí. Zbytek je voda.",
+    "whyNeed": "Na všech volných polích této řady musí být lodě.",
+    "whyCorner": "Lodě se nikdy nedotýkají, ani rohy.",
+    "whyShape": "Tvar tohoto dílu ukazuje, co leží vedle něj.",
+    "whyFleet": "Chybějící lodě tu jinou možnost nenechávají.",
+    "whyTry": "Jakákoli jiná značka tu o pár kroků později poruší pravidla.",
+    "whyWrong": "Tato značka je chybná."
+  }
+}

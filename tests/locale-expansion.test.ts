@@ -50,6 +50,7 @@ const gameSlugs = [
   'sea-battle',
   'schulte-table',
   'backgammon',
+  'sea-battle-solitaire',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',

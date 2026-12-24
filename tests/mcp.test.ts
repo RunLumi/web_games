@@ -70,6 +70,7 @@ for (const mode of ['stdio', 'http'])
         'sea-battle',
         'schulte-table',
         'backgammon',
+        'sea-battle-solitaire',
       ],
     );
     const played = await client.callTool({
@@ -557,5 +558,34 @@ for (const mode of ['stdio', 'http'])
       { moves: Array.from({ length: 1_001 }, () => 0) },
     ]) {
       assert.equal((await backgammon(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const fleet = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'sea-battle-solitaire', arguments: args });
+    const untouched = JSON.parse(textContent(await fleet(examples['sea-battle-solitaire'])));
+    assert.equal(untouched.solved, false);
+    assert.equal('answer' in untouched, false);
+    let puzzle = untouched;
+    for (let step = 0; puzzle.next && step < 36; step++) {
+      puzzle = JSON.parse(
+        textContent(await fleet({ ...examples['sea-battle-solitaire'], marks: puzzle.next.marks })),
+      );
+    }
+    assert.equal(puzzle.solved, true);
+    const solved = JSON.parse(
+      textContent(await fleet({ ...examples['sea-battle-solitaire'], solve: true })),
+    );
+    assert.match(solved.answer, /^[12]{36}$/);
+    const [{ cell, piece }] = untouched.shown;
+    const changed = Array.from({ length: 36 }, () => '0').with(cell, piece === 'water' ? '2' : '1');
+    for (const bad of [
+      { size: 7 },
+      { level: 'expert' },
+      { seed: -1 },
+      { marks: '012' },
+      { marks: '3'.repeat(36) },
+      { ...examples['sea-battle-solitaire'], marks: changed.join('') },
+    ]) {
+      assert.equal((await fleet(bad)).isError, true, JSON.stringify(bad));
     }
   });

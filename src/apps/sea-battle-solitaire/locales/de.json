@@ -1,0 +1,86 @@
+{
+  "name": "Schiffe versenken Rätsel",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Schiffe versenken Rätsel | Bimaru online, täglich neu",
+  "summary": "Finde die versteckte Flotte anhand der Zahlen neben dem Meer.",
+  "description": "Schiffe versenken als Rätsel (Bimaru), gratis: Finde die Schiffe mit Logik. 6×6, 8×8 oder 10×10, drei Stufen, Tagesrätsel und Tipps mit Erklärung.",
+  "keywords": "schiffe versenken rätsel, bimaru, bimaru online, schiffe versenken alleine, bimaru täglich, logikrätsel schiffe",
+  "steps": [
+    "Die Zahl neben jeder Zeile und über jeder Spalte sagt, wie viele ihrer Felder zu einem Schiff gehören. Schiffe berühren sich nie, auch nicht an den Ecken.",
+    "Tipp auf ein Feld für ein Schiff, tipp noch einmal für Wasser. Zieh, um mehrere Felder zu markieren. Tipp auf eine Zahl, um den Rest ihrer Reihe mit Wasser zu füllen.",
+    "Finde alle Schiffe aus der Liste unter dem Meer. Du kommst nicht weiter? Ein Tipp zeigt den nächsten Schritt und erklärt ihn."
+  ],
+  "example": "Eine Zeile zeigt 0, also sind alle ihre Felder Wasser. Eine Spalte zeigt 3, und nur noch drei ihrer Felder sind frei, also sind alle drei Schiffe.",
+  "faqs": [
+    {
+      "q": "Ist das dasselbe wie Bimaru?",
+      "a": "Ja. Das Rätsel hat mehrere Namen, darunter Bimaru, Yubotu und Schiffsrätsel. Die Regeln sind gleich: eine versteckte Flotte und Zahlen für die Zeilen und Spalten."
+    },
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Jedes Rätsel hat genau eine Lösung, und Logik allein führt dorthin. Auf „Schwer“ musst du manchmal ein paar Schritte vorausdenken: Was wäre, wenn dieses Feld Wasser wäre?"
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein 8 × 8 Rätsel, das für alle gleich ist und um Mitternacht wechselt. Am Montag und Dienstag ist es leicht, bis Freitag mittel und am Wochenende schwer."
+    },
+    {
+      "q": "Wie fordere ich Freunde heraus?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel und zeigt deine Zeit und die Zahl deiner Tipps. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Deine Bestzeiten ohne Tipps, deine Tage in Folge, das heutige Tagesrätsel und deine letzten Einstellungen, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "gameName": "Schiffe versenken Rätsel",
+    "boardLabel": "Schiffe versenken Rätsel",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausfüllen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "tapHint": "Tippen: Schiff, nochmals tippen: Wasser.",
+    "fleet": "Gesuchte Schiffe",
+    "ship": "Schiff",
+    "water": "Wasser",
+    "empty": "leer",
+    "row": "Zeile",
+    "column": "Spalte",
+    "whyFull": "Diese Reihe hat schon alle Schiffsfelder. Der Rest ist Wasser.",
+    "whyNeed": "Alle freien Felder in dieser Reihe müssen Schiffe sein.",
+    "whyCorner": "Schiffe berühren sich nie, auch nicht an den Ecken.",
+    "whyShape": "Die Form dieses Teils zeigt, was daneben liegt.",
+    "whyFleet": "Die noch fehlenden Schiffe lassen hier keine andere Wahl.",
+    "whyTry": "Jede andere Markierung hier bricht ein paar Schritte später die Regeln.",
+    "whyWrong": "Diese Markierung ist falsch."
+  }
+}

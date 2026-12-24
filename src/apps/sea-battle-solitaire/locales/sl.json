@@ -1,0 +1,86 @@
+{
+  "name": "Potapljanje ladjic: uganka",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Potapljanje ladjic: uganka – Bimaru online, vsak dan nova",
+  "summary": "Poišči skrito ladjevje s pomočjo številk ob morju.",
+  "description": "Potapljanje ladjic za enega (Bimaru) brezplačno: z logiko poišči skrite ladje. 6×6, 8×8 ali 10×10, tri stopnje, dnevna uganka in namigi z razlago.",
+  "keywords": "potapljanje ladjic uganka, bimaru, bimaru online, potapljanje ladjic za enega, logična uganka z ladjami, dnevni bimaru",
+  "steps": [
+    "Številka ob vsaki vrstici in nad vsakim stolpcem pove, koliko polj v njej zasedajo ladje. Ladje se nikoli ne dotikajo, niti z vogali.",
+    "Tapni polje za ladjo, tapni še enkrat za vodo. Povleci, da označiš več polj. Tapni številko, da preostanek črte zapolniš z vodo.",
+    "Poišči vse ladje s seznama pod morjem. Se je zataknilo? Namig pokaže naslednji korak in razlog zanj."
+  ],
+  "example": "Ob vrstici piše 0, zato so vsa njena polja voda. Ob stolpcu piše 3 in v njem so prosta le še tri polja, zato so na vseh treh ladje.",
+  "faqs": [
+    {
+      "q": "Je to isto kot Bimaru?",
+      "a": "Da. Uganka ima več imen, med njimi Bimaru, Yubotu in uganka z ladjicami. Pravila so enaka: eno skrito ladjevje ter številke ob vrsticah in stolpcih."
+    },
+    {
+      "q": "Ali moram kdaj ugibati?",
+      "a": "Ne. Vsaka uganka ima natanko eno rešitev, do katere vodi sama logika. Na težki stopnji je treba včasih misliti nekaj korakov naprej: kaj, če je na tem polju voda?"
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Uganka 8 × 8, enaka za vse, ki se zamenja opolnoči. V ponedeljek in torek je lahka, do petka srednja, ob koncu tedna pa težka."
+    },
+    {
+      "q": "Kako izzovem prijatelja?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko ter pokaže tvoj čas in število namigov. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Tvoje najboljše čase brez namigov, število zaporednih dni, današnjo dnevno uganko in zadnje nastavitve – samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "gameName": "Potapljanje ladjic: uganka",
+    "boardLabel": "Potapljanje ladjic: uganka",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Zapolni",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "tapHint": "Tapni za ladjo, še enkrat za vodo.",
+    "fleet": "Iskane ladje",
+    "ship": "ladja",
+    "water": "voda",
+    "empty": "prazno",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "whyFull": "Ta črta že ima vsa polja ladij. Ostalo je voda.",
+    "whyNeed": "Na vseh prostih poljih te črte morajo biti ladje.",
+    "whyCorner": "Ladje se nikoli ne dotikajo, niti z vogali.",
+    "whyShape": "Oblika tega dela kaže, kaj leži ob njem.",
+    "whyFleet": "Manjkajoče ladje tukaj ne dopuščajo druge izbire.",
+    "whyTry": "Vsaka druga oznaka tukaj nekaj korakov pozneje krši pravila.",
+    "whyWrong": "Ta oznaka je napačna."
+  }
+}

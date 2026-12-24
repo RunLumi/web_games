@@ -98,6 +98,15 @@ import {
   stepsLeft as backgammonStepsLeft,
   stepsOf as backgammonSteps,
 } from '../src/apps/backgammon/rules.ts';
+import { packMarks, unpackMarks } from '../src/apps/sea-battle-solitaire/saved.ts';
+import {
+  createPuzzle as createFleetPuzzle,
+  hintFor as fleetHint,
+  isSolved as isFleetSolved,
+  levels as fleetLevels,
+  mark as markFleet,
+  startMarks as startFleet,
+} from '../src/apps/sea-battle-solitaire/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -958,6 +967,70 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid backgammon request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'sea-battle-solitaire',
+    {
+      title: 'Sea battle solitaire (Bimaru) rules',
+      description:
+        'Make a one-player ship puzzle from a seed, for example to print, check marks on it, or get the next deduction with its reason. Sizes 6, 8 and 10; levels easy, medium and hard. Each puzzle has exactly one answer, and ships never touch, not even at a corner. Squares are numbered row by row from the top left, from 0. marks is one digit for each square in that order: 0 unknown, 1 water, 2 ship; leave it out for an untouched puzzle. The answer is returned only when solve is true. The same seed gives the same puzzle as a game link. It saves nothing.',
+      inputSchema: {
+        size: z.union([z.literal(6), z.literal(8), z.literal(10)]).default(6),
+        level: z.enum(fleetLevels).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        marks: z.string().max(100).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, marks, solve }) => {
+      try {
+        const puzzle = createFleetPuzzle({ size, level }, seed);
+        const read = marks === undefined ? startFleet(puzzle) : unpackMarks(marks, size * size);
+        if (!read) throw new RangeError(`marks needs ${size * size} digits from 0 to 2.`);
+        for (const { cell, piece } of puzzle.givens) {
+          if (read[cell] !== (piece === 'water' ? 1 : 2) && read[cell] !== 0) {
+            throw new RangeError(`Square ${cell} is shown from the start and cannot be changed.`);
+          }
+        }
+        const current = puzzle.givens.reduce(
+          (known, { cell, piece }) => known.with(cell, piece === 'water' ? 1 : 2),
+          read,
+        );
+        const hint = fleetHint(puzzle, current);
+        const result = {
+          coordinateSystem: `squares are numbered row by row from the top left; square = row × ${size} + column, both from 0`,
+          size,
+          level,
+          seed,
+          fleet: puzzle.fleet,
+          rows: puzzle.rows,
+          columns: puzzle.columns,
+          shown: puzzle.givens,
+          marks: packMarks(current),
+          solved: isFleetSolved(puzzle, current),
+          next: hint && {
+            reason: hint.reason,
+            squares: hint.cells,
+            mark: hint.mark,
+            because: hint.because,
+            marks: packMarks(markFleet(puzzle, current, hint.cells, hint.mark)),
+          },
+          ...(solve ? { answer: packMarks(puzzle.answer) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid ship puzzle request.',
             },
           ],
         };

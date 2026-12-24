@@ -1,0 +1,86 @@
+{
+  "name": "Laevade pommitamise mõistatus",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Laevade pommitamise mõistatus | Bimaru veebis, iga päev uus",
+  "summary": "Leia peidetud laevastik mere kõrval olevate numbrite järgi.",
+  "description": "Mängi laevade pommitamise mõistatust (Bimaru) tasuta: leia laevad loogikaga. 6×6, 8×8 või 10×10, kolm taset, päeva mõistatus ja selgitavad vihjed.",
+  "keywords": "laevade pommitamise mõistatus, bimaru, bimaru veebis, laevade pommitamine üksi, päeva bimaru, laevade loogikamäng",
+  "steps": [
+    "Iga rea kõrval ja veeru kohal olev number näitab, mitmes selle ruudus on laeva osa. Laevad ei puutu kunagi kokku, isegi mitte nurkadest.",
+    "Puuduta ruutu laeva jaoks, puuduta uuesti vee jaoks. Mitme ruudu märkimiseks lohista. Puuduta numbrit, et täita joone ülejäänud ruudud veega.",
+    "Leia kõik mere all loetletud laevad. Jäid hätta? Vihje näitab järgmist sammu ja selle põhjust."
+  ],
+  "example": "Real on 0, seega on kõik selle ruudud vesi. Veerul on 3 ja ainult kolm ruutu on veel lahtised, seega on kõik kolm laevad.",
+  "faqs": [
+    {
+      "q": "Kas see on sama mis Bimaru?",
+      "a": "Jah. Mõistatusel on mitu nime, nende hulgas Bimaru, Yubotu ja laevamõistatus. Reeglid on samad: üks peidetud laevastik ning numbrid ridade ja veergude kohta."
+    },
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Igal mõistatusel on täpselt üks lahendus ja ainuüksi loogika viib selleni. Tasemel „Raske“ tuleb vahel mõni samm ette mõelda: mis juhtuks, kui see ruut oleks vesi?"
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "8 × 8 mõistatus, mis on kõigil sama ja vahetub keskööl. Esmaspäeval ja teisipäeval on see kerge, reedeni keskmine ja nädalavahetusel raske."
+    },
+    {
+      "q": "Kuidas sõpra proovile panna?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse ning näitab sinu aega ja kasutatud vihjete arvu. Lahendust see ei näita."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu parimad ajad ilma vihjeteta, päevad järjest, tänase päeva mõistatuse ja viimased seaded, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "gameName": "Laevade pommitamise mõistatus",
+    "boardLabel": "Laevade pommitamise mõistatus",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Täida",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "tapHint": "Puuduta: laev, puuduta uuesti: vesi.",
+    "fleet": "Otsitavad laevad",
+    "ship": "laev",
+    "water": "vesi",
+    "empty": "tühi",
+    "row": "Rida",
+    "column": "Veerg",
+    "whyFull": "Sellel joonel on kõik laevaruudud juba olemas. Ülejäänu on vesi.",
+    "whyNeed": "Kõik selle joone lahtised ruudud peavad olema laevad.",
+    "whyCorner": "Laevad ei puutu kunagi kokku, isegi mitte nurkadest.",
+    "whyShape": "Selle tüki kuju näitab, mis on selle kõrval.",
+    "whyFleet": "Puuduvad laevad ei jäta siin muud valikut.",
+    "whyTry": "Iga muu märge siin rikub mõne sammu pärast reegleid.",
+    "whyWrong": "See märge on vale."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "Giải đố Bắn tàu",
+  "categoryName": "Đố logic và ô lưới",
+  "title": "Giải đố Bắn tàu | Bimaru online, câu đố mới mỗi ngày",
+  "summary": "Tìm hạm đội ẩn nhờ các con số bên cạnh biển.",
+  "description": "Chơi giải đố bắn tàu (Bimaru) miễn phí: suy luận để tìm tàu ẩn. 6×6, 8×8 hoặc 10×10, ba cấp độ, câu đố hằng ngày và gợi ý giải thích từng bước.",
+  "keywords": "giải đố bắn tàu, bimaru, bimaru online, câu đố tìm tàu, bắn tàu một người, bimaru hằng ngày",
+  "steps": [
+    "Số bên cạnh mỗi hàng và phía trên mỗi cột cho biết trong đó có bao nhiêu ô chứa một phần tàu. Các tàu không bao giờ chạm nhau, kể cả ở góc.",
+    "Chạm vào ô để đặt tàu, chạm lần nữa để đặt nước. Kéo để đánh dấu nhiều ô. Chạm vào một số để lấp phần còn lại của hàng hoặc cột đó bằng nước.",
+    "Tìm đủ mọi con tàu trong danh sách dưới biển. Bị bí? Gợi ý sẽ chỉ bước tiếp theo và lý do."
+  ],
+  "example": "Một hàng ghi 0, nên mọi ô trong hàng là nước. Một cột ghi 3 và chỉ còn ba ô trống, nên cả ba đều là tàu.",
+  "faqs": [
+    {
+      "q": "Trò này có giống Bimaru không?",
+      "a": "Có. Câu đố này có nhiều tên, trong đó có Bimaru, Yubotu và câu đố tìm tàu. Luật giống nhau: một hạm đội ẩn và các con số cho hàng và cột."
+    },
+    {
+      "q": "Có khi nào tôi phải đoán không?",
+      "a": "Không. Mỗi câu đố chỉ có đúng một đáp án và chỉ cần suy luận là tìm ra. Ở mức khó, đôi khi bạn phải nghĩ trước vài bước: nếu ô này là nước thì sao?"
+    },
+    {
+      "q": "Câu đố hằng ngày là gì?",
+      "a": "Một câu đố 8 × 8 giống nhau cho mọi người và đổi lúc nửa đêm. Thứ Hai và thứ Ba dễ, đến thứ Sáu thì vừa, cuối tuần thì khó."
+    },
+    {
+      "q": "Làm sao để thách bạn bè?",
+      "a": "Giải một câu đố rồi bấm “Chia sẻ kết quả”. Liên kết mở đúng câu đố đó, kèm thời gian và số gợi ý bạn đã dùng. Đáp án không bị lộ."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Thời gian tốt nhất không dùng gợi ý, chuỗi ngày liên tiếp, câu đố hôm nay và cài đặt gần nhất của bạn, chỉ trong trình duyệt này."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "newGame": "Câu đố mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "you": "Bạn",
+    "best": "Kỷ lục",
+    "size": "Kích cỡ",
+    "friend": "Bạn bè",
+    "newBest": "Kỷ lục thời gian mới!",
+    "undo": "Đi lại",
+    "processedLocally": "Tiến độ chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
+    "gameName": "Giải đố Bắn tàu",
+    "boardLabel": "Giải đố Bắn tàu",
+    "daily": "Đố hôm nay",
+    "solved": "Đã giải!",
+    "time": "Thời gian",
+    "hint": "Gợi ý",
+    "hints": "Gợi ý đã dùng",
+    "fillIn": "Điền giúp",
+    "dayStreak": "Ngày liên tiếp",
+    "nextDaily": "Câu đố tiếp theo có lúc nửa đêm.",
+    "tapHint": "Chạm để đặt tàu, chạm nữa để đặt nước.",
+    "fleet": "Tàu cần tìm",
+    "ship": "tàu",
+    "water": "nước",
+    "empty": "trống",
+    "row": "Hàng",
+    "column": "Cột",
+    "whyFull": "Hàng hoặc cột này đã đủ ô tàu. Phần còn lại là nước.",
+    "whyNeed": "Mọi ô còn trống trong hàng hoặc cột này phải là tàu.",
+    "whyCorner": "Các tàu không bao giờ chạm nhau, kể cả ở góc.",
+    "whyShape": "Hình dạng của phần tàu này cho biết ô bên cạnh là gì.",
+    "whyFleet": "Các tàu còn thiếu không cho lựa chọn nào khác ở đây.",
+    "whyTry": "Đánh dấu khác ở đây sẽ phạm luật sau vài bước.",
+    "whyWrong": "Dấu này sai."
+  }
+}

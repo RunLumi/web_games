@@ -1,0 +1,86 @@
+{
+  "name": "Batalla naval solitario",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Batalla naval solitario | Bimaru en línea, nuevo cada día",
+  "summary": "Encuentra la flota escondida con los números que rodean el mar.",
+  "description": "Batalla naval solitario (Bimaru) gratis: halla los barcos con lógica. 6×6, 8×8 o 10×10, tres niveles, un reto diario y pistas que explican cada paso.",
+  "keywords": "batalla naval solitario, bimaru, bimaru en línea, juego de encontrar barcos, bimaru diario, juego de lógica de barcos",
+  "steps": [
+    "El número junto a cada fila y sobre cada columna dice cuántas de sus casillas tienen parte de un barco. Los barcos nunca se tocan, ni siquiera en las esquinas.",
+    "Toca una casilla para poner barco y otra vez para agua. Arrastra para marcar varias. Toca un número para llenar con agua el resto de su línea.",
+    "Encuentra todos los barcos de la lista bajo el mar. ¿Te trabaste? Una pista muestra el siguiente paso y su razón."
+  ],
+  "example": "Una fila dice 0, así que todas sus casillas son agua. Una columna dice 3 y solo le quedan tres casillas libres, así que las tres son barcos.",
+  "faqs": [
+    {
+      "q": "¿Es lo mismo que Bimaru?",
+      "a": "Sí. El pasatiempo tiene varios nombres, como Bimaru, Yubotu y crucigrama de barcos. Las reglas son las mismas: una flota escondida y números en filas y columnas."
+    },
+    {
+      "q": "¿Alguna vez hay que adivinar?",
+      "a": "No. Cada tablero tiene una sola solución y se llega a ella solo con lógica. En difícil a veces hay que pensar unos pasos adelante: ¿qué pasaría si esta casilla fuera agua?"
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de 8 × 8 igual para todos que cambia a medianoche. Es fácil el lunes y el martes, medio hasta el viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Cómo desafío a un amigo?",
+      "a": "Resuelve un tablero y presiona “Compartir resultado”. El enlace abre el mismo tablero y muestra tu tiempo y cuántas pistas usaste. No muestra la solución."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Tus mejores tiempos sin pistas, tus días seguidos, el reto de hoy y tus últimos ajustes, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nuevo mejor tiempo!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu avance se queda en este dispositivo salvo que compartas un enlace.",
+    "gameName": "Batalla naval solitario",
+    "boardLabel": "Batalla naval solitario",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Rellenar",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El siguiente reto diario llega a medianoche.",
+    "tapHint": "Toca para barco, toca otra vez para agua.",
+    "fleet": "Barcos por hallar",
+    "ship": "barco",
+    "water": "agua",
+    "empty": "vacía",
+    "row": "Fila",
+    "column": "Columna",
+    "whyFull": "Esta línea ya tiene todas sus casillas de barco. El resto es agua.",
+    "whyNeed": "Todas las casillas libres de esta línea tienen que ser barcos.",
+    "whyCorner": "Los barcos nunca se tocan, ni siquiera en las esquinas.",
+    "whyShape": "La forma de esta pieza muestra qué hay a su lado.",
+    "whyFleet": "Los barcos que faltan no dejan otra opción aquí.",
+    "whyTry": "Cualquier otra marca aquí rompe las reglas unos pasos después.",
+    "whyWrong": "Esta marca está mal."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "Afundir a frota solitario",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Afundir a frota solitario | Bimaru en liña, novo cada día",
+  "summary": "Atopa a frota agochada cos números que rodean o mar.",
+  "description": "Afundir a frota solitario (Bimaru) de balde: atopa os barcos con lóxica. 6×6, 8×8 ou 10×10, tres niveis, reto diario e pistas que explican cada paso.",
+  "keywords": "afundir a frota solitario, bimaru, bimaru en liña, quebracabezas de barcos, bimaru diario, xogo de lóxica con barcos",
+  "steps": [
+    "O número á beira de cada fila e enriba de cada columna di cantos dos seus cadros teñen parte dun barco. Os barcos nunca se tocan, nin sequera polas esquinas.",
+    "Toca un cadro para poñer barco e outra vez para auga. Arrastra para marcar varios. Toca un número para encher de auga o resto da súa liña.",
+    "Atopa todos os barcos da lista baixo o mar. Atascaches? Unha pista amosa o seguinte paso e o motivo."
+  ],
+  "example": "Unha fila di 0, así que todos os seus cadros son auga. Unha columna di 3 e só lle quedan tres cadros libres, así que os tres son barcos.",
+  "faqs": [
+    {
+      "q": "É o mesmo ca o Bimaru?",
+      "a": "Si. O quebracabezas ten varios nomes, entre eles Bimaru, Yubotu e quebracabezas de barcos. As regras son as mesmas: unha frota agochada e números nas filas e columnas."
+    },
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Cada taboleiro ten unha única solución e chégase a ela só coa lóxica. En difícil, ás veces hai que pensar uns pasos por diante: que pasaría se este cadro fose auga?"
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un taboleiro de 8 × 8 igual para todos que cambia á medianoite. É fácil o luns e o martes, medio ata o venres e difícil na fin de semana."
+    },
+    {
+      "q": "Como reto a un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro e amosa o teu tempo e cantas pistas usaches. Non amosa a solución."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Os teus mellores tempos sen pistas, os días seguidos, o reto de hoxe e os últimos axustes, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "undo": "Desfacer",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "gameName": "Afundir a frota solitario",
+    "boardLabel": "Afundir a frota solitario",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Encher",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "tapHint": "Toca para barco, toca outra vez para auga.",
+    "fleet": "Barcos por atopar",
+    "ship": "barco",
+    "water": "auga",
+    "empty": "baleiro",
+    "row": "Fila",
+    "column": "Columna",
+    "whyFull": "Esta liña xa ten todos os cadros de barco. O resto é auga.",
+    "whyNeed": "Todos os cadros libres desta liña teñen que ser barcos.",
+    "whyCorner": "Os barcos nunca se tocan, nin sequera polas esquinas.",
+    "whyShape": "A forma desta peza amosa o que ten ao lado.",
+    "whyFleet": "Os barcos que faltan non deixan outra opción aquí.",
+    "whyTry": "Calquera outra marca aquí rompe as regras uns pasos despois.",
+    "whyWrong": "Esta marca está mal."
+  }
+}

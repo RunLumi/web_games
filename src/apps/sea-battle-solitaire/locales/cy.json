@@ -1,0 +1,86 @@
+{
+  "name": "Pos Brwydr y môr",
+  "categoryName": "Logic a phosau grid",
+  "title": "Pos Brwydr y môr | Bimaru ar-lein, un newydd bob dydd",
+  "summary": "Dewch o hyd i’r llynges gudd gyda’r rhifau wrth ymyl y môr.",
+  "description": "Chwaraewch Pos Brwydr y môr (Bimaru) am ddim: darganfyddwch y llongau drwy resymeg. 6×6, 8×8 neu 10×10, tair lefel, pos dyddiol ac awgrymiadau.",
+  "keywords": "pos brwydr y môr, bimaru, bimaru ar-lein, brwydr llongau i un, pos dyddiol bimaru, pos rhesymeg llongau",
+  "steps": [
+    "Mae’r rhif wrth bob rhes ac uwchben pob colofn yn dweud faint o’i sgwariau sy’n dal rhan o long. Dydy llongau byth yn cyffwrdd, ddim hyd yn oed wrth y corneli.",
+    "Tapiwch sgwâr am long, tapiwch eto am ddŵr. Llusgwch i farcio sawl sgwâr. Tapiwch rif i lenwi gweddill ei linell â dŵr.",
+    "Dewch o hyd i bob llong yn y rhestr o dan y môr. Yn sownd? Mae awgrym yn dangos y cam nesaf a’r rheswm drosto."
+  ],
+  "example": "Mae rhes yn dweud 0, felly dŵr yw ei sgwariau i gyd. Mae colofn yn dweud 3 a dim ond tri o’i sgwariau sydd ar agor o hyd, felly llongau yw’r tri.",
+  "faqs": [
+    {
+      "q": "Ai’r un peth â Bimaru yw hwn?",
+      "a": "Ie. Mae sawl enw ar y pos, gan gynnwys Bimaru, Yubotu a phos llongau. Yr un yw’r rheolau: un llynges gudd, a rhifau ar gyfer y rhesi a’r colofnau."
+    },
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Mae gan bob pos un ateb yn union, ac mae rhesymeg yn unig yn arwain ato. Ar Anodd, rhaid meddwl ychydig gamau ymlaen weithiau: beth fyddai’n digwydd pe bai’r sgwâr hwn yn ddŵr?"
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Pos 8 × 8 sydd yr un fath i bawb ac yn newid am hanner nos. Mae’n hawdd ddydd Llun a dydd Mawrth, yn ganolig tan ddydd Gwener ac yn anodd ar y penwythnos."
+    },
+    {
+      "q": "Sut mae herio ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos ac yn dangos eich amser a sawl awgrym a ddefnyddioch. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Eich amserau gorau heb awgrymiadau, eich dyddiau yn olynol, pos dyddiol heddiw a’ch gosodiadau diwethaf, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "gameName": "Pos Brwydr y môr",
+    "boardLabel": "Pos Brwydr y môr",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Llenwi",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "tapHint": "Tapiwch am long, tapiwch eto am ddŵr.",
+    "fleet": "Llongau i’w canfod",
+    "ship": "llong",
+    "water": "dŵr",
+    "empty": "gwag",
+    "row": "Rhes",
+    "column": "Colofn",
+    "whyFull": "Mae gan y llinell hon ei holl sgwariau llong. Dŵr yw’r gweddill.",
+    "whyNeed": "Rhaid mai llongau yw’r holl sgwariau agored yn y llinell hon.",
+    "whyCorner": "Dydy llongau byth yn cyffwrdd, ddim hyd yn oed wrth y corneli.",
+    "whyShape": "Mae siâp y darn hwn yn dangos beth sydd wrth ei ymyl.",
+    "whyFleet": "Does dim dewis arall yma o ran y llongau sydd ar goll.",
+    "whyTry": "Mae unrhyw farc arall yma’n torri’r rheolau ychydig gamau wedyn.",
+    "whyWrong": "Mae’r marc hwn yn anghywir."
+  }
+}

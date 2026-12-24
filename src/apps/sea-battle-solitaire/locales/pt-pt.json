@@ -1,0 +1,86 @@
+{
+  "name": "Batalha naval solitário",
+  "categoryName": "Lógica e grelhas",
+  "title": "Batalha naval solitário | Bimaru online, um novo por dia",
+  "summary": "Descubra a frota escondida através dos números junto ao mar.",
+  "description": "Jogue batalha naval solitário (Bimaru) grátis: encontre os navios pela lógica. 6×6, 8×8 ou 10×10, três níveis, desafio diário e pistas explicadas.",
+  "keywords": "batalha naval solitário, bimaru, bimaru online, puzzle de navios, bimaru diário, jogo de lógica com navios",
+  "steps": [
+    "O número ao lado de cada linha e por cima de cada coluna indica quantas quadrículas têm parte de um navio. Os navios nunca se tocam, nem sequer nos cantos.",
+    "Toque numa quadrícula para marcar navio e outra vez para água. Arraste para marcar várias. Toque num número para encher de água o resto da linha.",
+    "Encontre todos os navios da lista por baixo do mar. Encravou? Uma pista mostra o passo seguinte e a razão."
+  ],
+  "example": "Uma linha indica 0, por isso todas as suas quadrículas são água. Uma coluna indica 3 e só tem três quadrículas livres, por isso as três são navios.",
+  "faqs": [
+    {
+      "q": "É o mesmo que Bimaru?",
+      "a": "Sim. O puzzle tem vários nomes, entre eles Bimaru, Yubotu e puzzle de navios. As regras são as mesmas: uma frota escondida e números nas linhas e colunas."
+    },
+    {
+      "q": "Alguma vez é preciso adivinhar?",
+      "a": "Não. Cada tabuleiro tem uma única solução e só a lógica leva até ela. No difícil, por vezes é preciso pensar uns passos à frente: e se esta quadrícula fosse água?"
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 8 × 8 igual para todos, que muda à meia-noite. É fácil à segunda e à terça, médio até sexta e difícil ao fim de semana."
+    },
+    {
+      "q": "Como desafio um amigo?",
+      "a": "Resolva um tabuleiro e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro e mostra o seu tempo e quantas pistas usou. Não mostra a solução."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Os seus melhores tempos sem pistas, os dias seguidos, o desafio de hoje e as últimas definições, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Anular",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "gameName": "Batalha naval solitário",
+    "boardLabel": "Batalha naval solitário",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Preencher",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "tapHint": "Toque para navio, toque outra vez para água.",
+    "fleet": "Navios a achar",
+    "ship": "navio",
+    "water": "água",
+    "empty": "vazia",
+    "row": "Linha",
+    "column": "Coluna",
+    "whyFull": "Esta linha já tem todas as quadrículas de navio. O resto é água.",
+    "whyNeed": "Todas as quadrículas livres desta linha têm de ser navios.",
+    "whyCorner": "Os navios nunca se tocam, nem sequer nos cantos.",
+    "whyShape": "A forma desta peça mostra o que está ao lado dela.",
+    "whyFleet": "Os navios em falta não deixam outra opção aqui.",
+    "whyTry": "Qualquer outra marca aqui quebra as regras uns passos depois.",
+    "whyWrong": "Esta marca está errada."
+  }
+}

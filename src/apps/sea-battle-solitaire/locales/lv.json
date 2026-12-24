@@ -1,0 +1,86 @@
+{
+  "name": "Kuģīši: mīkla",
+  "categoryName": "Loģikas un režģa mīklas",
+  "title": "Kuģīši: mīkla – Bimaru tiešsaistē, katru dienu jauna",
+  "summary": "Atrodi paslēpto floti pēc skaitļiem pie jūras.",
+  "description": "Kuģīši vienam (Bimaru) bez maksas: atrodi kuģus ar loģiku. 6×6, 8×8 vai 10×10, trīs līmeņi, dienas mīkla un padomi, kas izskaidro katru soli.",
+  "keywords": "kuģīši mīkla, bimaru, bimaru tiešsaistē, kuģīši vienam, loģikas spēle ar kuģiem, dienas bimaru",
+  "steps": [
+    "Skaitlis pie katras rindas un virs katras kolonnas rāda, cik tās rūtiņas aizņem kuģi. Kuģi nekad nesaskaras, pat ne ar stūriem.",
+    "Pieskaries rūtiņai, lai liktu kuģi, vēlreiz – ūdeni. Velc, lai atzīmētu vairākas rūtiņas. Pieskaries skaitlim, lai pārējo līniju aizpildītu ar ūdeni.",
+    "Atrodi visus kuģus no saraksta zem jūras. Iestrēgi? Padoms parādīs nākamo soli un tā iemeslu."
+  ],
+  "example": "Pie rindas ir 0, tātad visas tās rūtiņas ir ūdens. Pie kolonnas ir 3, un tajā brīvas palikušas tikai trīs rūtiņas, tātad visās trijās ir kuģi.",
+  "faqs": [
+    {
+      "q": "Vai tas ir tas pats, kas Bimaru?",
+      "a": "Jā. Šai mīklai ir vairāki nosaukumi, to vidū Bimaru, Yubotu un kuģīšu mīkla. Noteikumi ir tie paši: viena paslēpta flote un skaitļi pie rindām un kolonnām."
+    },
+    {
+      "q": "Vai kādreiz ir jāmin?",
+      "a": "Nē. Katrai mīklai ir tieši viens atrisinājums, un līdz tam aizved tikai loģika. Grūtajā līmenī dažkārt jādomā dažus soļus uz priekšu: kas būtu, ja šeit būtu ūdens?"
+    },
+    {
+      "q": "Kas ir dienas mīkla?",
+      "a": "8 × 8 mīkla, visiem vienāda, kas mainās pusnaktī. Pirmdien un otrdien tā ir viegla, līdz piektdienai vidēja, bet nedēļas nogalē grūta."
+    },
+    {
+      "q": "Kā izaicināt draugu?",
+      "a": "Atrisini mīklu un spied „Kopīgot rezultātu”. Saite atver to pašu mīklu un parāda tavu laiku un izmantoto padomu skaitu. Atbildi tā neatklāj."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tavus labākos laikus bez padomiem, dienu sēriju, šodienas dienas mīklu un pēdējos iestatījumus – tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna mīkla",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "you": "Tu",
+    "best": "Rekords",
+    "size": "Izmērs",
+    "friend": "Draugs",
+    "newBest": "Jauns labākais laiks!",
+    "undo": "Atsaukt",
+    "processedLocally": "Progress paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "gameName": "Kuģīši: mīkla",
+    "boardLabel": "Kuģīši: mīkla",
+    "daily": "Dienas mīkla",
+    "solved": "Atrisināts!",
+    "time": "Laiks",
+    "hint": "Padoms",
+    "hints": "Izmantotie padomi",
+    "fillIn": "Aizpildīt",
+    "dayStreak": "Dienas pēc kārtas",
+    "nextDaily": "Nākamā dienas mīkla būs pusnaktī.",
+    "tapHint": "Pieskaries: kuģis, vēlreiz: ūdens.",
+    "fleet": "Meklējamie kuģi",
+    "ship": "kuģis",
+    "water": "ūdens",
+    "empty": "tukšs",
+    "row": "Rinda",
+    "column": "Kolonna",
+    "whyFull": "Šajā līnijā jau ir visas kuģu rūtiņas. Pārējais ir ūdens.",
+    "whyNeed": "Visās brīvajās šīs līnijas rūtiņās jābūt kuģiem.",
+    "whyCorner": "Kuģi nekad nesaskaras, pat ne ar stūriem.",
+    "whyShape": "Šīs daļas forma rāda, kas atrodas tai blakus.",
+    "whyFleet": "Trūkstošie kuģi šeit citu iespēju neatstāj.",
+    "whyTry": "Jebkura cita atzīme šeit pēc dažiem soļiem pārkāpj noteikumus.",
+    "whyWrong": "Šī atzīme ir nepareiza."
+  }
+}

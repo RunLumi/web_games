@@ -1,0 +1,86 @@
+{
+  "name": "Sea Battle Solitaire",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Sea Battle Solitaire | Bimaru Puzzle Online, New Every Day",
+  "summary": "Find the hidden fleet from the numbers beside the sea.",
+  "description": "Play sea battle solitaire (Bimaru) free: find the hidden ships by logic. 6×6, 8×8 or 10×10, three levels, a daily puzzle, and hints that explain each step.",
+  "keywords": "sea battle solitaire, bimaru, bimaru online, find the ships puzzle, daily bimaru, ship logic puzzle",
+  "steps": [
+    "The number beside each row and above each column tells how many of its squares hold a part of a ship. Ships never touch, not even at the corners.",
+    "Tap a square for a ship, tap again for water. Drag to mark several squares. Tap a number to fill the rest of its line with water.",
+    "Find every ship in the list below the sea. Stuck? A hint shows the next step and the reason for it."
+  ],
+  "example": "A row says 0, so all its squares are water. A column says 3 and only three of its squares are still open, so all three are ships.",
+  "faqs": [
+    {
+      "q": "Is this the same as Bimaru?",
+      "a": "Yes. The puzzle has several names, among them Bimaru, Yubotu and battleship puzzle. The rules are the same: one hidden fleet, and numbers for the rows and columns."
+    },
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Every puzzle has exactly one answer, and logic alone leads to it. On hard, you sometimes have to think a few steps ahead: what would happen if this square were water?"
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "An 8 × 8 puzzle that is the same for everyone and changes at midnight. It is easy on Monday and Tuesday, medium until Friday and hard at the weekend."
+    },
+    {
+      "q": "How do I challenge a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle and shows your time and how many hints you used. It does not show the answer."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Your best times without hints, your days in a row, today's daily puzzle and your last settings, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "undo": "Undo",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "gameName": "Sea Battle Solitaire",
+    "boardLabel": "Sea Battle Solitaire",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Fill it in",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "tapHint": "Tap for a ship, tap again for water.",
+    "fleet": "Ships to find",
+    "ship": "ship",
+    "water": "water",
+    "empty": "empty",
+    "row": "Row",
+    "column": "Column",
+    "whyFull": "This line already has all its ship squares. The rest is water.",
+    "whyNeed": "All the open squares in this line must be ships.",
+    "whyCorner": "Ships never touch, not even at the corners.",
+    "whyShape": "The shape of this piece shows what lies next to it.",
+    "whyFleet": "The ships still missing leave no other choice here.",
+    "whyTry": "Any other mark here breaks the rules a few steps later.",
+    "whyWrong": "This mark is wrong."
+  }
+}
