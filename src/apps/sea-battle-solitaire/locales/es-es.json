@@ -1,0 +1,86 @@
+{
+  "name": "Hundir la flota solitario",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Hundir la flota solitario | Bimaru online, uno nuevo al día",
+  "summary": "Encuentra la flota oculta a partir de los números que rodean el mar.",
+  "description": "Hundir la flota solitario (Bimaru) gratis: halla los barcos con lógica. 6×6, 8×8 o 10×10, tres niveles, reto diario y pistas que explican cada paso.",
+  "keywords": "hundir la flota solitario, bimaru, bimaru online, pasatiempo de barcos, bimaru diario, juego de lógica de barcos",
+  "steps": [
+    "El número junto a cada fila y sobre cada columna indica cuántas de sus casillas tienen parte de un barco. Los barcos nunca se tocan, ni siquiera por las esquinas.",
+    "Toca una casilla para poner barco y otra vez para agua. Arrastra para marcar varias. Toca un número para llenar de agua el resto de su línea.",
+    "Encuentra todos los barcos de la lista bajo el mar. ¿Atascado? Una pista muestra el siguiente paso y su motivo."
+  ],
+  "example": "Una fila marca 0, así que todas sus casillas son agua. Una columna marca 3 y solo le quedan tres casillas libres, así que las tres son barcos.",
+  "faqs": [
+    {
+      "q": "¿Es lo mismo que el Bimaru?",
+      "a": "Sí. El pasatiempo tiene varios nombres, como Bimaru, Yubotu o crucigrama de barcos. Las reglas son las mismas: una flota oculta y números en filas y columnas."
+    },
+    {
+      "q": "¿Hay que adivinar alguna vez?",
+      "a": "No. Cada tablero tiene una única solución y se llega a ella solo con lógica. En difícil a veces hay que anticipar varios pasos: ¿qué pasaría si esta casilla fuera agua?"
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de 8 × 8 igual para todos que cambia a medianoche. Es fácil lunes y martes, medio hasta el viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Cómo reto a un amigo?",
+      "a": "Resuelve un tablero y pulsa «Compartir resultado». El enlace abre el mismo tablero y muestra tu tiempo y cuántas pistas has usado. No muestra la solución."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Tus mejores tiempos sin pistas, tus días seguidos, el reto de hoy y tus últimos ajustes, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Nuevo tablero",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nueva mejor marca!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu progreso se queda en este dispositivo salvo que compartas un enlace.",
+    "gameName": "Hundir la flota solitario",
+    "boardLabel": "Hundir la flota solitario",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Rellenar",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El próximo reto diario llega a medianoche.",
+    "tapHint": "Toca para barco, toca otra vez para agua.",
+    "fleet": "Barcos por hallar",
+    "ship": "barco",
+    "water": "agua",
+    "empty": "vacía",
+    "row": "Fila",
+    "column": "Columna",
+    "whyFull": "Esta línea ya tiene todas sus casillas de barco. El resto es agua.",
+    "whyNeed": "Todas las casillas libres de esta línea tienen que ser barcos.",
+    "whyCorner": "Los barcos nunca se tocan, ni siquiera por las esquinas.",
+    "whyShape": "La forma de esta pieza indica qué hay a su lado.",
+    "whyFleet": "Los barcos que faltan no dejan otra opción aquí.",
+    "whyTry": "Cualquier otra marca aquí rompe las reglas unos pasos después.",
+    "whyWrong": "Esta marca es incorrecta."
+  }
+}

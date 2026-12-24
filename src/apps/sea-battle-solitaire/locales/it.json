@@ -1,0 +1,86 @@
+{
+  "name": "Battaglia navale solitario",
+  "categoryName": "Logica e griglie",
+  "title": "Battaglia navale solitario | Bimaru online, ogni giorno",
+  "summary": "Trova la flotta nascosta con i numeri ai bordi del mare.",
+  "description": "Battaglia navale solitario (Bimaru) gratis: trova le navi con la logica. 6×6, 8×8 o 10×10, tre livelli, sfida del giorno e aiuti che spiegano ogni passo.",
+  "keywords": "battaglia navale solitario, bimaru, bimaru online, gioco trova le navi, bimaru del giorno, rompicapo con le navi",
+  "steps": [
+    "Il numero accanto a ogni riga e sopra ogni colonna dice quante sue caselle contengono un pezzo di nave. Le navi non si toccano mai, nemmeno negli angoli.",
+    "Tocca una casella per la nave, tocca ancora per l’acqua. Trascina per segnare più caselle. Tocca un numero per riempire d’acqua il resto della linea.",
+    "Trova tutte le navi dell’elenco sotto il mare. Sei bloccato? Un aiuto mostra la mossa successiva e il perché."
+  ],
+  "example": "Una riga indica 0, quindi tutte le sue caselle sono acqua. Una colonna indica 3 e ha solo tre caselle ancora libere, quindi sono tutte e tre navi.",
+  "faqs": [
+    {
+      "q": "È la stessa cosa del Bimaru?",
+      "a": "Sì. Il rompicapo ha diversi nomi, tra cui Bimaru, Yubotu e rompicapo delle navi. Le regole sono le stesse: una flotta nascosta e numeri per righe e colonne."
+    },
+    {
+      "q": "Bisogna mai tirare a indovinare?",
+      "a": "No. Ogni schema ha una sola soluzione e ci si arriva con la sola logica. Al livello difficile a volte bisogna guardare avanti: che succederebbe se questa casella fosse acqua?"
+    },
+    {
+      "q": "Che cos’è la sfida del giorno?",
+      "a": "Uno schema 8 × 8 uguale per tutti che cambia a mezzanotte. È facile lunedì e martedì, medio fino a venerdì e difficile nel fine settimana."
+    },
+    {
+      "q": "Come sfido un amico?",
+      "a": "Risolvi uno schema e premi “Condividi risultato”. Il link apre lo stesso schema e mostra il tuo tempo e quanti aiuti hai usato. Non mostra la soluzione."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "I tuoi tempi migliori senza aiuti, i giorni di fila, la sfida di oggi e le ultime impostazioni, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "newGame": "Nuovo schema",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Grandezza",
+    "friend": "Amico",
+    "newBest": "Nuovo tempo record!",
+    "undo": "Annulla",
+    "processedLocally": "I tuoi progressi restano su questo dispositivo, salvo se condividi un link.",
+    "gameName": "Battaglia navale solitario",
+    "boardLabel": "Battaglia navale solitario",
+    "daily": "Sfida del giorno",
+    "solved": "Risolto!",
+    "time": "Tempo",
+    "hint": "Aiuto",
+    "hints": "Aiuti usati",
+    "fillIn": "Compila",
+    "dayStreak": "Giorni di fila",
+    "nextDaily": "La prossima sfida del giorno arriva a mezzanotte.",
+    "tapHint": "Tocca per la nave, tocca ancora per l’acqua.",
+    "fleet": "Navi da trovare",
+    "ship": "nave",
+    "water": "acqua",
+    "empty": "vuota",
+    "row": "Riga",
+    "column": "Colonna",
+    "whyFull": "Questa linea ha già tutte le caselle nave. Il resto è acqua.",
+    "whyNeed": "Tutte le caselle libere di questa linea devono essere navi.",
+    "whyCorner": "Le navi non si toccano mai, nemmeno negli angoli.",
+    "whyShape": "La forma di questo pezzo mostra che cosa ha accanto.",
+    "whyFleet": "Le navi mancanti non lasciano altra scelta qui.",
+    "whyTry": "Ogni altro segno qui viola le regole qualche mossa dopo.",
+    "whyWrong": "Questo segno è sbagliato."
+  }
+}

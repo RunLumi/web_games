@@ -1,0 +1,86 @@
+{
+  "name": "Statki: łamigłówka",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Statki: łamigłówka – Bimaru online, nowa codziennie",
+  "summary": "Znajdź ukrytą flotę dzięki liczbom wokół morza.",
+  "description": "Statki dla jednej osoby (Bimaru) za darmo: znajdź okręty logiką. 6×6, 8×8 i 10×10, trzy poziomy, zagadka dnia i podpowiedzi z wyjaśnieniem.",
+  "keywords": "statki łamigłówka, bimaru, bimaru online, statki dla jednej osoby, gra logiczna statki, japońskie statki",
+  "steps": [
+    "Liczba przy każdym wierszu i nad każdą kolumną mówi, ile pól w tej linii zajmują statki. Statki nigdy się nie stykają, nawet rogami.",
+    "Stuknij pole, aby postawić statek, jeszcze raz, aby zaznaczyć wodę. Przeciągnij, by zaznaczyć kilka pól. Stuknij liczbę, aby wypełnić resztę linii wodą.",
+    "Znajdź wszystkie statki z listy pod morzem. Utknąłeś? Podpowiedź pokaże następny krok i jego powód."
+  ],
+  "example": "Przy wierszu stoi 0, więc wszystkie jego pola to woda. Przy kolumnie stoi 3, a wolne są w niej tylko trzy pola, więc na wszystkich trzech jest statek.",
+  "faqs": [
+    {
+      "q": "Czy to to samo co Bimaru?",
+      "a": "Tak. Ta łamigłówka ma kilka nazw, między innymi Bimaru, Yubotu i „okręty”. Zasady są te same: jedna ukryta flota oraz liczby przy wierszach i kolumnach."
+    },
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Każda zagadka ma dokładnie jedno rozwiązanie, do którego prowadzi sama logika. Na poziomie trudnym czasem trzeba myśleć kilka kroków naprzód: co, jeśli to pole to woda?"
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To zagadka 8 × 8, taka sama dla wszystkich, zmieniana o północy. W poniedziałek i wtorek jest łatwa, do piątku średnia, a w weekend trudna."
+    },
+    {
+      "q": "Jak rzucić wyzwanie znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę i pokaże twój czas oraz liczbę podpowiedzi. Nie pokaże rozwiązania."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Najlepsze czasy bez podpowiedzi, liczbę dni z rzędu, dzisiejszą zagadkę dnia i ostatnie ustawienia – tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "undo": "Cofnij",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "gameName": "Statki: łamigłówka",
+    "boardLabel": "Statki: łamigłówka",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Wypełnij",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "tapHint": "Stuknij: statek, jeszcze raz: woda.",
+    "fleet": "Statki do znalezienia",
+    "ship": "statek",
+    "water": "woda",
+    "empty": "puste",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "whyFull": "Ta linia ma już wszystkie pola statków. Reszta to woda.",
+    "whyNeed": "Na wszystkich wolnych polach tej linii muszą być statki.",
+    "whyCorner": "Statki nigdy się nie stykają, nawet rogami.",
+    "whyShape": "Kształt tego fragmentu pokazuje, co leży obok.",
+    "whyFleet": "Brakujące statki nie zostawiają tu innej możliwości.",
+    "whyTry": "Każdy inny znak w tym miejscu po kilku krokach łamie zasady.",
+    "whyWrong": "Ten znak jest błędny."
+  }
+}

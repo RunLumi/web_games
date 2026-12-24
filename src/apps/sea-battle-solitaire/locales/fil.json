@@ -1,0 +1,86 @@
+{
+  "name": "Palaisipang Labanan sa Dagat",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Palaisipang Labanan sa Dagat | Bimaru Online, Bago Araw-araw",
+  "summary": "Hanapin ang nakatagong plota gamit ang mga numero sa gilid ng dagat.",
+  "description": "Libreng palaisipang labanan sa dagat (Bimaru): hanapin ang mga barko gamit ang lohika. 6×6, 8×8 o 10×10, tatlong antas, araw-araw na puzzle, at pahiwatig.",
+  "keywords": "palaisipang labanan sa dagat, bimaru, bimaru online, hanapin ang barko puzzle, logic puzzle na barko, araw-araw na bimaru",
+  "steps": [
+    "Sinasabi ng numero sa tabi ng bawat hanay at sa itaas ng bawat kolum kung ilang parisukat doon ang may bahagi ng barko. Hindi nagdidikit ang mga barko, kahit sa kanto.",
+    "I-tap ang parisukat para sa barko, i-tap ulit para sa tubig. Mag-drag para markahan ang ilan. I-tap ang numero para punuin ng tubig ang natitira sa linya.",
+    "Hanapin ang lahat ng barko sa listahan sa ibaba ng dagat. Naipit? Ipinapakita ng pahiwatig ang susunod na hakbang at ang dahilan."
+  ],
+  "example": "0 ang nakasulat sa isang hanay, kaya tubig ang lahat ng parisukat nito. 3 ang nasa isang kolum at tatlo na lang ang bukas na parisukat, kaya barko ang tatlo.",
+  "faqs": [
+    {
+      "q": "Pareho ba ito sa Bimaru?",
+      "a": "Oo. Maraming pangalan ang puzzle na ito, gaya ng Bimaru, Yubotu, at palaisipan ng mga barko. Pareho ang patakaran: isang nakatagong plota, at mga numero para sa mga hanay at kolum."
+    },
+    {
+      "q": "Kailangan ko bang manghula kailanman?",
+      "a": "Hindi. Iisa lang ang sagot ng bawat puzzle, at sapat ang lohika para marating ito. Sa mahirap, minsan kailangang mag-isip nang ilang hakbang: paano kung tubig ang parisukat na ito?"
+    },
+    {
+      "q": "Ano ang puzzle ng araw?",
+      "a": "Isang 8 × 8 na puzzle na pareho para sa lahat at nagpapalit tuwing hatinggabi. Madali ito kapag Lunes at Martes, katamtaman hanggang Biyernes, at mahirap sa Sabado't Linggo."
+    },
+    {
+      "q": "Paano ko hahamunin ang kaibigan?",
+      "a": "Lutasin ang isang puzzle at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang parehong puzzle at ipapakita ang oras mo at dami ng pahiwatig na ginamit. Hindi nito ipinapakita ang sagot."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang pinakamabibilis mong oras nang walang pahiwatig, sunod-sunod mong araw, ang puzzle ngayong araw, at huli mong setting, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong puzzle",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "size": "Laki",
+    "friend": "Kaibigan",
+    "newBest": "Bagong pinakamabilis na oras!",
+    "undo": "Bawiin",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "gameName": "Palaisipang Labanan sa Dagat",
+    "boardLabel": "Palaisipang Labanan sa Dagat",
+    "daily": "Puzzle ngayon",
+    "solved": "Nalutas!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Punan na",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na puzzle ng araw.",
+    "tapHint": "I-tap para sa barko, i-tap ulit para sa tubig.",
+    "fleet": "Mga hahanaping barko",
+    "ship": "barko",
+    "water": "tubig",
+    "empty": "bakante",
+    "row": "Hanay",
+    "column": "Kolum",
+    "whyFull": "Kumpleto na ang barko sa linyang ito. Tubig ang natitira.",
+    "whyNeed": "Barko dapat ang lahat ng bukas na parisukat sa linyang ito.",
+    "whyCorner": "Hindi nagdidikit ang mga barko, kahit sa kanto.",
+    "whyShape": "Ipinapakita ng hugis ng pirasong ito ang nasa tabi nito.",
+    "whyFleet": "Walang ibang puwedeng gawin dito dahil sa mga barkong kulang pa.",
+    "whyTry": "Ang ibang marka rito ay lalabag sa patakaran pagkaraan ng ilang hakbang.",
+    "whyWrong": "Mali ang markang ito."
+  }
+}

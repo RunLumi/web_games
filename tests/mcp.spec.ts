@@ -47,6 +47,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'sea-battle',
       'schulte-table',
       'backgammon',
+      'sea-battle-solitaire',
     ]);
     const result = await client.callTool({
       name: 'dots-and-boxes',

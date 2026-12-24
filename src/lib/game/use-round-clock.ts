@@ -17,8 +17,9 @@ export function useRoundClock() {
     running.current = false;
   }, [read]);
 
-  const start = useCallback(() => {
-    spent.current = 0;
+  /** Start from nothing, or go on from an earlier time. */
+  const start = useCallback((from = 0) => {
+    spent.current = from * 10;
     since.current = performance.now();
     running.current = true;
   }, []);

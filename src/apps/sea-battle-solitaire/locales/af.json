@@ -1,0 +1,86 @@
+{
+  "name": "Seeslag-legkaart",
+  "categoryName": "Logika- en roosterraaisels",
+  "title": "Seeslag-legkaart | Bimaru aanlyn, elke dag ’n nuwe een",
+  "summary": "Vind die versteekte vloot met die syfers langs die see.",
+  "description": "Speel die Seeslag-legkaart (Bimaru) gratis: vind die skepe met logika. 6×6, 8×8 of 10×10, drie vlakke, ’n daaglikse legkaart en wenke met verduideliking.",
+  "keywords": "seeslag legkaart, bimaru, bimaru aanlyn, seeslag alleen speel, daaglikse bimaru, logika legkaart met skepe",
+  "steps": [
+    "Die syfer langs elke ry en bo elke kolom sê hoeveel van sy blokkies ’n deel van ’n skip het. Skepe raak nooit aan mekaar nie, ook nie by die hoeke nie.",
+    "Tik op ’n blokkie vir ’n skip, tik weer vir water. Sleep om meer blokkies te merk. Tik op ’n syfer om die res van daardie lyn met water te vul.",
+    "Vind al die skepe in die lys onder die see. Sit jy vas? ’n Wenk wys die volgende stap en die rede daarvoor."
+  ],
+  "example": "’n Ry sê 0, dus is al sy blokkies water. ’n Kolom sê 3 en net drie van sy blokkies is nog oop, dus is al drie skepe.",
+  "faqs": [
+    {
+      "q": "Is dit dieselfde as Bimaru?",
+      "a": "Ja. Die legkaart het verskeie name, onder meer Bimaru, Yubotu en skepe-legkaart. Die reëls is dieselfde: een versteekte vloot en syfers vir die rye en kolomme."
+    },
+    {
+      "q": "Moet ek ooit raai?",
+      "a": "Nee. Elke legkaart het presies een oplossing, en logika alleen bring jou daar. Op “Moeilik” moet jy soms ’n paar stappe vooruit dink: wat sou gebeur as hierdie blokkie water was?"
+    },
+    {
+      "q": "Wat is die daaglikse legkaart?",
+      "a": "’n Legkaart van 8 × 8 wat vir almal dieselfde is en om middernag verander. Maandag en Dinsdag is dit maklik, tot Vrydag gemiddeld en oor die naweek moeilik."
+    },
+    {
+      "q": "Hoe daag ek ’n vriend uit?",
+      "a": "Los ’n legkaart op en druk “Deel uitslag”. Die skakel maak dieselfde legkaart oop en wys jou tyd en hoeveel wenke jy gebruik het. Dit wys nie die oplossing nie."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Jou beste tye sonder wenke, jou dae na mekaar, vandag se daaglikse legkaart en jou laaste instellings, net in hierdie blaaier."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "newGame": "Nuwe legkaart",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "level": "Vlak",
+    "easy": "Maklik",
+    "medium": "Gemiddeld",
+    "hard": "Moeilik",
+    "you": "Jy",
+    "best": "Rekord",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nuwe beste tyd!",
+    "undo": "Ontdoen",
+    "processedLocally": "Jou vordering bly op hierdie toestel, tensy jy ’n skakel deel.",
+    "gameName": "Seeslag-legkaart",
+    "boardLabel": "Seeslag-legkaart",
+    "daily": "Daaglikse legkaart",
+    "solved": "Opgelos!",
+    "time": "Tyd",
+    "hint": "Wenk",
+    "hints": "Wenke gebruik",
+    "fillIn": "Vul dit in",
+    "dayStreak": "Dae na mekaar",
+    "nextDaily": "Die volgende daaglikse legkaart kom om middernag.",
+    "tapHint": "Tik vir ’n skip, tik weer vir water.",
+    "fleet": "Skepe om te vind",
+    "ship": "skip",
+    "water": "water",
+    "empty": "leeg",
+    "row": "Ry",
+    "column": "Kolom",
+    "whyFull": "Hierdie lyn het reeds al sy skipblokkies. Die res is water.",
+    "whyNeed": "Al die oop blokkies in hierdie lyn moet skepe wees.",
+    "whyCorner": "Skepe raak nooit aan mekaar nie, ook nie by die hoeke nie.",
+    "whyShape": "Die vorm van hierdie stuk wys wat langsaan lê.",
+    "whyFleet": "Die skepe wat nog kort, laat hier geen ander keuse nie.",
+    "whyTry": "Enige ander merk hier breek ’n paar stappe later die reëls.",
+    "whyWrong": "Hierdie merk is verkeerd."
+  }
+}

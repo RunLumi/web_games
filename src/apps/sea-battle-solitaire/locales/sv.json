@@ -1,0 +1,86 @@
+{
+  "name": "Sänka skepp-pussel",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Sänka skepp-pussel | Bimaru online, nytt varje dag",
+  "summary": "Hitta den gömda flottan med hjälp av siffrorna vid havet.",
+  "description": "Spela Sänka skepp-pussel (Bimaru) gratis: hitta skeppen med logik. 6×6, 8×8 eller 10×10, tre nivåer, dagens pussel och tips som förklarar varje steg.",
+  "keywords": "sänka skepp pussel, bimaru, bimaru online, sänka skepp själv, dagens bimaru, logikpussel med skepp",
+  "steps": [
+    "Siffran vid varje rad och ovanför varje kolumn visar hur många av rutorna som innehåller en del av ett skepp. Skeppen rör aldrig vid varandra, inte ens i hörnen.",
+    "Tryck på en ruta för skepp, tryck igen för vatten. Dra för att markera flera rutor. Tryck på en siffra för att fylla resten av linjen med vatten.",
+    "Hitta alla skepp i listan under havet. Har du kört fast? Ett tips visar nästa steg och varför."
+  ],
+  "example": "En rad visar 0, så alla dess rutor är vatten. En kolumn visar 3 och bara tre av dess rutor är fortfarande öppna, så alla tre är skepp.",
+  "faqs": [
+    {
+      "q": "Är det här samma sak som Bimaru?",
+      "a": "Ja. Pusslet har flera namn, bland annat Bimaru, Yubotu och skeppspussel. Reglerna är desamma: en gömd flotta och siffror för raderna och kolumnerna."
+    },
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Varje pussel har exakt en lösning, och enbart logik leder dit. På Svår måste du ibland tänka några steg framåt: vad skulle hända om den här rutan var vatten?"
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 8 × 8 som är likadant för alla och byts vid midnatt. Det är lätt måndag och tisdag, medelsvårt till och med fredag och svårt på helgen."
+    },
+    {
+      "q": "Hur utmanar jag en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel och visar din tid och hur många tips du använde. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Dina bästa tider utan tips, dina dagar i rad, dagens pussel och dina senaste inställningar, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "gameName": "Sänka skepp-pussel",
+    "boardLabel": "Sänka skepp-pussel",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Fyll i",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "tapHint": "Tryck för skepp, tryck igen för vatten.",
+    "fleet": "Skepp att hitta",
+    "ship": "skepp",
+    "water": "vatten",
+    "empty": "tom",
+    "row": "Rad",
+    "column": "Kolumn",
+    "whyFull": "Linjen har redan alla sina skeppsrutor. Resten är vatten.",
+    "whyNeed": "Alla öppna rutor i den här linjen måste vara skepp.",
+    "whyCorner": "Skeppen rör aldrig vid varandra, inte ens i hörnen.",
+    "whyShape": "Formen på den här delen visar vad som ligger intill.",
+    "whyFleet": "Skeppen som saknas ger inget annat val här.",
+    "whyTry": "Varje annan markering här bryter mot reglerna några steg senare.",
+    "whyWrong": "Den här markeringen är fel."
+  }
+}

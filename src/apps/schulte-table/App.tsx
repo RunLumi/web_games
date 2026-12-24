@@ -12,6 +12,7 @@ import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { useRoundClock } from '../../lib/game/use-round-clock';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import { bestRun, defaultSetup, emptySaved, parseSaved, saveRun, type Saved } from './best';
@@ -28,7 +29,6 @@ import {
   type Setup as SetupValue,
 } from './rules';
 import { Setup } from './Setup';
-import { useRoundClock } from './use-round-clock';
 import './game.css';
 
 declare global {

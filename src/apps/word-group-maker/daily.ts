@@ -6,6 +6,9 @@ import {
   type GameState,
   type Puzzle,
 } from './rules.ts';
+import { currentStreak, dayNumber } from '../../lib/game/days.ts';
+
+export { currentStreak, dayNumber };
 
 type DailyGroup = { label: string; words: readonly string[] };
 
@@ -48,11 +51,6 @@ export const emptyDailyRecord: DailyRecord = {
   streak: 0,
   best: 0,
 };
-
-/** Number of the calendar day on the player's own clock, so a new puzzle starts at their midnight. */
-export function dayNumber(now: Date): number {
-  return Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / MS_PER_DAY;
-}
 
 export function puzzleNumber(day: number): number {
   return Math.max(1, day - FIRST_DAY + 1);
@@ -104,11 +102,6 @@ export function recordGuess(
   if (after.status !== 'won' || record.lastSolved === day) return next;
   const streak = Math.min(currentStreak(record, day) + 1, MAX_COUNT);
   return { ...next, lastSolved: day, streak, best: Math.max(record.best, streak) };
-}
-
-/** A streak lasts until a whole day passes without a solved puzzle. */
-export function currentStreak(record: DailyRecord, day: number): number {
-  return record.lastSolved === day || record.lastSolved === day - 1 ? record.streak : 0;
 }
 
 /** One row per guess. It shows how the round went, and no words. */

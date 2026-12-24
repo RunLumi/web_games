@@ -1,0 +1,86 @@
+{
+  "name": "Dengiz jangi boshqotirmasi",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Dengiz jangi boshqotirmasi | Bimaru onlayn, har kuni yangi",
+  "summary": "Dengiz yonidagi sonlar bo‘yicha yashirin flotni toping.",
+  "description": "Bir kishilik dengiz jangi (Bimaru) bepul: kemalarni mantiq bilan toping. 6×6, 8×8 yoki 10×10, uch daraja, kunlik boshqotirma va izohli maslahatlar.",
+  "keywords": "dengiz jangi boshqotirmasi, bimaru, bimaru onlayn, kema topish o‘yini, mantiqiy o‘yin, kunlik boshqotirma",
+  "steps": [
+    "Har qator yonidagi va har ustun tepasidagi son unda nechta katakda kema qismi borligini bildiradi. Kemalar hatto burchagi bilan ham tegmaydi.",
+    "Kema uchun katakni bosing, suv uchun yana bosing. Bir necha katakni belgilash uchun suring. Sonni bossangiz, o‘sha chiziqning qolgani suvga to‘ladi.",
+    "Dengiz ostidagi ro‘yxatdagi barcha kemalarni toping. Qotib qoldingizmi? Maslahat keyingi qadamni va sababini ko‘rsatadi."
+  ],
+  "example": "Qatorda 0 tursa, uning barcha kataklari suv. Ustunda 3 tursa va faqat uchta katak ochiq qolsa, uchalasi ham kema.",
+  "faqs": [
+    {
+      "q": "Bu Bimaru bilan bir xilmi?",
+      "a": "Ha. Bu boshqotirmaning bir necha nomi bor: Bimaru, Yubotu, kema topish boshqotirmasi. Qoidasi bir xil: bitta yashirin flot hamda qator va ustun sonlari."
+    },
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Har boshqotirmaning bitta javobi bor va unga mantiqning o‘zi olib boradi. Qiyin darajada ba’zan bir necha qadam oldinni o‘ylash kerak: bu katak suv bo‘lsa, nima bo‘lardi?"
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil 8 × 8 boshqotirma, yarim tunda almashadi. Dushanba va seshanba oson, jumagacha o‘rtacha, dam olish kunlari qiyin."
+    },
+    {
+      "q": "Do‘stimga qanday chaqiruv yuboraman?",
+      "a": "Boshqotirmani yechib, “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani ochib, vaqtingiz va maslahatlar sonini ko‘rsatadi. Javobni ko‘rsatmaydi."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Maslahatsiz eng yaxshi vaqtlaringiz, ketma-ket kunlar, bugungi kunlik boshqotirma va oxirgi sozlamalar faqat shu brauzerda saqlanadi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "level": "Daraja",
+    "easy": "Oson",
+    "medium": "O‘rtacha",
+    "hard": "Qiyin",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "gameName": "Dengiz jangi boshqotirmasi",
+    "boardLabel": "Dengiz jangi boshqotirmasi",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "To‘ldirib ber",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "tapHint": "Bossangiz kema, yana bossangiz suv.",
+    "fleet": "Topiladigan kemalar",
+    "ship": "kema",
+    "water": "suv",
+    "empty": "bo‘sh",
+    "row": "Qator",
+    "column": "Ustun",
+    "whyFull": "Bu chiziqdagi kema kataklari to‘liq. Qolgani suv.",
+    "whyNeed": "Bu chiziqdagi ochiq kataklarning hammasi kema bo‘lishi kerak.",
+    "whyCorner": "Kemalar hatto burchagi bilan ham tegmaydi.",
+    "whyShape": "Bu bo‘lakning shakli yonida nima borligini ko‘rsatadi.",
+    "whyFleet": "Topilmagan kemalarga ko‘ra, bu yerda boshqa yo‘l yo‘q.",
+    "whyTry": "Boshqa belgi qo‘ysangiz, bir necha qadamdan keyin qoida buziladi.",
+    "whyWrong": "Bu belgi xato."
+  }
+}

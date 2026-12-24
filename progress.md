@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-24 — Sea battle solitaire, the seventeenth game
+
+- Added `sea-battle-solitaire` (G021), the puzzle also known as Bimaru: 6 × 6, 8 × 8 or 10 × 10 at three levels, a daily puzzle with a run of days, hints that give the reason for a step, and a link with a time to beat.
+- Every puzzle is made by the solver that gives the hints, so logic alone leads to its one answer. A test counts the answers with a search that shares nothing with that solver.
+- The round clock and the day and streak helpers moved to `src/lib/game/`, because a second game uses them.
+- Changing how puzzles are made changes every link already sent and the puzzle of the current day.
+- Squares on 8 × 8 and 10 × 10 are under 44 px at 320 px. Copy in all 122 locales is a machine draft. No real-phone playtests yet.
+
 ## 2026-12-24 — Backgammon, the sixteenth game
 
 - Added `backgammon` (G294): classic, long nardy, plakoto or three checkers, against the computer (three levels) or for two on one phone. Pages in Russian, Ukrainian, Kazakh, Armenian and other languages where that is the usual game start with long nardy.

@@ -1,0 +1,86 @@
+{
+  "name": "Torpedó rejtvény",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Torpedó rejtvény | Bimaru online, minden nap új",
+  "summary": "Találd meg a rejtett flottát a tenger melletti számok alapján.",
+  "description": "Játssz ingyen torpedó rejtvényt (Bimaru): találd meg a hajókat logikával. 6×6, 8×8 vagy 10×10, három szint, napi rejtvény és magyarázó tippek.",
+  "keywords": "torpedó rejtvény, bimaru, bimaru online, torpedó egyedül, napi bimaru, hajós logikai rejtvény",
+  "steps": [
+    "A sorok melletti és az oszlopok fölötti szám megmutatja, hány mezőjükön van hajórész. A hajók sosem érnek egymáshoz, még a sarkuknál sem.",
+    "Koppints egy mezőre a hajóhoz, koppints újra a vízhez. Húzva több mezőt is megjelölhetsz. Koppints egy számra, és a vonal többi mezője víz lesz.",
+    "Találd meg a tenger alatti lista összes hajóját. Elakadtál? A tipp megmutatja a következő lépést és az okát."
+  ],
+  "example": "Egy sornál 0 áll, tehát minden mezője víz. Egy oszlopnál 3 áll, és már csak három mezője szabad, tehát mindhárom hajó.",
+  "faqs": [
+    {
+      "q": "Ez ugyanaz, mint a Bimaru?",
+      "a": "Igen. A rejtvénynek több neve van, például Bimaru, Yubotu és hajós rejtvény. A szabályok azonosak: egy rejtett flotta, valamint számok a sorokhoz és oszlopokhoz."
+    },
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Minden rejtvénynek pontosan egy megoldása van, és pusztán logikával eljutsz hozzá. Nehéz szinten néha pár lépéssel előre kell gondolkodni: mi lenne, ha ez a mező víz volna?"
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy 8 × 8-as rejtvény, amely mindenkinek ugyanaz, és éjfélkor cserélődik. Hétfőn és kedden könnyű, péntekig közepes, hétvégén pedig nehéz."
+    },
+    {
+      "q": "Hogyan hívhatok ki egy barátot?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg, és mutatja az idődet meg a felhasznált tippek számát. A megoldást nem."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A tippek nélküli legjobb idődet, az egymást követő napjaidat, a mai napi rejtvényt és a legutóbbi beállításaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "gameName": "Torpedó rejtvény",
+    "boardLabel": "Torpedó rejtvény",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Töltsd ki",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "tapHint": "Koppintás: hajó, újabb koppintás: víz.",
+    "fleet": "Keresett hajók",
+    "ship": "hajó",
+    "water": "víz",
+    "empty": "üres",
+    "row": "Sor",
+    "column": "Oszlop",
+    "whyFull": "Ebben a vonalban már megvan minden hajómező. A többi víz.",
+    "whyNeed": "Ebben a vonalban minden szabad mezőnek hajónak kell lennie.",
+    "whyCorner": "A hajók sosem érnek egymáshoz, még a sarkuknál sem.",
+    "whyShape": "Ennek a darabnak az alakja megmutatja, mi van mellette.",
+    "whyFleet": "A még hiányzó hajók itt nem hagynak más lehetőséget.",
+    "whyTry": "Itt bármely más jel pár lépéssel később szabályt sért.",
+    "whyWrong": "Ez a jelölés hibás."
+  }
+}

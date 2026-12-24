@@ -1,0 +1,86 @@
+{
+  "name": "Amiral battı bulmacası",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Amiral battı bulmacası | Bimaru online, her gün yeni",
+  "summary": "Denizin yanındaki sayılardan gizli filoyu bul.",
+  "description": "Amiral battı bulmacası (Bimaru) ücretsiz: gizli gemileri mantıkla bul. 6×6, 8×8 ya da 10×10, üç seviye, günlük bulmaca ve her adımı açıklayan ipuçları.",
+  "keywords": "amiral battı bulmacası, bimaru, bimaru online, gemi bulmaca, günlük bimaru, gemi mantık bulmacası",
+  "steps": [
+    "Her satırın yanındaki ve her sütunun üstündeki sayı, o sıradaki kaç karede gemi parçası olduğunu gösterir. Gemiler köşeden bile birbirine değmez.",
+    "Gemi için kareye dokun, su için bir daha dokun. Birkaç kareyi işaretlemek için sürükle. Bir sayıya dokunursan o sıranın kalanı suyla dolar.",
+    "Denizin altındaki listede yer alan tüm gemileri bul. Takıldın mı? İpucu sıradaki adımı ve nedenini gösterir."
+  ],
+  "example": "Bir satırda 0 yazıyor, demek ki bütün kareleri su. Bir sütunda 3 yazıyor ve yalnızca üç karesi hâlâ açık, demek ki üçü de gemi.",
+  "faqs": [
+    {
+      "q": "Bu, Bimaru ile aynı mı?",
+      "a": "Evet. Bulmacanın Bimaru, Yubotu ve gemi bulmacası gibi birkaç adı var. Kurallar aynı: tek bir gizli filo, satır ve sütunlar için sayılar."
+    },
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Her bulmacanın tek bir çözümü vardır ve oraya yalnızca mantıkla ulaşılır. Zor seviyede bazen birkaç adım sonrasını düşünmen gerekir: bu kare su olsaydı ne olurdu?"
+    },
+    {
+      "q": "Günlük bulmaca nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 8 × 8 bir bulmaca. Pazartesi ve salı kolay, çarşambadan cumaya orta, hafta sonu zordur."
+    },
+    {
+      "q": "Bir arkadaşıma nasıl meydan okurum?",
+      "a": "Bir bulmaca çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı açar, süreni ve kaç ipucu kullandığını gösterir. Çözümü göstermez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "İpucusuz en iyi sürelerini, art arda oynadığın günleri, bugünün bulmacasını ve son ayarlarını, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "undo": "Geri al",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "gameName": "Amiral battı bulmacası",
+    "boardLabel": "Amiral battı bulmacası",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Doldur",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "tapHint": "Gemi için dokun, su için bir daha dokun.",
+    "fleet": "Bulunacak gemiler",
+    "ship": "gemi",
+    "water": "su",
+    "empty": "boş",
+    "row": "Satır",
+    "column": "Sütun",
+    "whyFull": "Bu sırada tüm gemi kareleri tamam. Kalanı su.",
+    "whyNeed": "Bu sıradaki tüm açık kareler gemi olmalı.",
+    "whyCorner": "Gemiler köşeden bile birbirine değmez.",
+    "whyShape": "Bu parçanın şekli yanında ne olduğunu gösteriyor.",
+    "whyFleet": "Eksik kalan gemiler burada başka seçenek bırakmıyor.",
+    "whyTry": "Buraya başka bir işaret birkaç adım sonra kuralları bozar.",
+    "whyWrong": "Bu işaret yanlış."
+  }
+}
