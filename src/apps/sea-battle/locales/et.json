@@ -1,0 +1,91 @@
+{
+  "name": "Laevade pommitamine",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Laevade pommitamine veebis: arvuti vastu või kahekesi telefonis",
+  "summary": "Peida laevad ja uputa vastase laevastik: arvuti või sõbra vastu ühes telefonis.",
+  "description": "Mängi laevade pommitamist tasuta: peida laevad ja uputa vastase omad. Kolm arvuti taset või kahekesi telefonis. 5 või 10 laeva, kogupauk, väike väli.",
+  "keywords": "laevade pommitamine, laevade pommitamine veebis, laevade mäng kahele, laevade pommitamine arvuti vastu, merelahing mäng",
+  "steps": [
+    "Vali vastane: arvuti või sõber selles samas telefonis.",
+    "Sinu laevad on juba paigas. Lohista laeva, et seda nihutada, puuduta, et pöörata, või sega kõik ümber. Seejärel vajuta „Alusta“.",
+    "Tulistamiseks puuduta vastase mere ruutu. Rist on tabamus, punkt on möödalask. Võidab see, kes uputab esimesena kõik laevad."
+  ],
+  "example": "Tabad laeva 4. reas, 5. veerus ja lased mööda 4. reas, 6. veerus. Laev peab tabamusest jätkuma vasakule, üles või alla, seega tulista sinna, kuni see upub.",
+  "faqs": [
+    {
+      "q": "Millised on neli reeglistikku?",
+      "a": "5 laeva: üks lask käigu kohta. 10 laeva: tabamus annab uue lasu ja laevad ei puutu kokku. Kogupauk: üks lask iga sinu veel uputamata laeva kohta. Väike väli: 8 × 8 ruutu, 4 laeva ja tabamus annab uue lasu."
+    },
+    {
+      "q": "Kas laevad võivad kokku puutuda?",
+      "a": "10 laevaga ei tohi need kokku puutuda isegi nurgast, seepärast märgitakse uputatud laeva ümber olevad ruudud tühjaks. Teiste reeglite puhul võivad laevad kokku puutuda."
+    },
+    {
+      "q": "Kuidas mängida kahekesi ühes telefonis?",
+      "a": "Kumbki mängija paigutab laevad salaja. Pärast iga käiku vajuta „Peida ja edastage“. Ekraanil pole laevu näha, kuni teine mängija on valmis."
+    },
+    {
+      "q": "Kas arvuti teeb sohki?",
+      "a": "Ei. Ta teab ainult seda, mida tema asemel teaksid sina: oma tabamusi, möödalaske ja uputatud laevu. Tasemel „Raske“ tulistab ta sinna, kus võib veel olla kõige rohkem laevu."
+    },
+    {
+      "q": "Mis on jagatud väljakutses?",
+      "a": "Pärast võitu arvuti üle saad jagada linki. Sõber otsib sama peidetud arvuti laevastikku ja püüab hakkama saada väiksema laskude arvuga. Lingis on reeglid, sinu laskude arv ja selle laevastiku kood, mitte kunagi sinu laevad."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult seaded ja võiduseeriad arvuti vastu, selles brauseris. Kui jätad mängu pooleli pärast viit või enamat enda lasku, siis praegune seeria katkeb."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "turn": "Käik",
+    "winner": "Võidab:",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "gameName": "Laevade pommitamine",
+    "boardLabel": "Laevade pommitamine",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "you": "Sina",
+    "streak": "Võiduseeria",
+    "best": "Parim",
+    "rules": "Reeglid",
+    "start": "Alusta",
+    "player": "Mängija",
+    "hideAndPass": "Peida ja edastage",
+    "enemySea": "Vastase meri",
+    "mySea": "Minu laevad",
+    "five": "5 laeva",
+    "ten": "10 laeva, tabades lased veel",
+    "salvo": "5 laeva, kogupauk",
+    "small": "4 laeva, väike väli",
+    "shuffle": "Sega",
+    "placeHint": "Lohista nihutamiseks, puuduta: pööra",
+    "fireHint": "Puuduta ruutu",
+    "hit": "Pihtas!",
+    "miss": "Mööda",
+    "sunk": "Põhjas!",
+    "shots": "Lasud",
+    "shotsLeft": "Laske jäänud",
+    "target": "Ületada",
+    "passTo": "Anna telefon:",
+    "showSea": "Näita laevu"
+  }
+}

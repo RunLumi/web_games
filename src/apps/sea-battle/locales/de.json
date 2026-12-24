@@ -1,0 +1,91 @@
+{
+  "name": "Schiffe versenken",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Schiffe versenken online | Gegen Computer oder zu zweit am Handy",
+  "summary": "Versteck deine Schiffe und versenke die andere Flotte: gegen den Computer oder zu zweit.",
+  "description": "Schiffe versenken gratis: Versteck deine Flotte und versenke die andere. Computer in drei Stufen oder zu zweit am Handy. 5 oder 10 Schiffe, Salve, 8 × 8.",
+  "keywords": "schiffe versenken, schiffe versenken online, schiffe versenken zu zweit, schiffe versenken gegen computer, flottenspiel",
+  "steps": [
+    "Wähle einen Gegner: den Computer oder eine zweite Person an diesem Handy.",
+    "Deine Schiffe stehen schon. Zieh ein Schiff, um es zu verschieben, tipp es an, um es zu drehen, oder misch alle neu. Dann drück auf „Start“.",
+    "Tipp auf ein Feld im anderen Meer, um zu schießen. Ein Kreuz ist ein Treffer, ein Punkt ist Wasser. Wer zuerst alle Schiffe versenkt, gewinnt."
+  ],
+  "example": "Du triffst ein Schiff in Zeile 4, Spalte 5, und schießt in Zeile 4, Spalte 6, ins Wasser. Das Schiff muss also vom Treffer aus nach links, oben oder unten weitergehen. Schieß dort als Nächstes, bis es versenkt ist.",
+  "faqs": [
+    {
+      "q": "Welche vier Regelvarianten gibt es?",
+      "a": "5 Schiffe: ein Schuss pro Zug. 10 Schiffe: Nach einem Treffer darfst du noch einmal schießen, und Schiffe berühren sich nie. Salve: ein Schuss für jedes deiner Schiffe, das noch schwimmt. Kleines Feld: 8 × 8 Felder, 4 Schiffe, und nach einem Treffer darfst du noch einmal schießen."
+    },
+    {
+      "q": "Dürfen sich Schiffe berühren?",
+      "a": "Bei 10 Schiffen dürfen sie sich nicht berühren, auch nicht an den Ecken. Deshalb werden die Felder rund um ein versenktes Schiff für dich als leer markiert. Bei den anderen Regeln dürfen sie sich berühren."
+    },
+    {
+      "q": "Wie spielen zwei Personen an einem Handy?",
+      "a": "Jede Person stellt ihre Schiffe geheim auf. Drück nach jedem Zug auf „Verbergen und weitergeben“. Dann zeigt der Bildschirm keine Schiffe, bis die andere Person bereit ist."
+    },
+    {
+      "q": "Schummelt der Computer?",
+      "a": "Nein. Er weiß nur, was du an seiner Stelle auch wüsstest: seine eigenen Treffer, Fehlschüsse und versenkten Schiffe. Auf „Schwer“ schießt er dorthin, wo noch die meisten Schiffe liegen könnten."
+    },
+    {
+      "q": "Was steckt in einer geteilten Herausforderung?",
+      "a": "Nach einem Sieg gegen den Computer kannst du einen Link teilen. Wer ihn öffnet, sucht dieselbe versteckte Computerflotte und versucht, weniger Schüsse zu brauchen. Der Link enthält die Regeln, deine Schusszahl und den Code dieser Flotte, nie deine eigenen Schiffe."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien gegen den Computer, in diesem Browser. Verlässt du ein unfertiges Spiel nach fünf oder mehr eigenen Schüssen, endet die aktuelle Serie."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "turn": "Zug",
+    "winner": "Gewonnen:",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Schiffe versenken",
+    "boardLabel": "Schiffe versenken",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "you": "Du",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "rules": "Regeln",
+    "start": "Start",
+    "player": "Spieler",
+    "hideAndPass": "Verbergen und weitergeben",
+    "enemySea": "Gegnermeer",
+    "mySea": "Meine Schiffe",
+    "five": "5 Schiffe",
+    "ten": "10 Schiffe, Treffer = nochmal",
+    "salvo": "5 Schiffe, Salve",
+    "small": "4 Schiffe, kleines Feld",
+    "shuffle": "Mischen",
+    "placeHint": "Ziehen: verschieben, tippen: drehen",
+    "fireHint": "Tipp auf ein Feld",
+    "hit": "Treffer!",
+    "miss": "Wasser",
+    "sunk": "Versenkt!",
+    "shots": "Schüsse",
+    "shotsLeft": "Schüsse übrig",
+    "target": "Zu schlagen",
+    "passTo": "Handy weitergeben an:",
+    "showSea": "Meine Schiffe zeigen"
+  }
+}

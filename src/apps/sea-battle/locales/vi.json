@@ -1,0 +1,91 @@
+{
+  "name": "Bắn tàu",
+  "categoryName": "Trò chơi hai người",
+  "title": "Bắn tàu online | Đấu với máy hoặc 2 người trên 1 điện thoại",
+  "summary": "Giấu tàu và đánh chìm hạm đội kia: đấu máy hoặc bạn bè trên một điện thoại.",
+  "description": "Chơi bắn tàu miễn phí: giấu tàu, đánh chìm hạm đội địch. Đấu máy 3 cấp độ hoặc chung một điện thoại. 5 hoặc 10 tàu, bắn loạt hay bàn nhỏ.",
+  "keywords": "bắn tàu, game bắn tàu online, trò chơi bắn tàu 2 người, bắn tàu với máy, bắn tàu trên giấy",
+  "steps": [
+    "Chọn đối thủ: máy, hoặc một người bạn dùng chung điện thoại này.",
+    "Tàu của bạn đã được xếp sẵn. Kéo để di chuyển, chạm để xoay, hoặc xáo lại tất cả. Sau đó bấm Bắt đầu.",
+    "Chạm vào một ô bên biển đối phương để bắn. Dấu chéo là trúng, dấu chấm là trượt. Ai đánh chìm hết tàu trước thì thắng."
+  ],
+  "example": "Bạn bắn trúng tàu ở hàng 4, cột 5 và bắn trượt ở hàng 4, cột 6. Con tàu phải nằm về bên trái, phía trên hoặc phía dưới ô trúng, nên hãy bắn tiếp vào đó cho đến khi nó chìm.",
+  "faqs": [
+    {
+      "q": "Bốn kiểu luật chơi là gì?",
+      "a": "5 tàu: mỗi lượt một phát. 10 tàu: bắn trúng được bắn tiếp và các tàu không chạm nhau. Bắn loạt: mỗi tàu còn nổi của bạn được một phát. Bàn nhỏ: 8 × 8 ô, 4 tàu, bắn trúng được bắn tiếp."
+    },
+    {
+      "q": "Các tàu có được chạm nhau không?",
+      "a": "Ở luật 10 tàu thì không, kể cả chạm góc, nên các ô quanh tàu đã chìm được đánh dấu là trống cho bạn. Ở các luật khác thì được chạm nhau."
+    },
+    {
+      "q": "Hai người chơi trên một điện thoại thế nào?",
+      "a": "Mỗi người bí mật xếp tàu của mình. Sau mỗi lượt, bấm “Ẩn và chuyền tiếp”. Màn hình sẽ không hiện con tàu nào cho đến khi người kia sẵn sàng."
+    },
+    {
+      "q": "Máy có chơi gian không?",
+      "a": "Không. Máy chỉ biết những gì bạn sẽ biết nếu ở vị trí của nó: các phát trúng, trượt và tàu đã chìm do chính nó bắn. Ở mức Khó, máy bắn vào nơi còn nhiều khả năng có tàu nhất."
+    },
+    {
+      "q": "Thử thách được chia sẻ gồm những gì?",
+      "a": "Sau khi thắng máy, bạn có thể chia sẻ một liên kết. Bạn của bạn sẽ tìm đúng hạm đội ẩn đó của máy và cố dùng ít phát hơn. Liên kết chứa luật chơi, số phát bạn đã bắn và mã của hạm đội đó, không bao giờ chứa tàu của bạn."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Chỉ lưu cài đặt và chuỗi thắng máy của bạn, ngay trong trình duyệt này. Bỏ dở ván sau khi bạn đã bắn từ năm phát trở lên sẽ kết thúc chuỗi thắng hiện tại."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "processedLocally": "Ván chơi chỉ nằm trên thiết bị này.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "turn": "Lượt",
+    "winner": "Người thắng:",
+    "newGame": "Ván mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "gameName": "Bắn tàu",
+    "boardLabel": "Bắn tàu",
+    "opponent": "Đối thủ",
+    "computer": "Máy tính",
+    "onePhone": "Chung máy",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "you": "Bạn",
+    "streak": "Chuỗi thắng",
+    "best": "Kỷ lục",
+    "rules": "Luật",
+    "start": "Bắt đầu",
+    "player": "Người chơi",
+    "hideAndPass": "Ẩn và chuyền tiếp",
+    "enemySea": "Biển địch",
+    "mySea": "Tàu của tôi",
+    "five": "5 tàu",
+    "ten": "10 tàu, trúng được bắn tiếp",
+    "salvo": "5 tàu, bắn loạt",
+    "small": "4 tàu, bàn nhỏ",
+    "shuffle": "Xáo tàu",
+    "placeHint": "Kéo để dời tàu, chạm để xoay",
+    "fireHint": "Chạm vào ô để bắn",
+    "hit": "Trúng!",
+    "miss": "Trượt",
+    "sunk": "Chìm!",
+    "shots": "Số phát",
+    "shotsLeft": "Còn lại",
+    "target": "Kỷ lục cần phá",
+    "passTo": "Đưa điện thoại cho:",
+    "showSea": "Xem tàu của tôi"
+  }
+}

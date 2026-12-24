@@ -1,0 +1,91 @@
+{
+  "name": "Batalla naval",
+  "categoryName": "Juegos para dos",
+  "title": "Batalla naval en línea | Contra la computadora o 2 en un celular",
+  "summary": "Esconde tus barcos y hunde la otra flota: contra la computadora o con un amigo.",
+  "description": "Batalla naval gratis: esconde tus barcos y hunde los del rival. Computadora en tres niveles o dos en un celular. 5 o 10 barcos, salva o tablero chico.",
+  "keywords": "batalla naval, batalla naval en línea, batalla naval 2 jugadores, batalla naval contra la computadora, juego de hundir barcos",
+  "steps": [
+    "Elige un rival: la computadora o un amigo en este celular.",
+    "Tus barcos ya están colocados. Arrastra un barco para moverlo, tócalo para girarlo o mézclalos todos. Luego presiona “Empezar”.",
+    "Toca una casilla del otro mar para disparar. Una cruz es tocado y un punto es agua. Gana el primero que hunda todos los barcos."
+  ],
+  "example": "Le das a un barco en la fila 4, columna 5, y cae agua en la fila 4, columna 6. El barco tiene que seguir hacia la izquierda, arriba o abajo desde el acierto, así que dispara ahí hasta hundirlo.",
+  "faqs": [
+    {
+      "q": "¿Cuáles son los cuatro tipos de reglas?",
+      "a": "5 barcos: un disparo por turno. 10 barcos: si aciertas, vuelves a disparar, y los barcos nunca se tocan. Salva: un disparo por cada barco tuyo que siga a flote. Tablero chico: 8 × 8 casillas, 4 barcos, y si aciertas, vuelves a disparar."
+    },
+    {
+      "q": "¿Los barcos se pueden tocar?",
+      "a": "Con 10 barcos no pueden tocarse, ni siquiera en una esquina, así que las casillas alrededor de un barco hundido se marcan como vacías. Con las otras reglas sí pueden tocarse."
+    },
+    {
+      "q": "¿Cómo juegan dos personas en un celular?",
+      "a": "Cada jugador coloca sus barcos en secreto. Después de cada turno, presiona “Ocultar y pasar”. La pantalla no muestra ningún barco hasta que el otro jugador esté listo."
+    },
+    {
+      "q": "¿La computadora hace trampa?",
+      "a": "No. Solo sabe lo que tú sabrías en su lugar: sus aciertos, sus tiros al agua y los barcos que hundió. En “Difícil” dispara donde todavía podría haber más barcos."
+    },
+    {
+      "q": "¿Qué incluye un reto compartido?",
+      "a": "Después de ganarle a la computadora puedes compartir un enlace. Tu amigo busca la misma flota oculta de la computadora e intenta usar menos disparos. El enlace lleva las reglas, tu número de disparos y el código de esa flota, nunca tus barcos."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tu configuración y tus rachas de victorias contra la computadora, en este navegador. Si dejas una partida sin terminar después de cinco o más disparos tuyos, se termina la racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Batalla naval",
+    "boardLabel": "Batalla naval",
+    "opponent": "Rival",
+    "computer": "Computadora",
+    "onePhone": "Un teléfono",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "you": "Tú",
+    "streak": "Racha ganadora",
+    "best": "Récord",
+    "rules": "Reglas",
+    "start": "Empezar",
+    "player": "Jugador",
+    "hideAndPass": "Ocultar y pasar",
+    "enemySea": "Mar rival",
+    "mySea": "Mis barcos",
+    "five": "5 barcos",
+    "ten": "10 barcos, si aciertas sigues",
+    "salvo": "5 barcos, salva",
+    "small": "4 barcos, tablero chico",
+    "shuffle": "Mezclar",
+    "placeHint": "Arrastra para mover, toca para girar",
+    "fireHint": "Toca una casilla",
+    "hit": "¡Tocado!",
+    "miss": "Agua",
+    "sunk": "¡Hundido!",
+    "shots": "Disparos",
+    "shotsLeft": "Disparos restantes",
+    "target": "Disparos a superar",
+    "passTo": "Pasa el celular a:",
+    "showSea": "Ver mis barcos"
+  }
+}

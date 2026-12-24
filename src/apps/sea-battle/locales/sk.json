@@ -1,0 +1,91 @@
+{
+  "name": "Lode",
+  "categoryName": "Hry pre dvoch",
+  "title": "Lode online: proti počítaču alebo dvaja na jednom telefóne",
+  "summary": "Ukryte lode a potopte cudziu flotilu: proti počítaču alebo kamarátovi na jednom telefóne.",
+  "description": "Hrajte lode zadarmo: ukryte lode a potopte súperovu flotilu. Tri úrovne počítača alebo dvaja na telefóne. 5 či 10 lodí, salva alebo malé pole.",
+  "keywords": "lode, lode online, hra lode pre dvoch, lode proti počítaču, námorná bitka hra",
+  "steps": [
+    "Vyberte si súpera: počítač alebo kamaráta na tomto telefóne.",
+    "Vaše lode sú už rozmiestnené. Potiahnutím loď posuniete, ťuknutím otočíte, alebo ich všetky zamiešajte. Potom stlačte „Štart“.",
+    "Ťuknutím na políčko cudzieho mora vystrelíte. Krížik je zásah, bodka je voda. Vyhráva, kto prvý potopí všetky lode."
+  ],
+  "example": "Zasiahli ste loď v riadku 4, stĺpci 5 a v riadku 4, stĺpci 6 je voda. Loď musí od zásahu pokračovať doľava, hore alebo dole, strieľajte teda tam, kým sa nepotopí.",
+  "faqs": [
+    {
+      "q": "Aké sú štyri sady pravidiel?",
+      "a": "5 lodí: jeden výstrel za ťah. 10 lodí: po zásahu strieľate znova a lode sa nedotýkajú. Salva: jeden výstrel za každú vašu nepotopenú loď. Malé pole: 8 × 8 políčok, 4 lode a po zásahu strieľate znova."
+    },
+    {
+      "q": "Môžu sa lode dotýkať?",
+      "a": "Pri 10 lodiach sa nesmú dotýkať ani rohom, preto sa vám políčka okolo potopenej lode označia ako prázdne. V ostatných pravidlách sa dotýkať môžu."
+    },
+    {
+      "q": "Ako hrajú dvaja na jednom telefóne?",
+      "a": "Každý hráč rozmiestni lode tajne. Po každom ťahu stlačte „Skryť a prejsť“. Obrazovka potom neukazuje žiadne lode, kým druhý hráč nie je pripravený."
+    },
+    {
+      "q": "Podvádza počítač?",
+      "a": "Nie. Vie len to, čo by ste na jeho mieste vedeli vy: svoje zásahy, strely do vody a potopené lode. Na úrovni „Ťažká“ strieľa tam, kde ešte môže byť najviac lodí."
+    },
+    {
+      "q": "Čo obsahuje zdieľaná výzva?",
+      "a": "Po výhre nad počítačom môžete zdieľať odkaz. Kamarát hľadá tú istú skrytú flotilu počítača a snaží sa ju potopiť na menej výstrelov. Odkaz obsahuje pravidlá, počet vašich výstrelov a kód tej flotily, nikdy nie vaše lode."
+    },
+    {
+      "q": "Čo hra ukladá?",
+      "a": "Len nastavenia a série výhier proti počítaču, v tomto prehliadači. Ak opustíte nedohranú partiu po piatich alebo viacerých vlastných výstreloch, aktuálna séria sa skončí."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "processedLocally": "Hra zostáva v tomto zariadení.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Ťah",
+    "winner": "Vyhráva:",
+    "newGame": "Nová hra",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Lode",
+    "boardLabel": "Lode",
+    "opponent": "Súper",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "you": "Vy",
+    "streak": "Séria výhier",
+    "best": "Rekord",
+    "rules": "Pravidlá",
+    "start": "Štart",
+    "player": "Hráč",
+    "hideAndPass": "Skryť a prejsť",
+    "enemySea": "Cudzie more",
+    "mySea": "Moje lode",
+    "five": "5 lodí",
+    "ten": "10 lodí, po zásahu znova",
+    "salvo": "5 lodí, salva",
+    "small": "4 lode, malé pole",
+    "shuffle": "Zamiešať",
+    "placeHint": "Ťahom posuniete, ťuknutím otočíte",
+    "fireHint": "Ťuknite na políčko",
+    "hit": "Zásah!",
+    "miss": "Voda",
+    "sunk": "Potopená!",
+    "shots": "Výstrely",
+    "shotsLeft": "Zostáva",
+    "target": "Na prekonanie",
+    "passTo": "Podajte telefón:",
+    "showSea": "Ukázať lode"
+  }
+}

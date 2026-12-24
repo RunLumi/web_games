@@ -1,0 +1,91 @@
+{
+  "name": "Perang Kapal",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Perang Kapal Online | Lawan Komputer atau Berdua di 1 HP",
+  "summary": "Sembunyikan kapalmu dan tenggelamkan armada lawan: vs komputer atau teman di 1 HP.",
+  "description": "Main Perang Kapal gratis: sembunyikan kapal, tenggelamkan armada lawan. Lawan komputer 3 level atau berbagi satu HP. 5 atau 10 kapal, salvo, papan kecil.",
+  "keywords": "perang kapal, perang kapal online, game perang kapal 2 pemain, perang kapal lawan komputer, game tenggelamkan kapal",
+  "steps": [
+    "Pilih lawan: komputer, atau teman di HP ini.",
+    "Kapalmu sudah ditempatkan. Seret untuk memindahkan, ketuk untuk memutar, atau acak semuanya. Lalu tekan Mulai.",
+    "Ketuk kotak di laut lawan untuk menembak. Silang berarti kena, titik berarti meleset. Yang pertama menenggelamkan semua kapal menang."
+  ],
+  "example": "Kamu mengenai kapal di baris 4, kolom 5, dan meleset di baris 4, kolom 6. Kapal itu pasti memanjang ke kiri, atas, atau bawah dari titik kena, jadi tembak ke sana sampai tenggelam.",
+  "faqs": [
+    {
+      "q": "Apa saja empat macam aturannya?",
+      "a": "5 kapal: satu tembakan per giliran. 10 kapal: kena berarti boleh menembak lagi, dan kapal tidak bersentuhan. Salvo: satu tembakan untuk tiap kapalmu yang belum tenggelam. Papan kecil: 8 × 8 kotak, 4 kapal, dan kena boleh menembak lagi."
+    },
+    {
+      "q": "Bolehkah kapal saling bersentuhan?",
+      "a": "Pada aturan 10 kapal tidak boleh, bahkan di sudut, jadi kotak di sekitar kapal yang tenggelam ditandai kosong untukmu. Pada aturan lain boleh bersentuhan."
+    },
+    {
+      "q": "Bagaimana dua orang main di satu HP?",
+      "a": "Tiap pemain menempatkan kapal secara rahasia. Setelah tiap giliran, tekan “Sembunyikan dan teruskan”. Layar tidak menampilkan kapal apa pun sampai pemain lain siap."
+    },
+    {
+      "q": "Apakah komputernya curang?",
+      "a": "Tidak. Ia hanya tahu apa yang akan kamu tahu di posisinya: tembakannya sendiri yang kena, meleset, dan kapal yang tenggelam. Di level Sulit, ia menembak tempat yang paling mungkin masih ada kapalnya."
+    },
+    {
+      "q": "Apa isi tantangan yang dibagikan?",
+      "a": "Setelah menang melawan komputer, kamu bisa membagikan tautan. Temanmu mencari armada tersembunyi komputer yang sama dan berusaha memakai lebih sedikit tembakan. Tautan berisi aturan, jumlah tembakanmu, dan kode armada itu, tidak pernah kapalmu sendiri."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Hanya pengaturan dan rentetan kemenanganmu melawan komputer, di peramban ini. Meninggalkan permainan yang belum selesai setelah lima tembakan atau lebih akan mengakhiri rentetan saat ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan tetap di perangkat ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "newGame": "Gim baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "gameName": "Perang Kapal",
+    "boardLabel": "Perang Kapal",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu ponsel",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit",
+    "you": "Anda",
+    "streak": "Menang beruntun",
+    "best": "Terbaik",
+    "rules": "Aturan",
+    "start": "Mulai",
+    "player": "Pemain",
+    "hideAndPass": "Sembunyikan dan teruskan",
+    "enemySea": "Laut lawan",
+    "mySea": "Kapalku",
+    "five": "5 kapal",
+    "ten": "10 kapal, kena = tembak lagi",
+    "salvo": "5 kapal, salvo",
+    "small": "4 kapal, papan kecil",
+    "shuffle": "Acak",
+    "placeHint": "Seret untuk pindah, ketuk untuk putar",
+    "fireHint": "Ketuk kotak untuk menembak",
+    "hit": "Kena!",
+    "miss": "Meleset",
+    "sunk": "Tenggelam!",
+    "shots": "Tembakan",
+    "shotsLeft": "Sisa tembakan",
+    "target": "Rekor lawan",
+    "passTo": "Berikan HP ke:",
+    "showSea": "Lihat kapalku"
+  }
+}

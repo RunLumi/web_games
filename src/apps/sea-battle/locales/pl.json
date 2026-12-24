@@ -1,0 +1,91 @@
+{
+  "name": "Statki",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Statki online: z komputerem lub we dwoje na jednym telefonie",
+  "summary": "Ukryj statki i zatop flotę rywala: graj z komputerem lub znajomym na jednym telefonie.",
+  "description": "Graj w statki za darmo: ukryj flotę i zatop statki rywala. Trzy poziomy komputera lub dwóch graczy na telefonie. 5 lub 10 statków, salwa, mała plansza.",
+  "keywords": "statki, statki online, gra w statki dla 2 osób, statki z komputerem, gra statki",
+  "steps": [
+    "Wybierz przeciwnika: komputer albo znajomego przy tym telefonie.",
+    "Twoje statki są już rozstawione. Przeciągnij statek, aby go przesunąć, stuknij, aby obrócić, albo przetasuj wszystkie. Potem naciśnij „Start”.",
+    "Stuknij pole cudzego morza, aby strzelić. Krzyżyk to trafienie, kropka to pudło. Wygrywa ten, kto pierwszy zatopi wszystkie statki."
+  ],
+  "example": "Trafiasz statek w wierszu 4, kolumnie 5, a w wierszu 4, kolumnie 6 pudłujesz. Statek musi ciągnąć się od trafienia w lewo, w górę lub w dół, więc strzelaj tam, aż zatonie.",
+  "faqs": [
+    {
+      "q": "Jakie są cztery zestawy zasad?",
+      "a": "5 statków: jeden strzał na turę. 10 statków: trafienie daje kolejny strzał, a statki się nie stykają. Salwa: po strzale za każdy twój niezatopiony statek. Mała plansza: 8 × 8 pól, 4 statki, a trafienie daje kolejny strzał."
+    },
+    {
+      "q": "Czy statki mogą się stykać?",
+      "a": "Przy 10 statkach nie mogą się stykać nawet rogiem, więc pola wokół zatopionego statku są oznaczane jako puste. Przy pozostałych zasadach mogą się stykać."
+    },
+    {
+      "q": "Jak grać we dwoje na jednym telefonie?",
+      "a": "Każdy gracz rozstawia statki w tajemnicy. Po każdej turze naciśnij „Ukryj i podaj”. Na ekranie nie widać statków, dopóki drugi gracz nie będzie gotowy."
+    },
+    {
+      "q": "Czy komputer oszukuje?",
+      "a": "Nie. Wie tylko to, co ty wiedziałbyś na jego miejscu: zna swoje trafienia, pudła i zatopione statki. Na poziomie „Trudny” strzela tam, gdzie może być jeszcze najwięcej statków."
+    },
+    {
+      "q": "Co zawiera udostępnione wyzwanie?",
+      "a": "Po wygranej z komputerem możesz udostępnić link. Znajomy szuka tej samej ukrytej floty komputera i próbuje to zrobić w mniejszej liczbie strzałów. Link zawiera zasady, liczbę twoich strzałów i kod tej floty, nigdy twoje statki."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko ustawienia i serie zwycięstw z komputerem, w tej przeglądarce. Porzucenie niedokończonej partii po pięciu lub więcej własnych strzałach kończy bieżącą serię."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "turn": "Ruch",
+    "winner": "Wygrywa:",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "gameName": "Statki",
+    "boardLabel": "Statki",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "you": "Ty",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord",
+    "rules": "Zasady",
+    "start": "Start",
+    "player": "Gracz",
+    "hideAndPass": "Ukryj i podaj",
+    "enemySea": "Cudze morze",
+    "mySea": "Moje statki",
+    "five": "5 statków",
+    "ten": "10 statków, traf i strzelaj",
+    "salvo": "5 statków, salwa",
+    "small": "4 statki, mała plansza",
+    "shuffle": "Przetasuj",
+    "placeHint": "Przeciągnij, by przesunąć; stuknij: obrót",
+    "fireHint": "Stuknij pole",
+    "hit": "Trafiony!",
+    "miss": "Pudło",
+    "sunk": "Zatopiony!",
+    "shots": "Strzały",
+    "shotsLeft": "Zostało",
+    "target": "Do pobicia",
+    "passTo": "Podaj telefon:",
+    "showSea": "Pokaż statki"
+  }
+}

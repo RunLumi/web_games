@@ -1,0 +1,91 @@
+{
+  "name": "Potapljanje ladjic",
+  "categoryName": "Igre za dva",
+  "title": "Potapljanje ladjic online: proti računalniku ali v dvoje",
+  "summary": "Skrij ladje in potopi nasprotno floto: proti računalniku ali prijatelju na enem telefonu.",
+  "description": "Brezplačno potapljanje ladjic: skrij ladje in potopi nasprotno floto. Tri težavnosti ali v dvoje na telefonu. 5 ali 10 ladij, salva ali manjša plošča.",
+  "keywords": "potapljanje ladjic, potapljanje ladjic online, ladjice za dva igralca, ladjice proti računalniku, igra ladjice",
+  "steps": [
+    "Izberi nasprotnika: računalnik ali prijatelja na tem telefonu.",
+    "Tvoje ladje so že postavljene. Povleci ladjo, da jo premakneš, tapni jo, da jo obrneš, ali premešaj vse. Nato pritisni „Začni“.",
+    "Tapni polje nasprotnega morja in ustreli. Križec je zadetek, pika je zgrešen strel. Zmaga, kdor prvi potopi vse ladje."
+  ],
+  "example": "Ladjo zadeneš v vrstici 4, stolpcu 5, v vrstici 4, stolpcu 6 pa zgrešiš. Ladja se mora od zadetka nadaljevati levo, gor ali dol, zato streljaj tja, dokler se ne potopi.",
+  "faqs": [
+    {
+      "q": "Kateri so štirje nabori pravil?",
+      "a": "5 ladij: en strel na potezo. 10 ladij: zadetek prinese nov strel, ladje pa se ne dotikajo. Salva: en strel za vsako tvojo še nepotopljeno ladjo. Manjša plošča: 8 × 8 polj, 4 ladje in zadetek prinese nov strel."
+    },
+    {
+      "q": "Ali se ladje lahko dotikajo?",
+      "a": "Pri 10 ladjah se ne smejo dotikati niti z vogalom, zato so polja okoli potopljene ladje označena kot prazna. Po drugih pravilih se lahko dotikajo."
+    },
+    {
+      "q": "Kako dva igrata na enem telefonu?",
+      "a": "Vsak igralec na skrivaj postavi ladje. Po vsaki potezi pritisni „Skrij in podaj naprej“. Zaslon ne kaže ladij, dokler drugi igralec ni pripravljen."
+    },
+    {
+      "q": "Ali računalnik goljufa?",
+      "a": "Ne. Ve le to, kar bi na njegovem mestu vedel ti: svoje zadetke, zgrešene strele in potopljene ladje. Na stopnji „Težka“ strelja tja, kjer je lahko še največ ladij."
+    },
+    {
+      "q": "Kaj vsebuje deljeni izziv?",
+      "a": "Po zmagi nad računalnikom lahko deliš povezavo. Prijatelj išče isto skrito floto računalnika in poskuša to opraviti z manj streli. Povezava vsebuje pravila, število tvojih strelov in kodo te flote, nikoli pa tvojih ladij."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Samo nastavitve in nize zmag proti računalniku, v tem brskalniku. Če zapustiš nedokončano igro po petih ali več svojih strelih, se trenutni niz konča."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "processedLocally": "Igra ostane v tej napravi.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "turn": "Poteza",
+    "winner": "Zmaga:",
+    "newGame": "Nova igra",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "gameName": "Potapljanje ladjic",
+    "boardLabel": "Potapljanje ladjic",
+    "opponent": "Nasprotnik",
+    "computer": "Računalnik",
+    "onePhone": "En telefon",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "you": "Ti",
+    "streak": "Niz zmag",
+    "best": "Rekord",
+    "rules": "Pravila",
+    "start": "Začni",
+    "player": "Igralec",
+    "hideAndPass": "Skrij in podaj naprej",
+    "enemySea": "Drugo morje",
+    "mySea": "Moje ladje",
+    "five": "5 ladij",
+    "ten": "10 ladij, zadetek – še strel",
+    "salvo": "5 ladij, salva",
+    "small": "4 ladje, manjša plošča",
+    "shuffle": "Premešaj",
+    "placeHint": "Povleci za premik, tapni za obrat",
+    "fireHint": "Tapni polje za strel",
+    "hit": "Zadetek!",
+    "miss": "V vodo",
+    "sunk": "Potopljena!",
+    "shots": "Streli",
+    "shotsLeft": "Še strelov",
+    "target": "Za premagati",
+    "passTo": "Telefon dobi:",
+    "showSea": "Pokaži ladje"
+  }
+}

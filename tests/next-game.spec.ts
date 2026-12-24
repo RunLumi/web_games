@@ -103,6 +103,21 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'sea-battle',
+    replay: 'New game',
+    finish: async (page) => {
+      // On the small board a hit shoots again, so knowing the fleet ends the game in one turn.
+      await page.getByRole('combobox').selectOption('small');
+      await press(page, 'One phone');
+      await press(page, 'Start');
+      await press(page, 'Show my ships');
+      const { ships } = await gameState(page);
+      await press(page, 'Start');
+      await press(page, 'Show my ships');
+      for (const cell of ships.flat()) await page.locator(`[data-cell="${cell}"]`).click();
+    },
+  },
+  {
     slug: 'hex-path-blocker',
     replay: 'New game',
     finish: async (page) => {

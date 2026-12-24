@@ -1,0 +1,91 @@
+{
+  "name": "Dəniz döyüşü",
+  "categoryName": "İki nəfərlik oyunlar",
+  "title": "Dəniz döyüşü onlayn | Kompüterə qarşı və ya 1 telefonda 2 nəfər",
+  "summary": "Gəmilərini gizlət və rəqib donanmanı batır: kompüterə və ya bir telefonda dosta qarşı.",
+  "description": "Dəniz döyüşünü pulsuz oyna: gəmilərini gizlət, rəqib donanmanı batır. Üç səviyyəli kompüter və ya bir telefonda iki nəfər. 5 və ya 10 gəmi, salvo, kiçik lövhə.",
+  "keywords": "dəniz döyüşü, dəniz döyüşü onlayn, dəniz döyüşü 2 nəfərlik, dəniz döyüşü kompüterə qarşı, gəmi batırma oyunu",
+  "steps": [
+    "Rəqib seç: kompüter və ya bu telefonda bir dost.",
+    "Gəmilərin artıq yerləşdirilib. Gəmini köçürmək üçün sürüşdür, döndərmək üçün toxun və ya hamısını qarışdır. Sonra Başla düyməsini bas.",
+    "Atəş açmaq üçün rəqib dənizdə bir xanaya toxun. Xaç dəymə, nöqtə boşa atışdır. Bütün gəmiləri birinci batıran qalib gəlir."
+  ],
+  "example": "4-cü sətir, 5-ci sütunda gəmini vurursan, 4-cü sətir, 6-cı sütunda isə boşa atırsan. Gəmi dəymə yerindən sola, yuxarı və ya aşağı uzanmalıdır, ona görə batana qədər oralara atəş aç.",
+  "faqs": [
+    {
+      "q": "Dörd qayda dəsti hansılardır?",
+      "a": "5 gəmi: hər gedişdə bir atış. 10 gəmi: dəymə əlavə atış verir və gəmilər bir-birinə toxunmur. Salvo: hələ batmamış hər gəmin üçün bir atış. Kiçik lövhə: 8 × 8 xana, 4 gəmi və dəymə əlavə atış verir."
+    },
+    {
+      "q": "Gəmilər bir-birinə toxuna bilər?",
+      "a": "10 gəmi ilə hətta küncdən də toxuna bilməz, ona görə batmış gəminin ətrafındakı xanalar sənin üçün boş kimi işarələnir. Digər qaydalarda toxuna bilərlər."
+    },
+    {
+      "q": "İki nəfər bir telefonda necə oynayır?",
+      "a": "Hər oyunçu gəmilərini gizli yerləşdirir. Hər gedişdən sonra “Gizlə və keç” düyməsini bas. O biri oyunçu hazır olana qədər ekranda heç bir gəmi görünmür."
+    },
+    {
+      "q": "Kompüter fırıldaq edir?",
+      "a": "Xeyr. O yalnız onun yerində sənin biləcəklərini bilir: öz dəymələrini, boş atışlarını və batırdığı gəmiləri. Çətin səviyyədə hələ ən çox gəminin ola biləcəyi yerə atəş açır."
+    },
+    {
+      "q": "Paylaşılan çağırışda nə var?",
+      "a": "Kompüterə qalib gəldikdən sonra keçid paylaşa bilərsən. Dostun həmin gizli kompüter donanmasını axtarır və daha az atışla tapmağa çalışır. Keçiddə qaydalar, atışlarının sayı və donanmanın kodu olur, sənin gəmilərin isə heç vaxt."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yalnız ayarlarını və kompüterə qarşı qələbə seriyalarını, bu brauzerdə. Beş və ya daha çox atışdan sonra yarımçıq oyunu tərk etsən, cari seriya bitir."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "processedLocally": "Oyun bu cihazda qalır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "turn": "Növbə",
+    "winner": "Qalib:",
+    "newGame": "Yeni oyun",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Dəniz döyüşü",
+    "boardLabel": "Dəniz döyüşü",
+    "opponent": "Rəqib",
+    "computer": "Kompüter",
+    "onePhone": "Bir telefon",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "you": "Siz",
+    "streak": "Qələbə seriyası",
+    "best": "Rekord",
+    "rules": "Qaydalar",
+    "start": "Başla",
+    "player": "Oyunçu",
+    "hideAndPass": "Gizlə və keç",
+    "enemySea": "Rəqib dəniz",
+    "mySea": "Gəmilərim",
+    "five": "5 gəmi",
+    "ten": "10 gəmi, dəysə yenə atış",
+    "salvo": "5 gəmi, salvo",
+    "small": "4 gəmi, kiçik lövhə",
+    "shuffle": "Qarışdır",
+    "placeHint": "Köçürmək üçün çək, döndərmək üçün toxun",
+    "fireHint": "Atəş üçün xanaya toxun",
+    "hit": "Dəydi!",
+    "miss": "Boşa",
+    "sunk": "Batdı!",
+    "shots": "Atış",
+    "shotsLeft": "Qalan atış",
+    "target": "Keçiləcək atış",
+    "passTo": "Telefonu ötür:",
+    "showSea": "Gəmilərimi göstər"
+  }
+}

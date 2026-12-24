@@ -1,0 +1,91 @@
+{
+  "name": "Enfonsar la flota",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Enfonsar la flota en línia | Contra l’ordinador o 2 en un mòbil",
+  "summary": "Amaga els teus vaixells i enfonsa l’altra flota: contra l’ordinador o un amic.",
+  "description": "Enfonsar la flota gratis: amaga els vaixells i enfonsa els del rival. Ordinador en tres nivells o dos en un mòbil. 5 o 10 vaixells, salva o tauler petit.",
+  "keywords": "enfonsar la flota, enfonsar la flota en línia, batalla naval, enfonsar la flota 2 jugadors, joc de vaixells contra l’ordinador",
+  "steps": [
+    "Tria un rival: l’ordinador o un amic en aquest mòbil.",
+    "Els teus vaixells ja estan col·locats. Arrossega un vaixell per moure’l, toca’l per girar-lo o barreja’ls tots. Després prem «Comença».",
+    "Toca una casella de l’altre mar per disparar. Una creu és tocat i un punt és aigua. Guanya qui primer enfonsa tots els vaixells."
+  ],
+  "example": "Toques un vaixell a la fila 4, columna 5, i fas aigua a la fila 4, columna 6. El vaixell ha de continuar cap a l’esquerra, amunt o avall des del tocat, així que dispara allà fins que s’enfonsi.",
+  "faqs": [
+    {
+      "q": "Quines són les quatre modalitats de regles?",
+      "a": "5 vaixells: un tret per torn. 10 vaixells: si toques, tornes a disparar, i els vaixells no es toquen mai entre si. Salva: un tret per cada vaixell teu que encara suri. Tauler petit: 8 × 8 caselles, 4 vaixells, i si toques, tornes a disparar."
+    },
+    {
+      "q": "Els vaixells es poden tocar?",
+      "a": "Amb 10 vaixells no es poden tocar, ni tan sols per una cantonada, així que les caselles del voltant d’un vaixell enfonsat es marquen com a buides. Amb les altres regles sí que es poden tocar."
+    },
+    {
+      "q": "Com juguen dues persones en un sol mòbil?",
+      "a": "Cada jugador col·loca els vaixells en secret. Després de cada torn, prem «Amaga i passa». La pantalla no mostra cap vaixell fins que l’altre jugador estigui a punt."
+    },
+    {
+      "q": "L’ordinador fa trampes?",
+      "a": "No. Només sap el que sabries tu al seu lloc: els seus tocats, les seves aigües i els vaixells que ha enfonsat. En «Difícil» dispara on encara hi podria haver més vaixells."
+    },
+    {
+      "q": "Què conté un repte compartit?",
+      "a": "Després de guanyar l’ordinador pots compartir un enllaç. El teu amic busca la mateixa flota amagada de l’ordinador i intenta fer servir menys trets. L’enllaç porta les regles, el teu nombre de trets i el codi d’aquella flota, mai els teus vaixells."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l’ordinador, en aquest navegador. Si deixes una partida sense acabar després de cinc o més trets teus, s’acaba la ratxa actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Enfonsar la flota",
+    "boardLabel": "Enfonsar la flota",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "you": "Tu",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "rules": "Regles",
+    "start": "Comença",
+    "player": "Jugador",
+    "hideAndPass": "Amaga i passa",
+    "enemySea": "Mar rival",
+    "mySea": "Els meus vaixells",
+    "five": "5 vaixells",
+    "ten": "10 vaixells, tocat = repeteix",
+    "salvo": "5 vaixells, salva",
+    "small": "4 vaixells, tauler petit",
+    "shuffle": "Barreja",
+    "placeHint": "Arrossega per moure, toca per girar",
+    "fireHint": "Toca una casella",
+    "hit": "Tocat!",
+    "miss": "Aigua",
+    "sunk": "Enfonsat!",
+    "shots": "Trets",
+    "shotsLeft": "Trets restants",
+    "target": "Trets a superar",
+    "passTo": "Passa el mòbil a:",
+    "showSea": "Mostra els vaixells"
+  }
+}

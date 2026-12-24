@@ -76,6 +76,13 @@ import {
   stepOf as morrisStep,
   winnerOf as morrisWinner,
 } from '../src/apps/nine-mens-morris/rules.ts';
+import { chances as seaChances, chooseShot } from '../src/apps/sea-battle/computer.ts';
+import {
+  randomFleet,
+  ruleSets as seaRuleSets,
+  rules as seaRules,
+  viewFrom as seaViewFrom,
+} from '../src/apps/sea-battle/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -776,6 +783,62 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : "Invalid nine men's morris request.",
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  const seaSquare = z.number().int().min(0).max(99);
+  server.registerTool(
+    'sea-battle',
+    {
+      title: 'Sea battle rules',
+      description:
+        'For the paper game of hidden ships: suggest the next shot from what a player has seen (misses, open hits and sunk ships), with the best squares, or make a random legal fleet to copy onto paper. Four rule sets: classic (10 × 10; ships 5, 4, 3, 3, 2; one shot), again (10 × 10; ten ships 4, 3, 3, 2, 2, 2, 1, 1, 1, 1 that never touch; a hit shoots again), salvo (as classic, one shot for each own ship afloat) and small (8 × 8; ships 4, 3, 3, 2; a hit shoots again). Squares are numbered row by row from the top left, from 0. It never asks for, reads or returns the hidden ships of a running game, and saves nothing.',
+      inputSchema: {
+        action: z.enum(['suggest', 'fleet']).default('suggest'),
+        rule: z.enum(seaRules).default('classic'),
+        misses: z.array(seaSquare).max(100).default([]),
+        hits: z.array(seaSquare).max(20).default([]),
+        sunk: z.array(z.array(seaSquare).min(1).max(5)).max(10).default([]),
+        level: z.enum(['easy', 'medium', 'hard']).default('hard'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, misses, hits, sunk, level, seed }) => {
+      try {
+        const { size, ships } = seaRuleSets[rule];
+        const coordinateSystem = `squares are numbered row by row from the top left; square = row × ${size} + column, both from 0`;
+        if (action === 'fleet') {
+          const result = { coordinateSystem, rule, size, ships, fleet: randomFleet(rule, seed) };
+          return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+        }
+        const view = seaViewFrom(rule, { misses, hits, sunk });
+        const best = seaChances(view)
+          .map((weight, square) => ({ square, weight }))
+          .filter(({ weight }) => weight > 0)
+          .sort((a, b) => b.weight - a.weight || a.square - b.square)
+          .slice(0, 5)
+          .map(({ square }) => square);
+        if (!best.length) throw new RangeError('No ship that is still afloat fits these marks.');
+        const result = {
+          coordinateSystem,
+          rule,
+          size,
+          afloat: view.afloat,
+          best,
+          suggestion: chooseShot(view, level, seed),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid sea battle request.',
             },
           ],
         };

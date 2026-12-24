@@ -1,0 +1,91 @@
+{
+  "name": "Vaporașe",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Vaporașe online | Contra calculatorului sau în 2 pe un telefon",
+  "summary": "Ascunde-ți navele și scufundă flota adversă: contra calculatorului sau a unui prieten.",
+  "description": "Vaporașe gratis: ascunde-ți navele și scufundă flota adversă. Calculator pe trei niveluri sau în doi pe un telefon. 5 sau 10 nave, salvă ori tablă mică.",
+  "keywords": "vaporașe, vaporașe online, joc vaporașe în 2, vaporașe contra calculatorului, bătălie navală",
+  "steps": [
+    "Alege un adversar: calculatorul sau un prieten pe acest telefon.",
+    "Navele tale sunt deja așezate. Trage o navă ca s-o muți, atinge-o ca s-o rotești sau amestecă-le pe toate. Apoi apasă „Start”.",
+    "Atinge un pătrat din cealaltă mare ca să tragi. O cruce înseamnă lovit, un punct înseamnă apă. Câștigă cine scufundă primul toate navele."
+  ],
+  "example": "Lovești o navă la rândul 4, coloana 5, și nimerești apă la rândul 4, coloana 6. Nava trebuie să continue spre stânga, în sus sau în jos față de lovitură, așa că trage acolo până o scufunzi.",
+  "faqs": [
+    {
+      "q": "Care sunt cele patru seturi de reguli?",
+      "a": "5 nave: o lovitură pe tură. 10 nave: dacă nimerești, mai tragi o dată, iar navele nu se ating niciodată. Salvă: câte o lovitură pentru fiecare navă a ta încă pe linia de plutire. Tablă mică: 8 × 8 pătrate, 4 nave, iar dacă nimerești, mai tragi o dată."
+    },
+    {
+      "q": "Se pot atinge navele?",
+      "a": "Cu 10 nave nu au voie să se atingă, nici măcar la un colț, așa că pătratele din jurul unei nave scufundate sunt marcate ca goale. La celelalte reguli se pot atinge."
+    },
+    {
+      "q": "Cum joacă două persoane pe un singur telefon?",
+      "a": "Fiecare jucător își așază navele în secret. După fiecare tură, apasă „Ascunde și transmite”. Ecranul nu arată nicio navă până când celălalt jucător este gata."
+    },
+    {
+      "q": "Trișează calculatorul?",
+      "a": "Nu. Știe doar ce ai ști tu în locul lui: propriile lovituri, ratări și nave scufundate. La nivelul „Greu”, trage acolo unde ar mai putea fi cele mai multe nave."
+    },
+    {
+      "q": "Ce conține o provocare distribuită?",
+      "a": "După o victorie contra calculatorului poți distribui un link. Prietenul tău caută aceeași flotă ascunsă a calculatorului și încearcă să folosească mai puține lovituri. Linkul conține regulile, numărul tău de lovituri și codul flotei, niciodată navele tale."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile tale de victorii contra calculatorului, în acest browser. Dacă părăsești un joc neterminat după cinci sau mai multe lovituri, seria curentă se încheie."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "turn": "Tură",
+    "winner": "Câștigă:",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "gameName": "Vaporașe",
+    "boardLabel": "Vaporașe",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "you": "Tu",
+    "streak": "Victorii la rând",
+    "best": "Record",
+    "rules": "Reguli",
+    "start": "Start",
+    "player": "Jucător",
+    "hideAndPass": "Ascunde și transmite",
+    "enemySea": "Marea adversă",
+    "mySea": "Navele mele",
+    "five": "5 nave",
+    "ten": "10 nave, lovit = tragi iar",
+    "salvo": "5 nave, salvă",
+    "small": "4 nave, tablă mică",
+    "shuffle": "Amestecă",
+    "placeHint": "Trage ca să muți, atinge ca să rotești",
+    "fireHint": "Atinge un pătrat",
+    "hit": "Lovit!",
+    "miss": "Apă",
+    "sunk": "Scufundat!",
+    "shots": "Lovituri",
+    "shotsLeft": "Lovituri rămase",
+    "target": "De bătut",
+    "passTo": "Dă telefonul către:",
+    "showSea": "Arată navele mele"
+  }
+}

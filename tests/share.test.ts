@@ -15,6 +15,7 @@ const sharingGames = [
   'mancala',
   'checkers',
   'nine-mens-morris',
+  'sea-battle',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];
