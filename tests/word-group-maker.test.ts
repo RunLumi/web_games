@@ -279,7 +279,18 @@ function playDay(record: DailyRecord, day: number, steps: number[], pack = daily
 }
 
 test('daily puzzles exist only where a month of them is ready, and none repeats in that month', () => {
-  assert.deepEqual(dailyLocales.sort(), ['de', 'en', 'es-419', 'es-es', 'pt-br', 'pt-pt']);
+  assert.deepEqual(dailyLocales.sort(), [
+    'de',
+    'en',
+    'es-419',
+    'es-es',
+    'fr',
+    'it',
+    'nl',
+    'pt-br',
+    'pt-pt',
+    'tr',
+  ]);
   const copy = JSON.parse(
     readFileSync(new URL('../src/apps/word-group-maker/daily-copy.json', import.meta.url), 'utf8'),
   ) as Record<string, DailyCopy>;

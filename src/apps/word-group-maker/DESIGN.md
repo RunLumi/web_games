@@ -23,7 +23,7 @@ Puzzle Post treats a custom puzzle like a bright printed postcard. It differs fr
 
 ## Daily puzzle
 
-- English, German, Spanish and Portuguese have a daily puzzle, in `daily-packs/<locale>.json`. A language gets one only with at least 30 hand-made puzzles, so nobody meets a repeat within a month. They are separate from the ready puzzles, so a ready one never spoils a day.
+- English, German, Spanish, Portuguese, French, Italian, Turkish and Dutch have a daily puzzle, in `daily-packs/<locale>.json`. A language gets one only with at least 30 hand-made puzzles, so nobody meets a repeat within a month. They are separate from the ready puzzles, so a ready one never spoils a day.
 - The puzzles follow each other in file order, one per calendar day on the player's own clock. Everyone with the same date and language gets the same board. Add new puzzles at the end; each addition also changes which puzzle belongs to the current day, and unfinished guesses of that day start again.
 - In every daily puzzle some words seem to fit two groups, but only one full solution exists. Check this for each new puzzle.
 - The daily puzzle is the first button where it exists, and the ready puzzle becomes the second. After the round the first button shares the result: one row of coloured squares per guess, with no words and no link to the answers.
