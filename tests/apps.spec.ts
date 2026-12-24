@@ -152,6 +152,8 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(11)).toContainText('Cờ đam');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await expect(page.locator('.foot-badge').nth(2)).toHaveText(`${locales.length} lựa chọn ngôn ngữ`);
+  // The link above opened a new page; the button works once its deferred script has run.
+  await page.waitForLoadState('load');
   await page.locator('footer [data-privacy]').click();
   await expect(page.getByRole('dialog')).toContainText('Google Analytics');
   await page.keyboard.press('Escape');
