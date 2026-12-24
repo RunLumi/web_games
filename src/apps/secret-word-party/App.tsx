@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import {
   IconArrowsMaximize,
   IconArrowsMinimize,
@@ -16,6 +16,7 @@ import { useEarlyTaps } from '../../lib/game/early-taps';
 import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { widestPart } from '../../lib/game/word-size';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import {
@@ -345,7 +346,9 @@ export default function App({
           ) : (
             <div className="secret-private-card">
               <IconEye size={22} aria-hidden="true" />
-              <strong>{privateCard?.word}</strong>
+              <strong style={{ '--letters': widestPart(privateCard?.word ?? '') } as CSSProperties}>
+                {privateCard?.word}
+              </strong>
             </div>
           )}
         </PassAndPlay>
