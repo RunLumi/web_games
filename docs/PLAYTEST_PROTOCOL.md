@@ -32,6 +32,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Schulte Table               | Play three 5 × 5 tables; say what the two bars above the table mean.             |
 | Backgammon                  | Play one game to a result with the rules you know; say when a turn ends.         |
 | Sea Battle Solitaire        | Solve one 6 × 6 puzzle; say what the numbers mean and why you marked a square.   |
+| Sequence Memory             | Play one game to a mistake; say how you knew when to watch and when to tap.      |
 
 ## Phone checks
 

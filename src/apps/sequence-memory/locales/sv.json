@@ -1,0 +1,76 @@
+{
+  "name": "Sekvensminne",
+  "categoryName": "Färdighetstest",
+  "title": "Sekvensminne | Upprepa mönstret, utmana en vän",
+  "summary": "Titta på ljusen och upprepa sedan mönstret som växer.",
+  "description": "Gratis minnesspel: titta på ljusen och upprepa mönstret, framlänges eller baklänges. Skicka samma sekvens till en vän eller turas om på en mobil.",
+  "keywords": "sekvensminne spel, sekvensminne test, upprepa mönstret spel, minnesspel med ljus, minnesspel för två",
+  "steps": [
+    "Tryck på Starta och titta på vilka rutor som lyser, och i vilken ordning.",
+    "När rutorna har slocknat trycker du på dem i samma ordning. Har du valt baklänges börjar du med den sista.",
+    "Varje gång du klarar det blir sekvensen ett steg längre. Ett enda misstag avslutar spelet."
+  ],
+  "example": "Rutorna lyser i ordningen 3, 7, 1. Framlänges trycker du 3, 7, 1. Baklänges trycker du 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Hur spelar två personer på samma mobil?",
+      "a": "Välj ”Två spelare”. Den första spelaren trycker på valfri ruta. Den andra upprepar den och lägger till en till, och så turas ni om. Den som gör fel förlorar."
+    },
+    {
+      "q": "Hur utmanar jag en vän?",
+      "a": "Spela klart och tryck på ”Dela resultat”. Länken öppnar exakt samma sekvens och visar hur många steg du klarade."
+    },
+    {
+      "q": "Vad är ett bra resultat?",
+      "a": "Det skiljer sig från person till person, så jämför med dig själv. Spelet sparar din längsta sekvens för varje spelplan, framlänges och baklänges."
+    },
+    {
+      "q": "Hur kommer jag ihåg en längre sekvens?",
+      "a": "Försök se den som en väg genom fönstret, eller dela upp den i grupper om tre eller fyra. Du kan också slå på ljudet: varje ruta har sin egen ton."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Dina längsta sekvenser och senaste inställningar, bara i den här webbläsaren. Spel på en väns sekvens sparas inte. En delad länk innehåller sekvensen och ditt resultat, men inget namn."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt spel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "friend": "Vän",
+    "start": "Starta",
+    "size": "Storlek",
+    "order": "Ordning",
+    "winner": "Vinner:",
+    "player": "Spelare",
+    "processedLocally": "Dina resultat stannar på den här enheten om du inte delar en länk.",
+    "gameName": "Sekvensminne",
+    "boardLabel": "Sekvensminne",
+    "steps": "Steg",
+    "watch": "Titta",
+    "repeat": "Upprepa",
+    "repeatBack": "Upprepa baklänges",
+    "addOne": "Lägg till ett steg",
+    "watchAgain": "Titta igen",
+    "newRecord": "Nytt rekord!",
+    "forward": "Framlänges",
+    "backward": "Baklänges",
+    "onePlayer": "En spelare",
+    "twoPlayers": "Två spelare",
+    "sound": "Ljud",
+    "wrong": "Fel",
+    "right": "Rätt"
+  }
+}

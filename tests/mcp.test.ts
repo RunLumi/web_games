@@ -71,6 +71,7 @@ for (const mode of ['stdio', 'http'])
         'schulte-table',
         'backgammon',
         'sea-battle-solitaire',
+        'sequence-memory',
       ],
     );
     const played = await client.callTool({
@@ -540,6 +541,33 @@ for (const mode of ['stdio', 'http'])
       { taps: Array.from({ length: 201 }, () => 0) },
     ]) {
       assert.equal((await schulte(bad)).isError, true, JSON.stringify(bad));
+    }
+    const memory = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'sequence-memory', arguments: args });
+    const repeated = JSON.parse(textContent(await memory(examples['sequence-memory'])));
+    assert.deepEqual(
+      [repeated.complete, repeated.correct, repeated.mistakeAt, repeated.sequence],
+      [true, 4, null, [0, 1, 8, 5]],
+    );
+    const slipped = JSON.parse(
+      textContent(await memory({ board: 9, order: 'forward', seed: 7, length: 4, taps: [0, 1, 7] })),
+    );
+    assert.deepEqual(
+      [slipped.complete, slipped.correct, slipped.mistakeAt, 'sequence' in slipped],
+      [false, 2, 2, false],
+    );
+    const longest = JSON.parse(textContent(await memory({ board: 16, length: 100, solve: true })));
+    assert.equal(longest.sequence.length, 100);
+    for (const bad of [
+      { board: 5 },
+      { board: 4, taps: [4] },
+      { length: 2, taps: [0, 1, 2] },
+      { length: 101 },
+      { length: 0 },
+      { order: 'sideways' },
+      { seed: -1 },
+    ]) {
+      assert.equal((await memory(bad)).isError, true, JSON.stringify(bad));
     }
     const backgammon = async (args: Record<string, unknown>) =>
       client.callTool({ name: 'backgammon', arguments: args });

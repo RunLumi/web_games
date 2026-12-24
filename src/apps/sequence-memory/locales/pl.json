@@ -1,0 +1,76 @@
+{
+  "name": "Pamięć sekwencji",
+  "categoryName": "Testy umiejętności",
+  "title": "Pamięć sekwencji | Powtórz wzór i rzuć wyzwanie znajomemu",
+  "summary": "Patrz na światełka, a potem powtórz coraz dłuższą sekwencję.",
+  "description": "Darmowa gra pamięciowa: patrz na światełka i powtarzaj wzór od początku lub od końca. Wyślij znajomemu tę samą sekwencję albo grajcie na zmianę na jednym telefonie.",
+  "keywords": "gra pamięciowa sekwencje, test pamięci sekwencji, gra w powtarzanie sekwencji, gra pamięciowa ze światełkami, gra pamięciowa dla dwóch osób",
+  "steps": [
+    "Naciśnij „Start” i patrz, które pola się zapalają i w jakiej kolejności.",
+    "Gdy pola zgasną, stuknij je w tej samej kolejności. Jeśli grasz wspak, zacznij od ostatniego.",
+    "Po każdej udanej próbie sekwencja wydłuża się o jeden krok. Jeden błąd kończy grę."
+  ],
+  "example": "Pola zapalają się w kolejności 3, 7, 1. Normalnie stukasz 3, 7, 1. Wspak stukasz 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Jak grać we dwoje na jednym telefonie?",
+      "a": "Wybierz „Dwóch graczy”. Pierwszy gracz stuka dowolne pole. Drugi je powtarza i dodaje kolejne, i tak na zmianę. Przegrywa ten, kto się pomyli."
+    },
+    {
+      "q": "Jak rzucić wyzwanie znajomemu?",
+      "a": "Skończ grę i naciśnij „Udostępnij wynik”. Link otwiera dokładnie tę samą sekwencję i pokazuje, do ilu kroków udało ci się dojść."
+    },
+    {
+      "q": "Jaki wynik jest dobry?",
+      "a": "U każdego wygląda to inaczej, więc porównuj się ze sobą. Gra pamięta twoją najdłuższą sekwencję dla każdej planszy, osobno normalnie i wspak."
+    },
+    {
+      "q": "Jak zapamiętać dłuższą sekwencję?",
+      "a": "Spróbuj zobaczyć ją jako trasę po planszy albo podziel na grupy po trzy lub cztery. Możesz też włączyć dźwięk: każde pole ma swój ton."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Twoje najdłuższe sekwencje i ostatnie ustawienia, tylko w tej przeglądarce. Gry na sekwencji od znajomego nie są zapisywane. Udostępniony link zawiera sekwencję i twój wynik, ale żadnego imienia ani nazwiska."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "friend": "Znajomy",
+    "start": "Start",
+    "size": "Rozmiar",
+    "order": "Kolejność",
+    "winner": "Wygrywa:",
+    "player": "Gracz",
+    "processedLocally": "Twoje wyniki zostają na tym urządzeniu, dopóki nie udostępnisz linku.",
+    "gameName": "Pamięć sekwencji",
+    "boardLabel": "Pamięć sekwencji",
+    "steps": "Kroki",
+    "watch": "Patrz",
+    "repeat": "Powtórz",
+    "repeatBack": "Powtórz od końca",
+    "addOne": "Dodaj jeden krok",
+    "watchAgain": "Obejrzyj jeszcze raz",
+    "newRecord": "Nowy rekord!",
+    "forward": "Normalnie",
+    "backward": "Wspak",
+    "onePlayer": "Jeden gracz",
+    "twoPlayers": "Dwóch graczy",
+    "sound": "Dźwięk",
+    "wrong": "Źle",
+    "right": "Dobrze"
+  }
+}

@@ -149,6 +149,16 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'sequence-memory',
+    replay: 'New game',
+    finish: async (page) => {
+      await press(page, 'Two players');
+      await press(page, 'Start');
+      await page.locator('[data-pane="0"]').click();
+      await page.locator('[data-pane="1"]').click();
+    },
+  },
+  {
     slug: 'hex-path-blocker',
     replay: 'New game',
     finish: async (page) => {

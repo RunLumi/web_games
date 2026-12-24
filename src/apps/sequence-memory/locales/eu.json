@@ -1,0 +1,76 @@
+{
+  "name": "Sekuentzia-memoria",
+  "categoryName": "Trebetasun-probak",
+  "title": "Sekuentzia-memoria jokoa | Errepikatu eredua, erronka lagunari",
+  "summary": "Begiratu argiei eta errepikatu gero eta luzeagoa den eredua.",
+  "description": "Doako sekuentzia-memoria jokoa: begiratu argiei eta errepikatu eredua, aurrera edo atzera. Bidali sekuentzia bera lagun bati, edo jokatu txandaka mugikor bakarrean.",
+  "keywords": "sekuentzia-memoria jokoa, sekuentzia-memoria testa, eredua errepikatzeko jokoa, argien memoria jokoa, biren arteko memoria jokoa",
+  "steps": [
+    "Sakatu “Hasi” eta begiratu zein lauki pizten diren, eta zein ordenatan.",
+    "Laukiak itzaltzen direnean, ukitu ordena berean. Atzera aukeratu baduzu, hasi azkenetik.",
+    "Asmatzen duzun bakoitzean, sekuentzia urrats bat luzatzen da. Huts bakar batek jokoa amaitzen du."
+  ],
+  "example": "Laukiak 3, 7, 1 hurrenkeran pizten dira. Aurrera 3, 7, 1 ukituko duzu. Atzera 1, 7, 3 ukituko duzu.",
+  "faqs": [
+    {
+      "q": "Nola jokatzen dute bi lagunek mugikor bakarrean?",
+      "a": "Aukeratu “Bi jokalari”. Lehen jokalariak edozein lauki ukitzen du. Besteak hori errepikatu eta beste bat gehitzen du, eta horrela txandaka. Huts egiten duenak galtzen du."
+    },
+    {
+      "q": "Nola egin diezaioket erronka lagun bati?",
+      "a": "Amaitu partida bat eta sakatu “Partekatu emaitza”. Estekak sekuentzia bera irekitzen du eta zenbat urratsetara iritsi zaren erakusten du."
+    },
+    {
+      "q": "Zer da emaitza on bat?",
+      "a": "Pertsona batetik bestera aldatzen da; beraz, konparatu zeure buruarekin. Jokoak taula bakoitzeko zure sekuentziarik luzeena gordetzen du, aurrera eta atzera."
+    },
+    {
+      "q": "Nola gogora dezaket sekuentzia luzeago bat?",
+      "a": "Saiatu leihoan zeharreko bide gisa ikusten, edo zatitu hiruko edo lauko taldeetan. Soinua ere piztu dezakezu: lauki bakoitzak bere nota du."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure sekuentziarik luzeenak eta azken ezarpenak, nabigatzaile honetan soilik. Lagun baten sekuentziarekin jokatutako partidak ez dira gordetzen. Partekatutako estekak sekuentzia eta zure emaitza ditu, baina izenik ez."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Joko berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "friend": "Laguna",
+    "start": "Hasi",
+    "size": "Tamaina",
+    "order": "Ordena",
+    "winner": "Irabazlea:",
+    "player": "Jokalaria",
+    "processedLocally": "Zure emaitzak gailu honetan geratzen dira, esteka bat partekatzen ez baduzu.",
+    "gameName": "Sekuentzia-memoria",
+    "boardLabel": "Sekuentzia-memoria",
+    "steps": "Urratsak",
+    "watch": "Begiratu",
+    "repeat": "Errepikatu",
+    "repeatBack": "Errepikatu atzekoz aurrera",
+    "addOne": "Gehitu urrats bat",
+    "watchAgain": "Ikusi berriro",
+    "newRecord": "Marka berria!",
+    "forward": "Aurrera",
+    "backward": "Atzera",
+    "onePlayer": "Jokalari bat",
+    "twoPlayers": "Bi jokalari",
+    "sound": "Soinua",
+    "wrong": "Okerra",
+    "right": "Zuzena"
+  }
+}

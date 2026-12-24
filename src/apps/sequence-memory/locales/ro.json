@@ -1,0 +1,76 @@
+{
+  "name": "Memorie de secvențe",
+  "categoryName": "Teste de abilități",
+  "title": "Memorie de secvențe | Repetă modelul, provoacă un prieten",
+  "summary": "Urmărește luminile, apoi repetă secvența care tot crește.",
+  "description": "Joc de memorie gratuit: urmărește luminile și repetă modelul, înainte sau invers. Trimite unui prieten aceeași secvență sau jucați pe rând pe un singur telefon.",
+  "keywords": "joc de memorie cu secvențe, test de memorie secvențială, joc de repetat secvența, joc de memorie cu lumini, joc de memorie în doi",
+  "steps": [
+    "Apasă „Start” și urmărește ce pătrate se aprind și în ce ordine.",
+    "Când pătratele se sting, atinge-le în aceeași ordine. Dacă ai ales invers, începe cu ultimul.",
+    "De fiecare dată când reușești, secvența crește cu un pas. O singură greșeală încheie jocul."
+  ],
+  "example": "Pătratele se aprind 3, 7, 1. Înainte atingi 3, 7, 1. Invers atingi 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Cum joacă două persoane pe un singur telefon?",
+      "a": "Alege „Doi jucători”. Primul jucător atinge orice pătrat. Celălalt îl repetă și mai adaugă unul, și tot așa, pe rând. Cine greșește pierde."
+    },
+    {
+      "q": "Cum provoc un prieten?",
+      "a": "Termină un joc și apasă „Distribuie rezultatul”. Linkul deschide exact aceeași secvență și arată la câți pași ai ajuns."
+    },
+    {
+      "q": "Ce scor e bun?",
+      "a": "Diferă de la om la om, așa că compară-te cu tine. Jocul păstrează cea mai lungă secvență a ta pentru fiecare tablă, înainte și invers."
+    },
+    {
+      "q": "Cum pot ține minte o secvență mai lungă?",
+      "a": "Încearcă să o vezi ca pe un traseu pe tablă sau împarte-o în grupuri de câte trei sau patru. Poți porni și sunetul: fiecare pătrat are nota lui."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Cele mai lungi secvențe ale tale și ultimele setări, doar în acest browser. Jocurile pe secvența unui prieten nu se salvează. Un link distribuit conține secvența și scorul tău, dar niciun nume."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "friend": "Prieten",
+    "start": "Start",
+    "size": "Mărime",
+    "order": "Ordine",
+    "winner": "Câștigă:",
+    "player": "Jucător",
+    "processedLocally": "Scorurile tale rămân pe acest dispozitiv, dacă nu distribui un link.",
+    "gameName": "Memorie de secvențe",
+    "boardLabel": "Memorie de secvențe",
+    "steps": "Pași",
+    "watch": "Privește",
+    "repeat": "Repetă",
+    "repeatBack": "Repetă invers",
+    "addOne": "Adaugă un pas",
+    "watchAgain": "Mai privește o dată",
+    "newRecord": "Record nou!",
+    "forward": "Înainte",
+    "backward": "Invers",
+    "onePlayer": "Un jucător",
+    "twoPlayers": "Doi jucători",
+    "sound": "Sunet",
+    "wrong": "Greșit",
+    "right": "Corect"
+  }
+}

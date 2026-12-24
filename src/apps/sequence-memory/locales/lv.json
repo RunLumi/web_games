@@ -1,0 +1,76 @@
+{
+  "name": "Secības atmiņa",
+  "categoryName": "Prasmju testi",
+  "title": "Secības atmiņa | Atkārto rakstu, izaicini draugu",
+  "summary": "Vēro gaismiņas un atkārto secību, kas kļūst arvien garāka.",
+  "description": "Bezmaksas secības atmiņas spēle: vēro gaismiņas un atkārto secību uz priekšu vai atpakaļ. Nosūti draugam to pašu secību vai spēlējiet pārmaiņus vienā telefonā.",
+  "keywords": "atmiņas spēle, secības atmiņas spēle, atmiņas tests ar secību, atkārto secību, atmiņas spēle diviem",
+  "steps": [
+    "Spied „Sākt” un vēro, kuri lauciņi iedegas un kādā secībā.",
+    "Kad lauciņi nodziest, pieskaries tiem tādā pašā secībā. Ja izvēlējies atpakaļgaitu, sāc ar pēdējo.",
+    "Katru reizi, kad atkārto pareizi, secība kļūst par vienu soli garāka. Viena kļūda, un spēle beidzas."
+  ],
+  "example": "Lauciņi iedegas secībā 3, 7, 1. Uz priekšu pieskaries 3, 7, 1. Atpakaļ pieskaries 1, 7, 3.",
+  "faqs": [
+    {
+      "q": "Kā spēlēt divatā vienā telefonā?",
+      "a": "Izvēlies „Divi spēlētāji”. Pirmais spēlētājs pieskaras jebkuram lauciņam. Otrs to atkārto un pievieno vēl vienu, un tā pēc kārtas. Kurš kļūdās, tas zaudē."
+    },
+    {
+      "q": "Kā izaicināt draugu?",
+      "a": "Pabeidz spēli un spied „Kopīgot rezultātu”. Saite atver tieši to pašu secību un parāda, cik soļu tu sasniedzi."
+    },
+    {
+      "q": "Kāds rezultāts ir labs?",
+      "a": "Dažādiem cilvēkiem tas atšķiras, tāpēc salīdzini ar sevi. Spēle saglabā tavu garāko secību katram laukumam, gan uz priekšu, gan atpakaļ."
+    },
+    {
+      "q": "Kā atcerēties garāku secību?",
+      "a": "Mēģini to redzēt kā ceļu pa laukumu vai sadali grupās pa trim vai četriem. Vari arī ieslēgt skaņu: katram lauciņam ir sava nots."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tavas garākās secības un pēdējos iestatījumus, tikai šajā pārlūkā. Spēles ar drauga secību netiek saglabātas. Kopīgotā saitē ir secība un tavs rezultāts, bet nav vārda."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna spēle",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "you": "Tu",
+    "best": "Rekords",
+    "friend": "Draugs",
+    "start": "Sākt",
+    "size": "Izmērs",
+    "order": "Secība",
+    "winner": "Uzvar:",
+    "player": "Spēlētājs",
+    "processedLocally": "Tavi rezultāti paliek šajā ierīcē, ja vien nekopīgo saiti.",
+    "gameName": "Secības atmiņa",
+    "boardLabel": "Secības atmiņa",
+    "steps": "Soļi",
+    "watch": "Skaties",
+    "repeat": "Atkārto",
+    "repeatBack": "Atkārto no beigām",
+    "addOne": "Pievieno vienu soli",
+    "watchAgain": "Skatīties vēlreiz",
+    "newRecord": "Jauns rekords!",
+    "forward": "Uz priekšu",
+    "backward": "Atpakaļ",
+    "onePlayer": "Viens spēlētājs",
+    "twoPlayers": "Divi spēlētāji",
+    "sound": "Skaņa",
+    "wrong": "Nepareizi",
+    "right": "Pareizi"
+  }
+}
