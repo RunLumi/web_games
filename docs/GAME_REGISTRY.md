@@ -9,6 +9,9 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 | Games enabled for static builds | 16 |
 | Legacy utility source folders excluded from the game catalog | 8 |
 | Scored ideas | 500 |
+| Ideas mapped to published games | 10 |
+| Duplicate idea rows merged into a published game | 2 |
+| Unbuilt ideas remaining | 488 |
 | Tier S ideas | 72 |
 | Tier A ideas | 174 |
 | Tier B ideas | 196 |
@@ -18,12 +21,12 @@ A planning inventory of published games and the 500 scored ideas in [idea_regist
 
 ## How to read and maintain the registry
 
-- **The CSV is the idea source.** Keep `ID` stable (`G001`–`G500`). Add new ideas with new IDs. `Rank` is a sort order and may change.
+- **The CSV is the idea source and lifecycle board.** Keep `ID` stable (`G001`–`G500`). Add new ideas with new IDs. `Rank` is a sort order and may change. `App_Slug` links work to a manifest instead of relying on title matching.
 - **Scores are planning estimates.** `Total_Score_100` weights search intent 25%, low competition 20%, retention 20%, organic sharing 15%, build simplicity 10% and zero maintenance 10%, each scored 1–5. Nobody has measured them. Tiers: S ≥ 90 (build first), A 85–89, B 78–84, C < 78. `Est_Build_Days` excludes localization and review.
 - **Names are references, not product names.** Many titles cite well-known games, some of them trademarks (Wordle, Connections, Boggle, Codenames, Heads Up!, Scattergories, Wavelength, Battleship, Rush Hour, Mastermind, Spyfall, Kahoot and others). Ship under a descriptive name that targets the generic search term, with original art and presentation. Record the chosen name here when work starts.
 - **Chance games ship without stakes.** Bầu cua, Xóc đĩa, Lô tô and similar ideas are entertainment only: no wagering, currency or payouts. Check portal policies on gambling themes.
 - **Local ideas need local sources.** Vietnamese word, proverb, province and licence-plate games need licensed or original word lists and fact-checked data. Record the source and licence beside the game.
-- **Status values:** *Idea* (nothing built), *Pilot* (selected for [the first wave](ROADMAP.md#phase-1--first-wave-one-game-per-growth-engine)), *Draft* (a manifest exists, unpublished), *Published* (`published: true`, all 122 registered locale routes have complete copy and `translationStatus` is recorded), *Retired* (redirected). Published means included in static builds; it does not prove a production deploy or real-phone playtests. Machine-draft translations remain marked for tester review.
+- **Status values:** *Idea* (nothing built), *Pilot* (selected for [the first wave](ROADMAP.md#phase-1--first-wave-one-game-per-growth-engine)), *Draft* (an unpublished manifest exists), *Published* (`published: true`, all 122 registered locale routes have complete copy and `translationStatus` is recorded), *Merged* (a duplicate idea represented by another published game; it does not add to the game count), *Retired* (redirected). Published means included in static builds; it does not prove a production deploy or real-phone playtests. Machine-draft translations remain marked for tester review. `npm test` verifies 500 unique IDs, lifecycle values and one-to-one published manifest mappings.
 
 ## Ideas by category and tier
 
