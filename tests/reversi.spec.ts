@@ -1,6 +1,6 @@
 import { test, expect, type Browser, type Page } from '@playwright/test';
 import { chooseMove } from '../src/apps/reversi/computer.ts';
-import { moveFragment } from '../src/apps/reversi/link.ts';
+import { moveFragment, readMoves } from '../src/apps/reversi/link.ts';
 import { createGame, playMove, replay, scoreOf, winnerOf } from '../src/apps/reversi/rules.ts';
 import { turnOf } from '../src/lib/game/turns.ts';
 
@@ -262,7 +262,7 @@ test('two phones finish a small game by sending links', async ({ browser, baseUR
       await send(page).tap();
       await expect(page.locator('.reversi-notice')).toBeVisible();
       hash = new URL((await page.evaluate(() => window.copiedResult ?? '')).split('\n').at(-1)!).hash;
-      expect(hash).toBe(moveFragment(game));
+      expect(readMoves(hash)).toMatchObject({ rule: game.rule, moves: game.moves });
     }
     const last = game.movers.at(-1)!;
     const other = phones[2 - last].page;

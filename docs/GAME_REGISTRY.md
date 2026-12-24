@@ -65,7 +65,7 @@ Planned production category slugs are in [the architecture](ARCHITECTURE.md#2-ga
 
 ## Published games
 
-The 23 December main deployment after PR #59 passed production readback for all 1,952 canonical pages across 122 locales, including all nine game routes.
+The 23 December main deployment after PR #63 passed production readback for all 2,074 canonical pages across 122 locales, including the ten game routes of that time ([run 51372580013](https://github.com/RunLumi/web_games/actions/runs/51372580013)).
 
 | Registry ID | Generic name | Manifest | Design | Locales | Copy status | Content source | Production deploy |
 | --- | --- | --- | --- | ---: | --- | --- | --- |
@@ -86,7 +86,7 @@ The 23 December main deployment after PR #59 passed production readback for all 
 | G219 | Schulte table (3 × 3 to 7 × 7; counting up, down, or red and black): against the clock, your best run or a friend's run on the same table | [schulte-table](../src/apps/schulte-table/meta.ts) | [Light Box](../src/apps/schulte-table/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/schulte-table/rules.ts); no external content | Deployed; 122 locale routes |
 | G294 | Backgammon (classic, long nardy, plakoto, or three checkers): computer, or two on one phone; challenge link with the same dice | [backgammon](../src/apps/backgammon/meta.ts) | [Evening Inlay](../src/apps/backgammon/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules and computer opponent in [rules.ts](../src/apps/backgammon/rules.ts) and [computer.ts](../src/apps/backgammon/computer.ts); no external content | Deployed; 122 locale routes |
 | G021 | Sea battle solitaire, or Bimaru (6 × 6, 8 × 8 or 10 × 10, three levels): daily puzzle, hints with reasons, challenge link with a time to beat | [sea-battle-solitaire](../src/apps/sea-battle-solitaire/meta.ts) | [Lantern Harbour](../src/apps/sea-battle-solitaire/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules, puzzle maker and solver in [rules.ts](../src/apps/sea-battle-solitaire/rules.ts) and [solver.ts](../src/apps/sea-battle-solitaire/solver.ts); no external content | Deployed; 122 locale routes |
-| G198 | Sequence memory (2 × 2, 3 × 3 or 4 × 4 lights; forwards or backwards): alone, or two on one phone adding a light in turns; challenge link with the same sequence | [sequence-memory](../src/apps/sequence-memory/meta.ts) | [Stained Glass](../src/apps/sequence-memory/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/sequence-memory/rules.ts); no external content | In source; deploys when merged |
+| G198 | Sequence memory (2 × 2, 3 × 3 or 4 × 4 lights; forwards or backwards): alone, or two on one phone adding a light in turns; challenge link with the same sequence | [sequence-memory](../src/apps/sequence-memory/meta.ts) | [Stained Glass](../src/apps/sequence-memory/DESIGN.md) | 122 | Machine-draft; tester review pending | Original rules in [rules.ts](../src/apps/sequence-memory/rules.ts); no external content | Deployed; 122 locale routes |
 
 ## Legacy utility source
 

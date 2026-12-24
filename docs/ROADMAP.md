@@ -1,6 +1,6 @@
 # Growing the game catalog
 
-A person should land on a game, understand it in seconds, finish a round and want another, or send it to someone. The [strategy](STRATEGY.md) explains why; the [distribution plan](DISTRIBUTION.md) covers the five channel groups and their separate gates. The [game registry](GAME_REGISTRY.md) and [idea registry](idea_registry.csv) track what exists and what is planned. The 500 registry rows are ideas, not a built catalog; demand for each game is an open question until it is measured.
+A person should land on a game, understand it in seconds, finish a round and want another, or send it to someone. The [strategy](STRATEGY.md) explains why; the [distribution plan](DISTRIBUTION.md) covers the five channel groups and their separate gates. The [game registry](GAME_REGISTRY.md) and [idea registry](idea_registry.csv) track what exists and what is planned. The portfolio target is 500 distinct published games; eighteen have published game manifests (24 December 2026), while the 500 registry rows remain ideas whose demand must be measured.
 
 ## Phase 0 — Reset the repository for games
 
@@ -87,11 +87,26 @@ Only if a pass-and-play party game shows clear demand and players ask for one ph
 
 ## Phase 5 — Scale past 100 games
 
-Measure page weight, asset count, build time and slow-device performance as the catalog grows. Checked 20 December 2026, Cloudflare Workers Static Assets allow 20,000 files per version on Free and 100,000 on Paid. The latest local scale run passed with 500 synthetic games plus the nine published games across 122 locale routes: 67,711 HTML files, 67,710 canonical URLs and 522 shared OG images in 676.8 seconds, before other shared assets. The full 500-game catalog cannot fit on the Free file limit; the measured fixture fits the documented Paid count, but final asset counts and plan must still be checked before scaling. The repo pins Wrangler 4.176.0, above the documented 4.34.0 minimum for using the increased count. See [Cloudflare Worker limits](https://developers.cloudflare.com/workers/platform/limits/). Retire games that stay near zero after a predeclared review window, and redirect their paths to the closest related game.
+Measure page weight, asset count, build time and slow-device performance as the catalog grows. Checked 20 December 2026, Cloudflare Workers Static Assets allow 20,000 files per version on Free and 100,000 on Paid. Manual workflow run 51396332377 passed the scale fixture with 500 synthetic games plus the ten games published at that time across 122 locale targets: 67,833 HTML files, 67,832 canonical URLs and 523 shared OG images in 604.6 seconds, before other shared assets. The main workflow skips `test:scale`, so repeat it with the current eighteen games before a large expansion. The full 500-game catalog cannot fit on the Free file limit; the measured fixture fits the documented Paid count, but final asset counts and plan must still be checked before scaling. The repo pins Wrangler 4.176.0, above the documented 4.34.0 minimum for using the increased count. See [Cloudflare Worker limits](https://developers.cloudflare.com/workers/platform/limits/). Retire games that stay near zero after a predeclared review window, and redirect their paths to the closest related game.
+
+## Phase 6 — Build toward 500 great games
+
+The current catalog is 18 of the 500-game target. This phase stays active until 500 distinct games are built and the required quality evidence exists for each. Adding game folders or synthetic fixtures does not change the published count.
+
+| Range | Gate before moving forward |
+| --- | --- |
+| **18 → 25** | Finish the quality pass for the published games: five unassisted phone sessions per game, fix observed issues, and start native review of all 122 locale routes. Use reviewed player friction and search intent to choose the next games. |
+| **25 → 100** | Keep adding games in tested structural batches. Every game's loop and player need must be distinct; every game still needs its own `DESIGN.md`, complete localized routes, MCP rules tool, responsive tests and full-screen entry/exit. |
+| **100 → 250** | Recheck search impressions, play completion, replay/share, maintenance and support for each growth engine. Increase a category only when it has player evidence and a sustainable content and update path. |
+| **250 → 500** | Refresh the remaining idea scores against observed demand and actual game quality. Budget indexing, build time, asset count, QA and native-review capacity before each batch. Keep a published game maintained or retire and redirect it after its declared review window. |
+
+For all ranges, use visual-first play with short labels and original iconography, an obvious full-screen control with Escape, 44 px touch targets, keyboard input where the mechanic permits it, reduced-motion behavior, and no horizontal overflow at 320, 375, 768 and 1440 px. Browser tests cover every game's 122 locale routes at 320 px and all published games across the four viewport widths. Language links remain crawlable footer anchors for the matching game path, backed by canonical and reciprocal `hreflang` metadata. `npm run verify`, `npm run test:e2e` and real-phone playtests remain separate evidence.
 
 ## Publication rules
 
 - One stable URL per game. A new URL needs a distinct mechanic, mode or audience, not a synonym.
 - Every game page carries static, crawlable HTML: what the game is, how to play, a worked example or starting position, limits and FAQs. It must be useful before hydration.
 - Keep English and Vietnamese paired during drafts. Publish only after all 122 registered locale routes have copy; record machine-draft status and never ship untranslated fallbacks.
+- Keep the language links in the footer as direct same-page anchors. Do not add a header locale dropdown.
+- Give each published game a distinct design system and full-screen flow. Verify the identity, route coverage, controls and viewport behavior in build and browser checks.
 - Do not publish keyword-only variants, fabricated player counts, reviews or leaderboards.

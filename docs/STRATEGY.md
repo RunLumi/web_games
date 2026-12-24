@@ -1,12 +1,39 @@
 # Where Lumi Web Games can win, 2026–2030
 
-Decision memo · 20 December 2026 · Sources: internal planning briefs, the scored [idea registry](idea_registry.csv), and the official platform documentation linked in [the distribution plan](DISTRIBUTION.md)
+Decision memo · 20 December 2026; portfolio target updated 24 December 2026 · Sources: internal planning briefs, the scored [idea registry](idea_registry.csv), and the official platform documentation linked in [the distribution plan](DISTRIBUTION.md)
 
-**Goal.** Ship small mobile browser games with a credible path to **1,000 monthly players without paid marketing**. This is a target, not a forecast. The current site cannot count unique monthly players. Traffic sources matter: existing searches, links groups already send, a daily habit, or a portal's recommendation feed. A web game has no app store behind it, so every game needs a plausible source of discovery from the first day.
+**Portfolio goal.** Build toward **500 distinct, excellent mobile browser games** across the 86 ranked speaker targets and 122 preserved locale routes. The repo has eighteen published games (24 December 2026); the 500 scored CSV rows are ideas, not implementations. A game counts after it has a distinct playable loop, original design system, complete locale routes, full-screen play and the release evidence below.
+
+**Per-game goal.** Give each game a credible path to **1,000 monthly players without paid marketing**. This is a target, not a forecast. The current site cannot count unique monthly players. Traffic sources matter: existing searches, links groups already send, a daily habit, or a portal's recommendation feed. A web game has no app store behind it, so every game needs a plausible source of discovery from the first day.
 
 **Recommendation.** Build static, zero-backend games around mechanics people already know how to search for or are forced to share. Start with one small wave that covers each growth engine (see [the roadmap](ROADMAP.md)). Self-host the canonical game pages on `runlumi.app/webgames` for multilingual search. Once a game holds players, reuse its rules and game code in a target-specific build for a non-exclusive portal. No accounts, no matchmaking, no servers for the first wave. Add a short-lived room server only after a pass-and-play version of the same game proves demand.
 
 **Strongest objection.** Every score in the registry is a planning estimate, not a measurement. SEO timelines and retention estimates are unverified. A large catalog of near-identical games can earn nothing while established sites keep the head terms. The answer is to ship a small wave, measure it, and let results, not the registry, pick the next games.
+
+## The 500-game build path
+
+The count grows through games that players can start, understand, finish and choose again. Each addition needs its own player need, searchable intent or forced-share situation, a working loop, an original visual identity and a reason to return. A locale pack, alternate title, skin, board size or difficulty stays a feature or variant unless research proves an independent player need and the experience earns a separate release.
+
+| Portfolio band | Work that opens the next band |
+| --- | --- |
+| **18 → 25** | Finish first-use, accessibility, real-phone and localization review for the published games. Choose additions from measured player friction, observed search language and the growth engines that show actual activity. |
+| **25 → 100** | Reuse tested rules, routing and UI patterns in focused batches. Give every game its own loop, visual system, content and tests. Keep or expand a pattern when players complete and voluntarily replay it. |
+| **100 → 250** | Expand across the 12 game categories and language-specific intents. Review page weight, index coverage, maintenance hours, player return and support load at each batch boundary. |
+| **250 → 500** | Prioritize the strongest remaining distinct ideas. Re-score the backlog with observed player and distribution data, keep supportable games maintained, and review weak titles against their declared review window. |
+
+Every count comes from published game manifests backed by playable code. Production status, translation review and real-device playtest status stay visible as separate facts. The scale fixture can prove static route behavior; it cannot turn synthetic fixtures into games or validate translated word lists.
+
+## The game quality contract
+
+Every one of the 500 target games earns its place with the same player-facing standard:
+
+- **Fast, visual-first play:** expose the first useful move immediately, use clear boards and original icons, keep play-area labels short, and put detailed rules in crawlable content below the game.
+- **A full-screen play space:** provide an accessible toggle, an Escape exit, a mobile layout that uses the viewport, and working controls after entry and exit.
+- **An original design system:** keep a unique `src/apps/<slug>/DESIGN.md` for palette, type, shapes, motion, sound, icon treatment and accessibility. Build checks reject duplicate visual identities.
+- **Searchable language paths:** support all 86 ranked targets through the 122 retained locale routes. Put language choices in the footer as direct links to the same page, with route-specific canonical and `hreflang` metadata. Keep language navigation out of the header.
+- **Proof across the experience:** unit-test legal play and edge cases; play a full round in browser tests; check touch, keyboard, RTL, reduced motion, privacy and phone/tablet/desktop widths; inspect every published route for errors and overflow. Five unassisted phone sessions per game remain the human gate, and machine-draft translations remain clearly labeled until native reviewers correct them.
+
+Fix reported issues before increasing the count. A passing build does not replace player sessions, and a polished screenshot does not prove that the round is fair, clear or replayable.
 
 ## Four ways a game reaches 1,000 players without marketing
 
@@ -27,7 +54,7 @@ Registry counts come from the `Growth_Engine` column: zero-install social combin
 ## Rules every game must pass
 
 1. **Playable in under two seconds, with no sign-in.** Treat sign-up and slow loading as avoidable friction. The under-two-second target is a release goal, not a measured claim about player drop-off. Keep a self-hosted game's initial transfer under 2–3 MB, and aim far lower for most games. Check each portal's current size rules before submitting.
-2. **Localize by search intent.** The adopted target is the public 2026 total-speaker ranking (L1+L2); its 86 entries are mapped to routes in `src/lib/i18n/top-speaker-languages-2026.ts`. The site retains earlier language, region and script URLs, for 122 locale routes in total. Speaker estimates and language/dialect boundaries vary by source, so this is a stated benchmark rather than a universal taxonomy. 271 ideas have almost no text and 117 need minimal UI. Provide complete copy for every published route. Machine-generated copy may go live as `machine-draft` for tester review; never use an English fallback under a non-English URL. The old 40–60 players-per-locale estimate is an untested hypothesis, not a forecast.
+2. **Localize by search intent.** The adopted target is the public 2026 total-speaker ranking (L1+L2); its 86 entries are mapped to routes in `src/lib/i18n/top-speaker-languages-2026.ts`. The site retains earlier language, region and script URLs, for 122 locale routes in total. Speaker estimates and language/dialect boundaries vary by source, so this is a stated benchmark rather than a universal taxonomy. 271 ideas have almost no text and 117 need minimal UI. Provide complete copy for every published route. Machine-generated copy may go live as `machine-draft` for tester review; never use an English fallback under a non-English URL. Keep machine-draft and native-reviewed status separate. The old 40–60 players-per-locale estimate is an untested hypothesis, not a forecast.
 3. **Attach to a known keyword or a forced share.** A brand-new mechanic with no marketing and no portal gets zero searches. A game must match a term people already type, or a situation where sending a link to someone else is the only way to play.
 4. **Use descriptive names and original presentation.** Build well-known mechanics under generic names. Many reference titles in the registry, such as Wordle, Connections, Boggle, Codenames, Heads Up!, Scattergories, Wavelength, Battleship, Rush Hour and Mastermind, are or may be trademarks. Target the generic search term ("5-letter word guess", "word group puzzle maker"), not the brand, and never copy another game's name, art, levels or trade dress.
 5. **No real-money mechanics.** Chance games such as Bầu cua, Xóc đĩa and Lô tô ship as entertainment only: no stakes, no currency, no payouts. Check each portal's policy on gambling themes before submitting them.
@@ -73,7 +100,7 @@ Report page loads, search clicks, portal plays and challenge-link opens as separ
 
 ## What the repository inherits
 
-This repository was copied from `web_apps` on 20 December 2026. It inherits static routing, localization, SEO, MCP transports and build verification. Eight utility folders remain in source but are excluded from the game catalog; their routes remain under `/webapps`. Six games now cover same-screen play, solo skill tests, link challenges, pass-and-play, a portal-style path puzzle and a Vietnamese daily word puzzle. The source targets 86 ranked languages across 122 locale routes; native translation review and real-phone playtest evidence remain separate gates.
+This repository was copied from `web_apps` on 20 December 2026. It inherits static routing, localization, SEO, MCP transports and build verification. Eight utility folders remain in source but are excluded from the game catalog; their routes remain under `/webapps`. Eighteen published games cover same-screen play, solo skill tests, link challenges, pass-and-play, portal-style puzzles, board games and a Vietnamese daily word puzzle. The source targets 86 ranked languages across 122 locale routes; native translation review and real-phone playtest evidence remain separate gates. The published count is 18 of the 500-game goal.
 
 ## 2030 hypotheses
 
