@@ -52,6 +52,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'minesweeper',
       'mobile-aim-trainer',
       'perfect-circle',
+      'chinese-checkers',
     ]);
     const aimLayout = await client.callTool({
       name: 'mobile-aim-trainer',
@@ -278,6 +279,20 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       arguments: { action: 'start', seed: 42, radius: 2 },
     });
     expect(tooSmallHexBoard.isError).toBe(true);
+    const star = await client.callTool({
+      name: 'chinese-checkers',
+      arguments: { action: 'suggest', players: 6, moves: [{ from: 115, to: 102 }] },
+    });
+    expect(star.isError).toBeUndefined();
+    const [starContent] = star.content as { text: string }[];
+    const starTable = JSON.parse(starContent.text);
+    expect(starTable).toMatchObject({ status: 'playing', turn: 2, moves: 1 });
+    expect(starTable.legalMoves).toContainEqual(starTable.suggestion);
+    const blockedStar = await client.callTool({
+      name: 'chinese-checkers',
+      arguments: { moves: [{ from: 115, to: 60 }] },
+    });
+    expect(blockedStar.isError).toBe(true);
     const uri = 'lumi://web-games/examples';
     const { contents } = await client.readResource({ uri });
     const content = contents[0];

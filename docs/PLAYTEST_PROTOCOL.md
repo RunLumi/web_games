@@ -34,6 +34,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Sea Battle Solitaire        | Solve one 6 × 6 puzzle; say what the numbers mean and why you marked a square.   |
 | Sequence Memory             | Play one game to a mistake; say how you knew when to watch and when to tap.      |
 | Minesweeper                 | Clear one 9 × 9 board; put a flag, and say what a mine and a hint told you.      |
+| Chinese Checkers            | Play the short game to a result; say what the lines on the board showed you.      |
 
 ## Phone checks
 

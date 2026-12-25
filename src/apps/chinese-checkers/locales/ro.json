@@ -1,0 +1,90 @@
+{
+  "name": "Dame chinezești",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Dame chinezești online | Cu calculatorul, 2–6 jucători",
+  "summary": "Sari cu piesele prin stea: cu calculatorul, pe un singur telefon sau prin link.",
+  "description": "Joacă dame chinezești în 2, 3, 4 sau 6, cu calculatorul ori pe un singur telefon, sau trimite mutări unui prieten prin link. Joc scurt și sărituri lungi. Fără cont.",
+  "keywords": "dame chinezești, dame chinezești online, dame chinezești cu calculatorul, dame chinezești în 2, joc de dame chinezești",
+  "steps": [
+    "Alegeți câți jucați: doi față în față sau trei, patru ori șase în jurul stelei. Calculatorul poate ocupa orice loc liber.",
+    "Atinge una dintre piesele tale, apoi o gaură marcată. O piesă face un pas într-o gaură alăturată sau sare peste o piesă vecină în gaura liberă aflată imediat în spatele ei. Poate continua să sară în aceeași tură, în orice direcție.",
+    "Du toate piesele tale în colțul opus celui din care ai plecat. Câștigă primul jucător care umple acel colț."
+  ],
+  "example": "Piesa ta are lângă ea o altă piesă, iar în spatele acesteia este o gaură liberă, așa că poate sări. Dacă ajunge lângă o a treia piesă cu o gaură liberă în spate, poate sări din nou. Un șir de piese cu spații între ele funcționează ca o scară și poate purta o piesă prin toată steaua.",
+  "faqs": [
+    {
+      "q": "Pot sări peste propriile piese?",
+      "a": "Da, peste ale tale și peste ale celorlalți. Nu se capturează nimic: toate piesele rămân pe tablă."
+    },
+    {
+      "q": "Ce sunt săriturile lungi?",
+      "a": "Cu sărituri lungi, o piesă poate sări și peste o piesă aflată mai departe în linie dreaptă. Aterizează la aceeași distanță de partea cealaltă, iar toate celelalte găuri de pe traseu trebuie să fie libere. Jocurile sunt mai rapide, iar mutările mai greu de anticipat."
+    },
+    {
+      "q": "Ce este jocul scurt?",
+      "a": "Folosește o stea mai mică, cu 6 piese de fiecare jucător în loc de 10. Are cam jumătate din mutări, iar găurile sunt mai mari pe un telefon mic."
+    },
+    {
+      "q": "Ce se întâmplă dacă cineva lasă o piesă în colțul meu?",
+      "a": "Începând cu tura 31 (tura 21 în jocul scurt), câștigi și atunci când colțul tău țintă este plin și cel puțin o piesă din el este a ta. Astfel nimeni nu te poate bloca stând acasă."
+    },
+    {
+      "q": "Cum joc cu un prieten prin link?",
+      "a": "Alege doi jucători și „Prin link”. Fă mutarea, apasă „Trimite mutarea” și distribuie linkul. Prietenul îl deschide, mută și îți trimite înapoi un link nou. Mutările circulă în link, deci nu aveți nevoie de conturi sau să fiți online în același timp."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile de victorii din jocurile în doi contra calculatorului, în acest browser. Dacă părăsești un joc în doi neterminat după cinci sau mai multe mutări proprii, seria actuală se încheie."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "turn": "Tură",
+    "winner": "Câștigă:",
+    "draw": "Egalitate.",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "gameName": "Dame chinezești",
+    "boardLabel": "Tablă de dame chinezești",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "byLink": "Prin link",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "undo": "Anulează",
+    "you": "Tu",
+    "friend": "Prieten",
+    "sendMove": "Trimite mutarea",
+    "waiting": "Trimite mutarea, apoi așteaptă linkul prietenului.",
+    "streak": "Victorii la rând",
+    "best": "Record",
+    "players": "Jucători",
+    "people": "Persoane pe acest telefon",
+    "red": "Roșu",
+    "blue": "Albastru",
+    "yellow": "Galben",
+    "green": "Verde",
+    "purple": "Mov",
+    "white": "Alb",
+    "rules": "Reguli",
+    "standard": "10 piese",
+    "quick": "Joc scurt, 6 piese",
+    "leap": "10 piese, sărituri lungi",
+    "hopHint": "Fă un pas sau sari peste piese",
+    "leapHint": "Fă un pas sau sari peste o piesă de la orice distanță"
+  }
+}

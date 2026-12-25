@@ -75,6 +75,7 @@ for (const mode of ['stdio', 'http'])
         'minesweeper',
         'mobile-aim-trainer',
         'perfect-circle',
+        'chinese-checkers',
       ],
     );
     const played = await client.callTool({
@@ -671,6 +672,49 @@ for (const mode of ['stdio', 'http'])
       { points: Array.from({ length: 4_097 }, () => ({ x: 0.5, y: 0.5 })) },
     ]) {
       assert.equal((await circle(bad)).isError, true, JSON.stringify(bad));
+    }
+    const star = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'chinese-checkers', arguments: args });
+    const starExample = JSON.parse(textContent(await star(examples['chinese-checkers'])));
+    assert.deepEqual([starExample.status, starExample.turn, starExample.moves], ['playing', 1, 2]);
+    assert.equal(starExample.owners.length, 121);
+    assert.ok(
+      starExample.legalMoves.some((move: object) => isDeepStrictEqual(move, starExample.suggestion)),
+    );
+    const starOpening = JSON.parse(textContent(await star({})));
+    assert.equal(starOpening.legalMoves.length, 14);
+    assert.deepEqual(starOpening.players[0].goal, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    assert.equal('suggestion' in starOpening, false);
+    // A whole short game, each move as first hole × 128 + last hole.
+    const starGame = [
+      8637, 268, 9268, 662, 9003, 158, 8740, 2853, 7836, 4781, 6661, 3877, 3604, 1565, 4629, 1, 2570,
+      170, 5548, 531, 5633, 4780, 9151, 438, 8126, 5703, 8895, 5813, 8110, 6984, 5926, 2459, 7967, 3490,
+      1284, 4403, 2710, 5419, 3970, 5564, 640, 6589, 4895, 6847, 3980, 7875, 2821, 7750, 643, 8133, 1541,
+    ].map((move) => ({ from: Math.floor(move / 128), to: move % 128 }));
+    const starEnd = JSON.parse(textContent(await star({ rule: 'quick', moves: starGame })));
+    assert.deepEqual([starEnd.status, starEnd.winner, starEnd.turn], ['won', 1, null]);
+    assert.equal(starEnd.players[0].marblesHome, 6);
+    assert.deepEqual(starEnd.legalMoves, []);
+    const sixAtTable = JSON.parse(
+      textContent(await star({ action: 'suggest', rule: 'leap', players: 6 })),
+    );
+    assert.equal(sixAtTable.players.length, 6);
+    assert.equal(sixAtTable.owners.replaceAll('0', '').length, 60);
+    for (const bad of [
+      { moves: [{ from: 115, to: 60 }] },
+      { moves: [{ from: 3, to: 16 }] },
+      { moves: [{ from: 115 }] },
+      { moves: [{ from: 115, to: 121 }] },
+      { rule: 'quick', moves: [{ from: 115, to: 102 }] },
+      { rule: 'quick', moves: [...starGame, { from: 0, to: 1 }] },
+      { action: 'suggest', rule: 'quick', moves: starGame },
+      { moves: Array.from({ length: 1_201 }, () => ({ from: 0, to: 1 })) },
+      { players: 5 },
+      { level: 'hard' },
+      { rule: 'halma' },
+      { seed: -1 },
+    ]) {
+      assert.equal((await star(bad)).isError, true, JSON.stringify(bad).slice(0, 200));
     }
     const backgammon = async (args: Record<string, unknown>) =>
       client.callTool({ name: 'backgammon', arguments: args });

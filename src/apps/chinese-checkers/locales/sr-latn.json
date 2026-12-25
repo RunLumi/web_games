@@ -1,0 +1,90 @@
+{
+  "name": "Kineske dame",
+  "categoryName": "Igre za dvoje",
+  "title": "Kineske dame online | Protiv računara ili za 2–6 igrača",
+  "summary": "Preskači figurama preko zvezde: protiv računara, na jednom telefonu ili preko linka.",
+  "description": "Kineske dame za 2, 3, 4 ili 6 igrača: protiv računara, na jednom telefonu ili šalji poteze drugaru preko linkova. Ima i kratka partija i dugi skokovi. Bez naloga.",
+  "keywords": "kineske dame, kineske dame online, kineske dame za dva igrača, kineske dame protiv računara, halma online",
+  "steps": [
+    "Izaberi koliko vas igra: dvoje jedno protiv drugog ili troje, četvoro ili šestoro oko zvezde. Računar može da zauzme svako slobodno mesto.",
+    "Dodirni svoju figuru, pa označenu rupu. Figura pravi korak na susednu rupu ili preskače susednu figuru u praznu rupu odmah iza nje. U istom potezu može da nastavi da skače, u bilo kom smeru.",
+    "Prebaci sve svoje figure u ugao naspram svog. Pobeđuje prvi igrač koji popuni taj ugao."
+  ],
+  "example": "Pored tvoje figure stoji druga, a rupa iza nje je prazna, pa možeš da skočiš. Ako posle skoka pored tebe bude treća figura s praznom rupom iza, možeš ponovo da skočiš. Niz figura s razmacima radi kao merdevine i može da prenese figuru preko cele zvezde.",
+  "faqs": [
+    {
+      "q": "Mogu li da preskačem svoje figure?",
+      "a": "Da, i svoje i tuđe. Ništa se ne uzima: sve figure ostaju na tabli."
+    },
+    {
+      "q": "Šta su dugi skokovi?",
+      "a": "Uz duge skokove figura može da preskoči i figuru koja je dalje u pravoj liniji. Doskače isto toliko iza nje, a sve ostale rupe na putu moraju biti prazne. Partije su brže, a poteze je teže predvideti."
+    },
+    {
+      "q": "Šta je kratka partija?",
+      "a": "Igra se na manjoj zvezdi, sa po 6 figura umesto 10. Traje otprilike upola manje poteza, a rupe su veće na malom telefonu."
+    },
+    {
+      "q": "Šta ako neko ostavi figuru u mom uglu?",
+      "a": "Od 31. poteza (u kratkoj partiji od 21.) pobeđuješ i kada je tvoj ciljni ugao pun, a bar jedna figura u njemu je tvoja. Zato niko ne može da te blokira tako što ostane kod kuće."
+    },
+    {
+      "q": "Kako da igram sa drugarom preko linka?",
+      "a": "Izaberi dva igrača i „Preko linka“. Odigraj potez, dodirni „Pošalji potez“ i podeli link. Drugar ga otvori, odigra i vrati ti novi link. Potezi putuju unutar linka, pa vam ne trebaju nalozi niti da budete na mreži u isto vreme."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo tvoja podešavanja i nizove pobeda u igrama udvoje protiv računara, u ovom pregledaču. Ako napustiš nezavršenu igru udvoje posle pet ili više svojih poteza, trenutni niz pobeda se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobeđuje:",
+    "draw": "Nerešeno.",
+    "newGame": "Nova igra",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "gameName": "Kineske dame",
+    "boardLabel": "Tabla za kineske dame",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan telefon",
+    "byLink": "Preko linka",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "undo": "Opozovi",
+    "you": "Ti",
+    "friend": "Drugar",
+    "sendMove": "Pošalji potez",
+    "waiting": "Pošalji ovaj potez, pa sačekaj drugarov link.",
+    "streak": "Niz pobeda",
+    "best": "Rekord",
+    "players": "Igrači",
+    "people": "Ljudi na ovom telefonu",
+    "red": "Crveni",
+    "blue": "Plavi",
+    "yellow": "Žuti",
+    "green": "Zeleni",
+    "purple": "Ljubičasti",
+    "white": "Beli",
+    "rules": "Pravila",
+    "standard": "10 figura",
+    "quick": "Kratka partija, 6 figura",
+    "leap": "10 figura, dugi skokovi",
+    "hopHint": "Napravi korak ili preskači figure",
+    "leapHint": "Napravi korak ili preskoči figuru na bilo kojoj udaljenosti"
+  }
+}

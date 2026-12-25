@@ -1,0 +1,90 @@
+{
+  "name": "Chinese Checkers",
+  "categoryName": "Two-player games",
+  "title": "Chinese Checkers Online | vs Computer or 2–6 Players",
+  "summary": "Hop your marbles across the star: the computer, one phone or by link.",
+  "description": "Play Chinese checkers with 2, 3, 4 or 6 players against the computer or on one phone, or send moves to a friend as links. Short games and long hops too. No account.",
+  "keywords": "chinese checkers, chinese checkers online, chinese checkers 2 player, chinese checkers vs computer, halma online",
+  "steps": [
+    "Choose how many play: two against each other, or three, four or six around the star. The computer can take any free place.",
+    "Tap one of your marbles, then a marked hole. A marble moves one step to a hole beside it, or hops over a marble next to it into the empty hole right behind. It can keep hopping in the same turn, in any direction.",
+    "Bring all your marbles to the corner opposite your own. The first player to fill that corner wins."
+  ],
+  "example": "Your marble has another marble beside it and an empty hole behind that one, so it can hop. If it lands beside a third marble with an empty hole behind, it can hop again. A row of marbles with gaps between them works like a ladder and can carry a marble across the whole star.",
+  "faqs": [
+    {
+      "q": "Can I hop over my own marbles?",
+      "a": "Yes, over your own and everyone else's. Nothing is captured: every marble stays on the board."
+    },
+    {
+      "q": "What are long hops?",
+      "a": "With long hops, a marble can also hop over a marble farther away in a straight line. It lands just as far behind that marble, and all other holes on the way must be empty. Games are faster and moves are harder to foresee."
+    },
+    {
+      "q": "What is the short game?",
+      "a": "It uses a smaller star with 6 marbles each instead of 10. It takes about half as many moves, and the holes are larger on a small phone."
+    },
+    {
+      "q": "What if someone leaves a marble in my corner?",
+      "a": "From turn 31 on (turn 21 in the short game), you also win when your goal corner is full and at least one marble in it is yours. So nobody can block you by staying at home."
+    },
+    {
+      "q": "How do I play a friend by link?",
+      "a": "Choose two players and By link. Make your move, tap Send move and share the link. Your friend opens it, plays and sends a new link back. The moves travel inside the link, so you do not need accounts or to be online at the same time."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks in games for two against the computer, in this browser. Leaving an unfinished game for two after five or more of your own moves ends the current streak."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "turn": "Turn",
+    "winner": "Wins:",
+    "draw": "The game is a tie.",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "gameName": "Chinese Checkers",
+    "boardLabel": "Chinese checkers board",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "byLink": "By link",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "undo": "Undo",
+    "you": "You",
+    "friend": "Friend",
+    "sendMove": "Send move",
+    "waiting": "Send this move, then wait for your friend's link.",
+    "streak": "Win streak",
+    "best": "Best",
+    "players": "Players",
+    "people": "People on this phone",
+    "red": "Red",
+    "blue": "Blue",
+    "yellow": "Yellow",
+    "green": "Green",
+    "purple": "Purple",
+    "white": "White",
+    "rules": "Rules",
+    "standard": "10 marbles",
+    "quick": "Short game, 6 marbles",
+    "leap": "10 marbles, long hops",
+    "hopHint": "Take one step, or hop over marbles",
+    "leapHint": "Take one step, or hop over a marble at any distance"
+  }
+}

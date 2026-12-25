@@ -80,6 +80,8 @@ type TurnGameProps<R extends string, G extends Turns<R>> = Pick<AppProps, 'lang'
   boardNews: (view: BoardView<G>) => string;
   /** One more visible sentence for the player who is to move. */
   hint?: (game: G) => ReactNode;
+  /** Keep the hint's space while it is not shown, so the board stays put with any font. */
+  keepsHintSpace?: boolean;
   /** Extra fields for `render_game_to_text`. */
   describe: (game: G) => Record<string, unknown>;
   /** What two people on one phone are called. X and O unless the game has other names. */
@@ -88,6 +90,8 @@ type TurnGameProps<R extends string, G extends Turns<R>> = Pick<AppProps, 'lang'
   sideMark?: (side: Side, className: string, rule: R) => ReactNode;
   /** False when a touch plays at once, so there is no aimed square to confirm. */
   hasPlaceButton?: boolean;
+  /** A choice above all others, such as the number of players. It locks while a round is under way. */
+  firstChoice?: (isLocked: boolean) => ReactNode;
   children: (view: BoardView<G>) => ReactNode;
 };
 
@@ -123,10 +127,12 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   prefix,
   boardNews,
   hint,
+  keepsHintSpace = false,
   describe,
   sideName = markOf,
   sideMark = drawXoMark,
   hasPlaceButton = true,
+  firstChoice,
   children,
 }: TurnGameProps<R, G>) {
   const newMatch = (mode: Mode, rule: R, mySide: Side = 1): Match<G> => ({
@@ -382,7 +388,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
     onAim: setAim,
     onPlay: play,
   };
-  const hintNow = isMyTurn && hint?.(game);
+  const hintNow = (isMyTurn || keepsHintSpace) && hint?.(game);
 
   return (
     <section
@@ -390,6 +396,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
       className={`${prefix}-game${fullScreen.fallback ? ' game-fullscreen-fallback' : ''}`}
       aria-label={ui.boardLabel}
     >
+      {firstChoice?.(isUnderway)}
       <fieldset className={`${prefix}-choice`} disabled={isUnderway} data-early-tap="ignore">
         <legend className="sr-only">{ui.opponent}</legend>
         {modes.map((id) => (
@@ -408,7 +415,11 @@ export function TurnGame<R extends string, G extends Turns<R>>({
         {game.status !== 'draw' &&
           sideMark(playing ? turn : engine.winnerOf(game), `${prefix}-mark`, game.rule)}
         <span>{statusText()}</span>
-        {hintNow && <span className={`${prefix}-hint`}>{hintNow}</span>}
+        {hintNow && (
+          <span className={`${prefix}-hint`} style={isMyTurn ? undefined : { visibility: 'hidden' }}>
+            {hintNow}
+          </span>
+        )}
         <span className="sr-only">{boardNews(view)}</span>
       </p>
 

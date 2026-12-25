@@ -24,6 +24,7 @@ const lifecycle = {
     G216: 'mental-math-sprint',
     G219: 'schulte-table',
     G294: 'backgammon',
+    G297: 'chinese-checkers',
     G479: 'hex-path-blocker',
     G482: 'word-group-maker',
   },

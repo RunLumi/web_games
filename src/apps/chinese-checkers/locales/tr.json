@@ -1,0 +1,90 @@
+{
+  "name": "Çin Daması",
+  "categoryName": "İki kişilik oyunlar",
+  "title": "Çin Daması Online | Bilgisayara Karşı veya 2–6 Oyuncu",
+  "summary": "Taşlarını yıldızın öbür ucuna zıplat: bilgisayara karşı, tek telefon veya bağlantı.",
+  "description": "Çin Daması'nı 2, 3, 4 veya 6 oyuncuyla, bilgisayara karşı ya da tek telefonda oyna; arkadaşına hamleleri bağlantıyla gönder. Kısa oyun ve uzun atlama da var. Hesap gerekmez.",
+  "keywords": "çin daması, çin daması oyna, online çin daması, 2 kişilik çin daması, bilgisayara karşı çin daması, halma",
+  "steps": [
+    "Kaç kişi oynayacağını seç: karşılıklı iki kişi ya da yıldızın çevresinde üç, dört veya altı kişi. Bilgisayar boş olan herhangi bir yeri alabilir.",
+    "Taşlarından birine, sonra işaretli bir deliğe dokun. Taş yanındaki deliğe bir adım ilerler ya da yanındaki taşın üzerinden hemen arkasındaki boş deliğe atlar. Aynı sırada, istediği yöne atlamaya devam edebilir.",
+    "Tüm taşlarını kendi köşenin karşısındaki köşeye götür. O köşeyi ilk dolduran oyuncu kazanır."
+  ],
+  "example": "Taşının yanında başka bir taş, onun arkasında da boş bir delik varsa taşın atlayabilir. Arkasında boş delik olan üçüncü bir taşın yanına konarsa yeniden atlayabilir. Aralarında boşluklar olan bir taş dizisi merdiven gibi işler ve bir taşı yıldızın bir ucundan öbür ucuna taşıyabilir.",
+  "faqs": [
+    {
+      "q": "Kendi taşlarımın üzerinden atlayabilir miyim?",
+      "a": "Evet, kendi taşlarının da başkalarının taşlarının da üzerinden. Hiçbir taş alınmaz: hepsi tahtada kalır."
+    },
+    {
+      "q": "Uzun atlama nedir?",
+      "a": "Uzun atlamada bir taş, düz bir çizgide daha uzaktaki bir taşın üzerinden de atlayabilir. O taşın arkasında aynı uzaklığa konar ve yol üzerindeki diğer tüm delikler boş olmalıdır. Oyunlar daha hızlı geçer ve hamleleri kestirmek zorlaşır."
+    },
+    {
+      "q": "Kısa oyun nedir?",
+      "a": "Daha küçük bir yıldızda, oyuncu başına 10 yerine 6 taşla oynanır. Hamle sayısı yaklaşık yarıya iner ve küçük telefonlarda delikler daha büyük olur."
+    },
+    {
+      "q": "Biri köşemde taş bırakırsa ne olur?",
+      "a": "31. sıradan itibaren (kısa oyunda 21. sıradan), hedef köşen doluysa ve içindeki taşlardan en az biri seninse de kazanırsın. Böylece kimse evinde kalarak seni engelleyemez."
+    },
+    {
+      "q": "Arkadaşımla bağlantıyla nasıl oynarım?",
+      "a": "İki oyuncu ve Bağlantıyla seçeneğini seç. Hamleni yap, Hamleyi gönder düğmesine dokun ve bağlantıyı paylaş. Arkadaşın bağlantıyı açar, oynar ve sana yeni bir bağlantı yollar. Hamleler bağlantının içinde taşınır; hesap açmanız veya aynı anda çevrimiçi olmanız gerekmez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yalnızca ayarlarını ve bilgisayara karşı iki kişilik oyunlardaki galibiyet serilerini, bu tarayıcıda. Kendi beş veya daha fazla hamlenden sonra bitmemiş iki kişilik bir oyundan ayrılmak, mevcut galibiyet serisini sona erdirir."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "turn": "Sıra",
+    "winner": "Kazanan:",
+    "draw": "Berabere.",
+    "newGame": "Yeni oyun",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Çin Daması",
+    "boardLabel": "Çin Daması tahtası",
+    "opponent": "Rakip",
+    "computer": "Bilgisayar",
+    "onePhone": "Tek telefon",
+    "byLink": "Bağlantıyla",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "undo": "Geri al",
+    "you": "Sen",
+    "friend": "Arkadaş",
+    "sendMove": "Hamleyi gönder",
+    "waiting": "Bu hamleyi gönder, sonra arkadaşının bağlantısını bekle.",
+    "streak": "Galibiyet serisi",
+    "best": "En iyi",
+    "players": "Oyuncu sayısı",
+    "people": "Bu telefondaki kişi",
+    "red": "Kırmızı",
+    "blue": "Mavi",
+    "yellow": "Sarı",
+    "green": "Yeşil",
+    "purple": "Mor",
+    "white": "Beyaz",
+    "rules": "Kurallar",
+    "standard": "10 taş",
+    "quick": "Kısa oyun, 6 taş",
+    "leap": "10 taş, uzun atlama",
+    "hopHint": "Bir adım at veya taşların üzerinden atla",
+    "leapHint": "Bir adım at ya da herhangi bir uzaklıktaki bir taşın üzerinden atla"
+  }
+}

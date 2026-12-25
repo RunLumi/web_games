@@ -1,0 +1,90 @@
+{
+  "name": "Damas chinesas",
+  "categoryName": "Xogos para dous",
+  "title": "Damas chinesas en liña | Contra o ordenador, 2–6 xogadores",
+  "summary": "Salta coas túas pezas pola estrela: co ordenador, nun móbil ou por ligazón.",
+  "description": "Xoga ás damas chinesas con 2, 3, 4 ou 6 xogadores contra o ordenador ou nun só móbil, ou envía xogadas a un amigo por ligazón. Partida curta e saltos longos. Sen conta.",
+  "keywords": "damas chinesas, damas chinesas en liña, damas chinesas contra o ordenador, damas chinesas para dous, xogo das damas chinesas",
+  "steps": [
+    "Escollede cantos xogan: dous fronte a fronte, ou tres, catro ou seis arredor da estrela. O ordenador pode ocupar calquera sitio libre.",
+    "Toca unha das túas pezas e despois un burato marcado. A peza avanza un paso ata un burato do lado, ou salta por riba dunha peza veciña ao burato baleiro que hai xusto detrás. Pode seguir saltando na mesma quenda, en calquera dirección.",
+    "Leva todas as túas pezas á punta oposta á túa. Gaña o primeiro xogador que encha esa punta."
+  ],
+  "example": "A túa peza ten outra ao lado e un burato baleiro detrás desta, así que pode saltar. Se cae xunto a unha terceira peza cun burato baleiro detrás, pode saltar outra vez. Unha ringleira de pezas con ocos entre elas funciona como unha escaleira e pode levar unha peza dun lado ao outro da estrela.",
+  "faqs": [
+    {
+      "q": "Podo saltar por riba das miñas propias pezas?",
+      "a": "Si, por riba das túas e das de calquera. Non se come nada: todas as pezas seguen no taboleiro."
+    },
+    {
+      "q": "Que son os saltos longos?",
+      "a": "Cos saltos longos, unha peza tamén pode saltar por riba doutra que estea máis lonxe en liña recta. Cae á mesma distancia do outro lado, e todos os demais buratos do camiño deben estar baleiros. As partidas son máis rápidas e as xogadas, máis difíciles de prever."
+    },
+    {
+      "q": "Que é a partida curta?",
+      "a": "Usa unha estrela máis pequena, con 6 pezas cada un en vez de 10. Leva arredor da metade de xogadas e os buratos vense máis grandes nun móbil pequeno."
+    },
+    {
+      "q": "E se alguén deixa unha peza na miña punta?",
+      "a": "A partir da quenda 31 (quenda 21 na partida curta), tamén gañas cando a túa punta de destino está chea e polo menos unha das pezas que hai nela é túa. Así ninguén pode bloquearte quedando na casa."
+    },
+    {
+      "q": "Como xogo cun amigo por ligazón?",
+      "a": "Escolle dous xogadores e Por ligazón. Fai a túa xogada, toca Enviar xogada e comparte a ligazón. O teu amigo ábrea, xoga e mándache unha ligazón nova. As xogadas viaxan dentro da ligazón, así que non precisades contas nin estar conectados ao mesmo tempo."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Só os teus axustes e as túas series de vitorias nas partidas de dous contra o ordenador, neste navegador. Abandonar unha partida de dous sen rematar despois de facer cinco ou máis xogadas túas pon fin á serie actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "processedLocally": "A partida queda neste dispositivo.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "turn": "Quenda",
+    "winner": "Gaña:",
+    "draw": "Empate.",
+    "newGame": "Nova partida",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Damas chinesas",
+    "boardLabel": "Taboleiro das damas chinesas",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móbil",
+    "byLink": "Por ligazón",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Desfacer",
+    "you": "Ti",
+    "friend": "Amigo",
+    "sendMove": "Enviar xogada",
+    "waiting": "Envía esta xogada e agarda a ligazón do teu amigo.",
+    "streak": "Vitorias seguidas",
+    "best": "Marca",
+    "players": "Xogadores",
+    "people": "Persoas neste móbil",
+    "red": "Vermello",
+    "blue": "Azul",
+    "yellow": "Amarelo",
+    "green": "Verde",
+    "purple": "Morado",
+    "white": "Branco",
+    "rules": "Regras",
+    "standard": "10 pezas",
+    "quick": "Partida curta, 6 pezas",
+    "leap": "10 pezas, saltos longos",
+    "hopHint": "Avanza un paso ou salta por riba de pezas",
+    "leapHint": "Avanza un paso ou salta unha peza a calquera distancia"
+  }
+}

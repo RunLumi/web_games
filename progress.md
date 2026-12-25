@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-25 — Chinese Checkers, game twenty-two
+
+- Added G297 for two, three, four or six players: against the computer at three levels, around one phone with the computer in any free place, or turn by turn through a link for two. Three rule sets: 10 marbles, a short game with 6, and long hops.
+- A marble left in someone's goal cannot block the win for ever: after 30 turns each (20 in the short game) a full corner with at least one own marble wins.
+- Gave it the Violet Star design: each player has a color and a sign, and a line shows the way of every hop.
+- Added machine-draft copy for all 122 locale routes and the `chinese-checkers` MCP tool.
+- Open: native review, five real-phone playtests, Safari and Firefox.
+
 ## 2026-12-24 — Perfect Circle, game twenty-one
 
 - Added G207 as a five-stroke precision challenge with mouse, touch and keyboard drawing, geometric scoring for radial consistency, closure and full-circle coverage, fullscreen play, a local best and result-only sharing.

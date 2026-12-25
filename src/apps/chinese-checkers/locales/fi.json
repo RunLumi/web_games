@@ -1,0 +1,90 @@
+{
+  "name": "Kiinanshakki",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Kiinanshakki netissä | Konetta vastaan tai 2–6 pelaajaa",
+  "summary": "Hypi kuulillasi tähden yli: konetta vastaan, yhdellä puhelimella tai linkillä.",
+  "description": "Pelaa kiinanshakkia 2, 3, 4 tai 6 pelaajalla konetta vastaan tai yhdellä puhelimella, tai lähetä siirrot kaverille linkkeinä. Myös lyhyt peli ja pitkät hypyt. Ei tiliä.",
+  "keywords": "kiinanshakki, kiinanshakki netissä, kiinanshakki kaksinpeli, kiinanshakki tietokonetta vastaan, halma netissä",
+  "steps": [
+    "Valitse pelaajamäärä: kaksi vastakkain tai kolme, neljä tai kuusi tähden ympärillä. Tietokone voi ottaa minkä tahansa vapaan paikan.",
+    "Napauta yhtä kuulistasi ja sitten merkittyä koloa. Kuula siirtyy yhden askeleen viereiseen koloon tai hyppää viereisen kuulan yli heti sen takana olevaan tyhjään koloon. Se voi jatkaa hyppimistä samalla vuorolla mihin suuntaan tahansa.",
+    "Vie kaikki kuulasi omaa kulmaasi vastapäätä olevaan kulmaan. Se, joka täyttää kulman ensimmäisenä, voittaa."
+  ],
+  "example": "Kuulasi vieressä on toinen kuula ja sen takana tyhjä kolo, joten se voi hypätä. Jos se laskeutuu kolmannen kuulan viereen, jonka takana on tyhjä kolo, se voi hypätä uudelleen. Kuularivi, jossa on välejä, toimii kuin tikkaat ja voi viedä kuulan koko tähden poikki.",
+  "faqs": [
+    {
+      "q": "Saanko hypätä omien kuulieni yli?",
+      "a": "Saat, sekä omien että kaikkien muiden. Mitään ei syödä: jokainen kuula pysyy laudalla."
+    },
+    {
+      "q": "Mitä pitkät hypyt ovat?",
+      "a": "Pitkien hyppyjen säännöllä kuula voi hypätä myös kauempana suorassa linjassa olevan kuulan yli. Se laskeutuu yhtä kauas kuulan taakse, ja kaikkien muiden matkan kolojen täytyy olla tyhjiä. Pelit ovat nopeampia ja siirtoja on vaikeampi ennakoida."
+    },
+    {
+      "q": "Mikä on lyhyt peli?",
+      "a": "Siinä tähti on pienempi ja kullakin on 6 kuulaa 10 sijaan. Siirtoja tarvitaan noin puolet vähemmän, ja kolot ovat pienellä puhelimella isompia."
+    },
+    {
+      "q": "Entä jos joku jättää kuulan minun kulmaani?",
+      "a": "Vuorosta 31 alkaen (lyhyessä pelissä vuorosta 21) voitat myös silloin, kun maalikulmasi on täynnä ja ainakin yksi sen kuulista on sinun. Kukaan ei siis voi estää sinua jäämällä kotiin."
+    },
+    {
+      "q": "Miten pelaan kaverin kanssa linkillä?",
+      "a": "Valitse kaksi pelaajaa ja ”Linkillä”. Tee siirtosi, napauta ”Lähetä siirto” ja jaa linkki. Kaverisi avaa sen, pelaa ja lähettää takaisin uuden linkin. Siirrot kulkevat linkin mukana, joten tilejä ei tarvita eikä teidän tarvitse olla verkossa samaan aikaan."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi kahden pelaajan peleissä tietokonetta vastaan, tähän selaimeen. Keskeneräisen kahden pelaajan pelin jättäminen sen jälkeen, kun olet tehnyt vähintään viisi omaa siirtoa, katkaisee nykyisen voittoputken."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "draw": "Tasapeli.",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Kiinanshakki",
+    "boardLabel": "Kiinanshakkilauta",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "byLink": "Linkillä",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "undo": "Kumoa",
+    "you": "Sinä",
+    "friend": "Kaveri",
+    "sendMove": "Lähetä siirto",
+    "waiting": "Lähetä tämä siirto ja odota sitten kaverisi linkkiä.",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "players": "Pelaajat",
+    "people": "Ihmisiä tällä puhelimella",
+    "red": "Punainen",
+    "blue": "Sininen",
+    "yellow": "Keltainen",
+    "green": "Vihreä",
+    "purple": "Violetti",
+    "white": "Valkoinen",
+    "rules": "Säännöt",
+    "standard": "10 kuulaa",
+    "quick": "Lyhyt peli, 6 kuulaa",
+    "leap": "10 kuulaa, pitkät hypyt",
+    "hopHint": "Siirry askel tai hyppää kuulien yli",
+    "leapHint": "Siirry askel tai hyppää kuulan yli miltä etäisyydeltä tahansa"
+  }
+}
