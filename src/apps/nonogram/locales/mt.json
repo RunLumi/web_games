@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Nonogram Online | Puzzles tal-istampi b’xejn, ġdid kuljum",
+  "summary": "Aqra n-numri, imla l-kaxxi u ikxef l-istampa. Qatt ma jkollok taqta’.",
+  "description": "Ilgħab nonogram b’xejn, bla ma taqta’: 5×5 sa 20×20, stampa ġdida kuljum, ħjiel li jispjega kull pass, u link biex tisfida ħabib.",
+  "keywords": "nonogram, nonogram online, puzzle tal-istampi, puzzle tal-loġika, griddler, hanjie, nonogram ta’ kuljum",
+  "steps": [
+    "In-numri ħdejn ringiela jew fuq kolonna huma t-tul tal-gruppi ta’ kaxxi mimlija, fl-ordni. Bejn żewġ gruppi hemm mill-inqas kaxxa vojta waħda.",
+    "Agħfas kaxxa biex timlieha, jew kaxkar biex timla bosta. Agħżel “Immarka X” għall-kaxxi li jibqgħu vojta. Bil-maws, ikklikkja bil-buttuna tal-lemin għal X.",
+    "Imla l-gruppi kollha. L-X huma għalik biss. Meta l-aħħar kaxxa tkun tajba, l-istampa tidher bil-kulur."
+  ],
+  "example": "Ringiela ta’ 5 kaxxi għandha n-numru 4. Il-grupp jinsab fuq il-kaxxi 1 sa 4 jew 2 sa 5, allura l-kaxxi 2, 3 u 4 huma mimlija fiż-żewġ każi.",
+  "faqs": [
+    {
+      "q": "Qatt ikolli naqta’?",
+      "a": "Le. Qabel tara puzzle, il-logħba ssolvih billi tħares lejn linja waħda kull darba. Jekk dan ma jkunx biżżejjed, l-istampa tinbidel sakemm ikun."
+    },
+    {
+      "q": "X’jgħidli l-ħjiel?",
+      "a": "Il-ħjiel jimmarka linja waħda, juri l-kaxxi li tista’ tkun ċert minnhom u jgħid għaliex. Erġa’ agħfas il-buttuna biex timlihom. Jekk marka tkun ħażina, il-ħjiel juri dik l-ewwel."
+    },
+    {
+      "q": "Kemm hemm puzzles?",
+      "a": "Ma jispiċċawx. F’15 × 15 u 20 × 20, kull stampa titpinġa ftit differenti kull darba. F’5 × 5 u 10 × 10, tara kull stampa darba qabel ma xi waħda terġa’ tiġi."
+    },
+    {
+      "q": "Kif nilgħab kontra ħabib?",
+      "a": "Lesti stampa u agħfas “Aqsam ir-riżultat”. Il-link jiftaħ l-istess puzzle bil-ħin tiegħek x’jingħeleb. Ma jurix l-istampa."
+    },
+    {
+      "q": "X’inhu l-puzzle ta’ kuljum?",
+      "a": "Stampa waħda li hija l-istess għal kulħadd u tinbidel f’nofsillejl: 10 × 10 mit-Tnejn sal-Ġimgħa u 15 × 15 fi tmiem il-ġimgħa."
+    },
+    {
+      "q": "X’taħżen il-logħba?",
+      "a": "Il-puzzles mhux lesti, l-aħjar ħinijiet tiegħek bla ħjiel, il-jiem wara xulxin u l-aħħar daqs, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Puzzle ġdid",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "size": "Daqs",
+    "friend": "Ħabib",
+    "newBest": "Rekord ġdid!",
+    "undo": "Annulla",
+    "processedLocally": "Il-progress tiegħek jibqa’ fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "daily": "Puzzle tal-jum",
+    "solved": "Solvut!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "fillIn": "Agħmilha",
+    "dayStreak": "Jiem wara xulxin",
+    "nextDaily": "Il-puzzle ta’ kuljum li jmiss jasal f’nofsillejl.",
+    "empty": "vojta",
+    "row": "Ringiela",
+    "column": "Kolonna",
+    "whyWrong": "Din il-marka hija żbaljata.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "X’tagħmel l-għafsa",
+    "fill": "Imla",
+    "cross": "Immarka X",
+    "filled": "mimlija",
+    "crossed": "immarkata b’X",
+    "tapHint": "Agħfas kaxxa, jew kaxkar biex timmarka bosta.",
+    "whyRest": "Il-kaxxi li fadal huma eżatt kemm trid il-linja. Imlihom kollha.",
+    "whyFit": "In-numri u l-ispazji ta’ bejniethom jimlew il-linja eżatt.",
+    "whySlide": "Żerżaq il-gruppi fejn trid: dawn il-kaxxi dejjem mimlija.",
+    "whyAgree": "Kull mod kif jidħlu n-numri f’din il-linja jaqbel hawn."
+  }
+}

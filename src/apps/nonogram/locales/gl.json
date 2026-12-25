@@ -1,0 +1,86 @@
+{
+  "name": "Nonograma",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Nonograma en liña | Xogo de lóxica de balde, novo cada día",
+  "summary": "Le os números, enche os cadros e descobre o debuxo. Sen adiviñar nunca.",
+  "description": "Nonogramas de balde sen adiviñar: de 5×5 a 20×20, un debuxo novo cada día, pistas que explican cada paso e unha ligazón para competir cun amigo.",
+  "keywords": "nonograma, nonograma en liña, nonogramas de balde, encrucillado xaponés, xogo de lóxica con debuxos, griddler, hanjie",
+  "steps": [
+    "Os números á beira dunha fila ou enriba dunha columna son, en orde, as lonxitudes dos seus grupos de cadros cheos. Entre dous grupos hai polo menos un cadro baleiro.",
+    "Toca un cadro para enchelo ou arrastra para encher varios. Escolle «Cruz» para os cadros que quedan baleiros. Co rato, o botón dereito pon unha cruz.",
+    "Enche todos os grupos. As cruces son só para ti. Cando o último cadro está ben, o debuxo aparece en cor."
+  ],
+  "example": "Unha fila de 5 cadros ten o número 4. O grupo ocupa os cadros 1 a 4 ou 2 a 5, así que os cadros 2, 3 e 4 van cheos nos dous casos.",
+  "faqs": [
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Antes de amosarche un taboleiro, o xogo resólveo mirando unha soa liña de cada vez. Se iso non chega, o debuxo cámbiase ata que chegue."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Unha pista marca unha liña, amosa os cadros seguros e explica por que. Preme outra vez o botón para enchelos. Se hai unha marca errada, a pista amósaa primeiro."
+    },
+    {
+      "q": "Cantos taboleiros hai?",
+      "a": "Non se esgotan. En 15 × 15 e 20 × 20, cada debuxo trázase un pouco distinto cada vez. En 5 × 5 e 10 × 10, ves todos os debuxos unha vez antes de que volva algún."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Remata un debuxo e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co teu tempo para superar. Non amosa o debuxo."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un debuxo igual para todos que cambia á medianoite: 10 × 10 de luns a venres e 15 × 15 na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Os taboleiros sen rematar, os mellores tempos sen pistas, os días seguidos e o último tamaño, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "undo": "Desfacer",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "empty": "baleiro",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Esta marca está mal.",
+    "gameName": "Nonograma",
+    "boardLabel": "Nonograma",
+    "tool": "Que fai un toque",
+    "fill": "Encher",
+    "cross": "Cruz",
+    "filled": "cheo",
+    "crossed": "marcado con cruz",
+    "tapHint": "Toca un cadro ou arrastra para marcar varios.",
+    "whyRest": "Só quedan os cadros que faltan: éncheos todos.",
+    "whyFit": "Os números e os ocos entre eles ocupan a liña xusta.",
+    "whySlide": "Move os grupos como queiras: estes cadros van sempre cheos.",
+    "whyAgree": "Todas as formas de encaixar os números coinciden aquí."
+  }
+}

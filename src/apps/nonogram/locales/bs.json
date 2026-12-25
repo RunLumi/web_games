@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Nonogram online – japanske križaljke, nova slika svaki dan",
+  "summary": "Čitaj brojeve, oboji polja i otkrij sliku. Nikad ne moraš pogađati.",
+  "description": "Nonogrami besplatno i bez pogađanja: od 5×5 do 20×20, nova slika svaki dan, savjeti koji objašnjavaju svaki korak i link za duel s prijateljem.",
+  "keywords": "nonogram, nonogram online, japanske križaljke, japanske ukrštenice, slikovna mozgalica, dnevni nonogram",
+  "steps": [
+    "Brojevi pored reda i iznad kolone su dužine grupa obojenih polja, redom. Između dvije grupe nalazi se barem jedno prazno polje.",
+    "Dodirni polje da ga obojiš ili prevuci preko više njih. Izaberi „Križić“ za polja koja ostaju prazna. Mišem križić stavljaš desnim klikom.",
+    "Oboji sve grupe. Križići su samo za tebe. Kada je i posljednje polje tačno, slika se pojavi u boji."
+  ],
+  "example": "Pored reda od 5 polja piše 4. Grupa je na poljima od 1 do 4 ili od 2 do 5, pa su polja 2, 3 i 4 obojena u oba slučaja.",
+  "faqs": [
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš mozgalicu, igra je riješi gledajući jednu po jednu liniju. Ako to nije dovoljno, slika se mijenja dok ne bude."
+    },
+    {
+      "q": "Šta govore savjeti?",
+      "a": "Savjet označi jednu liniju, pokaže polja u koja možeš biti siguran i kaže zašto. Pritisni dugme ponovo da ih popuniš. Ako je neka oznaka pogrešna, savjet prvo pokaže nju."
+    },
+    {
+      "q": "Koliko ima mozgalica?",
+      "a": "Ne mogu se potrošiti. Na 15 × 15 i 20 × 20 svaka je slika svaki put nacrtana malo drugačije. Na 5 × 5 i 10 × 10 vidjet ćeš svaku sliku jednom prije nego što se neka vrati."
+    },
+    {
+      "q": "Kako da igram protiv prijatelja?",
+      "a": "Završi sliku i pritisni „Podijeli rezultat“. Link otvara istu mozgalicu s tvojim vremenom koje treba nadmašiti. Sliku ne pokazuje."
+    },
+    {
+      "q": "Šta je dnevna mozgalica?",
+      "a": "Jedna slika, ista za sve, koja se mijenja u ponoć: 10 × 10 od ponedjeljka do petka i 15 × 15 vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Nezavršene mozgalice, najbolja vremena bez savjeta, broj dana zaredom i zadnju veličinu, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova mozgalica",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "you": "Vi",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Vrati",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš link.",
+    "daily": "Dnevna mozgalica",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna mozgalica stiže u ponoć.",
+    "empty": "prazno",
+    "row": "Red",
+    "column": "Kolona",
+    "whyWrong": "Ova oznaka je pogrešna.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Šta radi dodir",
+    "fill": "Oboji",
+    "cross": "Križić",
+    "filled": "obojeno",
+    "crossed": "prekriženo",
+    "tapHint": "Dodirni polje ili prevuci preko više njih.",
+    "whyRest": "Ostalo je tačno onoliko polja koliko linija treba: oboji sva.",
+    "whyFit": "Brojevi i razmaci među njima popunjavaju cijelu liniju.",
+    "whySlide": "Kuda god pomjeriš grupe, ova su polja obojena.",
+    "whyAgree": "Svi rasporedi brojeva u ovoj liniji ovdje se slažu."
+  }
+}

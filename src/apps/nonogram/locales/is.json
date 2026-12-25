@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Rök- og grindarþrautir",
+  "title": "Nonogram á netinu | Ný myndagáta á hverjum degi",
+  "summary": "Lestu tölurnar, fylltu reitina og afhjúpaðu myndina. Þú þarft aldrei að giska.",
+  "description": "Spilaðu nonogram frítt án ágiskana: 5x5 til 20x20, ný mynd daglega, vísbendingar sem skýra hvert skref og hlekkur til að keppa við vin.",
+  "keywords": "nonogram, nonogram á netinu, japönsk krossgáta, griddler, hanjie, myndagáta, nonogram dagsins",
+  "steps": [
+    "Tölurnar við röð eða yfir dálki segja til um lengd hópanna af fylltum reitum, í réttri röð. Að minnsta kosti einn auður reitur er á milli hópa.",
+    "Ýttu á reit til að fylla hann eða dragðu til að fylla marga. Veldu „Kross“ til að merkja reiti sem eiga að vera auðir. Með mús færðu kross með hægri smelli.",
+    "Fylltu alla hópana. Krossarnir eru bara fyrir þig. Þegar síðasti reiturinn er réttur birtist myndin í lit."
+  ],
+  "example": "Röð með 5 reitum hefur töluna 4. Hópurinn er á reitum 1 til 4 eða 2 til 5, svo reitir 2, 3 og 4 eru fylltir í báðum tilvikum.",
+  "faqs": [
+    {
+      "q": "Þarf ég einhvern tímann að giska?",
+      "a": "Nei. Áður en þú sérð þraut leysir leikurinn hana með því að skoða eina línu í einu. Dugi það ekki er myndinni breytt þar til það dugar."
+    },
+    {
+      "q": "Hvað segja vísbendingarnar mér?",
+      "a": "Vísbending merkir eina línu, sýnir reitina sem þú getur verið viss um og segir af hverju. Ýttu aftur á hnappinn til að fylla þá út. Sé merking röng sýnir vísbendingin það fyrst."
+    },
+    {
+      "q": "Hve margar þrautir eru til?",
+      "a": "Þær klárast ekki. Í 15 × 15 og 20 × 20 er hver mynd teiknuð aðeins öðruvísi í hvert sinn. Í 5 × 5 og 10 × 10 sérðu hverja mynd einu sinni áður en nokkur kemur aftur."
+    },
+    {
+      "q": "Hvernig keppi ég við vin?",
+      "a": "Kláraðu mynd og ýttu á „Deila úrslitum“. Hlekkurinn opnar sömu þraut með tímanum þínum til að slá. Hann sýnir ekki myndina."
+    },
+    {
+      "q": "Hver er þraut dagsins?",
+      "a": "Ein mynd sem er eins hjá öllum og skiptist á miðnætti: 10 × 10 frá mánudegi til föstudags og 15 × 15 um helgar."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Ókláraðar þrautir, bestu tímana þína án vísbendinga, daga í röð og síðustu stærðina, aðeins í þessum vafra."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "newGame": "Ný þraut",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "you": "Þú",
+    "best": "Met",
+    "size": "Stærð",
+    "friend": "Vinur",
+    "newBest": "Nýtt met!",
+    "undo": "Afturkalla",
+    "processedLocally": "Framvindan þín helst á þessu tæki nema þú deilir hlekk.",
+    "daily": "Þraut dagsins",
+    "solved": "Leyst!",
+    "time": "Tími",
+    "hint": "Vísbending",
+    "hints": "Notaðar vísbendingar",
+    "fillIn": "Gera það",
+    "dayStreak": "Dagar í röð",
+    "nextDaily": "Næsta þraut dagsins kemur á miðnætti.",
+    "empty": "autt",
+    "row": "Röð",
+    "column": "Dálkur",
+    "whyWrong": "Þessi merking er röng.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Hvað snerting gerir",
+    "fill": "Fylla",
+    "cross": "Kross",
+    "filled": "fylltur",
+    "crossed": "með krossi",
+    "tapHint": "Ýttu á reit eða dragðu til að merkja marga.",
+    "whyRest": "Aðeins reitirnir sem línan þarf eru eftir. Fylltu þá alla.",
+    "whyFit": "Tölurnar og bilin á milli fylla línuna nákvæmlega.",
+    "whySlide": "Hliðraðu hópunum til: þessir reitir fyllast alltaf.",
+    "whyAgree": "Allar leiðir til að raða tölunum hér gefa sömu niðurstöðu."
+  }
+}

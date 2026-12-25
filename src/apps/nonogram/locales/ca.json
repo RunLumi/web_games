@@ -1,0 +1,86 @@
+{
+  "name": "Nonograma",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Nonograma en línia | Joc de lògica gratis, un de nou cada dia",
+  "summary": "Llegeix els nombres, omple les caselles i descobreix el dibuix. Sense endevinar.",
+  "description": "Nonogrames gratis sense endevinar: de 5×5 a 20×20, un dibuix nou cada dia, pistes que expliquen cada pas i un enllaç per competir amb un amic.",
+  "keywords": "nonograma, nonograma en línia, nonogrames gratis, mots encreuats japonesos, joc de lògica amb dibuixos, griddler, hanjie",
+  "steps": [
+    "Els nombres al costat d’una fila o damunt d’una columna són, en ordre, les llargades dels seus grups de caselles plenes. Entre dos grups hi ha almenys una casella buida.",
+    "Toca una casella per omplir-la o arrossega per omplir-ne diverses. Tria «Creu» per a les caselles que queden buides. Amb ratolí, el botó dret posa una creu.",
+    "Omple tots els grups. Les creus són només per a tu. Quan l’última casella és correcta, el dibuix apareix en color."
+  ],
+  "example": "Una fila de 5 caselles té el nombre 4. El grup ocupa les caselles 1 a 4 o 2 a 5, així que les caselles 2, 3 i 4 són plenes en tots dos casos.",
+  "faqs": [
+    {
+      "q": "Cal endevinar alguna vegada?",
+      "a": "No. Abans de mostrar-te un tauler, el joc el resol mirant una sola línia cada vegada. Si això no és suficient, el dibuix es modifica fins que ho sigui."
+    },
+    {
+      "q": "Què diuen les pistes?",
+      "a": "Una pista marca una línia, mostra les caselles segures i explica per què. Torna a prémer el botó per omplir-les. Si hi ha una marca errònia, la pista la mostra primer."
+    },
+    {
+      "q": "Quants taulers hi ha?",
+      "a": "No s’acaben. En 15 × 15 i 20 × 20, cada dibuix es traça una mica diferent cada vegada. En 5 × 5 i 10 × 10, veus tots els dibuixos una vegada abans que en torni cap."
+    },
+    {
+      "q": "Com jugo contra un amic?",
+      "a": "Acaba un dibuix i prem «Comparteix el resultat». L’enllaç obre el mateix tauler amb el teu temps per superar. No mostra el dibuix."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Un dibuix igual per a tothom que canvia a mitjanit: 10 × 10 de dilluns a divendres i 15 × 15 el cap de setmana."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Els taulers per acabar, els millors temps sense pistes, els dies seguits i l’última mida, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "size": "Mida",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "undo": "Desfés",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Fes-ho",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "empty": "buida",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Aquesta marca és errònia.",
+    "gameName": "Nonograma",
+    "boardLabel": "Nonograma",
+    "tool": "Què fa un toc",
+    "fill": "Omple",
+    "cross": "Creu",
+    "filled": "plena",
+    "crossed": "marcada amb creu",
+    "tapHint": "Toca una casella o arrossega per marcar-ne diverses.",
+    "whyRest": "Només queden les caselles que falten: omple-les totes.",
+    "whyFit": "Els nombres i els espais ocupen exactament la línia.",
+    "whySlide": "Mou els grups com vulguis: aquestes caselles sempre són plenes.",
+    "whyAgree": "Totes les maneres d’encaixar els nombres coincideixen aquí."
+  }
+}

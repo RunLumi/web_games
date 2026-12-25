@@ -72,6 +72,7 @@ for (const mode of ['stdio', 'http'])
         'backgammon',
         'sea-battle-solitaire',
         'sequence-memory',
+        'nonogram',
         'minesweeper',
         'mobile-aim-trainer',
         'perfect-circle',
@@ -573,6 +574,36 @@ for (const mode of ['stdio', 'http'])
     ]) {
       assert.equal((await memory(bad)).isError, true, JSON.stringify(bad));
     }
+    const tiles = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'nonogram', arguments: args });
+    const blank = JSON.parse(textContent(await tiles(examples.nonogram)));
+    assert.equal(blank.solved, false);
+    assert.equal('picture' in blank, false);
+    assert.equal(blank.rows.length, 5);
+    let mosaic = blank;
+    for (let step = 0; mosaic.next && step < 50; step++) {
+      mosaic = JSON.parse(textContent(await tiles({ ...examples.nonogram, marks: mosaic.next.marks })));
+    }
+    assert.equal(mosaic.solved, true);
+    const { picture } = JSON.parse(textContent(await tiles({ ...examples.nonogram, solve: true })));
+    assert.deepEqual(
+      picture,
+      mosaic.board.map((row: string) => row.replaceAll('x', '.')),
+    );
+    const misled = picture.join('').indexOf('.');
+    const wrongMark = `${'0'.repeat(misled)}1${'0'.repeat(24 - misled)}`;
+    const corrected = JSON.parse(textContent(await tiles({ ...examples.nonogram, marks: wrongMark })));
+    assert.equal(corrected.next.reason, 'wrong');
+    assert.deepEqual(corrected.next.at, [misled]);
+    for (const bad of [
+      { size: 7 },
+      { seed: -1 },
+      { size: 5, marks: '012' },
+      { size: 5, marks: '3'.repeat(25) },
+    ]) {
+      assert.equal((await tiles(bad)).isError, true, JSON.stringify(bad));
+    }
+
     const sweep = async (args: Record<string, unknown>) =>
       client.callTool({ name: 'minesweeper', arguments: args });
     const fresh = JSON.parse(textContent(await sweep(examples.minesweeper)));

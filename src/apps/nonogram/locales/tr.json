@@ -1,0 +1,86 @@
+{
+  "name": "Kare karalamaca",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Kare karalamaca | Online nonogram, her gün yeni resim",
+  "summary": "Sayıları oku, kareleri doldur, resmi ortaya çıkar. Hiç tahmin yürütmen gerekmez.",
+  "description": "Ücretsiz kare karalamaca, tahmin gerektirmez: 5x5’ten 20x20’ye, her gün yeni resim, adımı açıklayan ipuçları ve arkadaşınla yarışma bağlantısı.",
+  "keywords": "kare karalamaca, kare karalamaca online, nonogram, japon bulmacası, hanjie, resimli mantık bulmacası, günlük nonogram",
+  "steps": [
+    "Satırın yanındaki veya sütunun üstündeki sayılar, dolu kare gruplarının sırasıyla uzunluklarıdır. İki grup arasında en az bir boş kare bulunur.",
+    "Doldurmak için kareye dokun ya da birkaç kare için sürükle. Boş kalacak kareleri işaretlemek için “Çarpı” seçeneğini kullan. Fareyle sağ tık çarpı koyar.",
+    "Tüm grupları doldur. Çarpılar yalnızca senin içindir. Son kare de doğru olunca resim renkli olarak görünür."
+  ],
+  "example": "5 karelik bir satırın sayısı 4. Grup 1–4 ya da 2–5 numaralı karelerde durur; yani 2, 3 ve 4. kareler her durumda doludur.",
+  "faqs": [
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Sen bir bulmacayı görmeden önce oyun onu her seferinde tek bir sıraya bakarak çözer. Bu yetmezse resim, yetene kadar değiştirilir."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu bir sırayı işaretler, emin olabileceğin kareleri gösterir ve nedenini söyler. Doldurmak için düğmeye bir daha bas. Bir işaret yanlışsa ipucu önce onu gösterir."
+    },
+    {
+      "q": "Kaç bulmaca var?",
+      "a": "Bitmez. 15 × 15 ve 20 × 20 boyutlarında her resim her seferinde biraz farklı çizilir. 5 × 5 ve 10 × 10 boyutlarında bir resim tekrar gelmeden önce tüm resimleri birer kez görürsün."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir resmi tamamla ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı, geçilmesi gereken sürenle açar. Resmi göstermez."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen tek bir resim: pazartesiden cumaya 10 × 10, hafta sonu 15 × 15."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yarım kalan bulmacalarını, ipucusuz en iyi sürelerini, art arda oynadığın günleri ve son boyutu, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "undo": "Geri al",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "empty": "boş",
+    "row": "Satır",
+    "column": "Sütun",
+    "whyWrong": "Bu işaret yanlış.",
+    "gameName": "Kare karalamaca",
+    "boardLabel": "Kare karalamaca",
+    "tool": "Dokunma ne yapsın",
+    "fill": "Doldur",
+    "cross": "Çarpı",
+    "filled": "dolu",
+    "crossed": "çarpılı",
+    "tapHint": "Kareye dokun ya da birkaçı için sürükle.",
+    "whyRest": "Sıraya gereken kadar kare kaldı, hepsini doldur.",
+    "whyFit": "Sayılar ve aralarındaki boşluklar sırayı tam kaplıyor.",
+    "whySlide": "Grupları nereye kaydırsan da bu kareler dolu kalır.",
+    "whyAgree": "Sayıların her yerleşimi burada aynı sonucu verir."
+  }
+}

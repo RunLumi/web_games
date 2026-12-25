@@ -1,0 +1,86 @@
+{
+  "name": "Nonogramm",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Nonogramm online | Gratis Bilderrätsel mit Logik, täglich neu",
+  "summary": "Zahlen lesen, Felder ausfüllen, Bild aufdecken. Raten musst du nie.",
+  "description": "Nonogramme gratis und ohne Raten: 5×5 bis 20×20, täglich ein neues Bild, Tipps, die jeden Schritt erklären, und ein Link zum Wettrennen mit Freunden.",
+  "keywords": "nonogramm, nonogramm online, nonogramme kostenlos, japanische rätsel, bilderrätsel logik, griddler, tägliches nonogramm",
+  "steps": [
+    "Die Zahlen neben einer Zeile oder über einer Spalte sind der Reihe nach die Längen ihrer Blöcke aus gefüllten Feldern. Zwischen zwei Blöcken bleibt mindestens ein Feld leer.",
+    "Tipp auf ein Feld, um es zu füllen, oder zieh, um mehrere zu füllen. Wähle „Kreuz“ für Felder, die leer bleiben. Mit der Maus setzt ein Rechtsklick ein Kreuz.",
+    "Fülle alle Blöcke. Die Kreuze sind nur eine Hilfe für dich. Sobald das letzte Feld stimmt, erscheint das Bild in Farbe."
+  ],
+  "example": "Eine Zeile mit 5 Feldern hat die Zahl 4. Der Block liegt auf den Feldern 1 bis 4 oder 2 bis 5, also sind die Felder 2, 3 und 4 in jedem Fall gefüllt.",
+  "faqs": [
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es, indem es immer nur eine Zeile oder Spalte betrachtet. Reicht das nicht, wird das Bild geändert, bis es reicht."
+    },
+    {
+      "q": "Was sagen mir die Tipps?",
+      "a": "Ein Tipp markiert eine Reihe, zeigt die Felder, die sicher sind, und erklärt warum. Drück die Taste noch einmal, um sie einzutragen. Ist eine Markierung falsch, zeigt der Tipp das zuerst."
+    },
+    {
+      "q": "Wie viele Rätsel gibt es?",
+      "a": "Sie gehen nicht aus. Bei 15 × 15 und 20 × 20 wird jedes Bild jedes Mal etwas anders gezeichnet. Bei 5 × 5 und 10 × 10 siehst du jedes Bild einmal, bevor eines wiederkommt."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Bild und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Das Bild zeigt er nicht."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Bild, das für alle gleich ist und um Mitternacht wechselt: 10 × 10 von Montag bis Freitag und 15 × 15 am Wochenende."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Deine angefangenen Rätsel, deine Bestzeiten ohne Tipps, deine Tage in Folge und die letzte Größe, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "empty": "leer",
+    "row": "Zeile",
+    "column": "Spalte",
+    "whyWrong": "Diese Markierung ist falsch.",
+    "gameName": "Nonogramm",
+    "boardLabel": "Nonogramm",
+    "tool": "Was ein Tippen macht",
+    "fill": "Ausfüllen",
+    "cross": "Kreuz",
+    "filled": "gefüllt",
+    "crossed": "angekreuzt",
+    "tapHint": "Tipp auf ein Feld oder zieh, um mehrere zu markieren.",
+    "whyRest": "Nur so viele Felder sind frei wie noch nötig: alle ausfüllen.",
+    "whyFit": "Zahlen und Lücken füllen diese Reihe genau aus.",
+    "whySlide": "Wie du die Blöcke auch schiebst: diese Felder sind immer gefüllt.",
+    "whyAgree": "Jede mögliche Anordnung ergibt hier dasselbe."
+  }
+}

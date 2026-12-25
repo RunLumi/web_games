@@ -1,0 +1,86 @@
+{
+  "name": "Nonogramma",
+  "categoryName": "Logica e griglie",
+  "title": "Nonogramma online | Puzzle logici a immagini gratis, ogni giorno",
+  "summary": "Leggi i numeri, riempi le caselle, scopri il disegno. Senza mai tirare a caso.",
+  "description": "Nonogrammi gratis senza indovinare: da 5×5 a 20×20, un disegno nuovo al giorno, aiuti che spiegano ogni passo e un link per sfidare un amico.",
+  "keywords": "nonogramma, nonogramma online, nonogrammi gratis, cruciverba giapponese, puzzle logico con disegni, griddler, hanjie",
+  "steps": [
+    "I numeri accanto a una riga o sopra una colonna sono, in ordine, le lunghezze dei suoi gruppi di caselle piene. Tra due gruppi c’è almeno una casella vuota.",
+    "Tocca una casella per riempirla, o trascina per riempirne diverse. Scegli “Crocetta” per le caselle che restano vuote. Col mouse, il tasto destro mette una crocetta.",
+    "Riempi tutti i gruppi. Le crocette servono solo a te. Quando l’ultima casella è giusta, il disegno appare a colori."
+  ],
+  "example": "Una riga di 5 caselle ha il numero 4. Il gruppo occupa le caselle da 1 a 4 o da 2 a 5, quindi le caselle 2, 3 e 4 sono piene in entrambi i casi.",
+  "faqs": [
+    {
+      "q": "Bisogna mai tirare a indovinare?",
+      "a": "No. Prima di mostrarti uno schema, il gioco lo risolve guardando una linea alla volta. Se non basta, il disegno viene modificato finché basta."
+    },
+    {
+      "q": "Che cosa dicono gli aiuti?",
+      "a": "Un aiuto segna una linea, mostra le caselle sicure e spiega perché. Premi di nuovo il pulsante per compilarle. Se un segno è sbagliato, l’aiuto mostra prima quello."
+    },
+    {
+      "q": "Quanti schemi ci sono?",
+      "a": "Non finiscono. Nel 15 × 15 e nel 20 × 20 ogni disegno viene tracciato ogni volta in modo un po’ diverso. Nel 5 × 5 e nel 10 × 10 vedi ogni disegno una volta prima che ne torni uno."
+    },
+    {
+      "q": "Come gioco contro un amico?",
+      "a": "Completa un disegno e premi “Condividi risultato”. Il link apre lo stesso schema con il tuo tempo da battere. Non mostra il disegno."
+    },
+    {
+      "q": "Che cos’è la sfida del giorno?",
+      "a": "Un disegno uguale per tutti che cambia a mezzanotte: 10 × 10 dal lunedì al venerdì e 15 × 15 nel fine settimana."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Gli schemi non finiti, i tempi migliori senza aiuti, i giorni di fila e l’ultima dimensione, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "newGame": "Nuovo schema",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Grandezza",
+    "friend": "Amico",
+    "newBest": "Nuovo tempo record!",
+    "undo": "Annulla",
+    "processedLocally": "I tuoi progressi restano su questo dispositivo, salvo se condividi un link.",
+    "daily": "Sfida del giorno",
+    "solved": "Risolto!",
+    "time": "Tempo",
+    "hint": "Aiuto",
+    "hints": "Aiuti usati",
+    "fillIn": "Applica",
+    "dayStreak": "Giorni di fila",
+    "nextDaily": "La prossima sfida del giorno arriva a mezzanotte.",
+    "empty": "vuota",
+    "row": "Riga",
+    "column": "Colonna",
+    "whyWrong": "Questo segno è sbagliato.",
+    "gameName": "Nonogramma",
+    "boardLabel": "Nonogramma",
+    "tool": "Cosa fa un tocco",
+    "fill": "Riempi",
+    "cross": "Crocetta",
+    "filled": "piena",
+    "crossed": "con crocetta",
+    "tapHint": "Tocca una casella, o trascina per segnarne diverse.",
+    "whyRest": "Restano solo le caselle che servono: riempile tutte.",
+    "whyFit": "I numeri e gli spazi tra loro occupano tutta la linea.",
+    "whySlide": "Comunque sposti i gruppi, queste caselle sono sempre piene.",
+    "whyAgree": "Ogni modo di sistemare i numeri qui dà lo stesso risultato."
+  }
+}

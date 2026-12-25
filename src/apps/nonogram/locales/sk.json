@@ -1,0 +1,86 @@
+{
+  "name": "Maľované krížovky",
+  "categoryName": "Logické a mriežkové hádanky",
+  "title": "Maľované krížovky online zadarmo – nonogramy, každý deň nové",
+  "summary": "Čítajte čísla, vyfarbujte políčka a odhaľte obrázok. Nikdy nemusíte hádať.",
+  "description": "Maľované krížovky zadarmo a bez hádania: od 5×5 do 20×20, každý deň nový obrázok, nápovede s vysvetlením a odkaz na súboj s kamarátom.",
+  "keywords": "maľované krížovky, maľované krížovky online, nonogram, japonské krížovky, obrázková hádanka, maľovaná krížovka dňa",
+  "steps": [
+    "Čísla vedľa riadka a nad stĺpcom udávajú dĺžky skupín vyfarbených políčok v danom poradí. Medzi dvoma skupinami je aspoň jedno prázdne políčko.",
+    "Ťuknutím políčko vyfarbíte, potiahnutím ich vyfarbíte viac. Voľbou „Krížik“ označíte políčka, ktoré zostanú prázdne. Myšou dáte krížik pravým tlačidlom.",
+    "Vyfarbite všetky skupiny. Krížiky sú len pre vás. Keď sedí posledné políčko, obrázok sa ukáže vo farbách."
+  ],
+  "example": "Pri riadku s 5 políčkami je číslo 4. Skupina leží na políčkach 1 až 4 alebo 2 až 5, takže políčka 2, 3 a 4 sú vyfarbené v oboch prípadoch.",
+  "faqs": [
+    {
+      "q": "Musím niekedy hádať?",
+      "a": "Nie. Skôr než úlohu uvidíte, hra ju vyrieši tak, že sa pozerá vždy len na jeden rad. Ak to nestačí, obrázok sa upraví, kým to nebude stačiť."
+    },
+    {
+      "q": "Čo mi povedia nápovede?",
+      "a": "Nápoveda označí jeden rad, ukáže políčka, ktorými si môžete byť istí, a povie prečo. Ďalším stlačením tlačidla ich vyplníte. Ak je niektorá značka zlá, najprv ukáže tú."
+    },
+    {
+      "q": "Koľko je tu úloh?",
+      "a": "Neminú sa. Na poliach 15 × 15 a 20 × 20 je každý obrázok zakaždým nakreslený trochu inak. Na poliach 5 × 5 a 10 × 10 uvidíte každý obrázok raz, kým sa niektorý vráti."
+    },
+    {
+      "q": "Ako hrať proti kamarátovi?",
+      "a": "Dokončite obrázok a stlačte „Zdieľať výsledok“. Odkaz otvorí rovnakú úlohu s vaším časom na prekonanie. Obrázok neukazuje."
+    },
+    {
+      "q": "Čo je denná úloha?",
+      "a": "Jeden obrázok, rovnaký pre všetkých, ktorý sa mení o polnoci: 10 × 10 od pondelka do piatka a 15 × 15 cez víkend."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Rozohraté úlohy, najlepšie časy bez nápovedí, počet dní za sebou a poslednú veľkosť – iba v tomto prehliadači."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Veľkosť",
+    "friend": "Kamarát",
+    "newBest": "Nový najlepší čas!",
+    "undo": "Späť",
+    "processedLocally": "Váš postup zostáva v tomto zariadení, kým nezdieľate odkaz.",
+    "daily": "Denná úloha",
+    "solved": "Vyriešené!",
+    "time": "Čas",
+    "hint": "Nápoveda",
+    "hints": "Použité nápovede",
+    "fillIn": "Vykonať",
+    "dayStreak": "Dni za sebou",
+    "nextDaily": "Ďalšia denná úloha príde o polnoci.",
+    "empty": "prázdne",
+    "row": "Riadok",
+    "column": "Stĺpec",
+    "whyWrong": "Táto značka je chybná.",
+    "gameName": "Maľované krížovky",
+    "boardLabel": "Maľované krížovky",
+    "tool": "Čo urobí ťuknutie",
+    "fill": "Vyfarbiť",
+    "cross": "Krížik",
+    "filled": "vyfarbené",
+    "crossed": "preškrtnuté",
+    "tapHint": "Ťuknite na políčko, alebo potiahnutím označte viac.",
+    "whyRest": "Ostáva presne toľko políčok, koľko rad potrebuje: vyfarbite všetky.",
+    "whyFit": "Čísla a medzery medzi nimi zaplnia celý rad.",
+    "whySlide": "Nech skupiny posuniete kamkoľvek, tieto políčka sú vyfarbené.",
+    "whyAgree": "Každé umiestnenie čísel v tomto rade sa tu zhoduje."
+  }
+}

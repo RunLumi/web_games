@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Egwuregwu uche na grid",
+  "title": "Nonogram n'Ịntanetị | Mgbagwoju Foto N'efu, Ọhụrụ Kwa Ụbọchị",
+  "summary": "Gụọ nọmba, mejupụta akụkụ anọ, kpughee foto ahụ. Ị gaghị atụ nkọ ma ọlị.",
+  "description": "Gwuo nonogram n'efu na-atụghị nkọ: 5x5 ruo 20x20, foto ọhụrụ kwa ụbọchị, ndụmọdụ na-akọwa nzọụkwụ ọ bụla, na njikọ ị ga-eji soro enyi zọọ.",
+  "keywords": "nonogram, nonogram n'ịntanetị, mgbagwoju foto, egwuregwu iche echiche, egwuregwu nọmba na foto, nonogram kwa ụbọchị",
+  "steps": [
+    "Nọmba dị n'akụkụ ahịrị ma ọ bụ n'elu kọlụm bụ ogologo ìgwè akụkụ anọ ndị e mejupụtara na ya, n'usoro. E nwere ma ọ dịkarịa ala otu akụkụ efu n'etiti ìgwè abụọ.",
+    "Pịa akụkụ anọ iji mejupụta ya, ma ọ bụ dọrọ iji mejupụta ọtụtụ. Họrọ “Tinye X” iji kaa akụkụ ndị ga-adị efu. Jiri mouse pịa n'aka nri maka X.",
+    "Mejupụta ìgwè ọ bụla. Akara X bụ naanị maka gị. Mgbe akụkụ ikpeazụ ziri ezi, foto ahụ ga-apụta n'agba."
+  ],
+  "example": "Ahịrị nwere akụkụ anọ 5 nwere nọmba 4. Ìgwè ahụ dị n'akụkụ 1 ruo 4 ma ọ bụ 2 ruo 5, ya mere e mejupụtara akụkụ 2, 3 na 4 n'ụzọ abụọ ahụ.",
+  "faqs": [
+    {
+      "q": "M ga-atụ nkọ mgbe ọ bụla?",
+      "a": "Mba. Tupu ị hụ mgbagwoju, egwuregwu ahụ na-edozi ya site n'ile otu ahịrị n'otu oge. Ọ bụrụ na nke ahụ ezughị, a na-agbanwe foto ahụ ruo mgbe o zuru."
+    },
+    {
+      "q": "Gịnị ka ndụmọdụ na-agwa m?",
+      "a": "Ndụmọdụ na-egosi otu ahịrị, gosi akụkụ ndị ị ga-ejide n'aka ma kwuo ihe mere. Pịa bọtịnụ ahụ ọzọ iji mejupụta ha. Ọ bụrụ na akara ezighi ezi, ndụmọdụ ga-ebu ụzọ gosi ya."
+    },
+    {
+      "q": "Mgbagwoju ole dị?",
+      "a": "Ha anaghị agwụ. Na 15 × 15 na 20 × 20, a na-ese foto ọ bụla n'ụzọ dịtụ iche oge ọ bụla. Na 5 × 5 na 10 × 10, ị ga-ahụ foto ọ bụla otu ugboro tupu nke ọ bụla alọghachi."
+    },
+    {
+      "q": "Kedu ka m ga-esi soro enyi zọọ?",
+      "a": "Mechaa foto wee pịa “Kekọrịta nsonaazụ”. Njikọ ahụ ga-emepe otu mgbagwoju ahụ na oge gị ọ ga-agba mbọ imeri. Ọ naghị egosi foto ahụ."
+    },
+    {
+      "q": "Gịnị bụ mgbagwoju ụbọchị?",
+      "a": "Otu foto nke bụ otu maka onye ọ bụla ma na-agbanwe n'etiti abalị: 10 × 10 site na Mọnde ruo Fraịde na 15 × 15 na ngwụsị izu."
+    },
+    {
+      "q": "Gịnị ka egwuregwu a na-echekwa?",
+      "a": "Mgbagwoju ndị ị na-emechabeghị, oge gị kacha mma na-enweghị ndụmọdụ, ụbọchị gị n'usoro na nha ikpeazụ, naanị na ihe nchọgharị a."
+    }
+  ],
+  "ui": {
+    "allGames": "Egwuregwu niile",
+    "languageLabel": "Asụsụ",
+    "skipToContent": "Gaa n'egwuregwu",
+    "machineDraftNotice": "Ntụgharị igwe nke a bụ. Nyocha na aro dị mma.",
+    "enableJs": "JavaScript dị mkpa iji gwuo egwu.",
+    "howToPlay": "Otu esi egwu egwu",
+    "exampleLabel": "Ihe atụ",
+    "relatedGames": "Egwuregwu yiri ya",
+    "newGame": "Mgbagwoju ọhụrụ",
+    "share": "Kekọrịta nsonaazụ",
+    "resultShared": "Nsonaazụ dị njikere ikekọrịta.",
+    "shareUnavailable": "Ịkekọrịta adịghị na ihe nchọgharị a.",
+    "fullscreen": "Ihuenyo zuru ezu",
+    "you": "Gị",
+    "best": "Kacha elu",
+    "size": "Nha",
+    "friend": "Enyi",
+    "newBest": "Oge kacha mma ọhụrụ!",
+    "undo": "Weghachi",
+    "processedLocally": "Ọganihu gị na-anọ na ngwaọrụ a ma ọ bụrụ na ị kesaghị njikọ.",
+    "daily": "Nke ụbọchị",
+    "solved": "Edoziela ya!",
+    "time": "Oge",
+    "hint": "Ndụmọdụ",
+    "hints": "Ndụmọdụ ejiri",
+    "fillIn": "Mee ya",
+    "dayStreak": "Ụbọchị n'usoro",
+    "nextDaily": "Mgbagwoju ụbọchị na-esote ga-abịa n'etiti abalị.",
+    "empty": "efu",
+    "row": "Ahịrị",
+    "column": "Kọlụm",
+    "whyWrong": "Akara a ezighi ezi.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Ihe ịpị ga-eme",
+    "fill": "Mejupụta",
+    "cross": "Tinye X",
+    "filled": "e mejupụtara",
+    "crossed": "e tinyere X",
+    "tapHint": "Pịa akụkụ, ma ọ bụ dọrọ iji kaa ọtụtụ.",
+    "whyRest": "Ọ bụ naanị ole ahịrị a chọrọ fọrọ, ya mere mejupụta ha niile.",
+    "whyFit": "Nọmba na oghere dị n'etiti ha juru ahịrị a kpọmkwem.",
+    "whySlide": "Bugharịa ìgwè ndị a ebe ọ bụla: akụkụ ndị a na-eju mgbe niile.",
+    "whyAgree": "Ụzọ niile isi debe nọmba n'ahịrị a kwekọrịtara ebe a."
+  }
+}

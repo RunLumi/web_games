@@ -1,0 +1,86 @@
+{
+  "name": "Japanska križaljka",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Japanske križaljke online – besplatni nonogrami, svaki dan novi",
+  "summary": "Čitaj brojeve, oboji polja i otkrij sliku. Nikad ne moraš pogađati.",
+  "description": "Japanske križaljke besplatno i bez pogađanja: od 5×5 do 20×20, svaki dan nova slika, savjeti s objašnjenjem i poveznica za dvoboj s prijateljem.",
+  "keywords": "japanske križaljke, japanske križaljke online, nonogram, slikovne križaljke, logička slagalica sa slikom, dnevni nonogram",
+  "steps": [
+    "Brojevi uz redak i iznad stupca duljine su skupina obojenih polja, redom. Između dviju skupina nalazi se barem jedno prazno polje.",
+    "Dodirni polje da ga obojiš ili povuci preko više njih. Odaberi „Križić“ za polja koja ostaju prazna. Mišem križić stavljaš desnim klikom.",
+    "Oboji sve skupine. Križići su samo za tebe. Kad je i posljednje polje točno, slika se pojavi u boji."
+  ],
+  "example": "Uz redak od 5 polja piše 4. Skupina je na poljima od 1 do 4 ili od 2 do 5, pa su polja 2, 3 i 4 obojena u oba slučaja.",
+  "faqs": [
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš zagonetku, igra je riješi gledajući jednu po jednu liniju. Ako to nije dovoljno, slika se mijenja dok ne bude."
+    },
+    {
+      "q": "Što govore savjeti?",
+      "a": "Savjet označi jednu liniju, pokaže polja u koja možeš biti siguran i kaže zašto. Pritisni gumb ponovno da ih ispuniš. Ako je neka oznaka pogrešna, savjet najprije pokaže nju."
+    },
+    {
+      "q": "Koliko ima zagonetki?",
+      "a": "Ne mogu se potrošiti. Na 15 × 15 i 20 × 20 svaka je slika svaki put nacrtana malo drukčije. Na 5 × 5 i 10 × 10 vidjet ćeš svaku sliku jednom prije nego što se neka vrati."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Dovrši sliku i pritisni „Podijeli rezultat“. Poveznica otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Sliku ne pokazuje."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Jedna slika, ista za sve, koja se mijenja u ponoć: 10 × 10 od ponedjeljka do petka i 15 × 15 vikendom."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Nedovršene zagonetke, najbolja vremena bez savjeta, broj dana zaredom i zadnju veličinu, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Poništi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "empty": "prazno",
+    "row": "Redak",
+    "column": "Stupac",
+    "whyWrong": "Ova je oznaka pogrešna.",
+    "gameName": "Japanska križaljka",
+    "boardLabel": "Japanska križaljka",
+    "tool": "Što radi dodir",
+    "fill": "Oboji",
+    "cross": "Križić",
+    "filled": "obojeno",
+    "crossed": "prekriženo",
+    "tapHint": "Dodirni polje ili povuci preko više njih.",
+    "whyRest": "Ostalo je točno onoliko polja koliko linija treba: oboji sva.",
+    "whyFit": "Brojevi i razmaci među njima ispunjavaju cijelu liniju.",
+    "whySlide": "Kamo god pomakneš skupine, ova su polja obojena.",
+    "whyAgree": "Svi rasporedi brojeva u ovoj liniji ovdje se slažu."
+  }
+}

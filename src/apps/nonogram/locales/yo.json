@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Àwọn eré ọgbọ́n àti àkójọ sẹẹli",
+  "title": "Nonogram Lórí Ayélujára | Àdììtú Àwòrán Ọ̀fẹ́ Ojoojúmọ́",
+  "summary": "Ka àwọn nọ́ńbà, kún àwọn onígun, ṣàwárí àwòrán. O kò ní láti méfò rárá.",
+  "description": "Ṣeré nonogram lọ́fẹ̀ẹ́ láìméfò: 5x5 sí 20x20, àwòrán tuntun lójoojúmọ́, ìtọ́ni tó ṣàlàyé ìgbésẹ̀, àti líǹkì láti bá ọ̀rẹ́ díje.",
+  "keywords": "nonogram, nonogram lórí ayélujára, àdììtú àwòrán, eré ọgbọ́n, eré kíkún onígun, nonogram ojoojúmọ́",
+  "steps": [
+    "Àwọn nọ́ńbà ẹ̀gbẹ́ ìlà tàbí òkè òpó ni gígùn àwọn ẹgbẹ́ onígun kíkún inú rẹ̀, ní títẹ̀léra. Ó kéré tán onígun òfìfo kan wà láàárín ẹgbẹ́ méjì.",
+    "Tẹ onígun láti kún un, tàbí fà á láti kún púpọ̀. Yan “Fi X” láti sàmì sí onígun tó máa ṣófo. Pẹ̀lú máòsì, tẹ bọ́tìnì ọ̀tún fún X.",
+    "Kún gbogbo ẹgbẹ́. Ìwọ nìkan ni àmì X wà fún. Nígbà tí onígun tó kẹ́yìn bá tọ́, àwòrán yóò hàn ní àwọ̀."
+  ],
+  "example": "Ìlà onígun 5 ní nọ́ńbà 4. Ẹgbẹ́ náà wà lórí onígun 1 sí 4 tàbí 2 sí 5, nítorí náà onígun 2, 3 àti 4 kún ní ọ̀nà méjèèjì.",
+  "faqs": [
+    {
+      "q": "Ṣé mo ní láti méfò nígbà kankan?",
+      "a": "Rárá. Kí o tó rí àdììtú kan, eré náà ti yanjú rẹ̀ nípa wíwo ìlà kan lẹ́ẹ̀kan. Tí ìyẹn kò bá tó, a ó yí àwòrán náà padà títí yóò fi tó."
+    },
+    {
+      "q": "Kí ni àwọn ìtọ́ni ń sọ fún mi?",
+      "a": "Ìtọ́ni ń sàmì sí ìlà kan, ó fi àwọn onígun tí o lè ní ìdánilójú rẹ̀ hàn, ó sì sọ ìdí. Tẹ bọ́tìnì náà lẹ́ẹ̀kan síi láti kún wọn. Tí àmì kan kò bá tọ́, ìtọ́ni yóò kọ́kọ́ fi ìyẹn hàn."
+    },
+    {
+      "q": "Àdììtú mélòó ló wà?",
+      "a": "Wọn kì í tán. Lórí 15 × 15 àti 20 × 20, a máa ń ya àwòrán kọ̀ọ̀kan ní ìyàtọ̀ díẹ̀ nígbà kọ̀ọ̀kan. Lórí 5 × 5 àti 10 × 10, o máa rí gbogbo àwòrán lẹ́ẹ̀kan kí èyíkéyìí tó padà."
+    },
+    {
+      "q": "Báwo ni mo ṣe lè bá ọ̀rẹ́ mi díje?",
+      "a": "Parí àwòrán kan kí o tẹ “Pín àbájáde”. Líǹkì náà yóò ṣí àdììtú kan náà pẹ̀lú àkókò rẹ tí yóò gbìyànjú láti borí. Kò fi àwòrán náà hàn."
+    },
+    {
+      "q": "Kí ni àdììtú ojoojúmọ́?",
+      "a": "Àwòrán kan tó jẹ́ ọ̀kan náà fún gbogbo ènìyàn tó sì ń yí padà ní ọ̀gànjọ́ òru: 10 × 10 láti Ọjọ́ Ajé sí Ọjọ́ Ẹtì, àti 15 × 15 ní òpin ọ̀sẹ̀."
+    },
+    {
+      "q": "Kí ni eré náà ń fipamọ́?",
+      "a": "Àwọn àdììtú tí o kò tíì parí, àkókò rẹ tó dára jù láìlo ìtọ́ni, àwọn ọjọ́ rẹ tẹ̀léra àti ìwọ̀n tó kẹ́yìn, nínú aṣàwákiri yìí nìkan."
+    }
+  ],
+  "ui": {
+    "allGames": "Gbogbo eré",
+    "languageLabel": "Èdè",
+    "skipToContent": "Lọ sí eré",
+    "machineDraftNotice": "Àkọsílẹ̀ ìtumọ̀ ẹ̀rọ ni. A kí àtúnyẹ̀wò àti àbá káàbọ̀.",
+    "enableJs": "JavaScript ṣe pàtàkì láti ṣeré.",
+    "howToPlay": "Bí a ṣe ń ṣeré",
+    "exampleLabel": "Àpẹẹrẹ",
+    "relatedGames": "Àwọn eré tó jọra",
+    "newGame": "Àdììtú tuntun",
+    "share": "Pín àbájáde",
+    "resultShared": "Àbájáde ti ṣetán láti pín.",
+    "shareUnavailable": "Kò ṣeé pín nínú ẹ̀rọ aṣàwákiri yìí.",
+    "fullscreen": "Gbogbo ojú ibojú",
+    "you": "Ìwọ",
+    "best": "Tó dára jù",
+    "size": "Ìwọ̀n",
+    "friend": "Ọ̀rẹ́",
+    "newBest": "Àkókò tó dára jù tuntun!",
+    "undo": "Dá padà",
+    "processedLocally": "Ìlọsíwájú rẹ wà lórí ẹ̀rọ yìí àfi tí o bá pín líǹkì.",
+    "daily": "Àdììtú òní",
+    "solved": "O yanjú rẹ̀!",
+    "time": "Àkókò",
+    "hint": "Ìtọ́ni",
+    "hints": "Ìtọ́ni tí o lò",
+    "fillIn": "Ṣe é",
+    "dayStreak": "Ọjọ́ tẹ̀léra",
+    "nextDaily": "Àdììtú ojoojúmọ́ tó kàn yóò dé ní ọ̀gànjọ́ òru.",
+    "empty": "òfìfo",
+    "row": "Ìlà",
+    "column": "Òpó",
+    "whyWrong": "Àmì yìí kò tọ́.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Ohun tí ìfọwọ́kàn ń ṣe",
+    "fill": "Kún un",
+    "cross": "Fi X",
+    "filled": "kún",
+    "crossed": "a fi X sí",
+    "tapHint": "Tẹ onígun, tàbí fà á láti sàmì sí púpọ̀.",
+    "whyRest": "Iye tí ìlà yìí nílò gan-an ló kù, nítorí náà kún gbogbo rẹ̀.",
+    "whyFit": "Àwọn nọ́ńbà àti àlàfo wọn kún ìlà yìí gẹ́lẹ́.",
+    "whySlide": "Sún àwọn ẹgbẹ́ síhìn-ín sọ́hùn-ún: onígun wọ̀nyí ṣì kún.",
+    "whyAgree": "Gbogbo ọ̀nà tí a lè gbà to nọ́ńbà ìlà yìí fohùn ṣọ̀kan níbí."
+  }
+}

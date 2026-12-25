@@ -20,6 +20,7 @@ const sharingGames = [
   'backgammon',
   'sequence-memory',
   'minesweeper',
+  'nonogram',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

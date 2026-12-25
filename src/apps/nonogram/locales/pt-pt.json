@@ -1,0 +1,86 @@
+{
+  "name": "Nonograma",
+  "categoryName": "Lógica e grelhas",
+  "title": "Nonograma online | Puzzle de lógica grátis, um novo por dia",
+  "summary": "Leia os números, preencha as quadrículas e descubra o desenho. Sem adivinhar.",
+  "description": "Jogue nonogramas grátis sem adivinhar: de 5×5 a 20×20, um desenho novo por dia, pistas que explicam cada passo e uma ligação para desafiar um amigo.",
+  "keywords": "nonograma, nonograma online, nonogramas grátis, puzzle japonês, puzzle de lógica com desenhos, griddler, hanjie",
+  "steps": [
+    "Os números ao lado de uma linha ou por cima de uma coluna são, por ordem, os comprimentos dos seus blocos de quadrículas preenchidas. Entre dois blocos há pelo menos uma vazia.",
+    "Toque numa quadrícula para a preencher ou arraste para preencher várias. Escolha “Cruz” para as que ficam vazias. Com o rato, o botão direito marca uma cruz.",
+    "Preencha todos os blocos. As cruzes são só para si. Quando a última quadrícula estiver certa, o desenho aparece a cores."
+  ],
+  "example": "Uma linha de 5 quadrículas tem o número 4. O bloco ocupa as quadrículas 1 a 4 ou 2 a 5, por isso a 2, a 3 e a 4 ficam preenchidas nos dois casos.",
+  "faqs": [
+    {
+      "q": "Alguma vez é preciso adivinhar?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo resolve-o olhando para uma linha ou coluna de cada vez. Se isso não chegar, o desenho é alterado até chegar."
+    },
+    {
+      "q": "O que dizem as pistas?",
+      "a": "Uma pista assinala uma linha, mostra as quadrículas certas e explica porquê. Prima o botão outra vez para as preencher. Se houver uma marca errada, a pista mostra-a primeiro."
+    },
+    {
+      "q": "Quantos tabuleiros há?",
+      "a": "Não se esgotam. No 15 × 15 e no 20 × 20, cada desenho é traçado de forma um pouco diferente de cada vez. No 5 × 5 e no 10 × 10, vê todos os desenhos uma vez antes de algum voltar."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Termine um desenho e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro com o seu tempo para bater. Não mostra o desenho."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um desenho igual para todos, que muda à meia-noite: 10 × 10 de segunda a sexta e 15 × 15 ao fim de semana."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Os tabuleiros por acabar, os melhores tempos sem pistas, os dias seguidos e o último tamanho, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Anular",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "empty": "vazia",
+    "row": "Linha",
+    "column": "Coluna",
+    "whyWrong": "Esta marca está errada.",
+    "gameName": "Nonograma",
+    "boardLabel": "Nonograma",
+    "tool": "O que faz um toque",
+    "fill": "Preencher",
+    "cross": "Cruz",
+    "filled": "preenchida",
+    "crossed": "marcada com cruz",
+    "tapHint": "Toque numa quadrícula ou arraste para marcar várias.",
+    "whyRest": "Só restam as quadrículas que faltam: preencha todas.",
+    "whyFit": "Os números e os intervalos ocupam a linha inteira.",
+    "whySlide": "Deslize os blocos como quiser: estas ficam sempre preenchidas.",
+    "whyAgree": "Todas as formas de encaixar os números coincidem aqui."
+  }
+}

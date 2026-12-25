@@ -1,0 +1,86 @@
+{
+  "name": "Nonogramă",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Nonogramă online | Puzzle logic cu imagini, gratuit, zilnic",
+  "summary": "Citește numerele, umple pătratele și descoperă imaginea. Fără ghicit.",
+  "description": "Nonograme gratuite, fără ghicit: de la 5×5 la 20×20, o imagine nouă zilnic, indicii care explică fiecare pas și un link pentru a provoca un prieten.",
+  "keywords": "nonograma, nonograma online, nonograme gratuite, integrame japoneze, puzzle logic cu imagini, griddler, hanjie",
+  "steps": [
+    "Numerele de lângă un rând sau de deasupra unei coloane sunt, în ordine, lungimile grupurilor de pătrate pline. Între două grupuri rămâne cel puțin un pătrat gol.",
+    "Atinge un pătrat ca să-l umpli sau trage ca să umpli mai multe. Alege „Pune X” pentru pătratele care rămân goale. Cu mouse-ul, clic dreapta pune un X.",
+    "Umple toate grupurile. Semnele X sunt doar pentru tine. Când și ultimul pătrat este corect, imaginea apare în culori."
+  ],
+  "example": "Un rând de 5 pătrate are numărul 4. Grupul ocupă pătratele 1–4 sau 2–5, deci pătratele 2, 3 și 4 sunt pline în ambele cazuri.",
+  "faqs": [
+    {
+      "q": "Trebuie să ghicesc vreodată?",
+      "a": "Nu. Înainte să vezi o tablă, jocul o rezolvă privind câte o singură linie. Dacă nu este de ajuns, imaginea este modificată până când este."
+    },
+    {
+      "q": "Ce îmi spun indiciile?",
+      "a": "Un indiciu marchează o linie, arată pătratele sigure și spune de ce. Apasă din nou butonul ca să le completezi. Dacă un semn este greșit, indiciul arată mai întâi asta."
+    },
+    {
+      "q": "Câte table există?",
+      "a": "Nu se termină. La 15 × 15 și 20 × 20, fiecare imagine e desenată puțin altfel de fiecare dată. La 5 × 5 și 10 × 10, vezi fiecare imagine o dată înainte să revină vreuna."
+    },
+    {
+      "q": "Cum joc împotriva unui prieten?",
+      "a": "Termină o imagine și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă, cu timpul tău de bătut. Nu arată imaginea."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "O imagine aceeași pentru toți, care se schimbă la miezul nopții: 10 × 10 de luni până vineri și 15 × 15 în weekend."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Tablele neterminate, cei mai buni timpi fără indicii, zilele la rând și ultima mărime, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Mărime",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "undo": "Anulează",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "empty": "gol",
+    "row": "Rândul",
+    "column": "Coloana",
+    "whyWrong": "Acest semn este greșit.",
+    "gameName": "Nonogramă",
+    "boardLabel": "Nonogramă",
+    "tool": "Ce face o atingere",
+    "fill": "Umple",
+    "cross": "Pune X",
+    "filled": "plin",
+    "crossed": "marcat cu X",
+    "tapHint": "Atinge un pătrat sau trage ca să marchezi mai multe.",
+    "whyRest": "Au rămas exact pătratele necesare: umple-le pe toate.",
+    "whyFit": "Numerele și spațiile dintre ele ocupă exact linia.",
+    "whySlide": "Oricum ai muta grupurile, aceste pătrate sunt pline.",
+    "whyAgree": "Orice așezare a numerelor dă același rezultat aici."
+  }
+}

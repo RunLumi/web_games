@@ -1,0 +1,86 @@
+{
+  "name": "Nonogrammi",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Nonogrammi netissä | Japanilainen ristikko joka päivä",
+  "summary": "Lue numerot, täytä ruudut ja paljasta kuva. Arvata ei tarvitse koskaan.",
+  "description": "Pelaa nonogrammeja ilmaiseksi ilman arvailua: 5x5–20x20, uusi kuva joka päivä, selittävät vihjeet ja linkki, jolla haastat kaverin.",
+  "keywords": "nonogrammi, nonogrammi netissä, japanilainen ristikko, griddler, hanjie, kuvalogiikka, päivän nonogrammi",
+  "steps": [
+    "Rivin vieressä tai sarakkeen yläpuolella olevat numerot kertovat täytettyjen ruutujen ryhmien pituudet järjestyksessä. Ryhmien välissä on vähintään yksi tyhjä ruutu.",
+    "Napauta ruutua täyttääksesi sen tai vedä täyttääksesi useita. Valitse ”Rasti” merkitäksesi tyhjiksi jäävät ruudut. Hiirellä rasti syntyy oikealla painikkeella.",
+    "Täytä kaikki ryhmät. Rastit ovat vain sinua varten. Kun viimeinen ruutu on oikein, kuva tulee näkyviin värillisenä."
+  ],
+  "example": "5 ruudun rivin vihje on 4. Ryhmä on ruuduissa 1–4 tai 2–5, joten ruudut 2, 3 ja 4 täytetään kummassakin tapauksessa.",
+  "faqs": [
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Ennen kuin näet pulman, peli ratkaisee sen tarkastelemalla yhtä linjaa kerrallaan. Jos se ei riitä, kuvaa muutetaan, kunnes riittää."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee yhden linjan, näyttää varmat ruudut ja kertoo, miksi. Paina painiketta uudelleen, niin ne täytetään. Jos jokin merkintä on väärä, vihje näyttää ensin sen."
+    },
+    {
+      "q": "Kuinka monta pulmaa on?",
+      "a": "Ne eivät lopu kesken. Koissa 15 × 15 ja 20 × 20 jokainen kuva piirretään joka kerta hieman eri tavalla. Koissa 5 × 5 ja 10 × 10 näet jokaisen kuvan kerran ennen kuin mikään toistuu."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise kuva ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää voitettavan aikasi. Kuvaa se ei näytä."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kaikille sama kuva, joka vaihtuu keskiyöllä: 10 × 10 maanantaista perjantaihin ja 15 × 15 viikonloppuna."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Keskeneräiset pulmasi, parhaat aikasi ilman vihjeitä, peräkkäiset päiväsi ja viimeksi valitun koon, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "undo": "Kumoa",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "empty": "tyhjä",
+    "row": "Rivi",
+    "column": "Sarake",
+    "whyWrong": "Tämä merkintä on väärä.",
+    "gameName": "Nonogrammi",
+    "boardLabel": "Nonogrammi",
+    "tool": "Mitä napautus tekee",
+    "fill": "Täytä",
+    "cross": "Rasti",
+    "filled": "täytetty",
+    "crossed": "rastitettu",
+    "tapHint": "Napauta ruutua tai merkitse useita vetämällä.",
+    "whyRest": "Jäljellä on vain linjan tarvitsemat ruudut: täytä kaikki.",
+    "whyFit": "Numerot ja välit täyttävät linjan tarkalleen.",
+    "whySlide": "Siirrä ryhmiä miten vain: nämä ruudut täyttyvät aina.",
+    "whyAgree": "Kaikki tavat sijoittaa numerot tähän antavat saman tuloksen."
+  }
+}

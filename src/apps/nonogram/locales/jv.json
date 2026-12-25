@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Teka-teki logika lan kothak",
+  "title": "Nonogram Online | Teka-Teki Gambar Nalar Gratis, Anyar Saben Dina",
+  "summary": "Waca angkane, isinen kothake, temokna gambare. Ora perlu ngira-ira.",
+  "description": "Dolanan nonogram gratis tanpa ngira-ira: 5×5 nganti 20×20, gambar anyar saben dina, pituduh sing nerangake langkah, lan tautan kanggo adu cepet karo kanca.",
+  "keywords": "nonogram, nonogram online, teka-teki gambar, teka-teki silang jepang, griddler, puzzle logika gambar, nonogram saben dina",
+  "steps": [
+    "Angka ing jejere baris utawa ing dhuwure kolom iku dawane saben klompok kothak sing diisi, miturut urutan. Antarane rong klompok ana paling ora siji kothak kosong.",
+    "Tutul kothak kanggo ngisi, utawa seret kanggo ngisi pirang-pirang. Pilih “Silang” kanggo nandhani kothak sing tetep kosong. Nganggo mouse, klik tengen kanggo silang.",
+    "Isinen kabeh klompok. Tandha silang mung kanggo kowe. Yen kothak pungkasan wis bener, gambare katon mawa warna."
+  ],
+  "example": "Ana baris isi 5 kothak, angkane 4. Klompoke ana ing kothak 1 nganti 4 utawa 2 nganti 5, dadi kothak 2, 3 lan 4 mesthi diisi.",
+  "faqs": [
+    {
+      "q": "Apa aku kudu tau ngira-ira?",
+      "a": "Ora. Sadurunge teka-teki dituduhake, dolanan iki ngrampungake dhisik kanthi ndeleng siji larik saben wektu. Yen durung cukup, gambare diowahi nganti cukup."
+    },
+    {
+      "q": "Pituduh iku nuduhake apa?",
+      "a": "Pituduh nandhani siji larik, nuduhake kothak sing wis mesthi lan nerangake sebabe. Pencet tombole maneh kanggo ngisi. Yen ana tandha sing salah, iku dituduhake dhisik."
+    },
+    {
+      "q": "Ana pira teka-tekine?",
+      "a": "Ora bakal entek. Ing 15 × 15 lan 20 × 20, saben gambar digambar rada beda saben wektu. Ing 5 × 5 lan 10 × 10, kabeh gambar metu sepisan dhisik sadurunge ana sing baleni."
+    },
+    {
+      "q": "Piye carane dolanan nglawan kanca?",
+      "a": "Rampungna siji gambar banjur pencet “Nuduhake asil”. Tautane mbukak teka-teki sing padha karo wektumu sing kudu dikalahake. Gambare ora dituduhake."
+    },
+    {
+      "q": "Apa iku teka-teki saben dina?",
+      "a": "Siji gambar sing padha kanggo kabeh wong lan ganti ing tengah wengi: 10 × 10 saka Senin nganti Jumuah lan 15 × 15 ing akhir minggu."
+    },
+    {
+      "q": "Apa sing disimpen dolanan iki?",
+      "a": "Teka-teki sing durung rampung, wektu paling apikmu tanpa pituduh, cacahe dina urut lan ukuran pungkasan, mung ing browser iki."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabeh dolanan",
+    "languageLabel": "Basa",
+    "skipToContent": "Menyang dolanan",
+    "machineDraftNotice": "Draf terjemahan mesin. Umpan balik lan koreksi ditampa.",
+    "enableJs": "JavaScript dibutuhake kanggo main.",
+    "howToPlay": "Cara main",
+    "exampleLabel": "Tuladha",
+    "relatedGames": "Dolanan sing gegandhengan",
+    "newGame": "Soal anyar",
+    "share": "Nuduhake asil",
+    "resultShared": "Asil wis siap dienggo bareng.",
+    "shareUnavailable": "Ora bisa nuduhake ing browser iki.",
+    "fullscreen": "Layar wutuh",
+    "you": "Kowe",
+    "best": "Rekor",
+    "size": "Ukuran",
+    "friend": "Kanca",
+    "newBest": "Rekor wektu anyar!",
+    "undo": "Batalke",
+    "processedLocally": "Kemajuanmu tetep ing piranti iki, kejaba kowe mbagekake tautan.",
+    "daily": "Soal dina iki",
+    "solved": "Rampung!",
+    "time": "Wektu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dienggo",
+    "fillIn": "Tindakna",
+    "dayStreak": "Dina urut",
+    "nextDaily": "Teka-teki dina sabanjure teka ing tengah wengi.",
+    "empty": "kosong",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyWrong": "Tandha iki salah.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Gunane tutulan",
+    "fill": "Isi",
+    "cross": "Silang",
+    "filled": "diisi",
+    "crossed": "disilang",
+    "tapHint": "Tutul kothak, utawa seret kanggo nandhani akeh.",
+    "whyRest": "Kothak sing isih ana pas karo butuhe larik iki. Isinen kabeh.",
+    "whyFit": "Angka lan sela ing antarane pas ngebaki larik iki.",
+    "whySlide": "Digeser menyang endi wae, kothak iki tetep keisi.",
+    "whyAgree": "Kabeh cara nata angka ing larik iki padha ing kene."
+  }
+}

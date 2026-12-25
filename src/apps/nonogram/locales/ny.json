@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Masewera a nzeru ndi gululi",
+  "title": "Nonogram pa Intaneti | Puzzle ya Zithunzi Yaulere Tsiku Lililonse",
+  "summary": "Werengani manambala, dzazani mabokosi, vumbulutsani chithunzi. Simufunika kungoganizira.",
+  "description": "Sewerani nonogram kwaulere popanda kuganizira: 5x5 mpaka 20x20, chithunzi chatsopano tsiku lililonse, malangizo ofotokoza ndi ulalo wopikisana ndi mnzanu.",
+  "keywords": "nonogram, nonogram pa intaneti, puzzle ya zithunzi, puzzle ya manambala, masewera a nzeru, nonogram ya tsiku",
+  "steps": [
+    "Manambala a m'mbali mwa mzere kapena pamwamba pa ndime ndi utali wa magulu ake a mabokosi odzazidwa, motsatana. Pakati pa magulu awiri pamakhala bokosi limodzi lopanda kanthu, osachepera.",
+    "Khudzani bokosi kuti mulidzaze, kapena kokani kuti mudzaze angapo. Sankhani “Ikani X” kuti mulembe mabokosi okhala opanda kanthu. Ndi mbewa, dinani kumanja kuti muike X.",
+    "Dzazani gulu lililonse. Zizindikiro za X ndi zanu zokha. Bokosi lomaliza likakhala lolondola, chithunzi chimaoneka ndi mitundu."
+  ],
+  "example": "Mzere wa mabokosi 5 uli ndi nambala 4. Gululo lili pa mabokosi 1 mpaka 4 kapena 2 mpaka 5, choncho mabokosi 2, 3 ndi 4 ndi odzazidwa mulimonse.",
+  "faqs": [
+    {
+      "q": "Kodi pali nthawi yoti ndingoganizire?",
+      "a": "Ayi. Musanaone puzzle, masewerawa amaithetsa poona mzere umodzi pa nthawi. Ngati zimenezo sizikwanira, chithunzi chimasinthidwa mpaka zitakwanira."
+    },
+    {
+      "q": "Kodi malangizo amandiuza chiyani?",
+      "a": "Langizo limaonetsa mzere umodzi, mabokosi amene mungatsimikize nawo ndi chifukwa chake. Dinaninso batani kuti adzazidwe. Ngati chizindikiro china ndi cholakwika, langizo limaonetsa chimenecho poyamba."
+    },
+    {
+      "q": "Kodi pali ma puzzle angati?",
+      "a": "Satha. Pa 15 × 15 ndi 20 × 20, chithunzi chilichonse chimajambulidwa mosiyana pang'ono nthawi iliyonse. Pa 5 × 5 ndi 10 × 10, mumaona chithunzi chilichonse kamodzi chisanabwererenso china."
+    },
+    {
+      "q": "Kodi ndingasewere bwanji ndi mnzanga?",
+      "a": "Malizani chithunzi ndipo dinani “Gawani zotsatira”. Ulalowo umatsegula puzzle yomweyo pamodzi ndi nthawi yanu yoti aipose. Suonetsa chithunzi."
+    },
+    {
+      "q": "Kodi puzzle ya tsiku ndi chiyani?",
+      "a": "Ndi chithunzi chimodzi chofanana kwa aliyense chimene chimasintha pakati pa usiku: 10 × 10 kuyambira Lolemba mpaka Lachisanu ndi 15 × 15 kumapeto kwa sabata."
+    },
+    {
+      "q": "Kodi masewerawa amasunga chiyani?",
+      "a": "Ma puzzle amene simunamalize, nthawi zanu zabwino kwambiri zopanda malangizo, masiku anu otsatizana ndi kukula komaliza, mu msakatuli uno mokha."
+    }
+  ],
+  "ui": {
+    "allGames": "Masewero onse",
+    "languageLabel": "Chilankhulo",
+    "skipToContent": "Pitani kumasewero",
+    "machineDraftNotice": "Zolemba zomasuliridwa ndi makina; malingaliro owerengera ndiolandiridwa.",
+    "enableJs": "Yatsani JavaScript kuti musewere.",
+    "howToPlay": "Mmene mungasewere",
+    "exampleLabel": "Chitsanzo",
+    "relatedGames": "Masewero ogwirizana",
+    "newGame": "Puzzle yatsopano",
+    "share": "Gawani zotsatira",
+    "resultShared": "Zotsatira zakonzeka kugawidwa.",
+    "shareUnavailable": "Msakatuliwu sungathe kugawana.",
+    "fullscreen": "Sikirini yonse",
+    "you": "Inu",
+    "best": "Zabwino koposa",
+    "size": "Kukula",
+    "friend": "Mnzanu",
+    "newBest": "Nthawi yabwino yatsopano!",
+    "undo": "Bwezani",
+    "processedLocally": "Zomwe mwachita zimakhala pa chipangizo ichi pokhapokha mutagawana ulalo.",
+    "daily": "Puzzle ya tsiku",
+    "solved": "Mwathetsa!",
+    "time": "Nthawi",
+    "hint": "Langizo",
+    "hints": "Malangizo ogwiritsidwa",
+    "fillIn": "Chitani",
+    "dayStreak": "Masiku otsatizana",
+    "nextDaily": "Puzzle ya tsiku yotsatira ibwera pakati pa usiku.",
+    "empty": "mulibe kanthu",
+    "row": "Mzere",
+    "column": "Ndime",
+    "whyWrong": "Chizindikiro ichi ndi cholakwika.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Zomwe kukhudza kumachita",
+    "fill": "Dzazani",
+    "cross": "Ikani X",
+    "filled": "ladzazidwa",
+    "crossed": "laikidwa X",
+    "tapHint": "Khudzani bokosi, kapena kokani kuti mulembe angapo.",
+    "whyRest": "Atsala okhawo ofunika pa mzerewu, choncho dzazani onse.",
+    "whyFit": "Manambala ndi mipata yapakati pake zikudzaza mzerewu ndendende.",
+    "whySlide": "Sunthani magulu kulikonse: mabokosi awa amadzazidwabe.",
+    "whyAgree": "Njira zonse zoikira manambala pa mzerewu zikugwirizana apa."
+  }
+}

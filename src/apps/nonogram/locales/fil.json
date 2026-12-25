@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Nonogram Online | Libreng Picture Logic Puzzle, Bago Araw-araw",
+  "summary": "Basahin ang mga numero, punan ang mga parisukat, at ilantad ang larawan. Walang hulaan.",
+  "description": "Libreng nonogram na walang hulaan: 5×5 hanggang 20×20, bagong larawan araw-araw, pahiwatig na nagpapaliwanag, at link para makipagkarera sa kaibigan.",
+  "keywords": "nonogram, nonogram online, libreng nonogram, japanese crossword, griddler, picture logic puzzle, araw-araw na nonogram",
+  "steps": [
+    "Ang mga numero sa tabi ng hanay o sa itaas ng kolum ay ang haba ng bawat grupo ng punong parisukat, ayon sa pagkakasunod. May kahit isang bakante sa pagitan ng dalawang grupo.",
+    "I-tap ang parisukat para punan, o mag-drag para punan ang ilan. Piliin ang “Ekis” para markahan ang mananatiling bakante. Sa mouse, mag-right-click para sa ekis.",
+    "Punan ang lahat ng grupo. Para sa iyo lang ang mga ekis. Kapag tama na ang huling parisukat, lilitaw ang larawang may kulay."
+  ],
+  "example": "4 ang pahiwatig sa hanay na may 5 parisukat. Nasa parisukat 1 hanggang 4 o 2 hanggang 5 ang grupo, kaya puno ang 2, 3 at 4 alinman ang totoo.",
+  "faqs": [
+    {
+      "q": "Kailangan ko bang manghula kailanman?",
+      "a": "Hindi. Bago mo makita ang puzzle, nilulutas muna ito ng laro nang tig-iisang linya. Kung hindi sapat iyon, binabago ang larawan hanggang maging sapat."
+    },
+    {
+      "q": "Ano ang sinasabi ng mga pahiwatig?",
+      "a": "Minamarkahan ng pahiwatig ang isang linya, ipinapakita ang mga tiyak na parisukat at sinasabi kung bakit. Pindutin ulit para punan ang mga ito. Kung may maling marka, iyon muna ang ipapakita."
+    },
+    {
+      "q": "Ilan ang puzzle?",
+      "a": "Hindi ito nauubos. Sa 15 × 15 at 20 × 20, medyo iba ang guhit ng bawat larawan sa bawat pagkakataon. Sa 5 × 5 at 10 × 10, makikita mo muna ang lahat ng larawan bago may umulit."
+    },
+    {
+      "q": "Paano maglaro laban sa kaibigan?",
+      "a": "Tapusin ang isang larawan at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang parehong puzzle kasama ang oras mong tatalunin. Hindi nito ipinapakita ang larawan."
+    },
+    {
+      "q": "Ano ang puzzle ng araw?",
+      "a": "Isang larawan na pareho para sa lahat at nagpapalit tuwing hatinggabi: 10 × 10 mula Lunes hanggang Biyernes at 15 × 15 tuwing Sabado at Linggo."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga hindi pa tapos na puzzle, pinakamabibilis mong oras nang walang pahiwatig, sunod-sunod mong araw at huling laki, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong puzzle",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "size": "Laki",
+    "friend": "Kaibigan",
+    "newBest": "Bagong pinakamabilis na oras!",
+    "undo": "Bawiin",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "daily": "Puzzle ngayon",
+    "solved": "Nalutas!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Gawin na",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na puzzle ng araw.",
+    "empty": "bakante",
+    "row": "Hanay",
+    "column": "Kolum",
+    "whyWrong": "Mali ang markang ito.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Gagawin ng pag-tap",
+    "fill": "Punan",
+    "cross": "Ekis",
+    "filled": "puno",
+    "crossed": "naka-ekis",
+    "tapHint": "I-tap ang parisukat, o mag-drag para sa marami.",
+    "whyRest": "Sakto ang natitirang parisukat sa kailangan ng linya. Punan lahat.",
+    "whyFit": "Saktong napupuno ng mga numero at puwang ang linyang ito.",
+    "whySlide": "Saan man iusog ang mga grupo, laging puno ang mga ito.",
+    "whyAgree": "Pare-pareho rito ang lahat ng paraan ng paglalagay sa linya."
+  }
+}

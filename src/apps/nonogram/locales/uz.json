@@ -1,0 +1,86 @@
+{
+  "name": "Yapon krossvordi",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Yapon krossvordi onlayn | Nonogramm, har kuni yangi rasm",
+  "summary": "Sonlarni o‘qing, kataklarni bo‘yang, rasmni oching. Hech qachon taxmin qilish shart emas.",
+  "description": "Yapon krossvordi bepul va taxminsiz: 5x5 dan 20x20 gacha, har kuni yangi rasm, qadamni tushuntiruvchi maslahatlar va do‘st bilan bellashuv havolasi.",
+  "keywords": "yapon krossvordi, yapon krossvordi onlayn, nonogramm, nonogram, hanjie, rasmli mantiqiy boshqotirma, kunlik yapon krossvordi",
+  "steps": [
+    "Qator yonidagi yoki ustun tepasidagi sonlar bo‘yalgan kataklar guruhlarining uzunligini tartib bilan bildiradi. Ikki guruh orasida kamida bitta bo‘sh katak bo‘ladi.",
+    "Katakni bo‘yash uchun bosing, bir nechtasi uchun suring. Bo‘sh qoladigan kataklarni belgilash uchun “X qo‘yish”ni tanlang. Sichqonchaning o‘ng tugmasi X qo‘yadi.",
+    "Barcha guruhlarni bo‘yang. X belgilari faqat siz uchun. Oxirgi katak to‘g‘ri bo‘lganda rasm rangli ko‘rinadi."
+  ],
+  "example": "5 katakli qatorda 4 soni turibdi. Guruh 1–4 yoki 2–5-kataklarda joylashadi, shuning uchun 2, 3 va 4-kataklar har ikki holda ham bo‘yaladi.",
+  "faqs": [
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz boshqotirmani ko‘rishdan oldin o‘yin uni har safar bitta chiziqqa qarab yechadi. Bu yetmasa, rasm yetarli bo‘lguncha o‘zgartiriladi."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat bitta chiziqni belgilaydi, aniq kataklarni ko‘rsatadi va sababini aytadi. Ularni bo‘yash uchun tugmani yana bosing. Belgi xato bo‘lsa, maslahat avval uni ko‘rsatadi."
+    },
+    {
+      "q": "Nechta boshqotirma bor?",
+      "a": "Ular tugamaydi. 15 × 15 va 20 × 20 o‘lchamda har bir rasm har safar biroz boshqacha chiziladi. 5 × 5 va 10 × 10 o‘lchamda biror rasm qaytguncha barchasini bir martadan ko‘rasiz."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Rasmni yakunlab, “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Rasmni ko‘rsatmaydi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta rasm: dushanbadan jumagacha 10 × 10, dam olish kunlari 15 × 15."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Tugallanmagan boshqotirmalar, maslahatsiz eng yaxshi vaqtlaringiz, ketma-ket kunlar va oxirgi o‘lcham faqat shu brauzerda saqlanadi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "empty": "bo‘sh",
+    "row": "Qator",
+    "column": "Ustun",
+    "whyWrong": "Bu belgi xato.",
+    "gameName": "Yapon krossvordi",
+    "boardLabel": "Yapon krossvordi",
+    "tool": "Bosganda nima bo‘lsin",
+    "fill": "Bo‘yash",
+    "cross": "X qo‘yish",
+    "filled": "bo‘yalgan",
+    "crossed": "X qo‘yilgan",
+    "tapHint": "Katakni bosing yoki bir nechtasi uchun suring.",
+    "whyRest": "Chiziqqa kerakli miqdorda katak qoldi, hammasini bo‘yang.",
+    "whyFit": "Sonlar va ular orasidagi bo‘shliqlar chiziqni to‘liq egallaydi.",
+    "whySlide": "Guruhlarni qayoqqa sursangiz ham, bu kataklar bo‘yaladi.",
+    "whyAgree": "Sonlarni joylashning har qanday usuli bu yerda bir xil."
+  }
+}

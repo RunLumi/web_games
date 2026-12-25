@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Nonogram på nett | Japansk kryssord, nytt bilde hver dag",
+  "summary": "Les tallene, fyll rutene og avslør bildet. Du trenger aldri å gjette.",
+  "description": "Spill nonogram gratis uten gjetting: 5x5 til 20x20, et nytt bilde hver dag, hint som forklarer hvert steg, og en lenke for å kappes med en venn.",
+  "keywords": "nonogram, nonogram på nett, japansk kryssord, griddler, hanjie, bildelogikk, daglig nonogram",
+  "steps": [
+    "Tallene ved en rad eller over en kolonne er lengdene på gruppene av fylte ruter, i rekkefølge. Det er minst én tom rute mellom to grupper.",
+    "Trykk på en rute for å fylle den, eller dra for å fylle flere. Velg «Kryss» for å merke ruter som skal være tomme. Med mus gir høyreklikk et kryss.",
+    "Fyll alle gruppene. Kryssene er bare til for deg. Når den siste ruten er riktig, vises bildet i farger."
+  ],
+  "example": "En rad med 5 ruter har tallet 4. Gruppen ligger på rute 1 til 4 eller 2 til 5, så rute 2, 3 og 4 er fylt uansett.",
+  "faqs": [
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Før du får se en oppgave, løser spillet den ved å se på én linje om gangen. Er ikke det nok, endres bildet til det går."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer en linje, viser rutene du kan være sikker på, og forklarer hvorfor. Trykk på knappen igjen for å fylle dem inn. Er et merke feil, viser hintet det først."
+    },
+    {
+      "q": "Hvor mange oppgaver finnes det?",
+      "a": "De tar ikke slutt. På 15 × 15 og 20 × 20 tegnes hvert bilde litt forskjellig hver gang. På 5 × 5 og 10 × 10 får du se alle bildene én gang før noe kommer igjen."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs et bilde og trykk på «Del resultat». Lenken åpner den samme oppgaven med tiden din å slå. Den viser ikke bildet."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "Et bilde som er likt for alle og byttes ved midnatt: 10 × 10 fra mandag til fredag og 15 × 15 i helgen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Uferdige oppgaver, bestetidene dine uten hint, dager på rad og den siste størrelsen, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "undo": "Angre",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "empty": "tom",
+    "row": "Rad",
+    "column": "Kolonne",
+    "whyWrong": "Dette merket er feil.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Hva et trykk gjør",
+    "fill": "Fyll",
+    "cross": "Kryss",
+    "filled": "fylt",
+    "crossed": "krysset ut",
+    "tapHint": "Trykk på en rute, eller dra for å merke flere.",
+    "whyRest": "Bare rutene linjen trenger er igjen, så fyll alle.",
+    "whyFit": "Tallene og mellomrommene fyller linjen nøyaktig.",
+    "whySlide": "Skyv gruppene hit eller dit: disse rutene fylles alltid.",
+    "whyAgree": "Alle måter å plassere tallene her gir samme svar."
+  }
+}

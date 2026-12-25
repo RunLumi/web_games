@@ -1,0 +1,86 @@
+{
+  "name": "Nonograma",
+  "categoryName": "Lógica e grades",
+  "title": "Nonograma online | Jogo de lógica com desenhos, novo todo dia",
+  "summary": "Leia os números, preencha as casas e revele o desenho. Sem precisar chutar.",
+  "description": "Jogue nonogramas grátis e sem chutar: de 5×5 a 20×20, um desenho novo por dia, dicas que explicam cada passo e um link para disputar com um amigo.",
+  "keywords": "nonograma, nonograma online, nonograma grátis, palavras cruzadas japonesas, jogo de lógica com desenhos, griddler, hanjie",
+  "steps": [
+    "Os números ao lado de uma linha ou acima de uma coluna são, em ordem, os tamanhos dos seus blocos de casas preenchidas. Entre dois blocos há pelo menos uma casa vazia.",
+    "Toque numa casa para preenchê-la ou arraste para preencher várias. Escolha “Xis” para as casas que ficam vazias. Com mouse, o botão direito marca um xis.",
+    "Preencha todos os blocos. Os xis são só para você. Quando a última casa estiver certa, o desenho aparece em cores."
+  ],
+  "example": "Uma linha de 5 casas tem o número 4. O bloco ocupa as casas 1 a 4 ou 2 a 5, então as casas 2, 3 e 4 ficam preenchidas nos dois casos.",
+  "faqs": [
+    {
+      "q": "Preciso chutar em algum momento?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo o resolve olhando uma linha ou coluna de cada vez. Se isso não basta, o desenho é alterado até bastar."
+    },
+    {
+      "q": "O que as dicas mostram?",
+      "a": "Uma dica marca uma linha, mostra as casas certas e explica o motivo. Aperte o botão de novo para preenchê-las. Se houver uma marca errada, a dica mostra isso primeiro."
+    },
+    {
+      "q": "Quantos tabuleiros existem?",
+      "a": "Eles não acabam. No 15 × 15 e no 20 × 20, cada desenho é traçado um pouco diferente a cada vez. No 5 × 5 e no 10 × 10, você vê todos os desenhos uma vez antes de algum se repetir."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Termine um desenho e aperte “Compartilhar resultado”. O link abre o mesmo tabuleiro com o seu tempo a ser batido. Ele não mostra o desenho."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um desenho igual para todos, que muda à meia-noite: 10 × 10 de segunda a sexta e 15 × 15 no fim de semana."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Seus tabuleiros não terminados, seus melhores tempos sem dicas, seus dias seguidos e o último tamanho, somente neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Desfazer",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Dica",
+    "hints": "Dicas usadas",
+    "fillIn": "Fazer isso",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "empty": "vazia",
+    "row": "Linha",
+    "column": "Coluna",
+    "whyWrong": "Esta marca está errada.",
+    "gameName": "Nonograma",
+    "boardLabel": "Nonograma",
+    "tool": "O que o toque faz",
+    "fill": "Preencher",
+    "cross": "Xis",
+    "filled": "preenchida",
+    "crossed": "marcada com xis",
+    "tapHint": "Toque numa casa ou arraste para marcar várias.",
+    "whyRest": "Só restam as casas que faltam: preencha todas.",
+    "whyFit": "Os números e os espaços entre eles ocupam a linha toda.",
+    "whySlide": "Mova os blocos como quiser: estas casas ficam preenchidas.",
+    "whyAgree": "Todo jeito de encaixar os números concorda aqui."
+  }
+}

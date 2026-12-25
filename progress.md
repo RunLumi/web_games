@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-25 — Nonogram, game twenty-three
+
+- Added G002 on 5 × 5, 10 × 10, 15 × 15 and 20 × 20 squares: a daily picture with a run of days, hints that mark one line and say why, drag to fill, undo, and a link with the same puzzle and a time to beat.
+- The site draws its own pictures: twenty-four drawings that vary with the seed on the two large sizes, mostly hand-drawn ones on 10 × 10. A solver that looks at one line at a time checks each, so none needs a guess.
+- Gave it the Tile Picture design: teal tiles on pale plaster, and the finished picture in five glazes.
+- Added machine-draft copy for all 122 locale routes and the `nonogram` MCP tool.
+- Open: native review, five real-phone playtests, Safari and Firefox.
+
 ## 2026-12-25 — Chinese Checkers, game twenty-two
 
 - Added G297 for two, three, four or six players: against the computer at three levels, around one phone with the computer in any free place, or turn by turn through a link for two. Three rule sets: 10 marbles, a short game with 6, and long hops.

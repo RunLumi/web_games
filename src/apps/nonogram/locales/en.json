@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Nonogram Online | Free Picture Logic Puzzles, New Every Day",
+  "summary": "Read the numbers, fill the squares, uncover the picture. You never have to guess.",
+  "description": "Play nonograms free, with no guessing: 5x5 to 20x20, a new picture every day, hints that explain each step, and a link to race a friend.",
+  "keywords": "nonogram, nonogram online, japanese crossword, griddler, hanjie, picture logic puzzle, daily nonogram",
+  "steps": [
+    "The numbers beside a row or above a column are the lengths of its groups of filled squares, in order. At least one empty square lies between two groups.",
+    "Tap a square to fill it, or drag to fill several. Choose “Cross” to mark squares that stay empty. With a mouse, right-click for a cross.",
+    "Fill every group. The crosses are only for you. When the last square is right, the picture appears in colour."
+  ],
+  "example": "A row of 5 squares has the clue 4. The group lies on squares 1 to 4 or 2 to 5, so squares 2, 3 and 4 are filled either way.",
+  "faqs": [
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Before you see a puzzle, the game solves it by looking at one line at a time. If that is not enough, the picture is changed until it is."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks one line, shows the squares you can be sure of and says why. Press the button again to mark them. If a mark is wrong, the hint shows that first."
+    },
+    {
+      "q": "How many puzzles are there?",
+      "a": "They do not run out. On 15 × 15 and 20 × 20, every picture is drawn a little differently each time. On 5 × 5 and 10 × 10, you see every picture once before one comes back."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Finish a picture and press “Share result”. The link opens the same puzzle with your time to beat. It does not show the picture."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One picture that is the same for everyone and changes at midnight: 10 × 10 from Monday to Friday and 15 × 15 at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "One unfinished puzzle of each size, your best times without hints, your days in a row and the last size, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "undo": "Undo",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "empty": "empty",
+    "row": "Row",
+    "column": "Column",
+    "whyWrong": "This mark is wrong.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "What a tap does",
+    "fill": "Fill",
+    "cross": "Cross",
+    "filled": "filled",
+    "crossed": "crossed out",
+    "tapHint": "Tap a square, or drag to mark several.",
+    "whyRest": "Only the squares this line needs are left, so fill them all.",
+    "whyFit": "The numbers and the gaps between them fill this line exactly.",
+    "whySlide": "Slide the numbers either way: these squares are always filled.",
+    "whyAgree": "Every way to fit the numbers in this line agrees here."
+  }
+}

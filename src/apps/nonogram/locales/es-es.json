@@ -1,0 +1,86 @@
+{
+  "name": "Nonograma",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Nonograma online | Pasatiempo de lógica gratis, uno nuevo al día",
+  "summary": "Lee los números, rellena las casillas y descubre el dibujo. Sin adivinar nunca.",
+  "description": "Nonogramas gratis sin adivinar: de 5×5 a 20×20, un dibujo nuevo al día, pistas que explican cada paso y un enlace para competir con un amigo.",
+  "keywords": "nonograma, nonograma online, nonogramas gratis, crucigrama japonés, pasatiempo de lógica con dibujos, griddler, hanjie",
+  "steps": [
+    "Los números junto a una fila o sobre una columna son, en orden, las longitudes de sus grupos de casillas rellenas. Entre dos grupos hay al menos una casilla vacía.",
+    "Toca una casilla para rellenarla o arrastra para rellenar varias. Elige «Aspa» para las casillas que quedan vacías. Con ratón, el botón derecho pone un aspa.",
+    "Completa todos los grupos. Las aspas son solo para ti. Cuando la última casilla esté bien, el dibujo aparece en color."
+  ],
+  "example": "Una fila de 5 casillas tiene el número 4. El grupo ocupa las casillas 1 a 4 o 2 a 5, así que las casillas 2, 3 y 4 van rellenas en los dos casos.",
+  "faqs": [
+    {
+      "q": "¿Hay que adivinar alguna vez?",
+      "a": "No. Antes de enseñarte un tablero, el juego lo resuelve mirando una sola línea cada vez. Si eso no basta, el dibujo se modifica hasta que baste."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca una línea, muestra las casillas seguras y explica por qué. Pulsa el botón otra vez para rellenarlas. Si hay una marca errónea, la pista la señala primero."
+    },
+    {
+      "q": "¿Cuántos tableros hay?",
+      "a": "No se acaban. En 15 × 15 y 20 × 20, cada dibujo se traza de forma algo distinta cada vez. En 5 × 5 y 10 × 10, ves todos los dibujos una vez antes de que se repita alguno."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Termina un dibujo y pulsa «Compartir resultado». El enlace abre el mismo tablero con tu tiempo por batir. No muestra el dibujo."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un dibujo igual para todos que cambia a medianoche: de 10 × 10 de lunes a viernes y de 15 × 15 el fin de semana."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Tus tableros sin terminar, tus mejores tiempos sin pistas, tus días seguidos y el último tamaño, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Nuevo tablero",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nueva mejor marca!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu progreso se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El próximo reto diario llega a medianoche.",
+    "empty": "vacía",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Esta marca es incorrecta.",
+    "gameName": "Nonograma",
+    "boardLabel": "Nonograma",
+    "tool": "Qué hace un toque",
+    "fill": "Rellenar",
+    "cross": "Aspa",
+    "filled": "rellena",
+    "crossed": "con aspa",
+    "tapHint": "Toca una casilla o arrastra para marcar varias.",
+    "whyRest": "Solo quedan las casillas que faltan: rellénalas todas.",
+    "whyFit": "Los números y sus huecos ocupan la línea justa.",
+    "whySlide": "Muevas como muevas los grupos, estas casillas van rellenas.",
+    "whyAgree": "Todas las formas de colocar los números coinciden aquí."
+  }
+}

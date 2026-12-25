@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Nonogram online | Enigma logjike me figura, e re çdo ditë",
+  "summary": "Lexoni numrat, mbushni katrorët, zbuloni figurën. Nuk duhet të hamendësoni kurrë.",
+  "description": "Luani nonogram falas pa hamendësime: 5x5 deri 20x20, figurë e re çdo ditë, ndihma që shpjegojnë çdo hap dhe lidhje për të garuar me një shok.",
+  "keywords": "nonogram, nonogram online, fjalëkryq japonez, griddler, hanjie, enigma logjike me figura, nonogrami i ditës",
+  "steps": [
+    "Numrat pranë një rreshti ose mbi një kolonë janë gjatësitë e grupeve të katrorëve të mbushur, sipas radhës. Mes dy grupeve ka të paktën një katror bosh.",
+    "Prekni një katror për ta mbushur, ose tërhiqni për disa. Zgjidhni “Shëno X” për katrorët që mbeten bosh. Me maus, klikimi i djathtë vendos një X.",
+    "Mbushni çdo grup. Shenjat X janë vetëm për ju. Kur katrori i fundit është i saktë, figura shfaqet me ngjyra."
+  ],
+  "example": "Një rresht me 5 katrorë ka numrin 4. Grupi zë katrorët 1 deri 4 ose 2 deri 5, prandaj katrorët 2, 3 dhe 4 mbushen në të dyja rastet.",
+  "faqs": [
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni enigmën, loja e zgjidh duke parë një vijë në herë. Nëse kjo nuk mjafton, figura ndryshohet derisa të mjaftojë."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon një vijë, tregon katrorët për të cilët mund të jeni të sigurt dhe shpjegon pse. Shtypni sërish butonin për t’i plotësuar. Nëse një shenjë është gabim, ndihma e tregon atë së pari."
+    },
+    {
+      "q": "Sa enigma ka?",
+      "a": "Nuk mbarojnë. Në 15 × 15 dhe 20 × 20, çdo figurë vizatohet paksa ndryshe çdo herë. Në 5 × 5 dhe 10 × 10, e shihni çdo figurë një herë para se ndonjëra të kthehet."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Përfundoni një figurë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon figurën."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një figurë e njëjtë për të gjithë që ndryshon në mesnatë: 10 × 10 nga e hëna në të premte dhe 15 × 15 në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Enigmat e papërfunduara, kohët tuaja më të mira pa ndihmë, ditët radhazi dhe madhësinë e fundit, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "empty": "bosh",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "whyWrong": "Kjo shenjë është gabim.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Çfarë bën prekja",
+    "fill": "Mbush",
+    "cross": "Shëno X",
+    "filled": "i mbushur",
+    "crossed": "me X",
+    "tapHint": "Prekni një katror ose tërhiqni për të shënuar disa.",
+    "whyRest": "Kanë mbetur aq katrorë sa duhen: mbushini të gjithë.",
+    "whyFit": "Numrat dhe hapësirat mes tyre e zënë saktësisht vijën.",
+    "whySlide": "Kudo t’i shtyni grupet, këta katrorë mbulohen.",
+    "whyAgree": "Çdo mënyrë vendosjeje e numrave jep të njëjtin rezultat këtu."
+  }
+}
