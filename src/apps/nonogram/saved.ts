@@ -4,13 +4,16 @@ import { isSeed, isSize, sizes, type Mark, type Marks, type Size } from './rules
 type Progress = { marks: string; time: number; hints: number };
 /** The daily picture as the player left it. */
 export type DailyBoard = Progress & { day: number; done: boolean };
-/** A picture of the player's own choice that is not finished. */
+/** An unfinished picture that is not the daily one. */
 export type FreeBoard = Progress & {
   size: Size;
   seed: number;
   /** The friend's result, when the picture came by link. */
   rival: { time: number; hints: number } | null;
 };
+
+export const kinds = ['free', 'linked', 'daily'] as const;
+export type Kind = (typeof kinds)[number];
 
 export type Saved = {
   size: Size;
@@ -19,9 +22,12 @@ export type Saved = {
   /** How many pictures of each size were started, so that none comes back too soon. */
   turns: Readonly<Record<string, number>>;
   daily: DailyBoard | null;
-  free: FreeBoard | null;
-  /** Which of the two was played last. */
-  isDailyLast: boolean;
+  /** The player's own unfinished picture of each size. */
+  free: Readonly<Record<string, FreeBoard>>;
+  /** The last picture that a friend sent, while it is unfinished. */
+  linked: FreeBoard | null;
+  /** Which of these was played last. */
+  last: Kind;
   days: Streak;
 };
 
@@ -37,8 +43,9 @@ export const emptySaved: Saved = {
   best: {},
   turns: {},
   daily: null,
-  free: null,
-  isDailyLast: false,
+  free: {},
+  linked: null,
+  last: 'free',
   days: { lastSolved: 0, streak: 0, best: 0 },
 };
 
@@ -50,10 +57,27 @@ export function saveTime(saved: Saved, size: Size, time: number): Saved {
   return best !== null && best <= time ? saved : { ...saved, best: { ...saved.best, [size]: time } };
 }
 
+/** Store the player's own picture in the place for its size, or a friend's in its own place. */
+export function withFree(saved: Saved, mine: FreeBoard): Saved {
+  if (mine.rival) return { ...saved, linked: mine, last: 'linked' };
+  return { ...saved, free: { ...saved.free, [mine.size]: mine }, last: 'free' };
+}
+
+/** Forget an unfinished picture, because it is finished or given up. */
+export function withoutFree(saved: Saved, { size, rival }: Pick<FreeBoard, 'size' | 'rival'>): Saved {
+  if (rival) return { ...saved, linked: null };
+  const { [size]: _gone, ...free } = saved.free;
+  return { ...saved, free };
+}
+
+/** How many pictures of a size were started. The first visit has shown the first small one. */
+export const turnOf = (saved: Saved, size: Size): number =>
+  saved.turns[size] ?? (size === defaultSize ? 1 : 0);
+
 /** Count one more started picture of this size. */
 export const withTurn = (saved: Saved, size: Size): Saved => ({
   ...saved,
-  turns: { ...saved.turns, [size]: ((saved.turns[size] ?? 0) + 1) % MAX_TURNS },
+  turns: { ...saved.turns, [size]: (turnOf(saved, size) + 1) % MAX_TURNS },
 });
 
 const isWhole = (value: unknown, max: number): value is number =>
@@ -76,7 +100,7 @@ export function withDaily(saved: Saved, mine: DailyBoard, today: number): Saved 
   // A day after tomorrow comes from a clock that was wrong, so it does not count.
   const isLater = daily !== null && daily.day > mine.day && daily.day <= today + 1;
   if (isLater || (daily?.day === mine.day && daily.done)) return saved;
-  return { ...saved, daily: mine, isDailyLast: true };
+  return { ...saved, daily: mine, last: 'daily' };
 }
 
 const longest = Math.max(...sizes) ** 2;
@@ -116,6 +140,8 @@ export function parseSaved(text: string | null): Saved {
     if (!value || typeof value !== 'object') return emptySaved;
     const times = (value.best ?? {}) as Record<string, unknown>;
     const turns = (value.turns ?? {}) as Record<string, unknown>;
+    const free = (value.free ?? {}) as Record<string, unknown>;
+    const linked = readFree(value.linked);
     return {
       size: isSize(value.size) ? value.size : defaultSize,
       best: Object.fromEntries(
@@ -127,8 +153,14 @@ export function parseSaved(text: string | null): Saved {
           .map((size) => [size, turns[size] as number]),
       ),
       daily: readDaily(value.daily),
-      free: readFree(value.free),
-      isDailyLast: value.isDailyLast === true,
+      free: Object.fromEntries(
+        sizes.flatMap((size) => {
+          const board = readFree(free[size]);
+          return board?.size === size && !board.rival ? [[size, board]] : [];
+        }),
+      ),
+      linked: linked?.rival ? linked : null,
+      last: kinds.includes(value.last as Kind) ? (value.last as Kind) : 'free',
       days: readDays(value.days),
     };
   } catch {

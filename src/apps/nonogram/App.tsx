@@ -49,8 +49,13 @@ import {
   parseSaved,
   saveTime,
   unpackMarks,
+  turnOf,
   withDaily,
+  withFree,
+  withoutFree,
   withTurn,
+  type DailyBoard,
+  type FreeBoard,
   type Saved,
 } from './saved';
 import './game.css';
@@ -78,8 +83,8 @@ type Game = {
 };
 
 const STORAGE_KEY = 'lumi.webgames.nonogram.v1';
-/** Every first visit starts with this small picture, which is also in the prerendered page. */
-const FIRST_SEED = 4;
+/** Every first visit starts with the first small picture, which is also in the prerendered page. */
+const FIRST_SEED = seedForTurn(defaultSize, 0, 0);
 const CLOCK_STEP_MS = 500;
 const MAX_UNDO = 300;
 /** A screen reader names no more squares of one hint than this. */
@@ -128,11 +133,15 @@ function storeGame(kept: Saved, game: Game, time: number): Saved {
     return withDaily(kept, { day, marks, time, hints, done }, dayNumber(new Date()));
   }
   const { size, seed } = puzzle;
-  return {
-    ...kept,
-    free: done ? null : { size, seed, marks, time, hints, rival },
-    isDailyLast: false,
-  };
+  if (done) return withoutFree(kept, { size, rival });
+  return withFree(kept, { size, seed, marks, time, hints, rival });
+}
+
+/** The stored state of the picture on the screen, which another tab may have changed. */
+function storedGame(kept: Saved, { puzzle, day, rival }: Game): DailyBoard | FreeBoard | null {
+  if (day !== null) return kept.daily?.day === day ? kept.daily : null;
+  const board = rival ? kept.linked : kept.free[puzzle.size];
+  return board?.seed === puzzle.seed ? board : null;
 }
 
 export default function App({ lang, ui, next }: AppProps) {
@@ -209,21 +218,29 @@ export default function App({ lang, ui, next }: AppProps) {
 
   function openFree(size: Size) {
     const kept = readSaved(savedRef.current);
-    const seed = seedForTurn(size, kept.turns[size] ?? 0, randomSeed());
+    const seed = seedForTurn(size, turnOf(kept, size), randomSeed());
     open(newGame(createPuzzle(size, seed)));
     keep(withTurn(readSaved(savedRef.current), size));
   }
 
-  /** Go on with the unfinished picture, if there is one that fits. */
-  function resumeFree(fits: (free: NonNullable<Saved['free']>) => boolean, friend?: Rival): boolean {
-    const { free } = readSaved(savedRef.current);
-    const old = free && fits(free) ? unpackMarks(free.size, free.marks) : null;
-    if (!free || !old) return false;
-    const { size, seed, hints, time } = free;
+  /** Go on with an unfinished picture, if it is really there. */
+  function resume(board: FreeBoard | null | undefined, friend?: Rival): boolean {
+    const old = board ? unpackMarks(board.size, board.marks) : null;
+    if (!board || !old) return false;
+    const { size, seed, hints, time, rival } = board;
     const made = createPuzzle(size, seed);
     if (isSolved(made, old)) return false;
-    open(newGame(made, { marks: old, hints, rival: friend ?? free.rival }), time);
+    open(newGame(made, { marks: old, hints, rival: friend ?? rival }), time);
     return true;
+  }
+
+  /** The player's own picture of this size, or a new one when none is unfinished. */
+  function openOwn(size: Size) {
+    // What is on the screen is stored first: it may be the one to go on with.
+    keepTime();
+    const kept = readSaved(savedRef.current);
+    keep({ ...kept, size, last: 'free' });
+    if (!resume(kept.free[size])) openFree(size);
   }
 
   function openDaily(friend: Rival | null = null) {
@@ -257,7 +274,7 @@ export default function App({ lang, ui, next }: AppProps) {
       if (!hash && openedLink.current) {
         // The Back button has left the friend's picture.
         openedLink.current = '';
-        openFree(savedRef.current.size);
+        openOwn(savedRef.current.size);
         return true;
       }
       const linked = readChallenge(hash);
@@ -267,37 +284,47 @@ export default function App({ lang, ui, next }: AppProps) {
       const { size, seed, ...friend } = linked;
       const today = dailyPuzzleOf(dayNumber(new Date()));
       if (today.seed === seed && today.size === size) openDaily(friend);
-      else if (!resumeFree((free) => free.size === size && free.seed === seed, friend)) {
-        openLinked(size, seed, friend);
+      else {
+        const { linked: old } = readSaved(savedRef.current);
+        const isOld = old?.size === size && old.seed === seed;
+        if (!isOld || !resume(old, friend)) openLinked(size, seed, friend);
       }
       return true;
     };
     if (!openLink() && kept !== emptySaved) {
       // What was left in the middle comes back by itself.
       const isDailyOpen = kept.daily?.day === dayNumber(new Date()) && !kept.daily.done;
-      if (isDailyOpen && (kept.isDailyLast || !kept.free)) openDaily();
-      else if (!resumeFree(() => true)) openFree(kept.size);
+      if (kept.last === 'daily' && isDailyOpen) openDaily();
+      else if (kept.last !== 'linked' || !resume(kept.linked)) openOwn(kept.size);
     }
     setIsReady(true);
-    /** Another tab went on with today's picture: take over what it did. */
+    /** Another tab went on with the same picture: take over what it did. */
     const follow = (event: StorageEvent) => {
       const now = gameRef.current;
-      if (event.key !== STORAGE_KEY || now.day === null || now.isDone) return;
+      if (event.key !== STORAGE_KEY || now.isDone) return;
       const changed = readSaved(savedRef.current);
+      const wasStored = storedGame(savedRef.current, now) !== null;
       savedRef.current = changed;
       setSaved(changed);
-      const { daily } = changed;
-      const theirs = daily?.day === now.day ? unpackMarks(now.puzzle.size, daily.marks) : null;
-      if (!daily || !theirs || packMarks(now.marks) === daily.marks) return;
-      const isDone = isSolved(now.puzzle, theirs);
-      if (isDone) {
-        clock.start(daily.time);
-        clock.stop();
-        setTime(daily.time);
-        setPlaying(false);
+      const board = storedGame(changed, now);
+      const theirs = board ? unpackMarks(now.puzzle.size, board.marks) : null;
+      if (!board || !theirs) {
+        // Finished or given up over there: this tab stores nothing more until it is played again.
+        if (wasStored) {
+          clock.stop();
+          setPlaying(false);
+        }
+        return;
       }
-      const hints = Math.max(now.hints, daily.hints);
-      show({ ...now, marks: theirs, past: [], hint: null, hints, isDone });
+      const isDone = isSolved(now.puzzle, theirs);
+      const spent = isDone ? board.time : Math.max(board.time, readTime());
+      clock.start(spent);
+      if (isDone || !isPlaying.current) clock.stop();
+      setTime(spent);
+      if (isDone) setPlaying(false);
+      const hints = Math.max(now.hints, board.hints);
+      if (packMarks(now.marks) === board.marks) show({ ...now, hints });
+      else show({ ...now, marks: theirs, past: [], hint: null, hints, isDone });
     };
     const leave = () => {
       if (document.visibilityState === 'hidden') keepTime();
@@ -421,22 +448,23 @@ export default function App({ lang, ui, next }: AppProps) {
   function changeSize(size: Size) {
     const now = gameRef.current;
     // A tap on the current choice must not throw away the picture.
-    if (size === now.puzzle.size && now.day === null) return;
+    if (size === now.puzzle.size && now.day === null && !now.rival) return;
     leaveLink();
-    const wasDaily = now.day !== null;
-    keep({ ...readSaved(savedRef.current), size });
-    // Coming back from the daily picture, the unfinished one is still there.
-    if (!wasDaily || !resumeFree((free) => free.size === size)) openFree(size);
+    openOwn(size);
   }
 
   function newPuzzle() {
     const now = gameRef.current;
     leaveLink();
-    const kept = readSaved(savedRef.current);
-    const size = now.day === null ? now.puzzle.size : kept.size;
+    // The daily picture and a friend's one give way to the player's own, which is never lost.
+    if (now.day !== null || now.rival) {
+      openOwn(now.day === null ? now.puzzle.size : savedRef.current.size);
+      return;
+    }
     // The old picture is given up on purpose, so its clock must not store it again.
     setPlaying(false);
-    keep({ ...kept, size, free: null });
+    const { size } = now.puzzle;
+    keep({ ...withoutFree(readSaved(savedRef.current), { size, rival: null }), size });
     openFree(size);
   }
 
@@ -617,7 +645,7 @@ export default function App({ lang, ui, next }: AppProps) {
             key={choice}
             type="button"
             data-size-choice={choice}
-            aria-pressed={day === null && choice === size}
+            aria-pressed={day === null && !rival && choice === size}
             onClick={() => changeSize(choice)}
           >
             {`${format(choice)}×${format(choice)}`}

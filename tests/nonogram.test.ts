@@ -234,16 +234,28 @@ test('a link brings back the challenge and refuses damaged ones', () => {
 test('damaged storage is dropped part by part', () => {
   assert.equal(parseSaved(null), emptySaved);
   assert.equal(parseSaved('{'), emptySaved);
-  const free = { size: 5, seed: 9, marks: '0'.repeat(25), time: 5, hints: 0, rival: null } as const;
+  const own = { size: 5, seed: 9, marks: '0'.repeat(25), time: 5, hints: 0, rival: null } as const;
+  const linked = { ...own, rival: { time: 9, hints: 1 } };
   const daily: DailyBoard = { day: 20_812, marks: '0'.repeat(100), time: 7, hints: 1, done: false };
-  const good = { ...emptySaved, size: 10, best: { 10: 500 }, turns: { 5: 3 }, daily, free } as const;
+  const good = {
+    ...emptySaved,
+    size: 10,
+    best: { 10: 500 },
+    turns: { 5: 3 },
+    daily,
+    free: { 5: own },
+    linked,
+    last: 'linked',
+  } as const;
   assert.deepEqual(parseSaved(JSON.stringify(good)), good);
   const bad = {
     ...good,
     size: 11,
     best: { 10: -1, 99: 5 },
     turns: { 5: 'x' },
-    free: { ...free, marks: '7' },
+    free: { 5: { ...own, marks: '7' }, 10: own },
+    linked: own,
+    last: 'x',
     daily: { ...daily, time: 'soon' },
   };
   assert.deepEqual(parseSaved(JSON.stringify(bad)), emptySaved);
@@ -257,7 +269,9 @@ test('marks survive storage, and only a faster time counts', () => {
   const first = saveTime(emptySaved, 5, 300);
   assert.equal(saveTime(first, 5, 300), first);
   assert.equal(saveTime(first, 5, 200).best[5], 200);
-  assert.equal(withTurn(withTurn(emptySaved, 5), 5).turns[5], 2);
+  // The first small picture was already shown on the first visit.
+  assert.equal(withTurn(withTurn(emptySaved, 5), 5).turns[5], 3);
+  assert.equal(withTurn(emptySaved, 10).turns[10], 1);
 });
 
 test('a finished daily puzzle stays finished in every tab', () => {

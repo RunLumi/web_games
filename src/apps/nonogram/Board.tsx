@@ -181,13 +181,14 @@ export function Board({ puzzle, marks, hint, tool, isDone, ui, format, onPaint }
   });
 
   function clue(line: Line) {
+    const isMet = isDone || isLineDone(size, clues, painted, line);
     const { isRow, index } = line;
     const runs = clueFor(clues, line);
     const isHinted = hint?.line?.isRow === isRow && hint.line.index === index;
     const classes = [
       'tile-clue',
       isRow ? 'is-row' : 'is-column',
-      (isDone || isLineDone(size, clues, painted, line)) && 'is-met',
+      isMet && 'is-met',
       !isDone && (isRow ? at.row : at.column) === index + 1 && 'is-here',
       index > 0 && index % 5 === 0 && 'is-fifth',
       isHinted && 'is-because',
@@ -198,7 +199,7 @@ export function Board({ puzzle, marks, hint, tool, isDone, ui, format, onPaint }
         {...place(isRow ? index + 1 : 0, isRow ? 0 : index + 1)}
         role="img"
         className={classes.filter(Boolean).join(' ')}
-        aria-label={`${isRow ? ui.row : ui.column} ${format(index + 1)}: ${runs.map(format).join(', ')}`}
+        aria-label={`${isRow ? ui.row : ui.column} ${format(index + 1)}: ${runs.map(format).join(', ')}${isMet ? ` (${ui.filled})` : ''}`}
       >
         {runs.map((run, step) => (
           <span key={step}>{format(run)}</span>

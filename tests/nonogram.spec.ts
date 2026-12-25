@@ -186,7 +186,7 @@ test('a hint gives its reason first and is carried out second, without moving th
   );
   await expect(page.locator('.tile-square.is-hint')).toHaveCount(first.hint.cells.length);
   expect((await button.boundingBox())!.y).toBe(top);
-  await press(page, 'Fill it in');
+  await press(page, 'Do it');
   const second = await state(page);
   expect(second.hint).toBeNull();
   for (const cell of first.hint.cells) expect(second.marks[cell]).toBe('1');
@@ -197,7 +197,7 @@ test('a hint gives its reason first and is carried out second, without moving th
   await press(page, 'Hint');
   expect((await state(page)).hint).toMatchObject({ reason: 'wrong', cells: [empty] });
   await expect(page.locator('.tile-news')).toContainText('This mark is wrong.');
-  await press(page, 'Fill it in');
+  await press(page, 'Do it');
   expect((await marks(page))[empty]).toBe('0');
 });
 
@@ -218,7 +218,7 @@ test('a finished picture keeps its time, and a link sends the same one to a frie
   await expect(page.locator('.tile-result')).toBeFocused();
   await expect(page.locator('.tile-result')).toContainText('New best time!');
   const saved = JSON.parse((await page.evaluate((key) => localStorage.getItem(key), KEY))!);
-  expect(saved).toMatchObject({ best: { 10: time }, free: null });
+  expect(saved).toMatchObject({ best: { 10: time }, free: {} });
   // The picture is shown in its colours.
   await expect(page.locator('[class*="is-glaze-"]').first()).toBeVisible();
 
@@ -262,6 +262,19 @@ test('an unfinished picture comes back after a reload and after the daily one', 
   await square(page, 0).click();
   await choose(page, 15);
   expect(await state(page)).toMatchObject({ daily: null, seed, marks: before });
+  // Another size leaves it alone, and so does a friend's picture.
+  await choose(page, 5);
+  await square(page, 0).click();
+  const sent = { size: 15, seed: 5, time: 100, hints: 0 } as const;
+  await page.evaluate((hash) => void (location.hash = hash), challengeFragment(sent));
+  await expect.poll(async () => (await state(page)).seed).toBe(5);
+  await square(page, 1).click();
+  await page.goBack();
+  await expect.poll(async () => (await state(page)).rival).toBeNull();
+  expect((await state(page)).size).toBe(5);
+  expect((await marks(page))[0]).toBe('1');
+  await choose(page, 15);
+  expect(await state(page)).toMatchObject({ rival: null, seed, marks: before });
   // A new puzzle gives the old one up.
   await press(page, 'New puzzle');
   await expect.poll(async () => (await state(page)).seed).not.toBe(seed);
@@ -276,7 +289,7 @@ test('the daily puzzle survives a reload and counts a run of days', async ({ pag
   await expect.poll(async () => (await state(page)).daily).toBe(1);
   expect(await state(page)).toMatchObject({ size: 10, seed: today.seed });
   await press(page, 'Hint');
-  await press(page, 'Fill it in');
+  await press(page, 'Do it');
   const before = await marks(page);
   await page.reload();
   await ready(page);
@@ -348,6 +361,43 @@ test('a puzzle can be finished with the keyboard alone', async ({ page }) => {
     at = cell;
   }
   expect((await state(page)).mode).toBe('solved');
+});
+
+test('two tabs with the same picture follow each other, with the longer time', async ({
+  page,
+  context,
+}) => {
+  await open(page);
+  await choose(page, 10);
+  await square(page, 0).click();
+  const other = await context.newPage();
+  await open(other);
+  expect((await marks(other))[0]).toBe('1');
+  await square(other, 1).click();
+  await other.evaluate(() => window.advanceTime?.(90_000));
+  await square(other, 2).click();
+  await expect.poll(async () => (await marks(page)).slice(0, 3)).toBe('111');
+  expect((await state(page)).time).toBeGreaterThanOrEqual(9_000);
+  // Given up in one tab, it is not stored again when the other one closes.
+  await press(other, 'New puzzle');
+  const { seed } = await state(other);
+  await square(other, 5).click();
+  await page.close({ runBeforeUnload: true });
+  await other.reload();
+  await ready(other);
+  expect((await state(other)).seed).toBe(seed);
+});
+
+test('thinking time on the daily puzzle counts when another one is opened', async ({ page }) => {
+  await open(page);
+  await press(page, 'Daily puzzle');
+  await square(page, 0).click();
+  await page.evaluate(() => window.advanceTime?.(300_000));
+  await press(page, 'New puzzle');
+  await expect.poll(async () => (await state(page)).daily).toBeNull();
+  await press(page, 'Daily puzzle');
+  await expect.poll(async () => (await state(page)).daily).not.toBeNull();
+  expect((await state(page)).time).toBeGreaterThanOrEqual(30_000);
 });
 
 test('another tab never loses today’s finished puzzle', async ({ page, context }) => {

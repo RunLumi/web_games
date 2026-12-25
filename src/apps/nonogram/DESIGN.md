@@ -37,7 +37,7 @@ The board is one Tab stop. Arrow keys walk over squares and clues, Enter and Spa
 
 ## Hints
 
-The first tap on Hint lights one line, stripes the squares that are certain and gives the reason in one sentence. The second tap fills them in. The easiest reason comes first. A wrong mark is always the first hint, and the second tap takes it away. Nothing tells the player about a mistake before that. A time with hints is not kept as a best time.
+The first tap on Hint lights one line, stripes the squares that are certain and gives the reason in one sentence. The second tap does it. The easiest reason comes first. A wrong mark is always the first hint, and the second tap takes it away. Nothing tells the player about a mistake before that. A time with hints is not kept as a best time.
 
 ## Daily puzzle
 
@@ -57,4 +57,4 @@ Reasons, notices and the result are announced; the running clock is not. Each sq
 
 ## Data
 
-Unfinished puzzles, best times without hints, the run of days, the last size and how many pictures of each size were started are kept in `lumi.webgames.nonogram.v1` on the device. A shared link holds the size, the seed, the time and the hints in its fragment, which browsers do not send to the server. It does not show the picture, but the seed is enough to work it out. A damaged link opens a normal puzzle.
+One unfinished puzzle of each size and one from a friend, best times without hints, the run of days, the last size and how many pictures of each size were started are kept in `lumi.webgames.nonogram.v1` on the device. A shared link holds the size, the seed, the time and the hints in its fragment, which browsers do not send to the server. It does not show the picture, but the seed is enough to work it out. A damaged link opens a normal puzzle.

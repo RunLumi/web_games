@@ -149,6 +149,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'nonogram',
+    replay: 'New puzzle',
+    finish: async (page) => {
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.tile-bar .is-main').click();
+      }
+    },
+  },
+  {
     slug: 'minesweeper',
     replay: 'New board',
     finish: async (page) => {

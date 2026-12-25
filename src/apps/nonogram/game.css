@@ -101,14 +101,16 @@
   grid-template-rows: calc(var(--head) * 0.52 * var(--side)) repeat(var(--size), var(--side));
   border-inline-end: 2px solid var(--ink);
   border-block-end: 2px solid var(--ink);
-  touch-action: none;
   user-select: none;
   -webkit-user-select: none;
   -webkit-touch-callout: none;
 }
 .tile-board.is-wider {
   --side: 1.5rem;
-  touch-action: pan-x pan-y;
+}
+/* The clues still move the page. */
+.tile-board:not(.is-wider) .tile-square {
+  touch-action: none;
 }
 .tile-corner,
 .tile-clue.is-row {
@@ -127,7 +129,6 @@
   display: flex;
   align-items: center;
   font: 700 calc(var(--side) * 0.52) / 1.2 var(--mono);
-  touch-action: pan-x pan-y;
 }
 .tile-clue.is-row {
   justify-content: flex-end;
@@ -380,8 +381,9 @@
 .tile-notice {
   text-align: center;
 }
+/* It stays in the page while empty, so that screen readers announce what comes into it. */
 .tile-notice:empty {
-  display: none;
+  position: absolute;
 }
 .tile-sizes button {
   min-height: 44px;

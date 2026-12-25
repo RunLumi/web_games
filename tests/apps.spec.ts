@@ -107,7 +107,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(22);
+  await expect(page.locator('.card')).toHaveCount(23);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
@@ -129,6 +129,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('.card').nth(18)).toContainText('Minesweeper');
   await expect(page.locator('.card').nth(19)).toContainText('Aim Trainer');
   await expect(page.locator('.card').nth(20)).toContainText('Perfect Circle');
+  await expect(page.locator('.card').nth(22)).toContainText('Nonogram');
   await expect(page.locator('.landing-note')).toHaveCount(1);
   await expect(page.locator('.foot-badge').nth(2)).toHaveText(`${locales.length} language options`);
   await page.keyboard.press('/');
@@ -143,7 +144,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await footerLanguages.locator('details summary').click();
   await footerLanguages.getByRole('link', { name: /Tiếng Việt/ }).click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.card')).toHaveCount(22);
+  await expect(page.locator('.card')).toHaveCount(23);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
   await expect(page.locator('.card').nth(2)).toContainText('Trò chơi ghép nhóm từ');
@@ -181,7 +182,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(22);
+    await expect(page.locator('.card')).toHaveCount(23);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -314,6 +315,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
     'sea-battle-solitaire',
     'sequence-memory',
     'minesweeper',
+    'nonogram',
     'mobile-aim-trainer',
     'perfect-circle',
     'chinese-checkers',
@@ -446,6 +448,7 @@ for (const slug of [
   'sea-battle-solitaire',
   'sequence-memory',
   'minesweeper',
+  'nonogram',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',
@@ -1221,6 +1224,7 @@ for (const slug of [
   'sea-battle-solitaire',
   'sequence-memory',
   'minesweeper',
+  'nonogram',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',
@@ -1269,7 +1273,7 @@ for (const slug of [
   });
 }
 
-test('all twenty-two games accept phone touch input', async ({ browser }) => {
+test('all twenty-three games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
     baseURL: localOrigin,
     viewport: { width: 320, height: 640 },
@@ -1412,6 +1416,12 @@ test('all twenty-two games accept phone touch input', async ({ browser }) => {
     await page.locator(`[data-pane="${state.steps[0]}"]`).tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state).toMatchObject({ mode: 'watching', score: 1 });
+
+    await open(page, '/nonogram');
+    await page.getByRole('button', { name: 'Cross', exact: true }).tap();
+    await page.locator('[data-square="7"]').tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.marks[7]).toBe('2');
 
     await open(page, '/minesweeper');
     await page.getByRole('button', { name: 'Flag', exact: true }).tap();

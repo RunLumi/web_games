@@ -113,6 +113,15 @@ import {
   sequenceOf,
   type Board as MemoryBoard,
 } from '../src/apps/sequence-memory/rules.ts';
+import {
+  applyHint as applyPictureHint,
+  createPuzzle as createPicture,
+  hintFor as pictureHint,
+  isSolved as isPictureSolved,
+  sizes as pictureSizes,
+  startMarks as startPicture,
+} from '../src/apps/nonogram/rules.ts';
+import { packMarks as packTiles, unpackMarks as unpackTiles } from '../src/apps/nonogram/saved.ts';
 import { packSeen, unpackSeen } from '../src/apps/minesweeper/saved.ts';
 import {
   applyHint as applySweepHint,
@@ -1116,6 +1125,63 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid sequence memory request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'nonogram',
+    {
+      title: 'Nonogram rules, without guessing',
+      description:
+        'Make a nonogram (picture logic puzzle) from a seed that looking at one line at a time can solve, and get the next deduction with its reason. size is 5, 10, 15 or 20 squares a side. rows and columns hold the clues: the lengths of the groups of filled squares in order, 0 for an empty line. Squares are numbered row by row from the top left, from 0. marks is one digit for each square in that order: 0 open, 1 filled, 2 crossed out; leave it out for a new puzzle. A wrong mark is the first thing pointed out. In board, # is filled, x crossed out and . open. The picture is returned only when solve is true. The same seed gives the same puzzle as a game link. It measures no time and saves nothing.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => (pictureSizes as readonly number[]).includes(size), 'Use 5, 10, 15 or 20.')
+          .default(10),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        marks: z.string().max(400).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size: side, seed, marks: sent, solve }) => {
+      try {
+        const size = side as (typeof pictureSizes)[number];
+        const puzzle = createPicture(size, seed);
+        const marks = sent === undefined ? startPicture(puzzle) : unpackTiles(size, sent);
+        if (!marks) throw new RangeError(`marks needs ${size * size} digits from 0 to 2.`);
+        const draw = (signs: readonly string[]) =>
+          Array.from({ length: size }, (_, row) => signs.slice(row * size, (row + 1) * size).join(''));
+        const hint = pictureHint(puzzle, marks);
+        const result = {
+          coordinateSystem: `squares are numbered row by row from the top left; square = row × ${size} + column, both from 0`,
+          size,
+          seed,
+          ...puzzle.clues,
+          board: draw(marks.map((mark) => '.#x'[mark])),
+          marks: packTiles(marks),
+          solved: isPictureSolved(puzzle, marks),
+          next: hint && {
+            reason: hint.reason,
+            line: hint.line && { [hint.line.isRow ? 'row' : 'column']: hint.line.index },
+            mark: hint.reason === 'wrong' ? 'open' : hint.isFilled ? 'filled' : 'crossed',
+            at: hint.cells,
+            marks: packTiles(applyPictureHint(marks, hint)),
+          },
+          ...(solve ? { picture: draw(puzzle.picture.map((colour) => (colour ? '#' : '.'))) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid nonogram request.',
             },
           ],
         };
