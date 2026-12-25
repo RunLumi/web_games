@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Hashi en línia | Joc de ponts gratis, un de nou cada dia",
+  "summary": "Connecta totes les illes amb ponts. Mai no cal endevinar.",
+  "description": "Juga gratis a Hashi (Ponts) sense endevinar: tres mides, fàcil i difícil, un repte diari, pistes que expliquen cada pas i un enllaç per reptar un amic.",
+  "keywords": "hashi, hashi en línia, joc de ponts, hashiwokakero, connectar les illes, trencaclosques de ponts i illes, hashi diari",
+  "steps": [
+    "El nombre d’una illa indica quants ponts hi han d’arribar. Els ponts van en horitzontal o en vertical i no s’encreuen mai.",
+    "Llisca des d’una illa cap a la següent per construir un pont, o toca una illa i després l’altra. Fes-ho de nou per posar un segon pont i un altre cop per treure tots dos.",
+    "Entre dues illes hi pot haver com a màxim dos ponts. El tauler està resolt quan tots els nombres quadren i des de qualsevol illa es pot arribar a totes les altres."
+  ],
+  "example": "Una illa en un racó té el nombre 4. Només té dues veïnes i cadascuna admet com a molt dos ponts, així que hi van dos ponts a cada una.",
+  "faqs": [
+    {
+      "q": "Cal endevinar alguna vegada?",
+      "a": "No. Abans de mostrar-te un tauler, el joc el resol pas a pas a partir del que s’hi veu. Cada pas és segur, de manera que només hi ha una solució."
+    },
+    {
+      "q": "Què diuen les pistes?",
+      "a": "Una pista marca una illa o un grup, mostra el següent pont segur i explica per què. Torna a prémer el botó per construir-lo. Si hi ha un pont erroni, la pista el mostra primer."
+    },
+    {
+      "q": "Quina diferència hi ha entre fàcil i difícil?",
+      "a": "En fàcil, el nombre d’una illa i l’espai que l’envolta sempre són suficients. En difícil, també cal aplicar la regla que cap grup d’illes no pot quedar aïllat."
+    },
+    {
+      "q": "Com jugo contra un amic?",
+      "a": "Resol un tauler i prem «Comparteix el resultat». L’enllaç obre el mateix tauler amb el teu temps per superar. No mostra la solució."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Un tauler de 8 × 11 igual per a tothom que canvia a mitjanit: fàcil de dilluns a divendres i difícil el cap de setmana."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Un tauler per acabar de cada mida i nivell, els millors temps sense pistes i els dies seguits, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "size": "Mida",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "undo": "Desfés",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Fes-ho",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Aquest pont és erroni.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Llisca des d’una illa cap a una altra per construir un pont.",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "hard": "Difícil",
+    "bridges": "Ponts",
+    "whyAll": "Aquesta illa necessita tots els ponts que encara pot rebre.",
+    "whyMost": "A les altres direccions falta lloc, així que aquí hi va un pont.",
+    "whyGroup": "Sense aquest pont, algunes illes quedarien aïllades de la resta.",
+    "blocked": "Hi ha un altre pont pel mig.",
+    "apart": "Els nombres quadren, però encara no totes les illes estan connectades."
+  }
+}

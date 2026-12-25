@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logické a mriežkové hádanky",
+  "title": "Hashi online zadarmo – hlavolam mosty, každý deň nový",
+  "summary": "Spojte všetky ostrovy mostmi. Nikdy nemusíte hádať.",
+  "description": "Hashi (Mosty) zadarmo a bez hádania: tri veľkosti, ľahká aj ťažká, každý deň nová úloha, nápovede s vysvetlením a súboj s kamarátom.",
+  "keywords": "hashi, hashi online, hlavolam mosty, hra mosty, hashiwokakero, spoj ostrovy mostmi, denná úloha hashi",
+  "steps": [
+    "Číslo na ostrove hovorí, koľko mostov k nemu musí viesť. Mosty vedú rovno, vodorovne alebo zvislo, a nikdy sa nekrížia.",
+    "Potiahnite prstom od ostrova k susednému a postavíte most, alebo ťuknite na jeden ostrov a potom na druhý. Zopakovaním pridáte druhý most a ešte jedným odstránite oba.",
+    "Medzi dvoma ostrovmi môžu byť najviac dva mosty. Úloha je vyriešená, keď všetky čísla sedia a z každého ostrova sa dá dostať na všetky ostatné."
+  ],
+  "example": "Ostrov v rohu má číslo 4. Má len dvoch susedov a ku každému môžu viesť najviac dva mosty, takže ku každému vedú dva.",
+  "faqs": [
+    {
+      "q": "Musím niekedy hádať?",
+      "a": "Nie. Skôr než úlohu uvidíte, hra ju vyrieši krok za krokom len z toho, čo je vidno na hracej ploche. Každý krok je istý, takže riešenie je jediné."
+    },
+    {
+      "q": "Čo prezradia nápovede?",
+      "a": "Nápoveda označí ostrov alebo skupinu, ukáže ďalší istý most a vysvetlí prečo. Ďalším stlačením tlačidla ho postavíte. Ak je niektorý most zle, nápoveda najprv ukáže ten."
+    },
+    {
+      "q": "Aký je rozdiel medzi ľahkou a ťažkou úrovňou?",
+      "a": "Pri ľahkej vždy stačí číslo ostrova a miesto okolo neho. Pri ťažkej treba využiť aj pravidlo, že žiadna skupina ostrovov nesmie zostať odrezaná."
+    },
+    {
+      "q": "Ako hrať proti kamarátovi?",
+      "a": "Vyriešte úlohu a stlačte „Zdieľať výsledok“. Odkaz otvorí rovnakú úlohu s vaším časom na prekonanie. Riešenie neukazuje."
+    },
+    {
+      "q": "Čo je denná úloha?",
+      "a": "Jedna úloha 8 × 11, rovnaká pre všetkých, ktorá sa mení o polnoci: ľahká od pondelka do piatka a ťažká cez víkend."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Po jednej rozohratej úlohe z každej veľkosti a úrovne, najlepšie časy bez nápovedí a počet dní za sebou – iba v tomto prehliadači."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Veľkosť",
+    "friend": "Kamarát",
+    "newBest": "Nový najlepší čas!",
+    "undo": "Späť",
+    "processedLocally": "Váš postup zostáva v tomto zariadení, kým nezdieľate odkaz.",
+    "daily": "Denná úloha",
+    "solved": "Vyriešené!",
+    "time": "Čas",
+    "hint": "Nápoveda",
+    "hints": "Použité nápovede",
+    "fillIn": "Vykonať",
+    "dayStreak": "Dni za sebou",
+    "nextDaily": "Ďalšia denná úloha príde o polnoci.",
+    "row": "Riadok",
+    "column": "Stĺpec",
+    "whyWrong": "Tento most je zle.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Potiahnutím prstom od ostrova smerom k inému postavíte most.",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "hard": "Ťažká",
+    "bridges": "Mosty",
+    "whyAll": "Tento ostrov potrebuje všetky mosty, ktoré k nemu ešte môžu viesť.",
+    "whyMost": "V ostatných smeroch je málo miesta, takže sem patrí most.",
+    "whyGroup": "Bez tohto mosta by niektoré ostrovy zostali odrezané od ostatných.",
+    "blocked": "V ceste je iný most.",
+    "apart": "Všetky čísla sedia, ale ostrovy ešte nie sú všetky prepojené."
+  }
+}

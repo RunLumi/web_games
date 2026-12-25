@@ -73,6 +73,7 @@ for (const mode of ['stdio', 'http'])
         'sea-battle-solitaire',
         'sequence-memory',
         'nonogram',
+        'hashi',
         'minesweeper',
         'mobile-aim-trainer',
         'perfect-circle',
@@ -602,6 +603,39 @@ for (const mode of ['stdio', 'http'])
       { size: 5, marks: '3'.repeat(25) },
     ]) {
       assert.equal((await tiles(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const lake = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'hashi', arguments: args });
+    const empty = JSON.parse(textContent(await lake(examples.hashi)));
+    assert.equal(empty.solved, false);
+    assert.equal('solution' in empty, false);
+    assert.equal(empty.islands.length, 12);
+    let crossing = empty;
+    for (let step = 0; crossing.next && step < 60; step++) {
+      const { bridges } = crossing.next;
+      crossing = JSON.parse(textContent(await lake({ ...examples.hashi, bridges })));
+    }
+    assert.equal(crossing.solved, true);
+    const { solution: allBridges } = JSON.parse(
+      textContent(await lake({ ...examples.hashi, solve: true })),
+    );
+    assert.equal(allBridges, crossing.bridges);
+    const tooMany = empty.links.findIndex(
+      ({ most }: { most: number }, link: number) => most > Number(allBridges[link]),
+    );
+    const extra = [...empty.bridges].with(tooMany, String(Number(allBridges[tooMany]) + 1)).join('');
+    const warned = JSON.parse(textContent(await lake({ ...examples.hashi, bridges: extra })));
+    assert.equal(warned.next.reason, 'wrong');
+    assert.deepEqual(warned.next.adds, [{ link: tooMany, count: -1 }]);
+    for (const bad of [
+      { width: 9 },
+      { level: 'medium' },
+      { seed: -1 },
+      { bridges: '01' },
+      { bridges: '3'.repeat(empty.links.length) },
+    ]) {
+      assert.equal((await lake(bad)).isError, true, JSON.stringify(bad));
     }
 
     const sweep = async (args: Record<string, unknown>) =>

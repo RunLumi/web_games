@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Hashi onlajn – besplatna zagonetka mostovi, nova svaki dan",
+  "summary": "Poveži sva ostrva mostovima. Nikad ne moraš da pogađaš.",
+  "description": "Hashi (Mostovi) besplatno i bez pogađanja: tri veličine, lako i teško, svaki dan nova zagonetka, saveti s objašnjenjem i duel s drugom.",
+  "keywords": "hashi, hashi onlajn, zagonetka mostovi, igra mostovi, hashiwokakero, poveži ostrva mostovima, dnevna zagonetka hashi",
+  "steps": [
+    "Broj na ostrvu pokazuje koliko mostova mora da stigne do njega. Mostovi idu pravo, vodoravno ili uspravno, i nikad se ne ukrštaju.",
+    "Prevuci prstom od ostrva ka susednom da napraviš most ili dodirni jedno ostrvo, pa drugo. Ponovi za drugi most, i još jednom da ukloniš oba.",
+    "Između dva ostrva mogu biti najviše dva mosta. Zagonetka je rešena kada se svi brojevi slažu i od svakog ostrva možeš da stigneš do svih ostalih."
+  ],
+  "example": "Ostrvo u uglu ima broj 4. Ima samo dva suseda, a ka svakom mogu najviše dva mosta, pa ka svakom idu po dva.",
+  "faqs": [
+    {
+      "q": "Da li ikad moram da pogađam?",
+      "a": "Ne. Pre nego što vidiš zagonetku, igra je rešava korak po korak samo na osnovu onoga što se vidi na tabli. Svaki korak je siguran, pa postoji samo jedno rešenje."
+    },
+    {
+      "q": "Šta pokazuju saveti?",
+      "a": "Savet označi ostrvo ili grupu, pokaže sledeći siguran most i kaže zašto. Pritisni dugme ponovo da ga napraviš. Ako je neki most pogrešan, savet prvo pokazuje njega."
+    },
+    {
+      "q": "Koja je razlika između lakog i teškog nivoa?",
+      "a": "Na lakom su broj na ostrvu i prostor oko njega uvek dovoljni. Na teškom moraš da koristiš i pravilo da nijedna grupa ostrva ne sme ostati odsečena."
+    },
+    {
+      "q": "Kako da igram protiv druga?",
+      "a": "Reši zagonetku i pritisni „Podeli rezultat“. Link otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rešenje ne pokazuje."
+    },
+    {
+      "q": "Šta je dnevna zagonetka?",
+      "a": "Jedna zagonetka 8 × 11, ista za sve, koja se menja u ponoć: laka od ponedeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Po jednu nezavršenu zagonetku svake veličine i nivoa, najbolja vremena bez saveta i broj dana zaredom, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Drug",
+    "newBest": "Novo najbolje vreme!",
+    "undo": "Opozovi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Rešeno!",
+    "time": "Vreme",
+    "hint": "Savet",
+    "hints": "Iskorišćeni saveti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "whyWrong": "Ovaj most je pogrešan.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Prevuci prstom od ostrva ka drugom ostrvu da napraviš most.",
+    "level": "Nivo",
+    "easy": "Lako",
+    "hard": "Teško",
+    "bridges": "Mostovi",
+    "whyAll": "Ovom ostrvu trebaju svi mostovi koji su još mogući.",
+    "whyMost": "U drugim smerovima nema dovoljno mesta, pa ovde ide most.",
+    "whyGroup": "Bez ovog mosta neka ostrva bi ostala odsečena od ostalih.",
+    "blocked": "Drugi most je na putu.",
+    "apart": "Svi brojevi se slažu, ali još nisu sva ostrva povezana."
+  }
+}

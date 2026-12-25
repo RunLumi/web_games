@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Hashi Online | Free Bridges Puzzle, New Every Day",
+  "summary": "Connect all the islands with bridges. You never have to guess.",
+  "description": "Play Hashi (Bridges) free, with no guessing: three sizes, easy and hard, a new puzzle every day, hints that explain each step, and a link to race a friend.",
+  "keywords": "hashi, hashi online, bridges puzzle, hashiwokakero, connect the islands, island bridges puzzle, daily hashi",
+  "steps": [
+    "The number on an island is the number of bridges that must reach it. Bridges run straight across or straight up and down, and never cross each other.",
+    "Swipe from an island towards the next one to build a bridge, or tap one island and then the other. Do it again for a second bridge, and once more to remove both.",
+    "Between two islands there can be at most two bridges. The puzzle is solved when every number is right and you can walk from any island to all the others."
+  ],
+  "example": "An island in a corner has the number 4. It has only two neighbours, and each can take at most two bridges, so there are two bridges to each.",
+  "faqs": [
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Before you see a puzzle, the game solves it step by step from what is visible on the board. Each step is certain, so there is only one solution."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks an island or a group, shows the next certain bridge and says why. Press the button again to build it. If a bridge is wrong, the hint shows that first."
+    },
+    {
+      "q": "What is the difference between easy and hard?",
+      "a": "On easy, the number of an island and the room around it are always enough. On hard, you also have to use the rule that no group of islands may be cut off."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle with your time to beat. It does not show the solution."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One 8 × 11 puzzle that is the same for everyone and changes at midnight: easy from Monday to Friday and hard at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "One unfinished puzzle of each size and level, your best times without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "undo": "Undo",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "whyWrong": "This bridge is wrong.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Swipe from an island towards another one to build a bridge.",
+    "level": "Level",
+    "easy": "Easy",
+    "hard": "Hard",
+    "bridges": "Bridges",
+    "whyAll": "This island needs every bridge it can still get.",
+    "whyMost": "The other directions have too little room, so a bridge goes here.",
+    "whyGroup": "Without this bridge, some islands would be cut off from the rest.",
+    "blocked": "Another bridge is in the way.",
+    "apart": "All numbers are right, but the islands are not all connected yet."
+  }
+}

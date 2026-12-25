@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Đố logic và ô lưới",
+  "title": "Hashi online | Giải đố nối cầu miễn phí, mới mỗi ngày",
+  "summary": "Nối tất cả các đảo bằng cầu. Bạn không bao giờ phải đoán.",
+  "description": "Chơi Hashi (nối cầu) miễn phí, không cần đoán: ba kích cỡ, dễ và khó, mỗi ngày một câu đố mới, gợi ý giải thích từng bước và liên kết để đua với bạn.",
+  "keywords": "hashi, hashi online, câu đố nối cầu, trò chơi nối đảo, hashiwokakero, câu đố logic, hashi hằng ngày",
+  "steps": [
+    "Con số trên đảo là số cây cầu phải nối tới đảo đó. Cầu chạy thẳng theo chiều ngang hoặc dọc và không bao giờ cắt nhau.",
+    "Vuốt từ một đảo về phía đảo kế tiếp để xây cầu, hoặc chạm vào đảo này rồi đảo kia. Làm lại để thêm cầu thứ hai, làm thêm lần nữa để gỡ cả hai.",
+    "Giữa hai đảo có tối đa hai cây cầu. Câu đố được giải khi mọi con số đều đúng và từ đảo nào bạn cũng đi được đến tất cả các đảo còn lại."
+  ],
+  "example": "Một đảo ở góc mang số 4. Nó chỉ có hai đảo láng giềng, mỗi bên nhận tối đa hai cầu, vậy phải có hai cầu nối tới mỗi đảo.",
+  "faqs": [
+    {
+      "q": "Có khi nào tôi phải đoán không?",
+      "a": "Không. Trước khi đưa câu đố cho bạn, trò chơi đã giải nó từng bước chỉ từ những gì thấy trên bàn. Bước nào cũng chắc chắn, nên chỉ có một lời giải."
+    },
+    {
+      "q": "Gợi ý cho biết điều gì?",
+      "a": "Gợi ý đánh dấu một đảo hoặc một nhóm đảo, chỉ cây cầu chắc chắn tiếp theo và nói lý do. Bấm nút lần nữa để xây. Nếu có cầu sai, gợi ý sẽ chỉ ra trước."
+    },
+    {
+      "q": "Dễ và khó khác nhau thế nào?",
+      "a": "Ở mức dễ, con số trên đảo và chỗ trống quanh nó luôn là đủ. Ở mức khó, bạn còn phải dùng luật không nhóm đảo nào được bị tách rời."
+    },
+    {
+      "q": "Làm sao để đấu với bạn bè?",
+      "a": "Giải xong một câu đố rồi bấm “Chia sẻ kết quả”. Liên kết mở đúng câu đố đó, kèm thời gian của bạn để vượt qua. Nó không lộ lời giải."
+    },
+    {
+      "q": "Câu đố hằng ngày là gì?",
+      "a": "Một câu đố 8 × 11 giống nhau cho mọi người, đổi lúc nửa đêm: dễ từ thứ Hai đến thứ Sáu và khó vào cuối tuần."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Một câu đố đang dở cho mỗi kích cỡ và cấp độ, thời gian tốt nhất không dùng gợi ý và chuỗi ngày liên tiếp, chỉ trong trình duyệt này."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "newGame": "Câu đố mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "you": "Bạn",
+    "best": "Kỷ lục",
+    "size": "Kích cỡ",
+    "friend": "Bạn bè",
+    "newBest": "Kỷ lục thời gian mới!",
+    "undo": "Đi lại",
+    "processedLocally": "Tiến độ chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
+    "daily": "Đố hôm nay",
+    "solved": "Đã giải!",
+    "time": "Thời gian",
+    "hint": "Gợi ý",
+    "hints": "Gợi ý đã dùng",
+    "fillIn": "Làm giúp",
+    "dayStreak": "Ngày liên tiếp",
+    "nextDaily": "Câu đố tiếp theo có lúc nửa đêm.",
+    "row": "Hàng",
+    "column": "Cột",
+    "whyWrong": "Cây cầu này sai.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Vuốt từ đảo này về phía đảo khác để xây cầu.",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "hard": "Khó",
+    "bridges": "Số cầu",
+    "whyAll": "Đảo này cần mọi cây cầu mà nó còn có thể nhận.",
+    "whyMost": "Các hướng khác không đủ chỗ, nên phải có một cầu ở đây.",
+    "whyGroup": "Thiếu cầu này, một số đảo sẽ bị tách khỏi phần còn lại.",
+    "blocked": "Có cây cầu khác chắn ngang.",
+    "apart": "Các số đều đúng, nhưng các đảo chưa nối liền hết với nhau."
+  }
+}

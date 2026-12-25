@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Hashi online – besplatna zagonetka mostovi, nova svaki dan",
+  "summary": "Poveži sve otoke mostovima. Nikad ne moraš pogađati.",
+  "description": "Hashi (Mostovi) besplatno i bez pogađanja: tri veličine, lako i teško, svaki dan nova zagonetka, savjeti s objašnjenjem i dvoboj s prijateljem.",
+  "keywords": "hashi, hashi online, zagonetka mostovi, igra mostovi, hashiwokakero, poveži otoke mostovima, dnevna zagonetka hashi",
+  "steps": [
+    "Broj na otoku pokazuje koliko mostova mora doći do njega. Mostovi idu ravno, vodoravno ili okomito, i nikad se ne križaju.",
+    "Povuci prstom od otoka prema susjednom da sagradiš most ili dodirni jedan otok, pa drugi. Ponovi za drugi most, i još jednom da ukloniš oba.",
+    "Između dva otoka mogu biti najviše dva mosta. Zagonetka je riješena kada se svi brojevi slažu i od svakog otoka možeš doći do svih ostalih."
+  ],
+  "example": "Otok u kutu ima broj 4. Ima samo dva susjeda, a prema svakom mogu najviše dva mosta, pa prema svakom idu po dva.",
+  "faqs": [
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš zagonetku, igra je rješava korak po korak samo na temelju onoga što se vidi na ploči. Svaki je korak siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Što pokazuju savjeti?",
+      "a": "Savjet označi otok ili skupinu, pokaže sljedeći siguran most i kaže zašto. Pritisni gumb ponovno da ga sagradiš. Ako je neki most pogrešan, savjet najprije pokazuje njega."
+    },
+    {
+      "q": "Koja je razlika između lake i teške razine?",
+      "a": "Na lakoj su broj na otoku i prostor oko njega uvijek dovoljni. Na teškoj moraš koristiti i pravilo da nijedna skupina otoka ne smije ostati odsječena."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Riješi zagonetku i pritisni „Podijeli rezultat“. Poveznica otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Jedna zagonetka 8 × 11, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Po jednu nedovršenu zagonetku svake veličine i razine, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Poništi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "whyWrong": "Ovaj je most pogrešan.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Povuci prstom od otoka prema drugom otoku da sagradiš most.",
+    "level": "Razina",
+    "easy": "Lako",
+    "hard": "Teško",
+    "bridges": "Mostovi",
+    "whyAll": "Ovom otoku trebaju svi mostovi koji su još mogući.",
+    "whyMost": "U drugim smjerovima nema dovoljno mjesta, pa ovdje ide most.",
+    "whyGroup": "Bez ovog bi mosta neki otoci ostali odsječeni od ostalih.",
+    "blocked": "Drugi most je na putu.",
+    "apart": "Svi se brojevi slažu, ali još nisu svi otoci povezani."
+  }
+}

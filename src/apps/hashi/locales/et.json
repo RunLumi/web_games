@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Hashi veebis | Tasuta sildade mõistatus, iga päev uus",
+  "summary": "Ühenda kõik saared sildadega. Arvata pole kunagi vaja.",
+  "description": "Mängi Hashit (sillad) tasuta ja arvamata: kolm suurust, kerge ja raske, iga päev uus mõistatus, iga sammu selgitavad vihjed ja link sõbrale.",
+  "keywords": "hashi, hashi veebis, sildade mõistatus, hashiwokakero, ühenda saared, sildade ehitamise mäng, päeva hashi",
+  "steps": [
+    "Saarel olev number näitab, mitu silda peab selleni jõudma. Sillad kulgevad sirgelt, rõhtsalt või püsti, ega ristu kunagi.",
+    "Silla ehitamiseks libista saarelt järgmise poole või puuduta üht saart ja siis teist. Tee seda uuesti, et saada teine sild, ja veel kord, et eemaldada mõlemad.",
+    "Kahe saare vahel saab olla kõige rohkem kaks silda. Mõistatus on lahendatud, kui kõik numbrid klapivad ja igalt saarelt pääseb kõigile teistele."
+  ],
+  "example": "Nurgas oleval saarel on number 4. Tal on ainult kaks naabrit ja kummagini mahub kõige rohkem kaks silda, seega läheb mõlemani kaks silda.",
+  "faqs": [
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui mõistatust näed, lahendab mäng selle samm-sammult selle põhjal, mis laual näha on. Iga samm on kindel, seega on lahendusi ainult üks."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib saare või rühma, näitab järgmist kindlat silda ja ütleb, miks. Vajuta nuppu uuesti, et see ehitada. Kui mõni sild on vale, näitab vihje kõigepealt seda."
+    },
+    {
+      "q": "Mis vahe on kergel ja raskel?",
+      "a": "Kergel tasemel piisab alati saare numbrist ja ruumist selle ümber. Raskel tasemel pead kasutama ka reeglit, et ükski saarte rühm ei tohi jääda eraldatuks."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Lahendust see ei näita."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama 8 × 11 mõistatus, mis vahetub keskööl: esmaspäevast reedeni kerge ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ühe pooleli mõistatuse iga suuruse ja taseme kohta, parimad ajad ilma vihjeteta ja päevad järjest, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "whyWrong": "See sild on vale.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Silla ehitamiseks libista ühelt saarelt teise poole.",
+    "level": "Tase",
+    "easy": "Kerge",
+    "hard": "Raske",
+    "bridges": "Sillad",
+    "whyAll": "See saar vajab kõiki sildu, mida ta veel saada võib.",
+    "whyMost": "Teistes suundades on liiga vähe ruumi, seega tuleb siia sild.",
+    "whyGroup": "Ilma selle sillata jääksid mõned saared ülejäänutest eraldi.",
+    "blocked": "Teine sild on ees.",
+    "apart": "Kõik numbrid klapivad, kuid kõik saared pole veel ühendatud."
+  }
+}

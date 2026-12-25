@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logique et grilles",
+  "title": "Hashi en ligne | Jeu des ponts gratuit, nouveau chaque jour",
+  "summary": "Reliez toutes les îles par des ponts. Aucun hasard, jamais besoin de deviner.",
+  "description": "Hashi (les ponts) gratuit et sans deviner : trois tailles, facile et difficile, une grille par jour, des indices expliqués et un lien pour défier un ami.",
+  "keywords": "hashi, hashi en ligne, jeu des ponts, hashiwokakero, relier les îles, puzzle de ponts et d’îles, hashi du jour",
+  "steps": [
+    "Le nombre inscrit sur une île indique combien de ponts doivent y arriver. Les ponts sont horizontaux ou verticaux et ne se croisent jamais.",
+    "Glissez d’une île vers la suivante pour construire un pont, ou touchez une île puis l’autre. Recommencez pour un second pont, et encore une fois pour enlever les deux.",
+    "Deux îles peuvent être reliées par deux ponts au maximum. La grille est résolue quand tous les nombres sont justes et que, depuis n’importe quelle île, on peut rejoindre toutes les autres."
+  ],
+  "example": "Une île située dans un coin porte le nombre 4. Elle n’a que deux voisines, et chacune accepte deux ponts au maximum : il y a donc deux ponts vers chacune.",
+  "faqs": [
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout pas à pas à partir de ce qui est visible sur le plateau. Chaque étape est certaine : il n’y a donc qu’une seule solution."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Un indice désigne une île ou un groupe, montre le prochain pont certain et explique pourquoi. Appuyez à nouveau sur le bouton pour le construire. Si un pont est faux, l’indice le signale d’abord."
+    },
+    {
+      "q": "Quelle est la différence entre facile et difficile ?",
+      "a": "En facile, le nombre d’une île et la place autour d’elle suffisent toujours. En difficile, il faut aussi appliquer la règle selon laquelle aucun groupe d’îles ne doit rester isolé."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille de 8 × 11, identique pour tous, qui change à minuit : facile du lundi au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Une grille inachevée par taille et par niveau, vos meilleurs temps sans indice et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "whyWrong": "Ce pont est faux.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Glissez d’une île vers une autre pour construire un pont.",
+    "level": "Niveau",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "bridges": "Ponts",
+    "whyAll": "Cette île a besoin de tous les ponts qu’elle peut encore recevoir.",
+    "whyMost": "Trop peu de place dans les autres directions : un pont va donc ici.",
+    "whyGroup": "Sans ce pont, des îles seraient coupées des autres.",
+    "blocked": "Un autre pont barre le passage.",
+    "apart": "Les nombres sont justes, mais les îles ne sont pas encore toutes reliées."
+  }
+}

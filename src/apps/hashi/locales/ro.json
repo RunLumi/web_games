@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Hashi online | Puzzle cu poduri gratuit, nou în fiecare zi",
+  "summary": "Leagă toate insulele cu poduri. Nu trebuie să ghicești niciodată.",
+  "description": "Joacă Hashi (Poduri) gratuit, fără ghicit: trei mărimi, ușor și greu, o provocare zilnică, indicii care explică fiecare pas și un link pentru prieteni.",
+  "keywords": "hashi, hashi online, puzzle cu poduri, hashiwokakero, leagă insulele, joc cu poduri și insule, hashi zilnic",
+  "steps": [
+    "Numărul de pe o insulă arată câte poduri trebuie să ajungă la ea. Podurile merg drept, pe orizontală sau pe verticală, și nu se intersectează niciodată.",
+    "Trage de la o insulă spre următoarea ca să construiești un pod sau atinge o insulă și apoi pe cealaltă. Repetă pentru al doilea pod și încă o dată ca să le scoți pe amândouă.",
+    "Între două insule pot fi cel mult două poduri. Tabla este rezolvată când toate numerele sunt corecte și din orice insulă poți ajunge la toate celelalte."
+  ],
+  "example": "O insulă dintr-un colț are numărul 4. Are doar două vecine, iar fiecare poate primi cel mult două poduri, așa că spre fiecare merg două poduri.",
+  "faqs": [
+    {
+      "q": "Trebuie să ghicesc vreodată?",
+      "a": "Nu. Înainte să vezi o tablă, jocul o rezolvă pas cu pas pornind de la ce se vede pe ea. Fiecare pas este sigur, deci există o singură soluție."
+    },
+    {
+      "q": "Ce îmi spun indiciile?",
+      "a": "Un indiciu marchează o insulă sau un grup, arată următorul pod sigur și spune de ce. Apasă din nou butonul ca să-l construiești. Dacă un pod este greșit, indiciul arată mai întâi asta."
+    },
+    {
+      "q": "Care este diferența dintre ușor și greu?",
+      "a": "La ușor, numărul unei insule și locul din jurul ei sunt mereu de ajuns. La greu, trebuie să folosești și regula că niciun grup de insule nu poate rămâne izolat."
+    },
+    {
+      "q": "Cum joc împotriva unui prieten?",
+      "a": "Rezolvă o tablă și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă, cu timpul tău de bătut. Nu arată soluția."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "O tablă de 8 × 11, aceeași pentru toți, care se schimbă la miezul nopții: ușoară de luni până vineri și grea în weekend."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Câte o tablă neterminată pentru fiecare mărime și nivel, cei mai buni timpi fără indicii și zilele la rând, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Mărime",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "undo": "Anulează",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "row": "Rândul",
+    "column": "Coloana",
+    "whyWrong": "Acest pod este greșit.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Trage de la o insulă spre alta ca să construiești un pod.",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "hard": "Greu",
+    "bridges": "Poduri",
+    "whyAll": "Această insulă are nevoie de toate podurile pe care le mai poate primi.",
+    "whyMost": "În celelalte direcții e prea puțin loc, deci aici vine un pod.",
+    "whyGroup": "Fără acest pod, unele insule ar rămâne rupte de celelalte.",
+    "blocked": "Alt pod stă în cale.",
+    "apart": "Numerele sunt corecte, dar insulele nu sunt încă toate legate."
+  }
+}

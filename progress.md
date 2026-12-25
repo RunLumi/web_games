@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-25 — Hashi, game twenty-four
+
+- Added G008, the bridges puzzle, on 7 × 7, 8 × 11 and 10 × 14 cells, easy or hard: a daily puzzle with a run of days, hints that say why the next bridge is certain, swipe or tap to build, undo, and a link with the same puzzle and a time to beat.
+- Every puzzle can be solved from what is visible on the board, one certain step at a time. A test that tries everything finds one solution for each.
+- Moved the save state, daily run, tabs and link challenge of a puzzle for one player into `src/lib/game/solo-saves.ts` and `use-solo-puzzle.ts`. Nonogram still has its own copy.
+- Gave it the Pink Salt Lake design. Added machine-draft copy for all 122 locale routes and the `hashi` MCP tool.
+- Open: native review, five real-phone playtests, Safari and Firefox.
+
 ## 2026-12-25 — Nonogram, game twenty-three
 
 - Added G002 on 5 × 5, 10 × 10, 15 × 15 and 20 × 20 squares: a daily picture with a run of days, hints that mark one line and say why, drag to fill, undo, and a link with the same puzzle and a time to beat.

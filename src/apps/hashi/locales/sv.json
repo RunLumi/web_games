@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Hashi online | Gratis bropussel, nytt varje dag",
+  "summary": "Förbind alla öar med broar. Du behöver aldrig gissa.",
+  "description": "Spela Hashi (broar) gratis utan gissningar: tre storlekar, lätt och svår, nytt varje dag, tips som förklarar varje steg och en länk till en vän.",
+  "keywords": "hashi, hashi online, bropussel, hashiwokakero, förbind öarna, bygga broar logikspel, dagens hashi",
+  "steps": [
+    "Siffran på en ö är antalet broar som ska gå till den. Broarna går rakt, vågrätt eller lodrätt, och korsar aldrig varandra.",
+    "Svep från en ö mot nästa för att bygga en bro, eller tryck på den ena ön och sedan den andra. Gör om det för en andra bro, och en gång till för att ta bort båda.",
+    "Mellan två öar kan det finnas högst två broar. Pusslet är löst när alla siffror stämmer och du kan gå från vilken ö som helst till alla de andra."
+  ],
+  "example": "En ö i ett hörn har siffran 4. Den har bara två grannar, och det får plats högst två broar till varje, så det går två broar till båda.",
+  "faqs": [
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se ett pussel löser spelet det steg för steg utifrån det som syns på brädet. Varje steg är säkert, så det finns bara en lösning."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar en ö eller en grupp, visar nästa säkra bro och förklarar varför. Tryck på knappen igen för att bygga den. Om en bro är fel visar tipset det först."
+    },
+    {
+      "q": "Vad är skillnaden mellan lätt och svår?",
+      "a": "På lätt räcker alltid siffran på en ö och platsen runt den. På svår måste du också använda regeln att ingen grupp av öar får bli avskuren."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 8 × 11 som är detsamma för alla och byts vid midnatt: lätt måndag till fredag och svårt på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Ett oavslutat pussel för varje storlek och nivå, dina bästa tider utan tips och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "whyWrong": "Den här bron är fel.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Svep från en ö mot en annan för att bygga en bro.",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "hard": "Svår",
+    "bridges": "Broar",
+    "whyAll": "Den här ön behöver varje bro den fortfarande kan få.",
+    "whyMost": "De andra riktningarna har för lite plats, så här ska det vara en bro.",
+    "whyGroup": "Utan den här bron skulle några öar bli avskurna från resten.",
+    "blocked": "En annan bro är i vägen.",
+    "apart": "Alla siffror stämmer, men alla öar hänger inte ihop än."
+  }
+}

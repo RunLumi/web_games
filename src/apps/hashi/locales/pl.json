@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Hashi online – darmowa łamigłówka mosty, codziennie nowa",
+  "summary": "Połącz wszystkie wyspy mostami. Nigdy nie musisz zgadywać.",
+  "description": "Hashi (Mosty) za darmo i bez zgadywania: trzy rozmiary, łatwy i trudny poziom, codziennie nowa zagadka, wyjaśnione podpowiedzi i wyzwanie dla znajomego.",
+  "keywords": "hashi, hashi online, łamigłówka mosty, gra w mosty, hashiwokakero, połącz wyspy mostami, zagadka dnia hashi",
+  "steps": [
+    "Liczba na wyspie mówi, ile mostów musi do niej prowadzić. Mosty biegną prosto, poziomo lub pionowo, i nigdy się nie przecinają.",
+    "Przeciągnij palcem od wyspy w stronę sąsiedniej, aby zbudować most, albo stuknij jedną wyspę, a potem drugą. Powtórz, by dodać drugi most, i jeszcze raz, by usunąć oba.",
+    "Między dwiema wyspami mogą być najwyżej dwa mosty. Zagadka jest rozwiązana, gdy wszystkie liczby się zgadzają i z każdej wyspy można dojść do wszystkich pozostałych."
+  ],
+  "example": "Wyspa w rogu ma liczbę 4. Ma tylko dwóch sąsiadów, a do każdego mogą prowadzić najwyżej dwa mosty, więc do każdego prowadzą dwa.",
+  "faqs": [
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Zanim zobaczysz zagadkę, gra rozwiązuje ją krok po kroku tylko na podstawie tego, co widać na planszy. Każdy krok jest pewny, więc rozwiązanie jest tylko jedno."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź zaznacza wyspę lub grupę, pokazuje następny pewny most i wyjaśnia dlaczego. Naciśnij przycisk ponownie, aby go zbudować. Jeśli któryś most jest błędny, podpowiedź najpierw pokaże właśnie jego."
+    },
+    {
+      "q": "Czym różni się poziom łatwy od trudnego?",
+      "a": "Na łatwym zawsze wystarczą liczba na wyspie i miejsce wokół niej. Na trudnym trzeba też korzystać z zasady, że żadna grupa wysp nie może zostać odcięta."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę z twoim czasem do pobicia. Nie pokazuje rozwiązania."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jedna zagadka 8 × 11, taka sama dla wszystkich, zmieniana o północy: łatwa od poniedziałku do piątku i trudna w weekend."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Po jednej niedokończonej zagadce każdego rozmiaru i poziomu, najlepsze czasy bez podpowiedzi i liczbę dni z rzędu – tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "undo": "Cofnij",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "whyWrong": "Ten most jest błędny.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Przeciągnij palcem od wyspy w stronę innej, aby zbudować most.",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "hard": "Trudny",
+    "bridges": "Mosty",
+    "whyAll": "Ta wyspa potrzebuje wszystkich mostów, które jeszcze mogą do niej dojść.",
+    "whyMost": "W innych kierunkach jest za mało miejsca, więc tu musi być most.",
+    "whyGroup": "Bez tego mostu część wysp zostałaby odcięta od reszty.",
+    "blocked": "Na drodze stoi inny most.",
+    "apart": "Wszystkie liczby się zgadzają, ale nie wszystkie wyspy są jeszcze połączone."
+  }
+}

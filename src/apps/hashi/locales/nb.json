@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Hashi på nett | Gratis brooppgave, ny hver dag",
+  "summary": "Forbind alle øyene med broer. Du trenger aldri å gjette.",
+  "description": "Spill Hashi (broer) gratis uten gjetting: tre størrelser, lett og vanskelig, ny oppgave hver dag, hint som forklarer hvert steg, og lenke til en venn.",
+  "keywords": "hashi, hashi på nett, brooppgave, hashiwokakero, forbind øyene, bygge broer logikkspill, daglig hashi",
+  "steps": [
+    "Tallet på en øy er antallet broer som skal gå til den. Broer går rett, vannrett eller loddrett, og krysser aldri hverandre.",
+    "Sveip fra en øy mot den neste for å bygge en bro, eller trykk på den ene øya og så den andre. Gjør det igjen for en bro nummer to, og én gang til for å fjerne begge.",
+    "Mellom to øyer kan det være høyst to broer. Oppgaven er løst når alle tallene stemmer og du kan gå fra hvilken som helst øy til alle de andre."
+  ],
+  "example": "En øy i et hjørne har tallet 4. Den har bare to naboer, og det kan gå høyst to broer til hver, så det går to broer til begge.",
+  "faqs": [
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Før du får se en oppgave, løser spillet den steg for steg ut fra det som synes på brettet. Hvert steg er sikkert, så det finnes bare én løsning."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer en øy eller en gruppe, viser den neste sikre broen og forklarer hvorfor. Trykk på knappen igjen for å bygge den. Er en bro feil, viser hintet det først."
+    },
+    {
+      "q": "Hva er forskjellen på lett og vanskelig?",
+      "a": "På lett holder det alltid med tallet på en øy og plassen rundt den. På vanskelig må du også bruke regelen om at ingen gruppe øyer må bli avskåret."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven med tiden din å slå. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "En oppgave på 8 × 11 som er lik for alle og byttes ved midnatt: lett fra mandag til fredag og vanskelig i helgen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Én uferdig oppgave for hver størrelse og hvert nivå, bestetidene dine uten hint og dager på rad, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "undo": "Angre",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "whyWrong": "Denne broen er feil.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Sveip fra en øy mot en annen for å bygge en bro.",
+    "level": "Nivå",
+    "easy": "Lett",
+    "hard": "Vanskelig",
+    "bridges": "Broer",
+    "whyAll": "Denne øya trenger alle broene den fortsatt kan få.",
+    "whyMost": "De andre retningene har for lite plass, så her må det være en bro.",
+    "whyGroup": "Uten denne broen ville noen øyer bli avskåret fra resten.",
+    "blocked": "En annen bro står i veien.",
+    "apart": "Alle tallene stemmer, men ikke alle øyene henger sammen ennå."
+  }
+}

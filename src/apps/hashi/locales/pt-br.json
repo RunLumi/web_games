@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Lógica e grades",
+  "title": "Hashi online | Jogo das pontes grátis, novo todo dia",
+  "summary": "Conecte todas as ilhas com pontes. Você nunca precisa chutar.",
+  "description": "Jogue Hashi (Pontes) grátis, sem chutar: três tamanhos, fácil e difícil, um desafio por dia, dicas que explicam cada passo e um link para disputar.",
+  "keywords": "hashi, hashi online, jogo das pontes, hashiwokakero, conectar as ilhas, quebra-cabeça de pontes e ilhas, hashi diário",
+  "steps": [
+    "O número de uma ilha é a quantidade de pontes que precisam chegar até ela. As pontes vão na horizontal ou na vertical e nunca se cruzam.",
+    "Deslize de uma ilha em direção à próxima para construir uma ponte, ou toque em uma ilha e depois na outra. Repita para uma segunda ponte e mais uma vez para tirar as duas.",
+    "Entre duas ilhas pode haver no máximo duas pontes. O tabuleiro está resolvido quando todos os números estão certos e dá para ir de qualquer ilha a todas as outras."
+  ],
+  "example": "Uma ilha em um canto tem o número 4. Ela só tem duas vizinhas, e cada uma aceita no máximo duas pontes, então vão duas pontes para cada.",
+  "faqs": [
+    {
+      "q": "Preciso chutar em algum momento?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo o resolve passo a passo a partir do que se vê nele. Cada passo é certo, então existe apenas uma solução."
+    },
+    {
+      "q": "O que as dicas mostram?",
+      "a": "Uma dica marca uma ilha ou um grupo, mostra a próxima ponte certa e explica o motivo. Aperte o botão de novo para construí-la. Se houver uma ponte errada, a dica mostra isso primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, o número de uma ilha e o espaço ao redor dela sempre bastam. No difícil, você também precisa usar a regra de que nenhum grupo de ilhas pode ficar isolado."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e aperte “Compartilhar resultado”. O link abre o mesmo tabuleiro com o seu tempo a ser batido. Ele não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 8 × 11 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil no fim de semana."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Um tabuleiro não terminado de cada tamanho e nível, seus melhores tempos sem dicas e seus dias seguidos, somente neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Desfazer",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Dica",
+    "hints": "Dicas usadas",
+    "fillIn": "Fazer isso",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "whyWrong": "Esta ponte está errada.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Deslize de uma ilha em direção a outra para construir uma ponte.",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "bridges": "Pontes",
+    "whyAll": "Esta ilha precisa de todas as pontes que ainda pode receber.",
+    "whyMost": "Falta espaço nas outras direções, então vai uma ponte aqui.",
+    "whyGroup": "Sem esta ponte, algumas ilhas ficariam isoladas das demais.",
+    "blocked": "Há outra ponte no caminho.",
+    "apart": "Os números estão certos, mas as ilhas ainda não estão todas ligadas."
+  }
+}

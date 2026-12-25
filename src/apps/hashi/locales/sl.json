@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Hashi na spletu – brezplačna uganka mostovi, vsak dan nova",
+  "summary": "Poveži vse otoke z mostovi. Nikoli ti ni treba ugibati.",
+  "description": "Hashi (mostovi) brezplačno in brez ugibanja: tri velikosti, lahka in težka, vsak dan nova uganka, namigi z razlago in dvoboj s prijateljem.",
+  "keywords": "hashi, hashi na spletu, uganka mostovi, igra mostovi, hashiwokakero, poveži otoke z mostovi, dnevna uganka hashi",
+  "steps": [
+    "Število na otoku pove, koliko mostov mora voditi do njega. Mostovi potekajo naravnost, vodoravno ali navpično, in se nikoli ne križajo.",
+    "Povleci s prstom od otoka proti sosednjemu, da zgradiš most, ali tapni en otok in nato drugega. Ponovi za drugi most in še enkrat, da odstraniš oba.",
+    "Med dvema otokoma sta lahko največ dva mostova. Uganka je rešena, ko se vsa števila ujemajo in lahko z vsakega otoka prideš do vseh drugih."
+  ],
+  "example": "Otok v kotu ima število 4. Ima le dva soseda, do vsakega pa lahko vodita največ dva mostova, zato do vsakega vodita dva.",
+  "faqs": [
+    {
+      "q": "Ali je kdaj treba ugibati?",
+      "a": "Ne. Preden vidiš uganko, jo igra reši korak za korakom samo iz tega, kar je vidno na plošči. Vsak korak je zanesljiv, zato je rešitev ena sama."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi otok ali skupino, pokaže naslednji zanesljivi most in pove, zakaj. Znova pritisni gumb, da ga zgradiš. Če je kateri most napačen, namig najprej pokaže tega."
+    },
+    {
+      "q": "Kakšna je razlika med lahko in težko stopnjo?",
+      "a": "Pri lahki vedno zadostujeta število na otoku in prostor okoli njega. Pri težki moraš upoštevati še pravilo, da nobena skupina otokov ne sme ostati odrezana."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena uganka 8 × 11, enaka za vse, ki se zamenja opolnoči: lahka od ponedeljka do petka in težka ob koncu tedna."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Po eno nedokončano uganko vsake velikosti in stopnje, najboljše čase brez namigov in število zaporednih dni – samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "whyWrong": "Ta most je napačen.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Povleci s prstom od otoka proti drugemu, da zgradiš most.",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "hard": "Težka",
+    "bridges": "Mostovi",
+    "whyAll": "Ta otok potrebuje vse mostove, ki so še mogoči.",
+    "whyMost": "V drugih smereh ni dovolj prostora, zato tu stoji most.",
+    "whyGroup": "Brez tega mostu bi nekateri otoki ostali odrezani od drugih.",
+    "blocked": "Na poti je drug most.",
+    "apart": "Vsa števila se ujemajo, vendar otoki še niso vsi povezani."
+  }
+}

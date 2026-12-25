@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Míreanna mearaí loighic agus eangaí",
+  "title": "Hashi ar líne | Puzal droichead saor in aisce, nua gach lá",
+  "summary": "Ceangail na hoileáin go léir le droichid. Ní gá buille faoi thuairim riamh.",
+  "description": "Imir Hashi (Droichid) saor in aisce, gan tomhas: trí mhéid, éasca agus deacair, puzal gach lá, leideanna soiléire agus nasc chun rás a chur ar chara.",
+  "keywords": "hashi, hashi ar líne, puzal droichead, hashiwokakero, ceangail na hoileáin, cluiche droichead agus oileán, hashi laethúil",
+  "steps": [
+    "Insíonn an uimhir ar oileán cé mhéad droichead a chaithfidh teacht chuige. Téann na droichid díreach trasna nó suas síos, agus ní thrasnaíonn siad a chéile riamh.",
+    "Svaidhpeáil ó oileán i dtreo an chéad cheann eile chun droichead a thógáil, nó tapáil oileán amháin agus ansin an ceann eile. Déan arís é don dara droichead, agus uair eile chun an dá cheann a bhaint.",
+    "Ní féidir níos mó ná dhá dhroichead a bheith idir dhá oileán. Bíonn an puzal réitithe nuair atá gach uimhir ceart agus is féidir siúl ó oileán ar bith chuig na cinn eile ar fad."
+  ],
+  "example": "Tá an uimhir 4 ar oileán i gcúinne. Níl ach dhá chomharsa aige, agus ní ghlacann ceachtar acu le níos mó ná dhá dhroichead, mar sin téann dhá dhroichead chuig gach ceann.",
+  "faqs": [
+    {
+      "q": "An mbeidh orm buille faoi thuairim a thabhairt riamh?",
+      "a": "Ní bheidh. Sula bhfeiceann tú puzal, réitíonn an cluiche céim ar chéim é ón méid atá le feiceáil ar an gclár. Tá gach céim cinnte, mar sin níl ach réiteach amháin ann."
+    },
+    {
+      "q": "Cad a insíonn na leideanna dom?",
+      "a": "Marcálann leid oileán nó grúpa, taispeánann sí an chéad droichead cinnte eile agus deir sí cén fáth. Brúigh an cnaipe arís chun é a thógáil. Má tá droichead mícheart ann, taispeánann an leid é sin ar dtús."
+    },
+    {
+      "q": "Cad é an difríocht idir éasca agus deacair?",
+      "a": "Ar an leibhéal éasca, is leor i gcónaí uimhir an oileáin agus an spás timpeall air. Ar an leibhéal deacair, ní mór duit an riail a úsáid freisin nach bhféadfaidh grúpa oileán a bheith scoite amach."
+    },
+    {
+      "q": "Conas a imrím in aghaidh carad?",
+      "a": "Réitigh puzal agus brúigh “Comhroinn toradh”. Osclaíonn an nasc an puzal céanna le d’am le sárú. Ní thaispeánann sé an réiteach."
+    },
+    {
+      "q": "Cad é an puzal laethúil?",
+      "a": "Puzal 8 × 11 amháin atá mar an gcéanna do chách agus a athraíonn ag meán oíche: éasca ó Luan go hAoine agus deacair ag an deireadh seachtaine."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Puzal neamhchríochnaithe amháin de gach méid agus leibhéal, na hamanna is fearr atá agat gan leideanna agus do laethanta as a chéile, sa bhrabhsálaí seo amháin."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "newGame": "Puzal nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "you": "Tusa",
+    "best": "Is fearr",
+    "size": "Méid",
+    "friend": "Cara",
+    "newBest": "Am is fearr nua!",
+    "undo": "Cealaigh",
+    "processedLocally": "Fanann do dhul chun cinn ar an ngléas seo mura gcomhroinneann tú nasc.",
+    "daily": "Puzal an lae",
+    "solved": "Réitithe!",
+    "time": "Am",
+    "hint": "Leid",
+    "hints": "Leideanna úsáidte",
+    "fillIn": "Déan é",
+    "dayStreak": "Laethanta as a chéile",
+    "nextDaily": "Tiocfaidh an chéad phuzal laethúil eile ag meán oíche.",
+    "row": "Ró",
+    "column": "Colún",
+    "whyWrong": "Tá an droichead seo mícheart.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Svaidhpeáil ó oileán i dtreo oileáin eile chun droichead a thógáil.",
+    "level": "Leibhéal",
+    "easy": "Éasca",
+    "hard": "Deacair",
+    "bridges": "Droichid",
+    "whyAll": "Teastaíonn ón oileán seo gach droichead is féidir leis a fháil fós.",
+    "whyMost": "Níl dóthain spáis sna treonna eile, mar sin téann droichead anseo.",
+    "whyGroup": "Gan an droichead seo, bheadh roinnt oileán scoite ón gcuid eile.",
+    "blocked": "Tá droichead eile sa bhealach.",
+    "apart": "Tá na huimhreacha ceart, ach níl na hoileáin go léir ceangailte fós."
+  }
+}

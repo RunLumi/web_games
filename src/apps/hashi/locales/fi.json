@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Hashi netissä | Ilmainen siltapulma, uusi joka päivä",
+  "summary": "Yhdistä kaikki saaret silloilla. Arvata ei tarvitse koskaan.",
+  "description": "Pelaa Hashia (sillat) ilmaiseksi ilman arvailua: kolme kokoa, helppo ja vaikea, uusi pulma joka päivä, selittävät vihjeet ja haastelinkki kaverille.",
+  "keywords": "hashi, hashi netissä, siltapulma, hashiwokakero, yhdistä saaret, siltojen rakennus peli, päivän hashi",
+  "steps": [
+    "Saaren numero kertoo, montako siltaa siihen täytyy tulla. Sillat kulkevat suoraan vaaka- tai pystysuunnassa eivätkä koskaan risteä.",
+    "Rakenna silta pyyhkäisemällä saaresta kohti seuraavaa tai napauta ensin yhtä saarta ja sitten toista. Toista, niin saat toisen sillan, ja vielä kerran poistaaksesi molemmat.",
+    "Kahden saaren välillä voi olla enintään kaksi siltaa. Pulma on ratkaistu, kun jokainen numero täsmää ja miltä tahansa saarelta pääsee kaikille muille."
+  ],
+  "example": "Kulmassa olevan saaren numero on 4. Sillä on vain kaksi naapuria, ja kumpaankin mahtuu enintään kaksi siltaa, joten molempiin menee kaksi siltaa.",
+  "faqs": [
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Ennen kuin näet pulman, peli ratkaisee sen askel kerrallaan laudalla näkyvien tietojen perusteella. Jokainen askel on varma, joten ratkaisuja on vain yksi."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee saaren tai ryhmän, näyttää seuraavan varman sillan ja kertoo, miksi. Paina painiketta uudelleen, niin se rakennetaan. Jos jokin silta on väärä, vihje näyttää ensin sen."
+    },
+    {
+      "q": "Mitä eroa on helpolla ja vaikealla?",
+      "a": "Helpolla saaren numero ja sen ympärillä oleva tila riittävät aina. Vaikealla tarvitset myös sääntöä, että mikään saariryhmä ei saa jäädä erilleen."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää voitettavan aikasi. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kaikille sama 8 × 11 -pulma, joka vaihtuu keskiyöllä: helppo maanantaista perjantaihin ja vaikea viikonloppuna."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Yhden keskeneräisen pulman kustakin koosta ja tasosta, parhaat aikasi ilman vihjeitä ja peräkkäiset päiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "undo": "Kumoa",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "whyWrong": "Tämä silta on väärä.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Rakenna silta pyyhkäisemällä saaresta kohti toista.",
+    "level": "Taso",
+    "easy": "Helppo",
+    "hard": "Vaikea",
+    "bridges": "Sillat",
+    "whyAll": "Tämä saari tarvitsee kaikki sillat, jotka se voi vielä saada.",
+    "whyMost": "Muissa suunnissa on liian vähän tilaa, joten tähän tulee silta.",
+    "whyGroup": "Ilman tätä siltaa osa saarista jäisi erilleen muista.",
+    "blocked": "Toinen silta on tiellä.",
+    "apart": "Kaikki numerot täsmäävät, mutta kaikki saaret eivät ole vielä yhteydessä."
+  }
+}

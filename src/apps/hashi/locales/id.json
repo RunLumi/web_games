@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Hashi Online | Teka-Teki Jembatan Gratis, Baru Tiap Hari",
+  "summary": "Hubungkan semua pulau dengan jembatan. Tidak perlu menebak.",
+  "description": "Main Hashi (Jembatan) gratis tanpa menebak: tiga ukuran, mudah dan sulit, soal baru tiap hari, petunjuk yang menjelaskan, dan tautan untuk adu cepat.",
+  "keywords": "hashi, hashi online, teka-teki jembatan, hashiwokakero, puzzle hubungkan pulau, puzzle jembatan antar pulau, hashi harian",
+  "steps": [
+    "Angka di sebuah pulau adalah jumlah jembatan yang harus tersambung ke sana. Jembatan lurus mendatar atau tegak, dan tidak boleh saling menyilang.",
+    "Geser dari satu pulau ke arah pulau berikutnya untuk membangun jembatan, atau ketuk satu pulau lalu pulau lainnya. Ulangi untuk jembatan kedua, sekali lagi untuk menghapus keduanya.",
+    "Di antara dua pulau paling banyak ada dua jembatan. Teka-teki terpecahkan jika semua angka tepat dan dari pulau mana pun kamu bisa mencapai semua pulau lain."
+  ],
+  "example": "Sebuah pulau di sudut berangka 4. Tetangganya hanya dua, dan masing-masing paling banyak menerima dua jembatan, jadi ada dua jembatan ke tiap tetangga.",
+  "faqs": [
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Sebelum teka-teki ditampilkan, game menyelesaikannya langkah demi langkah dari apa yang terlihat di papan. Setiap langkah pasti, jadi solusinya hanya satu."
+    },
+    {
+      "q": "Apa yang ditunjukkan petunjuk?",
+      "a": "Petunjuk menandai satu pulau atau satu kelompok, menunjukkan jembatan pasti berikutnya, dan menjelaskan alasannya. Tekan tombolnya lagi untuk membangunnya. Jika ada jembatan yang salah, itu ditunjukkan lebih dulu."
+    },
+    {
+      "q": "Apa bedanya mudah dan sulit?",
+      "a": "Pada tingkat mudah, angka sebuah pulau dan ruang di sekitarnya selalu sudah cukup. Pada tingkat sulit, kamu juga harus memakai aturan bahwa tidak boleh ada kelompok pulau yang terputus."
+    },
+    {
+      "q": "Bagaimana cara bermain melawan teman?",
+      "a": "Selesaikan sebuah teka-teki lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dengan waktumu untuk dikalahkan. Solusinya tidak ditampilkan."
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Satu teka-teki 8 × 11 yang sama untuk semua orang dan berganti tengah malam: mudah dari Senin sampai Jumat dan sulit di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Satu teka-teki belum selesai untuk tiap ukuran dan tingkat, waktu terbaikmu tanpa petunjuk, dan jumlah hari beruntun, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "undo": "Urungkan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyWrong": "Jembatan ini salah.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Geser dari satu pulau ke arah pulau lain untuk membangun jembatan.",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "hard": "Sulit",
+    "bridges": "Jembatan",
+    "whyAll": "Pulau ini butuh semua jembatan yang masih bisa dibangun.",
+    "whyMost": "Ruang di arah lain terlalu sedikit, jadi harus ada jembatan di sini.",
+    "whyGroup": "Tanpa jembatan ini, beberapa pulau terputus dari yang lain.",
+    "blocked": "Ada jembatan lain yang menghalangi.",
+    "apart": "Semua angka tepat, tetapi pulau-pulaunya belum tersambung semua."
+  }
+}

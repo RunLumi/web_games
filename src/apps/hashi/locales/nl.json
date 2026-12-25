@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Hashi online | Gratis bruggenpuzzel, elke dag nieuw",
+  "summary": "Verbind alle eilanden met bruggen. Gokken hoeft nooit.",
+  "description": "Speel Hashi (bruggenpuzzel) gratis zonder gokken: drie groottes, makkelijk en moeilijk, elke dag nieuw, hints met uitleg en een link tegen een vriend.",
+  "keywords": "hashi, hashi online, bruggenpuzzel, hashiwokakero, eilanden verbinden, bruggen bouwen puzzel, dagelijkse hashi",
+  "steps": [
+    "Het getal op een eiland is het aantal bruggen dat daar moet aankomen. Bruggen lopen recht, horizontaal of verticaal, en kruisen elkaar nooit.",
+    "Veeg van een eiland naar het volgende om een brug te bouwen, of tik eerst op het ene en dan op het andere eiland. Nog een keer geeft een tweede brug, en daarna haal je beide weg.",
+    "Tussen twee eilanden kunnen hoogstens twee bruggen liggen. De puzzel is opgelost als elk getal klopt en je van elk eiland naar alle andere kunt lopen."
+  ],
+  "example": "Een eiland in een hoek heeft het getal 4. Het heeft maar twee buren en naar elke buur passen hoogstens twee bruggen, dus gaan er naar allebei twee bruggen.",
+  "faqs": [
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Voordat je een puzzel ziet, lost het spel hem stap voor stap op met wat op het bord te zien is. Elke stap is zeker, dus er is maar één oplossing."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert een eiland of een groep, toont de volgende zekere brug en zegt waarom. Druk nog eens op de knop om hem te bouwen. Is een brug fout, dan toont de hint dat eerst."
+    },
+    {
+      "q": "Wat is het verschil tussen makkelijk en moeilijk?",
+      "a": "Bij makkelijk zijn het getal van een eiland en de ruimte eromheen altijd genoeg. Bij moeilijk heb je ook de regel nodig dat geen groep eilanden afgesloten mag raken."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met jouw tijd om te verbeteren. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van 8 × 11 die voor iedereen gelijk is en om middernacht wisselt: makkelijk van maandag tot en met vrijdag en moeilijk in het weekend."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Eén onafgemaakte puzzel per grootte en niveau, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "undo": "Terugnemen",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "whyWrong": "Deze brug is fout.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Veeg van een eiland naar een ander eiland om een brug te bouwen.",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "hard": "Moeilijk",
+    "bridges": "Bruggen",
+    "whyAll": "Dit eiland heeft elke brug nodig die nog kan.",
+    "whyMost": "De andere richtingen hebben te weinig ruimte, dus hier komt een brug.",
+    "whyGroup": "Zonder deze brug raken sommige eilanden afgesloten van de rest.",
+    "blocked": "Er staat een andere brug in de weg.",
+    "apart": "Alle getallen kloppen, maar nog niet alle eilanden zijn verbonden."
+  }
+}

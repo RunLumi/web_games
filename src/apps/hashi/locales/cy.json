@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logic a phosau grid",
+  "title": "Hashi Ar-lein | Pos pontydd am ddim, newydd bob dydd",
+  "summary": "Cysylltwch yr holl ynysoedd â phontydd. Does byth angen dyfalu.",
+  "description": "Chwaraewch Hashi (Pontydd) am ddim heb ddyfalu: tri maint, hawdd ac anodd, pos newydd bob dydd, awgrymiadau sy’n esbonio, a dolen i rasio ffrind.",
+  "keywords": "hashi, hashi ar-lein, pos pontydd, hashiwokakero, cysylltu’r ynysoedd, gêm pontydd ac ynysoedd, hashi dyddiol",
+  "steps": [
+    "Y rhif ar ynys yw nifer y pontydd sy’n gorfod ei chyrraedd. Mae’r pontydd yn mynd yn syth ar draws neu i fyny ac i lawr, ac nid ydynt byth yn croesi ei gilydd.",
+    "Llusgwch o un ynys tuag at y nesaf i godi pont, neu tapiwch un ynys ac yna’r llall. Gwnewch hynny eto am ail bont, ac unwaith eto i dynnu’r ddwy.",
+    "Gall fod dwy bont ar y mwyaf rhwng dwy ynys. Mae’r pos wedi’i ddatrys pan fydd pob rhif yn gywir a phan allwch gerdded o unrhyw ynys i bob un arall."
+  ],
+  "example": "Mae’r rhif 4 ar ynys mewn cornel. Dim ond dau gymydog sydd ganddi, a gall pob un gymryd dwy bont ar y mwyaf, felly mae dwy bont i’r naill a’r llall.",
+  "faqs": [
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld pos, mae’r gêm yn ei ddatrys gam wrth gam o’r hyn sydd i’w weld ar y bwrdd. Mae pob cam yn sicr, felly dim ond un ateb sydd."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio ynys neu grŵp, yn dangos y bont sicr nesaf ac yn dweud pam. Pwyswch y botwm eto i’w chodi. Os yw pont yn anghywir, mae’r awgrym yn dangos hynny’n gyntaf."
+    },
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng hawdd ac anodd?",
+      "a": "Ar hawdd, mae rhif ynys a’r lle o’i chwmpas bob amser yn ddigon. Ar anodd, rhaid i chi hefyd ddefnyddio’r rheol na chaiff unrhyw grŵp o ynysoedd ei dorri i ffwrdd."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos 8 × 11 sydd yr un fath i bawb ac yn newid am hanner nos: hawdd o ddydd Llun i ddydd Gwener ac anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Un pos anorffenedig o bob maint a lefel, eich amserau gorau heb awgrymiadau a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "whyWrong": "Mae’r bont hon yn anghywir.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Llusgwch o un ynys tuag at un arall i godi pont.",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "hard": "Anodd",
+    "bridges": "Pontydd",
+    "whyAll": "Mae angen ar yr ynys hon bob pont y gall ei chael o hyd.",
+    "whyMost": "Does dim digon o le i’r cyfeiriadau eraill, felly mae pont yn mynd yma.",
+    "whyGroup": "Heb y bont hon, byddai rhai ynysoedd wedi’u torri i ffwrdd o’r gweddill.",
+    "blocked": "Mae pont arall yn y ffordd.",
+    "apart": "Mae’r rhifau’n gywir, ond nid yw’r ynysoedd i gyd wedi’u cysylltu eto."
+  }
+}
