@@ -76,7 +76,7 @@ test('two taps, a swipe and a tap on the water build, and Undo takes back', asyn
   // The first two islands see each other, and both numbers allow two bridges.
   await island(page, 0).click();
   await expect(island(page, 0)).toHaveAttribute('aria-pressed', 'true');
-  await expect(page.locator('.lake-way').first()).toBeVisible();
+  await expect(page.locator('.lake-way')).not.toHaveCount(0);
   await island(page, 1).click();
   expect((await bridges(page))[0]).toBe('1');
   await expect(island(page, 0)).toHaveAttribute('aria-label', 'Row 1, Column 1. Bridges: 1 / 3');
@@ -198,15 +198,16 @@ test('a hint gives its reason first and is carried out second, without moving th
 }) => {
   await open(page);
   await choose(page, 8, 'hard');
-  const button = page.locator('.lake-bar .lake-button.is-main');
-  const top = (await button.boundingBox())!.y;
+  // The page may scroll to show the hint; the bar itself must keep its height.
+  const heightOf = async () => (await page.locator('.lake-bar').boundingBox())!.height;
+  const height = await heightOf();
   await press(page, 'Hint');
   const first = await state(page);
   expect(first).toMatchObject({ bridges: '0'.repeat(first.links.length), hints: 1 });
   await expect(page.locator('.lake-news')).toContainText(/Row \d+, Column \d+ – Row \d+.*Bridges: \d/);
-  await expect(page.locator('.lake-bridge.is-hint').first()).toBeVisible();
+  await expect(page.locator('.lake-bridge.is-hint')).not.toHaveCount(0);
   await expect(page.locator('.lake-island.is-because')).toHaveCount(first.hint.islands.length);
-  expect((await button.boundingBox())!.y).toBe(top);
+  expect(await heightOf()).toBe(height);
   await press(page, 'Do it');
   const second = await state(page);
   expect(second.hint).toBeNull();
@@ -375,7 +376,8 @@ test('a damaged link and damaged storage open a normal puzzle', async ({ page })
   await open(page, '/webgames/hashi#h=v1.broken');
   expect(await state(page)).toMatchObject({ mode: 'playing', kind: 0, rival: null });
   await page.goto('about:blank');
-  // Bridges that cross or do not fit can only come from a damaged store.
+  // As many digits as there are places, but two bridges on islands with a 1.
+  const { links } = createPuzzle(0, 1);
   await page.addInitScript(
     ([key, text]) => localStorage.setItem(key, text),
     [
@@ -383,7 +385,9 @@ test('a damaged link and damaged storage open a normal puzzle', async ({ page })
       JSON.stringify({
         kind: 0,
         last: 'free',
-        free: { 0: { kind: 0, seed: 1, marks: '2'.repeat(17), time: 5, hints: 0, rival: null } },
+        free: {
+          0: { kind: 0, seed: 1, marks: '2'.repeat(links.length), time: 5, hints: 0, rival: null },
+        },
       }),
     ],
   );
@@ -404,8 +408,10 @@ test('a puzzle can be finished with the keyboard alone', async ({ page }) => {
   await expect(island(page, 1)).toBeFocused();
   await page.keyboard.press('Enter');
   expect((await bridges(page))[0]).toBe('1');
-  await expect(page.locator('.lake-news')).toContainText(
-    'Row 1, Column 1 – Row 1, Column 5. Bridges: 1',
+  await expect(page.locator('.lake-said')).toHaveText('Row 1, Column 1 – Row 1, Column 5. Bridges: 1');
+  await expect(island(page, 0)).toHaveAttribute(
+    'aria-description',
+    'Row 1, Column 5: 1; Row 3, Column 1: 0',
   );
 
   // Walk to each island over the places for bridges, and build with Shift and an arrow.
@@ -470,28 +476,97 @@ test('two tabs with the same puzzle follow each other, with the longer time', as
   expect((await state(other)).seed).toBe(seed);
 });
 
-test('the board, the hints and the buttons fit a narrow phone in every language', async ({ page }) => {
-  test.setTimeout(240_000);
-  await page.setViewportSize({ width: 320, height: 640 });
-  for (const { id } of locales) {
-    await open(page, `/webgames/${id === 'en' ? '' : `${id}/`}hashi`);
-    await page.locator('[data-size-choice="10"]').click();
-    await expect.poll(async () => (await state(page)).kind).toBe(kindOf(10, 'easy'));
-    expect(await page.evaluate(() => document.documentElement.scrollWidth), id).toBeLessThanOrEqual(320);
-    const { side } = await middle(page, 0);
-    expect(side, id).toBeGreaterThanOrEqual(30);
-    const button = page.locator('.lake-bar .is-main');
-    const top = (await button.boundingBox())!.y;
-    await button.click();
-    await expect(page.locator('.lake-bridge.is-hint').first()).toBeVisible();
-    expect(Math.abs((await button.boundingBox())!.y - top), `${id} moved the buttons`).toBeLessThan(1);
-    const cut = await page
-      .locator('.lake-game button')
-      .evaluateAll((buttons) =>
-        buttons.filter((one) => one.scrollWidth > one.clientWidth + 1).map((one) => one.textContent),
-      );
-    expect(cut, `${id} cut labels`).toEqual([]);
-  }
+// Three parts, so that they can run side by side.
+for (const part of [0, 1, 2]) {
+  test(`everything fits a narrow phone in every language, part ${part + 1}`, async ({ page }) => {
+    test.setTimeout(180_000);
+    await page.setViewportSize({ width: 320, height: 640 });
+    // Every language starts afresh, or the hints would finish the same puzzle.
+    await page.addInitScript(() => localStorage.clear());
+    for (const { id } of locales.filter((_, index) => index % 3 === part)) {
+      await open(page, `/webgames/${id === 'en' ? '' : `${id}/`}hashi`);
+      const found = await page.evaluate(async () => {
+        const find = <Item extends Element>(selector: string) => document.querySelector<Item>(selector)!;
+        const drawn = () =>
+          new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+        const game = find<HTMLElement>('.lake-game');
+        const main = () => find<HTMLButtonElement>('.lake-bar .is-main');
+        find<HTMLButtonElement>('[data-size-choice="10"]').click();
+        await drawn();
+        const problems: string[] = [];
+        if (find('.lake-island').getBoundingClientRect().width < 30) problems.push('small islands');
+        // Other systems have wider fonts, so everything is also tried with wider letters.
+        for (const spacing of ['0px', '1px']) {
+          game.style.letterSpacing = spacing;
+          const bar = () => find('.lake-bar').getBoundingClientRect().height;
+          const before = bar();
+          main().click();
+          await drawn();
+          if (!document.querySelector('.lake-bridge.is-hint')) problems.push('no hint');
+          if (Math.abs(bar() - before) > 1) problems.push(`${spacing}: the hint moved the buttons`);
+          if (before > 170) problems.push(`${spacing}: the bar is ${before} px high`);
+          for (const button of game.querySelectorAll('button')) {
+            if (button.scrollWidth > button.clientWidth + 1) {
+              problems.push(`${spacing}: ${button.textContent} is cut`);
+            }
+          }
+          if (document.documentElement.scrollWidth > 320) problems.push(`${spacing}: too wide`);
+          main().click();
+          await drawn();
+        }
+        return problems;
+      });
+      expect.soft(found, id).toEqual([]);
+    }
+  });
+}
+
+test('New puzzle in an old tab does not lose the one that another tab has begun', async ({
+  page,
+  context,
+}) => {
+  await open(page);
+  await choose(page, 8, 'easy');
+  await press(page, 'Hint');
+  const other = await context.newPage();
+  await open(other);
+  await press(other, 'New puzzle');
+  await press(other, 'Hint');
+  const { seed } = await state(other);
+  await expect.poll(async () => (await state(page)).seed).not.toBe(seed);
+  await press(page, 'New puzzle');
+  await expect.poll(async () => (await state(page)).seed).toBe(seed);
+});
+
+test('a hidden tab that follows another one does not count time', async ({ page, context }) => {
+  await open(page);
+  await choose(page, 8, 'easy');
+  await press(page, 'Hint');
+  await page.evaluate(() => {
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'hidden' });
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  const other = await context.newPage();
+  await open(other);
+  await press(other, 'Hint');
+  await other.evaluate(() => window.advanceTime?.(60_000));
+  await other.locator('.lake-bar .is-main').click();
+  await expect.poll(async () => (await state(page)).time).toBeGreaterThanOrEqual(6_000);
+  const { time } = await state(page);
+  await page.waitForTimeout(700);
+  expect((await state(page)).time).toBe(time);
+});
+
+test('a link to today’s puzzle keeps the time already spent on it', async ({ page }) => {
+  await page.clock.install({ time: NOON });
+  await open(page);
+  await press(page, 'Daily puzzle');
+  await press(page, 'Hint');
+  await page.evaluate(() => window.advanceTime?.(300_000));
+  const sent = { ...dailyPuzzleOf(dayNumber(NOON)), time: 9_000, hints: 3 };
+  await page.evaluate((hash) => void (location.hash = hash), challengeFragment(LINK_PREFIX, sent));
+  await expect(page.locator('.lake-rival')).toBeVisible();
+  expect((await state(page)).time).toBeGreaterThanOrEqual(30_000);
 });
 
 test('the largest board fits a computer screen, also in full screen', async ({ page }) => {

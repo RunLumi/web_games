@@ -134,7 +134,7 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
       return withDaily(kept, { day, marks, time: spent, hints, done }, dayNumber(new Date()));
     }
     const { kind, seed } = puzzle;
-    if (done) return withoutFree(kept, { kind, rival });
+    if (done) return withoutFree(kept, { kind, seed, rival });
     return withFree(kept, { kind, seed, marks, time: spent, hints, rival });
   }
 
@@ -185,6 +185,8 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
   }
 
   function showDaily(friend: Rival | null = null) {
+    // Today's puzzle may be on the screen already, with time that is not stored yet.
+    keepTime();
     const today = dayNumber(new Date());
     const { kind, seed } = rules.dailyOf(today);
     const created = newGame(rules.create(kind, seed), { day: today, rival: friend });
@@ -364,8 +366,14 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
     }
     // The old puzzle is given up on purpose, so its clock must not store it again.
     setPlaying(false);
-    const { kind } = now.puzzle;
-    keep({ ...withoutFree(readSaved(savedRef.current), { kind, rival: null }), kind });
+    const { kind, seed } = now.puzzle;
+    const kept = withoutFree(readSaved(savedRef.current), { kind, seed, rival: null });
+    if (kept.free[kind]) {
+      // Another tab has begun a newer one, which must not be lost.
+      openOwn(kind);
+      return;
+    }
+    keep({ ...kept, kind });
     open(newGame(rules.create(kind, randomSeed())));
   }
 

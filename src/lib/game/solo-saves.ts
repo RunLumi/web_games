@@ -65,11 +65,13 @@ export function withFree(saves: SoloSaves, mine: FreeBoard): SoloSaves {
   return { ...saves, free: { ...saves.free, [mine.kind]: mine }, last: 'free' };
 }
 
-/** Forget an unfinished puzzle, because it is finished or given up. */
+/** Forget an unfinished puzzle, because it is finished or given up. Another one stays. */
 export function withoutFree(
   saves: SoloSaves,
-  { kind, rival }: Pick<FreeBoard, 'kind' | 'rival'>,
+  { kind, seed, rival }: Pick<FreeBoard, 'kind' | 'seed' | 'rival'>,
 ): SoloSaves {
+  const stored = rival ? saves.linked : saves.free[kind];
+  if (stored?.kind !== kind || stored.seed !== seed) return saves;
   if (rival) return { ...saves, linked: null };
   const { [kind]: _gone, ...free } = saves.free;
   return { ...saves, free };

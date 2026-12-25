@@ -30,6 +30,10 @@ declare global {
 const sizes = kinds.filter(({ level }) => level === 'easy');
 const levels: readonly Level[] = ['easy', 'hard'];
 
+/** Invisible room for the longest of some texts, so that nothing moves when the text changes. */
+const room = (texts: readonly string[]) =>
+  texts.map((text) => <i key={text} data-text={text} aria-hidden="true" />);
+
 export default function App({ lang, ui, next }: AppProps) {
   const solo = useSoloPuzzle(hashi);
   const { game, time, isReady, isToday, best, streak } = solo;
@@ -224,11 +228,16 @@ export default function App({ lang, ui, next }: AppProps) {
       {/* The bar stays at the lower edge of the screen while a tall board is scrolled. */}
       {!isDone && (
         <div className="lake-bar">
-          <p className="lake-news" role="status">
-            {line}
-            {hint && <span className="sr-only"> {spell(hint)}</span>}
-            {!hint && news && !news.isSeen && <span className="sr-only"> {news.text}</span>}
-          </p>
+          <div className="lake-room">
+            <p className="lake-news" role="status">
+              {line}
+              {hint && <span className="sr-only"> {spell(hint)}</span>}
+            </p>
+            {room([...Object.values(why), ui.apart, ui.blocked, ui.tapHint])}
+          </div>
+          <span className="lake-said sr-only" role="status">
+            {news?.isSeen === false && news.text}
+          </span>
           <div className="lake-actions">
             <button
               className="lake-button"
@@ -236,7 +245,7 @@ export default function App({ lang, ui, next }: AppProps) {
               aria-disabled={!past.length}
               data-early-tap="ignore"
               onClick={() => {
-                setNews(null);
+                setNews({ text: ui.undo, isSeen: false });
                 solo.undo();
               }}
             >
@@ -252,7 +261,10 @@ export default function App({ lang, ui, next }: AppProps) {
               }}
             >
               <IconBulb size={20} aria-hidden="true" />
-              <span>{hint ? ui.fillIn : ui.hint}</span>
+              <span className="lake-room">
+                <span>{hint ? ui.fillIn : ui.hint}</span>
+                {room([ui.fillIn, ui.hint])}
+              </span>
             </button>
           </div>
         </div>

@@ -25,6 +25,9 @@ test('an own puzzle has a place for each kind, and a friend’s has its own', ()
   assert.deepEqual(parseSaves(JSON.stringify(both), KINDS), both);
   assert.equal(withoutFree(both, theirs).linked, null);
   assert.deepEqual(withoutFree(both, mine).free, {});
+  // Another tab has begun a different one: that one stays.
+  assert.equal(withoutFree(both, { ...mine, seed: 99 }), both);
+  assert.equal(withoutFree(both, { ...theirs, seed: 99 }), both);
   // Nothing was changed in place.
   assert.deepEqual(emptySaves.free, {});
 });

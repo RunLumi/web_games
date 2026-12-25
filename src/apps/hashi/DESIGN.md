@@ -53,7 +53,7 @@ The lake grows until it fills the space above the tools, up to 80 px a cell. The
 
 ## Copy, access and review
 
-Reasons, refused bridges, notices and the result are announced; the running clock is not. Each island says its row, its column, its bridges and its number. A new bridge is announced with both its islands. When the puzzle is solved the focus moves to the result. Do not claim health or intelligence benefits. Machine-draft copy stays marked until a native tester corrects it.
+Reasons, refused bridges, notices and the result are announced; the running clock is not. Each island says its row, its column, its bridges and its number, and as a description the islands it can be joined to with the bridges there. A new bridge is announced with both its islands. When the puzzle is solved the focus moves to the result. Do not claim health or intelligence benefits. Machine-draft copy stays marked until a native tester corrects it.
 
 ## Data
 

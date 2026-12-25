@@ -26,7 +26,6 @@
 }
 .lake-top,
 .lake-result,
-.lake-news,
 .lake-actions,
 .lake-choices {
   width: min(100%, 34rem);
@@ -235,14 +234,35 @@
   padding-block: 0.5rem;
   background: var(--shore);
 }
-/* Two lines are always kept free, so the buttons stay in place when a hint appears. */
-.lake-news {
-  min-height: 2.75rem;
-  display: block;
-  align-content: center;
+.lake-news,
+.lake-room i {
   font-weight: 550;
   line-height: 1.35;
+}
+.lake-bar > .lake-room {
+  width: min(100%, 34rem);
+  min-height: 2.75rem;
+}
+/* The text lies on invisible copies of every text that can stand there, in the font of the device. */
+.lake-room {
+  display: grid;
+  align-items: center;
   text-align: center;
+}
+.lake-room > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.lake-room i {
+  font-style: normal;
+  visibility: hidden;
+}
+.lake-room i::before {
+  content: attr(data-text);
+}
+.lake-button .lake-room i {
+  font: inherit;
+  overflow-wrap: anywhere;
 }
 .lake-actions {
   display: grid;

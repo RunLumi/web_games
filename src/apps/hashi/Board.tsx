@@ -237,6 +237,18 @@ export function Board({ puzzle, bridges, hint, isDone, ui, format, onBuild }: Bo
     return [...old, ...planks(link, change, 'lake-bridge is-hint', count)];
   }
 
+  const placeOf = (island: number) =>
+    `${ui.row} ${format(islands[island].row + 1)}, ${ui.column} ${format(islands[island].column + 1)}`;
+  /** The islands that this one can be joined to, with the bridges there, for screen readers. */
+  const waysOf = (island: number) =>
+    linksOf[island]
+      .filter((link) => !isBlocked(puzzle, bridges, link))
+      .map((link) => {
+        const { from, to } = links[link];
+        return `${placeOf(from === island ? to : from)}: ${format(bridges[link])}`;
+      })
+      .join('; ');
+
   const pointed = drag?.link ?? null;
   const open = chosen === null ? [] : linksOf[chosen];
 
@@ -280,7 +292,8 @@ export function Board({ puzzle, bridges, hint, isDone, ui, format, onBuild }: Bo
             style={{ '--row': row, '--column': column } as CSSProperties}
             tabIndex={island === at ? 0 : -1}
             aria-pressed={chosen === island}
-            aria-label={`${ui.row} ${format(row + 1)}, ${ui.column} ${format(column + 1)}. ${ui.bridges}: ${format(built[island])} / ${format(need)}`}
+            aria-label={`${placeOf(island)}. ${ui.bridges}: ${format(built[island])} / ${format(need)}`}
+            aria-description={waysOf(island)}
             onFocus={() => setCurrent(island)}
           >
             <span>{format(need)}</span>

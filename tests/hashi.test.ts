@@ -289,6 +289,8 @@ test('stored bridges are read back, and impossible ones are refused', () => {
   assert.deepEqual(unpackBridges(puzzle, text), [...puzzle.solution]);
   assert.equal(unpackBridges(puzzle, text.slice(1)), null);
   assert.equal(unpackBridges(puzzle, text.replace(/^./, '3')), null);
+  const single = puzzle.links.findIndex((_, at) => mostOn(puzzle, at) === 1);
+  assert.equal(unpackBridges(puzzle, packBridges(startBridges(puzzle).with(single, 2))), null);
   const link = puzzle.crossings.findIndex((others) => others.length > 0);
   const crossed = startBridges(puzzle).with(link, 1).with(puzzle.crossings[link][0], 1);
   assert.equal(unpackBridges(puzzle, packBridges(crossed)), null);
