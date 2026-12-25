@@ -22,7 +22,9 @@ export function Entry({ kind, draft, active, ui, format, nameOf, onChoose, onPut
   function move(event: KeyboardEvent<HTMLDivElement>) {
     const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
     if (!step || event.altKey || event.ctrlKey || event.metaKey) return;
-    const from = active ?? draft.length - 1;
+    const { place } = (event.target as HTMLElement).dataset;
+    // The keys move the ring on while the focus stays; in a full row there is no ring.
+    const from = active ?? Number(place ?? 0);
     const next = Math.min(draft.length - 1, Math.max(0, from + step));
     event.preventDefault();
     onChoose(next);

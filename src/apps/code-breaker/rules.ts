@@ -130,8 +130,11 @@ function someOf<Item>(items: readonly Item[], most: number, shift = 0): Item[] {
  * A code that can still be the answer and that splits the others well. It is chosen from what the
  * player can see, never from the secret code; the seed only varies the first guess.
  */
-export function suggest(kind: number, clues: readonly Clue[], seed = 0): Code | null {
-  const possible = possibleCodes(kind, clues);
+export const suggest = (kind: number, clues: readonly Clue[], seed = 0): Code | null =>
+  suggestFrom(possibleCodes(kind, clues), seed);
+
+/** Like `suggest`, for codes that are known to fit every answer. */
+export function suggestFrom(possible: readonly Code[], seed = 0): Code | null {
   if (!possible.length) return null;
   const compared = someOf(possible, MAX_COMPARED);
   // Another use of the seed than the one that makes the code.

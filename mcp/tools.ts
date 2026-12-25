@@ -155,7 +155,7 @@ import {
   kinds as codeKinds,
   MAX_GUESSES as MAX_CODE_GUESSES,
   possibleCodes,
-  suggest as suggestCode,
+  suggestFrom as suggestCode,
 } from '../src/apps/code-breaker/rules.ts';
 import { packSeen, unpackSeen } from '../src/apps/minesweeper/saved.ts';
 import {
@@ -1397,6 +1397,9 @@ export function createServer(remote = false) {
               const guess = read(text);
               return { guess, answer: answerToCode(code, guess) };
             });
+        // The same clue many times would only cost time.
+        const different = [...new Map(clues.map((clue) => [JSON.stringify(clue), clue])).values()];
+        const possible = possibleCodes(kind, different);
         const result = {
           level,
           places,
@@ -1405,8 +1408,8 @@ export function createServer(remote = false) {
           ...(sent ? {} : { seed }),
           clues: clues.map(({ guess, answer }) => ({ guess: guess.join(''), ...answer })),
           solved: clues.at(-1)?.answer.placed === places,
-          possible: possibleCodes(kind, clues).length,
-          suggestion: suggestCode(kind, clues)?.join('') ?? null,
+          possible: possible.length,
+          suggestion: suggestCode(possible)?.join('') ?? null,
           ...(solve ? { code: code.join('') } : {}),
         };
         return { content: [{ type: 'text', text: JSON.stringify(result) }] };

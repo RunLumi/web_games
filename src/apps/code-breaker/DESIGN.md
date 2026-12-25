@@ -23,7 +23,7 @@ After each guess the game says how many codes still fit every answer. It never s
 
 ## Hints
 
-The first tap says something, the second does it. If the row is full, the hint tells whether it can still be the code, and rings the first answer that it contradicts. If not, it shows a code that fits every answer and splits the others well. It is chosen from what the player can see, never from the secret code. A result with hints is not kept as a best one.
+The first tap says something, the second does it. If the row is full, the hint tells whether it can still be the code, and rings the first answer that it contradicts. If not, it shows a code that fits every answer and splits the others well. The shown code stands in the row, so it can also be checked or changed by hand. It is chosen from what the player can see, never from the secret code. A result with hints is not kept as a best one.
 
 ## Links
 

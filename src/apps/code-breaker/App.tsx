@@ -86,7 +86,9 @@ export default function App({ lang, ui, next }: AppProps) {
   const { guesses } = marks;
   const clues = useMemo(() => cluesOf(puzzle, guesses), [puzzle, guesses]);
   const possible = useMemo(() => possibleCodes(kind, clues).length, [kind, clues]);
-  const draft = made ?? marks.draft;
+  /** A code that a hint shows stands in the row, so it can be checked or changed like any other. */
+  const shownCode = hint?.reason === 'code' ? hint.code : null;
+  const draft = made ?? shownCode ?? marks.draft;
   const firstEmpty = draft.indexOf(null);
   const active = chosen ?? (firstEmpty < 0 ? null : firstEmpty);
   const isFull = isCode(kind, draft);
@@ -97,6 +99,30 @@ export default function App({ lang, ui, next }: AppProps) {
     setChosen(null);
     setMade(null);
   }, [puzzle]);
+
+  function openMaking() {
+    setNotice('');
+    setNews(ui.makeHint);
+    setChosen(null);
+    setMade(emptyDraft(kind));
+  }
+  function closeMaking() {
+    setNotice('');
+    setNews('');
+    setChosen(null);
+    setMade(null);
+  }
+  // The button that was pressed goes away, so the focus moves to what comes instead.
+  const isMaking = made !== null;
+  const wasMaking = useRef(false);
+  const section = fullScreen.ref;
+  useEffect(() => {
+    const isChanged = isMaking !== wasMaking.current;
+    wasMaking.current = isMaking;
+    if (!isChanged) return;
+    const next = isMaking ? '[data-place="0"]' : '[data-make]';
+    section.current?.querySelector<HTMLElement>(next)?.focus({ preventScroll: true });
+  }, [isMaking, section]);
 
   // The keys go away at the end, so the focus moves on to the result.
   const wasDone = useRef(false);
@@ -142,7 +168,7 @@ export default function App({ lang, ui, next }: AppProps) {
     if (made) setMade(put(kind, made, place, symbol));
     else {
       const now = solo.readMarks();
-      solo.mark({ ...now, draft: put(kind, now.draft, place, symbol) });
+      solo.mark({ ...now, draft: put(kind, shownCode ?? now.draft, place, symbol) });
     }
     setNews(`${format(place + 1)}: ${symbol === null ? '–' : nameOf(symbol)}`);
   }
@@ -169,8 +195,10 @@ export default function App({ lang, ui, next }: AppProps) {
   }
 
   function guess() {
-    const after = check(kind, solo.readMarks());
-    if (after === solo.readMarks()) return;
+    const now = solo.readMarks();
+    const before = shownCode ? { ...now, draft: shownCode } : now;
+    const after = check(kind, before);
+    if (after === before) return;
     setChosen(null);
     solo.mark(after);
     announce(after);
@@ -239,13 +267,23 @@ export default function App({ lang, ui, next }: AppProps) {
       onKeyDown={press}
     >
       <header className="tin-top">
-        <button className="tin-daily" type="button" aria-pressed={isToday} onClick={solo.openDaily}>
+        <button
+          className="tin-daily"
+          type="button"
+          aria-pressed={isToday && !made}
+          onClick={() => {
+            if (made) closeMaking();
+            solo.openDaily();
+          }}
+        >
           <IconCalendar size={20} aria-hidden="true" />
           <span>{ui.daily}</span>
         </button>
-        <span className="tin-time" role="timer" aria-label={ui.time}>
-          {formatTime(time)}
-        </span>
+        {!made && (
+          <span className="tin-time" role="timer" aria-label={ui.time}>
+            {formatTime(time)}
+          </span>
+        )}
         <button
           className="tin-full"
           type="button"
@@ -340,7 +378,7 @@ export default function App({ lang, ui, next }: AppProps) {
           </span>
           <Entry
             kind={kind}
-            draft={!made && hint?.reason === 'code' ? hint.code! : draft}
+            draft={draft}
             active={active}
             ui={ui}
             format={format}
@@ -361,7 +399,7 @@ export default function App({ lang, ui, next }: AppProps) {
             </button>
             {made ? (
               <>
-                <button className="tin-button" type="button" onClick={() => setMade(null)}>
+                <button className="tin-button" type="button" onClick={closeMaking}>
                   <IconX size={20} aria-hidden="true" />
                   <span>{ui.cancel}</span>
                 </button>
@@ -409,16 +447,7 @@ export default function App({ lang, ui, next }: AppProps) {
               <IconRefresh size={20} aria-hidden="true" />
               <span>{ui.newGame}</span>
             </button>
-            <button
-              className="tin-button"
-              type="button"
-              data-make
-              onClick={() => {
-                setNotice('');
-                setChosen(null);
-                setMade(emptyDraft(kind));
-              }}
-            >
+            <button className="tin-button" type="button" data-make onClick={openMaking}>
               <IconLockPassword size={20} aria-hidden="true" />
               <span>{ui.makeCode}</span>
             </button>

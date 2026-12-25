@@ -229,6 +229,45 @@ test('hints show a code that fits, judge a full row and ring the answer it break
   await expect(page.locator('.tin-result')).not.toContainText('New best!');
 });
 
+test('a code that a hint shows can be checked and changed like an own one', async ({ page }) => {
+  await open(page);
+  await key(page, 5).click();
+  await press(page, 'Hint');
+  const { code } = (await state(page)).hint;
+  await place(page, 3).click();
+  // Another colour in the last place; a used one leaves its old place.
+  const other = [0, 1, 2, 3, 4, 5].find((symbol) => !code.includes(symbol))!;
+  await key(page, other).click();
+  expect(await marks(page)).toBe(`.${code.slice(0, 3).join('')}${other}`);
+  await press(page, 'Check');
+  expect(await marks(page)).toBe(`${code.slice(0, 3).join('')}${other}.----`);
+  await press(page, 'Hint');
+  const next = (await state(page)).hint.code;
+  await press(page, 'Check');
+  expect((await marks(page)).split('.')[0].split(',')[1]).toBe(next.join(''));
+});
+
+test('the keyboard keeps its place when a code is made and when that is cancelled', async ({ page }) => {
+  await open(page);
+  await page.locator('[data-make]').focus();
+  await page.keyboard.press('Enter');
+  await expect(place(page, 0)).toBeFocused();
+  await expect(page.locator('.tin-said')).toHaveText('Fill in your secret code, then send the link.');
+  await page.keyboard.type('1234');
+  await expect(page.locator('.tin-draft .tin-piece')).toHaveCount(4);
+  // In a full row the arrows still go one place at a time.
+  await page.keyboard.press('ArrowRight');
+  await expect(place(page, 1)).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.getByText('Link ready to send.')).toBeVisible();
+  await page.getByRole('button', { name: 'Cancel', exact: true }).focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('[data-make]')).toBeFocused();
+  await expect(page.locator('.tin-said')).toHaveText('');
+  await expect(page.getByText('Link ready to send.')).toHaveCount(0);
+  expect(await marks(page)).toBe('.----');
+});
+
 test('an unfinished code of each level comes back after a reload', async ({ page }) => {
   await open(page);
   await choose(page, 'digits');
