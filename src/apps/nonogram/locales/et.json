@@ -1,0 +1,86 @@
+{
+  "name": "Jaapani ristsõna",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Jaapani ristsõna veebis | Nonogramm, iga päev uus pilt",
+  "summary": "Loe numbreid, täida ruudud ja too pilt nähtavale. Arvata pole kunagi vaja.",
+  "description": "Lahenda jaapani ristsõnu tasuta ja arvamata: 5x5 kuni 20x20, iga päev uus pilt, selgitavad vihjed ja link sõbraga võistlemiseks.",
+  "keywords": "jaapani ristsõna, jaapani ristsõna veebis, nonogramm, griddler, hanjie, pildimõistatus, päeva jaapani ristsõna",
+  "steps": [
+    "Rea kõrval või veeru kohal olevad numbrid näitavad järjekorras täidetud ruutude rühmade pikkusi. Kahe rühma vahel on vähemalt üks tühi ruut.",
+    "Puuduta ruutu, et see täita, või lohista, et täita mitu. Vali „Rist“, et märkida tühjaks jäävad ruudud. Hiirega saab risti paremklõpsuga.",
+    "Täida kõik rühmad. Ristid on ainult sinu jaoks. Kui viimane ruut on õige, ilmub pilt värvilisena."
+  ],
+  "example": "5 ruuduga real on vihje 4. Rühm asub ruutudel 1–4 või 2–5, seega on ruudud 2, 3 ja 4 mõlemal juhul täidetud.",
+  "faqs": [
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui mõistatust näed, lahendab mäng selle, vaadates ühte joont korraga. Kui sellest ei piisa, muudetakse pilti, kuni piisab."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib ühe joone, näitab kindlaid ruute ja ütleb, miks. Vajuta nuppu uuesti, et need täita. Kui mõni märge on vale, näitab vihje kõigepealt seda."
+    },
+    {
+      "q": "Kui palju mõistatusi on?",
+      "a": "Need ei saa otsa. Suurustes 15 × 15 ja 20 × 20 joonistatakse iga pilt iga kord veidi erinevalt. Suurustes 5 × 5 ja 10 × 10 näed iga pilti korra, enne kui mõni kordub."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda pilt ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Pilti see ei näita."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama pilt, mis vahetub keskööl: esmaspäevast reedeni 10 × 10 ja nädalavahetusel 15 × 15."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu pooleli mõistatused, parimad ajad ilma vihjeteta, päevad järjest ja viimase suuruse, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Täida",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "empty": "tühi",
+    "row": "Rida",
+    "column": "Veerg",
+    "whyWrong": "See märge on vale.",
+    "gameName": "Jaapani ristsõna",
+    "boardLabel": "Jaapani ristsõna",
+    "tool": "Mida puudutus teeb",
+    "fill": "Täida",
+    "cross": "Rist",
+    "filled": "täidetud",
+    "crossed": "ristiga",
+    "tapHint": "Puuduta ruutu või lohista, et märkida mitu.",
+    "whyRest": "Alles on vaid joonele vajalikud ruudud, täida kõik.",
+    "whyFit": "Numbrid ja vahed nende vahel täidavad joone täpselt.",
+    "whySlide": "Nihuta rühmi kuhu tahes: need ruudud on alati täidetud.",
+    "whyAgree": "Iga viis numbreid siia paigutada annab sama tulemuse."
+  }
+}

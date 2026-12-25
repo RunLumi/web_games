@@ -1,0 +1,86 @@
+{
+  "name": "Japanska ukrštenica",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Japanske ukrštenice onlajn – nonogrami, svaki dan nova slika",
+  "summary": "Čitaj brojeve, oboji polja i otkrij sliku. Nikad ne moraš da pogađaš.",
+  "description": "Japanske ukrštenice besplatno i bez pogađanja: od 5×5 do 20×20, svaki dan nova slika, saveti s objašnjenjem i link za duel s drugom.",
+  "keywords": "japanske ukrštenice, japanske ukrštenice onlajn, nonogram, slikovna ukrštenica, logička slagalica sa slikom, dnevni nonogram",
+  "steps": [
+    "Brojevi pored reda i iznad kolone su dužine grupa obojenih polja, redom. Između dve grupe nalazi se bar jedno prazno polje.",
+    "Dodirni polje da ga obojiš ili prevuci preko više njih. Izaberi „Iks“ za polja koja ostaju prazna. Mišem iks stavljaš desnim klikom.",
+    "Oboji sve grupe. Iksevi su samo za tebe. Kada je i poslednje polje tačno, slika se pojavi u boji."
+  ],
+  "example": "Pored reda od 5 polja piše 4. Grupa je na poljima od 1 do 4 ili od 2 do 5, pa su polja 2, 3 i 4 obojena u oba slučaja.",
+  "faqs": [
+    {
+      "q": "Da li ikad moram da pogađam?",
+      "a": "Ne. Pre nego što vidiš zagonetku, igra je reši gledajući jednu po jednu liniju. Ako to nije dovoljno, slika se menja dok ne bude."
+    },
+    {
+      "q": "Šta govore saveti?",
+      "a": "Savet označi jednu liniju, pokaže polja u koja možeš da budeš siguran i kaže zašto. Pritisni dugme ponovo da ih popuniš. Ako je neka oznaka pogrešna, savet prvo pokaže nju."
+    },
+    {
+      "q": "Koliko ima zagonetki?",
+      "a": "Ne mogu da se potroše. Na 15 × 15 i 20 × 20 svaka slika je svaki put nacrtana malo drugačije. Na 5 × 5 i 10 × 10 videćeš svaku sliku jednom pre nego što se neka vrati."
+    },
+    {
+      "q": "Kako da igram protiv druga?",
+      "a": "Završi sliku i pritisni „Podeli rezultat“. Link otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Sliku ne pokazuje."
+    },
+    {
+      "q": "Šta je dnevna zagonetka?",
+      "a": "Jedna slika, ista za sve, koja se menja u ponoć: 10 × 10 od ponedeljka do petka i 15 × 15 vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Nezavršene zagonetke, najbolja vremena bez saveta, broj dana zaredom i poslednju veličinu, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Drug",
+    "newBest": "Novo najbolje vreme!",
+    "undo": "Opozovi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Rešeno!",
+    "time": "Vreme",
+    "hint": "Savet",
+    "hints": "Iskorišćeni saveti",
+    "fillIn": "Popuni",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "empty": "prazno",
+    "row": "Red",
+    "column": "Kolona",
+    "whyWrong": "Ova oznaka je pogrešna.",
+    "gameName": "Japanska ukrštenica",
+    "boardLabel": "Japanska ukrštenica",
+    "tool": "Šta radi dodir",
+    "fill": "Oboji",
+    "cross": "Iks",
+    "filled": "obojeno",
+    "crossed": "precrtano",
+    "tapHint": "Dodirni polje ili prevuci preko više njih.",
+    "whyRest": "Ostalo je tačno onoliko polja koliko linija traži: oboji sva.",
+    "whyFit": "Brojevi i razmaci među njima popunjavaju celu liniju.",
+    "whySlide": "Kuda god pomeriš grupe, ova polja su obojena.",
+    "whyAgree": "Svi rasporedi brojeva u ovoj liniji ovde se slažu."
+  }
+}

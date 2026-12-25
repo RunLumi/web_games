@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Nonogram online | Japán rejtvény, minden nap új kép",
+  "summary": "Olvasd a számokat, töltsd ki a mezőket, és fedd fel a képet. Sosem kell találgatnod.",
+  "description": "Ingyenes nonogram találgatás nélkül: 5x5-től 20x20-ig, naponta új kép, minden lépést magyarázó tippek és link, amellyel kihívhatod egy barátodat.",
+  "keywords": "nonogram, nonogram online, japán rejtvény, griddler, hanjie, logikai képrejtvény, napi nonogram",
+  "steps": [
+    "A sorok melletti és az oszlopok fölötti számok a kitöltött mezőkből álló csoportok hosszát adják meg, sorrendben. Két csoport között legalább egy üres mező van.",
+    "Koppints egy mezőre a kitöltéshez, vagy húzva tölts ki többet. Az „Iksz” gombbal jelölheted az üresen maradó mezőket. Egérrel a jobb gomb tesz ikszet.",
+    "Tölts ki minden csoportot. Az ikszek csak neked szólnak. Amikor az utolsó mező is helyes, a kép színesben jelenik meg."
+  ],
+  "example": "Egy 5 mezős sor száma 4. A csoport az 1–4. vagy a 2–5. mezőn van, ezért a 2., 3. és 4. mező mindkét esetben kitöltött.",
+  "faqs": [
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy rejtvényt, a játék megfejti úgy, hogy egyszerre egy vonalat néz. Ha ez nem elég, a képet addig módosítja, amíg az nem lesz."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöl egy vonalat, megmutatja a biztos mezőket, és megindokolja. Nyomd meg újra a gombot, hogy kitöltse őket. Ha egy jelölés hibás, a tipp először azt mutatja."
+    },
+    {
+      "q": "Hány rejtvény van?",
+      "a": "Nem fogynak el. 15 × 15 és 20 × 20 méretben minden képet mindig kicsit másképp rajzol meg. 5 × 5 és 10 × 10 méretben minden képet egyszer látsz, mielőtt bármelyik visszatérne."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy képet, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A képet nem mutatja."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy mindenkinek azonos kép, amely éjfélkor cserélődik: hétfőtől péntekig 10 × 10, hétvégén 15 × 15."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A befejezetlen rejtvényeidet, a tippek nélküli legjobb idődet, az egymást követő napjaidat és a legutóbbi méretet, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Töltsd ki",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "empty": "üres",
+    "row": "Sor",
+    "column": "Oszlop",
+    "whyWrong": "Ez a jelölés hibás.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Mit tesz a koppintás",
+    "fill": "Kitöltés",
+    "cross": "Iksz",
+    "filled": "kitöltve",
+    "crossed": "kiikszelve",
+    "tapHint": "Koppints egy mezőre, vagy húzva jelölj többet.",
+    "whyRest": "Csak a szükséges számú mező maradt, töltsd ki mindet.",
+    "whyFit": "A számok és a köztük lévő rések pont kitöltik a vonalat.",
+    "whySlide": "Bárhová tolod a csoportokat, ezek a mezők foglaltak.",
+    "whyAgree": "A számok minden lehetséges elhelyezése itt ugyanazt adja."
+  }
+}

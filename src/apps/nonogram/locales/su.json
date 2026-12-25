@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Nonogram Online | Teka-Teki Gambar Haratis, Anyar Unggal Poé",
+  "summary": "Baca angkana, eusian kotakna, panggihan gambarna. Teu kedah nebak.",
+  "description": "Ulin nonogram haratis tanpa nebak: 5×5 dugi ka 20×20, gambar anyar unggal poé, pituduh anu ngajelaskeun léngkah, sareng tautan pikeun balap sareng babaturan.",
+  "keywords": "nonogram, nonogram online, teka-teki gambar, teka-teki silang jepang, griddler, puzzle logika gambar, nonogram unggal poé",
+  "steps": [
+    "Angka di gigir baris atawa di luhur kolom téh panjangna unggal kelompok kotak anu dieusian, nurutkeun urutan. Antara dua kelompok aya sahenteuna hiji kotak kosong.",
+    "Toél kotak pikeun ngeusian, atawa sérét pikeun ngeusian sababaraha. Pilih “Silang” pikeun nandaan kotak anu tetep kosong. Maké mouse, klik katuhu pikeun silang.",
+    "Eusian sadaya kelompok. Tanda silang ngan pikeun anjeun. Nalika kotak pamungkas tos leres, gambarna muncul nganggo warna."
+  ],
+  "example": "Hiji baris 5 kotak angkana 4. Kelompokna aya di kotak 1 dugi ka 4 atawa 2 dugi ka 5, janten kotak 2, 3 sareng 4 pasti dieusian.",
+  "faqs": [
+    {
+      "q": "Naha kantos kedah nebak?",
+      "a": "Henteu. Saméméh teka-teki ditémbongkeun, kaulinan ngaréngsékeunana heula ku cara niténan hiji jajaran sakali. Upami teu cekap, gambarna dirobih dugi ka cekap."
+    },
+    {
+      "q": "Naon anu dituduhkeun ku pituduh?",
+      "a": "Pituduh nandaan hiji jajaran, némbongkeun kotak anu tos pasti sareng ngajelaskeun sababna. Pencét deui tombolna pikeun ngeusianana. Upami aya tanda anu salah, éta ditémbongkeun heula."
+    },
+    {
+      "q": "Aya sabaraha teka-teki?",
+      "a": "Moal béak. Dina 15 × 15 sareng 20 × 20, unggal gambar digambar rada béda unggal waktos. Dina 5 × 5 sareng 10 × 10, sadaya gambar muncul sakali heula saméméh aya anu balik deui."
+    },
+    {
+      "q": "Kumaha carana ulin ngalawan babaturan?",
+      "a": "Réngsékeun hiji gambar teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng waktos anjeun pikeun diéléhkeun. Gambarna henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Hiji gambar anu sami pikeun sadaya jalma sareng gentos tengah wengi: 10 × 10 ti Senén dugi ka Jumaah sareng 15 × 15 dina akhir minggu."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Teka-teki anu can réngsé, waktos pangsaéna anjeun tanpa pituduh, jumlah dinten padeukeut sareng ukuran pamungkas, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "undo": "Bolaykeun",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Eusian",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "empty": "kosong",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyWrong": "Tanda ieu salah.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Fungsi toélan",
+    "fill": "Eusian",
+    "cross": "Silang",
+    "filled": "dieusian",
+    "crossed": "disilang",
+    "tapHint": "Toél kotak, atawa sérét pikeun nandaan sababaraha.",
+    "whyRest": "Kotak anu nyésa pas sareng kabutuhan jajaran ieu. Eusian sadaya.",
+    "whyFit": "Angka sareng selana pas minuhan jajaran ieu.",
+    "whySlide": "Digésér ka mana waé, kotak ieu tetep kaeusian.",
+    "whyAgree": "Sagala cara nempatkeun angka di jajaran ieu sami di dieu."
+  }
+}

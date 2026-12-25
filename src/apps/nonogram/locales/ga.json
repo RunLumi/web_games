@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Míreanna mearaí loighic agus eangaí",
+  "title": "Nonogram ar líne | Puzail phictiúr saor in aisce, nua gach lá",
+  "summary": "Léigh na huimhreacha, líon na cearnóga agus nocht an pictiúr. Ní gá buille faoi thuairim riamh.",
+  "description": "Imir nonogram saor in aisce, gan tomhas: 5×5 go 20×20, pictiúr nua gach lá, leideanna a mhíníonn gach céim, agus nasc chun rás a chur ar chara.",
+  "keywords": "nonogram, nonogram ar líne, puzal pictiúir, puzal loighce, griddler, hanjie, nonogram laethúil",
+  "steps": [
+    "Is iad na huimhreacha cois ró nó os cionn colúin faid na ngrúpaí de chearnóga líonta, in ord. Bíonn cearnóg fholamh amháin ar a laghad idir dhá ghrúpa.",
+    "Tapáil cearnóg chun í a líonadh, nó tarraing chun roinnt a líonadh. Roghnaigh “Cros” chun cearnóga a fhanann folamh a mharcáil. Le luch, deaschliceáil le haghaidh croise.",
+    "Líon gach grúpa. Is duitse amháin na crosa. Nuair a bhíonn an chearnóg dheireanach ceart, nochtar an pictiúr faoi dhath."
+  ],
+  "example": "Tá an uimhir 4 ar ró de 5 chearnóg. Luíonn an grúpa ar chearnóga 1 go 4 nó 2 go 5, mar sin líontar cearnóga 2, 3 agus 4 sa dá chás.",
+  "faqs": [
+    {
+      "q": "An mbeidh orm buille faoi thuairim a thabhairt riamh?",
+      "a": "Ní bheidh. Sula bhfeiceann tú puzal, réitíonn an cluiche é trí líne amháin a scrúdú ag an am. Mura leor sin, athraítear an pictiúr go dtí gur leor é."
+    },
+    {
+      "q": "Cad a insíonn na leideanna dom?",
+      "a": "Marcálann leid líne amháin, taispeánann sí na cearnóga atá cinnte agus deir sí cén fáth. Brúigh an cnaipe arís chun iad a líonadh. Má tá marc mícheart ann, taispeántar é sin ar dtús."
+    },
+    {
+      "q": "Cé mhéad puzal atá ann?",
+      "a": "Ní ritheann siad amach. Ar 15 × 15 agus 20 × 20, tarraingítear gach pictiúr beagán difriúil gach uair. Ar 5 × 5 agus 10 × 10, feiceann tú gach pictiúr uair amháin sula dtagann ceann ar ais."
+    },
+    {
+      "q": "Conas a imrím in aghaidh carad?",
+      "a": "Críochnaigh pictiúr agus brúigh “Comhroinn toradh”. Osclaíonn an nasc an puzal céanna le d’am le sárú. Ní thaispeánann sé an pictiúr."
+    },
+    {
+      "q": "Cad é an puzal laethúil?",
+      "a": "Pictiúr amháin atá mar an gcéanna do chách agus a athraíonn ag meán oíche: 10 × 10 ó Luan go hAoine agus 15 × 15 ag an deireadh seachtaine."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Do phuzail neamhchríochnaithe, na hamanna is fearr atá agat gan leideanna, do laethanta as a chéile agus an mhéid dheireanach, sa bhrabhsálaí seo amháin."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "newGame": "Puzal nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "you": "Tusa",
+    "best": "Is fearr",
+    "size": "Méid",
+    "friend": "Cara",
+    "newBest": "Am is fearr nua!",
+    "undo": "Cealaigh",
+    "processedLocally": "Fanann do dhul chun cinn ar an ngléas seo mura gcomhroinneann tú nasc.",
+    "daily": "Puzal an lae",
+    "solved": "Réitithe!",
+    "time": "Am",
+    "hint": "Leid",
+    "hints": "Leideanna úsáidte",
+    "fillIn": "Líon isteach é",
+    "dayStreak": "Laethanta as a chéile",
+    "nextDaily": "Tiocfaidh an chéad phuzal laethúil eile ag meán oíche.",
+    "empty": "folamh",
+    "row": "Ró",
+    "column": "Colún",
+    "whyWrong": "Tá an marc seo mícheart.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Feidhm an tapála",
+    "fill": "Líon",
+    "cross": "Cros",
+    "filled": "líonta",
+    "crossed": "cros air",
+    "tapHint": "Tapáil cearnóg, nó tarraing chun roinnt a mharcáil.",
+    "whyRest": "Níl fágtha ach an méid a theastaíonn ón líne. Líon iad go léir.",
+    "whyFit": "Líonann na huimhreacha agus na bearnaí an líne go beacht.",
+    "whySlide": "Sleamhnaigh na grúpaí: líontar na cearnóga seo i gcónaí.",
+    "whyAgree": "Aontaíonn gach slí chun na huimhreacha a chur sa líne anseo."
+  }
+}

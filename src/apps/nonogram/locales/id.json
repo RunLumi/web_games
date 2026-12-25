@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Nonogram Online | Teka-Teki Gambar Logika Gratis, Baru Tiap Hari",
+  "summary": "Baca angkanya, isi kotaknya, temukan gambarnya. Tidak perlu menebak.",
+  "description": "Main nonogram gratis tanpa menebak: 5×5 sampai 20×20, gambar baru tiap hari, petunjuk yang menjelaskan langkah, dan tautan untuk adu cepat dengan teman.",
+  "keywords": "nonogram, nonogram online, teka-teki gambar, teka-teki silang jepang, griddler, puzzle logika gambar, nonogram harian",
+  "steps": [
+    "Angka di samping baris atau di atas kolom adalah panjang tiap kelompok kotak terisi, secara berurutan. Di antara dua kelompok ada minimal satu kotak kosong.",
+    "Ketuk kotak untuk mengisinya, atau seret untuk mengisi beberapa. Pilih “Silang” untuk menandai kotak yang tetap kosong. Dengan mouse, klik kanan untuk silang.",
+    "Isi semua kelompok. Tanda silang hanya untuk bantuanmu. Saat kotak terakhir benar, gambarnya muncul berwarna."
+  ],
+  "example": "Sebuah baris berisi 5 kotak punya angka 4. Kelompoknya ada di kotak 1 sampai 4 atau 2 sampai 5, jadi kotak 2, 3, dan 4 pasti terisi.",
+  "faqs": [
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Sebelum teka-teki ditampilkan, game menyelesaikannya dengan melihat satu lajur setiap kali. Kalau itu belum cukup, gambarnya diubah sampai cukup."
+    },
+    {
+      "q": "Apa yang ditunjukkan petunjuk?",
+      "a": "Petunjuk menandai satu lajur, menunjukkan kotak yang sudah pasti, dan menjelaskan alasannya. Tekan tombolnya lagi untuk mengisinya. Jika ada tanda yang salah, itu ditunjukkan lebih dulu."
+    },
+    {
+      "q": "Ada berapa teka-teki?",
+      "a": "Tidak akan habis. Di 15 × 15 dan 20 × 20, setiap gambar digambar sedikit berbeda setiap kali. Di 5 × 5 dan 10 × 10, semua gambar muncul sekali dulu sebelum ada yang terulang."
+    },
+    {
+      "q": "Bagaimana cara bermain melawan teman?",
+      "a": "Selesaikan sebuah gambar lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dengan waktumu untuk dikalahkan. Gambarnya tidak ditampilkan."
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Satu gambar yang sama untuk semua orang dan berganti tengah malam: 10 × 10 dari Senin sampai Jumat dan 15 × 15 di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Teka-teki yang belum selesai, waktu terbaikmu tanpa petunjuk, jumlah hari beruntun, dan ukuran terakhir, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "undo": "Urungkan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Isikan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "empty": "kosong",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyWrong": "Tanda ini salah.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Fungsi ketukan",
+    "fill": "Isi",
+    "cross": "Silang",
+    "filled": "terisi",
+    "crossed": "disilang",
+    "tapHint": "Ketuk kotak, atau seret untuk menandai beberapa.",
+    "whyRest": "Kotak tersisa pas dengan yang dibutuhkan lajur ini. Isi semua.",
+    "whyFit": "Angka dan jarak di antaranya pas memenuhi lajur ini.",
+    "whySlide": "Digeser ke mana pun, kotak-kotak ini selalu terisi.",
+    "whyAgree": "Semua cara menempatkan angka di lajur ini sama di sini."
+  }
+}

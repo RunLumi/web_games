@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Nonogram online | Japanska korsord, nytt varje dag",
+  "summary": "Läs siffrorna, fyll rutorna och avslöja bilden. Du behöver aldrig gissa.",
+  "description": "Spela nonogram gratis utan gissningar: 5x5 till 20x20, en ny bild varje dag, tips som förklarar varje steg och en länk för att tävla mot en vän.",
+  "keywords": "nonogram, nonogram online, japanska korsord, griddler, hanjie, bildlogik, dagens nonogram",
+  "steps": [
+    "Siffrorna bredvid en rad eller ovanför en kolumn anger längden på grupperna av ifyllda rutor, i ordning. Mellan två grupper finns minst en tom ruta.",
+    "Tryck på en ruta för att fylla den, eller dra för att fylla flera. Välj ”Kryss” för att markera rutor som ska förbli tomma. Med mus ger högerklick ett kryss.",
+    "Fyll i alla grupper. Kryssen är bara till för dig. När den sista rutan är rätt visas bilden i färg."
+  ],
+  "example": "En rad med 5 rutor har ledtråden 4. Gruppen ligger på ruta 1 till 4 eller 2 till 5, så rutorna 2, 3 och 4 är ifyllda i båda fallen.",
+  "faqs": [
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se ett pussel löser spelet det genom att titta på en linje i taget. Räcker inte det ändras bilden tills det går."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar en linje, visar de rutor du kan vara säker på och förklarar varför. Tryck på knappen igen för att fylla i dem. Om en markering är fel visar tipset det först."
+    },
+    {
+      "q": "Hur många pussel finns det?",
+      "a": "De tar inte slut. På 15 × 15 och 20 × 20 ritas varje bild lite olika varje gång. På 5 × 5 och 10 × 10 får du se alla bilder en gång innan någon kommer tillbaka."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös en bild och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte bilden."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "En bild som är densamma för alla och byts vid midnatt: 10 × 10 måndag till fredag och 15 × 15 på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Dina oavslutade pussel, dina bästa tider utan tips, dina dagar i rad och den senaste storleken, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Fyll i",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "empty": "tom",
+    "row": "Rad",
+    "column": "Kolumn",
+    "whyWrong": "Den här markeringen är fel.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Vad ett tryck gör",
+    "fill": "Fyll",
+    "cross": "Kryss",
+    "filled": "ifylld",
+    "crossed": "överkryssad",
+    "tapHint": "Tryck på en ruta, eller dra för att markera flera.",
+    "whyRest": "Bara de rutor linjen behöver finns kvar, så fyll alla.",
+    "whyFit": "Siffrorna och mellanrummen fyller linjen exakt.",
+    "whySlide": "Skjut grupperna hit eller dit: de här rutorna fylls alltid.",
+    "whyAgree": "Alla sätt att placera siffrorna här ger samma svar."
+  }
+}

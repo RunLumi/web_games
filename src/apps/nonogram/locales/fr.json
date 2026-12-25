@@ -1,0 +1,86 @@
+{
+  "name": "Nonogramme",
+  "categoryName": "Logique et grilles",
+  "title": "Nonogramme en ligne | Jeu de logique gratuit, nouveau chaque jour",
+  "summary": "Lisez les nombres, noircissez les cases, découvrez le dessin. Aucun hasard.",
+  "description": "Nonogrammes gratuits sans deviner : de 5×5 à 20×20, un dessin par jour, des indices qui expliquent chaque étape et un lien pour défier un ami.",
+  "keywords": "nonogramme, nonogramme en ligne, nonogramme gratuit, hanjie, logigraphe, jeu de logique dessin, nonogramme du jour",
+  "steps": [
+    "Les nombres à côté d’une ligne ou au-dessus d’une colonne donnent, dans l’ordre, la longueur de ses blocs de cases remplies. Au moins une case vide sépare deux blocs.",
+    "Touchez une case pour la remplir, ou glissez pour en remplir plusieurs. Choisissez « Croix » pour les cases qui restent vides. À la souris, le clic droit pose une croix.",
+    "Remplissez tous les blocs. Les croix ne servent qu’à vous. Quand la dernière case est juste, le dessin apparaît en couleurs."
+  ],
+  "example": "Une ligne de 5 cases a l’indication 4. Le bloc occupe les cases 1 à 4 ou 2 à 5 : les cases 2, 3 et 4 sont donc remplies dans les deux cas.",
+  "faqs": [
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout en n’examinant qu’une ligne ou colonne à la fois. Si cela ne suffit pas, le dessin est modifié jusqu’à ce que cela suffise."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Un indice désigne une ligne, montre les cases certaines et explique pourquoi. Appuyez à nouveau sur le bouton pour les remplir. Si une marque est fausse, l’indice la signale d’abord."
+    },
+    {
+      "q": "Combien y a-t-il de grilles ?",
+      "a": "Elles ne s’épuisent pas. En 15 × 15 et 20 × 20, chaque dessin est tracé un peu différemment à chaque fois. En 5 × 5 et 10 × 10, vous voyez chaque dessin une fois avant qu’un revienne."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Terminez un dessin et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas le dessin."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Un dessin identique pour tous qui change à minuit : 10 × 10 du lundi au vendredi et 15 × 15 le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Vos grilles inachevées, vos meilleurs temps sans indice, vos jours d’affilée et la dernière taille, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Remplir",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "empty": "vide",
+    "row": "Ligne",
+    "column": "Colonne",
+    "whyWrong": "Cette marque est fausse.",
+    "gameName": "Nonogramme",
+    "boardLabel": "Nonogramme",
+    "tool": "Effet d’un toucher",
+    "fill": "Remplir",
+    "cross": "Croix",
+    "filled": "remplie",
+    "crossed": "barrée d’une croix",
+    "tapHint": "Touchez une case, ou glissez pour en marquer plusieurs.",
+    "whyRest": "Il ne reste que les cases nécessaires : remplissez-les toutes.",
+    "whyFit": "Les nombres et leurs écarts occupent exactement cette ligne.",
+    "whySlide": "Où que glissent les blocs, ces cases sont toujours remplies.",
+    "whyAgree": "Toutes les façons de placer les nombres concordent ici."
+  }
+}

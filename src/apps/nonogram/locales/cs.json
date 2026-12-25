@@ -1,0 +1,86 @@
+{
+  "name": "Malované křížovky",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Malované křížovky online zdarma – nonogramy, každý den nové",
+  "summary": "Čtěte čísla, vybarvujte pole a odhalte obrázek. Nikdy nemusíte hádat.",
+  "description": "Malované křížovky zdarma a bez hádání: od 5×5 do 20×20, každý den nový obrázek, nápovědy s vysvětlením a odkaz na souboj s kamarádem.",
+  "keywords": "malované křížovky, malované křížovky online, nonogram, japonské křížovky, obrázková hádanka, malovaná křížovka dne",
+  "steps": [
+    "Čísla vedle řádku a nad sloupcem udávají délky skupin vybarvených polí v daném pořadí. Mezi dvěma skupinami je aspoň jedno prázdné pole.",
+    "Klepnutím pole vybarvíte, tažením jich vybarvíte víc. Volbou „Křížek“ označíte pole, která zůstanou prázdná. Myší dáte křížek pravým tlačítkem.",
+    "Vybarvěte všechny skupiny. Křížky jsou jen pro vás. Jakmile sedí poslední pole, obrázek se ukáže v barvách."
+  ],
+  "example": "U řádku s 5 poli je číslo 4. Skupina leží na polích 1 až 4, nebo 2 až 5, takže pole 2, 3 a 4 jsou vybarvená v obou případech.",
+  "faqs": [
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Než úlohu uvidíte, hra ji vyřeší tak, že se dívá vždy jen na jednu řadu. Pokud to nestačí, obrázek se upraví, dokud to nestačí."
+    },
+    {
+      "q": "Co mi řeknou nápovědy?",
+      "a": "Nápověda označí jednu řadu, ukáže pole, kterými si můžete být jistí, a řekne proč. Dalším stisknutím tlačítka je vyplníte. Je-li některá značka špatně, ukáže nejdřív ji."
+    },
+    {
+      "q": "Kolik je tu úloh?",
+      "a": "Nedojdou. Na polích 15 × 15 a 20 × 20 je každý obrázek pokaždé nakreslený trochu jinak. Na polích 5 × 5 a 10 × 10 uvidíte každý obrázek jednou, než se některý vrátí."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Dokončete obrázek a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu s vaším časem k překonání. Obrázek neukazuje."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jeden obrázek, stejný pro všechny, který se mění o půlnoci: 10 × 10 od pondělí do pátku a 15 × 15 o víkendu."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Rozehrané úlohy, nejlepší časy bez nápověd, počet dní v řadě a poslední velikost – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "undo": "Zpět",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Vyplnit",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "empty": "prázdné",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "whyWrong": "Tato značka je chybná.",
+    "gameName": "Malované křížovky",
+    "boardLabel": "Malované křížovky",
+    "tool": "Co udělá klepnutí",
+    "fill": "Vybarvit",
+    "cross": "Křížek",
+    "filled": "vybarveno",
+    "crossed": "přeškrtnuto",
+    "tapHint": "Klepněte na pole, nebo tažením označte víc.",
+    "whyRest": "Zbývá právě tolik polí, kolik řada potřebuje: vybarvěte všechna.",
+    "whyFit": "Čísla a mezery mezi nimi zaplní celou řadu.",
+    "whySlide": "Ať skupiny posunete kamkoli, tato pole jsou vybarvená.",
+    "whyAgree": "Každé umístění čísel v této řadě se tu shoduje."
+  }
+}

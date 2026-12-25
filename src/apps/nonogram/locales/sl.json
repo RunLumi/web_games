@@ -1,0 +1,86 @@
+{
+  "name": "Japonska križanka",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Japonske križanke na spletu – nonogrami, vsak dan nova slika",
+  "summary": "Preberi številke, pobarvaj polja in odkrij sliko. Ugibati ni treba nikoli.",
+  "description": "Japonske križanke brezplačno in brez ugibanja: od 5×5 do 20×20, vsak dan nova slika, namigi z razlago in povezava za dvoboj s prijateljem.",
+  "keywords": "japonske križanke, japonska križanka na spletu, nonogram, slikovne križanke, logične uganke s slikami, dnevni nonogram",
+  "steps": [
+    "Številke ob vrstici in nad stolpcem so dolžine skupin pobarvanih polj po vrsti. Med dvema skupinama je vsaj eno prazno polje.",
+    "Tapni polje, da ga pobarvaš, ali povleci čez več polj. Izberi „Križec“, da označiš polja, ki ostanejo prazna. Z miško narediš križec z desnim klikom.",
+    "Pobarvaj vse skupine. Križci so samo zate. Ko je pravilno še zadnje polje, se slika pokaže v barvah."
+  ],
+  "example": "Ob vrstici s 5 polji je število 4. Skupina leži na poljih od 1 do 4 ali od 2 do 5, zato so polja 2, 3 in 4 pobarvana v obeh primerih.",
+  "faqs": [
+    {
+      "q": "Ali moram kdaj ugibati?",
+      "a": "Ne. Preden uganko vidiš, jo igra reši tako, da gleda po eno črto naenkrat. Če to ni dovolj, sliko spreminja, dokler ni."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi eno črto, pokaže polja, o katerih si lahko prepričan, in pove, zakaj. Še en pritisk na gumb jih zapolni. Če je kakšna oznaka napačna, najprej pokaže to."
+    },
+    {
+      "q": "Koliko ugank je na voljo?",
+      "a": "Ne zmanjka jih. Na poljih 15 × 15 in 20 × 20 je vsaka slika vsakič narisana nekoliko drugače. Na poljih 5 × 5 in 10 × 10 vidiš vsako sliko enkrat, preden se katera vrne."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Dokončaj sliko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Slike ne pokaže."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena slika, enaka za vse, ki se zamenja opolnoči: 10 × 10 od ponedeljka do petka in 15 × 15 ob koncu tedna."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Nedokončane uganke, najboljše čase brez namigov, število zaporednih dni in zadnjo velikost – samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Zapolni",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "empty": "prazno",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "whyWrong": "Ta oznaka je napačna.",
+    "gameName": "Japonska križanka",
+    "boardLabel": "Japonska križanka",
+    "tool": "Kaj naredi dotik",
+    "fill": "Pobarvaj",
+    "cross": "Križec",
+    "filled": "pobarvano",
+    "crossed": "prečrtano",
+    "tapHint": "Tapni polje ali povleci čez več polj.",
+    "whyRest": "Ostalo je le toliko polj, kot jih črta potrebuje: pobarvaj vsa.",
+    "whyFit": "Številke in presledki med njimi zapolnijo vso črto.",
+    "whySlide": "Kamor koli premakneš skupine, so ta polja pobarvana.",
+    "whyAgree": "Vse razporeditve številk v tej črti se tu ujemajo."
+  }
+}

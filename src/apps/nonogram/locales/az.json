@@ -1,0 +1,86 @@
+{
+  "name": "Yapon krossvordu",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "Yapon krossvordu onlayn | Nonoqram, hər gün yeni şəkil",
+  "summary": "Rəqəmləri oxu, xanaları doldur, şəkli üzə çıxar. Heç vaxt təxmin etməli olmursan.",
+  "description": "Yapon krossvordunu pulsuz və təxminsiz oyna: 5x5-dən 20x20-yə, hər gün yeni şəkil, addımı izah edən ipucular və dostla yarış keçidi.",
+  "keywords": "yapon krossvordu, yapon krossvordu onlayn, nonoqram, nonogram, hanjie, şəkilli məntiq tapmacası, gündəlik yapon krossvordu",
+  "steps": [
+    "Sətrin yanındakı və ya sütunun üstündəki rəqəmlər dolu xana qruplarının ardıcıllıqla uzunluğudur. İki qrup arasında ən azı bir boş xana olur.",
+    "Doldurmaq üçün xanaya toxun, bir neçəsi üçün sürüşdür. Boş qalacaq xanaları işarələmək üçün “X qoy” seç. Siçanla sağ klik X qoyur.",
+    "Bütün qrupları doldur. X işarələri yalnız sənin üçündür. Sonuncu xana da düz olanda şəkil rəngli görünür."
+  ],
+  "example": "5 xanalıq sətrin rəqəmi 4-dür. Qrup 1–4 və ya 2–5 xanalarında yerləşir, deməli, 2, 3 və 4-cü xanalar hər iki halda doludur.",
+  "faqs": [
+    {
+      "q": "Nə vaxtsa təxmin etməli olacağam?",
+      "a": "Xeyr. Sən tapmacanı görməzdən əvvəl oyun onu hər dəfə bir xəttə baxaraq həll edir. Bu kifayət etmirsə, şəkil kifayət edənə qədər dəyişdirilir."
+    },
+    {
+      "q": "İpucular mənə nə deyir?",
+      "a": "İpucu bir xətti işarələyir, əmin ola biləcəyin xanaları göstərir və səbəbini deyir. Onları doldurmaq üçün düyməni yenə bas. Bir işarə səhvdirsə, ipucu əvvəlcə onu göstərir."
+    },
+    {
+      "q": "Neçə tapmaca var?",
+      "a": "Onlar bitmir. 15 × 15 və 20 × 20 ölçülərində hər şəkil hər dəfə bir az fərqli çəkilir. 5 × 5 və 10 × 10 ölçülərində biri təkrarlanmazdan əvvəl bütün şəkilləri bir dəfə görürsən."
+    },
+    {
+      "q": "Dostuma qarşı necə oynayım?",
+      "a": "Şəkli tamamla və “Nəticəni paylaş” düyməsini bas. Keçid eyni tapmacanı keçilməli vaxtınla açır. Şəkli göstərmir."
+    },
+    {
+      "q": "Günün tapmacası nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən bir şəkil: bazar ertəsindən cüməyə 10 × 10, həftə sonu 15 × 15."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yarımçıq tapmacalarını, ipucusuz ən yaxşı vaxtlarını, ardıcıl günlərini və son ölçünü, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni tapmaca",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "best": "Rekord",
+    "size": "Ölçü",
+    "friend": "Dost",
+    "newBest": "Yeni rekord!",
+    "undo": "Geri al",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Doldur",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "empty": "boş",
+    "row": "Sətir",
+    "column": "Sütun",
+    "whyWrong": "Bu işarə səhvdir.",
+    "gameName": "Yapon krossvordu",
+    "boardLabel": "Yapon krossvordu",
+    "tool": "Toxunuş nə etsin",
+    "fill": "Doldur",
+    "cross": "X qoy",
+    "filled": "dolu",
+    "crossed": "X qoyulub",
+    "tapHint": "Xanaya toxun, bir neçəsi üçün sürüşdür.",
+    "whyRest": "Xəttə lazım olan qədər xana qalıb, hamısını doldur.",
+    "whyFit": "Rəqəmlər və aralarındakı boşluqlar xətti tam tutur.",
+    "whySlide": "Qrupları hara sürüşdürsən də, bu xanalar dolu qalır.",
+    "whyAgree": "Rəqəmlərin hər yerləşməsi burada eyni nəticəni verir."
+  }
+}

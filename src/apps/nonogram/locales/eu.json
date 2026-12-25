@@ -1,0 +1,86 @@
+{
+  "name": "Nonograma",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Nonograma online | Doako logika jokoa, egunero irudi berria",
+  "summary": "Irakurri zenbakiak, bete laukiak eta agerian utzi irudia. Zoriz asmatu gabe.",
+  "description": "Nonogramak doan, zoriz asmatu gabe: 5×5etik 20×20ra, egunero irudi berria, urratsak azaltzen dituzten pistak eta lagun batekin lehiatzeko esteka.",
+  "keywords": "nonograma, nonograma online, nonogramak doan, japoniar gurutzegrama, irudidun logika jokoa, griddler, hanjie",
+  "steps": [
+    "Errenkada baten ondoko edo zutabe baten gaineko zenbakiak bertako lauki beteen multzoen luzerak dira, ordenan. Bi multzoren artean gutxienez lauki huts bat dago.",
+    "Ukitu lauki bat betetzeko, edo arrastatu hainbat betetzeko. Aukeratu «Gurutzea» hutsik geratzen diren laukietarako. Saguarekin, eskuineko klikak gurutzea jartzen du.",
+    "Bete multzo guztiak. Gurutzeak zuretzat baino ez dira. Azken laukia zuzen dagoenean, irudia koloretan agertzen da."
+  ],
+  "example": "5 laukiko errenkada batek 4 zenbakia du. Multzoa 1etik 4ra edo 2tik 5era doa, beraz 2., 3. eta 4. laukiak beteta daude bi kasuetan.",
+  "faqs": [
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bat erakutsi aurretik, jokoak ebatzi egiten du, aldi bakoitzean lerro bakarra begiratuta. Hori nahikoa ez bada, irudia aldatzen da nahikoa izan arte."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Pista batek lerro bat markatzen du, seguru dauden laukiak erakusten ditu eta zergatia azaltzen du. Sakatu botoia berriro betetzeko. Marka bat oker badago, pistak hori erakusten du lehenik."
+    },
+    {
+      "q": "Zenbat puzzle daude?",
+      "a": "Ez dira agortzen. 15 × 15 eta 20 × 20 tamainetan, irudi bakoitza pixka bat desberdin marrazten da aldi bakoitzean. 5 × 5 eta 10 × 10 tamainetan, irudi guztiak behin ikusten dituzu bat errepikatu aurretik."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Amaitu irudi bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du, zure denbora gainditzeko. Ez du irudia erakusten."
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den eta gauerdian aldatzen den irudi bat: 10 × 10 astelehenetik ostiralera eta 15 × 15 asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Amaitu gabeko puzzleak, pistarik gabeko denbora onenak, jarraian egindako egunak eta azken tamaina, nabigatzaile honetan soilik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Bete",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "empty": "hutsik",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "whyWrong": "Marka hau okerra da.",
+    "gameName": "Nonograma",
+    "boardLabel": "Nonograma",
+    "tool": "Ukitzean zer egin",
+    "fill": "Bete",
+    "cross": "Gurutzea",
+    "filled": "beteta",
+    "crossed": "gurutzearekin",
+    "tapHint": "Ukitu lauki bat, edo arrastatu hainbat markatzeko.",
+    "whyRest": "Behar adina lauki baino ez da geratzen: bete guztiak.",
+    "whyFit": "Zenbakiek eta tarteek lerro osoa betetzen dute justu.",
+    "whySlide": "Multzoak nora mugitu ere, lauki hauek beti beteta daude.",
+    "whyAgree": "Zenbakiak kokatzeko modu guztiak bat datoz hemen."
+  }
+}

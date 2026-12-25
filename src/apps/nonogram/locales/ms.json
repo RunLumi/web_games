@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Nonogram Online | Teka-Teki Gambar Logik Percuma, Baharu Harian",
+  "summary": "Baca nombornya, isi petaknya, dedahkan gambarnya. Tidak perlu meneka.",
+  "description": "Main nonogram percuma tanpa meneka: 5×5 hingga 20×20, gambar baharu setiap hari, petunjuk yang menerangkan langkah dan pautan untuk berlumba dengan rakan.",
+  "keywords": "nonogram, nonogram online, teka-teki gambar, silang kata jepun, griddler, teka-teki logik gambar, nonogram harian",
+  "steps": [
+    "Nombor di sisi baris atau di atas lajur ialah panjang setiap kumpulan petak berisi, mengikut turutan. Sekurang-kurangnya satu petak kosong memisahkan dua kumpulan.",
+    "Ketik petak untuk mengisinya, atau seret untuk mengisi beberapa. Pilih “Pangkah” untuk menanda petak yang kekal kosong. Dengan tetikus, klik kanan untuk pangkah.",
+    "Isi semua kumpulan. Pangkah hanya untuk rujukan anda. Apabila petak terakhir betul, gambar muncul berwarna."
+  ],
+  "example": "Satu baris 5 petak mempunyai nombor 4. Kumpulan itu berada di petak 1 hingga 4 atau 2 hingga 5, jadi petak 2, 3 dan 4 pasti berisi.",
+  "faqs": [
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum teka-teki dipaparkan, permainan menyelesaikannya dengan melihat satu barisan pada satu masa. Jika itu tidak cukup, gambar diubah sehingga cukup."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda satu barisan, menunjukkan petak yang sudah pasti dan menerangkan sebabnya. Tekan butang itu sekali lagi untuk mengisinya. Jika ada tanda yang salah, itu ditunjukkan dahulu."
+    },
+    {
+      "q": "Berapa banyak teka-teki ada?",
+      "a": "Ia tidak akan habis. Pada 15 × 15 dan 20 × 20, setiap gambar dilukis sedikit berbeza setiap kali. Pada 5 × 5 dan 10 × 10, semua gambar muncul sekali sebelum ada yang berulang."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Siapkan satu gambar dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Gambarnya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu gambar yang sama untuk semua orang dan bertukar pada tengah malam: 10 × 10 dari Isnin hingga Jumaat dan 15 × 15 pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Teka-teki yang belum siap, masa terbaik anda tanpa petunjuk, bilangan hari berturut-turut dan saiz terakhir, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Isikan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "empty": "kosong",
+    "row": "Baris",
+    "column": "Lajur",
+    "whyWrong": "Tanda ini salah.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Fungsi ketikan",
+    "fill": "Isi",
+    "cross": "Pangkah",
+    "filled": "berisi",
+    "crossed": "dipangkah",
+    "tapHint": "Ketik petak, atau seret untuk menanda beberapa.",
+    "whyRest": "Petak yang tinggal cukup-cukup untuk barisan ini. Isi semuanya.",
+    "whyFit": "Nombor dan jarak di antaranya memenuhi barisan ini dengan tepat.",
+    "whySlide": "Gelongsorkan ke mana-mana pun, petak ini tetap berisi.",
+    "whyAgree": "Semua cara meletakkan nombor di barisan ini sama di sini."
+  }
+}

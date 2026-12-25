@@ -1,0 +1,86 @@
+{
+  "name": "Obrazki logiczne",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Obrazki logiczne online – nonogramy za darmo, nowe codziennie",
+  "summary": "Czytaj liczby, zamalowuj pola i odkryj obrazek. Nigdy nie musisz zgadywać.",
+  "description": "Obrazki logiczne za darmo i bez zgadywania: od 5×5 do 20×20, nowy obrazek codziennie, podpowiedzi z wyjaśnieniem i link z wyzwaniem dla znajomego.",
+  "keywords": "obrazki logiczne, nonogram, nonogramy online, japońskie krzyżówki, krzyżówka japońska, łamigłówki obrazkowe",
+  "steps": [
+    "Liczby obok wiersza i nad kolumną to długości kolejnych grup zamalowanych pól. Między dwiema grupami jest co najmniej jedno puste pole.",
+    "Stuknij pole, aby je zamalować, lub przeciągnij przez kilka. Wybierz „Krzyżyk”, by oznaczać puste pola. Myszą krzyżyk stawia prawy przycisk.",
+    "Zamaluj wszystkie grupy. Krzyżyki są tylko dla ciebie. Gdy ostatnie pole się zgadza, obrazek pojawia się w kolorze."
+  ],
+  "example": "Wiersz z 5 polami ma liczbę 4. Grupa leży na polach od 1 do 4 albo od 2 do 5, więc pola 2, 3 i 4 są zamalowane w obu przypadkach.",
+  "faqs": [
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Zanim zobaczysz zagadkę, gra rozwiązuje ją, patrząc na jedną linię naraz. Jeśli to nie wystarcza, obrazek jest zmieniany, aż wystarczy."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź wskazuje jedną linię, pokazuje pola, których można być pewnym, i wyjaśnia dlaczego. Naciśnij przycisk ponownie, aby je wypełnić. Jeśli jakiś znak jest błędny, najpierw pokaże właśnie jego."
+    },
+    {
+      "q": "Ile jest zagadek?",
+      "a": "Nie kończą się. Na planszach 15 × 15 i 20 × 20 każdy obrazek za każdym razem jest narysowany trochę inaczej. Na planszach 5 × 5 i 10 × 10 zobaczysz każdy obrazek raz, zanim któryś wróci."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Ułóż obrazek i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę z twoim czasem do pobicia. Nie pokazuje obrazka."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jeden obrazek, taki sam dla wszystkich, zmieniany o północy: 10 × 10 od poniedziałku do piątku i 15 × 15 w weekend."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Niedokończone zagadki, najlepsze czasy bez podpowiedzi, liczbę dni z rzędu i ostatni rozmiar – tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "undo": "Cofnij",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Wypełnij",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "empty": "puste",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "whyWrong": "Ten znak jest błędny.",
+    "gameName": "Obrazki logiczne",
+    "boardLabel": "Obrazki logiczne",
+    "tool": "Działanie stuknięcia",
+    "fill": "Zamaluj",
+    "cross": "Krzyżyk",
+    "filled": "zamalowane",
+    "crossed": "skreślone",
+    "tapHint": "Stuknij pole lub przeciągnij przez kilka.",
+    "whyRest": "Zostało tyle pól, ile ta linia potrzebuje, więc zamaluj wszystkie.",
+    "whyFit": "Liczby i odstępy między nimi wypełniają całą linię.",
+    "whySlide": "Gdziekolwiek przesuniesz grupy, te pola są zamalowane.",
+    "whyAgree": "Każde ułożenie liczb w tej linii daje tu to samo."
+  }
+}

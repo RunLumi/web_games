@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Nonogram online | Gratis billedlogik, ny opgave hver dag",
+  "summary": "Læs tallene, udfyld felterne og afslør billedet. Du behøver aldrig gætte.",
+  "description": "Spil nonogram gratis uden gætteri: 5x5 til 20x20, et nyt billede hver dag, hints der forklarer hvert træk, og et link til at dyste mod en ven.",
+  "keywords": "nonogram, nonogram online, japansk krydsord, griddler, hanjie, billedlogik, dagens nonogram",
+  "steps": [
+    "Tallene ved en række eller over en kolonne er længderne på dens grupper af udfyldte felter, i rækkefølge. Der er mindst ét tomt felt mellem to grupper.",
+    "Tryk på et felt for at udfylde det, eller træk for at udfylde flere. Vælg ”Kryds” for at markere felter, der skal forblive tomme. Med mus giver højreklik et kryds.",
+    "Udfyld alle grupper. Krydsene er kun til dig selv. Når det sidste felt er rigtigt, vises billedet i farver."
+  ],
+  "example": "En række på 5 felter har tallet 4. Gruppen ligger på felt 1 til 4 eller 2 til 5, så felt 2, 3 og 4 er udfyldt under alle omstændigheder.",
+  "faqs": [
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Før du ser en opgave, løser spillet den ved at se på én linje ad gangen. Er det ikke nok, ændres billedet, indtil det er."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer en linje, viser de felter, du kan være sikker på, og forklarer hvorfor. Tryk på knappen igen for at udfylde dem. Hvis en markering er forkert, viser hintet det først."
+    },
+    {
+      "q": "Hvor mange opgaver er der?",
+      "a": "De slipper ikke op. På 15 × 15 og 20 × 20 tegnes hvert billede lidt anderledes hver gang. På 5 × 5 og 10 × 10 ser du alle billeder én gang, før et kommer igen."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs et billede og tryk på ”Del resultat”. Linket åbner den samme opgave med din tid, der skal slås. Det viser ikke billedet."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "Et billede, der er ens for alle og skifter ved midnat: 10 × 10 fra mandag til fredag og 15 × 15 i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Dine ufærdige opgaver, dine bedste tider uden hints, dine dage i træk og den seneste størrelse, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "undo": "Fortryd",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Udfyld",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "empty": "tom",
+    "row": "Række",
+    "column": "Kolonne",
+    "whyWrong": "Denne markering er forkert.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Hvad et tryk gør",
+    "fill": "Udfyld",
+    "cross": "Kryds",
+    "filled": "udfyldt",
+    "crossed": "krydset ud",
+    "tapHint": "Tryk på et felt, eller træk for at markere flere.",
+    "whyRest": "Der er kun de felter tilbage, linjen mangler. Udfyld alle.",
+    "whyFit": "Tallene og mellemrummene fylder linjen præcist.",
+    "whySlide": "Skub grupperne frem og tilbage: disse felter er altid med.",
+    "whyAgree": "Alle måder at placere tallene her giver samme svar."
+  }
+}

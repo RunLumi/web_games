@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Logic a phosau grid",
+  "title": "Nonogram Ar-lein | Posau llun rhesymeg am ddim, newydd bob dydd",
+  "summary": "Darllenwch y rhifau, llenwch y sgwariau a datgelwch y llun. Does byth angen dyfalu.",
+  "description": "Chwaraewch nonogram am ddim heb ddyfalu: 5×5 i 20×20, llun newydd bob dydd, awgrymiadau sy’n esbonio pob cam, a dolen i rasio ffrind.",
+  "keywords": "nonogram, nonogram ar-lein, pos llun, pos rhesymeg, griddler, hanjie, nonogram dyddiol",
+  "steps": [
+    "Y rhifau wrth ymyl rhes neu uwchben colofn yw hyd ei grwpiau o sgwariau llawn, yn eu trefn. Mae o leiaf un sgwâr gwag rhwng dau grŵp.",
+    "Tapiwch sgwâr i’w lenwi, neu llusgwch i lenwi sawl un. Dewiswch ‘Croes’ i farcio sgwariau sy’n aros yn wag. Gyda llygoden, de-gliciwch am groes.",
+    "Llenwch bob grŵp. I chi yn unig mae’r croesau. Pan fydd y sgwâr olaf yn gywir, mae’r llun yn ymddangos mewn lliw."
+  ],
+  "example": "Mae gan res o 5 sgwâr y rhif 4. Mae’r grŵp ar sgwariau 1 i 4 neu 2 i 5, felly mae sgwariau 2, 3 a 4 yn llawn y naill ffordd neu’r llall.",
+  "faqs": [
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld pos, mae’r gêm yn ei ddatrys drwy edrych ar un llinell ar y tro. Os nad yw hynny’n ddigon, caiff y llun ei newid nes ei fod."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio un llinell, yn dangos y sgwariau y gallwch fod yn siŵr ohonynt ac yn dweud pam. Pwyswch y botwm eto i’w llenwi. Os yw marc yn anghywir, dangosir hwnnw’n gyntaf."
+    },
+    {
+      "q": "Faint o bosau sydd?",
+      "a": "Dydyn nhw ddim yn dod i ben. Ar 15 × 15 a 20 × 20, caiff pob llun ei dynnu ychydig yn wahanol bob tro. Ar 5 × 5 a 10 × 10, fe welwch bob llun unwaith cyn i un ddod yn ôl."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Gorffennwch lun a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos y llun."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un llun sydd yr un fath i bawb ac yn newid am hanner nos: 10 × 10 o ddydd Llun i ddydd Gwener a 15 × 15 ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Eich posau anorffenedig, eich amserau gorau heb awgrymiadau, eich dyddiau yn olynol a’r maint diwethaf, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Llenwi",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "empty": "gwag",
+    "row": "Rhes",
+    "column": "Colofn",
+    "whyWrong": "Mae’r marc hwn yn anghywir.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Beth mae tap yn ei wneud",
+    "fill": "Llenwi",
+    "cross": "Croes",
+    "filled": "llawn",
+    "crossed": "wedi’i groesi",
+    "tapHint": "Tapiwch sgwâr, neu llusgwch i farcio sawl un.",
+    "whyRest": "Dim ond y sgwariau sydd eu hangen sydd ar ôl. Llenwch bob un.",
+    "whyFit": "Mae’r rhifau a’r bylchau rhyngddynt yn llenwi’r llinell yn union.",
+    "whySlide": "Llithrwch y grwpiau: mae’r sgwariau hyn yn llawn bob tro.",
+    "whyAgree": "Mae pob ffordd o osod y rhifau yn y llinell yn cytuno yma."
+  }
+}

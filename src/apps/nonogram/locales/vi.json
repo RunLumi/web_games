@@ -1,0 +1,86 @@
+{
+  "name": "Nonogram",
+  "categoryName": "Đố logic và ô lưới",
+  "title": "Nonogram online | Đố hình bằng số miễn phí, mới mỗi ngày",
+  "summary": "Đọc số, tô ô, khám phá bức hình. Không bao giờ phải đoán.",
+  "description": "Chơi nonogram miễn phí, không cần đoán: từ 5x5 đến 20x20, mỗi ngày một hình mới, gợi ý giải thích từng bước và liên kết để đua với bạn.",
+  "keywords": "nonogram, nonogram online, tô màu theo số logic, đố hình bằng số, griddler, câu đố logic hình ảnh, nonogram hằng ngày",
+  "steps": [
+    "Các số bên cạnh hàng và phía trên cột là độ dài các nhóm ô tô liền nhau, theo thứ tự. Giữa hai nhóm có ít nhất một ô trống.",
+    "Chạm vào ô để tô, kéo để tô nhiều ô. Chọn “Đánh X” để đánh dấu ô để trống. Dùng chuột thì bấm chuột phải để đánh X.",
+    "Tô đủ mọi nhóm. Dấu X chỉ dành cho bạn. Khi ô cuối cùng đúng, bức hình hiện ra đầy màu sắc."
+  ],
+  "example": "Một hàng 5 ô có số 4. Nhóm nằm ở ô 1 đến 4 hoặc 2 đến 5, nên ô 2, 3 và 4 đằng nào cũng được tô.",
+  "faqs": [
+    {
+      "q": "Có khi nào tôi phải đoán không?",
+      "a": "Không. Trước khi bạn thấy câu đố, trò chơi giải nó bằng cách xét từng hàng hoặc cột một. Nếu chưa đủ, bức hình được sửa cho đến khi giải được."
+    },
+    {
+      "q": "Gợi ý cho tôi biết gì?",
+      "a": "Gợi ý chỉ ra một hàng hoặc cột, các ô chắc chắn và lý do. Bấm nút lần nữa để điền. Nếu có dấu sai, gợi ý sẽ chỉ dấu đó trước."
+    },
+    {
+      "q": "Có bao nhiêu câu đố?",
+      "a": "Không bao giờ hết. Ở cỡ 15 × 15 và 20 × 20, mỗi lần hình được vẽ hơi khác. Ở 5 × 5 và 10 × 10, bạn thấy đủ mọi hình một lần rồi mới lặp lại."
+    },
+    {
+      "q": "Làm sao để đấu với bạn bè?",
+      "a": "Hoàn thành bức hình rồi bấm “Chia sẻ kết quả”. Liên kết mở đúng câu đố đó, kèm thời gian của bạn để vượt qua. Nó không lộ bức hình."
+    },
+    {
+      "q": "Câu đố hằng ngày là gì?",
+      "a": "Một bức hình giống nhau cho mọi người, đổi lúc nửa đêm: 10 × 10 từ thứ Hai đến thứ Sáu và 15 × 15 vào cuối tuần."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Các câu đố đang dở, thời gian tốt nhất không dùng gợi ý, chuỗi ngày liên tiếp và kích cỡ gần nhất, chỉ trong trình duyệt này."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "newGame": "Câu đố mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "you": "Bạn",
+    "best": "Kỷ lục",
+    "size": "Kích cỡ",
+    "friend": "Bạn bè",
+    "newBest": "Kỷ lục thời gian mới!",
+    "undo": "Đi lại",
+    "processedLocally": "Tiến độ chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
+    "daily": "Đố hôm nay",
+    "solved": "Đã giải!",
+    "time": "Thời gian",
+    "hint": "Gợi ý",
+    "hints": "Gợi ý đã dùng",
+    "fillIn": "Điền giúp",
+    "dayStreak": "Ngày liên tiếp",
+    "nextDaily": "Câu đố tiếp theo có lúc nửa đêm.",
+    "empty": "trống",
+    "row": "Hàng",
+    "column": "Cột",
+    "whyWrong": "Dấu này sai.",
+    "gameName": "Nonogram",
+    "boardLabel": "Nonogram",
+    "tool": "Chạm để làm gì",
+    "fill": "Tô",
+    "cross": "Đánh X",
+    "filled": "đã tô",
+    "crossed": "đã đánh X",
+    "tapHint": "Chạm vào ô, hoặc kéo để đánh dấu nhiều ô.",
+    "whyRest": "Số ô còn lại vừa đủ cho dòng này, hãy tô hết.",
+    "whyFit": "Các số và khoảng cách giữa chúng lấp vừa khít dòng này.",
+    "whySlide": "Đẩy các nhóm về phía nào, các ô này vẫn được tô.",
+    "whyAgree": "Mọi cách xếp số trong dòng này đều giống nhau ở đây."
+  }
+}
