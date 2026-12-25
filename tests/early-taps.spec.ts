@@ -37,7 +37,8 @@ test('taps made before Dots and Boxes has loaded are played in order', async ({ 
   // An impatient second tap on the same line is still one move.
   await line(1).click();
   await hydrate();
-  await expect.poll(async () => (await state(page)).moves).toEqual([...linked, 13, 1]);
+  // The game reports nothing until its first state is on screen.
+  await expect.poll(async () => (await state(page))?.moves).toEqual([...linked, 13, 1]);
   await expect(line(13)).toHaveAttribute('aria-pressed', 'true');
   // Later taps go straight to the game.
   await page.getByRole('button', { name: 'Undo', exact: true }).click();

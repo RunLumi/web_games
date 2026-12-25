@@ -1,0 +1,90 @@
+{
+  "name": "Cờ nhảy",
+  "categoryName": "Trò chơi hai người",
+  "title": "Cờ nhảy online | Đấu với máy, 2–6 người chơi",
+  "summary": "Nhảy quân qua bàn cờ ngôi sao: đấu với máy, chung điện thoại hoặc qua liên kết.",
+  "description": "Chơi cờ nhảy 2, 3, 4 hoặc 6 người, đấu với máy, chung một điện thoại hay gửi nước đi qua liên kết. Có ván ngắn và luật nhảy xa. Không cần tài khoản.",
+  "keywords": "cờ nhảy, cờ nhảy online, cờ nhảy 2 người, cờ nhảy đấu với máy, chơi cờ nhảy, cờ halma",
+  "steps": [
+    "Chọn số người chơi: hai người đấu nhau, hoặc ba, bốn, sáu người quanh ngôi sao. Chỗ nào còn trống đều có thể giao cho máy.",
+    "Chạm vào một quân của bạn, rồi chạm vào một lỗ được đánh dấu. Quân có thể đi một bước sang lỗ bên cạnh, hoặc nhảy qua quân kề bên vào lỗ trống ngay phía sau. Trong cùng một lượt, quân có thể nhảy tiếp theo bất kỳ hướng nào.",
+    "Đưa tất cả quân của bạn sang góc đối diện. Ai lấp đầy góc đó trước thì thắng."
+  ],
+  "example": "Cạnh quân của bạn có một quân khác và lỗ sau quân đó đang trống, nên bạn nhảy qua được. Nếu chỗ đáp xuống lại kề một quân thứ ba có lỗ trống phía sau, bạn được nhảy tiếp. Một hàng quân cách quãng giống như cái thang, có thể đưa một quân đi suốt cả ngôi sao.",
+  "faqs": [
+    {
+      "q": "Có được nhảy qua quân của mình không?",
+      "a": "Được, cả quân của bạn lẫn của người khác. Không quân nào bị ăn: tất cả đều ở lại trên bàn."
+    },
+    {
+      "q": "Nhảy xa là gì?",
+      "a": "Với luật nhảy xa, quân còn có thể nhảy qua một quân ở cách xa trên cùng đường thẳng. Quân đáp xuống cách quân đó đúng bằng khoảng cách ấy, và mọi lỗ khác trên đường đi phải trống. Ván đấu nhanh hơn và nước đi khó đoán hơn."
+    },
+    {
+      "q": "Ván ngắn là gì?",
+      "a": "Ván ngắn dùng ngôi sao nhỏ hơn, mỗi người 6 quân thay vì 10. Số nước đi chỉ còn khoảng một nửa và lỗ to hơn trên điện thoại nhỏ."
+    },
+    {
+      "q": "Nếu ai đó để quân lại trong góc đích của tôi thì sao?",
+      "a": "Từ lượt 31 (ván ngắn là lượt 21), bạn cũng thắng khi góc đích đã đầy và có ít nhất một quân trong đó là của bạn. Vì vậy không ai có thể chặn bạn bằng cách nằm lì ở nhà."
+    },
+    {
+      "q": "Làm sao chơi với bạn qua liên kết?",
+      "a": "Chọn hai người và Qua liên kết. Đi nước của bạn, nhấn Gửi nước đi rồi chia sẻ liên kết. Bạn của bạn mở ra, đi một nước và gửi lại liên kết mới. Các nước đi nằm ngay trong liên kết, nên hai người không cần tài khoản hay phải trực tuyến cùng lúc."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Chỉ lưu cài đặt và chuỗi thắng của bạn trong các ván hai người đấu với máy, ngay trong trình duyệt này. Bỏ dở một ván hai người sau khi bạn đã đi từ năm nước trở lên sẽ kết thúc chuỗi thắng hiện tại."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "processedLocally": "Ván chơi chỉ nằm trên thiết bị này.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "turn": "Lượt",
+    "winner": "Người thắng:",
+    "draw": "Hòa.",
+    "newGame": "Ván mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "gameName": "Cờ nhảy",
+    "boardLabel": "Bàn cờ nhảy",
+    "opponent": "Đối thủ",
+    "computer": "Máy tính",
+    "onePhone": "Chung máy",
+    "byLink": "Qua liên kết",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó",
+    "undo": "Đi lại",
+    "you": "Bạn",
+    "friend": "Bạn bè",
+    "sendMove": "Gửi nước đi",
+    "waiting": "Hãy gửi nước đi này rồi chờ liên kết của bạn mình.",
+    "streak": "Chuỗi thắng",
+    "best": "Kỷ lục",
+    "players": "Số người",
+    "people": "Số người chơi trên máy này",
+    "red": "Đỏ",
+    "blue": "Xanh dương",
+    "yellow": "Vàng",
+    "green": "Xanh lá",
+    "purple": "Tím",
+    "white": "Trắng",
+    "rules": "Luật",
+    "standard": "10 quân",
+    "quick": "Ván ngắn, 6 quân",
+    "leap": "10 quân, nhảy xa",
+    "hopHint": "Đi một bước hoặc nhảy qua quân",
+    "leapHint": "Đi một bước, hoặc nhảy qua một quân ở bất kỳ khoảng cách nào"
+  }
+}

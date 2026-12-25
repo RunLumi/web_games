@@ -1,0 +1,90 @@
+{
+  "name": "Kinasjakk",
+  "categoryName": "Spill for to",
+  "title": "Kinasjakk på nett | Mot datamaskinen eller 2–6 spillere",
+  "summary": "Hopp med kulene dine over stjernen: mot datamaskinen, på én telefon eller via lenke.",
+  "description": "Spill kinasjakk med 2, 3, 4 eller 6 spillere mot datamaskinen eller på én telefon, eller send trekk til en venn som lenker. Også korte spill og lange hopp. Uten konto.",
+  "keywords": "kinasjakk, kinasjakk på nett, kinasjakk 2 spillere, kinasjakk mot datamaskinen, halma på nett",
+  "steps": [
+    "Velg hvor mange som spiller: to mot hverandre, eller tre, fire eller seks rundt stjernen. Datamaskinen kan ta en hvilken som helst ledig plass.",
+    "Trykk på en av kulene dine og så på et markert hull. En kule går ett steg til et hull ved siden av, eller hopper over en nabokule til det tomme hullet rett bak. Den kan fortsette å hoppe i samme tur, i alle retninger.",
+    "Få alle kulene dine over i hjørnet rett overfor ditt eget. Den første som fyller det hjørnet, vinner."
+  ],
+  "example": "Kulen din har en annen kule ved siden av seg og et tomt hull bak den, så den kan hoppe. Lander den ved siden av en tredje kule med et tomt hull bak, kan den hoppe igjen. En rad kuler med mellomrom virker som en stige og kan føre en kule over hele stjernen.",
+  "faqs": [
+    {
+      "q": "Kan jeg hoppe over mine egne kuler?",
+      "a": "Ja, over dine egne og alle andres. Ingen kuler slås ut: Alle blir stående på brettet."
+    },
+    {
+      "q": "Hva er lange hopp?",
+      "a": "Med lange hopp kan en kule også hoppe over en kule lenger unna i rett linje. Den lander like langt bak den kulen, og alle andre hull på veien må være tomme. Spillene går raskere, og trekkene er vanskeligere å forutse."
+    },
+    {
+      "q": "Hva er det korte spillet?",
+      "a": "Det bruker en mindre stjerne med 6 kuler hver i stedet for 10. Det tar omtrent halvparten så mange trekk, og hullene er større på en liten telefon."
+    },
+    {
+      "q": "Hva om noen lar en kule bli stående i hjørnet mitt?",
+      "a": "Fra tur 31 (tur 21 i det korte spillet) vinner du også når målhjørnet ditt er fullt og minst én kule der er din. Da kan ingen blokkere deg ved å bli hjemme."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn via lenke?",
+      "a": "Velg to spillere og Via lenke. Gjør trekket ditt, trykk på Send trekk og del lenken. Vennen din åpner den, spiller og sender en ny lenke tilbake. Trekkene følger med i lenken, så dere trenger ikke kontoer eller å være på nett samtidig."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bare innstillingene dine og seiersrekkene i spill for to mot datamaskinen, i denne nettleseren. Forlater du et uferdig spill for to etter fem eller flere egne trekk, brytes den nåværende seiersrekken."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "processedLocally": "Spillet blir på denne enheten.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "draw": "Uavgjort.",
+    "newGame": "Nytt spill",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "gameName": "Kinasjakk",
+    "boardLabel": "Kinasjakkbrett",
+    "opponent": "Motstander",
+    "computer": "Datamaskin",
+    "onePhone": "Én telefon",
+    "byLink": "Via lenke",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "undo": "Angre",
+    "you": "Du",
+    "friend": "Venn",
+    "sendMove": "Send trekk",
+    "waiting": "Send dette trekket, og vent så på lenken fra vennen din.",
+    "streak": "Seiersrekke",
+    "best": "Rekord",
+    "players": "Spillere",
+    "people": "Personer på denne telefonen",
+    "red": "Rød",
+    "blue": "Blå",
+    "yellow": "Gul",
+    "green": "Grønn",
+    "purple": "Lilla",
+    "white": "Hvit",
+    "rules": "Regler",
+    "standard": "10 kuler",
+    "quick": "Kort spill, 6 kuler",
+    "leap": "10 kuler, lange hopp",
+    "hopHint": "Gå ett steg, eller hopp over kuler",
+    "leapHint": "Gå ett steg, eller hopp over en kule på hvilken som helst avstand"
+  }
+}

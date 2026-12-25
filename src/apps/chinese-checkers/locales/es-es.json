@@ -1,0 +1,90 @@
+{
+  "name": "Damas chinas",
+  "categoryName": "Juegos para dos",
+  "title": "Damas chinas online | Contra el ordenador, de 2 a 6 jugadores",
+  "summary": "Salta con tus fichas por la estrella: contra el ordenador, en un móvil o por enlace.",
+  "description": "Juega a las damas chinas con 2, 3, 4 o 6 jugadores contra el ordenador o en un móvil, o envía jugadas a un amigo por enlace. Partidas cortas y saltos largos. Sin cuenta.",
+  "keywords": "damas chinas, damas chinas online, damas chinas contra el ordenador, damas chinas 2 jugadores, jugar damas chinas gratis",
+  "steps": [
+    "Elegid cuántos juegan: dos frente a frente, o tres, cuatro o seis alrededor de la estrella. El ordenador puede ocupar cualquier puesto libre.",
+    "Toca una de tus fichas y después un hueco marcado. Una ficha avanza un paso hasta un hueco contiguo, o salta por encima de una ficha vecina al hueco vacío que hay justo detrás. Puede seguir saltando en el mismo turno, en cualquier dirección.",
+    "Lleva todas tus fichas a la punta opuesta a la tuya. Gana el primer jugador que llene esa punta."
+  ],
+  "example": "Tu ficha tiene otra ficha al lado y un hueco vacío detrás de esta, así que puede saltar. Si cae junto a una tercera ficha con un hueco vacío detrás, puede volver a saltar. Una fila de fichas separadas por huecos funciona como una escalera y puede llevar una ficha de un extremo a otro de la estrella.",
+  "faqs": [
+    {
+      "q": "¿Puedo saltar por encima de mis propias fichas?",
+      "a": "Sí, por encima de las tuyas y de las de cualquiera. No se come nada: todas las fichas siguen en el tablero."
+    },
+    {
+      "q": "¿Qué son los saltos largos?",
+      "a": "Con los saltos largos, una ficha también puede saltar por encima de otra que esté más lejos en línea recta. Cae a la misma distancia al otro lado, y todos los demás huecos del recorrido deben estar vacíos. Las partidas son más rápidas y las jugadas, más difíciles de prever."
+    },
+    {
+      "q": "¿Qué es la partida corta?",
+      "a": "Usa una estrella más pequeña, con 6 fichas por jugador en lugar de 10. Requiere más o menos la mitad de jugadas y los huecos se ven más grandes en un móvil pequeño."
+    },
+    {
+      "q": "¿Qué pasa si alguien deja una ficha en mi punta?",
+      "a": "A partir del turno 31 (turno 21 en la partida corta), también ganas cuando tu punta de destino está llena y al menos una de sus fichas es tuya. Así nadie puede bloquearte quedándose en casa."
+    },
+    {
+      "q": "¿Cómo juego con un amigo por enlace?",
+      "a": "Elige dos jugadores y Por enlace. Haz tu jugada, pulsa Enviar jugada y comparte el enlace. Tu amigo lo abre, juega y te devuelve un enlace nuevo. Las jugadas van dentro del enlace, así que no necesitáis cuentas ni estar conectados a la vez."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Únicamente tus ajustes y tus rachas de victorias en las partidas de dos contra el ordenador, en este navegador. Si abandonas una partida de dos sin terminar después de haber hecho cinco o más jugadas tuyas, se acaba la racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "draw": "Empate.",
+    "newGame": "Nueva partida",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Damas chinas",
+    "boardLabel": "Tablero de damas chinas",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móvil",
+    "byLink": "Por enlace",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "undo": "Deshacer",
+    "you": "Tú",
+    "friend": "Amigo",
+    "sendMove": "Enviar jugada",
+    "waiting": "Envía esta jugada y espera el enlace de tu amigo.",
+    "streak": "Racha de victorias",
+    "best": "Récord",
+    "players": "Jugadores",
+    "people": "Personas en este móvil",
+    "red": "Rojo",
+    "blue": "Azul",
+    "yellow": "Amarillo",
+    "green": "Verde",
+    "purple": "Morado",
+    "white": "Blanco",
+    "rules": "Reglas",
+    "standard": "10 fichas",
+    "quick": "Partida corta, 6 fichas",
+    "leap": "10 fichas, saltos largos",
+    "hopHint": "Avanza un paso o salta fichas",
+    "leapHint": "Avanza un paso o salta una ficha a cualquier distancia"
+  }
+}

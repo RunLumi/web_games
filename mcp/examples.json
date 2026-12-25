@@ -195,5 +195,16 @@
       { "x": 0.7957, "y": 0.3778 },
       { "x": 0.82, "y": 0.5 }
     ]
+  },
+  "chinese-checkers": {
+    "action": "suggest",
+    "rule": "standard",
+    "players": 2,
+    "moves": [
+      { "from": 115, "to": 102 },
+      { "from": 3, "to": 16 }
+    ],
+    "level": "medium",
+    "seed": 1
   }
 }

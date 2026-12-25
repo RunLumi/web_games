@@ -1,0 +1,90 @@
+{
+  "name": "Dama txinatarrak",
+  "categoryName": "Bi lagunentzako jokoak",
+  "title": "Dama txinatarrak sarean | Ordenagailuaren aurka, 2–6 jokalari",
+  "summary": "Egin salto fitxekin izarrean zehar: ordenagailuaren aurka, mugikor batean edo estekaz.",
+  "description": "Jokatu dama txinatarretan 2, 3, 4 edo 6 lagunen artean, ordenagailuaren aurka edo mugikor batean, edo bidali jokaldiak estekaz. Partida laburra, salto luzeak. Konturik gabe.",
+  "keywords": "dama txinatarrak, dama txinatarrak sarean, dama txinatarrak ordenagailuaren aurka, dama txinatarrak bi jokalari, izar jokoa",
+  "steps": [
+    "Aukeratu zenbatek jokatuko duzuen: bi aurrez aurre, edo hiru, lau edo sei izarraren inguruan. Ordenagailuak edozein leku libre har dezake.",
+    "Sakatu zure fitxa bat eta gero markatutako zulo bat. Fitxa batek urrats bat egiten du alboko zulora, edo alboan duen fitxa baten gainetik salto egiten du haren atzean dagoen zulo hutsera. Txanda berean saltoka jarrai dezake, edozein norabidetan.",
+    "Eraman zure fitxa guztiak zurearen parez pareko muturrera. Mutur hori betetzen duen lehen jokalariak irabazten du."
+  ],
+  "example": "Zure fitxak beste fitxa bat du alboan eta zulo huts bat haren atzean; beraz, salto egin dezake. Atzean zulo hutsa duen hirugarren fitxa baten ondoan erortzen bada, berriro salto egin dezake. Tarteak dituen fitxa-ilara batek eskailera baten moduan balio du, eta fitxa bat izar osoan zehar eraman dezake.",
+  "faqs": [
+    {
+      "q": "Nire fitxen gainetik salto egin dezaket?",
+      "a": "Bai, zureen eta beste guztien gainetik. Ez da ezer jaten: fitxa guztiak taulan geratzen dira."
+    },
+    {
+      "q": "Zer dira salto luzeak?",
+      "a": "Salto luzeekin, fitxa batek lerro zuzenean urrunago dagoen fitxa baten gainetik ere egin dezake salto. Beste aldean distantzia berera erortzen da, eta bideko gainerako zulo guztiek hutsik egon behar dute. Partidak azkarragoak dira eta jokaldiak aurreikusten zailagoak."
+    },
+    {
+      "q": "Zer da partida laburra?",
+      "a": "Izar txikiago bat erabiltzen du, bakoitzak 10 fitxaren ordez 6 dituela. Jokaldien erdia inguru behar du, eta zuloak handiagoak dira mugikor txiki batean."
+    },
+    {
+      "q": "Zer gertatzen da norbaitek fitxa bat nire muturrean uzten badu?",
+      "a": "31. txandatik aurrera (21. txandatik partida laburrean), zure helmuga-muturra beteta dagoenean eta bertako fitxa bat gutxienez zurea denean ere irabazten duzu. Horrela, inork ezin zaitu blokeatu etxean geratuta."
+    },
+    {
+      "q": "Nola jokatu lagun batekin esteka bidez?",
+      "a": "Aukeratu bi jokalari eta «Estekaz». Egin zure jokaldia, sakatu «Bidali jokaldia» eta partekatu esteka. Zure lagunak ireki, jokatu eta esteka berri bat bidaliko dizu. Jokaldiak estekaren barruan doaz; beraz, ez duzue konturik behar, ez aldi berean konektatuta egon beharrik."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure ezarpenak eta ordenagailuaren aurkako biko partidetako garaipen-boladak soilik, nabigatzaile honetan. Zure bost jokaldi edo gehiago egin ondoren amaitu gabeko biko partida bat uzten baduzu, uneko bolada amaitu egiten da."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "processedLocally": "Jokoa gailu honetan geratzen da.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "turn": "Txanda",
+    "winner": "Irabazlea:",
+    "draw": "Berdinketa.",
+    "newGame": "Joko berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "gameName": "Dama txinatarrak",
+    "boardLabel": "Dama txinatarren taula",
+    "opponent": "Aurkaria",
+    "computer": "Ordenagailua",
+    "onePhone": "Mugikor bat",
+    "byLink": "Estekaz",
+    "level": "Maila",
+    "easy": "Erraza",
+    "medium": "Ertaina",
+    "hard": "Zaila",
+    "undo": "Desegin",
+    "you": "Zu",
+    "friend": "Laguna",
+    "sendMove": "Bidali jokaldia",
+    "waiting": "Bidali jokaldi hau eta itxaron lagunaren esteka.",
+    "streak": "Garaipen-bolada",
+    "best": "Onena",
+    "players": "Jokalariak",
+    "people": "Jokalariak mugikor honetan",
+    "red": "Gorria",
+    "blue": "Urdina",
+    "yellow": "Horia",
+    "green": "Berdea",
+    "purple": "Morea",
+    "white": "Zuria",
+    "rules": "Arauak",
+    "standard": "10 fitxa",
+    "quick": "Partida laburra, 6 fitxa",
+    "leap": "10 fitxa, salto luzeak",
+    "hopHint": "Egin urrats bat edo salto fitxen gainetik",
+    "leapHint": "Egin urrats bat edo salto edozein distantziatara dagoen fitxa baten gainetik"
+  }
+}
