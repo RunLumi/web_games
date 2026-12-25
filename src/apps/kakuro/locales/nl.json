@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Kakuro online | Gratis kruissommen, elke dag nieuw",
+  "summary": "Vul de vakjes zo in dat elke som klopt. Gokken hoeft nooit.",
+  "description": "Speel Kakuro (kruissommen) gratis zonder gokken: drie groottes, makkelijk en moeilijk, elke dag nieuw, hints met uitleg en een link tegen een vriend.",
+  "keywords": "kakuro, kakuro online, kruissommen, kakuro puzzel, cijferkruiswoordpuzzel, kakuro makkelijk, dagelijkse kakuro",
+  "steps": [
+    "Schrijf in elk licht vakje een cijfer van 1 tot en met 9. Het getal in een donker vakje is een som: rechtsboven voor de vakjes rechts ervan, linksonder voor de vakjes eronder.",
+    "Geen cijfer mag twee keer in dezelfde som staan. Tik op een vakje en dan op een cijfer; hetzelfde cijfer nog eens haalt het weg. Met ‘Notities’ schrijf je kleine cijfers waarover je niet zeker bent.",
+    "Tik op een vakje om te zien met welke cijfers zijn twee sommen nog kunnen uitkomen. De puzzel is opgelost als elke som klopt."
+  ],
+  "example": "Twee vakjes moeten samen 4 zijn. Dat kan alleen met 1 en 3, want bij 2 en 2 staat een cijfer twee keer. Laat de verticale som in het eerste vakje ook geen 3 toe, dan staat daar een 1.",
+  "faqs": [
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Voordat je een puzzel ziet, lost het spel hem stap voor stap op met wat op het bord te zien is. Elke stap is zeker, dus er is maar één oplossing."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert een vakje, toont het volgende zekere cijfer en zegt waarom. Druk nog eens op de knop om het in te vullen. Is een cijfer fout, dan toont de hint dat eerst."
+    },
+    {
+      "q": "Wat is het verschil tussen makkelijk en moeilijk?",
+      "a": "Bij makkelijk zijn de twee sommen van één vakje altijd genoeg om het volgende cijfer te vinden. Bij moeilijk moet je ook alle vakjes van een som vergelijken."
+    },
+    {
+      "q": "Moet ik de sommen uit mijn hoofd kennen?",
+      "a": "Nee. Tik op een vakje en het spel toont de cijfers waarmee zijn twee sommen nog kunnen uitkomen, bijvoorbeeld 7+9 voor 16 in twee vakjes. Het zegt niet welk cijfer waar komt."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met jouw tijd om te verbeteren. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van 8 × 10 die voor iedereen gelijk is en om middernacht wisselt: makkelijk van maandag tot en met vrijdag en moeilijk in het weekend."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Eén onafgemaakte puzzel per grootte en niveau, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "undo": "Terugnemen",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "hard": "Moeilijk",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tik op een vakje en dan op een cijfer.",
+    "notes": "Notities",
+    "erase": "Wissen",
+    "across": "Horizontaal",
+    "down": "Verticaal",
+    "whyLast": "Dit is het laatste lege vakje van zijn som.",
+    "whyCross": "Alleen dit cijfer past in de horizontale én de verticale som.",
+    "whySum": "De kleine cijfers passen nog. Alleen met dit cijfer klopt de som hier.",
+    "whyWrong": "Dit cijfer is fout.",
+    "broken": "Een som kan niet meer kloppen."
+  }
+}

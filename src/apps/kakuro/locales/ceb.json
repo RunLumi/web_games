@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Mga puzzle sa lohika ug grid",
+  "title": "Kakuro Online | Libre nga Cross Sums, Bag-o Kada Adlaw",
+  "summary": "Sudli ang mga kahon aron husto ang matag suma. Dili kinahanglang motag-an.",
+  "description": "Libre nga Kakuro (cross sums) nga walay tag-an: tulo ka gidak-on, sayon ug lisod, bag-ong puzzle kada adlaw, tabang nga mopasabot, ug link aron maglumba.",
+  "keywords": "kakuro, kakuro online, cross sums, puzzle sa numero, crossword sa numero, sayon nga kakuro, kakuro kada adlaw",
+  "steps": [
+    "Pagsulat ug digit gikan 1 hangtod 9 sa matag hayag nga kahon. Suma ang numero sa ngitngit nga kahon: sa taas nga tuo alang sa mga kahon sa tuo niini, sa ubos nga wala alang sa mga kahon sa ubos niini.",
+    "Dili mahimong masubli ang digit sa samang suma. Tapika ang kahon ug dayon ang digit; ang samang digit pag-usab motangtang niini. Sa “Nota”, magsulat ka ug gagmayng digit nga dili pa nimo sigurado.",
+    "Tapika ang kahon aron makita kon unsang digit ang mahimo pa sa duha niini ka suma. Nasulbad ang puzzle kon husto ang tanang suma."
+  ],
+  "example": "Kinahanglang 4 ang suma sa duha ka kahon. 1 ug 3 ra ang mahimo, kay sa 2 ug 2 masubli ang digit. Kon dili usab itugot sa suma paubos ang 3 sa unang kahon, 1 kanang kahona.",
+  "faqs": [
+    {
+      "q": "Kinahanglan ba gyod ko motag-an?",
+      "a": "Dili. Sa dili pa nimo makita ang puzzle, sulbaron una kini sa dula sa tagsa-tagsa ka lakang gikan sa makita sa board. Sigurado ang matag lakang, busa usa ra ang solusyon."
+    },
+    {
+      "q": "Unsa ang isulti sa mga tabang?",
+      "a": "Ang tabang magmarka ug usa ka kahon, magpakita sa sunod niining sigurado nga digit ug mosulti kon ngano. Pinduta pag-usab aron isulat kini. Kon adunay sayop nga digit, kana una ang ipakita."
+    },
+    {
+      "q": "Unsa ang kalainan sa sayon ug lisod?",
+      "a": "Sa sayon, kanunay igo ang duha ka suma sa usa ka kahon aron makit-an ang sunod nga digit. Sa lisod, kinahanglan usab nimong itandi ang tanang kahon sa usa ka suma."
+    },
+    {
+      "q": "Kinahanglan ba nakong sag-ulohon ang mga suma?",
+      "a": "Dili. Tapika ang kahon ug ilista sa dula ang mga digit nga mahimo pa sa duha niini ka suma, pananglitan 7+9 alang sa 16 sa duha ka kahon. Dili kini mosulti kon asa ibutang ang matag digit."
+    },
+    {
+      "q": "Unsaon pagdula batok sa higala?",
+      "a": "Sulbara ang usa ka puzzle ug pinduta ang “Ipaambit ang resulta”. Ang link moabli sa samang puzzle uban ang imong oras nga pildihon. Dili niini ipakita ang solusyon."
+    },
+    {
+      "q": "Unsa ang puzzle kada adlaw?",
+      "a": "Usa ka 8 × 10 nga puzzle nga parehas alang sa tanan ug mausab inig tungang gabii: sayon gikan Lunes hangtod Biyernes ug lisod sa hinapos sa semana."
+    },
+    {
+      "q": "Unsa ang i-save sa dula?",
+      "a": "Usa ka wala pa nahuman nga puzzle sa matag gidak-on ug lebel, imong labing paspas nga oras nga walay tabang ug sunodsunod nimong adlaw, niining browser lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Tanang dula",
+    "languageLabel": "Pinulongan",
+    "skipToContent": "Adto sa dula",
+    "machineDraftNotice": "Burador nga gihubad sa makina. Dawaton ang pagsusi ug mga komento.",
+    "enableJs": "Kinahanglan ang JavaScript aron makadula.",
+    "howToPlay": "Paagi sa pagdula",
+    "exampleLabel": "Pananglitan",
+    "relatedGames": "Susamang dula",
+    "newGame": "Bag-ong puzzle",
+    "share": "Ipaambit ang resulta",
+    "resultShared": "Andam na ipaambit ang resulta.",
+    "shareUnavailable": "Dili mahimo ang pagpaambit niini nga browser.",
+    "fullscreen": "Tibuok screen",
+    "you": "Ikaw",
+    "best": "Labing paspas",
+    "size": "Gidak-on",
+    "friend": "Higala",
+    "newBest": "Bag-ong labing paspas nga oras!",
+    "undo": "Bawia",
+    "processedLocally": "Magpabilin ang imong progreso niining device gawas kon mopaambit ka ug link.",
+    "daily": "Puzzle karon",
+    "solved": "Nasulbad!",
+    "time": "Oras",
+    "hint": "Tabang",
+    "hints": "Gigamit nga tabang",
+    "fillIn": "Buhata",
+    "dayStreak": "Sunodsunod nga adlaw",
+    "nextDaily": "Ang sunod nga puzzle moabot inig tungang gabii.",
+    "row": "Laray",
+    "column": "Kolum",
+    "level": "Lebel",
+    "easy": "Sayon",
+    "hard": "Lisod",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tapika ang kahon, dayon ang digit.",
+    "notes": "Nota",
+    "erase": "Papasa",
+    "across": "Pahigda",
+    "down": "Paubos",
+    "whyLast": "Kini ang kataposang blangko nga kahon sa suma niini.",
+    "whyCross": "Kini nga digit ra ang haom sa suma nga pahigda ug paubos.",
+    "whySum": "Ang gagmayng digit mao ang mahimo pa. Kini ra ang mohaom dinhi.",
+    "whyWrong": "Sayop kining digita.",
+    "broken": "Naay suma nga dili na mahimo."
+  }
+}

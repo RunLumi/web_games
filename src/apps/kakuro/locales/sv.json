@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Kakuro online | Gratis korssummor, nytt varje dag",
+  "summary": "Fyll i rutorna så att alla summor stämmer. Du behöver aldrig gissa.",
+  "description": "Spela Kakuro (korssummor) gratis utan gissningar: tre storlekar, lätt och svår, nytt varje dag, tips som förklarar varje steg och en länk till en vän.",
+  "keywords": "kakuro, kakuro online, korssummor, korssumma pussel, sifferkorsord, kakuro lätt, dagens kakuro",
+  "steps": [
+    "Skriv en siffra från 1 till 9 i varje ljus ruta. Talet i en mörk ruta är en summa: uppe till höger för rutorna till höger om den, nere till vänster för rutorna under den.",
+    "Ingen siffra får förekomma två gånger i samma summa. Tryck på en ruta och sedan på en siffra; samma siffra igen tar bort den. Med ”Anteckna” skriver du små siffror som du inte är säker på.",
+    "Tryck på en ruta för att se vilka siffror som fortfarande kan ge dess två summor. Pusslet är löst när alla summor stämmer."
+  ],
+  "example": "Två rutor ska tillsammans bli 4. Det kan bara vara 1 och 3, eftersom 2 och 2 skulle använda en siffra två gånger. Om den lodräta summan inte heller tillåter 3 i den första rutan är den rutan 1.",
+  "faqs": [
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se ett pussel löser spelet det steg för steg utifrån det som syns på brädet. Varje steg är säkert, så det finns bara en lösning."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar en ruta, visar rutans nästa säkra siffra och förklarar varför. Tryck på knappen igen för att skriva in den. Om en siffra är fel visar tipset det först."
+    },
+    {
+      "q": "Vad är skillnaden mellan lätt och svår?",
+      "a": "På lätt räcker alltid de två summorna för en ruta för att hitta nästa siffra. På svår måste du också jämföra alla rutorna i en summa."
+    },
+    {
+      "q": "Måste jag kunna summorna utantill?",
+      "a": "Nej. Tryck på en ruta så visar spelet de siffror som fortfarande kan ge dess två summor, till exempel 7+9 för 16 i två rutor. Det säger inte var varje siffra ska stå."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 8 × 10 som är detsamma för alla och byts vid midnatt: lätt måndag till fredag och svårt på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Ett oavslutat pussel för varje storlek och nivå, dina bästa tider utan tips och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "hard": "Svår",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tryck på en ruta och sedan på en siffra.",
+    "notes": "Anteckna",
+    "erase": "Sudda",
+    "across": "Vågrätt",
+    "down": "Lodrätt",
+    "whyLast": "Det här är den sista tomma rutan i sin summa.",
+    "whyCross": "Bara den här siffran passar både den vågräta och den lodräta summan.",
+    "whySum": "De små siffrorna passar än. Bara den här får summan att gå ihop här.",
+    "whyWrong": "Den här siffran är fel.",
+    "broken": "En summa går inte längre ihop."
+  }
+}

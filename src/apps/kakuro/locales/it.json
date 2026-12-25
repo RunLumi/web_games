@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logica e griglie",
+  "title": "Kakuro online | Somme incrociate gratis, nuovo ogni giorno",
+  "summary": "Riempi le caselle in modo che ogni somma torni. Non serve mai tirare a indovinare.",
+  "description": "Gioca a Kakuro (somme incrociate) gratis, senza indovinare: tre grandezze, facile e difficile, una sfida al giorno, aiuti spiegati e sfide tra amici.",
+  "keywords": "kakuro, kakuro online, somme incrociate, gioco kakuro gratis, cruciverba di numeri, kakuro facile, kakuro del giorno",
+  "steps": [
+    "Scrivi una cifra da 1 a 9 in ogni casella chiara. Il numero in una casella scura è una somma: in alto a destra per le caselle alla sua destra, in basso a sinistra per quelle sotto.",
+    "Nessuna cifra può comparire due volte nella stessa somma. Tocca una casella e poi una cifra; la stessa cifra di nuovo la cancella. Con “Note” scrivi in piccolo le cifre di cui non sei sicuro.",
+    "Tocca una casella per vedere quali cifre possono ancora completare le sue due somme. Lo schema è risolto quando tutte le somme tornano."
+  ],
+  "example": "Due caselle devono fare 4 in totale. Possono essere solo 1 e 3, perché 2 e 2 userebbero due volte la stessa cifra. Se anche la somma verticale non ammette un 3 nella prima casella, quella casella è 1.",
+  "faqs": [
+    {
+      "q": "Bisogna mai tirare a indovinare?",
+      "a": "No. Prima di mostrarti uno schema, il gioco lo risolve passo dopo passo partendo da ciò che si vede. Ogni passo è certo, quindi la soluzione è una sola."
+    },
+    {
+      "q": "Che cosa dicono gli aiuti?",
+      "a": "Un aiuto segna una casella, mostra la prossima cifra sicura e spiega perché. Premi di nuovo il pulsante per scriverla. Se una cifra è sbagliata, l’aiuto mostra prima quella."
+    },
+    {
+      "q": "Che differenza c’è tra facile e difficile?",
+      "a": "In facile le due somme di una casella bastano sempre per trovare la cifra successiva. In difficile devi anche confrontare tutte le caselle di una somma."
+    },
+    {
+      "q": "Devo sapere le somme a memoria?",
+      "a": "No. Tocca una casella e il gioco elenca le cifre che possono ancora completare le sue due somme, per esempio 7+9 per fare 16 in due caselle. Non dice dove va ogni cifra."
+    },
+    {
+      "q": "Come gioco contro un amico?",
+      "a": "Risolvi uno schema e premi “Condividi risultato”. Il link apre lo stesso schema con il tuo tempo da battere. Non mostra la soluzione."
+    },
+    {
+      "q": "Che cos’è la sfida del giorno?",
+      "a": "Uno schema 8 × 10 uguale per tutti che cambia a mezzanotte: facile dal lunedì al venerdì e difficile nel fine settimana."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Uno schema non finito per ogni grandezza e livello, i tempi migliori senza aiuti e i giorni di fila, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "newGame": "Nuovo schema",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Grandezza",
+    "friend": "Amico",
+    "newBest": "Nuovo tempo record!",
+    "undo": "Annulla",
+    "processedLocally": "I tuoi progressi restano su questo dispositivo, salvo se condividi un link.",
+    "daily": "Sfida del giorno",
+    "solved": "Risolto!",
+    "time": "Tempo",
+    "hint": "Aiuto",
+    "hints": "Aiuti usati",
+    "fillIn": "Applica",
+    "dayStreak": "Giorni di fila",
+    "nextDaily": "La prossima sfida del giorno arriva a mezzanotte.",
+    "row": "Riga",
+    "column": "Colonna",
+    "level": "Livello",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tocca una casella, poi una cifra.",
+    "notes": "Note",
+    "erase": "Cancella",
+    "across": "Orizzontale",
+    "down": "Verticale",
+    "whyLast": "È l’ultima casella vuota della sua somma.",
+    "whyCross": "Solo questa cifra va bene per la somma orizzontale e per quella verticale.",
+    "whySum": "In piccolo le cifre ancora possibili. Qui solo questa fa tornare la somma.",
+    "whyWrong": "Questa cifra è sbagliata.",
+    "broken": "Una somma non torna più."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Kakuro Online | Ücretsiz toplam bulmacası, her gün yeni",
+  "summary": "Kareleri bütün toplamlar tutacak şekilde doldur. Hiç tahmin yürütmen gerekmez.",
+  "description": "Ücretsiz Kakuro (çapraz toplamlar), tahminsiz: üç boyut, kolay ve zor, her gün yeni bulmaca, adımı açıklayan ipuçları ve arkadaşınla yarış bağlantısı.",
+  "keywords": "kakuro, kakuro online, kakuro bulmaca, çapraz toplam bulmacası, sayı bulmacası, kolay kakuro, günlük kakuro",
+  "steps": [
+    "Her açık kareye 1’den 9’a kadar bir rakam yaz. Koyu karedeki sayı bir toplamdır: sağ üstteki sağındaki kareler, sol alttaki ise altındaki kareler içindir.",
+    "Aynı toplamda bir rakam iki kez kullanılamaz. Önce bir kareye, sonra bir rakama dokun; aynı rakama tekrar dokunmak onu siler. “Notlar” ile emin olmadığın rakamları küçük yazarsın.",
+    "İki toplamında hâlâ hangi rakamların olabileceğini görmek için bir kareye dokun. Bütün toplamlar doğru olunca bulmaca çözülür."
+  ],
+  "example": "İki karenin toplamı 4 olmalı. Bu yalnızca 1 ve 3 olabilir, çünkü 2 ve 2 bir rakamı iki kez kullanırdı. Aşağı doğru toplam da ilk karede 3’e izin vermiyorsa o kare 1’dir.",
+  "faqs": [
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Sen bir bulmacayı görmeden önce oyun onu tahtada görünenlerden adım adım çözer. Her adım kesindir, bu yüzden tek bir çözüm vardır."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu bir kareyi işaretler, oradaki sıradaki kesin rakamı gösterir ve nedenini söyler. Yazmak için düğmeye yeniden bas. Yanlış bir rakam varsa ipucu önce onu gösterir."
+    },
+    {
+      "q": "Kolay ile zor arasındaki fark ne?",
+      "a": "Kolayda bir karenin iki toplamı sıradaki rakamı bulmaya her zaman yeter. Zorda bir toplamın bütün karelerini de karşılaştırman gerekir."
+    },
+    {
+      "q": "Toplamları ezbere bilmem gerekir mi?",
+      "a": "Hayır. Bir kareye dokun, oyun iki toplamında hâlâ olabilecek rakamları listeler; örneğin iki karede 16 için 7+9. Hangi rakamın nereye gideceğini söylemez."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir bulmacayı çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı, geçilmesi gereken sürenle açar. Çözümü göstermez."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 8 × 10 boyutunda tek bir bulmaca: pazartesiden cumaya kolay, hafta sonu zor."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Her boyut ve seviyeden yarım kalan bir bulmacayı, ipucusuz en iyi sürelerini ve art arda oynadığın günleri, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "undo": "Geri al",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "hard": "Zor",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Bir kareye, sonra bir rakama dokun.",
+    "notes": "Notlar",
+    "erase": "Sil",
+    "across": "Yatay",
+    "down": "Dikey",
+    "whyLast": "Bu, toplamındaki son boş kare.",
+    "whyCross": "Hem yatay hem dikey toplama yalnızca bu rakam uyuyor.",
+    "whySum": "Küçük rakamlar hâlâ uyanlar. Burada toplamı yalnızca bu tutturuyor.",
+    "whyWrong": "Bu rakam yanlış.",
+    "broken": "Bir toplam artık tutmuyor."
+  }
+}

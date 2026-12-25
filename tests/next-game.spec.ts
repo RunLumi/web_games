@@ -167,6 +167,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'kakuro',
+    replay: 'New puzzle',
+    finish: async (page) => {
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.cab-bar .is-main').click();
+      }
+    },
+  },
+  {
     slug: 'minesweeper',
     replay: 'New board',
     finish: async (page) => {

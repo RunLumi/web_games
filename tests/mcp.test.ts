@@ -74,6 +74,7 @@ for (const mode of ['stdio', 'http'])
         'sequence-memory',
         'nonogram',
         'hashi',
+        'kakuro',
         'minesweeper',
         'mobile-aim-trainer',
         'perfect-circle',
@@ -636,6 +637,39 @@ for (const mode of ['stdio', 'http'])
       { bridges: '3'.repeat(empty.links.length) },
     ]) {
       assert.equal((await lake(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const sums = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'kakuro', arguments: args });
+    const unsolved = JSON.parse(textContent(await sums(examples.kakuro)));
+    assert.equal(unsolved.solved, false);
+    assert.equal('solution' in unsolved, false);
+    assert.match(unsolved.digits, /^0+$/);
+    let adding = unsolved;
+    for (let step = 0; adding.next && step < 60; step++) {
+      const { digits } = adding.next;
+      adding = JSON.parse(textContent(await sums({ ...examples.kakuro, digits })));
+    }
+    assert.equal(adding.solved, true);
+    assert.ok(adding.runs.every(({ state }: { state: string }) => state === 'done'));
+    const { solution: allDigits } = JSON.parse(
+      textContent(await sums({ ...examples.kakuro, solve: true })),
+    );
+    assert.equal(allDigits, adding.digits);
+    const slip = [...unsolved.digits].with(0, String((Number(allDigits[0]) % 9) + 1)).join('');
+    const wrongSum = JSON.parse(textContent(await sums({ ...examples.kakuro, digits: slip })));
+    assert.deepEqual(
+      { reason: wrongSum.next.reason, cell: wrongSum.next.cell, digits: wrongSum.next.digits },
+      { reason: 'wrong', cell: 0, digits: unsolved.digits },
+    );
+    for (const bad of [
+      { width: 7 },
+      { level: 'medium' },
+      { seed: -1 },
+      { digits: '01' },
+      { digits: 'x'.repeat(unsolved.cells.length) },
+    ]) {
+      assert.equal((await sums(bad)).isError, true, JSON.stringify(bad));
     }
 
     const sweep = async (args: Record<string, unknown>) =>

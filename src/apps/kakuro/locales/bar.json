@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logik- und Rasterrätsel",
+  "title": "Kakuro auf Boarisch | Kreizsumma online, jedn Dog neie",
+  "summary": "Füll de Felder so aus, dass jede Summ stimmt. Ratn muasst nia.",
+  "description": "Kakuro (Kreizsumma) umasunst und ohne Ratn: drei Greßn, leicht und schwaar, jedn Dog a neis, Tipps, de jedn Schritt erklärn, und a Link fia an Spezl.",
+  "keywords": "kakuro, kakuro online, kreizsumma, kreuzsummenrätsel, zoihnkreizworträtsl, kakuro leicht, tägliches kakuro",
+  "steps": [
+    "Schreib in jeds helle Feld a Ziffer vo 1 bis 9. De Zoih in am dunklen Feld is a Summ: om rechts fia de Felder rechts danebn, untn links fia de Felder drunter.",
+    "Koa Ziffer derf in da gleichn Summ zwoamoi vorkemma. Tipp a Feld o und dann a Ziffer; de gleiche Ziffer no amoi nimmt s’ wieda wega. Mit „Notizn“ schreibst kloane Ziffern, bei de du no ned sicha bist.",
+    "Tipp a Feld o, dann sigst, mit wejchane Ziffern seine zwoa Summen no aufgeh kenna. S’Rätsl is glöst, wenn jede Summ stimmt."
+  ],
+  "example": "Zwoa Felder miassn zamm 4 ergebn. Des kenna bloß 1 und 3 sei, weil bei 2 und 2 a Ziffer doppelt waar. Lasst aa de Summ noch untn im erschtn Feld koa 3 zua, dann steht do de 1.",
+  "faqs": [
+    {
+      "q": "Muass i jemois ratn?",
+      "a": "Naa. Bevor du a Rätsl siagst, löst des Spui des Schritt fia Schritt bloß mit dem, wos ma aufm Feld sigt. Jeda Schritt is sicha, drum gibt’s bloß oa Lösung."
+    },
+    {
+      "q": "Wos song ma de Tipps?",
+      "a": "A Tipp markiert a Feld, zoagt de nächste sichane Ziffer und sogt warum. Druck nomoi auf den Knopf, dass s’ eitrogn werd. Is a Ziffer foisch, zoagt da Tipp des zerscht."
+    },
+    {
+      "q": "Wos is da Untaschied zwischn Leicht und Schwaar?",
+      "a": "Bei Leicht glanga oiwei de zwoa Summen vo oam Feld fia de nächste Ziffer. Bei Schwaar muasst aa olle Felder vo a Summ mitanand vagleicha."
+    },
+    {
+      "q": "Muass i de Summen auswendig kenna?",
+      "a": "Naa. Tipp a Feld o, und des Spui zoagt de Ziffern, mit de seine zwoa Summen no aufgeh kenna, zum Beispui 7+9 fia 16 in zwoa Felder. Wo wejche Ziffer hikimmt, sogt’s ned."
+    },
+    {
+      "q": "Wia spui i gega an Spezl?",
+      "a": "Mach a Rätsl fertig und druck auf „Ergebnis teilen“. Da Link macht des gleiche Rätsl auf, mit deina Zeit zum Schlong. De Lösung zoagt a ned."
+    },
+    {
+      "q": "Wos is des Tagesrätsl?",
+      "a": "A Rätsl mit 8 × 10, des fia olle gleich is und um Mitternacht wechslt: leicht vo Montog bis Freidog und schwaar am Wochnend."
+    },
+    {
+      "q": "Wos speichat des Spui?",
+      "a": "Je oa ofangts Rätsl pro Greß und Stufn, deine bestn Zeitn ohne Tipps und deine Dog hintaranand, bloß in dem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf; Rückmeldungen san willkommen.",
+    "enableJs": "Zum Spielen muaß JavaScript aktiv sei.",
+    "howToPlay": "So wird gspielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neis Rätsl",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis is zum Teilen bereit.",
+    "shareUnavailable": "Der Browser kann ned teilen.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Greß",
+    "friend": "Spezl",
+    "newBest": "Neie Bestzeit!",
+    "undo": "Zrucknehma",
+    "processedLocally": "Dei Spuistand bleibt auf dem Gerät, außa du teilst an Link.",
+    "daily": "Tagesrätsl",
+    "solved": "Glöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps braucht",
+    "fillIn": "Mach’s",
+    "dayStreak": "Dog hintaranand",
+    "nextDaily": "Des nächste Tagesrätsl kimmt um Mitternacht.",
+    "row": "Zeiln",
+    "column": "Spoitn",
+    "level": "Stufn",
+    "easy": "Leicht",
+    "hard": "Schwaar",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tipp a Feld o, dann a Ziffer.",
+    "notes": "Notizn",
+    "erase": "Löschn",
+    "across": "Quer",
+    "down": "Obwärts",
+    "whyLast": "Des is des letzte laare Feld vo seina Summ.",
+    "whyCross": "Bloß de Ziffer passt zua Summ quer und zua Summ noch untn.",
+    "whySum": "De kloana Ziffern passn no. Bloß mit dera geht de Summ do auf.",
+    "whyWrong": "De Ziffer is foisch.",
+    "broken": "A Summ geht nimma auf."
+  }
+}

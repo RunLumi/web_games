@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Piozila lojika sy tabilao",
+  "title": "Kakuro Online | Isa mifanapaka maimaim-poana isan'andro",
+  "summary": "Fenoy ny efajoro mba hety ny fitambarana rehetra. Tsy mila maminavina mihitsy.",
+  "description": "Kakuro maimaim-poana tsy ilana vinavina: habe telo, mora sy sarotra, ankamantatra vaovao isan'andro, torohevitra manazava, ary rohy ho an'ny namana.",
+  "keywords": "kakuro, kakuro online, ankamantatra isa, teny mifanapaka isa, lalao kakuro, kakuro mora, kakuro isan'andro",
+  "steps": [
+    "Soraty tarehimarika 1 hatramin'ny 9 ny efajoro mazava tsirairay. Fitambarana ny isa ao amin'ny efajoro maizina: eo ambony havanana ho an'ny efajoro eo ankavanany, eo ambany havia ho an'ny efajoro eo ambaniny.",
+    "Tsy azo averina indroa ao anaty fitambarana iray ny tarehimarika. Tsindrio ny efajoro dia ny tarehimarika; esorina izy raha tsindriana indray. Amin'ny “Naoty” no anoratanao tarehimarika kely mbola tsy azonao antoka.",
+    "Tsindrio ny efajoro iray hahitana ny tarehimarika mbola mety amin'ireo fitambarany roa. Voavaha ny ankamantatra rehefa marina ny fitambarana rehetra."
+  ],
+  "example": "Tsy maintsy 4 ny fitambaran'ny efajoro roa. 1 sy 3 ihany no mety, satria mamerina tarehimarika ny 2 sy 2. Raha tsy mamela 3 ao amin'ny efajoro voalohany koa ny fitambarana midina, dia 1 io efajoro io.",
+  "faqs": [
+    {
+      "q": "Mila maminavina ve aho indraindray?",
+      "a": "Tsia. Alohan'ny ahitanao ny ankamantatra, vahan'ny lalao tsikelikely aloha izy araka izay hita eo amin'ny kianja. Azo antoka ny dingana tsirairay, ka vahaolana iray ihany no misy."
+    },
+    {
+      "q": "Inona no lazain'ny torohevitra?",
+      "a": "Manamarika efajoro iray ny torohevitra, mampiseho ny tarehimarika azo antoka manaraka ary milaza ny antony. Tsindrio indray ny bokotra hanoratana azy. Raha misy tarehimarika diso, izay no aseho aloha."
+    },
+    {
+      "q": "Inona no maha samy hafa ny mora sy ny sarotra?",
+      "a": "Amin'ny mora, ampy foana ny fitambarana roan'ny efajoro iray hahitana ny tarehimarika manaraka. Amin'ny sarotra, mila ampitahainao koa ny efajoro rehetra ao anaty fitambarana iray."
+    },
+    {
+      "q": "Tsy maintsy tsianjeriko ve ny fitambarana?",
+      "a": "Tsia. Tsindrio ny efajoro iray dia tanisain'ny lalao ny tarehimarika mbola mety amin'ireo fitambarany roa, ohatra 7+9 ho an'ny 16 amin'ny efajoro roa. Tsy lazainy hoe aiza no alehan'ny tsirairay."
+    },
+    {
+      "q": "Ahoana no ilalaovana amin'ny namana?",
+      "a": "Vahao ny ankamantatra iray ary tsindrio ny “Zarao ny vokatra”. Manokatra io ankamantatra io ihany ny rohy miaraka amin'ny fotoananao tokony horesena. Tsy aseho ny vahaolana."
+    },
+    {
+      "q": "Inona ny ankamantatra isan'andro?",
+      "a": "Ankamantatra 8 × 10 iray mitovy ho an'ny rehetra ary miova amin'ny misasakalina: mora ny Alatsinainy ka hatramin'ny Zoma ary sarotra amin'ny faran'ny herinandro."
+    },
+    {
+      "q": "Inona no tehirizin'ny lalao?",
+      "a": "Ankamantatra iray tsy mbola vita isaky ny habe sy ambaratonga, ny fotoana tsara indrindra nataonao tsy nisy torohevitra ary ny andro nifanesy, ao amin'ity navigateur ity ihany."
+    }
+  ],
+  "ui": {
+    "allGames": "Lalao rehetra",
+    "languageLabel": "Fiteny",
+    "skipToContent": "Mankanesa amin’ny lalao",
+    "machineDraftNotice": "Drafitra voadika amin’ny milina; raisina ny fanitsiana.",
+    "enableJs": "Alefaso ny JavaScript raha te hilalao.",
+    "howToPlay": "Fomba filalaovana",
+    "exampleLabel": "Ohatra",
+    "relatedGames": "Lalao mifandray",
+    "newGame": "Lalao vaovao",
+    "share": "Zarao ny vokatra",
+    "resultShared": "Vonona hozaraina ny vokatra.",
+    "shareUnavailable": "Tsy afaka mizara amin’ity mpitety tranonkala ity.",
+    "fullscreen": "Efijery feno",
+    "you": "Ianao",
+    "best": "Tsara indrindra",
+    "size": "Habe",
+    "friend": "Namana",
+    "newBest": "Fotoana tsara indrindra vaovao!",
+    "undo": "Averina",
+    "processedLocally": "Mijanona amin'ity fitaovana ity ny fandrosoanao raha tsy mizara rohy ianao.",
+    "daily": "Lalao anio",
+    "solved": "Voavaha!",
+    "time": "Fotoana",
+    "hint": "Torohevitra",
+    "hints": "Torohevitra lany",
+    "fillIn": "Ataovy",
+    "dayStreak": "Andro nifanesy",
+    "nextDaily": "Ho tonga amin'ny misasakalina ny ankamantatra manaraka.",
+    "row": "Andalana",
+    "column": "Tsanganana",
+    "level": "Ambaratonga",
+    "easy": "Mora",
+    "hard": "Sarotra",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tsindrio ny efajoro, avy eo ny isa.",
+    "notes": "Naoty",
+    "erase": "Fafao",
+    "across": "Mitsivalana",
+    "down": "Midina",
+    "whyLast": "Ity no efajoro banga farany amin'ny fitambarany.",
+    "whyCross": "Io ihany no mety amin'ny fitambarana mitsivalana sy midina.",
+    "whySum": "Ny isa kely no mbola mety. Ity irery no mahatanteraka azy eto.",
+    "whyWrong": "Diso ity tarehimarika ity.",
+    "broken": "Misy fitambarana tsy mety intsony."
+  }
+}

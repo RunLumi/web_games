@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Puzzle û lîstikên lojîkê",
+  "title": "Kakuro online | Mamika berhevdanê ya belaş, her roj nû",
+  "summary": "Xaneyan wisa tije bike ku hemû berhevok rast derkevin. Tu qet neçar namînî texmîn bikî.",
+  "description": "Kakuro (berhevokên xaçkirî) belaş û bê texmîn: sê mezinahî, hêsan û dijwar, her roj mamikek nû, alîkariyên bi ravekirin û lînka pêşbirkê.",
+  "keywords": "kakuro, kakuro online, kakuro bi kurdî, mamika berhevdanê, xaçepirsa hejmaran, kakuro hêsan, kakuro rojane",
+  "steps": [
+    "Di her xaneya ronî de reqemekî ji 1 heta 9 binivîse. Hejmara di xaneya tarî de berhevok e: ya jor li rastê ji bo xaneyên li rastê ye, ya jêr li çepê ji bo xaneyên li jêrê ye.",
+    "Di heman berhevokê de reqemek du caran nabe. Li xaneyekê û paşê li reqemekî bixe; heman reqem dîsa wê radike. Bi “Nîşe” tu reqemên ku jê ne bawer î biçûk dinivîsî.",
+    "Li xaneyekê bixe da ku bibînî kîjan reqem hîn li her du berhevokên wê tên. Dema hemû berhevok rast bin, mamik çareser dibe."
+  ],
+  "example": "Divê berhevoka du xaneyan 4 be. Tenê 1 û 3 dibe, ji ber ku 2 û 2 dê reqemek du caran bi kar bîne. Heke berhevoka ber bi jêr jî di xaneya yekem de rê nede 3, ew xane 1 e.",
+  "faqs": [
+    {
+      "q": "Gelo carinan divê texmîn bikim?",
+      "a": "Na. Berî ku tu mamikê bibînî, lîstik wê gav bi gav ji tiştên ku li ser textê xuya ne çareser dike. Her gav teqez e, loma tenê çareseriyek heye."
+    },
+    {
+      "q": "Alîkarî çi ji min re dibêjin?",
+      "a": "Alîkarî xaneyekê nîşan dike, reqema wê ya teqez a din nîşan dide û sedemê dibêje. Ji bo nivîsandinê dîsa li bişkokê bixe. Heke reqemek şaş be, alîkarî pêşî wê nîşan dide."
+    },
+    {
+      "q": "Cudahiya hêsan û dijwar çi ye?",
+      "a": "Di asta hêsan de, her du berhevokên xaneyekê her tim têra dîtina reqema din dikin. Di ya dijwar de, divê tu hemû xaneyên berhevokekê jî bidî ber hev."
+    },
+    {
+      "q": "Gelo divê ez berhevokan ji ber bizanim?",
+      "a": "Na. Li xaneyekê bixe û lîstik reqemên ku hîn li her du berhevokên wê tên rêz dike, mînak ji bo 16 di du xaneyan de 7+9. Nabêje her reqem diçe ku."
+    },
+    {
+      "q": "Ez çawa li dijî hevalekî bilîzim?",
+      "a": "Mamikekê çareser bike û li “Encamê parve bike” bixe. Lînk heman mamikê bi dema te ya ku divê bê derbaskirin vedike. Çareseriyê nîşan nade."
+    },
+    {
+      "q": "Mamika rojane çi ye?",
+      "a": "Mamikeke 8 × 10 ku ji bo her kesî heman e û nîvê şevê diguhere: ji duşemê heta înê hêsan, dawiya hefteyê jî dijwar."
+    },
+    {
+      "q": "Lîstik çi tomar dike?",
+      "a": "Ji her mezinahî û astê mamikek neqediyayî, demên te yên herî baş ên bê alîkarî û rojên li pey hev, tenê di vê gerokê de."
+    }
+  ],
+  "ui": {
+    "allGames": "Hemû lîstik",
+    "languageLabel": "Ziman",
+    "skipToContent": "Here lîstikê",
+    "machineDraftNotice": "Nivîsa wergera makîneyê ye. Ji bo sererastkirinê şîrove bikin.",
+    "enableJs": "Ji bo lîstinê JavaScript pêwîst e.",
+    "howToPlay": "Çawa bilîzin",
+    "exampleLabel": "Mînak",
+    "relatedGames": "Lîstikên nêzîk",
+    "newGame": "Mamika nû",
+    "share": "Encamê parve bike",
+    "resultShared": "Encam ji bo parvekirinê amade ye.",
+    "shareUnavailable": "Parvekirin di vê gerokê de tune ye.",
+    "fullscreen": "Dîmender tevahî",
+    "you": "Tu",
+    "best": "Rekor",
+    "size": "Mezinahî",
+    "friend": "Heval",
+    "newBest": "Rekoreke nû!",
+    "undo": "Vegerîne",
+    "processedLocally": "Pêşketina te li ser vê amûrê dimîne, heta ku tu lînkekê parve nekî.",
+    "daily": "Mamika rojê",
+    "solved": "Çareser bû!",
+    "time": "Dem",
+    "hint": "Alîkarî",
+    "hints": "Alîkariyên bikarhatî",
+    "fillIn": "Bike",
+    "dayStreak": "Rojên li pey hev",
+    "nextDaily": "Mamika rojane ya din nîvê şevê tê.",
+    "row": "Rêz",
+    "column": "Stûn",
+    "level": "Ast",
+    "easy": "Hêsan",
+    "hard": "Dijwar",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Li xaneyekê, paşê li reqemekî bixe.",
+    "notes": "Nîşe",
+    "erase": "Jê bibe",
+    "across": "Asoyî",
+    "down": "Stûnî",
+    "whyLast": "Ev xaneya vala ya dawî ya berhevoka xwe ye.",
+    "whyCross": "Tenê ev reqem hem li berhevoka asoyî hem li ya stûnî tê.",
+    "whySum": "Reqemên biçûk ên ku hîn tên in. Li vir tenê ev berhevokê rast dike.",
+    "whyWrong": "Ev reqem şaş e.",
+    "broken": "Berhevokek êdî rast dernakeve."
+  }
+}

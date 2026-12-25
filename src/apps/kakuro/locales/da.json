@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Kakuro online | Gratis krydssum, ny opgave hver dag",
+  "summary": "Udfyld felterne, så alle summer passer. Du behøver aldrig gætte.",
+  "description": "Spil Kakuro (krydssum) gratis uden gætteri: tre størrelser, let og svær, ny opgave hver dag, hints der forklarer hvert træk, og et link til en ven.",
+  "keywords": "kakuro, kakuro online, krydssum, krydssum opgaver, talkrydsord, kakuro let, dagens kakuro",
+  "steps": [
+    "Skriv et ciffer fra 1 til 9 i hvert lyst felt. Tallet i et mørkt felt er en sum: øverst til højre for felterne til højre for det, nederst til venstre for felterne under det.",
+    "Intet ciffer må stå to gange i samme sum. Tryk på et felt og så på et ciffer; samme ciffer igen fjerner det. Med ”Noter” skriver du små cifre, som du ikke er sikker på.",
+    "Tryk på et felt for at se, hvilke cifre der stadig kan give dets to summer. Opgaven er løst, når alle summer passer."
+  ],
+  "example": "To felter skal tilsammen give 4. Det kan kun være 1 og 3, for med 2 og 2 ville et ciffer stå to gange. Hvis den lodrette sum heller ikke tillader 3 i det første felt, er feltet 1.",
+  "faqs": [
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Før du ser en opgave, løser spillet den trin for trin ud fra det, der kan ses på brættet. Hvert trin er sikkert, så der er kun én løsning."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer et felt, viser feltets næste sikre ciffer og forklarer hvorfor. Tryk på knappen igen for at skrive det. Hvis et ciffer er forkert, viser hintet det først."
+    },
+    {
+      "q": "Hvad er forskellen på let og svær?",
+      "a": "På let er de to summer for ét felt altid nok til at finde det næste ciffer. På svær skal du også sammenligne alle felterne i en sum."
+    },
+    {
+      "q": "Skal jeg kunne summerne udenad?",
+      "a": "Nej. Tryk på et felt, og spillet viser de cifre, der stadig kan give dets to summer, for eksempel 7+9 for 16 i to felter. Det siger ikke, hvor hvert ciffer skal stå."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave med din tid, der skal slås. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "En opgave på 8 × 10, der er ens for alle og skifter ved midnat: let fra mandag til fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Én ufærdig opgave for hver størrelse og niveau, dine bedste tider uden hints og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "undo": "Fortryd",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "level": "Niveau",
+    "easy": "Let",
+    "hard": "Svær",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tryk på et felt og så på et ciffer.",
+    "notes": "Noter",
+    "erase": "Slet",
+    "across": "Vandret",
+    "down": "Lodret",
+    "whyLast": "Det er det sidste tomme felt i summen.",
+    "whyCross": "Kun dette ciffer passer til både den vandrette og den lodrette sum.",
+    "whySum": "De små cifre passer stadig. Kun dette får summen til at gå op her.",
+    "whyWrong": "Dette ciffer er forkert.",
+    "broken": "En sum går ikke længere op."
+  }
+}

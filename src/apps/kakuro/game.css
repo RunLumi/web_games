@@ -1,0 +1,428 @@
+/* A taxi rank: a yellow ground, charcoal clues, white cells, and plum for everything a hint says. */
+.cab-game {
+  --cab: #ffd84d;
+  --glow: #fff0b3;
+  --ink: #23232b;
+  --paper: #ffffff;
+  --edge: #a88400;
+  --plum: #8a1250;
+  --most: 3rem;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: var(--cab);
+  color: var(--ink);
+}
+.workbench .cab-game p,
+.workbench .cab-game strong {
+  margin: 0;
+  color: inherit;
+}
+.cab-top,
+.cab-result,
+.cab-actions,
+.cab-choices {
+  width: min(100%, 34rem);
+}
+.cab-game button {
+  color: inherit;
+}
+.cab-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.cab-game .cab-daily {
+  min-width: 0;
+  min-height: 44px;
+  margin-inline-end: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--plum);
+  border-radius: 1.5rem;
+  color: var(--plum);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: start;
+}
+.cab-game svg {
+  flex: none;
+}
+.cab-daily span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.cab-game .cab-daily[aria-pressed='true'] {
+  background: var(--plum);
+  color: #fff;
+}
+.cab-time {
+  font: 650 1.1875rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.cab-full {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--edge);
+  border-radius: 1.5rem;
+}
+.cab-rival {
+  text-align: center;
+}
+.cab-stage {
+  width: 100%;
+  container-type: inline-size;
+}
+.cab-board {
+  --cell: min(var(--most), 100cqi / var(--across));
+  width: calc(var(--cell) * var(--across));
+  display: grid;
+  grid-template-columns: repeat(var(--across), var(--cell));
+  grid-auto-rows: var(--cell);
+  margin-inline: auto;
+  border-radius: 0.375rem;
+  overflow: hidden;
+  background: var(--ink);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.cab-clue {
+  position: relative;
+  box-shadow: inset 0 0 0 0.5px #55555f;
+  background: linear-gradient(to top right, transparent 48.5%, #8d8d99 48.5% 51.5%, transparent 51.5%)
+    var(--ink);
+}
+.cab-clue.is-blank {
+  background: var(--ink);
+  box-shadow: none;
+}
+.cab-sum {
+  position: absolute;
+  padding: 0.05em 0.12em;
+  border-radius: 0.3em;
+  color: #fff;
+  font: 650 calc(var(--cell) * 0.33) / 1 var(--mono);
+  letter-spacing: -0.04em;
+}
+.cab-sum.is-across {
+  top: 7%;
+  right: 5%;
+}
+.cab-sum.is-down {
+  bottom: 7%;
+  left: 5%;
+}
+.cab-sum.is-done {
+  color: #a9a9b5;
+}
+/* A sum that cannot work any more: a light plate with a line through it, not only another colour. */
+.cab-sum.is-wrong {
+  background: #ffc2b0;
+  color: #7a1200;
+  text-decoration: line-through;
+}
+.cab-game .cab-cell {
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0.5px solid #7d7d88;
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  touch-action: manipulation;
+  scroll-margin: 2rem 1rem 16rem;
+}
+.cab-game .cab-cell.is-line {
+  background: var(--glow);
+}
+.cab-digit {
+  font: 650 calc(var(--cell) * 0.58) / 1 var(--mono);
+}
+.cab-notes {
+  width: 82%;
+  height: 82%;
+  display: grid;
+  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  place-items: center;
+}
+.cab-notes i {
+  font: 600 calc(var(--cell) * 0.27) / 1 var(--mono);
+  color: #4c4c58;
+}
+.cab-digit.is-hint,
+.cab-notes.is-hint i {
+  color: var(--plum);
+}
+.cab-digit.is-hint {
+  text-decoration: underline dotted 2px;
+  text-underline-offset: 0.12em;
+}
+.cab-game .cab-cell.is-chosen {
+  background: var(--cab);
+  box-shadow: inset 0 0 0 max(2px, calc(var(--cell) * 0.07)) var(--ink);
+}
+.cab-game .cab-cell.is-because {
+  background: #fbe3ef;
+  box-shadow: inset 0 0 0 max(2px, calc(var(--cell) * 0.07)) var(--plum);
+}
+.cab-game .cab-cell.is-wrong {
+  background: #ffc2b0;
+  box-shadow: inset 0 0 0 max(2px, calc(var(--cell) * 0.07)) #a01800;
+}
+.cab-cell.is-wrong .cab-digit {
+  text-decoration: line-through;
+}
+.cab-game .cab-cell:focus-visible {
+  outline: 3px solid var(--plum);
+  outline-offset: -3px;
+}
+@media (hover: hover) {
+  .cab-board:not(.is-done) .cab-cell:not(.is-chosen, .is-because, .is-wrong):hover {
+    background: #ffe99a;
+  }
+}
+.cab-game .cab-board.is-done .cab-cell {
+  background: var(--glow);
+  cursor: default;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cab-board.is-done .cab-digit {
+    animation: cab-shine 700ms ease-out;
+  }
+}
+@keyframes cab-shine {
+  from {
+    opacity: 0.25;
+  }
+}
+.cab-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  text-align: center;
+  scroll-margin-block: 1rem 2rem;
+}
+.cab-result:focus {
+  outline: none;
+}
+.cab-solved {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.workbench .cab-game .cab-record {
+  padding: 0.25rem 0.875rem;
+  background: var(--paper);
+  font-weight: 700;
+}
+.cab-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  padding-block: 0.5rem;
+  background: var(--cab);
+}
+.cab-news,
+.cab-room i {
+  font-weight: 550;
+  line-height: 1.35;
+}
+.cab-bar > .cab-room {
+  width: min(100%, 34rem);
+  min-height: 2.75rem;
+}
+/* The text lies on invisible copies of every text that can stand there, in the font of the device. */
+.cab-room {
+  display: grid;
+  align-items: center;
+  text-align: center;
+}
+.cab-room > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.cab-room i {
+  font-style: normal;
+  visibility: hidden;
+}
+.cab-room i::before {
+  content: attr(data-text);
+}
+.cab-button .cab-room i {
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.cab-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.375rem;
+}
+.cab-game .cab-actions .cab-button {
+  min-height: 50px;
+  padding-block: 0.125rem;
+  flex-direction: column;
+  gap: 0;
+  padding-inline: 0.25rem;
+  border-radius: 0.75rem;
+  font-size: 0.9375rem;
+}
+.cab-game .cab-pencil[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+/* Five and five, so that every key is wider than a thumb. */
+.cab-keys {
+  width: min(100%, 34rem);
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.25rem;
+}
+.cab-game .cab-keys button {
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 0.5rem;
+  background: var(--paper);
+  font: 650 1.375rem/1 var(--mono);
+}
+.cab-game .cab-keys button:hover {
+  background: var(--glow);
+}
+.cab-keys button:active {
+  transform: translateY(1px);
+}
+.cab-keys button:focus-visible {
+  outline: 3px solid var(--plum);
+  outline-offset: 1px;
+}
+/* One line for each sum. Dots at the end say that there are more ways; the line can be moved. */
+.cab-ways {
+  text-align: start;
+}
+.workbench .cab-game .cab-ways p {
+  overflow-x: auto;
+  scrollbar-width: none;
+  font: 500 0.9375rem/1.4 var(--mono);
+  text-overflow: ellipsis;
+  white-space: pre;
+}
+.cab-ways b {
+  font-weight: 750;
+}
+.cab-choices {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+.cab-button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.cab-game .cab-choices button[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+.cab-game .cab-button {
+  min-height: 48px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.cab-game .cab-button.is-main {
+  padding-inline: 0.625rem;
+  border-color: var(--plum);
+  background: var(--plum);
+  color: #fff;
+}
+.cab-game .cab-button[aria-disabled='true'] {
+  border-color: var(--edge);
+  color: #6b5500;
+  cursor: default;
+}
+.cab-game :is(.cab-button, .cab-full):not([aria-disabled='true']):hover {
+  border-color: var(--plum);
+}
+.cab-button:active {
+  transform: translateY(1px);
+}
+.cab-game :is(.cab-button, .cab-daily, .cab-full):focus-visible {
+  outline: 3px solid var(--plum);
+  outline-offset: 2px;
+}
+.cab-notice {
+  text-align: center;
+}
+/* It stays in the page while empty, so that screen readers announce what comes into it. */
+.cab-notice:empty {
+  position: absolute;
+}
+.cab-choices button {
+  min-height: 44px;
+  padding: 0.375rem 0.125rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.cab-choices button + button {
+  border-inline-start: 2px solid var(--ink);
+}
+.cab-choices button:not([aria-pressed='true']):hover {
+  background: var(--glow);
+}
+.cab-choices button:focus-visible {
+  outline: 3px solid var(--plum);
+  outline-offset: -4px;
+}
+.cab-game:fullscreen,
+.cab-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+}
+/* In full screen the whole board is on the screen when its cells stay large enough. */
+.cab-game:is(:fullscreen, .game-fullscreen-fallback) .cab-board {
+  --most: max(1.875rem, min(5rem, (100dvh - 21rem) / var(--down)));
+}
+/* On a phone the game fills its frame, so the squares are as large as they can be. */
+@media (max-width: 480px) {
+  .cab-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .cab-game {
+    gap: 0.5rem;
+    padding: 0.5rem 0.25rem 0.75rem;
+  }
+  .cab-top,
+  .cab-bar {
+    padding-inline: 0.25rem;
+  }
+}

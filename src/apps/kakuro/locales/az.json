@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "Kakuro onlayn | Pulsuz cəm tapmacası, hər gün yeni",
+  "summary": "Xanaları elə doldur ki, bütün cəmlər düz gəlsin. Heç vaxt təxmin etməli olmursan.",
+  "description": "Kakuro (çarpaz cəmlər) pulsuz və təxminsiz: üç ölçü, asan və çətin, hər gün yeni tapmaca, addımı izah edən ipucular və dostla yarış keçidi.",
+  "keywords": "kakuro, kakuro onlayn, kakuro tapmacası, çarpaz cəmlər, rəqəm krossvordu, asan kakuro, gündəlik kakuro",
+  "steps": [
+    "Hər açıq xanaya 1-dən 9-a qədər bir rəqəm yaz. Tünd xanadakı ədəd cəmdir: yuxarı sağdakı ondan sağdakı xanalar, aşağı soldakı isə altındakı xanalar üçündür.",
+    "Eyni cəmdə bir rəqəm iki dəfə ola bilməz. Xanaya, sonra rəqəmə toxun; eyni rəqəmə yenə toxunsan, silinir. “Qeydlər” ilə əmin olmadığın rəqəmləri kiçik yazırsan.",
+    "İki cəminə hələ hansı rəqəmlərin uyğun gəldiyini görmək üçün xanaya toxun. Bütün cəmlər düz olanda tapmaca həll olunur."
+  ],
+  "example": "İki xananın cəmi 4 olmalıdır. Bu yalnız 1 və 3 ola bilər, çünki 2 və 2 bir rəqəmi iki dəfə işlədərdi. Aşağıya gedən cəm də birinci xanada 3-ə imkan vermirsə, o xana 1-dir.",
+  "faqs": [
+    {
+      "q": "Nə vaxtsa təxmin etməli olacağam?",
+      "a": "Xeyr. Sən tapmacanı görməzdən əvvəl oyun onu lövhədə görünənlərə əsasən addım-addım həll edir. Hər addım dəqiqdir, ona görə yalnız bir həll var."
+    },
+    {
+      "q": "İpucular mənə nə deyir?",
+      "a": "İpucu bir xananı işarələyir, onun növbəti dəqiq rəqəmini göstərir və səbəbini deyir. Onu yazmaq üçün düyməni yenidən bas. Səhv rəqəm varsa, ipucu əvvəlcə onu göstərir."
+    },
+    {
+      "q": "Asan və çətin arasında nə fərq var?",
+      "a": "Asan səviyyədə bir xananın iki cəmi növbəti rəqəmi tapmağa həmişə kifayət edir. Çətində bir cəmin bütün xanalarını da müqayisə etməlisən."
+    },
+    {
+      "q": "Cəmləri əzbər bilməliyəm?",
+      "a": "Xeyr. Xanaya toxun, oyun onun iki cəminə hələ uyğun gələn rəqəmləri sadalayır, məsələn, iki xanada 16 üçün 7+9. Hansı rəqəmin hara getdiyini demir."
+    },
+    {
+      "q": "Dostuma qarşı necə oynayım?",
+      "a": "Tapmacanı həll et və “Nəticəni paylaş” düyməsini bas. Keçid eyni tapmacanı keçilməli vaxtınla açır. Həlli göstərmir."
+    },
+    {
+      "q": "Günün tapmacası nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən 8 × 10 ölçülü bir tapmaca: bazar ertəsindən cüməyə asan, həftə sonu çətin."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Hər ölçü və səviyyədən bir yarımçıq tapmacanı, ipucusuz ən yaxşı vaxtlarını və ardıcıl günlərini, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni tapmaca",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "best": "Rekord",
+    "size": "Ölçü",
+    "friend": "Dost",
+    "newBest": "Yeni rekord!",
+    "undo": "Geri al",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Yerinə yetir",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "row": "Sətir",
+    "column": "Sütun",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "hard": "Çətin",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Xanaya, sonra rəqəmə toxun.",
+    "notes": "Qeydlər",
+    "erase": "Sil",
+    "across": "Üfüqi",
+    "down": "Şaquli",
+    "whyLast": "Bu, öz cəmindəki sonuncu boş xanadır.",
+    "whyCross": "Həm üfüqi, həm şaquli cəmə yalnız bu rəqəm uyğundur.",
+    "whySum": "Kiçik rəqəmlər hələ uyğun olanlardır. Burada cəmi yalnız bu düz edir.",
+    "whyWrong": "Bu rəqəm səhvdir.",
+    "broken": "Bir cəm artıq düz gəlmir."
+  }
+}

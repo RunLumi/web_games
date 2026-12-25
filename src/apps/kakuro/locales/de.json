@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Kakuro online | Gratis Kreuzsummenrätsel, jeden Tag neu",
+  "summary": "Füll die Felder so, dass jede Summe stimmt. Raten musst du nie.",
+  "description": "Kakuro (Kreuzsummen) gratis und ohne Raten: drei Größen, leicht und schwer, jeden Tag neu, Tipps, die jeden Schritt erklären, und ein Link für Freunde.",
+  "keywords": "kakuro, kakuro online, kreuzsummen, kreuzsummenrätsel, zahlenkreuzworträtsel, kakuro leicht, tägliches kakuro",
+  "steps": [
+    "Schreib in jedes helle Feld eine Ziffer von 1 bis 9. Die Zahl in einem dunklen Feld ist eine Summe: oben rechts für die Felder rechts davon, unten links für die Felder darunter.",
+    "Keine Ziffer darf in derselben Summe zweimal vorkommen. Tipp ein Feld an und dann eine Ziffer; dieselbe Ziffer noch einmal nimmt sie wieder weg. Mit „Notizen“ schreibst du kleine Ziffern, bei denen du noch nicht sicher bist.",
+    "Tipp ein Feld an, um zu sehen, welche Ziffern seine zwei Summen noch ergeben können. Das Rätsel ist gelöst, wenn jede Summe stimmt."
+  ],
+  "example": "Zwei Felder müssen zusammen 4 ergeben. Das können nur 1 und 3 sein, denn bei 2 und 2 käme eine Ziffer doppelt vor. Lässt auch die senkrechte Summe im ersten Feld keine 3 zu, steht dort die 1.",
+  "faqs": [
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es Schritt für Schritt nur mit dem, was auf dem Spielfeld zu sehen ist. Jeder Schritt ist sicher, also gibt es nur eine Lösung."
+    },
+    {
+      "q": "Was sagen mir die Tipps?",
+      "a": "Ein Tipp markiert ein Feld, zeigt dessen nächste sichere Ziffer und erklärt warum. Drück die Taste noch einmal, um sie einzutragen. Ist eine Ziffer falsch, zeigt der Tipp das zuerst."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Leicht und Schwer?",
+      "a": "Bei Leicht reichen immer die zwei Summen eines Feldes, um die nächste Ziffer zu finden. Bei Schwer musst du auch alle Felder einer Summe miteinander vergleichen."
+    },
+    {
+      "q": "Muss ich die Summen auswendig können?",
+      "a": "Nein. Tipp ein Feld an, und das Spiel zeigt die Ziffern, die seine zwei Summen noch ergeben können, etwa 7+9 für 16 in zwei Feldern. Wo welche Ziffer hingehört, verrät es nicht."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel in 8 × 10, das für alle gleich ist und um Mitternacht wechselt: leicht von Montag bis Freitag und schwer am Wochenende."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Je ein angefangenes Rätsel pro Größe und Stufe, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "hard": "Schwer",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tipp ein Feld an, dann eine Ziffer.",
+    "notes": "Notizen",
+    "erase": "Löschen",
+    "across": "Waagerecht",
+    "down": "Senkrecht",
+    "whyLast": "Das ist das letzte leere Feld seiner Summe.",
+    "whyCross": "Nur diese Ziffer passt zur waagerechten und zur senkrechten Summe.",
+    "whySum": "Die kleinen Ziffern passen noch. Nur mit dieser geht die Summe hier auf.",
+    "whyWrong": "Diese Ziffer ist falsch.",
+    "broken": "Eine Summe geht nicht mehr auf."
+  }
+}

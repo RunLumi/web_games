@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Amaphazili anengqondo namagridi",
+  "title": "Kakuro Online | Izamba Mahhala, Entsha Nsuku Zonke",
+  "summary": "Gcwalisa amaseli ukuze zonke izamba zilunge. Awudingi ukuqagela.",
+  "description": "Dlala i-Kakuro (izamba eziphambanayo) mahhala ngaphandle kokuqagela: osayizi abathathu, kulula nokunzima, iphazili entsha nsuku zonke, izikhombisi.",
+  "keywords": "kakuro, kakuro online, izamba eziphambanayo, iphazili ye-kakuro, iphazili yezinombolo, kakuro elula, kakuro yansuku zonke",
+  "steps": [
+    "Bhala idijithi kusuka ku-1 kuya ku-9 kuwo wonke amaseli akhanyayo. Inombolo eseli elimnyama iyisamba: ephezulu kwesokudla ingeyamaseli angakwesokudla salo, ephansi kwesobunxele ingeyamaseli angaphansi kwalo.",
+    "Alikho idijithi elingavela kabili esambeni esisodwa. Thinta iseli bese uthinta idijithi; thinta lona lelo dijithi futhi ukuze ulisuse. Nge-“Amanothi” ubhala amadijithi amancane ongenasiqiniseko ngawo.",
+    "Thinta iseli ukuze ubone ukuthi imaphi amadijithi asengakha izamba zalo zombili. Iphazili ixazululiwe uma zonke izamba zilungile."
+  ],
+  "example": "Amaseli amabili kufanele ahlanganise abe ngu-4. Kungaba ngu-1 no-3 kuphela, ngoba u-2 no-2 bangasebenzisa idijithi kabili. Uma isamba esiya phansi futhi singavumi u-3 eselini lokuqala, lelo seli ngu-1.",
+  "faqs": [
+    {
+      "q": "Ingabe kuke kudingeke ngiqagele?",
+      "a": "Cha. Ngaphambi kokuba uyibone iphazili, umdlalo uyayixazulula isinyathelo ngesinyathelo ngalokho okubonakala ebhodini. Isinyathelo ngasinye siqinisekile, ngakho kunesixazululo esisodwa kuphela."
+    },
+    {
+      "q": "Izikhombisi zingitshelani?",
+      "a": "Isikhombisi simaka iseli, sibonise idijithi elilandelayo eliqinisekile futhi sisho isizathu. Cindezela inkinobho futhi ukuze libhalwe. Uma idijithi lingalungile, isikhombisi sibonisa lona kuqala."
+    },
+    {
+      "q": "Uyini umehluko phakathi kokulula nokunzima?",
+      "a": "Ezingeni elilula, izamba ezimbili zeseli elilodwa zihlala zanele ukuthola idijithi elilandelayo. Ezingeni elinzima, kufanele uqhathanise nawo wonke amaseli esamba."
+    },
+    {
+      "q": "Ingabe kufanele ngizazi ngekhanda izamba?",
+      "a": "Cha. Thinta iseli, umdlalo uzobala amadijithi asengakha izamba zalo zombili, isibonelo 7+9 ukuze kube ngu-16 emaselini amabili. Awusho ukuthi idijithi ngalinye liya kuphi."
+    },
+    {
+      "q": "Ngidlala kanjani nomngane?",
+      "a": "Xazulula iphazili bese ucindezela u-“Yabelana ngomphumela”. Ilinki ivula yona leyo phazili nesikhathi sakho okumele asishaye. Ayisibonisi isixazululo."
+    },
+    {
+      "q": "Iyini iphazili yosuku?",
+      "a": "Iphazili eyodwa ka-8 × 10 efanayo kubo bonke, eshintsha phakathi kwamabili: kulula kusukela ngoMsombuluko kuya kuLwesihlanu, kunzima ngempelasonto."
+    },
+    {
+      "q": "Umdlalo ulondolozani?",
+      "a": "Iphazili eyodwa engaqediwe kusayizi nezinga ngalinye, izikhathi zakho ezihamba phambili ngaphandle kwezikhombisi nezinsuku zakho ezilandelanayo, kulesi siphequluli kuphela."
+    }
+  ],
+  "ui": {
+    "allGames": "Yonke imidlalo",
+    "languageLabel": "Ulimi",
+    "skipToContent": "Yiya emdlalweni",
+    "machineDraftNotice": "Uhlaka oluhunyushwe ngomshini. Siyakwamukela ukubuyekezwa nemibono.",
+    "enableJs": "Kudingeka i-JavaScript ukuze udlale.",
+    "howToPlay": "Idlalwa kanjani",
+    "exampleLabel": "Isibonelo",
+    "relatedGames": "Imidlalo ehlobene",
+    "newGame": "Iphazili entsha",
+    "share": "Yabelana ngomphumela",
+    "resultShared": "Umphumela usulungele ukwabiwa.",
+    "shareUnavailable": "Ukwabelana akutholakali kulesi siphequluli.",
+    "fullscreen": "Isikrini esigcwele",
+    "you": "Wena",
+    "best": "Okuhle kakhulu",
+    "size": "Usayizi",
+    "friend": "Umngane",
+    "newBest": "Isikhathi esisha esihle kakhulu!",
+    "undo": "Hlehlisa",
+    "processedLocally": "Inqubekelaphambili yakho ihlala kule divayisi ngaphandle uma wabelana ngelinki.",
+    "daily": "Iphazili yosuku",
+    "solved": "Uxazululile!",
+    "time": "Isikhathi",
+    "hint": "Isikhombisi",
+    "hints": "Izikhombisi zakho",
+    "fillIn": "Kwenze",
+    "dayStreak": "Izinsuku ezilandelanayo",
+    "nextDaily": "Iphazili yosuku elandelayo ifika phakathi kwamabili.",
+    "row": "Umugqa",
+    "column": "Ikholomu",
+    "level": "Izinga",
+    "easy": "Kulula",
+    "hard": "Kunzima",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Thinta iseli, bese uthinta idijithi.",
+    "notes": "Amanothi",
+    "erase": "Sula",
+    "across": "Vundlile",
+    "down": "Phansi",
+    "whyLast": "Leli yiseli lokugcina elingenalutho esambeni salo.",
+    "whyCross": "Leli dijithi kuphela elingena esambeni esivundlile nesiya phansi.",
+    "whySum": "Amadijithi amancane yilawo asangena. Leli kuphela elilungisa isamba lapha.",
+    "whyWrong": "Leli dijithi alilungile.",
+    "broken": "Isamba esithile asisasebenzi."
+  }
+}

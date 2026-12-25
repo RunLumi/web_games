@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Lógica e grelhas",
+  "title": "Kakuro online | Somas cruzadas grátis, um novo por dia",
+  "summary": "Preencha as casas para que todas as somas batam certo. Nunca é preciso adivinhar.",
+  "description": "Jogue Kakuro (somas cruzadas) grátis, sem adivinhar: três tamanhos, fácil e difícil, um puzzle novo por dia, pistas explicadas e uma ligação para competir.",
+  "keywords": "kakuro, kakuro online, somas cruzadas, puzzle kakuro, palavras cruzadas de números, kakuro fácil, kakuro diário",
+  "steps": [
+    "Escreva um algarismo de 1 a 9 em cada casa clara. O número numa casa escura é uma soma: em cima à direita, para as casas à direita; em baixo à esquerda, para as casas por baixo.",
+    "Nenhum algarismo pode aparecer duas vezes na mesma soma. Toque numa casa e depois num algarismo; o mesmo algarismo outra vez apaga-o. Com “Notas” escreve em pequeno os algarismos de que tem dúvidas.",
+    "Toque numa casa para ver que algarismos ainda servem nas suas duas somas. O tabuleiro está resolvido quando todas as somas estão certas."
+  ],
+  "example": "Duas casas têm de somar 4. Só pode ser 1 e 3, porque 2 e 2 repetiriam um algarismo. Se a soma vertical também não permitir um 3 na primeira casa, essa casa é 1.",
+  "faqs": [
+    {
+      "q": "Alguma vez é preciso adivinhar?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo resolve-o passo a passo a partir do que se vê nele. Cada passo é certo, por isso existe uma única solução."
+    },
+    {
+      "q": "O que dizem as pistas?",
+      "a": "Uma pista assinala uma casa, mostra o próximo algarismo certo e explica porquê. Prima o botão outra vez para o escrever. Se houver um algarismo errado, a pista mostra-o primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, as duas somas de uma casa são sempre suficientes para encontrar o próximo algarismo. No difícil, também é preciso comparar todas as casas de uma soma."
+    },
+    {
+      "q": "Tenho de saber as somas de cor?",
+      "a": "Não. Toque numa casa e o jogo indica os algarismos que ainda servem nas duas somas, por exemplo 7+9 para 16 em duas casas. Não diz onde fica cada algarismo."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro com o seu tempo para bater. Não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 8 × 10 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil ao fim de semana."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Um tabuleiro por acabar de cada tamanho e nível, os melhores tempos sem pistas e os dias seguidos, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Anular",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Toque numa casa e depois num algarismo.",
+    "notes": "Notas",
+    "erase": "Apagar",
+    "across": "Horizontal",
+    "down": "Vertical",
+    "whyLast": "Esta é a última casa vazia da sua soma.",
+    "whyCross": "Só este algarismo serve na soma horizontal e na vertical.",
+    "whySum": "Os algarismos pequenos ainda cabem. Só este faz a soma bater certo aqui.",
+    "whyWrong": "Este algarismo está errado.",
+    "broken": "Há uma soma que já não bate certo."
+  }
+}

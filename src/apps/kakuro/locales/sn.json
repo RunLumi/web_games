@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Mitambo yepfungwa nemagrid",
+  "title": "Kakuro Online | Yemahara, Pazuru Itsva Zuva Nezuva",
+  "summary": "Zadza masero kuti mibatanidzwa yose ishande. Haumbofaniri kufembera.",
+  "description": "Tamba Kakuro (mibatanidzwa inochinjikana) mahara usingafemberi: saizi nhatu, nyore neyakaoma, pazuru itsva zuva nezuva, mazano nerinki reshamwari.",
+  "keywords": "kakuro, kakuro online, pazuru yekakuro, pazuru yenhamba, mibatanidzwa inochinjikana, kakuro nyore, kakuro yezuva nezuva",
+  "steps": [
+    "Nyora nhamba kubva pa1 kusvika pa9 musero rimwe nerimwe rakajeka. Nhamba iri musero rakasviba ndiwo mubatanidzwa: yepamusoro kurudyi ndeyemasero ari kurudyi kwaro, yepasi kuruboshwe ndeyemasero ari pasi paro.",
+    "Hapana nhamba inofanira kubuda kaviri mumubatanidzwa mumwe. Bata sero wobata nhamba; bata nhamba imwe chete zvakare kuti uibvise. Ne“Manotsi” unonyora nhamba diki dzausina chokwadi nadzo.",
+    "Bata sero kuti uone nhamba dzichiri kugona kuita mibatanidzwa yaro miviri. Pazuru yagadziriswa kana mibatanidzwa yose yakarurama."
+  ],
+  "example": "Masero maviri anofanira kubatanidzwa oita 4. Zvinogona chete kuva 1 na3, nekuti 2 na2 dzaizoshandisa nhamba kaviri. Kana mubatanidzwa unodzika usingabvumiriwo 3 musero rekutanga, sero iroro i1.",
+  "faqs": [
+    {
+      "q": "Pane pandingafanira kufembera here?",
+      "a": "Kwete. Usati waona pazuru, mutambo unoigadzirisa danho nedanho kubva pane zvinoonekwa pabhodhi. Danho rimwe nerimwe nderechokwadi, saka pane mhinduro imwe chete."
+    },
+    {
+      "q": "Mazano anondiudzei?",
+      "a": "Zano rinomaka sero, roratidza nhamba inotevera yechokwadi uye rotaura chikonzero. Dzvanya bhatani zvakare kuti inyorwe. Kana paine nhamba isiriyo, zano rinotanga nayo."
+    },
+    {
+      "q": "Musiyano uripo pakati penyore neyakaoma ndewei?",
+      "a": "Pane yenyore, mibatanidzwa miviri yesero rimwe inogara yakakwana kuwana nhamba inotevera. Pane yakaoma, unofanirawo kuenzanisa masero ose emubatanidzwa."
+    },
+    {
+      "q": "Ndinofanira kuziva mibatanidzwa nemusoro here?",
+      "a": "Kwete. Bata sero mutambo wonyora nhamba dzichiri kugona kuita mibatanidzwa yaro miviri, semuenzaniso 7+9 kuita 16 mumasero maviri. Hautauri kuti nhamba imwe neimwe inoenda papi."
+    },
+    {
+      "q": "Ndingatamba sei neshamwari?",
+      "a": "Gadzirisa pazuru wobva wadzvanya “Govera zvabuda”. Rinki racho rinovhura pazuru imwe chete nenguva yako yekukunda. Harioratidzi mhinduro."
+    },
+    {
+      "q": "Pazuru yezuva nezuva chii?",
+      "a": "Pazuru imwe ye8 × 10 yakafanana kune munhu wese inochinja pakati peusiku: nyore kubva Muvhuro kusvika Chishanu uye yakaoma kupera kwevhiki."
+    },
+    {
+      "q": "Mutambo unochengetei?",
+      "a": "Pazuru imwe isina kupera yesaizi nedanho rimwe nerimwe, nguva dzako dzakanakisa usina mazano nemazuva ako akatevedzana, mubhurawuza rino chete."
+    }
+  ],
+  "ui": {
+    "allGames": "Mitambo yose",
+    "languageLabel": "Mutauro",
+    "skipToContent": "Enda kumutambo",
+    "machineDraftNotice": "Chinyorwa chakashandurwa nemuchina; mazano ekugadzirisa anogamuchirwa.",
+    "enableJs": "Batidza JavaScript kuti utambe.",
+    "howToPlay": "Matambirwo",
+    "exampleLabel": "Muenzaniso",
+    "relatedGames": "Mitambo inoenderana",
+    "newGame": "Pazuru itsva",
+    "share": "Govera zvabuda",
+    "resultShared": "Zvabuda zvagadzirira kugoverwa.",
+    "shareUnavailable": "Browser iyi haigoni kugovera.",
+    "fullscreen": "Chidzitiro chose",
+    "you": "Iwe",
+    "best": "Chepamusoro",
+    "size": "Saizi",
+    "friend": "Shamwari",
+    "newBest": "Nguva yepamusoro itsva!",
+    "undo": "Dzosa",
+    "processedLocally": "Zvawaita zvinoramba zviri pamudziyo uyu kunze kwekuti wagovera rinki.",
+    "daily": "Pazuru yezuva",
+    "solved": "Wagona!",
+    "time": "Nguva",
+    "hint": "Zano",
+    "hints": "Mazano ashandiswa",
+    "fillIn": "Zviite",
+    "dayStreak": "Mazuva akatevedzana",
+    "nextDaily": "Pazuru yezuva inotevera inouya pakati peusiku.",
+    "row": "Mutsara",
+    "column": "Mbiru",
+    "level": "Danho",
+    "easy": "Nyore",
+    "hard": "Yakaoma",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Bata sero, wobata nhamba.",
+    "notes": "Manotsi",
+    "erase": "Dzima",
+    "across": "Muchinjika",
+    "down": "Kudzika",
+    "whyLast": "Iri ndiro sero rekupedzisira risina chinhu mumubatanidzwa waro.",
+    "whyCross": "Nhamba iyi chete ndiyo inokwana muchinjika nekudzika.",
+    "whySum": "Nhamba diki ndidzo dzichiri kukwana. Iyi chete ndiyo inoshanda pano.",
+    "whyWrong": "Nhamba iyi haisiriyo.",
+    "broken": "Pane mubatanidzwa usisashandi."
+  }
+}

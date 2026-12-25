@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logic a phosau grid",
+  "title": "Kakuro Ar-lein | Croes symiau am ddim, newydd bob dydd",
+  "summary": "Llenwch y celloedd fel bod pob swm yn gweithio. Does byth angen dyfalu.",
+  "description": "Chwaraewch Kakuro (croes symiau) am ddim heb ddyfalu: tri maint, hawdd ac anodd, pos newydd bob dydd, awgrymiadau sy’n esbonio, a dolen i rasio ffrind.",
+  "keywords": "kakuro, kakuro ar-lein, croes symiau, pos kakuro, croesair rhifau, kakuro hawdd, kakuro dyddiol",
+  "steps": [
+    "Ysgrifennwch ddigid o 1 i 9 ym mhob cell olau. Swm yw’r rhif mewn cell dywyll: ar y dde uchaf ar gyfer y celloedd i’r dde ohoni, ar y chwith isaf ar gyfer y celloedd oddi tani.",
+    "Ni chaiff yr un digid ymddangos ddwywaith yn yr un swm. Tapiwch gell ac yna ddigid; mae’r un digid eto yn ei dynnu. Gyda ‘Nodiadau’ rydych yn ysgrifennu digidau bach nad ydych yn siŵr ohonynt.",
+    "Tapiwch gell i weld pa ddigidau all wneud ei dau swm o hyd. Mae’r pos wedi’i ddatrys pan fydd pob swm yn gywir."
+  ],
+  "example": "Rhaid i ddwy gell adio i 4. Dim ond 1 a 3 all fod, oherwydd byddai 2 a 2 yn defnyddio digid ddwywaith. Os nad yw’r swm i lawr yn caniatáu 3 yn y gell gyntaf chwaith, 1 yw’r gell honno.",
+  "faqs": [
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld pos, mae’r gêm yn ei ddatrys gam wrth gam o’r hyn sydd i’w weld ar y bwrdd. Mae pob cam yn sicr, felly dim ond un ateb sydd."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio cell, yn dangos ei digid sicr nesaf ac yn dweud pam. Pwyswch y botwm eto i’w ysgrifennu. Os yw digid yn anghywir, mae’r awgrym yn dangos hynny’n gyntaf."
+    },
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng hawdd ac anodd?",
+      "a": "Ar hawdd, mae dau swm un gell bob amser yn ddigon i ganfod y digid nesaf. Ar anodd, rhaid i chi hefyd gymharu holl gelloedd swm."
+    },
+    {
+      "q": "Oes rhaid i mi wybod y symiau ar fy nghof?",
+      "a": "Nac oes. Tapiwch gell ac mae’r gêm yn rhestru’r digidau all wneud ei dau swm o hyd, er enghraifft 7+9 am 16 mewn dwy gell. Nid yw’n dweud ble mae pob digid yn mynd."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos 8 × 10 sydd yr un fath i bawb ac yn newid am hanner nos: hawdd o ddydd Llun i ddydd Gwener ac anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Un pos anorffenedig o bob maint a lefel, eich amserau gorau heb awgrymiadau a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "hard": "Anodd",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tapiwch gell, yna digid.",
+    "notes": "Nodiadau",
+    "erase": "Dileu",
+    "across": "Ar draws",
+    "down": "I lawr",
+    "whyLast": "Dyma’r gell wag olaf yn ei swm.",
+    "whyCross": "Dim ond y digid hwn sy’n gweddu i’r swm ar draws a’r swm i lawr.",
+    "whySum": "Mae’r digidau bach yn bosibl o hyd. Dim ond hwn sy’n gwneud y swm yma.",
+    "whyWrong": "Mae’r digid hwn yn anghywir.",
+    "broken": "Nid yw un swm yn gweithio bellach."
+  }
+}

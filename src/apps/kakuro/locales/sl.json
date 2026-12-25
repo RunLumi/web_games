@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Kakuro na spletu – zastonj uganka z vsotami, vsak dan nova",
+  "summary": "Izpolni polja tako, da se vse vsote ujemajo. Nikoli ti ni treba ugibati.",
+  "description": "Kakuro brezplačno in brez ugibanja: tri velikosti, lahka in težka, vsak dan nova uganka, namigi z razlago in dvoboj s prijateljem.",
+  "keywords": "kakuro, kakuro na spletu, brezplačen kakuro, uganka z vsotami, številska križanka, lahek kakuro, dnevni kakuro",
+  "steps": [
+    "V vsako svetlo polje vpiši števko od 1 do 9. Število v temnem polju je vsota: zgoraj desno za polja na desni, spodaj levo za polja pod njim.",
+    "V isti vsoti se števka ne sme ponoviti. Tapni polje in nato števko; ista števka jo znova odstrani. V načinu »Zapiski« pišeš majhne števke, o katerih nisi prepričan.",
+    "Tapni polje, da vidiš, katere števke še lahko dajo obe njegovi vsoti. Uganka je rešena, ko se vse vsote ujemajo."
+  ],
+  "example": "Dve polji morata skupaj dati 4. To sta lahko le 1 in 3, saj bi 2 in 2 števko ponovila. Če še vsota navzdol v prvem polju ne dopušča 3, je v njem 1.",
+  "faqs": [
+    {
+      "q": "Ali je kdaj treba ugibati?",
+      "a": "Ne. Preden vidiš uganko, jo igra reši korak za korakom samo iz tega, kar je vidno na plošči. Vsak korak je zanesljiv, zato je rešitev ena sama."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi polje, pokaže njegovo naslednjo zanesljivo števko in pove, zakaj. Znova pritisni gumb, da jo vpišeš. Če je katera števka napačna, namig najprej pokaže to."
+    },
+    {
+      "q": "Kakšna je razlika med lahko in težko stopnjo?",
+      "a": "Pri lahki vedno zadoščata dve vsoti enega polja, da najdeš naslednjo števko. Pri težki moraš primerjati še vsa polja vsote."
+    },
+    {
+      "q": "Ali moram vsote znati na pamet?",
+      "a": "Ne. Tapni polje in igra našteje števke, ki še lahko dajo obe njegovi vsoti, na primer 7 in 9 za 16 v dveh poljih. Ne pove, kam gre katera."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena uganka 8 × 10, enaka za vse, ki se zamenja opolnoči: lahka od ponedeljka do petka in težka ob koncu tedna."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Po eno nedokončano uganko vsake velikosti in stopnje, najboljše čase brez namigov in število zaporednih dni – samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "hard": "Težka",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tapni polje, nato števko.",
+    "notes": "Zapiski",
+    "erase": "Izbriši",
+    "across": "Vodoravno",
+    "down": "Navpično",
+    "whyLast": "To je zadnje prazno polje v svoji vsoti.",
+    "whyCross": "Samo ta števka ustreza vsoti vodoravno in navpično.",
+    "whySum": "Majhne števke so še možne. Le s to se vsota tukaj izide.",
+    "whyWrong": "Ta števka je napačna.",
+    "broken": "Ena vsota se ne more več iziti."
+  }
+}

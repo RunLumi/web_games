@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Kakuro Online | Teka-Teki Tambah Percuma, Baharu Setiap Hari",
+  "summary": "Isi petak supaya semua hasil tambah betul. Tidak perlu meneka.",
+  "description": "Main Kakuro (hasil tambah silang) percuma tanpa meneka: tiga saiz, mudah dan sukar, baharu setiap hari, petunjuk yang menerangkan dan pautan berlumba.",
+  "keywords": "kakuro, kakuro online, teka-teki kakuro, silang nombor, teka-teki tambah, kakuro mudah, kakuro harian",
+  "steps": [
+    "Tulis satu digit dari 1 hingga 9 dalam setiap petak cerah. Nombor dalam petak gelap ialah hasil tambah: kanan atas untuk petak di sebelah kanannya, kiri bawah untuk petak di bawahnya.",
+    "Digit tidak boleh muncul dua kali dalam hasil tambah yang sama. Ketik petak kemudian digit; digit yang sama sekali lagi akan membuangnya. Dengan “Nota” anda menulis digit kecil yang anda belum pasti.",
+    "Ketik sebuah petak untuk melihat digit yang masih boleh memenuhi kedua-dua hasil tambahnya. Teka-teki selesai apabila semua hasil tambah betul."
+  ],
+  "example": "Dua petak mesti berjumlah 4. Ia hanya boleh jadi 1 dan 3, kerana 2 dan 2 menggunakan satu digit dua kali. Jika hasil tambah menegak juga tidak membenarkan 3 di petak pertama, petak itu ialah 1.",
+  "faqs": [
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum teka-teki dipaparkan, permainan menyelesaikannya langkah demi langkah daripada apa yang kelihatan pada papan. Setiap langkah pasti, jadi hanya ada satu penyelesaian."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda sebuah petak, menunjukkan digit pasti yang seterusnya dan menerangkan sebabnya. Tekan butang itu sekali lagi untuk menulisnya. Jika ada digit yang salah, itu ditunjukkan dahulu."
+    },
+    {
+      "q": "Apakah beza antara mudah dan sukar?",
+      "a": "Pada tahap mudah, dua hasil tambah bagi satu petak sentiasa memadai untuk mencari digit seterusnya. Pada tahap sukar, anda juga perlu membandingkan semua petak dalam satu hasil tambah."
+    },
+    {
+      "q": "Perlukah saya menghafal hasil tambahnya?",
+      "a": "Tidak. Ketik sebuah petak dan permainan menyenaraikan digit yang masih boleh memenuhi kedua-dua hasil tambahnya, contohnya 7+9 bagi 16 dalam dua petak. Ia tidak memberitahu kedudukan setiap digit."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki 8 × 10 yang sama untuk semua orang dan bertukar pada tengah malam: mudah dari Isnin hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Satu teka-teki belum siap bagi setiap saiz dan tahap, masa terbaik anda tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "hard": "Sukar",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Ketik petak, kemudian digit.",
+    "notes": "Nota",
+    "erase": "Padam",
+    "across": "Melintang",
+    "down": "Menegak",
+    "whyLast": "Ini petak kosong terakhir bagi hasil tambahnya.",
+    "whyCross": "Hanya digit ini sesuai untuk hasil tambah melintang dan menegak.",
+    "whySum": "Digit kecil masih boleh. Hanya yang ini menjadikan jumlahnya betul.",
+    "whyWrong": "Digit ini salah.",
+    "broken": "Ada hasil tambah yang tidak lagi menjadi."
+  }
+}

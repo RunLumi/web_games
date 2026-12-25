@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Đố logic và ô lưới",
+  "title": "Kakuro online | Giải đố tổng số miễn phí, mới mỗi ngày",
+  "summary": "Điền vào các ô sao cho mọi tổng đều đúng. Bạn không bao giờ phải đoán.",
+  "description": "Chơi Kakuro (ô chữ số) miễn phí, không cần đoán: ba kích cỡ, dễ và khó, mỗi ngày một câu đố mới, gợi ý giải thích từng bước, liên kết đua với bạn.",
+  "keywords": "kakuro, kakuro online, kakuro miễn phí, ô chữ số, câu đố tổng số, kakuro dễ, kakuro hằng ngày",
+  "steps": [
+    "Viết một chữ số từ 1 đến 9 vào mỗi ô sáng. Số trong ô tối là một tổng: góc trên bên phải dành cho các ô bên phải nó, góc dưới bên trái dành cho các ô bên dưới nó.",
+    "Trong cùng một tổng không chữ số nào được xuất hiện hai lần. Chạm vào một ô rồi một chữ số; chạm lại chữ số đó để xóa. Với “Ghi chú”, bạn viết nhỏ những chữ số mình chưa chắc.",
+    "Chạm vào một ô để xem chữ số nào còn tạo được hai tổng của nó. Câu đố được giải khi mọi tổng đều đúng."
+  ],
+  "example": "Hai ô phải cộng lại thành 4. Chỉ có thể là 1 và 3, vì 2 và 2 sẽ dùng một chữ số hai lần. Nếu tổng dọc cũng không cho phép ô đầu tiên là 3 thì ô đó là 1.",
+  "faqs": [
+    {
+      "q": "Có khi nào tôi phải đoán không?",
+      "a": "Không. Trước khi đưa câu đố cho bạn, trò chơi đã giải nó từng bước chỉ từ những gì thấy trên bàn. Bước nào cũng chắc chắn, nên chỉ có một lời giải."
+    },
+    {
+      "q": "Gợi ý cho biết điều gì?",
+      "a": "Gợi ý đánh dấu một ô, cho biết chữ số chắc chắn tiếp theo của ô và nói lý do. Bấm nút lần nữa để điền. Nếu có chữ số sai, gợi ý sẽ chỉ ra trước."
+    },
+    {
+      "q": "Dễ và khó khác nhau thế nào?",
+      "a": "Ở mức dễ, hai tổng của một ô luôn đủ để tìm ra chữ số tiếp theo. Ở mức khó, bạn còn phải so sánh tất cả các ô của một tổng."
+    },
+    {
+      "q": "Tôi có phải thuộc lòng các tổng không?",
+      "a": "Không. Chạm vào một ô, trò chơi sẽ liệt kê những chữ số còn tạo được hai tổng của ô đó, ví dụ 7+9 cho tổng 16 trong hai ô. Nó không cho biết chữ số nào nằm ở đâu."
+    },
+    {
+      "q": "Làm sao để đấu với bạn bè?",
+      "a": "Giải xong một câu đố rồi bấm “Chia sẻ kết quả”. Liên kết mở đúng câu đố đó, kèm thời gian của bạn để vượt qua. Nó không lộ lời giải."
+    },
+    {
+      "q": "Câu đố hằng ngày là gì?",
+      "a": "Một câu đố 8 × 10 giống nhau cho mọi người, đổi lúc nửa đêm: dễ từ thứ Hai đến thứ Sáu và khó vào cuối tuần."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Một câu đố đang dở cho mỗi kích cỡ và cấp độ, thời gian tốt nhất không dùng gợi ý và chuỗi ngày liên tiếp, chỉ trong trình duyệt này."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "newGame": "Câu đố mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "you": "Bạn",
+    "best": "Kỷ lục",
+    "size": "Kích cỡ",
+    "friend": "Bạn bè",
+    "newBest": "Kỷ lục thời gian mới!",
+    "undo": "Đi lại",
+    "processedLocally": "Tiến độ chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
+    "daily": "Đố hôm nay",
+    "solved": "Đã giải!",
+    "time": "Thời gian",
+    "hint": "Gợi ý",
+    "hints": "Gợi ý đã dùng",
+    "fillIn": "Làm giúp",
+    "dayStreak": "Ngày liên tiếp",
+    "nextDaily": "Câu đố tiếp theo có lúc nửa đêm.",
+    "row": "Hàng",
+    "column": "Cột",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "hard": "Khó",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Chạm vào một ô, rồi một chữ số.",
+    "notes": "Ghi chú",
+    "erase": "Xóa",
+    "across": "Ngang",
+    "down": "Dọc",
+    "whyLast": "Đây là ô trống cuối cùng của tổng này.",
+    "whyCross": "Chỉ chữ số này hợp với cả tổng ngang lẫn tổng dọc.",
+    "whySum": "Số nhỏ là các chữ số còn hợp. Chỉ số này làm tổng đúng ở đây.",
+    "whyWrong": "Chữ số này sai.",
+    "broken": "Có một tổng không còn đúng được nữa."
+  }
+}

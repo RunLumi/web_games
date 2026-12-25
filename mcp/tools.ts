@@ -134,6 +134,19 @@ import {
   startBridges,
   type Hint as BridgeHint,
 } from '../src/apps/hashi/rules.ts';
+import {
+  packMarks as packSums,
+  readyHint,
+  unpackMarks as unpackSums,
+} from '../src/apps/kakuro/puzzle.ts';
+import {
+  createPuzzle as createSums,
+  isSolved as areSumsDone,
+  kindOf as sumsKindOf,
+  startMarks as startSums,
+  stateOf as sumStateOf,
+  waysOf as sumWaysOf,
+} from '../src/apps/kakuro/rules.ts';
 import { packSeen, unpackSeen } from '../src/apps/minesweeper/saved.ts';
 import {
   applyHint as applySweepHint,
@@ -1259,6 +1272,69 @@ export function createServer(remote = false) {
           isError: true,
           content: [
             { type: 'text', text: error instanceof Error ? error.message : 'Invalid Hashi request.' },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'kakuro',
+    {
+      title: 'Kakuro (cross sums) rules, without guessing',
+      description:
+        'Make a Kakuro puzzle (cross sums) from a seed that never needs a guess, and get the next deduction with its reason. width chooses the board, clues at the edge included: 6 (6 × 6), 8 (8 × 10) or 9 (9 × 12); level is easy or hard. cells lists the cells to fill in with row and column from 0. runs lists every sum with its cells as positions in that list, whether it goes across, its state (open, done or wrong) and ways, the sets of digits that can still fill its empty cells. digits is one digit for each cell in that order, 0 for an empty one; leave it out for a new puzzle. Digits go from 1 to 9 and none appears twice in a sum. A wrong digit is the first thing the hint names, with digit 0. solution is included only when solve is true. Pure computation: nothing is stored.',
+      inputSchema: {
+        width: z
+          .number()
+          .int()
+          .refine((width) => sumsKindOf(width, 'easy') >= 0, 'Use 6, 8 or 9.')
+          .default(6),
+        level: z.enum(['easy', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        digits: z.string().max(100).regex(/^\d*$/).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ width, level, seed, digits: sent, solve }) => {
+      try {
+        const puzzle = createSums(sumsKindOf(width, level), seed);
+        const marks = sent === undefined ? startSums(puzzle) : unpackSums(puzzle, sent);
+        if (!marks) {
+          throw new RangeError(`digits needs ${puzzle.cells.length} digits, 0 for an empty cell.`);
+        }
+        const hint = readyHint(puzzle, marks);
+        const result = {
+          coordinateSystem:
+            'row and column start at 0 in the top left corner; runs use positions in cells',
+          width,
+          height: puzzle.height,
+          level,
+          seed,
+          cells: puzzle.cells,
+          runs: puzzle.runs.map(({ cells, sum, isRow }, run) => ({
+            cells,
+            sum,
+            across: isRow,
+            state: sumStateOf(puzzle, marks, run),
+            ways: sumWaysOf(puzzle, marks, run).map((ways) => ways.join('')),
+          })),
+          digits: marks.digits.join(''),
+          solved: areSumsDone(puzzle, marks),
+          next: hint && {
+            reason: hint.reason,
+            cell: hint.cell,
+            digit: hint.digit,
+            run: hint.run,
+            digits: packSums(hint.after),
+          },
+          ...(solve ? { solution: puzzle.solution.join('') } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid Kakuro request.' },
           ],
         };
       }

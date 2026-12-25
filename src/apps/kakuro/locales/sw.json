@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Mafumbo ya mantiki na gridi",
+  "title": "Kakuro Mtandaoni | Fumbo la Namba Bure, Jipya Kila Siku",
+  "summary": "Jaza visanduku ili kila jumla itimie. Huhitaji kukisia kamwe.",
+  "description": "Cheza Kakuro bure bila kukisia: ukubwa tatu, rahisi na ngumu, fumbo jipya kila siku, vidokezo vinavyoeleza kila hatua na kiungo cha kushindana na rafiki.",
+  "keywords": "kakuro, kakuro mtandaoni, fumbo la namba, chemsha bongo ya namba, fumbo la kujumlisha, kakuro rahisi, kakuro ya kila siku",
+  "steps": [
+    "Andika tarakimu kutoka 1 hadi 9 katika kila kisanduku cheupe. Namba iliyo katika kisanduku cheusi ni jumla: juu kulia ni ya visanduku vilivyo kulia kwake, chini kushoto ni ya vilivyo chini yake.",
+    "Tarakimu haiwezi kurudiwa katika jumla moja. Gusa kisanduku kisha tarakimu; tarakimu ileile tena huiondoa. Kwa “Madokezo” unaandika tarakimu ndogo ambazo huna uhakika nazo.",
+    "Gusa kisanduku kuona ni tarakimu gani bado zinaweza kutimiza jumla zake mbili. Fumbo limetatuliwa wakati kila jumla ni sahihi."
+  ],
+  "example": "Visanduku viwili lazima vijumlishe 4. Inaweza kuwa 1 na 3 tu, kwa sababu 2 na 2 zingerudia tarakimu. Ikiwa jumla ya wima nayo hairuhusu 3 katika kisanduku cha kwanza, kisanduku hicho ni 1.",
+  "faqs": [
+    {
+      "q": "Je, kuna wakati lazima nikisie?",
+      "a": "Hapana. Kabla hujaona fumbo, mchezo hulitatua hatua kwa hatua kwa kutumia kinachoonekana kwenye ubao. Kila hatua ni ya uhakika, kwa hivyo kuna suluhisho moja tu."
+    },
+    {
+      "q": "Vidokezo vinaniambia nini?",
+      "a": "Kidokezo huweka alama kwenye kisanduku, huonyesha tarakimu yake inayofuata ya uhakika na kueleza sababu. Bonyeza kitufe tena kuiandika. Ikiwa tarakimu fulani si sahihi, kidokezo huionyesha kwanza."
+    },
+    {
+      "q": "Kuna tofauti gani kati ya rahisi na ngumu?",
+      "a": "Kwenye rahisi, jumla mbili za kisanduku kimoja hutosha kila wakati kupata tarakimu inayofuata. Kwenye ngumu, unapaswa pia kulinganisha visanduku vyote vya jumla."
+    },
+    {
+      "q": "Je, ni lazima nijue jumla zote kwa moyo?",
+      "a": "Hapana. Gusa kisanduku na mchezo unaorodhesha tarakimu zinazoweza bado kutimiza jumla zake mbili, kwa mfano 7+9 kwa 16 katika visanduku viwili. Hausemi kila tarakimu inaenda wapi."
+    },
+    {
+      "q": "Nitacheza vipi dhidi ya rafiki?",
+      "a": "Tatua fumbo kisha bonyeza “Shiriki matokeo”. Kiungo kinafungua fumbo hilohilo pamoja na muda wako wa kushinda. Hakionyeshi suluhisho."
+    },
+    {
+      "q": "Fumbo la kila siku ni nini?",
+      "a": "Fumbo moja la 8 × 10 ambalo ni lilelile kwa kila mtu na hubadilika usiku wa manane: rahisi Jumatatu hadi Ijumaa na gumu wikendi."
+    },
+    {
+      "q": "Mchezo unahifadhi nini?",
+      "a": "Fumbo moja ambalo hujamaliza la kila ukubwa na kiwango, muda wako bora bila vidokezo na siku zako mfululizo, kwenye kivinjari hiki tu."
+    }
+  ],
+  "ui": {
+    "allGames": "Michezo yote",
+    "languageLabel": "Lugha",
+    "skipToContent": "Nenda kwenye mchezo",
+    "machineDraftNotice": "Rasimu iliyotafsiriwa na mashine. Tunakaribisha ukaguzi na maoni.",
+    "enableJs": "JavaScript inahitajika kucheza.",
+    "howToPlay": "Jinsi ya kucheza",
+    "exampleLabel": "Mfano",
+    "relatedGames": "Michezo inayohusiana",
+    "newGame": "Fumbo jipya",
+    "share": "Shiriki matokeo",
+    "resultShared": "Matokeo yako tayari kushirikiwa.",
+    "shareUnavailable": "Kushiriki hakupatikani kwenye kivinjari hiki.",
+    "fullscreen": "Skrini nzima",
+    "you": "Wewe",
+    "best": "Rekodi",
+    "size": "Ukubwa",
+    "friend": "Rafiki",
+    "newBest": "Rekodi mpya ya muda!",
+    "undo": "Tendua",
+    "processedLocally": "Maendeleo yako yanabaki kwenye kifaa hiki isipokuwa ukishiriki kiungo.",
+    "daily": "Fumbo la leo",
+    "solved": "Umetatua!",
+    "time": "Muda",
+    "hint": "Kidokezo",
+    "hints": "Vidokezo vilivyotumika",
+    "fillIn": "Fanya hivyo",
+    "dayStreak": "Siku mfululizo",
+    "nextDaily": "Fumbo la kila siku linalofuata linakuja usiku wa manane.",
+    "row": "Safu mlalo",
+    "column": "Safu wima",
+    "level": "Kiwango",
+    "easy": "Rahisi",
+    "hard": "Ngumu",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Gusa kisanduku, kisha tarakimu.",
+    "notes": "Madokezo",
+    "erase": "Futa",
+    "across": "Ulalo",
+    "down": "Wima",
+    "whyLast": "Hiki ni kisanduku tupu cha mwisho cha jumla yake.",
+    "whyCross": "Tarakimu hii tu inafaa jumla ya ulalo na ya wima.",
+    "whySum": "Tarakimu ndogo ndizo zinazofaa bado. Ni hii tu inayotimiza jumla hapa.",
+    "whyWrong": "Tarakimu hii si sahihi.",
+    "broken": "Jumla moja haiwezekani tena."
+  }
+}

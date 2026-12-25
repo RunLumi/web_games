@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Kakuro online | Sumas cruzadas gratis, uno nuevo al día",
+  "summary": "Rellena las casillas para que todas las sumas cuadren. Nunca hace falta adivinar.",
+  "description": "Juega gratis a Kakuro (sumas cruzadas) sin adivinar: tres tamaños, fácil y difícil, un reto diario, pistas que explican cada paso y reta a tus amigos.",
+  "keywords": "kakuro, kakuro online, sumas cruzadas, pasatiempo kakuro, crucigrama de números, kakuro fácil, kakuro diario",
+  "steps": [
+    "Escribe una cifra del 1 al 9 en cada casilla clara. El número de una casilla oscura es una suma: arriba a la derecha para las casillas de su derecha, abajo a la izquierda para las de debajo.",
+    "Ninguna cifra puede repetirse en una misma suma. Toca una casilla y luego una cifra; la misma cifra otra vez la borra. Con «Notas» escribes en pequeño las cifras de las que dudas.",
+    "Toca una casilla para ver qué cifras sirven todavía para sus dos sumas. El tablero está resuelto cuando todas las sumas cuadran."
+  ],
+  "example": "Dos casillas deben sumar 4. Solo pueden ser 1 y 3, porque 2 y 2 repetirían una cifra. Si la suma vertical tampoco admite un 3 en la primera casilla, esa casilla es 1.",
+  "faqs": [
+    {
+      "q": "¿Hay que adivinar alguna vez?",
+      "a": "No. Antes de enseñarte un tablero, el juego lo resuelve paso a paso a partir de lo que se ve en él. Cada paso es seguro, así que solo hay una solución."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca una casilla, muestra su siguiente cifra segura y explica por qué. Pulsa el botón otra vez para escribirla. Si hay una cifra errónea, la pista la señala primero."
+    },
+    {
+      "q": "¿Qué diferencia hay entre fácil y difícil?",
+      "a": "En fácil, las dos sumas de una casilla siempre bastan para hallar la siguiente cifra. En difícil, además hay que comparar todas las casillas de una suma."
+    },
+    {
+      "q": "¿Tengo que saberme las sumas de memoria?",
+      "a": "No. Toca una casilla y el juego muestra las cifras que sirven todavía para sus dos sumas, por ejemplo 7+9 para 16 en dos casillas. No dice dónde va cada cifra."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y pulsa «Compartir resultado». El enlace abre el mismo tablero con tu tiempo por batir. No muestra la solución."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de 8 × 10 igual para todos que cambia a medianoche: fácil de lunes a viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Un tablero sin terminar de cada tamaño y nivel, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Nuevo tablero",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nueva mejor marca!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu progreso se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El próximo reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Toca una casilla y luego una cifra.",
+    "notes": "Notas",
+    "erase": "Borrar",
+    "across": "Horizontal",
+    "down": "Vertical",
+    "whyLast": "Es la última casilla vacía de su suma.",
+    "whyCross": "Solo esta cifra sirve para la suma horizontal y la vertical.",
+    "whySum": "En pequeño, lo que aún cabe. Solo esta hace que la suma cuadre aquí.",
+    "whyWrong": "Esta cifra es incorrecta.",
+    "broken": "Una suma ya no cuadra."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Teka-teki logika lan kothak",
+  "title": "Kakuro Online | Teka-Teki Angka Gratis, Anyar Saben Dina",
+  "summary": "Isenana kothake supaya kabeh gunggunge pas. Ora perlu ngira-ira.",
+  "description": "Dolanan Kakuro gratis tanpa ngira-ira: telung ukuran, gampang lan angel, soal anyar saben dina, pituduh sing nerangake, lan tautan kanggo balapan.",
+  "keywords": "kakuro, kakuro online, teka-teki angka, teka-teki silang angka, puzzle kakuro, kakuro gampang, kakuro saben dina",
+  "steps": [
+    "Tulisen angka 1 nganti 9 ing saben kothak padhang. Angka ing kothak peteng iku gunggung: sisih ndhuwur tengen kanggo kothak ing tengene, sisih ngisor kiwa kanggo kothak ing ngisore.",
+    "Angka ora kena kaping pindho ing gunggung sing padha. Tutul kothak banjur angka; angka sing padha maneh mbusak. Nganggo “Cathet” kowe nulis angka cilik sing durung mesthi.",
+    "Tutul kothak kanggo ndeleng angka apa sing isih bisa nggawe rong gunggunge. Teka-teki rampung yen kabeh gunggung bener."
+  ],
+  "example": "Rong kothak gunggunge kudu 4. Mesthi mung 1 lan 3, amarga 2 lan 2 nganggo angka kaping pindho. Yen gunggung mudhun uga ora ngolehake 3 ing kothak kapisan, kothak kuwi isine 1.",
+  "faqs": [
+    {
+      "q": "Apa aku kudu tau ngira-ira?",
+      "a": "Ora. Sadurunge teka-teki dituduhake, dolanan iki ngrampungake dhisik selangkah mbaka selangkah saka apa sing katon ing papan. Saben langkah mesthi, dadi jawabane mung siji."
+    },
+    {
+      "q": "Pituduh iku nuduhake apa?",
+      "a": "Pituduh nandhani siji kothak, nuduhake angka sabanjure sing mesthi lan nerangake sebabe. Pencet tombole maneh kanggo nulis. Yen ana angka sing salah, iku dituduhake dhisik."
+    },
+    {
+      "q": "Apa bedane gampang lan angel?",
+      "a": "Ing tingkat gampang, rong gunggung ing siji kothak mesthi wis cukup kanggo nemokake angka sabanjure. Ing tingkat angel, kowe uga kudu mbandhingake kabeh kothak ing siji gunggung."
+    },
+    {
+      "q": "Apa aku kudu apal gunggung-gunggunge?",
+      "a": "Ora. Tutul kothak lan dolanan iki nuduhake angka sing isih bisa nggawe rong gunggunge, contone 7+9 kanggo 16 ing rong kothak. Ora dituduhake angka endi manggon ing ngendi."
+    },
+    {
+      "q": "Piye carane dolanan nglawan kanca?",
+      "a": "Rampungna siji teka-teki banjur pencet “Nuduhake asil”. Tautane mbukak teka-teki sing padha karo wektumu sing kudu dikalahake. Jawabane ora dituduhake."
+    },
+    {
+      "q": "Apa iku teka-teki saben dina?",
+      "a": "Siji teka-teki 8 × 10 sing padha kanggo kabeh wong lan ganti ing tengah wengi: gampang saka Senin nganti Jumuah lan angel ing akhir minggu."
+    },
+    {
+      "q": "Apa sing disimpen dolanan iki?",
+      "a": "Siji teka-teki sing durung rampung kanggo saben ukuran lan tingkat, wektu paling apikmu tanpa pituduh lan cacahe dina urut, mung ing browser iki."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabeh dolanan",
+    "languageLabel": "Basa",
+    "skipToContent": "Menyang dolanan",
+    "machineDraftNotice": "Draf terjemahan mesin. Umpan balik lan koreksi ditampa.",
+    "enableJs": "JavaScript dibutuhake kanggo main.",
+    "howToPlay": "Cara main",
+    "exampleLabel": "Tuladha",
+    "relatedGames": "Dolanan sing gegandhengan",
+    "newGame": "Soal anyar",
+    "share": "Nuduhake asil",
+    "resultShared": "Asil wis siap dienggo bareng.",
+    "shareUnavailable": "Ora bisa nuduhake ing browser iki.",
+    "fullscreen": "Layar wutuh",
+    "you": "Kowe",
+    "best": "Rekor",
+    "size": "Ukuran",
+    "friend": "Kanca",
+    "newBest": "Rekor wektu anyar!",
+    "undo": "Batalke",
+    "processedLocally": "Kemajuanmu tetep ing piranti iki, kejaba kowe mbagekake tautan.",
+    "daily": "Soal dina iki",
+    "solved": "Rampung!",
+    "time": "Wektu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dienggo",
+    "fillIn": "Tindakna",
+    "dayStreak": "Dina urut",
+    "nextDaily": "Teka-teki dina sabanjure teka ing tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Angel",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tutul kothak, banjur angka.",
+    "notes": "Cathet",
+    "erase": "Busak",
+    "across": "Mendatar",
+    "down": "Mudhun",
+    "whyLast": "Iki kothak kosong pungkasan ing gunggunge.",
+    "whyCross": "Mung angka iki sing cocog kanggo gunggung mendatar lan mudhun.",
+    "whySum": "Angka cilik iku sing isih cocog. Mung iki sing bisa ing kene.",
+    "whyWrong": "Angka iki salah.",
+    "broken": "Ana gunggung sing wis ora bisa pas."
+  }
+}

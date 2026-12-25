@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logika- en roosterraaisels",
+  "title": "Kakuro aanlyn | Gratis kruissomme, elke dag nuut",
+  "summary": "Vul die blokkies so in dat elke som klop. Jy hoef nooit te raai nie.",
+  "description": "Speel Kakuro (kruissomme) gratis, sonder raai: drie groottes, maklik en moeilik, elke dag nuut, wenke wat elke stap verduidelik en ’n skakel vir ’n vriend.",
+  "keywords": "kakuro, kakuro aanlyn, kruissomme, kakuro legkaart, syfer blokraaisel, maklike kakuro, daaglikse kakuro",
+  "steps": [
+    "Skryf ’n syfer van 1 tot 9 in elke ligte blokkie. Die getal in ’n donker blokkie is ’n som: regs bo vir die blokkies regs daarvan, links onder vir die blokkies daaronder.",
+    "Geen syfer mag twee keer in dieselfde som voorkom nie. Tik op ’n blokkie en dan op ’n syfer; dieselfde syfer weer haal dit weg. Met “Notas” skryf jy klein syfers waaroor jy nie seker is nie.",
+    "Tik op ’n blokkie om te sien watter syfers sy twee somme nog kan maak. Die legkaart is opgelos wanneer elke som klop."
+  ],
+  "example": "Twee blokkies moet saam 4 wees. Dit kan net 1 en 3 wees, want 2 en 2 sou ’n syfer twee keer gebruik. As die som na onder ook nie ’n 3 in die eerste blokkie toelaat nie, is daardie blokkie 1.",
+  "faqs": [
+    {
+      "q": "Moet ek ooit raai?",
+      "a": "Nee. Voordat jy ’n legkaart sien, los die speletjie dit stap vir stap op uit wat op die bord sigbaar is. Elke stap is seker, dus is daar net een oplossing."
+    },
+    {
+      "q": "Wat sê die wenke vir my?",
+      "a": "’n Wenk merk ’n blokkie, wys die volgende seker syfer daarvan en sê hoekom. Druk die knoppie weer om dit in te skryf. As ’n syfer verkeerd is, wys die wenk dit eerste."
+    },
+    {
+      "q": "Wat is die verskil tussen maklik en moeilik?",
+      "a": "Op maklik is die twee somme van een blokkie altyd genoeg om die volgende syfer te kry. Op moeilik moet jy ook al die blokkies van ’n som vergelyk."
+    },
+    {
+      "q": "Moet ek die somme uit my kop ken?",
+      "a": "Nee. Tik op ’n blokkie en die speletjie wys die syfers wat sy twee somme nog kan maak, byvoorbeeld 7+9 vir 16 in twee blokkies. Dit sê nie waar elke syfer hoort nie."
+    },
+    {
+      "q": "Hoe speel ek teen ’n vriend?",
+      "a": "Los ’n legkaart op en druk “Deel uitslag”. Die skakel maak dieselfde legkaart oop met jou tyd om te klop. Dit wys nie die oplossing nie."
+    },
+    {
+      "q": "Wat is die daaglikse legkaart?",
+      "a": "Een legkaart van 8 × 10 wat vir almal dieselfde is en om middernag verander: maklik van Maandag tot Vrydag en moeilik oor die naweek."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Een onvoltooide legkaart van elke grootte en vlak, jou beste tye sonder wenke en jou dae na mekaar, net in hierdie blaaier."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "newGame": "Nuwe legkaart",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "you": "Jy",
+    "best": "Rekord",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nuwe beste tyd!",
+    "undo": "Ontdoen",
+    "processedLocally": "Jou vordering bly op hierdie toestel, tensy jy ’n skakel deel.",
+    "daily": "Daaglikse legkaart",
+    "solved": "Opgelos!",
+    "time": "Tyd",
+    "hint": "Wenk",
+    "hints": "Wenke gebruik",
+    "fillIn": "Doen dit",
+    "dayStreak": "Dae na mekaar",
+    "nextDaily": "Die volgende daaglikse legkaart kom om middernag.",
+    "row": "Ry",
+    "column": "Kolom",
+    "level": "Vlak",
+    "easy": "Maklik",
+    "hard": "Moeilik",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tik op ’n blokkie en dan op ’n syfer.",
+    "notes": "Notas",
+    "erase": "Vee uit",
+    "across": "Dwars",
+    "down": "Af",
+    "whyLast": "Dit is die laaste leë blokkie van sy som.",
+    "whyCross": "Net hierdie syfer pas by die som dwars én die som af.",
+    "whySum": "Die klein syfers pas nog. Net met hierdie een klop die som hier.",
+    "whyWrong": "Hierdie syfer is verkeerd.",
+    "broken": "’n Som kan nie meer klop nie."
+  }
+}

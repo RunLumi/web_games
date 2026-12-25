@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Kakuro en liña | Sumas cruzadas de balde, novo cada día",
+  "summary": "Enche os cadros para que todas as sumas cadren. Nunca tes que adiviñar.",
+  "description": "Xoga de balde a Kakuro (sumas cruzadas) sen adiviñar: tres tamaños, fácil e difícil, un reto diario, pistas que explican cada paso e retos entre amigos.",
+  "keywords": "kakuro, kakuro en liña, sumas cruzadas, xogo kakuro de balde, encrucillado de números, kakuro fácil, kakuro diario",
+  "steps": [
+    "Escribe un díxito do 1 ao 9 en cada cadro claro. O número dun cadro escuro é unha suma: arriba á dereita para os cadros á súa dereita, abaixo á esquerda para os de debaixo.",
+    "Ningún díxito pode repetirse na mesma suma. Toca un cadro e despois un díxito; o mesmo díxito outra vez bórrao. Con «Notas» escribes en pequeno os díxitos dos que dubidas.",
+    "Toca un cadro para ver que díxitos serven aínda para as súas dúas sumas. O taboleiro está resolto cando todas as sumas cadran."
+  ],
+  "example": "Dous cadros deben sumar 4. Só poden ser 1 e 3, porque 2 e 2 repetirían un díxito. Se a suma vertical tampouco admite un 3 no primeiro cadro, ese cadro é 1.",
+  "faqs": [
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Antes de amosarche un taboleiro, o xogo resólveo paso a paso a partir do que se ve nel. Cada paso é seguro, así que só hai unha solución."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Unha pista marca un cadro, amosa o seu seguinte díxito seguro e explica por que. Preme outra vez o botón para escribilo. Se hai un díxito errado, a pista amósao primeiro."
+    },
+    {
+      "q": "Que diferenza hai entre fácil e difícil?",
+      "a": "En fácil, as dúas sumas dun cadro abondan sempre para atopar o seguinte díxito. En difícil, tamén hai que comparar todos os cadros dunha suma."
+    },
+    {
+      "q": "Teño que saber as sumas de memoria?",
+      "a": "Non. Toca un cadro e o xogo amosa os díxitos que serven aínda para as súas dúas sumas, por exemplo 7+9 para 16 en dous cadros. Non di onde vai cada díxito."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co teu tempo para superar. Non amosa a solución."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un taboleiro de 8 × 10 igual para todos que cambia á medianoite: fácil de luns a venres e difícil na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Un taboleiro sen rematar de cada tamaño e nivel, os mellores tempos sen pistas e os días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "undo": "Desfacer",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Toca un cadro e despois un díxito.",
+    "notes": "Notas",
+    "erase": "Borrar",
+    "across": "Horizontal",
+    "down": "Vertical",
+    "whyLast": "Este é o último cadro baleiro da súa suma.",
+    "whyCross": "Só este díxito serve para a suma horizontal e a vertical.",
+    "whySum": "En pequeno, o que aínda cabe. Só este fai que a suma cadre aquí.",
+    "whyWrong": "Este díxito está mal.",
+    "broken": "Hai unha suma que xa non cadra."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Kakuro netissä | Ilmaiset ristisummat, uusi joka päivä",
+  "summary": "Täytä ruudut niin, että jokainen summa täsmää. Arvata ei tarvitse.",
+  "description": "Pelaa Kakuroa (ristisummat) ilmaiseksi ilman arvailua: kolme kokoa, helppo ja vaikea, uusi pulma joka päivä, selittävät vihjeet ja haastelinkki.",
+  "keywords": "kakuro, kakuro netissä, ristisummat, ristisummatehtävä, numeroristikko, helppo kakuro, päivän kakuro",
+  "steps": [
+    "Kirjoita jokaiseen vaaleaan ruutuun numero 1–9. Tumman ruudun luku on summa: oikealla ylhäällä oleva koskee sen oikealla puolella olevia ruutuja, vasemmalla alhaalla oleva sen alapuolella olevia.",
+    "Sama numero ei saa esiintyä kahdesti samassa summassa. Napauta ruutua ja sitten numeroa; sama numero uudelleen poistaa sen. ”Merkinnät”-tilassa kirjoitat pieniä numeroita, joista et ole varma.",
+    "Napauta ruutua, niin näet, millä numeroilla sen kaksi summaa voivat vielä toteutua. Pulma on ratkaistu, kun jokainen summa täsmää."
+  ],
+  "example": "Kahden ruudun summan on oltava 4. Se voi olla vain 1 ja 3, koska 2 ja 2 käyttäisi samaa numeroa kahdesti. Jos pystysummakaan ei salli ensimmäiseen ruutuun 3:a, ruutu on 1.",
+  "faqs": [
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Ennen kuin näet pulman, peli ratkaisee sen askel kerrallaan laudalla näkyvien tietojen perusteella. Jokainen askel on varma, joten ratkaisuja on vain yksi."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee ruudun, näyttää sen seuraavan varman numeron ja kertoo, miksi. Paina painiketta uudelleen, niin numero kirjoitetaan. Jos jokin numero on väärä, vihje näyttää ensin sen."
+    },
+    {
+      "q": "Mitä eroa on helpolla ja vaikealla?",
+      "a": "Helpolla yhden ruudun kaksi summaa riittävät aina seuraavan numeron löytämiseen. Vaikealla sinun täytyy myös vertailla summan kaikkia ruutuja."
+    },
+    {
+      "q": "Täytyykö summat osata ulkoa?",
+      "a": "Ei. Napauta ruutua, niin peli näyttää numerot, joilla sen kaksi summaa voivat vielä toteutua, esimerkiksi 7+9, kun summa on 16 kahdessa ruudussa. Se ei kerro, mihin kukin numero kuuluu."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää voitettavan aikasi. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kaikille sama 8 × 10 -pulma, joka vaihtuu keskiyöllä: helppo maanantaista perjantaihin ja vaikea viikonloppuna."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Yhden keskeneräisen pulman kustakin koosta ja tasosta, parhaat aikasi ilman vihjeitä ja peräkkäiset päiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "undo": "Kumoa",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "level": "Taso",
+    "easy": "Helppo",
+    "hard": "Vaikea",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Napauta ruutua ja sitten numeroa.",
+    "notes": "Merkinnät",
+    "erase": "Pyyhi",
+    "across": "Vaaka",
+    "down": "Pysty",
+    "whyLast": "Tämä on summansa viimeinen tyhjä ruutu.",
+    "whyCross": "Vain tämä numero sopii sekä vaaka- että pystysummaan.",
+    "whySum": "Pienet numerot käyvät vielä. Vain tällä summa toteutuu tässä.",
+    "whyWrong": "Tämä numero on väärä.",
+    "broken": "Jokin summa ei voi enää täsmätä."
+  }
+}

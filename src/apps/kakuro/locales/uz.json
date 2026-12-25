@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Kakuro onlayn | Bepul yig‘indi boshqotirmasi, har kuni yangi",
+  "summary": "Kataklarni barcha yig‘indilar to‘g‘ri chiqadigan qilib to‘ldiring. Taxmin qilish shart emas.",
+  "description": "Kakuro (kesishgan yig‘indilar) bepul va taxminsiz: uch o‘lcham, oson va qiyin, har kuni yangi, tushuntiruvchi maslahatlar va bellashuv havolasi.",
+  "keywords": "kakuro, kakuro onlayn, kakuro boshqotirmasi, yig‘indi boshqotirmasi, sonli krossvord, oson kakuro, kunlik kakuro",
+  "steps": [
+    "Har bir ochiq rangli katakka 1 dan 9 gacha raqam yozing. To‘q katakdagi son yig‘indidir: o‘ng yuqoridagisi o‘ngdagi kataklar, chap pastdagisi pastdagi kataklar uchun.",
+    "Bitta yig‘indida raqam ikki marta kelmaydi. Katakni, so‘ng raqamni bosing; o‘sha raqamni yana bossangiz, o‘chadi. “Qaydlar” bilan ishonchingiz komil bo‘lmagan raqamlarni mayda yozasiz.",
+    "Ikkala yig‘indisiga hali qaysi raqamlar mos kelishini ko‘rish uchun katakni bosing. Barcha yig‘indilar to‘g‘ri bo‘lsa, boshqotirma yechiladi."
+  ],
+  "example": "Ikki katak yig‘indisi 4 bo‘lishi kerak. Bu faqat 1 va 3, chunki 2 va 2 bitta raqamni ikki marta ishlatadi. Pastga yig‘indi ham birinchi katakda 3 ga yo‘l qo‘ymasa, u katak 1 bo‘ladi.",
+  "faqs": [
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz boshqotirmani ko‘rishdan oldin o‘yin uni maydonda ko‘rinib turgan narsalarga qarab qadamma-qadam yechadi. Har bir qadam aniq, shuning uchun yechim bitta."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat katakni belgilaydi, uning keyingi aniq raqamini ko‘rsatadi va sababini aytadi. Uni yozish uchun tugmani yana bosing. Noto‘g‘ri raqam bo‘lsa, maslahat avval uni ko‘rsatadi."
+    },
+    {
+      "q": "Oson va qiyin o‘rtasida qanday farq bor?",
+      "a": "Oson darajada bitta katakning ikki yig‘indisi keyingi raqamni topishga doim yetadi. Qiyin darajada bitta yig‘indining barcha kataklarini ham solishtirasiz."
+    },
+    {
+      "q": "Yig‘indilarni yoddan bilishim kerakmi?",
+      "a": "Yo‘q. Katakni bosing, o‘yin uning ikki yig‘indisiga hali mos keladigan raqamlarni ko‘rsatadi, masalan, ikki katakda 16 uchun 7+9. Qaysi raqam qayerga tushishini aytmaydi."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Boshqotirmani yeching va “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Yechimni ko‘rsatmaydi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta 8 × 10 boshqotirma: dushanbadan jumagacha oson, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Har bir o‘lcham va darajadan bitta tugallanmagan boshqotirma, maslahatsiz eng yaxshi vaqtlaringiz va ketma-ket kunlar faqat shu brauzerda saqlanadi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "level": "Daraja",
+    "easy": "Oson",
+    "hard": "Qiyin",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Katakni, so‘ng raqamni bosing.",
+    "notes": "Qaydlar",
+    "erase": "O‘chirish",
+    "across": "Yotiq",
+    "down": "Tik",
+    "whyLast": "Bu o‘z yig‘indisidagi oxirgi bo‘sh katak.",
+    "whyCross": "Yotiq va tik yig‘indiga faqat shu raqam mos keladi.",
+    "whySum": "Mayda raqamlar hali mosi. Bu yerda yig‘indini faqat shu chiqaradi.",
+    "whyWrong": "Bu raqam noto‘g‘ri.",
+    "broken": "Bir yig‘indi endi to‘g‘ri chiqmaydi."
+  }
+}

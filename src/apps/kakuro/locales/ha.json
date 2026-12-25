@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Wasannin dabaru da grid",
+  "title": "Kakuro Online | Wasan Lissafi Kyauta, Sabo Kullum",
+  "summary": "Cika akwatunan don kowane jimla ya yi daidai. Ba sai ka yi zato ba.",
+  "description": "Buga Kakuro kyauta ba tare da zato ba: girma uku, sauƙi da wuya, sabon wasa kullum, shawarwari masu bayani, da hanyar haɗi don yin gasa da aboki.",
+  "keywords": "kakuro, kakuro online, wasan lissafi, wasan lambobi, wasan jimla, kakuro mai sauƙi, kakuro na yau",
+  "steps": [
+    "Rubuta lamba daga 1 zuwa 9 a kowane akwati mai haske. Lambar da ke cikin akwati mai duhu jimla ce: ta sama a dama don akwatunan da ke damanta, ta ƙasa a hagu don waɗanda ke ƙarƙashinta.",
+    "Lamba ba ta maimaituwa a jimla ɗaya. Taɓa akwati sannan lamba; sake taɓa lambar yana cire ta. Da “Bayanai” kana rubuta ƙananan lambobin da ba ka tabbatar ba.",
+    "Taɓa akwati don ganin lambobin da har yanzu za su iya cika jimlolinsa biyu. An warware wasan idan kowace jimla daidai ce."
+  ],
+  "example": "Akwatuna biyu dole su ba da jimlar 4. 1 da 3 ne kawai zai yiwu, domin 2 da 2 zai maimaita lamba. Idan jimlar ƙasa ma ba ta yarda da 3 a akwati na farko ba, wannan akwatin 1 ne.",
+  "faqs": [
+    {
+      "q": "Shin akwai lokacin da sai na yi zato?",
+      "a": "A'a. Kafin ka ga wasa, na'urar tana warware shi mataki-mataki daga abin da ake gani a kan allon. Kowane mataki tabbatacce ne, don haka mafita ɗaya ce kawai."
+    },
+    {
+      "q": "Me shawarwari ke gaya mini?",
+      "a": "Shawara tana alamta akwati, tana nuna lambarsa ta gaba da aka tabbatar kuma tana faɗin dalili. Sake danna maɓallin don rubuta ta. Idan wata lamba ba daidai ba ce, shawarar tana nuna ta tukuna."
+    },
+    {
+      "q": "Menene bambanci tsakanin sauƙi da wuya?",
+      "a": "A matakin sauƙi, jimloli biyu na akwati ɗaya sun isa koyaushe don samun lambar gaba. A matakin wuya, dole ne kuma ka kwatanta dukkan akwatunan jimla."
+    },
+    {
+      "q": "Shin dole ne in haddace jimlolin?",
+      "a": "A'a. Taɓa akwati, wasan zai jera lambobin da har yanzu za su iya cika jimlolinsa biyu, misali 7+9 don 16 a akwatuna biyu. Ba ya faɗin inda kowace lamba za ta shiga."
+    },
+    {
+      "q": "Yaya zan yi gasa da aboki?",
+      "a": "Warware wasa sai ka danna “Raba sakamako”. Hanyar haɗin tana buɗe wannan wasan tare da lokacinka da za a doke. Ba ta nuna mafitar."
+    },
+    {
+      "q": "Menene wasan yau?",
+      "a": "Wasa ɗaya na 8 × 10 da yake iri ɗaya ga kowa kuma yana canjawa da tsakar dare: sauƙi daga Litinin zuwa Juma'a, da wuya a ƙarshen mako."
+    },
+    {
+      "q": "Menene wasan ke adanawa?",
+      "a": "Wasa ɗaya da ba a gama ba na kowane girma da mataki, mafi kyawun lokutanka ba tare da shawara ba da kwanakinka a jere, a cikin wannan burauzar kawai."
+    }
+  ],
+  "ui": {
+    "allGames": "Duk wasanni",
+    "languageLabel": "Harshe",
+    "skipToContent": "Je zuwa wasa",
+    "machineDraftNotice": "Daftarin fassarar na'ura. Ana maraba da dubawa da gyara.",
+    "enableJs": "Ana buƙatar JavaScript don wasa.",
+    "howToPlay": "Yadda ake wasa",
+    "exampleLabel": "Misali",
+    "relatedGames": "Wasanni masu kama",
+    "newGame": "Sabon wasa",
+    "share": "Raba sakamako",
+    "resultShared": "Sakamakon ya shirya a raba.",
+    "shareUnavailable": "Ba a iya rabawa a wannan burauzar.",
+    "fullscreen": "Cikakken allo",
+    "you": "Kai",
+    "best": "Mafi kyau",
+    "size": "Girma",
+    "friend": "Aboki",
+    "newBest": "Sabon lokaci mafi kyau!",
+    "undo": "Janye",
+    "processedLocally": "Ci gabanka yana nan a wannan na'ura sai dai idan ka raba hanyar haɗi.",
+    "daily": "Wasan yau",
+    "solved": "An warware!",
+    "time": "Lokaci",
+    "hint": "Shawara",
+    "hints": "Shawarwarin da aka yi",
+    "fillIn": "Yi haka",
+    "dayStreak": "Kwanaki a jere",
+    "nextDaily": "Wasan yau na gaba yana zuwa da tsakar dare.",
+    "row": "Layi",
+    "column": "Shafi",
+    "level": "Mataki",
+    "easy": "Sauƙi",
+    "hard": "Wuya",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Taɓa akwati, sannan lamba.",
+    "notes": "Bayanai",
+    "erase": "Goge",
+    "across": "A kwance",
+    "down": "Ƙasa",
+    "whyLast": "Wannan ne akwati fanko na ƙarshe a jimlarsa.",
+    "whyCross": "Wannan lambar ce kawai ta dace da jimlar kwance da ta ƙasa.",
+    "whySum": "Ƙananan lambobin su ne masu yiwuwa. Wannan kaɗai ke cika jimlar a nan.",
+    "whyWrong": "Wannan lambar ba daidai ba ce.",
+    "broken": "Wata jimla ba za ta yiwu ba kuma."
+  }
+}

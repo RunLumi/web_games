@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Kakuro Online | Teka-Teki Angka Haratis, Anyar Unggal Poé",
+  "summary": "Eusian kotakna sangkan sadaya jumlahna pas. Teu kedah nebak.",
+  "description": "Ulin Kakuro haratis tanpa nebak: tilu ukuran, gampang jeung hésé, soal anyar unggal poé, pituduh anu ngajelaskeun, sareng tautan pikeun balap.",
+  "keywords": "kakuro, kakuro online, teka-teki angka, teka-teki silang angka, puzzle kakuro, kakuro gampang, kakuro unggal poé",
+  "steps": [
+    "Serat angka 1 dugi ka 9 dina unggal kotak caang. Angka dina kotak poék téh jumlah: beulah luhur katuhu pikeun kotak di katuhueunana, beulah handap kénca pikeun kotak di handapeunana.",
+    "Angka teu kenging dua kali dina jumlah anu sami. Toél kotak teras angka; angka anu sami deui mupusna. Ku “Catet” anjeun nyerat angka alit anu teu acan pasti.",
+    "Toél kotak pikeun ningali angka mana anu masih bisa ngabentuk dua jumlahna. Teka-teki réngsé upami sadaya jumlah leres."
+  ],
+  "example": "Dua kotak jumlahna kedah 4. Ngan tiasa 1 sareng 3, sabab 2 sareng 2 maké angka dua kali. Upami jumlah ka handap ogé teu ngidinan 3 dina kotak kahiji, éta kotak eusina 1.",
+  "faqs": [
+    {
+      "q": "Naha kantos kedah nebak?",
+      "a": "Henteu. Saméméh teka-teki ditémbongkeun, kaulinan ngaréngsékeunana heula léngkah demi léngkah tina naon anu katingali dina papan. Unggal léngkah pasti, janten jawabanana ngan hiji."
+    },
+    {
+      "q": "Naon anu dituduhkeun ku pituduh?",
+      "a": "Pituduh nandaan hiji kotak, némbongkeun angka pasti salajengna sareng ngajelaskeun sababna. Pencét deui tombolna pikeun nyeratna. Upami aya angka anu salah, éta ditémbongkeun heula."
+    },
+    {
+      "q": "Naon bédana gampang sareng hésé?",
+      "a": "Dina tingkat gampang, dua jumlah hiji kotak salawasna cekap pikeun mendakan angka salajengna. Dina tingkat hésé, anjeun ogé kedah ngabandingkeun sadaya kotak dina hiji jumlah."
+    },
+    {
+      "q": "Naha abdi kedah apal jumlah-jumlahna?",
+      "a": "Henteu. Toél kotak, kaulinan némbongkeun angka anu masih bisa ngabentuk dua jumlahna, contona 7+9 pikeun 16 dina dua kotak. Henteu disebatkeun angka mana perenahna di mana."
+    },
+    {
+      "q": "Kumaha carana ulin ngalawan babaturan?",
+      "a": "Réngsékeun hiji teka-teki teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng waktos anjeun pikeun diéléhkeun. Jawabanana henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Hiji teka-teki 8 × 10 anu sami pikeun sadaya jalma sareng gentos tengah wengi: gampang ti Senén dugi ka Jumaah sareng hésé dina akhir minggu."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Hiji teka-teki anu can réngsé pikeun unggal ukuran sareng tingkat, waktos pangsaéna anjeun tanpa pituduh sareng jumlah dinten padeukeut, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "undo": "Bolaykeun",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Hésé",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Toél kotak, teras angka.",
+    "notes": "Catet",
+    "erase": "Pupus",
+    "across": "Ngagolér",
+    "down": "Ka handap",
+    "whyLast": "Ieu kotak kosong panungtung dina jumlahna.",
+    "whyCross": "Ngan angka ieu anu cocog pikeun jumlah ngagolér sareng ka handap.",
+    "whySum": "Angka alit téh anu masih cocog. Ngan ieu anu tiasa di dieu.",
+    "whyWrong": "Angka ieu salah.",
+    "broken": "Aya jumlah anu moal tiasa pas deui."
+  }
+}

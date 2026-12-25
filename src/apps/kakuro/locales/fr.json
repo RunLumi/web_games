@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logique et grilles",
+  "title": "Kakuro en ligne | Sommes croisées gratuites chaque jour",
+  "summary": "Remplissez les cases pour que chaque somme soit juste. Jamais besoin de deviner.",
+  "description": "Kakuro (sommes croisées) gratuit, sans deviner : trois tailles, facile et difficile, une grille par jour, des indices expliqués et un défi entre amis.",
+  "keywords": "kakuro, kakuro en ligne, sommes croisées, jeu kakuro gratuit, mots croisés de chiffres, kakuro facile, kakuro du jour",
+  "steps": [
+    "Écrivez un chiffre de 1 à 9 dans chaque case claire. Le nombre d’une case sombre est une somme : en haut à droite pour les cases à sa droite, en bas à gauche pour les cases en dessous.",
+    "Aucun chiffre ne peut figurer deux fois dans une même somme. Touchez une case puis un chiffre ; le même chiffre à nouveau l’efface. Avec « Notes », vous écrivez en petit les chiffres dont vous doutez.",
+    "Touchez une case pour voir quels chiffres peuvent encore entrer dans ses deux sommes. La grille est résolue quand toutes les sommes sont justes."
+  ],
+  "example": "Deux cases doivent totaliser 4. Ce ne peut être que 1 et 3, car 2 et 2 utiliseraient deux fois le même chiffre. Si la somme verticale n’admet pas non plus de 3 dans la première case, cette case vaut 1.",
+  "faqs": [
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout pas à pas à partir de ce qui est visible sur le plateau. Chaque étape est certaine : il n’y a donc qu’une seule solution."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Un indice désigne une case, montre son prochain chiffre certain et explique pourquoi. Appuyez à nouveau sur le bouton pour l’écrire. Si un chiffre est faux, l’indice le signale d’abord."
+    },
+    {
+      "q": "Quelle est la différence entre facile et difficile ?",
+      "a": "En facile, les deux sommes d’une case suffisent toujours pour trouver le chiffre suivant. En difficile, il faut aussi comparer toutes les cases d’une somme."
+    },
+    {
+      "q": "Faut-il connaître les sommes par cœur ?",
+      "a": "Non. Touchez une case et le jeu liste les chiffres qui peuvent encore entrer dans ses deux sommes, par exemple 7+9 pour 16 en deux cases. Il ne dit pas où va chaque chiffre."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille de 8 × 10, identique pour tous, qui change à minuit : facile du lundi au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Une grille inachevée par taille et par niveau, vos meilleurs temps sans indice et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "level": "Niveau",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Touchez une case, puis un chiffre.",
+    "notes": "Notes",
+    "erase": "Effacer",
+    "across": "Horizontal",
+    "down": "Vertical",
+    "whyLast": "C’est la dernière case vide de sa somme.",
+    "whyCross": "Seul ce chiffre convient à la fois en horizontal et en vertical.",
+    "whySum": "En petit : les chiffres possibles. Ici, seul celui-ci donne la bonne somme.",
+    "whyWrong": "Ce chiffre est faux.",
+    "broken": "Une somme ne tombe plus juste."
+  }
+}

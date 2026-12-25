@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Kakuro veebis | Tasuta summamõistatus, iga päev uus",
+  "summary": "Täida ruudud nii, et kõik summad klapivad. Arvata pole vaja.",
+  "description": "Mängi Kakurot (ristuvad summad) tasuta ja arvamata: kolm suurust, kerge ja raske, iga päev uus, iga sammu selgitavad vihjed ja link sõbrale.",
+  "keywords": "kakuro, kakuro veebis, summamõistatus, numbriristsõna, ristuvad summad, kerge kakuro, päeva kakuro",
+  "steps": [
+    "Kirjuta igasse heledasse ruutu number 1 kuni 9. Tumedas ruudus olev arv on summa: üleval paremal olev käib sellest paremale jäävate ruutude kohta, all vasakul olev selle all olevate ruutude kohta.",
+    "Ükski number ei tohi samas summas kaks korda esineda. Puuduta ruutu ja siis numbrit; sama number uuesti võtab selle ära. Valikuga „Märkmed“ kirjutad väikseid numbreid, milles sa kindel pole.",
+    "Puuduta ruutu, et näha, millised numbrid sobivad veel selle kahte summasse. Mõistatus on lahendatud, kui kõik summad klapivad."
+  ],
+  "example": "Kaks ruutu peavad kokku andma 4. Need saavad olla ainult 1 ja 3, sest 2 ja 2 puhul oleks üks number kaks korda. Kui ka püstine summa ei luba esimesse ruutu 3, on selles ruudus 1.",
+  "faqs": [
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui mõistatust näed, lahendab mäng selle samm-sammult selle põhjal, mis laual näha on. Iga samm on kindel, seega on lahendusi ainult üks."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib ruudu, näitab selle järgmist kindlat numbrit ja ütleb, miks. Vajuta nuppu uuesti, et see kirja panna. Kui mõni number on vale, näitab vihje kõigepealt seda."
+    },
+    {
+      "q": "Mis vahe on kergel ja raskel?",
+      "a": "Kergel tasemel piisab järgmise numbri leidmiseks alati ühe ruudu kahest summast. Raskel tasemel pead võrdlema ka summa kõiki ruute."
+    },
+    {
+      "q": "Kas pean summasid peast teadma?",
+      "a": "Ei. Puuduta ruutu ja mäng näitab numbreid, mis sobivad veel selle kahte summasse, näiteks 7+9, kui kahes ruudus on 16. Kuhu iga number käib, seda mäng ei ütle."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Lahendust see ei näita."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama 8 × 10 mõistatus, mis vahetub keskööl: esmaspäevast reedeni kerge ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ühe pooleli mõistatuse iga suuruse ja taseme kohta, parimad ajad ilma vihjeteta ja päevad järjest, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "level": "Tase",
+    "easy": "Kerge",
+    "hard": "Raske",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Puuduta ruutu ja siis numbrit.",
+    "notes": "Märkmed",
+    "erase": "Kustuta",
+    "across": "Rõhtsalt",
+    "down": "Püsti",
+    "whyLast": "See on oma summa viimane tühi ruut.",
+    "whyCross": "Ainult see number sobib nii rõhtsasse kui ka püstisesse summasse.",
+    "whySum": "Väikesed numbrid sobivad veel. Ainult sellega tuleb summa siin välja.",
+    "whyWrong": "See number on vale.",
+    "broken": "Üks summa ei saa enam klappida."
+  }
+}
