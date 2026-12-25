@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Hashi online | Gratis Brückenrätsel, jeden Tag neu",
+  "summary": "Verbinde alle Inseln mit Brücken. Raten musst du nie.",
+  "description": "Hashi (Brückenrätsel) gratis und ohne Raten: drei Größen, leicht und schwer, jeden Tag neu, Tipps mit Erklärung und ein Link zum Wettrennen mit Freunden.",
+  "keywords": "hashi, hashi online, brückenrätsel, hashiwokakero, inseln verbinden, brücken bauen rätsel, tägliches hashi",
+  "steps": [
+    "Die Zahl auf einer Insel gibt an, wie viele Brücken bei ihr ankommen müssen. Brücken verlaufen gerade, waagerecht oder senkrecht, und kreuzen sich nie.",
+    "Wisch von einer Insel zur nächsten, um eine Brücke zu bauen, oder tipp erst die eine und dann die andere Insel an. Noch einmal ergibt eine zweite Brücke, ein weiteres Mal entfernt beide.",
+    "Zwischen zwei Inseln kann es höchstens zwei Brücken geben. Das Rätsel ist gelöst, wenn jede Zahl stimmt und du von jeder Insel zu allen anderen gehen kannst."
+  ],
+  "example": "Eine Insel in einer Ecke hat die Zahl 4. Sie hat nur zwei Nachbarn, und zu jedem passen höchstens zwei Brücken, also führen zu beiden je zwei Brücken.",
+  "faqs": [
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es Schritt für Schritt nur mit dem, was auf dem Spielfeld zu sehen ist. Jeder Schritt ist sicher, also gibt es nur eine Lösung."
+    },
+    {
+      "q": "Was sagen mir die Tipps?",
+      "a": "Ein Tipp markiert eine Insel oder eine Gruppe, zeigt die nächste sichere Brücke und erklärt warum. Drück die Taste noch einmal, um sie zu bauen. Ist eine Brücke falsch, zeigt der Tipp das zuerst."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Leicht und Schwer?",
+      "a": "Bei Leicht reichen immer die Zahl einer Insel und der Platz um sie herum. Bei Schwer musst du auch die Regel nutzen, dass keine Inselgruppe abgeschnitten sein darf."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel in 8 × 11, das für alle gleich ist und um Mitternacht wechselt: leicht von Montag bis Freitag und schwer am Wochenende."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Je ein angefangenes Rätsel pro Größe und Stufe, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "whyWrong": "Diese Brücke ist falsch.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Wisch von einer Insel zu einer anderen, um eine Brücke zu bauen.",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "hard": "Schwer",
+    "bridges": "Brücken",
+    "whyAll": "Diese Insel braucht jede Brücke, die noch möglich ist.",
+    "whyMost": "Anderswo ist zu wenig Platz, also gehört hier eine Brücke hin.",
+    "whyGroup": "Ohne diese Brücke wären einige Inseln vom Rest abgeschnitten.",
+    "blocked": "Eine andere Brücke ist im Weg.",
+    "apart": "Alle Zahlen stimmen, aber noch sind nicht alle Inseln verbunden."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "Hashi onlayn | Pulsuz körpü tapmacası, hər gün yeni",
+  "summary": "Bütün adaları körpülərlə birləşdir. Heç vaxt təxmin etməli olmursan.",
+  "description": "Hashi (körpülər) pulsuz və təxminsiz: üç ölçü, asan və çətin, hər gün yeni tapmaca, addımı izah edən ipucular və dostla yarış keçidi.",
+  "keywords": "hashi, hashi onlayn, körpü tapmacası, körpülər oyunu, adaları birləşdirmək, hashiwokakero, gündəlik tapmaca",
+  "steps": [
+    "Adanın üstündəki rəqəm ona çatmalı olan körpülərin sayıdır. Körpülər üfüqi və ya şaquli düz gedir və heç vaxt bir-birini kəsmir.",
+    "Körpü qurmaq üçün bir adadan o birinə doğru sürüşdür, ya da əvvəl birinə, sonra digərinə toxun. İkinci körpü üçün təkrarla, ikisini də silmək üçün bir dəfə də.",
+    "İki ada arasında ən çoxu iki körpü ola bilər. Bütün rəqəmlər düz olanda və istənilən adadan qalanların hamısına gedə biləndə tapmaca həll olunur."
+  ],
+  "example": "Küncdəki adanın rəqəmi 4-dür. Onun cəmi iki qonşusu var və hər birinə ən çoxu iki körpü gedə bilər, deməli, hər ikisinə iki körpü qurulur.",
+  "faqs": [
+    {
+      "q": "Nə vaxtsa təxmin etməli olacağam?",
+      "a": "Xeyr. Sən tapmacanı görməzdən əvvəl oyun onu lövhədə görünənlərə əsasən addım-addım həll edir. Hər addım dəqiqdir, ona görə yalnız bir həll var."
+    },
+    {
+      "q": "İpucular mənə nə deyir?",
+      "a": "İpucu bir adanı və ya qrupu işarələyir, növbəti dəqiq körpünü göstərir və səbəbini deyir. Onu qurmaq üçün düyməni yenidən bas. Səhv körpü varsa, ipucu əvvəlcə onu göstərir."
+    },
+    {
+      "q": "Asan və çətin arasında nə fərq var?",
+      "a": "Asan səviyyədə adanın rəqəmi və ətrafındakı yer həmişə kifayət edir. Çətində heç bir ada qrupunun ayrı qala bilməməsi qaydasından da istifadə etməlisən."
+    },
+    {
+      "q": "Dostuma qarşı necə oynayım?",
+      "a": "Tapmacanı həll et və “Nəticəni paylaş” düyməsini bas. Keçid eyni tapmacanı keçilməli vaxtınla açır. Həlli göstərmir."
+    },
+    {
+      "q": "Günün tapmacası nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən 8 × 11 ölçülü bir tapmaca: bazar ertəsindən cüməyə asan, həftə sonu çətin."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Hər ölçü və səviyyədən bir yarımçıq tapmacanı, ipucusuz ən yaxşı vaxtlarını və ardıcıl günlərini, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni tapmaca",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "best": "Rekord",
+    "size": "Ölçü",
+    "friend": "Dost",
+    "newBest": "Yeni rekord!",
+    "undo": "Geri al",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Yerinə yetir",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "row": "Sətir",
+    "column": "Sütun",
+    "whyWrong": "Bu körpü səhvdir.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Körpü qurmaq üçün bir adadan başqa adaya doğru sürüşdür.",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "hard": "Çətin",
+    "bridges": "Körpülər",
+    "whyAll": "Bu adaya hələ qurula biləcək hər körpü lazımdır.",
+    "whyMost": "Digər istiqamətlərdə yer azdır, deməli, bura bir körpü gəlir.",
+    "whyGroup": "Bu körpü olmasa, bəzi adalar qalanlarından ayrı düşər.",
+    "blocked": "Yolda başqa körpü var.",
+    "apart": "Bütün rəqəmlər düzdür, amma adaların hamısı hələ birləşməyib."
+  }
+}

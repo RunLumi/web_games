@@ -50,6 +50,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'sea-battle-solitaire',
       'sequence-memory',
       'nonogram',
+      'hashi',
       'minesweeper',
       'mobile-aim-trainer',
       'perfect-circle',

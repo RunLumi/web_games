@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Hashi onlayn | Bepul ko‘prik boshqotirmasi, har kuni yangi",
+  "summary": "Barcha orollarni ko‘priklar bilan bog‘lang. Hech qachon taxmin qilish shart emas.",
+  "description": "Hashi (ko‘priklar) bepul va taxminsiz: uch o‘lcham, oson va qiyin, har kuni yangi boshqotirma, qadamni tushuntiruvchi maslahatlar va bellashuv havolasi.",
+  "keywords": "hashi, hashi onlayn, ko‘prik boshqotirmasi, ko‘priklar o‘yini, orollarni bog‘lash, hashiwokakero, kunlik boshqotirma",
+  "steps": [
+    "Orol ustidagi son unga yetib kelishi kerak bo‘lgan ko‘priklar sonidir. Ko‘priklar to‘g‘ri yotiq yoki tik yo‘nalishda o‘tadi va hech qachon kesishmaydi.",
+    "Ko‘prik qurish uchun bir oroldan keyingisi tomon suring yoki avval birini, so‘ng ikkinchisini bosing. Ikkinchi ko‘prik uchun takrorlang, ikkalasini olib tashlash uchun yana bir marta.",
+    "Ikki orol orasida ko‘pi bilan ikkita ko‘prik bo‘ladi. Barcha sonlar to‘g‘ri bo‘lib, istalgan oroldan qolgan hammasiga borish mumkin bo‘lsa, boshqotirma yechiladi."
+  ],
+  "example": "Burchakdagi orolda 4 soni bor. Uning atigi ikkita qo‘shnisi bor va har biriga ko‘pi bilan ikkita ko‘prik quriladi, demak har biriga ikkitadan ko‘prik boradi.",
+  "faqs": [
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz boshqotirmani ko‘rishdan oldin o‘yin uni maydonda ko‘rinib turgan narsalarga qarab qadamma-qadam yechadi. Har bir qadam aniq, shuning uchun yechim bitta."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat orol yoki guruhni belgilaydi, keyingi aniq ko‘prikni ko‘rsatadi va sababini aytadi. Uni qurish uchun tugmani yana bosing. Noto‘g‘ri ko‘prik bo‘lsa, maslahat avval uni ko‘rsatadi."
+    },
+    {
+      "q": "Oson va qiyin o‘rtasida qanday farq bor?",
+      "a": "Oson darajada orolning soni va atrofidagi joy doim yetarli. Qiyin darajada hech bir orollar guruhi ajralib qolmasligi kerak degan qoidadan ham foydalanasiz."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Boshqotirmani yeching va “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Yechimni ko‘rsatmaydi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta 8 × 11 boshqotirma: dushanbadan jumagacha oson, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Har bir o‘lcham va darajadan bitta tugallanmagan boshqotirma, maslahatsiz eng yaxshi vaqtlaringiz va ketma-ket kunlar faqat shu brauzerda saqlanadi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "whyWrong": "Bu ko‘prik noto‘g‘ri.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Ko‘prik qurish uchun bir oroldan boshqa orol tomon suring.",
+    "level": "Daraja",
+    "easy": "Oson",
+    "hard": "Qiyin",
+    "bridges": "Ko‘priklar",
+    "whyAll": "Bu orolga hali qurish mumkin bo‘lgan har bir ko‘prik kerak.",
+    "whyMost": "Boshqa tomonlarda joy yetmaydi, shuning uchun bu yerga ko‘prik tushadi.",
+    "whyGroup": "Bu ko‘priksiz ayrim orollar qolganlaridan ajralib qoladi.",
+    "blocked": "Yo‘lda boshqa ko‘prik bor.",
+    "apart": "Barcha sonlar to‘g‘ri, lekin orollarning hammasi hali bog‘lanmagan."
+  }
+}

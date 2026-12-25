@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Hashi online | Enigma falas me ura, e re çdo ditë",
+  "summary": "Lidhni të gjithë ishujt me ura. Nuk duhet të hamendësoni kurrë.",
+  "description": "Luani Hashi (Urat) falas pa hamendësime: tri madhësi, lehtë dhe vështirë, enigmë e re çdo ditë, ndihma që shpjegojnë dhe lidhje për garë me një shok.",
+  "keywords": "hashi, hashi online, enigma me ura, hashiwokakero, lidhni ishujt, lojë me ura dhe ishuj, hashi i ditës",
+  "steps": [
+    "Numri në një ishull tregon sa ura duhet të arrijnë tek ai. Urat shkojnë drejt, horizontalisht ose vertikalisht, dhe nuk kryqëzohen kurrë.",
+    "Tërhiqni nga një ishull drejt tjetrit për të ndërtuar një urë, ose prekni një ishull e pastaj tjetrin. Bëjeni sërish për një urë të dytë dhe edhe një herë për t’i hequr të dyja.",
+    "Midis dy ishujve mund të ketë më së shumti dy ura. Enigma zgjidhet kur çdo numër është i saktë dhe nga cilido ishull mund të shkoni te të gjithë të tjerët."
+  ],
+  "example": "Një ishull në një qoshe ka numrin 4. Ai ka vetëm dy fqinjë dhe secili pranon më së shumti dy ura, prandaj shkojnë dy ura te secili.",
+  "faqs": [
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni enigmën, loja e zgjidh hap pas hapi nga ajo që duket në fushë. Çdo hap është i sigurt, prandaj ka vetëm një zgjidhje."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon një ishull ose një grup, tregon urën tjetër të sigurt dhe shpjegon pse. Shtypni sërish butonin për ta ndërtuar. Nëse një urë është gabim, ndihma e tregon atë së pari."
+    },
+    {
+      "q": "Cili është ndryshimi mes lehtë dhe vështirë?",
+      "a": "Te niveli i lehtë, numri i një ishulli dhe vendi rreth tij mjaftojnë gjithmonë. Te i vështiri, duhet të përdorni edhe rregullin që asnjë grup ishujsh nuk mund të mbetet i shkëputur."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 8 × 11 e njëjtë për të gjithë që ndryshon në mesnatë: e lehtë nga e hëna në të premte dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Një enigmë të papërfunduar për çdo madhësi e nivel, kohët tuaja më të mira pa ndihmë dhe ditët radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "whyWrong": "Kjo urë është gabim.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Tërhiqni nga një ishull drejt një tjetri për të ndërtuar një urë.",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "hard": "Vështirë",
+    "bridges": "Ura",
+    "whyAll": "Këtij ishulli i duhen të gjitha urat që mund të marrë ende.",
+    "whyMost": "Drejtimet e tjera kanë shumë pak vend, prandaj këtu shkon një urë.",
+    "whyGroup": "Pa këtë urë, disa ishuj do të shkëputeshin nga të tjerët.",
+    "blocked": "Një urë tjetër zë rrugën.",
+    "apart": "Numrat janë të saktë, por jo të gjithë ishujt janë lidhur ende."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Hashi online | Puzzle tal-pontijiet b’xejn, ġdid kuljum",
+  "summary": "Qabbad il-gżejjer kollha bil-pontijiet. Qatt ma jkollok taqta’.",
+  "description": "Ilgħab Hashi (pontijiet) b’xejn, bla ma taqta’: tliet daqsijiet, faċli u iebes, puzzle ġdid kuljum, ħjiel li jispjega kull pass, u link għal ħabib.",
+  "keywords": "hashi, hashi online, puzzle tal-pontijiet, hashiwokakero, qabbad il-gżejjer, logħba loġika tal-pontijiet, hashi ta’ kuljum",
+  "steps": [
+    "In-numru fuq gżira huwa l-għadd ta’ pontijiet li jridu jaslu fiha. Il-pontijiet imorru dritt, mimdudin jew weqfin, u qatt ma jaqsmu lil xulxin.",
+    "Kaxkar subgħajk minn gżira lejn dik li jmiss biex tibni pont, jew agħfas gżira u mbagħad l-oħra. Erġa’ agħmel hekk għat-tieni pont, u darb’oħra biex tneħħihom it-tnejn.",
+    "Bejn żewġ gżejjer jista’ jkun hemm mhux aktar minn żewġ pontijiet. Il-puzzle jissolva meta kull numru jkun tajjeb u tista’ timxi minn kull gżira għall-oħrajn kollha."
+  ],
+  "example": "Gżira f’rokna għandha n-numru 4. Għandha żewġ ġirien biss, u kull wieħed jista’ jieħu mhux aktar minn żewġ pontijiet, allura hemm żewġ pontijiet għal kull wieħed.",
+  "faqs": [
+    {
+      "q": "Qatt ikolli naqta’?",
+      "a": "Le. Qabel tara puzzle, il-logħba ssolvih pass pass minn dak li jidher fuq il-bord. Kull pass huwa ċert, għalhekk hemm soluzzjoni waħda biss."
+    },
+    {
+      "q": "X’jgħidli l-ħjiel?",
+      "a": "Il-ħjiel jimmarka gżira jew grupp, juri l-pont ċert li jmiss u jgħid għaliex. Erġa’ agħfas il-buttuna biex tibnih. Jekk pont ikun ħażin, il-ħjiel juri dak l-ewwel."
+    },
+    {
+      "q": "X’differenza hemm bejn faċli u iebes?",
+      "a": "Fil-livell faċli, in-numru ta’ gżira u l-ispazju madwarha huma dejjem biżżejjed. Fl-iebes trid tuża wkoll ir-regola li l-ebda grupp ta’ gżejjer ma jista’ jinqata’ barra."
+    },
+    {
+      "q": "Kif nilgħab kontra ħabib?",
+      "a": "Solvi puzzle u agħfas “Aqsam ir-riżultat”. Il-link jiftaħ l-istess puzzle bil-ħin tiegħek x’jingħeleb. Ma jurix is-soluzzjoni."
+    },
+    {
+      "q": "X’inhu l-puzzle ta’ kuljum?",
+      "a": "Puzzle wieħed ta’ 8 × 11 li huwa l-istess għal kulħadd u jinbidel f’nofsillejl: faċli mit-Tnejn sal-Ġimgħa u iebes fi tmiem il-ġimgħa."
+    },
+    {
+      "q": "X’taħżen il-logħba?",
+      "a": "Puzzle wieħed mhux lest ta’ kull daqs u livell, l-aħjar ħinijiet tiegħek bla ħjiel u l-jiem wara xulxin, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Puzzle ġdid",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "size": "Daqs",
+    "friend": "Ħabib",
+    "newBest": "Rekord ġdid!",
+    "undo": "Annulla",
+    "processedLocally": "Il-progress tiegħek jibqa’ fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "daily": "Puzzle tal-jum",
+    "solved": "Solvut!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "fillIn": "Agħmilha",
+    "dayStreak": "Jiem wara xulxin",
+    "nextDaily": "Il-puzzle ta’ kuljum li jmiss jasal f’nofsillejl.",
+    "row": "Ringiela",
+    "column": "Kolonna",
+    "whyWrong": "Dan il-pont huwa ħażin.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Kaxkar subgħajk minn gżira lejn oħra biex tibni pont.",
+    "level": "Livell",
+    "easy": "Faċli",
+    "hard": "Iebes",
+    "bridges": "Pontijiet",
+    "whyAll": "Din il-gżira teħtieġ kull pont li għad tista’ tieħu.",
+    "whyMost": "Fid-direzzjonijiet l-oħra ftit hemm spazju, allura hawn imur pont.",
+    "whyGroup": "Mingħajr dan il-pont, xi gżejjer jinqatgħu mill-bqija.",
+    "blocked": "Hemm pont ieħor fin-nofs.",
+    "apart": "In-numri kollha tajbin, iżda l-gżejjer għadhom mhux kollha mqabbdin."
+  }
+}

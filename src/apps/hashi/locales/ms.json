@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Hashi Online | Teka-Teki Jambatan Percuma, Baharu Setiap Hari",
+  "summary": "Hubungkan semua pulau dengan jambatan. Tidak perlu meneka.",
+  "description": "Main Hashi (Jambatan) percuma tanpa meneka: tiga saiz, mudah dan sukar, teka-teki baharu setiap hari, petunjuk yang menerangkan dan pautan untuk berlumba.",
+  "keywords": "hashi, hashi online, teka-teki jambatan, hashiwokakero, sambung pulau, teka-teki jambatan antara pulau, hashi harian",
+  "steps": [
+    "Nombor pada sesebuah pulau ialah bilangan jambatan yang mesti bersambung dengannya. Jambatan lurus melintang atau menegak, dan tidak boleh bersilang.",
+    "Leret dari satu pulau ke arah pulau seterusnya untuk membina jambatan, atau ketik satu pulau kemudian pulau yang lain. Ulang untuk jambatan kedua, sekali lagi untuk membuang kedua-duanya.",
+    "Antara dua pulau boleh ada paling banyak dua jambatan. Teka-teki selesai apabila semua nombor betul dan dari mana-mana pulau anda boleh sampai ke semua pulau lain."
+  ],
+  "example": "Sebuah pulau di penjuru bernombor 4. Ia hanya ada dua jiran, dan setiap satu boleh menerima paling banyak dua jambatan, jadi ada dua jambatan ke setiap jiran.",
+  "faqs": [
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum teka-teki dipaparkan, permainan menyelesaikannya langkah demi langkah daripada apa yang kelihatan pada papan. Setiap langkah pasti, jadi hanya ada satu penyelesaian."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda sebuah pulau atau satu kumpulan, menunjukkan jambatan pasti yang seterusnya dan menerangkan sebabnya. Tekan butang itu sekali lagi untuk membinanya. Jika ada jambatan yang salah, itu ditunjukkan dahulu."
+    },
+    {
+      "q": "Apakah beza antara mudah dan sukar?",
+      "a": "Pada tahap mudah, nombor pulau dan ruang di sekelilingnya sentiasa memadai. Pada tahap sukar, anda juga perlu menggunakan peraturan bahawa tiada kumpulan pulau boleh terputus."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki 8 × 11 yang sama untuk semua orang dan bertukar pada tengah malam: mudah dari Isnin hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Satu teka-teki belum siap bagi setiap saiz dan tahap, masa terbaik anda tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "whyWrong": "Jambatan ini salah.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Leret dari satu pulau ke arah pulau lain untuk membina jambatan.",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "hard": "Sukar",
+    "bridges": "Jambatan",
+    "whyAll": "Pulau ini memerlukan semua jambatan yang masih boleh dibina.",
+    "whyMost": "Ruang di arah lain tidak cukup, jadi mesti ada jambatan di sini.",
+    "whyGroup": "Tanpa jambatan ini, ada pulau yang terputus daripada yang lain.",
+    "blocked": "Ada jambatan lain yang menghalang.",
+    "apart": "Semua nombor betul, tetapi belum semua pulau bersambung."
+  }
+}

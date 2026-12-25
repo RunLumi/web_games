@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Hashi online | Ingyenes hídépítő rejtvény, minden nap új",
+  "summary": "Kösd össze az összes szigetet hidakkal. Sosem kell találgatnod.",
+  "description": "Ingyenes Hashi (hidak) találgatás nélkül: három méret, könnyű és nehéz, naponta új rejtvény, minden lépést magyarázó tippek és link egy barátnak.",
+  "keywords": "hashi, hashi online, hídépítő rejtvény, hashiwokakero, szigetek összekötése, hidak logikai játék, napi hashi",
+  "steps": [
+    "A szigeten lévő szám azt adja meg, hány hídnak kell odaérnie. A hidak egyenesen, vízszintesen vagy függőlegesen futnak, és sosem keresztezik egymást.",
+    "Híd építéséhez húzd az ujjad egy szigettől a következő felé, vagy koppints az egyikre, majd a másikra. Ismételd meg a második hídhoz, és még egyszer, hogy mindkettőt eltüntesd.",
+    "Két sziget között legfeljebb két híd lehet. A rejtvény akkor van megoldva, ha minden szám stimmel, és bármelyik szigetről el lehet jutni az összes többire."
+  ],
+  "example": "Egy sarokban lévő sziget száma 4. Csak két szomszédja van, és mindegyikhez legfeljebb két híd vezethet, tehát mindkettőhöz két híd megy.",
+  "faqs": [
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy rejtvényt, a játék lépésenként megfejti abból, ami a táblán látható. Minden lépés biztos, így csak egy megoldás van."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöl egy szigetet vagy egy csoportot, megmutatja a következő biztos hidat, és megindokolja. Nyomd meg újra a gombot, hogy megépüljön. Ha egy híd hibás, a tipp először azt mutatja."
+    },
+    {
+      "q": "Mi a különbség a könnyű és a nehéz között?",
+      "a": "Könnyű szinten mindig elég egy sziget száma és a körülötte lévő hely. Nehéz szinten azt a szabályt is használnod kell, hogy egyetlen szigetcsoport sem maradhat elvágva."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy mindenkinek azonos, 8 × 11 méretű rejtvény, amely éjfélkor cserélődik: hétfőtől péntekig könnyű, hétvégén nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Méretenként és szintenként egy befejezetlen rejtvényt, a tippek nélküli legjobb idődet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "whyWrong": "Ez a híd hibás.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Húzd az ujjad egy szigettől egy másik felé, és megépül a híd.",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "hard": "Nehéz",
+    "bridges": "Hidak",
+    "whyAll": "Ennek a szigetnek minden még lehetséges hídra szüksége van.",
+    "whyMost": "A többi irányban kevés a hely, ezért ide híd kell.",
+    "whyGroup": "E híd nélkül néhány sziget elszakadna a többitől.",
+    "blocked": "Egy másik híd útban van.",
+    "apart": "Minden szám stimmel, de még nincs minden sziget összekötve."
+  }
+}

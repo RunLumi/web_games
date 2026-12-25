@@ -122,6 +122,18 @@ import {
   startMarks as startPicture,
 } from '../src/apps/nonogram/rules.ts';
 import { packMarks as packTiles, unpackMarks as unpackTiles } from '../src/apps/nonogram/saved.ts';
+import { packBridges, unpackBridges } from '../src/apps/hashi/puzzle.ts';
+import {
+  applyHint as applyBridgeHint,
+  createPuzzle as createIslands,
+  hintFor as bridgeHint,
+  isApart as areIslandsApart,
+  isSolved as areBridgesDone,
+  kindOf as bridgeKindOf,
+  mostOn as mostBridgesOn,
+  startBridges,
+  type Hint as BridgeHint,
+} from '../src/apps/hashi/rules.ts';
 import { packSeen, unpackSeen } from '../src/apps/minesweeper/saved.ts';
 import {
   applyHint as applySweepHint,
@@ -1183,6 +1195,70 @@ export function createServer(remote = false) {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid nonogram request.',
             },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'hashi',
+    {
+      title: 'Hashi (bridges) rules, without guessing',
+      description:
+        'Make a Hashi puzzle (islands joined by bridges) from a seed that never needs a guess, and get the next deduction with its reason. width chooses the board: 7 (7 × 7), 8 (8 × 11) or 10 (10 × 14 cells); level is easy or hard. islands lists each island with its row and column from 0 and need, the number of bridges it must get. links lists every pair of islands that see each other, as places for 0, 1 or 2 bridges; most is the largest number that the two islands allow and crosses lists the links that may not be used together with it. bridges is one digit for each link in that order; leave it out for a new puzzle. All islands must be joined at the end. A wrong bridge is the first thing the hint names. solution is included only when solve is true. Pure computation: nothing is stored.',
+      inputSchema: {
+        width: z
+          .number()
+          .int()
+          .refine((width) => bridgeKindOf(width, 'easy') >= 0, 'Use 7, 8 or 10.')
+          .default(7),
+        level: z.enum(['easy', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        bridges: z.string().max(200).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ width, level, seed, bridges: sent, solve }) => {
+      try {
+        const puzzle = createIslands(bridgeKindOf(width, level), seed);
+        const bridges = sent === undefined ? startBridges(puzzle) : unpackBridges(puzzle, sent);
+        if (!bridges) {
+          throw new RangeError(
+            `bridges needs ${puzzle.links.length} digits from 0 to 2, at most as many as each link allows, and none that cross.`,
+          );
+        }
+        const hint: BridgeHint | null = bridgeHint(puzzle, bridges);
+        const result = {
+          coordinateSystem:
+            'row and column start at 0 in the top left corner; links use positions in islands',
+          width,
+          height: puzzle.height,
+          level,
+          seed,
+          islands: puzzle.islands,
+          links: puzzle.links.map(({ from, to }, link) => ({
+            from,
+            to,
+            most: mostBridgesOn(puzzle, link),
+            crosses: puzzle.crossings[link],
+          })),
+          bridges: packBridges(bridges),
+          solved: areBridgesDone(puzzle, bridges),
+          numbersRightButApart: areIslandsApart(puzzle, bridges),
+          next: hint && {
+            reason: hint.reason,
+            islands: hint.islands,
+            adds: hint.adds,
+            bridges: packBridges(applyBridgeHint(bridges, hint)),
+          },
+          ...(solve ? { solution: packBridges(puzzle.solution) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid Hashi request.' },
           ],
         };
       }

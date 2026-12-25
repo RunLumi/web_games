@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Hashi online | Gratis bro-puslespil, ny opgave hver dag",
+  "summary": "Forbind alle øerne med broer. Du behøver aldrig gætte.",
+  "description": "Spil Hashi (broer) gratis uden gætteri: tre størrelser, let og svær, ny opgave hver dag, hints der forklarer hvert træk, og et link til en ven.",
+  "keywords": "hashi, hashi online, bro puslespil, hashiwokakero, forbind øerne, byg broer logikspil, dagens hashi",
+  "steps": [
+    "Tallet på en ø er antallet af broer, der skal føre til den. Broer går lige, vandret eller lodret, og krydser aldrig hinanden.",
+    "Stryg fra en ø mod den næste for at bygge en bro, eller tryk på den ene ø og så den anden. Gør det igen for en bro nummer to, og en gang til for at fjerne begge.",
+    "Mellem to øer kan der højst være to broer. Opgaven er løst, når alle tal passer, og du kan gå fra enhver ø til alle de andre."
+  ],
+  "example": "En ø i et hjørne har tallet 4. Den har kun to naboer, og der kan højst være to broer til hver, så der går to broer til dem begge.",
+  "faqs": [
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Før du ser en opgave, løser spillet den trin for trin ud fra det, der kan ses på brættet. Hvert trin er sikkert, så der er kun én løsning."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer en ø eller en gruppe, viser den næste sikre bro og forklarer hvorfor. Tryk på knappen igen for at bygge den. Hvis en bro er forkert, viser hintet det først."
+    },
+    {
+      "q": "Hvad er forskellen på let og svær?",
+      "a": "På let er en øs tal og pladsen omkring den altid nok. På svær skal du også bruge reglen om, at ingen gruppe af øer må blive afskåret."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave med din tid, der skal slås. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "En opgave på 8 × 11, der er ens for alle og skifter ved midnat: let fra mandag til fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Én ufærdig opgave for hver størrelse og niveau, dine bedste tider uden hints og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "undo": "Fortryd",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "whyWrong": "Denne bro er forkert.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Stryg fra en ø mod en anden for at bygge en bro.",
+    "level": "Niveau",
+    "easy": "Let",
+    "hard": "Svær",
+    "bridges": "Broer",
+    "whyAll": "Denne ø skal bruge alle de broer, den stadig kan få.",
+    "whyMost": "De andre retninger har for lidt plads, så her skal der en bro.",
+    "whyGroup": "Uden denne bro ville nogle øer blive afskåret fra resten.",
+    "blocked": "En anden bro er i vejen.",
+    "apart": "Alle tal passer, men øerne er endnu ikke alle forbundet."
+  }
+}

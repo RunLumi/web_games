@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Hashi Online | Teka-Teki Sasak Haratis, Anyar Unggal Poé",
+  "summary": "Sambungkeun sadaya pulo ku sasak. Teu kedah nebak.",
+  "description": "Ulin Hashi (Sasak) haratis tanpa nebak: tilu ukuran, gampang jeung hésé, soal anyar unggal poé, pituduh anu ngajelaskeun, sareng tautan pikeun balap.",
+  "keywords": "hashi, hashi online, teka-teki sasak, hashiwokakero, nyambungkeun pulo, puzzle jembatan pulau, hashi unggal poé",
+  "steps": [
+    "Angka dina pulo téh jumlah sasak anu kedah nepi ka éta pulo. Sasak lempeng ngagolér atawa nangtung, sareng teu kenging silih potong.",
+    "Sérét ti hiji pulo ka arah pulo salajengna pikeun ngawangun sasak, atawa toél hiji pulo teras pulo anu sanés. Balikan pikeun sasak kadua, sakali deui pikeun mupus duanana.",
+    "Antara dua pulo paling seueur aya dua sasak. Teka-teki réngsé upami sadaya angka leres sareng ti pulo mana waé anjeun tiasa dugi ka sadaya pulo sanésna."
+  ],
+  "example": "Hiji pulo di juru angkana 4. Tatanggana ngan dua, sareng masing-masing paling seueur nampi dua sasak, janten aya dua sasak ka unggal tatangga.",
+  "faqs": [
+    {
+      "q": "Naha kantos kedah nebak?",
+      "a": "Henteu. Saméméh teka-teki ditémbongkeun, kaulinan ngaréngsékeunana heula léngkah demi léngkah tina naon anu katingali dina papan. Unggal léngkah pasti, janten jawabanana ngan hiji."
+    },
+    {
+      "q": "Naon anu dituduhkeun ku pituduh?",
+      "a": "Pituduh nandaan hiji pulo atawa hiji kelompok, némbongkeun sasak pasti salajengna sareng ngajelaskeun sababna. Pencét deui tombolna pikeun ngawangunna. Upami aya sasak anu salah, éta ditémbongkeun heula."
+    },
+    {
+      "q": "Naon bédana gampang sareng hésé?",
+      "a": "Dina tingkat gampang, angka pulo sareng rohangan di sakurilingna salawasna cekap. Dina tingkat hésé, anjeun ogé kedah maké aturan yén teu kenging aya kelompok pulo anu kapisah."
+    },
+    {
+      "q": "Kumaha carana ulin ngalawan babaturan?",
+      "a": "Réngsékeun hiji teka-teki teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng waktos anjeun pikeun diéléhkeun. Jawabanana henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Hiji teka-teki 8 × 11 anu sami pikeun sadaya jalma sareng gentos tengah wengi: gampang ti Senén dugi ka Jumaah sareng hésé dina akhir minggu."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Hiji teka-teki anu can réngsé pikeun unggal ukuran sareng tingkat, waktos pangsaéna anjeun tanpa pituduh sareng jumlah dinten padeukeut, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "undo": "Bolaykeun",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyWrong": "Sasak ieu salah.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Sérét ti hiji pulo ka arah pulo séjén pikeun ngawangun sasak.",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Hésé",
+    "bridges": "Sasak",
+    "whyAll": "Pulo ieu butuh sadaya sasak anu masih bisa diwangun.",
+    "whyMost": "Rohangan di arah séjén kurang, janten kedah aya sasak di dieu.",
+    "whyGroup": "Tanpa sasak ieu, aya pulo anu kapisah ti anu séjén.",
+    "blocked": "Aya sasak séjén anu ngahalangan.",
+    "apart": "Sadaya angka leres, tapi pulona can nyambung sadayana."
+  }
+}

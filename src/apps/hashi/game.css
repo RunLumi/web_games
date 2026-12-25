@@ -1,0 +1,371 @@
+/* A pink salt lake: white islands, dark planks, and turquoise for everything a hint says. */
+.lake-game {
+  --water: #f4c6c9;
+  --shore: #fdf1ee;
+  --salt: #ffffff;
+  --plank: #5a1f30;
+  --shade: #d99aa1;
+  --turquoise: #00706c;
+  --sun: #ffd65c;
+  --most: 2.875rem;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: var(--shore);
+  color: var(--plank);
+}
+.workbench .lake-game p,
+.workbench .lake-game strong {
+  margin: 0;
+  color: inherit;
+}
+.lake-top,
+.lake-result,
+.lake-actions,
+.lake-choices {
+  width: min(100%, 34rem);
+}
+.lake-game button {
+  color: inherit;
+}
+.lake-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.lake-game .lake-daily {
+  min-width: 0;
+  min-height: 44px;
+  margin-inline-end: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--turquoise);
+  border-radius: 1.5rem;
+  color: var(--turquoise);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: start;
+}
+.lake-game svg {
+  flex: none;
+}
+.lake-daily span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lake-game .lake-daily[aria-pressed='true'] {
+  background: var(--turquoise);
+  color: #fff;
+}
+.lake-time {
+  font: 650 1.1875rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.lake-full {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--shade);
+  border-radius: 1.5rem;
+}
+.lake-rival {
+  text-align: center;
+}
+.lake-stage {
+  width: 100%;
+  container-type: inline-size;
+}
+.lake-board {
+  --cell: min(var(--most), 100cqi / var(--across));
+  position: relative;
+  width: calc(var(--cell) * var(--across));
+  height: calc(var(--cell) * var(--down));
+  margin-inline: auto;
+  border-radius: calc(var(--cell) * 0.5);
+  background:
+    radial-gradient(circle at 20% 12%, rgb(255 255 255 / 45%), transparent 42%),
+    radial-gradient(circle at 85% 80%, rgb(255 255 255 / 35%), transparent 45%), var(--water);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.lake-board svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.lake-bridge {
+  stroke: var(--plank);
+  stroke-width: 0.1;
+}
+.lake-bridge.is-hint {
+  stroke: var(--turquoise);
+  stroke-width: 0.13;
+  stroke-dasharray: 0.16 0.09;
+}
+.lake-bridge.is-wrong {
+  stroke: #b3121f;
+  stroke-width: 0.13;
+  stroke-dasharray: 0.05 0.1;
+}
+.lake-way {
+  stroke: var(--plank);
+  stroke-width: 0.05;
+  stroke-dasharray: 0.02 0.16;
+  stroke-linecap: round;
+}
+.lake-way.is-pointed {
+  stroke: var(--turquoise);
+  stroke-width: 0.16;
+  stroke-dasharray: none;
+  opacity: 0.55;
+}
+/* The button is a whole cell; no two islands are neighbours, so its edges never touch another. */
+.lake-game .lake-island {
+  position: absolute;
+  top: calc(var(--cell) * var(--row));
+  left: calc(var(--cell) * var(--column));
+  width: var(--cell);
+  height: var(--cell);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  /* A swipe from an island builds; one on the water still moves the page. */
+  touch-action: none;
+  scroll-margin: 2rem 1rem 10rem;
+}
+.lake-island span {
+  width: 88%;
+  height: 88%;
+  display: grid;
+  place-items: center;
+  border: max(1.5px, calc(var(--cell) * 0.05)) solid var(--plank);
+  border-radius: 50%;
+  background: var(--salt);
+  font: 700 calc(var(--cell) * 0.48) / 1 var(--mono);
+}
+.lake-island.is-met span {
+  background: var(--plank);
+  color: #fff;
+}
+/* Too many bridges: a square shape, so it does not differ by colour alone. */
+.lake-island.is-over span {
+  border-style: dashed;
+  border-radius: 20%;
+  background: var(--sun);
+}
+.lake-island.is-because span {
+  box-shadow: 0 0 0 calc(var(--cell) * 0.09) var(--turquoise);
+}
+.lake-island.is-chosen span {
+  background: var(--sun);
+  color: var(--plank);
+  box-shadow: 0 0 0 calc(var(--cell) * 0.07) var(--plank);
+}
+.lake-game .lake-island:focus-visible {
+  outline: none;
+}
+.lake-island:focus-visible span {
+  outline: 3px solid var(--turquoise);
+  outline-offset: 2px;
+}
+@media (hover: hover) {
+  .lake-board:not(.is-done) .lake-island:not(.is-met, .is-chosen):hover span {
+    background: #ffe9a8;
+  }
+}
+.lake-board.is-done {
+  background-color: #ffdf9e;
+}
+.lake-board.is-done .lake-island {
+  cursor: default;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lake-board.is-done .lake-bridge {
+    animation: lake-shine 700ms ease-out;
+  }
+}
+@keyframes lake-shine {
+  from {
+    stroke: var(--sun);
+  }
+}
+.lake-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  text-align: center;
+  scroll-margin-block: 1rem 2rem;
+}
+.lake-result:focus {
+  outline: none;
+}
+.lake-solved {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.workbench .lake-game .lake-record {
+  padding: 0.25rem 0.875rem;
+  background: var(--sun);
+  font-weight: 700;
+}
+.lake-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  padding-block: 0.5rem;
+  background: var(--shore);
+}
+.lake-news,
+.lake-room i {
+  font-weight: 550;
+  line-height: 1.35;
+}
+.lake-bar > .lake-room {
+  width: min(100%, 34rem);
+  min-height: 2.75rem;
+}
+/* The text lies on invisible copies of every text that can stand there, in the font of the device. */
+.lake-room {
+  display: grid;
+  align-items: center;
+  text-align: center;
+}
+.lake-room > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.lake-room i {
+  font-style: normal;
+  visibility: hidden;
+}
+.lake-room i::before {
+  content: attr(data-text);
+}
+.lake-button .lake-room i {
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.lake-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+.lake-choices {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 2px solid var(--plank);
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+.lake-button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lake-game .lake-choices button[aria-pressed='true'] {
+  background: var(--plank);
+  color: #fff;
+}
+.lake-game .lake-button {
+  min-height: 48px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 1rem;
+  border: 2px solid var(--plank);
+  border-radius: 1.5rem;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.lake-game .lake-button.is-main {
+  padding-inline: 0.625rem;
+  border-color: var(--turquoise);
+  background: var(--turquoise);
+  color: #fff;
+}
+.lake-game .lake-button[aria-disabled='true'] {
+  border-color: var(--shade);
+  color: #8a5a62;
+  cursor: default;
+}
+.lake-game :is(.lake-button, .lake-full):not([aria-disabled='true']):hover {
+  border-color: var(--turquoise);
+}
+.lake-button:active {
+  transform: translateY(1px);
+}
+.lake-game :is(.lake-button, .lake-daily, .lake-full):focus-visible {
+  outline: 3px solid var(--turquoise);
+  outline-offset: 2px;
+}
+.lake-notice {
+  text-align: center;
+}
+/* It stays in the page while empty, so that screen readers announce what comes into it. */
+.lake-notice:empty {
+  position: absolute;
+}
+.lake-choices button {
+  min-height: 44px;
+  padding: 0.375rem 0.125rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.lake-choices button + button {
+  border-inline-start: 2px solid var(--plank);
+}
+.lake-choices button:not([aria-pressed='true']):hover {
+  background: #f9dedd;
+}
+.lake-choices button:focus-visible {
+  outline: 3px solid var(--turquoise);
+  outline-offset: -4px;
+}
+.lake-game:fullscreen,
+.lake-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+}
+/* In full screen the whole board is on the screen when its islands stay large enough. */
+.lake-game:is(:fullscreen, .game-fullscreen-fallback) .lake-board {
+  --most: max(1.875rem, min(5rem, (100dvh - 14rem) / var(--down)));
+}
+/* On a phone the game fills its frame, so the squares are as large as they can be. */
+@media (max-width: 480px) {
+  .lake-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .lake-game {
+    gap: 0.5rem;
+    padding: 0.5rem 0.25rem 0.75rem;
+  }
+  .lake-top,
+  .lake-bar {
+    padding-inline: 0.25rem;
+  }
+}

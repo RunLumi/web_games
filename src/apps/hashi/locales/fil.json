@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Hashi Online | Libreng Puzzle ng mga Tulay, Bago Araw-araw",
+  "summary": "Pagdugtungin ang lahat ng isla gamit ang mga tulay. Hindi kailangang manghula.",
+  "description": "Libreng Hashi (mga tulay) na walang hulaan: tatlong laki, madali at mahirap, bagong puzzle araw-araw, pahiwatig na nagpapaliwanag, at link pangkarera.",
+  "keywords": "hashi, hashi online, puzzle ng tulay, bridges puzzle, hashiwokakero, pagdugtungin ang mga isla, araw-araw na hashi",
+  "steps": [
+    "Ang numero sa isla ay ang bilang ng tulay na dapat umabot doon. Deretsong pahalang o patayo ang mga tulay, at hindi nagsasalubong.",
+    "Mag-swipe mula sa isang isla patungo sa susunod para gumawa ng tulay, o i-tap ang isang isla at saka ang isa pa. Ulitin para sa ikalawang tulay, at isa pa para alisin ang dalawa.",
+    "Hanggang dalawang tulay lang ang puwede sa pagitan ng dalawang isla. Lutas na ang puzzle kapag tama ang lahat ng numero at mula sa alinmang isla ay mararating mo ang lahat ng iba."
+  ],
+  "example": "May numerong 4 ang isang isla sa sulok. Dalawa lang ang katabi nito, at hanggang dalawang tulay ang bawat isa, kaya may dalawang tulay papunta sa bawat katabi.",
+  "faqs": [
+    {
+      "q": "Kailangan ko bang manghula kailanman?",
+      "a": "Hindi. Bago mo makita ang puzzle, nilulutas muna ito ng laro nang paisa-isang hakbang mula sa nakikita sa board. Tiyak ang bawat hakbang, kaya iisa lang ang solusyon."
+    },
+    {
+      "q": "Ano ang sinasabi ng mga pahiwatig?",
+      "a": "Minamarkahan ng pahiwatig ang isang isla o grupo, ipinapakita ang susunod na tiyak na tulay at sinasabi kung bakit. Pindutin ulit para itayo ito. Kung may maling tulay, iyon muna ang ipapakita."
+    },
+    {
+      "q": "Ano ang pagkakaiba ng madali at mahirap?",
+      "a": "Sa madali, laging sapat ang numero ng isla at ang puwang sa paligid nito. Sa mahirap, kailangan mo ring gamitin ang tuntunin na walang grupo ng isla ang dapat mahiwalay."
+    },
+    {
+      "q": "Paano maglaro laban sa kaibigan?",
+      "a": "Lutasin ang isang puzzle at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang parehong puzzle kasama ang oras mong tatalunin. Hindi nito ipinapakita ang solusyon."
+    },
+    {
+      "q": "Ano ang puzzle ng araw?",
+      "a": "Isang 8 × 11 na puzzle na pareho para sa lahat at nagpapalit tuwing hatinggabi: madali mula Lunes hanggang Biyernes at mahirap tuwing Sabado at Linggo."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Isang hindi pa tapos na puzzle sa bawat laki at antas, pinakamabibilis mong oras nang walang pahiwatig at sunod-sunod mong araw, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong puzzle",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "size": "Laki",
+    "friend": "Kaibigan",
+    "newBest": "Bagong pinakamabilis na oras!",
+    "undo": "Bawiin",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "daily": "Puzzle ngayon",
+    "solved": "Nalutas!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Gawin na",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na puzzle ng araw.",
+    "row": "Hanay",
+    "column": "Kolum",
+    "whyWrong": "Mali ang tulay na ito.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Mag-swipe mula sa isang isla patungo sa isa pa para gumawa ng tulay.",
+    "level": "Antas",
+    "easy": "Madali",
+    "hard": "Mahirap",
+    "bridges": "Mga tulay",
+    "whyAll": "Kailangan ng islang ito ang lahat ng tulay na puwede pa.",
+    "whyMost": "Kulang ang puwang sa ibang direksyon, kaya may tulay dito.",
+    "whyGroup": "Kung wala ang tulay na ito, may mga islang mahihiwalay sa iba.",
+    "blocked": "May ibang tulay na nakaharang.",
+    "apart": "Tama ang lahat ng numero, pero hindi pa magkakadugtong ang mga isla."
+  }
+}

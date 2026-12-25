@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Hashi online | Doako zubien puzzlea, egunero berria",
+  "summary": "Lotu uharte guztiak zubien bidez. Ez duzu inoiz zoriz asmatu beharrik.",
+  "description": "Jolastu Hashi (Zubiak) doan, zoriz asmatu gabe: hiru tamaina, erraza eta zaila, eguneko erronka, azaltzen duten pistak eta lagunak erronkatzeko esteka.",
+  "keywords": "hashi, hashi online, zubien puzzlea, hashiwokakero, uharteak lotu, zubi eta uharteen jokoa, eguneko hashi",
+  "steps": [
+    "Uharte bateko zenbakiak esaten du zenbat zubi iritsi behar diren bertara. Zubiak zuzen doaz, horizontalean edo bertikalean, eta ez dira inoiz gurutzatzen.",
+    "Arrastatu uharte batetik hurrengorantz zubi bat egiteko, edo ukitu uharte bat eta gero bestea. Errepikatu bigarren zubi bat jartzeko, eta beste behin biak kentzeko.",
+    "Bi uharteren artean gehienez bi zubi egon daitezke. Puzzlea ebatzita dago zenbaki guztiak zuzen daudenean eta edozein uhartetatik beste guztietara joan daitekeenean."
+  ],
+  "example": "Izkina bateko uharte batek 4 zenbakia du. Bi auzokide baino ez ditu, eta bakoitzak gehienez bi zubi har ditzake; beraz, bi zubi doaz bakoitzera.",
+  "faqs": [
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bat erakutsi aurretik, jokoak urratsez urrats ebazten du, taulan ikusten denetik abiatuta. Urrats bakoitza segurua da, eta, beraz, soluzio bakarra dago."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Pista batek uharte bat edo talde bat markatzen du, hurrengo zubi segurua erakusten du eta zergatia azaltzen du. Sakatu botoia berriro zubia egiteko. Zubi bat oker badago, pistak hori erakusten du lehenik."
+    },
+    {
+      "q": "Zer alde dago errazaren eta zailaren artean?",
+      "a": "Errazean, uhartearen zenbakia eta inguruan duen lekua nahikoak dira beti. Zailean, beste arau hau ere erabili behar da: uharte talderik ezin da isolatuta geratu."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Ebatzi puzzle bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du, zure denbora gainditzeko. Ez du soluzioa erakusten."
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den 8 × 11 puzzle bat, gauerdian aldatzen dena: erraza astelehenetik ostiralera eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Tamaina eta maila bakoitzeko amaitu gabeko puzzle bat, pistarik gabeko denbora onenak eta jarraian egindako egunak, nabigatzaile honetan soilik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "whyWrong": "Zubi hau okerra da.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Arrastatu uharte batetik beste baterantz zubi bat egiteko.",
+    "level": "Maila",
+    "easy": "Erraza",
+    "hard": "Zaila",
+    "bridges": "Zubiak",
+    "whyAll": "Uharte honek oraindik har ditzakeen zubi guztiak behar ditu.",
+    "whyMost": "Beste norabideetan leku gutxiegi dago; beraz, hemen zubi bat doa.",
+    "whyGroup": "Zubi hau gabe, uharte batzuk gainerakoetatik bereizita geratuko lirateke.",
+    "blocked": "Beste zubi bat dago bidean.",
+    "apart": "Zenbakiak zuzen daude, baina uharte guztiak ez daude oraindik lotuta."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Hashi online zdarma – hlavolam mosty, každý den nový",
+  "summary": "Spojte všechny ostrovy mosty. Nikdy nemusíte hádat.",
+  "description": "Hashi (Mosty) zdarma a bez hádání: tři velikosti, lehká i těžká, každý den nová úloha, nápovědy s vysvětlením a souboj s kamarádem.",
+  "keywords": "hashi, hashi online, hlavolam mosty, hra mosty, hashiwokakero, spoj ostrovy mosty, denní úloha hashi",
+  "steps": [
+    "Číslo na ostrově říká, kolik mostů k němu musí vést. Mosty vedou rovně, vodorovně nebo svisle, a nikdy se nekříží.",
+    "Přejeďte prstem od ostrova k sousednímu a postavíte most, nebo klepněte na jeden ostrov a pak na druhý. Zopakováním přidáte druhý most a ještě jedním odstraníte oba.",
+    "Mezi dvěma ostrovy mohou být nejvýše dva mosty. Úloha je vyřešená, když všechna čísla souhlasí a z každého ostrova se dá dojít na všechny ostatní."
+  ],
+  "example": "Ostrov v rohu má číslo 4. Má jen dva sousedy a ke každému mohou vést nejvýše dva mosty, takže ke každému vedou dva.",
+  "faqs": [
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Než úlohu uvidíte, hra ji vyřeší krok za krokem jen z toho, co je vidět na hrací ploše. Každý krok je jistý, takže řešení je jediné."
+    },
+    {
+      "q": "Co prozradí nápovědy?",
+      "a": "Nápověda označí ostrov nebo skupinu, ukáže další jistý most a vysvětlí proč. Dalším stisknutím tlačítka ho postavíte. Pokud je některý most špatně, nápověda nejdřív ukáže ten."
+    },
+    {
+      "q": "Jaký je rozdíl mezi lehkou a těžkou úrovní?",
+      "a": "U lehké vždy stačí číslo ostrova a místo kolem něj. U těžké je potřeba využít i pravidlo, že žádná skupina ostrovů nesmí zůstat odříznutá."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu s vaším časem k překonání. Řešení neukazuje."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna úloha 8 × 11, stejná pro všechny, která se mění o půlnoci: lehká od pondělí do pátku a těžká o víkendu."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Po jedné rozehrané úloze každé velikosti a úrovně, nejlepší časy bez nápověd a počet dní v řadě – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "undo": "Zpět",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "whyWrong": "Tento most je špatně.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Přejetím prstu od ostrova směrem k jinému postavíte most.",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "hard": "Těžká",
+    "bridges": "Mosty",
+    "whyAll": "Tento ostrov potřebuje všechny mosty, které k němu ještě mohou vést.",
+    "whyMost": "V ostatních směrech je málo místa, takže sem patří most.",
+    "whyGroup": "Bez tohoto mostu by některé ostrovy zůstaly odříznuté od ostatních.",
+    "blocked": "V cestě je jiný most.",
+    "apart": "Všechna čísla souhlasí, ale ostrovy ještě nejsou všechny propojené."
+  }
+}

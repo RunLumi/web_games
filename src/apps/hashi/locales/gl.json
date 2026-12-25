@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Hashi en liña | Xogo de pontes de balde, novo cada día",
+  "summary": "Une todas as illas con pontes. Nunca tes que adiviñar.",
+  "description": "Xoga de balde a Hashi (Pontes) sen adiviñar: tres tamaños, fácil e difícil, un reto diario, pistas que explican cada paso e unha ligazón para competir.",
+  "keywords": "hashi, hashi en liña, xogo de pontes, hashiwokakero, unir as illas, quebracabezas de pontes e illas, hashi diario",
+  "steps": [
+    "O número dunha illa indica cantas pontes deben chegar a ela. As pontes van en horizontal ou en vertical e nunca se cruzan.",
+    "Desliza desde unha illa cara á seguinte para construír unha ponte, ou toca unha illa e despois a outra. Repíteo para poñer unha segunda ponte e unha vez máis para quitar as dúas.",
+    "Entre dúas illas pode haber como máximo dúas pontes. O taboleiro está resolto cando todos os números cadran e desde calquera illa se pode chegar a todas as demais."
+  ],
+  "example": "Unha illa nunha esquina ten o número 4. Só ten dúas veciñas e cada unha admite como moito dúas pontes, así que van dúas pontes a cada unha.",
+  "faqs": [
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Antes de amosarche un taboleiro, o xogo resólveo paso a paso a partir do que se ve nel. Cada paso é seguro, así que só hai unha solución."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Unha pista marca unha illa ou un grupo, amosa a seguinte ponte segura e explica por que. Preme outra vez o botón para construíla. Se hai unha ponte errada, a pista amósaa primeiro."
+    },
+    {
+      "q": "Que diferenza hai entre fácil e difícil?",
+      "a": "En fácil, o número dunha illa e o espazo que a rodea abondan sempre. En difícil, tamén hai que aplicar a regra de que ningún grupo de illas pode quedar illado."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co teu tempo para superar. Non amosa a solución."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un taboleiro de 8 × 11 igual para todos que cambia á medianoite: fácil de luns a venres e difícil na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Un taboleiro sen rematar de cada tamaño e nivel, os mellores tempos sen pistas e os días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "undo": "Desfacer",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Esta ponte está mal.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Desliza desde unha illa cara a outra para construír unha ponte.",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "bridges": "Pontes",
+    "whyAll": "Esta illa precisa todas as pontes que aínda pode recibir.",
+    "whyMost": "Nas outras direccións falta sitio, así que aquí vai unha ponte.",
+    "whyGroup": "Sen esta ponte, algunhas illas quedarían separadas do resto.",
+    "blocked": "Hai outra ponte polo medio.",
+    "apart": "Os números cadran, pero aínda non están unidas todas as illas."
+  }
+}

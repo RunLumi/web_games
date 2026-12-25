@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Hashi online – besplatna mozgalica mostovi, nova svaki dan",
+  "summary": "Poveži sva ostrva mostovima. Nikad ne moraš pogađati.",
+  "description": "Hashi (Mostovi) besplatno i bez pogađanja: tri veličine, lako i teško, nova mozgalica svaki dan, savjeti s objašnjenjem i duel s prijateljem.",
+  "keywords": "hashi, hashi online, mozgalica mostovi, igra mostovi, hashiwokakero, poveži ostrva mostovima, dnevna mozgalica hashi",
+  "steps": [
+    "Broj na ostrvu pokazuje koliko mostova mora doći do njega. Mostovi idu pravo, vodoravno ili uspravno, i nikad se ne ukrštaju.",
+    "Prevuci prstom od ostrva prema susjednom da napraviš most ili dodirni jedno ostrvo, pa drugo. Ponovi za drugi most, i još jednom da ukloniš oba.",
+    "Između dva ostrva mogu biti najviše dva mosta. Mozgalica je riješena kada se svi brojevi slažu i od svakog ostrva možeš doći do svih ostalih."
+  ],
+  "example": "Ostrvo u uglu ima broj 4. Ima samo dva susjeda, a prema svakom mogu najviše dva mosta, pa prema svakom idu po dva.",
+  "faqs": [
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš mozgalicu, igra je rješava korak po korak samo na osnovu onoga što se vidi na ploči. Svaki korak je siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Šta pokazuju savjeti?",
+      "a": "Savjet označi ostrvo ili grupu, pokaže sljedeći siguran most i kaže zašto. Pritisni dugme ponovo da ga napraviš. Ako je neki most pogrešan, savjet prvo pokazuje njega."
+    },
+    {
+      "q": "Koja je razlika između lakog i teškog nivoa?",
+      "a": "Na lakom su broj na ostrvu i prostor oko njega uvijek dovoljni. Na teškom moraš koristiti i pravilo da nijedna grupa ostrva ne smije ostati odsječena."
+    },
+    {
+      "q": "Kako da igram protiv prijatelja?",
+      "a": "Riješi mozgalicu i pritisni „Podijeli rezultat“. Link otvara istu mozgalicu s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Šta je dnevna mozgalica?",
+      "a": "Jedna mozgalica 8 × 11, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Po jednu nezavršenu mozgalicu svake veličine i nivoa, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova mozgalica",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "you": "Vi",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Vrati",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš link.",
+    "daily": "Dnevna mozgalica",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna mozgalica stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "whyWrong": "Ovaj most je pogrešan.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Prevuci prstom od ostrva prema drugom ostrvu da napraviš most.",
+    "level": "Nivo",
+    "easy": "Lako",
+    "hard": "Teško",
+    "bridges": "Mostovi",
+    "whyAll": "Ovom ostrvu trebaju svi mostovi koji su još mogući.",
+    "whyMost": "U drugim smjerovima nema dovoljno mjesta, pa ovdje ide most.",
+    "whyGroup": "Bez ovog mosta neka ostrva bi ostala odsječena od ostalih.",
+    "blocked": "Drugi most je na putu.",
+    "apart": "Svi brojevi se slažu, ali još nisu sva ostrva povezana."
+  }
+}

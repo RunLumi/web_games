@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Hashi online | Ücretsiz köprü bulmacası, her gün yeni",
+  "summary": "Bütün adaları köprülerle bağla. Hiç tahmin yürütmen gerekmez.",
+  "description": "Ücretsiz Hashi (köprüler), tahmin gerektirmez: üç boyut, kolay ve zor, her gün yeni bulmaca, adımı açıklayan ipuçları ve yarışma bağlantısı.",
+  "keywords": "hashi, hashi online, köprü bulmacası, köprüler oyunu, adaları birleştirme, hashiwokakero, günlük bulmaca",
+  "steps": [
+    "Adadaki sayı, o adaya ulaşması gereken köprü sayısıdır. Köprüler yatay ya da dikey olarak düz gider ve birbirini asla kesmez.",
+    "Köprü kurmak için bir adadan diğerine doğru kaydır ya da önce birine, sonra öbürüne dokun. İkinci köprü için tekrarla, ikisini de kaldırmak için bir kez daha.",
+    "İki ada arasında en fazla iki köprü olabilir. Her sayı doğru olduğunda ve her adadan bütün diğerlerine yürüyebildiğinde bulmaca çözülür."
+  ],
+  "example": "Köşedeki bir adanın sayısı 4. Yalnızca iki komşusu var ve her birine en fazla iki köprü kurulabilir, bu yüzden ikisine de ikişer köprü gider.",
+  "faqs": [
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Sen bir bulmacayı görmeden önce oyun onu tahtada görünenlerden adım adım çözer. Her adım kesindir, bu yüzden tek bir çözüm vardır."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu bir adayı ya da grubu işaretler, sıradaki kesin köprüyü gösterir ve nedenini söyler. Kurmak için düğmeye yeniden bas. Yanlış bir köprü varsa ipucu önce onu gösterir."
+    },
+    {
+      "q": "Kolay ile zor arasındaki fark ne?",
+      "a": "Kolayda adanın sayısı ve çevresindeki yer her zaman yeter. Zorda, hiçbir ada grubunun kopuk kalamayacağı kuralını da kullanman gerekir."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir bulmacayı çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı, geçilmesi gereken sürenle açar. Çözümü göstermez."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 8 × 11 boyutunda tek bir bulmaca: pazartesiden cumaya kolay, hafta sonu zor."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Her boyut ve seviyeden yarım kalan bir bulmacayı, ipucusuz en iyi sürelerini ve art arda oynadığın günleri, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "undo": "Geri al",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "whyWrong": "Bu köprü yanlış.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Köprü kurmak için bir adadan başka bir adaya doğru kaydır.",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "hard": "Zor",
+    "bridges": "Köprüler",
+    "whyAll": "Bu adaya hâlâ kurulabilecek her köprü gerekiyor.",
+    "whyMost": "Diğer yönlerde yeterli yer yok, bu yüzden buraya bir köprü gelir.",
+    "whyGroup": "Bu köprü olmazsa bazı adalar diğerlerinden kopar.",
+    "blocked": "Yolda başka bir köprü var.",
+    "apart": "Bütün sayılar doğru ama adaların hepsi henüz bağlı değil."
+  }
+}

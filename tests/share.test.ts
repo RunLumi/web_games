@@ -21,6 +21,7 @@ const sharingGames = [
   'sequence-memory',
   'minesweeper',
   'nonogram',
+  'hashi',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

@@ -1,0 +1,85 @@
+{
+  "name": "Hashi",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Hashi en línea | Juego de puentes gratis, nuevo cada día",
+  "summary": "Conecta todas las islas con puentes. Nunca hay que adivinar.",
+  "description": "Juega Hashi (Puentes) gratis y sin adivinar: tres tamaños, fácil y difícil, un reto diario, pistas que explican cada paso y un enlace para retar a amigos.",
+  "keywords": "hashi, hashi en línea, juego de puentes, hashiwokakero, conectar las islas, rompecabezas de puentes e islas, hashi diario",
+  "steps": [
+    "El número de una isla indica cuántos puentes deben llegar a ella. Los puentes van en horizontal o en vertical y nunca se cruzan.",
+    "Desliza desde una isla hacia la siguiente para tender un puente, o toca una isla y luego la otra. Repítelo para poner un segundo puente y una vez más para quitar los dos.",
+    "Entre dos islas puede haber como máximo dos puentes. El tablero está resuelto cuando todos los números cuadran y desde cualquier isla se puede llegar a todas las demás."
+  ],
+  "example": "Una isla en una esquina tiene el número 4. Solo tiene dos vecinas y cada una admite como mucho dos puentes, así que van dos puentes a cada una.",
+  "faqs": [
+    {
+      "q": "¿Alguna vez hay que adivinar?",
+      "a": "No. Antes de mostrarte un tablero, el juego lo resuelve paso a paso a partir de lo que se ve en él. Cada paso es seguro, así que solo hay una solución."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca una isla o un grupo, muestra el siguiente puente seguro y explica por qué. Presiona el botón otra vez para tenderlo. Si hay un puente erróneo, la pista lo señala primero."
+    },
+    {
+      "q": "¿Qué diferencia hay entre fácil y difícil?",
+      "a": "En fácil, el número de una isla y el espacio que la rodea siempre bastan. En difícil, además hay que aplicar la regla de que ningún grupo de islas puede quedar aislado."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y presiona “Compartir resultado”. El enlace abre el mismo tablero con tu tiempo a superar. No muestra la solución."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de 8 × 11 igual para todos que cambia a medianoche: fácil de lunes a viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Un tablero sin terminar de cada tamaño y nivel, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nuevo mejor tiempo!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu avance se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El siguiente reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Este puente está mal.",
+    "gameName": "Hashi",
+    "boardLabel": "Hashi",
+    "tapHint": "Desliza desde una isla hacia otra para tender un puente.",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "bridges": "Puentes",
+    "whyAll": "Esta isla necesita todos los puentes que aún puede recibir.",
+    "whyMost": "En las otras direcciones falta sitio, así que aquí va un puente.",
+    "whyGroup": "Sin este puente, algunas islas quedarían aisladas del resto.",
+    "blocked": "Hay otro puente en medio.",
+    "apart": "Los números cuadran, pero aún no están conectadas todas las islas."
+  }
+}

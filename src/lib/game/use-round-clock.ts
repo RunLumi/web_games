@@ -20,7 +20,8 @@ export function useRoundClock() {
   /** Start from nothing, or go on from an earlier time. */
   const start = useCallback((from = 0) => {
     spent.current = from * 10;
-    since.current = performance.now();
+    // Another tab can start it here while this page is hidden; it then waits to be seen.
+    since.current = document.visibilityState === 'hidden' ? null : performance.now();
     running.current = true;
   }, []);
 
