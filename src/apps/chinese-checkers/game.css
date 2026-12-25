@@ -103,7 +103,7 @@
 .marble-count button:not([aria-pressed='true']):hover:enabled {
   background: #fff;
 }
-/* Always two lines high, so the board stays put while the hint comes and goes. */
+/* At least two lines high. The hint keeps its space while it is hidden, so the board stays put. */
 .marble-status {
   min-height: 3.125rem;
   display: flex;
@@ -119,10 +119,10 @@
   line-height: 1.25;
   text-align: center;
 }
-/* The hint for long hops needs a second line on narrow phones. */
-@media (max-width: 480px) {
-  .marble-game:has(option[value='leap']:checked) .marble-status {
-    min-height: 4.375rem;
+/* On the narrowest phones "Turn: Computer" stays on one line in every language. */
+@media (max-width: 360px) {
+  .marble-status {
+    font-size: 1rem;
   }
 }
 .marble-hint {

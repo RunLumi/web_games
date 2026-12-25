@@ -181,7 +181,12 @@ export function Party({
           </span>
         )}
         <span>{statusText}</span>
-        {playing && isPerson(game.turn) && <span className="marble-hint">{hintFor(style)}</span>}
+        <span
+          className="marble-hint"
+          style={playing && isPerson(game.turn) ? undefined : { visibility: 'hidden' }}
+        >
+          {hintFor(style)}
+        </span>
         <span className="sr-only">{news}</span>
       </p>
 

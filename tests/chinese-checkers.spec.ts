@@ -329,31 +329,45 @@ test('everything fits larger screens', async ({ page }) => {
   }
 });
 
+/** Where the board starts, with the fonts of this machine and with wider letters, as on other phones. */
+const boardTops = (page: Page) =>
+  page.locator('.marble-game').evaluate((element) => {
+    const board = element.querySelector<HTMLElement>('.marble-board')!;
+    const line = element.querySelector<HTMLElement>('.marble-status')!;
+    return ['', '1px'].map((spacing) => {
+      line.style.letterSpacing = spacing;
+      const top = board.offsetTop;
+      line.style.letterSpacing = '';
+      return top;
+    });
+  });
+
 // Four parts, so that a slow machine has time for every language.
 for (const part of [0, 1, 2, 3]) {
   test(`every language fits a small phone and keeps the board still, part ${part + 1}`, async ({
     page,
   }) => {
+    test.setTimeout(180_000);
     await page.setViewportSize({ width: 320, height: 640 });
     for (const { urlPrefix, id } of locales.filter((_, index) => index % 4 === part)) {
-      await page.goto('about:blank');
-      await open(page, addressOf(urlPrefix));
       for (const [seats, style] of [
         [2, 'standard'],
         [6, 'leap'],
       ] as const) {
+        const label = `${id}, ${seats} players`;
+        await page.goto('about:blank');
+        await open(page, addressOf(urlPrefix));
         // The table of the page before is remembered.
         await chooseByPlace(page, seats === 2 ? 0 : 3);
         await page.locator('.marble-rule select').selectOption(style);
         await expect(page.locator('.marble-hole .marble-ball')).toHaveCount(seats * 10);
-        expect.soft(await layoutProblems(page), `${id}, ${seats} players`).toEqual([]);
-        const tops = await page.locator('.marble-board').evaluate((element) => {
-          const top = () => (element as HTMLElement).offsetTop;
-          const shown = top();
-          document.querySelector<HTMLElement>('.marble-hint')!.style.display = 'none';
-          return [shown, top()];
-        });
-        expect.soft(tops[0], `${id}, ${seats} players: the hint moves the board`).toBe(tops[1]);
+        expect.soft(await layoutProblems(page), label).toEqual([]);
+        const tops = await boardTops(page);
+        await expect(page.locator('.marble-hint')).toBeVisible();
+        await play(page, (await state(page)).legalMoves[0]);
+        // The computer is thinking, and the hint is gone.
+        await expect(page.locator('.marble-hint')).toBeHidden();
+        expect.soft(await boardTops(page), `${label}: the hint moves the board`).toEqual(tops);
       }
     }
   });

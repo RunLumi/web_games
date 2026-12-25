@@ -165,6 +165,7 @@ export default function App({ lang, ui, next }: AppProps) {
         newsOf(game, 1, (seat) => nameOf(seat === 1 ? 1 : 2), format, mySide === 2)
       }
       hint={(game) => hintFor(game.rule)}
+      keepsHintSpace
       describe={describe}
       sideName={colorName}
       sideMark={(side, className) => (

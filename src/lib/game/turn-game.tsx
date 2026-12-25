@@ -80,6 +80,8 @@ type TurnGameProps<R extends string, G extends Turns<R>> = Pick<AppProps, 'lang'
   boardNews: (view: BoardView<G>) => string;
   /** One more visible sentence for the player who is to move. */
   hint?: (game: G) => ReactNode;
+  /** Keep the hint's space while it is not shown, so the board stays put with any font. */
+  keepsHintSpace?: boolean;
   /** Extra fields for `render_game_to_text`. */
   describe: (game: G) => Record<string, unknown>;
   /** What two people on one phone are called. X and O unless the game has other names. */
@@ -125,6 +127,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
   prefix,
   boardNews,
   hint,
+  keepsHintSpace = false,
   describe,
   sideName = markOf,
   sideMark = drawXoMark,
@@ -385,7 +388,7 @@ export function TurnGame<R extends string, G extends Turns<R>>({
     onAim: setAim,
     onPlay: play,
   };
-  const hintNow = isMyTurn && hint?.(game);
+  const hintNow = (isMyTurn || keepsHintSpace) && hint?.(game);
 
   return (
     <section
@@ -412,7 +415,11 @@ export function TurnGame<R extends string, G extends Turns<R>>({
         {game.status !== 'draw' &&
           sideMark(playing ? turn : engine.winnerOf(game), `${prefix}-mark`, game.rule)}
         <span>{statusText()}</span>
-        {hintNow && <span className={`${prefix}-hint`}>{hintNow}</span>}
+        {hintNow && (
+          <span className={`${prefix}-hint`} style={isMyTurn ? undefined : { visibility: 'hidden' }}>
+            {hintNow}
+          </span>
+        )}
         <span className="sr-only">{boardNews(view)}</span>
       </p>
 
