@@ -1,0 +1,61 @@
+{
+  "name": "Täydellinen ympyrä",
+  "categoryName": "Taitotestit",
+  "title": "Piirrä täydellinen ympyrä | Ilmainen nettipeli ja pisteet",
+  "summary": "Piirrä viisi ympyrää. Mitä tasaisempi ja pyöreämpi viiva, sitä parempi tulos.",
+  "description": "Kuinka pyöreän ympyrän piirrät käsin? Piirrä viisi sormella tai hiirellä, saat jokaisesta pisteet ja voit yrittää parantaa parasta keskiarvoasi.",
+  "keywords": "täydellinen ympyrä, piirrä täydellinen ympyrä, ympyränpiirtopeli, ympyrän piirtämistesti, piirtotarkkuuspeli",
+  "steps": [
+    "Paina ”Aloita” ja piirrä ympyrä yhdellä viivalla sormella tai hiirellä.",
+    "Piirrä koko kierros aloituskohtaan asti. Avointa tai pientä ympyrää ei lasketa, joten yritä vain uudelleen.",
+    "Viiden ympyrän jälkeen näet pisteidesi keskiarvon."
+  ],
+  "example": "Pisteet 92 %, 88 %, 95 %, 90 % ja 85 % antavat keskiarvoksi 90 %.",
+  "faqs": [
+    {
+      "q": "Miten pisteet lasketaan?",
+      "a": "Peli etsii viivaasi parhaiten sopivan ympyrän ja mittaa, kuinka paljon viiva poikkeaa siitä. Myös alun ja lopun väliin jäävä rako vie pisteitä."
+    },
+    {
+      "q": "Onko piirtonopeudella väliä?",
+      "a": "Ei. Vain viivan muoto ratkaisee. Voit hidastaa tai nopeuttaa miten haluat."
+    },
+    {
+      "q": "Voiko pelata näppäimistöllä?",
+      "a": "Kyllä. Nuolinäppäimet liikuttavat kynää. Enter aloittaa ja lopettaa viivan, ja Escape peruu sen."
+    },
+    {
+      "q": "Miten haastan kaverin?",
+      "a": "Paina ”Jaa tulos” viiden ympyrän jälkeen. Kaverisi saa keskiarvosi ja linkin peliin, mutta ei piirrostasi."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Parhaan keskiarvosi ja pelattujen kierrosten määrän, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "best": "Ennätys",
+    "start": "Aloita",
+    "processedLocally": "Tuloksesi pysyvät tällä laitteella, ellet jaa linkkiä.",
+    "gameName": "Täydellinen ympyrä",
+    "boardLabel": "Täydellinen ympyrä",
+    "summary": "Piirrä viisi ympyrää. Mitä tasaisempi ja pyöreämpi viiva, sitä parempi tulos.",
+    "average": "Keskiarvo",
+    "newBest": "Uusi ennätys!",
+    "drawBigger": "Piirrä isompi ympyrä",
+    "closeLoop": "Piirrä koko kierros aloituskohtaan asti"
+  }
+}

@@ -20,9 +20,9 @@ export default defineConfig({
     trace: 'retain-on-failure',
   },
   webServer: {
-    command: `${process.execPath} node_modules/wrangler/bin/wrangler.js dev --ip 127.0.0.1 --local --port ${testPort} --inspector-port ${testPort + 1000} --infer-origin-from-routes=false`,
+    command: `"${process.execPath}" node_modules/wrangler/bin/wrangler.js dev --ip 127.0.0.1 --local --port ${testPort} --inspector-port ${testPort + 1000} --infer-origin-from-routes=false`,
     url: `${testOrigin}/webgames`,
-    timeout: 45000,
+    timeout: 120000,
     env: {
       WRANGLER_SEND_METRICS: 'false',
       CLOUDFLARE_CF_FETCH_ENABLED: 'false',

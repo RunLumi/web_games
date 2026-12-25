@@ -9,7 +9,7 @@ The filter accepts a whitespace-free entry made of letters and combining marks w
 
 `answer-review.csv` is the native review queue. All candidates start as `pending`; mark a reviewed word `approved` or `rejected`, and give rejected words a short reason. Regenerate with `node scripts/build-vietnamese-word-bank.mjs`; the build keeps pending and approved answers and removes rejected answers from the daily pool.
 
-The upstream `source/LICENSE-GPL-2.0.txt` is GNU GPL version 2. Line endings are normalized to LF and trailing spaces are removed from the retained source snapshots. The derived `word-bank.json` is distributed under GPL-2.0. SHA-256 checksums:
+The upstream `source/LICENSE-GPL-2.0.txt` is GNU GPL version 2. Line endings are normalized to LF in the retained source snapshots; the checksums below use that LF form. The derived `word-bank.json` is distributed under GPL-2.0. SHA-256 checksums:
 
 - `source/Viet39K.txt`: `5c139a85964bf8980c6659418007e2ba5e3e5cc0098fe16c08f1bf5a6dd91ec5`
 - `source/Viet74K.txt`: `48970e124c3fa451c404a88167a270369547e9f6132f8f24b3af8b1bcac2901d`

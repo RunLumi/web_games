@@ -73,6 +73,8 @@ for (const mode of ['stdio', 'http'])
         'sea-battle-solitaire',
         'sequence-memory',
         'minesweeper',
+        'mobile-aim-trainer',
+        'perfect-circle',
       ],
     );
     const played = await client.callTool({
@@ -599,6 +601,76 @@ for (const mode of ['stdio', 'http'])
       },
     ]) {
       assert.equal((await sweep(bad)).isError, true, JSON.stringify(bad));
+    }
+    const aim = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'mobile-aim-trainer', arguments: args });
+    const aimExample = JSON.parse(textContent(await aim(examples['mobile-aim-trainer'])));
+    // 0.06 of the field is 19 pixels on a phone and 34 on a wide screen, where it is a miss.
+    const { targets } = JSON.parse(textContent(await aim({ action: 'generate', seed: 7, solve: true })));
+    const beside = [{ x: targets[0].x + 0.06, y: targets[0].y, at: 500 }];
+    for (const [fieldSize, hits] of [
+      [320, 1],
+      [560, 0],
+    ]) {
+      const replay = await aim({ action: 'replay', seed: 7, fieldSize, taps: beside });
+      assert.equal(JSON.parse(textContent(replay)).hits, hits, `field of ${fieldSize} pixels`);
+    }
+    assert.equal((await aim({ fieldSize: 50 })).isError, true);
+    assert.deepEqual(aimExample, {
+      seed: 7,
+      targetCount: 30,
+      coordinateSystem: 'normalized square; top-left is (0, 0), bottom-right is (1, 1)',
+    });
+    const aimLayout = JSON.parse(textContent(await aim({ action: 'generate', seed: 7, solve: true })));
+    assert.equal(aimLayout.targets.length, 30);
+    const aimRun = JSON.parse(
+      textContent(
+        await aim({
+          seed: 7,
+          taps: [
+            { x: 0, y: 0, at: 100 },
+            ...aimLayout.targets.map(({ x, y }: { x: number; y: number }, index: number) => ({
+              x,
+              y,
+              at: (index + 1) * 200,
+            })),
+          ],
+        }),
+      ),
+    );
+    assert.deepEqual(
+      [
+        aimRun.hits,
+        aimRun.misses,
+        aimRun.accuracy,
+        aimRun.elapsedMs,
+        aimRun.finished,
+        'targets' in aimRun,
+      ],
+      [30, 1, 30 / 31, 6_000, true, false],
+    );
+    for (const bad of [
+      { seed: -1 },
+      { taps: [{ x: 1.2, y: 0.5, at: 0 }] },
+      { taps: [{ x: 0.5, y: 0.5, at: -1 }] },
+      { taps: Array.from({ length: 1_001 }, () => ({ x: 0.5, y: 0.5, at: 0 })) },
+    ]) {
+      assert.equal((await aim(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const circle = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'perfect-circle', arguments: args });
+    const circleExample = JSON.parse(textContent(await circle(examples['perfect-circle'])));
+    assert.equal(circleExample.accepted, true);
+    assert.ok(circleExample.score >= 90);
+    assert.equal('reason' in circleExample ? circleExample.reason : null, null);
+    const shortStroke = JSON.parse(textContent(await circle({ points: [{ x: 0.5, y: 0.5 }] })));
+    assert.deepEqual([shortStroke.accepted, shortStroke.reason], [false, 'too-short']);
+    for (const bad of [
+      { points: [{ x: 1.1, y: 0.5 }] },
+      { points: Array.from({ length: 4_097 }, () => ({ x: 0.5, y: 0.5 })) },
+    ]) {
+      assert.equal((await circle(bad)).isError, true, JSON.stringify(bad));
     }
     const backgammon = async (args: Record<string, unknown>) =>
       client.callTool({ name: 'backgammon', arguments: args });

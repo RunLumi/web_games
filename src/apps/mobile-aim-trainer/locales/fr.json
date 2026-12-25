@@ -1,0 +1,59 @@
+{
+  "name": "Entraînement à la visée",
+  "categoryName": "Tests d’aptitude",
+  "title": "Aim trainer : 30 cibles à toucher | Gratuit sur mobile et PC",
+  "summary": "Touchez 30 cibles. Mesurez votre temps et votre précision.",
+  "description": "Aim trainer gratuit sur téléphone et ordinateur. Touchez 30 cibles le plus vite possible, puis voyez votre temps, votre précision et votre moyenne par cible.",
+  "keywords": "aim trainer, aim trainer mobile, test de visée, vitesse et précision de clic, entraînement aux réflexes, jeu de tir sur cible",
+  "steps": [
+    "Appuyez sur « Démarrer ». Une seule cible apparaît à la fois.",
+    "Touchez la cible ou cliquez dessus. La suivante apparaît aussitôt, ailleurs.",
+    "Après 30 cibles, vous voyez votre temps, votre précision et votre moyenne par cible."
+  ],
+  "example": "30 cibles en 18 secondes, cela fait 0,6 seconde par cible. Avec 2 ratés, votre précision est de 94 %.",
+  "faqs": [
+    {
+      "q": "Comment la précision est-elle calculée ?",
+      "a": "C'est le nombre de cibles touchées divisé par le nombre total de vos essais. 30 réussites et 2 ratés donnent 94 %. Un raté n'ajoute pas de temps, mais il faut quand même toucher la cible."
+    },
+    {
+      "q": "Peut-on jouer sans souris ?",
+      "a": "Oui. Touchez avec le doigt ou utilisez le clavier : les flèches déplacent le viseur et la touche Entrée tire."
+    },
+    {
+      "q": "Les cibles sont-elles toujours aux mêmes endroits ?",
+      "a": "Non. Chaque partie les place ailleurs : vous entraînez votre visée et non votre mémoire."
+    },
+    {
+      "q": "Qu'est-ce que le jeu enregistre ?",
+      "a": "Seulement votre meilleur temps, dans ce navigateur. Aucun compte n'est nécessaire."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "best": "Record",
+    "start": "Démarrer",
+    "processedLocally": "Vos scores restent sur cet appareil, sauf si vous partagez un lien.",
+    "newBest": "Nouveau record !",
+    "gameName": "Entraînement à la visée",
+    "boardLabel": "Entraînement à la visée",
+    "hits": "Touchées",
+    "miss": "Raté",
+    "misses": "Ratés",
+    "accuracy": "Précision",
+    "yourTime": "Votre temps",
+    "perTarget": "Par cible"
+  }
+}

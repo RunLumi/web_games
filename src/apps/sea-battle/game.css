@@ -63,6 +63,7 @@
 }
 /* Always two lines high, so the sea stays put while the words change. */
 .sea-status {
+  width: min(100%, 32rem);
   min-height: 3.125rem;
   display: grid;
   align-content: start;

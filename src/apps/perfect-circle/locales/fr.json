@@ -1,0 +1,61 @@
+{
+  "name": "Cercle parfait",
+  "categoryName": "Tests d’aptitude",
+  "title": "Dessiner un cercle parfait | Jeu en ligne gratuit avec score",
+  "summary": "Dessinez cinq cercles. Plus le trait est rond et fluide, plus le score monte.",
+  "description": "Votre cercle à main levée est-il bien rond ? Dessinez-en cinq au doigt ou à la souris, obtenez un score pour chacun et tentez de battre votre meilleure moyenne.",
+  "keywords": "cercle parfait, dessiner un cercle parfait, jeu de dessin de cercle, test du cercle à main levée, jeu de précision au dessin",
+  "steps": [
+    "Appuyez sur « Démarrer » et dessinez un cercle d'un seul trait, au doigt ou à la souris.",
+    "Faites le tour complet jusqu'à votre point de départ. Un cercle ouvert ou minuscule ne compte pas : recommencez simplement.",
+    "Après cinq cercles, vous voyez votre score moyen."
+  ],
+  "example": "Des scores de 92 %, 88 %, 95 %, 90 % et 85 % donnent une moyenne de 90 %.",
+  "faqs": [
+    {
+      "q": "Comment le score est-il calculé ?",
+      "a": "Le jeu cherche le cercle qui correspond le mieux à votre trait et mesure à quel point celui-ci s'en écarte. Un espace entre le début et la fin fait aussi perdre des points."
+    },
+    {
+      "q": "La vitesse du tracé compte-t-elle ?",
+      "a": "Non. Seule la forme du trait compte. Vous pouvez ralentir ou accélérer comme vous voulez."
+    },
+    {
+      "q": "Peut-on jouer au clavier ?",
+      "a": "Oui. Les flèches déplacent le crayon. La touche Entrée commence et termine le trait, et la touche Échap l'annule."
+    },
+    {
+      "q": "Comment défier un ami ?",
+      "a": "Appuyez sur « Partager le résultat » après cinq cercles. Votre ami reçoit votre moyenne et un lien vers le jeu, mais pas votre dessin."
+    },
+    {
+      "q": "Qu'est-ce que le jeu enregistre ?",
+      "a": "Votre meilleure moyenne et le nombre de parties terminées, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "best": "Record",
+    "start": "Démarrer",
+    "processedLocally": "Vos scores restent sur cet appareil, sauf si vous partagez un lien.",
+    "gameName": "Cercle parfait",
+    "boardLabel": "Cercle parfait",
+    "summary": "Dessinez cinq cercles. Plus le trait est rond et fluide, plus le score monte.",
+    "average": "Moyenne",
+    "newBest": "Nouveau record !",
+    "drawBigger": "Dessinez un cercle plus grand",
+    "closeLoop": "Faites le tour complet jusqu'à votre point de départ"
+  }
+}

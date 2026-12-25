@@ -62,7 +62,7 @@ test('the daily word puzzle survives a reload, shares without words, and builds 
   await page.locator('.word-share-result').click();
   await expect(page.locator('.word-notice')).toHaveText('Result ready to share.');
   const shared = await page.evaluate(() => navigator.clipboard.readText());
-  const lines = shared.split('\n');
+  const lines = shared.split(/\r?\n/u);
   expect(lines[0]).toBe('Word Grouping Game #1');
   expect(lines).toHaveLength(7);
   expect(lines[2]).toBe('🟪🟪🟪🟪');
