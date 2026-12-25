@@ -362,6 +362,10 @@ for (const part of [0, 1, 2, 3]) {
         await page.locator('.marble-rule select').selectOption(style);
         await expect(page.locator('.marble-hole .marble-ball')).toHaveCount(seats * 10);
         expect.soft(await layoutProblems(page), label).toEqual([]);
+        const scores = page.locator('.marble-score');
+        await scores.evaluate((element) => (element.style.letterSpacing = '1px'));
+        expect.soft(await layoutProblems(page), `${label}, wider letters`).toEqual([]);
+        await scores.evaluate((element) => (element.style.letterSpacing = ''));
         const tops = await boardTops(page);
         await expect(page.locator('.marble-hint')).toBeVisible();
         await play(page, (await state(page)).legalMoves[0]);
