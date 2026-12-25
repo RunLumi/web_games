@@ -427,7 +427,7 @@ test('large boards and the longest words fit a narrow phone', async ({ page }) =
   for (const lang of ['de', 'ta', 'ml', 'my', 'ar', 'el', 'hu', 'mg', 'bn', 'fuv']) {
     await open(page, `/webgames/${lang}/nonogram`);
     for (const [size, least] of [
-      [10, 23],
+      [10, 22],
       [20, 24],
     ]) {
       await choose(page, size);

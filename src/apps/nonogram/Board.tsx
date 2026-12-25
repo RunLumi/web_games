@@ -38,10 +38,20 @@ type Stroke = { id: number; from: number; to: number; tool: Mark };
 const RIGHT_BUTTON = 2;
 /** Room for a clue, in the size of its digits: a digit, a gap and the space beside them. */
 const [DIGIT, GAP, EDGE, LINE] = [0.62, 0.4, 0.5, 1.2];
-/** Digits of other scripts come from fonts in which they can be wider. */
+/** Digits of other scripts come from fonts of the device, so they are measured once it is known. */
 const WIDE_DIGIT = 0.8;
+const MEASURE_PX = 100;
 const widthOf = (clue: Clue, digit: number) =>
   clue.join('').length * digit + (clue.length - 1) * GAP + EDGE;
+
+/** The widest digit in the font that this device really uses for the clues. */
+function measureDigit(clue: Element, format: (value: number) => string): number | null {
+  const pen = document.createElement('canvas').getContext('2d');
+  if (!pen) return null;
+  pen.font = `700 ${MEASURE_PX}px ${getComputedStyle(clue).fontFamily}`;
+  const widths = Array.from({ length: 10 }, (_, digit) => pen.measureText(format(digit)).width);
+  return Math.max(...widths) / MEASURE_PX;
+}
 
 /** The size of the clues beside the squares; `game.css` uses the same number. */
 const CLUE_SCALE = 0.52;
@@ -73,9 +83,17 @@ export function Board({ puzzle, marks, hint, tool, isDone, ui, format, onPaint }
     setStroke(next);
   };
 
-  const digit = format(8) === '8' ? DIGIT : WIDE_DIGIT;
+  const hasOwnDigits = format(8) !== '8';
+  const [ownDigit, setOwnDigit] = useState(WIDE_DIGIT);
+  const digit = hasOwnDigits ? ownDigit : DIGIT;
   const gutter = Math.max(...clues.rows.map((runs) => widthOf(runs, digit)));
   const across = size + gutter * CLUE_SCALE;
+
+  useLayoutEffect(() => {
+    const sample = grid.current?.querySelector('.tile-clue');
+    const width = hasOwnDigits && sample ? measureDigit(sample, format) : null;
+    if (width) setOwnDigit(Math.max(DIGIT, width));
+  }, [hasOwnDigits, format, puzzle]);
 
   useLayoutEffect(() => {
     const stage = grid.current?.parentElement;
