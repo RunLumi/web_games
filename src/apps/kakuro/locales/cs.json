@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Kakuro online zdarma – součtová křížovka, každý den nová",
+  "summary": "Vyplňte políčka tak, aby seděly všechny součty. Nikdy nemusíte hádat.",
+  "description": "Kakuro zdarma a bez hádání: tři velikosti, lehká i těžká, každý den nová úloha, nápovědy s vysvětlením a souboj s kamarádem.",
+  "keywords": "kakuro, kakuro online, kakuro zdarma, součtová křížovka, číselná křížovka, lehké kakuro, denní kakuro",
+  "steps": [
+    "Do každého světlého políčka napište číslici od 1 do 9. Číslo v tmavém políčku je součet: vpravo nahoře pro políčka napravo, vlevo dole pro políčka pod ním.",
+    "V jednom součtu se číslice nesmí opakovat. Klepněte na políčko a pak na číslici; stejná číslice ji znovu smaže. V režimu „Poznámky“ píšete malé číslice, kterými si nejste jistí.",
+    "Klepněte na políčko a uvidíte, které číslice ještě mohou dát oba jeho součty. Úloha je vyřešená, když všechny součty sedí."
+  ],
+  "example": "Dvě políčka mají dát dohromady 4. Může to být jen 1 a 3, protože 2 a 2 by číslici zopakovaly. Pokud navíc součet dolů nedovolí v prvním políčku 3, je v něm 1.",
+  "faqs": [
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Než úlohu uvidíte, hra ji vyřeší krok za krokem jen z toho, co je vidět na hrací ploše. Každý krok je jistý, takže řešení je jediné."
+    },
+    {
+      "q": "Co prozradí nápovědy?",
+      "a": "Nápověda označí políčko, ukáže jeho další jistou číslici a vysvětlí proč. Dalším stisknutím tlačítka ji zapíšete. Pokud je některá číslice špatně, nápověda nejdřív ukáže to."
+    },
+    {
+      "q": "Jaký je rozdíl mezi lehkou a těžkou úrovní?",
+      "a": "U lehké vždy stačí dva součty jednoho políčka k nalezení další číslice. U těžké je potřeba porovnat i všechna políčka součtu."
+    },
+    {
+      "q": "Musím znát součty zpaměti?",
+      "a": "Ne. Klepněte na políčko a hra vypíše číslice, které ještě mohou dát oba jeho součty, například 7 a 9 pro 16 ve dvou políčkách. Neřekne, kam která patří."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu s vaším časem k překonání. Řešení neukazuje."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna úloha 8 × 10, stejná pro všechny, která se mění o půlnoci: lehká od pondělí do pátku a těžká o víkendu."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Po jedné rozehrané úloze každé velikosti a úrovně, nejlepší časy bez nápověd a počet dní v řadě – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "undo": "Zpět",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "hard": "Těžká",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Klepněte na políčko a pak na číslici.",
+    "notes": "Poznámky",
+    "erase": "Smazat",
+    "across": "Vodorovně",
+    "down": "Svisle",
+    "whyLast": "Toto je poslední prázdné políčko svého součtu.",
+    "whyCross": "Jen tato číslice vyhovuje součtu vodorovně i svisle.",
+    "whySum": "Malé číslice se ještě hodí. Jen s touto tady součet vyjde.",
+    "whyWrong": "Tato číslice je špatně.",
+    "broken": "Jeden součet už nemůže vyjít."
+  }
+}

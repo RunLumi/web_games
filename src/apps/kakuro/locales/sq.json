@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Kakuro online | Shuma të kryqëzuara falas, e re çdo ditë",
+  "summary": "Mbushni kutitë që çdo shumë të dalë. Nuk duhet të hamendësoni kurrë.",
+  "description": "Luani Kakuro falas pa hamendësime: tri madhësi, lehtë dhe vështirë, enigmë e re çdo ditë, ndihma që shpjegojnë dhe lidhje për garë me një shok.",
+  "keywords": "kakuro, kakuro online, shuma të kryqëzuara, enigma me numra, fjalëkryq me numra, kakuro lehtë, kakuro i ditës",
+  "steps": [
+    "Shkruani një shifër nga 1 te 9 në çdo kuti të çelët. Numri në një kuti të errët është shumë: lart djathtas për kutitë në të djathtë të saj, poshtë majtas për kutitë poshtë saj.",
+    "Asnjë shifër nuk mund të shfaqet dy herë në të njëjtën shumë. Prekni një kuti e pastaj një shifër; e njëjta shifër sërish e heq. Me “Shënime” shkruani shifra të vogla për të cilat nuk jeni të sigurt.",
+    "Prekni një kuti për të parë cilat shifra mund të hyjnë ende në dy shumat e saj. Enigma zgjidhet kur çdo shumë është e saktë."
+  ],
+  "example": "Dy kuti duhet të japin shumën 4. Mund të jenë vetëm 1 dhe 3, sepse 2 dhe 2 do ta përdornin një shifër dy herë. Nëse edhe shuma vertikale nuk lejon 3 në kutinë e parë, ajo kuti është 1.",
+  "faqs": [
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni enigmën, loja e zgjidh hap pas hapi nga ajo që duket në fushë. Çdo hap është i sigurt, prandaj ka vetëm një zgjidhje."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon një kuti, tregon shifrën e saj tjetër të sigurt dhe shpjegon pse. Shtypni sërish butonin për ta shkruar. Nëse një shifër është gabim, ndihma e tregon atë së pari."
+    },
+    {
+      "q": "Cili është ndryshimi mes lehtë dhe vështirë?",
+      "a": "Te niveli i lehtë, dy shumat e një kutie mjaftojnë gjithmonë për të gjetur shifrën tjetër. Te i vështiri, duhet të krahasoni edhe të gjitha kutitë e një shume."
+    },
+    {
+      "q": "A duhet t’i di shumat përmendsh?",
+      "a": "Jo. Prekni një kuti dhe loja liston shifrat që mund të hyjnë ende në dy shumat e saj, p.sh. 7+9 për 16 në dy kuti. Nuk tregon se ku shkon secila shifër."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 8 × 10 e njëjtë për të gjithë që ndryshon në mesnatë: e lehtë nga e hëna në të premte dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Një enigmë të papërfunduar për çdo madhësi e nivel, kohët tuaja më të mira pa ndihmë dhe ditët radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "hard": "Vështirë",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Prekni një kuti, pastaj një shifër.",
+    "notes": "Shënime",
+    "erase": "Fshi",
+    "across": "Horizontal",
+    "down": "Vertikal",
+    "whyLast": "Kjo është kutia e fundit bosh e shumës së saj.",
+    "whyCross": "Vetëm kjo shifër i përshtatet shumës horizontale dhe asaj vertikale.",
+    "whySum": "Shifrat e vogla hyjnë ende. Vetëm kjo e nxjerr shumën këtu.",
+    "whyWrong": "Kjo shifër është gabim.",
+    "broken": "Një shumë nuk del më."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Kakuro online | Sume încrucișate gratuit, nou în fiecare zi",
+  "summary": "Completează căsuțele ca fiecare sumă să iasă. Nu trebuie să ghicești niciodată.",
+  "description": "Joacă Kakuro (sume încrucișate) gratuit, fără ghicit: trei mărimi, ușor și greu, joc nou zilnic, indicii la fiecare pas și un link pentru prieteni.",
+  "keywords": "kakuro, kakuro online, sume încrucișate, joc kakuro gratuit, rebus cu numere, kakuro ușor, kakuro zilnic",
+  "steps": [
+    "Scrie o cifră de la 1 la 9 în fiecare căsuță deschisă. Numărul dintr-o căsuță închisă e o sumă: sus în dreapta pentru căsuțele din dreapta, jos în stânga pentru cele de dedesubt.",
+    "Nicio cifră nu poate apărea de două ori în aceeași sumă. Atinge o căsuță și apoi o cifră; aceeași cifră din nou o șterge. Cu „Note” scrii mic cifrele de care nu ești sigur.",
+    "Atinge o căsuță ca să vezi ce cifre mai pot intra în cele două sume ale ei. Tabla este rezolvată când toate sumele sunt corecte."
+  ],
+  "example": "Două căsuțe trebuie să dea 4. Pot fi doar 1 și 3, pentru că 2 și 2 ar folosi o cifră de două ori. Dacă nici suma verticală nu permite un 3 în prima căsuță, acea căsuță este 1.",
+  "faqs": [
+    {
+      "q": "Trebuie să ghicesc vreodată?",
+      "a": "Nu. Înainte să vezi o tablă, jocul o rezolvă pas cu pas pornind de la ce se vede pe ea. Fiecare pas este sigur, deci există o singură soluție."
+    },
+    {
+      "q": "Ce îmi spun indiciile?",
+      "a": "Un indiciu marchează o căsuță, arată următoarea ei cifră sigură și spune de ce. Apasă din nou butonul ca s-o scrii. Dacă o cifră este greșită, indiciul arată mai întâi asta."
+    },
+    {
+      "q": "Care este diferența dintre ușor și greu?",
+      "a": "La ușor, cele două sume ale unei căsuțe sunt mereu de ajuns pentru a găsi cifra următoare. La greu, trebuie să compari și toate căsuțele unei sume."
+    },
+    {
+      "q": "Trebuie să știu sumele pe de rost?",
+      "a": "Nu. Atinge o căsuță și jocul arată cifrele care mai pot intra în cele două sume ale ei, de exemplu 7+9 pentru 16 în două căsuțe. Nu spune unde vine fiecare cifră."
+    },
+    {
+      "q": "Cum joc împotriva unui prieten?",
+      "a": "Rezolvă o tablă și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă, cu timpul tău de bătut. Nu arată soluția."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "O tablă de 8 × 10, aceeași pentru toți, care se schimbă la miezul nopții: ușoară de luni până vineri și grea în weekend."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Câte o tablă neterminată pentru fiecare mărime și nivel, cei mai buni timpi fără indicii și zilele la rând, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Mărime",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "undo": "Anulează",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "row": "Rândul",
+    "column": "Coloana",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "hard": "Greu",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Atinge o căsuță, apoi o cifră.",
+    "notes": "Note",
+    "erase": "Șterge",
+    "across": "Orizontal",
+    "down": "Vertical",
+    "whyLast": "Este ultima căsuță goală din suma ei.",
+    "whyCross": "Doar această cifră se potrivește și pe orizontală, și pe verticală.",
+    "whySum": "Cifrele mici sunt cele posibile. Aici doar aceasta face suma să iasă.",
+    "whyWrong": "Această cifră este greșită.",
+    "broken": "O sumă nu mai iese."
+  }
+}

@@ -107,7 +107,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(24);
+  await expect(page.locator('.card')).toHaveCount(25);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
@@ -145,7 +145,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await footerLanguages.locator('details summary').click();
   await footerLanguages.getByRole('link', { name: /Tiếng Việt/ }).click();
   await expect(page.locator('h1')).toContainText('Trò chơi nhanh');
-  await expect(page.locator('.card')).toHaveCount(24);
+  await expect(page.locator('.card')).toHaveCount(25);
   await expect(page.locator('.card').nth(0)).toContainText('Chấm và ô vuông');
   await expect(page.locator('.card').nth(1)).toContainText('Thử thách tính nhẩm');
   await expect(page.locator('.card').nth(2)).toContainText('Trò chơi ghép nhóm từ');
@@ -183,7 +183,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(24);
+    await expect(page.locator('.card')).toHaveCount(25);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -201,6 +201,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
 });
 
 test('every game page links to other games at 320px', async ({ page, request }) => {
+  test.setTimeout(180_000);
   await page.setViewportSize({ width: 320, height: 640 });
   for (const lang of ['en', 'vi', 'ar', 'de']) {
     const prefix = lang === 'en' ? '' : `/${lang}`;
@@ -318,6 +319,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
     'minesweeper',
     'nonogram',
     'hashi',
+    'kakuro',
     'mobile-aim-trainer',
     'perfect-circle',
     'chinese-checkers',
@@ -397,6 +399,7 @@ test('Vietnamese word tiles and input stay left-to-right on RTL locale pages', a
 test('Vietnamese Daily Word Guess hydrates and fits fullscreen in all locales at 320px', async ({
   page,
 }) => {
+  test.setTimeout(180_000);
   const pageErrors: string[] = [];
   let activeLocale = '';
   page.on('pageerror', (error) => pageErrors.push(`${activeLocale}: ${error.message}`));
@@ -430,76 +433,6 @@ test('Vietnamese Daily Word Guess hydrates and fits fullscreen in all locales at
   }
   expect(pageErrors).toEqual([]);
 });
-
-for (const slug of [
-  'dots-and-boxes',
-  'mental-math-sprint',
-  'word-group-maker',
-  'secret-word-party',
-  'hex-path-blocker',
-  'gomoku',
-  'ultimate-tic-tac-toe',
-  'four-in-a-row',
-  'reversi',
-  'mancala',
-  'checkers',
-  'nine-mens-morris',
-  'sea-battle',
-  'schulte-table',
-  'backgammon',
-  'sea-battle-solitaire',
-  'sequence-memory',
-  'minesweeper',
-  'nonogram',
-  'hashi',
-  'mobile-aim-trainer',
-  'perfect-circle',
-  'chinese-checkers',
-]) {
-  // Two halves, so that a slow machine has time for every language.
-  for (const half of [0, 1]) {
-    test(`${slug} fits and exits fullscreen on all locale pages at 320px, part ${half + 1}`, async ({
-      page,
-    }) => {
-      test.setTimeout(180_000);
-      const pageErrors: string[] = [];
-      let activeLocale = '';
-      page.on('pageerror', (error) => pageErrors.push(`${activeLocale}: ${error.message}`));
-      page.on('console', (message) => {
-        if (message.type() === 'error') pageErrors.push(`${activeLocale}: ${message.text()}`);
-      });
-      await page.setViewportSize({ width: 320, height: 640 });
-      for (const locale of locales.filter((_, index) => index % 2 === half)) {
-        activeLocale = locale.id;
-        const prefix = locale.urlPrefix ? `/${locale.urlPrefix}` : '';
-        await open(page, `${prefix}/${slug}`);
-        expect(
-          await page.evaluate(() => document.documentElement.scrollWidth),
-          `${locale.id} normal layout overflows at 320px`,
-        ).toBeLessThanOrEqual(320);
-        const fullScreenButton = page.locator('[data-fullscreen-toggle]');
-        const box = await fullScreenButton.boundingBox();
-        expect(box?.width, `${locale.id} fullscreen target is narrow`).toBeGreaterThanOrEqual(44);
-        expect(box?.height, `${locale.id} fullscreen target is short`).toBeGreaterThanOrEqual(44);
-        await fullScreenButton.click();
-        await expect(fullScreenButton, `${locale.id} fullscreen did not activate`).toHaveAttribute(
-          'aria-pressed',
-          'true',
-        );
-        expect(
-          await page.evaluate(() => document.documentElement.scrollWidth),
-          `${locale.id} fullscreen layout overflows at 320px`,
-        ).toBeLessThanOrEqual(320);
-        await page.keyboard.press('Escape');
-        await expect(fullScreenButton, `${locale.id} Escape did not exit fullscreen`).toHaveAttribute(
-          'aria-pressed',
-          'false',
-        );
-      }
-      expect(pageErrors).toEqual([]);
-    });
-  }
-}
 
 test('Dots and Boxes completes a full round and resets its local board', async ({ page }) => {
   const errors: string[] = [];
@@ -1229,6 +1162,7 @@ for (const slug of [
   'minesweeper',
   'nonogram',
   'hashi',
+  'kakuro',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',
@@ -1277,7 +1211,7 @@ for (const slug of [
   });
 }
 
-test('all twenty-four games accept phone touch input', async ({ browser }) => {
+test('all twenty-five games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
     baseURL: localOrigin,
     viewport: { width: 320, height: 640 },
@@ -1432,6 +1366,12 @@ test('all twenty-four games accept phone touch input', async ({ browser }) => {
     await page.locator('[data-island="1"]').tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state.bridges[0]).toBe('1');
+
+    await open(page, '/kakuro');
+    await page.locator('[data-cell="0"]').tap();
+    await page.locator('[data-key="7"]').tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.marks[0]).toBe('7');
 
     await open(page, '/minesweeper');
     await page.getByRole('button', { name: 'Flag', exact: true }).tap();

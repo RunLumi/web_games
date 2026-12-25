@@ -22,6 +22,7 @@ const sharingGames = [
   'minesweeper',
   'nonogram',
   'hashi',
+  'kakuro',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

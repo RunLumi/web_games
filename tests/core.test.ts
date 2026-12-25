@@ -10,6 +10,7 @@ import {
   isGameMeta,
   localeIds,
   nextGames,
+  pageSize,
   relatedGames,
   reservedSlugs,
   searchCards,
@@ -104,14 +105,14 @@ test('game directory pagination covers 500 games once across twelve categories',
   }));
   const sections = directories(catalog);
   const all = sections.filter((section) => !section.category);
-  assert.equal(all.length, Math.ceil(500 / 24));
+  assert.equal(all.length, Math.ceil(500 / pageSize));
   assert.equal(all[0].path, '');
   assert.deepEqual(
     all.flatMap((section) => section.items),
     catalog,
   );
   assert.equal(new Set(sections.map((section) => section.path)).size, sections.length);
-  assert(sections.every((section) => section.items.length > 0 && section.items.length <= 24));
+  assert(sections.every((section) => section.items.length > 0 && section.items.length <= pageSize));
   for (const category of categoryIds) {
     assert.deepEqual(
       sections.filter((section) => section.category === category).flatMap((section) => section.items),

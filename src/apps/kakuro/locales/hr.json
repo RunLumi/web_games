@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Kakuro online – besplatna zagonetka sa zbrojevima, svaki dan",
+  "summary": "Ispuni polja tako da svaki zbroj bude točan. Nikad ne moraš pogađati.",
+  "description": "Kakuro besplatno i bez pogađanja: tri veličine, lako i teško, svaki dan nova zagonetka, savjeti s objašnjenjem i dvoboj s prijateljem.",
+  "keywords": "kakuro, kakuro online, kakuro besplatno, zagonetka sa zbrojevima, brojčana križaljka, lagani kakuro, dnevni kakuro",
+  "steps": [
+    "U svako svijetlo polje upiši znamenku od 1 do 9. Broj u tamnom polju je zbroj: gore desno za polja udesno, dolje lijevo za polja ispod njega.",
+    "Znamenka se ne smije ponoviti u istom zbroju. Dodirni polje, pa znamenku; ista znamenka ponovno je briše. Uz „Bilješke” pišeš male znamenke u koje nisi siguran.",
+    "Dodirni polje da vidiš koje znamenke još mogu dati oba njegova zbroja. Zagonetka je riješena kada su svi zbrojevi točni."
+  ],
+  "example": "Dva polja moraju zajedno dati 4. To mogu biti samo 1 i 3, jer bi 2 i 2 ponovili znamenku. Ako ni zbroj prema dolje ne dopušta 3 u prvom polju, u njemu je 1.",
+  "faqs": [
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš zagonetku, igra je rješava korak po korak samo na temelju onoga što se vidi na ploči. Svaki je korak siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Što pokazuju savjeti?",
+      "a": "Savjet označi polje, pokaže njegovu sljedeću sigurnu znamenku i kaže zašto. Pritisni gumb ponovno da je upišeš. Ako je neka znamenka pogrešna, savjet najprije pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lake i teške razine?",
+      "a": "Na lakoj su razini dva zbroja jednog polja uvijek dovoljna za sljedeću znamenku. Na teškoj moraš usporediti i sva polja zbroja."
+    },
+    {
+      "q": "Moram li znati zbrojeve napamet?",
+      "a": "Ne. Dodirni polje i igra navede znamenke koje još mogu dati oba njegova zbroja, na primjer 7 i 9 za 16 u dva polja. Ne kaže kamo ide koja."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Riješi zagonetku i pritisni „Podijeli rezultat“. Poveznica otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Jedna zagonetka 8 × 10, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Po jednu nedovršenu zagonetku svake veličine i razine, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Poništi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "level": "Razina",
+    "easy": "Lako",
+    "hard": "Teško",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Dodirni polje, pa znamenku.",
+    "notes": "Bilješke",
+    "erase": "Obriši",
+    "across": "Vodoravno",
+    "down": "Okomito",
+    "whyLast": "Ovo je posljednje prazno polje u svom zbroju.",
+    "whyCross": "Samo ova znamenka odgovara i vodoravnom i okomitom zbroju.",
+    "whySum": "Male znamenke još odgovaraju. Samo s ovom zbroj ovdje izlazi.",
+    "whyWrong": "Ova znamenka je pogrešna.",
+    "broken": "Jedan zbroj više ne može izaći."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Kakuro Online | Teka-Teki Jumlah Gratis, Baru Tiap Hari",
+  "summary": "Isi kotak-kotak sampai semua jumlahnya cocok. Tidak perlu menebak.",
+  "description": "Main Kakuro (jumlah silang) gratis tanpa menebak: tiga ukuran, mudah dan sulit, soal baru tiap hari, petunjuk yang menjelaskan, dan tautan adu cepat.",
+  "keywords": "kakuro, kakuro online, teka-teki kakuro, teka-teki silang angka, puzzle penjumlahan, kakuro mudah, kakuro harian",
+  "steps": [
+    "Tulis satu angka dari 1 sampai 9 di setiap kotak terang. Bilangan di kotak gelap adalah jumlah: kanan atas untuk kotak di sebelah kanannya, kiri bawah untuk kotak di bawahnya.",
+    "Angka tidak boleh muncul dua kali dalam satu jumlah. Ketuk kotak lalu angka; angka yang sama sekali lagi menghapusnya. Dengan “Catatan” kamu menulis angka kecil yang belum kamu yakini.",
+    "Ketuk kotak untuk melihat angka mana yang masih bisa memenuhi kedua jumlahnya. Teka-teki terpecahkan jika semua jumlah tepat."
+  ],
+  "example": "Dua kotak harus berjumlah 4. Hanya bisa 1 dan 3, karena 2 dan 2 memakai satu angka dua kali. Jika jumlah menurun juga tidak membolehkan 3 di kotak pertama, kotak itu berisi 1.",
+  "faqs": [
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Sebelum teka-teki ditampilkan, game menyelesaikannya langkah demi langkah dari apa yang terlihat di papan. Setiap langkah pasti, jadi solusinya hanya satu."
+    },
+    {
+      "q": "Apa yang ditunjukkan petunjuk?",
+      "a": "Petunjuk menandai satu kotak, menunjukkan angka pasti berikutnya, dan menjelaskan alasannya. Tekan tombolnya lagi untuk menulisnya. Jika ada angka yang salah, itu ditunjukkan lebih dulu."
+    },
+    {
+      "q": "Apa bedanya mudah dan sulit?",
+      "a": "Pada tingkat mudah, dua jumlah dari satu kotak selalu cukup untuk menemukan angka berikutnya. Pada tingkat sulit, kamu juga harus membandingkan semua kotak dalam satu jumlah."
+    },
+    {
+      "q": "Apakah saya harus hafal jumlah-jumlahnya?",
+      "a": "Tidak. Ketuk sebuah kotak dan game menampilkan angka yang masih bisa memenuhi kedua jumlahnya, misalnya 7+9 untuk 16 dalam dua kotak. Letak tiap angka tidak diberitahukan."
+    },
+    {
+      "q": "Bagaimana cara bermain melawan teman?",
+      "a": "Selesaikan sebuah teka-teki lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dengan waktumu untuk dikalahkan. Solusinya tidak ditampilkan."
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Satu teka-teki 8 × 10 yang sama untuk semua orang dan berganti tengah malam: mudah dari Senin sampai Jumat dan sulit di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Satu teka-teki belum selesai untuk tiap ukuran dan tingkat, waktu terbaikmu tanpa petunjuk, dan jumlah hari beruntun, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "undo": "Urungkan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "hard": "Sulit",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Ketuk kotak, lalu angka.",
+    "notes": "Catatan",
+    "erase": "Hapus",
+    "across": "Mendatar",
+    "down": "Menurun",
+    "whyLast": "Ini kotak kosong terakhir dalam jumlahnya.",
+    "whyCross": "Hanya angka ini yang cocok untuk jumlah mendatar dan menurun.",
+    "whySum": "Angka kecil adalah yang masih bisa. Hanya ini yang membuat jumlahnya pas.",
+    "whyWrong": "Angka ini salah.",
+    "broken": "Ada jumlah yang tidak bisa cocok lagi."
+  }
+}

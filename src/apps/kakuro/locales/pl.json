@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Kakuro online za darmo – łamigłówka z sumami, nowa co dzień",
+  "summary": "Wypełnij pola tak, aby zgadzały się wszystkie sumy. Nigdy nie musisz zgadywać.",
+  "description": "Kakuro za darmo i bez zgadywania: trzy rozmiary, łatwy i trudny poziom, codziennie nowa zagadka, wyjaśnione podpowiedzi i wyzwanie dla znajomego.",
+  "keywords": "kakuro, kakuro online, kakuro za darmo, krzyżówka liczbowa, łamigłówka z sumami, kakuro łatwe, zagadka dnia kakuro",
+  "steps": [
+    "Wpisz cyfrę od 1 do 9 w każde jasne pole. Liczba w ciemnym polu to suma: u góry po prawej dla pól na prawo, u dołu po lewej dla pól poniżej.",
+    "Cyfra nie może się powtórzyć w tej samej sumie. Stuknij pole, a potem cyfrę; ta sama cyfra jeszcze raz ją usuwa. W trybie „Notatki” wpisujesz małe cyfry, których nie jesteś pewien.",
+    "Stuknij pole, aby zobaczyć, które cyfry mogą jeszcze dać obie jego sumy. Zagadka jest rozwiązana, gdy wszystkie sumy się zgadzają."
+  ],
+  "example": "Dwa pola muszą dać razem 4. Mogą to być tylko 1 i 3, bo 2 i 2 powtórzyłyby cyfrę. Jeśli suma w pionie nie dopuszcza też 3 w pierwszym polu, stoi w nim 1.",
+  "faqs": [
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Zanim zobaczysz zagadkę, gra rozwiązuje ją krok po kroku tylko na podstawie tego, co widać na planszy. Każdy krok jest pewny, więc rozwiązanie jest tylko jedno."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź zaznacza pole, pokazuje jego następną pewną cyfrę i wyjaśnia dlaczego. Naciśnij przycisk ponownie, aby ją wpisać. Jeśli któraś cyfra jest błędna, podpowiedź najpierw pokaże właśnie to."
+    },
+    {
+      "q": "Czym różni się poziom łatwy od trudnego?",
+      "a": "Na łatwym dwie sumy jednego pola zawsze wystarczą, by znaleźć następną cyfrę. Na trudnym trzeba też porównać wszystkie pola danej sumy."
+    },
+    {
+      "q": "Czy muszę znać sumy na pamięć?",
+      "a": "Nie. Stuknij pole, a gra wypisze cyfry, które mogą jeszcze dać obie jego sumy, na przykład 7 i 9 dla 16 w dwóch polach. Nie mówi, gdzie trafia która cyfra."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę z twoim czasem do pobicia. Nie pokazuje rozwiązania."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jedna zagadka 8 × 10, taka sama dla wszystkich, zmieniana o północy: łatwa od poniedziałku do piątku i trudna w weekend."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Po jednej niedokończonej zagadce każdego rozmiaru i poziomu, najlepsze czasy bez podpowiedzi i liczbę dni z rzędu – tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "undo": "Cofnij",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "hard": "Trudny",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Stuknij pole, potem cyfrę.",
+    "notes": "Notatki",
+    "erase": "Usuń",
+    "across": "Poziomo",
+    "down": "Pionowo",
+    "whyLast": "To ostatnie puste pole w swojej sumie.",
+    "whyCross": "Tylko ta cyfra pasuje i do sumy w poziomie, i do sumy w pionie.",
+    "whySum": "Małe cyfry wciąż pasują. Tylko z tą suma tutaj się zgodzi.",
+    "whyWrong": "Ta cyfra jest błędna.",
+    "broken": "Jedna z sum już nie może się zgodzić."
+  }
+}

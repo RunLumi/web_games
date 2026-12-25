@@ -2,6 +2,16 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-25 — Kakuro, game twenty-five
+
+- Added G004, cross sums, on 6 × 6, 8 × 10 and 9 × 12 cells, easy or hard: a daily puzzle with a run of days, small notes, a list of the digits that can still make each sum, hints that say why the next digit is certain, undo, and a link with the same puzzle and a time to beat.
+- Every puzzle can be solved one certain step at a time. A test that tries everything finds one solution for each.
+- It is the second game on `use-solo-puzzle.ts`, which did not have to change.
+- Gave it the Taxi Rank design. Added machine-draft copy for all 122 locale routes and the `kakuro` MCP tool.
+- Moved the full-screen test of every game in every language to `tests/locale-fullscreen.spec.ts`. CI runs it in two jobs of its own, because one of the four browser jobs came close to its 15 minutes.
+- The game directory shows 48 games on a page instead of 24. Otherwise this game would have been alone on a second page.
+- Open: native review, five real-phone playtests, Safari and Firefox.
+
 ## 2026-12-25 — Hashi, game twenty-four
 
 - Added G008, the bridges puzzle, on 7 × 7, 8 × 11 and 10 × 14 cells, easy or hard: a daily puzzle with a run of days, hints that say why the next bridge is certain, swipe or tap to build, undo, and a link with the same puzzle and a time to beat.

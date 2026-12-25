@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Kakuro en línia | Sumes encreuades gratis cada dia",
+  "summary": "Omple les caselles perquè totes les sumes quadrin. Mai no cal endevinar.",
+  "description": "Juga gratis a Kakuro (sumes encreuades) sense endevinar: tres mides, fàcil i difícil, un repte diari, pistes que expliquen cada pas i reptes entre amics.",
+  "keywords": "kakuro, kakuro en línia, sumes encreuades, joc kakuro gratis, mots encreuats de nombres, kakuro fàcil, kakuro diari",
+  "steps": [
+    "Escriu una xifra de l’1 al 9 a cada casella clara. El nombre d’una casella fosca és una suma: a dalt a la dreta per a les caselles de la seva dreta, a baix a l’esquerra per a les de sota.",
+    "Cap xifra no es pot repetir en una mateixa suma. Toca una casella i després una xifra; la mateixa xifra un altre cop l’esborra. Amb «Notes» escrius en petit les xifres de les quals dubtes.",
+    "Toca una casella per veure quines xifres encara serveixen per a les seves dues sumes. El tauler està resolt quan totes les sumes quadren."
+  ],
+  "example": "Dues caselles han de sumar 4. Només poden ser 1 i 3, perquè 2 i 2 repetirien una xifra. Si la suma vertical tampoc no admet un 3 a la primera casella, aquella casella és 1.",
+  "faqs": [
+    {
+      "q": "Cal endevinar alguna vegada?",
+      "a": "No. Abans de mostrar-te un tauler, el joc el resol pas a pas a partir del que s’hi veu. Cada pas és segur, de manera que només hi ha una solució."
+    },
+    {
+      "q": "Què diuen les pistes?",
+      "a": "Una pista marca una casella, mostra la següent xifra segura i explica per què. Torna a prémer el botó per escriure-la. Si hi ha una xifra errònia, la pista la mostra primer."
+    },
+    {
+      "q": "Quina diferència hi ha entre fàcil i difícil?",
+      "a": "En fàcil, les dues sumes d’una casella sempre són suficients per trobar la xifra següent. En difícil, també cal comparar totes les caselles d’una suma."
+    },
+    {
+      "q": "Cal saber les sumes de memòria?",
+      "a": "No. Toca una casella i el joc mostra les xifres que encara serveixen per a les seves dues sumes, per exemple 7+9 per fer 16 en dues caselles. No diu on va cada xifra."
+    },
+    {
+      "q": "Com jugo contra un amic?",
+      "a": "Resol un tauler i prem «Comparteix el resultat». L’enllaç obre el mateix tauler amb el teu temps per superar. No mostra la solució."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Un tauler de 8 × 10 igual per a tothom que canvia a mitjanit: fàcil de dilluns a divendres i difícil el cap de setmana."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Un tauler per acabar de cada mida i nivell, els millors temps sense pistes i els dies seguits, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "size": "Mida",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "undo": "Desfés",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Fes-ho",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "hard": "Difícil",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Toca una casella i després una xifra.",
+    "notes": "Notes",
+    "erase": "Esborra",
+    "across": "Horitzontal",
+    "down": "Vertical",
+    "whyLast": "És l’última casella buida de la seva suma.",
+    "whyCross": "Només aquesta xifra va bé per a la suma horitzontal i la vertical.",
+    "whySum": "En petit, el que encara hi cap. Aquí només aquesta fa quadrar la suma.",
+    "whyWrong": "Aquesta xifra és errònia.",
+    "broken": "Hi ha una suma que ja no quadra."
+  }
+}

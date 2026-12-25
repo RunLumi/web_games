@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logik a Gitterpuzzelen",
+  "title": "Kakuro online | Gratis Kräizzommen, all Dag nei",
+  "summary": "Fëll d’Felder sou, datt all Zomm stëmmt. Roden muss de ni.",
+  "description": "Kakuro (Kräizzommen) gratis an ouni Roden: dräi Gréissten, liicht a schwéier, all Dag nei, Tipps, déi all Schrëtt erklären, an e Link fir e Frënd.",
+  "keywords": "kakuro, kakuro online, kräizzommen, kräizzommerätsel, zuelen kräizwuerträtsel, kakuro liicht, deeglecht kakuro",
+  "steps": [
+    "Schreif an all hellt Feld eng Ziffer vun 1 bis 9. D’Zuel an engem donkele Feld ass eng Zomm: uewe riets fir d’Felder riets dovun, ënne lénks fir d’Felder drënner.",
+    "Keng Ziffer däerf zweemol an därselwechter Zomm virkommen. Tipp e Feld un an dann eng Ziffer; déiselwecht Ziffer nach eng Kéier hëlt se ewech. Mat „Notizen“ schreifs de kleng Ziffere, bei deenen s de nach net sécher bass.",
+    "Tipp e Feld un, fir ze gesinn, mat wéi enge Zifferen seng zwou Zomme nach opgoe kënnen. D’Rätsel ass geléist, wann all Zomm stëmmt."
+  ],
+  "example": "Zwee Felder mussen zesumme 4 erginn. Dat kënnen nëmmen 1 an 3 sinn, well bei 2 an 2 eng Ziffer duebel wier. Léisst och d’senkrecht Zomm am éischte Feld keng 3 zou, steet do d’1.",
+  "faqs": [
+    {
+      "q": "Muss ech jeemools roden?",
+      "a": "Nee. Ier s de e Rätsel gesäis, léist d’Spill et Schrëtt fir Schrëtt nëmme mat deem, wat um Spillfeld ze gesinn ass. All Schrëtt ass sécher, also gëtt et nëmmen eng Léisung."
+    },
+    {
+      "q": "Wat soen mir d’Tipps?",
+      "a": "En Tipp markéiert e Feld, weist seng nächst sécher Ziffer a seet firwat. Dréck nach eng Kéier op de Knäppchen, fir se anzeschreiwen. Ass eng Ziffer falsch, weist den Tipp dat fir d’éischt."
+    },
+    {
+      "q": "Wat ass den Ënnerscheed tëscht Liicht a Schwéier?",
+      "a": "Bei Liicht ginn déi zwou Zomme vun engem Feld ëmmer duer, fir déi nächst Ziffer ze fannen. Bei Schwéier muss de och all d’Felder vun enger Zomm vergläichen."
+    },
+    {
+      "q": "Muss ech d’Zommen auswenneg kennen?",
+      "a": "Nee. Tipp e Feld un, an d’Spill weist d’Zifferen, mat deene seng zwou Zomme nach opgoe kënnen, zum Beispill 7+9 fir 16 an zwee Felder. Wou wéi eng Ziffer higehéiert, seet et net."
+    },
+    {
+      "q": "Wéi spillen ech géint e Frënd?",
+      "a": "Léis e Rätsel an dréck op „Resultat deelen“. De Link mécht datselwecht Rätsel op, mat denger Zäit fir ze schloen. D’Léisung weist en net."
+    },
+    {
+      "q": "Wat ass d’Dagesrätsel?",
+      "a": "E Rätsel vun 8 × 10, dat fir jiddereen d’selwecht ass an ëm Hallefnuecht wiesselt: liicht vu méindes bis freides a schwéier um Weekend."
+    },
+    {
+      "q": "Wat späichert d’Spill?",
+      "a": "Jee een net fäerdegt Rätsel pro Gréisst an Niveau, deng bescht Zäiten ouni Tipps an deng Deeg hannereneen, nëmmen an dësem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All Spiller",
+    "languageLabel": "Sprooch",
+    "skipToContent": "Zum Spill sprangen",
+    "machineDraftNotice": "Maschinell iwwersate Brouillon. Feedback ass wëllkomm.",
+    "enableJs": "JavaScript ass néideg fir ze spillen.",
+    "howToPlay": "Wéi gespillt gëtt",
+    "exampleLabel": "Beispill",
+    "relatedGames": "Änlech Spiller",
+    "newGame": "Neit Rätsel",
+    "share": "Resultat deelen",
+    "resultShared": "D'Resultat ass prett fir ze deelen.",
+    "shareUnavailable": "Deelen ass an dësem Browser net verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Dir",
+    "best": "Rekord",
+    "size": "Gréisst",
+    "friend": "Frënd",
+    "newBest": "Nei Bestzäit!",
+    "undo": "Zréck",
+    "processedLocally": "Däi Fortschrëtt bleift op dësem Apparat, ausser du deels e Link.",
+    "daily": "Dagesrätsel",
+    "solved": "Geléist!",
+    "time": "Zäit",
+    "hint": "Tipp",
+    "hints": "Benotzten Tipps",
+    "fillIn": "Ausféieren",
+    "dayStreak": "Deeg hannereneen",
+    "nextDaily": "Dat nächst Dagesrätsel kënnt ëm Hallefnuecht.",
+    "row": "Zeil",
+    "column": "Kolonn",
+    "level": "Niveau",
+    "easy": "Liicht",
+    "hard": "Schwéier",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tipp e Feld un, dann eng Ziffer.",
+    "notes": "Notizen",
+    "erase": "Läschen",
+    "across": "Waagerecht",
+    "down": "Senkrecht",
+    "whyLast": "Dat ass dat lescht eidelt Feld vu senger Zomm.",
+    "whyCross": "Nëmmen dës Ziffer passt zur waagerechter an zur senkrechter Zomm.",
+    "whySum": "Déi kleng Ziffere passen nach. Nëmme mat dëser geet d’Zomm hei op.",
+    "whyWrong": "Dës Ziffer ass falsch.",
+    "broken": "Eng Zomm geet net méi op."
+  }
+}

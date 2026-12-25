@@ -14,10 +14,10 @@ test('CSV parsing preserves quoted commas and escaped quotes', () => {
 test('the 500-idea lifecycle tracker matches every published game manifest', () => {
   const text = readFileSync('docs/idea_registry.csv', 'utf8');
   assert.deepEqual(validateIdeaRegistry(text), {
-    counts: { Idea: 469, Pilot: 0, Draft: 0, Published: 24, Merged: 7, Retired: 0 },
-    published: 24,
-    apps: 24,
-    designs: 24,
+    counts: { Idea: 468, Pilot: 0, Draft: 0, Published: 25, Merged: 7, Retired: 0 },
+    published: 25,
+    apps: 25,
+    designs: 25,
     total: 500,
   });
 });

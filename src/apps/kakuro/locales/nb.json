@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Kakuro på nett | Gratis kryssummer, ny oppgave hver dag",
+  "summary": "Fyll rutene slik at alle summene stemmer. Du trenger aldri å gjette.",
+  "description": "Spill Kakuro (kryssummer) gratis uten gjetting: tre størrelser, lett og vanskelig, ny oppgave hver dag, hint som forklarer hvert steg og lenke til en venn.",
+  "keywords": "kakuro, kakuro på nett, kryssum, kakuro oppgaver, tallkryssord, kakuro lett, daglig kakuro",
+  "steps": [
+    "Skriv et siffer fra 1 til 9 i hver lys rute. Tallet i en mørk rute er en sum: øverst til høyre for rutene til høyre for den, nederst til venstre for rutene under den.",
+    "Ingen siffer kan stå to ganger i samme sum. Trykk på en rute og så på et siffer; samme siffer en gang til fjerner det. Med «Notater» skriver du små siffer som du ikke er sikker på.",
+    "Trykk på en rute for å se hvilke siffer som fortsatt kan gi de to summene. Oppgaven er løst når alle summene stemmer."
+  ],
+  "example": "To ruter skal til sammen bli 4. Det kan bare være 1 og 3, for med 2 og 2 ville et siffer stå to ganger. Hvis den loddrette summen heller ikke tillater 3 i den første ruten, er den ruten 1.",
+  "faqs": [
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Før du får se en oppgave, løser spillet den steg for steg ut fra det som synes på brettet. Hvert steg er sikkert, så det finnes bare én løsning."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer en rute, viser det neste sikre sifferet der og forklarer hvorfor. Trykk på knappen igjen for å skrive det. Er et siffer feil, viser hintet det først."
+    },
+    {
+      "q": "Hva er forskjellen på lett og vanskelig?",
+      "a": "På lett holder det alltid med de to summene til én rute for å finne neste siffer. På vanskelig må du også sammenligne alle rutene i en sum."
+    },
+    {
+      "q": "Må jeg kunne summene utenat?",
+      "a": "Nei. Trykk på en rute, så viser spillet sifrene som fortsatt kan gi de to summene, for eksempel 7+9 for 16 i to ruter. Det sier ikke hvor hvert siffer skal stå."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven med tiden din å slå. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "En oppgave på 8 × 10 som er lik for alle og byttes ved midnatt: lett fra mandag til fredag og vanskelig i helgen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Én uferdig oppgave for hver størrelse og hvert nivå, bestetidene dine uten hint og dager på rad, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "undo": "Angre",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "level": "Nivå",
+    "easy": "Lett",
+    "hard": "Vanskelig",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Trykk på en rute og så på et siffer.",
+    "notes": "Notater",
+    "erase": "Slett",
+    "across": "Vannrett",
+    "down": "Loddrett",
+    "whyLast": "Dette er den siste tomme ruten i summen.",
+    "whyCross": "Bare dette sifferet passer til både vannrett og loddrett sum.",
+    "whySum": "De små sifrene passer ennå. Bare dette får summen til å gå opp her.",
+    "whyWrong": "Dette sifferet er feil.",
+    "broken": "En sum går ikke lenger opp."
+  }
+}

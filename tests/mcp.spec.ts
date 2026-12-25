@@ -51,6 +51,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'sequence-memory',
       'nonogram',
       'hashi',
+      'kakuro',
       'minesweeper',
       'mobile-aim-trainer',
       'perfect-circle',

@@ -8,6 +8,7 @@ const lifecycle = {
     G001: 'minesweeper',
     G002: 'nonogram',
     G008: 'hashi',
+    G004: 'kakuro',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',

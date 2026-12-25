@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Kakuro onlajn – besplatna zagonetka sa zbirovima, svaki dan",
+  "summary": "Popuni polja tako da svaki zbir bude tačan. Nikad ne moraš da pogađaš.",
+  "description": "Kakuro besplatno i bez pogađanja: tri veličine, lako i teško, svaki dan nova zagonetka, saveti s objašnjenjem i duel s drugom.",
+  "keywords": "kakuro, kakuro onlajn, kakuro besplatno, zagonetka sa zbirovima, brojčana ukrštenica, lak kakuro, dnevni kakuro",
+  "steps": [
+    "U svako svetlo polje upiši cifru od 1 do 9. Broj u tamnom polju je zbir: gore desno za polja udesno, dole levo za polja ispod njega.",
+    "Cifra ne sme da se ponovi u istom zbiru. Dodirni polje, pa cifru; ista cifra ponovo je briše. Uz „Beleške“ pišeš male cifre u koje nisi siguran.",
+    "Dodirni polje da vidiš koje cifre još mogu da daju oba njegova zbira. Zagonetka je rešena kada su svi zbirovi tačni."
+  ],
+  "example": "Dva polja moraju zajedno da daju 4. To mogu biti samo 1 i 3, jer bi 2 i 2 ponovili cifru. Ako ni zbir nadole ne dozvoljava 3 u prvom polju, u njemu je 1.",
+  "faqs": [
+    {
+      "q": "Da li ikad moram da pogađam?",
+      "a": "Ne. Pre nego što vidiš zagonetku, igra je rešava korak po korak samo na osnovu onoga što se vidi na tabli. Svaki korak je siguran, pa postoji samo jedno rešenje."
+    },
+    {
+      "q": "Šta pokazuju saveti?",
+      "a": "Savet označi polje, pokaže njegovu sledeću sigurnu cifru i kaže zašto. Pritisni dugme ponovo da je upišeš. Ako je neka cifra pogrešna, savet prvo pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lakog i teškog nivoa?",
+      "a": "Na lakom su dva zbira jednog polja uvek dovoljna za sledeću cifru. Na teškom moraš da uporediš i sva polja zbira."
+    },
+    {
+      "q": "Da li moram da znam zbirove napamet?",
+      "a": "Ne. Dodirni polje i igra navede cifre koje još mogu da daju oba njegova zbira, na primer 7 i 9 za 16 u dva polja. Ne kaže gde ide koja."
+    },
+    {
+      "q": "Kako da igram protiv druga?",
+      "a": "Reši zagonetku i pritisni „Podeli rezultat“. Link otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rešenje ne pokazuje."
+    },
+    {
+      "q": "Šta je dnevna zagonetka?",
+      "a": "Jedna zagonetka 8 × 10, ista za sve, koja se menja u ponoć: laka od ponedeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Po jednu nezavršenu zagonetku svake veličine i nivoa, najbolja vremena bez saveta i broj dana zaredom, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Drug",
+    "newBest": "Novo najbolje vreme!",
+    "undo": "Opozovi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Rešeno!",
+    "time": "Vreme",
+    "hint": "Savet",
+    "hints": "Iskorišćeni saveti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "level": "Nivo",
+    "easy": "Lako",
+    "hard": "Teško",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Dodirni polje, pa cifru.",
+    "notes": "Beleške",
+    "erase": "Obriši",
+    "across": "Vodoravno",
+    "down": "Uspravno",
+    "whyLast": "Ovo je poslednje prazno polje u svom zbiru.",
+    "whyCross": "Samo ova cifra odgovara i vodoravnom i uspravnom zbiru.",
+    "whySum": "Male cifre još odgovaraju. Samo s ovom zbir ovde izlazi.",
+    "whyWrong": "Ova cifra je pogrešna.",
+    "broken": "Jedan zbir više ne može da izađe."
+  }
+}

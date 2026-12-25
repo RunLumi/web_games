@@ -150,7 +150,8 @@ export type DirectorySection<T = Game> = {
   items: T[];
 };
 
-export const pageSize = 24;
+/** Large enough that no game has to wait on a second page that few people open. */
+export const pageSize = 48;
 export const origin = 'https://runlumi.app';
 export const base = '/webgames';
 

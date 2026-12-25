@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Kakuro Online | Libreng Cross Sums, Bago Araw-araw",
+  "summary": "Punan ang mga kahon para tumama ang bawat suma. Hindi kailangang manghula.",
+  "description": "Libreng Kakuro (cross sums) na walang hulaan: tatlong laki, madali at mahirap, bagong puzzle araw-araw, pahiwatig na nagpapaliwanag, at link pangkarera.",
+  "keywords": "kakuro, kakuro online, cross sums, puzzle ng numero, crossword ng numero, madaling kakuro, araw-araw na kakuro",
+  "steps": [
+    "Magsulat ng digit mula 1 hanggang 9 sa bawat maliwanag na kahon. Suma ang numero sa madilim na kahon: nasa kanang itaas para sa mga kahon sa kanan, nasa kaliwang ibaba para sa mga kahon sa ilalim.",
+    "Bawal maulit ang digit sa iisang suma. I-tap ang kahon at saka ang digit; ang parehong digit ulit ay mag-aalis nito. Sa “Tala”, maliliit na digit na hindi ka pa sigurado ang isinusulat mo.",
+    "I-tap ang isang kahon para makita kung aling digit ang puwede pa sa dalawa nitong suma. Lutas na ang puzzle kapag tama ang lahat ng suma."
+  ],
+  "example": "Dapat maging 4 ang suma ng dalawang kahon. 1 at 3 lang ang puwede, dahil uulit ang digit sa 2 at 2. Kung bawal din sa suma pababa ang 3 sa unang kahon, 1 ang kahong iyon.",
+  "faqs": [
+    {
+      "q": "Kailangan ko bang manghula kailanman?",
+      "a": "Hindi. Bago mo makita ang puzzle, nilulutas muna ito ng laro nang paisa-isang hakbang mula sa nakikita sa board. Tiyak ang bawat hakbang, kaya iisa lang ang solusyon."
+    },
+    {
+      "q": "Ano ang sinasabi ng mga pahiwatig?",
+      "a": "Minamarkahan ng pahiwatig ang isang kahon, ipinapakita ang susunod nitong tiyak na digit at sinasabi kung bakit. Pindutin ulit para isulat ito. Kung may maling digit, iyon muna ang ipapakita."
+    },
+    {
+      "q": "Ano ang pagkakaiba ng madali at mahirap?",
+      "a": "Sa madali, laging sapat ang dalawang suma ng isang kahon para mahanap ang susunod na digit. Sa mahirap, kailangan mo ring paghambingin ang lahat ng kahon ng isang suma."
+    },
+    {
+      "q": "Kailangan ko bang kabisaduhin ang mga suma?",
+      "a": "Hindi. I-tap ang kahon at ililista ng laro ang mga digit na puwede pa sa dalawa nitong suma, halimbawa 7+9 para sa 16 sa dalawang kahon. Hindi nito sinasabi kung saan ilalagay ang bawat digit."
+    },
+    {
+      "q": "Paano maglaro laban sa kaibigan?",
+      "a": "Lutasin ang isang puzzle at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang parehong puzzle kasama ang oras mong tatalunin. Hindi nito ipinapakita ang solusyon."
+    },
+    {
+      "q": "Ano ang puzzle ng araw?",
+      "a": "Isang 8 × 10 na puzzle na pareho para sa lahat at nagpapalit tuwing hatinggabi: madali mula Lunes hanggang Biyernes at mahirap tuwing Sabado at Linggo."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Isang hindi pa tapos na puzzle sa bawat laki at antas, pinakamabibilis mong oras nang walang pahiwatig at sunod-sunod mong araw, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong puzzle",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "size": "Laki",
+    "friend": "Kaibigan",
+    "newBest": "Bagong pinakamabilis na oras!",
+    "undo": "Bawiin",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "daily": "Puzzle ngayon",
+    "solved": "Nalutas!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Gawin na",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na puzzle ng araw.",
+    "row": "Hanay",
+    "column": "Kolum",
+    "level": "Antas",
+    "easy": "Madali",
+    "hard": "Mahirap",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "I-tap ang kahon, saka ang digit.",
+    "notes": "Tala",
+    "erase": "Burahin",
+    "across": "Pahalang",
+    "down": "Pababa",
+    "whyLast": "Ito ang huling bakanteng kahon ng suma nito.",
+    "whyCross": "Ang digit na ito lang ang bagay sa sumang pahalang at pababa.",
+    "whySum": "Maliliit na digit ang puwede pa. Ito lang ang bubuo ng suma rito.",
+    "whyWrong": "Mali ang digit na ito.",
+    "broken": "May sumang hindi na mabubuo."
+  }
+}

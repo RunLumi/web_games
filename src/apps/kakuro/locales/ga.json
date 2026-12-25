@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Míreanna mearaí loighic agus eangaí",
+  "title": "Kakuro ar líne | Crostsuimeanna saor in aisce gach lá",
+  "summary": "Líon na cealla sa chaoi go n-oibríonn gach suim. Ní gá buille faoi thuairim riamh.",
+  "description": "Imir Kakuro (crostsuimeanna) saor in aisce, gan tomhas: trí mhéid, éasca agus deacair, puzal gach lá, leideanna soiléire agus nasc le rás a chur ar chara.",
+  "keywords": "kakuro, kakuro ar líne, crostsuimeanna, puzal kakuro, crosfhocal uimhreacha, kakuro éasca, kakuro laethúil",
+  "steps": [
+    "Scríobh digit ó 1 go 9 i ngach cill gheal. Is suim í an uimhir i gcill dhorcha: thuas ar dheis do na cealla ar an taobh deas di, thíos ar chlé do na cealla faoina bun.",
+    "Ní féidir an digit chéanna a bheith faoi dhó sa suim chéanna. Tapáil cill agus ansin digit; baineann an digit chéanna arís í. Le “Nótaí” scríobhann tú digití beaga nach bhfuil tú cinnte fúthu.",
+    "Tapáil cill chun a fheiceáil cé na digití a d’fhéadfadh an dá shuim a dhéanamh fós. Bíonn an puzal réitithe nuair atá gach suim ceart."
+  ],
+  "example": "Ní mór 4 a bheith mar shuim ar dhá chill. Ní féidir ach 1 agus 3 a bheith iontu, mar d’úsáidfeadh 2 agus 2 digit faoi dhó. Mura gceadaíonn an tsuim síos 3 sa chéad chill ach an oiread, is é 1 atá sa chill sin.",
+  "faqs": [
+    {
+      "q": "An mbeidh orm buille faoi thuairim a thabhairt riamh?",
+      "a": "Ní bheidh. Sula bhfeiceann tú puzal, réitíonn an cluiche céim ar chéim é ón méid atá le feiceáil ar an gclár. Tá gach céim cinnte, mar sin níl ach réiteach amháin ann."
+    },
+    {
+      "q": "Cad a insíonn na leideanna dom?",
+      "a": "Marcálann leid cill, taispeánann sí an chéad digit chinnte eile inti agus deir sí cén fáth. Brúigh an cnaipe arís chun í a scríobh. Má tá digit mhícheart ann, taispeánann an leid é sin ar dtús."
+    },
+    {
+      "q": "Cad é an difríocht idir éasca agus deacair?",
+      "a": "Ar an leibhéal éasca, is leor i gcónaí dhá shuim cille chun an chéad digit eile a aimsiú. Ar an leibhéal deacair, ní mór duit cealla uile na suime a chur i gcomparáid freisin."
+    },
+    {
+      "q": "An gcaithfidh mé na suimeanna a bheith de ghlanmheabhair agam?",
+      "a": "Ní chaithfidh. Tapáil cill agus liostaíonn an cluiche na digití a d’fhéadfadh an dá shuim a dhéanamh fós, mar shampla 7+9 do 16 in dhá chill. Ní deir sé cá dtéann gach digit."
+    },
+    {
+      "q": "Conas a imrím in aghaidh carad?",
+      "a": "Réitigh puzal agus brúigh “Comhroinn toradh”. Osclaíonn an nasc an puzal céanna le d’am le sárú. Ní thaispeánann sé an réiteach."
+    },
+    {
+      "q": "Cad é an puzal laethúil?",
+      "a": "Puzal 8 × 10 amháin atá mar an gcéanna do chách agus a athraíonn ag meán oíche: éasca ó Luan go hAoine agus deacair ag an deireadh seachtaine."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Puzal neamhchríochnaithe amháin de gach méid agus leibhéal, na hamanna is fearr atá agat gan leideanna agus do laethanta as a chéile, sa bhrabhsálaí seo amháin."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "newGame": "Puzal nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "you": "Tusa",
+    "best": "Is fearr",
+    "size": "Méid",
+    "friend": "Cara",
+    "newBest": "Am is fearr nua!",
+    "undo": "Cealaigh",
+    "processedLocally": "Fanann do dhul chun cinn ar an ngléas seo mura gcomhroinneann tú nasc.",
+    "daily": "Puzal an lae",
+    "solved": "Réitithe!",
+    "time": "Am",
+    "hint": "Leid",
+    "hints": "Leideanna úsáidte",
+    "fillIn": "Déan é",
+    "dayStreak": "Laethanta as a chéile",
+    "nextDaily": "Tiocfaidh an chéad phuzal laethúil eile ag meán oíche.",
+    "row": "Ró",
+    "column": "Colún",
+    "level": "Leibhéal",
+    "easy": "Éasca",
+    "hard": "Deacair",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tapáil cill, ansin digit.",
+    "notes": "Nótaí",
+    "erase": "Scrios",
+    "across": "Trasna",
+    "down": "Síos",
+    "whyLast": "Seo í an chill fholamh dheireanach ina suim.",
+    "whyCross": "Níl ach an digit seo oiriúnach don tsuim trasna agus don tsuim síos.",
+    "whySum": "Na digití beaga: na cinn is féidir. Ní oibríonn ach an ceann seo anseo.",
+    "whyWrong": "Tá an digit seo mícheart.",
+    "broken": "Níl suim amháin ag obair a thuilleadh."
+  }
+}

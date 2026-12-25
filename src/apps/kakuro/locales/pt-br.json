@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Lógica e grades",
+  "title": "Kakuro online | Somas cruzadas grátis, novo todo dia",
+  "summary": "Preencha as casas para que todas as somas deem certo. Você nunca precisa chutar.",
+  "description": "Jogue Kakuro (somas cruzadas) grátis, sem chutar: três tamanhos, fácil e difícil, um jogo novo por dia, dicas que explicam cada passo e link para disputar.",
+  "keywords": "kakuro, kakuro online, somas cruzadas, jogo kakuro grátis, palavras cruzadas de números, kakuro fácil, kakuro diário",
+  "steps": [
+    "Escreva um dígito de 1 a 9 em cada casa clara. O número de uma casa escura é uma soma: no canto superior direito, das casas à direita; no inferior esquerdo, das casas abaixo.",
+    "Nenhum dígito pode aparecer duas vezes na mesma soma. Toque em uma casa e depois em um dígito; o mesmo dígito de novo o apaga. Com “Notas” você escreve dígitos pequenos sobre os quais tem dúvida.",
+    "Toque em uma casa para ver quais dígitos ainda servem nas duas somas dela. O tabuleiro está resolvido quando todas as somas estão certas."
+  ],
+  "example": "Duas casas precisam somar 4. Só pode ser 1 e 3, porque 2 e 2 repetiriam um dígito. Se a soma vertical também não permitir um 3 na primeira casa, essa casa é 1.",
+  "faqs": [
+    {
+      "q": "Preciso chutar em algum momento?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo o resolve passo a passo a partir do que se vê nele. Cada passo é certo, então existe apenas uma solução."
+    },
+    {
+      "q": "O que as dicas mostram?",
+      "a": "Uma dica marca uma casa, mostra o próximo dígito certo dela e explica o motivo. Aperte o botão de novo para escrevê-lo. Se houver um dígito errado, a dica mostra isso primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, as duas somas de uma casa sempre bastam para achar o próximo dígito. No difícil, você também precisa comparar todas as casas de uma soma."
+    },
+    {
+      "q": "Preciso saber as somas de cor?",
+      "a": "Não. Toque em uma casa e o jogo lista os dígitos que ainda servem nas duas somas dela, por exemplo 7+9 para 16 em duas casas. Ele não diz onde vai cada dígito."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e aperte “Compartilhar resultado”. O link abre o mesmo tabuleiro com o seu tempo a ser batido. Ele não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 8 × 10 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil no fim de semana."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Um tabuleiro não terminado de cada tamanho e nível, seus melhores tempos sem dicas e seus dias seguidos, somente neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Desfazer",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Dica",
+    "hints": "Dicas usadas",
+    "fillIn": "Fazer isso",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Toque em uma casa e depois em um dígito.",
+    "notes": "Notas",
+    "erase": "Apagar",
+    "across": "Horizontal",
+    "down": "Vertical",
+    "whyLast": "Esta é a última casa vazia da soma dela.",
+    "whyCross": "Só este dígito serve na soma horizontal e na vertical.",
+    "whySum": "Os dígitos pequenos ainda cabem. Só este faz a soma dar certo aqui.",
+    "whyWrong": "Este dígito está errado.",
+    "broken": "Uma soma não dá mais certo."
+  }
+}

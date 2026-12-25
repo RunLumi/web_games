@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Kakuro online | Somom inkroċjati b’xejn, ġdid kuljum",
+  "summary": "Imla l-kaxex biex kull somma toħroġ tajba. Qatt ma jkollok taqta’.",
+  "description": "Ilgħab Kakuro b’xejn, bla ma taqta’: tliet daqsijiet, faċli u iebes, puzzle ġdid kuljum, ħjiel li jispjega kull pass, u link biex tisfida ħabib.",
+  "keywords": "kakuro, kakuro online, somom inkroċjati, puzzle tan-numri, tisliba bin-numri, kakuro faċli, kakuro ta’ kuljum",
+  "steps": [
+    "Ikteb ċifra minn 1 sa 9 f’kull kaxxa ċara. In-numru f’kaxxa skura huwa somma: fuq fil-lemin għall-kaxex fuq il-lemin tagħha, isfel fix-xellug għall-kaxex ta’ taħtha.",
+    "L-ebda ċifra ma tista’ tidher darbtejn fl-istess somma. Agħfas kaxxa u mbagħad ċifra; l-istess ċifra mill-ġdid tneħħiha. Bi “Noti” tikteb ċifri żgħar li m’intix ċert minnhom.",
+    "Agħfas kaxxa biex tara liema ċifri għad jistgħu jagħmlu ż-żewġ somom tagħha. Il-puzzle jissolva meta kull somma tkun tajba."
+  ],
+  "example": "Żewġ kaxex iridu jagħtu 4 flimkien. Jistgħu jkunu biss 1 u 3, għax 2 u 2 jużaw ċifra darbtejn. Jekk is-somma wieqfa wkoll ma tippermettix 3 fl-ewwel kaxxa, dik il-kaxxa hija 1.",
+  "faqs": [
+    {
+      "q": "Qatt ikolli naqta’?",
+      "a": "Le. Qabel tara puzzle, il-logħba ssolvih pass pass minn dak li jidher fuq il-bord. Kull pass huwa ċert, għalhekk hemm soluzzjoni waħda biss."
+    },
+    {
+      "q": "X’jgħidli l-ħjiel?",
+      "a": "Il-ħjiel jimmarka kaxxa, juri ċ-ċifra ċerta li jmiss tagħha u jgħid għaliex. Erġa’ agħfas il-buttuna biex tiktibha. Jekk ċifra tkun ħażina, il-ħjiel juri dik l-ewwel."
+    },
+    {
+      "q": "X’differenza hemm bejn faċli u iebes?",
+      "a": "Fil-livell faċli, iż-żewġ somom ta’ kaxxa huma dejjem biżżejjed biex issib iċ-ċifra li jmiss. Fl-iebes trid tqabbel ukoll il-kaxex kollha ta’ somma."
+    },
+    {
+      "q": "Irrid inkun naf is-somom bl-amment?",
+      "a": "Le. Agħfas kaxxa u l-logħba turik iċ-ċifri li għad jistgħu jagħmlu ż-żewġ somom tagħha, pereżempju 7+9 għal 16 f’żewġ kaxex. Ma tgħidx fejn tmur kull ċifra."
+    },
+    {
+      "q": "Kif nilgħab kontra ħabib?",
+      "a": "Solvi puzzle u agħfas “Aqsam ir-riżultat”. Il-link jiftaħ l-istess puzzle bil-ħin tiegħek x’jingħeleb. Ma jurix is-soluzzjoni."
+    },
+    {
+      "q": "X’inhu l-puzzle ta’ kuljum?",
+      "a": "Puzzle wieħed ta’ 8 × 10 li huwa l-istess għal kulħadd u jinbidel f’nofsillejl: faċli mit-Tnejn sal-Ġimgħa u iebes fi tmiem il-ġimgħa."
+    },
+    {
+      "q": "X’taħżen il-logħba?",
+      "a": "Puzzle wieħed mhux lest ta’ kull daqs u livell, l-aħjar ħinijiet tiegħek bla ħjiel u l-jiem wara xulxin, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Puzzle ġdid",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "size": "Daqs",
+    "friend": "Ħabib",
+    "newBest": "Rekord ġdid!",
+    "undo": "Annulla",
+    "processedLocally": "Il-progress tiegħek jibqa’ fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "daily": "Puzzle tal-jum",
+    "solved": "Solvut!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "fillIn": "Agħmilha",
+    "dayStreak": "Jiem wara xulxin",
+    "nextDaily": "Il-puzzle ta’ kuljum li jmiss jasal f’nofsillejl.",
+    "row": "Ringiela",
+    "column": "Kolonna",
+    "level": "Livell",
+    "easy": "Faċli",
+    "hard": "Iebes",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Agħfas kaxxa, imbagħad ċifra.",
+    "notes": "Noti",
+    "erase": "Ħassar",
+    "across": "Mimdud",
+    "down": "Wieqaf",
+    "whyLast": "Din hija l-aħħar kaxxa vojta tas-somma tagħha.",
+    "whyCross": "Din iċ-ċifra biss toqgħod kemm fis-somma mimduda u kemm fil-wieqfa.",
+    "whySum": "Iċ-ċifri ż-żgħar għadhom possibbli. Din biss tagħmel is-somma tajba hawn.",
+    "whyWrong": "Din iċ-ċifra hija ħażina.",
+    "broken": "Hemm somma li m’għadhiex toħroġ."
+  }
+}

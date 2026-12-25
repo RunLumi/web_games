@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logic and grid games",
+  "title": "Kakuro Online | Free Cross Sums, New One Every Day",
+  "summary": "Fill di box dem make every total correct. You no need guess at all.",
+  "description": "Play Kakuro (cross sums) free, no guess guess: three size, easy and strong, new puzzle every day, hint wey explain each step, and link for your padi.",
+  "keywords": "kakuro, kakuro online, cross sums, kakuro puzzle, number crossword, easy kakuro, daily kakuro",
+  "steps": [
+    "Write number from 1 to 9 inside every light box. Di number wey dey dark box na total: di one for top right na for di box dem for im right, di one for bottom left na for di box dem under am.",
+    "No number fit show two times inside di same total. Tap one box then one number; tap di same number again to comot am. With “Small mark” you fit write small numbers wey you never sure of.",
+    "Tap one box to see which numbers still fit make im two total. You don solve di puzzle when every total correct."
+  ],
+  "example": "Two box must add up to 4. E fit be only 1 and 3, because 2 and 2 go use one number two times. If di total wey go down sef no gree 3 for di first box, dat box na 1.",
+  "faqs": [
+    {
+      "q": "I go need guess at all?",
+      "a": "No. Before you see any puzzle, di game don solve am step by step from wetin person fit see for di board. Every step sure, so na only one answer dey."
+    },
+    {
+      "q": "Wetin di hint dey tell me?",
+      "a": "Hint go mark one box, show di next number wey sure and talk why. Press di button again to write am. If one number no correct, hint go show dat one first."
+    },
+    {
+      "q": "Wetin be di difference between easy and strong?",
+      "a": "For easy, di two total of one box dey always reach to find di next number. For strong, you must also compare all di box dem of one total."
+    },
+    {
+      "q": "I must sabi all di total for head?",
+      "a": "No. Tap one box and di game go list di numbers wey still fit make im two total, like 7+9 for 16 inside two box. E no talk where each number go enter."
+    },
+    {
+      "q": "How I go play against my padi?",
+      "a": "Solve one puzzle and press “Send result”. Di link go open di same puzzle with your time wey im go try beat. E no go show di answer."
+    },
+    {
+      "q": "Wetin be di puzzle for today?",
+      "a": "Na one 8 × 10 puzzle wey be di same for everybody and e dey change for midnight: easy from Monday to Friday and strong for weekend."
+    },
+    {
+      "q": "Wetin di game dey save?",
+      "a": "One puzzle wey you never finish for each size and stage, your best time wey you no use hint and your days back to back, only inside dis browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All di game dem",
+    "languageLabel": "Lang wey you dey use",
+    "skipToContent": "Skip go game",
+    "machineDraftNotice": "Na machine translation draft; correction dey welcome.",
+    "enableJs": "JavaScript must dey on before you fit play.",
+    "howToPlay": "How for play am",
+    "exampleLabel": "Sample",
+    "relatedGames": "Other games",
+    "newGame": "Anoda puzzle",
+    "share": "Send result",
+    "resultShared": "Result don ready to share.",
+    "shareUnavailable": "This browser no fit share am.",
+    "fullscreen": "Big screen",
+    "you": "Yu",
+    "best": "Di best",
+    "size": "Di size",
+    "friend": "Padi",
+    "newBest": "New time wey beat all!",
+    "undo": "Return am",
+    "processedLocally": "Your progress dey dis device unless you share link.",
+    "daily": "Today puzzle",
+    "solved": "You don solve am!",
+    "time": "Your time",
+    "hint": "Give hint",
+    "hints": "Hint wey you use",
+    "fillIn": "Do am",
+    "dayStreak": "Days back to back",
+    "nextDaily": "Di next daily puzzle go land for midnight.",
+    "row": "Row number",
+    "column": "Column number",
+    "level": "Stage",
+    "easy": "Easy one",
+    "hard": "Strong one",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tap one box, then one number.",
+    "notes": "Small mark",
+    "erase": "Clean am",
+    "across": "Cross",
+    "down": "Go down",
+    "whyLast": "Dis na di last empty box for im total.",
+    "whyCross": "Na only dis number fit both di cross total and di down total.",
+    "whySum": "Di small numbers na wetin still fit. Na only dis one make di total work.",
+    "whyWrong": "Dis number no correct.",
+    "broken": "One total no dey work again."
+  }
+}

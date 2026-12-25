@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Masewera a nzeru ndi gululi",
+  "title": "Kakuro pa Intaneti | Yaulere, Yatsopano Tsiku Lililonse",
+  "summary": "Lembani m'maselo kuti ziwerengero zonse zikwane. Simufunika kungoganizira.",
+  "description": "Sewerani Kakuro (ziwerengero zopingasana) kwaulere popanda kuganizira: makulidwe atatu, zosavuta ndi zovuta, puzzle yatsopano tsiku lililonse, malangizo.",
+  "keywords": "kakuro, kakuro pa intaneti, puzzle ya kakuro, puzzle ya manambala, ziwerengero zopingasana, kakuro yosavuta, kakuro ya tsiku",
+  "steps": [
+    "Lembani nambala kuyambira 1 mpaka 9 mu selo lililonse loyera. Nambala ya mu selo lakuda ndi chiwerengero: ya pamwamba kumanja ndi ya maselo a kumanja kwake, ya pansi kumanzere ndi ya maselo a pansi pake.",
+    "Palibe nambala imene ingaoneke kawiri m'chiwerengero chimodzi. Khudzani selo kenako nambala; khudzaninso nambala yomweyo kuti muichotse. Ndi “Zolemba” mumalemba manambala aang'ono amene simukuwatsimikiza.",
+    "Khudzani selo kuti muone manambala amene angapangebe ziwerengero zake ziwiri. Puzzle imathetsedwa pamene chiwerengero chilichonse chili cholondola."
+  ],
+  "example": "Maselo awiri ayenera kuphatikizana kukhala 4. Zingakhale 1 ndi 3 zokha, chifukwa 2 ndi 2 zingagwiritse ntchito nambala kawiri. Ngati chiwerengero cha pansi sichilolanso 3 mu selo loyamba, selolo ndi 1.",
+  "faqs": [
+    {
+      "q": "Kodi pali nthawi yoti ndingoganizire?",
+      "a": "Ayi. Musanaone puzzle, masewerawa amaithetsa pang'onopang'ono kuchokera pa zimene zikuoneka pa bolodi. Gawo lililonse ndi lotsimikizika, choncho pali yankho limodzi lokha."
+    },
+    {
+      "q": "Kodi malangizo amandiuza chiyani?",
+      "a": "Langizo limaonetsa selo, limasonyeza nambala yotsatira yotsimikizika ndi chifukwa chake. Dinaninso batani kuti ilembedwe. Ngati nambala ina ndi yolakwika, langizo limaonetsa imeneyo poyamba."
+    },
+    {
+      "q": "Kodi zosavuta ndi zovuta zimasiyana bwanji?",
+      "a": "Pa zosavuta, ziwerengero ziwiri za selo limodzi zimakwanira nthawi zonse kupeza nambala yotsatira. Pa zovuta, muyeneranso kufananitsa maselo onse a chiwerengero."
+    },
+    {
+      "q": "Kodi ndiyenera kudziwa ziwerengerozi pamtima?",
+      "a": "Ayi. Khudzani selo ndipo masewerawa amandandalika manambala amene angapangebe ziwerengero zake ziwiri, mwachitsanzo 7+9 kupanga 16 m'maselo awiri. Sanena kumene nambala iliyonse ikupita."
+    },
+    {
+      "q": "Kodi ndingasewere bwanji ndi mnzanga?",
+      "a": "Thetsani puzzle ndipo dinani “Gawani zotsatira”. Ulalowo umatsegula puzzle yomweyo pamodzi ndi nthawi yanu yoti aipose. Suonetsa yankho."
+    },
+    {
+      "q": "Kodi puzzle ya tsiku ndi chiyani?",
+      "a": "Ndi puzzle imodzi ya 8 × 10 yofanana kwa aliyense imene imasintha pakati pa usiku: zosavuta kuyambira Lolemba mpaka Lachisanu ndi zovuta kumapeto kwa sabata."
+    },
+    {
+      "q": "Kodi masewerawa amasunga chiyani?",
+      "a": "Puzzle imodzi yosamalizidwa ya kukula ndi mulingo uliwonse, nthawi zanu zabwino kwambiri zopanda malangizo ndi masiku anu otsatizana, mu msakatuli uno mokha."
+    }
+  ],
+  "ui": {
+    "allGames": "Masewero onse",
+    "languageLabel": "Chilankhulo",
+    "skipToContent": "Pitani kumasewero",
+    "machineDraftNotice": "Zolemba zomasuliridwa ndi makina; malingaliro owerengera ndiolandiridwa.",
+    "enableJs": "Yatsani JavaScript kuti musewere.",
+    "howToPlay": "Mmene mungasewere",
+    "exampleLabel": "Chitsanzo",
+    "relatedGames": "Masewero ogwirizana",
+    "newGame": "Puzzle yatsopano",
+    "share": "Gawani zotsatira",
+    "resultShared": "Zotsatira zakonzeka kugawidwa.",
+    "shareUnavailable": "Msakatuliwu sungathe kugawana.",
+    "fullscreen": "Sikirini yonse",
+    "you": "Inu",
+    "best": "Zabwino koposa",
+    "size": "Kukula",
+    "friend": "Mnzanu",
+    "newBest": "Nthawi yabwino yatsopano!",
+    "undo": "Bwezani",
+    "processedLocally": "Zomwe mwachita zimakhala pa chipangizo ichi pokhapokha mutagawana ulalo.",
+    "daily": "Puzzle ya tsiku",
+    "solved": "Mwathetsa!",
+    "time": "Nthawi",
+    "hint": "Langizo",
+    "hints": "Malangizo ogwiritsidwa",
+    "fillIn": "Chitani",
+    "dayStreak": "Masiku otsatizana",
+    "nextDaily": "Puzzle ya tsiku yotsatira ibwera pakati pa usiku.",
+    "row": "Mzere",
+    "column": "Ndime",
+    "level": "Mulingo",
+    "easy": "Zosavuta",
+    "hard": "Zovuta",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Khudzani selo, kenako nambala.",
+    "notes": "Zolemba",
+    "erase": "Fufutani",
+    "across": "Mopingasa",
+    "down": "Pansi",
+    "whyLast": "Ili ndi selo lomaliza lopanda kanthu m'chiwerengero chake.",
+    "whyCross": "Nambala iyi yokha ikukwana mopingasa ndi pansi pomwe.",
+    "whySum": "Manambala aang'ono ndi okwanabe. Iyi yokha ikukwaniritsa chiwerengero apa.",
+    "whyWrong": "Nambala iyi ndi yolakwika.",
+    "broken": "Chiwerengero china sichikutheka."
+  }
+}

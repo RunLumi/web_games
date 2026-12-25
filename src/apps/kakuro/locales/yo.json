@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Àwọn eré ọgbọ́n àti àkójọ sẹẹli",
+  "title": "Kakuro Lórí Ayélujára | Ọ̀fẹ́, Tuntun Lójoojúmọ́",
+  "summary": "Kún àwọn sẹ́ẹ̀lì kí gbogbo àròpọ̀ lè tọ́. O kò ní láti méfò rárá.",
+  "description": "Ṣeré Kakuro (àròpọ̀ àgbélébùú) lọ́fẹ̀ẹ́ láìméfò: ìwọ̀n mẹ́ta, rọrùn àti le, àdììtú tuntun lójoojúmọ́, ìtọ́ni tó ṣàlàyé, àti líǹkì fún ọ̀rẹ́.",
+  "keywords": "kakuro, kakuro lórí ayélujára, àròpọ̀ àgbélébùú, àdììtú kakuro, àdììtú nọ́ńbà, kakuro rọrùn, kakuro ojoojúmọ́",
+  "steps": [
+    "Kọ nọ́ńbà láti 1 dé 9 sínú gbogbo sẹ́ẹ̀lì funfun. Nọ́ńbà inú sẹ́ẹ̀lì dúdú ni àròpọ̀: ti òkè ọ̀tún wà fún àwọn sẹ́ẹ̀lì ọwọ́ ọ̀tún rẹ̀, ti ìsàlẹ̀ òsì wà fún àwọn sẹ́ẹ̀lì abẹ́ rẹ̀.",
+    "Nọ́ńbà kankan kò gbọdọ̀ fara hàn lẹ́ẹ̀mejì nínú àròpọ̀ kan. Tẹ sẹ́ẹ̀lì kan lẹ́yìn náà nọ́ńbà kan; tẹ nọ́ńbà kan náà lẹ́ẹ̀kan síi láti yọ ọ́. Pẹ̀lú “Àkọsílẹ̀” o lè kọ àwọn nọ́ńbà kékeré tí kò tíì dá ọ lójú.",
+    "Tẹ sẹ́ẹ̀lì kan láti rí àwọn nọ́ńbà tó ṣì lè parí àwọn àròpọ̀ rẹ̀ méjèèjì. Àdììtú náà ti yanjú nígbà tí gbogbo àròpọ̀ bá tọ́."
+  ],
+  "example": "Sẹ́ẹ̀lì méjì gbọ́dọ̀ jẹ́ 4 nígbà tí a bá rò wọ́n pọ̀. 1 àti 3 nìkan ló lè jẹ́, nítorí 2 àti 2 yóò lo nọ́ńbà kan lẹ́ẹ̀mejì. Tí àròpọ̀ sísàlẹ̀ kò bá tún gba 3 nínú sẹ́ẹ̀lì àkọ́kọ́, 1 ni sẹ́ẹ̀lì náà.",
+  "faqs": [
+    {
+      "q": "Ṣé mo ní láti méfò nígbà kankan?",
+      "a": "Rárá. Kí o tó rí àdììtú kan, eré náà ti yanjú rẹ̀ ní ìgbésẹ̀ kọ̀ọ̀kan láti ohun tí a lè rí lórí pátákó. Ìgbésẹ̀ kọ̀ọ̀kan dájú, nítorí náà ojútùú kan ṣoṣo ló wà."
+    },
+    {
+      "q": "Kí ni àwọn ìtọ́ni ń sọ fún mi?",
+      "a": "Ìtọ́ni ń sàmì sí sẹ́ẹ̀lì kan, ó fi nọ́ńbà tó dájú tó kàn hàn, ó sì sọ ìdí. Tẹ bọ́tìnì náà lẹ́ẹ̀kan síi láti kọ ọ́. Tí nọ́ńbà kan kò bá tọ́, ìtọ́ni yóò kọ́kọ́ fi ìyẹn hàn."
+    },
+    {
+      "q": "Kí ni ìyàtọ̀ láàárín rọrùn àti le?",
+      "a": "Ní rọrùn, àwọn àròpọ̀ méjì ti sẹ́ẹ̀lì kan máa ń tó láti rí nọ́ńbà tó kàn. Ní le, o tún gbọ́dọ̀ fi gbogbo àwọn sẹ́ẹ̀lì àròpọ̀ kan wéra."
+    },
+    {
+      "q": "Ṣé mo gbọ́dọ̀ mọ àwọn àròpọ̀ náà sórí?",
+      "a": "Rárá. Tẹ sẹ́ẹ̀lì kan, eré náà yóò ṣàtòjọ àwọn nọ́ńbà tó ṣì lè parí àwọn àròpọ̀ rẹ̀ méjèèjì, bí àpẹẹrẹ 7+9 fún 16 nínú sẹ́ẹ̀lì méjì. Kò sọ ibi tí nọ́ńbà kọ̀ọ̀kan yóò lọ."
+    },
+    {
+      "q": "Báwo ni mo ṣe lè bá ọ̀rẹ́ mi díje?",
+      "a": "Yanjú àdììtú kan kí o tẹ “Pín àbájáde”. Líǹkì náà yóò ṣí àdììtú kan náà pẹ̀lú àkókò rẹ tí yóò gbìyànjú láti borí. Kò fi ojútùú hàn."
+    },
+    {
+      "q": "Kí ni àdììtú ojoojúmọ́?",
+      "a": "Àdììtú 8 × 10 kan tó jẹ́ ọ̀kan náà fún gbogbo ènìyàn tó sì ń yí padà ní ọ̀gànjọ́ òru: rọrùn láti Ọjọ́ Ajé sí Ọjọ́ Ẹtì, àti le ní òpin ọ̀sẹ̀."
+    },
+    {
+      "q": "Kí ni eré náà ń fipamọ́?",
+      "a": "Àdììtú kan tí a kò parí fún ìwọ̀n àti ìpele kọ̀ọ̀kan, àkókò rẹ tó dára jù láìlo ìtọ́ni àti àwọn ọjọ́ rẹ tẹ̀léra, nínú aṣàwákiri yìí nìkan."
+    }
+  ],
+  "ui": {
+    "allGames": "Gbogbo eré",
+    "languageLabel": "Èdè",
+    "skipToContent": "Lọ sí eré",
+    "machineDraftNotice": "Àkọsílẹ̀ ìtumọ̀ ẹ̀rọ ni. A kí àtúnyẹ̀wò àti àbá káàbọ̀.",
+    "enableJs": "JavaScript ṣe pàtàkì láti ṣeré.",
+    "howToPlay": "Bí a ṣe ń ṣeré",
+    "exampleLabel": "Àpẹẹrẹ",
+    "relatedGames": "Àwọn eré tó jọra",
+    "newGame": "Àdììtú tuntun",
+    "share": "Pín àbájáde",
+    "resultShared": "Àbájáde ti ṣetán láti pín.",
+    "shareUnavailable": "Kò ṣeé pín nínú ẹ̀rọ aṣàwákiri yìí.",
+    "fullscreen": "Gbogbo ojú ibojú",
+    "you": "Ìwọ",
+    "best": "Tó dára jù",
+    "size": "Ìwọ̀n",
+    "friend": "Ọ̀rẹ́",
+    "newBest": "Àkókò tó dára jù tuntun!",
+    "undo": "Dá padà",
+    "processedLocally": "Ìlọsíwájú rẹ wà lórí ẹ̀rọ yìí àfi tí o bá pín líǹkì.",
+    "daily": "Àdììtú òní",
+    "solved": "O yanjú rẹ̀!",
+    "time": "Àkókò",
+    "hint": "Ìtọ́ni",
+    "hints": "Ìtọ́ni tí o lò",
+    "fillIn": "Ṣe é",
+    "dayStreak": "Ọjọ́ tẹ̀léra",
+    "nextDaily": "Àdììtú ojoojúmọ́ tó kàn yóò dé ní ọ̀gànjọ́ òru.",
+    "row": "Ìlà",
+    "column": "Òpó",
+    "level": "Ìpele",
+    "easy": "Rọrùn",
+    "hard": "Le",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tẹ sẹ́ẹ̀lì kan, lẹ́yìn náà nọ́ńbà kan.",
+    "notes": "Àkọsílẹ̀",
+    "erase": "Parẹ́",
+    "across": "Ìbú",
+    "down": "Ìsàlẹ̀",
+    "whyLast": "Èyí ni sẹ́ẹ̀lì òfo tó kẹ́yìn nínú àròpọ̀ rẹ̀.",
+    "whyCross": "Nọ́ńbà yìí nìkan ló bá àròpọ̀ ìbú àti ti ìsàlẹ̀ mu.",
+    "whySum": "Nọ́ńbà kékeré ni èyí tó ṣì bá a mu. Èyí nìkan ló mú àròpọ̀ tọ́ níbí.",
+    "whyWrong": "Nọ́ńbà yìí kò tọ́.",
+    "broken": "Àròpọ̀ kan kò ṣiṣẹ́ mọ́."
+  }
+}

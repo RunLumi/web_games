@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Kakuro Online | Free Cross Sums, New Every Day",
+  "summary": "Fill the cells so that every sum works. You never have to guess.",
+  "description": "Play Kakuro (cross sums) free, with no guessing: three sizes, easy and hard, a new puzzle every day, hints that explain each step, and a link to race a friend.",
+  "keywords": "kakuro, kakuro online, cross sums, kakuro puzzle, number crossword, kakuro easy, daily kakuro",
+  "steps": [
+    "Write a digit from 1 to 9 in every light cell. The number in a dark cell is a sum: top right for the cells to its right, bottom left for the cells below it.",
+    "No digit may appear twice in the same sum. Tap a cell and then a digit; the same digit again takes it away. With “Notes” you write small digits that you are not sure about.",
+    "Tap a cell to see which digits can still make its two sums. The puzzle is solved when every sum is right."
+  ],
+  "example": "Two cells must add up to 4. It can only be 1 and 3, because 2 and 2 would use a digit twice. If the sum down also allows no 3 in the first cell, that cell is 1.",
+  "faqs": [
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Before you see a puzzle, the game solves it step by step from what is visible on the board. Each step is certain, so there is only one solution."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks a cell, shows its next certain digit and says why. Press the button again to write it. If a digit is wrong, the hint shows that first."
+    },
+    {
+      "q": "What is the difference between easy and hard?",
+      "a": "On easy, the two sums of one cell are always enough to find the next digit. On hard, you also have to compare all the cells of a sum."
+    },
+    {
+      "q": "Do I have to know the sums by heart?",
+      "a": "No. Tap a cell and the game lists the digits that can still make its two sums, for example 7+9 for 16 in two cells. It does not say where each digit goes."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle with your time to beat. It does not show the solution."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One 8 × 10 puzzle that is the same for everyone and changes at midnight: easy from Monday to Friday and hard at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "One unfinished puzzle of each size and level, your best times without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "undo": "Undo",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "level": "Level",
+    "easy": "Easy",
+    "hard": "Hard",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Tap a cell, then a digit.",
+    "notes": "Notes",
+    "erase": "Erase",
+    "across": "Across",
+    "down": "Down",
+    "whyLast": "This is the last empty cell of its sum.",
+    "whyCross": "Only this digit fits both the sum across and the sum down.",
+    "whySum": "The small digits are what still fits. Only this one makes the sum work here.",
+    "whyWrong": "This digit is wrong.",
+    "broken": "A sum no longer works."
+  }
+}

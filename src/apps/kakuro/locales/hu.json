@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Kakuro online | Ingyenes keresztösszeg-rejtvény naponta",
+  "summary": "Töltsd ki a mezőket úgy, hogy minden összeg kijöjjön. Nem kell tippelni.",
+  "description": "Ingyenes Kakuro (keresztösszegek) találgatás nélkül: három méret, könnyű és nehéz, naponta új, minden lépést magyarázó tippek és link egy barátnak.",
+  "keywords": "kakuro, kakuro online, keresztösszeg rejtvény, kakuro rejtvény, számkeresztrejtvény, könnyű kakuro, napi kakuro",
+  "steps": [
+    "Írj minden világos mezőbe egy számjegyet 1-től 9-ig. A sötét mezőben lévő szám egy összeg: a jobb felső a tőle jobbra lévő mezőkre, a bal alsó az alatta lévő mezőkre vonatkozik.",
+    "Egy összegen belül egy számjegy sem szerepelhet kétszer. Koppints egy mezőre, majd egy számjegyre; ugyanaz a számjegy még egyszer eltünteti. A „Jegyzet” gombbal apró számjegyeket írhatsz, amelyekben még nem vagy biztos.",
+    "Koppints egy mezőre, és látod, mely számjegyekkel jöhet még ki a két összege. A rejtvény akkor van megoldva, ha minden összeg stimmel."
+  ],
+  "example": "Két mező összege 4 kell legyen. Ez csak 1 és 3 lehet, mert a 2 és 2 kétszer használná ugyanazt a számjegyet. Ha a függőleges összeg sem enged 3-at az első mezőbe, akkor oda 1 kerül.",
+  "faqs": [
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy rejtvényt, a játék lépésenként megfejti abból, ami a táblán látható. Minden lépés biztos, így csak egy megoldás van."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöl egy mezőt, megmutatja a következő biztos számjegyét, és megindokolja. Nyomd meg újra a gombot, hogy beíródjon. Ha egy számjegy hibás, a tipp először azt mutatja."
+    },
+    {
+      "q": "Mi a különbség a könnyű és a nehéz között?",
+      "a": "Könnyű szinten egy mező két összege mindig elég a következő számjegy megtalálásához. Nehéz szinten egy összeg összes mezőjét is össze kell vetned."
+    },
+    {
+      "q": "Fejből kell tudnom az összegeket?",
+      "a": "Nem. Koppints egy mezőre, és a játék felsorolja azokat a számjegyeket, amelyekkel még kijöhet a két összege, például 7+9, ha két mezőben 16 az összeg. Azt nem árulja el, melyik hova kerül."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy mindenkinek azonos, 8 × 10 méretű rejtvény, amely éjfélkor cserélődik: hétfőtől péntekig könnyű, hétvégén nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Méretenként és szintenként egy befejezetlen rejtvényt, a tippek nélküli legjobb idődet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "hard": "Nehéz",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Koppints egy mezőre, majd egy számjegyre.",
+    "notes": "Jegyzet",
+    "erase": "Törlés",
+    "across": "Vízszintes",
+    "down": "Függőleges",
+    "whyLast": "Ez az összegének utolsó üres mezője.",
+    "whyCross": "Csak ez a számjegy illik a vízszintes és a függőleges összegbe is.",
+    "whySum": "Az apró számjegyek még beférnek. Itt csak ezzel jön ki az összeg.",
+    "whyWrong": "Ez a számjegy hibás.",
+    "broken": "Egy összeg már nem jöhet ki."
+  }
+}

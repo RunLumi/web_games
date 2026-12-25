@@ -1,0 +1,91 @@
+{
+  "name": "Kakuro",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Kakuro online | Doako batuketa gurutzatuak, egunero",
+  "summary": "Bete gelaxkak batura guztiak zuzen atera daitezen. Ez asmatu zoriz.",
+  "description": "Jolastu Kakuro (batuketa gurutzatuak) doan, zoriz asmatu gabe: hiru tamaina, erraza eta zaila, egunero berria, azaltzen duten pistak eta lagunei esteka.",
+  "keywords": "kakuro, kakuro online, batuketa gurutzatuak, kakuro puzzlea, zenbaki gurutzegrama, kakuro erraza, eguneko kakuro",
+  "steps": [
+    "Idatzi 1etik 9rako digitu bat gelaxka argi bakoitzean. Gelaxka ilun bateko zenbakia batura bat da: goian eskuinean dagoena eskuinean dituen gelaxkena, behean ezkerrean dagoena azpian dituenena.",
+    "Digitu bat ezin da bi aldiz agertu batura berean. Ukitu gelaxka bat eta gero digitu bat; digitu bera berriro ukituz gero, kendu egiten da. «Oharrak» erabilita, ziur ez zauden digitu txikiak idazten dituzu.",
+    "Ukitu gelaxka bat, zein digiturekin osa daitezkeen oraindik haren bi baturak ikusteko. Puzzlea ebatzita dago batura guztiak zuzen daudenean."
+  ],
+  "example": "Bi gelaxkak 4 batu behar dute. 1 eta 3 baino ezin dira izan, 2 eta 2 jarrita digitu bat bi aldiz erabiliko litzatekeelako. Batura bertikalak ere lehen gelaxkan 3rik onartzen ez badu, gelaxka hori 1 da.",
+  "faqs": [
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bat erakutsi aurretik, jokoak urratsez urrats ebazten du, taulan ikusten denetik abiatuta. Urrats bakoitza segurua da, eta, beraz, soluzio bakarra dago."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Pista batek gelaxka bat markatzen du, haren hurrengo digitu segurua erakusten du eta zergatia azaltzen du. Sakatu botoia berriro idazteko. Digitu bat oker badago, pistak hori erakusten du lehenik."
+    },
+    {
+      "q": "Zer alde dago errazaren eta zailaren artean?",
+      "a": "Errazean, gelaxka baten bi baturak nahikoak dira beti hurrengo digitua aurkitzeko. Zailean, batura bateko gelaxka guztiak ere alderatu behar dira."
+    },
+    {
+      "q": "Baturak buruz jakin behar ditut?",
+      "a": "Ez. Ukitu gelaxka bat, eta jokoak haren bi baturak oraindik osa ditzaketen digituak zerrendatzen ditu, adibidez 7+9 bi gelaxkatan 16 lortzeko. Ez du esaten digitu bakoitza non doan."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Ebatzi puzzle bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du, zure denbora gainditzeko. Ez du soluzioa erakusten."
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den 8 × 10 puzzle bat, gauerdian aldatzen dena: erraza astelehenetik ostiralera eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Tamaina eta maila bakoitzeko amaitu gabeko puzzle bat, pistarik gabeko denbora onenak eta jarraian egindako egunak, nabigatzaile honetan soilik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "level": "Maila",
+    "easy": "Erraza",
+    "hard": "Zaila",
+    "gameName": "Kakuro",
+    "boardLabel": "Kakuro",
+    "tapHint": "Ukitu gelaxka bat, gero digitu bat.",
+    "notes": "Oharrak",
+    "erase": "Ezabatu",
+    "across": "Horizontala",
+    "down": "Bertikala",
+    "whyLast": "Hau da bere baturaren azken gelaxka hutsa.",
+    "whyCross": "Digitu hau bakarrik dator bat batura horizontalarekin eta bertikalarekin.",
+    "whySum": "Digitu txikiak sartzen dira oraindik. Honekin bakarrik ateratzen da batura.",
+    "whyWrong": "Digitu hau okerra da.",
+    "broken": "Batura bat ezin da jada zuzen atera."
+  }
+}
