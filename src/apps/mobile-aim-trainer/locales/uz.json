@@ -1,16 +1,32 @@
 {
   "name": "Nishonga olish mashqi",
   "categoryName": "Ko‘nikma sinovlari",
-  "title": "Nishonga olish mashqi · 30",
+  "title": "Nishonga olish mashqi: 30 nishon | Telefon va kompyuterda bepul",
   "summary": "30 nishonga tez teging. Vaqt va aniqlikni ko‘ring.",
-  "description": "30 nishonga tez teging. Vaqt va aniqlikni ko‘ring.",
-  "keywords": "Nishonga olish mashqi, 30 nishonga tez teging. Vaqt va aniqlikni ko‘ring.",
-  "steps": ["30 nishonga tez teging. Vaqt va aniqlikni ko‘ring."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Telefon va kompyuter uchun bepul nishonga olish mashqi. 30 nishonni iloji boricha tez uring, so‘ng vaqt, aniqlik va har nishonga o‘rtacha vaqtni ko‘ring.",
+  "keywords": "nishonga olish mashqi, aim trainer telefonda, nishon testi, bosish tezligi va aniqligi, reaksiya mashqi, nishon o‘yini",
+  "steps": [
+    "“Boshlash” tugmasini bosing. Bir vaqtda bitta nishon ko‘rinadi.",
+    "Nishonga teging yoki sichqoncha bilan bosing. Keyingisi darhol boshqa joyda paydo bo‘ladi.",
+    "30 nishondan so‘ng vaqtingiz, aniqligingiz va har nishonga o‘rtacha vaqtni ko‘rasiz."
+  ],
+  "example": "18 soniyada 30 nishon — har nishonga 0,6 soniya. 2 ta xato bilan aniqligingiz 94%.",
   "faqs": [
     {
-      "q": "Qanday o‘ynaladi?",
-      "a": "30 nishonga tez teging. Vaqt va aniqlikni ko‘ring."
+      "q": "Aniqlik qanday hisoblanadi?",
+      "a": "Tekkan zarbalar soni barcha bosishlar soniga bo‘linadi. 30 ta tegish va 2 ta xato 94% bo‘ladi. Xato qo‘shimcha vaqt qo‘shmaydi, lekin nishonga baribir tegizish kerak."
+    },
+    {
+      "q": "Sichqonchasiz o‘ynasa bo‘ladimi?",
+      "a": "Ha. Barmoq bilan teging yoki klaviaturadan foydalaning: yo‘nalish tugmalari nishon belgisini suradi, Enter esa otadi."
+    },
+    {
+      "q": "Nishonlar doim bir joyda chiqadimi?",
+      "a": "Yo‘q. Har raundda ular yangi joylarga qo‘yiladi, shuning uchun xotirani emas, mo‘ljalni mashq qilasiz."
+    },
+    {
+      "q": "O‘yin nimani saqlaydi?",
+      "a": "Faqat eng yaxshi vaqtingizni, shu brauzerda. Hisob ochish shart emas."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Eng yaxshi",
     "start": "Boshlash",
     "processedLocally": "Havola ulashmasangiz, natijalaringiz shu qurilmada qoladi.",
-    "seconds": "Soniya",
-    "right": "Toʻgʻri",
-    "wrong": "Notoʻgʻri",
     "newBest": "Yangi rekord!",
     "gameName": "Nishonga olish mashqi",
-    "boardLabel": "Nishonga olish mashqi"
+    "boardLabel": "Nishonga olish mashqi",
+    "hits": "Tegdi",
+    "miss": "Xato",
+    "misses": "Xatolar",
+    "accuracy": "Aniqlik",
+    "yourTime": "Vaqtingiz",
+    "perTarget": "Har nishonga"
   }
 }

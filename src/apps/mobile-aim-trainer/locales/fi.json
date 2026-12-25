@@ -1,16 +1,32 @@
 {
   "name": "Tähtäysharjoitus",
   "categoryName": "Taitotestit",
-  "title": "Tähtäysharjoitus · 30",
+  "title": "Tähtäysharjoitus: 30 kohdetta | Ilmaiseksi puhelimella ja PC:llä",
   "summary": "Napauta 30 kohdetta. Tarkista aikasi ja tarkkuutesi.",
-  "description": "Napauta 30 kohdetta. Tarkista aikasi ja tarkkuutesi.",
-  "keywords": "Tähtäysharjoitus, Napauta 30 kohdetta. Tarkista aikasi ja tarkkuutesi.",
-  "steps": ["Napauta 30 kohdetta. Tarkista aikasi ja tarkkuutesi."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Ilmainen tähtäysharjoitus puhelimelle ja tietokoneelle. Osu 30 kohteeseen mahdollisimman nopeasti ja katso aikasi, tarkkuutesi ja keskiaika kohdetta kohti.",
+  "keywords": "tähtäysharjoitus, aim trainer suomeksi, tähtäystesti, klikkausnopeus ja tarkkuus, reaktioharjoitus, maalitauluharjoituspeli",
+  "steps": [
+    "Paina ”Aloita”. Näet yhden kohteen kerrallaan.",
+    "Napauta tai klikkaa kohdetta. Seuraava ilmestyy heti toiseen paikkaan.",
+    "30 kohteen jälkeen näet aikasi, tarkkuutesi ja keskiajan kohdetta kohti."
+  ],
+  "example": "30 kohdetta 18 sekunnissa on 0,6 sekuntia kohdetta kohti. Kahdella hudilla tarkkuutesi on 94 %.",
   "faqs": [
     {
-      "q": "Näin pelaat?",
-      "a": "Napauta 30 kohdetta. Tarkista aikasi ja tarkkuutesi."
+      "q": "Miten tarkkuus lasketaan?",
+      "a": "Osumat jaetaan kaikilla napautuksillasi. 30 osumaa ja 2 hutia on 94 %. Huti ei lisää aikaa, mutta kohteeseen on silti osuttava."
+    },
+    {
+      "q": "Voiko pelata ilman hiirtä?",
+      "a": "Kyllä. Napauta sormella tai käytä näppäimistöä: nuolinäppäimet liikuttavat tähtäintä ja Enter ampuu."
+    },
+    {
+      "q": "Ovatko kohteet aina samoissa paikoissa?",
+      "a": "Eivät. Joka kierroksella ne ovat uusissa paikoissa, joten harjoittelet tähtäystä etkä muistia."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain parhaan aikasi, tähän selaimeen. Tiliä ei tarvita."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Ennätys",
     "start": "Aloita",
     "processedLocally": "Tuloksesi pysyvät tällä laitteella, ellet jaa linkkiä.",
-    "seconds": "Sekuntia",
-    "right": "Oikein",
-    "wrong": "Väärin",
     "newBest": "Uusi paras aika!",
     "gameName": "Tähtäysharjoitus",
-    "boardLabel": "Tähtäysharjoitus"
+    "boardLabel": "Tähtäysharjoitus",
+    "hits": "Osumat",
+    "miss": "Huti",
+    "misses": "Hudit",
+    "accuracy": "Tarkkuus",
+    "yourTime": "Aikasi",
+    "perTarget": "Per kohde"
   }
 }

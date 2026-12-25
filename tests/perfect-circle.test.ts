@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { EMPTY_RECORD, parseRecord, recordRun } from '../src/apps/perfect-circle/best.ts';
 import { assessCircle, averageScore, MAX_POINTS, type Point } from '../src/apps/perfect-circle/rules.ts';
+import { localeIds } from '../src/lib/i18n/locales.ts';
 
 function circle(steps = 120, radiusAt: (angle: number) => number = () => 0.32): Point[] {
   return Array.from({ length: steps + 1 }, (_, index) => {
@@ -16,6 +18,61 @@ test('a smooth closed circle earns a perfect score', () => {
   assert.equal(result.accepted, true);
   assert.equal(result.score, 100);
   assert.equal(result.reason, null);
+});
+
+test('drawing slowly in one part changes nothing, on a good circle or a poor one', () => {
+  const at = (turn: number, wobble: number) => {
+    const angle = turn * Math.PI * 2;
+    const radius = 0.3 * (1 + wobble * Math.sin(angle * 3));
+    return { x: 0.5 + Math.cos(angle) * radius, y: 0.5 + Math.sin(angle) * radius };
+  };
+  // The first half of the way takes three quarters of the points.
+  const slow = (part: number) => (part < 0.75 ? (part * 2) / 3 : 0.5 + (part - 0.75) * 2);
+  for (const wobble of [0, 0.1]) {
+    const steady = Array.from({ length: 201 }, (_, index) => at(index / 200, wobble));
+    const uneven = Array.from({ length: 201 }, (_, index) => at(slow(index / 200), wobble));
+    const fast = Array.from({ length: 41 }, (_, index) => at(index / 40, wobble));
+    const score = assessCircle(steady).score;
+    assert.ok(wobble ? score < 95 : score === 100, `steady: ${score}`);
+    assert.ok(Math.abs(assessCircle(uneven).score - score) <= 1, 'uneven speed');
+    assert.ok(Math.abs(assessCircle(fast).score - score) <= 1, 'few points');
+  }
+});
+
+test('an oval scores below a circle, and the place on the pad does not matter', () => {
+  const oval = circle().map(({ x, y }) => ({ x, y: 0.5 + (y - 0.5) * 0.8 }));
+  assert.ok(assessCircle(oval).score < 92);
+  const moved = circle(120, () => 0.2).map(({ x, y }) => ({ x: x + 0.2, y: y - 0.25 }));
+  assert.equal(assessCircle(moved).score, 100);
+});
+
+test('two loops, a line back along itself and scribbles use up no attempt', () => {
+  const along = (turns: (part: number) => number) =>
+    Array.from({ length: 301 }, (_, index) => {
+      const angle = turns(index / 300) * Math.PI * 2;
+      return { x: 0.5 + Math.cos(angle) * 0.3, y: 0.5 + Math.sin(angle) * 0.3 };
+    });
+  const back = (part: number) => 1 - Math.abs(1 - part * 2);
+  for (const turns of [
+    (part: number) => part * 2,
+    (part: number) => part * 5,
+    back,
+    (part: number) => back(part) * 0.75,
+  ]) {
+    assert.equal(assessCircle(along(turns)).reason, 'not-one-loop');
+  }
+  const eight = Array.from({ length: 201 }, (_, index) => {
+    const angle = (index / 200) * Math.PI * 2;
+    return { x: 0.5 + 0.35 * Math.sin(angle), y: 0.5 + 0.3 * Math.sin(angle * 2) };
+  });
+  assert.equal(assessCircle(eight).accepted, false);
+  // Going a little past the start is normal.
+  assert.ok(assessCircle(along((part) => part * 1.08)).accepted);
+  assert.ok(assessCircle(along((part) => part * 0.95)).accepted);
+});
+
+test('a very quick circle with few points still counts', () => {
+  assert.ok(assessCircle(circle(11)).score >= 95);
 });
 
 test('radius wobble lowers the score without changing loop completion', () => {
@@ -67,4 +124,20 @@ test('the best record rejects malformed storage and only keeps whole scores', ()
   assert.deepEqual(record, { best: 88, completedRuns: 1 });
   assert.deepEqual(recordRun(record, 92), { best: 92, completedRuns: 2 });
   assert.deepEqual(recordRun(record, 101), record);
+});
+
+test('every language has its own full copy', () => {
+  const read = (lang: string) =>
+    JSON.parse(readFileSync(`src/apps/perfect-circle/locales/${lang}.json`, 'utf8'));
+  const english = read('en');
+  for (const lang of localeIds) {
+    const copy = read(lang);
+    assert.ok([...copy.title].length <= 65, `${lang}: title too long`);
+    assert.ok([...copy.description].length <= 170, `${lang}: description too long`);
+    assert.notEqual(copy.description, copy.summary, `${lang}: the description only repeats the summary`);
+    assert.equal(copy.steps.length, 3, `${lang}: three steps`);
+    assert.equal(copy.faqs.length, 5, `${lang}: five answers`);
+    assert.deepEqual(Object.keys(copy.ui).sort(), Object.keys(english.ui).sort(), `${lang}: ui keys`);
+    if (lang !== 'en') assert.notEqual(copy.ui.closeLoop, english.ui.closeLoop, `${lang}: untranslated`);
+  }
 });

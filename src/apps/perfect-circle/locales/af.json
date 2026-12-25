@@ -1,16 +1,36 @@
 {
   "name": "Volmaakte sirkel",
   "categoryName": "Vaardigheidstoetse",
-  "title": "Volmaakte sirkel",
+  "title": "Teken ’n volmaakte sirkel | Gratis aanlyn speletjie met punte",
   "summary": "Teken vyf sirkels. Hoe gladder en ronder die lyn, hoe hoër is jou telling.",
-  "description": "Teken vyf sirkels. Hoe gladder en ronder die lyn, hoe hoër is jou telling.",
-  "keywords": "Volmaakte sirkel, Teken vyf sirkels. Hoe gladder en ronder die lyn, hoe hoër is jou telling.",
-  "steps": ["Teken vyf sirkels. Hoe gladder en ronder die lyn, hoe hoër is jou telling."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Hoe rond is ’n sirkel wat jy met die hand teken? Teken vyf met jou vinger of muis, kry ’n telling vir elkeen en probeer jou beste gemiddelde klop.",
+  "keywords": "volmaakte sirkel, teken ’n volmaakte sirkel, sirkel teken speletjie, sirkeltoets, tekenakkuraatheid speletjie",
+  "steps": [
+    "Druk “Begin” en teken ’n sirkel in een lyn, met jou vinger of muis.",
+    "Gaan heeltemal rond tot waar jy begin het. ’n Oop of piepklein sirkel tel nie, so probeer net weer.",
+    "Ná vyf sirkels sien jy jou gemiddelde telling."
+  ],
+  "example": "Tellings van 92%, 88%, 95%, 90% en 85% gee ’n gemiddelde van 90%.",
   "faqs": [
     {
-      "q": "Hoe om te speel",
-      "a": "Teken vyf sirkels. Hoe gladder en ronder die lyn, hoe hoër is jou telling."
+      "q": "Hoe word die telling uitgewerk?",
+      "a": "Die speletjie soek die sirkel wat die beste by jou lyn pas en meet hoe ver jou lyn daarvan afdwaal. ’n Gaping tussen begin en einde kos ook punte."
+    },
+    {
+      "q": "Maak dit saak hoe vinnig ek teken?",
+      "a": "Nee. Net die vorm van die lyn tel. Jy kan stadiger of vinniger teken soos jy wil."
+    },
+    {
+      "q": "Kan ek met ’n sleutelbord speel?",
+      "a": "Ja. Die pyltjiesleutels skuif die pen. Enter begin en eindig die lyn, en Escape kanselleer dit."
+    },
+    {
+      "q": "Hoe daag ek ’n vriend uit?",
+      "a": "Druk “Deel uitslag” ná vyf sirkels. Jou vriend kry jou gemiddelde en ’n skakel na die speletjie, maar nie jou tekening nie."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Jou beste gemiddelde en hoeveel rondtes jy voltooi het, net in hierdie blaaier."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Rekord",
     "start": "Begin",
     "processedLocally": "Jou tellings bly op hierdie toestel, tensy jy ’n skakel deel.",
-    "right": "Reg",
-    "wrong": "Verkeerd",
     "gameName": "Volmaakte sirkel",
     "boardLabel": "Volmaakte sirkel",
-    "summary": "Teken vyf sirkels. Hoe gladder en ronder die lyn, hoe hoër is jou telling."
+    "summary": "Teken vyf sirkels. Hoe gladder en ronder die lyn, hoe hoër is jou telling.",
+    "average": "Gemiddeld",
+    "newBest": "Nuwe rekord!",
+    "drawBigger": "Teken ’n groter sirkel",
+    "closeLoop": "Gaan heeltemal rond tot waar jy begin het"
   }
 }

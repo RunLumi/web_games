@@ -1,16 +1,36 @@
 {
   "name": "Tökéletes kör",
   "categoryName": "Képességtesztek",
-  "title": "Tökéletes kör",
+  "title": "Rajzolj tökéletes kört | Ingyenes online játék pontszámmal",
   "summary": "Rajzolj öt kört. Minél simább és kerekebb a vonal, annál magasabb a pontszám.",
-  "description": "Rajzolj öt kört. Minél simább és kerekebb a vonal, annál magasabb a pontszám.",
-  "keywords": "Tökéletes kör, Rajzolj öt kört. Minél simább és kerekebb a vonal, annál magasabb a pontszám.",
-  "steps": ["Rajzolj öt kört. Minél simább és kerekebb a vonal, annál magasabb a pontszám."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Mennyire kerek a kézzel rajzolt köröd? Rajzolj ötöt ujjal vagy egérrel, mindegyikre kapsz pontszámot, és próbáld megdönteni a legjobb átlagodat.",
+  "keywords": "tökéletes kör, rajzolj tökéletes kört, körrajzolós játék, körrajzolás teszt, rajzpontosság játék",
+  "steps": [
+    "Nyomd meg az „Indítás” gombot, és rajzolj egy kört egyetlen vonallal, ujjal vagy egérrel.",
+    "Menj teljesen körbe, egészen a kezdőpontig. A nyitott vagy apró kör nem számít, ilyenkor egyszerűen próbáld újra.",
+    "Öt kör után látod az átlagos pontszámodat."
+  ],
+  "example": "A 92%, 88%, 95%, 90% és 85% pontszámok átlaga 90%.",
   "faqs": [
     {
-      "q": "Játékszabályok",
-      "a": "Rajzolj öt kört. Minél simább és kerekebb a vonal, annál magasabb a pontszám."
+      "q": "Hogyan számolódik a pontszám?",
+      "a": "A játék megkeresi a vonaladra legjobban illeszkedő kört, és megméri, mennyire tér el tőle a vonal. A kezdet és a vég közötti rés is pontlevonással jár."
+    },
+    {
+      "q": "Számít, milyen gyorsan rajzolok?",
+      "a": "Nem. Csak a vonal alakja számít. Tetszés szerint lassíthatsz vagy gyorsíthatsz."
+    },
+    {
+      "q": "Lehet billentyűzettel játszani?",
+      "a": "Igen. A nyílbillentyűk mozgatják a tollat. Az Enter elkezdi és befejezi a vonalat, az Escape pedig elveti."
+    },
+    {
+      "q": "Hogyan hívhatom ki egy barátomat?",
+      "a": "Öt kör után nyomd meg az „Eredmény megosztása” gombot. A barátod megkapja az átlagodat és a játék linkjét, de a rajzodat nem."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A legjobb átlagodat és a befejezett körök számát, csak ebben a böngészőben."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Legjobb",
     "start": "Indítás",
     "processedLocally": "Az eredményeid ezen az eszközön maradnak, hacsak nem osztasz meg linket.",
-    "right": "Helyes",
-    "wrong": "Hibás",
     "gameName": "Tökéletes kör",
     "boardLabel": "Tökéletes kör",
-    "summary": "Rajzolj öt kört. Minél simább és kerekebb a vonal, annál magasabb a pontszám."
+    "summary": "Rajzolj öt kört. Minél simább és kerekebb a vonal, annál magasabb a pontszám.",
+    "average": "Átlag",
+    "newBest": "Új rekord!",
+    "drawBigger": "Rajzolj nagyobb kört",
+    "closeLoop": "Menj teljesen körbe, egészen a kezdőpontig"
   }
 }

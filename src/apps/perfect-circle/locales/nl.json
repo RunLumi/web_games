@@ -1,16 +1,36 @@
 {
   "name": "Perfecte cirkel",
   "categoryName": "Vaardigheidstests",
-  "title": "Perfecte cirkel",
+  "title": "Teken een perfecte cirkel | Gratis online spel met score",
   "summary": "Teken vijf cirkels. Hoe ronder en vloeiender de lijn, hoe hoger je score.",
-  "description": "Teken vijf cirkels. Hoe ronder en vloeiender de lijn, hoe hoger je score.",
-  "keywords": "Perfecte cirkel, Teken vijf cirkels. Hoe ronder en vloeiender de lijn, hoe hoger je score.",
-  "steps": ["Teken vijf cirkels. Hoe ronder en vloeiender de lijn, hoe hoger je score."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Hoe rond is een cirkel die je uit de hand tekent? Teken er vijf met je vinger of muis, krijg voor elke een score en probeer je beste gemiddelde te verslaan.",
+  "keywords": "perfecte cirkel, perfecte cirkel tekenen, cirkel tekenen spel, cirkel tekenen test, tekenspel op precisie",
+  "steps": [
+    "Druk op “Start” en teken een cirkel in één lijn, met je vinger of muis.",
+    "Ga helemaal rond tot waar je begon. Een open of heel kleine cirkel telt niet, probeer het dan gewoon opnieuw.",
+    "Na vijf cirkels zie je je gemiddelde score."
+  ],
+  "example": "Scores van 92%, 88%, 95%, 90% en 85% geven een gemiddelde van 90%.",
   "faqs": [
     {
-      "q": "Zo speel je",
-      "a": "Teken vijf cirkels. Hoe ronder en vloeiender de lijn, hoe hoger je score."
+      "q": "Hoe wordt de score berekend?",
+      "a": "Het spel zoekt de cirkel die het best bij je lijn past en meet hoever je lijn daarvan afwijkt. Een gat tussen begin en eind kost ook punten."
+    },
+    {
+      "q": "Maakt het uit hoe snel ik teken?",
+      "a": "Nee. Alleen de vorm van de lijn telt. Je mag langzamer of sneller gaan, zoals je wilt."
+    },
+    {
+      "q": "Kan ik met een toetsenbord spelen?",
+      "a": "Ja. De pijltjestoetsen bewegen de pen. Enter begint en beëindigt de lijn, en Escape annuleert die."
+    },
+    {
+      "q": "Hoe daag ik een vriend uit?",
+      "a": "Druk na vijf cirkels op “Resultaat delen”. Je vriend krijgt je gemiddelde en een link naar het spel, maar niet je tekening."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Je beste gemiddelde en hoeveel rondes je hebt afgemaakt, alleen in deze browser."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Record",
     "start": "Start",
     "processedLocally": "Je scores blijven op dit apparaat, tenzij je een link deelt.",
-    "right": "Goed",
-    "wrong": "Fout",
     "gameName": "Perfecte cirkel",
     "boardLabel": "Perfecte cirkel",
-    "summary": "Teken vijf cirkels. Hoe ronder en vloeiender de lijn, hoe hoger je score."
+    "summary": "Teken vijf cirkels. Hoe ronder en vloeiender de lijn, hoe hoger je score.",
+    "average": "Gemiddelde",
+    "newBest": "Nieuw record!",
+    "drawBigger": "Teken een grotere cirkel",
+    "closeLoop": "Ga helemaal rond tot waar je begon"
   }
 }

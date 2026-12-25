@@ -1,16 +1,36 @@
 {
   "name": "Perfekt cirkel",
   "categoryName": "Færdighedstest",
-  "title": "Perfekt cirkel",
+  "title": "Tegn en perfekt cirkel | Gratis onlinespil med point",
   "summary": "Tegn fem cirkler. Jo rundere og glattere stregen er, desto højere bliver din score.",
-  "description": "Tegn fem cirkler. Jo rundere og glattere stregen er, desto højere bliver din score.",
-  "keywords": "Perfekt cirkel, Tegn fem cirkler. Jo rundere og glattere stregen er, desto højere bliver din score.",
-  "steps": ["Tegn fem cirkler. Jo rundere og glattere stregen er, desto højere bliver din score."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Hvor rund bliver en cirkel, du tegner i hånden? Tegn fem med fingeren eller musen, få point for hver, og prøv at slå dit bedste gennemsnit.",
+  "keywords": "perfekt cirkel, tegn en perfekt cirkel, tegn en cirkel spil, cirkel tegnetest, tegnespil med præcision",
+  "steps": [
+    "Tryk på ”Start”, og tegn en cirkel i én streg med fingeren eller musen.",
+    "Gå hele vejen rundt til der, hvor du begyndte. En åben eller bittelille cirkel tæller ikke, så prøv bare igen.",
+    "Efter fem cirkler ser du din gennemsnitlige score."
+  ],
+  "example": "Scorerne 92 %, 88 %, 95 %, 90 % og 85 % giver et gennemsnit på 90 %.",
   "faqs": [
     {
-      "q": "Sådan spiller du",
-      "a": "Tegn fem cirkler. Jo rundere og glattere stregen er, desto højere bliver din score."
+      "q": "Hvordan regnes scoren ud?",
+      "a": "Spillet finder den cirkel, der passer bedst til din streg, og måler, hvor meget stregen afviger fra den. Et hul mellem start og slut koster også point."
+    },
+    {
+      "q": "Betyder det noget, hvor hurtigt jeg tegner?",
+      "a": "Nej. Kun stregens form tæller. Du må gerne sætte farten ned eller op, som du vil."
+    },
+    {
+      "q": "Kan jeg spille med tastatur?",
+      "a": "Ja. Piletasterne flytter pennen. Enter starter og afslutter stregen, og Escape annullerer den."
+    },
+    {
+      "q": "Hvordan udfordrer jeg en ven?",
+      "a": "Tryk på ”Del resultat” efter fem cirkler. Din ven får dit gennemsnit og et link til spillet, men ikke din tegning."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Dit bedste gennemsnit og hvor mange runder du har gennemført, kun i denne browser."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Rekord",
     "start": "Start",
     "processedLocally": "Dine resultater bliver på denne enhed, medmindre du deler et link.",
-    "right": "Rigtigt",
-    "wrong": "Forkert",
     "gameName": "Perfekt cirkel",
     "boardLabel": "Perfekt cirkel",
-    "summary": "Tegn fem cirkler. Jo rundere og glattere stregen er, desto højere bliver din score."
+    "summary": "Tegn fem cirkler. Jo rundere og glattere stregen er, desto højere bliver din score.",
+    "average": "Gennemsnit",
+    "newBest": "Ny rekord!",
+    "drawBigger": "Tegn en større cirkel",
+    "closeLoop": "Gå hele vejen rundt til der, hvor du begyndte"
   }
 }

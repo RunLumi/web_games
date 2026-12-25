@@ -1,16 +1,32 @@
 {
   "name": "Aim trainer",
   "categoryName": "Quick brain tests",
-  "title": "Aim trainer · 30",
+  "title": "Aim Trainer: Hit 30 Target | Free for Phone and Computer",
   "summary": "Tap 30 target fast. Check your time and accuracy.",
-  "description": "Tap 30 target fast. Check your time and accuracy.",
-  "keywords": "Aim trainer, Tap 30 target fast. Check your time and accuracy.",
-  "steps": ["Tap 30 target fast. Check your time and accuracy."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Free aim trainer for phone and computer. Hit 30 target as fast as you fit, den see your time, your accuracy and your average for each target.",
+  "keywords": "aim trainer, aim trainer for phone, aim test, click speed and accuracy, reaction training, target practice game",
+  "steps": [
+    "Press “Begin”. Na one target you go see at a time.",
+    "Tap or click di target. Di next one go show sharp sharp for anoda place.",
+    "After 30 target you go see your time, your accuracy and your average for each target."
+  ],
+  "example": "30 target for 18 second na 0.6 second for each target. If you miss 2 times, your accuracy na 94%.",
   "faqs": [
     {
-      "q": "How for play am?",
-      "a": "Tap 30 target fast. Check your time and accuracy."
+      "q": "How dem dey count accuracy?",
+      "a": "Na di hit wey you get divide by all your tap. 30 hit and 2 miss make 94%. Miss no dey add extra time, but you still need hit di target."
+    },
+    {
+      "q": "I fit play without mouse?",
+      "a": "Yes. Tap wit finger, or use keyboard: arrow key dem dey move di aim mark and Enter dey shoot."
+    },
+    {
+      "q": "Di target dem dey di same place every time?",
+      "a": "No. Every round dey put dem for new place, so na your aim you dey train, no be your memory."
+    },
+    {
+      "q": "Wetin di game dey save?",
+      "a": "Na only your best time, for dis browser. You no need account."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Di best",
     "start": "Begin",
     "processedLocally": "Your scores go remain for dis device unless you share link.",
-    "seconds": "Time (sec)",
-    "right": "E correct",
-    "wrong": "E no correct",
     "newBest": "New time wey beat all!",
     "gameName": "Aim trainer",
-    "boardLabel": "Aim trainer"
+    "boardLabel": "Aim trainer",
+    "hits": "Hit",
+    "miss": "You miss",
+    "misses": "Di ones you miss",
+    "accuracy": "Accuracy",
+    "yourTime": "Your time",
+    "perTarget": "Each target"
   }
 }

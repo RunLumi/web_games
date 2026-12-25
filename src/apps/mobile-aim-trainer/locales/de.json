@@ -1,16 +1,32 @@
 {
   "name": "Zieltraining",
   "categoryName": "Fähigkeitstests",
-  "title": "Zieltraining · 30",
+  "title": "Aim Trainer: 30 Ziele treffen | Gratis am Handy und PC",
   "summary": "Tippe 30 Ziele an. Prüfe deine Zeit und Trefferquote.",
-  "description": "Tippe 30 Ziele an. Prüfe deine Zeit und Trefferquote.",
-  "keywords": "Zieltraining, Tippe 30 Ziele an. Prüfe deine Zeit und Trefferquote.",
-  "steps": ["Tippe 30 Ziele an. Prüfe deine Zeit und Trefferquote."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Kostenloser Aim Trainer für Handy und Computer. Triff 30 Ziele so schnell du kannst und sieh deine Zeit, deine Trefferquote und deinen Schnitt pro Ziel.",
+  "keywords": "Aim Trainer, Aim Trainer Handy, Zieltraining, Klickgeschwindigkeit und Genauigkeit, Reaktion trainieren, Zielübungsspiel",
+  "steps": [
+    "Drück auf „Start“. Du siehst immer nur ein Ziel.",
+    "Tippe oder klicke auf das Ziel. Das nächste erscheint sofort an einer anderen Stelle.",
+    "Nach 30 Zielen siehst du deine Zeit, deine Trefferquote und deinen Schnitt pro Ziel."
+  ],
+  "example": "30 Ziele in 18 Sekunden sind 0,6 Sekunden pro Ziel. Mit 2 Fehlversuchen liegt deine Trefferquote bei 94 %.",
   "faqs": [
     {
-      "q": "So wird gespielt?",
-      "a": "Tippe 30 Ziele an. Prüfe deine Zeit und Trefferquote."
+      "q": "Wie wird die Trefferquote berechnet?",
+      "a": "Deine Treffer geteilt durch alle deine Versuche. 30 Treffer und 2 Fehlversuche ergeben 94 %. Ein Fehlversuch kostet keine Extrazeit, aber treffen musst du das Ziel trotzdem."
+    },
+    {
+      "q": "Kann ich ohne Maus spielen?",
+      "a": "Ja. Tippe mit dem Finger oder nimm die Tastatur: Die Pfeiltasten bewegen das Fadenkreuz und die Eingabetaste schießt."
+    },
+    {
+      "q": "Sind die Ziele immer an denselben Stellen?",
+      "a": "Nein. Jede Runde setzt sie neu, so trainierst du dein Zielen und nicht dein Gedächtnis."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Bestzeit, in diesem Browser. Du brauchst kein Konto."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekord",
     "start": "Start",
     "processedLocally": "Deine Ergebnisse bleiben auf diesem Gerät, außer du teilst einen Link.",
-    "seconds": "Sekunden",
-    "right": "Richtig",
-    "wrong": "Falsch",
     "newBest": "Neue Bestzeit!",
     "gameName": "Zieltraining",
-    "boardLabel": "Zieltraining"
+    "boardLabel": "Zieltraining",
+    "hits": "Treffer",
+    "miss": "Daneben",
+    "misses": "Fehlversuche",
+    "accuracy": "Trefferquote",
+    "yourTime": "Deine Zeit",
+    "perTarget": "Pro Ziel"
   }
 }

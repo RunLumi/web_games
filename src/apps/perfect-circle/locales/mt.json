@@ -1,16 +1,36 @@
 {
   "name": "Ċirku perfett",
   "categoryName": "Testijiet tal-ħiliet",
-  "title": "Ċirku perfett",
+  "title": "Pinġi ċirku perfett | Logħba online b’xejn bil-punteġġ",
   "summary": "Pinġi ħames ċrieki. Iktar ma tkun lixxa u tonda l-linja, iktar ikun għoli l-punteġġ.",
-  "description": "Pinġi ħames ċrieki. Iktar ma tkun lixxa u tonda l-linja, iktar ikun għoli l-punteġġ.",
-  "keywords": "Ċirku perfett, Pinġi ħames ċrieki. Iktar ma tkun lixxa u tonda l-linja, iktar ikun għoli l-punteġġ.",
-  "steps": ["Pinġi ħames ċrieki. Iktar ma tkun lixxa u tonda l-linja, iktar ikun għoli l-punteġġ."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Kemm hu tond ċirku mpinġi bl-idejn? Pinġi ħamsa b’subgħajk jew bil-mouse, ħu punteġġ għal kull wieħed u pprova tegħleb l-aħjar medja tiegħek.",
+  "keywords": "ċirku perfett, pinġi ċirku perfett, logħba tat-tpinġija taċ-ċirku, test tat-tpinġija ta’ ċirku, logħba tal-preċiżjoni fit-tpinġija",
+  "steps": [
+    "Agħfas “Ibda” u pinġi ċirku b’linja waħda, b’subgħajk jew bil-mouse.",
+    "Dur ċirku sħiħ sa fejn bdejt. Ċirku miftuħ jew żgħir wisq ma jgħoddx, allura erġa’ pprova.",
+    "Wara ħames ċrieki tara l-punteġġ medju tiegħek."
+  ],
+  "example": "Punteġġi ta’ 92%, 88%, 95%, 90% u 85% jagħtu medja ta’ 90%.",
   "faqs": [
     {
-      "q": "Kif tilgħab",
-      "a": "Pinġi ħames ċrieki. Iktar ma tkun lixxa u tonda l-linja, iktar ikun għoli l-punteġġ."
+      "q": "Kif jinħadem il-punteġġ?",
+      "a": "Il-logħba ssib iċ-ċirku li l-aktar jaqbel mal-linja tiegħek u tkejjel kemm il-linja titbiegħed minnu. Vojt bejn il-bidu u t-tmiem inaqqaslek ukoll il-punti."
+    },
+    {
+      "q": "Jimporta kemm inpinġi malajr?",
+      "a": "Le. Tgħodd biss il-forma tal-linja. Tista’ tnaqqas jew iżżid il-veloċità kif trid."
+    },
+    {
+      "q": "Nista’ nilgħab bit-tastiera?",
+      "a": "Iva. Il-vleġeġ iċaqalqu l-pinna. Enter jibda l-linja u jtemmha, u Escape jikkanċellaha."
+    },
+    {
+      "q": "Kif nisfida lil ħabib?",
+      "a": "Agħfas “Aqsam ir-riżultat” wara ħames ċrieki. Ħabibek jirċievi l-medja tiegħek u link għal-logħba, imma mhux it-tpinġija tiegħek."
+    },
+    {
+      "q": "X’jissejvja l-logħba?",
+      "a": "L-aħjar medja tiegħek u kemm lestejt rawnds, f’dan il-browser biss."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "L-aħjar",
     "start": "Ibda",
     "processedLocally": "Ir-riżultati tiegħek jibqgħu fuq dan l-apparat sakemm ma taqsamx link.",
-    "right": "Tajjeb",
-    "wrong": "Ħażin",
     "gameName": "Ċirku perfett",
     "boardLabel": "Ċirku perfett",
-    "summary": "Pinġi ħames ċrieki. Iktar ma tkun lixxa u tonda l-linja, iktar ikun għoli l-punteġġ."
+    "summary": "Pinġi ħames ċrieki. Iktar ma tkun lixxa u tonda l-linja, iktar ikun għoli l-punteġġ.",
+    "average": "Medja",
+    "newBest": "Rekord ġdid!",
+    "drawBigger": "Pinġi ċirku akbar",
+    "closeLoop": "Dur ċirku sħiħ sa fejn bdejt"
   }
 }

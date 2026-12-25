@@ -1,16 +1,36 @@
 {
   "name": "Cylch perffaith",
   "categoryName": "Profion sgiliau",
-  "title": "Cylch perffaith",
+  "title": "Tynnwch gylch perffaith | Gêm ar-lein am ddim gyda sgôr",
   "summary": "Tynnwch bum cylch. Po fwyaf llyfn a chrwn yw’r llinell, uchaf fydd y sgôr.",
-  "description": "Tynnwch bum cylch. Po fwyaf llyfn a chrwn yw’r llinell, uchaf fydd y sgôr.",
-  "keywords": "Cylch perffaith, Tynnwch bum cylch. Po fwyaf llyfn a chrwn yw’r llinell, uchaf fydd y sgôr.",
-  "steps": ["Tynnwch bum cylch. Po fwyaf llyfn a chrwn yw’r llinell, uchaf fydd y sgôr."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Pa mor grwn yw cylch a dynnwch â llaw? Tynnwch bump â’ch bys neu lygoden, cewch sgôr am bob un, a cheisiwch guro’ch cyfartaledd gorau.",
+  "keywords": "cylch perffaith, tynnu cylch perffaith, gêm tynnu cylch, prawf tynnu cylch, gêm cywirdeb lluniadu",
+  "steps": [
+    "Pwyswch “Dechrau” a thynnwch gylch mewn un llinell, â’ch bys neu lygoden.",
+    "Ewch yr holl ffordd rownd i’r man lle dechreuoch chi. Nid yw cylch agored neu fach iawn yn cyfrif, felly rhowch gynnig arall arni.",
+    "Ar ôl pum cylch byddwch yn gweld eich sgôr gyfartalog."
+  ],
+  "example": "Mae sgoriau o 92%, 88%, 95%, 90% ac 85% yn rhoi cyfartaledd o 90%.",
   "faqs": [
     {
-      "q": "Sut i chwarae",
-      "a": "Tynnwch bum cylch. Po fwyaf llyfn a chrwn yw’r llinell, uchaf fydd y sgôr."
+      "q": "Sut mae’r sgôr yn cael ei chyfrifo?",
+      "a": "Mae’r gêm yn canfod y cylch sy’n gweddu orau i’ch llinell ac yn mesur pa mor bell mae’ch llinell yn crwydro oddi wrtho. Mae bwlch rhwng y dechrau a’r diwedd yn colli pwyntiau hefyd."
+    },
+    {
+      "q": "Ydy cyflymder y tynnu o bwys?",
+      "a": "Nac ydy. Dim ond siâp y llinell sy’n cyfrif. Cewch arafu neu gyflymu fel y mynnwch."
+    },
+    {
+      "q": "Alla i chwarae â bysellfwrdd?",
+      "a": "Gallwch. Mae’r bysellau saeth yn symud y pin. Mae Enter yn dechrau ac yn gorffen y llinell, ac mae Escape yn ei chanslo."
+    },
+    {
+      "q": "Sut mae herio ffrind?",
+      "a": "Pwyswch “Rhannu canlyniad” ar ôl pum cylch. Bydd eich ffrind yn cael eich cyfartaledd a dolen i’r gêm, ond nid eich llun."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Eich cyfartaledd gorau a nifer y rowndiau a orffennoch, yn y porwr hwn yn unig."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Gorau",
     "start": "Dechrau",
     "processedLocally": "Mae eich sgoriau’n aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
-    "right": "Cywir",
-    "wrong": "Anghywir",
     "gameName": "Cylch perffaith",
     "boardLabel": "Cylch perffaith",
-    "summary": "Tynnwch bum cylch. Po fwyaf llyfn a chrwn yw’r llinell, uchaf fydd y sgôr."
+    "summary": "Tynnwch bum cylch. Po fwyaf llyfn a chrwn yw’r llinell, uchaf fydd y sgôr.",
+    "average": "Cyfartaledd",
+    "newBest": "Gorau newydd!",
+    "drawBigger": "Tynnwch gylch mwy",
+    "closeLoop": "Ewch yr holl ffordd rownd i’r man lle dechreuoch chi"
   }
 }

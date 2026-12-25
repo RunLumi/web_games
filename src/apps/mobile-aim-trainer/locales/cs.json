@@ -1,16 +1,32 @@
 {
   "name": "Trénink míření",
   "categoryName": "Testy dovedností",
-  "title": "Trénink míření · 30",
+  "title": "Trénink míření: zasáhni 30 cílů | Zdarma na mobil i PC",
   "summary": "Zasáhni 30 cílů. Zkontroluj čas a přesnost.",
-  "description": "Zasáhni 30 cílů. Zkontroluj čas a přesnost.",
-  "keywords": "Trénink míření, Zasáhni 30 cílů. Zkontroluj čas a přesnost.",
-  "steps": ["Zasáhni 30 cílů. Zkontroluj čas a přesnost."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Trénink míření zdarma na telefonu i počítači. Zasáhni 30 cílů co nejrychleji a pak uvidíš svůj čas, přesnost a průměr na jeden cíl.",
+  "keywords": "trénink míření, aim trainer, test míření, rychlost a přesnost klikání, trénink reakcí, hra na střelbu na cíl",
+  "steps": [
+    "Stiskni „Start“. Vždy vidíš jen jeden cíl.",
+    "Klepni nebo klikni na cíl. Hned se objeví další jinde.",
+    "Po 30 cílech uvidíš svůj čas, přesnost a průměr na jeden cíl."
+  ],
+  "example": "30 cílů za 18 sekund je 0,6 sekundy na cíl. Se 2 chybami je přesnost 94 %.",
   "faqs": [
     {
-      "q": "Pravidla hry?",
-      "a": "Zasáhni 30 cílů. Zkontroluj čas a přesnost."
+      "q": "Jak se počítá přesnost?",
+      "a": "Jsou to zásahy vydělené všemi klepnutími. 30 zásahů a 2 chyby dávají 94 %. Chyba nepřidá žádný čas, ale cíl pořád musíš zasáhnout."
+    },
+    {
+      "q": "Dá se hrát bez myši?",
+      "a": "Ano. Klepej prstem nebo použij klávesnici: šipky posouvají zaměřovač a Enter střílí."
+    },
+    {
+      "q": "Jsou cíle pořád na stejných místech?",
+      "a": "Ne. V každém kole jsou jinde, takže trénuješ míření, a ne paměť."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Jen tvůj nejlepší čas, a to v tomto prohlížeči. Žádný účet nepotřebuješ."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekord",
     "start": "Start",
     "processedLocally": "Vaše výsledky zůstávají v tomto zařízení, dokud nesdílíte odkaz.",
-    "seconds": "Sekundy",
-    "right": "Správně",
-    "wrong": "Špatně",
     "newBest": "Nový nejlepší čas!",
     "gameName": "Trénink míření",
-    "boardLabel": "Trénink míření"
+    "boardLabel": "Trénink míření",
+    "hits": "Zásahy",
+    "miss": "Vedle",
+    "misses": "Chyby",
+    "accuracy": "Přesnost",
+    "yourTime": "Tvůj čas",
+    "perTarget": "Na cíl"
   }
 }

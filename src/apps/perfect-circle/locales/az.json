@@ -1,16 +1,36 @@
 {
   "name": "Mükəmməl dairə",
   "categoryName": "Bacarıq testləri",
-  "title": "Mükəmməl dairə",
+  "title": "Mükəmməl dairə çək | Xal verən pulsuz onlayn oyun",
   "summary": "Beş dairə çək. Xətt nə qədər hamar və yumru olsa, xalın bir o qədər yüksələr.",
-  "description": "Beş dairə çək. Xətt nə qədər hamar və yumru olsa, xalın bir o qədər yüksələr.",
-  "keywords": "Mükəmməl dairə, Beş dairə çək. Xətt nə qədər hamar və yumru olsa, xalın bir o qədər yüksələr.",
-  "steps": ["Beş dairə çək. Xətt nə qədər hamar və yumru olsa, xalın bir o qədər yüksələr."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Əllə çəkdiyin dairə nə qədər yumrudur? Barmağınla və ya siçanla beş dairə çək, hər birinə xal al və ən yaxşı orta nəticəni keçməyə çalış.",
+  "keywords": "mükəmməl dairə, mükəmməl dairə çəkmək, dairə çəkmə oyunu, dairə çəkmə testi, dəqiq çəkmə oyunu",
+  "steps": [
+    "“Başla” düyməsinə bas və barmağınla və ya siçanla bir xətlə dairə çək.",
+    "Xətti fırladıb başladığın yerə qədər gətir. Açıq və ya çox kiçik dairə sayılmır, sadəcə yenidən cəhd et.",
+    "Beş dairədən sonra orta xalını görürsən."
+  ],
+  "example": "92%, 88%, 95%, 90% və 85% xalların ortası 90% edir.",
   "faqs": [
     {
-      "q": "Necə oynanır",
-      "a": "Beş dairə çək. Xətt nə qədər hamar və yumru olsa, xalın bir o qədər yüksələr."
+      "q": "Xal necə hesablanır?",
+      "a": "Oyun xəttinə ən uyğun gələn dairəni tapır və xəttin ondan nə qədər kənara çıxdığını ölçür. Başlanğıcla son arasındakı boşluq da xal aparır."
+    },
+    {
+      "q": "Nə qədər sürətli çəkməyimin fərqi var?",
+      "a": "Xeyr. Yalnız xəttin forması sayılır. İstədiyin kimi yavaşlaya və ya sürətlənə bilərsən."
+    },
+    {
+      "q": "Klaviatura ilə oynaya bilərəm?",
+      "a": "Bəli. Ox düymələri qələmi hərəkət etdirir. Enter xətti başladır və bitirir, Escape isə ləğv edir."
+    },
+    {
+      "q": "Dostumu necə yarışa çağırım?",
+      "a": "Beş dairədən sonra “Nəticəni paylaş” düyməsinə bas. Dostun orta xalını və oyunun linkini alır, amma çəkdiyini yox."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Ən yaxşı orta nəticəni və bitirdiyin raundların sayını, yalnız bu brauzerdə."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Rekord",
     "start": "Başla",
     "processedLocally": "Keçid paylaşmasan, nəticələrin bu cihazda qalır.",
-    "right": "Düzgün",
-    "wrong": "Səhv",
     "gameName": "Mükəmməl dairə",
     "boardLabel": "Mükəmməl dairə",
-    "summary": "Beş dairə çək. Xətt nə qədər hamar və yumru olsa, xalın bir o qədər yüksələr."
+    "summary": "Beş dairə çək. Xətt nə qədər hamar və yumru olsa, xalın bir o qədər yüksələr.",
+    "average": "Orta",
+    "newBest": "Yeni rekord!",
+    "drawBigger": "Daha böyük dairə çək",
+    "closeLoop": "Fırladıb başladığın yerə qədər gətir"
   }
 }

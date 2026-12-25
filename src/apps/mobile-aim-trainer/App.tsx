@@ -73,6 +73,8 @@ export default function App({ lang, ui, next }: AppProps) {
   const gameRef = useRef<HTMLElement | null>(null);
   const fieldRef = useRef<HTMLDivElement | null>(null);
   const isPlaying = useRef(false);
+  const savedRef = useRef<Saved>(emptySaved);
+  const lastShotDown = useRef(false);
   useEarlyTaps();
 
   const number = useMemo(() => gameNumberFormatter(lang), [lang]);
@@ -95,7 +97,8 @@ export default function App({ lang, ui, next }: AppProps) {
   }, []);
 
   useEffect(() => {
-    setSaved(readSaved());
+    savedRef.current = readSaved();
+    setSaved(savedRef.current);
     void platform.gameReady();
     return () => {
       setPlaying(false);
@@ -162,8 +165,10 @@ export default function App({ lang, ui, next }: AppProps) {
       setPhase('finished');
       setNow(finished.elapsedMs);
       setPlaying(false);
-      const latest = readSaved();
+      // Another tab may have saved a better time, and blocked storage must not lose this page's best.
+      const latest = saveBest(savedRef.current, readSaved().bestMs ?? 0);
       const changed = saveBest(latest, finished.elapsedMs);
+      savedRef.current = changed;
       setSaved(changed);
       setNewBest(changed !== latest);
       if (changed !== latest) {
@@ -214,11 +219,12 @@ export default function App({ lang, ui, next }: AppProps) {
     if (phaseRef.current !== 'running' || event.button > 0) return;
     const point = pointerPoint(event);
     shootAt(point);
+    lastShotDown.current = isFinished(runRef.current);
   }
 
   function handleKeyDown(event: ReactKeyboardEvent<HTMLDivElement>) {
     if (phaseRef.current !== 'running') return;
-    const step = event.shiftKey ? 0.12 : 0.06;
+    const step = event.shiftKey ? 0.12 : 0.04;
     const delta: Record<string, Point> = {
       ArrowLeft: { x: -step, y: 0 },
       ArrowRight: { x: step, y: 0 },
@@ -235,32 +241,28 @@ export default function App({ lang, ui, next }: AppProps) {
       reticleRef.current = next;
       setReticle(next);
     } else if (event.key === ' ' || event.key === 'Enter') {
+      // On the target itself the key presses that button, which shoots at the target.
+      if (event.target !== event.currentTarget && !event.repeat) return;
       event.preventDefault();
+      if (event.repeat) return;
       shootAt(reticleRef.current);
     }
   }
 
+  // A press on the target reaches the field, so a shot counts on the way down like any other.
+  // Only a click without a press is left: a keyboard or a screen reader.
   function handleTargetClick(event: ReactMouseEvent<HTMLButtonElement>) {
-    if (event.detail === 0) {
-      shootAt(currentTarget);
-      requestAnimationFrame(() => fieldRef.current?.focus({ preventScroll: true }));
-      return;
-    }
-    const field = event.currentTarget.closest<HTMLElement>('[data-aim-field]');
-    const bounds = field?.getBoundingClientRect();
-    if (!bounds || bounds.width <= 0 || bounds.height <= 0) return;
-    shootAt({
-      x: clamp((event.clientX - bounds.left) / bounds.width, 0, 1),
-      y: clamp((event.clientY - bounds.top) / bounds.height, 0, 1),
-    });
+    if (event.detail !== 0) return;
+    shootAt(currentTarget);
+    requestAnimationFrame(() => fieldRef.current?.focus({ preventScroll: true }));
   }
 
   async function share() {
     const lines = [
       ui.gameName,
-      `${ui.seconds}: ${formatMs(run.elapsedMs)}`,
-      `${ui.right}: ${formatNumber(lang, accuracyOf(run), { style: 'percent', maximumFractionDigits: 0 })}`,
-      `${ui.wrong}: ${number.format(run.misses)}`,
+      `${ui.yourTime}: ${formatMs(run.elapsedMs)}`,
+      `${ui.accuracy}: ${formatNumber(lang, accuracyOf(run), { style: 'percent', maximumFractionDigits: 0 })}`,
+      `${ui.misses}: ${number.format(run.misses)}`,
     ];
     const result = await shareResultLines(lines, ui);
     setNotice(result);
@@ -280,6 +282,16 @@ export default function App({ lang, ui, next }: AppProps) {
       }}
       className={`aim-game${fullScreen.fallback ? ' aim-game-fullscreen' : ''}`}
       data-phase={phase}
+      onPointerDownCapture={() => {
+        lastShotDown.current = false;
+      }}
+      onClickCapture={(event) => {
+        // The tap that hit the last target must not also press what the result shows in its place.
+        if (!lastShotDown.current || event.detail === 0) return;
+        lastShotDown.current = false;
+        event.preventDefault();
+        event.stopPropagation();
+      }}
     >
       <div className="aim-top">
         <div className="aim-brand">
@@ -332,7 +344,7 @@ export default function App({ lang, ui, next }: AppProps) {
           <div className="aim-ready-copy">
             <span className="aim-eyebrow">
               <IconBolt aria-hidden="true" /> {number.format(TARGET_COUNT)}{' '}
-              <span aria-hidden="true">·</span> {ui.right}
+              <span aria-hidden="true">·</span> {ui.hits}
             </span>
             <button className="aim-start" type="button" onClick={startRound}>
               <IconPlayerPlay aria-hidden="true" /> <span>{ui.start}</span>
@@ -368,7 +380,7 @@ export default function App({ lang, ui, next }: AppProps) {
                 />
               ))}
             </div>
-            <span className="aim-clock" aria-label={`${ui.seconds}: ${formatMs(elapsed)}`}>
+            <span className="aim-clock" aria-label={`${ui.yourTime}: ${formatMs(elapsed)}`}>
               <IconClock aria-hidden="true" /> {formatMs(elapsed)}
             </span>
           </div>
@@ -396,7 +408,6 @@ export default function App({ lang, ui, next }: AppProps) {
               data-target-index={run.targetIndex}
               aria-label={`${ui.gameName} ${number.format(run.targetIndex + 1)} / ${number.format(TARGET_COUNT)}`}
               style={{ left: `${currentTarget.x * 100}%`, top: `${currentTarget.y * 100}%` }}
-              onPointerDown={(event) => event.stopPropagation()}
               onClick={handleTargetClick}
             >
               <span className="aim-target-halo" />
@@ -421,13 +432,13 @@ export default function App({ lang, ui, next }: AppProps) {
             </div>
           </div>
           <div className="aim-foot-hud">
-            <span aria-label={`${ui.right}: ${number.format(run.hits)}`}>
+            <span aria-label={`${ui.hits}: ${number.format(run.hits)}`}>
               <IconCheck aria-hidden="true" /> {number.format(run.hits)}
             </span>
             <span className="aim-hit-marker" aria-hidden="true">
               <i />
             </span>
-            <span aria-label={`${ui.wrong}: ${number.format(run.misses)}`}>
+            <span aria-label={`${ui.misses}: ${number.format(run.misses)}`}>
               <IconX aria-hidden="true" /> {number.format(run.misses)}
             </span>
           </div>
@@ -439,23 +450,23 @@ export default function App({ lang, ui, next }: AppProps) {
           <div className="aim-result-burst" aria-hidden="true">
             <IconTarget />
           </div>
-          <span className="aim-eyebrow">{newBest ? (ui.newBest ?? ui.best) : ui.best}</span>
+          <span className="aim-eyebrow">{newBest ? ui.newBest : ui.yourTime}</span>
           <strong className="aim-result-time">{formatMs(run.elapsedMs)}</strong>
           <div className="aim-result-stats">
             <div>
               <IconCheck aria-hidden="true" />
               <strong>{resultAccuracy}</strong>
-              <span>{ui.right}</span>
+              <span>{ui.accuracy}</span>
             </div>
             <div>
               <IconX aria-hidden="true" />
               <strong>{number.format(run.misses)}</strong>
-              <span>{ui.wrong}</span>
+              <span>{ui.misses}</span>
             </div>
             <div>
               <IconClock aria-hidden="true" />
               <strong>{formatMs(run.elapsedMs / TARGET_COUNT)}</strong>
-              <span>{ui.seconds}</span>
+              <span>{ui.perTarget}</span>
             </div>
           </div>
           <button className="aim-start aim-retry" type="button" onClick={startRound}>
@@ -472,7 +483,7 @@ export default function App({ lang, ui, next }: AppProps) {
 
       {phase === 'running' && (
         <span className="aim-live" role="status" aria-live="polite">
-          {feedback === 'miss' ? ui.wrong : ''}
+          {feedback === 'miss' ? ui.miss : ''}
         </span>
       )}
       {phase === 'finished' && saved.bestMs !== null && !newBest && (

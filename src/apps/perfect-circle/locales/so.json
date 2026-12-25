@@ -1,16 +1,36 @@
 {
   "name": "Goobo qumman",
   "categoryName": "Tijaabooyin xirfadeed",
-  "title": "Goobo qumman",
+  "title": "Goobo qumman sawir | Ciyaar online bilaash ah oo dhibco leh",
   "summary": "Sawir shan goobo. Xariiqda oo siman oo wareegsan waxay keentaa dhibco badan.",
-  "description": "Sawir shan goobo. Xariiqda oo siman oo wareegsan waxay keentaa dhibco badan.",
-  "keywords": "Goobo qumman, Sawir shan goobo. Xariiqda oo siman oo wareegsan waxay keentaa dhibco badan.",
-  "steps": ["Sawir shan goobo. Xariiqda oo siman oo wareegsan waxay keentaa dhibco badan."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Goobada aad gacanta ku sawirto sidee bay u wareegsan tahay? Shan ku sawir farta ama mouse-ka, mid kasta dhibco ka hel, oo jebi celceliskaaga ugu fiican.",
+  "keywords": "goobo qumman, sawir goobo qumman, ciyaarta sawirka goobada, imtixaanka sawirka goobo, ciyaarta saxnaanta sawirka",
+  "steps": [
+    "Riix “Bilow” oo goobo hal xariiq ah ku sawir farta ama mouse-ka.",
+    "Ku soo wareeg ilaa meeshii aad ka bilowday. Goobo furan ama aad u yar lama tiriyo, markaa mar kale isku day.",
+    "Shan goobo kadib waxaad arkaysaa celceliska dhibcahaaga."
+  ],
+  "example": "Dhibcaha 92%, 88%, 95%, 90% iyo 85% waxay bixiyaan celcelis 90% ah.",
   "faqs": [
     {
-      "q": "Sida loo ciyaaro",
-      "a": "Sawir shan goobo. Xariiqda oo siman oo wareegsan waxay keentaa dhibco badan."
+      "q": "Sidee dhibcaha loo xisaabiyaa?",
+      "a": "Ciyaartu waxay raadisaa goobada ugu habboon xariiqdaada, kadibna waxay cabbirtaa inta ay xariiqdaadu ka leexatay. Farqiga u dhexeeya bilowga iyo dhammaadka dhibco ayuu kaa jaraa."
+    },
+    {
+      "q": "Xawaaraha aan ku sawiro ma muhiim baa?",
+      "a": "Maya. Qaabka xariiqda oo keliya ayaa la tiriyaa. Sidaad doonto u gaabi ama u dedeji."
+    },
+    {
+      "q": "Ma ku ciyaari karaa kiiboodh?",
+      "a": "Haa. Furayaasha fallaadhaha ayaa qalinka dhaqaajiya. Enter wuu bilaabaa xariiqda wuuna dhammeeyaa, Escape-na wuu joojiyaa."
+    },
+    {
+      "q": "Sidee saaxiib loogu tartan yeeraa?",
+      "a": "Riix “Wadaag natiijada” shan goobo kadib. Saaxiibkaa wuxuu helayaa celceliskaaga iyo link-ga ciyaarta, laakiin sawirkaaga ma helayo."
+    },
+    {
+      "q": "Maxay ciyaartu kaydisaa?",
+      "a": "Celceliskaaga ugu fiican iyo inta wareeg ee aad dhammaysay, browser-kan oo keliya."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Ugu fiican",
     "start": "Bilow",
     "processedLocally": "Natiijooyinkaagu qalabkan ayay ku jirayaan ilaa aad xiriiriye wadaagto mooyee.",
-    "right": "Sax",
-    "wrong": "Khalad",
     "gameName": "Goobo qumman",
     "boardLabel": "Goobo qumman",
-    "summary": "Sawir shan goobo. Xariiqda oo siman oo wareegsan waxay keentaa dhibco badan."
+    "summary": "Sawir shan goobo. Xariiqda oo siman oo wareegsan waxay keentaa dhibco badan.",
+    "average": "Celcelis",
+    "newBest": "Rikoor cusub!",
+    "drawBigger": "Sawir goobo ka weyn",
+    "closeLoop": "Ku soo wareeg ilaa meeshii aad ka bilowday"
   }
 }

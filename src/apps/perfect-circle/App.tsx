@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { KeyboardEvent, PointerEvent } from 'react';
 import {
   IconArrowsMaximize,
@@ -15,6 +15,7 @@ import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { formatPercent } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import { EMPTY_RECORD, parseRecord, recordRun, type CircleRecord } from './best';
 import { assessCircle, averageScore, type Point } from './rules';
@@ -58,6 +59,7 @@ export default function App({ lang, ui, next }: AppProps) {
   const [stroke, setStroke] = useState<Point[]>([]);
   const [assessment, setAssessment] = useState<ReturnType<typeof assessCircle> | null>(null);
   const [notice, setNotice] = useState('');
+  const [newBest, setNewBest] = useState(false);
   const [keyboardCursor, setKeyboardCursor] = useState<Point>({ x: 0.5, y: 0.22 });
   const [showCursor, setShowCursor] = useState(false);
   const fullScreen = useGameFullscreen();
@@ -68,10 +70,7 @@ export default function App({ lang, ui, next }: AppProps) {
   const isPlayingRef = useRef(false);
   useEarlyTaps();
 
-  const percent = useMemo(
-    () => new Intl.NumberFormat(lang, { style: 'percent', maximumFractionDigits: 0 }),
-    [lang],
-  );
+  const percent = (score: number) => formatPercent(lang, score / 100);
   const finalScore = averageScore(scores);
 
   useEffect(() => {
@@ -148,23 +147,33 @@ export default function App({ lang, ui, next }: AppProps) {
     const result = assessCircle(pointsRef.current);
     setAssessment(result);
     if (!result.accepted) {
-      setNotice(ui.wrong);
+      setNotice(
+        result.reason === 'too-short' || result.reason === 'too-small' ? ui.drawBigger : ui.closeLoop,
+      );
       return;
     }
 
     const nextScores = [...scores, result.score];
     setScores(nextScores);
-    setNotice(ui.right);
+    setNotice(`${percent(result.score)} · ${nextScores.length} / ${ATTEMPTS}`);
     if (nextScores.length < ATTEMPTS) return;
 
     const resultScore = averageScore(nextScores);
-    const nextRecord = recordRun(record, resultScore);
+    // Another tab may have saved a better run, and blocked storage must not lose this page's best.
+    const stored = readRecord();
+    const known = {
+      best: Math.max(stored.best, record.best),
+      completedRuns: Math.max(stored.completedRuns, record.completedRuns),
+    };
+    const nextRecord = recordRun(known, resultScore);
+    setNewBest(resultScore > known.best);
     setRecord(nextRecord);
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(nextRecord));
     } catch {
       // The result stays usable if storage is blocked.
     }
+    setNotice('');
     setPhase('finished');
     if (isPlayingRef.current) {
       isPlayingRef.current = false;
@@ -172,16 +181,18 @@ export default function App({ lang, ui, next }: AppProps) {
     }
   }
 
-  function pointFromPointer(event: PointerEvent<SVGSVGElement>): Point {
-    const bounds = event.currentTarget.getBoundingClientRect();
-    return {
-      x: clamp((event.clientX - bounds.left) / bounds.width, 0, 1),
-      y: clamp((event.clientY - bounds.top) / bounds.height, 0, 1),
-    };
+  /** Where the pointer is in the drawing itself, whatever the size or shape of its box. */
+  function pointFromPointer(event: { clientX: number; clientY: number }): Point {
+    const matrix = padRef.current?.getScreenCTM();
+    if (!matrix) return { x: 0.5, y: 0.5 };
+    const { x, y } = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
+    return { x: clamp(x / 1000, 0, 1), y: clamp(y / 1000, 0, 1) };
   }
 
   function onPointerDown(event: PointerEvent<SVGSVGElement>) {
     if (event.button > 0 || phase !== 'playing' || scores.length >= ATTEMPTS) return;
+    // A second finger or a resting palm must not start the line again.
+    if (inputModeRef.current === 'pointer') return;
     event.preventDefault();
     event.currentTarget.setPointerCapture(event.pointerId);
     pointerIdRef.current = event.pointerId;
@@ -190,7 +201,9 @@ export default function App({ lang, ui, next }: AppProps) {
 
   function onPointerMove(event: PointerEvent<SVGSVGElement>) {
     if (inputModeRef.current !== 'pointer' || pointerIdRef.current !== event.pointerId) return;
-    appendPoint(pointFromPointer(event));
+    // A quick hand passes many places between two frames; the browser keeps them.
+    const passed = event.nativeEvent.getCoalescedEvents?.() ?? [];
+    for (const place of passed.length > 0 ? passed : [event]) appendPoint(pointFromPointer(place));
   }
 
   function onPointerUp(event: PointerEvent<SVGSVGElement>) {
@@ -201,7 +214,6 @@ export default function App({ lang, ui, next }: AppProps) {
 
   function onKeyDown(event: KeyboardEvent<SVGSVGElement>) {
     if (phase !== 'playing' || scores.length >= ATTEMPTS) return;
-    if (event.repeat) return;
     if (event.key === 'Escape') {
       if (inputModeRef.current === 'keyboard') {
         event.preventDefault();
@@ -229,6 +241,7 @@ export default function App({ lang, ui, next }: AppProps) {
     }
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
+      if (event.repeat) return;
       if (inputModeRef.current === 'keyboard') {
         finishStroke();
       } else if (inputModeRef.current === null) {
@@ -239,7 +252,7 @@ export default function App({ lang, ui, next }: AppProps) {
   }
 
   async function share() {
-    const lines = [ui.gameName, `${ui.best}: ${percent.format(finalScore / 100)}`];
+    const lines = [ui.gameName, `${ui.average}: ${percent(finalScore)}`];
     const result = await shareResultLines(lines, ui);
     setNotice(result);
   }
@@ -293,9 +306,9 @@ export default function App({ lang, ui, next }: AppProps) {
         <div className="circle-meter" aria-label={ui.gameName}>
           <div className="circle-meter-number">
             {phase === 'finished'
-              ? percent.format(finalScore / 100)
+              ? percent(finalScore)
               : assessment?.accepted
-                ? percent.format(assessment.score / 100)
+                ? percent(assessment.score)
                 : '—'}
           </div>
           <div className="circle-meter-track" aria-hidden="true">
@@ -368,7 +381,8 @@ export default function App({ lang, ui, next }: AppProps) {
             </span>
           ) : phase === 'finished' ? (
             <span className="circle-hint">
-              <IconCheck aria-hidden="true" /> {ui.best}: {percent.format(finalScore / 100)}
+              <IconCheck aria-hidden="true" /> {newBest ? ui.newBest : `${ui.average}:`}{' '}
+              {percent(finalScore)}
             </span>
           ) : notice ? (
             <span className={`circle-hint${assessment?.accepted ? ' is-positive' : ' is-retry'}`}>
@@ -412,7 +426,7 @@ export default function App({ lang, ui, next }: AppProps) {
       <footer className="circle-footer">
         <div className="circle-best">
           <span>{ui.best}</span>
-          <strong>{record.best ? percent.format(record.best / 100) : '—'}</strong>
+          <strong>{record.best ? percent(record.best) : '—'}</strong>
         </div>
         {notice && phase === 'finished' && <span className="circle-notice">{notice}</span>}
         <span className="circle-local-note">{ui.processedLocally}</span>

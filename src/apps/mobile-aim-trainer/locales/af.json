@@ -1,16 +1,32 @@
 {
   "name": "Teikenoefening",
   "categoryName": "Vaardigheidstoetse",
-  "title": "Teikenoefening · 30",
+  "title": "Teikenoefening: tref 30 teikens | Gratis op foon en rekenaar",
   "summary": "Tik 30 teikens aan. Kyk na jou tyd en akkuraatheid.",
-  "description": "Tik 30 teikens aan. Kyk na jou tyd en akkuraatheid.",
-  "keywords": "Teikenoefening, Tik 30 teikens aan. Kyk na jou tyd en akkuraatheid.",
-  "steps": ["Tik 30 teikens aan. Kyk na jou tyd en akkuraatheid."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Gratis mikoefening vir foon en rekenaar. Tref 30 teikens so vinnig as wat jy kan en sien dan jou tyd, akkuraatheid en gemiddelde per teiken.",
+  "keywords": "teikenoefening, aim trainer, mikoefening op die foon, miktoets, reaksie-oefening, teikenskiet speletjie",
+  "steps": [
+    "Druk “Begin”. Jy sien een teiken op ’n slag.",
+    "Tik of klik op die teiken. Die volgende een verskyn dadelik op ’n ander plek.",
+    "Ná 30 teikens sien jy jou tyd, jou akkuraatheid en jou gemiddelde per teiken."
+  ],
+  "example": "30 teikens in 18 sekondes is 0,6 sekondes per teiken. Met 2 misskote is jou akkuraatheid 94%.",
   "faqs": [
     {
-      "q": "Hoe om te speel?",
-      "a": "Tik 30 teikens aan. Kyk na jou tyd en akkuraatheid."
+      "q": "Hoe word akkuraatheid getel?",
+      "a": "Dit is jou treffers gedeel deur al jou tikke. 30 treffers en 2 misskote gee 94%. ’n Misskoot voeg nie tyd by nie, maar jy moet die teiken steeds tref."
+    },
+    {
+      "q": "Kan ek sonder ’n muis speel?",
+      "a": "Ja. Tik met ’n vinger, of gebruik ’n sleutelbord: die pyltjiesleutels skuif die visier en Enter skiet."
+    },
+    {
+      "q": "Is die teikens altyd op dieselfde plekke?",
+      "a": "Nee. Elke rondte sit hulle op nuwe plekke, so jy oefen jou mikvermoë en nie jou geheue nie."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Net jou beste tyd, in hierdie blaaier. Jy het nie ’n rekening nodig nie."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekord",
     "start": "Begin",
     "processedLocally": "Jou tellings bly op hierdie toestel, tensy jy ’n skakel deel.",
-    "seconds": "Sekondes",
-    "right": "Reg",
-    "wrong": "Verkeerd",
     "newBest": "Nuwe beste tyd!",
     "gameName": "Teikenoefening",
-    "boardLabel": "Teikenoefening"
+    "boardLabel": "Teikenoefening",
+    "hits": "Treffers",
+    "miss": "Mis",
+    "misses": "Misskote",
+    "accuracy": "Akkuraatheid",
+    "yourTime": "Jou tyd",
+    "perTarget": "Per teiken"
   }
 }

@@ -1,16 +1,32 @@
 {
   "name": "Nişanalma məşqi",
   "categoryName": "Bacarıq testləri",
-  "title": "Nişanalma məşqi · 30",
+  "title": "Nişanalma məşqi: 30 hədəf | Telefonda və kompüterdə pulsuz",
   "summary": "30 hədəfə tez toxun. Vaxtını və dəqiqliyini yoxla.",
-  "description": "30 hədəfə tez toxun. Vaxtını və dəqiqliyini yoxla.",
-  "keywords": "Nişanalma məşqi, 30 hədəfə tez toxun. Vaxtını və dəqiqliyini yoxla.",
-  "steps": ["30 hədəfə tez toxun. Vaxtını və dəqiqliyini yoxla."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Telefon və kompüter üçün pulsuz nişanalma məşqi. 30 hədəfi bacardığın qədər tez vur, sonra vaxtını, dəqiqliyini və hər hədəfə orta vaxtı gör.",
+  "keywords": "nişanalma məşqi, aim trainer telefonda, nişan testi, klik sürəti və dəqiqliyi, reaksiya məşqi, hədəf vurma oyunu",
+  "steps": [
+    "“Başla” düyməsinə bas. Eyni anda bir hədəf görürsən.",
+    "Hədəfə toxun və ya klik et. Növbətisi dərhal başqa yerdə çıxır.",
+    "30 hədəfdən sonra vaxtını, dəqiqliyini və hər hədəfə orta vaxtını görürsən."
+  ],
+  "example": "18 saniyədə 30 hədəf hər hədəfə 0,6 saniyə deməkdir. 2 səhvlə dəqiqliyin 94% olur.",
   "faqs": [
     {
-      "q": "Necə oynanır?",
-      "a": "30 hədəfə tez toxun. Vaxtını və dəqiqliyini yoxla."
+      "q": "Dəqiqlik necə hesablanır?",
+      "a": "Dəqiq vuruşların sayı bütün toxunuşların sayına bölünür. 30 vuruş və 2 səhv 94% edir. Səhv əlavə vaxt gətirmir, amma hədəfi yenə vurmalısan."
+    },
+    {
+      "q": "Siçansız oynaya bilərəm?",
+      "a": "Bəli. Barmağınla toxun və ya klaviaturadan istifadə et: ox düymələri nişangahı hərəkət etdirir, Enter isə atəş açır."
+    },
+    {
+      "q": "Hədəflər həmişə eyni yerlərdə olur?",
+      "a": "Xeyr. Hər raund onları yeni yerlərə qoyur, beləcə yaddaşını yox, nişanalmanı məşq edirsən."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yalnız ən yaxşı vaxtını, bu brauzerdə. Hesab lazım deyil."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekord",
     "start": "Başla",
     "processedLocally": "Keçid paylaşmasan, nəticələrin bu cihazda qalır.",
-    "seconds": "Saniyə",
-    "right": "Düzgün",
-    "wrong": "Səhv",
     "newBest": "Yeni rekord!",
     "gameName": "Nişanalma məşqi",
-    "boardLabel": "Nişanalma məşqi"
+    "boardLabel": "Nişanalma məşqi",
+    "hits": "Vuruş",
+    "miss": "Yan getdi",
+    "misses": "Səhvlər",
+    "accuracy": "Dəqiqlik",
+    "yourTime": "Vaxtın",
+    "perTarget": "Hər hədəfə"
   }
 }

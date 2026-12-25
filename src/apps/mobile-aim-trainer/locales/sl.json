@@ -1,16 +1,32 @@
 {
   "name": "Trening merjenja",
   "categoryName": "Preizkusi spretnosti",
-  "title": "Trening merjenja · 30",
+  "title": "Trening merjenja: zadeni 30 tarč | Brezplačno",
   "summary": "Zadeni 30 tarč. Preveri čas in natančnost.",
-  "description": "Zadeni 30 tarč. Preveri čas in natančnost.",
-  "keywords": "Trening merjenja, Zadeni 30 tarč. Preveri čas in natančnost.",
-  "steps": ["Zadeni 30 tarč. Preveri čas in natančnost."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Brezplačen aim trener za telefon in računalnik. Čim hitreje zadeni 30 tarč, nato preveri čas, natančnost in povprečje na tarčo.",
+  "keywords": "aim trener, trening merjenja, test merjenja, hitrost in natančnost klikanja, trening reakcij, igra streljanja v tarče",
+  "steps": [
+    "Pritisni „Začni“. Naenkrat vidiš eno tarčo.",
+    "Tapni ali klikni tarčo. Naslednja se takoj pojavi drugje.",
+    "Po 30 tarčah vidiš svoj čas, natančnost in povprečje na tarčo."
+  ],
+  "example": "30 tarč v 18 sekundah je 0,6 sekunde na tarčo. Z 2 zgrešenima streloma je natančnost 94 %.",
   "faqs": [
     {
-      "q": "Kako igrati?",
-      "a": "Zadeni 30 tarč. Preveri čas in natančnost."
+      "q": "Kako se računa natančnost?",
+      "a": "To je število zadetkov, deljeno s številom vseh tapov. 30 zadetkov in 2 zgrešena strela pomenita 94 %. Zgrešen strel ne doda časa, a tarčo moraš še vedno zadeti."
+    },
+    {
+      "q": "Ali lahko igram brez miške?",
+      "a": "Da. Tapaj s prstom ali uporabi tipkovnico: puščične tipke premikajo merek, Enter ustreli."
+    },
+    {
+      "q": "Ali so tarče vedno na istih mestih?",
+      "a": "Ne. Vsak krog jih postavi drugam, zato vadiš merjenje in ne spomina."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Samo tvoj najboljši čas, v tem brskalniku. Računa ne potrebuješ."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekord",
     "start": "Začni",
     "processedLocally": "Tvoji rezultati ostanejo na tej napravi, razen če deliš povezavo.",
-    "seconds": "Sekunde",
-    "right": "Pravilno",
-    "wrong": "Napačno",
     "newBest": "Nov najboljši čas!",
     "gameName": "Trening merjenja",
-    "boardLabel": "Trening merjenja"
+    "boardLabel": "Trening merjenja",
+    "hits": "Zadetki",
+    "miss": "Zgrešeno",
+    "misses": "Zgrešeni",
+    "accuracy": "Natančnost",
+    "yourTime": "Tvoj čas",
+    "perTarget": "Na tarčo"
   }
 }

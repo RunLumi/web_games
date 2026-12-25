@@ -1,16 +1,32 @@
 {
   "name": "Allenamento di mira",
   "categoryName": "Test di abilità",
-  "title": "Allenamento di mira · 30",
+  "title": "Aim trainer: colpisci 30 bersagli | Gratis su telefono e PC",
   "summary": "Tocca 30 bersagli. Controlla tempo e precisione.",
-  "description": "Tocca 30 bersagli. Controlla tempo e precisione.",
-  "keywords": "Allenamento di mira, Tocca 30 bersagli. Controlla tempo e precisione.",
-  "steps": ["Tocca 30 bersagli. Controlla tempo e precisione."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Aim trainer gratis per telefono e computer. Colpisci 30 bersagli il più in fretta possibile, poi scopri il tuo tempo, la precisione e la media per bersaglio.",
+  "keywords": "aim trainer, allenamento di mira, test di mira, velocità e precisione del clic, allenare i riflessi, gioco di tiro al bersaglio",
+  "steps": [
+    "Premi «Inizia». Vedi un bersaglio alla volta.",
+    "Tocca o clicca il bersaglio. Il successivo compare subito, da un'altra parte.",
+    "Dopo 30 bersagli vedi il tuo tempo, la precisione e la media per bersaglio."
+  ],
+  "example": "30 bersagli in 18 secondi sono 0,6 secondi per bersaglio. Con 2 errori, la tua precisione è del 94%.",
   "faqs": [
     {
-      "q": "Come si gioca?",
-      "a": "Tocca 30 bersagli. Controlla tempo e precisione."
+      "q": "Come si calcola la precisione?",
+      "a": "Sono i colpi a segno divisi per tutti i tuoi tocchi. 30 colpi a segno e 2 errori fanno il 94%. Un errore non aggiunge tempo, ma il bersaglio va comunque colpito."
+    },
+    {
+      "q": "Posso giocare senza mouse?",
+      "a": "Sì. Tocca con il dito o usa la tastiera: le frecce muovono il mirino e Invio spara."
+    },
+    {
+      "q": "I bersagli sono sempre negli stessi punti?",
+      "a": "No. Ogni partita li mette in punti nuovi, così alleni la mira e non la memoria."
+    },
+    {
+      "q": "Cosa salva il gioco?",
+      "a": "Solo il tuo miglior tempo, in questo browser. Non serve un account."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Record",
     "start": "Inizia",
     "processedLocally": "I tuoi punteggi restano su questo dispositivo, a meno che tu non condivida un link.",
-    "seconds": "Secondi",
-    "right": "Giusto",
-    "wrong": "Sbagliato",
     "newBest": "Nuovo tempo record!",
     "gameName": "Allenamento di mira",
-    "boardLabel": "Allenamento di mira"
+    "boardLabel": "Allenamento di mira",
+    "hits": "A segno",
+    "miss": "Mancato",
+    "misses": "Errori",
+    "accuracy": "Precisione",
+    "yourTime": "Il tuo tempo",
+    "perTarget": "Per bersaglio"
   }
 }

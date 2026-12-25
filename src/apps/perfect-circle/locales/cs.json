@@ -1,16 +1,36 @@
 {
   "name": "Dokonalý kruh",
   "categoryName": "Testy dovedností",
-  "title": "Dokonalý kruh",
+  "title": "Nakresli dokonalý kruh | Online hra zdarma se skóre",
   "summary": "Nakresli pět kruhů. Čím hladší a kulatější čára, tím vyšší skóre.",
-  "description": "Nakresli pět kruhů. Čím hladší a kulatější čára, tím vyšší skóre.",
-  "keywords": "Dokonalý kruh, Nakresli pět kruhů. Čím hladší a kulatější čára, tím vyšší skóre.",
-  "steps": ["Nakresli pět kruhů. Čím hladší a kulatější čára, tím vyšší skóre."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Jak kulatý kruh nakreslíš od ruky? Nakresli jich pět prstem nebo myší, za každý získej skóre a zkus překonat svůj nejlepší průměr.",
+  "keywords": "dokonalý kruh, nakresli dokonalý kruh, hra na kreslení kruhu, test kreslení kruhu, hra na přesné kreslení",
+  "steps": [
+    "Stiskni „Start“ a jedním tahem nakresli kruh prstem nebo myší.",
+    "Obkresli celé kolo až do výchozího bodu. Neuzavřený nebo maličký kruh se nepočítá, tak to prostě zkus znovu.",
+    "Po pěti kruzích uvidíš své průměrné skóre."
+  ],
+  "example": "Skóre 92 %, 88 %, 95 %, 90 % a 85 % dávají průměr 90 %.",
   "faqs": [
     {
-      "q": "Pravidla hry",
-      "a": "Nakresli pět kruhů. Čím hladší a kulatější čára, tím vyšší skóre."
+      "q": "Jak se počítá skóre?",
+      "a": "Hra najde kruh, který tvé čáře nejlépe odpovídá, a změří, jak moc se od něj čára odchyluje. Body ubírá i mezera mezi začátkem a koncem."
+    },
+    {
+      "q": "Záleží na tom, jak rychle kreslím?",
+      "a": "Ne. Počítá se jen tvar čáry. Můžeš zpomalovat i zrychlovat, jak chceš."
+    },
+    {
+      "q": "Dá se hrát na klávesnici?",
+      "a": "Ano. Šipky posouvají pero. Enter čáru začne a ukončí, Escape ji zruší."
+    },
+    {
+      "q": "Jak vyzvu kamaráda?",
+      "a": "Po pěti kruzích stiskni „Sdílet výsledek“. Kamarád dostane tvůj průměr a odkaz na hru, ale ne tvou kresbu."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Tvůj nejlepší průměr a počet dokončených kol, jen v tomto prohlížeči."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Rekord",
     "start": "Start",
     "processedLocally": "Vaše výsledky zůstávají v tomto zařízení, dokud nesdílíte odkaz.",
-    "right": "Správně",
-    "wrong": "Špatně",
     "gameName": "Dokonalý kruh",
     "boardLabel": "Dokonalý kruh",
-    "summary": "Nakresli pět kruhů. Čím hladší a kulatější čára, tím vyšší skóre."
+    "summary": "Nakresli pět kruhů. Čím hladší a kulatější čára, tím vyšší skóre.",
+    "average": "Průměr",
+    "newBest": "Nový rekord!",
+    "drawBigger": "Nakresli větší kruh",
+    "closeLoop": "Obkresli celé kolo až do výchozího bodu"
   }
 }

@@ -1,16 +1,36 @@
 {
   "name": "Hingpit nga Lingin",
   "categoryName": "Mga pagsulay sa kahanas",
-  "title": "Hingpit nga Lingin",
+  "title": "Pagdrowing og Hingpit nga Lingin | Libreng Dula nga May Puntos",
   "summary": "Pagdrowing og lima ka lingin. Mas hapsay ug lingin ang guhit, mas taas ang puntos.",
-  "description": "Pagdrowing og lima ka lingin. Mas hapsay ug lingin ang guhit, mas taas ang puntos.",
-  "keywords": "Hingpit nga Lingin, Pagdrowing og lima ka lingin. Mas hapsay ug lingin ang guhit, mas taas ang puntos.",
-  "steps": ["Pagdrowing og lima ka lingin. Mas hapsay ug lingin ang guhit, mas taas ang puntos."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Unsa ka lingin ang lingin nga imong gidrowing sa kamot? Pagdrowing og lima gamit ang tudlo o mouse, kuhaa ang puntos sa matag usa, ug lapasi ang imong aberids.",
+  "keywords": "hingpit nga lingin, perfect circle, pagdrowing og lingin, dula sa pagdrowing og lingin, pagsulay sa lingin",
+  "steps": [
+    "Pislita ang “Sugdi” ug pagdrowing og lingin sa usa ka guhit, gamit ang tudlo o mouse.",
+    "Lingina hangtod makabalik sa sinugdanan. Dili maihap ang abli o gamay kaayong lingin, busa sulayi lang pag-usab.",
+    "Human sa lima ka lingin, makita nimo ang imong aberids nga puntos."
+  ],
+  "example": "Ang mga puntos nga 92%, 88%, 95%, 90% ug 85% adunay aberids nga 90%.",
   "faqs": [
     {
-      "q": "Paagi sa pagdula",
-      "a": "Pagdrowing og lima ka lingin. Mas hapsay ug lingin ang guhit, mas taas ang puntos."
+      "q": "Giunsa pagkuha ang puntos?",
+      "a": "Pangitaon sa dula ang lingin nga labing haom sa imong guhit, dayon sukdon kon unsa ka layo ang imong guhit gikan niini. Makapakunhod usab og puntos ang gintang tali sa sinugdanan ug kataposan."
+    },
+    {
+      "q": "Importante ba kon unsa ko kapaspas modrowing?",
+      "a": "Dili. Ang porma lang sa guhit ang giihap. Puwede ka maghinay o magpaspas sumala sa imong gusto."
+    },
+    {
+      "q": "Makadula ba ko gamit ang keyboard?",
+      "a": "Oo. Ang mga arrow key mopalihok sa pen. Ang Enter mosugod ug mohuman sa guhit, ug ang Escape mokansela niini."
+    },
+    {
+      "q": "Unsaon nako paghagit ang higala?",
+      "a": "Pislita ang “Ipaambit ang resulta” human sa lima ka lingin. Madawat sa imong higala ang imong aberids ug ang link sa dula, apan dili ang imong drowing."
+    },
+    {
+      "q": "Unsa ang i-save sa dula?",
+      "a": "Ang imong labing maayong aberids ug kon pila ka round ang imong nahuman, niini nga browser lang."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Labing paspas",
     "start": "Sugdi",
     "processedLocally": "Magpabilin niining device ang imong mga iskor gawas kon magpaambit kag link.",
-    "right": "Sakto",
-    "wrong": "Sayop",
     "gameName": "Hingpit nga Lingin",
     "boardLabel": "Hingpit nga Lingin",
-    "summary": "Pagdrowing og lima ka lingin. Mas hapsay ug lingin ang guhit, mas taas ang puntos."
+    "summary": "Pagdrowing og lima ka lingin. Mas hapsay ug lingin ang guhit, mas taas ang puntos.",
+    "average": "Aberids",
+    "newBest": "Bag-ong rekord!",
+    "drawBigger": "Pagdrowing og mas dako nga lingin",
+    "closeLoop": "Lingina hangtod makabalik sa sinugdanan"
   }
 }

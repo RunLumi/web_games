@@ -1,16 +1,32 @@
 {
   "name": "Tababarka beegsiga",
   "categoryName": "Tijaabooyin xirfadeed",
-  "title": "Tababarka beegsiga · 30",
+  "title": "Tababarka beegsiga: 30 bartilmaameed | Bilaash telefoon & PC",
   "summary": "Taabo 30 bartilmaameed si degdeg ah. Eeg waqtiga iyo saxnaanta.",
-  "description": "Taabo 30 bartilmaameed si degdeg ah. Eeg waqtiga iyo saxnaanta.",
-  "keywords": "Tababarka beegsiga, Taabo 30 bartilmaameed si degdeg ah. Eeg waqtiga iyo saxnaanta.",
-  "steps": ["Taabo 30 bartilmaameed si degdeg ah. Eeg waqtiga iyo saxnaanta."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Tababar beegsi oo bilaash ah oo telefoonka iyo kombiyuutarka ah. Taabo 30 bartilmaameed si degdeg ah, kadib eeg waqtigaaga, saxnaantaada iyo celceliskaaga.",
+  "keywords": "tababarka beegsiga, aim trainer mobile, imtixaanka beegsiga, xawaaraha iyo saxnaanta gujinta, tababarka falcelinta, ciyaarta bartilmaameedka",
+  "steps": [
+    "Riix “Bilow”. Mar kasta hal bartilmaameed ayaad arkaysaa.",
+    "Taabo ama guji bartilmaameedka. Kan xiga isla markiiba meel kale ayuu ka soo muuqdaa.",
+    "30 bartilmaameed kadib waxaad arkaysaa waqtigaaga, saxnaantaada iyo celceliska bartilmaameed kasta."
+  ],
+  "example": "30 bartilmaameed oo 18 ilbiriqsi ah waa 0.6 ilbiriqsi midkiiba. Haddii aad 2 jeer seegto, saxnaantaadu waa 94%.",
   "faqs": [
     {
-      "q": "Sida loo ciyaaro?",
-      "a": "Taabo 30 bartilmaameed si degdeg ah. Eeg waqtiga iyo saxnaanta."
+      "q": "Sidee saxnaanta loo tiriyaa?",
+      "a": "Waa inta aad ku dhufatay oo loo qaybiyay dhammaan taabashooyinkaaga. 30 dhicid iyo 2 seegid waa 94%. Seegiddu waqti dheeraad ah kuma darto, laakiin weli waa inaad bartilmaameedka taabataa."
+    },
+    {
+      "q": "Ma ciyaari karaa mouse la'aan?",
+      "a": "Haa. Farta ku taabo, ama isticmaal kiiboodh: furayaasha fallaadhaha ayaa dhaqaajiya calaamadda beegsiga, Enter-na wuu toogtaa."
+    },
+    {
+      "q": "Bartilmaameedyadu ma isla meelahaas bay mar walba ku yaalliin?",
+      "a": "Maya. Wareeg kasta meel cusub ayuu dhigaa, markaa waxaad tababaraysaa beegsigaaga ee ma aha xusuustaada."
+    },
+    {
+      "q": "Maxay ciyaartu kaydisaa?",
+      "a": "Waqtigaaga ugu fiican oo keliya, browser-kan gudihiisa. Akoon uma baahnid."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Ugu fiican",
     "start": "Bilow",
     "processedLocally": "Natiijooyinkaagu qalabkan ayay ku jirayaan ilaa aad xiriiriye wadaagto mooyee.",
-    "seconds": "Ilbiriqsi",
-    "right": "Sax",
-    "wrong": "Khalad",
-    "newBest": "Waqtigii ugu fiicnaa oo cusub!",
+    "newBest": "Waqti cusub oo ugu fiican!",
     "gameName": "Tababarka beegsiga",
-    "boardLabel": "Tababarka beegsiga"
+    "boardLabel": "Tababarka beegsiga",
+    "hits": "Ku dhacay",
+    "miss": "Seegid",
+    "misses": "Seegay",
+    "accuracy": "Saxnaan",
+    "yourTime": "Waqtigaaga",
+    "perTarget": "Midkiiba"
   }
 }

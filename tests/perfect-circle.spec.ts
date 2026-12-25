@@ -78,6 +78,7 @@ test('five circles score by shape, keep a local best, and share only the result'
   await expect(page.locator('.circle-pad')).toBeFocused();
   await drawCircle(page, Math.PI);
   expect(await state(page)).toMatchObject({ mode: 'playing', attempts: 0 });
+  await expect(page.locator('.circle-feedback')).toContainText('Go all the way round');
 
   for (let index = 0; index < 5; index += 1) {
     await drawCircle(page);
@@ -96,6 +97,7 @@ test('five circles score by shape, keep a local best, and share only the result'
   await expect(page.locator('.circle-notice')).toContainText('Result ready to share.');
   expect(await page.evaluate(() => window.copiedResult)).toContain('/webgames/perfect-circle');
   expect(await page.evaluate(() => window.copiedResult)).not.toContain('points');
+  expect(await page.evaluate(() => window.copiedResult)).toContain(`Average: ${result.average}%`);
   expect(errors).toEqual([]);
 });
 
@@ -146,4 +148,140 @@ test('keyboard drawing, responsive layouts, and footer language links work', asy
   await expect.poll(async () => (await state(page)).attempts).toBe(1);
   expect((await state(page)).scores[0]).toBeGreaterThan(60);
   expect(errors).toEqual([]);
+});
+
+test('a weaker run is not called the best, and holding an arrow key does not scroll', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 640 });
+  await open(page);
+  await page.evaluate(
+    (key) => localStorage.setItem(key, JSON.stringify({ best: 100, completedRuns: 1 })),
+    KEY,
+  );
+  await page.reload();
+  await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  const pad = page.locator('.circle-pad');
+  await expect(pad).toBeFocused();
+  const before = await page.evaluate(() => scrollY);
+  // Without an up between them, the later presses repeat, as on a held key.
+  for (let index = 0; index < 6; index += 1) await page.keyboard.down('ArrowDown');
+  await page.keyboard.up('ArrowDown');
+  expect(await page.evaluate(() => scrollY)).toBe(before);
+
+  // An oval, so that the average stays below the stored best.
+  for (let run = 0; run < 5; run += 1) {
+    await pad.scrollIntoViewIfNeeded();
+    const box = (await pad.boundingBox())!;
+    const point = (index: number) => ({
+      x: box.x + box.width * (0.5 + 0.3 * Math.cos((index / 60) * Math.PI * 2)),
+      y: box.y + box.height * (0.5 + 0.22 * Math.sin((index / 60) * Math.PI * 2)),
+    });
+    await page.mouse.move(point(0).x, point(0).y);
+    await page.mouse.down();
+    for (let index = 1; index <= 60; index += 1) await page.mouse.move(point(index).x, point(index).y);
+    await page.mouse.up();
+  }
+  const result = await state(page);
+  expect(result).toMatchObject({ mode: 'finished', best: 100 });
+  expect(result.average).toBeLessThan(100);
+  await expect(page.locator('.circle-notice')).toHaveCount(0);
+  await expect(page.locator('.circle-feedback')).toHaveText(
+    new RegExp(`Average:\\s*${result.average}%`),
+  );
+});
+
+test('a second finger does not break the line', async ({ page }) => {
+  await open(page);
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  await page.locator('.circle-pad').evaluate((pad) => {
+    pad.setPointerCapture = () => {};
+    const box = pad.getBoundingClientRect();
+    const send = (type: string, pointerId: number, turn: number) =>
+      pad.dispatchEvent(
+        new PointerEvent(type, {
+          bubbles: true,
+          pointerId,
+          pointerType: 'touch',
+          clientX: box.x + box.width * (0.5 + 0.3 * Math.cos(turn * Math.PI * 2)),
+          clientY: box.y + box.height * (0.5 + 0.3 * Math.sin(turn * Math.PI * 2)),
+        }),
+      );
+    send('pointerdown', 11, 0);
+    for (let index = 1; index <= 80; index += 1) {
+      if (index === 40) {
+        send('pointerdown', 12, 0.1);
+        send('pointerup', 12, 0.1);
+      }
+      send('pointermove', 11, index / 80);
+    }
+    send('pointerup', 11, 1);
+  });
+  await expect.poll(async () => (await state(page)).scores).toEqual([100]);
+});
+
+for (const [width, height] of [
+  [320, 640],
+  [375, 667],
+  [844, 390],
+  [1280, 720],
+  [1440, 900],
+]) {
+  test(`the pad is square and the line follows the hand at ${width} x ${height}`, async ({ page }) => {
+    await page.setViewportSize({ width, height });
+    await open(page);
+    await page.getByRole('button', { name: 'Start', exact: true }).click();
+    const pad = page.locator('.circle-pad');
+    for (const full of [false, true]) {
+      if (full) await page.locator('[data-fullscreen-toggle]').click();
+      await pad.scrollIntoViewIfNeeded();
+      const box = (await pad.boundingBox())!;
+      expect(Math.abs(box.width - box.height)).toBeLessThan(1);
+      expect(box.width).toBeGreaterThan(200);
+      const radius = 80;
+      const at = (index: number) => ({
+        x: box.x + box.width / 2 + radius * Math.cos((index / 60) * Math.PI * 2),
+        y: box.y + box.height / 2 + radius * Math.sin((index / 60) * Math.PI * 2),
+      });
+      await page.mouse.move(at(0).x, at(0).y);
+      await page.mouse.down();
+      for (let index = 1; index <= 60; index += 1) await page.mouse.move(at(index).x, at(index).y);
+      await page.mouse.up();
+      const { scores } = await state(page);
+      expect(scores).toHaveLength(full ? 2 : 1);
+      expect(scores.at(-1)).toBeGreaterThanOrEqual(99);
+    }
+  });
+}
+
+test('with storage blocked, a weaker run does not replace the best', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'localStorage', {
+      get() {
+        throw new Error('blocked');
+      },
+    });
+  });
+  await open(page);
+  const pad = page.locator('.circle-pad');
+  for (const flat of [1, 0.75]) {
+    await page.getByRole('button', { name: flat === 1 ? 'Start' : 'New game', exact: true }).click();
+    await pad.scrollIntoViewIfNeeded();
+    const box = (await pad.boundingBox())!;
+    const at = (index: number) => ({
+      x: box.x + box.width * (0.5 + 0.3 * Math.cos((index / 50) * Math.PI * 2)),
+      y: box.y + box.height * (0.5 + 0.3 * flat * Math.sin((index / 50) * Math.PI * 2)),
+    });
+    for (let run = 0; run < 5; run += 1) {
+      await page.mouse.move(at(0).x, at(0).y);
+      await page.mouse.down();
+      for (let index = 1; index <= 50; index += 1) await page.mouse.move(at(index).x, at(index).y);
+      await page.mouse.up();
+    }
+  }
+  const result = await state(page);
+  expect(result.mode).toBe('finished');
+  expect(result.average).toBeLessThan(95);
+  expect(result.best).toBeGreaterThanOrEqual(99);
 });

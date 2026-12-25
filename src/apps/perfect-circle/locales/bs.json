@@ -1,16 +1,36 @@
 {
   "name": "Savršen krug",
   "categoryName": "Testovi vještina",
-  "title": "Savršen krug",
+  "title": "Nacrtaj savršen krug | Besplatna online igra s ocjenom",
   "summary": "Nacrtaj pet krugova. Što je linija glađa i zaobljenija, rezultat je veći.",
-  "description": "Nacrtaj pet krugova. Što je linija glađa i zaobljenija, rezultat je veći.",
-  "keywords": "Savršen krug, Nacrtaj pet krugova. Što je linija glađa i zaobljenija, rezultat je veći.",
-  "steps": ["Nacrtaj pet krugova. Što je linija glađa i zaobljenija, rezultat je veći."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Koliko je okrugao krug koji nacrtaš rukom? Nacrtaj pet prstom ili mišem, dobij ocjenu za svaki i pokušaj nadmašiti svoj najbolji prosjek.",
+  "keywords": "savršen krug, nacrtaj savršen krug, igra crtanja kruga, test crtanja kruga, igra preciznog crtanja",
+  "steps": [
+    "Pritisni „Počni“ i nacrtaj krug u jednom potezu, prstom ili mišem.",
+    "Obiđi cijeli krug do mjesta gdje si počeo. Otvoren ili sićušan krug se ne računa, pa samo pokušaj ponovo.",
+    "Nakon pet krugova vidiš svoj prosječan rezultat."
+  ],
+  "example": "Rezultati od 92%, 88%, 95%, 90% i 85% daju prosjek od 90%.",
   "faqs": [
     {
-      "q": "Kako igrati",
-      "a": "Nacrtaj pet krugova. Što je linija glađa i zaobljenija, rezultat je veći."
+      "q": "Kako se računa rezultat?",
+      "a": "Igra pronalazi krug koji najbolje odgovara tvojoj liniji i mjeri koliko linija odstupa od njega. Razmak između početka i kraja također oduzima bodove."
+    },
+    {
+      "q": "Je li važno koliko brzo crtam?",
+      "a": "Ne. Računa se samo oblik linije. Možeš usporiti ili ubrzati kako želiš."
+    },
+    {
+      "q": "Mogu li igrati tastaturom?",
+      "a": "Da. Strelice pomjeraju olovku. Enter započinje i završava liniju, a Escape je poništava."
+    },
+    {
+      "q": "Kako da izazovem prijatelja?",
+      "a": "Nakon pet krugova pritisni „Podijeli rezultat“. Prijatelj dobija tvoj prosjek i link na igru, ali ne i tvoj crtež."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Tvoj najbolji prosjek i broj završenih rundi, samo u ovom pregledniku."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Rekord",
     "start": "Počni",
     "processedLocally": "Tvoji rezultati ostaju na ovom uređaju ako ne podijeliš link.",
-    "right": "Tačno",
-    "wrong": "Pogrešno",
     "gameName": "Savršen krug",
     "boardLabel": "Savršen krug",
-    "summary": "Nacrtaj pet krugova. Što je linija glađa i zaobljenija, rezultat je veći."
+    "summary": "Nacrtaj pet krugova. Što je linija glađa i zaobljenija, rezultat je veći.",
+    "average": "Prosjek",
+    "newBest": "Novi rekord!",
+    "drawBigger": "Nacrtaj veći krug",
+    "closeLoop": "Obiđi cijeli krug do mjesta gdje si počeo"
   }
 }

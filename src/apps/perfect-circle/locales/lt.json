@@ -1,16 +1,36 @@
 {
   "name": "Tobulas apskritimas",
   "categoryName": "Įgūdžių testai",
-  "title": "Tobulas apskritimas",
+  "title": "Nupiešk tobulą apskritimą | Nemokamas žaidimas su įvertinimu",
   "summary": "Nupiešk penkis apskritimus. Kuo linija lygesnė ir apvalesnė, tuo geresnis rezultatas.",
-  "description": "Nupiešk penkis apskritimus. Kuo linija lygesnė ir apvalesnė, tuo geresnis rezultatas.",
-  "keywords": "Tobulas apskritimas, Nupiešk penkis apskritimus. Kuo linija lygesnė ir apvalesnė, tuo geresnis rezultatas.",
-  "steps": ["Nupiešk penkis apskritimus. Kuo linija lygesnė ir apvalesnė, tuo geresnis rezultatas."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Ar apvalus tavo ranka pieštas apskritimas? Nupiešk penkis pirštu ar pele, gauk kiekvieno įvertinimą ir pabandyk pagerinti savo vidurkį.",
+  "keywords": "tobulas apskritimas, nupiešk tobulą apskritimą, apskritimo piešimo žaidimas, apskritimo piešimo testas, piešimo tikslumo žaidimas",
+  "steps": [
+    "Paspausk „Pradėti“ ir pirštu arba pele nupiešk apskritimą viena linija.",
+    "Apibrėžk visą ratą iki pradžios taško. Neuždaras ar labai mažas apskritimas neįskaitomas, tad tiesiog bandyk dar kartą.",
+    "Po penkių apskritimų pamatysi savo vidutinį rezultatą."
+  ],
+  "example": "Rezultatai 92 %, 88 %, 95 %, 90 % ir 85 % duoda 90 % vidurkį.",
   "faqs": [
     {
-      "q": "Kaip žaisti",
-      "a": "Nupiešk penkis apskritimus. Kuo linija lygesnė ir apvalesnė, tuo geresnis rezultatas."
+      "q": "Kaip apskaičiuojamas rezultatas?",
+      "a": "Žaidimas randa apskritimą, geriausiai atitinkantį tavo liniją, ir išmatuoja, kiek linija nuo jo nukrypsta. Už tarpą tarp pradžios ir pabaigos taip pat atimama taškų."
+    },
+    {
+      "q": "Ar svarbu, kaip greitai piešiu?",
+      "a": "Ne. Vertinama tik linijos forma. Gali lėtėti ar greitėti, kaip nori."
+    },
+    {
+      "q": "Ar galiu žaisti klaviatūra?",
+      "a": "Taip. Rodyklių klavišai judina rašiklį. Enter pradeda ir užbaigia liniją, o Escape ją atšaukia."
+    },
+    {
+      "q": "Kaip mesti iššūkį draugui?",
+      "a": "Po penkių apskritimų paspausk „Bendrinti rezultatą“. Draugas gaus tavo vidurkį ir nuorodą į žaidimą, bet ne piešinį."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Geriausią tavo vidurkį ir baigtų žaidimų skaičių, tik šioje naršyklėje."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Rekordas",
     "start": "Pradėti",
     "processedLocally": "Tavo rezultatai lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
-    "right": "Teisingai",
-    "wrong": "Neteisingai",
     "gameName": "Tobulas apskritimas",
     "boardLabel": "Tobulas apskritimas",
-    "summary": "Nupiešk penkis apskritimus. Kuo linija lygesnė ir apvalesnė, tuo geresnis rezultatas."
+    "summary": "Nupiešk penkis apskritimus. Kuo linija lygesnė ir apvalesnė, tuo geresnis rezultatas.",
+    "average": "Vidurkis",
+    "newBest": "Naujas rekordas!",
+    "drawBigger": "Nupiešk didesnį apskritimą",
+    "closeLoop": "Apibrėžk visą ratą iki pradžios taško"
   }
 }

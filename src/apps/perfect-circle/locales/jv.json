@@ -1,16 +1,36 @@
 {
   "name": "Bunder Sampurna",
   "categoryName": "Tes katrampilan",
-  "title": "Bunder Sampurna",
+  "title": "Gambar Bunder Sampurna | Dolanan Online Gratis Nganggo Skor",
   "summary": "Gambar limang bunder. Garis sing alus lan bunder oleh skor luwih dhuwur.",
-  "description": "Gambar limang bunder. Garis sing alus lan bunder oleh skor luwih dhuwur.",
-  "keywords": "Bunder Sampurna, Gambar limang bunder. Garis sing alus lan bunder oleh skor luwih dhuwur.",
-  "steps": ["Gambar limang bunder. Garis sing alus lan bunder oleh skor luwih dhuwur."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Sepira bundere bunderan sing kokgambar nganggo tangan? Gambar lima nganggo driji utawa mouse, entuk skor saben bunder, lan kalahna rata-rata paling apikmu.",
+  "keywords": "bunder sampurna, gambar bunder sampurna, dolanan gambar bunder, tes gambar bunder, dolanan akurasi nggambar",
+  "steps": [
+    "Pencet “Miwiti” banjur gambar bunder sak garisan, nganggo driji utawa mouse.",
+    "Ubengna nganti bali menyang wiwitane. Bunder sing menga utawa cilik banget ora diitung, dadi jajalen maneh.",
+    "Sawise limang bunder, kowe weruh skor rata-ratamu."
+  ],
+  "example": "Skor 92%, 88%, 95%, 90% lan 85% rata-ratane 90%.",
   "faqs": [
     {
-      "q": "Cara main",
-      "a": "Gambar limang bunder. Garis sing alus lan bunder oleh skor luwih dhuwur."
+      "q": "Skor diitung kepiye?",
+      "a": "Dolanan iki nggoleki bunder sing paling cocog karo garismu, banjur ngukur sepira adohe garismu mlenceng saka bunder kuwi. Renggang antarane wiwitan lan pungkasan uga ngurangi skor."
+    },
+    {
+      "q": "Apa cepete nggambar ngaruh?",
+      "a": "Ora. Sing diitung mung wujude garis. Kowe oleh alon utawa cepet sakarepmu."
+    },
+    {
+      "q": "Apa bisa dolanan nganggo keyboard?",
+      "a": "Bisa. Tombol panah nggeser pena. Enter miwiti lan mungkasi garis, lan Escape mbatalake."
+    },
+    {
+      "q": "Kepiye carane nantang kanca?",
+      "a": "Pencet “Nuduhake asil” sawise limang bunder. Kancamu entuk rata-ratamu lan tautan menyang dolanan iki, nanging ora entuk gambarmu."
+    },
+    {
+      "q": "Apa sing disimpen dolanan iki?",
+      "a": "Rata-rata paling apikmu lan cacahe ronde sing wis rampung, mung ing browser iki."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Rekor",
     "start": "Miwiti",
     "processedLocally": "Skormu tetep ana ing piranti iki kajaba kowe mbagekake tautan.",
-    "right": "Bener",
-    "wrong": "Salah",
     "gameName": "Bunder Sampurna",
     "boardLabel": "Bunder Sampurna",
-    "summary": "Gambar limang bunder. Garis sing alus lan bunder oleh skor luwih dhuwur."
+    "summary": "Gambar limang bunder. Garis sing alus lan bunder oleh skor luwih dhuwur.",
+    "average": "Rata-rata",
+    "newBest": "Rekor anyar!",
+    "drawBigger": "Gambar bunder sing luwih gedhe",
+    "closeLoop": "Ubengna nganti bali menyang wiwitane"
   }
 }

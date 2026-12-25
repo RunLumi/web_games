@@ -1,16 +1,36 @@
 {
   "name": "Mukammal doira",
   "categoryName": "Ko‘nikma sinovlari",
-  "title": "Mukammal doira",
+  "title": "Mukammal doira chizing | Ball beradigan bepul onlayn o‘yin",
   "summary": "Beshta doira chizing. Chiziq qanchalik tekis va yumaloq bo‘lsa, ball shuncha yuqori.",
-  "description": "Beshta doira chizing. Chiziq qanchalik tekis va yumaloq bo‘lsa, ball shuncha yuqori.",
-  "keywords": "Mukammal doira, Beshta doira chizing. Chiziq qanchalik tekis va yumaloq bo‘lsa, ball shuncha yuqori.",
-  "steps": ["Beshta doira chizing. Chiziq qanchalik tekis va yumaloq bo‘lsa, ball shuncha yuqori."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Qo‘lda chizgan doirangiz qanchalik yumaloq? Barmoq yoki sichqoncha bilan beshta doira chizing, har biriga ball oling va eng yaxshi o‘rtachangizni yangilang.",
+  "keywords": "mukammal doira, mukammal doira chizish, doira chizish o‘yini, doira chizish testi, aniq chizish o‘yini",
+  "steps": [
+    "“Boshlash” tugmasini bosing va barmoq yoki sichqoncha bilan bitta chiziqda doira chizing.",
+    "Chiziqni aylantirib, boshlagan joyingizgacha yetkazing. Ochiq yoki juda kichik doira hisoblanmaydi, yana urinib ko‘ring.",
+    "Beshta doiradan so‘ng o‘rtacha balingizni ko‘rasiz."
+  ],
+  "example": "92%, 88%, 95%, 90% va 85% ballarning o‘rtachasi 90% bo‘ladi.",
   "faqs": [
     {
-      "q": "Qanday o‘ynaladi",
-      "a": "Beshta doira chizing. Chiziq qanchalik tekis va yumaloq bo‘lsa, ball shuncha yuqori."
+      "q": "Ball qanday hisoblanadi?",
+      "a": "O‘yin chizig‘ingizga eng mos doirani topadi va chiziq undan qanchalik chetga chiqqanini o‘lchaydi. Boshi va oxiri orasidagi bo‘shliq ham ballni kamaytiradi."
+    },
+    {
+      "q": "Qanchalik tez chizishim muhimmi?",
+      "a": "Yo‘q. Faqat chiziqning shakli hisobga olinadi. Xohlagancha sekinlashing yoki tezlashing."
+    },
+    {
+      "q": "Klaviatura bilan o‘ynasa bo‘ladimi?",
+      "a": "Ha. Yo‘nalish tugmalari qalamni suradi. Enter chiziqni boshlaydi va tugatadi, Escape esa bekor qiladi."
+    },
+    {
+      "q": "Do‘stimni qanday bellashuvga chaqiraman?",
+      "a": "Beshta doiradan so‘ng “Natijani ulashish” tugmasini bosing. Do‘stingiz o‘rtacha balingiz va o‘yin havolasini oladi, lekin chizgan rasmingizni emas."
+    },
+    {
+      "q": "O‘yin nimani saqlaydi?",
+      "a": "Eng yaxshi o‘rtachangiz va tugatgan raundlaringiz sonini, faqat shu brauzerda."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Eng yaxshi",
     "start": "Boshlash",
     "processedLocally": "Havola ulashmasangiz, natijalaringiz shu qurilmada qoladi.",
-    "right": "Toʻgʻri",
-    "wrong": "Notoʻgʻri",
     "gameName": "Mukammal doira",
     "boardLabel": "Mukammal doira",
-    "summary": "Beshta doira chizing. Chiziq qanchalik tekis va yumaloq bo‘lsa, ball shuncha yuqori."
+    "summary": "Beshta doira chizing. Chiziq qanchalik tekis va yumaloq bo‘lsa, ball shuncha yuqori.",
+    "average": "O‘rtacha",
+    "newBest": "Yangi rekord!",
+    "drawBigger": "Kattaroq doira chizing",
+    "closeLoop": "Aylantirib, boshlagan joyingizgacha yetkazing"
   }
 }

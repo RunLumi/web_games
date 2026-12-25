@@ -1,16 +1,32 @@
 {
   "name": "Zieltraining",
   "categoryName": "Könna-Tests",
-  "title": "Zieltraining · 30",
+  "title": "Zieltraining: 30 Ziele treffa | Umasunst am Handy und PC",
   "summary": "Tipp 30 Ziele o. Schau auf Zeit und Trefferquote.",
-  "description": "Tipp 30 Ziele o. Schau auf Zeit und Trefferquote.",
-  "keywords": "Zieltraining, Tipp 30 Ziele o. Schau auf Zeit und Trefferquote.",
-  "steps": ["Tipp 30 Ziele o. Schau auf Zeit und Trefferquote."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Umasunsts Zieltraining fias Handy und an Computer. Triff 30 Ziele so schnäi wia’s geht und schau dann dei Zeit, dei Trefferquote und dein Schnitt pro Ziel o.",
+  "keywords": "Zieltraining, Aim Trainer Handy, Zieltest, Klickgschwindigkeit und Genauigkeit, Reaktionstraining, Zielübung Spui",
+  "steps": [
+    "Druck auf „Los geht's“. Du siehgst immer bloß oa Ziel.",
+    "Tipp oder klick aufs Ziel. Des nächste kimmt glei, woanders.",
+    "Noch 30 Ziele siehgst dei Zeit, dei Trefferquote und dein Schnitt pro Ziel."
+  ],
+  "example": "30 Ziele in 18 Sekundn san 0,6 Sekundn pro Ziel. Mit 2 Fehlschüss is dei Trefferquote 94 %.",
   "faqs": [
     {
-      "q": "So wird gspielt?",
-      "a": "Tipp 30 Ziele o. Schau auf Zeit und Trefferquote."
+      "q": "Wia werd d’ Trefferquote zoiht?",
+      "a": "Des san deine Treffer geteilt durch olle deine Tipper. 30 Treffer und 2 Fehlschüss san 94 %. A Fehlschuss kost koa extra Zeit, aba treffa muasst des Ziel trotzdem."
+    },
+    {
+      "q": "Konn i ohne Maus spuin?",
+      "a": "Ja. Tipp mitm Finger oder nimm a Tastatur: D’ Pfeiltastn bewegn des Fadnkreiz und Enter schiaßt."
+    },
+    {
+      "q": "San de Ziele oiwei an de gleichn Stoin?",
+      "a": "Naa. Jede Rundn legt s’ woanders hi, so übst dei Zuin und ned dei Gedächtnis."
+    },
+    {
+      "q": "Wos speichat des Spui?",
+      "a": "Bloß dei beste Zeit, in dem Browser. A Konto brauchst ned."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekord",
     "start": "Los geht's",
     "processedLocally": "Deine Ergebnisse bleim auf dem Gerät, außa du teilst an Link.",
-    "seconds": "Sekundn",
-    "right": "Richtig",
-    "wrong": "Foisch",
     "newBest": "Neie Bestzeit!",
     "gameName": "Zieltraining",
-    "boardLabel": "Zieltraining"
+    "boardLabel": "Zieltraining",
+    "hits": "Treffer",
+    "miss": "Daneben",
+    "misses": "Fehlschüss",
+    "accuracy": "Trefferquote",
+    "yourTime": "Dei Zeit",
+    "perTarget": "Pro Ziel"
   }
 }

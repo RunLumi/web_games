@@ -1,16 +1,36 @@
 {
   "name": "Denderedzwa rakakwana",
   "categoryName": "Miedzo yeUnyanzvi",
-  "title": "Denderedzwa rakakwana",
+  "title": "Denderedzwa rakakwana: dhirowa nemaoko | Mutambo wemahara",
   "summary": "Dhirowa madenderedzwa mashanu. Mutsetse ukatsetseka uye wakatenderera, mapoinzi anokwira.",
-  "description": "Dhirowa madenderedzwa mashanu. Mutsetse ukatsetseka uye wakatenderera, mapoinzi anokwira.",
-  "keywords": "Denderedzwa rakakwana, Dhirowa madenderedzwa mashanu. Mutsetse ukatsetseka uye wakatenderera, mapoinzi anokwira.",
-  "steps": ["Dhirowa madenderedzwa mashanu. Mutsetse ukatsetseka uye wakatenderera, mapoinzi anokwira."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Denderedzwa raunodhirowa nemaoko rakatenderera zvakadini? Dhirowa mashanu nemunwe kana mausi, uwane mapoinzi pane rimwe nerimwe, ukunde avhareji yako yepamusoro.",
+  "keywords": "denderedzwa rakakwana, dhirowa denderedzwa rakakwana, perfect circle, mutambo wekudhirowa denderedzwa, muedzo wekudhirowa",
+  "steps": [
+    "Dzvanya “Tanga” wodhirowa denderedzwa nemutsetse mumwe, nemunwe kana mausi.",
+    "Tenderera kusvika pawatangira. Denderedzwa risina kuvharika kana diki diki hariverengwi, saka edzazve.",
+    "Mushure memadenderedzwa mashanu unoona avhareji yemapoinzi ako."
+  ],
+  "example": "Mapoinzi e92%, 88%, 95%, 90% ne85% anopa avhareji ye90%.",
   "faqs": [
     {
-      "q": "Matambirwo",
-      "a": "Dhirowa madenderedzwa mashanu. Mutsetse ukatsetseka uye wakatenderera, mapoinzi anokwira."
+      "q": "Mapoinzi anoverengwa sei?",
+      "a": "Mutambo unotsvaga denderedzwa rinonyatsoenderana nemutsetse wako woyera kuti mutsetse wako watsauka zvakadini kubva pariri. Mukaha uri pakati pekutanga nekuguma unotorawo mapoinzi."
+    },
+    {
+      "q": "Zvine basa here kuti ndinodhirowa nekukurumidza sei?",
+      "a": "Kwete. Chimiro chemutsetse chete ndicho chinoverengwa. Unogona kunonoka kana kumhanya sezvaunoda."
+    },
+    {
+      "q": "Ndingatamba nekiibhodhi here?",
+      "a": "Hongu. Makiyi emiseve anofambisa chinyoreso. Enter inotanga mutsetse nekuupedza, uye Escape inoudzima."
+    },
+    {
+      "q": "Ndinokoka sei shamwari kuti tikwikwidze?",
+      "a": "Dzvanya “Govera zvabuda” mushure memadenderedzwa mashanu. Shamwari yako inowana avhareji yako nerinki remutambo, asi kwete mufananidzo wako."
+    },
+    {
+      "q": "Mutambo unochengetei?",
+      "a": "Avhareji yako yepamusoro nehuwandu hwemaraundi awapedza, mubhurawuza rino chete."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Chepamusoro",
     "start": "Tanga",
     "processedLocally": "Zvibodzwa zvako zvinosara pamudziyo uno kunze kwekunge wagovera rinki.",
-    "right": "Ndizvo",
-    "wrong": "Zvisiri izvo",
     "gameName": "Denderedzwa rakakwana",
     "boardLabel": "Denderedzwa rakakwana",
-    "summary": "Dhirowa madenderedzwa mashanu. Mutsetse ukatsetseka uye wakatenderera, mapoinzi anokwira."
+    "summary": "Dhirowa madenderedzwa mashanu. Mutsetse ukatsetseka uye wakatenderera, mapoinzi anokwira.",
+    "average": "Avhareji",
+    "newBest": "Chepamusoro chitsva!",
+    "drawBigger": "Dhirowa denderedzwa rakakura",
+    "closeLoop": "Tenderera kusvika pawatangira"
   }
 }

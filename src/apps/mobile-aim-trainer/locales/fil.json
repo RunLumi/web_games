@@ -1,16 +1,32 @@
 {
   "name": "Pagsasanay sa pagpuntirya",
   "categoryName": "Mga pagsubok sa kasanayan",
-  "title": "Pagsasanay sa pagpuntirya · 30",
+  "title": "Aim Trainer: Tamaan ang 30 Target | Libre sa Phone at PC",
   "summary": "Pindutin ang 30 target. Tingnan ang oras at katumpakan.",
-  "description": "Pindutin ang 30 target. Tingnan ang oras at katumpakan.",
-  "keywords": "Pagsasanay sa pagpuntirya, Pindutin ang 30 target. Tingnan ang oras at katumpakan.",
-  "steps": ["Pindutin ang 30 target. Tingnan ang oras at katumpakan."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Libreng aim trainer para sa phone at computer. Tamaan ang 30 target nang pinakamabilis, tapos tingnan ang oras, katumpakan at average mo kada target.",
+  "keywords": "aim trainer, aim trainer sa phone, aim test, bilis at katumpakan ng click, pagsasanay ng reaksyon, laro ng pagpuntirya",
+  "steps": [
+    "Pindutin ang “Simulan”. Isang target lang ang lalabas sa bawat pagkakataon.",
+    "I-tap o i-click ang target. Lalabas agad ang susunod sa ibang puwesto.",
+    "Pagkatapos ng 30 target, makikita mo ang oras, katumpakan at average mo kada target."
+  ],
+  "example": "Ang 30 target sa loob ng 18 segundo ay 0.6 segundo kada target. Kung may 2 mintis, 94% ang katumpakan mo.",
   "faqs": [
     {
-      "q": "Paano maglaro?",
-      "a": "Pindutin ang 30 target. Tingnan ang oras at katumpakan."
+      "q": "Paano binibilang ang katumpakan?",
+      "a": "Ang mga tama mo na hinati sa lahat ng tap mo. Ang 30 tama at 2 mintis ay 94%. Walang dagdag na oras ang mintis, pero kailangan mo pa ring tamaan ang target."
+    },
+    {
+      "q": "Puwede bang maglaro nang walang mouse?",
+      "a": "Oo. Mag-tap gamit ang daliri, o gumamit ng keyboard: ginagalaw ng mga arrow key ang crosshair at Enter ang pambaril."
+    },
+    {
+      "q": "Lagi bang nasa iisang puwesto ang mga target?",
+      "a": "Hindi. Bawat round, nasa bagong puwesto ang mga ito, kaya ang pagpuntirya mo ang nasasanay at hindi ang memorya."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang pinakamabilis mong oras lang, sa browser na ito. Hindi mo kailangan ng account."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Pinakamabilis",
     "start": "Simulan",
     "processedLocally": "Nananatili sa device na ito ang mga score mo maliban kung magbahagi ka ng link.",
-    "seconds": "Segundo",
-    "right": "Tama",
-    "wrong": "Mali",
     "newBest": "Bagong pinakamabilis na oras!",
     "gameName": "Pagsasanay sa pagpuntirya",
-    "boardLabel": "Pagsasanay sa pagpuntirya"
+    "boardLabel": "Pagsasanay sa pagpuntirya",
+    "hits": "Tama",
+    "miss": "Mintis",
+    "misses": "Mga mintis",
+    "accuracy": "Katumpakan",
+    "yourTime": "Oras mo",
+    "perTarget": "Kada target"
   }
 }

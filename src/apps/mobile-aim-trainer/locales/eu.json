@@ -1,16 +1,32 @@
 {
   "name": "Jaurtiketaren entrenamendua",
   "categoryName": "Trebetasun-probak",
-  "title": "Jaurtiketaren entrenamendua · 30",
+  "title": "Jaurtiketaren entrenamendua: jo 30 helburu | Doan",
   "summary": "Ukitu 30 helburu. Begiratu denbora eta zehaztasuna.",
-  "description": "Ukitu 30 helburu. Begiratu denbora eta zehaztasuna.",
-  "keywords": "Jaurtiketaren entrenamendua, Ukitu 30 helburu. Begiratu denbora eta zehaztasuna.",
-  "steps": ["Ukitu 30 helburu. Begiratu denbora eta zehaztasuna."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Doako aim trainer-a mugikorrerako eta ordenagailurako. Jo 30 helburu ahalik azkarren, eta ikusi denbora, zehaztasuna eta batez bestekoa.",
+  "keywords": "aim trainer, jaurtiketa entrenamendua, punteria testa, klik abiadura eta zehaztasuna, erreflexuen entrenamendua, helburuak jotzeko jokoa",
+  "steps": [
+    "Sakatu «Hasi». Helburu bana ikusiko duzu.",
+    "Ukitu edo egin klik helburuan. Hurrengoa berehala agertuko da beste leku batean.",
+    "30 helbururen ondoren, zure denbora, zehaztasuna eta helburuko batez bestekoa ikusiko dituzu."
+  ],
+  "example": "30 helburu 18 segundotan 0,6 segundo dira helburuko. 2 hutsegiterekin, zehaztasuna % 94 da.",
   "faqs": [
     {
-      "q": "Nola jokatu?",
-      "a": "Ukitu 30 helburu. Begiratu denbora eta zehaztasuna."
+      "q": "Nola kalkulatzen da zehaztasuna?",
+      "a": "Asmatzeak zati ukitu guztiak dira. 30 asmatze eta 2 hutsegite % 94 dira. Hutsegiteak ez du denborarik gehitzen, baina helburua jo egin behar duzu."
+    },
+    {
+      "q": "Sagurik gabe joka daiteke?",
+      "a": "Bai. Ukitu hatzarekin, edo erabili teklatua: gezi-teklek jomuga mugitzen dute, eta Enter teklak tiro egiten du."
+    },
+    {
+      "q": "Helburuak beti leku berean daude?",
+      "a": "Ez. Txanda bakoitzean leku berrietan jartzen dira; beraz, punteria lantzen duzu, ez memoria."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure denbora onena bakarrik, nabigatzaile honetan. Ez duzu konturik behar."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Onena",
     "start": "Hasi",
     "processedLocally": "Zure emaitzak gailu honetan geratzen dira, esteka bat partekatzen ez baduzu.",
-    "seconds": "Segundoak",
-    "right": "Zuzena",
-    "wrong": "Okerra",
-    "newBest": "Marka berria!",
+    "newBest": "Denbora onena berria!",
     "gameName": "Jaurtiketaren entrenamendua",
-    "boardLabel": "Jaurtiketaren entrenamendua"
+    "boardLabel": "Jaurtiketaren entrenamendua",
+    "hits": "Asmatzeak",
+    "miss": "Huts",
+    "misses": "Hutsegiteak",
+    "accuracy": "Zehaztasuna",
+    "yourTime": "Zure denbora",
+    "perTarget": "Helburuko"
   }
 }

@@ -1,16 +1,32 @@
 {
   "name": "Sihtimise treening",
   "categoryName": "Oskustestid",
-  "title": "Sihtimise treening · 30",
+  "title": "Sihtimise treening: taba 30 märki | Tasuta",
   "summary": "Puuduta 30 sihtmärki. Vaata aega ja täpsust.",
-  "description": "Puuduta 30 sihtmärki. Vaata aega ja täpsust.",
-  "keywords": "Sihtimise treening, Puuduta 30 sihtmärki. Vaata aega ja täpsust.",
-  "steps": ["Puuduta 30 sihtmärki. Vaata aega ja täpsust."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Tasuta sihtimise treening telefonis ja arvutis. Taba 30 sihtmärki nii kiiresti kui saad ning vaata aega, täpsust ja keskmist märgi kohta.",
+  "keywords": "sihtimise treening, aim trainer, sihtimistest, klõpsamise kiirus ja täpsus, reaktsiooni treening, märklaua mäng",
+  "steps": [
+    "Vajuta „Alusta“. Korraga näed ühte sihtmärki.",
+    "Puuduta või klõpsa sihtmärki. Järgmine ilmub kohe mujale.",
+    "Pärast 30 sihtmärki näed oma aega, täpsust ja keskmist märgi kohta."
+  ],
+  "example": "30 sihtmärki 18 sekundiga teeb 0,6 sekundit märgi kohta. 2 möödalasuga on täpsus 94%.",
   "faqs": [
     {
-      "q": "Kuidas mängida?",
-      "a": "Puuduta 30 sihtmärki. Vaata aega ja täpsust."
+      "q": "Kuidas täpsust arvutatakse?",
+      "a": "Tabamused jagatakse kõigi puudutustega. 30 tabamust ja 2 möödalasku annavad 94%. Möödalask lisaaega ei anna, kuid märki pead ikka tabama."
+    },
+    {
+      "q": "Kas saab mängida ilma hiireta?",
+      "a": "Jah. Puuduta sõrmega või kasuta klaviatuuri: nooleklahvid liigutavad sihikut ja Enter tulistab."
+    },
+    {
+      "q": "Kas sihtmärgid on alati samades kohtades?",
+      "a": "Ei. Igas voorus on nad uutes kohtades, nii et treenid sihtimist, mitte mälu."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu parima aja, selles brauseris. Kontot pole vaja."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Parim",
     "start": "Alusta",
     "processedLocally": "Sinu tulemused jäävad sellesse seadmesse, kui sa linki ei jaga.",
-    "seconds": "Sekundid",
-    "right": "Õige",
-    "wrong": "Vale",
     "newBest": "Uus parim aeg!",
     "gameName": "Sihtimise treening",
-    "boardLabel": "Sihtimise treening"
+    "boardLabel": "Sihtimise treening",
+    "hits": "Tabamused",
+    "miss": "Mööda",
+    "misses": "Möödalasud",
+    "accuracy": "Täpsus",
+    "yourTime": "Sinu aeg",
+    "perTarget": "Märgi kohta"
   }
 }

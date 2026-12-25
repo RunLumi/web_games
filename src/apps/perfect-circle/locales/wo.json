@@ -1,16 +1,36 @@
 {
   "name": "Wërngal mat sëkk",
   "categoryName": "Natt yu Xam-xam",
-  "title": "Wërngal mat sëkk",
+  "title": "Wërngal mat sëkk: tëgge ko sa loxo | Po online mu dul fey",
   "summary": "Tëggal juróom wërngal. Bu rëdd bi leer te wërngal, sa poñ yi gën a kaw.",
-  "description": "Tëggal juróom wërngal. Bu rëdd bi leer te wërngal, sa poñ yi gën a kaw.",
-  "keywords": "Wërngal mat sëkk, Tëggal juróom wërngal. Bu rëdd bi leer te wërngal, sa poñ yi gën a kaw.",
-  "steps": ["Tëggal juróom wërngal. Bu rëdd bi leer te wërngal, sa poñ yi gën a kaw."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Wërngal bi nga rëdd ak sa loxo, fu mu tollu ci wërngal? Rëddal juróom ak sa baaraam walla souris, jot poñ ci bu nekk, nga jéema dàq sa diggante bi gëna baax.",
+  "keywords": "wërngal mat sëkk, rëdd wërngal bu mat, perfect circle, po rëdd wërngal, po jub ci rëdd",
+  "steps": [
+    "Bësal “Tambali” nga rëdd wërngal ci benn rëdd, ak sa baaraam walla souris.",
+    "Wërleel ba dellu fi nga tàmbalee. Wërngal bu ubbeeku walla bu tuuti lool duñu ko waññ, kon jéemaatal rekk.",
+    "Ginaaw juróomi wërngal, dinga gis sa diggante poñ."
+  ],
+  "example": "Poñ yu 92%, 88%, 95%, 90% ak 85% dañuy jox diggante bu 90%.",
   "faqs": [
     {
-      "q": "Naka ngay xay",
-      "a": "Tëggal juróom wërngal. Bu rëdd bi leer te wërngal, sa poñ yi gën a kaw."
+      "q": "Naka lañuy waññee poñ yi?",
+      "a": "Po mi dafay wut wërngal bi gëna méngoo ak sa rëdd, natt fu sa rëdd sore wërngal boobu. Pax bi ci diggante tàmbali ak jeexital itam dafay wàññi poñ."
+    },
+    {
+      "q": "Gaawaayu rëdd am na solo?",
+      "a": "Déedéet. Melokaanu rëdd rekk lañuy waññ. Mën nga yéexal walla gaawal ni mu la neexe."
+    },
+    {
+      "q": "Mën naa fo ak clavier?",
+      "a": "Waaw. Butoŋu fett yi ñooy yëngal bindukaay bi. Enter dafay tàmbali rëdd bi te jeexal ko, Escape di ko neenal."
+    },
+    {
+      "q": "Naka laay wooye sama xarit ci joŋante?",
+      "a": "Bësal “Séddale tontu bi” ginaaw juróomi wërngal. Sa xarit dafay jot sa diggante ak lien po mi, waaye du jot sa nataal."
+    },
+    {
+      "q": "Lan la po mi di denc?",
+      "a": "Sa diggante bi gëna baax ak ñaata tour nga jeexal, ci navigateur bii rekk."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Bi gëna gaaw",
     "start": "Tambali",
     "processedLocally": "Say tontu yaa ngi des ci jumtukaay bii ba keroog ngay séddoo ab lien.",
-    "right": "Baax na",
-    "wrong": "Baaxul",
     "gameName": "Wërngal mat sëkk",
     "boardLabel": "Wërngal mat sëkk",
-    "summary": "Tëggal juróom wërngal. Bu rëdd bi leer te wërngal, sa poñ yi gën a kaw."
+    "summary": "Tëggal juróom wërngal. Bu rëdd bi leer te wërngal, sa poñ yi gën a kaw.",
+    "average": "Diggante",
+    "newBest": "Bi gëna baax bu bees!",
+    "drawBigger": "Rëddal wërngal bu gëna mag",
+    "closeLoop": "Wërleel ba dellu fi nga tàmbalee"
   }
 }

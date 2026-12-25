@@ -1,16 +1,32 @@
 {
   "name": "Mērķēšanas treniņš",
   "categoryName": "Prasmju testi",
-  "title": "Mērķēšanas treniņš · 30",
+  "title": "Mērķēšanas treniņš: trāpi 30 mērķos | Bez maksas",
   "summary": "Trāpi 30 mērķos. Pārbaudi laiku un precizitāti.",
-  "description": "Trāpi 30 mērķos. Pārbaudi laiku un precizitāti.",
-  "keywords": "Mērķēšanas treniņš, Trāpi 30 mērķos. Pārbaudi laiku un precizitāti.",
-  "steps": ["Trāpi 30 mērķos. Pārbaudi laiku un precizitāti."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Bezmaksas mērķēšanas treniņš telefonam un datoram. Pēc iespējas ātrāk trāpi 30 mērķos un apskati laiku, precizitāti un vidējo uz mērķi.",
+  "keywords": "mērķēšanas treniņš, aim trainer, mērķēšanas tests, klikšķu ātrums un precizitāte, reakcijas treniņš, šaušanas mērķī spēle",
+  "steps": [
+    "Nospied „Sākt“. Vienlaikus redzams viens mērķis.",
+    "Pieskaries mērķim vai noklikšķini uz tā. Nākamais uzreiz parādās citā vietā.",
+    "Pēc 30 mērķiem redzēsi savu laiku, precizitāti un vidējo laiku uz vienu mērķi."
+  ],
+  "example": "30 mērķi 18 sekundēs ir 0,6 sekundes uz mērķi. Ar 2 netrāpījumiem precizitāte ir 94 %.",
   "faqs": [
     {
-      "q": "Kā spēlēt?",
-      "a": "Trāpi 30 mērķos. Pārbaudi laiku un precizitāti."
+      "q": "Kā tiek rēķināta precizitāte?",
+      "a": "Tie ir trāpījumi, dalīti ar visiem pieskārieniem. 30 trāpījumi un 2 netrāpījumi ir 94 %. Netrāpījums nepieskaita laiku, bet mērķī tāpat jātrāpa."
+    },
+    {
+      "q": "Vai var spēlēt bez peles?",
+      "a": "Jā. Pieskaries ar pirkstu vai lieto tastatūru: bulttaustiņi pārvieto tēmēkli, bet Enter šauj."
+    },
+    {
+      "q": "Vai mērķi vienmēr ir tajās pašās vietās?",
+      "a": "Nē. Katrā spēlē tie parādās citur, tāpēc tu trenē mērķēšanu, nevis atmiņu."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tikai tavu labāko laiku, šajā pārlūkā. Konts nav vajadzīgs."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekords",
     "start": "Sākt",
     "processedLocally": "Tavi rezultāti paliek šajā ierīcē, ja vien nekopīgo saiti.",
-    "seconds": "Sekundes",
-    "right": "Pareizi",
-    "wrong": "Nepareizi",
     "newBest": "Jauns labākais laiks!",
     "gameName": "Mērķēšanas treniņš",
-    "boardLabel": "Mērķēšanas treniņš"
+    "boardLabel": "Mērķēšanas treniņš",
+    "hits": "Trāpījumi",
+    "miss": "Garām",
+    "misses": "Netrāpījumi",
+    "accuracy": "Precizitāte",
+    "yourTime": "Tavs laiks",
+    "perTarget": "Uz mērķi"
   }
 }

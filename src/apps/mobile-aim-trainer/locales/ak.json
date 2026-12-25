@@ -1,16 +1,32 @@
 {
   "name": "Nkyerɛkyerɛ a ɛfa botae ho",
   "categoryName": "Nimdeɛ ho Sɔhwɛ",
-  "title": "Nkyerɛkyerɛ a ɛfa botae ho · 30",
+  "title": "Nkyerɛkyerɛ a ɛfa botae ho: botae 30 | Kwa wɔ fon ne PC so",
   "summary": "Kɔ botae 30 so ntɛm. Hwɛ wo bere ne pɛpɛɛpɛyɛ.",
-  "description": "Kɔ botae 30 so ntɛm. Hwɛ wo bere ne pɛpɛɛpɛyɛ.",
-  "keywords": "Nkyerɛkyerɛ a ɛfa botae ho, Kɔ botae 30 so ntɛm. Hwɛ wo bere ne pɛpɛɛpɛyɛ.",
-  "steps": ["Kɔ botae 30 so ntɛm. Hwɛ wo bere ne pɛpɛɛpɛyɛ."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Botae ho nteteɛ a ɛyɛ kwa wɔ fon ne kɔmputa so. Bɔ botae 30 ntɛm sɛnea wubetumi, afei hwɛ wo bere, wo pɛpɛɛpɛyɛ ne botae biara bere a ɛyɛ pɛgyasin.",
+  "keywords": "botae ho nteteɛ, aim trainer wɔ fon so, botae sɔhwɛ, klik ahoɔhare ne pɛpɛɛpɛyɛ, ntɛm mmuaeɛ nteteɛ, botae bɔ agorɔ",
+  "steps": [
+    "Mia “Fi ase”. Wuhu botae baako bere biara.",
+    "Mia anaa klik botae no so. Nea edi hɔ no ba ntɛm ara wɔ baabi foforo.",
+    "Botae 30 akyi no wuhu wo bere, wo pɛpɛɛpɛyɛ ne botae biara bere a ɛyɛ pɛgyasin."
+  ],
+  "example": "Botae 30 wɔ sekɔnd 18 mu yɛ sekɔnd 0.6 ma botae biara. Sɛ woanya mfomso 2 a, wo pɛpɛɛpɛyɛ yɛ 94%.",
   "faqs": [
     {
-      "q": "Sɛnea wobɛbɔ?",
-      "a": "Kɔ botae 30 so ntɛm. Hwɛ wo bere ne pɛpɛɛpɛyɛ."
+      "q": "Wɔyɛ dɛn kan pɛpɛɛpɛyɛ?",
+      "a": "Wɔfa dodow a wobɔɔ botae no kyɛ wo mia nyinaa mu. Botae 30 ne mfomso 2 yɛ 94%. Mfomso mfa bere nka ho, nanso ɛsɛ sɛ wobɔ botae no ara."
+    },
+    {
+      "q": "Metumi abɔ a memfa mouse anaa?",
+      "a": "Yiw. Fa wo nsateaa mia so, anaa fa keyboard: agyan safe no kanyan botae agyirae no na Enter tow."
+    },
+    {
+      "q": "Botae no wɔ baabi koro bere nyinaa anaa?",
+      "a": "Dabi. Agorɔ biara de to baabi foforo, enti wosua botae bɔ, na ɛnyɛ nkae."
+    },
+    {
+      "q": "Dɛn na agorɔ no kora?",
+      "a": "Wo bere a eye sen biara nko, wɔ browser yi mu. Wunhia akontaabu biara."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Eye sen biara",
     "start": "Fi ase",
     "processedLocally": "W'akontaahyɛde tena afiri yi so gye sɛ wokyɛ link.",
-    "seconds": "Sekɔnd",
-    "right": "Ɛyɛ",
-    "wrong": "Ɛnyɛ",
     "newBest": "Bere foforo a eye sen biara!",
     "gameName": "Nkyerɛkyerɛ a ɛfa botae ho",
-    "boardLabel": "Nkyerɛkyerɛ a ɛfa botae ho"
+    "boardLabel": "Nkyerɛkyerɛ a ɛfa botae ho",
+    "hits": "Nea wobɔe",
+    "miss": "Woanya no",
+    "misses": "Mfomso",
+    "accuracy": "Pɛpɛɛpɛyɛ",
+    "yourTime": "Wo bere",
+    "perTarget": "Botae biara"
   }
 }

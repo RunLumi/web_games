@@ -153,12 +153,12 @@
   background: transparent;
   display: block;
   grid-area: pad;
-  max-height: min(56vh, 610px);
-  max-width: min(100%, 610px);
+  height: auto;
   overflow: visible;
   touch-action: none;
   user-select: none;
-  width: min(100%, 610px);
+  /* Only the width is set, so the pad is always square: any other shape would bend the circles. */
+  width: min(100%, var(--pad-size, clamp(260px, 56vh, 610px)));
 }
 
 .circle-pad.is-live {
@@ -366,6 +366,7 @@
 }
 
 .circle-key-hint {
+  direction: ltr;
   align-items: center;
   color: var(--circle-lavender);
   display: flex;
@@ -466,8 +467,7 @@
 
 .circle-game-fullscreen .circle-pad,
 .circle-game:fullscreen .circle-pad {
-  max-height: min(69vh, 780px);
-  max-width: min(66vh, 780px);
+  --pad-size: min(66vh, 780px);
 }
 
 @media (max-width: 560px) {
@@ -514,8 +514,7 @@
   }
 
   .circle-pad {
-    max-height: min(66vw, 48vh, 440px);
-    width: min(100%, 440px);
+    --pad-size: min(80vw, max(240px, 48vh), 440px);
   }
 
   .circle-feedback {
@@ -538,8 +537,7 @@
 
   .circle-game-fullscreen .circle-pad,
   .circle-game:fullscreen .circle-pad {
-    max-height: min(66vh, 78vw, 540px);
-    max-width: min(78vw, 66vh, 540px);
+    --pad-size: min(78vw, 66vh, 540px);
   }
 }
 
@@ -561,8 +559,7 @@
 
   .circle-game-fullscreen .circle-pad,
   .circle-game:fullscreen .circle-pad {
-    max-height: 72vh;
-    max-width: 72vh;
+    --pad-size: 72vh;
   }
 
   .circle-game-fullscreen .circle-meter,
@@ -579,5 +576,12 @@
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* A phone has no arrow keys. */
+@media (hover: none) and (pointer: coarse) {
+  .circle-key-hint {
+    visibility: hidden;
   }
 }

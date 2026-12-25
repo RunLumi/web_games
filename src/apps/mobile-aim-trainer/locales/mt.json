@@ -1,16 +1,32 @@
 {
   "name": "Taħriġ fil-mira",
   "categoryName": "Testijiet tal-ħiliet",
-  "title": "Taħriġ fil-mira · 30",
+  "title": "Taħriġ fil-mira: olqot 30 mira | B’xejn",
   "summary": "Tektek 30 mira. Iċċekkja l-ħin u l-preċiżjoni.",
-  "description": "Tektek 30 mira. Iċċekkja l-ħin u l-preċiżjoni.",
-  "keywords": "Taħriġ fil-mira, Tektek 30 mira. Iċċekkja l-ħin u l-preċiżjoni.",
-  "steps": ["Tektek 30 mira. Iċċekkja l-ħin u l-preċiżjoni."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Taħriġ fil-mira b’xejn għall-mowbajl u l-kompjuter. Olqot 30 mira malajr kemm tista’, imbagħad ara l-ħin, il-preċiżjoni u l-medja tiegħek.",
+  "keywords": "taħriġ fil-mira, aim trainer, test tal-mira, veloċità u preċiżjoni tal-klikk, taħriġ tar-rifless, logħba tal-mira",
+  "steps": [
+    "Agħfas “Ibda”. Tara mira waħda kull darba.",
+    "Tektek jew ikklikkja l-mira. Dik li jmiss tidher mill-ewwel, x’imkien ieħor.",
+    "Wara 30 mira tara l-ħin, il-preċiżjoni u l-medja tiegħek għal kull mira."
+  ],
+  "example": "30 mira fi 18-il sekonda huma 0.6 sekondi għal kull mira. B’2 żbalji, il-preċiżjoni hija 94%.",
   "faqs": [
     {
-      "q": "Kif tilgħab?",
-      "a": "Tektek 30 mira. Iċċekkja l-ħin u l-preċiżjoni."
+      "q": "Kif tingħadd il-preċiżjoni?",
+      "a": "Il-miri milquta diviżi bit-tektikiet kollha. 30 mira milquta u 2 żbalji jagħmlu 94%. Żball ma jżidx ħin, imma xorta trid tolqot il-mira."
+    },
+    {
+      "q": "Nista’ nilgħab mingħajr mouse?",
+      "a": "Iva. Tektek b’subgħajk, jew uża t-tastiera: il-vleġeġ iċaqalqu l-mira u Enter jispara."
+    },
+    {
+      "q": "Il-miri dejjem fl-istess postijiet?",
+      "a": "Le. Kull rawnd ipoġġihom f’postijiet ġodda, biex tħarreġ il-mira u mhux il-memorja."
+    },
+    {
+      "q": "X’jissejvja l-logħba?",
+      "a": "L-aħjar ħin tiegħek biss, f’dan il-browser. M’għandekx bżonn kont."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "L-aħjar",
     "start": "Ibda",
     "processedLocally": "Ir-riżultati tiegħek jibqgħu fuq dan l-apparat sakemm ma taqsamx link.",
-    "seconds": "Sekondi",
-    "right": "Tajjeb",
-    "wrong": "Ħażin",
-    "newBest": "Rekord ġdid!",
+    "newBest": "L-aħjar ħin ġdid!",
     "gameName": "Taħriġ fil-mira",
-    "boardLabel": "Taħriġ fil-mira"
+    "boardLabel": "Taħriġ fil-mira",
+    "hits": "Milquta",
+    "miss": "Żball",
+    "misses": "Żbalji",
+    "accuracy": "Preċiżjoni",
+    "yourTime": "Il-ħin tiegħek",
+    "perTarget": "Għal kull mira"
   }
 }

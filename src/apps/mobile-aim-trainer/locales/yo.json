@@ -1,16 +1,32 @@
 {
   "name": "Ìdánilẹ́kọ̀ọ́ ìfojúsùn",
   "categoryName": "Àwọn ìdánwò ọgbọ́n",
-  "title": "Ìdánilẹ́kọ̀ọ́ ìfojúsùn · 30",
+  "title": "Ìdánilẹ́kọ̀ọ́ Ìfojúsùn: Lu Ibi-afẹ́ 30 | Ọ̀fẹ́",
   "summary": "Fọwọ́ kan ibi-afẹ́ 30 kíákíá. Wo àkókò àti ìpéye rẹ.",
-  "description": "Fọwọ́ kan ibi-afẹ́ 30 kíákíá. Wo àkókò àti ìpéye rẹ.",
-  "keywords": "Ìdánilẹ́kọ̀ọ́ ìfojúsùn, Fọwọ́ kan ibi-afẹ́ 30 kíákíá. Wo àkókò àti ìpéye rẹ.",
-  "steps": ["Fọwọ́ kan ibi-afẹ́ 30 kíákíá. Wo àkókò àti ìpéye rẹ."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Ìdánilẹ́kọ̀ọ́ ìfojúsùn ọ̀fẹ́ fún fóònù àti kọ̀ǹpútà. Lu ibi-afẹ́ 30 kíákíá bí o ṣe lè ṣe, lẹ́yìn náà wo àkókò, ìpéye àti àpapọ̀ rẹ fún ibi-afẹ́ kọ̀ọ̀kan.",
+  "keywords": "ìdánilẹ́kọ̀ọ́ ìfojúsùn, aim trainer, aim trainer fóònù, ìdánwò ìfojúsùn, ìdánilẹ́kọ̀ọ́ ìyára ìfèsì, eré ìfojúsùn",
+  "steps": [
+    "Tẹ “Bẹ̀rẹ̀”. Ibi-afẹ́ kan ṣoṣo ni o máa rí lẹ́ẹ̀kan.",
+    "Fọwọ́ kan ibi-afẹ́ náà tàbí tẹ̀ ẹ́. Èyí tó kàn yóò jáde lẹ́sẹ̀kẹsẹ̀ níbòmíràn.",
+    "Lẹ́yìn ibi-afẹ́ 30, wàá rí àkókò rẹ, ìpéye rẹ àti àpapọ̀ fún ibi-afẹ́ kọ̀ọ̀kan."
+  ],
+  "example": "Ibi-afẹ́ 30 ní ìṣẹ́jú-àáyá 18 jẹ́ ìṣẹ́jú-àáyá 0.6 fún ibi-afẹ́ kọ̀ọ̀kan. Tí o bá tàsé lẹ́ẹ̀mejì (2), ìpéye rẹ jẹ́ 94%.",
   "faqs": [
     {
-      "q": "Bí a ṣe ń ṣeré?",
-      "a": "Fọwọ́ kan ibi-afẹ́ 30 kíákíá. Wo àkókò àti ìpéye rẹ."
+      "q": "Báwo ni a ṣe ń ka ìpéye?",
+      "a": "Iye tí o bá ni a pín sí gbogbo ìfọwọ́kàn rẹ. Bíbá 30 àti títàsé 2 jẹ́ 94%. Títàsé kì í fi àkókò kún un, ṣùgbọ́n o ṣì gbọ́dọ̀ lu ibi-afẹ́ náà."
+    },
+    {
+      "q": "Ṣé mo lè ṣeré láìsí asin?",
+      "a": "Bẹ́ẹ̀ni. Fi ìka fọwọ́ kàn án, tàbí lo kíbọ́ọ̀dù: àwọn bọ́tìnì ọfà ń gbé àmì ìfojúsùn, Enter sì ń yìnbọn."
+    },
+    {
+      "q": "Ṣé ojú kan náà ni àwọn ibi-afẹ́ máa ń wà?",
+      "a": "Rárá. Ìyípo kọ̀ọ̀kan ń fi wọ́n sí ibi tuntun, nítorí náà ìfojúsùn rẹ ni o ń kọ́, kì í ṣe ìrántí rẹ."
+    },
+    {
+      "q": "Kí ni eré náà máa ń fi pamọ́?",
+      "a": "Àkókò rẹ tó dára jù nìkan, nínú aṣàwákiri yìí. O kò nílò àkáǹtì."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Tó dára jù",
     "start": "Bẹ̀rẹ̀",
     "processedLocally": "Àwọn máàkì rẹ wà lórí ẹ̀rọ yìí àyàfi tí o bá pín líǹkì.",
-    "seconds": "Ìṣẹ́jú-aaya",
-    "right": "Ó tọ̀nà",
-    "wrong": "Kò tọ̀nà",
     "newBest": "Àkókò tó dára jù tuntun!",
     "gameName": "Ìdánilẹ́kọ̀ọ́ ìfojúsùn",
-    "boardLabel": "Ìdánilẹ́kọ̀ọ́ ìfojúsùn"
+    "boardLabel": "Ìdánilẹ́kọ̀ọ́ ìfojúsùn",
+    "hits": "Ìbámu",
+    "miss": "O tàsé",
+    "misses": "Àwọn àṣìṣe",
+    "accuracy": "Ìpéye",
+    "yourTime": "Àkókò rẹ",
+    "perTarget": "Fún ibi-afẹ́ kan"
   }
 }

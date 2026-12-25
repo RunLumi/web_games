@@ -17,7 +17,7 @@ Ink Observatory treats the drawing pad like a small instrument for plotting a ne
 
 The square pad is one pointer surface with `touch-action: none`; pointer capture keeps a stroke intact if a finger reaches the edge. The player draws anywhere in the pad, so the score reflects radial consistency and loop shape rather than whether the line followed a preset guide. Five accepted loops make a run; a partial or open path can be tried again without consuming an attempt.
 
-Scoring measures variation in each sample's distance from the stroke centroid, the gap between the stroke ends, and the largest uncovered angular arc. A near-perfect closed loop reaches 100. A half-loop, straight line, tiny mark, or unfinished open path is rejected and scores no attempt. Scores are rounded to whole percentages.
+Scoring first places points at even distances along the stroke, so drawing speed changes nothing, and finds the circle that fits them best. It then measures how much their distance from its center varies, the gap between the stroke ends, and the largest uncovered angular arc. A near-perfect closed loop reaches 100. A half-loop, straight line, tiny mark, or unfinished open path is rejected and scores no attempt. Scores are rounded to whole percentages.
 
 ## Input and layout
 

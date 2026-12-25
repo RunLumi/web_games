@@ -1,16 +1,32 @@
 {
   "name": "Stërvitje shënjimi",
   "categoryName": "Teste aftësish",
-  "title": "Stërvitje shënjimi · 30",
+  "title": "Stërvitje shënjimi: qëllo 30 objektiva | Falas",
   "summary": "Qëllo 30 objektiva. Shiko kohën dhe saktësinë.",
-  "description": "Qëllo 30 objektiva. Shiko kohën dhe saktësinë.",
-  "keywords": "Stërvitje shënjimi, Qëllo 30 objektiva. Shiko kohën dhe saktësinë.",
-  "steps": ["Qëllo 30 objektiva. Shiko kohën dhe saktësinë."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Stërvitje shënjimi falas për telefon dhe kompjuter. Qëllo 30 objektiva sa më shpejt, pastaj shiko kohën, saktësinë dhe mesataren.",
+  "keywords": "stërvitje shënjimi, aim trainer, test shënjimi, shpejtësia dhe saktësia e klikimit, stërvitje reagimi, lojë me objektiva",
+  "steps": [
+    "Shtyp „Fillo“. Sheh një objektiv në çdo çast.",
+    "Prek ose kliko objektivin. Tjetri shfaqet menjëherë diku tjetër.",
+    "Pas 30 objektivave sheh kohën, saktësinë dhe mesataren për objektiv."
+  ],
+  "example": "30 objektiva në 18 sekonda janë 0,6 sekonda për objektiv. Me 2 gabime, saktësia është 94%.",
   "faqs": [
     {
-      "q": "Si luhet?",
-      "a": "Qëllo 30 objektiva. Shiko kohën dhe saktësinë."
+      "q": "Si llogaritet saktësia?",
+      "a": "Goditjet pjesëtohen me të gjitha prekjet. 30 goditje dhe 2 gabime bëjnë 94%. Një gabim nuk shton kohë, por objektivin prapë duhet ta godasësh."
+    },
+    {
+      "q": "A mund të luaj pa maus?",
+      "a": "Po. Prek me gisht ose përdor tastierën: tastet me shigjeta lëvizin shënjestrën dhe Enter qëllon."
+    },
+    {
+      "q": "A janë objektivat gjithmonë në të njëjtat vende?",
+      "a": "Jo. Çdo raund i vendos diku tjetër, kështu stërvit shënjimin dhe jo kujtesën."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Vetëm kohën tënde më të mirë, në këtë shfletues. Nuk të duhet llogari."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekordi",
     "start": "Fillo",
     "processedLocally": "Rezultatet tuaja mbeten në këtë pajisje, përveç nëse ndani një lidhje.",
-    "seconds": "Sekonda",
-    "right": "Saktë",
-    "wrong": "Gabim",
-    "newBest": "Rekord i ri!",
+    "newBest": "Kohë rekord e re!",
     "gameName": "Stërvitje shënjimi",
-    "boardLabel": "Stërvitje shënjimi"
+    "boardLabel": "Stërvitje shënjimi",
+    "hits": "Goditje",
+    "miss": "Gabim",
+    "misses": "Gabime",
+    "accuracy": "Saktësia",
+    "yourTime": "Koha jote",
+    "perTarget": "Për objektiv"
   }
 }

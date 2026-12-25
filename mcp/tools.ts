@@ -1173,10 +1173,11 @@ export function createServer(remote = false) {
     {
       title: 'Mobile aim trainer rules',
       description:
-        'Generate a seeded 30-target practice layout or replay normalized taps against it. x and y range from 0 to 1 with the top-left as (0, 0); each tap time is milliseconds since the round began. Results include hits, misses, accuracy, elapsed time and completion. Target locations are returned only when solve is explicitly true. No score is saved.',
+        'Generate a seeded 30-target practice layout or replay normalized taps against it. x and y range from 0 to 1 with the top-left as (0, 0); each tap time is milliseconds since the round began. A hit is a tap within 25 pixels of the target center, so it depends on fieldSize, the width of the square field in pixels (320 by default; the game uses the width on screen). Results include hits, misses, accuracy, elapsed time and completion. Target locations are returned only when solve is explicitly true. No score is saved.',
       inputSchema: {
         action: z.enum(['generate', 'replay']).default('replay'),
         seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        fieldSize: z.number().min(120).max(2_000).default(320),
         taps: z
           .array(
             z
@@ -1192,7 +1193,7 @@ export function createServer(remote = false) {
         solve: z.boolean().default(false),
       },
     },
-    ({ action, seed, taps, solve }) => {
+    ({ action, seed, fieldSize, taps, solve }) => {
       try {
         const initial = createAimRun(seed);
         if (action === 'generate') {
@@ -1205,7 +1206,7 @@ export function createServer(remote = false) {
           return { content: [{ type: 'text', text: JSON.stringify(result) }] };
         }
         const run = taps.reduce(
-          (current, tap) => tapAimTarget(current, { x: tap.x, y: tap.y }, tap.at).run,
+          (current, tap) => tapAimTarget(current, { x: tap.x, y: tap.y }, tap.at, fieldSize).run,
           initial,
         );
         const result = {

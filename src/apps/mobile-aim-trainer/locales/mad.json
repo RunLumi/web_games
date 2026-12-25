@@ -1,16 +1,32 @@
 {
   "name": "Latihan ngincer",
   "categoryName": "Tes Kabisan",
-  "title": "Latihan ngincer · 30",
+  "title": "Latihan ngincer: kenna'i 30 target | Gratis è HP bân PC",
   "summary": "Sentuh 30 target dengan cepat. Lihat waktu dan akurasi.",
-  "description": "Sentuh 30 target dengan cepat. Lihat waktu dan akurasi.",
-  "keywords": "Latihan ngincer, Sentuh 30 target dengan cepat. Lihat waktu dan akurasi.",
-  "steps": ["Sentuh 30 target dengan cepat. Lihat waktu dan akurasi."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Latihan ngincer gratis kaangguy HP bân komputer. Kenna'i 30 target sacepet mungkin, pas tengale bâktona, akurasina, bân rata-rata sabbân target.",
+  "keywords": "latihan ngincer, aim trainer HP, tes ngincer, kacepettan klik bân akurasi, latihan reaksi, pamaènan nembak target",
+  "steps": [
+    "Pencet “Mola”. Sampèyan nengalè settong target sakalèyan.",
+    "Kethok otabâ klik targetta. Sè salanjutta langsung kalowar è kennengngan laèn.",
+    "Saamponna 30 target sampèyan nengalè bâktona, akurasina, bân rata-rata sabbân target."
+  ],
+  "example": "30 target è dâlem 18 detik artèna 0,6 detik sabbân target. Mon lopot 2 kalè, akurasina sampèyan 94%.",
   "faqs": [
     {
-      "q": "Cara maen?",
-      "a": "Sentuh 30 target dengan cepat. Lihat waktu dan akurasi."
+      "q": "Dâ' ramma carana ngètong akurasi?",
+      "a": "Kenna'na sampèyan èbâgi kabbhi kethokan. 30 kenna bân 2 lopot daddi 94%. Lopot ta' nambâi bâkto, tapè targetta ghi' kodu èkenna'i."
+    },
+    {
+      "q": "Bisa amaèn ta' ngangghuy mouse?",
+      "a": "Bisa. Kethok ngangghuy tanang, otabâ ngangghuy keyboard: tombol panah ngalè bidikan bân Enter nembak."
+    },
+    {
+      "q": "Apa targetta salaènna è kennengngan sè padâ?",
+      "a": "Enten. Sabbân ronde targetta è kennengngan anyar, daddi sè èlatè iyâ arèya incerra, bânni engedda sampèyan."
+    },
+    {
+      "q": "Apa sè èsempen pamaènan rèya?",
+      "a": "Coma bâkto palèng bhâgussa sampèyan, è browser rèya. Sampèyan ta' parlo akun."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekor",
     "start": "Mola",
     "processedLocally": "Hasèlla sampèyan tetep è alat rèya kajhâbâ mon sampèyan abagi tautan.",
-    "seconds": "Detik",
-    "right": "Bhendher",
-    "wrong": "Sala",
     "newBest": "Rekor bakto anyar!",
     "gameName": "Latihan ngincer",
-    "boardLabel": "Latihan ngincer"
+    "boardLabel": "Latihan ngincer",
+    "hits": "Kenna",
+    "miss": "Lopot",
+    "misses": "Bânnya' lopot",
+    "accuracy": "Akurasi",
+    "yourTime": "Bâktona sampèyan",
+    "perTarget": "Sabbân target"
   }
 }

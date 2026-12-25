@@ -1,16 +1,36 @@
 {
   "name": "Popoln krog",
   "categoryName": "Preizkusi spretnosti",
-  "title": "Popoln krog",
+  "title": "Nariši popoln krog | Brezplačna spletna igra z oceno",
   "summary": "Nariši pet krogov. Bolj kot je črta gladka in okrogla, višji je rezultat.",
-  "description": "Nariši pet krogov. Bolj kot je črta gladka in okrogla, višji je rezultat.",
-  "keywords": "Popoln krog, Nariši pet krogov. Bolj kot je črta gladka in okrogla, višji je rezultat.",
-  "steps": ["Nariši pet krogov. Bolj kot je črta gladka in okrogla, višji je rezultat."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Kako okrogel je krog, ki ga narišeš prostoročno? Nariši jih pet s prstom ali miško, dobi oceno za vsakega in poskusi izboljšati povprečje.",
+  "keywords": "popoln krog, nariši popoln krog, igra risanja kroga, test risanja kroga, igra natančnega risanja",
+  "steps": [
+    "Pritisni „Začni“ in nariši krog v eni potezi, s prstom ali miško.",
+    "Pojdi vse naokrog do začetka. Odprt ali droben krog ne šteje, zato preprosto poskusi znova.",
+    "Po petih krogih vidiš svoj povprečni rezultat."
+  ],
+  "example": "Rezultati 92 %, 88 %, 95 %, 90 % in 85 % dajo povprečje 90 %.",
   "faqs": [
     {
-      "q": "Kako igrati",
-      "a": "Nariši pet krogov. Bolj kot je črta gladka in okrogla, višji je rezultat."
+      "q": "Kako se izračuna rezultat?",
+      "a": "Igra poišče krog, ki se tvoji črti najbolje prilega, in izmeri, koliko črta odstopa od njega. Tudi vrzel med začetkom in koncem odvzame točke."
+    },
+    {
+      "q": "Ali je pomembno, kako hitro rišem?",
+      "a": "Ne. Šteje samo oblika črte. Lahko upočasniš ali pospešiš, kakor želiš."
+    },
+    {
+      "q": "Ali lahko igram s tipkovnico?",
+      "a": "Da. Puščične tipke premikajo pisalo. Enter začne in konča črto, Escape pa jo prekliče."
+    },
+    {
+      "q": "Kako izzovem prijatelja?",
+      "a": "Po petih krogih pritisni „Deli rezultat“. Prijatelj dobi tvoje povprečje in povezavo do igre, tvoje risbe pa ne."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Tvoje najboljše povprečje in število končanih iger, samo v tem brskalniku."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Rekord",
     "start": "Začni",
     "processedLocally": "Tvoji rezultati ostanejo na tej napravi, razen če deliš povezavo.",
-    "right": "Pravilno",
-    "wrong": "Napačno",
     "gameName": "Popoln krog",
     "boardLabel": "Popoln krog",
-    "summary": "Nariši pet krogov. Bolj kot je črta gladka in okrogla, višji je rezultat."
+    "summary": "Nariši pet krogov. Bolj kot je črta gladka in okrogla, višji je rezultat.",
+    "average": "Povprečje",
+    "newBest": "Nov rekord!",
+    "drawBigger": "Nariši večji krog",
+    "closeLoop": "Pojdi vse naokrog do začetka"
   }
 }

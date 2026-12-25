@@ -1,16 +1,36 @@
 {
   "name": "Vẽ vòng tròn",
   "categoryName": "Bài kiểm tra kỹ năng",
-  "title": "Vẽ vòng tròn",
+  "title": "Vẽ vòng tròn hoàn hảo | Game online miễn phí chấm điểm",
   "summary": "Vẽ năm vòng tròn. Nét càng tròn và đều, điểm càng cao.",
-  "description": "Vẽ năm vòng tròn. Nét càng tròn và đều, điểm càng cao.",
-  "keywords": "Vẽ vòng tròn, Vẽ năm vòng tròn. Nét càng tròn và đều, điểm càng cao.",
-  "steps": ["Vẽ năm vòng tròn. Nét càng tròn và đều, điểm càng cao."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Bạn vẽ tay được vòng tròn tròn đến đâu? Vẽ năm vòng bằng ngón tay hoặc chuột, mỗi vòng được chấm điểm, rồi thử phá điểm trung bình tốt nhất của mình.",
+  "keywords": "vẽ vòng tròn hoàn hảo, vòng tròn hoàn hảo, game vẽ vòng tròn, thử thách vẽ hình tròn, game vẽ chính xác",
+  "steps": [
+    "Nhấn “Bắt đầu” rồi vẽ một vòng tròn bằng một nét, dùng ngón tay hoặc chuột.",
+    "Vẽ trọn một vòng về đúng chỗ bắt đầu. Vòng hở hoặc quá nhỏ không được tính, bạn cứ vẽ lại.",
+    "Sau năm vòng tròn, bạn xem được điểm trung bình."
+  ],
+  "example": "Các điểm 92%, 88%, 95%, 90% và 85% cho điểm trung bình 90%.",
   "faqs": [
     {
-      "q": "Cách chơi",
-      "a": "Vẽ năm vòng tròn. Nét càng tròn và đều, điểm càng cao."
+      "q": "Điểm được tính thế nào?",
+      "a": "Trò chơi tìm vòng tròn khớp nhất với nét vẽ của bạn rồi đo xem nét vẽ lệch khỏi đó bao nhiêu. Khoảng hở giữa điểm đầu và điểm cuối cũng bị trừ điểm."
+    },
+    {
+      "q": "Vẽ nhanh hay chậm có ảnh hưởng không?",
+      "a": "Không. Chỉ hình dạng của nét vẽ được tính. Bạn muốn vẽ chậm lại hay nhanh lên đều được."
+    },
+    {
+      "q": "Chơi bằng bàn phím được không?",
+      "a": "Được. Các phím mũi tên di chuyển bút. Phím Enter bắt đầu và kết thúc nét vẽ, phím Escape để hủy."
+    },
+    {
+      "q": "Làm sao thách đấu bạn bè?",
+      "a": "Nhấn “Chia sẻ kết quả” sau năm vòng tròn. Bạn của bạn nhận được điểm trung bình và đường link tới trò chơi, nhưng không thấy hình bạn vẽ."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Điểm trung bình tốt nhất và số lượt bạn đã chơi xong, chỉ trong trình duyệt này."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Kỷ lục",
     "start": "Bắt đầu",
     "processedLocally": "Điểm của bạn chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
-    "right": "Đúng",
-    "wrong": "Sai",
     "gameName": "Vẽ vòng tròn",
     "boardLabel": "Vẽ vòng tròn",
-    "summary": "Vẽ năm vòng tròn. Nét càng tròn và đều, điểm càng cao."
+    "summary": "Vẽ năm vòng tròn. Nét càng tròn và đều, điểm càng cao.",
+    "average": "Trung bình",
+    "newBest": "Kỷ lục mới!",
+    "drawBigger": "Hãy vẽ vòng tròn to hơn",
+    "closeLoop": "Vẽ trọn một vòng về đúng chỗ bắt đầu"
   }
 }

@@ -1,16 +1,32 @@
 {
   "name": "Célzási edzés",
   "categoryName": "Képességtesztek",
-  "title": "Célzási edzés · 30",
+  "title": "Célzási edzés: találj el 30 célt | Ingyen telefonon és PC-n",
   "summary": "Találj el 30 célt. Nézd meg az időt és a pontosságot.",
-  "description": "Találj el 30 célt. Nézd meg az időt és a pontosságot.",
-  "keywords": "Célzási edzés, Találj el 30 célt. Nézd meg az időt és a pontosságot.",
-  "steps": ["Találj el 30 célt. Nézd meg az időt és a pontosságot."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Ingyenes célzási edzés telefonra és számítógépre. Találj el 30 célt a lehető leggyorsabban, és nézd meg az idődet, a pontosságodat és a célonkénti átlagot.",
+  "keywords": "célzási edzés, aim trainer magyarul, célzás teszt, kattintási sebesség és pontosság, reakcióedzés, célbalövős gyakorló játék",
+  "steps": [
+    "Nyomd meg az „Indítás” gombot. Egyszerre egy célt látsz.",
+    "Koppints vagy kattints a célra. A következő rögtön megjelenik máshol.",
+    "30 cél után látod az idődet, a pontosságodat és a célonkénti átlagot."
+  ],
+  "example": "30 cél 18 másodperc alatt célonként 0,6 másodperc. 2 mellétalálással a pontosságod 94%.",
   "faqs": [
     {
-      "q": "Játékszabályok?",
-      "a": "Találj el 30 célt. Nézd meg az időt és a pontosságot."
+      "q": "Hogyan számoljuk a pontosságot?",
+      "a": "A találataidat elosztjuk az összes koppintásoddal. 30 találat és 2 mellé az 94%. A mellétalálás nem ad hozzá időt, de a célt így is el kell találnod."
+    },
+    {
+      "q": "Lehet egér nélkül játszani?",
+      "a": "Igen. Koppints az ujjaddal, vagy használj billentyűzetet: a nyílbillentyűk mozgatják a célkeresztet, az Enter pedig lő."
+    },
+    {
+      "q": "A célok mindig ugyanott vannak?",
+      "a": "Nem. Minden körben új helyre kerülnek, így a célzást gyakorlod, nem a memóriádat."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Csak a legjobb idődet, ebben a böngészőben. Nem kell hozzá fiók."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Legjobb",
     "start": "Indítás",
     "processedLocally": "Az eredményeid ezen az eszközön maradnak, hacsak nem osztasz meg linket.",
-    "seconds": "Másodperc",
-    "right": "Helyes",
-    "wrong": "Hibás",
     "newBest": "Új legjobb idő!",
     "gameName": "Célzási edzés",
-    "boardLabel": "Célzási edzés"
+    "boardLabel": "Célzási edzés",
+    "hits": "Találatok",
+    "miss": "Mellé",
+    "misses": "Mellétalálás",
+    "accuracy": "Pontosság",
+    "yourTime": "Az időd",
+    "perTarget": "Célonként"
   }
 }

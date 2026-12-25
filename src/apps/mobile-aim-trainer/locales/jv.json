@@ -1,16 +1,32 @@
 {
   "name": "Latihan mbidik",
   "categoryName": "Tes katrampilan",
-  "title": "Latihan mbidik · 30",
+  "title": "Latihan Mbidik: Kenani 30 Target | Gratis ing HP lan PC",
   "summary": "Tutul 30 target kanthi cepet. Delengen wektu lan akurasi.",
-  "description": "Tutul 30 target kanthi cepet. Delengen wektu lan akurasi.",
-  "keywords": "Latihan mbidik, Tutul 30 target kanthi cepet. Delengen wektu lan akurasi.",
-  "steps": ["Tutul 30 target kanthi cepet. Delengen wektu lan akurasi."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Aim trainer gratis kanggo HP lan komputer. Kenani 30 target sacepet-cepete, banjur delengen wektu, akurasi, lan rata-rata saben target.",
+  "keywords": "latihan mbidik, aim trainer, aim trainer HP, tes aim, latihan refleks, dolanan mbidik target",
+  "steps": [
+    "Pencet “Miwiti”. Target metu siji-siji.",
+    "Tutul utawa klik targete. Target sabanjure langsung metu ing panggonan liya.",
+    "Sawise 30 target, kowe weruh wektumu, akurasimu, lan rata-rata saben target."
+  ],
+  "example": "30 target ing 18 detik tegese 0,6 detik saben target. Yen luput ping 2, akurasimu 94%.",
   "faqs": [
     {
-      "q": "Cara main?",
-      "a": "Tutul 30 target kanthi cepet. Delengen wektu lan akurasi."
+      "q": "Akurasi diitung kepiye?",
+      "a": "Cacahe sing kena dibagi karo kabeh tutulanmu. 30 kena lan 2 luput dadi 94%. Luput ora nambah wektu, nanging targete tetep kudu dikenani."
+    },
+    {
+      "q": "Apa bisa dolanan tanpa mouse?",
+      "a": "Bisa. Tutul nganggo driji, utawa nganggo keyboard: tombol panah nggeser tandha bidik lan Enter nembak."
+    },
+    {
+      "q": "Apa panggonane target mesthi padha?",
+      "a": "Ora. Saben ronde panggonane anyar, dadi sing dilatih bidikanmu, dudu ingatanmu."
+    },
+    {
+      "q": "Apa sing disimpen dolanan iki?",
+      "a": "Mung wektu paling apikmu, ing browser iki. Ora perlu akun."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekor",
     "start": "Miwiti",
     "processedLocally": "Skormu tetep ana ing piranti iki kajaba kowe mbagekake tautan.",
-    "seconds": "Detik",
-    "right": "Bener",
-    "wrong": "Salah",
     "newBest": "Rekor wektu anyar!",
     "gameName": "Latihan mbidik",
-    "boardLabel": "Latihan mbidik"
+    "boardLabel": "Latihan mbidik",
+    "hits": "Kena",
+    "miss": "Luput",
+    "misses": "Cacah luput",
+    "accuracy": "Akurasi",
+    "yourTime": "Wektumu",
+    "perTarget": "Saben target"
   }
 }

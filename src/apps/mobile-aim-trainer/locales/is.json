@@ -1,16 +1,32 @@
 {
   "name": "Markæfing",
   "categoryName": "Færnipróf",
-  "title": "Markæfing · 30",
+  "title": "Markæfing: hittu 30 skotmörk | Ókeypis í síma og tölvu",
   "summary": "Snertu 30 skotmörk. Skoðaðu tímann og nákvæmnina.",
-  "description": "Snertu 30 skotmörk. Skoðaðu tímann og nákvæmnina.",
-  "keywords": "Markæfing, Snertu 30 skotmörk. Skoðaðu tímann og nákvæmnina.",
-  "steps": ["Snertu 30 skotmörk. Skoðaðu tímann og nákvæmnina."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Ókeypis markæfing fyrir síma og tölvu. Hittu 30 skotmörk eins hratt og þú getur og sjáðu tímann, nákvæmnina og meðaltíma á hvert mark.",
+  "keywords": "markæfing, aim trainer, miðunarpróf, smellihraði og nákvæmni, viðbragðsþjálfun, skotmarksleikur",
+  "steps": [
+    "Ýttu á „Byrja“. Þú sérð eitt skotmark í einu.",
+    "Snertu skotmarkið eða smelltu á það. Það næsta birtist strax annars staðar.",
+    "Eftir 30 skotmörk sérðu tímann þinn, nákvæmnina og meðaltíma á hvert skotmark."
+  ],
+  "example": "30 skotmörk á 18 sekúndum eru 0,6 sekúndur á hvert skotmark. Með 2 feilskotum er nákvæmnin 94%.",
   "faqs": [
     {
-      "q": "Leikreglur?",
-      "a": "Snertu 30 skotmörk. Skoðaðu tímann og nákvæmnina."
+      "q": "Hvernig er nákvæmni reiknuð?",
+      "a": "Hittum er deilt með öllum snertingum. 30 hitt og 2 feilskot gera 94%. Feilskot bætir engum tíma við, en þú þarft samt að hitta skotmarkið."
+    },
+    {
+      "q": "Get ég spilað án músar?",
+      "a": "Já. Snertu með fingri eða notaðu lyklaborð: örvalyklarnir færa miðið og Enter skýtur."
+    },
+    {
+      "q": "Eru skotmörkin alltaf á sömu stöðum?",
+      "a": "Nei. Í hverri umferð birtast þau á nýjum stöðum, svo þú þjálfar miðið en ekki minnið."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Aðeins besta tímann þinn, í þessum vafra. Þú þarft engan aðgang."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Met",
     "start": "Byrja",
     "processedLocally": "Árangurinn þinn helst í þessu tæki nema þú deilir hlekk.",
-    "seconds": "Sekúndur",
-    "right": "Rétt",
-    "wrong": "Rangt",
-    "newBest": "Nýtt met!",
+    "newBest": "Nýtt tímamet!",
     "gameName": "Markæfing",
-    "boardLabel": "Markæfing"
+    "boardLabel": "Markæfing",
+    "hits": "Hitt",
+    "miss": "Framhjá",
+    "misses": "Feilskot",
+    "accuracy": "Nákvæmni",
+    "yourTime": "Tíminn þinn",
+    "perTarget": "Á skotmark"
   }
 }

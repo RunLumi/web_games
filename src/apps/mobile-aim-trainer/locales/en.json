@@ -1,16 +1,32 @@
 {
   "name": "Aim Trainer",
   "categoryName": "Skill tests",
-  "title": "Aim Trainer · 30",
+  "title": "Aim Trainer: Hit 30 Targets | Free on Phone & PC",
   "summary": "Tap 30 targets fast. Check your time and accuracy.",
-  "description": "Tap 30 targets fast. Check your time and accuracy.",
-  "keywords": "Aim Trainer, Tap 30 targets fast. Check your time and accuracy.",
-  "steps": ["Tap 30 targets fast. Check your time and accuracy."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Free aim trainer for phone and computer. Hit 30 targets as fast as you can, then see your time, your accuracy and your average per target.",
+  "keywords": "aim trainer, aim trainer mobile, aim test, click speed and accuracy, reaction training, target practice game",
+  "steps": [
+    "Press “Start”. You see one target at a time.",
+    "Tap or click the target. The next one appears at once, somewhere else.",
+    "After 30 targets you see your time, your accuracy and your average per target."
+  ],
+  "example": "30 targets in 18 seconds is 0.6 seconds per target. With 2 misses, your accuracy is 94%.",
   "faqs": [
     {
-      "q": "How to play?",
-      "a": "Tap 30 targets fast. Check your time and accuracy."
+      "q": "How is accuracy counted?",
+      "a": "It is your hits divided by all your taps. 30 hits and 2 misses make 94%. A miss adds no extra time, but you still have to hit the target."
+    },
+    {
+      "q": "Can I play without a mouse?",
+      "a": "Yes. Tap with a finger, or use a keyboard: the arrow keys move the crosshair and Enter shoots."
+    },
+    {
+      "q": "Are the targets always in the same places?",
+      "a": "No. Every round puts them somewhere new, so you train your aim and not your memory."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your best time, in this browser. You need no account."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Best",
     "start": "Start",
     "processedLocally": "Your scores stay on this device unless you share a link.",
-    "seconds": "Seconds",
-    "right": "Correct",
-    "wrong": "Wrong",
     "newBest": "New best time!",
     "gameName": "Aim Trainer",
-    "boardLabel": "Aim Trainer"
+    "boardLabel": "Aim Trainer",
+    "hits": "Hits",
+    "miss": "Miss",
+    "misses": "Misses",
+    "accuracy": "Accuracy",
+    "yourTime": "Your time",
+    "perTarget": "Per target"
   }
 }

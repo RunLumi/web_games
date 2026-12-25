@@ -1,16 +1,32 @@
 {
   "name": "Sigteøvelse",
   "categoryName": "Færdighedstest",
-  "title": "Sigteøvelse · 30",
+  "title": "Aim trainer: ram 30 mål | Gratis på mobil og pc",
   "summary": "Tryk på 30 mål. Se din tid og præcision.",
-  "description": "Tryk på 30 mål. Se din tid og præcision.",
-  "keywords": "Sigteøvelse, Tryk på 30 mål. Se din tid og præcision.",
-  "steps": ["Tryk på 30 mål. Se din tid og præcision."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Gratis aim trainer til mobil og computer. Ram 30 mål så hurtigt du kan, og se din tid, din præcision og dit gennemsnit pr. mål.",
+  "keywords": "aim trainer, aim trainer mobil, sigtetest, klikhastighed og præcision, reaktionstræning, skydeskivespil",
+  "steps": [
+    "Tryk på ”Start”. Du ser ét mål ad gangen.",
+    "Tryk eller klik på målet. Det næste dukker straks op et andet sted.",
+    "Efter 30 mål ser du din tid, din præcision og dit gennemsnit pr. mål."
+  ],
+  "example": "30 mål på 18 sekunder er 0,6 sekunder pr. mål. Med 2 forbiere er din præcision 94 %.",
   "faqs": [
     {
-      "q": "Sådan spiller du?",
-      "a": "Tryk på 30 mål. Se din tid og præcision."
+      "q": "Hvordan regnes præcisionen ud?",
+      "a": "Det er dine træffere delt med alle dine forsøg. 30 træffere og 2 forbiere giver 94 %. En forbier giver ikke ekstra tid, men du skal stadig ramme målet."
+    },
+    {
+      "q": "Kan jeg spille uden mus?",
+      "a": "Ja. Tryk med en finger, eller brug tastaturet: piletasterne flytter sigtekornet, og Enter skyder."
+    },
+    {
+      "q": "Er målene altid de samme steder?",
+      "a": "Nej. Hver runde placerer dem nye steder, så du træner dit sigte og ikke din hukommelse."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Kun din bedste tid, i denne browser. Du behøver ingen konto."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekord",
     "start": "Start",
     "processedLocally": "Dine resultater bliver på denne enhed, medmindre du deler et link.",
-    "seconds": "Sekunder",
-    "right": "Rigtigt",
-    "wrong": "Forkert",
     "newBest": "Ny bedste tid!",
     "gameName": "Sigteøvelse",
-    "boardLabel": "Sigteøvelse"
+    "boardLabel": "Sigteøvelse",
+    "hits": "Træffere",
+    "miss": "Forbi",
+    "misses": "Forbiere",
+    "accuracy": "Præcision",
+    "yourTime": "Din tid",
+    "perTarget": "Pr. mål"
   }
 }

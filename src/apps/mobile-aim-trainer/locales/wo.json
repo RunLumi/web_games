@@ -1,16 +1,32 @@
 {
   "name": "Jàngat ci jubluwaay",
   "categoryName": "Natt yu Xam-xam",
-  "title": "Jàngat ci jubluwaay · 30",
+  "title": "Jàngat ci jubluwaay: 30 jubluwaay | Du fey ci telefon ak PC",
   "summary": "Tàppal ci 30 yëngu-yëngu. Xoolal sa waxtu ak jub.",
-  "description": "Tàppal ci 30 yëngu-yëngu. Xoolal sa waxtu ak jub.",
-  "keywords": "Jàngat ci jubluwaay, Tàppal ci 30 yëngu-yëngu. Xoolal sa waxtu ak jub.",
-  "steps": ["Tàppal ci 30 yëngu-yëngu. Xoolal sa waxtu ak jub."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Po mu dul fey ngir jàngat ci jubluwaay, ci telefon ak ordinatër. Tàppal 30 jubluwaay ni mu gëna gaawe, nga xool sa diir, sa jub ak diggante jubluwaay bu nekk.",
+  "keywords": "jàngat ci jubluwaay, aim trainer ci telefon, test jubluwaay, gaawaay ak jub ci klik, tàggatu ci gaaw a tontu, po tir ci jubluwaay",
+  "steps": [
+    "Bësal “Tambali”. Benn jubluwaay ngay gis ci saa su nekk.",
+    "Tàppal walla klikal jubluwaay bi. Bi ci topp dafay feeñ ci saa si ci beneen barab.",
+    "Ginaaw 30 jubluwaay, dinga gis sa diir, sa jub ak diggante jubluwaay bu nekk."
+  ],
+  "example": "30 jubluwaay ci 18 sekund mooy 0.6 sekund ci jubluwaay bu nekk. Soo moyee 2 yoon, sa jub mooy 94%.",
   "faqs": [
     {
-      "q": "Naka ngay xay?",
-      "a": "Tàppal ci 30 yëngu-yëngu. Xoolal sa waxtu ak jub."
+      "q": "Naka lañuy waññee jub?",
+      "a": "Li nga dal dañu koy xaaj ci li nga tàpp yépp. Dal 30 te moy 2 mooy 94%. Moy du yokk diir, waaye fàww nga dal jubluwaay bi."
+    },
+    {
+      "q": "Mën naa fo te amuma souris?",
+      "a": "Waaw. Tàppal ak sa baaraam, walla nga jëfandikoo clavier: butoŋu fett yi ñooy yëngal jubluwaay bi, Enter di fitt."
+    },
+    {
+      "q": "Jubluwaay yi ñu ngi nekk ci benn barab saa su nekk?",
+      "a": "Déedéet. Tour bu nekk dafa leen di teg ci barab yu bees, kon yaa ngi tàggat sa jub, du sa fàttaliku."
+    },
+    {
+      "q": "Lan la po mi di denc?",
+      "a": "Sa jot bi gëna gaaw rekk, ci navigateur bii. Soxlawoo compte."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Bi gëna gaaw",
     "start": "Tambali",
     "processedLocally": "Say tontu yaa ngi des ci jumtukaay bii ba keroog ngay séddoo ab lien.",
-    "seconds": "Sekund",
-    "right": "Baax na",
-    "wrong": "Baaxul",
     "newBest": "Sa jot bi gëna gaaw bu bees!",
     "gameName": "Jàngat ci jubluwaay",
-    "boardLabel": "Jàngat ci jubluwaay"
+    "boardLabel": "Jàngat ci jubluwaay",
+    "hits": "Li nga dal",
+    "miss": "Moy nga",
+    "misses": "Njuumte yi",
+    "accuracy": "Jub",
+    "yourTime": "Sa diir",
+    "perTarget": "Jubluwaay bu nekk"
   }
 }

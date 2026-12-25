@@ -83,18 +83,21 @@ test('best time storage accepts only bounded positive values and keeps the faste
   assert.deepEqual(saveBest(saved, 5000), { bestMs: 5000 });
 });
 
-test('all 122 locale routes have complete concise copy, including the 86 ranked targets', () => {
+test('all 122 locale routes have complete copy, including the 86 ranked targets', () => {
   const files = readdirSync('src/apps/mobile-aim-trainer/locales').sort();
   assert.deepEqual(files, localeIds.map((id) => `${id}.json`).sort());
   for (const target of topSpeakerLanguageTargets2026)
     assert.ok(files.includes(`${target.localeId}.json`));
+  const english = JSON.parse(readFileSync('src/apps/mobile-aim-trainer/locales/en.json', 'utf8'));
   for (const lang of localeIds) {
     const copy = JSON.parse(readFileSync(`src/apps/mobile-aim-trainer/locales/${lang}.json`, 'utf8'));
     assert.ok(copy.name.trim(), `${lang}: missing game name`);
     assert.ok([...copy.title].length <= 65, `${lang}: title too long`);
     assert.ok([...copy.description].length <= 170, `${lang}: description too long`);
-    assert.equal(copy.steps.length, 1, `${lang}: this zero-text game uses one concise instruction`);
-    assert.equal(copy.faqs.length, 1, `${lang}: concise rules FAQ is required`);
+    assert.notEqual(copy.description, copy.summary, `${lang}: the description only repeats the summary`);
+    assert.equal(copy.steps.length, 3, `${lang}: three steps`);
+    assert.equal(copy.faqs.length, 4, `${lang}: four answers`);
+    assert.deepEqual(Object.keys(copy.ui).sort(), Object.keys(english.ui).sort(), `${lang}: ui keys`);
     for (const [key, value] of Object.entries(copy.ui)) {
       assert.ok(
         typeof value === 'string' && value.trim() && !value.includes('TODO'),

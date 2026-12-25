@@ -1,16 +1,32 @@
 {
   "name": "Richttraining",
   "categoryName": "Vaardigheidstests",
-  "title": "Richttraining · 30",
+  "title": "Aim trainer: raak 30 doelen | Gratis op telefoon en pc",
   "summary": "Tik 30 doelen aan. Bekijk je tijd en nauwkeurigheid.",
-  "description": "Tik 30 doelen aan. Bekijk je tijd en nauwkeurigheid.",
-  "keywords": "Richttraining, Tik 30 doelen aan. Bekijk je tijd en nauwkeurigheid.",
-  "steps": ["Tik 30 doelen aan. Bekijk je tijd en nauwkeurigheid."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Gratis aim trainer voor telefoon en computer. Raak 30 doelen zo snel als je kunt en bekijk daarna je tijd, je nauwkeurigheid en je gemiddelde per doel.",
+  "keywords": "aim trainer, aim trainer mobiel, richttest, kliksnelheid en precisie, reactievermogen trainen, spel om te leren richten",
+  "steps": [
+    "Druk op “Start”. Je ziet steeds één doel.",
+    "Tik of klik op het doel. Het volgende verschijnt meteen op een andere plek.",
+    "Na 30 doelen zie je je tijd, je nauwkeurigheid en je gemiddelde per doel."
+  ],
+  "example": "30 doelen in 18 seconden is 0,6 seconde per doel. Met 2 missers is je nauwkeurigheid 94%.",
   "faqs": [
     {
-      "q": "Zo speel je?",
-      "a": "Tik 30 doelen aan. Bekijk je tijd en nauwkeurigheid."
+      "q": "Hoe wordt de nauwkeurigheid berekend?",
+      "a": "Het zijn je treffers gedeeld door al je tikken. 30 treffers en 2 missers geven 94%. Een misser kost geen extra tijd, maar je moet het doel nog wel raken."
+    },
+    {
+      "q": "Kan ik zonder muis spelen?",
+      "a": "Ja. Tik met je vinger of gebruik het toetsenbord: de pijltjestoetsen bewegen het vizier en Enter schiet."
+    },
+    {
+      "q": "Staan de doelen altijd op dezelfde plekken?",
+      "a": "Nee. Elke ronde zet ze ergens anders, zo oefen je het richten en niet je geheugen."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Alleen je beste tijd, in deze browser. Je hebt geen account nodig."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Record",
     "start": "Start",
     "processedLocally": "Je scores blijven op dit apparaat, tenzij je een link deelt.",
-    "seconds": "Seconden",
-    "right": "Goed",
-    "wrong": "Fout",
     "newBest": "Nieuwe beste tijd!",
     "gameName": "Richttraining",
-    "boardLabel": "Richttraining"
+    "boardLabel": "Richttraining",
+    "hits": "Treffers",
+    "miss": "Mis",
+    "misses": "Missers",
+    "accuracy": "Nauwkeurigheid",
+    "yourTime": "Jouw tijd",
+    "perTarget": "Per doel"
   }
 }

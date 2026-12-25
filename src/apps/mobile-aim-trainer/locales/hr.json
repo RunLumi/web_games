@@ -1,16 +1,32 @@
 {
   "name": "Trening gađanja",
   "categoryName": "Testovi vještina",
-  "title": "Trening gađanja · 30",
+  "title": "Trening gađanja: pogodi 30 meta | Besplatno na mobitelu i PC-u",
   "summary": "Pogodi 30 meta. Provjeri vrijeme i preciznost.",
-  "description": "Pogodi 30 meta. Provjeri vrijeme i preciznost.",
-  "keywords": "Trening gađanja, Pogodi 30 meta. Provjeri vrijeme i preciznost.",
-  "steps": ["Pogodi 30 meta. Provjeri vrijeme i preciznost."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Besplatan aim trainer za mobitel i računalo. Pogodi 30 meta što brže možeš, a zatim pogledaj svoje vrijeme, preciznost i prosjek po meti.",
+  "keywords": "trening gađanja, aim trainer, aim test, brzina i preciznost klikanja, trening reakcije, igra gađanja meta",
+  "steps": [
+    "Pritisni „Počni“. Mete se pojavljuju jedna po jedna.",
+    "Dodirni ili klikni metu. Sljedeća se odmah pojavi na drugom mjestu.",
+    "Nakon 30 meta vidiš svoje vrijeme, preciznost i prosjek po meti."
+  ],
+  "example": "30 meta u 18 sekundi iznosi 0,6 sekundi po meti. Uz 2 promašaja tvoja je preciznost 94 %.",
   "faqs": [
     {
-      "q": "Kako igrati?",
-      "a": "Pogodi 30 meta. Provjeri vrijeme i preciznost."
+      "q": "Kako se računa preciznost?",
+      "a": "To su tvoji pogoci podijeljeni sa svim dodirima. 30 pogodaka i 2 promašaja daju 94 %. Promašaj ne dodaje vrijeme, ali metu i dalje moraš pogoditi."
+    },
+    {
+      "q": "Mogu li igrati bez miša?",
+      "a": "Da. Dodiruj prstom ili koristi tipkovnicu: tipke sa strelicama pomiču nišan, a Enter puca."
+    },
+    {
+      "q": "Jesu li mete uvijek na istim mjestima?",
+      "a": "Nisu. U svakoj su rundi na novim mjestima, pa vježbaš gađanje, a ne pamćenje."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Samo tvoje najbolje vrijeme, u ovom pregledniku. Račun ti ne treba."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Najbolji",
     "start": "Počni",
     "processedLocally": "Tvoji rezultati ostaju na ovom uređaju ako ne podijeliš poveznicu.",
-    "seconds": "Sekunde",
-    "right": "Točno",
-    "wrong": "Pogrešno",
     "newBest": "Novo najbolje vrijeme!",
     "gameName": "Trening gađanja",
-    "boardLabel": "Trening gađanja"
+    "boardLabel": "Trening gađanja",
+    "hits": "Pogoci",
+    "miss": "Promašaj",
+    "misses": "Promašaji",
+    "accuracy": "Preciznost",
+    "yourTime": "Tvoje vrijeme",
+    "perTarget": "Po meti"
   }
 }

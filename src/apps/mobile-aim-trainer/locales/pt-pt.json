@@ -1,16 +1,32 @@
 {
   "name": "Treino de pontaria",
   "categoryName": "Testes de perícia",
-  "title": "Treino de pontaria · 30",
+  "title": "Treino de pontaria: 30 alvos | Grátis no telemóvel e no PC",
   "summary": "Toque em 30 alvos. Veja o seu tempo e precisão.",
-  "description": "Toque em 30 alvos. Veja o seu tempo e precisão.",
-  "keywords": "Treino de pontaria, Toque em 30 alvos. Veja o seu tempo e precisão.",
-  "steps": ["Toque em 30 alvos. Veja o seu tempo e precisão."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Treino de pontaria grátis para telemóvel e computador. Acerte em 30 alvos o mais depressa que puder e veja o seu tempo, a precisão e a média por alvo.",
+  "keywords": "treino de pontaria, aim trainer, teste de pontaria, velocidade e precisão de clique, treinar reflexos, jogo de tiro ao alvo",
+  "steps": [
+    "Carregue em «Começar». Aparece um alvo de cada vez.",
+    "Toque ou clique no alvo. O seguinte aparece logo, noutro sítio.",
+    "Depois de 30 alvos, vê o seu tempo, a sua precisão e a sua média por alvo."
+  ],
+  "example": "30 alvos em 18 segundos são 0,6 segundos por alvo. Com 2 falhas, a sua precisão é de 94%.",
   "faqs": [
     {
-      "q": "Como jogar?",
-      "a": "Toque em 30 alvos. Veja o seu tempo e precisão."
+      "q": "Como se calcula a precisão?",
+      "a": "São os seus acertos a dividir por todos os seus toques. 30 acertos e 2 falhas dão 94%. Uma falha não acrescenta tempo, mas continua a ter de acertar no alvo."
+    },
+    {
+      "q": "Posso jogar sem rato?",
+      "a": "Sim. Toque com o dedo ou use o teclado: as setas movem a mira e a tecla Enter dispara."
+    },
+    {
+      "q": "Os alvos aparecem sempre nos mesmos sítios?",
+      "a": "Não. Cada jogada coloca-os em sítios novos, por isso treina a pontaria e não a memória."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Apenas o seu melhor tempo, neste navegador. Não precisa de conta."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Recorde",
     "start": "Começar",
     "processedLocally": "As suas pontuações ficam neste dispositivo, a não ser que partilhe uma ligação.",
-    "seconds": "Segundos",
-    "right": "Certo",
-    "wrong": "Errado",
     "newBest": "Novo melhor tempo!",
     "gameName": "Treino de pontaria",
-    "boardLabel": "Treino de pontaria"
+    "boardLabel": "Treino de pontaria",
+    "hits": "Acertos",
+    "miss": "Falha",
+    "misses": "Falhas",
+    "accuracy": "Precisão",
+    "yourTime": "O seu tempo",
+    "perTarget": "Por alvo"
   }
 }

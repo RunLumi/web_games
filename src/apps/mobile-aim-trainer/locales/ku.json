@@ -1,16 +1,32 @@
 {
-  "name": "ڕاهێنانی نیشانەگیری",
+  "name": "Rahênana nîşangiriyê",
   "categoryName": "Testên jêhatîbûnê",
-  "title": "ڕاهێنانی نیشانەگیری · 30",
-  "summary": "٣٠ ئامانج بدە. کات و وردییەکەت ببینە.",
-  "description": "٣٠ ئامانج بدە. کات و وردییەکەت ببینە.",
-  "keywords": "ڕاهێنانی نیشانەگیری, ٣٠ ئامانج بدە. کات و وردییەکەت ببینە.",
-  "steps": ["٣٠ ئامانج بدە. کات و وردییەکەت ببینە."],
-  "example": "30 ✓ · 2 × · 94%",
+  "title": "Rahênana nîşangiriyê: 30 armanc | Li telefon û PC belaş",
+  "summary": "30 armancan bixe. Dem û rastiya xwe bibîne.",
+  "description": "Rahênana nîşangiriyê ya belaş ji bo telefon û komputerê. 30 armancan bi qasî ku dikarî zû bixe, paşê dem, rastî û navîniya her armancê bibîne.",
+  "keywords": "rahênana nîşangiriyê, aim trainer li telefonê, testa nîşangiriyê, lez û rastiya klîkê, rahênana refleksê, lîstika lêdana armancan",
+  "steps": [
+    "Li “Dest pê bike” bixe. Her carê armancek dibînî.",
+    "Li armancê bixe an klîk bike. Ya din tavilê li cihekî din derdikeve.",
+    "Piştî 30 armancan tu dema xwe, rastiya xwe û navîniya her armancê dibînî."
+  ],
+  "example": "30 armanc di 18 saniyeyan de, ji bo her armancê 0,6 saniye ye. Bi 2 şaşiyan rastiya te 94% e.",
   "faqs": [
     {
-      "q": "Çawa bilîzin?",
-      "a": "٣٠ ئامانج بدە. کات و وردییەکەت ببینە."
+      "q": "Rastî çawa tê hesibandin?",
+      "a": "Hejmara lêdanên rast li hemû lêdanên te tê parvekirin. 30 lêdanên rast û 2 şaşî dikin 94%. Şaşî demê zêde nake, lê dîsa jî divê tu li armancê bixî."
+    },
+    {
+      "q": "Ma ez dikarim bêyî mişkê bilîzim?",
+      "a": "Erê. Bi tiliyê lê bixe an klavyeyê bi kar bîne: bişkokên tîran nîşangehê dilivînin û Enter guleyê diavêje."
+    },
+    {
+      "q": "Ma armanc her tim li heman cihan in?",
+      "a": "Na. Her dor wan datîne cihên nû, bi vî awayî tu nîşangiriya xwe hîn dikî, ne bîra xwe."
+    },
+    {
+      "q": "Lîstik çi tomar dike?",
+      "a": "Tenê dema te ya herî baş, di vê gerokê de. Hesab ne hewce ye."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekor",
     "start": "Dest pê bike",
     "processedLocally": "Heta ku tu girêdanekê parve nekî, puanên te li ser vê cîhazê dimînin.",
-    "seconds": "Saniye",
-    "right": "Rast",
-    "wrong": "Şaş",
     "newBest": "Rekoreke nû!",
-    "gameName": "ڕاهێنانی نیشانەگیری",
-    "boardLabel": "ڕاهێنانی نیشانەگیری"
+    "gameName": "Rahênana nîşangiriyê",
+    "boardLabel": "Rahênana nîşangiriyê",
+    "hits": "Lêdan",
+    "miss": "Negirt",
+    "misses": "Şaşî",
+    "accuracy": "Rastî",
+    "yourTime": "Dema te",
+    "perTarget": "Ji bo her armancê"
   }
 }

@@ -1,16 +1,32 @@
 {
   "name": "Trening celowania",
   "categoryName": "Testy umiejętności",
-  "title": "Trening celowania · 30",
+  "title": "Trening celowania: traf 30 celów | Za darmo na telefon i PC",
   "summary": "Traf w 30 celów. Sprawdź czas i celność.",
-  "description": "Traf w 30 celów. Sprawdź czas i celność.",
-  "keywords": "Trening celowania, Traf w 30 celów. Sprawdź czas i celność.",
-  "steps": ["Traf w 30 celów. Sprawdź czas i celność."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Darmowy trening celowania na telefon i komputer. Traf w 30 celów jak najszybciej i sprawdź swój czas, celność i średnią na cel.",
+  "keywords": "trening celowania, aim trainer, test celowania, szybkość i celność klikania, trening refleksu, gra w trafianie do celu",
+  "steps": [
+    "Naciśnij „Start”. Widzisz jeden cel naraz.",
+    "Stuknij lub kliknij cel. Następny pojawi się od razu w innym miejscu.",
+    "Po 30 celach zobaczysz swój czas, celność i średnią na cel."
+  ],
+  "example": "30 celów w 18 sekund to 0,6 sekundy na cel. Przy 2 pudłach celność wynosi 94%.",
   "faqs": [
     {
-      "q": "Zasady gry?",
-      "a": "Traf w 30 celów. Sprawdź czas i celność."
+      "q": "Jak liczona jest celność?",
+      "a": "To trafienia podzielone przez wszystkie stuknięcia. 30 trafień i 2 pudła to 94%. Pudło nie dodaje czasu, ale w cel i tak trzeba trafić."
+    },
+    {
+      "q": "Czy można grać bez myszy?",
+      "a": "Tak. Stukaj palcem albo użyj klawiatury: strzałki przesuwają celownik, a Enter strzela."
+    },
+    {
+      "q": "Czy cele są zawsze w tych samych miejscach?",
+      "a": "Nie. W każdej rundzie pojawiają się gdzie indziej, więc ćwiczysz celowanie, a nie pamięć."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko twój najlepszy czas, w tej przeglądarce. Konto nie jest potrzebne."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekord",
     "start": "Start",
     "processedLocally": "Twoje wyniki zostają na tym urządzeniu, dopóki nie udostępnisz linku.",
-    "seconds": "Sekundy",
-    "right": "Dobrze",
-    "wrong": "Źle",
     "newBest": "Nowy najlepszy czas!",
     "gameName": "Trening celowania",
-    "boardLabel": "Trening celowania"
+    "boardLabel": "Trening celowania",
+    "hits": "Trafienia",
+    "miss": "Pudło",
+    "misses": "Pudła",
+    "accuracy": "Celność",
+    "yourTime": "Twój czas",
+    "perTarget": "Na cel"
   }
 }

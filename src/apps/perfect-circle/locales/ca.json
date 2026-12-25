@@ -1,16 +1,36 @@
 {
   "name": "Cercle perfecte",
   "categoryName": "Proves d’habilitat",
-  "title": "Cercle perfecte",
+  "title": "Dibuixa un cercle perfecte | Joc en línia gratis amb puntuació",
   "summary": "Dibuixa cinc cercles. Com més suau i rodona sigui la línia, més punts obtindràs.",
-  "description": "Dibuixa cinc cercles. Com més suau i rodona sigui la línia, més punts obtindràs.",
-  "keywords": "Cercle perfecte, Dibuixa cinc cercles. Com més suau i rodona sigui la línia, més punts obtindràs.",
-  "steps": ["Dibuixa cinc cercles. Com més suau i rodona sigui la línia, més punts obtindràs."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Com de rodó et surt un cercle a mà? Dibuixa’n cinc amb el dit o el ratolí, rep una puntuació per cadascun i mira de superar la teva millor mitjana.",
+  "keywords": "cercle perfecte, dibuixar un cercle perfecte, joc de dibuixar cercles, test de dibuixar un cercle, joc de precisió de dibuix",
+  "steps": [
+    "Prem «Comença» i dibuixa un cercle d’un sol traç, amb el dit o el ratolí.",
+    "Fes tota la volta fins on has començat. Un cercle obert o molt petit no compta, així que torna-ho a provar.",
+    "Després de cinc cercles veuràs la teva puntuació mitjana."
+  ],
+  "example": "Les puntuacions 92%, 88%, 95%, 90% i 85% donen una mitjana del 90%.",
   "faqs": [
     {
-      "q": "Com s'hi juga",
-      "a": "Dibuixa cinc cercles. Com més suau i rodona sigui la línia, més punts obtindràs."
+      "q": "Com es calcula la puntuació?",
+      "a": "El joc busca el cercle que millor s’ajusta a la teva línia i mesura quant se n’allunya. Un espai entre l’inici i el final també resta punts."
+    },
+    {
+      "q": "Importa la rapidesa amb què dibuixo?",
+      "a": "No. Només compta la forma de la línia. Pots anar més a poc a poc o més de pressa, com vulguis."
+    },
+    {
+      "q": "Puc jugar amb el teclat?",
+      "a": "Sí. Les fletxes mouen el llapis. La tecla Retorn comença i acaba la línia, i Escape la cancel·la."
+    },
+    {
+      "q": "Com puc reptar un amic?",
+      "a": "Prem «Comparteix el resultat» després de cinc cercles. El teu amic rep la teva mitjana i un enllaç al joc, però no el teu dibuix."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "La teva millor mitjana i quantes partides has acabat, només en aquest navegador."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Rècord",
     "start": "Comença",
     "processedLocally": "Les teves puntuacions es queden en aquest dispositiu, tret que comparteixis un enllaç.",
-    "right": "Correcte",
-    "wrong": "Incorrecte",
     "gameName": "Cercle perfecte",
     "boardLabel": "Cercle perfecte",
-    "summary": "Dibuixa cinc cercles. Com més suau i rodona sigui la línia, més punts obtindràs."
+    "summary": "Dibuixa cinc cercles. Com més suau i rodona sigui la línia, més punts obtindràs.",
+    "average": "Mitjana",
+    "newBest": "Nou rècord!",
+    "drawBigger": "Dibuixa un cercle més gran",
+    "closeLoop": "Fes tota la volta fins on has començat"
   }
 }

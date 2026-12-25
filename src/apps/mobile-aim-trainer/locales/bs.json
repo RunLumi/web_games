@@ -1,16 +1,32 @@
 {
   "name": "Trening nišanjenja",
   "categoryName": "Testovi vještina",
-  "title": "Trening nišanjenja · 30",
+  "title": "Trening nišanjenja: pogodi 30 meta | Besplatno",
   "summary": "Pogodi 30 meta. Provjeri vrijeme i preciznost.",
-  "description": "Pogodi 30 meta. Provjeri vrijeme i preciznost.",
-  "keywords": "Trening nišanjenja, Pogodi 30 meta. Provjeri vrijeme i preciznost.",
-  "steps": ["Pogodi 30 meta. Provjeri vrijeme i preciznost."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Besplatan aim trener za telefon i računar. Pogodi 30 meta što brže možeš, pa pogledaj vrijeme, preciznost i prosjek po meti.",
+  "keywords": "aim trener, trening nišanjenja, test nišanjenja, brzina i preciznost klika, trening reakcije, igra gađanja meta",
+  "steps": [
+    "Pritisni „Počni“. Vidiš jednu po jednu metu.",
+    "Dodirni ili klikni metu. Sljedeća se odmah pojavljuje na drugom mjestu.",
+    "Nakon 30 meta vidiš svoje vrijeme, preciznost i prosjek po meti."
+  ],
+  "example": "30 meta za 18 sekundi je 0,6 sekundi po meti. Sa 2 promašaja preciznost je 94%.",
   "faqs": [
     {
-      "q": "Kako igrati?",
-      "a": "Pogodi 30 meta. Provjeri vrijeme i preciznost."
+      "q": "Kako se računa preciznost?",
+      "a": "To je broj pogodaka podijeljen s brojem svih dodira. 30 pogodaka i 2 promašaja daju 94%. Promašaj ne dodaje vrijeme, ali metu i dalje moraš pogoditi."
+    },
+    {
+      "q": "Mogu li igrati bez miša?",
+      "a": "Da. Dodiruj prstom ili koristi tastaturu: strelice pomjeraju nišan, a Enter puca."
+    },
+    {
+      "q": "Jesu li mete uvijek na istim mjestima?",
+      "a": "Ne. Svaka runda ih postavlja na nova mjesta, pa vježbaš nišanjenje, a ne pamćenje."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo tvoje najbolje vrijeme, u ovom pregledniku. Račun ti ne treba."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Rekord",
     "start": "Počni",
     "processedLocally": "Tvoji rezultati ostaju na ovom uređaju ako ne podijeliš link.",
-    "seconds": "Sekunde",
-    "right": "Tačno",
-    "wrong": "Pogrešno",
     "newBest": "Novo najbolje vrijeme!",
     "gameName": "Trening nišanjenja",
-    "boardLabel": "Trening nišanjenja"
+    "boardLabel": "Trening nišanjenja",
+    "hits": "Pogoci",
+    "miss": "Promašaj",
+    "misses": "Promašaji",
+    "accuracy": "Preciznost",
+    "yourTime": "Tvoje vrijeme",
+    "perTarget": "Po meti"
   }
 }

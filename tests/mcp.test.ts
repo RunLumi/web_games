@@ -605,6 +605,17 @@ for (const mode of ['stdio', 'http'])
     const aim = async (args: Record<string, unknown>) =>
       client.callTool({ name: 'mobile-aim-trainer', arguments: args });
     const aimExample = JSON.parse(textContent(await aim(examples['mobile-aim-trainer'])));
+    // 0.06 of the field is 19 pixels on a phone and 34 on a wide screen, where it is a miss.
+    const { targets } = JSON.parse(textContent(await aim({ action: 'generate', seed: 7, solve: true })));
+    const beside = [{ x: targets[0].x + 0.06, y: targets[0].y, at: 500 }];
+    for (const [fieldSize, hits] of [
+      [320, 1],
+      [560, 0],
+    ]) {
+      const replay = await aim({ action: 'replay', seed: 7, fieldSize, taps: beside });
+      assert.equal(JSON.parse(textContent(replay)).hits, hits, `field of ${fieldSize} pixels`);
+    }
+    assert.equal((await aim({ fieldSize: 50 })).isError, true);
     assert.deepEqual(aimExample, {
       seed: 7,
       targetCount: 30,

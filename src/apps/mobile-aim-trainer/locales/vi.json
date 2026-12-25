@@ -1,16 +1,32 @@
 {
   "name": "Luyện ngắm bắn",
   "categoryName": "Bài kiểm tra kỹ năng",
-  "title": "Luyện ngắm bắn · 30",
+  "title": "Luyện ngắm bắn: chạm 30 mục tiêu | Miễn phí trên điện thoại, PC",
   "summary": "Chạm nhanh 30 mục tiêu. Xem thời gian và độ chính xác.",
-  "description": "Chạm nhanh 30 mục tiêu. Xem thời gian và độ chính xác.",
-  "keywords": "Luyện ngắm bắn, Chạm nhanh 30 mục tiêu. Xem thời gian và độ chính xác.",
-  "steps": ["Chạm nhanh 30 mục tiêu. Xem thời gian và độ chính xác."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Luyện ngắm bắn miễn phí trên điện thoại và máy tính. Chạm trúng 30 mục tiêu thật nhanh, rồi xem thời gian, độ chính xác và trung bình mỗi mục tiêu.",
+  "keywords": "luyện ngắm bắn, luyện aim trên điện thoại, kiểm tra aim, tốc độ và độ chính xác khi click, luyện phản xạ, game bắn mục tiêu",
+  "steps": [
+    "Nhấn “Bắt đầu”. Mỗi lần bạn thấy một mục tiêu.",
+    "Chạm hoặc bấm vào mục tiêu. Mục tiêu tiếp theo hiện ngay ở chỗ khác.",
+    "Sau 30 mục tiêu, bạn xem được thời gian, độ chính xác và trung bình mỗi mục tiêu."
+  ],
+  "example": "30 mục tiêu trong 18 giây là 0,6 giây mỗi mục tiêu. Nếu trượt 2 lần, độ chính xác là 94%.",
   "faqs": [
     {
-      "q": "Cách chơi?",
-      "a": "Chạm nhanh 30 mục tiêu. Xem thời gian và độ chính xác."
+      "q": "Độ chính xác được tính thế nào?",
+      "a": "Lấy số lần trúng chia cho tổng số lần chạm. 30 lần trúng và 2 lần trượt là 94%. Trượt không bị cộng thêm thời gian, nhưng bạn vẫn phải chạm trúng mục tiêu."
+    },
+    {
+      "q": "Không có chuột có chơi được không?",
+      "a": "Được. Chạm bằng ngón tay hoặc dùng bàn phím: các phím mũi tên di chuyển tâm ngắm, phím Enter để bắn."
+    },
+    {
+      "q": "Mục tiêu có luôn ở cùng một chỗ không?",
+      "a": "Không. Mỗi lượt mục tiêu xuất hiện ở chỗ mới, nên bạn luyện được khả năng ngắm chứ không phải trí nhớ."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Chỉ thời gian tốt nhất của bạn, ngay trong trình duyệt này. Bạn không cần tài khoản."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Kỷ lục",
     "start": "Bắt đầu",
     "processedLocally": "Điểm của bạn chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
-    "seconds": "Giây",
-    "right": "Đúng",
-    "wrong": "Sai",
     "newBest": "Kỷ lục thời gian mới!",
     "gameName": "Luyện ngắm bắn",
-    "boardLabel": "Luyện ngắm bắn"
+    "boardLabel": "Luyện ngắm bắn",
+    "hits": "Trúng",
+    "miss": "Trượt",
+    "misses": "Số lần trượt",
+    "accuracy": "Độ chính xác",
+    "yourTime": "Thời gian của bạn",
+    "perTarget": "Mỗi mục tiêu"
   }
 }

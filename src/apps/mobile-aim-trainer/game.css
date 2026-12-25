@@ -486,8 +486,9 @@
   inset-inline-end: 0.55rem;
   bottom: 0.55rem;
   display: grid;
-  grid-template-columns: repeat(3, 1.2rem);
+  grid-template-columns: repeat(4, 1.2rem);
   grid-template-rows: 1.15rem 1.15rem;
+  direction: ltr;
   gap: 2px;
   opacity: 0.55;
   color: #fff;
@@ -514,12 +515,19 @@
   font-weight: 700;
 }
 
+.aim-key-hint .key-row i {
+  grid-row: 2;
+}
+
 .aim-key-hint b {
-  position: absolute;
-  inset-inline-end: 0.1rem;
-  bottom: 0;
-  width: 1.2rem;
-  height: 1.15rem;
+  grid-area: 2 / 4;
+}
+
+/* A phone has no arrow keys. */
+@media (hover: none) and (pointer: coarse) {
+  .aim-key-hint {
+    display: none;
+  }
 }
 
 .aim-field.is-miss {

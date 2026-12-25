@@ -1,16 +1,36 @@
 {
   "name": "Círculo perfecto",
   "categoryName": "Pruebas de habilidad",
-  "title": "Círculo perfecto",
+  "title": "Dibuja un círculo perfecto | Juego online gratis con puntaje",
   "summary": "Dibuja cinco círculos. Una línea suave y redonda suma más puntos.",
-  "description": "Dibuja cinco círculos. Una línea suave y redonda suma más puntos.",
-  "keywords": "Círculo perfecto, Dibuja cinco círculos. Una línea suave y redonda suma más puntos.",
-  "steps": ["Dibuja cinco círculos. Una línea suave y redonda suma más puntos."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "¿Qué tan redondo te sale un círculo a mano? Dibuja cinco con el dedo o el mouse, recibe un puntaje por cada uno e intenta superar tu mejor promedio.",
+  "keywords": "círculo perfecto, dibujar un círculo perfecto, juego de dibujar círculos, test del círculo, juego de precisión al dibujar",
+  "steps": [
+    "Presiona “Empezar” y dibuja un círculo de un solo trazo, con el dedo o el mouse.",
+    "Da la vuelta completa hasta donde empezaste. Un círculo abierto o muy pequeño no cuenta, así que inténtalo otra vez.",
+    "Después de cinco círculos verás tu puntaje promedio."
+  ],
+  "example": "Los puntajes 92%, 88%, 95%, 90% y 85% dan un promedio de 90%.",
   "faqs": [
     {
-      "q": "Cómo jugar",
-      "a": "Dibuja cinco círculos. Una línea suave y redonda suma más puntos."
+      "q": "¿Cómo se calcula el puntaje?",
+      "a": "El juego busca el círculo que mejor se ajusta a tu línea y mide cuánto se desvía tu trazo de él. Un hueco entre el inicio y el final también resta puntos."
+    },
+    {
+      "q": "¿Importa qué tan rápido dibuje?",
+      "a": "No. Solo cuenta la forma de la línea. Puedes ir más lento o más rápido, como quieras."
+    },
+    {
+      "q": "¿Puedo jugar con el teclado?",
+      "a": "Sí. Las flechas mueven el lápiz. Enter empieza y termina la línea, y Escape la cancela."
+    },
+    {
+      "q": "¿Cómo reto a un amigo?",
+      "a": "Presiona “Compartir resultado” después de cinco círculos. Tu amigo recibe tu promedio y un enlace al juego, pero no tu dibujo."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Tu mejor promedio y cuántas rondas terminaste, solo en este navegador."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Récord",
     "start": "Empezar",
     "processedLocally": "Tus puntajes se quedan en este dispositivo, salvo que compartas un enlace.",
-    "right": "Correcto",
-    "wrong": "Incorrecto",
     "gameName": "Círculo perfecto",
     "boardLabel": "Círculo perfecto",
-    "summary": "Dibuja cinco círculos. Una línea suave y redonda suma más puntos."
+    "summary": "Dibuja cinco círculos. Una línea suave y redonda suma más puntos.",
+    "average": "Promedio",
+    "newBest": "¡Nuevo récord!",
+    "drawBigger": "Dibuja un círculo más grande",
+    "closeLoop": "Da la vuelta completa hasta donde empezaste"
   }
 }

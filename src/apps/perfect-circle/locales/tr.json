@@ -1,16 +1,36 @@
 {
   "name": "Mükemmel Çember",
   "categoryName": "Beceri testleri",
-  "title": "Mükemmel Çember",
+  "title": "Mükemmel Çember Çiz | Puanlı Ücretsiz Online Oyun",
   "summary": "Beş çember çiz. Çizgin ne kadar düzgün ve yuvarlaksa puanın o kadar yükselir.",
-  "description": "Beş çember çiz. Çizgin ne kadar düzgün ve yuvarlaksa puanın o kadar yükselir.",
-  "keywords": "Mükemmel Çember, Beş çember çiz. Çizgin ne kadar düzgün ve yuvarlaksa puanın o kadar yükselir.",
-  "steps": ["Beş çember çiz. Çizgin ne kadar düzgün ve yuvarlaksa puanın o kadar yükselir."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Elle çizdiğin çember ne kadar yuvarlak? Parmağınla ya da fareyle beş çember çiz, her birinden puan al ve en iyi ortalamanı geçmeye çalış.",
+  "keywords": "mükemmel çember, mükemmel daire çizme, çember çizme oyunu, daire çizme testi, çizim hassasiyeti oyunu",
+  "steps": [
+    "“Başla” düğmesine bas ve parmağınla ya da fareyle tek çizgide bir çember çiz.",
+    "Başladığın yere kadar tam tur at. Açık kalan ya da minicik bir çember sayılmaz, yeniden dene yeter.",
+    "Beş çemberden sonra ortalama puanını görürsün."
+  ],
+  "example": "%92, %88, %95, %90 ve %85 puanların ortalaması %90 olur.",
   "faqs": [
     {
-      "q": "Nasıl oynanır",
-      "a": "Beş çember çiz. Çizgin ne kadar düzgün ve yuvarlaksa puanın o kadar yükselir."
+      "q": "Puan nasıl hesaplanır?",
+      "a": "Oyun çizgine en iyi uyan çemberi bulur ve çizginin ondan ne kadar saptığını ölçer. Başlangıç ile bitiş arasındaki boşluk da puan düşürür."
+    },
+    {
+      "q": "Ne kadar hızlı çizdiğim önemli mi?",
+      "a": "Hayır. Yalnızca çizginin şekli sayılır. İstediğin gibi yavaşlayıp hızlanabilirsin."
+    },
+    {
+      "q": "Klavyeyle oynayabilir miyim?",
+      "a": "Evet. Ok tuşları kalemi hareket ettirir. Enter çizgiyi başlatır ve bitirir, Escape iptal eder."
+    },
+    {
+      "q": "Arkadaşıma nasıl meydan okurum?",
+      "a": "Beş çemberden sonra “Sonucu paylaş” düğmesine bas. Arkadaşına ortalaman ve oyunun bağlantısı gider, çizimin gitmez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "En iyi ortalamanı ve bitirdiğin tur sayısını, yalnızca bu tarayıcıda."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "En iyi",
     "start": "Başla",
     "processedLocally": "Bağlantı paylaşmadığın sürece skorların bu cihazda kalır.",
-    "right": "Doğru",
-    "wrong": "Yanlış",
     "gameName": "Mükemmel Çember",
     "boardLabel": "Mükemmel Çember",
-    "summary": "Beş çember çiz. Çizgin ne kadar düzgün ve yuvarlaksa puanın o kadar yükselir."
+    "summary": "Beş çember çiz. Çizgin ne kadar düzgün ve yuvarlaksa puanın o kadar yükselir.",
+    "average": "Ortalama",
+    "newBest": "Yeni rekor!",
+    "drawBigger": "Daha büyük bir çember çiz",
+    "closeLoop": "Başladığın yere kadar tam tur at"
   }
 }

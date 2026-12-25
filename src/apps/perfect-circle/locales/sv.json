@@ -1,16 +1,36 @@
 {
   "name": "Perfekt cirkel",
   "categoryName": "Färdighetstest",
-  "title": "Perfekt cirkel",
+  "title": "Rita en perfekt cirkel | Gratis onlinespel med poäng",
   "summary": "Rita fem cirklar. Ju rundare och jämnare linjen är, desto högre blir poängen.",
-  "description": "Rita fem cirklar. Ju rundare och jämnare linjen är, desto högre blir poängen.",
-  "keywords": "Perfekt cirkel, Rita fem cirklar. Ju rundare och jämnare linjen är, desto högre blir poängen.",
-  "steps": ["Rita fem cirklar. Ju rundare och jämnare linjen är, desto högre blir poängen."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Hur rund blir en cirkel som du ritar för hand? Rita fem med fingret eller musen, få poäng för varje och försök slå ditt bästa snitt.",
+  "keywords": "perfekt cirkel, rita en perfekt cirkel, rita cirkel spel, rita cirkel test, ritspel med precision",
+  "steps": [
+    "Tryck på ”Starta” och rita en cirkel i ett enda streck, med fingret eller musen.",
+    "Gå hela vägen runt till där du började. En öppen eller pytteliten cirkel räknas inte, så försök bara igen.",
+    "Efter fem cirklar ser du din genomsnittliga poäng."
+  ],
+  "example": "Poängen 92 %, 88 %, 95 %, 90 % och 85 % ger ett snitt på 90 %.",
   "faqs": [
     {
-      "q": "Så spelar du",
-      "a": "Rita fem cirklar. Ju rundare och jämnare linjen är, desto högre blir poängen."
+      "q": "Hur räknas poängen ut?",
+      "a": "Spelet hittar den cirkel som passar din linje bäst och mäter hur mycket linjen avviker från den. Ett glapp mellan början och slutet kostar också poäng."
+    },
+    {
+      "q": "Spelar det någon roll hur fort jag ritar?",
+      "a": "Nej. Bara linjens form räknas. Du får sakta in eller öka farten som du vill."
+    },
+    {
+      "q": "Kan jag spela med tangentbord?",
+      "a": "Ja. Piltangenterna flyttar pennan. Enter börjar och avslutar linjen, och Escape avbryter den."
+    },
+    {
+      "q": "Hur utmanar jag en kompis?",
+      "a": "Tryck på ”Dela resultat” efter fem cirklar. Din kompis får ditt snitt och en länk till spelet, men inte din teckning."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Ditt bästa snitt och hur många omgångar du har spelat klart, bara i den här webbläsaren."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Bästa",
     "start": "Starta",
     "processedLocally": "Dina resultat stannar på den här enheten om du inte delar en länk.",
-    "right": "Rätt",
-    "wrong": "Fel",
     "gameName": "Perfekt cirkel",
     "boardLabel": "Perfekt cirkel",
-    "summary": "Rita fem cirklar. Ju rundare och jämnare linjen är, desto högre blir poängen."
+    "summary": "Rita fem cirklar. Ju rundare och jämnare linjen är, desto högre blir poängen.",
+    "average": "Snitt",
+    "newBest": "Nytt rekord!",
+    "drawBigger": "Rita en större cirkel",
+    "closeLoop": "Gå hela vägen runt till där du började"
   }
 }

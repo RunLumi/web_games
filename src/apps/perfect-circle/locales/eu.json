@@ -1,18 +1,36 @@
 {
   "name": "Zirkulu perfektua",
   "categoryName": "Trebetasun-probak",
-  "title": "Zirkulu perfektua",
+  "title": "Marraztu zirkulu perfektua | Doako jokoa puntuazioarekin",
   "summary": "Marraztu bost zirkulu. Lerroa zenbat eta leunagoa eta biribilagoa izan, orduan eta puntu gehiago.",
-  "description": "Marraztu bost zirkulu. Lerroa zenbat eta leunagoa eta biribilagoa izan, orduan eta puntu gehiago.",
-  "keywords": "Zirkulu perfektua, Marraztu bost zirkulu. Lerroa zenbat eta leunagoa eta biribilagoa izan, orduan eta puntu gehiago.",
+  "description": "Zein biribila da eskuz marrazten duzun zirkulua? Marraztu bost hatzarekin edo saguarekin, jaso puntuazioa eta saiatu zure marka hobetzen.",
+  "keywords": "zirkulu perfektua, marraztu zirkulu perfektua, zirkulua marrazteko jokoa, zirkulua marrazteko testa, marrazketa zehaztasunaren jokoa",
   "steps": [
-    "Marraztu bost zirkulu. Lerroa zenbat eta leunagoa eta biribilagoa izan, orduan eta puntu gehiago."
+    "Sakatu «Hasi» eta marraztu zirkulu bat lerro bakarrean, hatzarekin edo saguarekin.",
+    "Egin bira osoa hasi zaren lekura arte. Zirkulu irekiak edo oso txikiak ez du balio; saiatu berriro.",
+    "Bost zirkuluren ondoren, zure batez besteko puntuazioa ikusiko duzu."
   ],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "example": "% 92, % 88, % 95, % 90 eta % 85eko puntuazioen batez bestekoa % 90 da.",
   "faqs": [
     {
-      "q": "Nola jokatu",
-      "a": "Marraztu bost zirkulu. Lerroa zenbat eta leunagoa eta biribilagoa izan, orduan eta puntu gehiago."
+      "q": "Nola kalkulatzen da puntuazioa?",
+      "a": "Jokoak zure lerrora ondoen egokitzen den zirkulua bilatzen du, eta lerroa hartatik zenbat aldentzen den neurtzen du. Hasieraren eta amaieraren arteko tarteak ere puntuak kentzen ditu."
+    },
+    {
+      "q": "Axola du zein azkar marrazten dudan?",
+      "a": "Ez. Lerroaren formak bakarrik balio du. Nahi bezala moteldu edo azkartu dezakezu."
+    },
+    {
+      "q": "Teklatuarekin joka daiteke?",
+      "a": "Bai. Gezi-teklek arkatza mugitzen dute. Enter teklak lerroa hasi eta amaitzen du, eta Escape teklak bertan behera uzten du."
+    },
+    {
+      "q": "Nola egiten diot erronka lagun bati?",
+      "a": "Sakatu «Partekatu emaitza» bost zirkuluren ondoren. Lagunak zure batez bestekoa eta jokorako esteka jasoko ditu, baina ez zure marrazkia."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure batez besteko onena eta amaitu dituzun txanden kopurua, nabigatzaile honetan bakarrik."
     }
   ],
   "ui": {
@@ -32,10 +50,12 @@
     "best": "Onena",
     "start": "Hasi",
     "processedLocally": "Zure emaitzak gailu honetan geratzen dira, esteka bat partekatzen ez baduzu.",
-    "right": "Zuzena",
-    "wrong": "Okerra",
     "gameName": "Zirkulu perfektua",
     "boardLabel": "Zirkulu perfektua",
-    "summary": "Marraztu bost zirkulu. Lerroa zenbat eta leunagoa eta biribilagoa izan, orduan eta puntu gehiago."
+    "summary": "Marraztu bost zirkulu. Lerroa zenbat eta leunagoa eta biribilagoa izan, orduan eta puntu gehiago.",
+    "average": "Batez bestekoa",
+    "newBest": "Marka berria!",
+    "drawBigger": "Marraztu zirkulu handiagoa",
+    "closeLoop": "Egin bira osoa hasi zaren lekura arte"
   }
 }

@@ -1,16 +1,36 @@
 {
   "name": "Círculo perfeito",
   "categoryName": "Testes de habilidade",
-  "title": "Círculo perfeito",
+  "title": "Desenhe um círculo perfeito | Jogo online grátis com pontuação",
   "summary": "Desenhe cinco círculos. Quanto mais redondo e suave o traço, maior a pontuação.",
-  "description": "Desenhe cinco círculos. Quanto mais redondo e suave o traço, maior a pontuação.",
-  "keywords": "Círculo perfeito, Desenhe cinco círculos. Quanto mais redondo e suave o traço, maior a pontuação.",
-  "steps": ["Desenhe cinco círculos. Quanto mais redondo e suave o traço, maior a pontuação."],
-  "example": "○ · ○ · ○ · ○ · ○",
+  "description": "Quão redondo sai um círculo feito à mão? Desenhe cinco com o dedo ou o mouse, ganhe uma pontuação para cada um e tente bater sua melhor média.",
+  "keywords": "círculo perfeito, desenhar um círculo perfeito, jogo de desenhar círculo, teste do círculo, jogo de precisão no desenho",
+  "steps": [
+    "Toque em “Começar” e desenhe um círculo em um só traço, com o dedo ou o mouse.",
+    "Dê a volta completa até onde começou. Um círculo aberto ou pequeno demais não conta, então é só tentar de novo.",
+    "Depois de cinco círculos, você vê sua pontuação média."
+  ],
+  "example": "Pontuações de 92%, 88%, 95%, 90% e 85% dão uma média de 90%.",
   "faqs": [
     {
-      "q": "Como jogar",
-      "a": "Desenhe cinco círculos. Quanto mais redondo e suave o traço, maior a pontuação."
+      "q": "Como a pontuação é calculada?",
+      "a": "O jogo encontra o círculo que melhor se ajusta à sua linha e mede o quanto ela se afasta dele. Uma abertura entre o começo e o fim também tira pontos."
+    },
+    {
+      "q": "A velocidade do desenho importa?",
+      "a": "Não. Só a forma da linha conta. Você pode ir mais devagar ou mais rápido, como quiser."
+    },
+    {
+      "q": "Dá para jogar no teclado?",
+      "a": "Sim. As setas movem o lápis. Enter começa e termina a linha, e Escape cancela."
+    },
+    {
+      "q": "Como desafiar um amigo?",
+      "a": "Toque em “Compartilhar resultado” depois de cinco círculos. Seu amigo recebe sua média e um link para o jogo, mas não o seu desenho."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Sua melhor média e quantas rodadas você terminou, só neste navegador."
     }
   ],
   "ui": {
@@ -30,10 +50,12 @@
     "best": "Recorde",
     "start": "Começar",
     "processedLocally": "Suas pontuações ficam neste aparelho, a não ser que você compartilhe um link.",
-    "right": "Certo",
-    "wrong": "Errado",
     "gameName": "Círculo perfeito",
     "boardLabel": "Círculo perfeito",
-    "summary": "Desenhe cinco círculos. Quanto mais redondo e suave o traço, maior a pontuação."
+    "summary": "Desenhe cinco círculos. Quanto mais redondo e suave o traço, maior a pontuação.",
+    "average": "Média",
+    "newBest": "Novo recorde!",
+    "drawBigger": "Desenhe um círculo maior",
+    "closeLoop": "Dê a volta completa até onde começou"
   }
 }

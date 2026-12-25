@@ -1,16 +1,32 @@
 {
   "name": "Hyfforddiant anelu",
   "categoryName": "Profion sgiliau",
-  "title": "Hyfforddiant anelu · 30",
+  "title": "Hyfforddiant anelu: tarwch 30 targed | Am ddim",
   "summary": "Tapiwch 30 targed. Gwiriwch eich amser a'ch cywirdeb.",
-  "description": "Tapiwch 30 targed. Gwiriwch eich amser a'ch cywirdeb.",
-  "keywords": "Hyfforddiant anelu, Tapiwch 30 targed. Gwiriwch eich amser a'ch cywirdeb.",
-  "steps": ["Tapiwch 30 targed. Gwiriwch eich amser a'ch cywirdeb."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Hyfforddwr anelu am ddim ar ffôn a chyfrifiadur. Tarwch 30 targed mor gyflym â phosibl, yna gwelwch eich amser, cywirdeb a chyfartaledd.",
+  "keywords": "hyfforddiant anelu, aim trainer, prawf anelu, cyflymder a chywirdeb clicio, ymarfer adweithio, gêm saethu at dargedau",
+  "steps": [
+    "Pwyswch “Dechrau”. Byddwch yn gweld un targed ar y tro.",
+    "Tapiwch neu cliciwch y targed. Mae’r nesaf yn ymddangos ar unwaith, yn rhywle arall.",
+    "Ar ôl 30 targed byddwch yn gweld eich amser, eich cywirdeb a’ch cyfartaledd fesul targed."
+  ],
+  "example": "Mae 30 targed mewn 18 eiliad yn 0.6 eiliad fesul targed. Gyda 2 fethiant, eich cywirdeb yw 94%.",
   "faqs": [
     {
-      "q": "Sut i chwarae?",
-      "a": "Tapiwch 30 targed. Gwiriwch eich amser a'ch cywirdeb."
+      "q": "Sut mae cywirdeb yn cael ei gyfrif?",
+      "a": "Nifer y trawiadau wedi’i rannu â’ch holl dapiau. Mae 30 trawiad a 2 fethiant yn rhoi 94%. Nid yw methu yn ychwanegu amser, ond mae dal angen taro’r targed."
+    },
+    {
+      "q": "Alla i chwarae heb lygoden?",
+      "a": "Gallwch. Tapiwch â’ch bys, neu defnyddiwch fysellfwrdd: mae’r bysellau saeth yn symud y croeslinellau ac mae Enter yn saethu."
+    },
+    {
+      "q": "Ydy’r targedau yn yr un mannau bob tro?",
+      "a": "Nac ydyn. Mae pob rownd yn eu gosod mewn mannau newydd, felly rydych chi’n ymarfer anelu, nid cofio."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Dim ond eich amser gorau, yn y porwr hwn. Does dim angen cyfrif."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Gorau",
     "start": "Dechrau",
     "processedLocally": "Mae eich sgoriau’n aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
-    "seconds": "Eiliadau",
-    "right": "Cywir",
-    "wrong": "Anghywir",
     "newBest": "Amser gorau newydd!",
     "gameName": "Hyfforddiant anelu",
-    "boardLabel": "Hyfforddiant anelu"
+    "boardLabel": "Hyfforddiant anelu",
+    "hits": "Trawiadau",
+    "miss": "Methu",
+    "misses": "Methiannau",
+    "accuracy": "Cywirdeb",
+    "yourTime": "Eich amser",
+    "perTarget": "Fesul targed"
   }
 }

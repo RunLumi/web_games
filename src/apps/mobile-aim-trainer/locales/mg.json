@@ -1,16 +1,32 @@
 {
   "name": "Fanazarantena mikendry",
   "categoryName": "Fitsapana fahaiza-manao",
-  "title": "Fanazarantena mikendry · 30",
+  "title": "Fanazarantena mikendry: tanjona 30 | Maimaim-poana",
   "summary": "Tsindrio haingana ireo tanjona 30. Jereo ny fotoana sy ny fahamarinan-toerana.",
-  "description": "Tsindrio haingana ireo tanjona 30. Jereo ny fotoana sy ny fahamarinan-toerana.",
-  "keywords": "Fanazarantena mikendry, Tsindrio haingana ireo tanjona 30. Jereo ny fotoana sy ny fahamarinan-toerana.",
-  "steps": ["Tsindrio haingana ireo tanjona 30. Jereo ny fotoana sy ny fahamarinan-toerana."],
-  "example": "30 ✓ · 2 × · 94%",
+  "description": "Fanazarantena mikendry maimaim-poana ho an'ny finday sy solosaina. Tsindrio haingana ny tanjona 30, dia jereo ny fotoananao, ny fahitsiana ary ny salan'isa.",
+  "keywords": "fanazarantena mikendry, aim trainer finday, fitsapana fikendrena, hafainganana sy fahitsian'ny tsindry, fanazarana fihetsika haingana, lalao mikendry tanjona",
+  "steps": [
+    "Tsindrio ny “Atombohy”. Tanjona iray isaky ny mandeha no hitanao.",
+    "Tsindrio na kitiho ilay tanjona. Miseho avy hatrany amin'ny toerana hafa ny manaraka.",
+    "Rehefa vita ny tanjona 30 dia hitanao ny fotoananao, ny fahitsianao ary ny salan'isa isaky ny tanjona."
+  ],
+  "example": "Tanjona 30 ao anatin'ny 18 segondra dia 0,6 segondra isaky ny tanjona. Raha diso 2 dia 94% ny fahitsianao.",
   "faqs": [
     {
-      "q": "Fomba filalaovana?",
-      "a": "Tsindrio haingana ireo tanjona 30. Jereo ny fotoana sy ny fahamarinan-toerana."
+      "q": "Ahoana no anisana ny fahitsiana?",
+      "a": "Ny isan'ny voa zaraina amin'ny isan'ny tsindry rehetra nataonao. Voa 30 sy diso 2 dia 94%. Tsy manampy fotoana ny diso, fa mbola tsy maintsy tsindriana ny tanjona."
+    },
+    {
+      "q": "Afaka milalao tsy misy totozy ve aho?",
+      "a": "Eny. Tsindrio amin'ny rantsantanana, na mampiasà fafan-teny: mamindra ny marika fikendrena ny bokotra zana-tsipika ary Enter no mitifitra."
+    },
+    {
+      "q": "Amin'ny toerana mitovy foana ve ny tanjona?",
+      "a": "Tsia. Toerana vaovao isaky ny andiany, ka ny fikendrenao no zarinao fa tsy ny fitadidinao."
+    },
+    {
+      "q": "Inona no tahirizin'ny lalao?",
+      "a": "Ny fotoana tsara indrindra nataonao ihany, ato amin'ity navigateur ity. Tsy mila kaonty ianao."
     }
   ],
   "ui": {
@@ -30,11 +46,14 @@
     "best": "Tsara indrindra",
     "start": "Atombohy",
     "processedLocally": "Mijanona ato amin'ity fitaovana ity ny vokatrao raha tsy mizara rohy ianao.",
-    "seconds": "Segondra",
-    "right": "Marina",
-    "wrong": "Diso",
     "newBest": "Fotoana tsara indrindra vaovao!",
     "gameName": "Fanazarantena mikendry",
-    "boardLabel": "Fanazarantena mikendry"
+    "boardLabel": "Fanazarantena mikendry",
+    "hits": "Voa",
+    "miss": "Diso",
+    "misses": "Diso",
+    "accuracy": "Fahitsiana",
+    "yourTime": "Ny fotoananao",
+    "perTarget": "Isaky ny tanjona"
   }
 }
