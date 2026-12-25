@@ -1,0 +1,410 @@
+/* A patchwork quilt: pale cloth, navy seams with white stitches, and berry for what a hint says. */
+.quilt-game {
+  --linen: #fbf3e6;
+  --navy: #1f2a52;
+  --shade: #b9b3c0;
+  --berry: #a3134e;
+  --butter: #ffd977;
+  --most: 3.5rem;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: var(--linen);
+  color: var(--navy);
+}
+.workbench .quilt-game p,
+.workbench .quilt-game strong {
+  margin: 0;
+  color: inherit;
+}
+.quilt-top,
+.quilt-result,
+.quilt-actions,
+.quilt-choices {
+  width: min(100%, 34rem);
+}
+.quilt-game button {
+  color: inherit;
+}
+.quilt-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.quilt-game .quilt-daily {
+  min-width: 0;
+  min-height: 44px;
+  margin-inline-end: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--berry);
+  border-radius: 1.5rem;
+  color: var(--berry);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: start;
+}
+.quilt-game svg {
+  flex: none;
+}
+.quilt-daily span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.quilt-game .quilt-daily[aria-pressed='true'] {
+  background: var(--berry);
+  color: #fff;
+}
+.quilt-time {
+  font: 650 1.1875rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.quilt-full {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--shade);
+  border-radius: 1.5rem;
+}
+.quilt-rival {
+  text-align: center;
+}
+.quilt-stage {
+  width: 100%;
+  container-type: inline-size;
+}
+.quilt-board {
+  --cell: min(var(--most), 100cqi / var(--across));
+  position: relative;
+  width: calc(var(--cell) * var(--across));
+  height: calc(var(--cell) * var(--across));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(var(--across), 1fr);
+  grid-auto-rows: 1fr;
+  outline: 3px solid var(--navy);
+  border-radius: 2px;
+  background: var(--navy);
+  /* A stroke with a finger draws crosses; the page moves beside the quilt. */
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.quilt-seams {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+/* A dark seam with light stitches on it, so patches never differ by colour alone. */
+.quilt-seams path {
+  fill: none;
+}
+.quilt-seams .is-seam {
+  stroke: var(--navy);
+  stroke-width: 0.1;
+  stroke-linecap: square;
+}
+.quilt-seams .is-thread {
+  stroke: #fff;
+  stroke-width: 0.03;
+  stroke-dasharray: 0.13 0.12;
+  stroke-dashoffset: -0.06;
+}
+.quilt-game .quilt-cell {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--patch);
+  transition: none;
+  box-shadow: inset 0 0 0 0.5px rgb(31 42 82 / 35%);
+  scroll-margin: 3rem 1rem 11rem;
+}
+.quilt-cell.is-patch-0 {
+  --patch: #f6c9b8;
+}
+.quilt-cell.is-patch-1 {
+  --patch: #bfdcc4;
+}
+.quilt-cell.is-patch-2 {
+  --patch: #f7e3a1;
+}
+.quilt-cell.is-patch-3 {
+  --patch: #bcd6ee;
+}
+.quilt-cell.is-patch-4 {
+  --patch: #dcc7e6;
+}
+.quilt-cell.is-patch-5 {
+  --patch: #fbf6ea;
+}
+.quilt-cell.is-patch-6 {
+  --patch: #e2cfae;
+}
+.quilt-cell.is-patch-7 {
+  --patch: #a9dcd9;
+}
+.quilt-cell.is-patch-8 {
+  --patch: #f3b6c6;
+}
+.quilt-cell.is-patch-9 {
+  --patch: #cfd3d8;
+}
+.quilt-cell svg {
+  width: 74%;
+  height: 74%;
+}
+.quilt-star {
+  fill: var(--navy);
+}
+.quilt-cross {
+  fill: none;
+  stroke: var(--navy);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+/* Crosses that follow from a star are only faint. */
+.quilt-cell.is-out .quilt-cross {
+  opacity: 0.38;
+}
+.quilt-cell.is-because {
+  box-shadow: inset 0 0 0 calc(var(--cell) * 0.08) var(--berry);
+}
+.quilt-cell.is-hint {
+  background: #fff;
+}
+.quilt-cell.is-hint .quilt-star {
+  fill: var(--berry);
+}
+.quilt-cell.is-hint .quilt-cross {
+  stroke: var(--berry);
+  stroke-width: 3.4;
+  opacity: 1;
+}
+/* Stars that break a rule and wrong marks lie on red stripes, so they are not told by colour alone. */
+.quilt-cell:is(.is-clash, .is-wrong) {
+  background: repeating-linear-gradient(45deg, #ffd9d6 0 4px, #e5564f 4px 7px);
+}
+.quilt-game .quilt-cell:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: -5px;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+.quilt-game .quilt-cell.is-because:focus-visible {
+  box-shadow: inset 0 0 0 calc(var(--cell) * 0.12) var(--berry);
+}
+@media (hover: hover) {
+  .quilt-board:not(.is-done) .quilt-cell:not(.is-clash, .is-wrong, .is-hint):hover {
+    background: color-mix(in oklab, var(--patch), #fff 45%);
+  }
+}
+.quilt-board.is-done .quilt-cell {
+  cursor: default;
+}
+.quilt-board.is-done .quilt-cross {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quilt-board.is-done .quilt-star {
+    animation: quilt-sewn 600ms ease-out;
+  }
+}
+@keyframes quilt-sewn {
+  40% {
+    transform: scale(1.25) rotate(12deg);
+  }
+}
+.quilt-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font: 650 1rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.quilt-count svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+.quilt-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  text-align: center;
+  scroll-margin-block: 1rem 2rem;
+}
+.quilt-result:focus {
+  outline: none;
+}
+.quilt-solved {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.workbench .quilt-game .quilt-record {
+  padding: 0.25rem 0.875rem;
+  background: var(--butter);
+  font-weight: 700;
+}
+.quilt-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  padding-block: 0.5rem;
+  background: var(--linen);
+}
+.quilt-news,
+.quilt-room i {
+  font-weight: 550;
+  line-height: 1.35;
+}
+.quilt-bar > .quilt-room {
+  width: min(100%, 34rem);
+  min-height: 2.75rem;
+}
+/* The text lies on invisible copies of every text that can stand there, in the font of the device. */
+.quilt-room {
+  display: grid;
+  align-items: center;
+  text-align: center;
+}
+.quilt-room > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.quilt-room i {
+  font-style: normal;
+  visibility: hidden;
+}
+.quilt-room i::before {
+  content: attr(data-text);
+}
+.quilt-button .quilt-room i {
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.quilt-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+.quilt-choices {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 2px solid var(--navy);
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+.quilt-button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.quilt-game .quilt-choices button[aria-pressed='true'] {
+  background: var(--navy);
+  color: #fff;
+}
+.quilt-game .quilt-button {
+  min-height: 48px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 1rem;
+  border: 2px solid var(--navy);
+  border-radius: 1.5rem;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.quilt-game .quilt-button.is-main {
+  padding-inline: 0.625rem;
+  border-color: var(--berry);
+  background: var(--berry);
+  color: #fff;
+}
+.quilt-game .quilt-button[aria-disabled='true'] {
+  border-color: var(--shade);
+  color: #666377;
+  cursor: default;
+}
+.quilt-game :is(.quilt-button, .quilt-full):not([aria-disabled='true']):hover {
+  border-color: var(--berry);
+}
+.quilt-button:active {
+  transform: translateY(1px);
+}
+.quilt-game :is(.quilt-button, .quilt-daily, .quilt-full):focus-visible {
+  outline: 3px solid var(--berry);
+  outline-offset: 2px;
+}
+.quilt-notice {
+  text-align: center;
+}
+/* It stays in the page while empty, so that screen readers announce what comes into it. */
+.quilt-notice:empty {
+  position: absolute;
+}
+.quilt-choices button {
+  min-height: 44px;
+  padding: 0.375rem 0.125rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.quilt-choices button + button {
+  border-inline-start: 2px solid var(--navy);
+}
+.quilt-choices button:not([aria-pressed='true']):hover {
+  background: #efe2cc;
+}
+.quilt-choices button:focus-visible {
+  outline: 3px solid var(--berry);
+  outline-offset: -4px;
+}
+.quilt-game:fullscreen,
+.quilt-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+}
+/* In full screen the whole board is on the screen when its cells stay large enough. */
+.quilt-game:is(:fullscreen, .game-fullscreen-fallback) .quilt-board {
+  --most: max(1.875rem, min(6rem, (100dvh - 14rem) / var(--across)));
+}
+/* On a phone the game fills its frame, so the squares are as large as they can be. */
+@media (max-width: 480px) {
+  .quilt-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .quilt-game {
+    gap: 0.5rem;
+    padding: 0.5rem 0.25rem 0.75rem;
+  }
+  .quilt-top,
+  .quilt-bar {
+    padding-inline: 0.25rem;
+  }
+}

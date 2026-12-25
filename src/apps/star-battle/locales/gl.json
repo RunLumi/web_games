@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Star Battle en liña | Xogo das raíñas de balde e sen límite",
+  "summary": "Unha estrela en cada fila, columna e zona, e sen que dúas se toquen.",
+  "description": "Xoga de balde a Star Battle, tamén coñecido como o xogo das raíñas: taboleiros sen límite con unha ou dúas estrelas, un novo cada día e pistas que din por que.",
+  "keywords": "star battle, star battle en liña, xogo das raíñas, queens sen límite, star battle 2 estrelas, xogo de lóxica con estrelas, star battle diario",
+  "steps": [
+    "Pon unha estrela en cada fila, en cada columna e en cada zona con bordo. No taboleiro de 10 × 10 con ★★ son dúas estrelas en cada unha.",
+    "As estrelas nunca se tocan, nin sequera por unha esquina. Por iso unha estrela descarta as celas que a rodean, e o xogo márcaas cunha cruz por ti.",
+    "Toca unha cela unha vez para poñer unha cruz e outra vez para unha estrela. Arrastra para riscar varias á vez. O quebracabezas resólvese cando todas as estrelas están no seu sitio."
+  ],
+  "example": "Unha zona ten só tres celas, todas na segunda fila. Unha delas levará a estrela desa fila, así que podes riscar todas as demais celas da segunda fila.",
+  "faqs": [
+    {
+      "q": "É o mesmo que o xogo das raíñas?",
+      "a": "Cunha estrela, si: unha raíña en cada fila, columna e zona de cor, e sen que dúas se toquen. Con dúas estrelas é o xogo máis grande, para xogadores con experiencia."
+    },
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Antes de amosarche un taboleiro, o xogo resólveo paso a paso a partir do que se ve nel. Cada paso é seguro, así que só hai unha solución."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Unha pista marca as celas nas que te fixar, amosa o que se deduce delas e explica por que. Preme outra vez o botón para facelo. Se unha das túas marcas está mal, a pista amósaa primeiro. Podes pedir todas as pistas que queiras."
+    },
+    {
+      "q": "Que diferenza hai entre fácil e difícil?",
+      "a": "En fácil, sempre abonda con mirar unha soa fila, columna ou zona de cada vez. En difícil, tamén hai que comparar dúas ou tres filas ou columnas coas zonas que hai nelas."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co teu tempo para superar. Non amosa a solución."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un taboleiro de 8 × 8 igual para todos que cambia á medianoite: fácil de luns a venres e difícil na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Os teus xogos sen rematar (un de cada tamaño e nivel, o do día e un dun amigo), a túa última escolla, os teus mellores tempos sen pistas e os teus días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "undo": "Desfacer",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Esta marca está mal.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Toca unha vez para unha cruz e dúas para unha estrela.",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "star": "Estrela",
+    "stars": "Estrelas",
+    "cross": "Cruz",
+    "empty": "Baleira",
+    "area": "Zona",
+    "whyOnly": "Sen unha estrela aquí, non habería sitio abondo nas celas marcadas.",
+    "whyRoom": "Unha estrela aquí deixaría pouco sitio nas celas marcadas.",
+    "whyGroup": "As celas marcadas precisan todas as estrelas destas filas ou zonas.",
+    "clash": "Hai demasiadas estrelas ou dúas que se tocan."
+  }
+}

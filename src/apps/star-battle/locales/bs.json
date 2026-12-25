@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Star Battle online | Mozgalica s kraljicama, besplatno",
+  "summary": "Po jedna zvijezda u svakom redu, koloni i oblasti, i zvijezde se ne diraju.",
+  "description": "Igraj Star Battle (mozgalicu s kraljicama) besplatno: neograničeno, s jednom ili dvije zvijezde, nova svaki dan, savjeti s objašnjenjem i bez pogađanja.",
+  "keywords": "star battle, star battle online, mozgalica s kraljicama, queens igra bez ograničenja, star battle 2 zvijezde, logička mozgalica sa zvijezdama, dnevna mozgalica",
+  "steps": [
+    "Stavi po jednu zvijezdu u svaki red, svaku kolonu i svaku uokvirenu oblast. Na tabli 10 × 10 sa ★★ idu po dvije zvijezde.",
+    "Zvijezde se nikad ne dodiruju, čak ni ćoškovima. Zato zvijezda isključuje polja oko sebe, a igra ih sama precrtava.",
+    "Dodirni polje jednom za iks i još jednom za zvijezdu. Prevuci preko polja da precrtaš više njih odjednom. Mozgalica je riješena kada su sve zvijezde na svom mjestu."
+  ],
+  "example": "Jedna oblast ima samo tri polja, sva u drugom redu. U jednom od njih je zvijezda tog reda, pa sva ostala polja drugog reda možeš precrtati.",
+  "faqs": [
+    {
+      "q": "Je li ovo isto što i mozgalica s kraljicama?",
+      "a": "Sa jednom zvijezdom jeste: po jedna kraljica u svakom redu, koloni i obojenoj oblasti, i nikoje dvije se ne dodiruju. Sa dvije zvijezde to je veća mozgalica za iskusne igrače."
+    },
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš mozgalicu, igra je rješava korak po korak samo na osnovu onoga što se vidi na ploči. Svaki korak je siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Šta pokazuju savjeti?",
+      "a": "Savjet označi polja koja treba pogledati, pokaže šta iz njih slijedi i kaže zašto. Pritisni dugme ponovo da to uradiš. Ako je neka tvoja oznaka pogrešna, savjet prvo pokazuje nju. Savjeta možeš uzeti koliko god želiš."
+    },
+    {
+      "q": "Koja je razlika između lakog i teškog nivoa?",
+      "a": "Na lakom je uvijek dovoljno gledati po jedan red, kolonu ili oblast. Na teškom moraš i uporediti dva ili tri reda ili kolone s oblastima u njima."
+    },
+    {
+      "q": "Kako da igram protiv prijatelja?",
+      "a": "Riješi mozgalicu i pritisni „Podijeli rezultat“. Link otvara istu mozgalicu s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Šta je dnevna mozgalica?",
+      "a": "Jedna mozgalica 8 × 8, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Nedovršene mozgalice (po jednu svake veličine i nivoa, dnevnu i jednu od prijatelja), tvoj posljednji izbor, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova mozgalica",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "you": "Vi",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Vrati",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš link.",
+    "daily": "Dnevna mozgalica",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna mozgalica stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "whyWrong": "Ova oznaka je pogrešna.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Dodirni jednom za iks, dvaput za zvijezdu.",
+    "level": "Nivo",
+    "easy": "Lako",
+    "hard": "Teško",
+    "star": "Zvijezda",
+    "stars": "Zvijezde",
+    "cross": "Iks",
+    "empty": "Prazno",
+    "area": "Oblast",
+    "whyOnly": "Bez zvijezde ovdje bilo bi premalo mjesta u označenim poljima.",
+    "whyRoom": "Zvijezda ovdje ostavila bi premalo mjesta u označenim poljima.",
+    "whyGroup": "Označenim poljima trebaju sve zvijezde ovih redova, kolona ili oblasti.",
+    "clash": "Previše zvijezda ili se dvije dodiruju."
+  }
+}

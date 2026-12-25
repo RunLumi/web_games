@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Star Battle online | Gratis queens-puzzel, onbeperkt spelen",
+  "summary": "Eén ster in elke rij, kolom en gebied, en sterren mogen elkaar niet raken.",
+  "description": "Speel Star Battle gratis, ook bekend als de damepuzzel: onbeperkt borden met één of twee sterren, elke dag een nieuwe, hints met uitleg en nooit gokken.",
+  "keywords": "star battle, star battle online, queens puzzel, queens spel onbeperkt, star battle 2 sterren, logische puzzel met sterren, dagelijkse star battle",
+  "steps": [
+    "Zet één ster in elke rij, elke kolom en elk omrand gebied. Op het bord van 10 × 10 met ★★ zijn het er telkens twee.",
+    "Sterren raken elkaar nooit, ook niet op een hoek. Een ster sluit dus de vakjes eromheen uit, en het spel kruist die voor je weg.",
+    "Tik één keer op een vakje voor een kruisje en nog eens voor een ster. Sleep over vakjes om er meerdere tegelijk weg te kruisen. De puzzel is opgelost als alle sterren op hun plek staan."
+  ],
+  "example": "Een gebied heeft maar drie vakjes, allemaal in de tweede rij. Een daarvan krijgt de ster van die rij, dus je kunt alle andere vakjes van de tweede rij wegkruisen.",
+  "faqs": [
+    {
+      "q": "Is dit hetzelfde als de damepuzzel?",
+      "a": "Met één ster wel: één dame in elke rij, kolom en gekleurd gebied, en geen twee mogen elkaar raken. Met twee sterren is het de grotere puzzel voor ervaren spelers."
+    },
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Voordat je een puzzel ziet, lost het spel hem stap voor stap op met wat op het bord te zien is. Elke stap is zeker, dus er is maar één oplossing."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert de vakjes waar je naar moet kijken, toont wat daaruit volgt en zegt waarom. Druk nog eens op de knop om het uit te voeren. Is een van je tekens fout, dan toont de hint dat eerst. Je mag zoveel hints vragen als je wilt."
+    },
+    {
+      "q": "Wat is het verschil tussen makkelijk en moeilijk?",
+      "a": "Bij makkelijk is het altijd genoeg om naar één rij, kolom of gebied tegelijk te kijken. Bij moeilijk moet je ook twee of drie rijen of kolommen vergelijken met de gebieden daarin."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met jouw tijd om te verbeteren. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van 8 × 8 die voor iedereen gelijk is en om middernacht wisselt: makkelijk van maandag tot en met vrijdag en moeilijk in het weekend."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Je onafgemaakte puzzels (één per formaat en niveau, de dagpuzzel en een van een vriend), je laatste keuze, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "undo": "Terugnemen",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "whyWrong": "Dit teken is fout.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Tik één keer voor een kruisje, twee keer voor een ster.",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "hard": "Moeilijk",
+    "star": "Ster",
+    "stars": "Sterren",
+    "cross": "Kruisje",
+    "empty": "Leeg",
+    "area": "Gebied",
+    "whyOnly": "Zonder ster hier is er te weinig ruimte in de gemarkeerde vakjes.",
+    "whyRoom": "Een ster hier laat te weinig ruimte in de gemarkeerde vakjes.",
+    "whyGroup": "De gemarkeerde vakjes eisen alle sterren van deze rijen/kolommen/gebieden.",
+    "clash": "Te veel sterren, of twee die elkaar raken."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Star Battle online | Ingyenes vezéres rejtvény, korlátlanul",
+  "summary": "Egy csillag minden sorban, oszlopban és területen, és nem érnek össze.",
+  "description": "Játssz ingyen Star Battle-t, a vezéres rejtvényt: korlátlan pálya egy vagy két csillaggal, naponta új, indokló tippek, és sosem kell találgatni.",
+  "keywords": "star battle, star battle online, vezéres rejtvény, queens játék korlátlan, csillagos logikai rejtvény, star battle 2 csillag, napi star battle",
+  "steps": [
+    "Tegyél egy csillagot minden sorba, minden oszlopba és minden vastag kerettel határolt területre. A ★★ jelű 10 × 10-es táblán kettőt-kettőt.",
+    "A csillagok sosem érnek össze, még a sarkuknál sem. Így egy csillag kizárja a körülötte lévő mezőket, és a játék helyetted húzza be őket X-szel.",
+    "Koppints egy mezőre egyszer az X-hez, még egyszer a csillaghoz. Húzd végig az ujjad, hogy több mezőt jelölj X-szel. A rejtvény kész, ha minden csillag a helyén van."
+  ],
+  "example": "Egy területnek csak három mezője van, mind a második sorban. Az egyikbe kerül a sor csillaga, ezért a második sor összes többi mezőjét kihúzhatod.",
+  "faqs": [
+    {
+      "q": "Ez ugyanaz, mint a vezéres rejtvény?",
+      "a": "Egy csillaggal igen: egy vezér minden sorban, oszlopban és színes területen, és nem érhetnek össze. Két csillaggal ez a nagyobb rejtvény a gyakorlott játékosoknak."
+    },
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy rejtvényt, a játék lépésenként megfejti abból, ami a táblán látható. Minden lépés biztos, így csak egy megoldás van."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöli a vizsgálandó mezőket, megmutatja, mi következik belőlük, és megindokolja. Nyomd meg újra a gombot, hogy megtörténjen. Ha valamelyik jelölésed hibás, a tipp először azt mutatja. Annyi tippet kérhetsz, amennyit csak akarsz."
+    },
+    {
+      "q": "Mi a különbség a könnyű és a nehéz között?",
+      "a": "Könnyű szinten mindig elég egyszerre egy sort, oszlopot vagy területet nézni. Nehéz szinten két-három sort vagy oszlopot is össze kell vetned a bennük lévő területekkel."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy mindenkinek azonos, 8 × 8 méretű rejtvény, amely éjfélkor cserélődik: hétfőtől péntekig könnyű, hétvégén nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A befejezetlen rejtvényeidet (méretenként és szintenként egyet, a napit és egy baráttól kapottat), az utolsó választásodat, a tipp nélküli legjobb idejeidet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "whyWrong": "Ez a jelölés hibás.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Koppints egyszer az X-hez, kétszer a csillaghoz.",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "hard": "Nehéz",
+    "star": "Csillag",
+    "stars": "Csillagok",
+    "cross": "X",
+    "empty": "Üres",
+    "area": "Terület",
+    "whyOnly": "Csillag nélkül itt túl kevés hely lenne a jelölt mezőkben.",
+    "whyRoom": "Egy csillag itt túl kevés helyet hagyna a jelölt mezőkben.",
+    "whyGroup": "E sorok, oszlopok vagy területek minden csillaga a jelölt mezőkbe kell.",
+    "clash": "Túl sok a csillag, vagy kettő összeér."
+  }
+}

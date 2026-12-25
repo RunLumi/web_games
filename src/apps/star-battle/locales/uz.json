@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Star Battle onlayn | Bepul farzin boshqotirmasi, cheksiz",
+  "summary": "Har bir qator, ustun va hududda bitta yulduz; ular bir-biriga tegmaydi.",
+  "description": "Farzinlar boshqotirmasi deb ham ataladigan Star Battle bepul: bir yoki ikki yulduzli cheksiz doskalar, har kuni yangisi, sababini aytuvchi maslahatlar, taxminsiz.",
+  "keywords": "star battle, star battle onlayn, farzin boshqotirmasi, queens o‘yini cheksiz, yulduzli mantiqiy boshqotirma, star battle 2 yulduz, kunlik star battle",
+  "steps": [
+    "Har bir qatorga, har bir ustunga va qalin chiziq bilan ajratilgan har bir hududga bittadan yulduz qo‘ying. ★★ belgili 10 × 10 doskada ikkitadan bo‘ladi.",
+    "Yulduzlar bir-biriga hatto burchagi bilan ham tegmaydi. Shuning uchun yulduz atrofidagi kataklarni istisno qiladi va o‘yin ularga o‘zi xoch qo‘yadi.",
+    "Xoch uchun katakni bir marta, yulduz uchun yana bir marta bosing. Bir nechta katakka birdan xoch qo‘yish uchun ustidan suring. Hamma yulduz joyiga qo‘yilsa, boshqotirma yechiladi."
+  ],
+  "example": "Bir hududda faqat uchta katak bor va hammasi ikkinchi qatorda. O‘sha qatorning yulduzi ulardan biriga tushadi, demak ikkinchi qatorning qolgan hamma katagiga xoch qo‘yish mumkin.",
+  "faqs": [
+    {
+      "q": "Bu farzinlar boshqotirmasi bilan bir xilmi?",
+      "a": "Bitta yulduz bilan ha: har bir qator, ustun va rangli hududda bitta farzin bo‘ladi va ular bir-biriga tegmaydi. Ikki yulduzlisi tajribali o‘yinchilar uchun kattaroq boshqotirma."
+    },
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz boshqotirmani ko‘rishdan oldin o‘yin uni maydonda ko‘rinib turgan narsalarga qarab qadamma-qadam yechadi. Har bir qadam aniq, shuning uchun yechim bitta."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat qarash kerak bo‘lgan kataklarni belgilaydi, ulardan nima kelib chiqishini ko‘rsatadi va sababini aytadi. Buni bajarish uchun tugmani yana bosing. Belgilaringizdan biri noto‘g‘ri bo‘lsa, maslahat avval uni ko‘rsatadi. Xohlagancha maslahat olishingiz mumkin."
+    },
+    {
+      "q": "Oson va qiyin o‘rtasida qanday farq bor?",
+      "a": "Oson darajada har safar bitta qator, ustun yoki hududga qarash doim yetarli. Qiyin darajada ikki yoki uch qator yoki ustunni ulardagi hududlar bilan solishtirish ham kerak."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Boshqotirmani yeching va “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Yechimni ko‘rsatmaydi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta 8 × 8 boshqotirma: dushanbadan jumagacha oson, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Tugallanmagan boshqotirmalaringizni (har bir o‘lcham va darajadan bittadan, kunlik boshqotirma va do‘stingizdan kelgan bittasi), oxirgi tanlovingizni, maslahatsiz eng yaxshi vaqtlaringizni va ketma-ket kunlaringizni, faqat shu brauzerda."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "whyWrong": "Bu belgi noto‘g‘ri.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Xoch uchun bir marta, yulduz uchun ikki marta bosing.",
+    "level": "Daraja",
+    "easy": "Oson",
+    "hard": "Qiyin",
+    "star": "Yulduz",
+    "stars": "Yulduzlar",
+    "cross": "Xoch",
+    "empty": "Bo‘sh",
+    "area": "Hudud",
+    "whyOnly": "Bu yerda yulduz bo‘lmasa, belgilangan kataklarda joy yetmaydi.",
+    "whyRoom": "Bu yerdagi yulduz belgilangan kataklarda yetarli joy qoldirmaydi.",
+    "whyGroup": "Bu qator, ustun yoki hududlar yulduzlarining hammasi shu kataklarga kerak.",
+    "clash": "Yulduz juda ko‘p yoki ikkitasi bir-biriga tegyapti."
+  }
+}

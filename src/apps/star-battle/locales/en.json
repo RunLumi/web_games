@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Star Battle Online | Free Queens Puzzle, Unlimited",
+  "summary": "One star in every row, column and area, and no two may touch.",
+  "description": "Play Star Battle free, also known as the queens puzzle: unlimited boards with one or two stars, a new one every day, hints that say why, and no guessing.",
+  "keywords": "star battle, star battle online, queens puzzle, queens game unlimited, star battle 2 stars, logic puzzle with stars, daily star battle",
+  "steps": [
+    "Put one star in every row, every column and every area with a border. On the 10 × 10 board with ★★ it is two stars each.",
+    "Stars never touch, not even at a corner. So a star rules out the cells around it, and the game crosses them out for you.",
+    "Tap a cell once for a cross and again for a star. Drag over cells to cross out several at once. The puzzle is solved when all the stars are in place."
+  ],
+  "example": "An area has only three cells, all in the second row. One of them gets the star of that row, so you can cross out every other cell of the second row.",
+  "faqs": [
+    {
+      "q": "Is this the same as the queens puzzle?",
+      "a": "With one star, yes: one queen in each row, column and coloured area, and no two may touch. With two stars it is the larger puzzle for experienced players."
+    },
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Before you see a puzzle, the game solves it step by step from what is visible on the board. Each step is certain, so there is only one solution."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks the cells to look at, shows what follows from them and says why. Press the button again to do it. If one of your marks is wrong, the hint shows that first. You can take as many hints as you like."
+    },
+    {
+      "q": "What is the difference between easy and hard?",
+      "a": "On easy, it is always enough to look at one row, column or area at a time. On hard, you also have to compare two or three rows or columns with the areas in them."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle with your time to beat. It does not show the solution."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One 8 × 8 puzzle that is the same for everyone and changes at midnight: easy from Monday to Friday and hard at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Your unfinished puzzles (one of each size and level, the daily one and one from a friend), your last choice, your best times without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "undo": "Undo",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "whyWrong": "This mark is wrong.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Tap once for a cross, twice for a star.",
+    "level": "Level",
+    "easy": "Easy",
+    "hard": "Hard",
+    "star": "Star",
+    "stars": "Stars",
+    "cross": "Cross",
+    "empty": "Empty",
+    "area": "Area",
+    "whyOnly": "Without a star here, the marked cells would have too little room.",
+    "whyRoom": "A star here would leave too little room in the marked cells.",
+    "whyGroup": "The marked cells need all the stars of these rows, columns or areas.",
+    "clash": "Too many stars, or two that touch."
+  }
+}

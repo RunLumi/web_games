@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Star Battle online | Zagonetka s kraljicama, besplatna",
+  "summary": "Po jedna zvijezda u svakom retku, stupcu i području, bez dodirivanja.",
+  "description": "Igraj Star Battle (zagonetku s kraljicama) besplatno: bez ograničenja, s jednom ili dvije zvijezde, svaki dan nova, savjeti s objašnjenjem i bez pogađanja.",
+  "keywords": "star battle, star battle online, zagonetka s kraljicama, queens igra bez ograničenja, star battle 2 zvijezde, logička zagonetka sa zvijezdama, dnevni star battle",
+  "steps": [
+    "Stavi po jednu zvijezdu u svaki redak, svaki stupac i svako obrubljeno područje. Na ploči 10 × 10 sa ★★ idu po dvije zvijezde.",
+    "Zvijezde se nikad ne dodiruju, čak ni kutovima. Zato zvijezda isključuje polja oko sebe, a igra ih sama prekriži.",
+    "Dodirni polje jednom za križić i još jednom za zvijezdu. Povuci preko polja da prekrižiš više njih odjednom. Zagonetka je riješena kad su sve zvijezde na svome mjestu."
+  ],
+  "example": "Jedno područje ima samo tri polja, sva u drugom retku. U jednom od njih je zvijezda tog retka, pa sva ostala polja drugog retka možeš prekrižiti.",
+  "faqs": [
+    {
+      "q": "Je li ovo isto što i zagonetka s kraljicama?",
+      "a": "S jednom zvijezdom jest: po jedna kraljica u svakom retku, stupcu i obojenom području, i nikoje se dvije ne dodiruju. S dvije zvijezde to je veća zagonetka za iskusne igrače."
+    },
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš zagonetku, igra je rješava korak po korak samo na temelju onoga što se vidi na ploči. Svaki je korak siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Što pokazuju savjeti?",
+      "a": "Savjet označi polja koja treba pogledati, pokaže što iz njih slijedi i kaže zašto. Pritisni gumb ponovno da to napraviš. Ako je neka tvoja oznaka pogrešna, savjet najprije pokazuje nju. Savjeta možeš uzeti koliko god želiš."
+    },
+    {
+      "q": "Koja je razlika između lake i teške razine?",
+      "a": "Na lakoj je uvijek dovoljno gledati po jedan redak, stupac ili područje. Na teškoj moraš i usporediti dva ili tri retka ili stupca s područjima u njima."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Riješi zagonetku i pritisni „Podijeli rezultat“. Poveznica otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Jedna zagonetka 8 × 8, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Nedovršene zagonetke (po jednu svake veličine i razine, dnevnu i jednu od prijatelja), tvoj zadnji odabir, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Poništi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "whyWrong": "Ova je oznaka pogrešna.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Dodirni jednom za križić, dvaput za zvijezdu.",
+    "level": "Razina",
+    "easy": "Lako",
+    "hard": "Teško",
+    "star": "Zvijezda",
+    "stars": "Zvijezde",
+    "cross": "Križić",
+    "empty": "Prazno",
+    "area": "Područje",
+    "whyOnly": "Bez zvijezde ovdje ne bi bilo dovoljno mjesta u označenim poljima.",
+    "whyRoom": "Zvijezda ovdje ostavila bi premalo mjesta u označenim poljima.",
+    "whyGroup": "Označenim poljima trebaju sve zvijezde ovih redaka, stupaca ili područja.",
+    "clash": "Previše zvijezda ili se dvije dodiruju."
+  }
+}

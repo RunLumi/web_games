@@ -38,6 +38,7 @@ for (const slug of [
   'hashi',
   'kakuro',
   'code-breaker',
+  'star-battle',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',

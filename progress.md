@@ -2,6 +2,13 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-25 — Star Battle, game twenty-seven
+
+- Added G016, Star Battle, which people also call the queens puzzle: 6 × 6, 8 × 8 and 9 × 9 with one star and 10 × 10 with two, easy or hard, a daily puzzle with a run of days, hints that frame the cells to look at and say why, strokes that cross out several cells, and a link with the same puzzle and a time to beat.
+- A solver without guessing decides whether a board is kept; a separate search in the tests finds exactly one solution for each board it tries.
+- Gave it the Patchwork Quilt design: seams with stitches show the areas, so nobody has to tell colours apart. Added machine-draft copy for all 122 locale routes and the `star-battle` MCP tool.
+- Open: native review, five real-phone playtests, Safari and Firefox.
+
 ## 2026-12-25 — Code Breaker, game twenty-six
 
 - Added G300, the code breaking game, with bulls and cows (G301) as its digit level: 4 of 6 colours without and with repeats, 5 of 8 colours, or 4 different digits; a daily code with a run of days; the number of codes still possible after each guess; hints that judge a full row or show a code that fits; a link with the same code and the number of guesses to beat.

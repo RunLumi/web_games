@@ -76,6 +76,7 @@ for (const mode of ['stdio', 'http'])
         'hashi',
         'kakuro',
         'code-breaker',
+        'star-battle',
         'minesweeper',
         'mobile-aim-trainer',
         'perfect-circle',
@@ -671,6 +672,31 @@ for (const mode of ['stdio', 'http'])
       { digits: 'x'.repeat(unsolved.cells.length) },
     ]) {
       assert.equal((await sums(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const quilt = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'star-battle', arguments: args });
+    let sewn = JSON.parse(textContent(await quilt(examples['star-battle'])));
+    assert.deepEqual([sewn.starsEach, sewn.areas.length, sewn.solved], [1, 6, false]);
+    assert.equal('solution' in sewn, false);
+    for (let step = 0; sewn.next && step < 60; step++) {
+      const { marks } = sewn.next;
+      sewn = JSON.parse(textContent(await quilt({ ...examples['star-battle'], marks })));
+    }
+    assert.equal(sewn.solved, true);
+    const shown = JSON.parse(textContent(await quilt({ ...examples['star-battle'], solve: true })));
+    for (const cell of shown.solution) assert.equal(sewn.marks[cell], '2');
+    const touching = '22'.padEnd(36, '0');
+    const clash = JSON.parse(textContent(await quilt({ ...examples['star-battle'], marks: touching })));
+    assert.deepEqual([clash.clashes, clash.next.reason, clash.next.mark], [[0, 1], 'wrong', 0]);
+    for (const bad of [
+      { size: 7 },
+      { level: 'expert' },
+      { seed: -1 },
+      { size: 6, marks: '000' },
+      { size: 6, marks: '3'.repeat(36) },
+    ]) {
+      assert.equal((await quilt(bad)).isError, true, JSON.stringify(bad));
     }
 
     const breaker = async (args: Record<string, unknown>) =>

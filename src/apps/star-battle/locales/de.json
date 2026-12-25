@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Star Battle online | Kostenloses Queens-Rätsel, unbegrenzt",
+  "summary": "Ein Stern in jeder Zeile, Spalte und jedem Gebiet, und keine berühren sich.",
+  "description": "Star Battle gratis spielen, auch als Damenrätsel bekannt: unbegrenzt Rätsel mit einem oder zwei Sternen, jeden Tag ein neues, Tipps mit Begründung, ohne Raten.",
+  "keywords": "star battle, star battle online, sternenschlacht rätsel, queens rätsel, queens spiel unbegrenzt, star battle 2 sterne, tägliches star battle",
+  "steps": [
+    "Setz einen Stern in jede Zeile, jede Spalte und jedes umrandete Gebiet. Auf dem Feld 10 × 10 mit ★★ sind es jeweils zwei Sterne.",
+    "Sterne berühren sich nie, auch nicht an einer Ecke. Ein Stern schließt also die Felder um ihn herum aus, und das Spiel kreuzt sie für dich an.",
+    "Tippe einmal auf ein Feld für ein Kreuz und noch einmal für einen Stern. Zieh über Felder, um mehrere auf einmal anzukreuzen. Das Rätsel ist gelöst, wenn alle Sterne an ihrem Platz sind."
+  ],
+  "example": "Ein Gebiet hat nur drei Felder, alle in der zweiten Zeile. Eines davon bekommt den Stern dieser Zeile, also kannst du alle anderen Felder der zweiten Zeile ankreuzen.",
+  "faqs": [
+    {
+      "q": "Ist das dasselbe wie das Damenrätsel?",
+      "a": "Mit einem Stern ja: eine Dame in jeder Zeile, Spalte und farbigen Fläche, und keine zwei berühren sich. Mit zwei Sternen ist es das größere Rätsel für Geübte."
+    },
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es Schritt für Schritt nur mit dem, was auf dem Spielfeld zu sehen ist. Jeder Schritt ist sicher, also gibt es nur eine Lösung."
+    },
+    {
+      "q": "Was sagen mir die Tipps?",
+      "a": "Ein Tipp markiert die Felder, auf die es ankommt, zeigt, was daraus folgt, und erklärt warum. Drück die Taste noch einmal, um es auszuführen. Ist eine deiner Markierungen falsch, zeigt der Tipp das zuerst. Du kannst beliebig viele Tipps nehmen."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Leicht und Schwer?",
+      "a": "Bei Leicht reicht es immer, eine Zeile, eine Spalte oder ein Gebiet für sich anzusehen. Bei Schwer musst du auch zwei oder drei Zeilen oder Spalten mit den Gebieten darin vergleichen."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel in 8 × 8, das für alle gleich ist und um Mitternacht wechselt: leicht von Montag bis Freitag und schwer am Wochenende."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Deine angefangenen Rätsel (je Größe und Stufe eines, das Tagesrätsel und eines von Freunden), deine letzte Auswahl, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "whyWrong": "Diese Markierung ist falsch.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Einmal tippen für ein Kreuz, zweimal für einen Stern.",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "hard": "Schwer",
+    "star": "Stern",
+    "stars": "Sterne",
+    "cross": "Kreuz",
+    "empty": "Leer",
+    "area": "Gebiet",
+    "whyOnly": "Ohne Stern hier wäre in den markierten Feldern zu wenig Platz.",
+    "whyRoom": "Ein Stern hier ließe in den markierten Feldern zu wenig Platz.",
+    "whyGroup": "Die markierten Felder brauchen alle Sterne dieser Zeilen/Spalten/Gebiete.",
+    "clash": "Zu viele Sterne, oder zwei berühren sich."
+  }
+}

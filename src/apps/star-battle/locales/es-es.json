@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Star Battle online | Puzle de las reinas gratis y sin límite",
+  "summary": "Una estrella en cada fila, columna y zona, y sin que dos se toquen.",
+  "description": "Juega gratis a Star Battle, también llamado el puzle de las reinas: tableros sin límite con una o dos estrellas, uno nuevo al día, pistas explicadas y sin adivinar.",
+  "keywords": "star battle, star battle online, puzle de las reinas, queens sin límite, star battle 2 estrellas, juego de lógica con estrellas, star battle diario",
+  "steps": [
+    "Pon una estrella en cada fila, en cada columna y en cada zona con borde. En el tablero de 10 × 10 con ★★ son dos estrellas en cada una.",
+    "Las estrellas nunca se tocan, ni siquiera por una esquina. Por eso una estrella descarta las casillas de alrededor, y el juego las tacha por ti.",
+    "Toca una casilla una vez para poner una cruz y otra vez para poner una estrella. Arrastra para tachar varias de golpe. El puzle se resuelve cuando todas las estrellas están en su sitio."
+  ],
+  "example": "Una zona tiene solo tres casillas, todas en la segunda fila. Una de ellas se llevará la estrella de esa fila, así que puedes tachar todas las demás casillas de la segunda fila.",
+  "faqs": [
+    {
+      "q": "¿Es lo mismo que el puzle de las reinas?",
+      "a": "Con una estrella, sí: una reina en cada fila, columna y zona de color, y sin que dos se toquen. Con dos estrellas es el puzle más grande, para jugadores con experiencia."
+    },
+    {
+      "q": "¿Hay que adivinar alguna vez?",
+      "a": "No. Antes de enseñarte un tablero, el juego lo resuelve paso a paso a partir de lo que se ve en él. Cada paso es seguro, así que solo hay una solución."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca las casillas en las que fijarse, muestra lo que se deduce de ellas y explica por qué. Pulsa el botón otra vez para hacerlo. Si una de tus marcas es incorrecta, la pista la señala primero. Puedes pedir todas las pistas que quieras."
+    },
+    {
+      "q": "¿Qué diferencia hay entre fácil y difícil?",
+      "a": "En fácil, siempre basta con mirar una sola fila, columna o zona cada vez. En difícil, además hay que comparar dos o tres filas o columnas con las zonas que hay en ellas."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y pulsa «Compartir resultado». El enlace abre el mismo tablero con tu tiempo por batir. No muestra la solución."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de 8 × 8 igual para todos que cambia a medianoche: fácil de lunes a viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Tus puzles sin terminar (uno de cada tamaño y nivel, el del día y uno de un amigo), tu última elección, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Nuevo tablero",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nueva mejor marca!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu progreso se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El próximo reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Esta marca es incorrecta.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Toca una vez para una cruz y dos para una estrella.",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "star": "Estrella",
+    "stars": "Estrellas",
+    "cross": "Cruz",
+    "empty": "Vacía",
+    "area": "Zona",
+    "whyOnly": "Sin una estrella aquí, no habría sitio suficiente en las casillas marcadas.",
+    "whyRoom": "Una estrella aquí dejaría muy poco sitio en las casillas marcadas.",
+    "whyGroup": "Las casillas marcadas necesitan todas las estrellas de estas filas o zonas.",
+    "clash": "Hay demasiadas estrellas o dos que se tocan."
+  }
+}

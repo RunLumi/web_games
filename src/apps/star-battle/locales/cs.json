@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Star Battle online | Hlavolam s dámami zdarma a bez omezení",
+  "summary": "Jedna hvězda v každém řádku, sloupci a oblasti a žádné dvě se nedotýkají.",
+  "description": "Hrajte Star Battle (hlavolam s dámami) zdarma: neomezeně, s jednou nebo dvěma hvězdami, každý den nová úloha, nápovědy s vysvětlením a bez hádání.",
+  "keywords": "star battle, star battle online, hlavolam s dámami, queens hra bez omezení, star battle 2 hvězdy, logická hra s hvězdami, denní star battle",
+  "steps": [
+    "Umístěte jednu hvězdu do každého řádku, sloupce a ohraničené oblasti. Na ploše 10 × 10 s ★★ jsou to po dvou hvězdách.",
+    "Hvězdy se nikdy nedotýkají, ani rohem. Hvězda proto vylučuje políčka kolem sebe a hra je za vás proškrtne.",
+    "Klepněte na políčko jednou pro křížek a znovu pro hvězdu. Tažením přes políčka jich proškrtnete víc najednou. Hlavolam je vyřešen, když jsou všechny hvězdy na místě."
+  ],
+  "example": "Jedna oblast má jen tři políčka, všechna ve druhém řádku. V jednom z nich bude hvězda tohoto řádku, takže všechna ostatní políčka druhého řádku můžete proškrtnout.",
+  "faqs": [
+    {
+      "q": "Je to totéž jako hlavolam s dámami?",
+      "a": "S jednou hvězdou ano: jedna dáma v každém řádku, sloupci a barevné oblasti a žádné dvě se nedotýkají. Se dvěma hvězdami je to větší hlavolam pro zkušené hráče."
+    },
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Než úlohu uvidíte, hra ji vyřeší krok za krokem jen z toho, co je vidět na hrací ploše. Každý krok je jistý, takže řešení je jediné."
+    },
+    {
+      "q": "Co prozradí nápovědy?",
+      "a": "Nápověda označí políčka, na která se podívat, ukáže, co z nich plyne, a vysvětlí proč. Dalším stisknutím tlačítka to provedete. Pokud je některá vaše značka špatně, nápověda nejdřív ukáže tu. Nápověd si můžete vzít, kolik chcete."
+    },
+    {
+      "q": "Jaký je rozdíl mezi lehkou a těžkou úrovní?",
+      "a": "U lehké vždy stačí dívat se na jeden řádek, sloupec nebo oblast. U těžké je potřeba také porovnat dva či tři řádky nebo sloupce s oblastmi v nich."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu s vaším časem k překonání. Řešení neukazuje."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna úloha 8 × 8, stejná pro všechny, která se mění o půlnoci: lehká od pondělí do pátku a těžká o víkendu."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Vaše rozehrané hlavolamy (od každé velikosti a úrovně jeden, denní a jeden od kamaráda), váš poslední výběr, nejlepší časy bez nápovědy a počet dní v řadě, jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "undo": "Zpět",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "whyWrong": "Tato značka je špatně.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Klepněte jednou pro křížek, dvakrát pro hvězdu.",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "hard": "Těžká",
+    "star": "Hvězda",
+    "stars": "Hvězdy",
+    "cross": "Křížek",
+    "empty": "Prázdné",
+    "area": "Oblast",
+    "whyOnly": "Bez hvězdy tady by v označených políčkách nebylo dost místa.",
+    "whyRoom": "Hvězda tady by v označených políčkách nechala příliš málo místa.",
+    "whyGroup": "Označená políčka potřebují všechny hvězdy těchto řádků, sloupců či oblastí.",
+    "clash": "Příliš mnoho hvězd, nebo se dvě dotýkají."
+  }
+}

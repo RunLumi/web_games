@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Star Battle veebis | Tasuta lippude mõistatus, piiramatult",
+  "summary": "Igas reas, veerus ja alas üks täht ning tähed ei puutu kokku.",
+  "description": "Mängi tasuta Star Battle'it ehk lippude mõistatust: piiramatult ühe või kahe tähega laudu, iga päev uus, põhjendavad vihjed ja mitte mingit arvamist.",
+  "keywords": "star battle, star battle veebis, lippude mõistatus, queens mäng piiramatult, tähtedega loogikamõistatus, star battle 2 tähte, päevane star battle",
+  "steps": [
+    "Pane üks täht igasse ritta, igasse veergu ja igasse jämeda piirjoonega alasse. 10 × 10 laual märgiga ★★ on igaühes kaks tähte.",
+    "Tähed ei puutu kunagi kokku, isegi mitte nurgast. Seega välistab täht ümbritsevad ruudud ja mäng tõmbab neile ise risti.",
+    "Puuduta ruutu üks kord risti ja veel kord tähe jaoks. Lohista üle ruutude, et mitu korraga maha tõmmata. Mõistatus on lahendatud, kui kõik tähed on paigas."
+  ],
+  "example": "Ühes alas on ainult kolm ruutu, kõik teises reas. Üks neist saab selle rea tähe, seega võid kõigile teise rea ülejäänud ruutudele risti panna.",
+  "faqs": [
+    {
+      "q": "Kas see on sama mis lippude mõistatus?",
+      "a": "Ühe tähega küll: igas reas, veerus ja värvilises alas üks lipp ning need ei puutu kokku. Kahe tähega on see suurem mõistatus kogenud mängijatele."
+    },
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui mõistatust näed, lahendab mäng selle samm-sammult selle põhjal, mis laual näha on. Iga samm on kindel, seega on lahendusi ainult üks."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib ruudud, mida vaadata, näitab, mis neist järeldub, ja ütleb, miks. Vajuta nuppu uuesti, et see teha. Kui mõni sinu märk on vale, näitab vihje kõigepealt seda. Vihjeid võid võtta nii palju, kui soovid."
+    },
+    {
+      "q": "Mis vahe on kergel ja raskel?",
+      "a": "Kergel tasemel piisab alati ühe rea, veeru või ala vaatamisest korraga. Raskel tasemel pead võrdlema ka kahte või kolme rida või veergu neis olevate aladega."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Lahendust see ei näita."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama 8 × 8 mõistatus, mis vahetub keskööl: esmaspäevast reedeni kerge ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu pooleli mõistatused (üks igas suuruses ja tasemel, päeva mõistatus ja üks sõbralt), sinu viimase valiku, parimad ajad ilma vihjeteta ja järjestikused päevad, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "whyWrong": "See märk on vale.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Puuduta üks kord risti, kaks korda tähe jaoks.",
+    "level": "Tase",
+    "easy": "Kerge",
+    "hard": "Raske",
+    "star": "Täht",
+    "stars": "Tähed",
+    "cross": "Rist",
+    "empty": "Tühi",
+    "area": "Ala",
+    "whyOnly": "Ilma täheta siin oleks märgitud ruutudes liiga vähe ruumi.",
+    "whyRoom": "Täht siin jätaks märgitud ruutudesse liiga vähe ruumi.",
+    "whyGroup": "Märgitud ruudud vajavad nende ridade, veergude või alade kõiki tähti.",
+    "clash": "Liiga palju tähti või kaks puutuvad kokku."
+  }
+}

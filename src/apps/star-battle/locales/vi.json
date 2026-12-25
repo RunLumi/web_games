@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Đố logic và ô lưới",
+  "title": "Star Battle online | Giải đố Queens miễn phí, không giới hạn",
+  "summary": "Mỗi hàng, cột và vùng có một ngôi sao, và không hai sao nào được chạm nhau.",
+  "description": "Chơi Star Battle miễn phí, còn gọi là câu đố Queens: không giới hạn ván, một hoặc hai sao, mỗi ngày một câu đố mới, gợi ý có giải thích, không cần đoán.",
+  "keywords": "star battle, star battle online, giải đố queens, game queens không giới hạn, star battle 2 sao, câu đố logic ngôi sao, star battle hằng ngày",
+  "steps": [
+    "Đặt một ngôi sao vào mỗi hàng, mỗi cột và mỗi vùng có viền. Ở bàn 10 × 10 ★★ thì mỗi nơi có hai sao.",
+    "Các ngôi sao không bao giờ chạm nhau, kể cả ở góc. Vì vậy một ngôi sao loại các ô quanh nó, và trò chơi gạch chúng giúp bạn.",
+    "Chạm một ô một lần để gạch, chạm lần nữa để đặt sao. Kéo qua các ô để gạch nhiều ô cùng lúc. Giải xong khi mọi ngôi sao đã đúng chỗ."
+  ],
+  "example": "Một vùng chỉ có ba ô, đều ở hàng thứ hai. Một trong ba ô đó sẽ chứa ngôi sao của hàng này, nên bạn có thể gạch mọi ô còn lại của hàng thứ hai.",
+  "faqs": [
+    {
+      "q": "Đây có phải là câu đố Queens không?",
+      "a": "Với một sao thì đúng: mỗi hàng, cột và vùng màu có một quân hậu, và không hai quân nào chạm nhau. Với hai sao, đó là câu đố lớn hơn cho người chơi lâu năm."
+    },
+    {
+      "q": "Có khi nào tôi phải đoán không?",
+      "a": "Không. Trước khi đưa câu đố cho bạn, trò chơi đã giải nó từng bước chỉ từ những gì thấy trên bàn. Bước nào cũng chắc chắn, nên chỉ có một lời giải."
+    },
+    {
+      "q": "Gợi ý cho biết điều gì?",
+      "a": "Gợi ý đánh dấu các ô cần xem, chỉ ra điều suy được từ chúng và nói lý do. Bấm nút lần nữa để làm theo. Nếu có dấu nào của bạn sai, gợi ý sẽ chỉ ra trước. Bạn muốn xem bao nhiêu gợi ý cũng được."
+    },
+    {
+      "q": "Dễ và khó khác nhau thế nào?",
+      "a": "Ở mức dễ, mỗi lần chỉ cần xét một hàng, một cột hoặc một vùng là đủ. Ở mức khó, bạn còn phải so hai hoặc ba hàng hay cột với các vùng nằm trong chúng."
+    },
+    {
+      "q": "Làm sao để đấu với bạn bè?",
+      "a": "Giải xong một câu đố rồi bấm “Chia sẻ kết quả”. Liên kết mở đúng câu đố đó, kèm thời gian của bạn để vượt qua. Nó không lộ lời giải."
+    },
+    {
+      "q": "Câu đố hằng ngày là gì?",
+      "a": "Một câu đố 8 × 8 giống nhau cho mọi người, đổi lúc nửa đêm: dễ từ thứ Hai đến thứ Sáu và khó vào cuối tuần."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Các ván dang dở (mỗi cỡ và mức một ván, câu đố hôm nay và một ván từ bạn bè), lựa chọn gần nhất, thời gian tốt nhất khi không dùng gợi ý và chuỗi ngày chơi liên tiếp, chỉ trong trình duyệt này."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "newGame": "Câu đố mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "you": "Bạn",
+    "best": "Kỷ lục",
+    "size": "Kích cỡ",
+    "friend": "Bạn bè",
+    "newBest": "Kỷ lục thời gian mới!",
+    "undo": "Đi lại",
+    "processedLocally": "Tiến độ chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
+    "daily": "Đố hôm nay",
+    "solved": "Đã giải!",
+    "time": "Thời gian",
+    "hint": "Gợi ý",
+    "hints": "Gợi ý đã dùng",
+    "fillIn": "Làm giúp",
+    "dayStreak": "Ngày liên tiếp",
+    "nextDaily": "Câu đố tiếp theo có lúc nửa đêm.",
+    "row": "Hàng",
+    "column": "Cột",
+    "whyWrong": "Dấu này sai.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Chạm một lần để gạch, hai lần để đặt sao.",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "hard": "Khó",
+    "star": "Sao",
+    "stars": "Sao",
+    "cross": "Gạch",
+    "empty": "Trống",
+    "area": "Vùng",
+    "whyOnly": "Nếu ở đây không có sao thì các ô được đánh dấu không đủ chỗ.",
+    "whyRoom": "Đặt sao ở đây thì các ô được đánh dấu không còn đủ chỗ.",
+    "whyGroup": "Các ô được đánh dấu chiếm hết số sao của các hàng, cột hoặc vùng này.",
+    "clash": "Quá nhiều sao, hoặc có hai sao chạm nhau."
+  }
+}

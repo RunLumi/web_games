@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Star Battle online | Gratis queens-puslespil, ubegrænset",
+  "summary": "Én stjerne i hver række, kolonne og område, og ingen må røre hinanden.",
+  "description": "Spil Star Battle gratis, også kendt som dronningespillet: ubegrænset antal opgaver med en eller to stjerner, en ny hver dag, hints med forklaring og intet gætteri.",
+  "keywords": "star battle, star battle online, dronningepuslespil, queens spil ubegrænset, star battle 2 stjerner, logikspil med stjerner, daglig star battle",
+  "steps": [
+    "Sæt én stjerne i hver række, hver kolonne og hvert indrammet område. På brættet 10 × 10 med ★★ er det to stjerner hver.",
+    "Stjerner rører aldrig hinanden, heller ikke i et hjørne. En stjerne udelukker derfor felterne omkring sig, og spillet sætter kryds i dem for dig.",
+    "Tryk én gang på et felt for et kryds og igen for en stjerne. Træk hen over felter for at sætte flere krydser på én gang. Opgaven er løst, når alle stjerner er på plads."
+  ],
+  "example": "Et område har kun tre felter, alle i anden række. Et af dem får rækkens stjerne, så du kan sætte kryds i alle andre felter i anden række.",
+  "faqs": [
+    {
+      "q": "Er det det samme som dronningespillet?",
+      "a": "Med én stjerne, ja: én dronning i hver række, kolonne og farvet område, og ingen to må røre hinanden. Med to stjerner er det den større opgave for øvede spillere."
+    },
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Før du ser en opgave, løser spillet den trin for trin ud fra det, der kan ses på brættet. Hvert trin er sikkert, så der er kun én løsning."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer de felter, du skal se på, viser hvad der følger af dem, og forklarer hvorfor. Tryk på knappen igen for at gøre det. Hvis et af dine mærker er forkert, viser hintet det først. Du kan tage så mange hints, du vil."
+    },
+    {
+      "q": "Hvad er forskellen på let og svær?",
+      "a": "På let er det altid nok at se på én række, kolonne eller ét område ad gangen. På svær skal du også sammenligne to eller tre rækker eller kolonner med områderne i dem."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave med din tid, der skal slås. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "En opgave på 8 × 8, der er ens for alle og skifter ved midnat: let fra mandag til fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Dine ufærdige opgaver (én af hver størrelse og hvert niveau, dagens opgave og én fra en ven), dit seneste valg, dine bedste tider uden hints og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "undo": "Fortryd",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "whyWrong": "Dette mærke er forkert.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Tryk én gang for et kryds, to gange for en stjerne.",
+    "level": "Niveau",
+    "easy": "Let",
+    "hard": "Svær",
+    "star": "Stjerne",
+    "stars": "Stjerner",
+    "cross": "Kryds",
+    "empty": "Tom",
+    "area": "Område",
+    "whyOnly": "Uden en stjerne her er der for lidt plads i de markerede felter.",
+    "whyRoom": "En stjerne her giver for lidt plads i de markerede felter.",
+    "whyGroup": "De markerede felter kræver alle stjerner i disse rækker/kolonner/områder.",
+    "clash": "For mange stjerner, eller to der rører hinanden."
+  }
+}

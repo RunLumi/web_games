@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Star Battle online | Puzzle tar-reġini b’xejn u bla limitu",
+  "summary": "Stilla waħda f’kull ringiela, kolonna u żona, u l-ebda tnejn ma jistgħu jmissu.",
+  "description": "Ilgħab Star Battle b’xejn, magħruf ukoll bħala l-puzzle tar-reġini: puzzles bla limitu bi stilla jew tnejn, wieħed ġdid kuljum, ħjiel spjegat u bla ma taqta’.",
+  "keywords": "star battle, star battle online, puzzle tar-reġini, queens bla limitu, star battle 2 stilel, logħba tal-loġika bl-istilel, star battle ta’ kuljum",
+  "steps": [
+    "Poġġi stilla waħda f’kull ringiela, f’kull kolonna u f’kull żona mdawra b’bordura. Fuq it-tabella 10 × 10 b’★★ huma żewġ stilel kull waħda.",
+    "L-istilel qatt ma jmissu, lanqas f’kantuniera. Għalhekk stilla teskludi l-kaxxi ta’ madwarha, u l-logħba timmarkahom b’salib għalik.",
+    "Agħfas kaxxa darba għal salib u darb’oħra għal stilla. Kaxkar fuq il-kaxxi biex tingassa diversi f’daqqa. Il-puzzle jissolva meta l-istilel kollha jkunu f’posthom."
+  ],
+  "example": "Żona għandha tliet kaxxi biss, kollha fit-tieni ringiela. Waħda minnhom se jkollha l-istilla ta’ dik ir-ringiela, għalhekk tista’ tingassa l-kaxxi l-oħra kollha tat-tieni ringiela.",
+  "faqs": [
+    {
+      "q": "Dan l-istess bħall-puzzle tar-reġini?",
+      "a": "Bi stilla waħda, iva: reġina waħda f’kull ringiela, kolonna u żona kkulurita, u l-ebda tnejn ma jistgħu jmissu. Bi żewġ stilel huwa l-puzzle l-akbar, għal plejers b’esperjenza."
+    },
+    {
+      "q": "Qatt ikolli naqta’?",
+      "a": "Le. Qabel tara puzzle, il-logħba ssolvih pass pass minn dak li jidher fuq il-bord. Kull pass huwa ċert, għalhekk hemm soluzzjoni waħda biss."
+    },
+    {
+      "q": "X’jgħidli l-ħjiel?",
+      "a": "Il-ħjiel jimmarka l-kaxxi li għandek tħares lejhom, juri x’joħroġ minnhom u jgħid għaliex. Erġa’ agħfas il-buttuna biex tagħmilha. Jekk xi marka tiegħek tkun ħażina, il-ħjiel juri dik l-ewwel. Tista’ tieħu kemm trid ħjiel."
+    },
+    {
+      "q": "X’differenza hemm bejn faċli u iebes?",
+      "a": "Fil-livell faċli, dejjem biżżejjed tħares lejn ringiela, kolonna jew żona waħda kull darba. Fl-iebes trid tqabbel ukoll żewġ jew tliet ringieli jew kolonni maż-żoni li fihom."
+    },
+    {
+      "q": "Kif nilgħab kontra ħabib?",
+      "a": "Solvi puzzle u agħfas “Aqsam ir-riżultat”. Il-link jiftaħ l-istess puzzle bil-ħin tiegħek x’jingħeleb. Ma jurix is-soluzzjoni."
+    },
+    {
+      "q": "X’inhu l-puzzle ta’ kuljum?",
+      "a": "Puzzle wieħed ta’ 8 × 8 li huwa l-istess għal kulħadd u jinbidel f’nofsillejl: faċli mit-Tnejn sal-Ġimgħa u iebes fi tmiem il-ġimgħa."
+    },
+    {
+      "q": "X’taħżen il-logħba?",
+      "a": "Il-puzzles tiegħek li mhumiex lesti (wieħed ta’ kull daqs u livell, dak tal-ġurnata u wieħed minn ħabib), l-aħħar għażla tiegħek, l-aħjar ħinijiet tiegħek mingħajr ħjiel u l-jiem wara xulxin, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Puzzle ġdid",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "size": "Daqs",
+    "friend": "Ħabib",
+    "newBest": "Rekord ġdid!",
+    "undo": "Annulla",
+    "processedLocally": "Il-progress tiegħek jibqa’ fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "daily": "Puzzle tal-jum",
+    "solved": "Solvut!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "fillIn": "Agħmilha",
+    "dayStreak": "Jiem wara xulxin",
+    "nextDaily": "Il-puzzle ta’ kuljum li jmiss jasal f’nofsillejl.",
+    "row": "Ringiela",
+    "column": "Kolonna",
+    "whyWrong": "Din il-marka hija ħażina.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Agħfas darba għal salib, darbtejn għal stilla.",
+    "level": "Livell",
+    "easy": "Faċli",
+    "hard": "Iebes",
+    "star": "Stilla",
+    "stars": "Stilel",
+    "cross": "Salib",
+    "empty": "Vojta",
+    "area": "Żona",
+    "whyOnly": "Mingħajr stilla hawn, ikun hemm ftit wisq spazju fil-kaxxi mmarkati.",
+    "whyRoom": "Stilla hawn tħalli ftit wisq spazju fil-kaxxi mmarkati.",
+    "whyGroup": "Il-kaxxi mmarkati jeħtieġu l-istilel kollha ta’ dawn ir-ringieli jew żoni.",
+    "clash": "Wisq stilel, jew tnejn imissu ma’ xulxin."
+  }
+}

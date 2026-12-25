@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Star Battle na spletu | Uganka s kraljicami, brezplačno",
+  "summary": "Po ena zvezda v vsaki vrstici, stolpcu in območju, zvezde pa se ne dotikajo.",
+  "description": "Igraj Star Battle (uganko s kraljicami) brezplačno: neomejeno, z eno ali dvema zvezdama, vsak dan nova, namigi z razlago in brez ugibanja.",
+  "keywords": "star battle, star battle na spletu, uganka s kraljicami, queens igra brez omejitev, star battle 2 zvezdi, logična uganka z zvezdami, dnevna uganka",
+  "steps": [
+    "Postavi po eno zvezdo v vsako vrstico, vsak stolpec in vsako obrobljeno območje. Na plošči 10 × 10 z ★★ sta po dve zvezdi.",
+    "Zvezde se nikoli ne dotikajo, niti z vogali. Zato zvezda izključi polja okoli sebe in igra jih sama prečrta.",
+    "Polje se dotakni enkrat za križec in še enkrat za zvezdo. Povleci čez polja, da jih prečrtaš več hkrati. Uganka je rešena, ko so vse zvezde na svojih mestih."
+  ],
+  "example": "Neko območje ima samo tri polja, vsa v drugi vrstici. V enem od njih je zvezda te vrstice, zato lahko prečrtaš vsa druga polja druge vrstice.",
+  "faqs": [
+    {
+      "q": "Je to isto kot uganka s kraljicami?",
+      "a": "Z eno zvezdo da: po ena kraljica v vsaki vrstici, stolpcu in barvnem območju, nobeni pa se ne dotikata. Z dvema zvezdama je to večja uganka za izkušene igralce."
+    },
+    {
+      "q": "Ali je kdaj treba ugibati?",
+      "a": "Ne. Preden vidiš uganko, jo igra reši korak za korakom samo iz tega, kar je vidno na plošči. Vsak korak je zanesljiv, zato je rešitev ena sama."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi polja, ki jih je vredno pogledati, pokaže, kaj iz njih sledi, in pove, zakaj. Znova pritisni gumb, da to narediš. Če je katera tvoja oznaka napačna, namig najprej pokaže to. Namigov lahko vzameš, kolikor želiš."
+    },
+    {
+      "q": "Kakšna je razlika med lahko in težko stopnjo?",
+      "a": "Pri lahki je vedno dovolj gledati eno vrstico, stolpec ali območje naenkrat. Pri težki moraš tudi primerjati dve ali tri vrstice oziroma stolpce z območji v njih."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena uganka 8 × 8, enaka za vse, ki se zamenja opolnoči: lahka od ponedeljka do petka in težka ob koncu tedna."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Tvoje nedokončane uganke (po eno vsake velikosti in stopnje, dnevno in eno od prijatelja), tvojo zadnjo izbiro, najboljše čase brez namigov in zaporedne dni, samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "whyWrong": "Ta oznaka je napačna.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Dotakni se enkrat za križec, dvakrat za zvezdo.",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "hard": "Težka",
+    "star": "Zvezda",
+    "stars": "Zvezde",
+    "cross": "Križec",
+    "empty": "Prazno",
+    "area": "Območje",
+    "whyOnly": "Brez zvezde tukaj bi bilo v označenih poljih premalo prostora.",
+    "whyRoom": "Zvezda tukaj bi pustila premalo prostora v označenih poljih.",
+    "whyGroup": "Označena polja potrebujejo vse zvezde teh vrstic, stolpcev ali območij.",
+    "clash": "Preveč zvezd ali pa se dve dotikata."
+  }
+}

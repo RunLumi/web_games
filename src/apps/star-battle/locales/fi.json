@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Star Battle netissä | Ilmainen kuningatarpulma, rajattomasti",
+  "summary": "Yksi tähti joka rivillä, sarakkeessa ja alueella, eivätkä ne kosketa.",
+  "description": "Pelaa ilmaiseksi Star Battlea eli kuningatarpulmaa: rajattomasti yhden tai kahden tähden ruudukoita, uusi joka päivä, perustelevat vihjeet, ei arvailua.",
+  "keywords": "star battle, star battle netissä, kuningatarpulma, queens peli rajaton, logiikkapulma tähdillä, star battle 2 tähteä, päivän star battle",
+  "steps": [
+    "Laita yksi tähti jokaiselle riville, jokaiseen sarakkeeseen ja jokaiseen paksusti rajattuun alueeseen. 10 × 10 -ruudukossa, jossa on ★★, niitä on kaksi.",
+    "Tähdet eivät koskaan kosketa toisiaan, eivät edes kulmista. Siksi tähti sulkee pois ympäröivät ruudut, ja peli merkitsee ne rasteilla puolestasi.",
+    "Napauta ruutua kerran, niin saat rastin, ja uudelleen, niin saat tähden. Vedä ruutujen yli rastittaaksesi monta kerralla. Pulma ratkeaa, kun kaikki tähdet ovat paikoillaan."
+  ],
+  "example": "Eräällä alueella on vain kolme ruutua, kaikki toisella rivillä. Yksi niistä saa sen rivin tähden, joten voit rastittaa toisen rivin kaikki muut ruudut.",
+  "faqs": [
+    {
+      "q": "Onko tämä sama kuin kuningatarpulma?",
+      "a": "Yhdellä tähdellä kyllä: yksi kuningatar joka rivillä, sarakkeessa ja värillisellä alueella, eivätkä ne kosketa. Kahdella tähdellä se on isompi pulma kokeneille pelaajille."
+    },
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Ennen kuin näet pulman, peli ratkaisee sen askel kerrallaan laudalla näkyvien tietojen perusteella. Jokainen askel on varma, joten ratkaisuja on vain yksi."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee ruudut, joita kannattaa katsoa, näyttää, mitä niistä seuraa, ja kertoo, miksi. Paina painiketta uudelleen, niin se tehdään. Jos jokin merkintäsi on väärä, vihje näyttää ensin sen. Vihjeitä saa ottaa niin monta kuin haluaa."
+    },
+    {
+      "q": "Mitä eroa on helpolla ja vaikealla?",
+      "a": "Helpolla riittää aina, että tarkastelet yhtä riviä, saraketta tai aluetta kerrallaan. Vaikealla pitää myös verrata kahta tai kolmea riviä tai saraketta niissä oleviin alueisiin."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää voitettavan aikasi. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kaikille sama 8 × 8 -pulma, joka vaihtuu keskiyöllä: helppo maanantaista perjantaihin ja vaikea viikonloppuna."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Keskeneräiset pulmasi (yhden joka koosta ja tasosta, päivän pulman ja yhden kaverilta), viimeisimmän valintasi, parhaat aikasi ilman vihjeitä ja peräkkäiset päiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "undo": "Kumoa",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "whyWrong": "Tämä merkintä on väärä.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Napauta kerran rastia, kahdesti tähteä varten.",
+    "level": "Taso",
+    "easy": "Helppo",
+    "hard": "Vaikea",
+    "star": "Tähti",
+    "stars": "Tähdet",
+    "cross": "Rasti",
+    "empty": "Tyhjä",
+    "area": "Alue",
+    "whyOnly": "Ilman tähteä tässä merkityissä ruuduissa olisi liian vähän tilaa.",
+    "whyRoom": "Tähti tässä jättäisi merkittyihin ruutuihin liian vähän tilaa.",
+    "whyGroup": "Näiden rivien, sarakkeiden tai alueiden kaikki tähdet tarvitaan tähän.",
+    "clash": "Liikaa tähtiä, tai kaksi koskettaa toisiaan."
+  }
+}

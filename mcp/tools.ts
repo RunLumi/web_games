@@ -147,6 +147,17 @@ import {
   stateOf as sumStateOf,
   waysOf as sumWaysOf,
 } from '../src/apps/kakuro/rules.ts';
+import { packMarks as packQuilt, unpackMarks as unpackQuilt } from '../src/apps/star-battle/puzzle.ts';
+import {
+  applyHint as applyStarHint,
+  clashesOf,
+  createPuzzle as createStarBattle,
+  hintFor as starHint,
+  isSolved as areStarsDone,
+  kindOf as starKindOf,
+  startMarks as startQuilt,
+  type Hint as StarHint,
+} from '../src/apps/star-battle/rules.ts';
 import {
   answerTo as answerToCode,
   createPuzzle as createSecretCode,
@@ -1420,6 +1431,63 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid code breaker request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'star-battle',
+    {
+      title: 'Star Battle (queens puzzle) rules, without guessing',
+      description:
+        'Make a Star Battle puzzle from a seed that never needs a guess, and get the next deduction with its reason. Every row, column and area gets the same number of stars, and no two stars touch, not even at a corner; with one star it is also known as the queens puzzle. size chooses the board: 6, 8 or 9 (one star) or 10 (two stars); level is easy or hard. Cells are numbered row by row from 0. areas has one letter for each cell, one string for each row. marks is one digit for each cell: 0 for nothing, 1 for a cross (no star here), 2 for a star; leave it out for a new puzzle. clashes lists stars that break a rule. A wrong mark is the first thing the hint names. solution is included only when solve is true. Pure computation: nothing is stored.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => starKindOf(size, 'easy') >= 0, 'Use 6, 8, 9 or 10.')
+          .default(6),
+        level: z.enum(['easy', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        marks: z.string().max(100).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, marks: sent, solve }) => {
+      try {
+        const puzzle = createStarBattle(starKindOf(size, level), seed);
+        const marks = sent === undefined ? startQuilt(puzzle) : unpackQuilt(puzzle, sent);
+        if (!marks) throw new RangeError(`marks needs ${size * size} digits from 0 to 2.`);
+        const hint: StarHint | null = starHint(puzzle, marks);
+        const letters = puzzle.areas.map((area) => 'ABCDEFGHIJ'[area]).join('');
+        const result = {
+          size,
+          level,
+          seed,
+          starsEach: puzzle.stars,
+          areas: Array.from({ length: size }, (_, row) => letters.slice(row * size, (row + 1) * size)),
+          marks: packQuilt(marks),
+          clashes: [...clashesOf(puzzle, marks)],
+          solved: areStarsDone(puzzle, marks),
+          next: hint && {
+            reason: hint.reason,
+            because: hint.cells,
+            cells: hint.adds,
+            mark: hint.reason === 'wrong' ? 0 : hint.isStar ? 2 : 1,
+            marks: packQuilt(applyStarHint(marks, hint)),
+          },
+          ...(solve ? { solution: puzzle.solution } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid Star Battle request.',
             },
           ],
         };
