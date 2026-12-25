@@ -1,0 +1,104 @@
+{
+  "name": "Kraak die kode",
+  "categoryName": "Logika- en roosterraaisels",
+  "title": "Kraak die kode aanlyn | Raai die geheime kode",
+  "summary": "Vind die geheime ry kleure. Elke raaiskoot vertel jou ’n bietjie meer.",
+  "description": "Speel kraak die kode gratis: raai die geheime kleure of 4 syfers (bulle en koeie), kry elke dag ’n nuwe kode, of versteek een vir ’n vriend.",
+  "keywords": "kraak die kode speletjie, kraak die kode aanlyn, raai die kleurkode, bulle en koeie speletjie, geheime kode speletjie, raai 4 syfers",
+  "steps": [
+    "Die speletjie versteek ’n ry kleure. Vul jou eie ry met die knoppies en druk “Toets”.",
+    "’n Vol kol beteken ’n regte kleur op die regte plek. ’n Ring beteken ’n regte kleur op die verkeerde plek. Die kolle sê nie oor watter kleur hulle gaan nie.",
+    "Gebruik die antwoorde vir jou volgende raaiskoot totdat al die kolle vol is. Jy kan nie verloor nie; minder raaiskote is beter."
+  ],
+  "example": "Die kode is rooi, blou, groen, geel. Jy raai rooi, groen, pers, oranje. Jy kry een vol kol vir rooi en een ring vir groen, want groen is in die kode maar op ’n ander plek.",
+  "faqs": [
+    {
+      "q": "Hoe maak ek ’n kode vir ’n vriend?",
+      "a": "Kies ’n vlak, druk “Maak ’n kode”, vul die ry en stuur die skakel. Jou vriend speel in die blaaier, sonder ’n rekening en sonder installasie."
+    },
+    {
+      "q": "Kan my vriend die kode in die skakel sien?",
+      "a": "Nie met die eerste oogopslag nie. Iemand wat die skakel met die spel se reëls uitmekaarhaal, kan dit uitwerk. Moet dus nie ’n regte wagwoord of PIN gebruik nie."
+    },
+    {
+      "q": "Wat is die vlakke?",
+      "a": "Maklik: 4 plekke en 6 kleure, elk hoogstens een keer. Gemiddeld: dieselfde, maar kleure kan herhaal. Moeilik: 5 plekke en 8 kleure wat kan herhaal. 0–9: 4 verskillende syfers."
+    },
+    {
+      "q": "Is dit dieselfde as bulle en koeie?",
+      "a": "Met syfers, ja. ’n Vol kol is ’n bul en ’n ring is ’n koei. Nul kan ook eerste staan."
+    },
+    {
+      "q": "Wat sê die wenke vir my?",
+      "a": "As jou ry vol is, sê die wenk of dit nog die kode kan wees en merk ’n antwoord waarby dit nie pas nie. Anders wys dit ’n kode wat by al die antwoorde tot dusver pas. Dit kyk nie na die geheime kode nie."
+    },
+    {
+      "q": "Wat is die daaglikse kode?",
+      "a": "Een kode per dag, dieselfde vir almal, wat om middernag verander: gemiddeld van Maandag tot Vrydag en moeilik oor die naweek."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Een onvoltooide kode van elke vlak, jou minste raaiskote sonder wenke en jou dae na mekaar, net in hierdie blaaier."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "you": "Jy",
+    "best": "Rekord",
+    "friend": "Vriend",
+    "processedLocally": "Jou vordering bly op hierdie toestel, tensy jy ’n skakel deel.",
+    "solved": "Opgelos!",
+    "time": "Tyd",
+    "hint": "Wenk",
+    "hints": "Wenke gebruik",
+    "fillIn": "Doen dit",
+    "dayStreak": "Dae na mekaar",
+    "level": "Vlak",
+    "easy": "Maklik",
+    "hard": "Moeilik",
+    "erase": "Vee uit",
+    "medium": "Gemiddeld",
+    "newBest": "Nuwe rekord!",
+    "red": "Rooi",
+    "blue": "Blou",
+    "yellow": "Geel",
+    "green": "Groen",
+    "purple": "Pers",
+    "white": "Wit",
+    "black": "Swart",
+    "orange": "Oranje",
+    "daily": "Dagkode",
+    "nextDaily": "Die volgende dagkode kom om middernag.",
+    "newGame": "Nuwe kode",
+    "gameName": "Kraak die kode",
+    "boardLabel": "Kraak die kode",
+    "tapHint": "Vul elke plek en druk dan “Toets”.",
+    "yourGuess": "Jou raaiskoot",
+    "guesses": "Raaiskote",
+    "check": "Toets",
+    "placed": "Regte plek",
+    "misplaced": "Verkeerde plek",
+    "possible": "Moontlike kodes oor",
+    "whyClash": "Dit kan nie die kode wees nie: dit pas nie by die gemerkte antwoord nie.",
+    "whyFits": "Dit pas by al die antwoorde tot dusver. Dit kan die kode wees.",
+    "whyCode": "Hierdie kode pas by al die antwoorde tot dusver.",
+    "makeCode": "Maak ’n kode",
+    "makeHint": "Vul jou geheime kode in en stuur dan die skakel.",
+    "sendLink": "Stuur skakel",
+    "linkReady": "Die skakel is gereed om te stuur.",
+    "cancel": "Kanselleer",
+    "friendMade": "’n Vriend het hierdie kode vir jou gemaak.",
+    "crackMine": "Ek het ’n geheime kode gemaak. Kan jy dit kraak?"
+  }
+}

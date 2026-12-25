@@ -75,6 +75,7 @@ for (const mode of ['stdio', 'http'])
         'nonogram',
         'hashi',
         'kakuro',
+        'code-breaker',
         'minesweeper',
         'mobile-aim-trainer',
         'perfect-circle',
@@ -670,6 +671,41 @@ for (const mode of ['stdio', 'http'])
       { digits: 'x'.repeat(unsolved.cells.length) },
     ]) {
       assert.equal((await sums(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const breaker = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'code-breaker', arguments: args });
+    let breaking = JSON.parse(textContent(await breaker(examples['code-breaker'])));
+    assert.equal(breaking.solved, false);
+    assert.equal('code' in breaking, false);
+    assert.deepEqual(Object.keys(breaking.clues[0]), ['guess', 'placed', 'misplaced']);
+    for (let step = 0; !breaking.solved && step < 9; step++) {
+      const tried = breaking.clues.map(({ guess }: { guess: string }) => guess);
+      const guesses = [...tried, breaking.suggestion];
+      breaking = JSON.parse(textContent(await breaker({ ...examples['code-breaker'], guesses })));
+    }
+    assert.equal(breaking.solved, true);
+    assert.equal(breaking.possible, 1);
+    const { code: hidden } = JSON.parse(textContent(await breaker({ level: 'easy', solve: true })));
+    assert.equal(hidden, breaking.clues.at(-1).guess);
+    // Help with a game from elsewhere: no digit of 0123 is in the code, so 6 x 5 x 4 x 3 are left.
+    const clues = [{ guess: '0123', placed: 0, misplaced: 0 }];
+    const helped = JSON.parse(textContent(await breaker({ level: 'digits', clues })));
+    assert.equal(helped.possible, 360);
+    assert.match(helped.suggestion, /^[4-9]{4}$/);
+    const against = [...clues, { guess: '0123', placed: 1, misplaced: 0 }];
+    const nothing = JSON.parse(textContent(await breaker({ level: 'digits', clues: against })));
+    assert.deepEqual([nothing.possible, nothing.suggestion], [0, null]);
+    for (const bad of [
+      { level: 'expert' },
+      { seed: -1 },
+      { guesses: ['012'] },
+      { guesses: ['0012'] },
+      { guesses: ['0126'] },
+      { guesses: ['01a2'] },
+      { level: 'digits', clues, solve: true },
+    ]) {
+      assert.equal((await breaker(bad)).isError, true, JSON.stringify(bad));
     }
 
     const sweep = async (args: Record<string, unknown>) =>

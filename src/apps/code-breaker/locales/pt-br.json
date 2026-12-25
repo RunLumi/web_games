@@ -1,0 +1,104 @@
+{
+  "name": "Código secreto",
+  "categoryName": "Lógica e grades",
+  "title": "Jogo da senha online | Descubra o código secreto",
+  "summary": "Descubra a fileira secreta de cores. Cada tentativa revela um pouco mais.",
+  "description": "Jogo da senha grátis: adivinhe as cores ou 4 dígitos (touros e vacas), jogue o código do dia ou esconda um código para um amigo e mande o link.",
+  "keywords": "jogo da senha, jogo da senha online, adivinhar as cores, touros e vacas online, descobrir o código secreto, jogo de adivinhar número de 4 dígitos",
+  "steps": [
+    "O jogo esconde uma fileira de cores. Preencha a sua fileira com as teclas e toque em “Conferir”.",
+    "Um ponto cheio é uma cor certa no lugar certo. Um anel é uma cor certa no lugar errado. Os pontos não dizem de qual cor estão falando.",
+    "Use as respostas na próxima tentativa até todos os pontos ficarem cheios. Não dá para perder; quanto menos tentativas, melhor."
+  ],
+  "example": "O código é vermelho, azul, verde, amarelo. Você tenta vermelho, verde, roxo, laranja. Recebe um ponto cheio pelo vermelho e um anel pelo verde, porque o verde está no código, mas em outro lugar.",
+  "faqs": [
+    {
+      "q": "Como faço um código para um amigo?",
+      "a": "Escolha um nível, toque em “Criar código”, preencha a fileira e envie o link. Seu amigo joga no navegador, sem conta e sem instalar nada."
+    },
+    {
+      "q": "Meu amigo consegue ver o código no link?",
+      "a": "Não de cara. Quem desmontar o link usando as regras do jogo pode descobrir, então não use uma senha ou um PIN de verdade."
+    },
+    {
+      "q": "Quais são os níveis?",
+      "a": "Fácil: 4 casas e 6 cores, cada uma no máximo uma vez. Médio: igual, mas as cores podem repetir. Difícil: 5 casas e 8 cores que podem repetir. 0–9: 4 dígitos diferentes."
+    },
+    {
+      "q": "É o mesmo que touros e vacas?",
+      "a": "Com dígitos, sim. Um ponto cheio é um touro e um anel é uma vaca. O zero também pode vir primeiro."
+    },
+    {
+      "q": "O que as dicas dizem?",
+      "a": "Se a fileira estiver cheia, a dica diz se ela ainda pode ser o código e marca a resposta com a qual não combina. Se não, mostra um código que combina com todas as respostas. Ela não olha o código secreto."
+    },
+    {
+      "q": "O que é o código do dia?",
+      "a": "Um código por dia, igual para todos, que muda à meia-noite: médio de segunda a sexta e difícil no fim de semana."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Um código não terminado de cada nível, seu menor número de tentativas sem dicas e seus dias seguidos, somente neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "best": "Recorde",
+    "friend": "Amigo",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Dica",
+    "hints": "Dicas usadas",
+    "fillIn": "Fazer isso",
+    "dayStreak": "Dias seguidos",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "erase": "Apagar",
+    "medium": "Médio",
+    "newBest": "Novo recorde!",
+    "red": "Vermelho",
+    "blue": "Azul",
+    "yellow": "Amarelo",
+    "green": "Verde",
+    "purple": "Roxo",
+    "white": "Branco",
+    "black": "Preto",
+    "orange": "Laranja",
+    "daily": "Código do dia",
+    "nextDaily": "O próximo código do dia chega à meia-noite.",
+    "newGame": "Novo código",
+    "gameName": "Código secreto",
+    "boardLabel": "Código secreto",
+    "tapHint": "Preencha todas as casas e toque em “Conferir”.",
+    "yourGuess": "Sua tentativa",
+    "guesses": "Tentativas",
+    "check": "Conferir",
+    "placed": "Lugar certo",
+    "misplaced": "Lugar errado",
+    "possible": "Códigos ainda possíveis",
+    "whyClash": "Este não pode ser o código: não combina com a resposta marcada.",
+    "whyFits": "Combina com todas as respostas. Pode ser o código.",
+    "whyCode": "Este código combina com todas as respostas.",
+    "makeCode": "Criar código",
+    "makeHint": "Monte seu código secreto e envie o link.",
+    "sendLink": "Enviar link",
+    "linkReady": "Link pronto para enviar.",
+    "cancel": "Cancelar",
+    "friendMade": "Um amigo criou este código para você.",
+    "crackMine": "Criei um código secreto. Você consegue descobrir?"
+  }
+}

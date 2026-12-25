@@ -1,0 +1,104 @@
+{
+  "name": "Kodni top",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Kodni top o‘yini onlayn | Maxfiy kodni toping",
+  "summary": "Ranglarning maxfiy qatorini toping. Har bir urinish biroz ko‘proq ma’lumot beradi.",
+  "description": "Bepul o‘ynang: maxfiy ranglarni yoki 4 ta raqamni toping (buqalar va sigirlar), har kuni yangi kod yeching yoki do‘stingizga kod yashirib, havola yuboring.",
+  "keywords": "kodni top o‘yini, maxfiy kod o‘yini, kodni topish onlayn, ranglarni topish o‘yini, buqalar va sigirlar, 4 xonali sonni topish o‘yini",
+  "steps": [
+    "O‘yin ranglar qatorini yashiradi. O‘z qatoringizni tugmalar bilan to‘ldiring va “Tekshirish”ni bosing.",
+    "To‘la nuqta to‘g‘ri rang to‘g‘ri joyda ekanini bildiradi. Halqa to‘g‘ri rang noto‘g‘ri joyda ekanini bildiradi. Nuqtalar qaysi rangga tegishli ekanini aytmaydi.",
+    "Barcha nuqtalar to‘lguncha javoblardan keyingi urinishda foydalaning. Yutqazish yo‘q; urinishlar qancha kam bo‘lsa, shuncha yaxshi."
+  ],
+  "example": "Kod: qizil, ko‘k, yashil, sariq. Siz qizil, yashil, binafsha, to‘q sariq deb taxmin qilasiz. Qizil uchun bitta to‘la nuqta, yashil uchun bitta halqa olasiz, chunki yashil kodda bor, lekin boshqa joyda.",
+  "faqs": [
+    {
+      "q": "Do‘stim uchun qanday kod tuzaman?",
+      "a": "Darajani tanlang, “Kod tuzish”ni bosing, qatorni to‘ldiring va havolani yuboring. Do‘stingiz brauzerda hisobsiz va hech narsa o‘rnatmasdan o‘ynaydi."
+    },
+    {
+      "q": "Do‘stim kodni havolada ko‘ra oladimi?",
+      "a": "Bir qarashda yo‘q. Havolani o‘yin qoidalari bilan tahlil qilgan odam uni topishi mumkin, shuning uchun haqiqiy parol yoki PIN ishlatmang."
+    },
+    {
+      "q": "Qanday darajalar bor?",
+      "a": "Oson: 4 ta joy va 6 ta rang, har biri ko‘pi bilan bir marta. O‘rtacha: xuddi shunday, lekin ranglar takrorlanishi mumkin. Qiyin: 5 ta joy va takrorlanishi mumkin bo‘lgan 8 ta rang. 0–9: 4 ta har xil raqam."
+    },
+    {
+      "q": "Bu “buqalar va sigirlar” o‘yini bilan bir xilmi?",
+      "a": "Raqamlar bilan ha. To‘la nuqta buqa, halqa esa sigir. Nol birinchi o‘rinda ham kelishi mumkin."
+    },
+    {
+      "q": "Maslahatlar nima deydi?",
+      "a": "Qatoringiz to‘la bo‘lsa, maslahat u hali ham kod bo‘la olishini aytadi va mos kelmaydigan javobni belgilaydi. Aks holda shu paytgacha barcha javoblarga mos kodni ko‘rsatadi. U maxfiy kodga qaramaydi."
+    },
+    {
+      "q": "Kun kodi nima?",
+      "a": "Kuniga bitta kod, hamma uchun bir xil va yarim tunda almashadi: dushanbadan jumagacha o‘rtacha, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimani saqlaydi?",
+      "a": "Har bir darajadan bitta tugallanmagan kodni, maslahatsiz eng kam urinishlaringizni va ketma-ket kunlaringizni, faqat shu brauzerda."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "friend": "Do‘stingiz",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "level": "Daraja",
+    "easy": "Oson",
+    "hard": "Qiyin",
+    "erase": "O‘chirish",
+    "medium": "O‘rtacha",
+    "newBest": "Yangi rekord!",
+    "red": "Qizil",
+    "blue": "Ko‘k",
+    "yellow": "Sariq",
+    "green": "Yashil",
+    "purple": "Binafsha",
+    "white": "Oq",
+    "black": "Qora",
+    "orange": "To‘q sariq",
+    "daily": "Kun kodi",
+    "nextDaily": "Keyingi kun kodi yarim tunda chiqadi.",
+    "newGame": "Yangi kod",
+    "gameName": "Kodni top",
+    "boardLabel": "Kodni top",
+    "tapHint": "Barcha joylarni to‘ldiring, keyin “Tekshirish”ni bosing.",
+    "yourGuess": "Sizning taxminingiz",
+    "guesses": "Urinishlar",
+    "check": "Tekshirish",
+    "placed": "To‘g‘ri joyda",
+    "misplaced": "Noto‘g‘ri joyda",
+    "possible": "Mumkin kodlar",
+    "whyClash": "Bu kod bo‘la olmaydi: belgilangan javobga mos emas.",
+    "whyFits": "Bu barcha javoblarga mos. Kod shu bo‘lishi mumkin.",
+    "whyCode": "Bu kod hozirgacha barcha javoblarga mos.",
+    "makeCode": "Kod tuzish",
+    "makeHint": "Maxfiy kodingizni kiriting, keyin havolani yuboring.",
+    "sendLink": "Yuborish",
+    "linkReady": "Havola yuborishga tayyor.",
+    "cancel": "Bekor qilish",
+    "friendMade": "Bu kodni siz uchun do‘stingiz tuzgan.",
+    "crackMine": "Men maxfiy kod tuzdim. Topa olasanmi?"
+  }
+}

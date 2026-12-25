@@ -1,0 +1,104 @@
+{
+  "name": "Leysum kóðann",
+  "categoryName": "Rök- og grindarþrautir",
+  "title": "Leysum kóðann á netinu | Giskaðu á leynikóðann",
+  "summary": "Finndu leyniröðina af litum. Hver ágiskun segir þér aðeins meira.",
+  "description": "Spilaðu frítt: giskaðu á leynilitina eða 4 tölustafi (naut og kýr), fáðu nýjan kóða á hverjum degi eða feldu kóða fyrir vin og sendu hlekk.",
+  "keywords": "leysa kóðann leikur, leynikóði leikur, giska á litakóða, naut og kýr leikur, giska á 4 stafa tölu, rökleikur á netinu",
+  "steps": [
+    "Leikurinn felur röð af litum. Fylltu þína eigin röð með hnöppunum og ýttu á „Athuga“.",
+    "Fylltur punktur þýðir réttan lit á réttum stað. Hringur þýðir réttan lit á röngum stað. Punktarnir segja ekki um hvaða lit þeir eru.",
+    "Notaðu svörin í næstu ágiskun þar til allir punktar eru fylltir. Þú getur ekki tapað, en færri ágiskanir eru betri."
+  ],
+  "example": "Kóðinn er rauður, blár, grænn, gulur. Þú giskar á rauðan, grænan, fjólubláan og appelsínugulan. Þú færð einn fylltan punkt fyrir rauðan og einn hring fyrir grænan, því grænn er í kóðanum en á öðrum stað.",
+  "faqs": [
+    {
+      "q": "Hvernig bý ég til kóða fyrir vin?",
+      "a": "Veldu erfiðleikastig, ýttu á „Búa til kóða“, fylltu röðina og sendu hlekkinn. Vinur þinn spilar í vafranum, án aðgangs og án uppsetningar."
+    },
+    {
+      "q": "Getur vinurinn séð kóðann í hlekknum?",
+      "a": "Ekki í fljótu bragði. Sá sem tekur hlekkinn í sundur með reglum leiksins gæti fundið hann, svo notaðu ekki alvöru lykilorð eða PIN-númer."
+    },
+    {
+      "q": "Hvaða erfiðleikastig eru til?",
+      "a": "Létt: 4 sæti og 6 litir, hver í mesta lagi einu sinni. Miðlungs: það sama, en litir mega endurtaka sig. Erfitt: 5 sæti og 8 litir sem mega endurtaka sig. 0–9: 4 ólíkir tölustafir."
+    },
+    {
+      "q": "Er þetta það sama og naut og kýr?",
+      "a": "Með tölustöfum, já. Fylltur punktur er naut og hringur er kýr. Núll má líka vera fremst."
+    },
+    {
+      "q": "Hvað segja vísbendingarnar?",
+      "a": "Ef röðin þín er full segir vísbendingin hvort hún geti enn verið kóðinn og merkir svar sem hún passar ekki við. Annars sýnir hún kóða sem passar við öll svör hingað til. Hún skoðar ekki leynikóðann."
+    },
+    {
+      "q": "Hvað er kóði dagsins?",
+      "a": "Einn kóði á dag sem er sá sami fyrir alla og breytist á miðnætti: miðlungs frá mánudegi til föstudags og erfitt um helgar."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Einn ókláraðan kóða á hverju stigi, fæstu ágiskanir þínar án vísbendinga og daga í röð, aðeins í þessum vafra."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "you": "Þú",
+    "best": "Met",
+    "friend": "Vinur",
+    "processedLocally": "Framvindan þín helst á þessu tæki nema þú deilir hlekk.",
+    "solved": "Leyst!",
+    "time": "Tími",
+    "hint": "Vísbending",
+    "hints": "Notaðar vísbendingar",
+    "fillIn": "Gera það",
+    "dayStreak": "Dagar í röð",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "hard": "Erfitt",
+    "erase": "Eyða",
+    "medium": "Miðlungs",
+    "newBest": "Nýtt met!",
+    "red": "Rauður",
+    "blue": "Blár",
+    "yellow": "Gulur",
+    "green": "Grænn",
+    "purple": "Fjólublár",
+    "white": "Hvítur",
+    "black": "Svart",
+    "orange": "Appelsínugulur",
+    "daily": "Kóði dagsins",
+    "nextDaily": "Næsti kóði dagsins kemur á miðnætti.",
+    "newGame": "Nýr kóði",
+    "gameName": "Leysum kóðann",
+    "boardLabel": "Leysum kóðann",
+    "tapHint": "Fylltu öll sætin og ýttu svo á „Athuga“.",
+    "yourGuess": "Þín ágiskun",
+    "guesses": "Ágiskanir",
+    "check": "Athuga",
+    "placed": "Réttur staður",
+    "misplaced": "Rangur staður",
+    "possible": "Mögulegir kóðar eftir",
+    "whyClash": "Þetta getur ekki verið kóðinn: það passar ekki við merkta svarið.",
+    "whyFits": "Þetta passar við öll svör hingað til. Það getur verið kóðinn.",
+    "whyCode": "Þessi kóði passar við öll svör hingað til.",
+    "makeCode": "Búa til kóða",
+    "makeHint": "Settu inn leynikóðann þinn og sendu svo hlekkinn.",
+    "sendLink": "Senda hlekk",
+    "linkReady": "Hlekkurinn er tilbúinn til sendingar.",
+    "cancel": "Hætta við",
+    "friendMade": "Vinur bjó til þennan kóða handa þér.",
+    "crackMine": "Ég bjó til leynikóða. Geturðu leyst hann?"
+  }
+}

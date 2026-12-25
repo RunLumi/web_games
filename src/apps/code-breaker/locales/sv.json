@@ -1,0 +1,104 @@
+{
+  "name": "Knäck koden",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Knäck koden online | Gissa den hemliga koden",
+  "summary": "Hitta den hemliga raden med färger. Varje gissning säger lite mer.",
+  "description": "Spela knäck koden gratis: gissa de hemliga färgerna eller 4 siffror (tjurar och kor), få en ny kod varje dag eller göm en kod åt en vän.",
+  "keywords": "knäck koden spel, knäck koden online, gissa färgkoden, tjurar och kor spel, hemlig kod spel, gissa 4 siffror",
+  "steps": [
+    "Spelet gömmer en rad med färger. Fyll din egen rad med knapparna och tryck på ”Rätta”.",
+    "En fylld prick betyder rätt färg på rätt plats. En ring betyder rätt färg på fel plats. Prickarna säger inte vilken färg de gäller.",
+    "Använd svaren till nästa gissning tills alla prickar är fyllda. Du kan inte förlora, men färre gissningar är bättre."
+  ],
+  "example": "Koden är röd, blå, grön, gul. Du gissar röd, grön, lila, orange. Du får en fylld prick för röd och en ring för grön, eftersom grön finns i koden men på en annan plats.",
+  "faqs": [
+    {
+      "q": "Hur gör jag en kod åt en vän?",
+      "a": "Välj en nivå, tryck på ”Gör en kod”, fyll raden och skicka länken. Din vän spelar i webbläsaren, utan konto och utan installation."
+    },
+    {
+      "q": "Kan min vän se koden i länken?",
+      "a": "Inte vid en snabb titt. Den som plockar isär länken med hjälp av spelets regler kan räkna ut den, så använd inte ett riktigt lösenord eller en PIN-kod."
+    },
+    {
+      "q": "Vilka nivåer finns det?",
+      "a": "Lätt: 4 platser och 6 färger, varje färg högst en gång. Medel: samma sak, men färger kan upprepas. Svår: 5 platser och 8 färger som kan upprepas. 0–9: 4 olika siffror."
+    },
+    {
+      "q": "Är det samma sak som tjurar och kor?",
+      "a": "Med siffror, ja. En fylld prick är en tjur och en ring är en ko. Nollan kan också stå först."
+    },
+    {
+      "q": "Vad säger tipsen?",
+      "a": "Om raden är full säger tipset om den fortfarande kan vara koden och markerar ett svar som den inte passar med. Annars visar det en kod som passar alla svar hittills. Det tittar inte på den hemliga koden."
+    },
+    {
+      "q": "Vad är dagens kod?",
+      "a": "En kod om dagen som är densamma för alla och byts vid midnatt: medel måndag till fredag och svår på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "En oavslutad kod per nivå, ditt lägsta antal gissningar utan tips och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "friend": "Vän",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "hard": "Svår",
+    "erase": "Sudda",
+    "medium": "Medel",
+    "newBest": "Nytt rekord!",
+    "red": "Röd",
+    "blue": "Blå",
+    "yellow": "Gul",
+    "green": "Grön",
+    "purple": "Lila",
+    "white": "Vit",
+    "black": "Svart",
+    "orange": "Orange",
+    "daily": "Dagens kod",
+    "nextDaily": "Nästa dagens kod kommer vid midnatt.",
+    "newGame": "Ny kod",
+    "gameName": "Knäck koden",
+    "boardLabel": "Knäck koden",
+    "tapHint": "Fyll alla platser och tryck på ”Rätta”.",
+    "yourGuess": "Din gissning",
+    "guesses": "Gissningar",
+    "check": "Rätta",
+    "placed": "Rätt plats",
+    "misplaced": "Fel plats",
+    "possible": "Möjliga koder kvar",
+    "whyClash": "Det här kan inte vara koden: den passar inte med det markerade svaret.",
+    "whyFits": "Den här passar alla svar hittills. Den kan vara koden.",
+    "whyCode": "Den här koden passar alla svar hittills.",
+    "makeCode": "Gör en kod",
+    "makeHint": "Fyll i din hemliga kod och skicka sedan länken.",
+    "sendLink": "Skicka länk",
+    "linkReady": "Länken är klar att skicka.",
+    "cancel": "Avbryt",
+    "friendMade": "En vän har gjort den här koden åt dig.",
+    "crackMine": "Jag har gjort en hemlig kod. Kan du knäcka den?"
+  }
+}

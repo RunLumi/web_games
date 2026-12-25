@@ -1,0 +1,104 @@
+{
+  "name": "Codice segreto",
+  "categoryName": "Logica e griglie",
+  "title": "Gioco del codice segreto online | Indovina i colori",
+  "summary": "Trova la fila segreta di colori. Ogni tentativo ti dice qualcosa in più.",
+  "description": "Gioco del codice segreto gratis: indovina i colori o 4 cifre (tori e mucche), prova il codice del giorno o nascondine uno per un amico e manda il link.",
+  "keywords": "gioco codice segreto, indovina il codice online, indovina i colori, tori e mucche online, gioco scopri il codice, indovina il numero di 4 cifre",
+  "steps": [
+    "Il gioco nasconde una fila di colori. Riempi la tua fila con i tasti e premi «Controlla».",
+    "Un pallino pieno è un colore giusto al posto giusto. Un anello è un colore giusto al posto sbagliato. I pallini non dicono a quale colore si riferiscono.",
+    "Usa le risposte per il tentativo successivo finché tutti i pallini sono pieni. Non si può perdere; meno tentativi è meglio."
+  ],
+  "example": "Il codice è rosso, blu, verde, giallo. Provi rosso, verde, viola, arancione. Ottieni un pallino pieno per il rosso e un anello per il verde, perché il verde è nel codice ma in un altro posto.",
+  "faqs": [
+    {
+      "q": "Come creo un codice per un amico?",
+      "a": "Scegli un livello, premi «Crea un codice», riempi la fila e invia il link. Il tuo amico gioca nel browser, senza account e senza installare nulla."
+    },
+    {
+      "q": "Il mio amico può vedere il codice nel link?",
+      "a": "Non a colpo d’occhio. Chi smonta il link con le regole del gioco potrebbe ricavarlo, quindi non usare una vera password o un PIN."
+    },
+    {
+      "q": "Quali sono i livelli?",
+      "a": "Facile: 4 posti e 6 colori, ognuno al massimo una volta. Medio: uguale, ma i colori possono ripetersi. Difficile: 5 posti e 8 colori che possono ripetersi. 0–9: 4 cifre diverse."
+    },
+    {
+      "q": "È come tori e mucche?",
+      "a": "Con le cifre, sì. Un pallino pieno è un toro e un anello è una mucca. Lo zero può anche stare al primo posto."
+    },
+    {
+      "q": "Che cosa dicono gli aiuti?",
+      "a": "Se la fila è piena, l’aiuto dice se può ancora essere il codice e segna la risposta con cui non è compatibile. Altrimenti mostra un codice compatibile con tutte le risposte. Non guarda il codice segreto."
+    },
+    {
+      "q": "Che cos’è il codice del giorno?",
+      "a": "Un codice al giorno, uguale per tutti, che cambia a mezzanotte: medio dal lunedì al venerdì e difficile nel fine settimana."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Un codice non finito per ogni livello, il tuo minor numero di tentativi senza aiuti e i giorni di fila, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "you": "Tu",
+    "best": "Record",
+    "friend": "Amico",
+    "processedLocally": "I tuoi progressi restano su questo dispositivo, salvo se condividi un link.",
+    "solved": "Risolto!",
+    "time": "Tempo",
+    "hint": "Aiuto",
+    "hints": "Aiuti usati",
+    "fillIn": "Applica",
+    "dayStreak": "Giorni di fila",
+    "level": "Livello",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "erase": "Cancella",
+    "medium": "Medio",
+    "newBest": "Nuovo record!",
+    "red": "Rosso",
+    "blue": "Blu",
+    "yellow": "Giallo",
+    "green": "Verde",
+    "purple": "Viola",
+    "white": "Bianco",
+    "black": "Nero",
+    "orange": "Arancione",
+    "daily": "Codice di oggi",
+    "nextDaily": "Il prossimo codice del giorno arriva a mezzanotte.",
+    "newGame": "Nuovo codice",
+    "gameName": "Codice segreto",
+    "boardLabel": "Codice segreto",
+    "tapHint": "Riempi tutti i posti, poi premi «Controlla».",
+    "yourGuess": "Il tuo tentativo",
+    "guesses": "Tentativi",
+    "check": "Controlla",
+    "placed": "Posto giusto",
+    "misplaced": "Posto sbagliato",
+    "possible": "Codici ancora possibili",
+    "whyClash": "Non può essere il codice: non è compatibile con la risposta segnata.",
+    "whyFits": "È compatibile con tutte le risposte. Può essere il codice.",
+    "whyCode": "Questo codice è compatibile con tutte le risposte.",
+    "makeCode": "Crea un codice",
+    "makeHint": "Inserisci il tuo codice segreto, poi invia il link.",
+    "sendLink": "Invia link",
+    "linkReady": "Link pronto da inviare.",
+    "cancel": "Annulla",
+    "friendMade": "Un amico ha creato questo codice per te.",
+    "crackMine": "Ho creato un codice segreto. Riesci a scoprirlo?"
+  }
+}

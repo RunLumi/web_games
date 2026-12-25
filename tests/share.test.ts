@@ -23,6 +23,7 @@ const sharingGames = [
   'nonogram',
   'hashi',
   'kakuro',
+  'code-breaker',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

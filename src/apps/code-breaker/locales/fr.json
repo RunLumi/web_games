@@ -1,0 +1,104 @@
+{
+  "name": "Code secret",
+  "categoryName": "Logique et grilles",
+  "title": "Jeu du code secret en ligne | Trouvez les couleurs",
+  "summary": "Trouvez la suite secrète de couleurs. Chaque essai vous en apprend un peu plus.",
+  "description": "Jeu du code secret gratuit : devinez les couleurs ou 4 chiffres (taureaux et vaches), jouez au code du jour ou cachez un code pour un ami avec un lien.",
+  "keywords": "jeu du code secret, code secret en ligne, deviner les couleurs, taureaux et vaches en ligne, jeu trouver le code, deviner un nombre à 4 chiffres",
+  "steps": [
+    "Le jeu cache une suite de couleurs. Remplissez votre ligne avec les touches et appuyez sur « Vérifier ».",
+    "Un point plein : bonne couleur à la bonne place. Un anneau : bonne couleur à la mauvaise place. Les points n’indiquent pas de quelle couleur il s’agit.",
+    "Servez-vous des réponses pour l’essai suivant, jusqu’à ce que tous les points soient pleins. On ne peut pas perdre ; moins d’essais, c’est mieux."
+  ],
+  "example": "Le code est rouge, bleu, vert, jaune. Vous proposez rouge, vert, violet, orange. Vous obtenez un point plein pour le rouge et un anneau pour le vert, car le vert est dans le code mais à une autre place.",
+  "faqs": [
+    {
+      "q": "Comment créer un code pour un ami ?",
+      "a": "Choisissez un niveau, appuyez sur « Créer un code », remplissez la ligne et envoyez le lien. Votre ami joue dans son navigateur, sans compte ni installation."
+    },
+    {
+      "q": "Mon ami peut-il voir le code dans le lien ?",
+      "a": "Pas au premier coup d’œil. Quelqu’un qui décortique le lien avec les règles du jeu pourrait le retrouver, alors n’utilisez pas un vrai mot de passe ni un code PIN."
+    },
+    {
+      "q": "Quels sont les niveaux ?",
+      "a": "Facile : 4 places et 6 couleurs, chacune une fois au plus. Moyen : pareil, mais les couleurs peuvent se répéter. Difficile : 5 places et 8 couleurs qui peuvent se répéter. 0–9 : 4 chiffres différents."
+    },
+    {
+      "q": "Est-ce le même jeu que taureaux et vaches ?",
+      "a": "Avec les chiffres, oui. Un point plein est un taureau et un anneau une vache. Le zéro peut aussi être en première place."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Si votre ligne est remplie, l’indice dit si elle peut encore être le code et marque la réponse avec laquelle elle ne concorde pas. Sinon, il montre un code qui concorde avec toutes les réponses. Il ne regarde pas le code secret."
+    },
+    {
+      "q": "Qu’est-ce que le code du jour ?",
+      "a": "Un code par jour, le même pour tous, qui change à minuit : moyen du lundi au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Un code non terminé par niveau, votre plus petit nombre d’essais sans indices et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "friend": "Ami",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "level": "Niveau",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "erase": "Effacer",
+    "medium": "Moyen",
+    "newBest": "Nouveau record !",
+    "red": "Rouge",
+    "blue": "Bleu",
+    "yellow": "Jaune",
+    "green": "Vert",
+    "purple": "Violet",
+    "white": "Blanc",
+    "black": "Noir",
+    "orange": "Orange",
+    "daily": "Code du jour",
+    "nextDaily": "Le prochain code du jour arrive à minuit.",
+    "newGame": "Nouveau code",
+    "gameName": "Code secret",
+    "boardLabel": "Code secret",
+    "tapHint": "Remplissez chaque place, puis appuyez sur « Vérifier ».",
+    "yourGuess": "Votre essai",
+    "guesses": "Essais",
+    "check": "Vérifier",
+    "placed": "Bonne place",
+    "misplaced": "Mauvaise place",
+    "possible": "Codes encore possibles",
+    "whyClash": "Ce ne peut pas être le code : il ne concorde pas avec la réponse marquée.",
+    "whyFits": "Il concorde avec toutes les réponses. Ce peut être le code.",
+    "whyCode": "Ce code concorde avec toutes les réponses.",
+    "makeCode": "Créer un code",
+    "makeHint": "Composez votre code secret, puis envoyez le lien.",
+    "sendLink": "Envoyer lien",
+    "linkReady": "Lien prêt à envoyer.",
+    "cancel": "Annuler",
+    "friendMade": "Un ami a créé ce code pour vous.",
+    "crackMine": "J’ai créé un code secret. Saurez-vous le trouver ?"
+  }
+}

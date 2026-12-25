@@ -1,0 +1,104 @@
+{
+  "name": "Provali šifru",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Provali šifru online | Pogodi tajnu šifru",
+  "summary": "Pronađite tajni niz boja. Svaki pokušaj otkriva ponešto.",
+  "description": "Igrajte besplatno: pogodite tajne boje ili 4 cifre („bikovi i krave“), uzmite novu šifru svakog dana ili smislite šifru za druga i pošaljite link.",
+  "keywords": "provali šifru igra, pogodi šifru online, pogodi boje igra, bikovi i krave online, otkrij tajnu šifru, pogodi broj od 4 cifre",
+  "steps": [
+    "Igra skriva niz boja. Popunite svoj red pomoću tastera i pritisnite „Proveri“.",
+    "Puna tačka znači prava boja na pravom mestu. Prsten znači prava boja na pogrešnom mestu. Tačke ne govore na koju se boju odnose.",
+    "Koristite odgovore za sledeći pokušaj dok sve tačke ne budu pune. Ne možete izgubiti; što manje pokušaja, to bolje."
+  ],
+  "example": "Šifra je crvena, plava, zelena, žuta. Vi probate crvenu, zelenu, ljubičastu, narandžastu. Dobijate jednu punu tačku za crvenu i jedan prsten za zelenu, jer je zelena u šifri, ali na drugom mestu.",
+  "faqs": [
+    {
+      "q": "Kako da napravim šifru za druga?",
+      "a": "Izaberite nivo, pritisnite „Smisli šifru“, popunite red i pošaljite link. Drug igra u pregledaču, bez naloga i instalacije."
+    },
+    {
+      "q": "Može li drug da vidi šifru u linku?",
+      "a": "Ne na prvi pogled. Neko ko rastavi link i zna pravila igre mogao bi da je izračuna, zato nemojte koristiti pravu lozinku ili PIN."
+    },
+    {
+      "q": "Koji su nivoi?",
+      "a": "Lako: 4 mesta i 6 boja, svaka najviše jednom. Srednje: isto, ali boje mogu da se ponavljaju. Teško: 5 mesta i 8 boja koje mogu da se ponavljaju. 0–9: 4 različite cifre."
+    },
+    {
+      "q": "Da li je to isto što i „bikovi i krave“?",
+      "a": "Sa ciframa da. Puna tačka je bik, a prsten je krava. Nula može da bude i prva."
+    },
+    {
+      "q": "Šta govore saveti?",
+      "a": "Ako je red popunjen, savet kaže da li on još može biti šifra i označava odgovor s kojim se ne slaže. Inače prikazuje šifru koja se slaže sa svim dosadašnjim odgovorima. Ne gleda u tajnu šifru."
+    },
+    {
+      "q": "Šta je dnevna šifra?",
+      "a": "Jedna šifra dnevno, ista za sve, koja se menja u ponoć: srednja od ponedeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Po jednu nedovršenu šifru svakog nivoa, vaš najmanji broj pokušaja bez saveta i broj dana zaredom, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "you": "Ti",
+    "best": "Rekord",
+    "friend": "Drug",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "solved": "Rešeno!",
+    "time": "Vreme",
+    "hint": "Savet",
+    "hints": "Iskorišćeni saveti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "level": "Nivo",
+    "easy": "Lako",
+    "hard": "Teško",
+    "erase": "Obriši",
+    "medium": "Srednje",
+    "newBest": "Novi rekord!",
+    "red": "Crveni",
+    "blue": "Plavi",
+    "yellow": "Žuti",
+    "green": "Zeleni",
+    "purple": "Ljubičasti",
+    "white": "Beli",
+    "black": "Crno",
+    "orange": "Narandžasti",
+    "daily": "Dnevna šifra",
+    "nextDaily": "Sledeća dnevna šifra stiže u ponoć.",
+    "newGame": "Nova šifra",
+    "gameName": "Provali šifru",
+    "boardLabel": "Provali šifru",
+    "tapHint": "Popunite sva mesta i pritisnite „Proveri“.",
+    "yourGuess": "Vaš pokušaj",
+    "guesses": "Pokušaji",
+    "check": "Proveri",
+    "placed": "Pravo mesto",
+    "misplaced": "Drugo mesto",
+    "possible": "Mogućih šifara",
+    "whyClash": "Ovo ne može biti šifra: ne slaže se s označenim odgovorom.",
+    "whyFits": "Slaže se sa svim dosadašnjim odgovorima. Može biti šifra.",
+    "whyCode": "Ova šifra se slaže sa svim dosadašnjim odgovorima.",
+    "makeCode": "Smisli šifru",
+    "makeHint": "Unesite svoju tajnu šifru i pošaljite link.",
+    "sendLink": "Pošalji link",
+    "linkReady": "Link je spreman za slanje.",
+    "cancel": "Otkaži",
+    "friendMade": "Drug je smislio ovu šifru za vas.",
+    "crackMine": "Smislio sam tajnu šifru. Možeš li je provaliti?"
+  }
+}

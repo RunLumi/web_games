@@ -1,0 +1,104 @@
+{
+  "name": "Torri’r cod",
+  "categoryName": "Logic a phosau grid",
+  "title": "Torri’r cod ar-lein | Dyfalwch y cod cyfrinachol",
+  "summary": "Dewch o hyd i’r rhes gudd o liwiau. Mae pob cynnig yn dweud ychydig mwy wrthych.",
+  "description": "Chwaraewch am ddim: dyfalwch y lliwiau cudd neu 4 digid (teirw a gwartheg), torrwch god newydd bob dydd, neu cuddiwch god i ffrind ac anfonwch ddolen.",
+  "keywords": "torri’r cod, gêm cod cyfrinachol, dyfalu’r cod ar-lein, gêm dyfalu lliwiau, teirw a gwartheg ar-lein, gêm dyfalu rhif 4 digid",
+  "steps": [
+    "Mae’r gêm yn cuddio rhes o liwiau. Llenwch eich rhes eich hun â’r bysellau a gwasgwch “Gwirio”.",
+    "Mae dot llawn yn golygu lliw cywir yn y lle cywir. Mae cylch yn golygu lliw cywir yn y lle anghywir. Nid yw’r dotiau’n dweud pa liw sydd dan sylw.",
+    "Defnyddiwch yr atebion ar gyfer eich cynnig nesaf nes bod pob dot yn llawn. Does dim modd colli; gorau po leiaf o gynigion."
+  ],
+  "example": "Y cod yw coch, glas, gwyrdd, melyn. Rydych yn dyfalu coch, gwyrdd, porffor, oren. Cewch un dot llawn am y coch ac un cylch am y gwyrdd, oherwydd mae gwyrdd yn y cod ond mewn lle arall.",
+  "faqs": [
+    {
+      "q": "Sut ydw i’n gwneud cod i ffrind?",
+      "a": "Dewiswch lefel, gwasgwch “Gwneud cod”, llenwch y rhes ac anfonwch y ddolen. Mae’ch ffrind yn chwarae yn y porwr, heb gyfrif a heb osod dim."
+    },
+    {
+      "q": "A all fy ffrind weld y cod yn y ddolen?",
+      "a": "Ddim ar yr olwg gyntaf. Gallai rhywun sy’n datod y ddolen gyda rheolau’r gêm ei ddarganfod, felly peidiwch â defnyddio cyfrinair na PIN go iawn."
+    },
+    {
+      "q": "Beth yw’r lefelau?",
+      "a": "Hawdd: 4 lle a 6 lliw, pob un unwaith ar y mwyaf. Canolig: yr un fath, ond gall lliwiau ailadrodd. Anodd: 5 lle ac 8 lliw a all ailadrodd. 0–9: 4 digid gwahanol."
+    },
+    {
+      "q": "Ai’r un peth â theirw a gwartheg yw hwn?",
+      "a": "Gyda digidau, ie. Tarw yw dot llawn a buwch yw cylch. Gall sero ddod yn gyntaf hefyd."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Os yw’ch rhes yn llawn, mae’r awgrym yn dweud a all fod yn god o hyd, ac yn nodi ateb nad yw’n cyd-fynd ag ef. Fel arall mae’n dangos cod sy’n cyd-fynd â phob ateb hyd yma. Nid yw’n edrych ar y cod cudd."
+    },
+    {
+      "q": "Beth yw cod y dydd?",
+      "a": "Un cod y dydd, yr un fath i bawb, sy’n newid am hanner nos: canolig o ddydd Llun i ddydd Gwener ac anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Un cod anorffenedig o bob lefel, eich nifer lleiaf o gynigion heb awgrymiadau a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "friend": "Ffrind",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "hard": "Anodd",
+    "erase": "Dileu",
+    "medium": "Canolig",
+    "newBest": "Gorau newydd!",
+    "red": "Coch",
+    "blue": "Glas",
+    "yellow": "Melyn",
+    "green": "Gwyrdd",
+    "purple": "Porffor",
+    "white": "Gwyn",
+    "black": "Du",
+    "orange": "Oren",
+    "daily": "Cod y dydd",
+    "nextDaily": "Daw’r cod dyddiol nesaf am hanner nos.",
+    "newGame": "Cod newydd",
+    "gameName": "Torri’r cod",
+    "boardLabel": "Torri’r cod",
+    "tapHint": "Llenwch bob lle, yna gwasgwch “Gwirio”.",
+    "yourGuess": "Eich cynnig",
+    "guesses": "Cynigion",
+    "check": "Gwirio",
+    "placed": "Lle cywir",
+    "misplaced": "Lle anghywir",
+    "possible": "Codau posibl o hyd",
+    "whyClash": "Nid hwn yw’r cod: nid yw’n cyd-fynd â’r ateb a nodwyd.",
+    "whyFits": "Mae hwn yn cyd-fynd â phob ateb hyd yma. Gall fod y cod.",
+    "whyCode": "Mae’r cod hwn yn cyd-fynd â phob ateb hyd yma.",
+    "makeCode": "Gwneud cod",
+    "makeHint": "Rhowch eich cod cyfrinachol, yna anfonwch y ddolen.",
+    "sendLink": "Anfon dolen",
+    "linkReady": "Mae’r ddolen yn barod i’w hanfon.",
+    "cancel": "Canslo",
+    "friendMade": "Gwnaeth ffrind y cod hwn i chi.",
+    "crackMine": "Gwnes i god cyfrinachol. Allwch chi ei dorri?"
+  }
+}

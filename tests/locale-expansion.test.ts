@@ -56,6 +56,7 @@ const gameSlugs = [
   'nonogram',
   'hashi',
   'kakuro',
+  'code-breaker',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',

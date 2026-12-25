@@ -1,0 +1,104 @@
+{
+  "name": "Kódtörő",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Kódtörő játék online | Találd ki a titkos kódot",
+  "summary": "Találd meg a titkos színsort. Minden tipp elárul egy kicsit többet.",
+  "description": "Játssz ingyen: találd ki a titkos színeket vagy 4 számjegyet (bikák és tehenek), fejts naponta új kódot, vagy rejts el egyet egy barátnak, és küldj linket.",
+  "keywords": "kódtörő játék, kódfejtő játék online, titkos kód játék, színkitaláló játék, bikák és tehenek online, 4 számjegyű szám kitalálása",
+  "steps": [
+    "A játék elrejt egy színsort. Töltsd ki a saját sorodat a gombokkal, majd nyomd meg az „Ellenőrzés” gombot.",
+    "A teli pötty jó színt jelent jó helyen. A karika jó színt jelent rossz helyen. A pöttyök nem árulják el, melyik színre vonatkoznak.",
+    "Használd a válaszokat a következő tipphez, amíg minden pötty teli nem lesz. Veszíteni nem lehet, a kevesebb tipp a jobb."
+  ],
+  "example": "A kód piros, kék, zöld, sárga. A tipped piros, zöld, lila, narancs. Egy teli pöttyöt kapsz a pirosért és egy karikát a zöldért, mert a zöld benne van a kódban, de máshol.",
+  "faqs": [
+    {
+      "q": "Hogyan készíthetek kódot egy barátomnak?",
+      "a": "Válassz szintet, nyomd meg a „Kód készítése” gombot, töltsd ki a sort, és küldd el a linket. A barátod a böngészőben játszik, fiók és telepítés nélkül."
+    },
+    {
+      "q": "Láthatja a barátom a kódot a linkben?",
+      "a": "Ránézésre nem. Aki a játék szabályai alapján szétszedi a linket, kiderítheti, ezért ne használj valódi jelszót vagy PIN-kódot."
+    },
+    {
+      "q": "Milyen szintek vannak?",
+      "a": "Könnyű: 4 hely és 6 szín, mindegyik legfeljebb egyszer. Közepes: ugyanez, de a színek ismétlődhetnek. Nehéz: 5 hely és 8 szín, amelyek ismétlődhetnek. 0–9: 4 különböző számjegy."
+    },
+    {
+      "q": "Ez ugyanaz, mint a bikák és tehenek?",
+      "a": "Számjegyekkel igen. A teli pötty a bika, a karika a tehén. A nulla az első helyen is állhat."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "Ha a sorod tele van, a tipp megmondja, lehet-e még ez a kód, és megjelöli azt a választ, amelyhez nem illik. Különben mutat egy kódot, amely minden eddigi válaszhoz illik. A titkos kódot nem nézi meg."
+    },
+    {
+      "q": "Mi a napi kód?",
+      "a": "Naponta egy kód, amely mindenkinek ugyanaz, és éjfélkor változik: hétfőtől péntekig közepes, hétvégén nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Szintenként egy befejezetlen kódot, a tipp nélkül elért legkevesebb próbálkozásodat és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "friend": "Barát",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "hard": "Nehéz",
+    "erase": "Törlés",
+    "medium": "Közepes",
+    "newBest": "Új rekord!",
+    "red": "Piros",
+    "blue": "Kék",
+    "yellow": "Sárga",
+    "green": "Zöld",
+    "purple": "Lila",
+    "white": "Fehér",
+    "black": "Fekete",
+    "orange": "Narancs",
+    "daily": "Napi kód",
+    "nextDaily": "A következő napi kód éjfélkor jön.",
+    "newGame": "Új kód",
+    "gameName": "Kódtörő",
+    "boardLabel": "Kódtörő",
+    "tapHint": "Tölts ki minden helyet, majd nyomd meg az „Ellenőrzés” gombot.",
+    "yourGuess": "A tipped",
+    "guesses": "Próbálkozások",
+    "check": "Ellenőrzés",
+    "placed": "Jó helyen",
+    "misplaced": "Rossz helyen",
+    "possible": "Még lehetséges kódok",
+    "whyClash": "Ez nem lehet a kód: nem illik a megjelölt válaszhoz.",
+    "whyFits": "Ez minden eddigi válaszhoz illik. Lehet ez a kód.",
+    "whyCode": "Ez a kód minden eddigi válaszhoz illik.",
+    "makeCode": "Kód készítése",
+    "makeHint": "Add meg a titkos kódodat, majd küldd el a linket.",
+    "sendLink": "Link küldése",
+    "linkReady": "A link küldésre kész.",
+    "cancel": "Mégse",
+    "friendMade": "Ezt a kódot egy barátod készítette neked.",
+    "crackMine": "Készítettem egy titkos kódot. Fel tudod törni?"
+  }
+}

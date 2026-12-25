@@ -1,0 +1,104 @@
+{
+  "name": "Bris an cód",
+  "categoryName": "Míreanna mearaí loighic agus eangaí",
+  "title": "Bris an cód ar líne | Tomhais an cód rúnda",
+  "summary": "Aimsigh an líne rúnda dathanna. Insíonn gach buille faoi thuairim beagán eile duit.",
+  "description": "Imir saor in aisce: tomhais na dathanna rúnda nó 4 dhigit (tairbh agus ba), bris cód nua gach lá, nó cuir cód i bhfolach do chara agus seol nasc chuige.",
+  "keywords": "bris an cód, cluiche cód rúnda, tomhais an cód ar líne, tomhais na dathanna, tairbh agus ba ar líne, cluiche uimhir 4 dhigit a thomhas",
+  "steps": [
+    "Cuireann an cluiche líne dathanna i bhfolach. Líon do líne féin leis na heochracha agus brúigh “Seiceáil”.",
+    "Ciallaíonn ponc lán dath ceart san áit cheart. Ciallaíonn fáinne dath ceart san áit mhícheart. Ní deir na poncanna cén dath lena mbaineann siad.",
+    "Bain úsáid as na freagraí don chéad bhuille eile go dtí go mbeidh gach ponc lán. Ní féidir cailleadh; dá laghad buillí is ea is fearr."
+  ],
+  "example": "Is é an cód ná dearg, gorm, uaine, buí. Tomhaiseann tú dearg, uaine, corcra, oráiste. Faigheann tú ponc lán amháin don dearg agus fáinne amháin don uaine, mar tá uaine sa chód ach in áit eile.",
+  "faqs": [
+    {
+      "q": "Conas a dhéanaim cód do chara?",
+      "a": "Roghnaigh leibhéal, brúigh “Déan cód”, líon an líne agus seol an nasc. Imríonn do chara sa bhrabhsálaí, gan chuntas agus gan aon rud a shuiteáil."
+    },
+    {
+      "q": "An féidir le mo chara an cód a fheiceáil sa nasc?",
+      "a": "Ní ar an gcéad amharc. D’fhéadfadh duine a dhéanfadh an nasc a mhionscrúdú de réir rialacha an chluiche é a oibriú amach, mar sin ná húsáid fíorfhocal faire ná PIN."
+    },
+    {
+      "q": "Cad iad na leibhéil?",
+      "a": "Éasca: 4 áit agus 6 dhath, gach ceann uair amháin ar a mhéad. Meánach: mar an gcéanna, ach is féidir dathanna a athdhéanamh. Deacair: 5 áit agus 8 ndath is féidir a athdhéanamh. 0–9: 4 dhigit dhifriúla."
+    },
+    {
+      "q": "An ionann é seo agus tairbh agus ba?",
+      "a": "Le digití, is ionann. Is tarbh é ponc lán agus is bó é fáinne. Is féidir náid a bheith ar tosach."
+    },
+    {
+      "q": "Cad a insíonn na leideanna dom?",
+      "a": "Má tá do líne lán, deir an leid an féidir gurb í an cód í fós, agus marcálann sí freagra nach dtagann sí leis. Mura bhfuil, taispeánann sí cód a thagann le gach freagra go dtí seo. Ní fhéachann sí ar an gcód rúnda."
+    },
+    {
+      "q": "Cad é cód an lae?",
+      "a": "Cód amháin in aghaidh an lae, mar a chéile do chách, a athraíonn ag meán oíche: meánach ó Luan go hAoine agus deacair ag an deireadh seachtaine."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Cód amháin neamhchríochnaithe de gach leibhéal, an líon is lú buillí agat gan leideanna agus do laethanta as a chéile, sa bhrabhsálaí seo amháin."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "you": "Tusa",
+    "best": "Is fearr",
+    "friend": "Cara",
+    "processedLocally": "Fanann do dhul chun cinn ar an ngléas seo mura gcomhroinneann tú nasc.",
+    "solved": "Réitithe!",
+    "time": "Am",
+    "hint": "Leid",
+    "hints": "Leideanna úsáidte",
+    "fillIn": "Déan é",
+    "dayStreak": "Laethanta as a chéile",
+    "level": "Leibhéal",
+    "easy": "Éasca",
+    "hard": "Deacair",
+    "erase": "Scrios",
+    "medium": "Meánach",
+    "newBest": "Curiarracht nua!",
+    "red": "Dearg",
+    "blue": "Gorm",
+    "yellow": "Buí",
+    "green": "Uaine",
+    "purple": "Corcra",
+    "white": "Bán",
+    "black": "Dubh",
+    "orange": "Oráiste",
+    "daily": "Cód an lae",
+    "nextDaily": "Tiocfaidh an chéad chód lae eile ag meán oíche.",
+    "newGame": "Cód nua",
+    "gameName": "Bris an cód",
+    "boardLabel": "Bris an cód",
+    "tapHint": "Líon gach áit, ansin brúigh “Seiceáil”.",
+    "yourGuess": "Do thomhas",
+    "guesses": "Buillí",
+    "check": "Seiceáil",
+    "placed": "Áit cheart",
+    "misplaced": "Áit mhícheart",
+    "possible": "Cóid fós indéanta",
+    "whyClash": "Ní féidir gurb é seo an cód: ní thagann sé leis an bhfreagra marcáilte.",
+    "whyFits": "Tagann sé seo le gach freagra go dtí seo. D’fhéadfadh sé gurb é an cód é.",
+    "whyCode": "Tagann an cód seo le gach freagra go dtí seo.",
+    "makeCode": "Déan cód",
+    "makeHint": "Líon isteach do chód rúnda, ansin seol an nasc.",
+    "sendLink": "Seol nasc",
+    "linkReady": "Tá an nasc réidh le seoladh.",
+    "cancel": "Cealaigh",
+    "friendMade": "Rinne cara an cód seo duit.",
+    "crackMine": "Rinne mé cód rúnda. An féidir leat é a bhriseadh?"
+  }
+}

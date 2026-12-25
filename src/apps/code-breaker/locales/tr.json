@@ -1,0 +1,104 @@
+{
+  "name": "Şifre Kırma",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Şifre Kırma Oyunu Online | Gizli Şifreyi Tahmin Et",
+  "summary": "Gizli renk dizisini bul. Her tahmin biraz daha ipucu verir.",
+  "description": "Ücretsiz şifre kırma oyunu: gizli renkleri veya 4 rakamı tahmin et, her gün yeni bir şifre çöz ya da arkadaşın için şifre gizleyip bağlantı gönder.",
+  "keywords": "şifre kırma oyunu, şifre çözme oyunu online, gizli şifreyi bul, renk tahmin oyunu, sayı tahmin oyunu, 4 basamaklı sayı tahmin etme",
+  "steps": [
+    "Oyun bir renk dizisi gizler. Kendi sıranı tuşlarla doldur ve “Kontrol et”e bas.",
+    "Dolu nokta doğru rengin doğru yerde olduğunu gösterir. Halka doğru rengin yanlış yerde olduğunu gösterir. Noktalar hangi renk için olduklarını söylemez.",
+    "Tüm noktalar dolana kadar yanıtları sonraki tahmininde kullan. Kaybetmek yok; ne kadar az tahmin, o kadar iyi."
+  ],
+  "example": "Şifre kırmızı, mavi, yeşil, sarı. Tahminin kırmızı, yeşil, mor, turuncu. Kırmızı için bir dolu nokta, yeşil için bir halka alırsın, çünkü yeşil şifrede var ama başka bir yerde.",
+  "faqs": [
+    {
+      "q": "Arkadaşım için nasıl şifre oluştururum?",
+      "a": "Bir seviye seç, “Şifre oluştur”a bas, sırayı doldur ve bağlantıyı gönder. Arkadaşın hesap açmadan ve kurulum yapmadan tarayıcıda oynar."
+    },
+    {
+      "q": "Arkadaşım şifreyi bağlantıda görebilir mi?",
+      "a": "İlk bakışta göremez. Bağlantıyı oyunun kurallarıyla çözümleyen biri bulabilir, bu yüzden gerçek bir parola veya PIN kullanma."
+    },
+    {
+      "q": "Seviyeler neler?",
+      "a": "Kolay: 4 yer ve 6 renk, her renk en fazla bir kez. Orta: aynısı, ama renkler tekrar edebilir. Zor: 5 yer ve tekrar edebilen 8 renk. 0–9: 4 farklı rakam."
+    },
+    {
+      "q": "Bu, boğalar ve inekler oyunuyla aynı mı?",
+      "a": "Rakamlarla evet. Dolu nokta boğa, halka inektir. Sıfır başta da olabilir."
+    },
+    {
+      "q": "İpuçları ne söyler?",
+      "a": "Sıran doluysa ipucu bunun hâlâ şifre olup olamayacağını söyler ve uymadığı yanıtı işaretler. Dolu değilse şimdiye kadarki tüm yanıtlara uyan bir şifre gösterir. Gizli şifreye bakmaz."
+    },
+    {
+      "q": "Günün şifresi nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen günlük bir şifre: pazartesiden cumaya orta, hafta sonu zor."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Her seviyeden yarım kalmış bir şifreyi, ipucusuz en az tahmin sayını ve üst üste gün sayını, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "friend": "Arkadaşın",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "hard": "Zor",
+    "erase": "Sil",
+    "medium": "Orta",
+    "newBest": "Yeni rekor!",
+    "red": "Kırmızı",
+    "blue": "Mavi",
+    "yellow": "Sarı",
+    "green": "Yeşil",
+    "purple": "Mor",
+    "white": "Beyaz",
+    "black": "Siyah",
+    "orange": "Turuncu",
+    "daily": "Günün şifresi",
+    "nextDaily": "Sıradaki günlük şifre gece yarısı gelecek.",
+    "newGame": "Yeni şifre",
+    "gameName": "Şifre Kırma",
+    "boardLabel": "Şifre Kırma",
+    "tapHint": "Tüm yerleri doldur, sonra “Kontrol et”e bas.",
+    "yourGuess": "Tahminin",
+    "guesses": "Tahmin sayısı",
+    "check": "Kontrol et",
+    "placed": "Doğru yerde",
+    "misplaced": "Yanlış yerde",
+    "possible": "Olası şifre sayısı",
+    "whyClash": "Şifre bu olamaz: işaretli yanıta uymuyor.",
+    "whyFits": "Bu, şimdiye kadarki tüm yanıtlara uyuyor. Şifre bu olabilir.",
+    "whyCode": "Bu şifre şimdiye kadarki tüm yanıtlara uyuyor.",
+    "makeCode": "Şifre oluştur",
+    "makeHint": "Gizli şifreni gir, sonra bağlantıyı gönder.",
+    "sendLink": "Link gönder",
+    "linkReady": "Bağlantı göndermeye hazır.",
+    "cancel": "Vazgeç",
+    "friendMade": "Bu şifreyi senin için bir arkadaşın oluşturdu.",
+    "crackMine": "Gizli bir şifre oluşturdum. Kırabilir misin?"
+  }
+}

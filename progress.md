@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-25 — Code Breaker, game twenty-six
+
+- Added G300, the code breaking game, with bulls and cows (G301) as its digit level: 4 of 6 colours without and with repeats, 5 of 8 colours, or 4 different digits; a daily code with a run of days; the number of codes still possible after each guess; hints that judge a full row or show a code that fits; a link with the same code and the number of guesses to beat.
+- A player can make a code for a friend. The game looks for a seed that gives this code, so the link has the same form as every other one.
+- `use-solo-puzzle.ts` and `solo-saves.ts` can now count turns instead of time. Links and saves of the other games did not change.
+- Gave it the Button Tin design, with a shape for every colour. Added machine-draft copy for all 122 locale routes and the `code-breaker` MCP tool, which also helps with a game played elsewhere.
+- Open: native review, five real-phone playtests, Safari and Firefox.
+
 ## 2026-12-25 — Kakuro, game twenty-five
 
 - Added G004, cross sums, on 6 × 6, 8 × 10 and 9 × 12 cells, easy or hard: a daily puzzle with a run of days, small notes, a list of the digits that can still make each sum, hints that say why the next digit is certain, undo, and a link with the same puzzle and a time to beat.

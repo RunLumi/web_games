@@ -36,6 +36,8 @@ export type SoloRules<Puzzle extends { kind: number; seed: number }, Marks, Hint
   isSolved(puzzle: Puzzle, marks: Marks): boolean;
   hintFor(puzzle: Puzzle, marks: Marks): Hint | null;
   applyHint(marks: Marks, hint: Hint): Marks;
+  /** Only for games where fewer turns win: the best result and links then count these, not the time. */
+  turnsOf?(marks: Marks): number;
 };
 
 export type SoloGame<Puzzle, Marks, Hint> = {
@@ -220,7 +222,7 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
         openOwn(savedRef.current.kind);
         return true;
       }
-      const linked = readChallenge(rules.linkPrefix, hash, rules.kindCount);
+      const linked = readChallenge(rules.linkPrefix, hash, rules.kindCount, rules.turnsOf !== undefined);
       // A skip link and the Back button can repeat the same fragment; keep the game.
       if (!linked || hash === openedLink.current) return false;
       openedLink.current = hash;
@@ -313,7 +315,8 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
       if (changed.day !== null) kept = { ...kept, days: solvedOn(kept.days, changed.day) };
       // A friend's puzzle can be opened again once it is known, so it never counts as a best.
       else if (!changed.rival && !changed.hints) {
-        const better = saveTime(kept, changed.puzzle.kind, spent);
+        const result = rules.turnsOf?.(changed.marks) ?? spent;
+        const better = saveTime(kept, changed.puzzle.kind, result);
         after = { ...after, isNewBest: better !== kept };
         kept = better;
       }
@@ -403,7 +406,13 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
     openNew,
     openDaily,
     linkFragment: () =>
-      challengeFragment(rules.linkPrefix, { kind: puzzle.kind, seed: puzzle.seed, time, hints }),
+      challengeFragment(rules.linkPrefix, {
+        kind: puzzle.kind,
+        seed: puzzle.seed,
+        time,
+        hints,
+        turns: rules.turnsOf?.(game.marks),
+      }),
     /** For tests: let time pass at once. */
     skipTime(milliseconds: number) {
       clock.skip(milliseconds);

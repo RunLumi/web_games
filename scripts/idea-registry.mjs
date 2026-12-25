@@ -9,6 +9,7 @@ const lifecycle = {
     G002: 'nonogram',
     G008: 'hashi',
     G004: 'kakuro',
+    G300: 'code-breaker',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',
@@ -34,6 +35,7 @@ const lifecycle = {
   merged: {
     G484: 'minesweeper',
     G296: 'checkers',
+    G301: 'code-breaker',
     G302: 'sea-battle',
     G316: 'four-in-a-row',
     G317: 'reversi',

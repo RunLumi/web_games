@@ -1,0 +1,104 @@
+{
+  "name": "Kode sekretua",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Kode sekretua jokoa online | Asmatu koloreak",
+  "summary": "Aurkitu koloreen ilara sekretua. Saiakera bakoitzak zerbait gehiago esaten dizu.",
+  "description": "Kode sekretuaren jokoa doan: asmatu koloreak edo 4 zifra (zezenak eta behiak), jokatu eguneko kodea edo ezkutatu bat lagun batentzat eta bidali esteka.",
+  "keywords": "kode sekretua jokoa, kodea asmatzeko jokoa, koloreak asmatu, zezenak eta behiak online, kodea deszifratu, 4 zifrako zenbakia asmatu",
+  "steps": [
+    "Jokoak koloreen ilara bat ezkutatzen du. Bete zure ilara teklekin eta sakatu “Egiaztatu”.",
+    "Puntu beteak esan nahi du kolore zuzena leku zuzenean dagoela. Eraztunak, kolore zuzena leku okerrean. Puntuek ez dute esaten zein koloreri buruz ari diren.",
+    "Erabili erantzunak hurrengo saiakeran, puntu guztiak bete arte. Ezin da galdu; zenbat eta saiakera gutxiago, hobe."
+  ],
+  "example": "Kodea gorria, urdina, berdea, horia da. Zuk gorria, berdea, morea, laranja probatzen duzu. Puntu bete bat jasotzen duzu gorriagatik eta eraztun bat berdeagatik, berdea kodean baitago, baina beste leku batean.",
+  "faqs": [
+    {
+      "q": "Nola egiten dut kode bat lagun batentzat?",
+      "a": "Aukeratu maila bat, sakatu “Sortu kodea”, bete ilara eta bidali esteka. Zure lagunak nabigatzailean jokatzen du, konturik eta instalaziorik gabe."
+    },
+    {
+      "q": "Nire lagunak kodea ikus dezake estekan?",
+      "a": "Ez begiratu hutsarekin. Esteka jokoaren arauekin aztertzen duenak atera lezake; beraz, ez erabili benetako pasahitzik edo PINik."
+    },
+    {
+      "q": "Zein dira mailak?",
+      "a": "Erraza: 4 leku eta 6 kolore, bakoitza gehienez behin. Ertaina: berdin, baina koloreak errepika daitezke. Zaila: 5 leku eta errepika daitezkeen 8 kolore. 0–9: 4 zifra desberdin."
+    },
+    {
+      "q": "Zezenak eta behiak jokoaren berdina da?",
+      "a": "Zifrekin, bai. Puntu betea zezen bat da eta eraztuna behi bat. Zeroa lehen lekuan ere egon daiteke."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Zure ilara beteta badago, pistak esaten du oraindik kodea izan daitekeen, eta bat ez datorren erantzuna markatzen du. Bestela, orain arteko erantzun guztiekin bat datorren kode bat erakusten du. Ez du kode sekretua begiratzen."
+    },
+    {
+      "q": "Zer da eguneko kodea?",
+      "a": "Egunean kode bat, denentzat berdina, gauerdian aldatzen dena: ertaina astelehenetik ostiralera eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Maila bakoitzeko amaitu gabeko kode bat, pistarik gabeko saiakera kopuru txikiena eta jarraian jokatutako egunak, nabigatzaile honetan bakarrik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "friend": "Laguna",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "level": "Maila",
+    "easy": "Erraza",
+    "hard": "Zaila",
+    "erase": "Ezabatu",
+    "medium": "Ertaina",
+    "newBest": "Marka berria!",
+    "red": "Gorria",
+    "blue": "Urdina",
+    "yellow": "Horia",
+    "green": "Berdea",
+    "purple": "Morea",
+    "white": "Zuria",
+    "black": "Beltza",
+    "orange": "Laranja",
+    "daily": "Eguneko kodea",
+    "nextDaily": "Eguneko hurrengo kodea gauerdian dator.",
+    "newGame": "Kode berria",
+    "gameName": "Kode sekretua",
+    "boardLabel": "Kode sekretua",
+    "tapHint": "Bete leku guztiak eta sakatu “Egiaztatu”.",
+    "yourGuess": "Zure saiakera",
+    "guesses": "Saiakerak",
+    "check": "Egiaztatu",
+    "placed": "Leku zuzena",
+    "misplaced": "Leku okerra",
+    "possible": "Kode posibleak",
+    "whyClash": "Hau ezin da kodea izan: ez dator bat markatutako erantzunarekin.",
+    "whyFits": "Erantzun guztiekin bat dator. Kodea izan daiteke.",
+    "whyCode": "Kode hau bat dator erantzun guztiekin.",
+    "makeCode": "Sortu kodea",
+    "makeHint": "Jarri zure kode sekretua eta bidali esteka.",
+    "sendLink": "Bidali esteka",
+    "linkReady": "Esteka bidaltzeko prest.",
+    "cancel": "Utzi",
+    "friendMade": "Lagun batek kode hau egin du zuretzat.",
+    "crackMine": "Kode sekretu bat egin dut. Asmatuko duzu?"
+  }
+}

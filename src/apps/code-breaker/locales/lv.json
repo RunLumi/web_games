@@ -1,0 +1,104 @@
+{
+  "name": "Atmini kodu",
+  "categoryName": "Loģikas un režģa mīklas",
+  "title": "Atmini kodu tiešsaistē | Uzmini slepeno kodu",
+  "summary": "Atrodi slepeno krāsu rindu. Katrs minējums pasaka mazliet vairāk.",
+  "description": "Spēlē bez maksas: uzmini slepenās krāsas vai 4 ciparus (buļļi un govis), katru dienu risini jaunu kodu vai paslēp kodu draugam un nosūti viņam saiti.",
+  "keywords": "atmini kodu, slepenā koda spēle, uzmini kodu, uzmini krāsas, buļļi un govis tiešsaistē, uzmini 4 ciparu skaitli",
+  "steps": [
+    "Spēle paslēpj krāsu rindu. Aizpildi savu rindu ar taustiņiem un nospied „Pārbaudīt”.",
+    "Pilns punkts nozīmē pareizu krāsu pareizajā vietā. Gredzens nozīmē pareizu krāsu nepareizā vietā. Punkti nepasaka, par kuru krāsu tie ir.",
+    "Izmanto atbildes nākamajam minējumam, līdz visi punkti ir pilni. Zaudēt nevar; jo mazāk minējumu, jo labāk."
+  ],
+  "example": "Kods ir sarkans, zils, zaļš, dzeltens. Tu min sarkans, zaļš, violets, oranžs. Tu saņem vienu pilnu punktu par sarkano un vienu gredzenu par zaļo, jo zaļā krāsa kodā ir, bet citā vietā.",
+  "faqs": [
+    {
+      "q": "Kā izveidot kodu draugam?",
+      "a": "Izvēlies līmeni, nospied „Izveidot kodu”, aizpildi rindu un nosūti saiti. Draugs spēlē pārlūkā bez konta un bez instalēšanas."
+    },
+    {
+      "q": "Vai draugs var redzēt kodu saitē?",
+      "a": "Uzreiz nē. Kas saiti izpētīs pēc spēles noteikumiem, varētu kodu noskaidrot, tāpēc neizmanto īstu paroli vai PIN."
+    },
+    {
+      "q": "Kādi ir līmeņi?",
+      "a": "Viegls: 4 vietas un 6 krāsas, katra ne vairāk kā vienreiz. Vidējs: tas pats, bet krāsas var atkārtoties. Grūts: 5 vietas un 8 krāsas, kas var atkārtoties. 0–9: 4 dažādi cipari."
+    },
+    {
+      "q": "Vai tas ir tas pats, kas „buļļi un govis”?",
+      "a": "Ar cipariem jā. Pilns punkts ir bullis, bet gredzens ir govs. Nulle var būt arī pirmā."
+    },
+    {
+      "q": "Ko pasaka padomi?",
+      "a": "Ja rinda ir pilna, padoms pasaka, vai tā vēl var būt kods, un atzīmē atbildi, kurai tā neatbilst. Citādi tas parāda kodu, kas atbilst visām līdzšinējām atbildēm. Slepenajā kodā tas neskatās."
+    },
+    {
+      "q": "Kas ir dienas kods?",
+      "a": "Viens kods dienā, visiem vienāds, un tas mainās pusnaktī: no pirmdienas līdz piektdienai vidējs, nedēļas nogalē grūts."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Pa vienam nepabeigtam kodam katrā līmenī, mazāko minējumu skaitu bez padomiem un dienas pēc kārtas, tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "you": "Tu",
+    "best": "Rekords",
+    "friend": "Draugs",
+    "processedLocally": "Progress paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "solved": "Atrisināts!",
+    "time": "Laiks",
+    "hint": "Padoms",
+    "hints": "Izmantotie padomi",
+    "fillIn": "Izdarīt",
+    "dayStreak": "Dienas pēc kārtas",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "hard": "Grūts",
+    "erase": "Dzēst",
+    "medium": "Vidējs",
+    "newBest": "Jauns rekords!",
+    "red": "Sarkans",
+    "blue": "Zils",
+    "yellow": "Dzeltens",
+    "green": "Zaļš",
+    "purple": "Violets",
+    "white": "Balts",
+    "black": "Melns",
+    "orange": "Oranžs",
+    "daily": "Dienas kods",
+    "nextDaily": "Nākamais dienas kods būs pusnaktī.",
+    "newGame": "Jauns kods",
+    "gameName": "Atmini kodu",
+    "boardLabel": "Atmini kodu",
+    "tapHint": "Aizpildi visas vietas un nospied „Pārbaudīt”.",
+    "yourGuess": "Tavs minējums",
+    "guesses": "Minējumi",
+    "check": "Pārbaudīt",
+    "placed": "Pareizā vietā",
+    "misplaced": "Nepareizā vietā",
+    "possible": "Vēl iespējamie kodi",
+    "whyClash": "Tas nevar būt kods: tas neatbilst atzīmētajai atbildei.",
+    "whyFits": "Tas atbilst visām līdzšinējām atbildēm. Tas var būt kods.",
+    "whyCode": "Šis kods atbilst visām līdzšinējām atbildēm.",
+    "makeCode": "Izveidot kodu",
+    "makeHint": "Ievadi savu slepeno kodu un nosūti saiti.",
+    "sendLink": "Nosūtīt saiti",
+    "linkReady": "Saite gatava nosūtīšanai.",
+    "cancel": "Atcelt",
+    "friendMade": "Draugs izveidoja šo kodu tev.",
+    "crackMine": "Es izveidoju slepenu kodu. Vai vari to atminēt?"
+  }
+}

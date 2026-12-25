@@ -94,3 +94,21 @@ test('a challenge survives its link, and a damaged one is refused', () => {
     assert.equal(readChallenge('#h=', broken, KINDS), null, JSON.stringify(bad));
   }
 });
+
+test('a game that counts turns has them in its links and saves, and other games do not', () => {
+  const sent = { kind: 1, seed: 7, time: 500, hints: 2 };
+  const plain = challengeFragment('#a=', sent);
+  const counted = challengeFragment('#a=', { ...sent, turns: 6 });
+  assert.deepEqual(readChallenge('#a=', plain, KINDS), sent);
+  assert.deepEqual(readChallenge('#a=', counted, KINDS, true), { ...sent, turns: 6 });
+  assert.equal(readChallenge('#a=', counted, KINDS), null);
+  assert.equal(readChallenge('#a=', plain, KINDS, true), null);
+  for (const turns of [-1, 1.5, 1_000]) {
+    assert.equal(readChallenge('#a=', challengeFragment('#a=', { ...sent, turns }), KINDS, true), null);
+  }
+  const linked = { ...mine, rival: { time: 1, hints: 0, turns: 4 } };
+  const read = (rival: object) =>
+    parseSaves(JSON.stringify(withFree(emptySaves, { ...linked, rival } as FreeBoard)), KINDS).linked;
+  assert.deepEqual(read(linked.rival), linked);
+  assert.deepEqual(read({ time: 1, hints: 0, turns: 'x' })?.rival, { time: 1, hints: 0 });
+});

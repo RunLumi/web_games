@@ -1,0 +1,104 @@
+{
+  "name": "Giải mật mã",
+  "categoryName": "Đố logic và ô lưới",
+  "title": "Giải mật mã online | Trò chơi đoán màu, đoán số",
+  "summary": "Tìm ra hàng màu bí mật. Mỗi lần đoán bạn biết thêm một chút.",
+  "description": "Chơi giải mật mã miễn phí: đoán hàng màu bí mật hoặc 4 chữ số (bò và bê), thử mật mã mới mỗi ngày, hoặc tự đặt mật mã cho bạn bè rồi gửi liên kết.",
+  "keywords": "giải mật mã online, trò chơi đoán màu, game đoán số, đoán số 4 chữ số, trò chơi bò và bê, game phá mật mã, game suy luận",
+  "steps": [
+    "Trò chơi giấu một hàng màu. Dùng các phím để điền hàng của bạn rồi bấm “Kiểm tra”.",
+    "Chấm đặc nghĩa là đúng màu, đúng vị trí. Vòng tròn nghĩa là đúng màu nhưng sai vị trí. Các chấm không cho biết đó là màu nào.",
+    "Dựa vào kết quả để đoán tiếp cho đến khi mọi chấm đều đặc. Không ai thua cả; đoán càng ít lần càng hay."
+  ],
+  "example": "Mật mã là đỏ, xanh dương, xanh lá, vàng. Bạn đoán đỏ, xanh lá, tím, cam. Bạn được một chấm đặc cho màu đỏ và một vòng tròn cho màu xanh lá, vì xanh lá có trong mật mã nhưng ở vị trí khác.",
+  "faqs": [
+    {
+      "q": "Làm sao đặt mật mã cho bạn bè?",
+      "a": "Chọn mức độ, bấm “Đặt mật mã”, điền hàng màu rồi gửi liên kết. Bạn của bạn chơi ngay trên trình duyệt, không cần tài khoản hay cài đặt."
+    },
+    {
+      "q": "Bạn tôi có thấy mật mã trong liên kết không?",
+      "a": "Nhìn qua thì không. Nhưng ai phân tích liên kết theo luật của trò chơi vẫn có thể tìm ra, nên đừng dùng mật khẩu hay mã PIN thật."
+    },
+    {
+      "q": "Có những mức độ nào?",
+      "a": "Dễ: 4 ô và 6 màu, mỗi màu tối đa một lần. Vừa: như trên nhưng màu có thể lặp lại. Khó: 5 ô và 8 màu, có thể lặp lại. 0–9: 4 chữ số khác nhau."
+    },
+    {
+      "q": "Đây có giống trò bò và bê không?",
+      "a": "Khi chơi bằng chữ số thì giống. Chấm đặc là một bò, vòng tròn là một bê. Số 0 cũng có thể đứng đầu."
+    },
+    {
+      "q": "Gợi ý cho tôi biết điều gì?",
+      "a": "Nếu hàng của bạn đã đầy, gợi ý cho biết nó còn có thể là mật mã không và đánh dấu kết quả mà nó không khớp. Nếu chưa, gợi ý đưa ra một mật mã khớp với mọi kết quả đã có. Gợi ý không nhìn vào mật mã bí mật."
+    },
+    {
+      "q": "Mật mã hằng ngày là gì?",
+      "a": "Mỗi ngày một mật mã, giống nhau cho mọi người và đổi lúc nửa đêm: mức Vừa từ thứ Hai đến thứ Sáu, mức Khó vào cuối tuần."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Một ván dang dở ở mỗi mức, số lần đoán ít nhất khi không dùng gợi ý và chuỗi ngày chơi liên tiếp, chỉ trong trình duyệt này."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "you": "Bạn",
+    "best": "Kỷ lục",
+    "friend": "Bạn bè",
+    "processedLocally": "Tiến độ chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
+    "solved": "Đã giải!",
+    "time": "Thời gian",
+    "hint": "Gợi ý",
+    "hints": "Gợi ý đã dùng",
+    "fillIn": "Làm giúp",
+    "dayStreak": "Ngày liên tiếp",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "hard": "Khó",
+    "erase": "Xóa",
+    "medium": "Vừa",
+    "newBest": "Kỷ lục mới!",
+    "red": "Đỏ",
+    "blue": "Xanh dương",
+    "yellow": "Vàng",
+    "green": "Xanh lá",
+    "purple": "Tím",
+    "white": "Trắng",
+    "black": "Đen",
+    "orange": "Cam",
+    "daily": "Mật mã ngày",
+    "nextDaily": "Mật mã ngày tiếp theo có lúc nửa đêm.",
+    "newGame": "Mật mã mới",
+    "gameName": "Giải mật mã",
+    "boardLabel": "Giải mật mã",
+    "tapHint": "Điền hết các ô rồi bấm “Kiểm tra”.",
+    "yourGuess": "Bạn đoán",
+    "guesses": "Số lần đoán",
+    "check": "Kiểm tra",
+    "placed": "Đúng chỗ",
+    "misplaced": "Sai chỗ",
+    "possible": "Số mật mã còn khả thi",
+    "whyClash": "Đây không thể là mật mã: nó không khớp kết quả được đánh dấu.",
+    "whyFits": "Khớp với mọi kết quả. Có thể đây là mật mã.",
+    "whyCode": "Mật mã này khớp với mọi kết quả đã có.",
+    "makeCode": "Đặt mật mã",
+    "makeHint": "Điền mật mã bí mật của bạn rồi gửi liên kết.",
+    "sendLink": "Gửi liên kết",
+    "linkReady": "Liên kết đã sẵn sàng để gửi.",
+    "cancel": "Hủy",
+    "friendMade": "Một người bạn đã đặt mật mã này cho bạn.",
+    "crackMine": "Mình đã đặt một mật mã bí mật. Bạn giải được không?"
+  }
+}

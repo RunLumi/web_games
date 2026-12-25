@@ -1,0 +1,104 @@
+{
+  "name": "Įmink kodą",
+  "categoryName": "Loginiai ir tinklelio galvosūkiai",
+  "title": "Įmink kodą internete | Atspėk slaptą kodą",
+  "summary": "Rask slaptą spalvų eilę. Kiekvienas spėjimas pasako šiek tiek daugiau.",
+  "description": "Žaisk nemokamai: atspėk slaptas spalvas ar 4 skaitmenis (jaučiai ir karvės), kasdien spręsk naują kodą arba paslėpk kodą draugui ir nusiųsk nuorodą.",
+  "keywords": "įmink kodą, slapto kodo žaidimas, atspėk kodą, atspėk spalvas, jaučiai ir karvės internete, atspėk 4 skaitmenų skaičių",
+  "steps": [
+    "Žaidimas paslepia spalvų eilę. Užpildyk savo eilę klavišais ir paspausk „Tikrinti“.",
+    "Pilnas taškas reiškia teisingą spalvą teisingoje vietoje. Žiedas reiškia teisingą spalvą ne toje vietoje. Taškai nepasako, apie kurią spalvą jie yra.",
+    "Remkis atsakymais kitam spėjimui, kol visi taškai bus pilni. Pralaimėti neįmanoma, o kuo mažiau spėjimų, tuo geriau."
+  ],
+  "example": "Kodas yra raudona, mėlyna, žalia, geltona. Tu spėji raudona, žalia, violetinė, oranžinė. Gauni vieną pilną tašką už raudoną ir vieną žiedą už žalią, nes žalia kode yra, bet kitoje vietoje.",
+  "faqs": [
+    {
+      "q": "Kaip sukurti kodą draugui?",
+      "a": "Pasirink lygį, paspausk „Sukurti kodą“, užpildyk eilę ir nusiųsk nuorodą. Draugas žaidžia naršyklėje, be paskyros ir nieko neįdiegdamas."
+    },
+    {
+      "q": "Ar draugas gali pamatyti kodą nuorodoje?",
+      "a": "Iš pirmo žvilgsnio ne. Kas išnarstys nuorodą pagal žaidimo taisykles, galėtų kodą sužinoti, todėl nenaudok tikro slaptažodžio ar PIN."
+    },
+    {
+      "q": "Kokie yra lygiai?",
+      "a": "Lengvas: 4 vietos ir 6 spalvos, kiekviena daugiausia kartą. Vidutinis: tas pats, bet spalvos gali kartotis. Sunkus: 5 vietos ir 8 spalvos, kurios gali kartotis. 0–9: 4 skirtingi skaitmenys."
+    },
+    {
+      "q": "Ar tai tas pats kaip „jaučiai ir karvės“?",
+      "a": "Su skaitmenimis taip. Pilnas taškas yra jautis, o žiedas yra karvė. Nulis gali būti ir pirmas."
+    },
+    {
+      "q": "Ką pasako užuominos?",
+      "a": "Jei eilė pilna, užuomina pasako, ar ji dar gali būti kodas, ir pažymi atsakymą, kuriam ji netinka. Kitu atveju parodo kodą, tinkantį visiems iki šiol gautiems atsakymams. Į slaptą kodą ji nežiūri."
+    },
+    {
+      "q": "Kas yra dienos kodas?",
+      "a": "Vienas kodas per dieną, visiems tas pats, pasikeičiantis vidurnaktį: nuo pirmadienio iki penktadienio vidutinis, o savaitgalį sunkus."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Po vieną nebaigtą kiekvieno lygio kodą, mažiausią spėjimų skaičių be užuominų ir dienas iš eilės, tik šioje naršyklėje."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "you": "Tu",
+    "best": "Rekordas",
+    "friend": "Draugas",
+    "processedLocally": "Pažanga lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
+    "solved": "Išspręsta!",
+    "time": "Laikas",
+    "hint": "Užuomina",
+    "hints": "Panaudotos užuominos",
+    "fillIn": "Atlikti",
+    "dayStreak": "Dienos iš eilės",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "hard": "Sunkus",
+    "erase": "Trinti",
+    "medium": "Vidutinis",
+    "newBest": "Naujas rekordas!",
+    "red": "Raudona",
+    "blue": "Mėlyna",
+    "yellow": "Geltona",
+    "green": "Žalia",
+    "purple": "Violetinė",
+    "white": "Balta",
+    "black": "Juodas",
+    "orange": "Oranžinė",
+    "daily": "Dienos kodas",
+    "nextDaily": "Kitas dienos kodas pasirodys vidurnaktį.",
+    "newGame": "Naujas kodas",
+    "gameName": "Įmink kodą",
+    "boardLabel": "Įmink kodą",
+    "tapHint": "Užpildyk visas vietas ir paspausk „Tikrinti“.",
+    "yourGuess": "Tavo spėjimas",
+    "guesses": "Spėjimai",
+    "check": "Tikrinti",
+    "placed": "Savo vietoje",
+    "misplaced": "Ne savo vietoje",
+    "possible": "Dar galimi kodai",
+    "whyClash": "Tai negali būti kodas: netinka pažymėtam atsakymui.",
+    "whyFits": "Tinka visiems iki šiol gautiems atsakymams. Tai gali būti kodas.",
+    "whyCode": "Šis kodas tinka visiems iki šiol gautiems atsakymams.",
+    "makeCode": "Sukurti kodą",
+    "makeHint": "Įvesk savo slaptą kodą ir nusiųsk nuorodą.",
+    "sendLink": "Siųsti nuorodą",
+    "linkReady": "Nuoroda paruošta siųsti.",
+    "cancel": "Atšaukti",
+    "friendMade": "Draugas sukūrė šį kodą tau.",
+    "crackMine": "Sukūriau slaptą kodą. Ar įminsi jį?"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Code knacka",
+  "categoryName": "Logik- und Rasterrätsel",
+  "title": "Code knacka online | Darat den geheimen Code",
+  "summary": "Find de geheime Reih aus Farbn. Jeda Vasuach vazählt da a bisserl mehra.",
+  "description": "Code knacka umasunst spuin: dalad de geheimen Farbn oda 4 Ziffern (Bulln und Küah), jedn Dog an neia Code, oda schick an Spezl an eigana Code per Link.",
+  "keywords": "code knacken spiel, code knacken online, farbcode erraten, bullen und kühe spiel, geheimcode spiel, rätselspiel bayrisch",
+  "steps": [
+    "Des Spui vasteckt a Reih aus Farbn. Mach dei Reih mit de Tastn voll und druck auf „Prüfa“.",
+    "A voller Punkt hoaßt: richtige Farb am richtigen Platz. A Ring hoaßt: richtige Farb am foischn Platz. Zu welcher Farb de ghern, song de Punkt ned.",
+    "Nimm de Antwortn für den nächstn Vasuach, bis alle Punkt voll san. Valian konnst ned; wenga Vasuach san bessa."
+  ],
+  "example": "Da Code is Rot, Blau, Grea, Gäib. Du ratst Rot, Grea, Lila, Orangsch. Du griagst an vollen Punkt für Rot und an Ring für Grea, weil Grea im Code is, aba woanders.",
+  "faqs": [
+    {
+      "q": "Wia mach i an Code für an Spezl?",
+      "a": "Suach da a Stuf aus, druck auf „Code macha“, mach de Reih voll und schick den Link. Dei Spezl spuit im Browser, ohne Konto und ohne wos zum Installiern."
+    },
+    {
+      "q": "Kon ma den Code im Link seng?",
+      "a": "Ned auf den erstn Blick. Wer den Link mit de Spuiregln ausanandanimmt, kannt n aussafindn. Oiso nimm koa echts Passwort und koa PIN."
+    },
+    {
+      "q": "Wos für Stufn gibt’s?",
+      "a": "Leicht: 4 Plätz und 6 Farbn, jede hechstns oamoi. Mittl: genauso, aba Farbn derfa se wiedaholn. Schwaar: 5 Plätz und 8 Farbn, de se wiedaholn derfa. 0–9: 4 vaschiedne Ziffern."
+    },
+    {
+      "q": "Is des wia Bulln und Küah?",
+      "a": "Mit Ziffern scho. A voller Punkt is a Bulle und a Ring a Kuah. D’Nui derf aa vorn steh."
+    },
+    {
+      "q": "Wos song ma de Tipps?",
+      "a": "Wenn dei Reih voll is, sogt da Tipp, ob s no da Code sei kon, und markiert a Antwort, zu der s ned passt. Sunst zoagt a an Code, der zu alle Antwortn bis jetz passt. Den geheimen Code schaugt a ned o."
+    },
+    {
+      "q": "Wos is da Code vom Dog?",
+      "a": "A Code am Dog, für alle gleich, der um Mittanacht wechslt: vo Moda bis Freida mittl, am Wochnend schwaar."
+    },
+    {
+      "q": "Wos speichert des Spui?",
+      "a": "Von jeda Stuf oan ogfangtn Code, deine wenigstn Vasuach ohne Tipps und deine Dog hintaranand, bloß in dem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf; Rückmeldungen san willkommen.",
+    "enableJs": "Zum Spielen muaß JavaScript aktiv sei.",
+    "howToPlay": "So wird gspielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis is zum Teilen bereit.",
+    "shareUnavailable": "Der Browser kann ned teilen.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "friend": "Spezl",
+    "processedLocally": "Dei Spuistand bleibt auf dem Gerät, außa du teilst an Link.",
+    "solved": "Glöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps braucht",
+    "fillIn": "Mach’s",
+    "dayStreak": "Dog hintaranand",
+    "level": "Stufn",
+    "easy": "Leicht",
+    "hard": "Schwaar",
+    "erase": "Löschn",
+    "medium": "Mittl",
+    "newBest": "Neier Rekord!",
+    "red": "Rot",
+    "blue": "Blau",
+    "yellow": "Gäib",
+    "green": "Grea",
+    "purple": "Lila",
+    "white": "Weiß",
+    "black": "Schwoaz",
+    "orange": "Orangsch",
+    "daily": "Code vom Dog",
+    "nextDaily": "Da nächste Code vom Dog kimmt um Mittanacht.",
+    "newGame": "Neia Code",
+    "gameName": "Code knacka",
+    "boardLabel": "Code knacka",
+    "tapHint": "Mach alle Plätz voll und druck dann „Prüfa“.",
+    "yourGuess": "Dei Vasuach",
+    "guesses": "Vasuach",
+    "check": "Prüfa",
+    "placed": "Richtiga Platz",
+    "misplaced": "Foischa Platz",
+    "possible": "No meglige Codes",
+    "whyClash": "Des kon ned da Code sei: es passt ned zu da markiertn Antwort.",
+    "whyFits": "Des passt zu alle Antwortn bis jetz. Es kon da Code sei.",
+    "whyCode": "Der Code passt zu alle Antwortn bis jetz.",
+    "makeCode": "Code macha",
+    "makeHint": "Gib dein geheimen Code ei und schick dann den Link.",
+    "sendLink": "Link schicka",
+    "linkReady": "Da Link is featig zum Schicka.",
+    "cancel": "Obrecha",
+    "friendMade": "Den Code hod a Spezl für di gmacht.",
+    "crackMine": "I hob an Geheimcode gmacht. Konnst n knacka?"
+  }
+}

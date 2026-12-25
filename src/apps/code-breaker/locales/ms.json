@@ -1,0 +1,104 @@
+{
+  "name": "Teka Kod",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Teka Kod Online | Permainan Teka Warna Rahsia",
+  "summary": "Cari barisan warna rahsia. Setiap tekaan memberi anda lebih banyak maklumat.",
+  "description": "Main permainan teka kod percuma: teka warna rahsia atau 4 digit, cuba kod baharu setiap hari, atau sembunyikan kod untuk rakan dan hantar pautannya.",
+  "keywords": "teka kod, permainan teka warna, teka kod online, teka 4 digit, permainan pecahkan kod, teka nombor rahsia",
+  "steps": [
+    "Permainan menyembunyikan barisan warna. Isi barisan anda dengan kekunci dan tekan “Semak”.",
+    "Titik penuh bermaksud warna betul di tempat betul. Gelang bermaksud warna betul di tempat salah. Titik tidak menunjukkan warna yang mana satu.",
+    "Gunakan jawapan untuk tekaan seterusnya sehingga semua titik penuh. Anda tidak boleh kalah; lebih sedikit tekaan lebih baik."
+  ],
+  "example": "Kodnya merah, biru, hijau, kuning. Anda meneka merah, hijau, ungu, jingga. Anda mendapat satu titik penuh untuk merah dan satu gelang untuk hijau, kerana hijau ada dalam kod tetapi di tempat lain.",
+  "faqs": [
+    {
+      "q": "Bagaimana saya membuat kod untuk rakan?",
+      "a": "Pilih tahap, tekan “Buat kod”, isi barisan dan hantar pautannya. Rakan anda bermain dalam pelayar, tanpa akaun dan tanpa pemasangan."
+    },
+    {
+      "q": "Bolehkah rakan saya nampak kod dalam pautan?",
+      "a": "Tidak secara terus. Orang yang merungkai pautan dengan peraturan permainan boleh mengetahuinya, jadi jangan guna kata laluan atau PIN sebenar."
+    },
+    {
+      "q": "Apakah tahap yang ada?",
+      "a": "Mudah: 4 tempat dan 6 warna, setiap satu paling banyak sekali. Sederhana: sama, tetapi warna boleh berulang. Sukar: 5 tempat dan 8 warna yang boleh berulang. 0–9: 4 digit berbeza."
+    },
+    {
+      "q": "Adakah ini sama dengan permainan lembu jantan dan lembu?",
+      "a": "Dengan digit, ya. Titik penuh ialah lembu jantan dan gelang ialah lembu. Sifar juga boleh berada di depan."
+    },
+    {
+      "q": "Apa yang diberitahu oleh petunjuk?",
+      "a": "Jika barisan anda penuh, petunjuk menyatakan sama ada ia masih boleh jadi kod, dan menanda jawapan yang tidak sepadan. Jika tidak, ia menunjukkan kod yang sepadan dengan semua jawapan. Ia tidak melihat kod rahsia."
+    },
+    {
+      "q": "Apakah kod harian?",
+      "a": "Satu kod sehari yang sama untuk semua orang dan bertukar pada tengah malam: sederhana dari Isnin hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan?",
+      "a": "Satu kod belum selesai bagi setiap tahap, tekaan paling sedikit tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "friend": "Rakan",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "hard": "Sukar",
+    "erase": "Padam",
+    "medium": "Sederhana",
+    "newBest": "Rekod baharu!",
+    "red": "Merah",
+    "blue": "Biru",
+    "yellow": "Kuning",
+    "green": "Hijau",
+    "purple": "Ungu",
+    "white": "Putih",
+    "black": "Hitam",
+    "orange": "Jingga",
+    "daily": "Kod harian",
+    "nextDaily": "Kod harian seterusnya tiba pada tengah malam.",
+    "newGame": "Kod baharu",
+    "gameName": "Teka Kod",
+    "boardLabel": "Teka Kod",
+    "tapHint": "Isi setiap tempat, kemudian tekan “Semak”.",
+    "yourGuess": "Tekaan anda",
+    "guesses": "Tekaan",
+    "check": "Semak",
+    "placed": "Tempat betul",
+    "misplaced": "Tempat salah",
+    "possible": "Kod yang masih mungkin",
+    "whyClash": "Ini bukan kodnya: ia tidak sepadan dengan jawapan yang ditanda.",
+    "whyFits": "Ini sepadan dengan semua jawapan. Ia boleh jadi kodnya.",
+    "whyCode": "Kod ini sepadan dengan semua jawapan.",
+    "makeCode": "Buat kod",
+    "makeHint": "Isi kod rahsia anda, kemudian hantar pautannya.",
+    "sendLink": "Hantar pautan",
+    "linkReady": "Pautan sedia dihantar.",
+    "cancel": "Batal",
+    "friendMade": "Seorang rakan membuat kod ini untuk anda.",
+    "crackMine": "Saya buat satu kod rahsia. Boleh anda pecahkannya?"
+  }
+}

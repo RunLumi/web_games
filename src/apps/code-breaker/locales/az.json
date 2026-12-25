@@ -1,0 +1,104 @@
+{
+  "name": "Kodu tap",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "Kodu tap oyunu onlayn | Gizli şifrəni təxmin et",
+  "summary": "Gizli rəng sırasını tap. Hər cəhd bir az daha çox şey deyir.",
+  "description": "Pulsuz oyna: gizli rəngləri və ya 4 rəqəmi təxmin et (öküzlər və inəklər), hər gün yeni kod tap, yaxud dostun üçün kod gizlət və ona link göndər.",
+  "keywords": "kodu tap oyunu, gizli kod oyunu, şifrəni tap onlayn, rəngləri təxmin et, öküzlər və inəklər oyunu, 4 rəqəmli ədədi tapmaq oyunu",
+  "steps": [
+    "Oyun rəng sırasını gizlədir. Öz sıranı düymələrlə doldur və “Yoxla” düyməsini bas.",
+    "Dolu nöqtə düzgün rəngin düzgün yerdə olduğunu bildirir. Halqa düzgün rəngin səhv yerdə olduğunu bildirir. Nöqtələr hansı rəngə aid olduqlarını demir.",
+    "Bütün nöqtələr dolana qədər cavablardan növbəti cəhddə istifadə et. Uduzmaq mümkün deyil; cəhd nə qədər azdırsa, bir o qədər yaxşıdır."
+  ],
+  "example": "Kod qırmızı, mavi, yaşıl, sarıdır. Sən qırmızı, yaşıl, bənövşəyi, narıncı yazırsan. Qırmızıya görə bir dolu nöqtə, yaşıla görə bir halqa alırsan, çünki yaşıl kodda var, amma başqa yerdədir.",
+  "faqs": [
+    {
+      "q": "Dostum üçün kodu necə düzəldim?",
+      "a": "Səviyyə seç, “Kod yarat” düyməsini bas, sıranı doldur və linki göndər. Dostun hesabsız və quraşdırmasız brauzerdə oynayır."
+    },
+    {
+      "q": "Dostum kodu linkdə görə bilərmi?",
+      "a": "İlk baxışda yox. Linki oyunun qaydaları ilə təhlil edən adam onu tapa bilər, ona görə həqiqi parol və ya PIN işlətmə."
+    },
+    {
+      "q": "Hansı səviyyələr var?",
+      "a": "Asan: 4 yer və 6 rəng, hər biri ən çoxu bir dəfə. Orta: eynisi, amma rənglər təkrarlana bilər. Çətin: 5 yer və təkrarlana bilən 8 rəng. 0–9: 4 fərqli rəqəm."
+    },
+    {
+      "q": "Bu, “öküzlər və inəklər” oyunu ilə eynidirmi?",
+      "a": "Rəqəmlərlə bəli. Dolu nöqtə öküz, halqa isə inəkdir. Sıfır birinci də gələ bilər."
+    },
+    {
+      "q": "İpucları nə deyir?",
+      "a": "Sıran doludursa, ipucu onun hələ kod ola biləcəyini deyir və uyğun gəlmədiyi cavabı işarələyir. Əks halda indiyədək bütün cavablara uyğun bir kod göstərir. Gizli koda baxmır."
+    },
+    {
+      "q": "Günün kodu nədir?",
+      "a": "Gündə bir kod, hamı üçün eynidir və gecə yarısı dəyişir: bazar ertəsindən cüməyədək orta, həftə sonu çətin."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Hər səviyyədən bir yarımçıq kodu, ipucusuz ən az cəhd sayını və ardıcıl günlərini, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "best": "Rekord",
+    "friend": "Dost",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "solved": "Həll olundu!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Yerinə yetir",
+    "dayStreak": "Ardıcıl günlər",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "hard": "Çətin",
+    "erase": "Sil",
+    "medium": "Orta",
+    "newBest": "Yeni rekord!",
+    "red": "Qırmızı",
+    "blue": "Mavi",
+    "yellow": "Sarı",
+    "green": "Yaşıl",
+    "purple": "Bənövşəyi",
+    "white": "Ağ",
+    "black": "Qara",
+    "orange": "Narıncı",
+    "daily": "Günün kodu",
+    "nextDaily": "Növbəti günün kodu gecə yarısı gələcək.",
+    "newGame": "Yeni kod",
+    "gameName": "Kodu tap",
+    "boardLabel": "Kodu tap",
+    "tapHint": "Bütün yerləri doldur, sonra “Yoxla” düyməsini bas.",
+    "yourGuess": "Sənin təxminin",
+    "guesses": "Cəhdlər",
+    "check": "Yoxla",
+    "placed": "Düz yerdə",
+    "misplaced": "Səhv yerdə",
+    "possible": "Mümkün kodlar",
+    "whyClash": "Kod bu ola bilməz: işarələnmiş cavaba uyğun gəlmir.",
+    "whyFits": "Bu, indiyədək bütün cavablara uyğundur. Kod bu ola bilər.",
+    "whyCode": "Bu kod indiyədək bütün cavablara uyğundur.",
+    "makeCode": "Kod yarat",
+    "makeHint": "Gizli kodunu yaz, sonra linki göndər.",
+    "sendLink": "Link göndər",
+    "linkReady": "Link göndərməyə hazırdır.",
+    "cancel": "Ləğv et",
+    "friendMade": "Bu kodu sənin üçün bir dostun yaradıb.",
+    "crackMine": "Gizli kod düzəltdim. Onu tapa bilərsən?"
+  }
+}

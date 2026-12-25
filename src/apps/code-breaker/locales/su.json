@@ -1,0 +1,104 @@
+{
+  "name": "Tebak Kodeu",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Tebak Kodeu Online | Ulin Tebak Warna Rusiah",
+  "summary": "Panggihan jajaran warna anu disumputkeun. Unggal tebakan méré pituduh anyar.",
+  "description": "Ulin tebak kodeu gratis: tebak warna rusiah atawa 4 angka, cobaan kodeu anyar unggal poé, atawa jieun kodeu keur babaturan tuluy kirim tautanna.",
+  "keywords": "tebak kodeu, ulin tebak warna, tebak kode online, tebak 4 angka, game mecahkeun kode, tebak angka rusiah",
+  "steps": [
+    "Kaulinan ieu nyumputkeun jajaran warna. Eusian jajaran anjeun ku tombol tuluy pencét “Pariksa”.",
+    "Titik pinuh hartina warnana bener di tempat anu bener. Buleudan kosong hartina warnana bener di tempat anu salah. Titik henteu nuduhkeun warna anu mana.",
+    "Paké jawabanana pikeun tebakan satuluyna nepi ka sadaya titik pinuh. Teu aya anu éléh; langkung saeutik tebakan langkung saé."
+  ],
+  "example": "Kodeuna beureum, biru, héjo, konéng. Anjeun nebak beureum, héjo, wungu, oranyeu. Anjeun kénging hiji titik pinuh pikeun beureum sareng hiji buleudan kosong pikeun héjo, sabab héjo aya dina kodeu tapi di tempat séjén.",
+  "faqs": [
+    {
+      "q": "Kumaha nyieun kodeu keur babaturan?",
+      "a": "Pilih tingkat, pencét “Jieun kodeu”, eusian jajaranana tuluy kirim tautanna. Babaturan anjeun maén dina browser, tanpa akun sareng tanpa masang nanaon."
+    },
+    {
+      "q": "Naha babaturan tiasa ningali kodeu dina tautan?",
+      "a": "Henteu langsung katingali. Jalma anu ngabongkar tautan ku aturan kaulinan tiasa mendakanana, janten ulah maké sandi atawa PIN anu asli."
+    },
+    {
+      "q": "Tingkatna naon waé?",
+      "a": "Gampang: 4 tempat sareng 6 warna, masing-masing paling seueur sakali. Sedeng: sami, tapi warna meunang diulang. Hésé: 5 tempat sareng 8 warna anu meunang diulang. 0–9: 4 angka anu béda."
+    },
+    {
+      "q": "Naha ieu sami sareng kaulinan banténg sareng sapi?",
+      "a": "Upami maké angka, leres. Titik pinuh téh banténg sareng buleudan kosong téh sapi. Nol ogé meunang di payun."
+    },
+    {
+      "q": "Pituduh nyarioskeun naon?",
+      "a": "Upami jajaran anjeun pinuh, pituduh nyarioskeun naha éta masih tiasa janten kodeu, sareng nandaan jawaban anu teu cocog. Upami teu acan, pituduh nembongkeun kodeu anu cocog sareng sadaya jawaban. Pituduh teu ningali kodeu rusiah."
+    },
+    {
+      "q": "Naon ari kodeu poéan?",
+      "a": "Hiji kodeu sapoé anu sami pikeun sadaya jalma sareng gentos tengah peuting: sedeng ti Senén dugi ka Jumaah sareng hésé dina ahir minggu."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan?",
+      "a": "Hiji kodeu anu can réngsé di unggal tingkat, tebakan pangsaeutikna tanpa pituduh sareng jumlah poé anu padeukeut, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "friend": "Babaturan",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Hésé",
+    "erase": "Pupus",
+    "medium": "Sedeng",
+    "newBest": "Rekor anyar!",
+    "red": "Beureum",
+    "blue": "Biru",
+    "yellow": "Konéng",
+    "green": "Héjo",
+    "purple": "Wungu",
+    "white": "Bodas",
+    "black": "Hideung",
+    "orange": "Oranyeu",
+    "daily": "Kodeu poéan",
+    "nextDaily": "Kodeu poéan salajengna sumping tengah peuting.",
+    "newGame": "Kodeu anyar",
+    "gameName": "Tebak Kodeu",
+    "boardLabel": "Tebak Kodeu",
+    "tapHint": "Eusian sadaya tempat, tuluy pencét “Pariksa”.",
+    "yourGuess": "Tebakan anjeun",
+    "guesses": "Tebakan",
+    "check": "Pariksa",
+    "placed": "Tempat bener",
+    "misplaced": "Tempat salah",
+    "possible": "Kodeu anu masih mungkin",
+    "whyClash": "Ieu sanés kodeuna: teu cocog sareng jawaban anu ditandaan.",
+    "whyFits": "Ieu cocog sareng sadaya jawaban. Tiasa janten ieu kodeuna.",
+    "whyCode": "Kodeu ieu cocog sareng sadaya jawaban.",
+    "makeCode": "Jieun kodeu",
+    "makeHint": "Eusian kodeu rusiah anjeun, tuluy kirim tautanna.",
+    "sendLink": "Kirim tautan",
+    "linkReady": "Tautan siap dikirim.",
+    "cancel": "Bolay",
+    "friendMade": "Babaturan nyieun kodeu ieu pikeun anjeun.",
+    "crackMine": "Abdi nyieun kodeu rusiah. Tiasa teu anjeun mecahkeunana?"
+  }
+}
