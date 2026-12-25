@@ -1,0 +1,104 @@
+{
+  "name": "Razbij kodo",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Razbij kodo na spletu | Ugani skrivno kodo online",
+  "summary": "Poiščite skrivno vrsto barv. Vsak poskus vam pove nekaj več.",
+  "description": "Igrajte brezplačno: uganite skrivne barve ali 4 števke („biki in krave“), vsak dan vzemite novo kodo ali jo sestavite prijatelju in pošljite povezavo.",
+  "keywords": "razbij kodo igra, ugani kodo online, uganjevanje barv igra, biki in krave igra, ugani skrivno kodo, ugani 4 mestno število",
+  "steps": [
+    "Igra skrije vrsto barv. S tipkami izpolnite svojo vrsto in pritisnite „Preveri“.",
+    "Polna pika pomeni pravo barvo na pravem mestu. Obroček pomeni pravo barvo na napačnem mestu. Pike ne povedo, za katero barvo gre.",
+    "Z odgovori sestavite naslednji poskus, dokler niso vse pike polne. Izgubiti ne morete; manj poskusov je bolje."
+  ],
+  "example": "Koda je rdeča, modra, zelena, rumena. Poskusite rdečo, zeleno, vijoličasto, oranžno. Dobite eno polno piko za rdečo in en obroček za zeleno, ker je zelena v kodi, a na drugem mestu.",
+  "faqs": [
+    {
+      "q": "Kako sestavim kodo za prijatelja?",
+      "a": "Izberite stopnjo, pritisnite „Sestavi kodo“, izpolnite vrsto in pošljite povezavo. Prijatelj igra v brskalniku, brez računa in namestitve."
+    },
+    {
+      "q": "Ali lahko prijatelj vidi kodo v povezavi?",
+      "a": "Na prvi pogled ne. Kdor razstavi povezavo in pozna pravila igre, jo lahko izračuna, zato ne uporabite pravega gesla ali kode PIN."
+    },
+    {
+      "q": "Katere so stopnje?",
+      "a": "Lahka: 4 mesta in 6 barv, vsaka največ enkrat. Srednja: enako, vendar se barve lahko ponavljajo. Težka: 5 mest in 8 barv, ki se lahko ponavljajo. 0–9: 4 različne števke."
+    },
+    {
+      "q": "Je to isto kot „biki in krave“?",
+      "a": "S števkami da. Polna pika je bik, obroček pa krava. Ničla je lahko tudi prva."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Če je vaša vrsta polna, namig pove, ali je še lahko koda, in označi odgovor, s katerim se ne ujema. Sicer pokaže kodo, ki se ujema z vsemi dosedanjimi odgovori. V skrivno kodo ne pogleda."
+    },
+    {
+      "q": "Kaj je dnevna koda?",
+      "a": "Ena koda na dan, enaka za vse, ki se zamenja opolnoči: srednja od ponedeljka do petka in težka ob koncu tedna."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Vaše nedokončane kode (po eno vsake stopnje, dnevno in eno od prijatelja), vašo zadnjo stopnjo, vaše najmanjše število poskusov brez namigov in zaporedne dni, samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "friend": "Prijatelj",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "hard": "Težka",
+    "erase": "Izbriši",
+    "medium": "Srednja",
+    "newBest": "Nov rekord!",
+    "red": "Rdeči",
+    "blue": "Modri",
+    "yellow": "Rumeni",
+    "green": "Zeleni",
+    "purple": "Vijoličasti",
+    "white": "Beli",
+    "black": "Črna",
+    "orange": "Oranžni",
+    "daily": "Dnevna koda",
+    "nextDaily": "Naslednja dnevna koda pride opolnoči.",
+    "newGame": "Nova koda",
+    "gameName": "Razbij kodo",
+    "boardLabel": "Razbij kodo",
+    "tapHint": "Izpolnite vsa mesta in pritisnite „Preveri“.",
+    "yourGuess": "Vaš poskus",
+    "guesses": "Poskusi",
+    "check": "Preveri",
+    "placed": "Pravo mesto",
+    "misplaced": "Drugo mesto",
+    "possible": "Možnih kod",
+    "whyClash": "To ne more biti koda: ne ujema se z označenim odgovorom.",
+    "whyFits": "Ujema se z vsemi odgovori. Lahko je koda.",
+    "whyCode": "Ta koda se ujema z vsemi dosedanjimi odgovori.",
+    "makeCode": "Sestavi kodo",
+    "makeHint": "Vnesite svojo skrivno kodo in pošljite povezavo.",
+    "sendLink": "Pošlji",
+    "linkReady": "Povezava je pripravljena.",
+    "cancel": "Prekliči",
+    "friendMade": "To kodo je za vas sestavil prijatelj.",
+    "crackMine": "Imam skrivno kodo. Jo znaš razbiti?"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Kodiċi sigriet",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Kodiċi sigriet online | Logħba biex taqta’ l-kuluri",
+  "summary": "Sib ir-ringiela sigrieta ta’ kuluri. Kull tentattiv jgħidlek xi ħaġa oħra.",
+  "description": "Logħba tal-kodiċi sigriet b’xejn: aqta’ l-kuluri jew 4 ċifri (barrin u baqar), ilgħab il-kodiċi tal-ġurnata jew aħbi wieħed għal ħabib u ibgħatlu link.",
+  "keywords": "logħba kodiċi sigriet, aqta’ l-kodiċi online, aqta’ l-kuluri, barrin u baqar online, logħba sib il-kodiċi, aqta’ numru ta’ 4 ċifri",
+  "steps": [
+    "Il-logħba taħbi ringiela ta’ kuluri. Imla r-ringiela tiegħek bil-buttuni u agħfas “Iċċekkja”.",
+    "Tikka mimlija tfisser kulur tajjeb fil-post it-tajjeb. Ċirku jfisser kulur tajjeb fil-post il-ħażin. It-tikek ma jgħidux fuq liema kulur qed jitkellmu.",
+    "Uża t-tweġibiet għat-tentattiv li jmiss sakemm it-tikek kollha jkunu mimlija. Ma tistax titlef; inqas tentattivi aħjar."
+  ],
+  "example": "Il-kodiċi huwa aħmar, blu, aħdar, isfar. Inti tipprova aħmar, aħdar, vjola, oranġjo. Tieħu tikka mimlija għall-aħmar u ċirku għall-aħdar, għax l-aħdar qiegħed fil-kodiċi iżda f’post ieħor.",
+  "faqs": [
+    {
+      "q": "Kif nagħmel kodiċi għal ħabib?",
+      "a": "Agħżel livell, agħfas “Oħloq kodiċi”, imla r-ringiela u ibgħat il-link. Ħabibek jilgħab fil-browser, mingħajr kont u mingħajr installazzjoni."
+    },
+    {
+      "q": "Ħabibi jista’ jara l-kodiċi fil-link?",
+      "a": "Mhux mal-ewwel daqqa t’għajn. Min iżarma l-link bir-regoli tal-logħba jista’ jsibu, għalhekk tużax password jew PIN veri."
+    },
+    {
+      "q": "X’inhuma l-livelli?",
+      "a": "Faċli: 4 postijiet u 6 kuluri, kull wieħed mhux aktar minn darba. Medju: l-istess, iżda l-kuluri jistgħu jiġu rripetuti. Iebes: 5 postijiet u 8 kuluri li jistgħu jiġu rripetuti. 0–9: 4 ċifri differenti."
+    },
+    {
+      "q": "Din l-istess bħal barrin u baqar?",
+      "a": "Biċ-ċifri, iva. Tikka mimlija hija barri u ċirku huwa baqra. Iż-żero jista’ jiġi wkoll l-ewwel."
+    },
+    {
+      "q": "X’jgħidu l-ħjiliet?",
+      "a": "Jekk ir-ringiela tiegħek hija mimlija, il-ħjiel jgħid jekk għadhiex tista’ tkun il-kodiċi, u jimmarka t-tweġiba li ma taqbilx magħha. Inkella juri kodiċi li jaqbel mat-tweġibiet kollha. Ma jħarisx lejn il-kodiċi sigriet."
+    },
+    {
+      "q": "X’inhu l-kodiċi tal-ġurnata?",
+      "a": "Kodiċi wieħed kuljum, l-istess għal kulħadd, li jinbidel f’nofsillejl: medju mit-Tnejn sal-Ġimgħa u iebes fi tmiem il-ġimgħa."
+    },
+    {
+      "q": "X’tissejvja l-logħba?",
+      "a": "Il-kodiċi tiegħek li mhumiex lesti (wieħed ta’ kull livell, dak tal-ġurnata u wieħed minn ħabib), l-aħħar livell tiegħek, l-inqas tentattivi tiegħek mingħajr ħjiliet u l-jiem wara xulxin, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "friend": "Ħabib",
+    "processedLocally": "Il-progress tiegħek jibqa’ fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "solved": "Solvut!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "fillIn": "Agħmilha",
+    "dayStreak": "Jiem wara xulxin",
+    "level": "Livell",
+    "easy": "Faċli",
+    "hard": "Iebes",
+    "erase": "Ħassar",
+    "medium": "Medju",
+    "newBest": "Rekord ġdid!",
+    "red": "Aħmar",
+    "blue": "Blu",
+    "yellow": "Isfar",
+    "green": "Aħdar",
+    "purple": "Vjola",
+    "white": "Abjad",
+    "black": "Iswed",
+    "orange": "Oranġjo",
+    "daily": "Tal-ġurnata",
+    "nextDaily": "Il-kodiċi tal-ġurnata li jmiss jasal f’nofsillejl.",
+    "newGame": "Kodiċi ġdid",
+    "gameName": "Kodiċi sigriet",
+    "boardLabel": "Kodiċi sigriet",
+    "tapHint": "Imla kull post, imbagħad agħfas “Iċċekkja”.",
+    "yourGuess": "It-tentattiv tiegħek",
+    "guesses": "Tentattivi",
+    "check": "Iċċekkja",
+    "placed": "Post tajjeb",
+    "misplaced": "Post ħażin",
+    "possible": "Kodiċi għadhom possibbli",
+    "whyClash": "Dan ma jistax ikun il-kodiċi: ma jaqbilx mat-tweġiba mmarkata.",
+    "whyFits": "Jaqbel mat-tweġibiet kollha. Jista’ jkun il-kodiċi.",
+    "whyCode": "Dan il-kodiċi jaqbel mat-tweġibiet kollha.",
+    "makeCode": "Oħloq kodiċi",
+    "makeHint": "Imla l-kodiċi sigriet tiegħek, imbagħad ibgħat il-link.",
+    "sendLink": "Ibgħat link",
+    "linkReady": "Il-link lest biex jintbagħat.",
+    "cancel": "Ikkanċella",
+    "friendMade": "Ħabib għamel dan il-kodiċi għalik.",
+    "crackMine": "Għamilt kodiċi sigriet. Kapaċi ssibu?"
+  }
+}

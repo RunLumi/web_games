@@ -1,0 +1,104 @@
+{
+  "name": "Kraak de code",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Kraak de code online | Raad de geheime code",
+  "summary": "Zoek de geheime rij kleuren. Elke gok vertelt je een beetje meer.",
+  "description": "Speel kraak de code gratis: raad de geheime kleuren of 4 cijfers (koeien en stieren), elke dag een nieuwe code, of verstop er een voor een vriend.",
+  "keywords": "kraak de code spel, code kraken online, kleurencode raden, koeien en stieren online, geheime code spel, 4 cijfers raden",
+  "steps": [
+    "Het spel verstopt een rij kleuren. Vul je eigen rij met de toetsen en druk op ‘Controleer’.",
+    "Een volle stip betekent een goede kleur op de goede plek. Een ring betekent een goede kleur op de verkeerde plek. De stippen zeggen niet over welke kleur ze gaan.",
+    "Gebruik de antwoorden voor je volgende gok tot alle stippen vol zijn. Verliezen kan niet; minder gokken is beter."
+  ],
+  "example": "De code is rood, blauw, groen, geel. Je gokt rood, groen, paars, oranje. Je krijgt een volle stip voor rood en een ring voor groen, want groen zit in de code, maar op een andere plek.",
+  "faqs": [
+    {
+      "q": "Hoe maak ik een code voor een vriend?",
+      "a": "Kies een niveau, druk op ‘Maak een code’, vul de rij en stuur de link. Je vriend speelt in de browser, zonder account en zonder installatie."
+    },
+    {
+      "q": "Kan mijn vriend de code in de link zien?",
+      "a": "Niet zomaar. Wie de link met de spelregels uit elkaar haalt, kan de code achterhalen. Gebruik dus geen echt wachtwoord of pincode."
+    },
+    {
+      "q": "Welke niveaus zijn er?",
+      "a": "Makkelijk: 4 plekken en 6 kleuren, elk hoogstens één keer. Gemiddeld: hetzelfde, maar kleuren mogen vaker voorkomen. Moeilijk: 5 plekken en 8 kleuren die vaker mogen voorkomen. 0–9: 4 verschillende cijfers."
+    },
+    {
+      "q": "Is dit hetzelfde als koeien en stieren?",
+      "a": "Met cijfers wel. Een volle stip is een stier en een ring is een koe. De nul mag ook vooraan staan."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Is je rij vol, dan zegt de hint of het nog de code kan zijn en markeert een antwoord waar de rij niet bij past. Anders toont hij een code die bij alle antwoorden tot nu toe past. Hij kijkt niet naar de geheime code."
+    },
+    {
+      "q": "Wat is de code van de dag?",
+      "a": "Eén code per dag, voor iedereen gelijk, die om middernacht verandert: gemiddeld van maandag tot vrijdag en moeilijk in het weekend."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Je onafgemaakte codes (één per niveau, de dagcode en een van een vriend), je laatste niveau, je minste aantal gokken zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "friend": "Vriend",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "hard": "Moeilijk",
+    "erase": "Wissen",
+    "medium": "Gemiddeld",
+    "newBest": "Nieuw record!",
+    "red": "Rood",
+    "blue": "Blauw",
+    "yellow": "Geel",
+    "green": "Groen",
+    "purple": "Paars",
+    "white": "Wit",
+    "black": "Zwart",
+    "orange": "Oranje",
+    "daily": "Dagcode",
+    "nextDaily": "De volgende dagcode komt om middernacht.",
+    "newGame": "Nieuwe code",
+    "gameName": "Kraak de code",
+    "boardLabel": "Kraak de code",
+    "tapHint": "Vul elke plek en druk op ‘Controleer’.",
+    "yourGuess": "Jouw gok",
+    "guesses": "Gokken",
+    "check": "Controleer",
+    "placed": "Goede plek",
+    "misplaced": "Verkeerde plek",
+    "possible": "Nog mogelijke codes",
+    "whyClash": "Dit kan de code niet zijn: het past niet bij het gemarkeerde antwoord.",
+    "whyFits": "Dit past bij alle antwoorden tot nu toe. Het kan de code zijn.",
+    "whyCode": "Deze code past bij alle antwoorden tot nu toe.",
+    "makeCode": "Maak een code",
+    "makeHint": "Vul je geheime code in en stuur dan de link.",
+    "sendLink": "Stuur link",
+    "linkReady": "De link is klaar om te sturen.",
+    "cancel": "Annuleren",
+    "friendMade": "Een vriend heeft deze code voor je gemaakt.",
+    "crackMine": "Ik heb een geheime code gemaakt. Kun jij hem kraken?"
+  }
+}

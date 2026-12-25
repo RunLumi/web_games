@@ -37,6 +37,7 @@ for (const slug of [
   'nonogram',
   'hashi',
   'kakuro',
+  'code-breaker',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',

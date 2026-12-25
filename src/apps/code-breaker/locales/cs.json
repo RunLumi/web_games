@@ -1,0 +1,104 @@
+{
+  "name": "Prolom kód",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Prolom kód online | Uhádni tajný kód, hra zdarma",
+  "summary": "Najděte tajnou řadu barev. Každý pokus vám prozradí o něco víc.",
+  "description": "Hrajte zdarma: uhádněte tajné barvy nebo 4 číslice (býci a krávy), každý den zkuste nový kód, nebo ho zadejte kamarádovi a pošlete mu odkaz.",
+  "keywords": "prolom kód hra, uhádni kód online, hádání barev hra, býci a krávy online, rozlušti tajný kód, hádání 4místného čísla",
+  "steps": [
+    "Hra schová řadu barev. Pomocí kláves vyplňte svou řadu a stiskněte „Zkontrolovat“.",
+    "Plná tečka znamená správnou barvu na správném místě. Kroužek znamená správnou barvu na špatném místě. Tečky neříkají, ke které barvě patří.",
+    "Podle odpovědí sestavte další pokus, dokud nebudou všechny tečky plné. Prohrát nemůžete; čím méně pokusů, tím lépe."
+  ],
+  "example": "Kód je červená, modrá, zelená, žlutá. Zkusíte červenou, zelenou, fialovou, oranžovou. Dostanete jednu plnou tečku za červenou a jeden kroužek za zelenou, protože zelená v kódu je, ale jinde.",
+  "faqs": [
+    {
+      "q": "Jak vytvořím kód pro kamaráda?",
+      "a": "Vyberte úroveň, stiskněte „Zadat kód“, vyplňte řadu a pošlete odkaz. Kamarád hraje v prohlížeči, bez účtu a instalace."
+    },
+    {
+      "q": "Může kamarád kód v odkazu vidět?",
+      "a": "Na první pohled ne. Kdo odkaz rozebere a zná pravidla hry, mohl by ho spočítat, takže nepoužívejte skutečné heslo ani PIN."
+    },
+    {
+      "q": "Jaké jsou úrovně?",
+      "a": "Lehká: 4 místa a 6 barev, každá nejvýš jednou. Střední: totéž, ale barvy se mohou opakovat. Těžká: 5 míst a 8 barev, které se mohou opakovat. 0–9: 4 různé číslice."
+    },
+    {
+      "q": "Je to stejné jako býci a krávy?",
+      "a": "S číslicemi ano. Plná tečka je býk a kroužek je kráva. Nula může být i na začátku."
+    },
+    {
+      "q": "Co říkají nápovědy?",
+      "a": "Když je řada plná, nápověda řekne, zda to ještě může být kód, a označí odpověď, se kterou nesouhlasí. Jinak ukáže kód, který odpovídá všem dosavadním odpovědím. Do tajného kódu se nedívá."
+    },
+    {
+      "q": "Co je denní kód?",
+      "a": "Jeden kód denně, pro všechny stejný, mění se o půlnoci: od pondělí do pátku střední a o víkendu těžký."
+    },
+    {
+      "q": "Co hra ukládá?",
+      "a": "Vaše rozehrané kódy (od každé úrovně jeden, denní a jeden od kamaráda), vaši poslední úroveň, váš nejnižší počet pokusů bez nápovědy a počet dní v řadě, jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "friend": "Kamarád",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "hard": "Těžká",
+    "erase": "Smazat",
+    "medium": "Střední",
+    "newBest": "Nový rekord!",
+    "red": "Červení",
+    "blue": "Modří",
+    "yellow": "Žlutí",
+    "green": "Zelení",
+    "purple": "Fialoví",
+    "white": "Bílí",
+    "black": "Černá",
+    "orange": "Oranžoví",
+    "daily": "Denní kód",
+    "nextDaily": "Další denní kód přijde o půlnoci.",
+    "newGame": "Nový kód",
+    "gameName": "Prolom kód",
+    "boardLabel": "Prolom kód",
+    "tapHint": "Vyplňte všechna místa a stiskněte „Zkontrolovat“.",
+    "yourGuess": "Váš pokus",
+    "guesses": "Pokusy",
+    "check": "Zkontrolovat",
+    "placed": "Správné místo",
+    "misplaced": "Jiné místo",
+    "possible": "Možných kódů",
+    "whyClash": "Tohle kód být nemůže: neodpovídá označené odpovědi.",
+    "whyFits": "Odpovídá všem odpovědím. Může to být kód.",
+    "whyCode": "Tento kód odpovídá všem dosavadním odpovědím.",
+    "makeCode": "Zadat kód",
+    "makeHint": "Vyplňte svůj tajný kód a pošlete odkaz.",
+    "sendLink": "Poslat odkaz",
+    "linkReady": "Odkaz je připraven k odeslání.",
+    "cancel": "Zrušit",
+    "friendMade": "Tento kód pro vás vytvořil kamarád.",
+    "crackMine": "Mám tajný kód. Dokážeš ho prolomit?"
+  }
+}

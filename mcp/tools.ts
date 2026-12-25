@@ -147,6 +147,16 @@ import {
   stateOf as sumStateOf,
   waysOf as sumWaysOf,
 } from '../src/apps/kakuro/rules.ts';
+import {
+  answerTo as answerToCode,
+  createPuzzle as createSecretCode,
+  isCode,
+  kindOf as codeKindOf,
+  kinds as codeKinds,
+  MAX_GUESSES as MAX_CODE_GUESSES,
+  possibleCodes,
+  suggestFrom as suggestCode,
+} from '../src/apps/code-breaker/rules.ts';
 import { packSeen, unpackSeen } from '../src/apps/minesweeper/saved.ts';
 import {
   applyHint as applySweepHint,
@@ -1335,6 +1345,82 @@ export function createServer(remote = false) {
           isError: true,
           content: [
             { type: 'text', text: error instanceof Error ? error.message : 'Invalid Kakuro request.' },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'code-breaker',
+    {
+      title: 'Code breaking game rules (also bulls and cows)',
+      description:
+        'Play or solve a code breaking game. A seed hides a code; each guess is answered with placed (right symbol, right place) and misplaced (right symbol, another place). Levels: easy is 4 places and 6 symbols, each once at most; medium is the same with repeats; hard is 5 places and 8 symbols with repeats; digits is 4 different digits from 0 to 9, known as bulls and cows. A code is written as digits, one for each place; in the colour levels 0 to 7 are red, blue, yellow, green, purple, orange, white, black. Send guesses to have them answered against the code of the seed. To get help with a game played elsewhere, send clues instead: guesses with the answers they got. The result says how many codes still fit and suggests one that fits and splits the others well; it is found from the answers only. The code itself is returned only when solve is true. Pure computation: nothing is stored.',
+      inputSchema: {
+        level: z.enum(['easy', 'medium', 'hard', 'digits']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        guesses: z.array(z.string().max(5).regex(/^\d+$/)).max(MAX_CODE_GUESSES).default([]),
+        clues: z
+          .array(
+            z.object({
+              guess: z.string().max(5).regex(/^\d+$/),
+              placed: z.number().int().min(0).max(5),
+              misplaced: z.number().int().min(0).max(5),
+            }),
+          )
+          .max(MAX_CODE_GUESSES)
+          .optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ level, seed, guesses, clues: sent, solve }) => {
+      try {
+        const kind = codeKindOf(level);
+        const { places, symbols, repeats } = codeKinds[kind];
+        if (sent && (guesses.length || solve)) {
+          throw new RangeError('Send either clues, or guesses and solve for the code of a seed.');
+        }
+        const read = (text: string) => {
+          const guess = [...text].map(Number);
+          if (isCode(kind, guess)) return guess;
+          throw new RangeError(
+            `A guess needs ${places}${repeats ? '' : ' different'} digits from 0 to ${symbols - 1}.`,
+          );
+        };
+        const { code } = createSecretCode(kind, seed);
+        const clues = sent
+          ? sent.map(({ guess, placed, misplaced }) => ({
+              guess: read(guess),
+              answer: { placed, misplaced },
+            }))
+          : guesses.map((text) => {
+              const guess = read(text);
+              return { guess, answer: answerToCode(code, guess) };
+            });
+        // The same clue many times would only cost time.
+        const different = [...new Map(clues.map((clue) => [JSON.stringify(clue), clue])).values()];
+        const possible = possibleCodes(kind, different);
+        const result = {
+          level,
+          places,
+          symbols,
+          repeats,
+          ...(sent ? {} : { seed }),
+          clues: clues.map(({ guess, answer }) => ({ guess: guess.join(''), ...answer })),
+          solved: clues.at(-1)?.answer.placed === places,
+          possible: possible.length,
+          suggestion: suggestCode(possible)?.join('') ?? null,
+          ...(solve ? { code: code.join('') } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid code breaker request.',
+            },
           ],
         };
       }

@@ -1,0 +1,104 @@
+{
+  "name": "Tag-ana ang Kodigo",
+  "categoryName": "Mga puzzle sa lohika ug grid",
+  "title": "Tag-ana ang Kodigo Online | Dula sa Sekretong Kolor",
+  "summary": "Pangitaa ang sekretong laray sa mga kolor. Matag tag-an adunay bag-ong timaan.",
+  "description": "Libreng dula sa pagtag-an og kodigo: tag-ana ang sekretong mga kolor o 4 ka numero, sulayi ang bag-ong kodigo kada adlaw, o hagita ang higala.",
+  "keywords": "tag-ana ang kodigo, dula tag-an sa kolor, code breaker bisaya, tag-an sa 4 ka numero, dula sa sekretong kodigo, tag-an sa numero online",
+  "steps": [
+    "Ang dula magtago og laray sa mga kolor. Sudli ang imong laray gamit ang mga buton ug pinduta ang “Susiha”.",
+    "Ang puno nga tulbok nagpasabot og husto nga kolor sa husto nga lugar. Ang singsing nagpasabot og husto nga kolor sa sayop nga lugar. Dili isulti sa mga tulbok kung unsang kolora.",
+    "Gamita ang mga tubag sa sunod nimong tag-an hangtod mapuno ang tanang tulbok. Walay mapildi; mas diyutay nga tag-an, mas maayo."
+  ],
+  "example": "Ang kodigo pula, asul, berde, dalag. Gitag-an nimo ang pula, berde, lila, kahel. Makakuha ka og usa ka puno nga tulbok para sa pula ug usa ka singsing para sa berde, kay naa sa kodigo ang berde apan sa laing lugar.",
+  "faqs": [
+    {
+      "q": "Unsaon paghimo og kodigo para sa higala?",
+      "a": "Pili og lebel, pinduta ang “Himog kodigo”, sudli ang laray ug ipadala ang link. Magdula ang imong higala sa browser, walay account ug walay i-install."
+    },
+    {
+      "q": "Makita ba sa akong higala ang kodigo sa link?",
+      "a": "Dili dayon. Ang tawo nga mosusi sa link gamit ang mga lagda sa dula mahimong makakaplag niini, busa ayaw gamita ang tinuod nga password o PIN."
+    },
+    {
+      "q": "Unsa ang mga lebel?",
+      "a": "Sayon: 4 ka lugar ug 6 ka kolor, kausa ra ang matag usa. Kasarangan: pareho, apan mahimong mobalik ang kolor. Lisod: 5 ka lugar ug 8 ka kolor nga mahimong mobalik. 0–9: 4 ka lahi nga numero."
+    },
+    {
+      "q": "Pareho ba kini sa dula nga toro ug baka?",
+      "a": "Kung numero, oo. Ang puno nga tulbok toro ug ang singsing baka. Mahimo usab nga mag-una ang sero."
+    },
+    {
+      "q": "Unsa ang isulti sa mga tabang?",
+      "a": "Kung puno ang imong laray, isulti sa tabang kung mahimo pa ba kining kodigo, ug markahan ang tubag nga dili mohaom. Kung dili, ipakita ang kodigo nga mohaom sa tanang tubag. Dili kini motan-aw sa sekretong kodigo."
+    },
+    {
+      "q": "Unsa ang kodigo sa adlaw?",
+      "a": "Usa ka kodigo kada adlaw nga pareho sa tanan ug mausab sa tungang gabii: kasarangan gikan Lunes hangtod Biyernes ug lisod sa Sabado ug Domingo."
+    },
+    {
+      "q": "Unsa ang tipigan sa dula?",
+      "a": "Ang imong wala pa mahuman nga mga kodigo (usa sa matag lebel, ang kodigo sa adlaw ug usa gikan sa higala), ang imong katapusang lebel, ang imong labing diyutay nga tag-an nga walay tabang ug ang sunodsunod nimong mga adlaw, dinhi ra sa browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tanang dula",
+    "languageLabel": "Pinulongan",
+    "skipToContent": "Adto sa dula",
+    "machineDraftNotice": "Burador nga gihubad sa makina. Dawaton ang pagsusi ug mga komento.",
+    "enableJs": "Kinahanglan ang JavaScript aron makadula.",
+    "howToPlay": "Paagi sa pagdula",
+    "exampleLabel": "Pananglitan",
+    "relatedGames": "Susamang dula",
+    "share": "Ipaambit ang resulta",
+    "resultShared": "Andam na ipaambit ang resulta.",
+    "shareUnavailable": "Dili mahimo ang pagpaambit niini nga browser.",
+    "fullscreen": "Tibuok screen",
+    "you": "Ikaw",
+    "best": "Labing paspas",
+    "friend": "Higala",
+    "processedLocally": "Magpabilin ang imong progreso niining device gawas kon mopaambit ka ug link.",
+    "solved": "Nasulbad!",
+    "time": "Oras",
+    "hint": "Tabang",
+    "hints": "Gigamit nga tabang",
+    "fillIn": "Buhata",
+    "dayStreak": "Sunodsunod nga adlaw",
+    "level": "Lebel",
+    "easy": "Sayon",
+    "hard": "Lisod",
+    "erase": "Papasa",
+    "medium": "Kasarangan",
+    "newBest": "Bag-ong rekord!",
+    "red": "Pula",
+    "blue": "Asul",
+    "yellow": "Dalag",
+    "green": "Berde",
+    "purple": "Lila",
+    "white": "Puti",
+    "black": "Itom",
+    "orange": "Kahel",
+    "daily": "Kodigo karon",
+    "nextDaily": "Ang sunod nga kodigo sa adlaw moabot sa tungang gabii.",
+    "newGame": "Bag-ong kodigo",
+    "gameName": "Tag-ana ang Kodigo",
+    "boardLabel": "Tag-ana ang Kodigo",
+    "tapHint": "Sudli ang matag lugar, dayon pinduta ang “Susiha”.",
+    "yourGuess": "Imong tag-an",
+    "guesses": "Mga tag-an",
+    "check": "Susiha",
+    "placed": "Husto nga lugar",
+    "misplaced": "Sayop nga lugar",
+    "possible": "Posible pa nga mga kodigo",
+    "whyClash": "Dili kini ang kodigo: wala kini mohaom sa gimarkahan nga tubag.",
+    "whyFits": "Mohaom kini sa tanang tubag. Mahimong mao kini ang kodigo.",
+    "whyCode": "Kini nga kodigo mohaom sa tanang tubag.",
+    "makeCode": "Himog kodigo",
+    "makeHint": "Isulod ang imong sekretong kodigo, dayon ipadala ang link.",
+    "sendLink": "Ipadala",
+    "linkReady": "Andam na ipadala ang link.",
+    "cancel": "Kanselaha",
+    "friendMade": "Gihimo sa usa ka higala kini nga kodigo para nimo.",
+    "crackMine": "Naghimo ko og sekretong kodigo. Masulbad ba nimo?"
+  }
+}

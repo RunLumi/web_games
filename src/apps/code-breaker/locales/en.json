@@ -1,0 +1,104 @@
+{
+  "name": "Code Breaker",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Code Breaker Game Online | Guess the Secret Code",
+  "summary": "Find the secret row of colours. Every guess tells you a little more.",
+  "description": "Play the code breaking game free: guess the secret colours or 4 digits (bulls and cows), take a new code every day, or hide a code for a friend and send a link.",
+  "keywords": "code breaker game, code breaker online, guess the color code, bulls and cows online, crack the code game, 4 digit number guessing game",
+  "steps": [
+    "The game hides a row of colours. Fill your own row with the keys and press “Check”.",
+    "A full dot means a right colour in the right place. A ring means a right colour in the wrong place. The dots do not say which colour they are about.",
+    "Use the answers for your next guess until every dot is full. You cannot lose; fewer guesses are better."
+  ],
+  "example": "The code is red, blue, green, yellow. You guess red, green, purple, orange. You get one full dot for red and one ring for green, because green is in the code but in another place.",
+  "faqs": [
+    {
+      "q": "How do I make a code for a friend?",
+      "a": "Choose a level, press “Make a code”, fill the row and send the link. Your friend plays in the browser, with no account and no installation."
+    },
+    {
+      "q": "Can my friend see the code in the link?",
+      "a": "Not at a glance. Somebody who takes the link apart with the rules of the game could work it out, so do not use a real password or PIN."
+    },
+    {
+      "q": "What are the levels?",
+      "a": "Easy: 4 places and 6 colours, each at most once. Medium: the same, but colours can repeat. Hard: 5 places and 8 colours that can repeat. 0–9: 4 different digits."
+    },
+    {
+      "q": "Is this the same as bulls and cows?",
+      "a": "With digits, yes. A full dot is a bull and a ring is a cow. Zero can also come first."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "If your row is full, the hint says whether it can still be the code, and marks an answer that it does not fit. Otherwise it shows a code that fits every answer so far. It does not look at the secret code."
+    },
+    {
+      "q": "What is the daily code?",
+      "a": "One code a day that is the same for everyone and changes at midnight: medium from Monday to Friday and hard at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Your unfinished codes (one of each level, the daily one and one from a friend), your last level, your fewest guesses without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "friend": "Friend",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "level": "Level",
+    "easy": "Easy",
+    "hard": "Hard",
+    "erase": "Erase",
+    "medium": "Medium",
+    "newBest": "New best!",
+    "red": "Red",
+    "blue": "Blue",
+    "yellow": "Yellow",
+    "green": "Green",
+    "purple": "Purple",
+    "white": "White",
+    "black": "Black",
+    "orange": "Orange",
+    "daily": "Daily code",
+    "nextDaily": "The next daily code comes at midnight.",
+    "newGame": "New code",
+    "gameName": "Code Breaker",
+    "boardLabel": "Code Breaker",
+    "tapHint": "Fill every place, then press “Check”.",
+    "yourGuess": "Your guess",
+    "guesses": "Guesses",
+    "check": "Check",
+    "placed": "Right place",
+    "misplaced": "Wrong place",
+    "possible": "Codes still possible",
+    "whyClash": "This cannot be the code: it does not fit the marked answer.",
+    "whyFits": "This fits every answer so far. It can be the code.",
+    "whyCode": "This code fits every answer so far.",
+    "makeCode": "Make a code",
+    "makeHint": "Fill in your secret code, then send the link.",
+    "sendLink": "Send link",
+    "linkReady": "Link ready to send.",
+    "cancel": "Cancel",
+    "friendMade": "A friend made this code for you.",
+    "crackMine": "I made a secret code. Can you crack it?"
+  }
+}

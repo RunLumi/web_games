@@ -1,0 +1,104 @@
+{
+  "name": "Murra koodi",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Murra koodi netissä | Arvaa salainen koodi online",
+  "summary": "Etsi salainen väririvi. Jokainen arvaus kertoo vähän lisää.",
+  "description": "Pelaa koodinmurtopeliä ilmaiseksi: arvaa salaiset värit tai 4 numeroa (härät ja lehmät), ratko päivän koodi tai piilota koodi kaverille.",
+  "keywords": "murra koodi peli, koodinmurtopeli netissä, arvaa värikoodi, härät ja lehmät peli, salakoodi peli, arvaa 4 numeroa",
+  "steps": [
+    "Peli piilottaa rivin värejä. Täytä oma rivisi näppäimillä ja paina ”Tarkista”.",
+    "Täysi piste tarkoittaa oikeaa väriä oikealla paikalla. Rengas tarkoittaa oikeaa väriä väärällä paikalla. Pisteet eivät kerro, mitä väriä ne koskevat.",
+    "Käytä vastauksia seuraavaan arvaukseen, kunnes kaikki pisteet ovat täysiä. Et voi hävitä, mutta vähemmän arvauksia on parempi."
+  ],
+  "example": "Koodi on punainen, sininen, vihreä, keltainen. Arvaat punainen, vihreä, violetti, oranssi. Saat yhden täyden pisteen punaisesta ja yhden renkaan vihreästä, koska vihreä on koodissa mutta eri paikalla.",
+  "faqs": [
+    {
+      "q": "Miten teen koodin kaverille?",
+      "a": "Valitse taso, paina ”Tee koodi”, täytä rivi ja lähetä linkki. Kaveri pelaa selaimessa ilman tiliä ja asennusta."
+    },
+    {
+      "q": "Näkeekö kaveri koodin linkistä?",
+      "a": "Ei suoraan. Joku, joka purkaa linkin pelin sääntöjen avulla, voi selvittää sen, joten älä käytä oikeaa salasanaa tai PIN-koodia."
+    },
+    {
+      "q": "Mitä tasoja on?",
+      "a": "Helppo: 4 paikkaa ja 6 väriä, kukin enintään kerran. Keskitaso: sama, mutta värit voivat toistua. Vaikea: 5 paikkaa ja 8 väriä, jotka voivat toistua. 0–9: 4 eri numeroa."
+    },
+    {
+      "q": "Onko tämä sama kuin härät ja lehmät?",
+      "a": "Numeroilla kyllä. Täysi piste on härkä ja rengas on lehmä. Nolla voi olla myös ensimmäisenä."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Jos rivisi on täysi, vihje kertoo, voiko se vielä olla koodi, ja merkitsee vastauksen, johon se ei sovi. Muuten se näyttää koodin, joka sopii kaikkiin tähänastisiin vastauksiin. Se ei katso salaista koodia."
+    },
+    {
+      "q": "Mikä on päivän koodi?",
+      "a": "Yksi koodi päivässä, sama kaikille, ja se vaihtuu keskiyöllä: keskitaso maanantaista perjantaihin ja vaikea viikonloppuna."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Keskeneräiset koodisi (yhden joka tasolta, päivän koodin ja yhden kaverilta), viimeisimmän tasosi, pienimmän arvausmääräsi ilman vihjeitä ja peräkkäiset päiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "friend": "Kaveri",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "level": "Taso",
+    "easy": "Helppo",
+    "hard": "Vaikea",
+    "erase": "Pyyhi",
+    "medium": "Keskitaso",
+    "newBest": "Uusi ennätys!",
+    "red": "Punainen",
+    "blue": "Sininen",
+    "yellow": "Keltainen",
+    "green": "Vihreä",
+    "purple": "Violetti",
+    "white": "Valkoinen",
+    "black": "Musta",
+    "orange": "Oranssi",
+    "daily": "Päivän koodi",
+    "nextDaily": "Seuraava päivän koodi tulee keskiyöllä.",
+    "newGame": "Uusi koodi",
+    "gameName": "Murra koodi",
+    "boardLabel": "Murra koodi",
+    "tapHint": "Täytä joka paikka ja paina ”Tarkista”.",
+    "yourGuess": "Arvauksesi",
+    "guesses": "Arvauksia",
+    "check": "Tarkista",
+    "placed": "Oikea paikka",
+    "misplaced": "Väärä paikka",
+    "possible": "Mahdollisia koodeja",
+    "whyClash": "Tämä ei voi olla koodi: se ei sovi merkittyyn vastaukseen.",
+    "whyFits": "Tämä sopii kaikkiin tähänastisiin vastauksiin. Se voi olla koodi.",
+    "whyCode": "Tämä koodi sopii kaikkiin tähänastisiin vastauksiin.",
+    "makeCode": "Tee koodi",
+    "makeHint": "Täytä salainen koodisi ja lähetä sitten linkki.",
+    "sendLink": "Lähetä linkki",
+    "linkReady": "Linkki on valmis lähetettäväksi.",
+    "cancel": "Peruuta",
+    "friendMade": "Kaveri teki tämän koodin sinulle.",
+    "crackMine": "Tein salaisen koodin. Pystytkö murtamaan sen?"
+  }
+}

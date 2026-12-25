@@ -1,0 +1,104 @@
+{
+  "name": "Hulaan ang Kode",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Hulaan ang Kode Online | Laro ng Lihim na Kulay",
+  "summary": "Hanapin ang lihim na hanay ng mga kulay. May bagong sinasabi ang bawat hula.",
+  "description": "Libreng laro ng paghula ng kode: hulaan ang lihim na kulay o 4 na digit, sumubok ng bagong kode araw-araw, o gumawa ng kode para sa kaibigan.",
+  "keywords": "hulaan ang kode, laro ng hulaan ang kulay, code breaker tagalog, hulaan ang 4 na numero, laro ng lihim na kode, hulaan ang numero online",
+  "steps": [
+    "May itinatagong hanay ng mga kulay ang laro. Punan ang sarili mong hanay gamit ang mga pindutan at pindutin ang “Suriin”.",
+    "Ang buong tuldok ay tamang kulay sa tamang puwesto. Ang singsing ay tamang kulay sa maling puwesto. Hindi sinasabi ng mga tuldok kung aling kulay ang tinutukoy.",
+    "Gamitin ang mga sagot sa susunod mong hula hanggang mapuno ang lahat ng tuldok. Walang natatalo; mas kaunting hula, mas maganda."
+  ],
+  "example": "Ang kode ay pula, asul, berde, dilaw. Hinulaan mo ang pula, berde, lila, kahel. Makakakuha ka ng isang buong tuldok para sa pula at isang singsing para sa berde, dahil nasa kode ang berde pero nasa ibang puwesto.",
+  "faqs": [
+    {
+      "q": "Paano gumawa ng kode para sa kaibigan?",
+      "a": "Pumili ng antas, pindutin ang “Gumawa ng kode”, punan ang hanay at ipadala ang link. Maglalaro ang kaibigan mo sa browser, walang account at walang ii-install."
+    },
+    {
+      "q": "Makikita ba ng kaibigan ko ang kode sa link?",
+      "a": "Hindi sa isang tingin. Maaaring matuklasan ito ng taong magsusuri sa link gamit ang mga patakaran ng laro, kaya huwag gumamit ng totoong password o PIN."
+    },
+    {
+      "q": "Ano ang mga antas?",
+      "a": "Madali: 4 na puwesto at 6 na kulay, tig-iisang beses lang ang bawat isa. Katamtaman: pareho, pero puwedeng umulit ang kulay. Mahirap: 5 puwesto at 8 kulay na puwedeng umulit. 0–9: 4 na magkakaibang digit."
+    },
+    {
+      "q": "Pareho ba ito sa larong toro at baka?",
+      "a": "Kung mga digit, oo. Ang buong tuldok ay toro at ang singsing ay baka. Puwede ring mauna ang sero."
+    },
+    {
+      "q": "Ano ang sinasabi ng mga pahiwatig?",
+      "a": "Kung puno ang hanay mo, sinasabi ng pahiwatig kung puwede pa itong maging kode, at minamarkahan ang sagot na hindi tugma. Kung hindi, nagpapakita ito ng kodeng tugma sa lahat ng sagot. Hindi nito tinitingnan ang lihim na kode."
+    },
+    {
+      "q": "Ano ang kode ng araw?",
+      "a": "Isang kode bawat araw na pareho para sa lahat at nagbabago sa hatinggabi: katamtaman mula Lunes hanggang Biyernes at mahirap kapag Sabado at Linggo."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga hindi pa tapos mong kode (isa sa bawat antas, ang kode ng araw at isa mula sa kaibigan), ang huli mong antas, ang pinakakaunti mong hula nang walang pahiwatig at ang sunod-sunod mong araw, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "friend": "Kaibigan",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "solved": "Nalutas!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Gawin na",
+    "dayStreak": "Sunod na araw",
+    "level": "Antas",
+    "easy": "Madali",
+    "hard": "Mahirap",
+    "erase": "Burahin",
+    "medium": "Katamtaman",
+    "newBest": "Bagong pinakamataas!",
+    "red": "Pula",
+    "blue": "Asul",
+    "yellow": "Dilaw",
+    "green": "Berde",
+    "purple": "Lila",
+    "white": "Puti",
+    "black": "Itim",
+    "orange": "Kahel",
+    "daily": "Kode ng araw",
+    "nextDaily": "Darating ang susunod na kode ng araw sa hatinggabi.",
+    "newGame": "Bagong kode",
+    "gameName": "Hulaan ang Kode",
+    "boardLabel": "Hulaan ang Kode",
+    "tapHint": "Punan ang bawat puwesto, saka pindutin ang “Suriin”.",
+    "yourGuess": "Ang hula mo",
+    "guesses": "Mga hula",
+    "check": "Suriin",
+    "placed": "Tamang puwesto",
+    "misplaced": "Maling puwesto",
+    "possible": "Posible pang mga kode",
+    "whyClash": "Hindi ito ang kode: hindi ito tugma sa minarkahang sagot.",
+    "whyFits": "Tugma ito sa lahat ng sagot. Puwedeng ito ang kode.",
+    "whyCode": "Tugma ang kodeng ito sa lahat ng sagot.",
+    "makeCode": "Gumawa ng kode",
+    "makeHint": "Punan ang lihim mong kode, saka ipadala ang link.",
+    "sendLink": "Ipadala",
+    "linkReady": "Handa nang ipadala ang link.",
+    "cancel": "Kanselahin",
+    "friendMade": "Ginawa ng isang kaibigan ang kodeng ito para sa iyo.",
+    "crackMine": "Gumawa ako ng lihim na kode. Kaya mo bang lutasin?"
+  }
+}

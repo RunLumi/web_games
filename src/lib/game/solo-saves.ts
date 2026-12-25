@@ -1,8 +1,8 @@
 import type { Streak } from './days.ts';
 import { decodeLinkState, encodeLinkState } from './link-state.ts';
 
-/** How a friend did on a puzzle. */
-export type Rival = { time: number; hints: number };
+/** How a friend did on a puzzle. `turns` is there only in games that count them. */
+export type Rival = { time: number; hints: number; turns?: number };
 type Progress = { marks: string; time: number; hints: number };
 /** The daily puzzle as the player left it. */
 export type DailyBoard = Progress & { day: number; done: boolean };
@@ -16,7 +16,7 @@ type Place = (typeof places)[number];
 /** What a puzzle for one player keeps on the device. A kind is a size, or a size with a level. */
 export type SoloSaves = {
   kind: number;
-  /** Best time without hints for each kind, in hundredths of a second. */
+  /** Best result without hints for each kind: a time in hundredths of a second, or turns. */
   best: Readonly<Record<string, number>>;
   daily: DailyBoard | null;
   /** The player's own unfinished puzzle of each kind. */
@@ -51,7 +51,7 @@ const isWhole = (value: unknown, max: number): value is number =>
 const isTime = (value: unknown): value is number => isWhole(value, MAX_TIME);
 const isCount = (value: unknown): value is number => isWhole(value, MAX_COUNT);
 
-/** Keep a time only when it is the first or a faster one. */
+/** Keep a time, or a number of turns, only when it is the first or a smaller one. */
 export function saveTime(saves: SoloSaves, kind: number, time: number): SoloSaves {
   const best = saves.best[kind];
   return best !== undefined && best <= time
@@ -103,7 +103,8 @@ function readFree(value: unknown, kindCount: number): FreeBoard | null {
   const { kind, seed, marks, time, hints, rival } = board;
   if (!isProgress(board) || !isWhole(kind, kindCount - 1) || !isWhole(seed, MAX_SEED)) return null;
   const isRival = !!rival && isTime(rival.time) && isCount(rival.hints);
-  const friend = isRival ? { time: rival.time, hints: rival.hints } : null;
+  const turns = isRival && isCount(rival.turns) ? { turns: rival.turns } : {};
+  const friend = isRival ? { time: rival.time, hints: rival.hints, ...turns } : null;
   return { kind, seed, marks, time, hints, rival: friend };
 }
 
@@ -144,19 +145,29 @@ export function parseSaves(text: string | null, kindCount: number): SoloSaves {
   }
 }
 
-/** The URL fragment for "the same puzzle, against my time". `prefix` is like `#h=`. */
-export const challengeFragment = (prefix: string, { kind, seed, time, hints }: Challenge): string =>
-  prefix + encodeLinkState([kind, seed, time, hints]);
+/** The URL fragment for "the same puzzle, against my result". `prefix` is like `#h=`. */
+export const challengeFragment = (
+  prefix: string,
+  { kind, seed, time, hints, turns }: Challenge,
+): string =>
+  prefix + encodeLinkState([kind, seed, time, hints, ...(turns === undefined ? [] : [turns])]);
 
 /** Read an untrusted fragment. Anything damaged gives null, so a normal puzzle opens. */
-export function readChallenge(prefix: string, fragment: string, kindCount: number): Challenge | null {
+export function readChallenge(
+  prefix: string,
+  fragment: string,
+  kindCount: number,
+  hasTurns = false,
+): Challenge | null {
   if (!fragment.startsWith(prefix)) return null;
   try {
     const value = decodeLinkState(fragment.slice(prefix.length));
-    if (!Array.isArray(value) || value.length !== 4) return null;
-    const [kind, seed, time, hints] = value as unknown[];
+    if (!Array.isArray(value) || value.length !== (hasTurns ? 5 : 4)) return null;
+    const [kind, seed, time, hints, turns] = value as unknown[];
     if (!isWhole(kind, kindCount - 1) || !isWhole(seed, MAX_SEED)) return null;
-    return isTime(time) && isCount(hints) ? { kind, seed, time, hints } : null;
+    if (!isTime(time) || !isCount(hints)) return null;
+    if (!hasTurns) return { kind, seed, time, hints };
+    return isCount(turns) ? { kind, seed, time, hints, turns } : null;
   } catch {
     return null;
   }

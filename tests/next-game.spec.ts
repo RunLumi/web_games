@@ -176,6 +176,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'code-breaker',
+    replay: 'New code',
+    finish: async (page) => {
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.tin-bar .is-hint').click();
+      }
+    },
+  },
+  {
     slug: 'minesweeper',
     replay: 'New board',
     finish: async (page) => {

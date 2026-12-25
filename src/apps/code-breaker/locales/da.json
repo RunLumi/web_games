@@ -1,0 +1,104 @@
+{
+  "name": "Knæk koden",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Knæk koden online | Gæt den hemmelige kode",
+  "summary": "Find den hemmelige række af farver. Hvert gæt fortæller lidt mere.",
+  "description": "Spil knæk koden gratis: gæt de hemmelige farver eller 4 cifre (tyre og køer), få en ny kode hver dag, eller gem en kode til en ven og send et link.",
+  "keywords": "knæk koden spil, knæk koden online, gæt farvekoden, tyre og køer spil, hemmelig kode spil, gæt 4 cifre",
+  "steps": [
+    "Spillet gemmer en række farver. Fyld din egen række med knapperne, og tryk på “Tjek”.",
+    "En fyldt prik betyder en rigtig farve på den rigtige plads. En ring betyder en rigtig farve på en forkert plads. Prikkerne siger ikke, hvilken farve de handler om.",
+    "Brug svarene til dit næste gæt, indtil alle prikker er fyldte. Du kan ikke tabe, men færre gæt er bedre."
+  ],
+  "example": "Koden er rød, blå, grøn, gul. Du gætter rød, grøn, lilla, orange. Du får en fyldt prik for rød og en ring for grøn, fordi grøn er med i koden, men på en anden plads.",
+  "faqs": [
+    {
+      "q": "Hvordan laver jeg en kode til en ven?",
+      "a": "Vælg et niveau, tryk på “Lav en kode”, fyld rækken og send linket. Din ven spiller i browseren, uden konto og uden installation."
+    },
+    {
+      "q": "Kan min ven se koden i linket?",
+      "a": "Ikke umiddelbart. En, der skiller linket ad med spillets regler, kan regne den ud, så brug ikke en rigtig adgangskode eller pinkode."
+    },
+    {
+      "q": "Hvilke niveauer er der?",
+      "a": "Let: 4 pladser og 6 farver, hver højst én gang. Mellem: det samme, men farver kan gentages. Svær: 5 pladser og 8 farver, der kan gentages. 0–9: 4 forskellige cifre."
+    },
+    {
+      "q": "Er det det samme som tyre og køer?",
+      "a": "Med cifre, ja. En fyldt prik er en tyr, og en ring er en ko. Nul kan også stå først."
+    },
+    {
+      "q": "Hvad fortæller hints?",
+      "a": "Hvis din række er fuld, siger hintet, om den stadig kan være koden, og markerer et svar, den ikke passer til. Ellers viser det en kode, der passer til alle svar indtil nu. Det kigger ikke på den hemmelige kode."
+    },
+    {
+      "q": "Hvad er dagens kode?",
+      "a": "Én kode om dagen, som er ens for alle og skifter ved midnat: mellem fra mandag til fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Dine ufærdige koder (én på hvert niveau, dagens kode og én fra en ven), dit seneste niveau, dine færreste gæt uden hints og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "friend": "Ven",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "level": "Niveau",
+    "easy": "Let",
+    "hard": "Svær",
+    "erase": "Slet",
+    "medium": "Mellem",
+    "newBest": "Ny rekord!",
+    "red": "Rød",
+    "blue": "Blå",
+    "yellow": "Gul",
+    "green": "Grøn",
+    "purple": "Lilla",
+    "white": "Hvid",
+    "black": "Sort",
+    "orange": "Orange",
+    "daily": "Dagens kode",
+    "nextDaily": "Den næste dagens kode kommer ved midnat.",
+    "newGame": "Ny kode",
+    "gameName": "Knæk koden",
+    "boardLabel": "Knæk koden",
+    "tapHint": "Fyld alle pladser, og tryk så på “Tjek”.",
+    "yourGuess": "Dit gæt",
+    "guesses": "Gæt",
+    "check": "Tjek",
+    "placed": "Rigtig plads",
+    "misplaced": "Forkert plads",
+    "possible": "Mulige koder tilbage",
+    "whyClash": "Det kan ikke være koden: Den passer ikke til det markerede svar.",
+    "whyFits": "Den passer til alle svar indtil nu. Det kan være koden.",
+    "whyCode": "Denne kode passer til alle svar indtil nu.",
+    "makeCode": "Lav en kode",
+    "makeHint": "Udfyld din hemmelige kode, og send så linket.",
+    "sendLink": "Send link",
+    "linkReady": "Linket er klar til at blive sendt.",
+    "cancel": "Annuller",
+    "friendMade": "En ven har lavet denne kode til dig.",
+    "crackMine": "Jeg har lavet en hemmelig kode. Kan du knække den?"
+  }
+}

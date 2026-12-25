@@ -1,0 +1,104 @@
+{
+  "name": "Murra kood",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Murra kood veebis | Arva ära salakood online",
+  "summary": "Leia salajane värvirida. Iga pakkumine ütleb natuke rohkem.",
+  "description": "Mängi koodimurdmist tasuta: arva ära salavärvid või 4 numbrit (pullid ja lehmad), lahenda päeva kood või peida sõbrale kood ja saada link.",
+  "keywords": "murra kood mäng, koodimurdmise mäng veebis, arva värvikood, pullid ja lehmad mäng, salakoodi mäng, arva 4 numbrit",
+  "steps": [
+    "Mäng peidab rea värve. Täida oma rida nuppudega ja vajuta „Kontrolli“.",
+    "Täis täpp tähendab õiget värvi õigel kohal. Rõngas tähendab õiget värvi valel kohal. Täpid ei ütle, millise värvi kohta need käivad.",
+    "Kasuta vastuseid järgmiseks pakkumiseks, kuni kõik täpid on täis. Kaotada ei saa, aga vähem pakkumisi on parem."
+  ],
+  "example": "Kood on punane, sinine, roheline, kollane. Pakud punane, roheline, lilla, oranž. Saad punase eest ühe täis täpi ja rohelise eest ühe rõnga, sest roheline on koodis, aga teisel kohal.",
+  "faqs": [
+    {
+      "q": "Kuidas sõbrale koodi teha?",
+      "a": "Vali tase, vajuta „Tee kood“, täida rida ja saada link. Sõber mängib brauseris, ilma kontota ja midagi paigaldamata."
+    },
+    {
+      "q": "Kas sõber näeb koodi lingist?",
+      "a": "Mitte esimese pilguga. Kes lingi mängu reeglite järgi osadeks võtab, võib koodi välja selgitada, seega ära kasuta päris parooli ega PIN-koodi."
+    },
+    {
+      "q": "Millised tasemed on?",
+      "a": "Kerge: 4 kohta ja 6 värvi, igaüks kuni üks kord. Keskmine: sama, aga värvid võivad korduda. Raske: 5 kohta ja 8 värvi, mis võivad korduda. 0–9: 4 erinevat numbrit."
+    },
+    {
+      "q": "Kas see on sama mis pullid ja lehmad?",
+      "a": "Numbritega küll. Täis täpp on pull ja rõngas on lehm. Null võib olla ka esimene."
+    },
+    {
+      "q": "Mida vihjed ütlevad?",
+      "a": "Kui rida on täis, ütleb vihje, kas see saab veel olla kood, ja märgib vastuse, millega see ei sobi. Muidu näitab see koodi, mis sobib kõigi seniste vastustega. Salakoodi see ei vaata."
+    },
+    {
+      "q": "Mis on päeva kood?",
+      "a": "Üks kood päevas, kõigile sama, mis vahetub keskööl: esmaspäevast reedeni keskmine ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu pooleli koodid (üks igal tasemel, päeva kood ja üks sõbralt), sinu viimase taseme, väikseima pakkumiste arvu ilma vihjeteta ja järjestikused päevad, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "friend": "Sõber",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "level": "Tase",
+    "easy": "Kerge",
+    "hard": "Raske",
+    "erase": "Kustuta",
+    "medium": "Keskmine",
+    "newBest": "Uus rekord!",
+    "red": "Punane",
+    "blue": "Sinine",
+    "yellow": "Kollane",
+    "green": "Roheline",
+    "purple": "Lilla",
+    "white": "Valge",
+    "black": "Must",
+    "orange": "Oranž",
+    "daily": "Päeva kood",
+    "nextDaily": "Järgmine päeva kood tuleb keskööl.",
+    "newGame": "Uus kood",
+    "gameName": "Murra kood",
+    "boardLabel": "Murra kood",
+    "tapHint": "Täida kõik kohad ja vajuta „Kontrolli“.",
+    "yourGuess": "Sinu pakkumine",
+    "guesses": "Pakkumisi",
+    "check": "Kontrolli",
+    "placed": "Õige koht",
+    "misplaced": "Vale koht",
+    "possible": "Võimalikke koode",
+    "whyClash": "See ei saa olla kood: see ei sobi märgitud vastusega.",
+    "whyFits": "See sobib kõigi seniste vastustega. See võib olla kood.",
+    "whyCode": "See kood sobib kõigi seniste vastustega.",
+    "makeCode": "Tee kood",
+    "makeHint": "Sisesta oma salakood ja saada siis link.",
+    "sendLink": "Saada link",
+    "linkReady": "Link on saatmiseks valmis.",
+    "cancel": "Loobu",
+    "friendMade": "Sõber tegi selle koodi sulle.",
+    "crackMine": "Tegin salakoodi. Kas suudad selle murda?"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Código secreto",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Código secreto online | Adivina los colores gratis",
+  "summary": "Descubre la fila secreta de colores. Cada intento te dice un poco más.",
+  "description": "Juego del código secreto gratis: adivina los colores o 4 dígitos (toros y vacas), juega el código del día o crea uno para un amigo y mándale un enlace.",
+  "keywords": "juego código secreto, adivina el código online, adivinar colores, toros y vacas online, picas y fijas online, adivinar número de 4 dígitos",
+  "steps": [
+    "El juego esconde una fila de colores. Llena tu fila con las teclas y presiona «Comprobar».",
+    "Un punto lleno es un color correcto en el lugar correcto. Un aro es un color correcto en el lugar equivocado. Los puntos no dicen de qué color se trata.",
+    "Usa las respuestas en tu siguiente intento hasta llenar todos los puntos. No se puede perder; cuantos menos intentos, mejor."
+  ],
+  "example": "El código es rojo, azul, verde, amarillo. Pruebas rojo, verde, morado, naranja. Recibes un punto lleno por el rojo y un aro por el verde, porque el verde está en el código, pero en otro lugar.",
+  "faqs": [
+    {
+      "q": "¿Cómo hago un código para un amigo?",
+      "a": "Elige un nivel, presiona «Crear código», llena la fila y envía el enlace. Tu amigo juega en el navegador, sin cuenta ni instalación."
+    },
+    {
+      "q": "¿Mi amigo puede ver el código en el enlace?",
+      "a": "No a simple vista. Alguien que desarme el enlace con las reglas del juego podría descubrirlo, así que no uses una contraseña ni un PIN de verdad."
+    },
+    {
+      "q": "¿Qué niveles hay?",
+      "a": "Fácil: 4 casillas y 6 colores, cada uno como máximo una vez. Medio: igual, pero los colores se pueden repetir. Difícil: 5 casillas y 8 colores que se pueden repetir. 0–9: 4 dígitos distintos."
+    },
+    {
+      "q": "¿Es lo mismo que toros y vacas?",
+      "a": "Con dígitos, sí. Un punto lleno es un toro y un aro es una vaca. El cero también puede ir primero."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Si tu fila está llena, la pista dice si todavía puede ser el código y marca la respuesta con la que no encaja. Si no, muestra un código que encaja con todas las respuestas. No mira el código secreto."
+    },
+    {
+      "q": "¿Qué es el código del día?",
+      "a": "Un código al día, igual para todos, que cambia a medianoche: medio de lunes a viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Tus códigos sin terminar (uno de cada nivel, el del día y uno de un amigo), tu último nivel, tu menor número de intentos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "friend": "Amigo",
+    "processedLocally": "Tu avance se queda en este dispositivo salvo que compartas un enlace.",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "erase": "Borrar",
+    "medium": "Medio",
+    "newBest": "¡Nuevo récord!",
+    "red": "Rojo",
+    "blue": "Azul",
+    "yellow": "Amarillo",
+    "green": "Verde",
+    "purple": "Morado",
+    "white": "Blanco",
+    "black": "Negro",
+    "orange": "Naranja",
+    "daily": "Código del día",
+    "nextDaily": "El próximo código del día llega a medianoche.",
+    "newGame": "Nuevo código",
+    "gameName": "Código secreto",
+    "boardLabel": "Código secreto",
+    "tapHint": "Llena todas las casillas y presiona «Comprobar».",
+    "yourGuess": "Tu intento",
+    "guesses": "Intentos",
+    "check": "Comprobar",
+    "placed": "Lugar correcto",
+    "misplaced": "Otro lugar",
+    "possible": "Códigos aún posibles",
+    "whyClash": "Este no puede ser el código: no encaja con la respuesta marcada.",
+    "whyFits": "Encaja con todas las respuestas. Puede ser el código.",
+    "whyCode": "Este código encaja con todas las respuestas.",
+    "makeCode": "Crear código",
+    "makeHint": "Pon tu código secreto y envía el enlace.",
+    "sendLink": "Enviar enlace",
+    "linkReady": "Enlace listo para enviar.",
+    "cancel": "Cancelar",
+    "friendMade": "Un amigo creó este código para ti.",
+    "crackMine": "Creé un código secreto. ¿Puedes descifrarlo?"
+  }
+}

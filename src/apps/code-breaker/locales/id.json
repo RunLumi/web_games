@@ -1,0 +1,104 @@
+{
+  "name": "Tebak Kode",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Tebak Kode Online | Game Tebak Warna Rahasia",
+  "summary": "Temukan deretan warna rahasia. Setiap tebakan memberimu petunjuk baru.",
+  "description": "Main game tebak kode gratis: tebak warna rahasia atau 4 angka, coba kode baru setiap hari, atau sembunyikan kode untuk teman dan kirim tautannya.",
+  "keywords": "tebak kode, game tebak warna, tebak kode online, tebak 4 angka, game pecahkan kode, permainan tebak angka rahasia",
+  "steps": [
+    "Permainan menyembunyikan deretan warna. Isi deretanmu dengan tombol, lalu tekan “Periksa”.",
+    "Titik penuh berarti warna benar di tempat yang benar. Lingkaran berarti warna benar di tempat yang salah. Titik tidak menunjukkan warna mana yang dimaksud.",
+    "Gunakan jawabannya untuk tebakan berikutnya sampai semua titik penuh. Kamu tidak bisa kalah; makin sedikit tebakan makin baik."
+  ],
+  "example": "Kodenya merah, biru, hijau, kuning. Kamu menebak merah, hijau, ungu, oranye. Kamu mendapat satu titik penuh untuk merah dan satu lingkaran untuk hijau, karena hijau ada di kode tetapi di tempat lain.",
+  "faqs": [
+    {
+      "q": "Bagaimana cara membuat kode untuk teman?",
+      "a": "Pilih tingkat, tekan “Buat kode”, isi deretannya, lalu kirim tautannya. Temanmu bermain di peramban, tanpa akun dan tanpa memasang apa pun."
+    },
+    {
+      "q": "Apakah teman bisa melihat kode di tautan?",
+      "a": "Tidak secara langsung. Orang yang membongkar tautan dengan aturan permainan bisa menemukannya, jadi jangan pakai kata sandi atau PIN asli."
+    },
+    {
+      "q": "Apa saja tingkatnya?",
+      "a": "Mudah: 4 tempat dan 6 warna, masing-masing paling banyak sekali. Sedang: sama, tetapi warna boleh berulang. Sulit: 5 tempat dan 8 warna yang boleh berulang. 0–9: 4 angka berbeda."
+    },
+    {
+      "q": "Apakah ini sama dengan permainan banteng dan sapi?",
+      "a": "Dengan angka, ya. Titik penuh adalah banteng dan lingkaran adalah sapi. Nol juga boleh di depan."
+    },
+    {
+      "q": "Apa fungsi petunjuk?",
+      "a": "Jika deretanmu penuh, petunjuk memberi tahu apakah itu masih mungkin kodenya, dan menandai jawaban yang tidak cocok. Jika belum, petunjuk menampilkan kode yang cocok dengan semua jawaban. Petunjuk tidak melihat kode rahasia."
+    },
+    {
+      "q": "Apa itu kode harian?",
+      "a": "Satu kode per hari yang sama untuk semua orang dan berganti tengah malam: sedang dari Senin sampai Jumat, sulit di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan permainan ini?",
+      "a": "Kode yang belum selesai (satu di tiap tingkat, kode harian, dan satu dari teman), tingkat terakhirmu, tebakan paling sedikit tanpa petunjuk, dan jumlah hari berturut-turut, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "friend": "Teman",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "hard": "Sulit",
+    "erase": "Hapus",
+    "medium": "Sedang",
+    "newBest": "Rekor baru!",
+    "red": "Merah",
+    "blue": "Biru",
+    "yellow": "Kuning",
+    "green": "Hijau",
+    "purple": "Ungu",
+    "white": "Putih",
+    "black": "Hitam",
+    "orange": "Oranye",
+    "daily": "Kode harian",
+    "nextDaily": "Kode harian berikutnya muncul tengah malam.",
+    "newGame": "Kode baru",
+    "gameName": "Tebak Kode",
+    "boardLabel": "Tebak Kode",
+    "tapHint": "Isi semua tempat, lalu tekan “Periksa”.",
+    "yourGuess": "Tebakanmu",
+    "guesses": "Tebakan",
+    "check": "Periksa",
+    "placed": "Tempat benar",
+    "misplaced": "Tempat salah",
+    "possible": "Kemungkinan kode tersisa",
+    "whyClash": "Ini bukan kodenya: tidak cocok dengan jawaban yang ditandai.",
+    "whyFits": "Ini cocok dengan semua jawaban. Bisa jadi ini kodenya.",
+    "whyCode": "Kode ini cocok dengan semua jawaban.",
+    "makeCode": "Buat kode",
+    "makeHint": "Isi kode rahasiamu, lalu kirim tautannya.",
+    "sendLink": "Kirim tautan",
+    "linkReady": "Tautan siap dikirim.",
+    "cancel": "Batal",
+    "friendMade": "Seorang teman membuat kode ini untukmu.",
+    "crackMine": "Aku membuat kode rahasia. Bisa kamu pecahkan?"
+  }
+}

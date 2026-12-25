@@ -1,0 +1,104 @@
+{
+  "name": "Codi secret",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Joc del codi secret en línia | Endevina els colors",
+  "summary": "Troba la filera secreta de colors. Cada intent et diu una mica més.",
+  "description": "Joc del codi secret gratis: endevina els colors o 4 xifres (toros i vaques), juga el codi del dia o amaga’n un per a un amic i envia-li l’enllaç.",
+  "keywords": "joc del codi secret, endevina el codi en línia, endevinar els colors, toros i vaques en línia, joc desxifrar el codi, endevinar un número de 4 xifres",
+  "steps": [
+    "El joc amaga una filera de colors. Omple la teva filera amb les tecles i prem «Comprova».",
+    "Un punt ple és un color correcte al lloc correcte. Una anella és un color correcte al lloc equivocat. Els punts no diuen de quin color parlen.",
+    "Fes servir les respostes per a l’intent següent fins que tots els punts siguin plens. No es pot perdre; com menys intents, millor."
+  ],
+  "example": "El codi és vermell, blau, verd, groc. Proves vermell, verd, lila, taronja. Reps un punt ple pel vermell i una anella pel verd, perquè el verd és al codi però en un altre lloc.",
+  "faqs": [
+    {
+      "q": "Com faig un codi per a un amic?",
+      "a": "Tria un nivell, prem «Crea un codi», omple la filera i envia l’enllaç. El teu amic juga al navegador, sense compte ni instal·lació."
+    },
+    {
+      "q": "El meu amic pot veure el codi a l’enllaç?",
+      "a": "No a primer cop d’ull. Algú que desmunti l’enllaç amb les regles del joc podria esbrinar-lo, així que no facis servir una contrasenya ni un PIN de veritat."
+    },
+    {
+      "q": "Quins nivells hi ha?",
+      "a": "Fàcil: 4 caselles i 6 colors, cadascun com a màxim una vegada. Mitjà: igual, però els colors es poden repetir. Difícil: 5 caselles i 8 colors que es poden repetir. 0–9: 4 xifres diferents."
+    },
+    {
+      "q": "És el mateix que toros i vaques?",
+      "a": "Amb xifres, sí. Un punt ple és un toro i una anella és una vaca. El zero també pot anar primer."
+    },
+    {
+      "q": "Què diuen les pistes?",
+      "a": "Si la filera és plena, la pista diu si encara pot ser el codi i marca la resposta amb què no encaixa. Si no, mostra un codi que encaixa amb totes les respostes. No mira el codi secret."
+    },
+    {
+      "q": "Què és el codi del dia?",
+      "a": "Un codi cada dia, igual per a tothom, que canvia a mitjanit: mitjà de dilluns a divendres i difícil el cap de setmana."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Els teus codis sense acabar (un de cada nivell, el del dia i un d’un amic), l’últim nivell, el teu mínim d’intents sense pistes i els dies seguits, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "friend": "Amic",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Fes-ho",
+    "dayStreak": "Dies seguits",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "hard": "Difícil",
+    "erase": "Esborra",
+    "medium": "Mitjà",
+    "newBest": "Nou rècord!",
+    "red": "Vermell",
+    "blue": "Blau",
+    "yellow": "Groc",
+    "green": "Verd",
+    "purple": "Lila",
+    "white": "Blanc",
+    "black": "Negre",
+    "orange": "Taronja",
+    "daily": "Codi del dia",
+    "nextDaily": "El proper codi del dia arriba a mitjanit.",
+    "newGame": "Codi nou",
+    "gameName": "Codi secret",
+    "boardLabel": "Codi secret",
+    "tapHint": "Omple totes les caselles i prem «Comprova».",
+    "yourGuess": "El teu intent",
+    "guesses": "Intents",
+    "check": "Comprova",
+    "placed": "Lloc correcte",
+    "misplaced": "Lloc equivocat",
+    "possible": "Codis encara possibles",
+    "whyClash": "Aquest no pot ser el codi: no encaixa amb la resposta marcada.",
+    "whyFits": "Encaixa amb totes les respostes. Pot ser el codi.",
+    "whyCode": "Aquest codi encaixa amb totes les respostes.",
+    "makeCode": "Crea un codi",
+    "makeHint": "Posa el teu codi secret i envia l’enllaç.",
+    "sendLink": "Envia l’enllaç",
+    "linkReady": "Enllaç a punt per enviar.",
+    "cancel": "Cancel·la",
+    "friendMade": "Un amic ha creat aquest codi per a tu.",
+    "crackMine": "He creat un codi secret. El pots desxifrar?"
+  }
+}

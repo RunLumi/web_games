@@ -1,0 +1,104 @@
+{
+  "name": "Código secreto",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Código secreto en liña | Xogo de adiviñar as cores",
+  "summary": "Descobre a fila secreta de cores. Cada intento cóntache un pouco máis.",
+  "description": "Xogo do código secreto de balde: adiviña as cores ou 4 cifras (touros e vacas), xoga o código do día ou agocha un para un amigo e envíalle a ligazón.",
+  "keywords": "xogo do código secreto, adiviñar o código en liña, adiviñar as cores, touros e vacas en liña, xogo descifrar o código, adiviñar número de 4 cifras",
+  "steps": [
+    "O xogo agocha unha fila de cores. Enche a túa fila coas teclas e preme «Comprobar».",
+    "Un punto cheo é unha cor correcta no sitio correcto. Un aro é unha cor correcta no sitio equivocado. Os puntos non din de que cor falan.",
+    "Usa as respostas no seguinte intento ata que todos os puntos estean cheos. Non se pode perder; cantos menos intentos, mellor."
+  ],
+  "example": "O código é vermello, azul, verde, amarelo. Probas vermello, verde, morado, laranxa. Recibes un punto cheo polo vermello e un aro polo verde, porque o verde está no código, pero noutro sitio.",
+  "faqs": [
+    {
+      "q": "Como fago un código para un amigo?",
+      "a": "Escolle un nivel, preme «Crear código», enche a fila e envía a ligazón. O teu amigo xoga no navegador, sen conta nin instalación."
+    },
+    {
+      "q": "O meu amigo pode ver o código na ligazón?",
+      "a": "Non a primeira vista. Alguén que desmonte a ligazón coas regras do xogo podería descubrilo, así que non uses un contrasinal nin un PIN de verdade."
+    },
+    {
+      "q": "Que niveis hai?",
+      "a": "Fácil: 4 casas e 6 cores, cada unha como máximo unha vez. Medio: igual, pero as cores poden repetirse. Difícil: 5 casas e 8 cores que poden repetirse. 0–9: 4 cifras distintas."
+    },
+    {
+      "q": "É o mesmo que touros e vacas?",
+      "a": "Con cifras, si. Un punto cheo é un touro e un aro é unha vaca. O cero tamén pode ir primeiro."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Se a fila está chea, a pista di se aínda pode ser o código e marca a resposta coa que non encaixa. Se non, amosa un código que encaixa con todas as respostas. Non mira o código secreto."
+    },
+    {
+      "q": "Que é o código do día?",
+      "a": "Un código ao día, igual para todos, que cambia á medianoite: medio de luns a venres e difícil na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Os teus códigos sen rematar (un de cada nivel, o do día e un dun amigo), o teu último nivel, o teu menor número de intentos sen pistas e os teus días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "friend": "Amigo",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "erase": "Borrar",
+    "medium": "Medio",
+    "newBest": "Nova mellor marca!",
+    "red": "Vermello",
+    "blue": "Azul",
+    "yellow": "Amarelo",
+    "green": "Verde",
+    "purple": "Morado",
+    "white": "Branco",
+    "black": "Negro",
+    "orange": "Laranxa",
+    "daily": "Código do día",
+    "nextDaily": "O próximo código do día chega á medianoite.",
+    "newGame": "Novo código",
+    "gameName": "Código secreto",
+    "boardLabel": "Código secreto",
+    "tapHint": "Enche todas as casas e preme «Comprobar».",
+    "yourGuess": "O teu intento",
+    "guesses": "Intentos",
+    "check": "Comprobar",
+    "placed": "Sitio correcto",
+    "misplaced": "Outro sitio",
+    "possible": "Códigos aínda posibles",
+    "whyClash": "Este non pode ser o código: non encaixa coa resposta marcada.",
+    "whyFits": "Encaixa con todas as respostas. Pode ser o código.",
+    "whyCode": "Este código encaixa con todas as respostas.",
+    "makeCode": "Crear código",
+    "makeHint": "Pon o teu código secreto e envía a ligazón.",
+    "sendLink": "Enviar ligazón",
+    "linkReady": "Ligazón lista para enviar.",
+    "cancel": "Cancelar",
+    "friendMade": "Un amigo creou este código para ti.",
+    "crackMine": "Creei un código secreto. Es capaz de descifralo?"
+  }
+}

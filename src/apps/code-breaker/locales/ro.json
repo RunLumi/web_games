@@ -1,0 +1,104 @@
+{
+  "name": "Codul secret",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Codul secret online | Joc de ghicit culorile",
+  "summary": "Găsește șirul secret de culori. Fiecare încercare îți spune ceva în plus.",
+  "description": "Joc gratuit cu cod secret: ghicește culorile sau 4 cifre (tauri și vaci), joacă codul zilei sau ascunde un cod pentru un prieten și trimite-i linkul.",
+  "keywords": "codul secret joc, ghicește codul online, ghicește culorile, tauri și vaci online, joc de spart codul, ghicește numărul de 4 cifre",
+  "steps": [
+    "Jocul ascunde un șir de culori. Completează-ți șirul cu tastele și apasă „Verifică”.",
+    "Un punct plin înseamnă o culoare bună la locul bun. Un inel înseamnă o culoare bună la locul greșit. Punctele nu spun la ce culoare se referă.",
+    "Folosește răspunsurile la următoarea încercare până când toate punctele sunt pline. Nu poți pierde; cu cât mai puține încercări, cu atât mai bine."
+  ],
+  "example": "Codul este roșu, albastru, verde, galben. Încerci roșu, verde, mov, portocaliu. Primești un punct plin pentru roșu și un inel pentru verde, deoarece verdele este în cod, dar în alt loc.",
+  "faqs": [
+    {
+      "q": "Cum fac un cod pentru un prieten?",
+      "a": "Alege un nivel, apasă „Creează un cod”, completează șirul și trimite linkul. Prietenul tău joacă în browser, fără cont și fără instalare."
+    },
+    {
+      "q": "Poate prietenul meu să vadă codul în link?",
+      "a": "Nu dintr-o privire. Cine desface linkul cu regulile jocului l-ar putea afla, așa că nu folosi o parolă sau un PIN adevărat."
+    },
+    {
+      "q": "Care sunt nivelurile?",
+      "a": "Ușor: 4 locuri și 6 culori, fiecare cel mult o dată. Mediu: la fel, dar culorile se pot repeta. Greu: 5 locuri și 8 culori care se pot repeta. 0–9: 4 cifre diferite."
+    },
+    {
+      "q": "Este același lucru cu tauri și vaci?",
+      "a": "Cu cifre, da. Un punct plin este un taur, iar un inel este o vacă. Zero poate fi și pe primul loc."
+    },
+    {
+      "q": "Ce spun indiciile?",
+      "a": "Dacă șirul este complet, indiciul spune dacă mai poate fi codul și marchează răspunsul cu care nu se potrivește. Altfel, arată un cod care se potrivește cu toate răspunsurile. Nu se uită la codul secret."
+    },
+    {
+      "q": "Ce este codul zilei?",
+      "a": "Un cod pe zi, același pentru toți, care se schimbă la miezul nopții: mediu de luni până vineri și greu în weekend."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Codurile tale neterminate (câte unul de la fiecare nivel, cel al zilei și unul de la un prieten), ultimul nivel, cel mai mic număr de încercări fără indicii și zilele la rând, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "friend": "Prieten",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "hard": "Greu",
+    "erase": "Șterge",
+    "medium": "Mediu",
+    "newBest": "Nou record!",
+    "red": "Roșu",
+    "blue": "Albastru",
+    "yellow": "Galben",
+    "green": "Verde",
+    "purple": "Mov",
+    "white": "Alb",
+    "black": "Negru",
+    "orange": "Portocaliu",
+    "daily": "Codul zilei",
+    "nextDaily": "Următorul cod al zilei vine la miezul nopții.",
+    "newGame": "Cod nou",
+    "gameName": "Codul secret",
+    "boardLabel": "Codul secret",
+    "tapHint": "Completează toate locurile, apoi apasă „Verifică”.",
+    "yourGuess": "Încercarea ta",
+    "guesses": "Încercări",
+    "check": "Verifică",
+    "placed": "Loc corect",
+    "misplaced": "Loc greșit",
+    "possible": "Coduri încă posibile",
+    "whyClash": "Acesta nu poate fi codul: nu se potrivește cu răspunsul marcat.",
+    "whyFits": "Se potrivește cu toate răspunsurile. Poate fi codul.",
+    "whyCode": "Acest cod se potrivește cu toate răspunsurile.",
+    "makeCode": "Creează un cod",
+    "makeHint": "Completează codul tău secret, apoi trimite linkul.",
+    "sendLink": "Trimite linkul",
+    "linkReady": "Linkul e gata de trimis.",
+    "cancel": "Anulează",
+    "friendMade": "Un prieten a făcut acest cod pentru tine.",
+    "crackMine": "Am făcut un cod secret. Îl poți sparge?"
+  }
+}

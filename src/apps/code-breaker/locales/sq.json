@@ -1,0 +1,104 @@
+{
+  "name": "Kodi sekret",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Kodi sekret online | Lojë për të gjetur ngjyrat",
+  "summary": "Gjeni rreshtin sekret të ngjyrave. Çdo provë ju tregon diçka më shumë.",
+  "description": "Lojë falas me kod sekret: gjeni ngjyrat ose 4 shifra (dema dhe lopë), luani kodin e ditës ose fshihni një kod për një shok dhe dërgojini linkun.",
+  "keywords": "loja kodi sekret, gjej kodin online, gjej ngjyrat, dema dhe lopë online, lojë zbulo kodin, gjej numrin me 4 shifra",
+  "steps": [
+    "Loja fsheh një rresht ngjyrash. Mbushni rreshtin tuaj me tastet dhe shtypni “Kontrollo”.",
+    "Një pikë e plotë do të thotë ngjyrë e saktë në vendin e saktë. Një unazë do të thotë ngjyrë e saktë në vend të gabuar. Pikat nuk tregojnë për cilën ngjyrë bëhet fjalë.",
+    "Përdorni përgjigjet për provën tjetër derisa të gjitha pikat të jenë të plota. Nuk mund të humbni; sa më pak prova, aq më mirë."
+  ],
+  "example": "Kodi është e kuqe, blu, e gjelbër, e verdhë. Ju provoni të kuqe, të gjelbër, vjollcë, portokalli. Merrni një pikë të plotë për të kuqen dhe një unazë për të gjelbrën, sepse e gjelbra është në kod, por në një vend tjetër.",
+  "faqs": [
+    {
+      "q": "Si të bëj një kod për një shok?",
+      "a": "Zgjidhni një nivel, shtypni “Krijo një kod”, mbushni rreshtin dhe dërgoni linkun. Shoku juaj luan në shfletues, pa llogari dhe pa instalim."
+    },
+    {
+      "q": "A mund ta shohë shoku im kodin te linku?",
+      "a": "Jo me një shikim. Dikush që e zbërthen linkun me rregullat e lojës mund ta gjejë, prandaj mos përdorni fjalëkalim apo PIN të vërtetë."
+    },
+    {
+      "q": "Cilat janë nivelet?",
+      "a": "Lehtë: 4 vende dhe 6 ngjyra, secila jo më shumë se një herë. Mesatar: njësoj, por ngjyrat mund të përsëriten. Vështirë: 5 vende dhe 8 ngjyra që mund të përsëriten. 0–9: 4 shifra të ndryshme."
+    },
+    {
+      "q": "A është njësoj si dema dhe lopë?",
+      "a": "Me shifra, po. Një pikë e plotë është një dem dhe një unazë është një lopë. Zeroja mund të jetë edhe e para."
+    },
+    {
+      "q": "Çfarë tregojnë ndihmat?",
+      "a": "Nëse rreshti është plot, ndihma tregon nëse mund të jetë ende kodi dhe shënon përgjigjen me të cilën nuk përputhet. Përndryshe tregon një kod që përputhet me të gjitha përgjigjet. Ajo nuk e shikon kodin sekret."
+    },
+    {
+      "q": "Çfarë është kodi i ditës?",
+      "a": "Një kod në ditë, i njëjtë për të gjithë, që ndryshon në mesnatë: mesatar nga e hëna në të premte dhe i vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Kodet tuaja të papërfunduara (një për çdo nivel, atë të ditës dhe një nga një shok), nivelin tuaj të fundit, numrin më të vogël të provave pa ndihmë dhe ditët tuaja radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "friend": "Shoku",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "hard": "Vështirë",
+    "erase": "Fshi",
+    "medium": "Mesatar",
+    "newBest": "Rekord i ri!",
+    "red": "I kuq",
+    "blue": "Blu",
+    "yellow": "I verdhë",
+    "green": "I gjelbër",
+    "purple": "Vjollcë",
+    "white": "I bardhë",
+    "black": "E zezë",
+    "orange": "Portokalli",
+    "daily": "Kodi i ditës",
+    "nextDaily": "Kodi tjetër i ditës vjen në mesnatë.",
+    "newGame": "Kod i ri",
+    "gameName": "Kodi sekret",
+    "boardLabel": "Kodi sekret",
+    "tapHint": "Mbushni çdo vend, pastaj shtypni “Kontrollo”.",
+    "yourGuess": "Prova juaj",
+    "guesses": "Prova",
+    "check": "Kontrollo",
+    "placed": "Vend i saktë",
+    "misplaced": "Vend i gabuar",
+    "possible": "Kode ende të mundshme",
+    "whyClash": "Ky nuk mund të jetë kodi: nuk përputhet me përgjigjen e shënuar.",
+    "whyFits": "Përputhet me të gjitha përgjigjet. Mund të jetë kodi.",
+    "whyCode": "Ky kod përputhet me të gjitha përgjigjet.",
+    "makeCode": "Krijo një kod",
+    "makeHint": "Plotësoni kodin tuaj sekret, pastaj dërgoni linkun.",
+    "sendLink": "Dërgo linkun",
+    "linkReady": "Linku gati për dërgim.",
+    "cancel": "Anulo",
+    "friendMade": "Një shok e ka bërë këtë kod për ju.",
+    "crackMine": "Bëra një kod sekret. A mund ta zbërtheni?"
+  }
+}

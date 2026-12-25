@@ -1,0 +1,104 @@
+{
+  "name": "Code knacken",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Code knacken online | Errate den geheimen Code",
+  "summary": "Finde die geheime Farbreihe. Jeder Versuch verrät dir ein bisschen mehr.",
+  "description": "Code knacken kostenlos spielen: Errate geheime Farben oder 4 Ziffern (Bulls and Cows), löse den Code des Tages oder schick Freunden einen eigenen Code.",
+  "keywords": "code knacken spiel, code knacken online, farbcode erraten, bullen und kühe spiel, geheimcode spiel, zahlen erraten 4 ziffern",
+  "steps": [
+    "Das Spiel versteckt eine Reihe von Farben. Fülle deine Reihe mit den Tasten und drücke „Prüfen“.",
+    "Ein voller Punkt heißt: richtige Farbe am richtigen Platz. Ein Ring heißt: richtige Farbe am falschen Platz. Die Punkte verraten nicht, zu welcher Farbe sie gehören.",
+    "Nutze die Antworten für den nächsten Versuch, bis alle Punkte voll sind. Verlieren kannst du nicht; weniger Versuche sind besser."
+  ],
+  "example": "Der Code ist Rot, Blau, Grün, Gelb. Du rätst Rot, Grün, Lila, Orange. Du bekommst einen vollen Punkt für Rot und einen Ring für Grün, denn Grün ist im Code, aber an einem anderen Platz.",
+  "faqs": [
+    {
+      "q": "Wie mache ich einen Code für Freunde?",
+      "a": "Wähle eine Stufe, drücke „Code erstellen“, fülle die Reihe und schick den Link. Gespielt wird im Browser, ohne Konto und ohne Installation."
+    },
+    {
+      "q": "Kann man den Code im Link sehen?",
+      "a": "Nicht auf den ersten Blick. Wer den Link mit den Regeln des Spiels zerlegt, könnte ihn herausfinden. Nimm also kein echtes Passwort und keine PIN."
+    },
+    {
+      "q": "Welche Stufen gibt es?",
+      "a": "Leicht: 4 Plätze und 6 Farben, jede höchstens einmal. Mittel: genauso, aber Farben dürfen sich wiederholen. Schwer: 5 Plätze und 8 Farben, die sich wiederholen dürfen. 0–9: 4 verschiedene Ziffern."
+    },
+    {
+      "q": "Ist das wie Bulls and Cows (Bullen und Kühe)?",
+      "a": "Mit Ziffern ja. Ein voller Punkt ist ein Bulle und ein Ring eine Kuh. Die Null darf auch vorne stehen."
+    },
+    {
+      "q": "Was verraten die Tipps?",
+      "a": "Ist deine Reihe voll, sagt der Tipp, ob sie noch der Code sein kann, und markiert eine Antwort, zu der sie nicht passt. Sonst zeigt er einen Code, der zu allen bisherigen Antworten passt. Den geheimen Code schaut er nicht an."
+    },
+    {
+      "q": "Was ist der Code des Tages?",
+      "a": "Ein Code pro Tag, für alle gleich, der um Mitternacht wechselt: von Montag bis Freitag mittel, am Wochenende schwer."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Deine angefangenen Codes (je Stufe einen, den Tagescode und einen von Freunden), deine letzte Stufe, deine wenigsten Versuche ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "friend": "Freund",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "hard": "Schwer",
+    "erase": "Löschen",
+    "medium": "Mittel",
+    "newBest": "Neuer Rekord!",
+    "red": "Rot",
+    "blue": "Blau",
+    "yellow": "Gelb",
+    "green": "Grün",
+    "purple": "Lila",
+    "white": "Weiß",
+    "black": "Schwarz",
+    "orange": "Orange",
+    "daily": "Tagescode",
+    "nextDaily": "Der nächste Tagescode kommt um Mitternacht.",
+    "newGame": "Neuer Code",
+    "gameName": "Code knacken",
+    "boardLabel": "Code knacken",
+    "tapHint": "Fülle alle Plätze und drücke dann „Prüfen“.",
+    "yourGuess": "Dein Versuch",
+    "guesses": "Versuche",
+    "check": "Prüfen",
+    "placed": "Richtiger Platz",
+    "misplaced": "Falscher Platz",
+    "possible": "Noch mögliche Codes",
+    "whyClash": "Das kann nicht der Code sein: Es passt nicht zur markierten Antwort.",
+    "whyFits": "Das passt zu allen bisherigen Antworten. Es kann der Code sein.",
+    "whyCode": "Dieser Code passt zu allen bisherigen Antworten.",
+    "makeCode": "Code erstellen",
+    "makeHint": "Gib deinen geheimen Code ein und schick dann den Link.",
+    "sendLink": "Link senden",
+    "linkReady": "Link ist bereit zum Senden.",
+    "cancel": "Abbrechen",
+    "friendMade": "Diesen Code hat jemand für dich erstellt.",
+    "crackMine": "Ich habe einen Geheimcode erstellt. Kannst du ihn knacken?"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Złam kod",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Złam kod online | Zgadnij tajny kod, gra za darmo",
+  "summary": "Znajdź tajny rząd kolorów. Każda próba mówi ci trochę więcej.",
+  "description": "Graj za darmo: zgadnij tajne kolory lub 4 cyfry (byki i krowy), codziennie łam nowy kod albo ułóż kod dla znajomego i wyślij mu link.",
+  "keywords": "złam kod gra, zgadnij kod online, gra w zgadywanie kolorów, byki i krowy online, odgadnij tajny kod, zgadnij liczbę 4 cyfrową",
+  "steps": [
+    "Gra ukrywa rząd kolorów. Wypełnij swój rząd klawiszami i naciśnij „Sprawdź”.",
+    "Pełna kropka to dobry kolor na dobrym miejscu. Pierścień to dobry kolor na złym miejscu. Kropki nie mówią, którego koloru dotyczą.",
+    "Korzystaj z odpowiedzi przy kolejnej próbie, aż wszystkie kropki będą pełne. Nie da się przegrać; im mniej prób, tym lepiej."
+  ],
+  "example": "Kod to czerwony, niebieski, zielony, żółty. Zgadujesz: czerwony, zielony, fioletowy, pomarańczowy. Dostajesz jedną pełną kropkę za czerwony i jeden pierścień za zielony, bo zielony jest w kodzie, ale w innym miejscu.",
+  "faqs": [
+    {
+      "q": "Jak ułożyć kod dla znajomego?",
+      "a": "Wybierz poziom, naciśnij „Ułóż kod”, wypełnij rząd i wyślij link. Znajomy gra w przeglądarce, bez konta i instalacji."
+    },
+    {
+      "q": "Czy znajomy zobaczy kod w linku?",
+      "a": "Nie na pierwszy rzut oka. Ktoś, kto rozłoży link i zna zasady gry, może go wyliczyć, więc nie używaj prawdziwego hasła ani PIN-u."
+    },
+    {
+      "q": "Jakie są poziomy?",
+      "a": "Łatwy: 4 miejsca i 6 kolorów, każdy najwyżej raz. Średni: to samo, ale kolory mogą się powtarzać. Trudny: 5 miejsc i 8 kolorów, które mogą się powtarzać. 0–9: 4 różne cyfry."
+    },
+    {
+      "q": "Czy to to samo co byki i krowy?",
+      "a": "Z cyframi tak. Pełna kropka to byk, a pierścień to krowa. Zero może też stać na początku."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Jeśli rząd jest pełny, podpowiedź mówi, czy może on jeszcze być kodem, i zaznacza odpowiedź, do której nie pasuje. W przeciwnym razie pokazuje kod pasujący do wszystkich odpowiedzi. Nie zagląda do tajnego kodu."
+    },
+    {
+      "q": "Czym jest kod dnia?",
+      "a": "Jeden kod dziennie, taki sam dla wszystkich, zmienia się o północy: średni od poniedziałku do piątku i trudny w weekend."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Niedokończone kody (po jednym z każdego poziomu, kod dnia i jeden od znajomego), ostatni poziom, najmniejszą liczbę prób bez podpowiedzi i liczbę dni z rzędu, tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "friend": "Znajomy",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "hard": "Trudny",
+    "erase": "Usuń",
+    "medium": "Średni",
+    "newBest": "Nowy rekord!",
+    "red": "Czerwone",
+    "blue": "Niebieskie",
+    "yellow": "Żółte",
+    "green": "Zielone",
+    "purple": "Fioletowe",
+    "white": "Białe",
+    "black": "Czarna",
+    "orange": "Pomarańczowe",
+    "daily": "Kod dnia",
+    "nextDaily": "Następny kod dnia pojawi się o północy.",
+    "newGame": "Nowy kod",
+    "gameName": "Złam kod",
+    "boardLabel": "Złam kod",
+    "tapHint": "Wypełnij wszystkie miejsca i naciśnij „Sprawdź”.",
+    "yourGuess": "Twoja próba",
+    "guesses": "Próby",
+    "check": "Sprawdź",
+    "placed": "Dobre miejsce",
+    "misplaced": "Złe miejsce",
+    "possible": "Możliwe kody",
+    "whyClash": "To nie może być kod: nie pasuje do zaznaczonej odpowiedzi.",
+    "whyFits": "Pasuje do wszystkich odpowiedzi. To może być kod.",
+    "whyCode": "Ten kod pasuje do wszystkich dotychczasowych odpowiedzi.",
+    "makeCode": "Ułóż kod",
+    "makeHint": "Wpisz swój tajny kod i wyślij link.",
+    "sendLink": "Wyślij link",
+    "linkReady": "Link gotowy do wysłania.",
+    "cancel": "Anuluj",
+    "friendMade": "Ten kod ułożył dla ciebie znajomy.",
+    "crackMine": "Mam tajny kod. Potrafisz go złamać?"
+  }
+}
