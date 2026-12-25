@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Star Battle Online | Teka-Teki Queens Gratis, Tanpa Batas",
+  "summary": "Satu bintang di tiap baris, kolom, dan wilayah, dan tidak boleh ada yang bersentuhan.",
+  "description": "Main Star Battle gratis, alias teka-teki Queens: papan tanpa batas dengan satu atau dua bintang, soal baru tiap hari, petunjuk beralasan, tanpa menebak.",
+  "keywords": "star battle, star battle online, teka-teki queens, game queens tanpa batas, star battle 2 bintang, teka-teki logika bintang, star battle harian",
+  "steps": [
+    "Taruh satu bintang di setiap baris, setiap kolom, dan setiap wilayah bergaris tebal. Di papan 10 × 10 ★★, masing-masing dua bintang.",
+    "Bintang tidak boleh bersentuhan, di sudut pun tidak. Jadi satu bintang mencoret sel di sekitarnya, dan game menyilangnya untukmu.",
+    "Ketuk sel sekali untuk silang, sekali lagi untuk bintang. Geser melewati sel untuk menyilang beberapa sekaligus. Soal selesai saat semua bintang di tempatnya."
+  ],
+  "example": "Sebuah wilayah hanya punya tiga sel, semuanya di baris kedua. Salah satunya mendapat bintang baris itu, jadi kamu bisa menyilang semua sel lain di baris kedua.",
+  "faqs": [
+    {
+      "q": "Apakah ini sama dengan teka-teki Queens?",
+      "a": "Dengan satu bintang, ya: satu ratu (menteri catur) di tiap baris, kolom, dan wilayah berwarna, tanpa bersentuhan. Dengan dua bintang, ini teka-teki lebih besar untuk pemain mahir."
+    },
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Sebelum teka-teki ditampilkan, game menyelesaikannya langkah demi langkah dari apa yang terlihat di papan. Setiap langkah pasti, jadi solusinya hanya satu."
+    },
+    {
+      "q": "Apa yang ditunjukkan petunjuk?",
+      "a": "Petunjuk menandai sel yang perlu dilihat, menunjukkan apa akibatnya, dan menjelaskan alasannya. Tekan tombolnya lagi untuk melakukannya. Jika ada tandamu yang salah, itu ditunjukkan lebih dulu. Petunjuk boleh dipakai sebanyak apa pun."
+    },
+    {
+      "q": "Apa bedanya mudah dan sulit?",
+      "a": "Pada tingkat mudah, cukup melihat satu baris, kolom, atau wilayah setiap kali. Pada tingkat sulit, kamu juga harus membandingkan dua atau tiga baris atau kolom dengan wilayah di dalamnya."
+    },
+    {
+      "q": "Bagaimana cara bermain melawan teman?",
+      "a": "Selesaikan sebuah teka-teki lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dengan waktumu untuk dikalahkan. Solusinya tidak ditampilkan."
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Satu teka-teki 8 × 8 yang sama untuk semua orang dan berganti tengah malam: mudah dari Senin sampai Jumat dan sulit di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Soal yang belum selesai (satu untuk tiap ukuran dan tingkat, soal harian, dan satu dari teman), pilihan terakhirmu, waktu terbaik tanpa petunjuk, dan jumlah hari berturut-turut, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "undo": "Urungkan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyWrong": "Tanda ini salah.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Ketuk sekali untuk silang, dua kali untuk bintang.",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "hard": "Sulit",
+    "star": "Bintang",
+    "stars": "Bintang",
+    "cross": "Silang",
+    "empty": "Kosong",
+    "area": "Wilayah",
+    "whyOnly": "Tanpa bintang di sini, sel yang ditandai kekurangan tempat.",
+    "whyRoom": "Bintang di sini membuat sel yang ditandai kekurangan tempat.",
+    "whyGroup": "Sel bertanda butuh semua bintang dari baris, kolom, atau wilayah ini.",
+    "clash": "Bintang terlalu banyak, atau ada dua yang bersentuhan."
+  }
+}

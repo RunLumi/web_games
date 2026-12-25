@@ -24,6 +24,7 @@ const sharingGames = [
   'hashi',
   'kakuro',
   'code-breaker',
+  'star-battle',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

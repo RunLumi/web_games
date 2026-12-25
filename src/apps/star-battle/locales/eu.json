@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Star Battle online | Erreginen puzzlea doan eta mugagabe",
+  "summary": "Izar bat errenkada, zutabe eta eremu bakoitzean, eta bi izarrek ezin dute elkar ukitu.",
+  "description": "Jolastu Star Battle doan, erreginen puzzle izenez ere ezaguna: izar bat edo biko taula mugagabeak, egunero berri bat, azaltzen duten pistak eta zoriz asmatu gabe.",
+  "keywords": "star battle, star battle online, erreginen puzzlea, queens jokoa mugagabe, star battle 2 izar, izarren logika jokoa, eguneko star battle",
+  "steps": [
+    "Jarri izar bat errenkada bakoitzean, zutabe bakoitzean eta ertza duen eremu bakoitzean. ★★ duen 10 × 10 taulan, bina izar dira.",
+    "Izarrek ez dute inoiz elkar ukitzen, ezta izkinetatik ere. Beraz, izar batek inguruko gelaxkak baztertzen ditu, eta jokoak gurutzeak jartzen ditu zure ordez.",
+    "Ukitu gelaxka bat behin gurutzea jartzeko, eta berriro izarra jartzeko. Arrastatu hainbat gelaxka batera gurutzatzeko. Puzzlea ebatzita dago izar guztiak beren lekuan daudenean."
+  ],
+  "example": "Eremu batek hiru gelaxka baino ez ditu, denak bigarren errenkadan. Horietako batek izango du errenkada horretako izarra; beraz, bigarren errenkadako beste gelaxka guztiak gurutza ditzakezu.",
+  "faqs": [
+    {
+      "q": "Erreginen puzzle bera da?",
+      "a": "Izar batekin, bai: erregina bat errenkada, zutabe eta koloretako eremu bakoitzean, eta bik ezin dute elkar ukitu. Bi izarrekin puzzle handiagoa da, eskarmentudun jokalarientzat."
+    },
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bat erakutsi aurretik, jokoak urratsez urrats ebazten du, taulan ikusten denetik abiatuta. Urrats bakoitza segurua da, eta, beraz, soluzio bakarra dago."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Pista batek begiratu beharreko gelaxkak markatzen ditu, haietatik zer ondorioztatzen den erakusten du eta zergatia azaltzen du. Sakatu botoia berriro hori egiteko. Zure markaren bat oker badago, pistak hori erakusten du lehenik. Nahi adina pista eska ditzakezu."
+    },
+    {
+      "q": "Zer alde dago errazaren eta zailaren artean?",
+      "a": "Errazean, nahikoa da beti errenkada, zutabe edo eremu bakar bati aldi berean begiratzea. Zailean, bi edo hiru errenkada edo zutabe ere alderatu behar dira haietako eremuekin."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Ebatzi puzzle bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du, zure denbora gainditzeko. Ez du soluzioa erakusten."
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den 8 × 8 puzzle bat, gauerdian aldatzen dena: erraza astelehenetik ostiralera eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Amaitu gabeko zure puzzleak (tamaina eta maila bakoitzeko bat, egunekoa eta lagun baten bat), azken aukera, pistarik gabeko denbora onenak eta jarraian jokatutako egunak, nabigatzaile honetan bakarrik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "whyWrong": "Marka hau okerra da.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Ukitu behin gurutzerako, birritan izarrerako.",
+    "level": "Maila",
+    "easy": "Erraza",
+    "hard": "Zaila",
+    "star": "Izarra",
+    "stars": "Izarrak",
+    "cross": "Gurutzea",
+    "empty": "Hutsik",
+    "area": "Eremua",
+    "whyOnly": "Hemen izarrik gabe, leku gutxiegi egongo litzateke markatutako gelaxketan.",
+    "whyRoom": "Hemen izar batek leku gutxiegi utziko luke markatutako gelaxketan.",
+    "whyGroup": "Markatutako gelaxkek lerro edo eremu hauen izar guztiak behar dituzte.",
+    "clash": "Izar gehiegi daude, edo bik elkar ukitzen dute."
+  }
+}

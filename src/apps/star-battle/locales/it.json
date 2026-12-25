@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logica e griglie",
+  "title": "Star Battle online | Il gioco delle regine gratis, illimitato",
+  "summary": "Una stella in ogni riga, colonna e area, e due stelle non si toccano mai.",
+  "description": "Gioca gratis a Star Battle, noto anche come il gioco delle regine: schemi illimitati con una o due stelle, uno nuovo al giorno, aiuti spiegati e senza tirare a caso.",
+  "keywords": "star battle, star battle online, gioco delle regine, queens illimitato, star battle 2 stelle, gioco di logica con le stelle, star battle del giorno",
+  "steps": [
+    "Metti una stella in ogni riga, in ogni colonna e in ogni area con il bordo. Nello schema 10 × 10 con ★★ le stelle sono due per ciascuna.",
+    "Le stelle non si toccano mai, nemmeno per un angolo. Quindi una stella esclude le caselle intorno, e il gioco le segna con una croce per te.",
+    "Tocca una casella una volta per la croce e ancora per la stella. Trascina per segnare più caselle insieme. Lo schema è risolto quando tutte le stelle sono al loro posto."
+  ],
+  "example": "Un’area ha solo tre caselle, tutte nella seconda riga. Una di queste avrà la stella di quella riga, quindi puoi segnare con una croce tutte le altre caselle della seconda riga.",
+  "faqs": [
+    {
+      "q": "È la stessa cosa del gioco delle regine?",
+      "a": "Con una stella, sì: una regina in ogni riga, colonna e area colorata, e due regine non si toccano. Con due stelle è il gioco più grande, per giocatori esperti."
+    },
+    {
+      "q": "Bisogna mai tirare a indovinare?",
+      "a": "No. Prima di mostrarti uno schema, il gioco lo risolve passo dopo passo partendo da ciò che si vede. Ogni passo è certo, quindi la soluzione è una sola."
+    },
+    {
+      "q": "Che cosa dicono gli aiuti?",
+      "a": "Un aiuto indica le caselle da guardare, mostra che cosa se ne ricava e spiega perché. Premi di nuovo il pulsante per farlo. Se un tuo segno è sbagliato, l’aiuto mostra prima quello. Puoi chiedere tutti gli aiuti che vuoi."
+    },
+    {
+      "q": "Che differenza c’è tra facile e difficile?",
+      "a": "In facile basta sempre guardare una riga, una colonna o un’area alla volta. In difficile devi anche confrontare due o tre righe o colonne con le aree che contengono."
+    },
+    {
+      "q": "Come gioco contro un amico?",
+      "a": "Risolvi uno schema e premi “Condividi risultato”. Il link apre lo stesso schema con il tuo tempo da battere. Non mostra la soluzione."
+    },
+    {
+      "q": "Che cos’è la sfida del giorno?",
+      "a": "Uno schema 8 × 8 uguale per tutti che cambia a mezzanotte: facile dal lunedì al venerdì e difficile nel fine settimana."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "I tuoi schemi non finiti (uno per ogni grandezza e livello, quello del giorno e uno di un amico), l’ultima scelta, i tuoi tempi migliori senza aiuti e i giorni di fila, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "newGame": "Nuovo schema",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Grandezza",
+    "friend": "Amico",
+    "newBest": "Nuovo tempo record!",
+    "undo": "Annulla",
+    "processedLocally": "I tuoi progressi restano su questo dispositivo, salvo se condividi un link.",
+    "daily": "Sfida del giorno",
+    "solved": "Risolto!",
+    "time": "Tempo",
+    "hint": "Aiuto",
+    "hints": "Aiuti usati",
+    "fillIn": "Applica",
+    "dayStreak": "Giorni di fila",
+    "nextDaily": "La prossima sfida del giorno arriva a mezzanotte.",
+    "row": "Riga",
+    "column": "Colonna",
+    "whyWrong": "Questo segno è sbagliato.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Tocca una volta per la croce, due per la stella.",
+    "level": "Livello",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "star": "Stella",
+    "stars": "Stelle",
+    "cross": "Croce",
+    "empty": "Vuota",
+    "area": "Area",
+    "whyOnly": "Senza una stella qui, nelle caselle indicate non ci sarebbe abbastanza spazio.",
+    "whyRoom": "Una stella qui lascerebbe troppo poco spazio nelle caselle indicate.",
+    "whyGroup": "Alle caselle indicate servono tutte le stelle di queste righe o aree.",
+    "clash": "Ci sono troppe stelle o due che si toccano."
+  }
+}

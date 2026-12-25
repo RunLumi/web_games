@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logic a phosau grid",
+  "title": "Star Battle Ar-lein | Pos breninesau am ddim, diderfyn",
+  "summary": "Un seren ym mhob rhes, colofn ac ardal, a dim dwy yn cyffwrdd.",
+  "description": "Chwaraewch Star Battle am ddim, pos y breninesau: byrddau diderfyn ag un neu ddwy seren, un newydd bob dydd, awgrymiadau sy’n esbonio, heb ddyfalu.",
+  "keywords": "star battle, star battle ar-lein, pos breninesau, gêm queens ddiderfyn, star battle 2 seren, pos rhesymeg gyda sêr, star battle dyddiol",
+  "steps": [
+    "Rhowch un seren ym mhob rhes, pob colofn a phob ardal â ffin. Ar y bwrdd 10 × 10 gyda ★★, dwy seren yr un ydyw.",
+    "Nid yw sêr byth yn cyffwrdd, dim hyd yn oed wrth gornel. Felly mae seren yn diystyru’r celloedd o’i chwmpas, ac mae’r gêm yn rhoi croes arnynt i chi.",
+    "Tapiwch gell unwaith am groes ac eto am seren. Llusgwch dros gelloedd i groesi sawl un ar unwaith. Mae’r pos wedi’i ddatrys pan fydd y sêr i gyd yn eu lle."
+  ],
+  "example": "Dim ond tair cell sydd mewn un ardal, i gyd yn yr ail res. Bydd un ohonynt yn cael seren y rhes honno, felly gallwch groesi pob cell arall yn yr ail res.",
+  "faqs": [
+    {
+      "q": "Ai’r un peth â phos y breninesau yw hwn?",
+      "a": "Gydag un seren, ie: un frenhines ym mhob rhes, colofn ac ardal liw, a dim dwy yn cyffwrdd. Gyda dwy seren, dyma’r pos mwy ar gyfer chwaraewyr profiadol."
+    },
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld pos, mae’r gêm yn ei ddatrys gam wrth gam o’r hyn sydd i’w weld ar y bwrdd. Mae pob cam yn sicr, felly dim ond un ateb sydd."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio’r celloedd i edrych arnynt, yn dangos beth sy’n dilyn ohonynt ac yn dweud pam. Pwyswch y botwm eto i’w wneud. Os yw un o’ch marciau’n anghywir, mae’r awgrym yn dangos hwnnw’n gyntaf. Cewch gymryd faint a fynnoch o awgrymiadau."
+    },
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng hawdd ac anodd?",
+      "a": "Ar hawdd, mae edrych ar un rhes, colofn neu ardal ar y tro bob amser yn ddigon. Ar anodd, rhaid i chi hefyd gymharu dwy neu dair rhes neu golofn â’r ardaloedd sydd ynddynt."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos 8 × 8 sydd yr un fath i bawb ac yn newid am hanner nos: hawdd o ddydd Llun i ddydd Gwener ac anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Eich posau anorffenedig (un o bob maint a lefel, yr un dyddiol ac un gan ffrind), eich dewis diwethaf, eich amseroedd gorau heb awgrymiadau a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "whyWrong": "Mae’r marc hwn yn anghywir.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Tapiwch unwaith am groes, ddwywaith am seren.",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "hard": "Anodd",
+    "star": "Seren",
+    "stars": "Sêr",
+    "cross": "Croes",
+    "empty": "Gwag",
+    "area": "Ardal",
+    "whyOnly": "Heb seren yma, byddai rhy ychydig o le yn y celloedd a farciwyd.",
+    "whyRoom": "Byddai seren yma yn gadael rhy ychydig o le yn y celloedd a farciwyd.",
+    "whyGroup": "Mae angen holl sêr y rhesi, colofnau neu ardaloedd hyn ar y celloedd hyn.",
+    "clash": "Gormod o sêr, neu ddwy yn cyffwrdd."
+  }
+}

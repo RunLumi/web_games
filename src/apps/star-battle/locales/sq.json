@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Star Battle online | Enigma e mbretëreshave falas, pa limit",
+  "summary": "Një yll në çdo rresht, kolonë dhe zonë, dhe asnjë yll nuk preket.",
+  "description": "Luani falas Star Battle, e njohur si enigma e mbretëreshave: fusha pa limit me një ose dy yje, një e re çdo ditë, ndihma që shpjegojnë dhe pa hamendësime.",
+  "keywords": "star battle, star battle online, enigma e mbretëreshave, loja queens pa limit, enigmë logjike me yje, star battle 2 yje, star battle ditor",
+  "steps": [
+    "Vendosni një yll në çdo rresht, çdo kolonë dhe çdo zonë me kufi të trashë. Në fushën 10 × 10 me ★★ janë nga dy yje secila.",
+    "Yjet nuk preken kurrë, as në qoshe. Prandaj një yll i përjashton kutitë përreth dhe loja u vë kryqin në vendin tuaj.",
+    "Prekni një kuti një herë për kryq dhe sërish për yll. Tërhiqni mbi kutitë për të vënë disa kryqe përnjëherë. Enigma zgjidhet kur të gjithë yjet janë në vend."
+  ],
+  "example": "Një zonë ka vetëm tri kuti, të gjitha në rreshtin e dytë. Njëra prej tyre merr yllin e atij rreshti, ndaj mund t'u vini kryq të gjitha kutive të tjera të rreshtit të dytë.",
+  "faqs": [
+    {
+      "q": "A është njësoj si enigma e mbretëreshave?",
+      "a": "Me një yll, po: një mbretëreshë në çdo rresht, kolonë dhe zonë me ngjyrë, dhe asnjë nuk preket. Me dy yje është enigma më e madhe për lojtarë me përvojë."
+    },
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni enigmën, loja e zgjidh hap pas hapi nga ajo që duket në fushë. Çdo hap është i sigurt, prandaj ka vetëm një zgjidhje."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon kutitë që duhen parë, tregon çfarë del prej tyre dhe shpjegon pse. Shtypni sërish butonin për ta bërë. Nëse një shenjë juaja është gabim, ndihma e tregon atë së pari. Mund të merrni sa ndihma të doni."
+    },
+    {
+      "q": "Cili është ndryshimi mes lehtë dhe vështirë?",
+      "a": "Te niveli i lehtë mjafton gjithmonë të shihni një rresht, kolonë ose zonë njëherësh. Te i vështiri duhet të krahasoni edhe dy ose tre rreshta apo kolona me zonat brenda tyre."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 8 × 8 e njëjtë për të gjithë që ndryshon në mesnatë: e lehtë nga e hëna në të premte dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Enigmat tuaja të papërfunduara (një për çdo madhësi e nivel, atë të ditës dhe një nga një shok), zgjedhjen tuaj të fundit, kohët tuaja më të mira pa ndihmë dhe ditët tuaja radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "whyWrong": "Kjo shenjë është gabim.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Prekni një herë për kryq, dy herë për yll.",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "hard": "Vështirë",
+    "star": "Yll",
+    "stars": "Yje",
+    "cross": "Kryq",
+    "empty": "Bosh",
+    "area": "Zonë",
+    "whyOnly": "Pa një yll këtu do të kishte shumë pak vend në kutitë e shënuara.",
+    "whyRoom": "Një yll këtu do të linte shumë pak vend në kutitë e shënuara.",
+    "whyGroup": "Këtu duhen gjithë yjet e këtyre rreshtave, kolonave ose zonave.",
+    "clash": "Ka shumë yje, ose dy prej tyre preken."
+  }
+}

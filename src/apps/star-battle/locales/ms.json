@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Star Battle Online | Teka-Teki Queens Percuma, Tanpa Had",
+  "summary": "Satu bintang dalam setiap baris, lajur dan kawasan, dan tiada dua yang boleh bersentuhan.",
+  "description": "Main Star Battle percuma, juga dikenali sebagai teka-teki Queens: papan tanpa had, satu atau dua bintang, baharu setiap hari, petunjuk bersebab, tanpa meneka.",
+  "keywords": "star battle, star battle online, teka-teki queens, permainan queens tanpa had, star battle 2 bintang, teka-teki logik bintang, star battle harian",
+  "steps": [
+    "Letakkan satu bintang dalam setiap baris, setiap lajur dan setiap kawasan bersempadan. Di papan 10 × 10 ★★, dua bintang bagi setiap satu.",
+    "Bintang tidak boleh bersentuhan, walaupun di bucu. Jadi satu bintang menyingkirkan petak di sekelilingnya, dan permainan memangkahnya untuk anda.",
+    "Ketik petak sekali untuk pangkah, sekali lagi untuk bintang. Seret merentasi petak untuk memangkah beberapa serentak. Selesai apabila semua bintang pada tempatnya."
+  ],
+  "example": "Satu kawasan hanya ada tiga petak, semuanya di baris kedua. Salah satunya mendapat bintang baris itu, jadi anda boleh memangkah semua petak lain di baris kedua.",
+  "faqs": [
+    {
+      "q": "Adakah ini sama dengan teka-teki Queens?",
+      "a": "Dengan satu bintang, ya: satu menteri (permaisuri catur) dalam setiap baris, lajur dan kawasan berwarna, tanpa bersentuhan. Dengan dua bintang, ia teka-teki lebih besar untuk pemain mahir."
+    },
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum teka-teki dipaparkan, permainan menyelesaikannya langkah demi langkah daripada apa yang kelihatan pada papan. Setiap langkah pasti, jadi hanya ada satu penyelesaian."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda petak yang perlu dilihat, menunjukkan kesimpulannya dan menerangkan sebabnya. Tekan butang itu sekali lagi untuk melakukannya. Jika ada tanda anda yang salah, itu ditunjukkan dahulu. Anda boleh ambil petunjuk sebanyak yang mahu."
+    },
+    {
+      "q": "Apakah beza antara mudah dan sukar?",
+      "a": "Pada tahap mudah, memadai melihat satu baris, lajur atau kawasan pada satu masa. Pada tahap sukar, anda juga perlu membandingkan dua atau tiga baris atau lajur dengan kawasan di dalamnya."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki 8 × 8 yang sama untuk semua orang dan bertukar pada tengah malam: mudah dari Isnin hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Teka-teki yang belum selesai (satu bagi setiap saiz dan tahap, cabaran harian dan satu daripada rakan), pilihan terakhir anda, masa terbaik tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "whyWrong": "Tanda ini salah.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Ketik sekali untuk pangkah, dua kali untuk bintang.",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "hard": "Sukar",
+    "star": "Bintang",
+    "stars": "Bintang",
+    "cross": "Pangkah",
+    "empty": "Kosong",
+    "area": "Kawasan",
+    "whyOnly": "Tanpa bintang di sini, petak bertanda tidak cukup ruang.",
+    "whyRoom": "Bintang di sini menyebabkan petak bertanda tidak cukup ruang.",
+    "whyGroup": "Petak bertanda perlukan semua bintang baris, lajur atau kawasan ini.",
+    "clash": "Terlalu banyak bintang, atau ada dua yang bersentuhan."
+  }
+}

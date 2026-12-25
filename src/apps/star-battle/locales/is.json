@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Rök- og grindarþrautir",
+  "title": "Star Battle á netinu | Frí drottningaþraut án takmarkana",
+  "summary": "Ein stjarna í hverri röð, dálki og svæði, og engar tvær mega snertast.",
+  "description": "Spilaðu Star Battle frítt, líka þekkt sem drottningaþrautin: ótakmörkuð borð með einni eða tveimur stjörnum, nýtt daglega, skýrandi vísbendingar og engar ágiskanir.",
+  "keywords": "star battle, star battle á netinu, drottningaþraut, queens leikur, star battle 2 stjörnur, rökþraut með stjörnum, star battle dagsins",
+  "steps": [
+    "Settu eina stjörnu í hverja röð, hvern dálk og hvert afmarkað svæði. Á 10 × 10 borðinu með ★★ eru þær tvær í hverju.",
+    "Stjörnur snertast aldrei, ekki einu sinni á horni. Stjarna útilokar því reitina í kringum sig og leikurinn krossar þá út fyrir þig.",
+    "Ýttu einu sinni á reit fyrir kross og aftur fyrir stjörnu. Dragðu yfir reiti til að krossa út marga í einu. Þrautin er leyst þegar allar stjörnurnar eru komnar á sinn stað."
+  ],
+  "example": "Svæði hefur aðeins þrjá reiti, alla í annarri röð. Einn þeirra fær stjörnu þeirrar raðar, svo þú getur krossað út alla aðra reiti í annarri röð.",
+  "faqs": [
+    {
+      "q": "Er þetta það sama og drottningaþrautin?",
+      "a": "Með einni stjörnu, já: ein drottning í hverri röð, dálki og lituðu svæði, og engar tvær mega snertast. Með tveimur stjörnum er þetta stærri þrautin fyrir vana spilara."
+    },
+    {
+      "q": "Þarf ég einhvern tímann að giska?",
+      "a": "Nei. Áður en þú sérð þraut leysir leikurinn hana skref fyrir skref út frá því sem sést á borðinu. Hvert skref er öruggt og því er aðeins ein lausn."
+    },
+    {
+      "q": "Hvað segja vísbendingarnar mér?",
+      "a": "Vísbending merkir reitina sem á að skoða, sýnir hvað leiðir af þeim og segir af hverju. Ýttu aftur á hnappinn til að framkvæma það. Sé eitt merkjanna þinna rangt sýnir vísbendingin það fyrst. Þú mátt fá eins margar vísbendingar og þú vilt."
+    },
+    {
+      "q": "Hver er munurinn á léttu og erfiðu?",
+      "a": "Í léttu dugar alltaf að skoða eina röð, einn dálk eða eitt svæði í einu. Í erfiðu þarftu líka að bera tvær eða þrjár raðir eða dálka saman við svæðin í þeim."
+    },
+    {
+      "q": "Hvernig keppi ég við vin?",
+      "a": "Leystu þraut og ýttu á „Deila úrslitum“. Hlekkurinn opnar sömu þraut með tímanum þínum til að slá. Hann sýnir ekki lausnina."
+    },
+    {
+      "q": "Hver er þraut dagsins?",
+      "a": "Ein 8 × 8 þraut sem er eins hjá öllum og skiptist á miðnætti: létt frá mánudegi til föstudags og erfið um helgar."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Ókláraðar þrautir (ein af hverri stærð og hverju stigi, þraut dagsins og ein frá vini), síðasta valið þitt, bestu tímar þínir án vísbendinga og dagar í röð, aðeins í þessum vafra."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "newGame": "Ný þraut",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "you": "Þú",
+    "best": "Met",
+    "size": "Stærð",
+    "friend": "Vinur",
+    "newBest": "Nýtt met!",
+    "undo": "Afturkalla",
+    "processedLocally": "Framvindan þín helst á þessu tæki nema þú deilir hlekk.",
+    "daily": "Þraut dagsins",
+    "solved": "Leyst!",
+    "time": "Tími",
+    "hint": "Vísbending",
+    "hints": "Notaðar vísbendingar",
+    "fillIn": "Gera það",
+    "dayStreak": "Dagar í röð",
+    "nextDaily": "Næsta þraut dagsins kemur á miðnætti.",
+    "row": "Röð",
+    "column": "Dálkur",
+    "whyWrong": "Þetta merki er rangt.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Ýttu einu sinni fyrir kross, tvisvar fyrir stjörnu.",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "hard": "Erfitt",
+    "star": "Stjarna",
+    "stars": "Stjörnur",
+    "cross": "Kross",
+    "empty": "Auður",
+    "area": "Svæði",
+    "whyOnly": "Án stjörnu hér væri of lítið pláss í merktu reitunum.",
+    "whyRoom": "Stjarna hér skildi eftir of lítið pláss í merktu reitunum.",
+    "whyGroup": "Merktu reitirnir þurfa allar stjörnur þessara raða, dálka eða svæða.",
+    "clash": "Of margar stjörnur, eða tvær sem snertast."
+  }
+}

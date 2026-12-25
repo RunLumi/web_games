@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Loģikas un režģa mīklas",
+  "title": "Star Battle tiešsaistē | Bezmaksas dāmu mīkla bez limita",
+  "summary": "Viena zvaigzne katrā rindā, kolonnā un apgabalā, un tās nesaskaras.",
+  "description": "Spēlē Star Battle jeb dāmu mīklu bez maksas: neierobežoti laukumi ar vienu vai divām zvaigznēm, katru dienu jauns, padomi ar skaidrojumu un bez minēšanas.",
+  "keywords": "star battle, star battle tiešsaistē, dāmu mīkla, queens spēle bez limita, loģikas mīkla ar zvaigznēm, star battle 2 zvaigznes, dienas star battle",
+  "steps": [
+    "Ieliec vienu zvaigzni katrā rindā, katrā kolonnā un katrā apgabalā ar biezu apmali. Laukumā 10 × 10 ar ★★ to ir pa divām.",
+    "Zvaigznes nekad nesaskaras, pat ne ar stūri. Tāpēc zvaigzne izslēdz rūtiņas ap sevi, un spēle tās pati nosvītro ar krustiņu.",
+    "Pieskaries rūtiņai vienreiz, lai liktu krustiņu, un vēlreiz, lai liktu zvaigzni. Velc pāri rūtiņām, lai nosvītrotu vairākas uzreiz. Mīkla ir atrisināta, kad visas zvaigznes ir vietā."
+  ],
+  "example": "Kādā apgabalā ir tikai trīs rūtiņas, visas otrajā rindā. Vienā no tām būs šīs rindas zvaigzne, tāpēc visas pārējās otrās rindas rūtiņas var nosvītrot.",
+  "faqs": [
+    {
+      "q": "Vai tā ir tā pati dāmu mīkla?",
+      "a": "Ar vienu zvaigzni – jā: viena dāma katrā rindā, kolonnā un krāsainā apgabalā, un tās nesaskaras. Ar divām zvaigznēm tā ir lielāka mīkla pieredzējušiem spēlētājiem."
+    },
+    {
+      "q": "Vai kādreiz ir jāmin?",
+      "a": "Nē. Pirms tu redzi mīklu, spēle to atrisina soli pa solim, izmantojot tikai to, kas redzams laukumā. Katrs solis ir drošs, tāpēc atrisinājums ir tikai viens."
+    },
+    {
+      "q": "Ko pasaka padomi?",
+      "a": "Padoms iezīmē rūtiņas, kurās jāskatās, parāda, kas no tām izriet, un paskaidro, kāpēc. Nospied pogu vēlreiz, lai to izdarītu. Ja kāda tava atzīme ir nepareiza, padoms vispirms parāda to. Padomus vari ņemt, cik vien gribi."
+    },
+    {
+      "q": "Ar ko viegls līmenis atšķiras no grūta?",
+      "a": "Vieglajā vienmēr pietiek skatīties uz vienu rindu, kolonnu vai apgabalu reizē. Grūtajā jāsalīdzina arī divas vai trīs rindas vai kolonnas ar tajās esošajiem apgabaliem."
+    },
+    {
+      "q": "Kā spēlēt pret draugu?",
+      "a": "Atrisini mīklu un spied „Kopīgot rezultātu”. Saite atver to pašu mīklu ar tavu laiku, kas jāpārspēj. Atrisinājumu tā neparāda."
+    },
+    {
+      "q": "Kas ir dienas mīkla?",
+      "a": "Viena 8 × 8 mīkla, visiem vienāda, kas mainās pusnaktī: viegla no pirmdienas līdz piektdienai un grūta nedēļas nogalē."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Nepabeigtās mīklas (pa vienai katram izmēram un līmenim, dienas mīklu un vienu no drauga), pēdējo izvēli, labākos laikus bez padomiem un dienas pēc kārtas, tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna mīkla",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "you": "Tu",
+    "best": "Rekords",
+    "size": "Izmērs",
+    "friend": "Draugs",
+    "newBest": "Jauns labākais laiks!",
+    "undo": "Atsaukt",
+    "processedLocally": "Progress paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "daily": "Dienas mīkla",
+    "solved": "Atrisināts!",
+    "time": "Laiks",
+    "hint": "Padoms",
+    "hints": "Izmantotie padomi",
+    "fillIn": "Izdarīt",
+    "dayStreak": "Dienas pēc kārtas",
+    "nextDaily": "Nākamā dienas mīkla būs pusnaktī.",
+    "row": "Rinda",
+    "column": "Kolonna",
+    "whyWrong": "Šī atzīme ir nepareiza.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Pieskaries vienreiz krustiņam, divreiz zvaigznei.",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "hard": "Grūts",
+    "star": "Zvaigzne",
+    "stars": "Zvaigznes",
+    "cross": "Krustiņš",
+    "empty": "Tukšs",
+    "area": "Apgabals",
+    "whyOnly": "Bez zvaigznes šeit iezīmētajās rūtiņās būtu par maz vietas.",
+    "whyRoom": "Zvaigzne šeit atstātu iezīmētajās rūtiņās par maz vietas.",
+    "whyGroup": "Iezīmētajām rūtiņām vajag visas šo rindu, kolonnu vai apgabalu zvaigznes.",
+    "clash": "Zvaigžņu ir par daudz, vai divas saskaras."
+  }
+}

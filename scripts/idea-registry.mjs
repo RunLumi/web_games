@@ -10,6 +10,7 @@ const lifecycle = {
     G008: 'hashi',
     G004: 'kakuro',
     G300: 'code-breaker',
+    G016: 'star-battle',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',

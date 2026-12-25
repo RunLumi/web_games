@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Star Battle online | Gratis queens-pussel, obegränsat",
+  "summary": "En stjärna i varje rad, kolumn och område, och ingen får röra en annan.",
+  "description": "Spela Star Battle gratis, även känt som damproblemet: obegränsat med bräden med en eller två stjärnor, ett nytt varje dag, tips som förklarar och inga gissningar.",
+  "keywords": "star battle, star battle online, damproblemet pussel, queens spel obegränsat, star battle 2 stjärnor, logikpussel med stjärnor, dagens star battle",
+  "steps": [
+    "Sätt en stjärna i varje rad, varje kolumn och varje inramat område. På brädet 10 × 10 med ★★ är det två stjärnor i varje.",
+    "Stjärnor rör aldrig varandra, inte ens i ett hörn. En stjärna utesluter därför rutorna runt den, och spelet kryssar för dem åt dig.",
+    "Tryck en gång på en ruta för ett kryss och en gång till för en stjärna. Dra över rutor för att kryssa flera på en gång. Pusslet är löst när alla stjärnor är på plats."
+  ],
+  "example": "Ett område har bara tre rutor, alla i andra raden. En av dem får den radens stjärna, så du kan kryssa alla andra rutor i andra raden.",
+  "faqs": [
+    {
+      "q": "Är det samma sak som damproblemet?",
+      "a": "Med en stjärna, ja: en dam i varje rad, kolumn och färgat område, och inga två får röra varandra. Med två stjärnor är det det större pusslet för vana spelare."
+    },
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se ett pussel löser spelet det steg för steg utifrån det som syns på brädet. Varje steg är säkert, så det finns bara en lösning."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar rutorna du ska titta på, visar vad som följer av dem och förklarar varför. Tryck på knappen igen för att göra det. Om något av dina märken är fel visar tipset det först. Du kan ta hur många tips du vill."
+    },
+    {
+      "q": "Vad är skillnaden mellan lätt och svår?",
+      "a": "På lätt räcker det alltid att titta på en rad, en kolumn eller ett område i taget. På svår måste du också jämföra två eller tre rader eller kolumner med områdena i dem."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 8 × 8 som är detsamma för alla och byts vid midnatt: lätt måndag till fredag och svårt på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Dina oavslutade pussel (ett av varje storlek och nivå, dagens pussel och ett från en vän), ditt senaste val, dina bästa tider utan tips och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "whyWrong": "Det här märket är fel.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Tryck en gång för kryss, två gånger för stjärna.",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "hard": "Svår",
+    "star": "Stjärna",
+    "stars": "Stjärnor",
+    "cross": "Kryss",
+    "empty": "Tom",
+    "area": "Område",
+    "whyOnly": "Utan en stjärna här blir det för lite plats i de markerade rutorna.",
+    "whyRoom": "En stjärna här ger för lite plats i de markerade rutorna.",
+    "whyGroup": "De markerade rutorna kräver alla stjärnor i dessa rader/kolumner/områden.",
+    "clash": "För många stjärnor, eller två som rör varandra."
+  }
+}

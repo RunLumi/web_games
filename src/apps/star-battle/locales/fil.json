@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Star Battle Online | Libreng Queens Puzzle, Walang Limitasyon",
+  "summary": "Isang bituin sa bawat hanay, kolum at rehiyon, at walang dalawang magkadikit.",
+  "description": "Laruin nang libre ang Star Battle o queens puzzle: walang limitasyong board na may isa o dalawang bituin, bago araw-araw, may paliwanag, walang hulaan.",
+  "keywords": "star battle, star battle online, queens puzzle, queens game walang limit, star battle 2 bituin, logic puzzle na may bituin, star battle araw-araw",
+  "steps": [
+    "Maglagay ng isang bituin sa bawat hanay, bawat kolum at bawat rehiyong may makapal na guhit. Sa 10 × 10 na ★★, tig-dalawang bituin.",
+    "Hindi nagdidikit ang mga bituin, kahit sa sulok. Kaya inaalis ng isang bituin ang mga kahon sa paligid nito, at ang laro ang nag-eekis sa mga iyon.",
+    "I-tap ang kahon nang isang beses para sa ekis at isa pa para sa bituin. I-drag para mag-ekis ng marami. Lutas na kapag nasa lugar ang lahat ng bituin."
+  ],
+  "example": "May rehiyong tatlo lang ang kahon, lahat nasa ikalawang hanay. Isa sa mga iyon ang kukuha ng bituin ng hanay, kaya puwede mong ekisan ang ibang kahon sa ikalawang hanay.",
+  "faqs": [
+    {
+      "q": "Pareho ba ito sa queens puzzle?",
+      "a": "Kung isang bituin, oo: isang reyna ng chess sa bawat hanay, kolum at may kulay na rehiyon, at walang magkadikit. Kung dalawang bituin, mas malaking puzzle ito para sa bihasa."
+    },
+    {
+      "q": "Kailangan ko bang manghula kailanman?",
+      "a": "Hindi. Bago mo makita ang puzzle, nilulutas muna ito ng laro nang paisa-isang hakbang mula sa nakikita sa board. Tiyak ang bawat hakbang, kaya iisa lang ang solusyon."
+    },
+    {
+      "q": "Ano ang sinasabi ng mga pahiwatig?",
+      "a": "Minamarkahan ng pahiwatig ang mga kahong titingnan, ipinapakita ang kasunod nito at sinasabi kung bakit. Pindutin ulit para gawin ito. Kung may mali kang marka, iyon muna ang ipapakita. Kahit ilang pahiwatig ay puwede."
+    },
+    {
+      "q": "Ano ang pagkakaiba ng madali at mahirap?",
+      "a": "Sa madali, laging sapat na tumingin sa isang hanay, kolum o rehiyon sa bawat pagkakataon. Sa mahirap, kailangan mo ring ikumpara ang dalawa o tatlong hanay o kolum sa mga rehiyong nasa loob nito."
+    },
+    {
+      "q": "Paano maglaro laban sa kaibigan?",
+      "a": "Lutasin ang isang puzzle at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang parehong puzzle kasama ang oras mong tatalunin. Hindi nito ipinapakita ang solusyon."
+    },
+    {
+      "q": "Ano ang puzzle ng araw?",
+      "a": "Isang 8 × 8 na puzzle na pareho para sa lahat at nagpapalit tuwing hatinggabi: madali mula Lunes hanggang Biyernes at mahirap tuwing Sabado at Linggo."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga hindi mo pa tapos na puzzle (isa sa bawat laki at antas, ang puzzle ngayon at isa mula sa kaibigan), ang huli mong pinili, pinakamabilis mong oras nang walang pahiwatig at sunod-sunod mong araw, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong puzzle",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "size": "Laki",
+    "friend": "Kaibigan",
+    "newBest": "Bagong pinakamabilis na oras!",
+    "undo": "Bawiin",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "daily": "Puzzle ngayon",
+    "solved": "Nalutas!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Gawin na",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na puzzle ng araw.",
+    "row": "Hanay",
+    "column": "Kolum",
+    "whyWrong": "Mali ang markang ito.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "I-tap nang isa para sa ekis, dalawa para sa bituin.",
+    "level": "Antas",
+    "easy": "Madali",
+    "hard": "Mahirap",
+    "star": "Bituin",
+    "stars": "Mga Bituin",
+    "cross": "Ekis",
+    "empty": "Blangko",
+    "area": "Rehiyon",
+    "whyOnly": "Kung walang bituin dito, kukulangin ng puwang ang mga minarkahan.",
+    "whyRoom": "Kukulangin ng puwang ang mga minarkahan kung may bituin dito.",
+    "whyGroup": "Kailangan ng mga minarkahan ang lahat ng bituin ng mga hanay o rehiyong ito.",
+    "clash": "Sobra ang bituin, o may dalawang magkadikit."
+  }
+}

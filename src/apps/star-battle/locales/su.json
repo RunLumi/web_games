@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Star Battle Online | Teka-Teki Queens Haratis, Tanpa Wates",
+  "summary": "Hiji béntang di unggal baris, kolom jeung wewengkon, sareng teu aya anu kénging antel.",
+  "description": "Ulin Star Battle haratis, disebut ogé teka-teki Queens: papan tanpa wates, hiji atawa dua béntang, anyar unggal poé, pituduh sareng alesanana, tanpa nebak.",
+  "keywords": "star battle, star battle online, teka-teki queens, kaulinan queens tanpa wates, star battle 2 béntang, teka-teki logika béntang, star battle poéan",
+  "steps": [
+    "Teundeun hiji béntang di unggal baris, unggal kolom sareng unggal wewengkon anu digaris kandel. Dina papan 10 × 10 ★★, masing-masing dua béntang.",
+    "Béntang teu kénging antel, sanajan ukur di juru. Janten hiji béntang nyoret kotak di sakurilingna, sareng kaulinan nyilanganana pikeun anjeun.",
+    "Toél kotak sakali pikeun silang, sakali deui pikeun béntang. Sered ngaliwatan kotak pikeun nyilang sababaraha sakaligus. Soal réngsé nalika sadaya béntang parantos pas."
+  ],
+  "example": "Aya wewengkon anu ngan ukur tilu kotak, sadayana di baris kadua. Salah sahijina kénging béntang baris éta, janten kotak séjén di baris kadua tiasa disilang.",
+  "faqs": [
+    {
+      "q": "Naha ieu sami sareng teka-teki Queens?",
+      "a": "Upami béntangna hiji, leres: hiji ratu (mantri catur) di unggal baris, kolom sareng wewengkon warna, sareng teu kénging antel. Upami dua, ieu teka-teki anu langkung ageung pikeun pamaén anu tos mahir."
+    },
+    {
+      "q": "Naha kantos kedah nebak?",
+      "a": "Henteu. Saméméh teka-teki ditémbongkeun, kaulinan ngaréngsékeunana heula léngkah demi léngkah tina naon anu katingali dina papan. Unggal léngkah pasti, janten jawabanana ngan hiji."
+    },
+    {
+      "q": "Naon anu dituduhkeun ku pituduh?",
+      "a": "Pituduh nandaan kotak anu kedah ditingali, némbongkeun hasilna sareng ngajelaskeun sababna. Pencét deui tombolna pikeun ngalakukeunana. Upami aya tanda anjeun anu salah, éta ditémbongkeun heula. Pituduh tiasa dicandak sakahoyong."
+    },
+    {
+      "q": "Naon bédana gampang sareng hésé?",
+      "a": "Dina tingkat gampang, cekap ningali hiji baris, kolom atawa wewengkon dina hiji waktos. Dina tingkat hésé, anjeun ogé kedah ngabandingkeun dua atawa tilu baris atawa kolom sareng wewengkon di jerona."
+    },
+    {
+      "q": "Kumaha carana ulin ngalawan babaturan?",
+      "a": "Réngsékeun hiji teka-teki teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng waktos anjeun pikeun diéléhkeun. Jawabanana henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Hiji teka-teki 8 × 8 anu sami pikeun sadaya jalma sareng gentos tengah wengi: gampang ti Senén dugi ka Jumaah sareng hésé dina akhir minggu."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Soal anu can réngsé (hiji pikeun unggal ukuran sareng tingkat, soal poé ieu sareng hiji ti babaturan), pilihan anjeun anu pamungkas, waktos pangsaéna tanpa pituduh sareng jumlah poé anu padeukeut, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "undo": "Bolaykeun",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyWrong": "Tanda ieu salah.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Toél sakali pikeun silang, dua kali pikeun béntang.",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Hésé",
+    "star": "Béntang",
+    "stars": "Béntang",
+    "cross": "Silang",
+    "empty": "Kosong",
+    "area": "Wewengkon",
+    "whyOnly": "Tanpa béntang di dieu, kotak anu ditandaan kakurangan tempat.",
+    "whyRoom": "Béntang di dieu matak kotak anu ditandaan kakurangan tempat.",
+    "whyGroup": "Kotak anu ditandaan peryogi sadaya béntang baris atawa wewengkon ieu.",
+    "clash": "Béntangna seueur teuing, atawa aya dua anu antel."
+  }
+}

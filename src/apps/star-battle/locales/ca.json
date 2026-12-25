@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Star Battle en línia | Joc de les reines gratis i sense límit",
+  "summary": "Una estrella a cada fila, columna i zona, i sense que dues es toquin.",
+  "description": "Juga gratis a Star Battle, també conegut com el joc de les reines: taulers il·limitats amb una o dues estrelles, un de nou cada dia i pistes que expliquen per què.",
+  "keywords": "star battle, star battle en línia, joc de les reines, queens il·limitat, star battle 2 estrelles, joc de lògica amb estrelles, star battle diari",
+  "steps": [
+    "Posa una estrella a cada fila, a cada columna i a cada zona amb vora. Al tauler de 10 × 10 amb ★★ són dues estrelles a cadascuna.",
+    "Les estrelles no es toquen mai, ni tan sols per una cantonada. Per tant, una estrella descarta les caselles del voltant, i el joc les ratlla per tu.",
+    "Toca una casella un cop per posar-hi una creu i un altre cop per posar-hi una estrella. Arrossega per ratllar-ne diverses alhora. El trencaclosques es resol quan totes les estrelles són al seu lloc."
+  ],
+  "example": "Una zona només té tres caselles, totes a la segona fila. Una d’elles tindrà l’estrella d’aquella fila, així que pots ratllar totes les altres caselles de la segona fila.",
+  "faqs": [
+    {
+      "q": "És el mateix que el joc de les reines?",
+      "a": "Amb una estrella, sí: una reina a cada fila, columna i zona de color, i sense que dues es toquin. Amb dues estrelles és el joc més gran, per a jugadors amb experiència."
+    },
+    {
+      "q": "Cal endevinar alguna vegada?",
+      "a": "No. Abans de mostrar-te un tauler, el joc el resol pas a pas a partir del que s’hi veu. Cada pas és segur, de manera que només hi ha una solució."
+    },
+    {
+      "q": "Què diuen les pistes?",
+      "a": "Una pista marca les caselles on cal mirar, mostra què se’n dedueix i explica per què. Torna a prémer el botó per fer-ho. Si una de les teves marques és errònia, la pista la mostra primer. Pots demanar tantes pistes com vulguis."
+    },
+    {
+      "q": "Quina diferència hi ha entre fàcil i difícil?",
+      "a": "En fàcil, sempre n’hi ha prou de mirar una sola fila, columna o zona cada vegada. En difícil, també cal comparar dues o tres files o columnes amb les zones que hi ha."
+    },
+    {
+      "q": "Com jugo contra un amic?",
+      "a": "Resol un tauler i prem «Comparteix el resultat». L’enllaç obre el mateix tauler amb el teu temps per superar. No mostra la solució."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Un tauler de 8 × 8 igual per a tothom que canvia a mitjanit: fàcil de dilluns a divendres i difícil el cap de setmana."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Els teus jocs sense acabar (un de cada mida i nivell, el del dia i un d’un amic), l’última tria, els millors temps sense pistes i els dies seguits, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "size": "Mida",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "undo": "Desfés",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Fes-ho",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Aquesta marca és errònia.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Toca un cop per a una creu i dos per a una estrella.",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "hard": "Difícil",
+    "star": "Estrella",
+    "stars": "Estrelles",
+    "cross": "Creu",
+    "empty": "Buida",
+    "area": "Zona",
+    "whyOnly": "Sense una estrella aquí, no hi hauria prou espai a les caselles marcades.",
+    "whyRoom": "Una estrella aquí deixaria massa poc espai a les caselles marcades.",
+    "whyGroup": "Les marcades necessiten totes les estrelles d’aquestes files o zones.",
+    "clash": "Hi ha massa estrelles o dues que es toquen."
+  }
+}

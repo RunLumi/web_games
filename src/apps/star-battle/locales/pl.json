@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Star Battle online | Zagadka o hetmanach za darmo, bez limitu",
+  "summary": "Jedna gwiazda w każdym wierszu, kolumnie i obszarze; żadne się nie stykają.",
+  "description": "Zagraj w Star Battle (zagadkę o hetmanach, „queens”) za darmo: bez limitu, z jedną lub dwiema gwiazdami, codziennie nowa, z podpowiedziami i bez zgadywania.",
+  "keywords": "star battle, star battle online, gra queens bez limitu, zagadka o hetmanach, star battle 2 gwiazdy, łamigłówka logiczna z gwiazdami, star battle dnia",
+  "steps": [
+    "Postaw po jednej gwieździe w każdym wierszu, każdej kolumnie i każdym obwiedzionym obszarze. Na planszy 10 × 10 z ★★ są to po dwie gwiazdy.",
+    "Gwiazdy nigdy się nie stykają, nawet rogami. Gwiazda wyklucza więc pola wokół siebie, a gra sama je skreśla.",
+    "Dotknij pola raz, aby postawić krzyżyk, i jeszcze raz, aby postawić gwiazdę. Przeciągnij po polach, aby skreślić kilka naraz. Zagadka jest rozwiązana, gdy wszystkie gwiazdy są na miejscu."
+  ],
+  "example": "Pewien obszar ma tylko trzy pola, wszystkie w drugim wierszu. W jednym z nich będzie gwiazda tego wiersza, więc wszystkie pozostałe pola drugiego wiersza możesz skreślić.",
+  "faqs": [
+    {
+      "q": "Czy to to samo co zagadka o hetmanach?",
+      "a": "Z jedną gwiazdą tak: jeden hetman w każdym wierszu, kolumnie i kolorowym obszarze, a żadne dwa się nie stykają. Z dwiema gwiazdami to większa zagadka dla doświadczonych graczy."
+    },
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Zanim zobaczysz zagadkę, gra rozwiązuje ją krok po kroku tylko na podstawie tego, co widać na planszy. Każdy krok jest pewny, więc rozwiązanie jest tylko jedno."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź zaznacza pola, na które warto spojrzeć, pokazuje, co z nich wynika, i wyjaśnia dlaczego. Naciśnij przycisk ponownie, aby to zrobić. Jeśli któryś twój znak jest błędny, podpowiedź najpierw pokaże właśnie jego. Możesz brać tyle podpowiedzi, ile chcesz."
+    },
+    {
+      "q": "Czym różni się poziom łatwy od trudnego?",
+      "a": "Na łatwym zawsze wystarczy patrzeć na jeden wiersz, kolumnę lub obszar naraz. Na trudnym trzeba też porównać dwa lub trzy wiersze albo kolumny z obszarami w nich."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę z twoim czasem do pobicia. Nie pokazuje rozwiązania."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jedna zagadka 8 × 8, taka sama dla wszystkich, zmieniana o północy: łatwa od poniedziałku do piątku i trudna w weekend."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Niedokończone zagadki (po jednej z każdego rozmiaru i poziomu, zagadka dnia i jedna od znajomego), ostatni wybór, najlepsze czasy bez podpowiedzi i liczbę dni z rzędu, tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "undo": "Cofnij",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "whyWrong": "Ten znak jest błędny.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Dotknij raz: krzyżyk, dwa razy: gwiazda.",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "hard": "Trudny",
+    "star": "Gwiazda",
+    "stars": "Gwiazdy",
+    "cross": "Krzyżyk",
+    "empty": "Puste",
+    "area": "Obszar",
+    "whyOnly": "Bez gwiazdy tutaj w zaznaczonych polach byłoby za mało miejsca.",
+    "whyRoom": "Gwiazda tutaj zostawiłaby za mało miejsca w zaznaczonych polach.",
+    "whyGroup": "Gwiazdy tych wierszy, kolumn czy obszarów muszą być w zaznaczonych polach.",
+    "clash": "Za dużo gwiazd albo dwie się stykają."
+  }
+}

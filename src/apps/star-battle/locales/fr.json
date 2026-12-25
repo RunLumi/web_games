@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Logique et grilles",
+  "title": "Star Battle en ligne | Jeu des reines gratuit et illimité",
+  "summary": "Une étoile par ligne, colonne et zone, et deux étoiles ne se touchent jamais.",
+  "description": "Jouez gratuitement à Star Battle, ou jeu des reines : grilles illimitées à une ou deux étoiles, une nouvelle chaque jour, indices expliqués et sans deviner.",
+  "keywords": "star battle, star battle en ligne, jeu des reines, queens illimité, star battle 2 étoiles, jeu de logique avec des étoiles, star battle du jour",
+  "steps": [
+    "Placez une étoile dans chaque ligne, chaque colonne et chaque zone entourée. Sur la grille 10 × 10 avec ★★, c’est deux étoiles à chaque fois.",
+    "Les étoiles ne se touchent jamais, même par un coin. Une étoile élimine donc les cases autour d’elle, et le jeu les barre d’une croix pour vous.",
+    "Touchez une case une fois pour une croix, puis encore pour une étoile. Faites glisser pour barrer plusieurs cases d’un coup. La grille est résolue quand toutes les étoiles sont en place."
+  ],
+  "example": "Une zone n’a que trois cases, toutes dans la deuxième ligne. L’une d’elles aura l’étoile de cette ligne : vous pouvez donc barrer toutes les autres cases de la deuxième ligne.",
+  "faqs": [
+    {
+      "q": "Est-ce la même chose que le jeu des reines ?",
+      "a": "Avec une étoile, oui : une reine par ligne, colonne et zone de couleur, et deux reines ne se touchent pas. Avec deux étoiles, c’est le jeu plus grand, pour les joueurs confirmés."
+    },
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout pas à pas à partir de ce qui est visible sur le plateau. Chaque étape est certaine : il n’y a donc qu’une seule solution."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Un indice désigne les cases à regarder, montre ce qu’on en déduit et explique pourquoi. Appuyez à nouveau sur le bouton pour le faire. Si une de vos marques est fausse, l’indice la signale d’abord. Vous pouvez demander autant d’indices que vous voulez."
+    },
+    {
+      "q": "Quelle est la différence entre facile et difficile ?",
+      "a": "En facile, il suffit toujours d’examiner une ligne, une colonne ou une zone à la fois. En difficile, il faut aussi comparer deux ou trois lignes ou colonnes avec les zones qu’elles contiennent."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille de 8 × 8, identique pour tous, qui change à minuit : facile du lundi au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Vos grilles non terminées (une par taille et par niveau, celle du jour et celle d’un ami), votre dernier choix, vos meilleurs temps sans indices et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "whyWrong": "Cette marque est fausse.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Touchez une fois pour la croix, deux pour l’étoile.",
+    "level": "Niveau",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "star": "Étoile",
+    "stars": "Étoiles",
+    "cross": "Croix",
+    "empty": "Vide",
+    "area": "Zone",
+    "whyOnly": "Sans étoile ici, il n’y aurait pas assez de place dans les cases désignées.",
+    "whyRoom": "Une étoile ici laisserait trop peu de place dans les cases désignées.",
+    "whyGroup": "Les cases désignées prennent toutes les étoiles de ces lignes ou zones.",
+    "clash": "Trop d’étoiles, ou deux qui se touchent."
+  }
+}

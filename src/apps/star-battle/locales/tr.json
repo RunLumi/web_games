@@ -1,0 +1,92 @@
+{
+  "name": "Star Battle",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Star Battle Online | Ücretsiz Vezir Bulmacası, Sınırsız",
+  "summary": "Her satırda, sütunda ve bölgede bir yıldız; hiçbiri birbirine değmez.",
+  "description": "Vezir bulmacası olarak da bilinen Star Battle'ı ücretsiz oyna: tek ya da çift yıldızlı sınırsız tahta, her gün yenisi, nedenini söyleyen ipuçları, tahmin yok.",
+  "keywords": "star battle, star battle online, vezir bulmacası, queens oyunu sınırsız, yıldız bulmacası, star battle 2 yıldız, günlük star battle",
+  "steps": [
+    "Her satıra, her sütuna ve kalın çizgiyle çevrili her bölgeye bir yıldız koy. ★★ işaretli 10 × 10 tahtada her birine iki yıldız gelir.",
+    "Yıldızlar birbirine köşeden bile değmez. Bu yüzden bir yıldız çevresindeki hücreleri eler ve oyun onlara senin yerine çarpı koyar.",
+    "Çarpı için hücreye bir kez, yıldız için bir kez daha dokun. Birkaç hücreye birden çarpı koymak için üzerlerinden sürükle. Tüm yıldızlar yerine oturunca bulmaca çözülür."
+  ],
+  "example": "Bir bölgenin yalnızca üç hücresi var ve hepsi ikinci satırda. O satırın yıldızı bunlardan birine gelecek, yani ikinci satırın diğer tüm hücrelerine çarpı koyabilirsin.",
+  "faqs": [
+    {
+      "q": "Bu, vezir bulmacasıyla aynı şey mi?",
+      "a": "Tek yıldızla evet: her satır, sütun ve renkli bölgede bir vezir olur ve hiçbiri birbirine değmez. İki yıldızlısı, deneyimli oyuncular için daha büyük bulmacadır."
+    },
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Sen bir bulmacayı görmeden önce oyun onu tahtada görünenlerden adım adım çözer. Her adım kesindir, bu yüzden tek bir çözüm vardır."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu bakman gereken hücreleri işaretler, onlardan ne çıktığını gösterir ve nedenini söyler. Uygulamak için düğmeye yeniden bas. İşaretlerinden biri yanlışsa ipucu önce onu gösterir. İstediğin kadar ipucu alabilirsin."
+    },
+    {
+      "q": "Kolay ile zor arasındaki fark ne?",
+      "a": "Kolayda her seferinde tek bir satıra, sütuna ya da bölgeye bakmak her zaman yeter. Zorda iki ya da üç satır veya sütunu içlerindeki bölgelerle de karşılaştırman gerekir."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir bulmacayı çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı, geçilmesi gereken sürenle açar. Çözümü göstermez."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 8 × 8 boyutunda tek bir bulmaca: pazartesiden cumaya kolay, hafta sonu zor."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yarım kalan bulmacalarını (her boyut ve seviyeden bir tane, günün bulmacası ve bir arkadaştan gelen bir tane), son seçimini, ipucusuz en iyi sürelerini ve üst üste gün sayını, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "undo": "Geri al",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "whyWrong": "Bu işaret yanlış.",
+    "gameName": "Star Battle",
+    "boardLabel": "Star Battle",
+    "tapHint": "Çarpı için bir, yıldız için iki kez dokun.",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "hard": "Zor",
+    "star": "Yıldız",
+    "stars": "Yıldızlar",
+    "cross": "Çarpı",
+    "empty": "Boş",
+    "area": "Bölge",
+    "whyOnly": "Burada yıldız olmazsa işaretli hücrelerde yeterli yer kalmaz.",
+    "whyRoom": "Buraya yıldız koyarsan işaretli hücrelerde yeterli yer kalmaz.",
+    "whyGroup": "Bu satır, sütun ya da bölgelerin tüm yıldızları işaretli hücrelere gerek.",
+    "clash": "Fazla yıldız var ya da iki yıldız birbirine değiyor."
+  }
+}
