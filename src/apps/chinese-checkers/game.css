@@ -119,12 +119,6 @@
   line-height: 1.25;
   text-align: center;
 }
-/* On the narrowest phones "Turn: Computer" stays on one line in every language. */
-@media (max-width: 360px) {
-  .marble-status {
-    font-size: 1rem;
-  }
-}
 .marble-hint {
   flex-basis: 100%;
   color: #5b3fa0;
@@ -188,7 +182,16 @@
 .marble-score:not(.seats-2) > span {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
-  column-gap: 0.5rem;
+  column-gap: 0.25rem;
+}
+/* With wide digits the robot goes above the score instead of pushing it out of the box. */
+.marble-score:not(.seats-2) strong {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.marble-score:not(.seats-2) strong svg {
+  margin-inline-end: 0.125rem;
 }
 .marble-score:not(.seats-2) .marble-ball {
   grid-row: span 2;
