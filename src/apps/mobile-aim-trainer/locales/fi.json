@@ -1,0 +1,59 @@
+{
+  "name": "Tähtäysharjoitus",
+  "categoryName": "Taitotestit",
+  "title": "Tähtäysharjoitus: 30 kohdetta | Ilmaiseksi puhelimella ja PC:llä",
+  "summary": "Napauta 30 kohdetta. Tarkista aikasi ja tarkkuutesi.",
+  "description": "Ilmainen tähtäysharjoitus puhelimelle ja tietokoneelle. Osu 30 kohteeseen mahdollisimman nopeasti ja katso aikasi, tarkkuutesi ja keskiaika kohdetta kohti.",
+  "keywords": "tähtäysharjoitus, aim trainer suomeksi, tähtäystesti, klikkausnopeus ja tarkkuus, reaktioharjoitus, maalitauluharjoituspeli",
+  "steps": [
+    "Paina ”Aloita”. Näet yhden kohteen kerrallaan.",
+    "Napauta tai klikkaa kohdetta. Seuraava ilmestyy heti toiseen paikkaan.",
+    "30 kohteen jälkeen näet aikasi, tarkkuutesi ja keskiajan kohdetta kohti."
+  ],
+  "example": "30 kohdetta 18 sekunnissa on 0,6 sekuntia kohdetta kohti. Kahdella hudilla tarkkuutesi on 94 %.",
+  "faqs": [
+    {
+      "q": "Miten tarkkuus lasketaan?",
+      "a": "Osumat jaetaan kaikilla napautuksillasi. 30 osumaa ja 2 hutia on 94 %. Huti ei lisää aikaa, mutta kohteeseen on silti osuttava."
+    },
+    {
+      "q": "Voiko pelata ilman hiirtä?",
+      "a": "Kyllä. Napauta sormella tai käytä näppäimistöä: nuolinäppäimet liikuttavat tähtäintä ja Enter ampuu."
+    },
+    {
+      "q": "Ovatko kohteet aina samoissa paikoissa?",
+      "a": "Eivät. Joka kierroksella ne ovat uusissa paikoissa, joten harjoittelet tähtäystä etkä muistia."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain parhaan aikasi, tähän selaimeen. Tiliä ei tarvita."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "best": "Ennätys",
+    "start": "Aloita",
+    "processedLocally": "Tuloksesi pysyvät tällä laitteella, ellet jaa linkkiä.",
+    "newBest": "Uusi paras aika!",
+    "gameName": "Tähtäysharjoitus",
+    "boardLabel": "Tähtäysharjoitus",
+    "hits": "Osumat",
+    "miss": "Huti",
+    "misses": "Hudit",
+    "accuracy": "Tarkkuus",
+    "yourTime": "Aikasi",
+    "perTarget": "Per kohde"
+  }
+}

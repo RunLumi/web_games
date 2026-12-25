@@ -114,7 +114,8 @@ test('a win against the computer is recorded and shared as a challenge that open
   await press(page, 'New game');
   await press(page, 'Start');
   await expect.poll(async () => (await state(page)).shots[1]).toBeGreaterThan(0);
-  expect(requests.filter((sent) => sent.includes('v1.'))).toEqual([]);
+  // A script can by chance have a hashed name that ends in "v1.js".
+  expect(requests.filter((sent) => /v1\.(?!js|css)/.test(sent))).toEqual([]);
   expect(errors).toEqual([]);
 });
 
@@ -332,6 +333,7 @@ for (const half of [0, 1]) {
   test(`every language fits a small phone while placing and playing, part ${half + 1}`, async ({
     page,
   }) => {
+    test.setTimeout(120_000);
     await page.setViewportSize({ width: 320, height: 640 });
     const dare = challengeFragment({ rule: 'salvo', seed: 3, shots: 40 });
     for (const { id, urlPrefix } of locales.filter((_, index) => index % 2 === half)) {

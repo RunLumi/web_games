@@ -50,7 +50,62 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'sea-battle-solitaire',
       'sequence-memory',
       'minesweeper',
+      'mobile-aim-trainer',
+      'perfect-circle',
+      'chinese-checkers',
     ]);
+    const aimLayout = await client.callTool({
+      name: 'mobile-aim-trainer',
+      arguments: { action: 'generate', seed: 7, solve: true },
+    });
+    expect(aimLayout.isError).toBeUndefined();
+    if (
+      !Array.isArray(aimLayout.content) ||
+      !aimLayout.content[0] ||
+      !('text' in aimLayout.content[0])
+    ) {
+      throw new Error('Expected a mobile aim layout.');
+    }
+    const targets = JSON.parse(String(aimLayout.content[0].text)).targets as {
+      x: number;
+      y: number;
+    }[];
+    const aimReplay = await client.callTool({
+      name: 'mobile-aim-trainer',
+      arguments: {
+        seed: 7,
+        taps: targets.map(({ x, y }, index) => ({ x, y, at: (index + 1) * 200 })),
+      },
+    });
+    expect(aimReplay.isError).toBeUndefined();
+    if (
+      !Array.isArray(aimReplay.content) ||
+      !aimReplay.content[0] ||
+      !('text' in aimReplay.content[0])
+    ) {
+      throw new Error('Expected a mobile aim result.');
+    }
+    expect(JSON.parse(String(aimReplay.content[0].text))).toMatchObject({
+      hits: 30,
+      misses: 0,
+      accuracy: 1,
+      elapsedMs: 6000,
+      finished: true,
+    });
+    const circle = await client.callTool({
+      name: 'perfect-circle',
+      arguments: {
+        points: Array.from({ length: 17 }, (_, index) => {
+          const angle = (index / 16) * Math.PI * 2;
+          return { x: 0.5 + Math.cos(angle) * 0.32, y: 0.5 + Math.sin(angle) * 0.32 };
+        }),
+      },
+    });
+    expect(circle.isError).toBeUndefined();
+    if (!Array.isArray(circle.content) || !circle.content[0] || !('text' in circle.content[0])) {
+      throw new Error('Expected a perfect circle score.');
+    }
+    expect(JSON.parse(String(circle.content[0].text))).toMatchObject({ accepted: true });
     const result = await client.callTool({
       name: 'dots-and-boxes',
       arguments: {
@@ -224,6 +279,20 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       arguments: { action: 'start', seed: 42, radius: 2 },
     });
     expect(tooSmallHexBoard.isError).toBe(true);
+    const star = await client.callTool({
+      name: 'chinese-checkers',
+      arguments: { action: 'suggest', players: 6, moves: [{ from: 115, to: 102 }] },
+    });
+    expect(star.isError).toBeUndefined();
+    const [starContent] = star.content as { text: string }[];
+    const starTable = JSON.parse(starContent.text);
+    expect(starTable).toMatchObject({ status: 'playing', turn: 2, moves: 1 });
+    expect(starTable.legalMoves).toContainEqual(starTable.suggestion);
+    const blockedStar = await client.callTool({
+      name: 'chinese-checkers',
+      arguments: { moves: [{ from: 115, to: 60 }] },
+    });
+    expect(blockedStar.isError).toBe(true);
     const uri = 'lumi://web-games/examples';
     const { contents } = await client.readResource({ uri });
     const content = contents[0];

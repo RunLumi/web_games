@@ -50,6 +50,7 @@
 }
 /* Always two lines high, so the board stays put while the hint changes. */
 .morris-status {
+  width: min(100%, 34rem);
   min-height: 3.125rem;
   display: flex;
   flex-wrap: wrap;

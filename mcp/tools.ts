@@ -123,6 +123,27 @@ import {
   sizes as sweepSizes,
   startSeen as startSweep,
 } from '../src/apps/minesweeper/rules.ts';
+import {
+  accuracyOf as aimAccuracy,
+  createRun as createAimRun,
+  isFinished as isAimFinished,
+  TARGET_COUNT as AIM_TARGET_COUNT,
+  tapTarget as tapAimTarget,
+} from '../src/apps/mobile-aim-trainer/rules.ts';
+import { assessCircle, MAX_POINTS as MAX_CIRCLE_POINTS } from '../src/apps/perfect-circle/rules.ts';
+import { chooseMove as chooseStarMove } from '../src/apps/chinese-checkers/computer.ts';
+import { goalOf as starGoal, homeOf as starHome } from '../src/apps/chinese-checkers/layout.ts';
+import {
+  layouts as starLayouts,
+  legalMoves as starMoves,
+  MAX_TURNS as MAX_STAR_TURNS,
+  moveOf as starMove,
+  readMove as readStarMove,
+  replay as replayStar,
+  ruleFor as starRule,
+  scoreOf as starScores,
+  styles as starStyles,
+} from '../src/apps/chinese-checkers/rules.ts';
 import dailyWordBank from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import {
   createDailyGame,
@@ -1154,6 +1175,155 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid minesweeper request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'mobile-aim-trainer',
+    {
+      title: 'Mobile aim trainer rules',
+      description:
+        'Generate a seeded 30-target practice layout or replay normalized taps against it. x and y range from 0 to 1 with the top-left as (0, 0); each tap time is milliseconds since the round began. A hit is a tap within 25 pixels of the target center, so it depends on fieldSize, the width of the square field in pixels (320 by default; the game uses the width on screen). Results include hits, misses, accuracy, elapsed time and completion. Target locations are returned only when solve is explicitly true. No score is saved.',
+      inputSchema: {
+        action: z.enum(['generate', 'replay']).default('replay'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        fieldSize: z.number().min(120).max(2_000).default(320),
+        taps: z
+          .array(
+            z
+              .object({
+                x: z.number().min(0).max(1),
+                y: z.number().min(0).max(1),
+                at: z.number().int().min(0).max(3_600_000),
+              })
+              .strict(),
+          )
+          .max(1_000)
+          .default([]),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ action, seed, fieldSize, taps, solve }) => {
+      try {
+        const initial = createAimRun(seed);
+        if (action === 'generate') {
+          const result = {
+            seed,
+            targetCount: AIM_TARGET_COUNT,
+            coordinateSystem: 'normalized square; top-left is (0, 0), bottom-right is (1, 1)',
+            ...(solve ? { targets: initial.targets } : {}),
+          };
+          return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+        }
+        const run = taps.reduce(
+          (current, tap) => tapAimTarget(current, { x: tap.x, y: tap.y }, tap.at, fieldSize).run,
+          initial,
+        );
+        const result = {
+          seed,
+          targetCount: AIM_TARGET_COUNT,
+          hits: run.hits,
+          misses: run.misses,
+          accuracy: aimAccuracy(run),
+          elapsedMs: run.elapsedMs,
+          finished: isAimFinished(run),
+          ...(solve ? { targets: run.targets } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid aim trainer request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'perfect-circle',
+    {
+      title: 'Perfect circle drawing score',
+      description:
+        'Score one bounded drawing stroke using radial consistency, loop closure and angular coverage. Coordinates are normalized from 0 to 1 with the top-left as (0, 0). Partial arcs, tiny marks and open paths are rejected. The tool does not store a stroke or a score.',
+      inputSchema: {
+        points: z
+          .array(
+            z
+              .object({
+                x: z.number().min(0).max(1),
+                y: z.number().min(0).max(1),
+              })
+              .strict(),
+          )
+          .max(MAX_CIRCLE_POINTS)
+          .default([]),
+      },
+    },
+    ({ points }) => ({
+      content: [{ type: 'text', text: JSON.stringify(assessCircle(points)) }],
+    }),
+  );
+  const starHole = z.number().int().min(0).max(120);
+  server.registerTool(
+    'chinese-checkers',
+    {
+      title: 'Chinese checkers rules',
+      description:
+        'Replay a bounded list of moves in Chinese checkers (star halma) for 2, 3, 4 or 6 players and return the board, the marbles home, the legal moves and the result, or suggest one move for the player to move at the easy or medium level. Three rule sets: standard (10 marbles, 121 holes), quick (6 marbles, 73 holes) and leap (10 marbles, a hop may cross empty holes if the marble is halfway). Holes are numbered row by row from the top, left to right. A marble takes one step to a neighbouring hole or any number of hops in one turn; give only its first and last hole. The first player to fill the opposite corner wins. After 30 turns each (20 in quick) a full corner with at least one own marble also wins. After 200 turns each without a winner the game is a draw. This tool does not connect players or save games.',
+      inputSchema: {
+        action: z.enum(['replay', 'suggest']).default('replay'),
+        rule: z.enum(starStyles).default('standard'),
+        players: z.union([z.literal(2), z.literal(3), z.literal(4), z.literal(6)]).default(2),
+        moves: z
+          .array(z.object({ from: starHole, to: starHole }).strict())
+          .max(MAX_STAR_TURNS * 6)
+          .default([]),
+        level: z.enum(['easy', 'medium']).default('medium'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, rule, players, moves, level, seed }) => {
+      try {
+        const state = replayStar(starRule(rule, players), moves.map(starMove));
+        const { corners } = starLayouts[rule];
+        const result = {
+          coordinateSystem:
+            'holes are numbered row by row from the top, left to right; owners lists the player in each hole, 0 for an empty one',
+          rule,
+          status: state.status,
+          turn: state.status === 'playing' ? state.turn : null,
+          winner: state.winner,
+          moves: moves.length,
+          owners: state.holes.join(''),
+          players: starScores(state).map((marblesHome, index) => {
+            const player = (index + 1) as typeof state.turn;
+            return {
+              player,
+              start: corners[starHome(players, player)],
+              goal: corners[starGoal(players, player)],
+              marblesHome,
+            };
+          }),
+          legalMoves: starMoves(state).map(readStarMove),
+          ...(action === 'suggest'
+            ? { suggestion: readStarMove(chooseStarMove(state, level, seed)) }
+            : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid Chinese checkers request.',
             },
           ],
         };

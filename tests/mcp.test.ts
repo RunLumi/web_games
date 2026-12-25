@@ -73,6 +73,9 @@ for (const mode of ['stdio', 'http'])
         'sea-battle-solitaire',
         'sequence-memory',
         'minesweeper',
+        'mobile-aim-trainer',
+        'perfect-circle',
+        'chinese-checkers',
       ],
     );
     const played = await client.callTool({
@@ -599,6 +602,119 @@ for (const mode of ['stdio', 'http'])
       },
     ]) {
       assert.equal((await sweep(bad)).isError, true, JSON.stringify(bad));
+    }
+    const aim = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'mobile-aim-trainer', arguments: args });
+    const aimExample = JSON.parse(textContent(await aim(examples['mobile-aim-trainer'])));
+    // 0.06 of the field is 19 pixels on a phone and 34 on a wide screen, where it is a miss.
+    const { targets } = JSON.parse(textContent(await aim({ action: 'generate', seed: 7, solve: true })));
+    const beside = [{ x: targets[0].x + 0.06, y: targets[0].y, at: 500 }];
+    for (const [fieldSize, hits] of [
+      [320, 1],
+      [560, 0],
+    ]) {
+      const replay = await aim({ action: 'replay', seed: 7, fieldSize, taps: beside });
+      assert.equal(JSON.parse(textContent(replay)).hits, hits, `field of ${fieldSize} pixels`);
+    }
+    assert.equal((await aim({ fieldSize: 50 })).isError, true);
+    assert.deepEqual(aimExample, {
+      seed: 7,
+      targetCount: 30,
+      coordinateSystem: 'normalized square; top-left is (0, 0), bottom-right is (1, 1)',
+    });
+    const aimLayout = JSON.parse(textContent(await aim({ action: 'generate', seed: 7, solve: true })));
+    assert.equal(aimLayout.targets.length, 30);
+    const aimRun = JSON.parse(
+      textContent(
+        await aim({
+          seed: 7,
+          taps: [
+            { x: 0, y: 0, at: 100 },
+            ...aimLayout.targets.map(({ x, y }: { x: number; y: number }, index: number) => ({
+              x,
+              y,
+              at: (index + 1) * 200,
+            })),
+          ],
+        }),
+      ),
+    );
+    assert.deepEqual(
+      [
+        aimRun.hits,
+        aimRun.misses,
+        aimRun.accuracy,
+        aimRun.elapsedMs,
+        aimRun.finished,
+        'targets' in aimRun,
+      ],
+      [30, 1, 30 / 31, 6_000, true, false],
+    );
+    for (const bad of [
+      { seed: -1 },
+      { taps: [{ x: 1.2, y: 0.5, at: 0 }] },
+      { taps: [{ x: 0.5, y: 0.5, at: -1 }] },
+      { taps: Array.from({ length: 1_001 }, () => ({ x: 0.5, y: 0.5, at: 0 })) },
+    ]) {
+      assert.equal((await aim(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const circle = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'perfect-circle', arguments: args });
+    const circleExample = JSON.parse(textContent(await circle(examples['perfect-circle'])));
+    assert.equal(circleExample.accepted, true);
+    assert.ok(circleExample.score >= 90);
+    assert.equal('reason' in circleExample ? circleExample.reason : null, null);
+    const shortStroke = JSON.parse(textContent(await circle({ points: [{ x: 0.5, y: 0.5 }] })));
+    assert.deepEqual([shortStroke.accepted, shortStroke.reason], [false, 'too-short']);
+    for (const bad of [
+      { points: [{ x: 1.1, y: 0.5 }] },
+      { points: Array.from({ length: 4_097 }, () => ({ x: 0.5, y: 0.5 })) },
+    ]) {
+      assert.equal((await circle(bad)).isError, true, JSON.stringify(bad));
+    }
+    const star = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'chinese-checkers', arguments: args });
+    const starExample = JSON.parse(textContent(await star(examples['chinese-checkers'])));
+    assert.deepEqual([starExample.status, starExample.turn, starExample.moves], ['playing', 1, 2]);
+    assert.equal(starExample.owners.length, 121);
+    assert.ok(
+      starExample.legalMoves.some((move: object) => isDeepStrictEqual(move, starExample.suggestion)),
+    );
+    const starOpening = JSON.parse(textContent(await star({})));
+    assert.equal(starOpening.legalMoves.length, 14);
+    assert.deepEqual(starOpening.players[0].goal, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    assert.equal('suggestion' in starOpening, false);
+    // A whole short game, each move as first hole × 128 + last hole.
+    const starGame = [
+      8637, 268, 9268, 662, 9003, 158, 8740, 2853, 7836, 4781, 6661, 3877, 3604, 1565, 4629, 1, 2570,
+      170, 5548, 531, 5633, 4780, 9151, 438, 8126, 5703, 8895, 5813, 8110, 6984, 5926, 2459, 7967, 3490,
+      1284, 4403, 2710, 5419, 3970, 5564, 640, 6589, 4895, 6847, 3980, 7875, 2821, 7750, 643, 8133, 1541,
+    ].map((move) => ({ from: Math.floor(move / 128), to: move % 128 }));
+    const starEnd = JSON.parse(textContent(await star({ rule: 'quick', moves: starGame })));
+    assert.deepEqual([starEnd.status, starEnd.winner, starEnd.turn], ['won', 1, null]);
+    assert.equal(starEnd.players[0].marblesHome, 6);
+    assert.deepEqual(starEnd.legalMoves, []);
+    const sixAtTable = JSON.parse(
+      textContent(await star({ action: 'suggest', rule: 'leap', players: 6 })),
+    );
+    assert.equal(sixAtTable.players.length, 6);
+    assert.equal(sixAtTable.owners.replaceAll('0', '').length, 60);
+    for (const bad of [
+      { moves: [{ from: 115, to: 60 }] },
+      { moves: [{ from: 3, to: 16 }] },
+      { moves: [{ from: 115 }] },
+      { moves: [{ from: 115, to: 121 }] },
+      { rule: 'quick', moves: [{ from: 115, to: 102 }] },
+      { rule: 'quick', moves: [...starGame, { from: 0, to: 1 }] },
+      { action: 'suggest', rule: 'quick', moves: starGame },
+      { moves: Array.from({ length: 1_201 }, () => ({ from: 0, to: 1 })) },
+      { players: 5 },
+      { level: 'hard' },
+      { rule: 'halma' },
+      { seed: -1 },
+    ]) {
+      assert.equal((await star(bad)).isError, true, JSON.stringify(bad).slice(0, 200));
     }
     const backgammon = async (args: Record<string, unknown>) =>
       client.callTool({ name: 'backgammon', arguments: args });
