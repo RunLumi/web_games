@@ -650,7 +650,9 @@ export default function App({ lang, ui, next }: AppProps) {
             aria-pressed={day === null && !rival && choice === size}
             onClick={() => changeSize(choice)}
           >
-            {`${format(choice)}×${format(choice)}`}
+            {format(choice)}×{/* Digits of some fonts are too wide for one line here. */}
+            <wbr />
+            {format(choice)}
           </button>
         ))}
       </div>
