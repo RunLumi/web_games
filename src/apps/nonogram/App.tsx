@@ -238,6 +238,8 @@ export default function App({ lang, ui, next }: AppProps) {
   function openOwn(size: Size) {
     // What is on the screen is stored first: it may be the one to go on with.
     keepTime();
+    // Storing it once more would make it the last one played.
+    setPlaying(false);
     const kept = readSaved(savedRef.current);
     keep({ ...kept, size, last: 'free' });
     if (!resume(kept.free[size])) openFree(size);

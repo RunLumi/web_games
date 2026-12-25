@@ -262,6 +262,9 @@ test('an unfinished picture comes back after a reload and after the daily one', 
   await square(page, 0).click();
   await choose(page, 15);
   expect(await state(page)).toMatchObject({ daily: null, seed, marks: before });
+  await page.reload();
+  await ready(page);
+  expect(await state(page)).toMatchObject({ daily: null, seed, marks: before });
   // Another size leaves it alone, and so does a friend's picture.
   await choose(page, 5);
   await square(page, 0).click();
