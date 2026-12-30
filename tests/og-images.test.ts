@@ -32,6 +32,22 @@ test('text breaks between words, also where a language writes none', () => {
   assert(!japanese.some((piece: string) => /^[。ー]/u.test(piece)), 'no line starts with 。 or ー');
 });
 
+test('punctuation stays with its word', () => {
+  assert.deepEqual(pieces('Jeux dans le navigateur : Logique', 'fr').at(3), ' navigateur :');
+  assert.deepEqual(pieces('Le mot « juste » !', 'fr'), ['Le', ' mot', ' « juste » !']);
+  assert.deepEqual(pieces('60\u00a0s', 'fr'), ['60\u00a0s'], 'a no-break space does not break');
+  assert.deepEqual(pieces('Das „Gut“ und mehr', 'de'), ['Das', ' „Gut“', ' und', ' mehr']);
+  assert.deepEqual(pieces('Hola ¿cuál es?', 'es-es'), ['Hola', ' ¿cuál', ' es?']);
+  assert(!pieces('やってみよう', 'ja').some((piece: string) => piece.startsWith('っ')));
+});
+
+test('special spaces and hyphens of normal typography do not stop the build', () => {
+  const typeface = typefaceFor('fr');
+  assert.equal(measure('Prêt\u202f?', typeface), measure('Prêt ?', typeface));
+  assert.equal(measure('tic\u2011tac', typeface), measure('tic-tac', typeface));
+  assert.equal(measure('Brow\u00adser', typeface), measure('Browser', typeface));
+});
+
 test('a long name gets smaller and wraps, and never leaves its box', () => {
   const typeface = typefaceFor('lt');
   const name = 'Greitas protinis skaičiavimas per 60 sekundžių';

@@ -48,6 +48,15 @@ function letter(char, typeface) {
   return found;
 }
 
+/** The characters to draw: special spaces and hyphens become plain ones, and invisible break marks go. */
+const characters = (text) => [
+  ...text
+    .normalize('NFC')
+    .replace(/[\u00a0\u2009\u202f]/gu, ' ')
+    .replace(/\u2011/gu, '-')
+    .replace(/[\u00ad\u200b\u2060]/gu, ''),
+];
+
 /** Bold Latin is set tighter; Chinese, Japanese and Korean characters keep their full square. */
 const step = ({ advance, hairline }, bold) => advance - (bold && !hairline ? 30 : 0);
 
@@ -56,10 +65,13 @@ const step = ({ advance, hairline }, bold) => advance - (bold && !hairline ? 30 
  * @param {string} text
  */
 export const measure = (text, typeface, bold = false) =>
-  [...text.normalize('NFC')].reduce((width, char) => width + step(letter(char, typeface), bold), 0);
+  characters(text).reduce((width, char) => width + step(letter(char, typeface), bold), 0);
 
-const noLineStart = /^[\p{Pe}\p{Pf}\p{Po}ー～…%％]/u;
-const noLineEnd = /[\p{Ps}\p{Pi}]$/u;
+const closing = /^\s*[\p{Pe}\p{Pf}、。，．・：；！？,.:;!?%％…～]+$/u;
+const smallKana = /^[ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮー]/u;
+const opening = /^\s*[\p{Ps}\p{Pi}]+$/u;
+/** True when no line may end between two pieces, such as before ":" in French or after 「 in Japanese. */
+const inseparable = (last, next) => closing.test(next) || smallKana.test(next) || opening.test(last);
 
 /**
  * Pieces that must stay on one line: words, each with the space before it.
@@ -72,12 +84,12 @@ export function pieces(text, lang) {
   // Chinese and Japanese have no spaces between words, so the word list of the runtime finds them.
   const parts = /^(ja|zh)/.test(lang)
     ? [...new Intl.Segmenter(lang, { granularity: 'word' }).segment(words)].map(({ segment }) => segment)
-    : words.split(/(?=\s)/u);
+    : words.split(/(?=[ \n])/u);
   return parts.reduce((out, part) => {
     const last = out.at(-1);
-    const joined =
-      last !== undefined && (noLineStart.test(part) || noLineEnd.test(last) || !last.trim());
-    return joined ? [...out.slice(0, -1), last + part] : [...out, part];
+    return last !== undefined && inseparable(last, part)
+      ? [...out.slice(0, -1), last + part]
+      : [...out, part];
   }, []);
 }
 
@@ -131,7 +143,7 @@ const outline = (hairline, bold) => (hairline ? 45 : 0) + (bold ? (hairline ? 20
 /** One line of text as SVG outlines, with its baseline at `y`. */
 export function draw(text, typeface, { x, y, size, bold = false }) {
   let left = 0;
-  const paths = [...text.normalize('NFC')].map((char) => {
+  const paths = characters(text).map((char) => {
     const shape = letter(char, typeface);
     const at = left;
     left += step(shape, bold);
