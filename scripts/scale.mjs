@@ -93,7 +93,7 @@ try {
   const ogCount = files.filter((f) => f.endsWith('.png')).length;
   console.log(
     `${catalog.length} games × ${locales.length} locale targets (including CJK, RTL, and Tier 4): ` +
-      `${htmlCount} HTML files, ${ogCount} shared OG PNGs, ${((performance.now() - start) / 1000).toFixed(1)}s including full validation.`,
+      `${htmlCount} HTML files, ${ogCount} OG PNGs, ${((performance.now() - start) / 1000).toFixed(1)}s including full validation.`,
   );
 } finally {
   rmSync(root, { recursive: true, force: true });

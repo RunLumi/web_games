@@ -76,7 +76,11 @@ test('Worker serves only scoped assets, redirects cleanly, and returns real 404s
   expect((await request.get(root + '/sitemap.xml')).headers()['content-type']).toContain('xml');
   expect((await request.get(root + '/sitemaps/en.xml')).status()).toBe(200);
   expect((await request.get(root + '/sitemaps/vi.xml')).status()).toBe(200);
-  expect((await request.get(root + '/og/index.png')).status()).toBe(200);
+  for (const picture of ['index', 'gomoku', 'vi/gomoku', 'ja/index']) {
+    expect((await request.get(`${root}/og/${picture}.png`)).headers()['content-type'], picture).toBe(
+      'image/png',
+    );
+  }
   const notices = await request.get(root + '/notices.txt');
   expect(notices.status()).toBe(200);
   const noticeText = await notices.text();

@@ -180,10 +180,6 @@ export const browse = (category?: CategoryId, page = 1): string =>
 
 export const abs = (path: string): string => new URL(path, origin).href;
 
-/**
- * Shared OG image path per canonical route (not per locale), so locale growth
- * does not multiply social preview assets.
- */
 export function ogImageKey(path = ''): string {
   if (!path || path.startsWith('page/')) return 'index';
   if (path.startsWith('category/')) {
@@ -193,7 +189,18 @@ export function ogImageKey(path = ''): string {
   return path.replaceAll('/', '-');
 }
 
-export const ogImagePath = (path = ''): string => `${base}/og/${ogImageKey(path)}.png`;
+/**
+ * Languages whose link previews are drawn in the language itself. The other scripts need letter shaping
+ * or right-to-left layout, which the preview builder cannot do, so they keep the English picture.
+ * Tier 4 keeps it too, so that new languages and games do not multiply the files without bound.
+ */
+export const hasOwnOgImage = (lang: LocaleId): boolean => {
+  const { id, tier, script } = getLocale(lang);
+  return id !== defaultLocale && tier < 4 && ['latin', 'cyrillic', 'cjk'].includes(script);
+};
+
+export const ogImagePath = (path = '', lang: LocaleId = defaultLocale): string =>
+  `${base}/og/${hasOwnOgImage(lang) ? lang + '/' : ''}${ogImageKey(path)}.png`;
 export const localeSitemapPath = (lang: LocaleId): string => `${base}/sitemaps/${lang}.xml`;
 export const catalogJsonPath = (lang: LocaleId): string => `${base}/catalog-${lang}.json`;
 
