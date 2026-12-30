@@ -10,6 +10,7 @@ import {
   getLocale,
   isLocaleId,
   localeSitemapPath,
+  ogImagePath,
   origin,
   relatedLimit,
   url,
@@ -22,6 +23,15 @@ const read = (path) => readFileSync(path, 'utf8').replace(/\r\n/gu, '\n');
 const hasSiteLocale = (lang) =>
   existsSync(`src/i18n/ui/${lang}.json`) && existsSync(`src/i18n/categories/${lang}.json`);
 const dist = 'dist' + base;
+const previews = new Set();
+/** A link preview is a PNG of the size its page declares. */
+function assertPreview(file) {
+  if (previews.has(file)) return;
+  const png = readFileSync(file);
+  assert.equal(png.toString('latin1', 1, 4), 'PNG', file);
+  assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630], file);
+  previews.add(file);
+}
 const siteHeaders = read('scripts/headers');
 assert(
   siteHeaders.includes('https://www.googletagmanager.com') &&
@@ -242,7 +252,8 @@ for (const lang of activeLocales) {
     assert(!html.includes('noindex') && !html.includes('TODO'), canonical);
 
     const image = one('meta', 'property', 'og:image').attrs.content;
-    assert(image.startsWith(abs(base + '/og/')) && existsSync('dist' + new URL(image).pathname), image);
+    assert.equal(image, abs(ogImagePath(path, lang)), canonical + ' has the wrong link preview');
+    assertPreview('dist' + new URL(image).pathname);
 
     titles.add(lang + '\0' + title);
     descriptions.add(lang + '\0' + desc);

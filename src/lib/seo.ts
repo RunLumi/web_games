@@ -67,7 +67,7 @@ export function buildCanonicalSeo(lang: LocaleId, path: string, availableLocales
     alternates: buildAlternateLinks(path, availableLocales),
     ogLocale: locale.ogLocale,
     ogAlternateLocales: buildOgAlternateLocales(lang, availableLocales),
-    ogImage: abs(ogImagePath(path)),
+    ogImage: abs(ogImagePath(path, lang)),
     adsenseEligible: isAdsenseEligible(lang),
   };
 }
