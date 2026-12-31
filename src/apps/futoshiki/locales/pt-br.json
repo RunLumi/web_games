@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Lógica e grades",
+  "title": "Futoshiki online | Grátis, de 4×4 a 7×7, novo todo dia",
+  "summary": "Cada dígito uma vez em cada linha e coluna, e todos os sinais precisam estar certos.",
+  "description": "Jogue Futoshiki grátis, sem chutar: de 4×4 a 7×7, fácil e difícil, um jogo novo por dia, dicas que explicam cada passo e link para desafiar um amigo.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, jogo maior que menor que, sudoku de desigualdade, futoshiki diário",
+  "steps": [
+    "Preencha o tabuleiro de modo que cada linha e cada coluna tenha cada dígito uma vez: de 1 a 5 em um 5 × 5, de 1 a 6 em um 6 × 6.",
+    "O sinal entre duas casas se abre para o dígito maior. Em 2 < 5, o 5 está no lado aberto. Os dígitos escuros fazem parte do jogo e não mudam.",
+    "Toque em uma casa e depois em um dígito; o mesmo dígito de novo o apaga. Com “Notas” você escreve dígitos pequenos sobre os quais tem dúvida."
+  ],
+  "example": "Em um tabuleiro 4 × 4, três casas de uma linha estão ligadas por sinais: a primeira é menor que a segunda, e a segunda é menor que a terceira. A primeira não pode ser 3 nem 4, porque dois dígitos maiores precisam vir depois.",
+  "faqs": [
+    {
+      "q": "Preciso chutar em algum momento?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo o resolve passo a passo a partir do que se vê nele. Cada passo é certo, então existe apenas uma solução."
+    },
+    {
+      "q": "O que as dicas mostram?",
+      "a": "Uma dica marca uma casa, mostra o próximo dígito certo dela e explica o motivo. Aperte o botão de novo para escrevê-lo. Se houver um dígito errado, a dica mostra isso primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, uma casa com sua linha, sua coluna e seus sinais sempre basta para achar o próximo dígito. No difícil, você também precisa comparar as casas de uma linha ou coluna inteira."
+    },
+    {
+      "q": "Qual é a diferença entre Futoshiki e Sudoku?",
+      "a": "Não há blocos. Em vez disso, os sinais entre casas vizinhas dizem qual dígito é maior, e os tabuleiros são menores, então muitos levam só alguns minutos."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e aperte “Compartilhar resultado”. O link abre o mesmo tabuleiro com o seu tempo a ser batido. Ele não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 6 × 6 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil no fim de semana."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Seus jogos não terminados (um de cada tamanho e nível, o do dia e um de um amigo), sua última escolha, seus melhores tempos sem dicas e seus dias seguidos, somente neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Desfazer",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Dica",
+    "hints": "Dicas usadas",
+    "fillIn": "Fazer isso",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Toque em uma casa e depois em um dígito.",
+    "notes": "Notas",
+    "erase": "Apagar",
+    "whyLast": "A linha e a coluna já têm todos os outros dígitos.",
+    "whyWrong": "Este dígito está errado.",
+    "whySign": "Com os sinais, só este dígito sobra aqui.",
+    "whyPlace": "Nesta linha ou coluna, este dígito só cabe aqui.",
+    "whyPair": "As duas casas marcadas precisam dos mesmos dois dígitos; só sobra este.",
+    "clash": "Há um dígito repetido ou um sinal que não está certo.",
+    "less": "Menor que",
+    "more": "Maior que",
+    "given": "Dígito fixo"
+  }
+}

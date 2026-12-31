@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Rök- og grindarþrautir",
+  "title": "Futoshiki á netinu | Frí talnaþraut, ný á hverjum degi",
+  "summary": "Hver tölustafur einu sinni í hverri röð og dálki, og öll merki verða að passa.",
+  "description": "Spilaðu Futoshiki frítt án ágiskana: 4×4 til 7×7, létt og erfitt, ný þraut daglega, vísbendingar sem skýra hvert skref og hlekkur í kapphlaup.",
+  "keywords": "futoshiki, futoshiki á netinu, futoshiki þraut, futoshiki 5x5, stærra en minna en þraut, talnaþraut, futoshiki dagsins",
+  "steps": [
+    "Fylltu borðið þannig að hver röð og hver dálkur hafi hvern tölustaf einu sinni: 1 til 5 á 5 × 5, 1 til 6 á 6 × 6.",
+    "Merki milli tveggja reita opnast að hærri tölustafnum. Í 2 < 5 er 5 opnu megin. Dökkir tölustafir tilheyra þrautinni og standa.",
+    "Ýttu á reit og svo á tölustaf; sami tölustafur aftur tekur hann burt. Með „Glósur“ skrifarðu litla tölustafi sem þú ert ekki viss um."
+  ],
+  "example": "Á 4 × 4 borði eru þrír reitir í röð tengdir með merkjum: sá fyrsti er minni en annar og annar minni en sá þriðji. Fyrsti getur ekki verið 3 eða 4, því tveir hærri tölustafir verða að fylgja.",
+  "faqs": [
+    {
+      "q": "Þarf ég einhvern tímann að giska?",
+      "a": "Nei. Áður en þú sérð þraut leysir leikurinn hana skref fyrir skref út frá því sem sést á borðinu. Hvert skref er öruggt og því er aðeins ein lausn."
+    },
+    {
+      "q": "Hvað segja vísbendingarnar mér?",
+      "a": "Vísbending merkir reit, sýnir næsta örugga tölustaf hans og segir af hverju. Ýttu aftur á hnappinn til að skrifa hann. Sé tölustafur rangur sýnir vísbendingin það fyrst."
+    },
+    {
+      "q": "Hver er munurinn á léttu og erfiðu?",
+      "a": "Í léttu dugar alltaf einn reitur með röð sinni, dálki og merkjum til að finna næsta tölustaf. Í erfiðu þarftu líka að bera saman reiti heillar raðar eða dálks."
+    },
+    {
+      "q": "Hver er munurinn á Futoshiki og Sudoku?",
+      "a": "Það eru engir kassar. Í staðinn sýna merki milli nágrannareita hvor tölustafurinn er hærri, og borðin eru minni, svo margar þrautir taka aðeins nokkrar mínútur."
+    },
+    {
+      "q": "Hvernig keppi ég við vin?",
+      "a": "Leystu þraut og ýttu á „Deila úrslitum“. Hlekkurinn opnar sömu þraut með tímanum þínum til að slá. Hann sýnir ekki lausnina."
+    },
+    {
+      "q": "Hver er þraut dagsins?",
+      "a": "Ein 6 × 6 þraut sem er eins hjá öllum og skiptist á miðnætti: létt frá mánudegi til föstudags og erfið um helgar."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Ókláraðar þrautir (ein af hverri stærð og hverju stigi, þraut dagsins og ein frá vini), síðasta valið þitt, bestu tímar þínir án vísbendinga og dagar í röð, aðeins í þessum vafra."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "newGame": "Ný þraut",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "you": "Þú",
+    "best": "Met",
+    "size": "Stærð",
+    "friend": "Vinur",
+    "newBest": "Nýtt met!",
+    "undo": "Afturkalla",
+    "processedLocally": "Framvindan þín helst á þessu tæki nema þú deilir hlekk.",
+    "daily": "Þraut dagsins",
+    "solved": "Leyst!",
+    "time": "Tími",
+    "hint": "Vísbending",
+    "hints": "Notaðar vísbendingar",
+    "fillIn": "Gera það",
+    "dayStreak": "Dagar í röð",
+    "nextDaily": "Næsta þraut dagsins kemur á miðnætti.",
+    "row": "Röð",
+    "column": "Dálkur",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "hard": "Erfitt",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Ýttu á reit og svo á tölustaf.",
+    "notes": "Glósur",
+    "erase": "Eyða",
+    "whyLast": "Röðin og dálkurinn hafa þegar alla hina tölustafina.",
+    "whyWrong": "Þessi tölustafur er rangur.",
+    "whySign": "Vegna merkjanna er aðeins þessi tölustafur eftir hér.",
+    "whyPlace": "Í þessari röð eða dálki passar tölustafurinn bara hér.",
+    "whyPair": "Merktu reitirnir tveir þurfa sömu tvo tölustafi, svo aðeins þessi er eftir.",
+    "clash": "Tölustafur er tvisvar, eða merki stenst ekki.",
+    "less": "Minna en",
+    "more": "Stærra en",
+    "given": "Fastur tölustafur"
+  }
+}

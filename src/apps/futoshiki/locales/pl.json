@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Futoshiki online za darmo – od 4×4 do 7×7, nowe co dzień",
+  "summary": "Każda cyfra raz w każdym wierszu i kolumnie, a każdy znak musi się zgadzać.",
+  "description": "Graj w Futoshiki za darmo i bez zgadywania: od 4×4 do 7×7, łatwe i trudne, nowa zagadka co dzień, podpowiedzi z wyjaśnieniem i link na wyścig.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, łamigłówka większe mniejsze, łamigłówka z nierównościami, zagadka dnia futoshiki",
+  "steps": [
+    "Wypełnij planszę tak, aby w każdym wierszu i kolumnie każda cyfra była raz: od 1 do 5 na planszy 5 × 5, od 1 do 6 na planszy 6 × 6.",
+    "Znak między dwoma polami otwiera się ku większej cyfrze. W 2 < 5 piątka stoi po otwartej stronie. Ciemne cyfry należą do zagadki i zostają.",
+    "Stuknij pole, a potem cyfrę; ta sama cyfra jeszcze raz ją usuwa. W trybie „Notatki” wpisujesz małe cyfry, których nie jesteś pewien."
+  ],
+  "example": "Na planszy 4 × 4 trzy pola wiersza łączą znaki: pierwsze jest mniejsze od drugiego, a drugie od trzeciego. W pierwszym nie może być 3 ani 4, bo po nim muszą wystąpić dwie większe cyfry.",
+  "faqs": [
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Zanim zobaczysz zagadkę, gra rozwiązuje ją krok po kroku tylko na podstawie tego, co widać na planszy. Każdy krok jest pewny, więc rozwiązanie jest tylko jedno."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź zaznacza pole, pokazuje jego następną pewną cyfrę i wyjaśnia dlaczego. Naciśnij przycisk ponownie, aby ją wpisać. Jeśli któraś cyfra jest błędna, podpowiedź najpierw pokaże właśnie to."
+    },
+    {
+      "q": "Czym różni się poziom łatwy od trudnego?",
+      "a": "Na łatwym poziomie do znalezienia następnej cyfry zawsze wystarczy jedno pole, jego wiersz, kolumna i znaki. Na trudnym trzeba też porównywać pola w całym wierszu lub kolumnie."
+    },
+    {
+      "q": "Czym Futoshiki różni się od sudoku?",
+      "a": "Nie ma bloków. Zamiast nich znaki między sąsiednimi polami mówią, która cyfra jest większa, a plansze są mniejsze, więc wiele zagadek zajmuje tylko kilka minut."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę z twoim czasem do pobicia. Nie pokazuje rozwiązania."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jedna zagadka 6 × 6, taka sama dla wszystkich, zmieniana o północy: łatwa od poniedziałku do piątku i trudna w weekend."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Niedokończone zagadki (po jednej z każdego rozmiaru i poziomu, zagadka dnia i jedna od znajomego), ostatni wybór, najlepsze czasy bez podpowiedzi i liczbę dni z rzędu, tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "undo": "Cofnij",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "hard": "Trudny",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Stuknij pole, potem cyfrę.",
+    "notes": "Notatki",
+    "erase": "Usuń",
+    "whyLast": "W wierszu i kolumnie są już wszystkie pozostałe cyfry.",
+    "whyWrong": "Ta cyfra jest błędna.",
+    "whySign": "Przy tych znakach zostaje tu tylko ta cyfra.",
+    "whyPlace": "W tym wierszu lub kolumnie ta cyfra pasuje tylko tutaj.",
+    "whyPair": "Dwa zaznaczone pola potrzebują tych samych dwóch cyfr, więc zostaje ta.",
+    "clash": "Jakaś cyfra jest dwa razy albo znak się nie zgadza.",
+    "less": "Mniejsze niż",
+    "more": "Większe niż",
+    "given": "Stała cyfra"
+  }
+}

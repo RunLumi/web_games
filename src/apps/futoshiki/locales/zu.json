@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Amaphazili anengqondo namagridi",
+  "title": "Futoshiki Online | Iphazili Yezinombolo Yamahhala",
+  "summary": "Idijithi ngayinye kanye emugqeni nasekholomini, futhi wonke amasayini kufanele alunge.",
+  "description": "Dlala i-Futoshiki mahhala ngaphandle kokuqagela: 4×4 kuya ku-7×7, kulula nokunzima, iphazili entsha nsuku zonke, izikhombisi, nelinki yomngane.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, iphazili enkulu noma encane kuna, iphazili yezinombolo, futoshiki yansuku zonke",
+  "steps": [
+    "Gcwalisa ibhodi ukuze yonke imigqa nawo wonke amakholomu abe nedijithi ngayinye kanye: 1 kuya ku-5 ebhodini elingu-5 × 5, 1 kuya ku-6 kwelingu-6 × 6.",
+    "Isayini phakathi kwamaseli amabili ivulekela ngasedijithini elikhulu. Ku-2 < 5, u-5 usohlangothini oluvulekile. Amadijithi amnyama ngawephazili futhi ayahlala.",
+    "Thinta iseli bese uthinta idijithi; thinta lona lelo dijithi futhi ukuze ulisuse. Nge-“Amanothi” ubhala amadijithi amancane ongenasiqiniseko ngawo."
+  ],
+  "example": "Ebhodini elingu-4 × 4 amaseli amathathu omugqa ahlanganiswe ngamasayini: elokuqala lincane kunelesibili, elesibili lincane kunelesithathu. Elokuqala alikwazi ukuba ngu-3 noma u-4, ngoba kufanele lilandelwe amadijithi amabili amakhulu kunalo.",
+  "faqs": [
+    {
+      "q": "Ingabe kuke kudingeke ngiqagele?",
+      "a": "Cha. Ngaphambi kokuba uyibone iphazili, umdlalo uyayixazulula isinyathelo ngesinyathelo ngalokho okubonakala ebhodini. Isinyathelo ngasinye siqinisekile, ngakho kunesixazululo esisodwa kuphela."
+    },
+    {
+      "q": "Izikhombisi zingitshelani?",
+      "a": "Isikhombisi simaka iseli, sibonise idijithi elilandelayo eliqinisekile futhi sisho isizathu. Cindezela inkinobho futhi ukuze libhalwe. Uma idijithi lingalungile, isikhombisi sibonisa lona kuqala."
+    },
+    {
+      "q": "Uyini umehluko phakathi kokulula nokunzima?",
+      "a": "Kokulula, iseli elilodwa nomugqa walo, ikholomu yalo namasayini alo kuhlale kwanele ukuthola idijithi elilandelayo. Kokunzima, kufanele uqhathanise namaseli omugqa noma wekholomu yonke."
+    },
+    {
+      "q": "I-Futoshiki ihluke kanjani ku-Sudoku?",
+      "a": "Awekho amabhokisi angu-3 × 3. Kunalokho, amasayini phakathi kwamaseli aseduze akutshela ukuthi iliphi idijithi elikhulu, futhi amabhodi mancane, ngakho amaphazili amaningi athatha imizuzu embalwa nje."
+    },
+    {
+      "q": "Ngidlala kanjani nomngane?",
+      "a": "Xazulula iphazili bese ucindezela u-“Yabelana ngomphumela”. Ilinki ivula yona leyo phazili nesikhathi sakho okumele asishaye. Ayisibonisi isixazululo."
+    },
+    {
+      "q": "Iyini iphazili yosuku?",
+      "a": "Iphazili eyodwa ka-6 × 6 efanayo kubo bonke, eshintsha phakathi kwamabili: kulula kusukela ngoMsombuluko kuya kuLwesihlanu, kunzima ngempelasonto."
+    },
+    {
+      "q": "Umdlalo ulondolozani?",
+      "a": "Amaphazili akho angaqediwe (eyodwa kasayizi nezinga ngalinye, eyosuku neyodwa evela kumngane), ukukhetha kwakho kokugcina, izikhathi zakho ezihamba phambili ngaphandle kwezikhombisi nezinsuku zakho ezilandelanayo, kulebhrawuza kuphela."
+    }
+  ],
+  "ui": {
+    "allGames": "Yonke imidlalo",
+    "languageLabel": "Ulimi",
+    "skipToContent": "Yiya emdlalweni",
+    "machineDraftNotice": "Uhlaka oluhunyushwe ngomshini. Siyakwamukela ukubuyekezwa nemibono.",
+    "enableJs": "Kudingeka i-JavaScript ukuze udlale.",
+    "howToPlay": "Idlalwa kanjani",
+    "exampleLabel": "Isibonelo",
+    "relatedGames": "Imidlalo ehlobene",
+    "newGame": "Iphazili entsha",
+    "share": "Yabelana ngomphumela",
+    "resultShared": "Umphumela usulungele ukwabiwa.",
+    "shareUnavailable": "Ukwabelana akutholakali kulesi siphequluli.",
+    "fullscreen": "Isikrini esigcwele",
+    "you": "Wena",
+    "best": "Okuhle kakhulu",
+    "size": "Usayizi",
+    "friend": "Umngane",
+    "newBest": "Isikhathi esisha esihle kakhulu!",
+    "undo": "Hlehlisa",
+    "processedLocally": "Inqubekelaphambili yakho ihlala kule divayisi ngaphandle uma wabelana ngelinki.",
+    "daily": "Iphazili yosuku",
+    "solved": "Uxazululile!",
+    "time": "Isikhathi",
+    "hint": "Isikhombisi",
+    "hints": "Izikhombisi zakho",
+    "fillIn": "Kwenze",
+    "dayStreak": "Izinsuku ezilandelanayo",
+    "nextDaily": "Iphazili yosuku elandelayo ifika phakathi kwamabili.",
+    "row": "Umugqa",
+    "column": "Ikholomu",
+    "level": "Izinga",
+    "easy": "Kulula",
+    "hard": "Kunzima",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Thinta iseli, bese uthinta idijithi.",
+    "notes": "Amanothi",
+    "erase": "Sula",
+    "whyLast": "Umugqa nekholomu sekunawo wonke amanye amadijithi.",
+    "whyWrong": "Leli dijithi alilungile.",
+    "whySign": "Ngenxa yamasayini, leli dijithi kuphela elisele lapha.",
+    "whyPlace": "Kulo mugqa noma ikholomu, leli dijithi lingena lapha kuphela.",
+    "whyPair": "Amaseli amabili amakiwe adinga amadijithi amabili afanayo, ngakho kusele leli kuphela.",
+    "clash": "Kunedijithi elivela kabili, noma isayini engalungile.",
+    "less": "Ncane kuna",
+    "more": "Nkulu kuna",
+    "given": "Idijithi engaguquki"
+  }
+}

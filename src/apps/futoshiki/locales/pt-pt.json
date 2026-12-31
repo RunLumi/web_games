@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Lógica e grelhas",
+  "title": "Futoshiki online | Grátis, 4×4 a 7×7, novo todos os dias",
+  "summary": "Cada algarismo uma vez em cada linha e coluna, e todos os sinais têm de estar certos.",
+  "description": "Jogue Futoshiki grátis, sem adivinhar: de 4×4 a 7×7, fácil e difícil, um puzzle novo por dia, pistas explicadas e uma ligação para desafiar um amigo.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, puzzle maior que menor que, sudoku de desigualdades, futoshiki diário",
+  "steps": [
+    "Preencha o tabuleiro de modo que cada linha e cada coluna tenha cada algarismo uma vez: de 1 a 5 num 5 × 5, de 1 a 6 num 6 × 6.",
+    "O sinal entre duas casas abre para o algarismo maior. Em 2 < 5, o 5 está do lado aberto. Os algarismos escuros fazem parte do puzzle e não mudam.",
+    "Toque numa casa e depois num algarismo; o mesmo algarismo outra vez apaga-o. Com “Notas” escreve em pequeno os algarismos de que tem dúvidas."
+  ],
+  "example": "Num tabuleiro 4 × 4, três casas de uma linha estão ligadas por sinais: a primeira é menor do que a segunda, e a segunda é menor do que a terceira. A primeira não pode ser 3 nem 4, porque têm de se seguir dois algarismos maiores.",
+  "faqs": [
+    {
+      "q": "Alguma vez é preciso adivinhar?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo resolve-o passo a passo a partir do que se vê nele. Cada passo é certo, por isso existe uma única solução."
+    },
+    {
+      "q": "O que dizem as pistas?",
+      "a": "Uma pista assinala uma casa, mostra o próximo algarismo certo e explica porquê. Prima o botão outra vez para o escrever. Se houver um algarismo errado, a pista mostra-o primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, uma casa com a sua linha, a sua coluna e os seus sinais basta sempre para encontrar o próximo algarismo. No difícil, também é preciso comparar as casas de uma linha ou coluna inteira."
+    },
+    {
+      "q": "Em que é que o Futoshiki difere do Sudoku?",
+      "a": "Não há blocos. Em vez disso, os sinais entre casas vizinhas indicam que algarismo é maior, e os tabuleiros são mais pequenos, por isso muitos resolvem-se em poucos minutos."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro com o seu tempo para bater. Não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 6 × 6 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil ao fim de semana."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Os seus puzzles por terminar (um de cada tamanho e nível, o do dia e um de um amigo), a sua última escolha, os seus melhores tempos sem pistas e os seus dias seguidos, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Anular",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Toque numa casa e depois num algarismo.",
+    "notes": "Notas",
+    "erase": "Apagar",
+    "whyLast": "A linha e a coluna já têm todos os outros algarismos.",
+    "whyWrong": "Este algarismo está errado.",
+    "whySign": "Com os sinais, só resta aqui este algarismo.",
+    "whyPlace": "Nesta linha ou coluna, este algarismo só cabe aqui.",
+    "whyPair": "As duas casas marcadas precisam dos mesmos dois algarismos; só resta este.",
+    "clash": "Há um algarismo repetido ou um sinal que não está certo.",
+    "less": "Menor do que",
+    "more": "Maior do que",
+    "given": "Algarismo fixo"
+  }
+}

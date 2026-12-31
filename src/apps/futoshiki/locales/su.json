@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Futoshiki Online | Teka-Teki Haratis, Anyar Unggal Poé",
+  "summary": "Unggal angka sakali dina unggal baris jeung kolom, sarta unggal tanda kedah leres.",
+  "description": "Ulin Futoshiki haratis tanpa nebak: 4×4 dugi ka 7×7, gampang jeung hésé, soal anyar unggal poé, pituduh anu ngajelaskeun, sareng tautan pikeun balap.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, teka-teki angka, puzzle leuwih ageung leuwih alit, futoshiki unggal poé",
+  "steps": [
+    "Eusian papan sangkan unggal baris sareng kolom ngandung unggal angka sakali: 1 dugi ka 5 dina papan 5 × 5, 1 dugi ka 6 dina papan 6 × 6.",
+    "Tanda di antara dua kotak muka ka arah angka anu leuwih ageung. Dina 2 < 5, angka 5 aya di sisi anu muka. Angka poék téh bagian tina soal sareng moal robih.",
+    "Toél kotak teras angka; angka anu sami deui mupusna. Ku “Catet” anjeun nyerat angka alit anu teu acan pasti."
+  ],
+  "example": "Dina papan 4 × 4, tilu kotak sabaris disambungkeun ku tanda: anu kahiji leuwih alit ti anu kadua, sareng anu kadua leuwih alit ti anu katilu. Kotak kahiji teu tiasa 3 atanapi 4, sabab kedah dituturkeun ku dua angka anu leuwih ageung.",
+  "faqs": [
+    {
+      "q": "Naha kantos kedah nebak?",
+      "a": "Henteu. Saméméh teka-teki ditémbongkeun, kaulinan ngaréngsékeunana heula léngkah demi léngkah tina naon anu katingali dina papan. Unggal léngkah pasti, janten jawabanana ngan hiji."
+    },
+    {
+      "q": "Naon anu dituduhkeun ku pituduh?",
+      "a": "Pituduh nandaan hiji kotak, némbongkeun angka pasti salajengna sareng ngajelaskeun sababna. Pencét deui tombolna pikeun nyeratna. Upami aya angka anu salah, éta ditémbongkeun heula."
+    },
+    {
+      "q": "Naon bédana gampang sareng hésé?",
+      "a": "Dina tingkat gampang, hiji kotak sareng baris, kolom, jeung tandana salawasna cekap pikeun mendakan angka salajengna. Dina tingkat hésé, anjeun ogé kedah ngabandingkeun kotak-kotak sabaris atanapi sakolom."
+    },
+    {
+      "q": "Naon bédana Futoshiki sareng Sudoku?",
+      "a": "Teu aya blok. Gantina, tanda di antara kotak anu padeukeut nunjukkeun angka mana anu leuwih ageung. Papanna ogé leuwih alit, janten seueur soal réngsé dina sababaraha menit."
+    },
+    {
+      "q": "Kumaha carana ulin ngalawan babaturan?",
+      "a": "Réngsékeun hiji teka-teki teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng waktos anjeun pikeun diéléhkeun. Jawabanana henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Hiji teka-teki 6 × 6 anu sami pikeun sadaya jalma sareng gentos tengah wengi: gampang ti Senén dugi ka Jumaah sareng hésé dina akhir minggu."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Soal anu can réngsé (hiji pikeun unggal ukuran sareng tingkat, soal poé ieu sareng hiji ti babaturan), pilihan anjeun anu pamungkas, waktos pangsaéna tanpa pituduh sareng jumlah poé anu padeukeut, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "undo": "Bolaykeun",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Hésé",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Toél kotak, teras angka.",
+    "notes": "Catet",
+    "erase": "Pupus",
+    "whyLast": "Baris sareng kolom ieu parantos gaduh sadaya angka anu sanés.",
+    "whyWrong": "Angka ieu salah.",
+    "whySign": "Dumasar tandana, ngan angka ieu anu nyésa di dieu.",
+    "whyPlace": "Dina baris atanapi kolom ieu, angka ieu ngan cocog di dieu.",
+    "whyPair": "Dua kotak anu ditandaan peryogi dua angka anu sami, janten nyésa ieu.",
+    "clash": "Aya angka dua kali, atanapi aya tanda anu teu leres.",
+    "less": "Leuwih alit ti",
+    "more": "Leuwih ageung ti",
+    "given": "Angka tetep"
+  }
+}

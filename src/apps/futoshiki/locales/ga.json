@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Míreanna mearaí loighic agus eangaí",
+  "title": "Futoshiki ar líne | Saor in aisce, 4×4 go 7×7, gach lá",
+  "summary": "Gach digit uair amháin i ngach ró agus colún, agus caithfidh gach comhartha a bheith fíor.",
+  "description": "Imir Futoshiki saor in aisce, gan tomhas: 4×4 go 7×7, éasca agus deacair, puzal nua gach lá, leideanna a mhíníonn gach céim agus nasc le rás ar chara.",
+  "keywords": "futoshiki, futoshiki ar líne, futoshiki 5x5, futoshiki 6x6, puzal níos mó ná níos lú ná, puzal éagothroime, futoshiki laethúil",
+  "steps": [
+    "Líon an clár sa chaoi go mbeidh gach digit uair amháin i ngach ró agus colún: 1 go 5 ar chlár 5 × 5, 1 go 6 ar chlár 6 × 6.",
+    "Osclaíonn comhartha idir dhá chill i dtreo na digite is mó. In 2 < 5, tá an 5 ar an taobh oscailte. Baineann na digití dorcha leis an bpuzal agus fanann siad.",
+    "Tapáil cill agus ansin digit; baineann an digit chéanna arís í. Le “Nótaí” scríobhann tú digití beaga nach bhfuil tú cinnte fúthu."
+  ],
+  "example": "Ar chlár 4 × 4 tá trí chill i ró ceangailte le comharthaí: tá an chéad cheann níos lú ná an dara ceann, agus an dara ceann níos lú ná an tríú ceann. Ní féidir 3 ná 4 a bheith sa chéad cheann, mar ní mór dhá dhigit níos mó a theacht ina dhiaidh.",
+  "faqs": [
+    {
+      "q": "An mbeidh orm buille faoi thuairim a thabhairt riamh?",
+      "a": "Ní bheidh. Sula bhfeiceann tú puzal, réitíonn an cluiche céim ar chéim é ón méid atá le feiceáil ar an gclár. Tá gach céim cinnte, mar sin níl ach réiteach amháin ann."
+    },
+    {
+      "q": "Cad a insíonn na leideanna dom?",
+      "a": "Marcálann leid cill, taispeánann sí an chéad digit chinnte eile inti agus deir sí cén fáth. Brúigh an cnaipe arís chun í a scríobh. Má tá digit mhícheart ann, taispeánann an leid é sin ar dtús."
+    },
+    {
+      "q": "Cad é an difríocht idir éasca agus deacair?",
+      "a": "Ar an leibhéal éasca, is leor cill amháin lena ró, a colún agus a comharthaí i gcónaí chun an chéad digit eile a aimsiú. Ar an leibhéal deacair, ní mór duit cealla ró nó colúin iomláin a chur i gcomparáid freisin."
+    },
+    {
+      "q": "Cén difríocht atá idir Futoshiki agus Sudoku?",
+      "a": "Níl aon bhoscaí ann. Ina ionad sin, insíonn comharthaí idir cealla in aice a chéile cé acu digit is mó, agus tá na cláir níos lú, mar sin ní thógann go leor puzal ach cúpla nóiméad."
+    },
+    {
+      "q": "Conas a imrím in aghaidh carad?",
+      "a": "Réitigh puzal agus brúigh “Comhroinn toradh”. Osclaíonn an nasc an puzal céanna le d’am le sárú. Ní thaispeánann sé an réiteach."
+    },
+    {
+      "q": "Cad é an puzal laethúil?",
+      "a": "Puzal 6 × 6 amháin atá mar an gcéanna do chách agus a athraíonn ag meán oíche: éasca ó Luan go hAoine agus deacair ag an deireadh seachtaine."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Do phuzail neamhchríochnaithe (ceann de gach méid agus leibhéal, puzal an lae agus ceann ó chara), do rogha dheireanach, na hamanna is fearr agat gan leideanna agus do laethanta as a chéile, sa bhrabhsálaí seo amháin."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "newGame": "Puzal nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "you": "Tusa",
+    "best": "Is fearr",
+    "size": "Méid",
+    "friend": "Cara",
+    "newBest": "Am is fearr nua!",
+    "undo": "Cealaigh",
+    "processedLocally": "Fanann do dhul chun cinn ar an ngléas seo mura gcomhroinneann tú nasc.",
+    "daily": "Puzal an lae",
+    "solved": "Réitithe!",
+    "time": "Am",
+    "hint": "Leid",
+    "hints": "Leideanna úsáidte",
+    "fillIn": "Déan é",
+    "dayStreak": "Laethanta as a chéile",
+    "nextDaily": "Tiocfaidh an chéad phuzal laethúil eile ag meán oíche.",
+    "row": "Ró",
+    "column": "Colún",
+    "level": "Leibhéal",
+    "easy": "Éasca",
+    "hard": "Deacair",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tapáil cill, ansin digit.",
+    "notes": "Nótaí",
+    "erase": "Scrios",
+    "whyLast": "Tá na digití eile go léir sa ró agus sa cholún cheana.",
+    "whyWrong": "Tá an digit seo mícheart.",
+    "whySign": "Leis na comharthaí, níl fágtha anseo ach an digit seo.",
+    "whyPlace": "Sa ró nó sa cholún seo, ní oireann an digit seo ach anseo.",
+    "whyPair": "Teastaíonn an dá dhigit chéanna ón dá chill mharcáilte, mar sin níl ach í seo fágtha.",
+    "clash": "Tá digit ann faoi dhó, nó níl comhartha fíor.",
+    "less": "Níos lú ná",
+    "more": "Níos mó ná",
+    "given": "Digit sheasta"
+  }
+}

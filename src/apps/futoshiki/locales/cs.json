@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Futoshiki online zdarma – od 4×4 do 7×7, každý den nové",
+  "summary": "Každá číslice jednou v každém řádku i sloupci a každé znaménko musí platit.",
+  "description": "Hrajte Futoshiki zdarma a bez hádání: od 4×4 do 7×7, lehké i těžké, každý den nová úloha, nápovědy s vysvětlením a odkaz na závod s kamarádem.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, hlavolam větší menší, hlavolam s nerovnostmi, denní futoshiki",
+  "steps": [
+    "Vyplňte plochu tak, aby v každém řádku i sloupci byla každá číslice jednou: 1 až 5 na ploše 5 × 5, 1 až 6 na ploše 6 × 6.",
+    "Znaménko mezi dvěma políčky se otevírá k větší číslici. V 2 < 5 je pětka na otevřené straně. Tmavé číslice patří k úloze a zůstávají.",
+    "Klepněte na políčko a pak na číslici; stejná číslice ji znovu smaže. V režimu „Poznámky“ píšete malé číslice, kterými si nejste jistí."
+  ],
+  "example": "Na ploše 4 × 4 spojují znaménka tři políčka v řádku: první je menší než druhé a druhé menší než třetí. V prvním nemůže být 3 ani 4, protože po něm musí následovat dvě větší číslice.",
+  "faqs": [
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Než úlohu uvidíte, hra ji vyřeší krok za krokem jen z toho, co je vidět na hrací ploše. Každý krok je jistý, takže řešení je jediné."
+    },
+    {
+      "q": "Co prozradí nápovědy?",
+      "a": "Nápověda označí políčko, ukáže jeho další jistou číslici a vysvětlí proč. Dalším stisknutím tlačítka ji zapíšete. Pokud je některá číslice špatně, nápověda nejdřív ukáže to."
+    },
+    {
+      "q": "Jaký je rozdíl mezi lehkou a těžkou úrovní?",
+      "a": "Na lehké úrovni k nalezení další číslice vždy stačí jedno políčko, jeho řádek, sloupec a znaménka. Na těžké musíte také porovnávat políčka v celém řádku nebo sloupci."
+    },
+    {
+      "q": "Čím se Futoshiki liší od sudoku?",
+      "a": "Nejsou tu žádné bloky. Místo toho znaménka mezi sousedními políčky říkají, která číslice je větší, a plochy jsou menší, takže mnoho úloh zabere jen pár minut."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu s vaším časem k překonání. Řešení neukazuje."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna úloha 6 × 6, stejná pro všechny, která se mění o půlnoci: lehká od pondělí do pátku a těžká o víkendu."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Vaše rozehrané hlavolamy (od každé velikosti a úrovně jeden, denní a jeden od kamaráda), váš poslední výběr, nejlepší časy bez nápovědy a počet dní v řadě, jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "undo": "Zpět",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "hard": "Těžká",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Klepněte na políčko a pak na číslici.",
+    "notes": "Poznámky",
+    "erase": "Smazat",
+    "whyLast": "Řádek i sloupec už mají všechny ostatní číslice.",
+    "whyWrong": "Tato číslice je špatně.",
+    "whySign": "Kvůli znaménkům tu zbývá jen tato číslice.",
+    "whyPlace": "V tomto řádku nebo sloupci se číslice vejde jen sem.",
+    "whyPair": "Dvě označená políčka potřebují stejné dvě číslice, takže zbývá tato.",
+    "clash": "Některá číslice je tam dvakrát nebo neplatí znaménko.",
+    "less": "Menší než",
+    "more": "Větší než",
+    "given": "Pevná číslice"
+  }
+}

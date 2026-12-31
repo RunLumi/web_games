@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Futoshiki veebis | Tasuta numbrimõistatus iga päev",
+  "summary": "Iga number üks kord igas reas ja veerus ning iga märk peab kehtima.",
+  "description": "Mängi Futoshikit tasuta ja arvamata: 4×4 kuni 7×7, kerge ja raske, iga päev uus, iga sammu selgitavad vihjed ja link sõbraga võidu lahendamiseks.",
+  "keywords": "futoshiki, futoshiki veebis, futoshiki mõistatus, futoshiki 5x5, suurem kui väiksem kui mõistatus, numbrimõistatus, päeva futoshiki",
+  "steps": [
+    "Täida laud nii, et igas reas ja veerus oleks iga number üks kord: 1 kuni 5 laual 5 × 5, 1 kuni 6 laual 6 × 6.",
+    "Kahe ruudu vaheline märk avaneb suurema numbri poole. Näites 2 < 5 on 5 avatud pool. Tumedad numbrid kuuluvad mõistatusse ja jäävad paika.",
+    "Puuduta ruutu ja siis numbrit; sama number uuesti võtab selle ära. Valikuga „Märkmed“ kirjutad väikseid numbreid, milles sa kindel pole."
+  ],
+  "example": "Laual 4 × 4 on rea kolm ruutu märkidega ühendatud: esimene on teisest väiksem ja teine kolmandast väiksem. Esimene ei saa olla 3 ega 4, sest sellele peab järgnema kaks suuremat numbrit.",
+  "faqs": [
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui mõistatust näed, lahendab mäng selle samm-sammult selle põhjal, mis laual näha on. Iga samm on kindel, seega on lahendusi ainult üks."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib ruudu, näitab selle järgmist kindlat numbrit ja ütleb, miks. Vajuta nuppu uuesti, et see kirja panna. Kui mõni number on vale, näitab vihje kõigepealt seda."
+    },
+    {
+      "q": "Mis vahe on kergel ja raskel?",
+      "a": "Kergel tasemel piisab järgmise numbri leidmiseks alati ühest ruudust koos selle rea, veeru ja märkidega. Raskel pead võrdlema ka terve rea või veeru ruute."
+    },
+    {
+      "q": "Mille poolest erineb Futoshiki sudokust?",
+      "a": "Plokke pole. Selle asemel näitavad naaberruutude vahelised märgid, kumb number on suurem, ja lauad on väiksemad, nii et paljud mõistatused võtavad vaid mõne minuti."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Lahendust see ei näita."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama 6 × 6 mõistatus, mis vahetub keskööl: esmaspäevast reedeni kerge ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu pooleli mõistatused (üks igas suuruses ja tasemel, päeva mõistatus ja üks sõbralt), sinu viimase valiku, parimad ajad ilma vihjeteta ja järjestikused päevad, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "level": "Tase",
+    "easy": "Kerge",
+    "hard": "Raske",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Puuduta ruutu ja siis numbrit.",
+    "notes": "Märkmed",
+    "erase": "Kustuta",
+    "whyLast": "Reas ja veerus on kõik teised numbrid juba olemas.",
+    "whyWrong": "See number on vale.",
+    "whySign": "Märkide tõttu jääb siia ainult see number.",
+    "whyPlace": "Selles reas või veerus sobib see number ainult siia.",
+    "whyPair": "Kaks märgitud ruutu vajavad sama kaht numbrit, seega jääb ainult see.",
+    "clash": "Mõni number on kaks korda või mõni märk ei kehti.",
+    "less": "Väiksem kui",
+    "more": "Suurem kui",
+    "given": "Kindel number"
+  }
+}

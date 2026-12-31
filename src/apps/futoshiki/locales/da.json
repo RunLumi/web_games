@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Futoshiki online | Gratis talgåde, ny hver dag",
+  "summary": "Hvert ciffer én gang i hver række og kolonne, og alle tegn skal passe.",
+  "description": "Spil Futoshiki gratis uden at gætte: 4×4 til 7×7, let og svær, ny opgave hver dag, hint der forklarer hvert trin, og et link til at dyste med en ven.",
+  "keywords": "futoshiki, futoshiki online, futoshiki opgaver, futoshiki 5x5, større end mindre end opgave, talgåder, dagens futoshiki",
+  "steps": [
+    "Udfyld brættet, så hver række og hver kolonne har hvert ciffer én gang: 1 til 5 på 5 × 5, 1 til 6 på 6 × 6.",
+    "Et tegn mellem to felter åbner sig mod det største ciffer. I 2 < 5 står 5 på den åbne side. Mørke cifre hører til opgaven og bliver stående.",
+    "Tryk på et felt og så på et ciffer; samme ciffer igen fjerner det. Med ”Noter” skriver du små cifre, som du ikke er sikker på."
+  ],
+  "example": "På et 4 × 4-bræt er tre felter i en række forbundet med tegn: det første er mindre end det andet, og det andet mindre end det tredje. Det første kan ikke være 3 eller 4, for to større cifre skal følge efter.",
+  "faqs": [
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Før du ser en opgave, løser spillet den trin for trin ud fra det, der kan ses på brættet. Hvert trin er sikkert, så der er kun én løsning."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer et felt, viser feltets næste sikre ciffer og forklarer hvorfor. Tryk på knappen igen for at skrive det. Hvis et ciffer er forkert, viser hintet det først."
+    },
+    {
+      "q": "Hvad er forskellen på let og svær?",
+      "a": "På let er ét felt med dets række, kolonne og tegn altid nok til at finde det næste ciffer. På svær skal du også sammenligne felterne i en hel række eller kolonne."
+    },
+    {
+      "q": "Hvordan adskiller Futoshiki sig fra sudoku?",
+      "a": "Der er ingen bokse. I stedet viser tegn mellem nabofelter, hvilket ciffer der er størst, og brætterne er mindre, så mange opgaver tager kun få minutter."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave med din tid, der skal slås. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "En opgave på 6 × 6, der er ens for alle og skifter ved midnat: let fra mandag til fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Dine ufærdige opgaver (én af hver størrelse og hvert niveau, dagens opgave og én fra en ven), dit seneste valg, dine bedste tider uden hints og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "undo": "Fortryd",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "level": "Niveau",
+    "easy": "Let",
+    "hard": "Svær",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tryk på et felt og så på et ciffer.",
+    "notes": "Noter",
+    "erase": "Slet",
+    "whyLast": "Rækken og kolonnen har allerede alle de andre cifre.",
+    "whyWrong": "Dette ciffer er forkert.",
+    "whySign": "Med tegnene er kun dette ciffer tilbage her.",
+    "whyPlace": "I denne række eller kolonne passer cifferet kun her.",
+    "whyPair": "De to markerede felter kræver de samme to cifre, så kun dette er tilbage.",
+    "clash": "Et ciffer står to gange, eller et tegn passer ikke.",
+    "less": "Mindre end",
+    "more": "Større end",
+    "given": "Fast ciffer"
+  }
+}

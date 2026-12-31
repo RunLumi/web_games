@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logic a phosau grid",
+  "title": "Futoshiki Ar-lein | Am ddim, 4×4 i 7×7, newydd bob dydd",
+  "summary": "Pob digid unwaith ym mhob rhes a cholofn, a rhaid i bob arwydd fod yn wir.",
+  "description": "Chwaraewch Futoshiki am ddim heb ddyfalu: 4×4 i 7×7, hawdd ac anodd, pos newydd bob dydd, awgrymiadau sy’n esbonio, a dolen i rasio ffrind.",
+  "keywords": "futoshiki, futoshiki ar-lein, futoshiki 5x5, futoshiki 6x6, pos mwy na llai na, pos anhafaleddau, futoshiki dyddiol",
+  "steps": [
+    "Llenwch y bwrdd fel bod pob rhes a cholofn yn cynnwys pob digid unwaith: 1 i 5 ar fwrdd 5 × 5, 1 i 6 ar fwrdd 6 × 6.",
+    "Mae arwydd rhwng dwy gell yn agor tuag at y digid mwyaf. Yn 2 < 5, mae’r 5 ar yr ochr agored. Mae’r digidau tywyll yn rhan o’r pos ac yn aros.",
+    "Tapiwch gell ac yna ddigid; mae’r un digid eto yn ei dynnu. Gyda ‘Nodiadau’ rydych yn ysgrifennu digidau bach nad ydych yn siŵr ohonynt."
+  ],
+  "example": "Ar fwrdd 4 × 4 mae arwyddion yn cysylltu tair cell mewn rhes: mae’r gyntaf yn llai na’r ail, a’r ail yn llai na’r drydedd. Ni all y gyntaf fod yn 3 na 4, oherwydd rhaid i ddau ddigid mwy ei dilyn.",
+  "faqs": [
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld pos, mae’r gêm yn ei ddatrys gam wrth gam o’r hyn sydd i’w weld ar y bwrdd. Mae pob cam yn sicr, felly dim ond un ateb sydd."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio cell, yn dangos ei digid sicr nesaf ac yn dweud pam. Pwyswch y botwm eto i’w ysgrifennu. Os yw digid yn anghywir, mae’r awgrym yn dangos hynny’n gyntaf."
+    },
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng hawdd ac anodd?",
+      "a": "Ar hawdd, mae un gell gyda’i rhes, ei cholofn a’i harwyddion bob amser yn ddigon i ganfod y digid nesaf. Ar anodd, rhaid i chi hefyd gymharu celloedd rhes neu golofn gyfan."
+    },
+    {
+      "q": "Sut mae Futoshiki yn wahanol i Sudoku?",
+      "a": "Does dim blychau. Yn lle hynny, mae arwyddion rhwng celloedd cyfagos yn dweud pa ddigid sydd fwyaf, ac mae’r byrddau’n llai, felly dim ond ychydig funudau sydd eu hangen ar lawer o bosau."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos 6 × 6 sydd yr un fath i bawb ac yn newid am hanner nos: hawdd o ddydd Llun i ddydd Gwener ac anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Eich posau anorffenedig (un o bob maint a lefel, yr un dyddiol ac un gan ffrind), eich dewis diwethaf, eich amseroedd gorau heb awgrymiadau a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "hard": "Anodd",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tapiwch gell, yna digid.",
+    "notes": "Nodiadau",
+    "erase": "Dileu",
+    "whyLast": "Mae’r digidau eraill i gyd yn y rhes a’r golofn yn barod.",
+    "whyWrong": "Mae’r digid hwn yn anghywir.",
+    "whySign": "Gyda’r arwyddion, dim ond y digid hwn sydd ar ôl yma.",
+    "whyPlace": "Yn y rhes neu’r golofn hon, dim ond yma mae’r digid yn ffitio.",
+    "whyPair": "Mae angen yr un ddau ddigid ar y ddwy gell a farciwyd, felly dim ond hwn sydd ar ôl.",
+    "clash": "Mae digid yno ddwywaith, neu dyw arwydd ddim yn wir.",
+    "less": "Llai na",
+    "more": "Mwy na",
+    "given": "Digid sefydlog"
+  }
+}

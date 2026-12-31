@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Futoshiki online | Falas, 4×4 deri 7×7, e re çdo ditë",
+  "summary": "Çdo shifër një herë në çdo rresht e kolonë, dhe çdo shenjë duhet të jetë e vërtetë.",
+  "description": "Luani Futoshiki falas, pa hamendësime: 4×4 deri 7×7, lehtë dhe vështirë, enigmë e re çdo ditë, ndihma që shpjegojnë dhe lidhje për garë me një shok.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, enigmë më e madhe më e vogël, sudoku me pabarazi, futoshiki i ditës",
+  "steps": [
+    "Mbusheni fushën që çdo rresht dhe çdo kolonë ta ketë çdo shifër një herë: 1 deri 5 në fushën 5 × 5, 1 deri 6 në fushën 6 × 6.",
+    "Shenja mes dy kutive hapet drejt shifrës më të madhe. Te 2 < 5, 5 është në anën e hapur. Shifrat e errëta janë pjesë e enigmës dhe mbeten.",
+    "Prekni një kuti e pastaj një shifër; e njëjta shifër sërish e heq. Me “Shënime” shkruani shifra të vogla për të cilat nuk jeni të sigurt."
+  ],
+  "example": "Në një fushë 4 × 4, tri kuti të një rreshti lidhen me shenja: e para është më e vogël se e dyta dhe e dyta më e vogël se e treta. E para nuk mund të jetë 3 ose 4, sepse pas saj duhet të vijnë dy shifra më të mëdha.",
+  "faqs": [
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni enigmën, loja e zgjidh hap pas hapi nga ajo që duket në fushë. Çdo hap është i sigurt, prandaj ka vetëm një zgjidhje."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon një kuti, tregon shifrën e saj tjetër të sigurt dhe shpjegon pse. Shtypni sërish butonin për ta shkruar. Nëse një shifër është gabim, ndihma e tregon atë së pari."
+    },
+    {
+      "q": "Cili është ndryshimi mes lehtë dhe vështirë?",
+      "a": "Te niveli i lehtë, një kuti me rreshtin, kolonën dhe shenjat e saj mjafton gjithmonë për të gjetur shifrën tjetër. Te i vështiri, duhet të krahasoni edhe kutitë e një rreshti ose kolone të tërë."
+    },
+    {
+      "q": "Si ndryshon Futoshiki nga Sudoku?",
+      "a": "Nuk ka blloqe. Në vend të tyre, shenjat mes kutive fqinje tregojnë cila shifër është më e madhe, dhe fushat janë më të vogla, prandaj shumë enigma zgjidhen për pak minuta."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 6 × 6 e njëjtë për të gjithë që ndryshon në mesnatë: e lehtë nga e hëna në të premte dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Enigmat tuaja të papërfunduara (një për çdo madhësi e nivel, atë të ditës dhe një nga një shok), zgjedhjen tuaj të fundit, kohët tuaja më të mira pa ndihmë dhe ditët tuaja radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "hard": "Vështirë",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Prekni një kuti, pastaj një shifër.",
+    "notes": "Shënime",
+    "erase": "Fshi",
+    "whyLast": "Rreshti dhe kolona i kanë tashmë të gjitha shifrat e tjera.",
+    "whyWrong": "Kjo shifër është gabim.",
+    "whySign": "Me shenjat, këtu mbetet vetëm kjo shifër.",
+    "whyPlace": "Në këtë rresht ose kolonë, kjo shifër hyn vetëm këtu.",
+    "whyPair": "Dy kutitë e shënuara duan të njëjtat dy shifra, ndaj mbetet vetëm kjo.",
+    "clash": "Një shifër është dy herë, ose një shenjë nuk është e vërtetë.",
+    "less": "Më e vogël se",
+    "more": "Më e madhe se",
+    "given": "Shifër e dhënë"
+  }
+}

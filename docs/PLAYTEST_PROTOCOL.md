@@ -38,6 +38,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Kakuro                      | Solve one 6 × 6 and one 8 × 10 puzzle; use a note, and say what a hint told you. |
 | Code Breaker                | Break one easy code, then make one for a friend; say what the dots told you.     |
 | Star Battle                 | Solve one easy puzzle; say what a cross means and how a star gets there.         |
+| Futoshiki                   | Solve one easy 5 × 5 puzzle; say which side of a sign has the larger digit.      |
 | Minesweeper                 | Clear one 9 × 9 board; put a flag, and say what a mine and a hint told you.      |
 | Chinese Checkers            | Play the short game to a result; say what the lines on the board showed you.      |
 

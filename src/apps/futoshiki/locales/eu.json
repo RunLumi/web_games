@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Futoshiki online | Doako zenbaki puzzlea, egunero",
+  "summary": "Digitu bakoitza behin errenkada eta zutabe bakoitzean, eta zeinu denak egia.",
+  "description": "Jokatu Futoshikira doan, asmatu beharrik gabe: 4×4tik 7×7ra, erraza eta zaila, egunero berria, urratsak azaltzen dituzten pistak eta lehiarako esteka.",
+  "keywords": "futoshiki, futoshiki online, futoshiki puzzlea, futoshiki 5x5, handiago txikiago puzzlea, zenbaki puzzlea, eguneko futoshiki",
+  "steps": [
+    "Bete taula, errenkada eta zutabe bakoitzean digitu bakoitza behin ager dadin: 1etik 5era 5 × 5 taulan, 1etik 6ra 6 × 6 taulan.",
+    "Bi gelaxken arteko zeinua digitu handienerantz irekitzen da. 2 < 5 adibidean, 5a alde irekian dago. Digitu ilunak puzzlearenak dira eta bertan geratzen dira.",
+    "Ukitu gelaxka bat eta gero digitu bat; digitu bera berriro ukituz gero, kendu egiten da. «Oharrak» erabilita, ziur ez zauden digitu txikiak idazten dituzu."
+  ],
+  "example": "4 × 4 taula batean errenkada bateko hiru gelaxka zeinuez lotuta daude: lehena bigarrena baino txikiagoa da, eta bigarrena hirugarrena baino txikiagoa. Lehena ezin da 3 edo 4 izan, atzetik bi digitu handiago behar baititu.",
+  "faqs": [
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bat erakutsi aurretik, jokoak urratsez urrats ebazten du, taulan ikusten denetik abiatuta. Urrats bakoitza segurua da, eta, beraz, soluzio bakarra dago."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Pista batek gelaxka bat markatzen du, haren hurrengo digitu segurua erakusten du eta zergatia azaltzen du. Sakatu botoia berriro idazteko. Digitu bat oker badago, pistak hori erakusten du lehenik."
+    },
+    {
+      "q": "Zer alde dago errazaren eta zailaren artean?",
+      "a": "Errazean, gelaxka bat bere errenkada, zutabe eta zeinuekin nahikoa da beti hurrengo digitua aurkitzeko. Zailean, errenkada edo zutabe oso bateko gelaxkak ere alderatu behar dira."
+    },
+    {
+      "q": "Zertan da desberdina Futoshiki Sudokutik?",
+      "a": "Ez dago kutxarik. Horren ordez, ondoko gelaxken arteko zeinuek esaten dute zein digitu den handiagoa, eta taulak txikiagoak dira; beraz, puzzle asko minutu gutxi batzuetakoak dira."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Ebatzi puzzle bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du, zure denbora gainditzeko. Ez du soluzioa erakusten."
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den 6 × 6 puzzle bat, gauerdian aldatzen dena: erraza astelehenetik ostiralera eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Amaitu gabeko zure puzzleak (tamaina eta maila bakoitzeko bat, egunekoa eta lagun baten bat), azken aukera, pistarik gabeko denbora onenak eta jarraian jokatutako egunak, nabigatzaile honetan bakarrik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "level": "Maila",
+    "easy": "Erraza",
+    "hard": "Zaila",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Ukitu gelaxka bat, gero digitu bat.",
+    "notes": "Oharrak",
+    "erase": "Ezabatu",
+    "whyLast": "Errenkadak eta zutabeak beste digitu guztiak dituzte jada.",
+    "whyWrong": "Digitu hau okerra da.",
+    "whySign": "Zeinuak direla eta, hemen digitu hau baino ez da geratzen.",
+    "whyPlace": "Errenkada edo zutabe honetan, digitua hemen baino ez da sartzen.",
+    "whyPair": "Markatutako bi gelaxkek bi digitu berak behar dituzte; beraz, hau geratzen da.",
+    "clash": "Digitu bat bi aldiz dago, edo zeinu bat ez da egia.",
+    "less": "Hau baino txikiagoa",
+    "more": "Hau baino handiagoa",
+    "given": "Digitu finkoa"
+  }
+}

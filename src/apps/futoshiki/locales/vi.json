@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Đố logic và ô lưới",
+  "title": "Futoshiki online | Câu đố bất đẳng thức miễn phí",
+  "summary": "Mỗi chữ số một lần trong mỗi hàng và cột, mọi dấu đều phải đúng.",
+  "description": "Chơi Futoshiki miễn phí, không cần đoán: 4×4 đến 7×7, dễ và khó, mỗi ngày một câu đố mới, gợi ý giải thích từng bước, có liên kết thi với bạn.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, sudoku bất đẳng thức, câu đố lớn hơn bé hơn, futoshiki hằng ngày",
+  "steps": [
+    "Điền kín bảng sao cho mỗi hàng và mỗi cột có mỗi chữ số đúng một lần: 1 đến 5 trên bảng 5 × 5, 1 đến 6 trên bảng 6 × 6.",
+    "Dấu giữa hai ô mở về phía chữ số lớn hơn. Trong 2 < 5, số 5 nằm ở phía mở. Chữ số đậm là của đề bài và giữ nguyên.",
+    "Chạm vào một ô rồi một chữ số; chạm lại chữ số đó để xóa. Với “Ghi chú”, bạn viết nhỏ những chữ số mình chưa chắc."
+  ],
+  "example": "Trên bảng 4 × 4, ba ô của một hàng được nối bằng dấu: ô thứ nhất nhỏ hơn ô thứ hai, ô thứ hai nhỏ hơn ô thứ ba. Ô thứ nhất không thể là 3 hay 4, vì sau nó phải còn hai chữ số lớn hơn.",
+  "faqs": [
+    {
+      "q": "Có khi nào tôi phải đoán không?",
+      "a": "Không. Trước khi đưa câu đố cho bạn, trò chơi đã giải nó từng bước chỉ từ những gì thấy trên bàn. Bước nào cũng chắc chắn, nên chỉ có một lời giải."
+    },
+    {
+      "q": "Gợi ý cho biết điều gì?",
+      "a": "Gợi ý đánh dấu một ô, cho biết chữ số chắc chắn tiếp theo của ô và nói lý do. Bấm nút lần nữa để điền. Nếu có chữ số sai, gợi ý sẽ chỉ ra trước."
+    },
+    {
+      "q": "Dễ và khó khác nhau thế nào?",
+      "a": "Ở mức dễ, chỉ cần một ô cùng hàng, cột và các dấu của nó là luôn tìm được chữ số tiếp theo. Ở mức khó, bạn còn phải so sánh các ô của cả hàng hoặc cả cột."
+    },
+    {
+      "q": "Futoshiki khác Sudoku thế nào?",
+      "a": "Không có các khối ô vuông. Thay vào đó, dấu giữa các ô kề nhau cho biết chữ số nào lớn hơn, và bảng nhỏ hơn nên nhiều câu đố chỉ mất vài phút."
+    },
+    {
+      "q": "Làm sao để đấu với bạn bè?",
+      "a": "Giải xong một câu đố rồi bấm “Chia sẻ kết quả”. Liên kết mở đúng câu đố đó, kèm thời gian của bạn để vượt qua. Nó không lộ lời giải."
+    },
+    {
+      "q": "Câu đố hằng ngày là gì?",
+      "a": "Một câu đố 6 × 6 giống nhau cho mọi người, đổi lúc nửa đêm: dễ từ thứ Hai đến thứ Sáu và khó vào cuối tuần."
+    },
+    {
+      "q": "Trò chơi lưu những gì?",
+      "a": "Các ván dang dở (mỗi cỡ và mức một ván, câu đố hôm nay và một ván từ bạn bè), lựa chọn gần nhất, thời gian tốt nhất khi không dùng gợi ý và chuỗi ngày chơi liên tiếp, chỉ trong trình duyệt này."
+    }
+  ],
+  "ui": {
+    "allGames": "Tất cả trò chơi",
+    "languageLabel": "Ngôn ngữ",
+    "skipToContent": "Chuyển đến trò chơi",
+    "machineDraftNotice": "Bản dịch máy đang chờ rà soát. Mời bạn gửi góp ý.",
+    "enableJs": "Cần bật JavaScript để chơi.",
+    "howToPlay": "Cách chơi",
+    "exampleLabel": "Ví dụ",
+    "relatedGames": "Trò chơi liên quan",
+    "newGame": "Câu đố mới",
+    "share": "Chia sẻ kết quả",
+    "resultShared": "Đã sẵn sàng chia sẻ kết quả.",
+    "shareUnavailable": "Trình duyệt này không hỗ trợ chia sẻ.",
+    "fullscreen": "Toàn màn hình",
+    "you": "Bạn",
+    "best": "Kỷ lục",
+    "size": "Kích cỡ",
+    "friend": "Bạn bè",
+    "newBest": "Kỷ lục thời gian mới!",
+    "undo": "Đi lại",
+    "processedLocally": "Tiến độ chỉ nằm trên thiết bị này, trừ khi bạn chia sẻ liên kết.",
+    "daily": "Đố hôm nay",
+    "solved": "Đã giải!",
+    "time": "Thời gian",
+    "hint": "Gợi ý",
+    "hints": "Gợi ý đã dùng",
+    "fillIn": "Làm giúp",
+    "dayStreak": "Ngày liên tiếp",
+    "nextDaily": "Câu đố tiếp theo có lúc nửa đêm.",
+    "row": "Hàng",
+    "column": "Cột",
+    "level": "Cấp độ",
+    "easy": "Dễ",
+    "hard": "Khó",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Chạm vào một ô, rồi một chữ số.",
+    "notes": "Ghi chú",
+    "erase": "Xóa",
+    "whyLast": "Hàng và cột này đã có đủ các chữ số còn lại.",
+    "whyWrong": "Chữ số này sai.",
+    "whySign": "Xét theo các dấu, ở đây chỉ còn chữ số này.",
+    "whyPlace": "Trong hàng hoặc cột này, chữ số này chỉ đặt được ở đây.",
+    "whyPair": "Hai ô được đánh dấu cần cùng hai chữ số, nên ở đây chỉ còn số này.",
+    "clash": "Có chữ số bị lặp, hoặc có dấu không đúng.",
+    "less": "Nhỏ hơn",
+    "more": "Lớn hơn",
+    "given": "Chữ số cố định"
+  }
+}

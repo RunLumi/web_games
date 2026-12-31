@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logic and grid games",
+  "title": "Futoshiki Online | Free Number Puzzle Every Day",
+  "summary": "Every number one time for each row and column, and every sign must dey correct.",
+  "description": "Play Futoshiki free, no guess guess: 4×4 to 7×7, easy and strong, new puzzle every day, hint wey explain each step, and link to race your padi.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, pass and no reach puzzle, number puzzle wit sign, daily futoshiki",
+  "steps": [
+    "Fill di board make every row and every column get each number one time: 1 to 5 for 5 × 5 board, 1 to 6 for 6 × 6 board.",
+    "Di sign between two box dey open face di bigger number. For 2 < 5, di 5 dey di side wey open. Dark numbers na part of di puzzle and dem dey stay.",
+    "Tap one box then one number; tap di same number again to comot am. With “Small mark” you fit write small numbers wey you never sure of."
+  ],
+  "example": "For one 4 × 4 board, signs join three box for one row: di first one small pass di second, and di second small pass di third. Di first one no fit be 3 or 4, because two bigger numbers must follow am.",
+  "faqs": [
+    {
+      "q": "I go need guess at all?",
+      "a": "No. Before you see any puzzle, di game don solve am step by step from wetin person fit see for di board. Every step sure, so na only one answer dey."
+    },
+    {
+      "q": "Wetin di hint dey tell me?",
+      "a": "Hint go mark one box, show di next number wey sure and talk why. Press di button again to write am. If one number no correct, hint go show dat one first."
+    },
+    {
+      "q": "Wetin be di difference between easy and strong?",
+      "a": "For easy, one box with im row, im column and im signs dey always reach to find di next number. For strong, you must also compare di box dem for one whole row or column."
+    },
+    {
+      "q": "How Futoshiki take different from Sudoku?",
+      "a": "E no get 3 × 3 big box. Instead, signs between box wey dey near each oda show which number big pass, and di board dem small, so plenty puzzle dey take only few minutes."
+    },
+    {
+      "q": "How I go play against my padi?",
+      "a": "Solve one puzzle and press “Send result”. Di link go open di same puzzle with your time wey im go try beat. E no go show di answer."
+    },
+    {
+      "q": "Wetin be di puzzle for today?",
+      "a": "Na one 6 × 6 puzzle wey be di same for everybody and e dey change for midnight: easy from Monday to Friday and strong for weekend."
+    },
+    {
+      "q": "Wetin di game dey save?",
+      "a": "Your puzzle dem wey you never finish (one for each size and level, di daily one and one from padi), wetin you choose last, your best time without hint and your days wey follow each oda, only for dis browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All di game dem",
+    "languageLabel": "Lang wey you dey use",
+    "skipToContent": "Skip go game",
+    "machineDraftNotice": "Na machine translation draft; correction dey welcome.",
+    "enableJs": "JavaScript must dey on before you fit play.",
+    "howToPlay": "How for play am",
+    "exampleLabel": "Sample",
+    "relatedGames": "Other games",
+    "newGame": "Anoda puzzle",
+    "share": "Send result",
+    "resultShared": "Result don ready to share.",
+    "shareUnavailable": "This browser no fit share am.",
+    "fullscreen": "Big screen",
+    "you": "Yu",
+    "best": "Di best",
+    "size": "Di size",
+    "friend": "Padi",
+    "newBest": "New time wey beat all!",
+    "undo": "Return am",
+    "processedLocally": "Your progress dey dis device unless you share link.",
+    "daily": "Today puzzle",
+    "solved": "You don solve am!",
+    "time": "Your time",
+    "hint": "Give hint",
+    "hints": "Hint wey you use",
+    "fillIn": "Do am",
+    "dayStreak": "Days back to back",
+    "nextDaily": "Di next daily puzzle go land for midnight.",
+    "row": "Row number",
+    "column": "Column number",
+    "level": "Stage",
+    "easy": "Easy one",
+    "hard": "Strong one",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tap one box, then one number.",
+    "notes": "Small mark",
+    "erase": "Clean am",
+    "whyLast": "Di row and di column don get all di oda numbers already.",
+    "whyWrong": "Dis number no correct.",
+    "whySign": "Because of di signs, na only dis number remain here.",
+    "whyPlace": "For dis row or column, dis number fit enter only here.",
+    "whyPair": "Di two marked box need di same two numbers, so na only dis one remain.",
+    "clash": "One number show two times, or one sign no correct.",
+    "less": "Small pass",
+    "more": "Big pass",
+    "given": "Number wey no dey change"
+  }
+}

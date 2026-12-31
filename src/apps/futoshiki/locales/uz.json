@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Futoshiki onlayn bepul | 4×4–7×7, har kuni yangi",
+  "summary": "Har qator va ustunda har raqam bir marta, barcha belgilar esa to‘g‘ri bo‘lsin.",
+  "description": "Futoshiki’ni bepul, taxminsiz o‘ynang: 4×4–7×7, oson va qiyin, har kuni yangi boshqotirma, izohli maslahatlar va do‘st bilan bellashish havolasi.",
+  "keywords": "futoshiki, futoshiki onlayn, futoshiki 5x5, futoshiki 6x6, katta kichik boshqotirmasi, tengsizlik boshqotirmasi, kunlik futoshiki",
+  "steps": [
+    "Doskani shunday to‘ldiringki, har qator va ustunda har raqam bir martadan bo‘lsin: 5 × 5 doskada 1 dan 5 gacha, 6 × 6 doskada 1 dan 6 gacha.",
+    "Ikki katak orasidagi belgi katta raqam tomonga ochiladi. 2 < 5 yozuvida 5 ochiq tomonda. To‘q raqamlar boshqotirmaga tegishli va o‘zgarmaydi.",
+    "Katakni, so‘ng raqamni bosing; o‘sha raqamni yana bossangiz, o‘chadi. “Qaydlar” bilan ishonchingiz komil bo‘lmagan raqamlarni mayda yozasiz."
+  ],
+  "example": "4 × 4 doskada bir qatorning uchta katagi belgilar bilan bog‘langan: birinchisi ikkinchisidan, ikkinchisi esa uchinchisidan kichik. Birinchisida 3 yoki 4 bo‘lolmaydi, chunki undan keyin ikkita kattaroq raqam kelishi kerak.",
+  "faqs": [
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz boshqotirmani ko‘rishdan oldin o‘yin uni maydonda ko‘rinib turgan narsalarga qarab qadamma-qadam yechadi. Har bir qadam aniq, shuning uchun yechim bitta."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat katakni belgilaydi, uning keyingi aniq raqamini ko‘rsatadi va sababini aytadi. Uni yozish uchun tugmani yana bosing. Noto‘g‘ri raqam bo‘lsa, maslahat avval uni ko‘rsatadi."
+    },
+    {
+      "q": "Oson va qiyin o‘rtasida qanday farq bor?",
+      "a": "Oson darajada keyingi raqamni topishga doim bitta katak, uning qatori, ustuni va belgilari yetadi. Qiyinida butun qator yoki ustundagi kataklarni ham solishtirish kerak."
+    },
+    {
+      "q": "Futoshiki sudokudan nimasi bilan farq qiladi?",
+      "a": "Bunda bloklar yo‘q. Uning o‘rniga qo‘shni kataklar orasidagi belgilar qaysi raqam kattaligini ko‘rsatadi, doskalar esa kichikroq, shuning uchun ko‘p boshqotirmalar bor-yo‘g‘i bir necha daqiqa oladi."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Boshqotirmani yeching va “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Yechimni ko‘rsatmaydi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta 6 × 6 boshqotirma: dushanbadan jumagacha oson, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Tugallanmagan boshqotirmalaringizni (har bir o‘lcham va darajadan bittadan, kunlik boshqotirma va do‘stingizdan kelgan bittasi), oxirgi tanlovingizni, maslahatsiz eng yaxshi vaqtlaringizni va ketma-ket kunlaringizni, faqat shu brauzerda."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "level": "Daraja",
+    "easy": "Oson",
+    "hard": "Qiyin",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Katakni, so‘ng raqamni bosing.",
+    "notes": "Qaydlar",
+    "erase": "O‘chirish",
+    "whyLast": "Qator va ustunda qolgan barcha raqamlar allaqachon bor.",
+    "whyWrong": "Bu raqam noto‘g‘ri.",
+    "whySign": "Belgilarga ko‘ra bu yerda faqat shu raqam qoladi.",
+    "whyPlace": "Bu qator yoki ustunda shu raqam faqat shu yerga tushadi.",
+    "whyPair": "Belgilangan ikki katakka o‘sha ikki raqam kerak, shuning uchun bu qoladi.",
+    "clash": "Biror raqam ikki marta kelgan yoki belgi to‘g‘ri emas.",
+    "less": "Kichik:",
+    "more": "Katta:",
+    "given": "Berilgan raqam"
+  }
+}

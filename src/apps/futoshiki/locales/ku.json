@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Puzzle û lîstikên lojîkê",
+  "title": "Futoshiki online | Belaş, her roj mamikek nû",
+  "summary": "Her reqem di her rêz û stûnê de carekê, û divê her nîşan rast be.",
+  "description": "Futoshiki belaş û bê texmîn bilîze: ji 4×4 heta 7×7, hêsan û dijwar, her roj mamikek nû, alîkariyên her gavê rave dikin û lînka pêşbirkê.",
+  "keywords": "futoshiki, futoshiki online, futoshiki bi kurdî, mamika mezintir û biçûktir, sudoku bi nîşanan, mamika hejmaran, futoshiki rojane",
+  "steps": [
+    "Texteyê wisa tije bike ku her reqem di her rêz û her stûnê de carekê hebe: ji 1 heta 5 li ser texteya 5 × 5, ji 1 heta 6 li ser texteya 6 × 6.",
+    "Nîşana di navbera du xaneyan de ber bi reqema mezintir vedibe. Di 2 < 5 de 5 li aliyê vekirî ye. Reqemên tarî yên mamikê ne û dimînin.",
+    "Li xaneyekê û paşê li reqemekî bixe; heman reqem dîsa wê radike. Bi “Nîşe” tu reqemên ku jê ne bawer î biçûk dinivîsî."
+  ],
+  "example": "Li ser texteya 4 × 4 sê xaneyên rêzekê bi nîşanan girêdayî ne: ya yekem ji ya duyem, ya duyem jî ji ya sêyem biçûktir e. Ya yekem nabe 3 an 4, ji ber ku divê du reqemên mezintir li pey wê bên.",
+  "faqs": [
+    {
+      "q": "Gelo carinan divê texmîn bikim?",
+      "a": "Na. Berî ku tu mamikê bibînî, lîstik wê gav bi gav ji tiştên ku li ser textê xuya ne çareser dike. Her gav teqez e, loma tenê çareseriyek heye."
+    },
+    {
+      "q": "Alîkarî çi ji min re dibêjin?",
+      "a": "Alîkarî xaneyekê nîşan dike, reqema wê ya teqez a din nîşan dide û sedemê dibêje. Ji bo nivîsandinê dîsa li bişkokê bixe. Heke reqemek şaş be, alîkarî pêşî wê nîşan dide."
+    },
+    {
+      "q": "Cudahiya hêsan û dijwar çi ye?",
+      "a": "Di asta hêsan de, xaneyek bi rêz, stûn û nîşanên xwe her tim têra dîtina reqema din dike. Di ya dijwar de, divê tu xaneyên rêz an stûnek tevahî jî bidî ber hev."
+    },
+    {
+      "q": "Cudahiya Futoshiki û Sudoku çi ye?",
+      "a": "Qutî tune ne. Li şûna wan, nîşanên di navbera xaneyên cîran de dibêjin kîjan reqem mezintir e, û texte biçûktir in, lewma gelek mamik tenê çend deqeyan digirin."
+    },
+    {
+      "q": "Ez çawa li dijî hevalekî bilîzim?",
+      "a": "Mamikekê çareser bike û li “Encamê parve bike” bixe. Lînk heman mamikê bi dema te ya ku divê bê derbaskirin vedike. Çareseriyê nîşan nade."
+    },
+    {
+      "q": "Mamika rojane çi ye?",
+      "a": "Mamikeke 6 × 6 ku ji bo her kesî heman e û nîvê şevê diguhere: ji duşemê heta înê hêsan, dawiya hefteyê jî dijwar."
+    },
+    {
+      "q": "Lîstik çi tomar dike?",
+      "a": "Mamikên te yên neqediyayî (ji her mezinahî û astê yek, ya rojane û yek ji hevalekî), hilbijartina te ya dawîn, demên te yên herî baş ên bê alîkarî û rojên te yên li pey hev, tenê di vê gerokê de."
+    }
+  ],
+  "ui": {
+    "allGames": "Hemû lîstik",
+    "languageLabel": "Ziman",
+    "skipToContent": "Here lîstikê",
+    "machineDraftNotice": "Nivîsa wergera makîneyê ye. Ji bo sererastkirinê şîrove bikin.",
+    "enableJs": "Ji bo lîstinê JavaScript pêwîst e.",
+    "howToPlay": "Çawa bilîzin",
+    "exampleLabel": "Mînak",
+    "relatedGames": "Lîstikên nêzîk",
+    "newGame": "Mamika nû",
+    "share": "Encamê parve bike",
+    "resultShared": "Encam ji bo parvekirinê amade ye.",
+    "shareUnavailable": "Parvekirin di vê gerokê de tune ye.",
+    "fullscreen": "Dîmender tevahî",
+    "you": "Tu",
+    "best": "Rekor",
+    "size": "Mezinahî",
+    "friend": "Heval",
+    "newBest": "Rekoreke nû!",
+    "undo": "Vegerîne",
+    "processedLocally": "Pêşketina te li ser vê amûrê dimîne, heta ku tu lînkekê parve nekî.",
+    "daily": "Mamika rojê",
+    "solved": "Çareser bû!",
+    "time": "Dem",
+    "hint": "Alîkarî",
+    "hints": "Alîkariyên bikarhatî",
+    "fillIn": "Bike",
+    "dayStreak": "Rojên li pey hev",
+    "nextDaily": "Mamika rojane ya din nîvê şevê tê.",
+    "row": "Rêz",
+    "column": "Stûn",
+    "level": "Ast",
+    "easy": "Hêsan",
+    "hard": "Dijwar",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Li xaneyekê, paşê li reqemekî bixe.",
+    "notes": "Nîşe",
+    "erase": "Jê bibe",
+    "whyLast": "Di rêz û stûnê de hemû reqemên din jixwe hene.",
+    "whyWrong": "Ev reqem şaş e.",
+    "whySign": "Li gorî nîşanan, li vir tenê ev reqem dimîne.",
+    "whyPlace": "Di vê rêz an stûnê de ev reqem tenê li vir cih digire.",
+    "whyPair": "Du xaneyên nîşankirî heman du reqeman dixwazin, lewma tenê ev dimîne.",
+    "clash": "Reqemek du caran heye, an nîşanek ne rast e.",
+    "less": "Biçûktir ji",
+    "more": "Mezintir ji",
+    "given": "Reqema sabît"
+  }
+}

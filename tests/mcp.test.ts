@@ -77,6 +77,7 @@ for (const mode of ['stdio', 'http'])
         'kakuro',
         'code-breaker',
         'star-battle',
+        'futoshiki',
         'minesweeper',
         'mobile-aim-trainer',
         'perfect-circle',
@@ -672,6 +673,37 @@ for (const mode of ['stdio', 'http'])
       { digits: 'x'.repeat(unsolved.cells.length) },
     ]) {
       assert.equal((await sums(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const stones = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'futoshiki', arguments: args });
+    const water = JSON.parse(textContent(await stones(examples.futoshiki)));
+    assert.deepEqual([water.givens.length, water.solved], [25, false]);
+    assert.equal('solution' in water, false);
+    let stepping = water;
+    for (let step = 0; stepping.next && step < 30; step++) {
+      const { digits } = stepping.next;
+      stepping = JSON.parse(textContent(await stones({ ...examples.futoshiki, digits })));
+    }
+    assert.equal(stepping.solved, true);
+    const across = JSON.parse(textContent(await stones({ ...examples.futoshiki, solve: true })));
+    assert.equal(across.solution, stepping.digits);
+    for (const [low, high] of water.signs) assert.ok(across.solution[low] < across.solution[high]);
+    // The largest digit on the smaller side of a sign can never be right.
+    const at = water.signs.findIndex(([low]: [number, number]) => water.givens[low] === '0');
+    const [low] = water.signs[at];
+    const sinking = `${water.givens.slice(0, low)}5${water.givens.slice(low + 1)}`;
+    const sunk = JSON.parse(textContent(await stones({ ...examples.futoshiki, digits: sinking })));
+    assert.ok(sunk.clashes.signs.includes(at));
+    assert.deepEqual([sunk.next.reason, sunk.next.cell, sunk.next.digit], ['wrong', low, 0]);
+    for (const bad of [
+      { size: 8 },
+      { level: 'expert' },
+      { seed: -1 },
+      { size: 5, digits: '000' },
+      { size: 5, digits: '9'.repeat(25) },
+    ]) {
+      assert.equal((await stones(bad)).isError, true, JSON.stringify(bad));
     }
 
     const quilt = async (args: Record<string, unknown>) =>

@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Futoshiki online | B’xejn, 4×4 sa 7×7, ġdid kuljum",
+  "summary": "Kull ċifra darba f’kull ringiela u kolonna, u kull sinjal irid ikun veru.",
+  "description": "Ilgħab Futoshiki b’xejn, bla ma taqta’: 4×4 sa 7×7, faċli u iebes, puzzle ġdid kuljum, ħjiel li jispjega kull pass, u link biex tisfida ħabib.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, puzzle akbar minn iżgħar minn, sudoku bl-inugwaljanzi, futoshiki ta’ kuljum",
+  "steps": [
+    "Imla t-tabella biex kull ringiela u kull kolonna jkollha kull ċifra darba: 1 sa 5 fuq tabella 5 × 5, 1 sa 6 fuq tabella 6 × 6.",
+    "Sinjal bejn żewġ kaxex jinfetaħ lejn iċ-ċifra l-kbira. F’2 < 5, il-5 qiegħed fuq in-naħa miftuħa. Iċ-ċifri skuri huma parti mill-puzzle u jibqgħu.",
+    "Agħfas kaxxa u mbagħad ċifra; l-istess ċifra mill-ġdid tneħħiha. Bi “Noti” tikteb ċifri żgħar li m’intix ċert minnhom."
+  ],
+  "example": "Fuq tabella 4 × 4, tliet kaxex f’ringiela huma magħquda b’sinjali: l-ewwel waħda hija iżgħar mit-tieni, u t-tieni iżgħar mit-tielet. L-ewwel ma tistax tkun 3 jew 4, għax warajha jridu jiġu żewġ ċifri akbar.",
+  "faqs": [
+    {
+      "q": "Qatt ikolli naqta’?",
+      "a": "Le. Qabel tara puzzle, il-logħba ssolvih pass pass minn dak li jidher fuq il-bord. Kull pass huwa ċert, għalhekk hemm soluzzjoni waħda biss."
+    },
+    {
+      "q": "X’jgħidli l-ħjiel?",
+      "a": "Il-ħjiel jimmarka kaxxa, juri ċ-ċifra ċerta li jmiss tagħha u jgħid għaliex. Erġa’ agħfas il-buttuna biex tiktibha. Jekk ċifra tkun ħażina, il-ħjiel juri dik l-ewwel."
+    },
+    {
+      "q": "X’differenza hemm bejn faċli u iebes?",
+      "a": "Fil-livell faċli, kaxxa waħda bir-ringiela, il-kolonna u s-sinjali tagħha hija dejjem biżżejjed biex issib iċ-ċifra li jmiss. Fl-iebes trid tqabbel ukoll il-kaxex ta’ ringiela jew kolonna sħiħa."
+    },
+    {
+      "q": "X’differenza hemm bejn Futoshiki u Sudoku?",
+      "a": "M’hemmx kaxxi l-kbar. Minflok, sinjali bejn kaxex ħdejn xulxin juru liema ċifra hija akbar, u t-tabelli huma iżgħar, għalhekk ħafna puzzles jieħdu ftit minuti biss."
+    },
+    {
+      "q": "Kif nilgħab kontra ħabib?",
+      "a": "Solvi puzzle u agħfas “Aqsam ir-riżultat”. Il-link jiftaħ l-istess puzzle bil-ħin tiegħek x’jingħeleb. Ma jurix is-soluzzjoni."
+    },
+    {
+      "q": "X’inhu l-puzzle ta’ kuljum?",
+      "a": "Puzzle wieħed ta’ 6 × 6 li huwa l-istess għal kulħadd u jinbidel f’nofsillejl: faċli mit-Tnejn sal-Ġimgħa u iebes fi tmiem il-ġimgħa."
+    },
+    {
+      "q": "X’taħżen il-logħba?",
+      "a": "Il-puzzles tiegħek li mhumiex lesti (wieħed ta’ kull daqs u livell, dak tal-ġurnata u wieħed minn ħabib), l-aħħar għażla tiegħek, l-aħjar ħinijiet tiegħek mingħajr ħjiel u l-jiem wara xulxin, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Puzzle ġdid",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "size": "Daqs",
+    "friend": "Ħabib",
+    "newBest": "Rekord ġdid!",
+    "undo": "Annulla",
+    "processedLocally": "Il-progress tiegħek jibqa’ fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "daily": "Puzzle tal-jum",
+    "solved": "Solvut!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "fillIn": "Agħmilha",
+    "dayStreak": "Jiem wara xulxin",
+    "nextDaily": "Il-puzzle ta’ kuljum li jmiss jasal f’nofsillejl.",
+    "row": "Ringiela",
+    "column": "Kolonna",
+    "level": "Livell",
+    "easy": "Faċli",
+    "hard": "Iebes",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Agħfas kaxxa, imbagħad ċifra.",
+    "notes": "Noti",
+    "erase": "Ħassar",
+    "whyLast": "Ir-ringiela u l-kolonna diġà għandhom iċ-ċifri l-oħra kollha.",
+    "whyWrong": "Din iċ-ċifra hija ħażina.",
+    "whySign": "Bis-sinjali, hawn tibqa’ biss din iċ-ċifra.",
+    "whyPlace": "F’din ir-ringiela jew kolonna, din iċ-ċifra toqgħod hawn biss.",
+    "whyPair": "Iż-żewġ kaxex immarkati jridu l-istess żewġ ċifri, allura tibqa’ din biss.",
+    "clash": "Hemm ċifra darbtejn, jew sinjal mhux veru.",
+    "less": "Iżgħar minn",
+    "more": "Akbar minn",
+    "given": "Ċifra fissa"
+  }
+}

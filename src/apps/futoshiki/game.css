@@ -1,0 +1,434 @@
+/* Stepping stones: a clear stream, pale stones, slate for fixed digits, and ember for a hint. */
+.stone-game {
+  --stream: #a6dcd9;
+  --glow: #dcf2f0;
+  --ink: #0f3a40;
+  --slate: #2f4d54;
+  --paper: #fbf8ef;
+  --edge: #3b7f85;
+  --ember: #8a2a06;
+  --sun: #ffdf85;
+  --most: 3.75rem;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: var(--stream);
+  color: var(--ink);
+}
+.workbench .stone-game p,
+.workbench .stone-game strong {
+  margin: 0;
+  color: inherit;
+}
+.stone-top,
+.stone-result,
+.stone-actions,
+.stone-choices {
+  width: min(100%, 34rem);
+}
+.stone-game button {
+  color: inherit;
+}
+.stone-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.stone-game .stone-daily {
+  min-width: 0;
+  min-height: 44px;
+  margin-inline-end: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--ember);
+  border-radius: 1.5rem;
+  color: var(--ember);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: start;
+}
+.stone-game svg {
+  flex: none;
+}
+.stone-daily span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.stone-game .stone-daily[aria-pressed='true'] {
+  background: var(--ember);
+  color: #fff;
+}
+.stone-time {
+  font: 650 1.1875rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.stone-full {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--edge);
+  border-radius: 1.5rem;
+}
+.stone-rival {
+  text-align: center;
+}
+.stone-stage {
+  width: 100%;
+  container-type: inline-size;
+}
+.stone-board {
+  --cell: min(var(--most), 100cqi / (var(--size) + (var(--size) - 1) * 0.44));
+  --gap: calc(var(--cell) * 0.44);
+  --tracks: repeat(calc(var(--size) - 1), var(--cell) var(--gap)) var(--cell);
+  width: max-content;
+  max-width: 100%;
+  display: grid;
+  grid-template: var(--tracks) / var(--tracks);
+  margin-inline: auto;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+/* A sign is a wake on the water: it opens towards the larger digit. */
+.stone-sign {
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+}
+.stone-sign svg {
+  width: calc(var(--gap) * 0.94);
+  height: calc(var(--gap) * 0.94);
+  overflow: visible;
+}
+.stone-sign.is-left svg {
+  transform: scaleX(-1);
+}
+.stone-sign.is-down svg {
+  transform: rotate(90deg);
+}
+.stone-sign.is-up svg {
+  transform: rotate(-90deg);
+}
+.stone-sign.is-because {
+  color: var(--ember);
+}
+.stone-sign.is-broken svg {
+  border-radius: 0.25rem;
+  background: #ffd0c2;
+  color: #8f1600;
+}
+.stone-game .stone-cell {
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1.5px solid var(--edge);
+  border-radius: 28%;
+  background: var(--paper);
+  color: var(--ink);
+  touch-action: manipulation;
+  scroll-margin: 2rem 1rem 14rem;
+}
+.stone-game .stone-cell.is-line {
+  background: var(--glow);
+}
+.stone-game .stone-cell.is-given {
+  border-color: var(--slate);
+  background: var(--slate);
+  color: #fff;
+}
+.stone-game .stone-cell.is-given.is-line:not(.is-chosen, .is-clash, .is-wrong) {
+  border-color: #48707a;
+  background: #48707a;
+}
+.stone-digit {
+  font: 650 calc(var(--cell) * 0.56) / 1 var(--mono);
+}
+.stone-notes {
+  width: 82%;
+  height: 82%;
+  display: grid;
+  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  place-items: center;
+}
+.stone-notes i {
+  font: 600 calc(var(--cell) * 0.27) / 1 var(--mono);
+  color: #33565b;
+}
+.stone-digit.is-hint,
+.stone-notes.is-hint i {
+  color: var(--ember);
+}
+.stone-digit.is-hint {
+  text-decoration: underline dotted 2px;
+  text-underline-offset: 0.12em;
+}
+.stone-game .stone-cell.is-chosen {
+  background: var(--sun);
+  box-shadow: inset 0 0 0 max(2px, calc(var(--cell) * 0.07)) var(--ink);
+}
+.stone-game .stone-cell.is-given.is-chosen {
+  color: var(--ink);
+}
+.stone-game .stone-cell.is-because {
+  background: #ffe9dd;
+  box-shadow: inset 0 0 0 max(2px, calc(var(--cell) * 0.07)) var(--ember);
+}
+/* The digits that a pair takes away from the hinted cell. */
+.stone-notes .is-out {
+  opacity: 0.75;
+  text-decoration: line-through;
+}
+/* The two cells of a pair. */
+.stone-game .stone-cell.is-seen {
+  border: 2px dashed var(--ember);
+}
+.stone-game .stone-cell:is(.is-clash, .is-wrong) {
+  border-color: #8f1600;
+  background: #ffd0c2;
+  color: #8f1600;
+}
+.stone-game .stone-cell.is-wrong {
+  box-shadow: inset 0 0 0 max(2px, calc(var(--cell) * 0.07)) #8f1600;
+}
+.stone-cell:is(.is-clash, .is-wrong) .stone-digit {
+  text-decoration: line-through;
+}
+.stone-game .stone-cell:focus-visible {
+  outline: 3px solid var(--ember);
+  outline-offset: -3px;
+}
+@media (hover: hover) {
+  .stone-board:not(.is-done)
+    .stone-cell:not(.is-given, .is-chosen, .is-because, .is-wrong, .is-clash):hover {
+    background: #fff1c4;
+  }
+}
+.stone-game .stone-board.is-done .stone-cell:not(.is-given) {
+  background: var(--sun);
+  cursor: default;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stone-board.is-done .stone-digit {
+    animation: stone-shine 700ms ease-out;
+  }
+}
+@keyframes stone-shine {
+  from {
+    opacity: 0.25;
+  }
+}
+.stone-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  text-align: center;
+  scroll-margin-block: 1rem 2rem;
+}
+.stone-result:focus {
+  outline: none;
+}
+.stone-solved {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.workbench .stone-game .stone-record {
+  padding: 0.25rem 0.875rem;
+  background: var(--paper);
+  font-weight: 700;
+}
+.stone-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  padding-block: 0.5rem;
+  background: var(--stream);
+}
+.stone-news,
+.stone-room i {
+  font-weight: 550;
+  line-height: 1.35;
+}
+.stone-bar > .stone-room {
+  width: min(100%, 34rem);
+  min-height: 2.75rem;
+}
+/* The text lies on invisible copies of every text that can stand there, in the font of the device. */
+.stone-room {
+  display: grid;
+  align-items: center;
+  text-align: center;
+}
+.stone-room > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.stone-room i {
+  font-style: normal;
+  visibility: hidden;
+}
+.stone-room i::before {
+  content: attr(data-text);
+}
+.stone-button .stone-room i {
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.stone-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.375rem;
+}
+.stone-game .stone-actions .stone-button {
+  min-height: 50px;
+  padding-block: 0.125rem;
+  flex-direction: column;
+  gap: 0;
+  padding-inline: 0.25rem;
+  border-radius: 0.75rem;
+  font-size: 0.9375rem;
+}
+.stone-game .stone-pencil[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+/* Up to six keys in one row, and four and four above that, so that none is narrower than a thumb. */
+.stone-keys {
+  width: min(100%, 34rem);
+  display: grid;
+  grid-template-columns: repeat(var(--keys), minmax(0, 1fr));
+  gap: 0.25rem;
+}
+.stone-game .stone-keys button {
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 0.5rem;
+  background: var(--paper);
+  font: 650 1.375rem/1 var(--mono);
+}
+.stone-game .stone-keys button:hover {
+  background: var(--glow);
+}
+.stone-keys button:active {
+  transform: translateY(1px);
+}
+.stone-keys button:focus-visible {
+  outline: 3px solid var(--ember);
+  outline-offset: 1px;
+}
+.stone-choices {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+.stone-button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.stone-game .stone-choices button[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+.stone-game .stone-button {
+  min-height: 48px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.stone-game .stone-button.is-main {
+  padding-inline: 0.625rem;
+  border-color: var(--ember);
+  background: var(--ember);
+  color: #fff;
+}
+.stone-game .stone-button[aria-disabled='true'] {
+  border-color: var(--edge);
+  color: #24575c;
+  cursor: default;
+}
+.stone-game :is(.stone-button, .stone-full):not([aria-disabled='true']):hover {
+  border-color: var(--ember);
+}
+.stone-button:active {
+  transform: translateY(1px);
+}
+.stone-game :is(.stone-button, .stone-daily, .stone-full):focus-visible {
+  outline: 3px solid var(--ember);
+  outline-offset: 2px;
+}
+.stone-notice {
+  text-align: center;
+}
+/* It stays in the page while empty, so that screen readers announce what comes into it. */
+.stone-notice:empty {
+  position: absolute;
+}
+.stone-choices button {
+  min-height: 44px;
+  padding: 0.375rem 0.125rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.stone-choices button + button {
+  border-inline-start: 2px solid var(--ink);
+}
+.stone-choices button:not([aria-pressed='true']):hover {
+  background: var(--glow);
+}
+.stone-choices button:focus-visible {
+  outline: 3px solid var(--ember);
+  outline-offset: -4px;
+}
+.stone-game:fullscreen,
+.stone-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+}
+/* In full screen the whole board is on the screen when its cells stay large enough. */
+.stone-game:is(:fullscreen, .game-fullscreen-fallback) .stone-board {
+  --most: max(1.875rem, min(5.5rem, (100dvh - 22rem) / (var(--size) * 1.44)));
+}
+/* On a phone the game fills its frame, so the squares are as large as they can be. */
+@media (max-width: 480px) {
+  .stone-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .stone-game {
+    gap: 0.5rem;
+    padding: 0.5rem 0.25rem 0.75rem;
+  }
+  .stone-top,
+  .stone-bar {
+    padding-inline: 0.25rem;
+  }
+}

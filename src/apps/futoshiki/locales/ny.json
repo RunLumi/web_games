@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Masewera a nzeru ndi gululi",
+  "title": "Futoshiki pa Intaneti | Puzzle ya Manambala Yaulere",
+  "summary": "Nambala iliyonse kamodzi pa mzere ndi ndime, ndipo chizindikiro chilichonse chikhale choona.",
+  "description": "Sewerani Futoshiki kwaulere popanda kuganizira: 4×4 mpaka 7×7, zosavuta ndi zovuta, puzzle yatsopano tsiku lililonse, malangizo, ndi linki ya mnzanu.",
+  "keywords": "futoshiki, futoshiki pa intaneti, futoshiki 5x5, futoshiki 6x6, puzzle ya chachikulu ndi chaching'ono, puzzle ya manambala, futoshiki ya tsiku",
+  "steps": [
+    "Dzazani bolodi kuti mzere uliwonse ndi ndime iliyonse zikhale ndi nambala iliyonse kamodzi: 1 mpaka 5 pa bolodi la 5 × 5, 1 mpaka 6 pa la 6 × 6.",
+    "Chizindikiro pakati pa maselo awiri chimatsegukira ku nambala yaikulu. Pa 2 < 5, 5 ili mbali yotseguka. Manambala akuda ndi a puzzle ndipo sachoka.",
+    "Khudzani selo kenako nambala; khudzaninso nambala yomweyo kuti muichotse. Ndi “Zolemba” mumalemba manambala aang'ono amene simukuwatsimikiza."
+  ],
+  "example": "Pa bolodi la 4 × 4 maselo atatu a mzere alumikizidwa ndi zizindikiro: loyamba ndi lochepera lachiwiri, ndipo lachiwiri ndi lochepera lachitatu. Loyamba silingakhale 3 kapena 4, chifukwa manambala awiri aakulu kuposa ilo ayenera kulitsatira.",
+  "faqs": [
+    {
+      "q": "Kodi pali nthawi yoti ndingoganizire?",
+      "a": "Ayi. Musanaone puzzle, masewerawa amaithetsa pang'onopang'ono kuchokera pa zimene zikuoneka pa bolodi. Gawo lililonse ndi lotsimikizika, choncho pali yankho limodzi lokha."
+    },
+    {
+      "q": "Kodi malangizo amandiuza chiyani?",
+      "a": "Langizo limaonetsa selo, limasonyeza nambala yotsatira yotsimikizika ndi chifukwa chake. Dinaninso batani kuti ilembedwe. Ngati nambala ina ndi yolakwika, langizo limaonetsa imeneyo poyamba."
+    },
+    {
+      "q": "Kodi zosavuta ndi zovuta zimasiyana bwanji?",
+      "a": "Pa zosavuta, selo limodzi ndi mzere wake, ndime yake ndi zizindikiro zake ndi zokwanira nthawi zonse kupeza nambala yotsatira. Pa zovuta, muyeneranso kufananiza maselo a mzere kapena ndime yonse."
+    },
+    {
+      "q": "Kodi Futoshiki ikusiyana bwanji ndi Sudoku?",
+      "a": "Palibe mabokosi a 3 × 3. M'malo mwake, zizindikiro pakati pa maselo oyandikana zimanena nambala imene ndi yaikulu, ndipo mabolodi ndi aang'ono, choncho ma puzzle ambiri amatenga mphindi zochepa chabe."
+    },
+    {
+      "q": "Kodi ndingasewere bwanji ndi mnzanga?",
+      "a": "Thetsani puzzle ndipo dinani “Gawani zotsatira”. Ulalowo umatsegula puzzle yomweyo pamodzi ndi nthawi yanu yoti aipose. Suonetsa yankho."
+    },
+    {
+      "q": "Kodi puzzle ya tsiku ndi chiyani?",
+      "a": "Ndi puzzle imodzi ya 6 × 6 yofanana kwa aliyense imene imasintha pakati pa usiku: zosavuta kuyambira Lolemba mpaka Lachisanu ndi zovuta kumapeto kwa sabata."
+    },
+    {
+      "q": "Kodi masewerawa amasunga chiyani?",
+      "a": "Ma puzzle anu osamalizidwa (imodzi ya kukula ndi mulingo uliwonse, ya tsiku ndi imodzi yochokera kwa mnzanu), kusankha kwanu komaliza, nthawi zanu zabwino kwambiri popanda malangizo ndi masiku anu otsatizana, mu browser iyi yokha."
+    }
+  ],
+  "ui": {
+    "allGames": "Masewero onse",
+    "languageLabel": "Chilankhulo",
+    "skipToContent": "Pitani kumasewero",
+    "machineDraftNotice": "Zolemba zomasuliridwa ndi makina; malingaliro owerengera ndiolandiridwa.",
+    "enableJs": "Yatsani JavaScript kuti musewere.",
+    "howToPlay": "Mmene mungasewere",
+    "exampleLabel": "Chitsanzo",
+    "relatedGames": "Masewero ogwirizana",
+    "newGame": "Puzzle yatsopano",
+    "share": "Gawani zotsatira",
+    "resultShared": "Zotsatira zakonzeka kugawidwa.",
+    "shareUnavailable": "Msakatuliwu sungathe kugawana.",
+    "fullscreen": "Sikirini yonse",
+    "you": "Inu",
+    "best": "Zabwino koposa",
+    "size": "Kukula",
+    "friend": "Mnzanu",
+    "newBest": "Nthawi yabwino yatsopano!",
+    "undo": "Bwezani",
+    "processedLocally": "Zomwe mwachita zimakhala pa chipangizo ichi pokhapokha mutagawana ulalo.",
+    "daily": "Puzzle ya tsiku",
+    "solved": "Mwathetsa!",
+    "time": "Nthawi",
+    "hint": "Langizo",
+    "hints": "Malangizo ogwiritsidwa",
+    "fillIn": "Chitani",
+    "dayStreak": "Masiku otsatizana",
+    "nextDaily": "Puzzle ya tsiku yotsatira ibwera pakati pa usiku.",
+    "row": "Mzere",
+    "column": "Ndime",
+    "level": "Mulingo",
+    "easy": "Zosavuta",
+    "hard": "Zovuta",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Khudzani selo, kenako nambala.",
+    "notes": "Zolemba",
+    "erase": "Fufutani",
+    "whyLast": "Mzere ndi ndime zili kale ndi manambala ena onse.",
+    "whyWrong": "Nambala iyi ndi yolakwika.",
+    "whySign": "Chifukwa cha zizindikiro, nambala iyi yokha yatsala apa.",
+    "whyPlace": "Mu mzere kapena ndime iyi, nambala iyi ikukwanira apa pokha.",
+    "whyPair": "Maselo awiri oonetsedwa akufuna manambala awiri omwewo, choncho yatsala iyi yokha.",
+    "clash": "Nambala yaoneka kawiri, kapena chizindikiro china si choona.",
+    "less": "Yochepera",
+    "more": "Yoposa",
+    "given": "Nambala yosasintha"
+  }
+}

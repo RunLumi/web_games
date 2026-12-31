@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Mga puzzle sa lohika ug grid",
+  "title": "Futoshiki Online | Libre nga Puzzle, Bag-o Kada Adlaw",
+  "summary": "Kausa ang matag digit sa matag laray ug kolum, ug husto dapat ang matag timaan.",
+  "description": "Libre nga Futoshiki nga walay tag-an: 4×4 hangtod 7×7, sayon ug lisod, bag-ong puzzle kada adlaw, tabang nga mopasabot, ug link aron maglumba.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, puzzle sa inequality, puzzle nga mas dako mas gamay, futoshiki kada adlaw",
+  "steps": [
+    "Sudli ang board aron kausa ra ang matag digit sa matag laray ug kolum: 1 hangtod 5 sa 5 × 5, 1 hangtod 6 sa 6 × 6.",
+    "Ang timaan tali sa duha ka kahon moabli padulong sa mas dakong digit. Sa 2 < 5, ang 5 naa sa abli nga kilid. Ang itom nga mga digit bahin sa puzzle ug dili mausab.",
+    "Tapika ang kahon ug dayon ang digit; ang samang digit pag-usab motangtang niini. Sa “Nota”, magsulat ka ug gagmayng digit nga dili pa nimo sigurado."
+  ],
+  "example": "Sa 4 × 4 nga board, tulo ka kahon sa usa ka laray ang gisumpay og mga timaan: mas gamay ang una kay sa ikaduha, ug mas gamay ang ikaduha kay sa ikatulo. Dili mahimong 3 o 4 ang una, kay duha ka mas dakong digit ang kinahanglang mosunod.",
+  "faqs": [
+    {
+      "q": "Kinahanglan ba gyod ko motag-an?",
+      "a": "Dili. Sa dili pa nimo makita ang puzzle, sulbaron una kini sa dula sa tagsa-tagsa ka lakang gikan sa makita sa board. Sigurado ang matag lakang, busa usa ra ang solusyon."
+    },
+    {
+      "q": "Unsa ang isulti sa mga tabang?",
+      "a": "Ang tabang magmarka ug usa ka kahon, magpakita sa sunod niining sigurado nga digit ug mosulti kon ngano. Pinduta pag-usab aron isulat kini. Kon adunay sayop nga digit, kana una ang ipakita."
+    },
+    {
+      "q": "Unsa ang kalainan sa sayon ug lisod?",
+      "a": "Sa sayon, igo kanunay ang usa ka kahon uban sa laray, kolum, ug mga timaan niini aron makit-an ang sunod nga digit. Sa lisod, kinahanglan usab nimong itandi ang mga kahon sa tibuok laray o kolum."
+    },
+    {
+      "q": "Unsay kalainan sa Futoshiki ug Sudoku?",
+      "a": "Walay mga bloke. Hinuon, ang mga timaan tali sa magkatapad nga kahon nag-ingon kon asang digit ang mas dako, ug mas gagmay ang mga board, busa daghang puzzle ang mahuman sa pipila ka minuto."
+    },
+    {
+      "q": "Unsaon pagdula batok sa higala?",
+      "a": "Sulbara ang usa ka puzzle ug pinduta ang “Ipaambit ang resulta”. Ang link moabli sa samang puzzle uban ang imong oras nga pildihon. Dili niini ipakita ang solusyon."
+    },
+    {
+      "q": "Unsa ang puzzle kada adlaw?",
+      "a": "Usa ka 6 × 6 nga puzzle nga parehas alang sa tanan ug mausab inig tungang gabii: sayon gikan Lunes hangtod Biyernes ug lisod sa hinapos sa semana."
+    },
+    {
+      "q": "Unsa ang i-save sa dula?",
+      "a": "Ang imong wala pa mahuman nga mga puzzle (usa sa matag gidak-on ug lebel, ang puzzle karon ug usa gikan sa higala), ang imong katapusang gipili, labing paspas nimong oras nga walay tabang ug sunodsunod nimong mga adlaw, dinhi ra sa browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tanang dula",
+    "languageLabel": "Pinulongan",
+    "skipToContent": "Adto sa dula",
+    "machineDraftNotice": "Burador nga gihubad sa makina. Dawaton ang pagsusi ug mga komento.",
+    "enableJs": "Kinahanglan ang JavaScript aron makadula.",
+    "howToPlay": "Paagi sa pagdula",
+    "exampleLabel": "Pananglitan",
+    "relatedGames": "Susamang dula",
+    "newGame": "Bag-ong puzzle",
+    "share": "Ipaambit ang resulta",
+    "resultShared": "Andam na ipaambit ang resulta.",
+    "shareUnavailable": "Dili mahimo ang pagpaambit niini nga browser.",
+    "fullscreen": "Tibuok screen",
+    "you": "Ikaw",
+    "best": "Labing paspas",
+    "size": "Gidak-on",
+    "friend": "Higala",
+    "newBest": "Bag-ong labing paspas nga oras!",
+    "undo": "Bawia",
+    "processedLocally": "Magpabilin ang imong progreso niining device gawas kon mopaambit ka ug link.",
+    "daily": "Puzzle karon",
+    "solved": "Nasulbad!",
+    "time": "Oras",
+    "hint": "Tabang",
+    "hints": "Gigamit nga tabang",
+    "fillIn": "Buhata",
+    "dayStreak": "Sunodsunod nga adlaw",
+    "nextDaily": "Ang sunod nga puzzle moabot inig tungang gabii.",
+    "row": "Laray",
+    "column": "Kolum",
+    "level": "Lebel",
+    "easy": "Sayon",
+    "hard": "Lisod",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tapika ang kahon, dayon ang digit.",
+    "notes": "Nota",
+    "erase": "Papasa",
+    "whyLast": "Naa na sa laray ug kolum ang tanang ubang digit.",
+    "whyWrong": "Sayop kining digita.",
+    "whySign": "Sumala sa mga timaan, kini na lang nga digit ang mahimo dinhi.",
+    "whyPlace": "Niining laraya o koluma, dinhi ra mohaom kining digita.",
+    "whyPair": "Parehong duha ka digit ang gikinahanglan sa duha ka gimarkahan, busa kini.",
+    "clash": "Naay digit nga nasubli, o timaan nga dili husto.",
+    "less": "Mas gamay kay sa",
+    "more": "Mas dako kay sa",
+    "given": "Pirmi nga digit"
+  }
+}

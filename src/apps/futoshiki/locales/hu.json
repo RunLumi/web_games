@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Futoshiki online | Ingyenes számrejtvény naponta",
+  "summary": "Minden számjegy egyszer minden sorban és oszlopban, és minden jel legyen igaz.",
+  "description": "Futoshiki ingyen, találgatás nélkül: 4×4-től 7×7-ig, könnyű és nehéz, naponta új, minden lépést magyarázó tippek és link egy versenyhez.",
+  "keywords": "futoshiki, futoshiki online, futoshiki rejtvény, futoshiki 5x5, kisebb nagyobb rejtvény, relációs jeles rejtvény, napi futoshiki",
+  "steps": [
+    "Töltsd ki a táblát úgy, hogy minden sorban és oszlopban minden számjegy egyszer szerepeljen: 5 × 5-ös táblán 1–5, 6 × 6-oson 1–6.",
+    "A két mező közötti jel a nagyobb számjegy felé nyílik. A 2 < 5 esetén az 5 a nyitott oldalon van. A sötét számjegyek a rejtvény részei, és maradnak.",
+    "Koppints egy mezőre, majd egy számjegyre; ugyanaz a számjegy még egyszer eltünteti. A „Jegyzet” gombbal apró számjegyeket írhatsz, amelyekben még nem vagy biztos."
+  ],
+  "example": "Egy 4 × 4-es táblán egy sor három mezőjét jelek kötik össze: az első kisebb a másodiknál, a második kisebb a harmadiknál. Az elsőben nem lehet 3 vagy 4, mert két nagyobb számjegynek kell következnie.",
+  "faqs": [
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy rejtvényt, a játék lépésenként megfejti abból, ami a táblán látható. Minden lépés biztos, így csak egy megoldás van."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöl egy mezőt, megmutatja a következő biztos számjegyét, és megindokolja. Nyomd meg újra a gombot, hogy beíródjon. Ha egy számjegy hibás, a tipp először azt mutatja."
+    },
+    {
+      "q": "Mi a különbség a könnyű és a nehéz között?",
+      "a": "Könnyű szinten egy mező a sorával, oszlopával és jeleivel mindig elég a következő számjegyhez. Nehéz szinten egy teljes sor vagy oszlop mezőit is össze kell vetned."
+    },
+    {
+      "q": "Miben különbözik a Futoshiki a Sudokutól?",
+      "a": "Nincsenek blokkok. Helyettük a szomszédos mezők közötti jelek mutatják, melyik számjegy nagyobb, és a táblák kisebbek, így sok rejtvény csak pár percig tart."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy mindenkinek azonos, 6 × 6 méretű rejtvény, amely éjfélkor cserélődik: hétfőtől péntekig könnyű, hétvégén nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A befejezetlen rejtvényeidet (méretenként és szintenként egyet, a napit és egy baráttól kapottat), az utolsó választásodat, a tipp nélküli legjobb idejeidet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "hard": "Nehéz",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Koppints egy mezőre, majd egy számjegyre.",
+    "notes": "Jegyzet",
+    "erase": "Törlés",
+    "whyLast": "A sorban és az oszlopban már megvan az összes többi számjegy.",
+    "whyWrong": "Ez a számjegy hibás.",
+    "whySign": "A jelek miatt ide csak ez a számjegy maradt.",
+    "whyPlace": "Ebben a sorban vagy oszlopban ez a számjegy csak ide fér.",
+    "whyPair": "A két jelölt mezőnek ugyanaz a két számjegy kell, így csak ez marad.",
+    "clash": "Egy számjegy kétszer szerepel, vagy egy jel nem igaz.",
+    "less": "Kisebb, mint",
+    "more": "Nagyobb, mint",
+    "given": "Rögzített számjegy"
+  }
+}

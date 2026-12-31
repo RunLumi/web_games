@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Futoshiki onlajn besplatno – od 4×4 do 7×7, svaki dan",
+  "summary": "Svaka cifra jednom u svakom redu i koloni, a svaki znak mora da bude tačan.",
+  "description": "Igraj Futoshiki besplatno i bez pogađanja: od 4×4 do 7×7, lake i teške, nova zagonetka svaki dan, saveti s objašnjenjem i link za trku s drugom.",
+  "keywords": "futoshiki, futoshiki onlajn, futoshiki 5x5, futoshiki 6x6, zagonetka veće manje, zagonetka s nejednakostima, dnevni futoshiki",
+  "steps": [
+    "Popuni tablu tako da u svakom redu i koloni svaka cifra bude jednom: od 1 do 5 na tabli 5 × 5, od 1 do 6 na tabli 6 × 6.",
+    "Znak između dva polja otvara se ka većoj cifri. U 2 < 5 petica je na otvorenoj strani. Tamne cifre su deo zagonetke i ostaju.",
+    "Dodirni polje, pa cifru; ista cifra ponovo je briše. Uz „Beleške“ pišeš male cifre u koje nisi siguran."
+  ],
+  "example": "Na tabli 4 × 4 znakovi spajaju tri polja u redu: prvo je manje od drugog, a drugo od trećeg. U prvom ne može da bude 3 ni 4, jer posle njega moraju da dođu dve veće cifre.",
+  "faqs": [
+    {
+      "q": "Da li ikad moram da pogađam?",
+      "a": "Ne. Pre nego što vidiš zagonetku, igra je rešava korak po korak samo na osnovu onoga što se vidi na tabli. Svaki korak je siguran, pa postoji samo jedno rešenje."
+    },
+    {
+      "q": "Šta pokazuju saveti?",
+      "a": "Savet označi polje, pokaže njegovu sledeću sigurnu cifru i kaže zašto. Pritisni dugme ponovo da je upišeš. Ako je neka cifra pogrešna, savet prvo pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lakog i teškog nivoa?",
+      "a": "Na lakom nivou za sledeću cifru uvek je dovoljno jedno polje, njegov red, kolona i znakovi. Na teškom treba upoređivati i polja u celom redu ili koloni."
+    },
+    {
+      "q": "Po čemu se Futoshiki razlikuje od sudokua?",
+      "a": "Nema blokova. Umesto njih znakovi između susednih polja govore koja je cifra veća, a table su manje, pa mnoge zagonetke traju samo nekoliko minuta."
+    },
+    {
+      "q": "Kako da igram protiv druga?",
+      "a": "Reši zagonetku i pritisni „Podeli rezultat“. Link otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rešenje ne pokazuje."
+    },
+    {
+      "q": "Šta je dnevna zagonetka?",
+      "a": "Jedna zagonetka 6 × 6, ista za sve, koja se menja u ponoć: laka od ponedeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Nedovršene zagonetke (po jednu svake veličine i nivoa, dnevnu i jednu od druga), tvoj poslednji izbor, najbolja vremena bez saveta i broj dana zaredom, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Drug",
+    "newBest": "Novo najbolje vreme!",
+    "undo": "Opozovi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Rešeno!",
+    "time": "Vreme",
+    "hint": "Savet",
+    "hints": "Iskorišćeni saveti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "level": "Nivo",
+    "easy": "Lako",
+    "hard": "Teško",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Dodirni polje, pa cifru.",
+    "notes": "Beleške",
+    "erase": "Obriši",
+    "whyLast": "Red i kolona već imaju sve ostale cifre.",
+    "whyWrong": "Ova cifra je pogrešna.",
+    "whySign": "Zbog znakova ovde ostaje samo ova cifra.",
+    "whyPlace": "U ovom redu ili koloni cifra staje samo ovde.",
+    "whyPair": "Dva označena polja traže iste dve cifre, pa ostaje samo ova.",
+    "clash": "Neka cifra je dvaput ili znak nije tačan.",
+    "less": "Manje od",
+    "more": "Veće od",
+    "given": "Zadata cifra"
+  }
+}

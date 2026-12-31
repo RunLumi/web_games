@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Futoshiki online besplatno – od 4×4 do 7×7, svaki dan",
+  "summary": "Svaka znamenka jednom u svakom retku i stupcu, a svaki znak mora vrijediti.",
+  "description": "Igraj Futoshiki besplatno i bez pogađanja: od 4×4 do 7×7, lake i teške, nova zagonetka svaki dan, savjeti s objašnjenjem i poveznica za utrku.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, zagonetka veće manje, zagonetka s nejednakostima, dnevni futoshiki",
+  "steps": [
+    "Popuni ploču tako da u svakom retku i stupcu svaka znamenka bude jednom: od 1 do 5 na ploči 5 × 5, od 1 do 6 na ploči 6 × 6.",
+    "Znak između dva polja otvara se prema većoj znamenki. U 2 < 5 petica je na otvorenoj strani. Tamne znamenke dio su zagonetke i ostaju.",
+    "Dodirni polje, pa znamenku; ista znamenka ponovno je briše. Uz „Bilješke” pišeš male znamenke u koje nisi siguran."
+  ],
+  "example": "Na ploči 4 × 4 znakovi spajaju tri polja u retku: prvo je manje od drugog, a drugo od trećeg. U prvom ne može biti 3 ni 4, jer nakon njega moraju doći dvije veće znamenke.",
+  "faqs": [
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš zagonetku, igra je rješava korak po korak samo na temelju onoga što se vidi na ploči. Svaki je korak siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Što pokazuju savjeti?",
+      "a": "Savjet označi polje, pokaže njegovu sljedeću sigurnu znamenku i kaže zašto. Pritisni gumb ponovno da je upišeš. Ako je neka znamenka pogrešna, savjet najprije pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lake i teške razine?",
+      "a": "Na lakoj razini za sljedeću znamenku uvijek je dovoljno jedno polje, njegov redak, stupac i znakovi. Na teškoj treba uspoređivati i polja u cijelom retku ili stupcu."
+    },
+    {
+      "q": "Po čemu se Futoshiki razlikuje od sudokua?",
+      "a": "Nema blokova. Umjesto njih znakovi između susjednih polja govore koja je znamenka veća, a ploče su manje, pa mnoge zagonetke traju samo nekoliko minuta."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Riješi zagonetku i pritisni „Podijeli rezultat“. Poveznica otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Jedna zagonetka 6 × 6, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Nedovršene zagonetke (po jednu svake veličine i razine, dnevnu i jednu od prijatelja), tvoj zadnji odabir, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Poništi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "level": "Razina",
+    "easy": "Lako",
+    "hard": "Teško",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Dodirni polje, pa znamenku.",
+    "notes": "Bilješke",
+    "erase": "Obriši",
+    "whyLast": "Redak i stupac već imaju sve ostale znamenke.",
+    "whyWrong": "Ova znamenka je pogrešna.",
+    "whySign": "Zbog znakova ovdje ostaje samo ova znamenka.",
+    "whyPlace": "U ovom retku ili stupcu znamenka pristaje samo ovdje.",
+    "whyPair": "Dva označena polja trebaju iste dvije znamenke, pa ostaje samo ova.",
+    "clash": "Neka znamenka je dvaput ili znak ne vrijedi.",
+    "less": "Manje od",
+    "more": "Veće od",
+    "given": "Zadana znamenka"
+  }
+}
