@@ -178,6 +178,14 @@ export const routeParam = (lang: LocaleId, path = ''): string | undefined =>
 export const browse = (category?: CategoryId, page = 1): string =>
   [category && 'category/' + category, page > 1 && 'page/' + page].filter(Boolean).join('/');
 
+/** Site copy often ends in "| Lumi" already; the full brand replaces it instead of following it. */
+export const pageTitle = (title: string, suffix = ''): string =>
+  title.replace(/ \| Lumi$/, '') + suffix + ' | Lumi Web Games';
+
+/** English is the original text, so only other languages can be unreviewed translations. */
+export const showsDraftNotice = (lang: LocaleId, status: GameMeta['translationStatus']): boolean =>
+  lang !== defaultLocale && status === 'machine-draft';
+
 export const abs = (path: string): string => new URL(path, origin).href;
 
 export function ogImageKey(path = ''): string {

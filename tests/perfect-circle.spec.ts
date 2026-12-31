@@ -66,7 +66,7 @@ test('five circles score by shape, keep a local best, and share only the result'
   });
   await page.setViewportSize({ width: 320, height: 640 });
   await open(page);
-  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  await expect(page.locator('.translation-status')).toHaveCount(0);
   expect(await page.evaluate((key) => localStorage.getItem(key), KEY)).toBeNull();
 
   await page.getByRole('button', { name: 'Full screen', exact: true }).click();

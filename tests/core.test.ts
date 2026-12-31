@@ -11,9 +11,11 @@ import {
   localeIds,
   nextGames,
   pageSize,
+  pageTitle,
   relatedGames,
   reservedSlugs,
   searchCards,
+  showsDraftNotice,
   url,
   type CategoryId,
 } from '../src/lib/model.ts';
@@ -250,4 +252,20 @@ test('game SEO uses localized canonicals and GameApplication schema', () => {
   assert.equal(graph[0]['@type'], 'WebApplication');
   assert.equal(graph[0].applicationCategory, 'GameApplication');
   assert.equal(graph.at(-1)?.['@type'], 'FAQPage');
+});
+
+test('page titles name the brand once, also with a page number', () => {
+  assert.equal(
+    pageTitle('Free mobile browser games | Lumi'),
+    'Free mobile browser games | Lumi Web Games',
+  );
+  assert.equal(pageTitle('Free puzzles | Lumi', ' · Page 2'), 'Free puzzles · Page 2 | Lumi Web Games');
+  assert.equal(pageTitle('Star Battle | Queens Puzzle'), 'Star Battle | Queens Puzzle | Lumi Web Games');
+});
+
+test('the machine translation notice is for unreviewed translations, never for the English original', () => {
+  assert.equal(showsDraftNotice('en', 'machine-draft'), false);
+  assert.equal(showsDraftNotice('de', 'machine-draft'), true);
+  assert.equal(showsDraftNotice('ar', 'machine-draft'), true);
+  assert.equal(showsDraftNotice('de', 'reviewed'), false);
 });
