@@ -73,6 +73,18 @@ export function validateLivePage(html, expected) {
   return errors;
 }
 
+/**
+ * A page links to the languages that have it: a game can leave one out, and a directory has them all.
+ * @template {{ route: string, canonical: string }} Page
+ * @param {Page[]} pages
+ * @returns {(Omit<Page, 'route'> & { languageLinkCount: number })[]}
+ */
+export function withLanguageCounts(pages) {
+  const languages = new Map();
+  for (const { route } of pages) languages.set(route, (languages.get(route) ?? 0) + 1);
+  return pages.map(({ route, ...page }) => ({ ...page, languageLinkCount: languages.get(route) ?? 0 }));
+}
+
 export function discoverLivePages() {
   const sitemap = readFileSync(`${dist}/sitemap.xml`, 'utf8');
   const locales = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => {
@@ -98,15 +110,15 @@ export function discoverLivePages() {
       const canonical = `${origin}${url(lang, route)}`;
       if (pages.has(canonical)) throw new Error(`Duplicate live route: ${canonical}`);
       pages.set(canonical, {
+        route,
         canonical,
         language: locale.code,
         direction: locale.dir,
-        languageLinkCount: locales.length,
       });
     }
   }
 
-  return [...pages.values()];
+  return withLanguageCounts([...pages.values()]);
 }
 
 async function checkPage(expected) {
@@ -194,7 +206,7 @@ async function verifyLivePages() {
     process.exitCode = 1;
   } else {
     console.log(
-      `Production readback passed for ${pages.length} pages: HTTP 200, locale/direction, canonical, one analytics disclosure, and ${pages[0]?.languageLinkCount ?? 0} footer language links.`,
+      `Production readback passed for ${pages.length} pages: HTTP 200, locale/direction, canonical, one analytics disclosure, and a footer link for each language of the page.`,
     );
   }
 }

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readBack, validateLivePage } from '../scripts/verify-live.mjs';
+import { readBack, validateLivePage, withLanguageCounts } from '../scripts/verify-live.mjs';
 
 const expected = {
   canonical: 'https://runlumi.app/webgames/el',
@@ -89,4 +89,24 @@ test('a page that stays wrong still fails the readback', async () => {
   });
   assert.deepEqual(failures, [{ url: 'gone', errors: ['HTTP 404'] }]);
   assert.equal(visits, 4, 'one pass and three more rounds');
+});
+
+test('each page expects a footer link for every language that has it', () => {
+  const pages = [
+    { route: '', canonical: 'en' },
+    { route: '', canonical: 'vi' },
+    { route: 'gomoku', canonical: 'en/gomoku' },
+    { route: 'gomoku', canonical: 'vi/gomoku' },
+    { route: 'binary-puzzle', canonical: 'en/binary-puzzle' },
+  ];
+  assert.deepEqual(
+    withLanguageCounts(pages).map(({ canonical, languageLinkCount }) => [canonical, languageLinkCount]),
+    [
+      ['en', 2],
+      ['vi', 2],
+      ['en/gomoku', 2],
+      ['vi/gomoku', 2],
+      ['en/binary-puzzle', 1],
+    ],
+  );
 });
