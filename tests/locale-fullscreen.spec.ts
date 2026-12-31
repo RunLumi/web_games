@@ -1,5 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
-import { locales } from '../src/lib/i18n/locales.ts';
+import { localesOf } from './game-locales.ts';
 
 const root = '/webgames';
 
@@ -40,6 +40,7 @@ for (const slug of [
   'code-breaker',
   'star-battle',
   'futoshiki',
+  'binary-puzzle',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',
@@ -58,7 +59,7 @@ for (const slug of [
           if (message.type() === 'error') pageErrors.push(`${activeLocale}: ${message.text()}`);
         });
         await page.setViewportSize({ width: 320, height: 640 });
-        for (const locale of locales.filter((_, index) => index % 2 === half)) {
+        for (const locale of localesOf(slug).filter((_, index) => index % 2 === half)) {
           activeLocale = locale.id;
           const prefix = locale.urlPrefix ? `/${locale.urlPrefix}` : '';
           await open(page, `${prefix}/${slug}`);

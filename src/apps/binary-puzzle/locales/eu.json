@@ -1,0 +1,91 @@
+{
+  "name": "Puzzle bitarra",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Puzzle bitarra online | Doako 0 eta 1 logika, egunero",
+  "summary": "Bete taula 0 eta 1ekin, hiru berdin elkarren ondoan jarri gabe.",
+  "description": "Jokatu puzzle bitarrera doan, asmatu beharrik gabe: 6×6, 8×8 eta 10×10, erraza eta zaila, egunero berria, pista azalduak eta laguna erronkatzeko esteka.",
+  "keywords": "puzzle bitarra, puzzle bitarra online, sudoku bitarra, 0 eta 1 jokoa, zeroen eta baten puzzlea, puzzle bitarra 8x8, eguneko puzzle bitarra",
+  "steps": [
+    "Bete gelaxka bakoitza 0 edo 1 batekin. Ez jarri inoiz hiru digitu berdin elkarren ondoan errenkada edo zutabe batean.",
+    "Errenkada eta zutabe bakoitzak 0 eta 1 kopuru bera du: bakoitzetik hiru 6 × 6 taulan. Ez dago bi errenkada berdin, ezta bi zutabe berdin ere.",
+    "Ukitu gelaxka bat behin 0 jartzeko, bi aldiz 1 jartzeko, eta hirugarrenez husteko. Izkina moztua duten gelaxkak puzzlearenak dira eta bertan geratzen dira."
+  ],
+  "example": "Seiko errenkada bat 1, 1 bidez hasten da. Hirugarren gelaxkak 0 izan behar du, bestela hiru 1 egongo lirateke elkarrekin. Bosgarrena ere 1 bada, errenkadak bere hiru 1ak ditu; beraz, laugarrena eta seigarrena 0 dira.",
+  "faqs": [
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bat erakutsi aurretik, jokoak urratsez urrats ebazten du, taulan ikusten denetik abiatuta. Urrats bakoitza segurua da, eta, beraz, soluzio bakarra dago."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Pista batek gelaxka bat markatzen du, 0 ala 1 den erakusten du eta zergatia azaltzen du. Sakatu botoia berriro idazteko. Gelaxka bat oker badago, pistak hori erakusten du lehenik."
+    },
+    {
+      "q": "Zer alde dago errazaren eta zailaren artean?",
+      "a": "Errazean, beti nahikoa dira elkarren ondoko bi edo hiru gelaxka, edo lerro bateko 0 eta 1 kopurua. Zailean, errenkada edo zutabe osoa ere aztertu behar da, edo beteta dagoen batekin alderatu."
+    },
+    {
+      "q": "Zer alde dago puzzle bitarraren eta Sudokuaren artean?",
+      "a": "Bi digitu baino ez daude eta ez dago koadrorik. Bikoteak eta tarteak bilatu eta 0 eta 1ak zenbatzen dituzu; beraz, ez dago ohar txikirik idatzi beharrik, eta taula txiki batek minutu gutxi behar ditu."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Ebatzi puzzle bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du, zure denbora gainditzeko. Ez du soluzioa erakusten."
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den 8 × 8 puzzle bat, gauerdian aldatzen dena: erraza astelehenetik ostiralera eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Amaitu gabeko zure puzzleak (tamaina eta maila bakoitzeko bat, egunekoa eta lagun baten bat), azken aukera, pistarik gabeko denbora onenak eta jarraian jokatutako egunak, nabigatzaile honetan bakarrik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "level": "Maila",
+    "easy": "Erraza",
+    "hard": "Zaila",
+    "gameName": "Puzzle bitarra",
+    "boardLabel": "Puzzle bitarra",
+    "tapHint": "Ukitu gelaxka: behin 0, bi aldiz 1.",
+    "whyWrong": "Digitu hau okerra da.",
+    "whyPair": "Bi berdin elkarren ondoan daude; beraz, alboko gelaxka beste digitua da.",
+    "clash": "Hiru elkarrekin, digitu bat gehiegi edo bi lerro berdin.",
+    "given": "Digitu finkoa",
+    "empty": "Hutsik",
+    "whyGap": "Bi berdinen artean dago; beraz, beste digitua da.",
+    "whyFull": "Errenkada edo zutabe honek baditu jada bere 0 edo 1 guztiak.",
+    "whyLine": "Hemen beste digitua jarrita, ezingo litzateke errenkada edo zutabea osatu.",
+    "whyTwin": "Hemen beste digitua jarrita, markatutakoaren berdina litzateke."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Binær sudoku",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Binær sudoku online | Gratis med 0 og 1, ny hver dag",
+  "summary": "Udfyld brættet med 0 og 1, aldrig tre ens cifre ved siden af hinanden.",
+  "description": "Spil binær sudoku gratis uden at gætte: 6×6, 8×8 og 10×10, let og svær, ny opgave hver dag, hint til hvert trin og et link til at dyste med en ven.",
+  "keywords": "binær sudoku, binær sudoku online, binære opgaver, 0 og 1 sudoku, nuller og ettaller, binær sudoku 8x8, daglig binær sudoku",
+  "steps": [
+    "Udfyld hvert felt med 0 eller 1. Sæt aldrig tre ens cifre ved siden af hinanden i en række eller kolonne.",
+    "Hver række og kolonne har lige mange 0 og 1: tre af hver på 6 × 6. Ingen to rækker er ens, og ingen to kolonner.",
+    "Tryk én gang på et felt for 0, to gange for 1 og en tredje gang for at tømme det. Felter med et farvet hjørne hører til opgaven og bliver stående."
+  ],
+  "example": "En række på seks begynder med 1, 1. Det tredje felt må være 0, ellers står tre 1 sammen. Er det femte også 1, har rækken alle sine tre 1, så det fjerde og sjette felt er 0.",
+  "faqs": [
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Før du ser en opgave, løser spillet den trin for trin ud fra det, der kan ses på brættet. Hvert trin er sikkert, så der er kun én løsning."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer et felt, viser om det er 0 eller 1, og forklarer hvorfor. Tryk på knappen igen for at skrive det. Er et felt forkert, viser hintet det først."
+    },
+    {
+      "q": "Hvad er forskellen på let og svær?",
+      "a": "På let er to eller tre felter tæt på hinanden, eller antallet af 0 og 1 i én linje, altid nok. På svær skal du også tænke en hel række eller kolonne igennem eller sammenligne den med en færdig."
+    },
+    {
+      "q": "Hvordan adskiller binær sudoku sig fra almindelig sudoku?",
+      "a": "Der er kun to cifre og ingen bokse. Du leder efter par og huller og tæller 0 og 1, så du skal ikke skrive noget småt, og et lille bræt tager kun få minutter."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave med din tid, der skal slås. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "En opgave på 8 × 8, der er ens for alle og skifter ved midnat: let fra mandag til fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Dine ufærdige opgaver (én af hver størrelse og hvert niveau, dagens opgave og én fra en ven), dit seneste valg, dine bedste tider uden hints og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "undo": "Fortryd",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "level": "Niveau",
+    "easy": "Let",
+    "hard": "Svær",
+    "gameName": "Binær sudoku",
+    "boardLabel": "Binær sudoku",
+    "tapHint": "Tryk på et felt: én gang 0, to gange 1.",
+    "whyWrong": "Dette ciffer er forkert.",
+    "whyPair": "To ens står ved siden af hinanden, så feltet ved dem har det andet ciffer.",
+    "clash": "Tre sammen, for mange af ét ciffer eller to ens linjer.",
+    "given": "Fast ciffer",
+    "empty": "Tomt",
+    "whyGap": "Det ligger mellem to ens, så det er det andet ciffer.",
+    "whyFull": "Denne række eller kolonne har allerede alle sine 0 eller alle sine 1.",
+    "whyLine": "Med det andet ciffer her kan rækken eller kolonnen ikke gøres færdig.",
+    "whyTwin": "Med det andet ciffer ville den være magen til den markerede linje."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Binarna uganka",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Binarna uganka na spletu – zastonj, vsak dan nova",
+  "summary": "Izpolni ploščo z 0 in 1, nikoli s tremi enakimi števkami zapored.",
+  "description": "Igraj binarno uganko zastonj in brez ugibanja: 6×6, 8×8 in 10×10, lahke in težke, vsak dan nova, namigi z razlago in tekma s prijateljem.",
+  "keywords": "binarna uganka, binarna uganka na spletu, binarni sudoku, uganka 0 in 1, uganka z ničlami in enicami, binarni sudoku 8x8, dnevna uganka",
+  "steps": [
+    "V vsako polje vpiši 0 ali 1. V vrstici ali stolpcu nikoli ne postavi treh enakih števk skupaj.",
+    "V vsaki vrstici in stolpcu je ničel toliko kot enic: po tri na plošči 6 × 6. Nobeni vrstici nista enaki in nobena stolpca nista enaka.",
+    "Tapni polje enkrat za 0, dvakrat za 1 in tretjič, da ga izprazniš. Polja z obarvanim vogalom so del uganke in ostanejo."
+  ],
+  "example": "Vrstica s šestimi polji se začne z 1, 1. Tretje polje mora biti 0, sicer bi bile tri enice skupaj. Če je tudi peto polje 1, ima vrstica že vse tri enice, zato sta četrto in šesto polje 0.",
+  "faqs": [
+    {
+      "q": "Ali je kdaj treba ugibati?",
+      "a": "Ne. Preden vidiš uganko, jo igra reši korak za korakom samo iz tega, kar je vidno na plošči. Vsak korak je zanesljiv, zato je rešitev ena sama."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi polje, pokaže, ali je 0 ali 1, in pove, zakaj. Znova pritisni gumb, da ga vpišeš. Če je katero polje napačno, namig najprej pokaže to."
+    },
+    {
+      "q": "Kakšna je razlika med lahko in težko stopnjo?",
+      "a": "Pri lahkih vedno zadoščata dve ali tri sosednja polja ali štetje števk 0 in 1 v eni liniji. Pri težkih moraš tudi premisliti celo vrstico ali stolpec ali ga primerjati z že izpolnjenim."
+    },
+    {
+      "q": "Kako se binarna uganka razlikuje od sudokuja?",
+      "a": "Števki sta le dve in blokov ni. Iščeš pare in vrzeli ter šteješ ničle in enice, zato ni drobnih zapiskov, majhna plošča pa vzame le nekaj minut."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena uganka 8 × 8, enaka za vse, ki se zamenja opolnoči: lahka od ponedeljka do petka in težka ob koncu tedna."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Tvoje nedokončane uganke (po eno vsake velikosti in stopnje, dnevno in eno od prijatelja), tvojo zadnjo izbiro, najboljše čase brez namigov in zaporedne dni, samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "hard": "Težka",
+    "gameName": "Binarna uganka",
+    "boardLabel": "Binarna uganka",
+    "tapHint": "Tapni polje: enkrat za 0, dvakrat za 1.",
+    "whyWrong": "Ta števka je napačna.",
+    "whyPair": "Enaki števki stojita skupaj, zato je v sosednjem polju druga.",
+    "clash": "Tri skupaj, preveč ene števke ali dve enaki liniji.",
+    "given": "Dana števka",
+    "empty": "Prazno",
+    "whyGap": "Polje je med dvema enakima, zato je v njem druga števka.",
+    "whyFull": "V tej vrstici ali stolpcu so že vse 0 ali vse 1.",
+    "whyLine": "Z drugo števko te vrstice ali stolpca ne bi bilo mogoče dokončati.",
+    "whyTwin": "Z drugo števko bi bilo enako kot v označeni vrstici ali stolpcu."
+  }
+}

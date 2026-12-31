@@ -1,0 +1,91 @@
+{
+  "name": "Binärt pussel",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Binärt pussel online | Gratis med 0 och 1, nytt varje dag",
+  "summary": "Fyll brädet med 0 och 1, aldrig tre likadana siffror intill varandra.",
+  "description": "Spela binära pussel gratis utan att gissa: 6×6, 8×8 och 10×10, lätt och svår, nytt varje dag, tips som förklarar varje steg och en länk för att tävla.",
+  "keywords": "binärt pussel, binärt pussel online, binär sudoku, 0 och 1 pussel, ettor och nollor pussel, binärt pussel 8x8, dagens binära pussel",
+  "steps": [
+    "Fyll varje ruta med 0 eller 1. Sätt aldrig tre likadana siffror bredvid varandra i en rad eller kolumn.",
+    "Varje rad och kolumn har lika många 0 som 1: tre av varje på 6 × 6. Inga två rader är likadana, och inga två kolumner.",
+    "Tryck en gång på en ruta för 0, två gånger för 1 och en tredje gång för att tömma den. Rutor med ett färgat hörn hör till pusslet och står kvar."
+  ],
+  "example": "En rad med sex rutor börjar med 1, 1. Den tredje rutan måste vara 0, annars står tre 1 i följd. Om den femte också är 1 har raden alla sina tre 1, så den fjärde och sjätte rutan är 0.",
+  "faqs": [
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se ett pussel löser spelet det steg för steg utifrån det som syns på brädet. Varje steg är säkert, så det finns bara en lösning."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar en ruta, visar om den är 0 eller 1 och förklarar varför. Tryck på knappen igen för att skriva in den. Om en ruta är fel visar tipset det först."
+    },
+    {
+      "q": "Vad är skillnaden mellan lätt och svår?",
+      "a": "På lätt räcker det alltid med två eller tre rutor nära varandra, eller antalet 0 och 1 i en linje. På svår måste du också tänka igenom en hel rad eller kolumn eller jämföra den med en färdig."
+    },
+    {
+      "q": "Hur skiljer sig ett binärt pussel från sudoku?",
+      "a": "Det finns bara två siffror och inga boxar. Du letar efter par och luckor och räknar 0 och 1, så inget behöver antecknas, och ett litet bräde tar bara några minuter."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 8 × 8 som är detsamma för alla och byts vid midnatt: lätt måndag till fredag och svårt på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Dina oavslutade pussel (ett av varje storlek och nivå, dagens pussel och ett från en vän), ditt senaste val, dina bästa tider utan tips och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "hard": "Svår",
+    "gameName": "Binärt pussel",
+    "boardLabel": "Binärt pussel",
+    "tapHint": "Tryck på en ruta: en gång 0, två gånger 1.",
+    "whyWrong": "Den här siffran är fel.",
+    "whyPair": "Två likadana står intill varandra, så rutan bredvid får den andra siffran.",
+    "clash": "Tre i följd, för många av en siffra eller två likadana linjer.",
+    "given": "Fast siffra",
+    "empty": "Tom",
+    "whyGap": "Den ligger mellan två likadana, så den är den andra siffran.",
+    "whyFull": "Den här raden eller kolumnen har redan alla sina 0 eller alla sina 1.",
+    "whyLine": "Med den andra siffran här går raden eller kolumnen inte att fylla klart.",
+    "whyTwin": "Med den andra siffran blir den likadan som den markerade raden eller kolumnen."
+  }
+}

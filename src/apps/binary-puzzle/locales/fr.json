@@ -1,0 +1,91 @@
+{
+  "name": "Puzzle binaire",
+  "categoryName": "Logique et grilles",
+  "title": "Puzzle binaire en ligne | Gratuit, nouveau chaque jour",
+  "summary": "Remplissez la grille de 0 et de 1, sans jamais en aligner trois identiques.",
+  "description": "Puzzle binaire gratuit, sans deviner : 6×6, 8×8 et 10×10, facile et difficile, une grille par jour, des indices expliqués et un lien pour défier un ami.",
+  "keywords": "puzzle binaire, puzzle binaire en ligne, sudoku binaire, jeu de 0 et 1, grille de zéros et de uns, puzzle binaire 8x8, puzzle binaire du jour",
+  "steps": [
+    "Remplissez chaque case avec un 0 ou un 1. Jamais trois chiffres identiques côte à côte dans une ligne ou une colonne.",
+    "Chaque ligne et chaque colonne contient autant de 0 que de 1 : trois de chaque en 6 × 6. Il n’y a pas deux lignes identiques, ni deux colonnes identiques.",
+    "Touchez une case une fois pour 0, deux fois pour 1, et une troisième pour la vider. Les cases au coin coupé font partie de la grille et restent."
+  ],
+  "example": "Une ligne de six commence par 1, 1. La troisième case doit être 0, sinon trois 1 se suivraient. Si la cinquième est aussi 1, la ligne a ses trois 1 : la quatrième et la sixième sont donc 0.",
+  "faqs": [
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout pas à pas à partir de ce qui est visible sur le plateau. Chaque étape est certaine : il n’y a donc qu’une seule solution."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Un indice désigne une case, montre si elle vaut 0 ou 1 et explique pourquoi. Appuyez à nouveau sur le bouton pour l’écrire. Si une case est fausse, l’indice la signale d’abord."
+    },
+    {
+      "q": "Quelle est la différence entre facile et difficile ?",
+      "a": "En facile, deux ou trois cases voisines, ou le compte des 0 et des 1 d’une ligne, suffisent toujours. En difficile, il faut aussi étudier toute une ligne ou colonne, ou la comparer à une ligne finie."
+    },
+    {
+      "q": "En quoi un puzzle binaire diffère-t-il du Sudoku ?",
+      "a": "Il n’y a que deux chiffres et pas de blocs. On repère les paires et les trous et on compte les 0 et les 1 : rien à noter en petit, et une petite grille ne prend que quelques minutes."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille de 8 × 8, identique pour tous, qui change à minuit : facile du lundi au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Vos grilles non terminées (une par taille et par niveau, celle du jour et celle d’un ami), votre dernier choix, vos meilleurs temps sans indices et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "level": "Niveau",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "gameName": "Puzzle binaire",
+    "boardLabel": "Puzzle binaire",
+    "tapHint": "Touchez une case : une fois 0, deux fois 1.",
+    "whyWrong": "Ce chiffre est faux.",
+    "whyPair": "Deux chiffres identiques se suivent : la case voisine prend l’autre.",
+    "clash": "Trois à la suite, un chiffre en trop ou deux lignes identiques.",
+    "given": "Chiffre fixe",
+    "empty": "Vide",
+    "whyGap": "Elle est entre deux chiffres identiques : elle prend donc l’autre.",
+    "whyFull": "Cette ligne ou colonne a déjà tous ses 0 ou tous ses 1.",
+    "whyLine": "Avec l’autre chiffre ici, cette ligne ou colonne serait impossible à finir.",
+    "whyTwin": "Avec l’autre chiffre ici, elle serait identique à la ligne ou colonne marquée."
+  }
+}

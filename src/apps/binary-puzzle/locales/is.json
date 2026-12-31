@@ -1,0 +1,91 @@
+{
+  "name": "Tvíundaþraut",
+  "categoryName": "Rök- og grindarþrautir",
+  "title": "Tvíundaþraut á netinu | Frí með 0 og 1, ný daglega",
+  "summary": "Fylltu borðið með 0 og 1, aldrei þrjá eins tölustafi hlið við hlið.",
+  "description": "Spilaðu tvíundaþraut frítt án ágiskana: 6×6, 8×8 og 10×10, létt og erfitt, ný þraut daglega, vísbendingar fyrir hvert skref og hlekkur í kapphlaup.",
+  "keywords": "tvíundaþraut, tvíundaþraut á netinu, tvíunda sudoku, 0 og 1 þraut, þraut með núllum og ásum, tvíundaþraut 8x8, þraut dagsins",
+  "steps": [
+    "Fylltu hvern reit með 0 eða 1. Settu aldrei þrjá eins tölustafi hlið við hlið í röð eða dálki.",
+    "Hver röð og dálkur hefur jafn marga 0 og 1: þrjá af hvorum á 6 × 6 borði. Engar tvær raðir eru eins og engir tveir dálkar.",
+    "Ýttu einu sinni á reit fyrir 0, tvisvar fyrir 1 og í þriðja sinn til að tæma hann. Reitir með lituðu horni tilheyra þrautinni og standa."
+  ],
+  "example": "Sex reita röð byrjar á 1, 1. Þriðji reiturinn verður að vera 0, annars stæðu þrír 1 saman. Sé sá fimmti líka 1 er röðin komin með alla þrjá 1, svo fjórði og sjötti reitur eru 0.",
+  "faqs": [
+    {
+      "q": "Þarf ég einhvern tímann að giska?",
+      "a": "Nei. Áður en þú sérð þraut leysir leikurinn hana skref fyrir skref út frá því sem sést á borðinu. Hvert skref er öruggt og því er aðeins ein lausn."
+    },
+    {
+      "q": "Hvað segja vísbendingarnar mér?",
+      "a": "Vísbending merkir reit, sýnir hvort hann er 0 eða 1 og segir af hverju. Ýttu aftur á hnappinn til að skrifa það. Sé reitur rangur sýnir vísbendingin það fyrst."
+    },
+    {
+      "q": "Hver er munurinn á léttu og erfiðu?",
+      "a": "Í léttu duga alltaf tveir eða þrír reitir sem liggja þétt, eða fjöldi 0 og 1 í einni línu. Í erfiðu þarftu líka að hugsa heila röð eða dálk til enda eða bera saman við fullgerða línu."
+    },
+    {
+      "q": "Hver er munurinn á tvíundaþraut og Sudoku?",
+      "a": "Tölustafirnir eru bara tveir og engir kassar. Þú leitar að pörum og bilum og telur 0 og 1, svo ekkert þarf að skrifa smátt, og lítið borð tekur aðeins nokkrar mínútur."
+    },
+    {
+      "q": "Hvernig keppi ég við vin?",
+      "a": "Leystu þraut og ýttu á „Deila úrslitum“. Hlekkurinn opnar sömu þraut með tímanum þínum til að slá. Hann sýnir ekki lausnina."
+    },
+    {
+      "q": "Hver er þraut dagsins?",
+      "a": "Ein 8 × 8 þraut sem er eins hjá öllum og skiptist á miðnætti: létt frá mánudegi til föstudags og erfið um helgar."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Ókláraðar þrautir (ein af hverri stærð og hverju stigi, þraut dagsins og ein frá vini), síðasta valið þitt, bestu tímar þínir án vísbendinga og dagar í röð, aðeins í þessum vafra."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "newGame": "Ný þraut",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "you": "Þú",
+    "best": "Met",
+    "size": "Stærð",
+    "friend": "Vinur",
+    "newBest": "Nýtt met!",
+    "undo": "Afturkalla",
+    "processedLocally": "Framvindan þín helst á þessu tæki nema þú deilir hlekk.",
+    "daily": "Þraut dagsins",
+    "solved": "Leyst!",
+    "time": "Tími",
+    "hint": "Vísbending",
+    "hints": "Notaðar vísbendingar",
+    "fillIn": "Gera það",
+    "dayStreak": "Dagar í röð",
+    "nextDaily": "Næsta þraut dagsins kemur á miðnætti.",
+    "row": "Röð",
+    "column": "Dálkur",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "hard": "Erfitt",
+    "gameName": "Tvíundaþraut",
+    "boardLabel": "Tvíundaþraut",
+    "tapHint": "Ýttu á reit: einu sinni 0, tvisvar 1.",
+    "whyWrong": "Þessi tölustafur er rangur.",
+    "whyPair": "Tveir eins eru hlið við hlið, svo reiturinn við þá fær hinn tölustafinn.",
+    "clash": "Þrír saman, of margir af öðrum tölustaf eða tvær eins línur.",
+    "given": "Fastur tölustafur",
+    "empty": "Tómur",
+    "whyGap": "Reiturinn er á milli tveggja eins, svo þar kemur hinn tölustafurinn.",
+    "whyFull": "Þessi röð eða dálkur hefur þegar alla sína 0 eða alla sína 1.",
+    "whyLine": "Með hinum tölustafnum hér væri ekki hægt að klára röðina eða dálkinn.",
+    "whyTwin": "Með hinum tölustafnum yrði línan eins og merkta röðin eða dálkurinn."
+  }
+}

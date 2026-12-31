@@ -1,0 +1,91 @@
+{
+  "name": "Binarna mozgalica",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Binarna mozgalica online | Besplatno, nova svaki dan",
+  "summary": "Popuni tablu nulama i jedinicama, bez tri iste cifre jedne do druge.",
+  "description": "Igraj binarnu mozgalicu besplatno i bez pogađanja: 6×6, 8×8 i 10×10, lahke i teške, nova svaki dan, savjeti s objašnjenjem i utrka s prijateljem.",
+  "keywords": "binarna mozgalica, binarna mozgalica online, binarni sudoku, mozgalica 0 i 1, nule i jedinice mozgalica, binarni sudoku 8x8, dnevna mozgalica",
+  "steps": [
+    "Popuni svako polje sa 0 ili 1. Nikad ne stavljaj tri iste cifre jednu do druge u redu ili koloni.",
+    "U svakom redu i svakoj koloni nula ima koliko i jedinica: po tri na tabli 6 × 6. Nema dva ista reda, niti dvije iste kolone.",
+    "Dodirni polje jednom za 0, dvaput za 1 i treći put da ga isprazniš. Polja s obojenim uglom dio su mozgalice i ostaju."
+  ],
+  "example": "Red od šest polja počinje sa 1, 1. Treće polje mora biti 0, inače bi tri jedinice bile jedna do druge. Ako je i peto polje 1, red već ima sve tri jedinice, pa su četvrto i šesto polje 0.",
+  "faqs": [
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš mozgalicu, igra je rješava korak po korak samo na osnovu onoga što se vidi na ploči. Svaki korak je siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Šta pokazuju savjeti?",
+      "a": "Savjet označi polje, pokaže da li je 0 ili 1 i kaže zašto. Pritisni dugme ponovo da ga upišeš. Ako je neko polje pogrešno, savjet prvo pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lakog i teškog nivoa?",
+      "a": "Na lahkom nivou uvijek su dovoljna dva-tri susjedna polja ili broj cifara 0 i 1 u jednoj liniji. Na teškom moraš i promisliti cijeli red ili kolonu, ili je uporediti s već popunjenom."
+    },
+    {
+      "q": "Po čemu se binarna mozgalica razlikuje od sudokua?",
+      "a": "Postoje samo dvije cifre i nema blokova. Tražiš parove i praznine i brojiš nule i jedinice, pa nema sitnih bilješki, a mala tabla traje samo nekoliko minuta."
+    },
+    {
+      "q": "Kako da igram protiv prijatelja?",
+      "a": "Riješi mozgalicu i pritisni „Podijeli rezultat“. Link otvara istu mozgalicu s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Šta je dnevna mozgalica?",
+      "a": "Jedna mozgalica 8 × 8, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Nedovršene mozgalice (po jednu svake veličine i nivoa, dnevnu i jednu od prijatelja), tvoj posljednji izbor, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova mozgalica",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "you": "Vi",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Vrati",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš link.",
+    "daily": "Dnevna mozgalica",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna mozgalica stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "level": "Nivo",
+    "easy": "Lako",
+    "hard": "Teško",
+    "gameName": "Binarna mozgalica",
+    "boardLabel": "Binarna mozgalica",
+    "tapHint": "Dodirni polje: jednom za 0, dvaput za 1.",
+    "whyWrong": "Ova cifra je pogrešna.",
+    "whyPair": "Dvije iste cifre su jedna do druge, pa je u susjednom polju druga cifra.",
+    "clash": "Tri zajedno, višak jedne cifre ili dvije iste linije.",
+    "given": "Zadana cifra",
+    "empty": "Prazno",
+    "whyGap": "Polje je između dvije iste cifre, pa je u njemu druga.",
+    "whyFull": "U ovom redu ili koloni već su sve 0 ili sve 1.",
+    "whyLine": "S drugom cifrom ovaj red ili kolona ne bi se mogli dovršiti.",
+    "whyTwin": "S drugom cifrom bilo bi isto kao označeni red ili kolona."
+  }
+}

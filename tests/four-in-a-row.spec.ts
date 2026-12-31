@@ -390,6 +390,8 @@ test('a damaged link starts a normal game and a large one opens large', async ({
 test('arrow keys choose a column and Enter drops', async ({ page }) => {
   await open(page, path);
   await press(page, 'One phone');
+  // Focus can scroll the page, and a mouse that then lies over the board points at a column itself.
+  await page.mouse.move(0, 0);
   // Past “By link”, the board is one stop.
   await page.keyboard.press('Tab');
   await page.keyboard.press('Tab');

@@ -1,0 +1,91 @@
+{
+  "name": "Sudoku binario",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Sudoku binario en liña | De balde, con 0 e 1, cada día",
+  "summary": "Enche o taboleiro con 0 e 1, sen poñer nunca tres iguais xuntos.",
+  "description": "Xoga de balde ao sudoku binario sen adiviñar: 6×6, 8×8 e 10×10, fácil e difícil, un novo cada día, pistas explicadas e unha ligazón para retar un amigo.",
+  "keywords": "sudoku binario, sudoku binario en liña, quebracabezas binario, xogo de 0 e 1, xogo de ceros e uns, sudoku binario 8x8, sudoku binario diario",
+  "steps": [
+    "Enche cada cadro cun 0 ou un 1. Nunca poñas tres díxitos iguais seguidos nunha fila ou columna.",
+    "Cada fila e cada columna ten tantos 0 coma 1: tres de cada nun taboleiro de 6 × 6. Non hai dúas filas iguais nin dúas columnas iguais.",
+    "Toca un cadro unha vez para o 0, dúas para o 1 e unha terceira para baleiralo. Os cadros cunha esquina cortada son do quebracabezas e non cambian."
+  ],
+  "example": "Unha fila de seis comeza con 1, 1. O terceiro cadro debe ser 0, ou habería tres 1 xuntos. Se o quinto tamén é 1, a fila xa ten os seus tres 1, así que o cuarto e o sexto son 0.",
+  "faqs": [
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Antes de amosarche un taboleiro, o xogo resólveo paso a paso a partir do que se ve nel. Cada paso é seguro, así que só hai unha solución."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Unha pista marca un cadro, amosa se é 0 ou 1 e explica por que. Preme outra vez o botón para escribilo. Se un cadro está mal, a pista amósao primeiro."
+    },
+    {
+      "q": "Que diferenza hai entre fácil e difícil?",
+      "a": "En fácil, abondan sempre dous ou tres cadros próximos, ou a conta de 0 e 1 dunha liña. En difícil, tamén hai que analizar toda unha fila ou columna, ou comparala cunha xa completa."
+    },
+    {
+      "q": "En que se diferencia un sudoku binario do sudoku clásico?",
+      "a": "Só hai dous díxitos e non hai bloques. Buscas parellas e ocos e contas os 0 e os 1, así que non hai nada que anotar en pequeno, e un taboleiro pequeno leva poucos minutos."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co teu tempo para superar. Non amosa a solución."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un taboleiro de 8 × 8 igual para todos que cambia á medianoite: fácil de luns a venres e difícil na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Os teus xogos sen rematar (un de cada tamaño e nivel, o do día e un dun amigo), a túa última escolla, os teus mellores tempos sen pistas e os teus días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "undo": "Desfacer",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Sudoku binario",
+    "boardLabel": "Sudoku binario",
+    "tapHint": "Toca un cadro: unha vez 0, dúas veces 1.",
+    "whyWrong": "Este díxito está mal.",
+    "whyPair": "Hai dous iguais xuntos, así que o cadro do lado leva o outro díxito.",
+    "clash": "Tres xuntos, demasiados dun díxito ou dúas liñas iguais.",
+    "given": "Díxito fixo",
+    "empty": "Baleiro",
+    "whyGap": "Está entre dous iguais, así que é o outro díxito.",
+    "whyFull": "Esta fila ou columna xa ten todos os seus 0 ou todos os seus 1.",
+    "whyLine": "Co outro díxito aquí, non se podería completar esta fila ou columna.",
+    "whyTwin": "Co outro díxito aquí, sería igual á fila ou columna marcada."
+  }
+}

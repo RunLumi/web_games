@@ -78,6 +78,7 @@ for (const mode of ['stdio', 'http'])
         'code-breaker',
         'star-battle',
         'futoshiki',
+        'binary-puzzle',
         'minesweeper',
         'mobile-aim-trainer',
         'perfect-circle',
@@ -704,6 +705,35 @@ for (const mode of ['stdio', 'http'])
       { size: 5, digits: '9'.repeat(25) },
     ]) {
       assert.equal((await stones(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const tape = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'binary-puzzle', arguments: args });
+    const punched = JSON.parse(textContent(await tape(examples['binary-puzzle'])));
+    assert.deepEqual([punched.givens.length, punched.solved, punched.clashes], [36, false, []]);
+    assert.equal('solution' in punched, false);
+    let reel = punched;
+    for (let step = 0; reel.next && step < 36; step++) {
+      const { cells } = reel.next;
+      reel = JSON.parse(textContent(await tape({ ...examples['binary-puzzle'], cells })));
+    }
+    assert.equal(reel.solved, true);
+    const whole = JSON.parse(textContent(await tape({ ...examples['binary-puzzle'], solve: true })));
+    assert.equal(whole.solution, reel.cells);
+    const tear = punched.givens.indexOf('.');
+    const torn = `${punched.givens.slice(0, tear)}${1 - Number(whole.solution[tear])}${punched.givens.slice(tear + 1)}`;
+    const mended = JSON.parse(textContent(await tape({ ...examples['binary-puzzle'], cells: torn })));
+    assert.deepEqual([mended.next.reason, mended.next.cell, mended.next.bit], ['wrong', tear, -1]);
+    assert.equal(mended.next.cells, punched.givens);
+    for (const bad of [
+      { size: 7 },
+      { level: 'expert' },
+      { seed: -1 },
+      { size: 6, cells: '000' },
+      { size: 6, cells: '.'.repeat(36) },
+      { size: 6, cells: '2'.repeat(36) },
+    ]) {
+      assert.equal((await tape(bad)).isError, true, JSON.stringify(bad));
     }
 
     const quilt = async (args: Record<string, unknown>) =>

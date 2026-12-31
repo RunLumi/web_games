@@ -1,0 +1,91 @@
+{
+  "name": "Binaire puzzel",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Binaire puzzel online | Gratis met 0 en 1, elke dag nieuw",
+  "summary": "Vul het bord met 0 en 1, nooit drie dezelfde cijfers naast elkaar.",
+  "description": "Speel gratis binaire puzzels zonder gokken: 6×6, 8×8 en 10×10, makkelijk en moeilijk, elke dag nieuw, hints bij elke stap en een link voor een wedstrijd.",
+  "keywords": "binaire puzzel, binaire puzzel online, binaire sudoku, 0 en 1 puzzel, nullen en enen puzzel, binaire puzzel 8x8, dagelijkse binaire puzzel",
+  "steps": [
+    "Vul elk vakje met 0 of 1. Zet nooit drie dezelfde cijfers naast elkaar in een rij of kolom.",
+    "Elke rij en kolom heeft evenveel 0’en als 1’en: op een bord van 6 × 6 drie van elk. Geen twee rijen zijn gelijk, en geen twee kolommen.",
+    "Tik één keer op een vakje voor 0, twee keer voor 1 en een derde keer om het leeg te maken. Vakjes met een gekleurd hoekje horen bij de puzzel en blijven staan."
+  ],
+  "example": "Een rij van zes begint met 1, 1. Het derde vakje moet 0 zijn, anders staan er drie 1’en naast elkaar. Is het vijfde ook 1, dan heeft de rij al haar drie 1’en, dus zijn het vierde en zesde vakje 0.",
+  "faqs": [
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Voordat je een puzzel ziet, lost het spel hem stap voor stap op met wat op het bord te zien is. Elke stap is zeker, dus er is maar één oplossing."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert een vakje, toont of het 0 of 1 is en zegt waarom. Druk nog eens op de knop om het in te vullen. Is een vakje fout, dan toont de hint dat eerst."
+    },
+    {
+      "q": "Wat is het verschil tussen makkelijk en moeilijk?",
+      "a": "Bij makkelijk zijn twee of drie vakjes dicht bij elkaar, of het aantal 0’en en 1’en in één lijn, altijd genoeg. Bij moeilijk moet je ook een hele rij of kolom doordenken of met een volle vergelijken."
+    },
+    {
+      "q": "Wat is het verschil tussen een binaire puzzel en Sudoku?",
+      "a": "Er zijn maar twee cijfers en geen blokken. Je zoekt paren en gaten en telt 0’en en 1’en, dus je hoeft niets klein te noteren, en een klein bord duurt maar een paar minuten."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met jouw tijd om te verbeteren. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van 8 × 8 die voor iedereen gelijk is en om middernacht wisselt: makkelijk van maandag tot en met vrijdag en moeilijk in het weekend."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Je onafgemaakte puzzels (één per formaat en niveau, de dagpuzzel en een van een vriend), je laatste keuze, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "undo": "Terugnemen",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "hard": "Moeilijk",
+    "gameName": "Binaire puzzel",
+    "boardLabel": "Binaire puzzel",
+    "tapHint": "Tik op een vakje: eens voor 0, twee voor 1.",
+    "whyWrong": "Dit cijfer is fout.",
+    "whyPair": "Twee dezelfde staan naast elkaar, dus ernaast komt het andere cijfer.",
+    "clash": "Drie naast elkaar, een cijfer te vaak of twee gelijke lijnen.",
+    "given": "Vast cijfer",
+    "empty": "Leeg",
+    "whyGap": "Het ligt tussen twee dezelfde, dus het is het andere cijfer.",
+    "whyFull": "Deze rij of kolom heeft al haar 0’en of al haar 1’en.",
+    "whyLine": "Met het andere cijfer hier kan deze rij of kolom niet meer af.",
+    "whyTwin": "Met het andere cijfer zou ze gelijk zijn aan de gemarkeerde rij of kolom."
+  }
+}

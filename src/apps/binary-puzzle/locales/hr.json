@@ -1,0 +1,91 @@
+{
+  "name": "Binarna zagonetka",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Binarna zagonetka online – besplatno, nova svaki dan",
+  "summary": "Ispuni ploču nulama i jedinicama, bez tri iste znamenke jedne do druge.",
+  "description": "Igraj binarnu zagonetku besplatno i bez pogađanja: 6×6, 8×8 i 10×10, lake i teške, nova svaki dan, savjeti s objašnjenjem i utrka s prijateljem.",
+  "keywords": "binarna zagonetka, binarna zagonetka online, binarni sudoku, zagonetka 0 i 1, nule i jedinice zagonetka, binarni sudoku 8x8, dnevna zagonetka",
+  "steps": [
+    "Ispuni svako polje s 0 ili 1. Nikad ne stavljaj tri iste znamenke jednu do druge u retku ili stupcu.",
+    "U svakom retku i stupcu nula ima koliko i jedinica: po tri na ploči 6 × 6. Nema dva ista retka ni dva ista stupca.",
+    "Dodirni polje jednom za 0, dvaput za 1 i treći put da ga isprazniš. Polja s obojenim kutom dio su zagonetke i ostaju."
+  ],
+  "example": "Redak od šest polja počinje s 1, 1. Treće polje mora biti 0, inače bi tri jedinice bile jedna do druge. Ako je i peto polje 1, redak već ima sve tri jedinice, pa su četvrto i šesto polje 0.",
+  "faqs": [
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš zagonetku, igra je rješava korak po korak samo na temelju onoga što se vidi na ploči. Svaki je korak siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Što pokazuju savjeti?",
+      "a": "Savjet označi polje, pokaže je li 0 ili 1 i kaže zašto. Pritisni gumb ponovno da ga upišeš. Ako je neko polje pogrešno, savjet najprije pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lake i teške razine?",
+      "a": "Na lakoj razini uvijek su dovoljna dva-tri susjedna polja ili broj znamenki 0 i 1 u jednoj liniji. Na teškoj moraš i promisliti cijeli redak ili stupac, ili ga usporediti s već ispunjenim."
+    },
+    {
+      "q": "Po čemu se binarna zagonetka razlikuje od sudokua?",
+      "a": "Postoje samo dvije znamenke i nema blokova. Tražiš parove i praznine i brojiš nule i jedinice, pa nema sitnih bilješki, a mala ploča traje samo nekoliko minuta."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Riješi zagonetku i pritisni „Podijeli rezultat“. Poveznica otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Jedna zagonetka 8 × 8, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Nedovršene zagonetke (po jednu svake veličine i razine, dnevnu i jednu od prijatelja), tvoj zadnji odabir, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Poništi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "level": "Razina",
+    "easy": "Lako",
+    "hard": "Teško",
+    "gameName": "Binarna zagonetka",
+    "boardLabel": "Binarna zagonetka",
+    "tapHint": "Dodirni polje: jednom za 0, dvaput za 1.",
+    "whyWrong": "Ova znamenka je pogrešna.",
+    "whyPair": "Dvije iste znamenke su zajedno, pa je u susjednom polju druga.",
+    "clash": "Tri zajedno, višak jedne znamenke ili dvije iste linije.",
+    "given": "Zadana znamenka",
+    "empty": "Prazno",
+    "whyGap": "Polje je između dvije iste znamenke, pa je u njemu druga.",
+    "whyFull": "U ovom retku ili stupcu već su sve 0 ili sve 1.",
+    "whyLine": "S drugom znamenkom ovaj se redak ili stupac ne bi mogao dovršiti.",
+    "whyTwin": "S drugom znamenkom bilo bi isto kao označeni redak ili stupac."
+  }
+}

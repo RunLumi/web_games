@@ -1,0 +1,91 @@
+{
+  "name": "Binääripulma",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Binääripulma netissä | Ilmainen 0 ja 1 -logiikka päivittäin",
+  "summary": "Täytä ruudukko: 0 ja 1, mutta ei koskaan kolmea samaa vierekkäin.",
+  "description": "Pelaa binääripulmaa ilmaiseksi ilman arvailua: 6×6, 8×8 ja 10×10, helppo ja vaikea, uusi joka päivä, joka vaiheen selittävät vihjeet ja linkki kisaan.",
+  "keywords": "binääripulma, binääripulma netissä, binäärisudoku, 0 ja 1 pulma, nollat ja ykköset, binääripulma 8x8, päivän binääripulma",
+  "steps": [
+    "Täytä jokainen ruutu numerolla 0 tai 1. Älä koskaan laita kolmea samaa vierekkäin riville tai sarakkeeseen.",
+    "Joka rivillä ja sarakkeessa on yhtä monta 0:aa ja 1:tä: ruudukossa 6 × 6 kolme kumpaakin. Mitkään kaksi riviä tai saraketta eivät ole samanlaisia.",
+    "Napauta ruutua kerran, niin saat 0, kahdesti, niin saat 1, ja kolmannen kerran tyhjentääksesi sen. Värikulmaiset ruudut kuuluvat tehtävään ja pysyvät."
+  ],
+  "example": "Kuuden ruudun rivi alkaa 1, 1. Kolmannen on oltava 0, muuten kolme 1:tä olisi vierekkäin. Jos viideskin on 1, rivin kaikki kolme 1:tä ovat jo paikoillaan, joten neljäs ja kuudes ruutu ovat 0.",
+  "faqs": [
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Ennen kuin näet pulman, peli ratkaisee sen askel kerrallaan laudalla näkyvien tietojen perusteella. Jokainen askel on varma, joten ratkaisuja on vain yksi."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee ruudun, näyttää, tuleeko siihen 0 vai 1, ja kertoo miksi. Paina painiketta uudelleen, niin numero kirjoitetaan. Jos jokin ruutu on väärin, vihje näyttää ensin sen."
+    },
+    {
+      "q": "Mitä eroa on helpolla ja vaikealla?",
+      "a": "Helpolla riittää aina kaksi tai kolme lähekkäistä ruutua tai yhden linjan 0- ja 1-numeroiden määrä. Vaikealla pitää myös miettiä koko rivi tai sarake läpi tai verrata sitä valmiiseen."
+    },
+    {
+      "q": "Miten binääripulma eroaa sudokusta?",
+      "a": "Numeroita on vain kaksi eikä laatikoita ole. Etsit pareja ja aukkoja ja lasket 0- ja 1-numeroita, joten pikkumerkintöjä ei tarvita, ja pieni ruudukko vie vain muutaman minuutin."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää voitettavan aikasi. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kaikille sama 8 × 8 -pulma, joka vaihtuu keskiyöllä: helppo maanantaista perjantaihin ja vaikea viikonloppuna."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Keskeneräiset pulmasi (yhden joka koosta ja tasosta, päivän pulman ja yhden kaverilta), viimeisimmän valintasi, parhaat aikasi ilman vihjeitä ja peräkkäiset päiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "undo": "Kumoa",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "level": "Taso",
+    "easy": "Helppo",
+    "hard": "Vaikea",
+    "gameName": "Binääripulma",
+    "boardLabel": "Binääripulma",
+    "tapHint": "Napauta ruutua: kerran 0, kahdesti 1.",
+    "whyWrong": "Tämä numero on väärä.",
+    "whyPair": "Kaksi samaa on vierekkäin, joten viereiseen ruutuun tulee toinen numero.",
+    "clash": "Kolme vierekkäin, liikaa samaa numeroa tai kaksi samanlaista linjaa.",
+    "given": "Kiinteä numero",
+    "empty": "Tyhjä",
+    "whyGap": "Ruutu on kahden saman välissä, joten siihen tulee toinen numero.",
+    "whyFull": "Tällä rivillä tai sarakkeessa on jo kaikki sen 0:t tai 1:t.",
+    "whyLine": "Toisella numerolla tässä riviä tai saraketta ei voisi täyttää loppuun.",
+    "whyTwin": "Toisella numerolla se olisi sama kuin merkitty rivi tai sarake."
+  }
+}

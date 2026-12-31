@@ -1,0 +1,91 @@
+{
+  "name": "Binární sudoku",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Binární sudoku online zdarma – nové každý den",
+  "summary": "Vyplňte plochu nulami a jedničkami, nikdy tři stejné vedle sebe.",
+  "description": "Hrajte binární sudoku zdarma a bez hádání: 6×6, 8×8 a 10×10, lehké i těžké, každý den nová úloha, nápovědy s vysvětlením a závod s kamarádem.",
+  "keywords": "binární sudoku, binární sudoku online, binární hlavolam, hlavolam 0 a 1, nuly a jedničky hlavolam, binární sudoku 8x8, denní binární sudoku",
+  "steps": [
+    "Do každého políčka doplňte 0, nebo 1. V řádku ani sloupci nikdy nesmí být tři stejné číslice vedle sebe.",
+    "V každém řádku i sloupci je stejně nul jako jedniček: na ploše 6 × 6 po třech. Žádné dva řádky nejsou stejné a žádné dva sloupce také ne.",
+    "Klepněte na políčko jednou pro 0, dvakrát pro 1 a potřetí ho vyprázdníte. Políčka s barevným rohem patří k úloze a zůstávají."
+  ],
+  "example": "Řádek se šesti políčky začíná 1, 1. Třetí musí být 0, jinak by byly tři jedničky vedle sebe. Je-li i páté políčko 1, má řádek už všechny tři jedničky, takže čtvrté a šesté jsou 0.",
+  "faqs": [
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Než úlohu uvidíte, hra ji vyřeší krok za krokem jen z toho, co je vidět na hrací ploše. Každý krok je jistý, takže řešení je jediné."
+    },
+    {
+      "q": "Co prozradí nápovědy?",
+      "a": "Nápověda označí políčko, ukáže, zda je tam 0, nebo 1, a vysvětlí proč. Dalším stisknutím tlačítka číslici zapíšete. Pokud je některé políčko špatně, nápověda nejdřív ukáže to."
+    },
+    {
+      "q": "Jaký je rozdíl mezi lehkou a těžkou úrovní?",
+      "a": "U lehkých vždy stačí dvě tři sousední políčka nebo počet číslic 0 a 1 v jedné linii. U těžkých je třeba také promyslet celý řádek či sloupec, nebo ho porovnat s už vyplněným."
+    },
+    {
+      "q": "Čím se binární sudoku liší od klasického sudoku?",
+      "a": "Jsou tu jen dvě číslice a žádné bloky. Hledáte dvojice a mezery a počítáte nuly a jedničky, takže se nic nepíše drobně a malá plocha zabere jen pár minut."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu s vaším časem k překonání. Řešení neukazuje."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna úloha 8 × 8, stejná pro všechny, která se mění o půlnoci: lehká od pondělí do pátku a těžká o víkendu."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Vaše rozehrané hlavolamy (od každé velikosti a úrovně jeden, denní a jeden od kamaráda), váš poslední výběr, nejlepší časy bez nápovědy a počet dní v řadě, jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "undo": "Zpět",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "hard": "Těžká",
+    "gameName": "Binární sudoku",
+    "boardLabel": "Binární sudoku",
+    "tapHint": "Klepnutí na políčko: jednou 0, dvakrát 1.",
+    "whyWrong": "Tato číslice je špatně.",
+    "whyPair": "Dvě stejné číslice jsou vedle sebe, takže vedle nich je ta druhá.",
+    "clash": "Tři vedle sebe, číslice navíc nebo dvě stejné linie.",
+    "given": "Pevná číslice",
+    "empty": "Prázdné",
+    "whyGap": "Políčko leží mezi dvěma stejnými, takže je v něm ta druhá číslice.",
+    "whyFull": "V tomto řádku nebo sloupci už jsou všechny 0, nebo všechny 1.",
+    "whyLine": "S druhou číslicí by tento řádek nebo sloupec nešel dokončit.",
+    "whyTwin": "S druhou číslicí by vyšel stejně jako označený řádek nebo sloupec."
+  }
+}

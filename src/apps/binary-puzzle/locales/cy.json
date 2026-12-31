@@ -1,0 +1,91 @@
+{
+  "name": "Pos deuaidd",
+  "categoryName": "Logic a phosau grid",
+  "title": "Pos deuaidd ar-lein | Am ddim, 0 ac 1, newydd bob dydd",
+  "summary": "Llenwch y bwrdd â 0 ac 1, heb byth roi tri yr un fath gyda’i gilydd.",
+  "description": "Chwaraewch bos deuaidd am ddim heb ddyfalu: 6×6, 8×8 a 10×10, hawdd ac anodd, pos newydd bob dydd, awgrymiadau sy’n esbonio, a dolen i rasio ffrind.",
+  "keywords": "pos deuaidd, pos deuaidd ar-lein, sudoku deuaidd, gêm 0 ac 1, pos seroau ac unau, pos deuaidd 8x8, pos deuaidd dyddiol",
+  "steps": [
+    "Llenwch bob cell â 0 neu 1. Peidiwch byth â rhoi tri digid yr un fath nesaf at ei gilydd mewn rhes neu golofn.",
+    "Mae gan bob rhes a cholofn yr un nifer o 0 ag o 1: tri o bob un ar fwrdd 6 × 6. Nid oes dwy res yr un fath, na dwy golofn yr un fath.",
+    "Tapiwch gell unwaith am 0, ddwywaith am 1, a thrydedd waith i’w gwagio. Mae’r celloedd â chornel wedi’i thorri yn rhan o’r pos ac yn aros."
+  ],
+  "example": "Mae rhes o chwech yn dechrau â 1, 1. Rhaid i’r drydedd gell fod yn 0, neu byddai tri 1 gyda’i gilydd. Os yw’r bumed yn 1 hefyd, mae gan y rhes ei thri 1, felly 0 yw’r bedwaredd a’r chweched.",
+  "faqs": [
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld pos, mae’r gêm yn ei ddatrys gam wrth gam o’r hyn sydd i’w weld ar y bwrdd. Mae pob cam yn sicr, felly dim ond un ateb sydd."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio cell, yn dangos ai 0 neu 1 yw hi ac yn dweud pam. Pwyswch y botwm eto i’w ysgrifennu. Os yw cell yn anghywir, mae’r awgrym yn dangos hynny’n gyntaf."
+    },
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng hawdd ac anodd?",
+      "a": "Ar hawdd, mae dwy neu dair cell agos, neu gyfrif y 0 a’r 1 mewn un llinell, bob amser yn ddigon. Ar anodd, rhaid hefyd ystyried rhes neu golofn gyfan, neu ei chymharu ag un orffenedig."
+    },
+    {
+      "q": "Sut mae pos deuaidd yn wahanol i Sudoku?",
+      "a": "Dim ond dau ddigid sydd, a dim blychau. Rydych yn chwilio am barau a bylchau ac yn cyfrif y 0 a’r 1, felly does dim byd i’w nodi’n fach, a dim ond ychydig funudau mae bwrdd bach yn ei gymryd."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos 8 × 8 sydd yr un fath i bawb ac yn newid am hanner nos: hawdd o ddydd Llun i ddydd Gwener ac anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Eich posau anorffenedig (un o bob maint a lefel, yr un dyddiol ac un gan ffrind), eich dewis diwethaf, eich amseroedd gorau heb awgrymiadau a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "hard": "Anodd",
+    "gameName": "Pos deuaidd",
+    "boardLabel": "Pos deuaidd",
+    "tapHint": "Tapiwch gell: unwaith am 0, ddwywaith am 1.",
+    "whyWrong": "Mae’r digid hwn yn anghywir.",
+    "whyPair": "Mae dau yr un fath ochr yn ochr, felly’r digid arall sydd yn y gell nesaf.",
+    "clash": "Tri gyda’i gilydd, gormod o un digid, neu ddwy linell yr un fath.",
+    "given": "Digid sefydlog",
+    "empty": "Gwag",
+    "whyGap": "Mae rhwng dau yr un fath, felly’r digid arall yw hi.",
+    "whyFull": "Mae gan y rhes neu’r golofn hon bob 0 neu bob 1 yn barod.",
+    "whyLine": "Gyda’r digid arall yma, ni ellid gorffen y rhes neu’r golofn hon.",
+    "whyTwin": "Gyda’r digid arall yma, byddai yr un fath â’r rhes neu’r golofn a farciwyd."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Sudoku binarne",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Sudoku binarne online – za darmo, nowe codziennie",
+  "summary": "Wypełnij planszę zerami i jedynkami, nigdy trzy takie same obok siebie.",
+  "description": "Graj w sudoku binarne za darmo i bez zgadywania: 6×6, 8×8 i 10×10, łatwe i trudne, nowa zagadka co dzień, podpowiedzi z wyjaśnieniem i wyścig.",
+  "keywords": "sudoku binarne, sudoku binarne online, łamigłówka binarna, łamigłówka 0 i 1, zera i jedynki łamigłówka, sudoku binarne 8x8, sudoku binarne dnia",
+  "steps": [
+    "Wpisz w każde pole 0 lub 1. W wierszu ani kolumnie nie mogą stać obok siebie trzy takie same cyfry.",
+    "W każdym wierszu i kolumnie jest tyle samo zer co jedynek: po trzy na planszy 6 × 6. Nie ma dwóch takich samych wierszy ani dwóch takich samych kolumn.",
+    "Stuknij pole raz, by wpisać 0, dwa razy, by wpisać 1, a trzeci raz, by je opróżnić. Pola z kolorowym rogiem należą do zagadki i zostają."
+  ],
+  "example": "Wiersz z sześciu pól zaczyna się od 1, 1. W trzecim musi być 0, bo inaczej trzy jedynki stałyby obok siebie. Jeśli w piątym polu też jest 1, wiersz ma już trzy jedynki, więc w czwartym i szóstym jest 0.",
+  "faqs": [
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Zanim zobaczysz zagadkę, gra rozwiązuje ją krok po kroku tylko na podstawie tego, co widać na planszy. Każdy krok jest pewny, więc rozwiązanie jest tylko jedno."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź zaznacza pole, pokazuje, czy jest w nim 0 czy 1, i wyjaśnia dlaczego. Naciśnij przycisk ponownie, aby wpisać cyfrę. Jeśli któreś pole jest błędne, podpowiedź najpierw pokaże właśnie to."
+    },
+    {
+      "q": "Czym różni się poziom łatwy od trudnego?",
+      "a": "Na łatwym poziomie zawsze wystarczą dwa–trzy sąsiednie pola albo liczba cyfr 0 i 1 w jednej linii. Na trudnym trzeba też przemyśleć cały wiersz lub kolumnę albo porównać je z już wypełnionymi."
+    },
+    {
+      "q": "Czym sudoku binarne różni się od zwykłego sudoku?",
+      "a": "Są tylko dwie cyfry i nie ma bloków. Szukasz par i luk oraz liczysz zera i jedynki, więc nie trzeba robić drobnych notatek, a mała plansza zajmuje tylko kilka minut."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę z twoim czasem do pobicia. Nie pokazuje rozwiązania."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jedna zagadka 8 × 8, taka sama dla wszystkich, zmieniana o północy: łatwa od poniedziałku do piątku i trudna w weekend."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Niedokończone zagadki (po jednej z każdego rozmiaru i poziomu, zagadka dnia i jedna od znajomego), ostatni wybór, najlepsze czasy bez podpowiedzi i liczbę dni z rzędu, tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "undo": "Cofnij",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "hard": "Trudny",
+    "gameName": "Sudoku binarne",
+    "boardLabel": "Sudoku binarne",
+    "tapHint": "Stuknij pole: raz to 0, dwa razy to 1.",
+    "whyWrong": "Ta cyfra jest błędna.",
+    "whyPair": "Dwie takie same cyfry stoją obok siebie, więc obok jest ta druga.",
+    "clash": "Trzy obok siebie, za dużo jednej cyfry lub dwie takie same linie.",
+    "given": "Stała cyfra",
+    "empty": "Puste",
+    "whyGap": "Pole leży między dwiema takimi samymi, więc jest w nim ta druga cyfra.",
+    "whyFull": "Ten wiersz lub kolumna ma już wszystkie 0 albo wszystkie 1.",
+    "whyLine": "Z drugą cyfrą tego wiersza lub kolumny nie dałoby się dokończyć.",
+    "whyTwin": "Z drugą cyfrą byłoby tak samo jak w zaznaczonym wierszu lub kolumnie."
+  }
+}

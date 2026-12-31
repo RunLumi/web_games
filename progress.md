@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2027-01-01 — Binary Puzzle, game twenty-nine
+
+- Added G013, Binary Puzzle (0 and 1), on 6 × 6, 8 × 8 and 10 × 10 cells, easy or hard: a daily puzzle with a run of days, hints that say why the next cell is certain, undo, and a link with the same puzzle and a time to beat.
+- Easy puzzles need only neighbours and counting; hard ones also need a whole row or column. A search that tries everything finds one solution for each board it tries.
+- It does not use the names Binairo, Takuzu or Binero, which are said to be trademarks.
+- Gave it the Punch Tape design. Added machine-draft copy for 121 locale routes and the `binary-puzzle` MCP tool. It is the first game without Vietnamese (owner, 31 December 2026): `requiredGameLocaleIds` leaves `vi` out, and a test keeps new games from getting it.
+- Open: native review, five real-phone playtests, Safari and Firefox.
+
 ## 2026-12-31 — Futoshiki, game twenty-eight
 
 - Added G009, Futoshiki, on 4 × 4 to 7 × 7 cells, easy or hard: a daily puzzle with a run of days, small notes, hints that say why the next digit is certain, undo, and a link with the same puzzle and a time to beat.

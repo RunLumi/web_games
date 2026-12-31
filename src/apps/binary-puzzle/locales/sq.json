@@ -1,0 +1,91 @@
+{
+  "name": "Enigma binare",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Enigma binare online | Falas, me 0 dhe 1, e re çdo ditë",
+  "summary": "Mbusheni fushën me 0 dhe 1, pa vënë kurrë tri të njëjta bashkë.",
+  "description": "Luani enigmën binare falas, pa hamendësime: 6×6, 8×8 dhe 10×10, lehtë dhe vështirë, e re çdo ditë, ndihma që shpjegojnë dhe lidhje për garë me një shok.",
+  "keywords": "enigma binare, enigma binare online, sudoku binar, lojë me 0 dhe 1, enigmë me zero dhe njësha, enigma binare 8x8, enigma binare e ditës",
+  "steps": [
+    "Mbusheni çdo kuti me 0 ose 1. Mos vini kurrë tri shifra të njëjta pranë njëra-tjetrës në një rresht ose kolonë.",
+    "Çdo rresht dhe çdo kolonë ka aq 0 sa 1: nga tri secila në fushën 6 × 6. Nuk ka dy rreshta të njëjtë dhe as dy kolona të njëjta.",
+    "Prekni një kuti një herë për 0, dy herë për 1 dhe herën e tretë për ta zbrazur. Kutitë me një cep të prerë janë pjesë e enigmës dhe mbeten."
+  ],
+  "example": "Një rresht me gjashtë kuti fillon me 1, 1. Kutia e tretë duhet të jetë 0, përndryshe do të kishte tri 1 bashkë. Nëse edhe e pesta është 1, rreshti i ka të tria 1, ndaj e katërta dhe e gjashta janë 0.",
+  "faqs": [
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni enigmën, loja e zgjidh hap pas hapi nga ajo që duket në fushë. Çdo hap është i sigurt, prandaj ka vetëm një zgjidhje."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon një kuti, tregon nëse është 0 apo 1 dhe shpjegon pse. Shtypni sërish butonin për ta shkruar. Nëse një kuti është gabim, ndihma e tregon atë së pari."
+    },
+    {
+      "q": "Cili është ndryshimi mes lehtë dhe vështirë?",
+      "a": "Te niveli i lehtë mjaftojnë gjithmonë dy ose tri kuti pranë, ose numërimi i 0 dhe 1 në një vijë. Te i vështiri duhet të shqyrtoni edhe një rresht a kolonë të tërë, ose ta krahasoni me një të plotësuar."
+    },
+    {
+      "q": "Si ndryshon enigma binare nga Sudoku?",
+      "a": "Ka vetëm dy shifra dhe nuk ka blloqe. Kërkoni çifte e boshllëqe dhe numëroni 0 dhe 1, ndaj s'ka asgjë për të shënuar me shkronja të vogla, dhe një fushë e vogël kërkon vetëm pak minuta."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 8 × 8 e njëjtë për të gjithë që ndryshon në mesnatë: e lehtë nga e hëna në të premte dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Enigmat tuaja të papërfunduara (një për çdo madhësi e nivel, atë të ditës dhe një nga një shok), zgjedhjen tuaj të fundit, kohët tuaja më të mira pa ndihmë dhe ditët tuaja radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "hard": "Vështirë",
+    "gameName": "Enigma binare",
+    "boardLabel": "Enigma binare",
+    "tapHint": "Prekni një kuti: një herë 0, dy herë 1.",
+    "whyWrong": "Kjo shifër është gabim.",
+    "whyPair": "Dy të njëjta janë pranë, ndaj kutia ngjitur me to ka shifrën tjetër.",
+    "clash": "Tri bashkë, shumë nga një shifër ose dy vija të njëjta.",
+    "given": "Shifër e dhënë",
+    "empty": "Bosh",
+    "whyGap": "Ndodhet mes dy të njëjtave, ndaj është shifra tjetër.",
+    "whyFull": "Ky rresht ose kolonë i ka tashmë të gjitha 0 ose të gjitha 1.",
+    "whyLine": "Me shifrën tjetër këtu, ky rresht ose kolonë nuk do të plotësohej dot.",
+    "whyTwin": "Me shifrën tjetër këtu, do të ishte njësoj si rreshti a kolona e shënuar."
+  }
+}

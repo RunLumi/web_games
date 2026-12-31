@@ -1,0 +1,91 @@
+{
+  "name": "Binêre legkaart",
+  "categoryName": "Logika- en roosterraaisels",
+  "title": "Binêre legkaart aanlyn | Gratis met 0 en 1, elke dag nuut",
+  "summary": "Vul die bord met 0 en 1, nooit drie dieselfde syfers langs mekaar nie.",
+  "description": "Speel binêre legkaarte gratis sonder raai: 6×6, 8×8 en 10×10, maklik en moeilik, elke dag nuut, wenke by elke stap en ’n skakel vir ’n wedren.",
+  "keywords": "binêre legkaart, binêre legkaart aanlyn, binêre sudoku, 0 en 1 legkaart, nulle en ene legkaart, binêre legkaart 8x8, daaglikse binêre legkaart",
+  "steps": [
+    "Vul elke blokkie met 0 of 1. Moet nooit drie dieselfde syfers langs mekaar in ’n ry of kolom sit nie.",
+    "Elke ry en kolom het ewe veel 0’e as 1’e: drie van elk op ’n 6 × 6-bord. Geen twee rye is dieselfde nie, en ook geen twee kolomme nie.",
+    "Tik een keer op ’n blokkie vir 0, twee keer vir 1 en ’n derde keer om dit leeg te maak. Blokkies met ’n gekleurde hoekie is deel van die legkaart en bly staan."
+  ],
+  "example": "’n Ry van ses begin met 1, 1. Die derde blokkie moet 0 wees, anders staan drie 1’e langs mekaar. As die vyfde ook 1 is, het die ry al drie sy 1’e, so die vierde en die sesde blokkie is 0.",
+  "faqs": [
+    {
+      "q": "Moet ek ooit raai?",
+      "a": "Nee. Voordat jy ’n legkaart sien, los die speletjie dit stap vir stap op uit wat op die bord sigbaar is. Elke stap is seker, dus is daar net een oplossing."
+    },
+    {
+      "q": "Wat sê die wenke vir my?",
+      "a": "’n Wenk merk ’n blokkie, wys of dit 0 of 1 is en sê hoekom. Druk die knoppie weer om dit in te skryf. As ’n blokkie verkeerd is, wys die wenk dit eerste."
+    },
+    {
+      "q": "Wat is die verskil tussen maklik en moeilik?",
+      "a": "Op maklik is twee of drie blokkies naby mekaar, of die aantal 0’e en 1’e in een lyn, altyd genoeg. Op moeilik moet jy ook ’n hele ry of kolom deurdink, of dit met ’n voltooide een vergelyk."
+    },
+    {
+      "q": "Hoe verskil ’n binêre legkaart van Sudoku?",
+      "a": "Daar is net twee syfers en geen blokke nie. Jy soek pare en gapings en tel 0’e en 1’e, so niks hoef klein neergeskryf te word nie, en ’n klein bord neem net ’n paar minute."
+    },
+    {
+      "q": "Hoe speel ek teen ’n vriend?",
+      "a": "Los ’n legkaart op en druk “Deel uitslag”. Die skakel maak dieselfde legkaart oop met jou tyd om te klop. Dit wys nie die oplossing nie."
+    },
+    {
+      "q": "Wat is die daaglikse legkaart?",
+      "a": "Een legkaart van 8 × 8 wat vir almal dieselfde is en om middernag verander: maklik van Maandag tot Vrydag en moeilik oor die naweek."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Jou onvoltooide legkaarte (een van elke grootte en vlak, die daaglikse een en een van ’n vriend), jou laaste keuse, jou beste tye sonder wenke en jou dae na mekaar, net in hierdie blaaier."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "newGame": "Nuwe legkaart",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "you": "Jy",
+    "best": "Rekord",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nuwe beste tyd!",
+    "undo": "Ontdoen",
+    "processedLocally": "Jou vordering bly op hierdie toestel, tensy jy ’n skakel deel.",
+    "daily": "Daaglikse legkaart",
+    "solved": "Opgelos!",
+    "time": "Tyd",
+    "hint": "Wenk",
+    "hints": "Wenke gebruik",
+    "fillIn": "Doen dit",
+    "dayStreak": "Dae na mekaar",
+    "nextDaily": "Die volgende daaglikse legkaart kom om middernag.",
+    "row": "Ry",
+    "column": "Kolom",
+    "level": "Vlak",
+    "easy": "Maklik",
+    "hard": "Moeilik",
+    "gameName": "Binêre legkaart",
+    "boardLabel": "Binêre legkaart",
+    "tapHint": "Tik op ’n blokkie: een keer 0, twee keer 1.",
+    "whyWrong": "Hierdie syfer is verkeerd.",
+    "whyPair": "Twee dieselfdes is langs mekaar, so die een langsaan is die ander syfer.",
+    "clash": "Drie bymekaar, te veel van een syfer, of twee gelyke lyne.",
+    "given": "Vaste syfer",
+    "empty": "Leeg",
+    "whyGap": "Dit lê tussen twee dieselfdes, so dit is die ander syfer.",
+    "whyFull": "Hierdie ry of kolom het reeds al sy 0’e of al sy 1’e.",
+    "whyLine": "Met die ander syfer hier kan dié ry of kolom nie voltooi word nie.",
+    "whyTwin": "Met die ander syfer sou dit dieselfde as die gemerkte ry of kolom wees."
+  }
+}

@@ -111,7 +111,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(28);
+  await expect(page.locator('.card')).toHaveCount(29);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
@@ -187,7 +187,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(28);
+    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 29);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -327,6 +327,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
     'code-breaker',
     'star-battle',
     'futoshiki',
+    'binary-puzzle',
     'mobile-aim-trainer',
     'perfect-circle',
     'chinese-checkers',
@@ -336,7 +337,8 @@ test('all game locales are indexed and inherited utility pages stay out', async 
     await Promise.all(
       slugs.map(async (slug) => {
         const response = await request.get(root + '/' + locale + '/' + slug);
-        expect(response.status(), locale + '/' + slug).toBe(200);
+        const isMade = locale !== 'vi' || slug !== 'binary-puzzle';
+        expect(response.status(), locale + '/' + slug).toBe(isMade ? 200 : 404);
       }),
     );
   }
@@ -1176,6 +1178,7 @@ for (const slug of [
   'code-breaker',
   'star-battle',
   'futoshiki',
+  'binary-puzzle',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',
@@ -1224,7 +1227,7 @@ for (const slug of [
   });
 }
 
-test('all twenty-eight games accept phone touch input', async ({ browser }) => {
+test('all twenty-nine games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
     baseURL: localOrigin,
     viewport: { width: 320, height: 640 },
@@ -1403,6 +1406,13 @@ test('all twenty-eight games accept phone touch input', async ({ browser }) => {
     await page.locator('[data-key="3"]').tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state.marks[water]).toBe('3');
+
+    await open(page, '/binary-puzzle');
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    const blank = state.marks.indexOf('.');
+    await page.locator(`[data-cell="${blank}"]`).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.marks[blank]).toBe('0');
 
     await open(page, '/minesweeper');
     await page.getByRole('button', { name: 'Flag', exact: true }).tap();

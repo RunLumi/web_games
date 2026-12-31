@@ -1,0 +1,91 @@
+{
+  "name": "Bináris rejtvény",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Bináris rejtvény online | Ingyenes 0 és 1 logika naponta",
+  "summary": "Töltsd ki a táblát 0 és 1 számjegyekkel, három egyforma sosem lehet egymás mellett.",
+  "description": "Bináris rejtvény ingyen, találgatás nélkül: 6×6, 8×8 és 10×10, könnyű és nehéz, naponta új, minden lépést magyarázó tippek és link egy versenyhez.",
+  "keywords": "bináris rejtvény, bináris rejtvény online, bináris sudoku, 0 és 1 rejtvény, nullák és egyesek rejtvény, bináris rejtvény 8x8, napi bináris rejtvény",
+  "steps": [
+    "Tölts ki minden mezőt 0 vagy 1 számjeggyel. Sorban és oszlopban sosem állhat három egyforma egymás mellett.",
+    "Minden sorban és oszlopban ugyanannyi a 0, mint az 1: 6 × 6-os táblán három-három. Nincs két egyforma sor, sem két egyforma oszlop.",
+    "Koppints egyszer a mezőre a 0, kétszer az 1 beírásához, harmadszorra pedig kiürül. A színes sarkú mezők a rejtvény részei, és maradnak."
+  ],
+  "example": "Egy hatmezős sor 1, 1 kezdetű. A harmadik mező csak 0 lehet, különben három 1 állna egymás mellett. Ha az ötödik is 1, a sorban megvan mindhárom 1, így a negyedik és a hatodik mező 0.",
+  "faqs": [
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy rejtvényt, a játék lépésenként megfejti abból, ami a táblán látható. Minden lépés biztos, így csak egy megoldás van."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöl egy mezőt, megmutatja, hogy 0 vagy 1 való oda, és megindokolja. Nyomd meg újra a gombot, hogy beíródjon. Ha egy mező hibás, a tipp először azt mutatja."
+    },
+    {
+      "q": "Mi a különbség a könnyű és a nehéz között?",
+      "a": "Könnyű szinten mindig elég két-három közeli mező, vagy a 0 és 1 számjegyek száma egy vonalban. Nehéz szinten egy egész sort vagy oszlopot is végig kell gondolnod, vagy egy késszel összevetned."
+    },
+    {
+      "q": "Miben különbözik a bináris rejtvény a Sudokutól?",
+      "a": "Csak két számjegy van, és nincsenek blokkok. Párokat és réseket keresel, a 0 és 1 számjegyeket számolod, így nem kell apró jegyzet, és egy kis tábla csak pár percig tart."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy mindenkinek azonos, 8 × 8 méretű rejtvény, amely éjfélkor cserélődik: hétfőtől péntekig könnyű, hétvégén nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A befejezetlen rejtvényeidet (méretenként és szintenként egyet, a napit és egy baráttól kapottat), az utolsó választásodat, a tipp nélküli legjobb idejeidet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "hard": "Nehéz",
+    "gameName": "Bináris rejtvény",
+    "boardLabel": "Bináris rejtvény",
+    "tapHint": "Koppints a mezőre: egyszer 0, kétszer 1.",
+    "whyWrong": "Ez a számjegy hibás.",
+    "whyPair": "Két egyforma áll egymás mellett, így a szomszédba a másik számjegy kerül.",
+    "clash": "Három egymás mellett, túl sok egy számjegyből, vagy két egyforma vonal.",
+    "given": "Rögzített számjegy",
+    "empty": "Üres",
+    "whyGap": "Két egyforma között van, ezért ide a másik számjegy való.",
+    "whyFull": "Ebben a sorban vagy oszlopban már megvan az összes 0 vagy az összes 1.",
+    "whyLine": "A másik számjeggyel ezt a sort vagy oszlopot nem lehetne befejezni.",
+    "whyTwin": "A másik számjeggyel ugyanolyan lenne, mint a jelölt sor vagy oszlop."
+  }
+}

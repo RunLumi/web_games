@@ -1,0 +1,91 @@
+{
+  "name": "Ikkilik boshqotirma",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Ikkilik boshqotirma onlayn | Bepul 0 va 1, har kuni",
+  "summary": "Doskani 0 va 1 bilan to‘ldiring, uchta bir xil raqam yonma-yon kelmasin.",
+  "description": "Ikkilik boshqotirmani bepul va taxminsiz o‘ynang: 6×6, 8×8 va 10×10, oson va qiyin, har kuni yangisi, tushuntirishli maslahatlar va do‘st bilan bellashuv.",
+  "keywords": "ikkilik boshqotirma, ikkilik boshqotirma onlayn, ikkilik sudoku, 0 va 1 o‘yini, nol va bir boshqotirmasi, ikkilik boshqotirma 8x8, kunlik boshqotirma",
+  "steps": [
+    "Har bir katakni 0 yoki 1 bilan to‘ldiring. Qator yoki ustunda uchta bir xil raqamni hech qachon yonma-yon qo‘ymang.",
+    "Har qator va ustunda 0 lar soni 1 lar soniga teng: 6 × 6 doskada har biridan uchtadan. Ikkita bir xil qator ham, ikkita bir xil ustun ham bo‘lmaydi.",
+    "Katakni 0 uchun bir marta, 1 uchun ikki marta bosing; uchinchi bosishda bo‘shaydi. Burchagi kesilgan kataklar boshqotirmaga tegishli va o‘zgarmaydi."
+  ],
+  "example": "Olti katakli qator 1, 1 bilan boshlanadi. Uchinchi katak 0 bo‘lishi shart, aks holda uchta 1 yonma-yon keladi. Beshinchisi ham 1 bo‘lsa, qatorda uchala 1 bor, demak to‘rtinchi va oltinchi kataklar 0.",
+  "faqs": [
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz boshqotirmani ko‘rishdan oldin o‘yin uni maydonda ko‘rinib turgan narsalarga qarab qadamma-qadam yechadi. Har bir qadam aniq, shuning uchun yechim bitta."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat katakni belgilaydi, unda 0 yoki 1 ekanini ko‘rsatadi va sababini aytadi. Raqamni yozish uchun tugmani yana bosing. Xato katak bo‘lsa, maslahat avval uni ko‘rsatadi."
+    },
+    {
+      "q": "Oson va qiyin o‘rtasida qanday farq bor?",
+      "a": "Oson darajada yaqin turgan ikki-uch katak yoki bitta qator yo ustundagi 0 va 1 lar soni doim yetadi. Qiyinida butun qator yoki ustunni ham o‘ylab chiqish yoki uni to‘lgani bilan solishtirish kerak."
+    },
+    {
+      "q": "Ikkilik boshqotirma Sudokudan nimasi bilan farq qiladi?",
+      "a": "Bor-yo‘g‘i ikkita raqam bor, kvadrat bloklar yo‘q. Juftliklar va oraliqlarni qidirib, 0 va 1 larni sanaysiz, shuning uchun mayda qayd shart emas, kichik doska esa bir necha daqiqa oladi."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Boshqotirmani yeching va “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Yechimni ko‘rsatmaydi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta 8 × 8 boshqotirma: dushanbadan jumagacha oson, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Tugallanmagan boshqotirmalaringizni (har bir o‘lcham va darajadan bittadan, kunlik boshqotirma va do‘stingizdan kelgan bittasi), oxirgi tanlovingizni, maslahatsiz eng yaxshi vaqtlaringizni va ketma-ket kunlaringizni, faqat shu brauzerda."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "level": "Daraja",
+    "easy": "Oson",
+    "hard": "Qiyin",
+    "gameName": "Ikkilik boshqotirma",
+    "boardLabel": "Ikkilik boshqotirma",
+    "tapHint": "Katakni bosing: bir marta 0, ikki marta 1.",
+    "whyWrong": "Bu raqam noto‘g‘ri.",
+    "whyPair": "Ikkita bir xil raqam yonma-yon, demak qo‘shni katak boshqa raqam.",
+    "clash": "Uchtasi yonma-yon, bir raqam ortiqcha yoki ikkita bir xil qator yo ustun.",
+    "given": "Berilgan raqam",
+    "empty": "Bo‘sh",
+    "whyGap": "Bu katak ikkita bir xil raqam orasida, demak u boshqa raqam.",
+    "whyFull": "Bu qator yoki ustunda barcha 0 lar yoki barcha 1 lar allaqachon bor.",
+    "whyLine": "Bu yerda boshqa raqam bo‘lsa, qator yoki ustunni tugatib bo‘lmaydi.",
+    "whyTwin": "Boshqa raqam bo‘lsa, u belgilangan qator yoki ustun bilan bir xil bo‘ladi."
+  }
+}

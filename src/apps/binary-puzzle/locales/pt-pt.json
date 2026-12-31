@@ -1,0 +1,91 @@
+{
+  "name": "Puzzle binário",
+  "categoryName": "Lógica e grelhas",
+  "title": "Puzzle binário online | Lógica grátis com 0 e 1, diária",
+  "summary": "Preencha o tabuleiro com 0 e 1, sem nunca juntar três iguais.",
+  "description": "Jogue o puzzle binário grátis, sem adivinhar: 6×6, 8×8 e 10×10, fácil e difícil, um novo por dia, pistas explicadas e uma ligação para desafiar um amigo.",
+  "keywords": "puzzle binário, puzzle binário online, sudoku binário, jogo de 0 e 1, puzzle de zeros e uns, puzzle binário 8x8, puzzle binário diário",
+  "steps": [
+    "Preencha cada casa com 0 ou 1. Nunca ponha três iguais seguidos numa linha ou numa coluna.",
+    "Cada linha e cada coluna tem tantos 0 como 1: três de cada num tabuleiro 6 × 6. Não há duas linhas iguais nem duas colunas iguais.",
+    "Toque numa casa uma vez para 0, duas para 1 e uma terceira para a esvaziar. As casas com um canto cortado fazem parte do puzzle e não mudam."
+  ],
+  "example": "Uma linha de seis começa com 1, 1. A terceira casa tem de ser 0, ou haveria três 1 juntos. Se a quinta também for 1, a linha já tem os seus três 1, por isso a quarta e a sexta são 0.",
+  "faqs": [
+    {
+      "q": "Alguma vez é preciso adivinhar?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo resolve-o passo a passo a partir do que se vê nele. Cada passo é certo, por isso existe uma única solução."
+    },
+    {
+      "q": "O que dizem as pistas?",
+      "a": "Uma pista assinala uma casa, mostra se é 0 ou 1 e explica porquê. Prima o botão outra vez para o escrever. Se uma casa estiver errada, a pista mostra isso primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, bastam sempre duas ou três casas próximas, ou a contagem de 0 e 1 de uma linha. No difícil, também é preciso analisar uma linha ou coluna inteira, ou compará-la com uma já completa."
+    },
+    {
+      "q": "Qual é a diferença entre um puzzle binário e o sudoku?",
+      "a": "Há apenas dois algarismos e não há blocos. Procuram-se pares e intervalos e contam-se os 0 e os 1, por isso não há nada a anotar em pequeno, e um tabuleiro pequeno leva poucos minutos."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro com o seu tempo para bater. Não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 8 × 8 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil ao fim de semana."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Os seus puzzles por terminar (um de cada tamanho e nível, o do dia e um de um amigo), a sua última escolha, os seus melhores tempos sem pistas e os seus dias seguidos, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Anular",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Puzzle binário",
+    "boardLabel": "Puzzle binário",
+    "tapHint": "Toque numa casa: uma vez 0, duas vezes 1.",
+    "whyWrong": "Este algarismo está errado.",
+    "whyPair": "Há dois iguais lado a lado, por isso a casa ao lado leva o outro algarismo.",
+    "clash": "Três juntos, um algarismo a mais ou duas linhas iguais.",
+    "given": "Algarismo fixo",
+    "empty": "Vazia",
+    "whyGap": "Está entre dois iguais, por isso é o outro algarismo.",
+    "whyFull": "Esta linha ou coluna já tem todos os seus 0 ou todos os seus 1.",
+    "whyLine": "Com o outro algarismo aqui, não se poderia completar esta linha ou coluna.",
+    "whyTwin": "Com o outro algarismo aqui, ficaria igual à linha ou coluna assinalada."
+  }
+}

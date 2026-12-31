@@ -1,0 +1,91 @@
+{
+  "name": "Binärrätsel",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Binärrätsel online | Gratis Logik mit 0 und 1, täglich neu",
+  "summary": "Fülle das Feld mit 0 und 1, nie drei gleiche Ziffern nebeneinander.",
+  "description": "Binärrätsel gratis und ohne Raten: 6×6, 8×8 und 10×10, leicht und schwer, jeden Tag neu, Tipps zu jedem Schritt und ein Link für ein Wettrennen.",
+  "keywords": "binärrätsel, binärrätsel online, binär sudoku, 0 und 1 rätsel, nullen und einsen rätsel, binärrätsel 8x8, tägliches binärrätsel",
+  "steps": [
+    "Fülle jedes Feld mit 0 oder 1. Nie dürfen in einer Zeile oder Spalte drei gleiche Ziffern direkt nebeneinanderstehen.",
+    "Jede Zeile und jede Spalte hat gleich viele 0 wie 1: auf 6 × 6 je drei. Keine zwei Zeilen sind gleich, und keine zwei Spalten.",
+    "Tipp einmal auf ein Feld für 0, zweimal für 1 und ein drittes Mal, um es zu leeren. Felder mit farbiger Ecke gehören zum Rätsel und bleiben."
+  ],
+  "example": "Eine Zeile mit sechs Feldern beginnt mit 1, 1. Das dritte Feld muss 0 sein, sonst stünden drei 1 nebeneinander. Ist auch das fünfte eine 1, hat die Zeile alle drei 1, also sind das vierte und das sechste Feld 0.",
+  "faqs": [
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es Schritt für Schritt nur mit dem, was auf dem Spielfeld zu sehen ist. Jeder Schritt ist sicher, also gibt es nur eine Lösung."
+    },
+    {
+      "q": "Was sagen mir die Tipps?",
+      "a": "Ein Tipp markiert ein Feld, zeigt, ob dort 0 oder 1 steht, und erklärt warum. Drück die Taste noch einmal, um die Ziffer einzutragen. Ist ein Feld falsch, zeigt der Tipp das zuerst."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Leicht und Schwer?",
+      "a": "Bei Leicht reichen immer zwei oder drei nah beieinanderliegende Felder oder die Anzahl der 0 und 1 in einer Linie. Bei Schwer musst du auch eine ganze Zeile oder Spalte durchdenken oder sie mit einer fertigen vergleichen."
+    },
+    {
+      "q": "Was unterscheidet ein Binärrätsel von Sudoku?",
+      "a": "Es gibt nur zwei Ziffern und keine Blöcke. Du suchst Paare und Lücken und zählst 0 und 1, also musst du nichts klein notieren, und ein kleines Feld dauert nur wenige Minuten."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel in 8 × 8, das für alle gleich ist und um Mitternacht wechselt: leicht von Montag bis Freitag und schwer am Wochenende."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Deine angefangenen Rätsel (je Größe und Stufe eines, das Tagesrätsel und eines von Freunden), deine letzte Auswahl, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "hard": "Schwer",
+    "gameName": "Binärrätsel",
+    "boardLabel": "Binärrätsel",
+    "tapHint": "Tipp auf ein Feld: einmal 0, zweimal 1.",
+    "whyWrong": "Diese Ziffer ist falsch.",
+    "whyPair": "Zwei gleiche stehen nebeneinander, also kommt daneben die andere Ziffer.",
+    "clash": "Drei nebeneinander, eine Ziffer zu oft oder zwei gleiche Linien.",
+    "given": "Feste Ziffer",
+    "empty": "Leer",
+    "whyGap": "Es liegt zwischen zwei gleichen, also ist es die andere Ziffer.",
+    "whyFull": "Diese Zeile oder Spalte hat schon alle ihre 0 oder alle ihre 1.",
+    "whyLine": "Mit der anderen Ziffer hier ließe sich diese Zeile oder Spalte nicht beenden.",
+    "whyTwin": "Mit der anderen Ziffer wäre sie gleich wie die markierte Zeile oder Spalte."
+  }
+}

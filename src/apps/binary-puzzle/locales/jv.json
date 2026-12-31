@@ -1,0 +1,91 @@
+{
+  "name": "Teka-Teki Biner",
+  "categoryName": "Teka-teki logika lan kothak",
+  "title": "Teka-Teki Biner Online | Gratis, Anyar Saben Dina",
+  "summary": "Isenana papan nganggo 0 lan 1, aja nganti telu angka padha jejer.",
+  "description": "Dolanan teka-teki biner gratis tanpa mbedhek: 6×6, 8×8, 10×10, gampang lan angel, anyar saben dina, pituduh sing nerangake, lan link tandhing karo kanca.",
+  "keywords": "teka-teki biner, teka-teki biner online, sudoku biner, teka-teki angka 0 lan 1, teka-teki nol lan siji, teka-teki biner 8x8, teka-teki biner saben dina",
+  "steps": [
+    "Isenana saben kothak nganggo 0 utawa 1. Aja nyelehake telu angka sing padha jejer ing sabaris utawa sakolom.",
+    "Saben baris lan kolom isine 0 lan 1 padha akehe: ing papan 6 × 6 siji-sijine telu. Ora ana rong baris sing padha, semono uga rong kolom.",
+    "Tutul kothak sepisan kanggo 0, ping pindho kanggo 1, lan kaping telu kanggo ngosongake. Kothak sing pojoke kepotong iku saka soal lan ora owah."
+  ],
+  "example": "Sawijining baris isi enem kothak diwiwiti 1, 1. Kothak katelu kudu 0, yen ora bakal ana telu 1 jejer. Yen kothak kalima uga 1, telung angka 1 ing baris iku wis jangkep, mula kothak kapapat lan kanem iku 0.",
+  "faqs": [
+    {
+      "q": "Apa aku kudu tau ngira-ira?",
+      "a": "Ora. Sadurunge teka-teki dituduhake, dolanan iki ngrampungake dhisik selangkah mbaka selangkah saka apa sing katon ing papan. Saben langkah mesthi, dadi jawabane mung siji."
+    },
+    {
+      "q": "Pituduh iku nuduhake apa?",
+      "a": "Pituduh nandhani siji kothak, nuduhake isine 0 utawa 1 lan nerangake sebabe. Pencet tombole maneh kanggo nulis. Yen ana kothak sing salah, iku dituduhake dhisik."
+    },
+    {
+      "q": "Apa bedane gampang lan angel?",
+      "a": "Ing tingkat gampang, loro utawa telu kothak sing cedhak, utawa cacahe 0 lan 1 ing siji larik, mesthi cukup. Ing tingkat angel, kowe uga kudu mikir sabaris utawa sakolom wutuh, utawa mbandhingake karo sing wis kebak."
+    },
+    {
+      "q": "Apa bedane teka-teki biner karo Sudoku?",
+      "a": "Mung ana rong angka lan ora ana blok. Kowe nggoleki pasangan lan sela sarta ngetung 0 lan 1, mula ora ana angka cilik sing perlu dicathet, lan papan cilik rampung sawetara menit."
+    },
+    {
+      "q": "Piye carane dolanan nglawan kanca?",
+      "a": "Rampungna siji teka-teki banjur pencet “Nuduhake asil”. Tautane mbukak teka-teki sing padha karo wektumu sing kudu dikalahake. Jawabane ora dituduhake."
+    },
+    {
+      "q": "Apa iku teka-teki saben dina?",
+      "a": "Siji teka-teki 8 × 8 sing padha kanggo kabeh wong lan ganti ing tengah wengi: gampang saka Senin nganti Jumuah lan angel ing akhir minggu."
+    },
+    {
+      "q": "Apa sing disimpen dolanan iki?",
+      "a": "Soal sing durung rampung (siji saben ukuran lan tingkat, soal dina iki lan siji saka kanca), pilihanmu sing pungkasan, wektu paling apik tanpa pituduh lan cacahe dina sambung-sinambung, mung ing browser iki."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabeh dolanan",
+    "languageLabel": "Basa",
+    "skipToContent": "Menyang dolanan",
+    "machineDraftNotice": "Draf terjemahan mesin. Umpan balik lan koreksi ditampa.",
+    "enableJs": "JavaScript dibutuhake kanggo main.",
+    "howToPlay": "Cara main",
+    "exampleLabel": "Tuladha",
+    "relatedGames": "Dolanan sing gegandhengan",
+    "newGame": "Soal anyar",
+    "share": "Nuduhake asil",
+    "resultShared": "Asil wis siap dienggo bareng.",
+    "shareUnavailable": "Ora bisa nuduhake ing browser iki.",
+    "fullscreen": "Layar wutuh",
+    "you": "Kowe",
+    "best": "Rekor",
+    "size": "Ukuran",
+    "friend": "Kanca",
+    "newBest": "Rekor wektu anyar!",
+    "undo": "Batalke",
+    "processedLocally": "Kemajuanmu tetep ing piranti iki, kejaba kowe mbagekake tautan.",
+    "daily": "Soal dina iki",
+    "solved": "Rampung!",
+    "time": "Wektu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dienggo",
+    "fillIn": "Tindakna",
+    "dayStreak": "Dina urut",
+    "nextDaily": "Teka-teki dina sabanjure teka ing tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Angel",
+    "gameName": "Teka-Teki Biner",
+    "boardLabel": "Teka-Teki Biner",
+    "tapHint": "Tutul kothak: sepisan 0, ping pindho 1.",
+    "whyWrong": "Angka iki salah.",
+    "whyPair": "Loro angka padha jejer, mula kothak ing sandhinge angka sijine.",
+    "clash": "Telu jejer, siji angka kakehan, utawa rong larik sing padha.",
+    "given": "Angka tetep",
+    "empty": "Kosong",
+    "whyGap": "Panggone ing antarane rong angka padha, mula isine angka sijine.",
+    "whyFull": "Baris utawa kolom iki wis duwe kabeh 0 utawa kabeh 1.",
+    "whyLine": "Yen diisi angka sijine, baris utawa kolom iki ora bisa dirampungake.",
+    "whyTwin": "Yen diisi angka sijine, bakal padha karo baris utawa kolom sing ditandhani."
+  }
+}

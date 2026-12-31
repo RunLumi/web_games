@@ -1,0 +1,91 @@
+{
+  "name": "Puzzle binarju",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Puzzle binarju online | B’xejn, b’0 u 1, ġdid kuljum",
+  "summary": "Imla t-tabella b’0 u 1, bla qatt ma tpoġġi tlieta l-istess ħdejn xulxin.",
+  "description": "Ilgħab il-puzzle binarju b’xejn, bla ma taqta’: 6×6, 8×8 u 10×10, faċli u iebes, wieħed ġdid kuljum, ħjiel spjegat u link biex tisfida ħabib.",
+  "keywords": "puzzle binarju, puzzle binarju online, sudoku binarju, logħba 0 u 1, puzzle taż-żeri u l-uni, puzzle binarju 8x8, puzzle binarju ta’ kuljum",
+  "steps": [
+    "Imla kull kaxxa b’0 jew 1. Qatt tpoġġi tlieta l-istess ħdejn xulxin f’ringiela jew kolonna.",
+    "Kull ringiela u kull kolonna għandha daqstant 0 daqs 1: tlieta minn kull wieħed fuq tabella 6 × 6. M’hemmx żewġ ringieli l-istess, u lanqas żewġ kolonni l-istess.",
+    "Agħfas kaxxa darba għal 0, darbtejn għal 1, u t-tielet darba biex tbattalha. Il-kaxex b’rokna maqtugħa huma parti mill-puzzle u jibqgħu."
+  ],
+  "example": "Ringiela ta’ sitta tibda b’1, 1. It-tielet kaxxa trid tkun 0, inkella jkun hemm tliet 1 flimkien. Jekk il-ħames hija 1 ukoll, ir-ringiela diġà għandha t-tliet 1, allura r-raba’ u s-sitt huma 0.",
+  "faqs": [
+    {
+      "q": "Qatt ikolli naqta’?",
+      "a": "Le. Qabel tara puzzle, il-logħba ssolvih pass pass minn dak li jidher fuq il-bord. Kull pass huwa ċert, għalhekk hemm soluzzjoni waħda biss."
+    },
+    {
+      "q": "X’jgħidli l-ħjiel?",
+      "a": "Il-ħjiel jimmarka kaxxa, juri jekk hijiex 0 jew 1 u jgħid għaliex. Erġa’ agħfas il-buttuna biex tiktibha. Jekk kaxxa tkun ħażina, il-ħjiel juri dik l-ewwel."
+    },
+    {
+      "q": "X’differenza hemm bejn faċli u iebes?",
+      "a": "Fil-faċli, żewġ jew tliet kaxex qrib xulxin, jew l-għadd ta’ 0 u 1 f’linja, dejjem biżżejjed. Fl-iebes trid taħseb ukoll fuq ringiela jew kolonna sħiħa, jew tqabbilha ma’ waħda lesta."
+    },
+    {
+      "q": "X’differenza hemm bejn puzzle binarju u Sudoku?",
+      "a": "Hemm żewġ ċifri biss u m’hemmx kaxxi kbar. Tfittex pari u vojt u tgħodd iż-0 u l-1, għalhekk m’hemm xejn x’tikteb żgħir, u tabella żgħira tieħu ftit minuti biss."
+    },
+    {
+      "q": "Kif nilgħab kontra ħabib?",
+      "a": "Solvi puzzle u agħfas “Aqsam ir-riżultat”. Il-link jiftaħ l-istess puzzle bil-ħin tiegħek x’jingħeleb. Ma jurix is-soluzzjoni."
+    },
+    {
+      "q": "X’inhu l-puzzle ta’ kuljum?",
+      "a": "Puzzle wieħed ta’ 8 × 8 li huwa l-istess għal kulħadd u jinbidel f’nofsillejl: faċli mit-Tnejn sal-Ġimgħa u iebes fi tmiem il-ġimgħa."
+    },
+    {
+      "q": "X’taħżen il-logħba?",
+      "a": "Il-puzzles tiegħek li mhumiex lesti (wieħed ta’ kull daqs u livell, dak tal-ġurnata u wieħed minn ħabib), l-aħħar għażla tiegħek, l-aħjar ħinijiet tiegħek mingħajr ħjiel u l-jiem wara xulxin, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Puzzle ġdid",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "size": "Daqs",
+    "friend": "Ħabib",
+    "newBest": "Rekord ġdid!",
+    "undo": "Annulla",
+    "processedLocally": "Il-progress tiegħek jibqa’ fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "daily": "Puzzle tal-jum",
+    "solved": "Solvut!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "fillIn": "Agħmilha",
+    "dayStreak": "Jiem wara xulxin",
+    "nextDaily": "Il-puzzle ta’ kuljum li jmiss jasal f’nofsillejl.",
+    "row": "Ringiela",
+    "column": "Kolonna",
+    "level": "Livell",
+    "easy": "Faċli",
+    "hard": "Iebes",
+    "gameName": "Puzzle binarju",
+    "boardLabel": "Puzzle binarju",
+    "tapHint": "Agħfas kaxxa: darba għal 0, darbtejn għal 1.",
+    "whyWrong": "Din iċ-ċifra hija ħażina.",
+    "whyPair": "Tnejn l-istess huma ħdejn xulxin, allura l-kaxxa ta’ ħdejhom hija ċ-ċifra l-oħra.",
+    "clash": "Tlieta flimkien, wisq minn ċifra waħda jew żewġ linji l-istess.",
+    "given": "Ċifra fissa",
+    "empty": "Vojta",
+    "whyGap": "Qiegħda bejn tnejn l-istess, allura hija ċ-ċifra l-oħra.",
+    "whyFull": "Din ir-ringiela jew kolonna diġà għandha kull 0 jew kull 1 tagħha.",
+    "whyLine": "Biċ-ċifra l-oħra hawn, din ir-ringiela jew kolonna ma tistax titlesta.",
+    "whyTwin": "Biċ-ċifra l-oħra hawn, tkun l-istess bħar-ringiela jew kolonna mmarkata."
+  }
+}

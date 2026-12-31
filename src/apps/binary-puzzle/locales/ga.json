@@ -1,0 +1,91 @@
+{
+  "name": "Puzal dénártha",
+  "categoryName": "Míreanna mearaí loighic agus eangaí",
+  "title": "Puzal dénártha ar líne | Saor in aisce, ceann nua gach lá",
+  "summary": "Líon an clár le 0 agus 1, gan trí cinn mar a chéile a chur le chéile choíche.",
+  "description": "Imir puzal dénártha saor in aisce, gan tomhas: 6×6, 8×8 agus 10×10, éasca agus deacair, ceann nua gach lá, leideanna soiléire agus nasc le rás ar chara.",
+  "keywords": "puzal dénártha, puzal dénártha ar líne, sudoku dénártha, cluiche 0 agus 1, puzal nialas agus aonta, puzal dénártha 8x8, puzal dénártha laethúil",
+  "steps": [
+    "Líon gach cill le 0 nó 1. Ná cuir trí dhigit mar a chéile taobh le taobh i ró ná i gcolún choíche.",
+    "Tá an oiread céanna 0 agus 1 i ngach ró agus colún: trí cinn de gach ceann ar chlár 6 × 6. Níl aon dá ró mar a chéile, ná aon dá cholún.",
+    "Tapáil cill uair amháin le haghaidh 0, faoi dhó le haghaidh 1, agus an tríú huair lena folmhú. Baineann na cealla a bhfuil cúinne gearrtha orthu leis an bpuzal agus fanann siad."
+  ],
+  "example": "Tosaíonn ró sé chill le 1, 1. Ní mór 0 a bheith sa tríú cill, nó bheadh trí 1 le chéile. Más 1 atá sa chúigiú cill freisin, tá na trí 1 go léir sa ró, mar sin is 0 atá sa cheathrú agus sa séú cill.",
+  "faqs": [
+    {
+      "q": "An mbeidh orm buille faoi thuairim a thabhairt riamh?",
+      "a": "Ní bheidh. Sula bhfeiceann tú puzal, réitíonn an cluiche céim ar chéim é ón méid atá le feiceáil ar an gclár. Tá gach céim cinnte, mar sin níl ach réiteach amháin ann."
+    },
+    {
+      "q": "Cad a insíonn na leideanna dom?",
+      "a": "Marcálann leid cill, taispeánann sí an 0 nó 1 atá inti agus deir sí cén fáth. Brúigh an cnaipe arís chun í a scríobh. Má tá cill mhícheart ann, taispeánann an leid é sin ar dtús."
+    },
+    {
+      "q": "Cad é an difríocht idir éasca agus deacair?",
+      "a": "Ar an leibhéal éasca, is leor i gcónaí dhá nó trí chill in aice a chéile, nó comhaireamh na 0 agus na 1 i líne amháin. Ar an leibhéal deacair, ní mór ró nó colún iomlán a mheas, nó é a chur i gcomparáid le ceann críochnaithe."
+    },
+    {
+      "q": "Cén difríocht atá idir puzal dénártha agus Sudoku?",
+      "a": "Níl ann ach dhá dhigit agus níl aon bhoscaí ann. Lorgaíonn tú péirí agus bearnaí agus comhaireann tú na 0 agus na 1, mar sin níl aon nótaí beaga le scríobh, agus ní thógann clár beag ach cúpla nóiméad."
+    },
+    {
+      "q": "Conas a imrím in aghaidh carad?",
+      "a": "Réitigh puzal agus brúigh “Comhroinn toradh”. Osclaíonn an nasc an puzal céanna le d’am le sárú. Ní thaispeánann sé an réiteach."
+    },
+    {
+      "q": "Cad é an puzal laethúil?",
+      "a": "Puzal 8 × 8 amháin atá mar an gcéanna do chách agus a athraíonn ag meán oíche: éasca ó Luan go hAoine agus deacair ag an deireadh seachtaine."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Do phuzail neamhchríochnaithe (ceann de gach méid agus leibhéal, puzal an lae agus ceann ó chara), do rogha dheireanach, na hamanna is fearr agat gan leideanna agus do laethanta as a chéile, sa bhrabhsálaí seo amháin."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "newGame": "Puzal nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "you": "Tusa",
+    "best": "Is fearr",
+    "size": "Méid",
+    "friend": "Cara",
+    "newBest": "Am is fearr nua!",
+    "undo": "Cealaigh",
+    "processedLocally": "Fanann do dhul chun cinn ar an ngléas seo mura gcomhroinneann tú nasc.",
+    "daily": "Puzal an lae",
+    "solved": "Réitithe!",
+    "time": "Am",
+    "hint": "Leid",
+    "hints": "Leideanna úsáidte",
+    "fillIn": "Déan é",
+    "dayStreak": "Laethanta as a chéile",
+    "nextDaily": "Tiocfaidh an chéad phuzal laethúil eile ag meán oíche.",
+    "row": "Ró",
+    "column": "Colún",
+    "level": "Leibhéal",
+    "easy": "Éasca",
+    "hard": "Deacair",
+    "gameName": "Puzal dénártha",
+    "boardLabel": "Puzal dénártha",
+    "tapHint": "Tapáil cill: uair do 0, faoi dhó do 1.",
+    "whyWrong": "Tá an digit seo mícheart.",
+    "whyPair": "Tá dhá cheann chéanna taobh le taobh, mar sin is í an digit eile atá lena dtaobh.",
+    "clash": "Trí cinn le chéile, an iomarca de dhigit amháin, nó dhá líne mar a chéile.",
+    "given": "Digit sheasta",
+    "empty": "Folamh",
+    "whyGap": "Tá sí idir dhá cheann chéanna, mar sin is í an digit eile í.",
+    "whyFull": "Tá gach 0 nó gach 1 sa ró nó sa cholún seo cheana.",
+    "whyLine": "Leis an digit eile anseo, ní fhéadfaí an ró ná an colún seo a chríochnú.",
+    "whyTwin": "Leis an digit eile anseo, bheadh sé mar an gcéanna leis an líne mharcáilte."
+  }
+}
