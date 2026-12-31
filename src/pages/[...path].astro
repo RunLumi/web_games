@@ -21,8 +21,10 @@ import {
   base,
   browse,
   nextGames,
+  pageTitle,
   relatedGames,
   routeParam,
+  showsDraftNotice,
   url,
   type DirectorySection,
   type LocaleId,
@@ -74,13 +76,13 @@ const hubDescription = hubCopies.map(({ copy: gameCopy }) => gameCopy.summary).j
 const tagline = categoryCopy?.summary ?? uiPack?.home.tagline ?? hubDescription;
 const suffix = section && section.pages > 1 ? uiPack!.home.pageSuffix + section.page : '';
 
-const title =
-  (copy?.title ??
+const title = pageTitle(
+  copy?.title ??
     categoryCopy?.title ??
     uiPack?.home.title ??
-    (hubCopy ? `${hubCopy.ui.allGames} | ${hubCopy.title}` : '')) +
-  suffix +
-  ' | Lumi Web Games';
+    (hubCopy ? `${hubCopy.ui.allGames} | ${hubCopy.title}` : ''),
+  suffix,
+);
 
 const description = copy?.description ?? (categoryCopy?.description ?? tagline) + suffix;
 
@@ -203,7 +205,9 @@ const gameChrome = shellCopy
           <h1>{copy.h1 ?? copy.name}</h1>
         </div>
       </div>
-      <p class="translation-status">{copy.ui.machineDraftNotice}</p>
+      {showsDraftNotice(lang, game.translationStatus) && (
+        <p class="translation-status">{copy.ui.machineDraftNotice}</p>
+      )}
       <noscript>{copy.ui.enableJs}</noscript>
       <script is:inline set:html={earlyTapScript} />
       <section class="workbench" aria-label={copy.name}>

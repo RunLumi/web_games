@@ -354,7 +354,7 @@ test('Vietnamese daily word round restores locally, hides its answer, and runs f
   page.on('request', (request) => requests.push(`${request.method()} ${request.url()}`));
   await page.setViewportSize({ width: 320, height: 640 });
   await open(page, '/vietnamese-daily-word-guess');
-  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  await expect(page.locator('.translation-status')).toHaveCount(0);
   await expect(page.locator('.vietnamese-word-source')).toContainText('Word-list source');
   const entryBottom = await page
     .locator('.daily-word-entry')
@@ -448,7 +448,7 @@ test('Dots and Boxes completes a full round and resets its local board', async (
     if (message.type() === 'error') errors.push(message.text());
   });
   await open(page, '/dots-and-boxes');
-  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  await expect(page.locator('.translation-status')).toHaveCount(0);
   await expect(page.locator('.dots-grid button')).toHaveCount(24);
   const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
   const fullScreenBox = await fullScreenButton.boundingBox();
@@ -499,7 +499,7 @@ test('Mental Math Sprint runs a timed round without exposing the answer', async 
     if (message.type() === 'error') errors.push(message.text());
   });
   await open(page, '/mental-math-sprint');
-  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  await expect(page.locator('.translation-status')).toHaveCount(0);
   const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
   await fullScreenButton.click();
   await expect(fullScreenButton).toHaveAttribute('aria-pressed', 'true');
@@ -609,7 +609,7 @@ test('Word Group Maker shares an answer-in-link puzzle and solves it in a fresh 
   page.on('pageerror', (error) => pageErrors.push(error.message));
   page.on('request', (request) => requests.push(request.url()));
   await open(page, '/word-group-maker');
-  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  await expect(page.locator('.translation-status')).toHaveCount(0);
 
   const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
   await fullScreenButton.click();
@@ -778,7 +778,7 @@ test('Trap the Cat blocks cells, moves the cat, and ends a round', async ({ page
   });
   await page.setViewportSize({ width: 320, height: 640 });
   await open(page, '/hex-path-blocker');
-  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  await expect(page.locator('.translation-status')).toHaveCount(0);
   await expect(page.locator('.hex-cell')).toHaveCount(37);
 
   const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
@@ -865,7 +865,7 @@ test('Secret Word Party keeps each word private until its player reveals it', as
   });
   await page.setViewportSize({ width: 320, height: 640 });
   await open(page, '/secret-word-party');
-  await expect(page.locator('.translation-status')).toContainText('Machine-translated draft');
+  await expect(page.locator('.translation-status')).toHaveCount(0);
 
   const fullScreenButton = page.getByRole('button', { name: 'Full screen' });
   await fullScreenButton.click();
@@ -1096,8 +1096,11 @@ test('game locale switching preserves the game route and supports RTL', async ({
   await expect(page).toHaveURL(/\/webgames\/ja\/dots-and-boxes$/);
   await expect(page.locator('h1')).toContainText('点と箱');
 
+  await expect(page.locator('.translation-status')).toBeVisible();
+
   await open(page, '/ar/dots-and-boxes');
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+  await expect(page.locator('.translation-status')).toBeVisible();
   await expect(page.getByRole('button', { name: /ارسم ضلعًا أفقيًا/ }).first()).toBeEnabled();
   await page
     .getByRole('button', { name: /ارسم ضلعًا أفقيًا/ })

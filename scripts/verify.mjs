@@ -13,6 +13,7 @@ import {
   ogImagePath,
   origin,
   relatedLimit,
+  showsDraftNotice,
   url,
 } from '../src/lib/model.ts';
 import { earlyTapScript } from '../src/lib/game/early-taps.ts';
@@ -244,6 +245,7 @@ for (const lang of activeLocales) {
 
     const title = one('title').text;
     const desc = one('meta', 'name', 'description').attrs.content;
+    assert.equal(title.split(' | Lumi').length, 2, `${canonical} must name the brand once: ${title}`);
     assert(title && !titles.has(lang + '\0' + title), 'Repeated title in ' + lang + ': ' + title);
     assert(
       desc && !descriptions.has(lang + '\0' + desc),
@@ -271,9 +273,11 @@ for (const lang of activeLocales) {
           graph.some((e) => e['@type'] === 'FAQPage'),
         canonical + ' missing workbench, BreadcrumbList, or FAQPage schema',
       );
-      assert(
+      const { translationStatus } = (await import(`../src/apps/${path}/meta.ts`)).default;
+      assert.equal(
         html.includes('class="translation-status"'),
-        canonical + ' missing translation review notice',
+        showsDraftNotice(lang, translationStatus),
+        canonical + ' must show the translation notice on unreviewed translations only',
       );
       const earlyTaps = nodes.find((n) => n.tag === 'script' && n.text === earlyTapScript);
       assert(
