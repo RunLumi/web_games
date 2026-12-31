@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Mafumbo ya mantiki na gridi",
+  "title": "Futoshiki Mtandaoni | Fumbo la Namba Bure, Kila Siku",
+  "summary": "Kila tarakimu mara moja katika kila safu mlalo na wima, na kila alama iwe kweli.",
+  "description": "Cheza Futoshiki bure bila kukisia: 4×4 hadi 7×7, rahisi na ngumu, fumbo jipya kila siku, vidokezo vinavyoeleza, na kiungo cha kushindana na rafiki.",
+  "keywords": "futoshiki, futoshiki mtandaoni, futoshiki 5x5, futoshiki 6x6, fumbo la kubwa kuliko na ndogo kuliko, fumbo la namba, futoshiki ya kila siku",
+  "steps": [
+    "Jaza ubao ili kila safu mlalo na kila safu wima iwe na kila tarakimu mara moja: 1 hadi 5 kwenye ubao wa 5 × 5, 1 hadi 6 kwenye ubao wa 6 × 6.",
+    "Alama kati ya visanduku viwili hufunguka kuelekea tarakimu kubwa. Katika 2 < 5, 5 iko upande ulio wazi. Tarakimu nyeusi ni za fumbo na hubaki.",
+    "Gusa kisanduku kisha tarakimu; tarakimu ileile tena huiondoa. Kwa “Madokezo” unaandika tarakimu ndogo ambazo huna uhakika nazo."
+  ],
+  "example": "Kwenye ubao wa 4 × 4 visanduku vitatu vya safu mlalo vimeunganishwa kwa alama: cha kwanza ni kidogo kuliko cha pili, na cha pili ni kidogo kuliko cha tatu. Cha kwanza hakiwezi kuwa 3 au 4, kwa sababu lazima tarakimu mbili kubwa zaidi zikifuate.",
+  "faqs": [
+    {
+      "q": "Je, kuna wakati lazima nikisie?",
+      "a": "Hapana. Kabla hujaona fumbo, mchezo hulitatua hatua kwa hatua kwa kutumia kinachoonekana kwenye ubao. Kila hatua ni ya uhakika, kwa hivyo kuna suluhisho moja tu."
+    },
+    {
+      "q": "Vidokezo vinaniambia nini?",
+      "a": "Kidokezo huweka alama kwenye kisanduku, huonyesha tarakimu yake inayofuata ya uhakika na kueleza sababu. Bonyeza kitufe tena kuiandika. Ikiwa tarakimu fulani si sahihi, kidokezo huionyesha kwanza."
+    },
+    {
+      "q": "Kuna tofauti gani kati ya rahisi na ngumu?",
+      "a": "Kwenye rahisi, kisanduku kimoja pamoja na safu mlalo, safu wima na alama zake hutosha kila wakati kupata tarakimu inayofuata. Kwenye ngumu, unapaswa pia kulinganisha visanduku vya safu nzima."
+    },
+    {
+      "q": "Futoshiki inatofautianaje na Sudoku?",
+      "a": "Hakuna masanduku ya 3 × 3. Badala yake, alama kati ya visanduku jirani zinaonyesha tarakimu ipi ni kubwa, na mbao ni ndogo, kwa hivyo mafumbo mengi huchukua dakika chache tu."
+    },
+    {
+      "q": "Nitacheza vipi dhidi ya rafiki?",
+      "a": "Tatua fumbo kisha bonyeza “Shiriki matokeo”. Kiungo kinafungua fumbo hilohilo pamoja na muda wako wa kushinda. Hakionyeshi suluhisho."
+    },
+    {
+      "q": "Fumbo la kila siku ni nini?",
+      "a": "Fumbo moja la 6 × 6 ambalo ni lilelile kwa kila mtu na hubadilika usiku wa manane: rahisi Jumatatu hadi Ijumaa na gumu wikendi."
+    },
+    {
+      "q": "Mchezo unahifadhi nini?",
+      "a": "Mafumbo yako ambayo hayajakamilika (moja la kila ukubwa na kiwango, la leo na moja kutoka kwa rafiki), chaguo lako la mwisho, muda wako bora bila vidokezo na siku zako mfululizo, kwenye kivinjari hiki tu."
+    }
+  ],
+  "ui": {
+    "allGames": "Michezo yote",
+    "languageLabel": "Lugha",
+    "skipToContent": "Nenda kwenye mchezo",
+    "machineDraftNotice": "Rasimu iliyotafsiriwa na mashine. Tunakaribisha ukaguzi na maoni.",
+    "enableJs": "JavaScript inahitajika kucheza.",
+    "howToPlay": "Jinsi ya kucheza",
+    "exampleLabel": "Mfano",
+    "relatedGames": "Michezo inayohusiana",
+    "newGame": "Fumbo jipya",
+    "share": "Shiriki matokeo",
+    "resultShared": "Matokeo yako tayari kushirikiwa.",
+    "shareUnavailable": "Kushiriki hakupatikani kwenye kivinjari hiki.",
+    "fullscreen": "Skrini nzima",
+    "you": "Wewe",
+    "best": "Rekodi",
+    "size": "Ukubwa",
+    "friend": "Rafiki",
+    "newBest": "Rekodi mpya ya muda!",
+    "undo": "Tendua",
+    "processedLocally": "Maendeleo yako yanabaki kwenye kifaa hiki isipokuwa ukishiriki kiungo.",
+    "daily": "Fumbo la leo",
+    "solved": "Umetatua!",
+    "time": "Muda",
+    "hint": "Kidokezo",
+    "hints": "Vidokezo vilivyotumika",
+    "fillIn": "Fanya hivyo",
+    "dayStreak": "Siku mfululizo",
+    "nextDaily": "Fumbo la kila siku linalofuata linakuja usiku wa manane.",
+    "row": "Safu mlalo",
+    "column": "Safu wima",
+    "level": "Kiwango",
+    "easy": "Rahisi",
+    "hard": "Ngumu",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Gusa kisanduku, kisha tarakimu.",
+    "notes": "Madokezo",
+    "erase": "Futa",
+    "whyLast": "Safu mlalo na safu wima tayari zina tarakimu nyingine zote.",
+    "whyWrong": "Tarakimu hii si sahihi.",
+    "whySign": "Kwa sababu ya alama, tarakimu hii tu ndiyo inabaki hapa.",
+    "whyPlace": "Katika safu hii, tarakimu hii inaweza kukaa hapa tu.",
+    "whyPair": "Visanduku viwili vilivyowekwa alama vinahitaji tarakimu mbili zilezile, inabaki hii tu.",
+    "clash": "Tarakimu imejirudia, au alama moja si kweli.",
+    "less": "Ndogo kuliko",
+    "more": "Kubwa kuliko",
+    "given": "Tarakimu ya kudumu"
+  }
+}

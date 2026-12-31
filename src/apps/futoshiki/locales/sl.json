@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Futoshiki na spletu – zastonj, od 4×4 do 7×7, vsak dan nov",
+  "summary": "Vsaka števka enkrat v vsaki vrstici in stolpcu, vsi znaki pa morajo držati.",
+  "description": "Igraj Futoshiki zastonj in brez ugibanja: od 4×4 do 7×7, lahke in težke, vsak dan nova uganka, namigi z razlago in povezava za tekmo s prijateljem.",
+  "keywords": "futoshiki, futoshiki na spletu, futoshiki 5x5, futoshiki 6x6, uganka večje manjše, uganka z neenakostmi, dnevni futoshiki",
+  "steps": [
+    "Izpolni ploščo tako, da je v vsaki vrstici in stolpcu vsaka števka enkrat: od 1 do 5 na plošči 5 × 5, od 1 do 6 na plošči 6 × 6.",
+    "Znak med dvema poljema se odpira proti večji števki. Pri 2 < 5 je petica na odprti strani. Temne števke so del uganke in ostanejo.",
+    "Tapni polje in nato števko; ista števka jo znova odstrani. V načinu »Zapiski« pišeš majhne števke, o katerih nisi prepričan."
+  ],
+  "example": "Na plošči 4 × 4 znaki povezujejo tri polja v vrstici: prvo je manjše od drugega, drugo pa od tretjega. V prvem ne more biti 3 ali 4, ker mu morata slediti dve večji števki.",
+  "faqs": [
+    {
+      "q": "Ali je kdaj treba ugibati?",
+      "a": "Ne. Preden vidiš uganko, jo igra reši korak za korakom samo iz tega, kar je vidno na plošči. Vsak korak je zanesljiv, zato je rešitev ena sama."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi polje, pokaže njegovo naslednjo zanesljivo števko in pove, zakaj. Znova pritisni gumb, da jo vpišeš. Če je katera števka napačna, namig najprej pokaže to."
+    },
+    {
+      "q": "Kakšna je razlika med lahko in težko stopnjo?",
+      "a": "Pri lahkih za naslednjo števko vedno zadošča eno polje z vrstico, stolpcem in znaki. Pri težkih moraš primerjati tudi polja v celi vrstici ali stolpcu."
+    },
+    {
+      "q": "Kako se Futoshiki razlikuje od sudokuja?",
+      "a": "Ni blokov. Namesto njih znaki med sosednjimi polji povedo, katera števka je večja, plošče pa so manjše, zato mnoge uganke vzamejo le nekaj minut."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena uganka 6 × 6, enaka za vse, ki se zamenja opolnoči: lahka od ponedeljka do petka in težka ob koncu tedna."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Tvoje nedokončane uganke (po eno vsake velikosti in stopnje, dnevno in eno od prijatelja), tvojo zadnjo izbiro, najboljše čase brez namigov in zaporedne dni, samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "hard": "Težka",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tapni polje, nato števko.",
+    "notes": "Zapiski",
+    "erase": "Izbriši",
+    "whyLast": "Vrstica in stolpec že imata vse druge števke.",
+    "whyWrong": "Ta števka je napačna.",
+    "whySign": "Zaradi znakov tu ostane le ta števka.",
+    "whyPlace": "V tej vrstici ali stolpcu ta števka sodi le sem.",
+    "whyPair": "Označeni polji potrebujeta isti dve števki, zato ostane le ta.",
+    "clash": "Neka števka je dvakrat ali pa znak ne drži.",
+    "less": "Manjše od",
+    "more": "Večje od",
+    "given": "Dana števka"
+  }
+}

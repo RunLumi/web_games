@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Futoshiki på nett | Gratis tallnøtt, ny hver dag",
+  "summary": "Hvert siffer én gang i hver rad og kolonne, og alle tegn må stemme.",
+  "description": "Spill Futoshiki gratis uten å gjette: 4×4 til 7×7, lett og vanskelig, ny oppgave hver dag, hint som forklarer hvert steg og en lenke til kappløp.",
+  "keywords": "futoshiki, futoshiki på nett, futoshiki oppgaver, futoshiki 5x5, større enn mindre enn oppgave, tallnøtter, daglig futoshiki",
+  "steps": [
+    "Fyll brettet slik at hver rad og hver kolonne har hvert siffer én gang: 1 til 5 på 5 × 5, 1 til 6 på 6 × 6.",
+    "Et tegn mellom to ruter åpner seg mot det største sifferet. I 2 < 5 står 5 på den åpne siden. Mørke siffer hører til oppgaven og blir stående.",
+    "Trykk på en rute og så på et siffer; samme siffer en gang til fjerner det. Med «Notater» skriver du små siffer som du ikke er sikker på."
+  ],
+  "example": "På et 4 × 4-brett er tre ruter i en rad bundet sammen av tegn: den første er mindre enn den andre, og den andre mindre enn den tredje. Den første kan ikke være 3 eller 4, for to større siffer må komme etter.",
+  "faqs": [
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Før du får se en oppgave, løser spillet den steg for steg ut fra det som synes på brettet. Hvert steg er sikkert, så det finnes bare én løsning."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer en rute, viser det neste sikre sifferet der og forklarer hvorfor. Trykk på knappen igjen for å skrive det. Er et siffer feil, viser hintet det først."
+    },
+    {
+      "q": "Hva er forskjellen på lett og vanskelig?",
+      "a": "På lett holder det alltid med én rute, raden, kolonnen og tegnene dens for å finne neste siffer. På vanskelig må du også sammenligne rutene i en hel rad eller kolonne."
+    },
+    {
+      "q": "Hva er forskjellen på Futoshiki og sudoku?",
+      "a": "Det finnes ingen bokser. I stedet viser tegn mellom naboruter hvilket siffer som er størst, og brettene er mindre, så mange oppgaver tar bare noen minutter."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven med tiden din å slå. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "En oppgave på 6 × 6 som er lik for alle og byttes ved midnatt: lett fra mandag til fredag og vanskelig i helgen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Uferdige oppgaver (én av hver størrelse og hvert nivå, dagens oppgave og én fra en venn), det siste valget ditt, bestetidene uten hint og dager på rad, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "undo": "Angre",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "level": "Nivå",
+    "easy": "Lett",
+    "hard": "Vanskelig",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Trykk på en rute og så på et siffer.",
+    "notes": "Notater",
+    "erase": "Slett",
+    "whyLast": "Raden og kolonnen har allerede alle de andre sifrene.",
+    "whyWrong": "Dette sifferet er feil.",
+    "whySign": "Med tegnene er bare dette sifferet igjen her.",
+    "whyPlace": "I denne raden eller kolonnen passer sifferet bare her.",
+    "whyPair": "De to merkede rutene trenger de samme to sifrene, så bare dette er igjen.",
+    "clash": "Et siffer står to ganger, eller et tegn stemmer ikke.",
+    "less": "Mindre enn",
+    "more": "Større enn",
+    "given": "Fast siffer"
+  }
+}

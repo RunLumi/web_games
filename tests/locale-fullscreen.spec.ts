@@ -39,6 +39,7 @@ for (const slug of [
   'kakuro',
   'code-breaker',
   'star-battle',
+  'futoshiki',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',

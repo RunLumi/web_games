@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "Futoshiki onlayn pulsuz | 4×4–7×7, hər gün yeni",
+  "summary": "Hər sətir və sütunda hər rəqəm bir dəfə, bütün işarələr isə doğru olmalıdır.",
+  "description": "Futoshiki-ni pulsuz, təxminsiz oyna: 4×4–7×7, asan və çətin, hər gün yeni tapmaca, addımı izah edən ipucular və dostla yarışmaq üçün keçid.",
+  "keywords": "futoshiki, futoshiki onlayn, futoshiki 5x5, futoshiki 6x6, böyük kiçik tapmacası, bərabərsizlik tapmacası, gündəlik futoshiki",
+  "steps": [
+    "Lövhəni elə doldur ki, hər sətirdə və hər sütunda hər rəqəm bir dəfə olsun: 5 × 5 lövhədə 1-dən 5-ə, 6 × 6 lövhədə 1-dən 6-ya.",
+    "İki xana arasındakı işarə böyük rəqəmə tərəf açılır. 2 < 5 yazılışında 5 açıq tərəfdədir. Tünd rəqəmlər tapmacaya aiddir və qalır.",
+    "Xanaya, sonra rəqəmə toxun; eyni rəqəmə yenə toxunsan, silinir. “Qeydlər” ilə əmin olmadığın rəqəmləri kiçik yazırsan."
+  ],
+  "example": "4 × 4 lövhədə bir sətrin üç xanası işarələrlə bağlıdır: birinci ikincidən, ikinci isə üçüncüdən kiçikdir. Birinci 3 və ya 4 ola bilməz, çünki ondan sonra iki daha böyük rəqəm gəlməlidir.",
+  "faqs": [
+    {
+      "q": "Nə vaxtsa təxmin etməli olacağam?",
+      "a": "Xeyr. Sən tapmacanı görməzdən əvvəl oyun onu lövhədə görünənlərə əsasən addım-addım həll edir. Hər addım dəqiqdir, ona görə yalnız bir həll var."
+    },
+    {
+      "q": "İpucular mənə nə deyir?",
+      "a": "İpucu bir xananı işarələyir, onun növbəti dəqiq rəqəmini göstərir və səbəbini deyir. Onu yazmaq üçün düyməni yenidən bas. Səhv rəqəm varsa, ipucu əvvəlcə onu göstərir."
+    },
+    {
+      "q": "Asan və çətin arasında nə fərq var?",
+      "a": "Asan səviyyədə növbəti rəqəmi tapmaq üçün həmişə bir xana, onun sətri, sütunu və işarələri kifayətdir. Çətində bütöv sətrin və ya sütunun xanalarını da müqayisə etməlisən."
+    },
+    {
+      "q": "Futoshiki sudokudan nə ilə fərqlənir?",
+      "a": "Burada bloklar yoxdur. Əvəzində qonşu xanalar arasındakı işarələr hansı rəqəmin böyük olduğunu göstərir, lövhələr də kiçikdir, ona görə çox tapmaca cəmi bir neçə dəqiqə çəkir."
+    },
+    {
+      "q": "Dostuma qarşı necə oynayım?",
+      "a": "Tapmacanı həll et və “Nəticəni paylaş” düyməsini bas. Keçid eyni tapmacanı keçilməli vaxtınla açır. Həlli göstərmir."
+    },
+    {
+      "q": "Günün tapmacası nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən 6 × 6 ölçülü bir tapmaca: bazar ertəsindən cüməyə asan, həftə sonu çətin."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yarımçıq tapmacalarını (hər ölçü və səviyyədən bir, günün tapmacası və dostdan gələn bir), son seçimini, ipucusuz ən yaxşı vaxtlarını və ardıcıl günlərini, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni tapmaca",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "best": "Rekord",
+    "size": "Ölçü",
+    "friend": "Dost",
+    "newBest": "Yeni rekord!",
+    "undo": "Geri al",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Yerinə yetir",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "row": "Sətir",
+    "column": "Sütun",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "hard": "Çətin",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Xanaya, sonra rəqəmə toxun.",
+    "notes": "Qeydlər",
+    "erase": "Sil",
+    "whyLast": "Sətirdə və sütunda qalan bütün rəqəmlər artıq var.",
+    "whyWrong": "Bu rəqəm səhvdir.",
+    "whySign": "İşarələrə görə burada yalnız bu rəqəm qalır.",
+    "whyPlace": "Bu sətir və ya sütunda bu rəqəm yalnız bura uyğundur.",
+    "whyPair": "İşarəli iki xanaya eyni iki rəqəm lazımdır, ona görə bu qalır.",
+    "clash": "Hansısa rəqəm iki dəfədir və ya bir işarə doğru deyil.",
+    "less": "Kiçikdir:",
+    "more": "Böyükdür:",
+    "given": "Sabit rəqəm"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Futoshiki Online | Teka-Teki Percuma, Baharu Setiap Hari",
+  "summary": "Setiap digit sekali dalam setiap baris dan lajur, dan semua tanda mesti betul.",
+  "description": "Main Futoshiki percuma tanpa meneka: 4×4 hingga 7×7, mudah dan sukar, baharu setiap hari, petunjuk yang menerangkan dan pautan berlumba.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, teka-teki ketaksamaan, teka-teki lebih besar lebih kecil, futoshiki harian",
+  "steps": [
+    "Isi papan supaya setiap baris dan lajur mengandungi setiap digit sekali: 1 hingga 5 di papan 5 × 5, 1 hingga 6 di papan 6 × 6.",
+    "Tanda antara dua petak terbuka ke arah digit yang lebih besar. Dalam 2 < 5, digit 5 berada di bahagian terbuka. Digit gelap ialah sebahagian daripada teka-teki dan kekal.",
+    "Ketik petak kemudian digit; digit yang sama sekali lagi akan membuangnya. Dengan “Nota” anda menulis digit kecil yang anda belum pasti."
+  ],
+  "example": "Di papan 4 × 4, tiga petak dalam satu baris dihubungkan dengan tanda: yang pertama lebih kecil daripada yang kedua, dan yang kedua lebih kecil daripada yang ketiga. Petak pertama tidak boleh 3 atau 4, kerana dua digit yang lebih besar mesti menyusul.",
+  "faqs": [
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum teka-teki dipaparkan, permainan menyelesaikannya langkah demi langkah daripada apa yang kelihatan pada papan. Setiap langkah pasti, jadi hanya ada satu penyelesaian."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda sebuah petak, menunjukkan digit pasti yang seterusnya dan menerangkan sebabnya. Tekan butang itu sekali lagi untuk menulisnya. Jika ada digit yang salah, itu ditunjukkan dahulu."
+    },
+    {
+      "q": "Apakah beza antara mudah dan sukar?",
+      "a": "Pada tahap mudah, satu petak bersama baris, lajur dan tandanya sentiasa cukup untuk mencari digit seterusnya. Pada tahap sukar, anda juga perlu membandingkan petak dalam satu baris atau lajur."
+    },
+    {
+      "q": "Apakah beza Futoshiki dengan Sudoku?",
+      "a": "Tiada kotak blok. Sebaliknya, tanda antara petak bersebelahan menunjukkan digit yang lebih besar, dan papannya lebih kecil, jadi banyak teka-teki selesai dalam beberapa minit."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki 6 × 6 yang sama untuk semua orang dan bertukar pada tengah malam: mudah dari Isnin hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Teka-teki yang belum selesai (satu bagi setiap saiz dan tahap, cabaran harian dan satu daripada rakan), pilihan terakhir anda, masa terbaik tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "hard": "Sukar",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Ketik petak, kemudian digit.",
+    "notes": "Nota",
+    "erase": "Padam",
+    "whyLast": "Baris dan lajur ini sudah ada semua digit yang lain.",
+    "whyWrong": "Digit ini salah.",
+    "whySign": "Mengikut tanda, hanya digit ini yang tinggal di sini.",
+    "whyPlace": "Dalam baris atau lajur ini, digit ini hanya muat di sini.",
+    "whyPair": "Dua petak bertanda perlukan dua digit yang sama, jadi tinggal yang ini.",
+    "clash": "Ada digit muncul dua kali, atau ada tanda yang tidak betul.",
+    "less": "Kurang daripada",
+    "more": "Lebih besar daripada",
+    "given": "Digit tetap"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logik a Gitterpuzzelen",
+  "title": "Futoshiki online | Gratis Zuelerätsel, all Dag nei",
+  "summary": "All Ziffer eemol an all Zeil a Kolonn, an all Zeeche muss stëmmen.",
+  "description": "Spill Futoshiki gratis an ouni ze roden: 4×4 bis 7×7, liicht a schwéier, all Dag nei, Tippen, déi all Schrëtt erklären, an e Link fir eng Course.",
+  "keywords": "futoshiki, futoshiki online, futoshiki rätsel, futoshiki 5x5, méi grouss méi kleng rätsel, zuelerätsel, deeglecht futoshiki",
+  "steps": [
+    "Fëll d’Spillfeld sou aus, datt all Ziffer an all Zeil a Kolonn genee eemol steet: 1 bis 5 op 5 × 5, 1 bis 6 op 6 × 6.",
+    "En Zeechen tëscht zwee Felder geet no der méi grousser Ziffer op. Bei 2 < 5 steet d’5 op der oppener Säit. Donkel Ziffere gehéieren zum Rätsel a bleiwen.",
+    "Tipp e Feld un an dann eng Ziffer; déiselwecht Ziffer nach eng Kéier hëlt se ewech. Mat „Notizen“ schreifs de kleng Ziffere, bei deenen s de nach net sécher bass."
+  ],
+  "example": "Op engem Feld 4 × 4 sinn dräi Felder vun enger Zeil duerch Zeeche verbonnen: Dat éischt ass méi kleng wéi dat zweet, an dat zweet méi kleng wéi dat drëtt. Am éischte kann weder 3 nach 4 stoen, well zwou méi grouss Ziffere musse kommen.",
+  "faqs": [
+    {
+      "q": "Muss ech jeemools roden?",
+      "a": "Nee. Ier s de e Rätsel gesäis, léist d’Spill et Schrëtt fir Schrëtt nëmme mat deem, wat um Spillfeld ze gesinn ass. All Schrëtt ass sécher, also gëtt et nëmmen eng Léisung."
+    },
+    {
+      "q": "Wat soen mir d’Tipps?",
+      "a": "En Tipp markéiert e Feld, weist seng nächst sécher Ziffer a seet firwat. Dréck nach eng Kéier op de Knäppchen, fir se anzeschreiwen. Ass eng Ziffer falsch, weist den Tipp dat fir d’éischt."
+    },
+    {
+      "q": "Wat ass den Ënnerscheed tëscht Liicht a Schwéier?",
+      "a": "Bei Liicht geet ëmmer ee Feld mat senger Zeil, senger Kolonn a sengen Zeechen duer, fir déi nächst Ziffer ze fannen. Bei Schwéier muss de och d’Felder vun enger ganzer Zeil oder Kolonn vergläichen."
+    },
+    {
+      "q": "Wat ass den Ënnerscheed tëscht Futoshiki a Sudoku?",
+      "a": "Et gëtt keng Blocken. Dofir soen Zeechen tëscht Nopeschfelder, wéi eng Ziffer méi grouss ass, an d’Spillfelder si méi kleng, sou datt vill Rätselen nëmmen e puer Minutten daueren."
+    },
+    {
+      "q": "Wéi spillen ech géint e Frënd?",
+      "a": "Léis e Rätsel an dréck op „Resultat deelen“. De Link mécht datselwecht Rätsel op, mat denger Zäit fir ze schloen. D’Léisung weist en net."
+    },
+    {
+      "q": "Wat ass d’Dagesrätsel?",
+      "a": "E Rätsel vun 6 × 6, dat fir jiddereen d’selwecht ass an ëm Hallefnuecht wiesselt: liicht vu méindes bis freides a schwéier um Weekend."
+    },
+    {
+      "q": "Wat späichert d’Spill?",
+      "a": "Deng net fäerdeg Rätsel (eent pro Gréisst a Niveau, d’Rätsel vum Dag an eent vun engem Frënd), deng lescht Wiel, deng bescht Zäiten ouni Tippen an deng Deeg hannereneen, nëmmen an dësem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All Spiller",
+    "languageLabel": "Sprooch",
+    "skipToContent": "Zum Spill sprangen",
+    "machineDraftNotice": "Maschinell iwwersate Brouillon. Feedback ass wëllkomm.",
+    "enableJs": "JavaScript ass néideg fir ze spillen.",
+    "howToPlay": "Wéi gespillt gëtt",
+    "exampleLabel": "Beispill",
+    "relatedGames": "Änlech Spiller",
+    "newGame": "Neit Rätsel",
+    "share": "Resultat deelen",
+    "resultShared": "D'Resultat ass prett fir ze deelen.",
+    "shareUnavailable": "Deelen ass an dësem Browser net verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Dir",
+    "best": "Rekord",
+    "size": "Gréisst",
+    "friend": "Frënd",
+    "newBest": "Nei Bestzäit!",
+    "undo": "Zréck",
+    "processedLocally": "Däi Fortschrëtt bleift op dësem Apparat, ausser du deels e Link.",
+    "daily": "Dagesrätsel",
+    "solved": "Geléist!",
+    "time": "Zäit",
+    "hint": "Tipp",
+    "hints": "Benotzten Tipps",
+    "fillIn": "Ausféieren",
+    "dayStreak": "Deeg hannereneen",
+    "nextDaily": "Dat nächst Dagesrätsel kënnt ëm Hallefnuecht.",
+    "row": "Zeil",
+    "column": "Kolonn",
+    "level": "Niveau",
+    "easy": "Liicht",
+    "hard": "Schwéier",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tipp e Feld un, dann eng Ziffer.",
+    "notes": "Notizen",
+    "erase": "Läschen",
+    "whyLast": "D’Zeil an d’Kolonn hu scho all déi aner Zifferen.",
+    "whyWrong": "Dës Ziffer ass falsch.",
+    "whySign": "Wéinst den Zeeche bleift hei just dës Ziffer.",
+    "whyPlace": "An dëser Zeil oder Kolonn passt dës Ziffer just hei.",
+    "whyPair": "Déi zwee markéiert Felder brauchen déiselwecht zwou Zifferen, also bleift dës.",
+    "clash": "Eng Ziffer ass duebel, oder en Zeeche stëmmt net.",
+    "less": "Méi kleng wéi",
+    "more": "Méi grouss wéi",
+    "given": "Fest Ziffer"
+  }
+}

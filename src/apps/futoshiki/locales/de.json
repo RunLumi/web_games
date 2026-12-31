@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Futoshiki online | Gratis Zahlenrätsel, jeden Tag neu",
+  "summary": "Jede Ziffer einmal in jeder Zeile und Spalte, und jedes Zeichen muss stimmen.",
+  "description": "Futoshiki gratis und ohne Raten: 4×4 bis 7×7, leicht und schwer, jeden Tag neu, Tipps, die jeden Schritt erklären, und ein Link für ein Wettrennen.",
+  "keywords": "futoshiki, futoshiki online, futoshiki rätsel, futoshiki 5x5, ungleichheitsrätsel, größer kleiner rätsel, tägliches futoshiki",
+  "steps": [
+    "Fülle das Spielfeld so, dass jede Ziffer in jeder Zeile und Spalte genau einmal steht: 1 bis 5 auf 5 × 5, 1 bis 6 auf 6 × 6.",
+    "Ein Zeichen zwischen zwei Feldern öffnet sich zur größeren Ziffer. Bei 2 < 5 steht die 5 an der offenen Seite. Dunkle Ziffern gehören zum Rätsel und bleiben.",
+    "Tipp ein Feld an und dann eine Ziffer; dieselbe Ziffer noch einmal nimmt sie wieder weg. Mit „Notizen“ schreibst du kleine Ziffern, bei denen du noch nicht sicher bist."
+  ],
+  "example": "Auf einem Feld 4 × 4 sind drei Felder einer Zeile durch Zeichen verbunden: Das erste ist kleiner als das zweite, das zweite kleiner als das dritte. Im ersten kann weder 3 noch 4 stehen, denn zwei größere Ziffern müssen folgen.",
+  "faqs": [
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es Schritt für Schritt nur mit dem, was auf dem Spielfeld zu sehen ist. Jeder Schritt ist sicher, also gibt es nur eine Lösung."
+    },
+    {
+      "q": "Was sagen mir die Tipps?",
+      "a": "Ein Tipp markiert ein Feld, zeigt dessen nächste sichere Ziffer und erklärt warum. Drück die Taste noch einmal, um sie einzutragen. Ist eine Ziffer falsch, zeigt der Tipp das zuerst."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Leicht und Schwer?",
+      "a": "Bei Leicht reicht immer ein Feld mit seiner Zeile, seiner Spalte und seinen Zeichen, um die nächste Ziffer zu finden. Bei Schwer musst du auch die Felder einer ganzen Zeile oder Spalte vergleichen."
+    },
+    {
+      "q": "Was unterscheidet Futoshiki von Sudoku?",
+      "a": "Es gibt keine Blöcke. Dafür sagen Zeichen zwischen Nachbarfeldern, welche Ziffer größer ist, und die Spielfelder sind kleiner, sodass viele Rätsel nur wenige Minuten dauern."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel in 6 × 6, das für alle gleich ist und um Mitternacht wechselt: leicht von Montag bis Freitag und schwer am Wochenende."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Deine angefangenen Rätsel (je Größe und Stufe eines, das Tagesrätsel und eines von Freunden), deine letzte Auswahl, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "hard": "Schwer",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tipp ein Feld an, dann eine Ziffer.",
+    "notes": "Notizen",
+    "erase": "Löschen",
+    "whyLast": "Zeile und Spalte haben schon alle anderen Ziffern.",
+    "whyWrong": "Diese Ziffer ist falsch.",
+    "whySign": "Wegen der Zeichen bleibt hier nur diese Ziffer.",
+    "whyPlace": "In dieser Zeile oder Spalte passt diese Ziffer nur hier.",
+    "whyPair": "Die zwei markierten Felder brauchen dieselben zwei Ziffern, also bleibt nur diese.",
+    "clash": "Eine Ziffer ist doppelt, oder ein Zeichen stimmt nicht.",
+    "less": "Kleiner als",
+    "more": "Größer als",
+    "given": "Feste Ziffer"
+  }
+}

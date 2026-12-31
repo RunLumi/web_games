@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logique et grilles",
+  "title": "Futoshiki en ligne | Gratuit, 4×4 à 7×7, chaque jour",
+  "summary": "Chaque chiffre une fois par ligne et par colonne, et chaque signe doit être respecté.",
+  "description": "Futoshiki gratuit, sans deviner : de 4×4 à 7×7, facile et difficile, une grille par jour, des indices expliqués et un lien pour défier un ami.",
+  "keywords": "futoshiki, futoshiki en ligne, futoshiki 5x5, futoshiki 6x6, jeu plus grand plus petit, sudoku inégalités, futoshiki du jour",
+  "steps": [
+    "Remplissez la grille pour que chaque ligne et chaque colonne contienne chaque chiffre une fois : de 1 à 5 en 5 × 5, de 1 à 6 en 6 × 6.",
+    "Un signe entre deux cases s’ouvre vers le plus grand chiffre. Dans 2 < 5, le 5 est du côté ouvert. Les chiffres foncés font partie de la grille et restent.",
+    "Touchez une case puis un chiffre ; le même chiffre à nouveau l’efface. Avec « Notes », vous écrivez en petit les chiffres dont vous doutez."
+  ],
+  "example": "Sur une grille 4 × 4, trois cases d’une ligne sont reliées par des signes : la première est plus petite que la deuxième, et la deuxième plus petite que la troisième. La première ne peut valoir ni 3 ni 4, car deux chiffres plus grands doivent suivre.",
+  "faqs": [
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout pas à pas à partir de ce qui est visible sur le plateau. Chaque étape est certaine : il n’y a donc qu’une seule solution."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Un indice désigne une case, montre son prochain chiffre certain et explique pourquoi. Appuyez à nouveau sur le bouton pour l’écrire. Si un chiffre est faux, l’indice le signale d’abord."
+    },
+    {
+      "q": "Quelle est la différence entre facile et difficile ?",
+      "a": "En facile, une case avec sa ligne, sa colonne et ses signes suffit toujours pour trouver le chiffre suivant. En difficile, il faut aussi comparer les cases de toute une ligne ou colonne."
+    },
+    {
+      "q": "Quelle différence entre le Futoshiki et le Sudoku ?",
+      "a": "Il n’y a pas de blocs. Des signes entre cases voisines indiquent quel chiffre est le plus grand, et les grilles sont plus petites : beaucoup se résolvent en quelques minutes."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille de 6 × 6, identique pour tous, qui change à minuit : facile du lundi au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Vos grilles non terminées (une par taille et par niveau, celle du jour et celle d’un ami), votre dernier choix, vos meilleurs temps sans indices et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "level": "Niveau",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Touchez une case, puis un chiffre.",
+    "notes": "Notes",
+    "erase": "Effacer",
+    "whyLast": "La ligne et la colonne ont déjà tous les autres chiffres.",
+    "whyWrong": "Ce chiffre est faux.",
+    "whySign": "Avec les signes, seul ce chiffre reste possible ici.",
+    "whyPlace": "Dans cette ligne ou colonne, ce chiffre ne va qu’ici.",
+    "whyPair": "Les deux cases marquées prennent les deux mêmes chiffres : seul celui-ci reste.",
+    "clash": "Un chiffre est en double ou un signe n’est pas respecté.",
+    "less": "Plus petit que",
+    "more": "Plus grand que",
+    "given": "Chiffre fixe"
+  }
+}

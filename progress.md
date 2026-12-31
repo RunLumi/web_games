@@ -2,6 +2,14 @@ Original prompt: upgrade [web_games](web_games/) the whole repo into new strateg
 
 ## Work log
 
+## 2026-12-31 — Futoshiki, game twenty-eight
+
+- Added G009, Futoshiki, on 4 × 4 to 7 × 7 cells, easy or hard: a daily puzzle with a run of days, small notes, hints that say why the next digit is certain, undo, and a link with the same puzzle and a time to beat.
+- Easy puzzles need only one cell at a time; hard ones also need a whole row or column. A search that tries everything finds one solution for each board it tries.
+- It is the fifth game on `use-solo-puzzle.ts`, which did not have to change.
+- Gave it the Stepping Stones design. Added machine-draft copy for all 122 locale routes and the `futoshiki` MCP tool.
+- Open: native review, five real-phone playtests, Safari and Firefox.
+
 ## 2026-12-25 — Star Battle, game twenty-seven
 
 - Added G016, Star Battle, which people also call the queens puzzle: 6 × 6, 8 × 8 and 9 × 9 with one star and 10 × 10 with two, easy or hard, a daily puzzle with a run of days, hints that frame the cells to look at and say why, strokes that cross out several cells, and a link with the same puzzle and a time to beat.

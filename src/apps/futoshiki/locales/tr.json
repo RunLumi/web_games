@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Futoshiki Online | Ücretsiz, 4×4–7×7, Her Gün Yeni",
+  "summary": "Her satır ve sütunda her rakam bir kez yer alır ve bütün işaretler doğru olmalıdır.",
+  "description": "Ücretsiz Futoshiki, tahminsiz: 4×4’ten 7×7’ye, kolay ve zor, her gün yeni bulmaca, adımı açıklayan ipuçları ve arkadaşınla yarış bağlantısı.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, büyüktür küçüktür bulmacası, eşitsizlik sudoku, günlük futoshiki",
+  "steps": [
+    "Tahtayı her satırda ve her sütunda her rakam bir kez olacak şekilde doldur: 5 × 5 tahtada 1’den 5’e, 6 × 6 tahtada 1’den 6’ya.",
+    "İki kare arasındaki işaretin açık tarafı büyük rakama bakar. 2 < 5 ifadesinde 5 açık taraftadır. Koyu rakamlar bulmacaya aittir ve değişmez.",
+    "Önce bir kareye, sonra bir rakama dokun; aynı rakama tekrar dokunmak onu siler. “Notlar” ile emin olmadığın rakamları küçük yazarsın."
+  ],
+  "example": "4 × 4 tahtada bir satırın üç karesi işaretlerle bağlı: birinci ikinciden, ikinci de üçüncüden küçük. Birinci kare 3 ya da 4 olamaz, çünkü ardından iki büyük rakam gelmelidir.",
+  "faqs": [
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Sen bir bulmacayı görmeden önce oyun onu tahtada görünenlerden adım adım çözer. Her adım kesindir, bu yüzden tek bir çözüm vardır."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu bir kareyi işaretler, oradaki sıradaki kesin rakamı gösterir ve nedenini söyler. Yazmak için düğmeye yeniden bas. Yanlış bir rakam varsa ipucu önce onu gösterir."
+    },
+    {
+      "q": "Kolay ile zor arasındaki fark ne?",
+      "a": "Kolayda tek bir kare, satırı, sütunu ve işaretleriyle birlikte sıradaki rakamı bulmaya her zaman yeter. Zorda bütün bir satırın ya da sütunun karelerini de karşılaştırman gerekir."
+    },
+    {
+      "q": "Futoshiki’nin Sudoku’dan farkı ne?",
+      "a": "Kutu yoktur. Bunun yerine komşu kareler arasındaki işaretler hangi rakamın büyük olduğunu gösterir; tahtalar da daha küçüktür, bu yüzden birçok bulmaca birkaç dakikada biter."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir bulmacayı çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı, geçilmesi gereken sürenle açar. Çözümü göstermez."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 6 × 6 boyutunda tek bir bulmaca: pazartesiden cumaya kolay, hafta sonu zor."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yarım kalan bulmacalarını (her boyut ve seviyeden bir tane, günün bulmacası ve bir arkadaştan gelen bir tane), son seçimini, ipucusuz en iyi sürelerini ve üst üste gün sayını, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "undo": "Geri al",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "hard": "Zor",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Bir kareye, sonra bir rakama dokun.",
+    "notes": "Notlar",
+    "erase": "Sil",
+    "whyLast": "Satır ve sütunda diğer bütün rakamlar zaten var.",
+    "whyWrong": "Bu rakam yanlış.",
+    "whySign": "İşaretlere göre burada yalnızca bu rakam kalıyor.",
+    "whyPlace": "Bu satır ya da sütunda bu rakam yalnızca buraya sığar.",
+    "whyPair": "İşaretli iki kare aynı iki rakamı istiyor; geriye yalnızca bu kalıyor.",
+    "clash": "Bir rakam iki kez var ya da bir işaret doğru değil.",
+    "less": "Küçüktür",
+    "more": "Büyüktür",
+    "given": "Sabit rakam"
+  }
+}

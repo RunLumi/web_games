@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Futoshiki Online | Libreng Puzzle, Bago Araw-araw",
+  "summary": "Isang beses ang bawat digit sa bawat hanay at kolum, at tama dapat ang bawat tanda.",
+  "description": "Libreng Futoshiki na walang hulaan: 4×4 hanggang 7×7, madali at mahirap, bagong puzzle araw-araw, pahiwatig na nagpapaliwanag, at link pangkarera.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, puzzle ng inequality, puzzle na mas malaki mas maliit, futoshiki araw-araw",
+  "steps": [
+    "Punan ang board para minsan lang ang bawat digit sa bawat hanay at kolum: 1 hanggang 5 sa 5 × 5, 1 hanggang 6 sa 6 × 6.",
+    "Nakabuka ang tanda sa pagitan ng dalawang kahon patungo sa mas malaking digit. Sa 2 < 5, nasa nakabukang panig ang 5. Bahagi ng puzzle ang maiitim na digit at hindi nagbabago.",
+    "I-tap ang kahon at saka ang digit; ang parehong digit ulit ay mag-aalis nito. Sa “Tala”, maliliit na digit na hindi ka pa sigurado ang isinusulat mo."
+  ],
+  "example": "Sa 4 × 4 na board, pinagdurugtong ng mga tanda ang tatlong kahon ng isang hanay: mas maliit ang una sa ikalawa, at mas maliit ang ikalawa sa ikatlo. Hindi puwedeng 3 o 4 ang una, dahil may dalawang mas malaking digit na dapat sumunod.",
+  "faqs": [
+    {
+      "q": "Kailangan ko bang manghula kailanman?",
+      "a": "Hindi. Bago mo makita ang puzzle, nilulutas muna ito ng laro nang paisa-isang hakbang mula sa nakikita sa board. Tiyak ang bawat hakbang, kaya iisa lang ang solusyon."
+    },
+    {
+      "q": "Ano ang sinasabi ng mga pahiwatig?",
+      "a": "Minamarkahan ng pahiwatig ang isang kahon, ipinapakita ang susunod nitong tiyak na digit at sinasabi kung bakit. Pindutin ulit para isulat ito. Kung may maling digit, iyon muna ang ipapakita."
+    },
+    {
+      "q": "Ano ang pagkakaiba ng madali at mahirap?",
+      "a": "Sa madali, sapat lagi ang isang kahon kasama ang hanay, kolum, at mga tanda nito para mahanap ang susunod na digit. Sa mahirap, kailangan mo ring paghambingin ang mga kahon ng isang buong hanay o kolum."
+    },
+    {
+      "q": "Ano ang pagkakaiba ng Futoshiki sa Sudoku?",
+      "a": "Walang mga bloke. Sa halip, sinasabi ng mga tanda sa pagitan ng magkatabing kahon kung aling digit ang mas malaki, at mas maliit ang mga board, kaya maraming puzzle ang natatapos sa ilang minuto."
+    },
+    {
+      "q": "Paano maglaro laban sa kaibigan?",
+      "a": "Lutasin ang isang puzzle at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang parehong puzzle kasama ang oras mong tatalunin. Hindi nito ipinapakita ang solusyon."
+    },
+    {
+      "q": "Ano ang puzzle ng araw?",
+      "a": "Isang 6 × 6 na puzzle na pareho para sa lahat at nagpapalit tuwing hatinggabi: madali mula Lunes hanggang Biyernes at mahirap tuwing Sabado at Linggo."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga hindi mo pa tapos na puzzle (isa sa bawat laki at antas, ang puzzle ngayon at isa mula sa kaibigan), ang huli mong pinili, pinakamabilis mong oras nang walang pahiwatig at sunod-sunod mong araw, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong puzzle",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "size": "Laki",
+    "friend": "Kaibigan",
+    "newBest": "Bagong pinakamabilis na oras!",
+    "undo": "Bawiin",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "daily": "Puzzle ngayon",
+    "solved": "Nalutas!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Gawin na",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na puzzle ng araw.",
+    "row": "Hanay",
+    "column": "Kolum",
+    "level": "Antas",
+    "easy": "Madali",
+    "hard": "Mahirap",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "I-tap ang kahon, saka ang digit.",
+    "notes": "Tala",
+    "erase": "Burahin",
+    "whyLast": "Nasa hanay at kolum na ang lahat ng iba pang digit.",
+    "whyWrong": "Mali ang digit na ito.",
+    "whySign": "Ayon sa mga tanda, ito na lang ang digit na puwede rito.",
+    "whyPlace": "Sa hanay o kolum na ito, dito lang kasya ang digit na ito.",
+    "whyPair": "Parehong dalawang digit ang kailangan ng dalawang may marka, kaya ito na lang.",
+    "clash": "May digit na naulit, o may tandang hindi tama.",
+    "less": "Mas maliit sa",
+    "more": "Mas malaki sa",
+    "given": "Nakapirming digit"
+  }
+}

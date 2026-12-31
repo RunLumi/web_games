@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Wasannin dabaru da grid",
+  "title": "Futoshiki Online | Wasan Lambobi Kyauta, Sabo Kullum",
+  "summary": "Kowace lamba sau ɗaya a kowane layi da shafi, kuma kowace alama ta zama gaskiya.",
+  "description": "Buga Futoshiki kyauta ba zato: 4×4 zuwa 7×7, sauƙi da wuya, sabon wasa kullum, shawarwari masu bayani, da hanyar haɗi don yin gasa da aboki.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, wasan babba da ƙarami, wasan lambobi, futoshiki na yau",
+  "steps": [
+    "Cika allon don kowane layi da kowane shafi su ƙunshi kowace lamba sau ɗaya: 1 zuwa 5 a allon 5 × 5, 1 zuwa 6 a allon 6 × 6.",
+    "Alamar da ke tsakanin akwatuna biyu tana buɗewa wajen lamba mafi girma. A 2 < 5, 5 yana ɓangaren da ya buɗe. Lambobi masu duhu na wasan ne, suna nan.",
+    "Taɓa akwati sannan lamba; sake taɓa lambar yana cire ta. Da “Bayanai” kana rubuta ƙananan lambobin da ba ka tabbatar ba."
+  ],
+  "example": "A allon 4 × 4 akwatuna uku na wani layi an haɗa su da alamu: na farko bai kai na biyu ba, na biyu kuma bai kai na uku ba. Na farko ba zai iya zama 3 ko 4 ba, domin lambobi biyu da suka fi shi dole su biyo shi.",
+  "faqs": [
+    {
+      "q": "Shin akwai lokacin da sai na yi zato?",
+      "a": "A'a. Kafin ka ga wasa, na'urar tana warware shi mataki-mataki daga abin da ake gani a kan allon. Kowane mataki tabbatacce ne, don haka mafita ɗaya ce kawai."
+    },
+    {
+      "q": "Me shawarwari ke gaya mini?",
+      "a": "Shawara tana alamta akwati, tana nuna lambarsa ta gaba da aka tabbatar kuma tana faɗin dalili. Sake danna maɓallin don rubuta ta. Idan wata lamba ba daidai ba ce, shawarar tana nuna ta tukuna."
+    },
+    {
+      "q": "Menene bambanci tsakanin sauƙi da wuya?",
+      "a": "A matakin sauƙi, akwati ɗaya tare da layinsa, shafinsa da alamunsa sun isa koyaushe don samun lambar gaba. A matakin wuya, dole ne kuma ka kwatanta akwatunan layi ko shafi gaba ɗaya."
+    },
+    {
+      "q": "Menene bambancin Futoshiki da Sudoku?",
+      "a": "Babu manyan akwatunan 3 × 3. A maimakon haka, alamu tsakanin akwatuna maƙwabta suna nuna lambar da ta fi girma, kuma allunan ƙanana ne, don haka wasanni da yawa suna ɗaukar ’yan mintuna kawai."
+    },
+    {
+      "q": "Yaya zan yi gasa da aboki?",
+      "a": "Warware wasa sai ka danna “Raba sakamako”. Hanyar haɗin tana buɗe wannan wasan tare da lokacinka da za a doke. Ba ta nuna mafitar."
+    },
+    {
+      "q": "Menene wasan yau?",
+      "a": "Wasa ɗaya na 6 × 6 da yake iri ɗaya ga kowa kuma yana canjawa da tsakar dare: sauƙi daga Litinin zuwa Juma'a, da wuya a ƙarshen mako."
+    },
+    {
+      "q": "Menene wasan ke adanawa?",
+      "a": "Wasanninka da ba a gama ba (ɗaya na kowane girma da mataki, na yau da ɗaya daga aboki), zaɓinka na ƙarshe, mafi kyawun lokutanka ba tare da shawara ba, da kwanakinka a jere, a wannan burauzar kawai."
+    }
+  ],
+  "ui": {
+    "allGames": "Duk wasanni",
+    "languageLabel": "Harshe",
+    "skipToContent": "Je zuwa wasa",
+    "machineDraftNotice": "Daftarin fassarar na'ura. Ana maraba da dubawa da gyara.",
+    "enableJs": "Ana buƙatar JavaScript don wasa.",
+    "howToPlay": "Yadda ake wasa",
+    "exampleLabel": "Misali",
+    "relatedGames": "Wasanni masu kama",
+    "newGame": "Sabon wasa",
+    "share": "Raba sakamako",
+    "resultShared": "Sakamakon ya shirya a raba.",
+    "shareUnavailable": "Ba a iya rabawa a wannan burauzar.",
+    "fullscreen": "Cikakken allo",
+    "you": "Kai",
+    "best": "Mafi kyau",
+    "size": "Girma",
+    "friend": "Aboki",
+    "newBest": "Sabon lokaci mafi kyau!",
+    "undo": "Janye",
+    "processedLocally": "Ci gabanka yana nan a wannan na'ura sai dai idan ka raba hanyar haɗi.",
+    "daily": "Wasan yau",
+    "solved": "An warware!",
+    "time": "Lokaci",
+    "hint": "Shawara",
+    "hints": "Shawarwarin da aka yi",
+    "fillIn": "Yi haka",
+    "dayStreak": "Kwanaki a jere",
+    "nextDaily": "Wasan yau na gaba yana zuwa da tsakar dare.",
+    "row": "Layi",
+    "column": "Shafi",
+    "level": "Mataki",
+    "easy": "Sauƙi",
+    "hard": "Wuya",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Taɓa akwati, sannan lamba.",
+    "notes": "Bayanai",
+    "erase": "Goge",
+    "whyLast": "Layin da shafin sun riga sun ƙunshi duk sauran lambobin.",
+    "whyWrong": "Wannan lambar ba daidai ba ce.",
+    "whySign": "Saboda alamun, wannan lambar ce kawai ta rage a nan.",
+    "whyPlace": "A wannan layi ko shafi, nan kaɗai lambar za ta dace.",
+    "whyPair": "Akwatuna biyu da aka alamta suna buƙatar lambobi biyu iri ɗaya, saura wannan kaɗai.",
+    "clash": "Wata lamba ta maimaitu, ko wata alama ba gaskiya ba ce.",
+    "less": "Bai kai",
+    "more": "Ya fi",
+    "given": "Tabbatacciyar lamba"
+  }
+}

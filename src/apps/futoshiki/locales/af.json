@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logika- en roosterraaisels",
+  "title": "Futoshiki aanlyn | Gratis syferlegkaart, elke dag nuut",
+  "summary": "Elke syfer een keer in elke ry en kolom, en elke teken moet klop.",
+  "description": "Speel Futoshiki gratis, sonder raai: 4×4 tot 7×7, maklik en moeilik, elke dag nuut, wenke wat elke stap verduidelik en ’n skakel vir ’n wedren.",
+  "keywords": "futoshiki, futoshiki aanlyn, futoshiki legkaart, futoshiki 5x5, groter as kleiner as legkaart, syferlegkaart, daaglikse futoshiki",
+  "steps": [
+    "Vul die bord sodat elke ry en elke kolom elke syfer een keer het: 1 tot 5 op ’n 5 × 5-bord, 1 tot 6 op ’n 6 × 6-bord.",
+    "’n Teken tussen twee blokkies maak oop na die groter syfer. In 2 < 5 is die 5 aan die oop kant. Donker syfers is deel van die legkaart en bly staan.",
+    "Tik op ’n blokkie en dan op ’n syfer; dieselfde syfer weer haal dit weg. Met “Notas” skryf jy klein syfers waaroor jy nie seker is nie."
+  ],
+  "example": "Op ’n 4 × 4-bord is drie blokkies in ’n ry met tekens verbind: die eerste is kleiner as die tweede, en die tweede kleiner as die derde. Die eerste kan nie 3 of 4 wees nie, want twee groter syfers moet volg.",
+  "faqs": [
+    {
+      "q": "Moet ek ooit raai?",
+      "a": "Nee. Voordat jy ’n legkaart sien, los die speletjie dit stap vir stap op uit wat op die bord sigbaar is. Elke stap is seker, dus is daar net een oplossing."
+    },
+    {
+      "q": "Wat sê die wenke vir my?",
+      "a": "’n Wenk merk ’n blokkie, wys die volgende seker syfer daarvan en sê hoekom. Druk die knoppie weer om dit in te skryf. As ’n syfer verkeerd is, wys die wenk dit eerste."
+    },
+    {
+      "q": "Wat is die verskil tussen maklik en moeilik?",
+      "a": "Op maklik is een blokkie met sy ry, kolom en tekens altyd genoeg om die volgende syfer te kry. Op moeilik moet jy ook die blokkies van ’n hele ry of kolom vergelyk."
+    },
+    {
+      "q": "Hoe verskil Futoshiki van Sudoku?",
+      "a": "Daar is geen blokke nie. Tekens tussen buurblokkies sê eerder watter syfer groter is, en die borde is kleiner, so baie legkaarte neem net ’n paar minute."
+    },
+    {
+      "q": "Hoe speel ek teen ’n vriend?",
+      "a": "Los ’n legkaart op en druk “Deel uitslag”. Die skakel maak dieselfde legkaart oop met jou tyd om te klop. Dit wys nie die oplossing nie."
+    },
+    {
+      "q": "Wat is die daaglikse legkaart?",
+      "a": "Een legkaart van 6 × 6 wat vir almal dieselfde is en om middernag verander: maklik van Maandag tot Vrydag en moeilik oor die naweek."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Jou onvoltooide legkaarte (een van elke grootte en vlak, die daaglikse een en een van ’n vriend), jou laaste keuse, jou beste tye sonder wenke en jou dae na mekaar, net in hierdie blaaier."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "newGame": "Nuwe legkaart",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "you": "Jy",
+    "best": "Rekord",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nuwe beste tyd!",
+    "undo": "Ontdoen",
+    "processedLocally": "Jou vordering bly op hierdie toestel, tensy jy ’n skakel deel.",
+    "daily": "Daaglikse legkaart",
+    "solved": "Opgelos!",
+    "time": "Tyd",
+    "hint": "Wenk",
+    "hints": "Wenke gebruik",
+    "fillIn": "Doen dit",
+    "dayStreak": "Dae na mekaar",
+    "nextDaily": "Die volgende daaglikse legkaart kom om middernag.",
+    "row": "Ry",
+    "column": "Kolom",
+    "level": "Vlak",
+    "easy": "Maklik",
+    "hard": "Moeilik",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tik op ’n blokkie en dan op ’n syfer.",
+    "notes": "Notas",
+    "erase": "Vee uit",
+    "whyLast": "Die ry en die kolom het reeds al die ander syfers.",
+    "whyWrong": "Hierdie syfer is verkeerd.",
+    "whySign": "Weens die tekens bly net hierdie syfer hier oor.",
+    "whyPlace": "In hierdie ry of kolom pas dié syfer net hier.",
+    "whyPair": "Die twee gemerkte blokkies het dieselfde twee syfers nodig, so net dié een bly oor.",
+    "clash": "’n Syfer is twee keer daar, of ’n teken klop nie.",
+    "less": "Kleiner as",
+    "more": "Groter as",
+    "given": "Vaste syfer"
+  }
+}

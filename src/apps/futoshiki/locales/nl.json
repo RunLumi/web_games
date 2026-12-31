@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Futoshiki online | Gratis cijferpuzzel, elke dag nieuw",
+  "summary": "Elk cijfer één keer in elke rij en kolom, en elk teken moet kloppen.",
+  "description": "Speel Futoshiki gratis, zonder gokken: 4×4 tot 7×7, makkelijk en moeilijk, elke dag nieuw, hints die elke stap uitleggen en een link voor een wedstrijd.",
+  "keywords": "futoshiki, futoshiki online, futoshiki puzzel, futoshiki 5x5, groter kleiner puzzel, ongelijkheidspuzzel, dagelijkse futoshiki",
+  "steps": [
+    "Vul het bord zo dat elk cijfer precies één keer in elke rij en kolom staat: 1 tot en met 5 op 5 × 5, 1 tot en met 6 op 6 × 6.",
+    "Een teken tussen twee vakjes is open naar het grotere cijfer. Bij 2 < 5 staat de 5 aan de open kant. Donkere cijfers horen bij de puzzel en blijven staan.",
+    "Tik op een vakje en dan op een cijfer; hetzelfde cijfer nog eens haalt het weg. Met ‘Notities’ schrijf je kleine cijfers waarover je niet zeker bent."
+  ],
+  "example": "Op een bord van 4 × 4 zijn drie vakjes van een rij met tekens verbonden: het eerste is kleiner dan het tweede, het tweede kleiner dan het derde. In het eerste kan geen 3 of 4 staan, want er moeten twee grotere cijfers volgen.",
+  "faqs": [
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Voordat je een puzzel ziet, lost het spel hem stap voor stap op met wat op het bord te zien is. Elke stap is zeker, dus er is maar één oplossing."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert een vakje, toont het volgende zekere cijfer en zegt waarom. Druk nog eens op de knop om het in te vullen. Is een cijfer fout, dan toont de hint dat eerst."
+    },
+    {
+      "q": "Wat is het verschil tussen makkelijk en moeilijk?",
+      "a": "Bij makkelijk is één vakje met zijn rij, kolom en tekens altijd genoeg om het volgende cijfer te vinden. Bij moeilijk moet je ook de vakjes van een hele rij of kolom vergelijken."
+    },
+    {
+      "q": "Wat is het verschil tussen Futoshiki en Sudoku?",
+      "a": "Er zijn geen blokken. In plaats daarvan zeggen tekens tussen buurvakjes welk cijfer groter is, en de borden zijn kleiner, dus veel puzzels duren maar een paar minuten."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met jouw tijd om te verbeteren. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van 6 × 6 die voor iedereen gelijk is en om middernacht wisselt: makkelijk van maandag tot en met vrijdag en moeilijk in het weekend."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Je onafgemaakte puzzels (één per formaat en niveau, de dagpuzzel en een van een vriend), je laatste keuze, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "undo": "Terugnemen",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "hard": "Moeilijk",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tik op een vakje en dan op een cijfer.",
+    "notes": "Notities",
+    "erase": "Wissen",
+    "whyLast": "De rij en de kolom hebben alle andere cijfers al.",
+    "whyWrong": "Dit cijfer is fout.",
+    "whySign": "Door de tekens blijft hier alleen dit cijfer over.",
+    "whyPlace": "In deze rij of kolom past dit cijfer alleen hier.",
+    "whyPair": "De twee gemarkeerde vakjes vragen dezelfde twee cijfers, dus blijft alleen dit over.",
+    "clash": "Een cijfer staat er twee keer, of een teken klopt niet.",
+    "less": "Kleiner dan",
+    "more": "Groter dan",
+    "given": "Vast cijfer"
+  }
+}

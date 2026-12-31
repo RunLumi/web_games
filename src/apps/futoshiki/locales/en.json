@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Futoshiki Online | Free 4×4 to 7×7, New Every Day",
+  "summary": "Every digit once in each row and column, and every sign must be true.",
+  "description": "Play Futoshiki free, with no guessing: 4×4 to 7×7, easy and hard, a new puzzle every day, hints that explain each step, and a link to race a friend.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, unequal puzzle, greater than less than puzzle, daily futoshiki",
+  "steps": [
+    "Fill the board so that every row and every column has each digit once: 1 to 5 on a 5 × 5 board, 1 to 6 on a 6 × 6 board.",
+    "A sign between two cells opens towards the larger digit. In 2 < 5, the 5 is on the open side. Dark digits belong to the puzzle and stay.",
+    "Tap a cell and then a digit; the same digit again takes it away. With “Notes” you write small digits that you are not sure about."
+  ],
+  "example": "On a 4 × 4 board three cells of a row are joined by signs: the first is smaller than the second, and the second is smaller than the third. The first cannot be 3 or 4, because two larger digits must follow it.",
+  "faqs": [
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Before you see a puzzle, the game solves it step by step from what is visible on the board. Each step is certain, so there is only one solution."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks a cell, shows its next certain digit and says why. Press the button again to write it. If a digit is wrong, the hint shows that first."
+    },
+    {
+      "q": "What is the difference between easy and hard?",
+      "a": "On easy, one cell with its row, its column and its signs is always enough to find the next digit. On hard, you also have to compare the cells of a whole row or column."
+    },
+    {
+      "q": "How is Futoshiki different from Sudoku?",
+      "a": "There are no boxes. Instead, signs between neighbouring cells say which digit is larger, and the boards are smaller, so many puzzles take only a few minutes."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle with your time to beat. It does not show the solution."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One 6 × 6 puzzle that is the same for everyone and changes at midnight: easy from Monday to Friday and hard at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Your unfinished puzzles (one of each size and level, the daily one and one from a friend), your last choice, your best times without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "undo": "Undo",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "level": "Level",
+    "easy": "Easy",
+    "hard": "Hard",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tap a cell, then a digit.",
+    "notes": "Notes",
+    "erase": "Erase",
+    "whyLast": "The row and the column already have all the other digits.",
+    "whyWrong": "This digit is wrong.",
+    "whySign": "With the signs, only this digit is left here.",
+    "whyPlace": "In this row or column, this digit fits only here.",
+    "whyPair": "The two marked cells need the same two digits, so only this one is left.",
+    "clash": "A digit is there twice, or a sign is not true.",
+    "less": "Less than",
+    "more": "Greater than",
+    "given": "Fixed digit"
+  }
+}

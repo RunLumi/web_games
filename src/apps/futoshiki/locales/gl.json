@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Futoshiki en liña | De balde, 4×4 a 7×7, novo cada día",
+  "summary": "Cada díxito unha vez en cada fila e columna, e todos os signos deben cumprirse.",
+  "description": "Xoga de balde a Futoshiki sen adiviñar: de 4×4 a 7×7, fácil e difícil, un novo cada día, pistas que explican cada paso e unha ligazón para retar un amigo.",
+  "keywords": "futoshiki, futoshiki en liña, futoshiki 5x5, futoshiki 6x6, xogo maior que menor que, sudoku de desigualdades, futoshiki diario",
+  "steps": [
+    "Enche o taboleiro para que cada fila e cada columna teña cada díxito unha vez: do 1 ao 5 nun de 5 × 5, do 1 ao 6 nun de 6 × 6.",
+    "O signo entre dous cadros ábrese cara ao díxito maior. En 2 < 5, o 5 está no lado aberto. Os díxitos escuros son do quebracabezas e non cambian.",
+    "Toca un cadro e despois un díxito; o mesmo díxito outra vez bórrao. Con «Notas» escribes en pequeno os díxitos dos que dubidas."
+  ],
+  "example": "Nun taboleiro de 4 × 4, tres cadros dunha fila están unidos por signos: o primeiro é menor que o segundo, e o segundo menor que o terceiro. O primeiro non pode ser 3 nin 4, porque deben seguilo dous díxitos maiores.",
+  "faqs": [
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Antes de amosarche un taboleiro, o xogo resólveo paso a paso a partir do que se ve nel. Cada paso é seguro, así que só hai unha solución."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Unha pista marca un cadro, amosa o seu seguinte díxito seguro e explica por que. Preme outra vez o botón para escribilo. Se hai un díxito errado, a pista amósao primeiro."
+    },
+    {
+      "q": "Que diferenza hai entre fácil e difícil?",
+      "a": "En fácil, un cadro coa súa fila, a súa columna e os seus signos abonda sempre para atopar o seguinte díxito. En difícil, tamén hai que comparar os cadros de toda unha fila ou columna."
+    },
+    {
+      "q": "En que se diferencia Futoshiki do sudoku?",
+      "a": "Non hai bloques. En troques, os signos entre cadros veciños din que díxito é maior, e os taboleiros son máis pequenos, así que moitos resólvense en poucos minutos."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co teu tempo para superar. Non amosa a solución."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un taboleiro de 6 × 6 igual para todos que cambia á medianoite: fácil de luns a venres e difícil na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Os teus xogos sen rematar (un de cada tamaño e nivel, o do día e un dun amigo), a túa última escolla, os teus mellores tempos sen pistas e os teus días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "undo": "Desfacer",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Toca un cadro e despois un díxito.",
+    "notes": "Notas",
+    "erase": "Borrar",
+    "whyLast": "A fila e a columna xa teñen todos os demais díxitos.",
+    "whyWrong": "Este díxito está mal.",
+    "whySign": "Cos signos, aquí só queda este díxito.",
+    "whyPlace": "Nesta fila ou columna, este díxito só cabe aquí.",
+    "whyPair": "Os dous cadros marcados piden os mesmos dous díxitos; só queda este.",
+    "clash": "Hai un díxito repetido ou un signo que non se cumpre.",
+    "less": "Menor que",
+    "more": "Maior que",
+    "given": "Díxito fixo"
+  }
+}

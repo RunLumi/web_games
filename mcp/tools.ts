@@ -147,6 +147,18 @@ import {
   stateOf as sumStateOf,
   waysOf as sumWaysOf,
 } from '../src/apps/kakuro/rules.ts';
+import {
+  packMarks as packStones,
+  readyHint as readyStoneHint,
+  unpackMarks as unpackStones,
+} from '../src/apps/futoshiki/puzzle.ts';
+import {
+  clashesOf as stoneClashesOf,
+  createPuzzle as createFutoshiki,
+  isSolved as areStonesDone,
+  kindOf as stonesKindOf,
+  startMarks as startStones,
+} from '../src/apps/futoshiki/rules.ts';
 import { packMarks as packQuilt, unpackMarks as unpackQuilt } from '../src/apps/star-battle/puzzle.ts';
 import {
   applyHint as applyStarHint,
@@ -1488,6 +1500,67 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid Star Battle request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'futoshiki',
+    {
+      title: 'Futoshiki (unequal) rules, without guessing',
+      description:
+        'Make a Futoshiki puzzle from a seed that never needs a guess, and get the next deduction with its reason. Every row and column has each digit from 1 to size once, and every sign between two neighbouring cells must be true. size chooses the board: 4, 5, 6 or 7; level is easy or hard. Cells are numbered row by row from 0. givens has the digits of the puzzle, 0 for an empty cell; signs lists pairs [low, high]: the digit in cell low is smaller than the one in cell high. digits is one digit for each cell, the givens included, 0 for an empty one; leave it out for a new puzzle. clashes names cells whose digit is twice in a line and signs, as positions in signs, that cannot be true. The reason of the next step is last (the row and column have all other digits), sign (the signs leave one digit), place (the digit fits nowhere else in a row or column) or pair (two cells share the same two digits). A wrong digit is the first thing the hint names, with digit 0. solution is included only when solve is true. Pure computation: nothing is stored.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => stonesKindOf(size, 'easy') >= 0, 'Use 4, 5, 6 or 7.')
+          .default(5),
+        level: z.enum(['easy', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        digits: z.string().max(49).regex(/^\d*$/).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, digits: sent, solve }) => {
+      try {
+        const puzzle = createFutoshiki(stonesKindOf(size, level), seed);
+        const marks = sent === undefined ? startStones(puzzle) : unpackStones(puzzle, sent);
+        if (!marks) {
+          throw new RangeError(
+            `digits needs ${size * size} digits from 0 to ${size} and must keep the givens.`,
+          );
+        }
+        const hint = readyStoneHint(puzzle, marks);
+        const clashes = stoneClashesOf(puzzle, marks);
+        const result = {
+          size,
+          level,
+          seed,
+          givens: puzzle.givens.join(''),
+          signs: puzzle.signs.map(({ low, high }) => [low, high]),
+          digits: marks.digits.join(''),
+          clashes: { cells: [...clashes.cells], signs: [...clashes.signs] },
+          solved: areStonesDone(puzzle, marks),
+          next: hint && {
+            reason: hint.reason,
+            cell: hint.cell,
+            digit: hint.digit,
+            because: hint.cells,
+            digits: packStones(hint.after),
+          },
+          ...(solve ? { solution: puzzle.solution.join('') } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid Futoshiki request.',
             },
           ],
         };

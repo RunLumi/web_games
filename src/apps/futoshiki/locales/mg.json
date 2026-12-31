@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Piozila lojika sy tabilao",
+  "title": "Futoshiki Online | Ankamantatra isa maimaim-poana",
+  "summary": "Indray mandeha isaky ny andalana sy tsanganana ny tarehimarika, ary marina ny famantarana.",
+  "description": "Futoshiki maimaim-poana tsy ilana vinavina: 4×4 hatramin'ny 7×7, mora sy sarotra, ankamantatra vaovao isan'andro, torohevitra, ary rohy ho an'ny namana.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, ankamantatra lehibe noho sy kely noho, ankamantatra isa, futoshiki isan'andro",
+  "steps": [
+    "Fenoy ny tabilao mba hananan'ny andalana sy tsanganana tsirairay ny tarehimarika tsirairay indray mandeha: 1 hatramin'ny 5 amin'ny 5 × 5, 1 hatramin'ny 6 amin'ny 6 × 6.",
+    "Misokatra mankany amin'ny tarehimarika lehibe kokoa ny famantarana eo anelanelan'ny efajoro roa. Ao amin'ny 2 < 5, eo amin'ny lafiny misokatra ny 5. An'ny ankamantatra ny tarehimarika mainty ka mijanona.",
+    "Tsindrio ny efajoro dia ny tarehimarika; esorina izy raha tsindriana indray. Amin'ny “Naoty” no anoratanao tarehimarika kely mbola tsy azonao antoka."
+  ],
+  "example": "Amin'ny tabilao 4 × 4, efajoro telo amin'ny andalana iray no ampitohizin'ny famantarana: kely noho ny faharoa ny voalohany, ary kely noho ny fahatelo ny faharoa. Tsy mety ho 3 na 4 ny voalohany, satria tarehimarika roa lehibe kokoa no tsy maintsy manaraka azy.",
+  "faqs": [
+    {
+      "q": "Mila maminavina ve aho indraindray?",
+      "a": "Tsia. Alohan'ny ahitanao ny ankamantatra, vahan'ny lalao tsikelikely aloha izy araka izay hita eo amin'ny kianja. Azo antoka ny dingana tsirairay, ka vahaolana iray ihany no misy."
+    },
+    {
+      "q": "Inona no lazain'ny torohevitra?",
+      "a": "Manamarika efajoro iray ny torohevitra, mampiseho ny tarehimarika azo antoka manaraka ary milaza ny antony. Tsindrio indray ny bokotra hanoratana azy. Raha misy tarehimarika diso, izay no aseho aloha."
+    },
+    {
+      "q": "Inona no maha samy hafa ny mora sy ny sarotra?",
+      "a": "Amin'ny mora, ampy foana ny efajoro iray miaraka amin'ny andalany, ny tsangananany ary ny famantarany mba hahitana ny tarehimarika manaraka. Amin'ny sarotra, mila ampitahaina koa ny efajoro amin'ny andalana na tsanganana iray manontolo."
+    },
+    {
+      "q": "Inona no maha samy hafa ny Futoshiki sy ny Sudoku?",
+      "a": "Tsy misy boaty 3 × 3. Ny famantarana eo anelanelan'ny efajoro mifanila kosa no milaza hoe iza no tarehimarika lehibe kokoa, ary kely ny tabilao, ka minitra vitsivitsy monja no ilain'ny ankamantatra maro."
+    },
+    {
+      "q": "Ahoana no ilalaovana amin'ny namana?",
+      "a": "Vahao ny ankamantatra iray ary tsindrio ny “Zarao ny vokatra”. Manokatra io ankamantatra io ihany ny rohy miaraka amin'ny fotoananao tokony horesena. Tsy aseho ny vahaolana."
+    },
+    {
+      "q": "Inona ny ankamantatra isan'andro?",
+      "a": "Ankamantatra 6 × 6 iray mitovy ho an'ny rehetra ary miova amin'ny misasakalina: mora ny Alatsinainy ka hatramin'ny Zoma ary sarotra amin'ny faran'ny herinandro."
+    },
+    {
+      "q": "Inona no tehirizin'ny lalao?",
+      "a": "Ireo lalao tsy vitanao (iray isaky ny habe sy ambaratonga, ny lalao anio ary iray avy amin'ny namana), ny safidinao farany, ny fotoana tsara indrindra tsy nisy torohevitra ary ny andro nifanesy, ato amin'ity navigateur ity ihany."
+    }
+  ],
+  "ui": {
+    "allGames": "Lalao rehetra",
+    "languageLabel": "Fiteny",
+    "skipToContent": "Mankanesa amin’ny lalao",
+    "machineDraftNotice": "Drafitra voadika amin’ny milina; raisina ny fanitsiana.",
+    "enableJs": "Alefaso ny JavaScript raha te hilalao.",
+    "howToPlay": "Fomba filalaovana",
+    "exampleLabel": "Ohatra",
+    "relatedGames": "Lalao mifandray",
+    "newGame": "Lalao vaovao",
+    "share": "Zarao ny vokatra",
+    "resultShared": "Vonona hozaraina ny vokatra.",
+    "shareUnavailable": "Tsy afaka mizara amin’ity mpitety tranonkala ity.",
+    "fullscreen": "Efijery feno",
+    "you": "Ianao",
+    "best": "Tsara indrindra",
+    "size": "Habe",
+    "friend": "Namana",
+    "newBest": "Fotoana tsara indrindra vaovao!",
+    "undo": "Averina",
+    "processedLocally": "Mijanona amin'ity fitaovana ity ny fandrosoanao raha tsy mizara rohy ianao.",
+    "daily": "Lalao anio",
+    "solved": "Voavaha!",
+    "time": "Fotoana",
+    "hint": "Torohevitra",
+    "hints": "Torohevitra lany",
+    "fillIn": "Ataovy",
+    "dayStreak": "Andro nifanesy",
+    "nextDaily": "Ho tonga amin'ny misasakalina ny ankamantatra manaraka.",
+    "row": "Andalana",
+    "column": "Tsanganana",
+    "level": "Ambaratonga",
+    "easy": "Mora",
+    "hard": "Sarotra",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tsindrio ny efajoro, avy eo ny isa.",
+    "notes": "Naoty",
+    "erase": "Fafao",
+    "whyLast": "Efa manana ny tarehimarika hafa rehetra ny andalana sy tsanganana.",
+    "whyWrong": "Diso ity tarehimarika ity.",
+    "whySign": "Noho ny famantarana, ity tarehimarika ity ihany no sisa eto.",
+    "whyPlace": "Amin'ity andalana na tsanganana ity, eto ihany no mety aminy.",
+    "whyPair": "Mila tarehimarika roa mitovy ireo efajoro roa voamarika, ka ity ihany no sisa.",
+    "clash": "Misy tarehimarika miverina, na famantarana tsy marina.",
+    "less": "Kely noho",
+    "more": "Lehibe noho",
+    "given": "Tarehimarika tsy miova"
+  }
+}

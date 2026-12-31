@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Teka logika ban kotak",
+  "title": "Futoshiki Online | Teka-Teki Gratis, Anyar Sabbân Arè",
+  "summary": "Sabbân angka sakalè è sabbân baris bân kolom, bân kabbhi tandhâ kodu bender.",
+  "description": "Amaèn Futoshiki gratis ta' osa nerka: 4×4 sampè' 7×7, gampang bân malarat, soal anyar sabbân arè, pitodhu sè ajelasaghi, bân tautan kaangguy balapan.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, teka-teki angka, puzzle lebbi raja lebbi kènè', futoshiki sabbân arè",
+  "steps": [
+    "Essè'è papan sopajâ sabbân baris bân kolom aèssè sabbân angka sakalè: 1 sampè' 5 è papan 5 × 5, 1 sampè' 6 è papan 6 × 6.",
+    "Tandhâ è antarana duwâ' kotak abukka' ka angka sè lebbi raja. È 2 < 5, angka 5 bâdâ è bâgiyan sè abukka'. Angka petteng jârèya dâri soal bân ta' aobâ.",
+    "Kethok kotak pas angka; angka sè padâ polè mabusak. Kalabân “Catet” sampèyan nolès angka kènè' sè ghi' ta' pastè."
+  ],
+  "example": "È papan 4 × 4, tello' kotak è sabaris asambung bi' tandhâ: sè kapèng sèttong lebbi kènè' dâri sè kapèng duwâ', bân sè kapèng duwâ' lebbi kènè' dâri sè kapèng tello'. Kotak partama ta' bisa 3 otabâ 4, sabâb kodu èsossol duwâ' angka sè lebbi raja.",
+  "faqs": [
+    {
+      "q": "Apa sengko' toman kodu nerka?",
+      "a": "Enten. Sabellunna teka-teki ètodduwaghi, pamaènan marèaghi ghâllu salangka demi salangka dâri apa sè katon è papan. Sabbân langka pastè, daddi jawabanna coma settong."
+    },
+    {
+      "q": "Apa sè ètodduwaghi pitodhu?",
+      "a": "Pitodhu nandhâi settong kotak, nodduwaghi angka pastè salanjutta bân ajelasaghi sebabbâ. Pencet polè tombolla kaangguy nolès. Mon bâdâ angka sè sala, jârèya ètodduwaghi ghâllu."
+    },
+    {
+      "q": "Apa bidâna gampang bân malarat?",
+      "a": "È tingkat gampang, settong kotak bân baris, kolom, sarta tandhâna paggun cokop kaangguy nemmo angka salanjutta. È tingkat malarat, sampèyan jhughân kodu abândhingaghi kotak-kotak è sabaris otabâ sakolom."
+    },
+    {
+      "q": "Apa bidhâna Futoshiki bân Sudoku?",
+      "a": "Tadha' blok. Gantèna, tandhâ è antarana kotak sè ajèjjèr nodhuwaghi angka ka'emma sè lebbi raja. Papanna jhughân lebbi kènè', daddi bânnya' soal marè è dâlem pan-brâmpan mennit."
+    },
+    {
+      "q": "Dâ' ramma carana amaèn ngalabân kanca?",
+      "a": "Marèaghi settong teka-teki pas pencet “Bagi hasil”. Tautanna mukka' teka-teki sè padâ bân bâktona sampèyan kaangguy èkala'aghi. Jawabanna ta' ètodduwaghi."
+    },
+    {
+      "q": "Apa teka-teki sabbân arè rèya?",
+      "a": "Settong teka-teki 6 × 6 sè padâ kaangguy kabbhi orèng bân aghânte tengnga malem: gampang dâri Sennèn sampè' Jumat bân malarat è ahèr minggu."
+    },
+    {
+      "q": "Apa sè èsempen pamaènan rèya?",
+      "a": "Soal sè ghi' ta' marè (settong sabbân okoran bân tingkat, soal arè rèya bân settong dâri kanca), pèlèan sampèyan sè pamungkas, bâkto palèng bhâghus tanpa pitodhu bân bânnya'na arè sè terros-terrosan, coma è browser rèya."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabbi permainan",
+    "languageLabel": "Basa",
+    "skipToContent": "Lompati ka permainan",
+    "machineDraftNotice": "Draf terjemahan mesin; saran perbaikan e arep.",
+    "enableJs": "JavaScript kodu eaktifagi supaya bisa maen.",
+    "howToPlay": "Cara maen",
+    "exampleLabel": "Conto",
+    "relatedGames": "Permainan se nyambung",
+    "newGame": "Soal anyar",
+    "share": "Bagi hasil",
+    "resultShared": "Hasil la siap ebagagi.",
+    "shareUnavailable": "Browser nika tak bisa bagi.",
+    "fullscreen": "Layar penuh",
+    "you": "Ba'na",
+    "best": "Rekor",
+    "size": "Okoran",
+    "friend": "Kanca",
+    "newBest": "Rekor bakto anyar!",
+    "undo": "Burung",
+    "processedLocally": "Kamajuanna sampèyan tetep è piranti rèya, kajhâbâ mon abâgi tautan.",
+    "daily": "Soal arè rèya",
+    "solved": "Marè!",
+    "time": "Bâkto",
+    "hint": "Pitodhu",
+    "hints": "Pitodhu èangghuy",
+    "fillIn": "Lakonè",
+    "dayStreak": "Arè atoro'",
+    "nextDaily": "Teka-teki arè salanjutta dâteng tengnga malem.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Malarat",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Kethok kotak, pas angka.",
+    "notes": "Catet",
+    "erase": "Busak",
+    "whyLast": "Baris bân kolom rèya la andi' kabbhi angka laènna.",
+    "whyWrong": "Angka rèya sala.",
+    "whySign": "Norok tandhâna, coma angka rèya sè kare è dinna'.",
+    "whyPlace": "È baris otabâ kolom rèya, angka rèya coma cocok è dinna'.",
+    "whyPair": "Duwâ' kotak sè ètandhâi parlo duwâ' angka sè padâ, daddi kare rèya.",
+    "clash": "Bâdâ angka duwâ' kalè, otabâ bâdâ tandhâ sè ta' bender.",
+    "less": "Lebbi kènè' dâri",
+    "more": "Lebbi raja dâri",
+    "given": "Angka teptep"
+  }
+}

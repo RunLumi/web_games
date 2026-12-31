@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Futoshiki online | Gratis sifferpussel, nytt varje dag",
+  "summary": "Varje siffra en gång i varje rad och kolumn, och alla tecken måste stämma.",
+  "description": "Spela Futoshiki gratis utan att gissa: 4×4 till 7×7, lätt och svår, nytt varje dag, tips som förklarar varje steg och en länk för att tävla med en vän.",
+  "keywords": "futoshiki, futoshiki online, futoshiki pussel, futoshiki 5x5, större än mindre än pussel, sifferpussel, dagens futoshiki",
+  "steps": [
+    "Fyll brädet så att varje siffra står exakt en gång i varje rad och kolumn: 1 till 5 på 5 × 5, 1 till 6 på 6 × 6.",
+    "Ett tecken mellan två rutor öppnar sig mot den större siffran. I 2 < 5 står 5 på den öppna sidan. Mörka siffror hör till pusslet och står kvar.",
+    "Tryck på en ruta och sedan på en siffra; samma siffra igen tar bort den. Med ”Anteckna” skriver du små siffror som du inte är säker på."
+  ],
+  "example": "På ett 4 × 4-bräde hänger tre rutor i en rad ihop med tecken: den första är mindre än den andra, och den andra mindre än den tredje. Den första kan inte vara 3 eller 4, för två större siffror måste följa.",
+  "faqs": [
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se ett pussel löser spelet det steg för steg utifrån det som syns på brädet. Varje steg är säkert, så det finns bara en lösning."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar en ruta, visar rutans nästa säkra siffra och förklarar varför. Tryck på knappen igen för att skriva in den. Om en siffra är fel visar tipset det först."
+    },
+    {
+      "q": "Vad är skillnaden mellan lätt och svår?",
+      "a": "På lätt räcker det alltid med en ruta, dess rad, kolumn och tecken för att hitta nästa siffra. På svår måste du också jämföra rutorna i en hel rad eller kolumn."
+    },
+    {
+      "q": "Hur skiljer sig Futoshiki från sudoku?",
+      "a": "Det finns inga boxar. I stället visar tecken mellan grannrutor vilken siffra som är störst, och brädena är mindre, så många pussel tar bara några minuter."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 6 × 6 som är detsamma för alla och byts vid midnatt: lätt måndag till fredag och svårt på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Dina oavslutade pussel (ett av varje storlek och nivå, dagens pussel och ett från en vän), ditt senaste val, dina bästa tider utan tips och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "hard": "Svår",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tryck på en ruta och sedan på en siffra.",
+    "notes": "Anteckna",
+    "erase": "Sudda",
+    "whyLast": "Raden och kolumnen har redan alla andra siffror.",
+    "whyWrong": "Den här siffran är fel.",
+    "whySign": "Med tecknen återstår bara den här siffran här.",
+    "whyPlace": "I den här raden eller kolumnen passar siffran bara här.",
+    "whyPair": "De två markerade rutorna behöver samma två siffror, så bara den här återstår.",
+    "clash": "En siffra finns två gånger, eller ett tecken stämmer inte.",
+    "less": "Mindre än",
+    "more": "Större än",
+    "given": "Fast siffra"
+  }
+}

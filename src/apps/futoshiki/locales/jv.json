@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Teka-teki logika lan kothak",
+  "title": "Futoshiki Online | Teka-Teki Gratis, Anyar Saben Dina",
+  "summary": "Saben angka mung sepisan ing saben baris lan kolom, lan kabeh tandha kudu bener.",
+  "description": "Dolanan Futoshiki gratis tanpa ngira-ira: 4×4 nganti 7×7, gampang lan angel, soal anyar saben dina, pituduh sing nerangake, lan tautan kanggo balapan.",
+  "keywords": "futoshiki, futoshiki online, futoshiki 5x5, futoshiki 6x6, teka-teki angka, puzzle luwih gedhe luwih cilik, futoshiki saben dina",
+  "steps": [
+    "Isenana papan supaya saben baris lan kolom ngemot saben angka sepisan: 1 nganti 5 ing papan 5 × 5, 1 nganti 6 ing papan 6 × 6.",
+    "Tandha ing antarane rong kothak mangap menyang angka sing luwih gedhe. Ing 2 < 5, angka 5 ana ing sisih sing mangap. Angka peteng iku saka soal lan ora owah.",
+    "Tutul kothak banjur angka; angka sing padha maneh mbusak. Nganggo “Cathet” kowe nulis angka cilik sing durung mesthi."
+  ],
+  "example": "Ing papan 4 × 4, telung kothak sabaris disambung tandha: sing kapisan luwih cilik tinimbang sing kapindho, lan sing kapindho luwih cilik tinimbang sing katelu. Kothak kapisan ora bisa 3 utawa 4, amarga kudu disusul rong angka sing luwih gedhe.",
+  "faqs": [
+    {
+      "q": "Apa aku kudu tau ngira-ira?",
+      "a": "Ora. Sadurunge teka-teki dituduhake, dolanan iki ngrampungake dhisik selangkah mbaka selangkah saka apa sing katon ing papan. Saben langkah mesthi, dadi jawabane mung siji."
+    },
+    {
+      "q": "Pituduh iku nuduhake apa?",
+      "a": "Pituduh nandhani siji kothak, nuduhake angka sabanjure sing mesthi lan nerangake sebabe. Pencet tombole maneh kanggo nulis. Yen ana angka sing salah, iku dituduhake dhisik."
+    },
+    {
+      "q": "Apa bedane gampang lan angel?",
+      "a": "Ing tingkat gampang, siji kothak karo baris, kolom lan tandhane mesthi cukup kanggo nemokake angka sabanjure. Ing tingkat angel, kowe uga kudu mbandhingake kothak-kothak sabaris utawa sakolom."
+    },
+    {
+      "q": "Apa bedane Futoshiki karo Sudoku?",
+      "a": "Ora ana blok. Gantine, tandha ing antarane kothak sing jejer nuduhake angka endi sing luwih gedhe. Papane uga luwih cilik, mula akeh soal rampung mung sawetara menit."
+    },
+    {
+      "q": "Piye carane dolanan nglawan kanca?",
+      "a": "Rampungna siji teka-teki banjur pencet “Nuduhake asil”. Tautane mbukak teka-teki sing padha karo wektumu sing kudu dikalahake. Jawabane ora dituduhake."
+    },
+    {
+      "q": "Apa iku teka-teki saben dina?",
+      "a": "Siji teka-teki 6 × 6 sing padha kanggo kabeh wong lan ganti ing tengah wengi: gampang saka Senin nganti Jumuah lan angel ing akhir minggu."
+    },
+    {
+      "q": "Apa sing disimpen dolanan iki?",
+      "a": "Soal sing durung rampung (siji saben ukuran lan tingkat, soal dina iki lan siji saka kanca), pilihanmu sing pungkasan, wektu paling apik tanpa pituduh lan cacahe dina sambung-sinambung, mung ing browser iki."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabeh dolanan",
+    "languageLabel": "Basa",
+    "skipToContent": "Menyang dolanan",
+    "machineDraftNotice": "Draf terjemahan mesin. Umpan balik lan koreksi ditampa.",
+    "enableJs": "JavaScript dibutuhake kanggo main.",
+    "howToPlay": "Cara main",
+    "exampleLabel": "Tuladha",
+    "relatedGames": "Dolanan sing gegandhengan",
+    "newGame": "Soal anyar",
+    "share": "Nuduhake asil",
+    "resultShared": "Asil wis siap dienggo bareng.",
+    "shareUnavailable": "Ora bisa nuduhake ing browser iki.",
+    "fullscreen": "Layar wutuh",
+    "you": "Kowe",
+    "best": "Rekor",
+    "size": "Ukuran",
+    "friend": "Kanca",
+    "newBest": "Rekor wektu anyar!",
+    "undo": "Batalke",
+    "processedLocally": "Kemajuanmu tetep ing piranti iki, kejaba kowe mbagekake tautan.",
+    "daily": "Soal dina iki",
+    "solved": "Rampung!",
+    "time": "Wektu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dienggo",
+    "fillIn": "Tindakna",
+    "dayStreak": "Dina urut",
+    "nextDaily": "Teka-teki dina sabanjure teka ing tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Angel",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Tutul kothak, banjur angka.",
+    "notes": "Cathet",
+    "erase": "Busak",
+    "whyLast": "Baris lan kolom iki wis duwe kabeh angka liyane.",
+    "whyWrong": "Angka iki salah.",
+    "whySign": "Miturut tandhane, mung angka iki sing isih bisa.",
+    "whyPlace": "Ing baris utawa kolom iki, angka iki mung cocog ing kene.",
+    "whyPair": "Rong kothak sing ditandhani butuh rong angka sing padha, dadi kari iki.",
+    "clash": "Ana angka kaping pindho, utawa ana tandha sing ora bener.",
+    "less": "Luwih cilik tinimbang",
+    "more": "Luwih gedhe tinimbang",
+    "given": "Angka tetep"
+  }
+}

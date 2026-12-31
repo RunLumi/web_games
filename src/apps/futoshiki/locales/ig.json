@@ -1,0 +1,93 @@
+{
+  "name": "Futoshiki",
+  "categoryName": "Egwuregwu uche na grid",
+  "title": "Futoshiki n'Ịntanetị | Mgbagwoju Ọnụọgụ N'efu",
+  "summary": "Ọnụọgụ ọ bụla otu ugboro n'ahịrị na kọlụm ọ bụla, akara niile ga-abụrịrị eziokwu.",
+  "description": "Gwuo Futoshiki n'efu na-atụghị nkọ: 4×4 ruo 7×7, dị mfe na siri ike, mgbagwoju ọhụrụ kwa ụbọchị, ndụmọdụ na-akọwa, na njikọ iji soro enyi zọọ.",
+  "keywords": "futoshiki, futoshiki n'ịntanetị, futoshiki 5x5, futoshiki 6x6, mgbagwoju karịrị na erughị, mgbagwoju ọnụọgụ, futoshiki kwa ụbọchị",
+  "steps": [
+    "Dejupụta bọọdụ ka ahịrị ọ bụla na kọlụm ọ bụla nwee ọnụọgụ ọ bụla otu ugboro: 1 ruo 5 na bọọdụ 5 × 5, 1 ruo 6 na bọọdụ 6 × 6.",
+    "Akara dị n'etiti igbe abụọ na-emeghe n'ebe ọnụọgụ ka ukwuu dị. Na 2 < 5, 5 dị n'akụkụ meghere emeghe. Ọnụọgụ ojii so na mgbagwoju ahụ, ha anaghị apụ.",
+    "Pịa igbe wee pịa ọnụọgụ; ịpịa otu ọnụọgụ ahụ ọzọ na-ewepụ ya. Site na “Ndetu” ị na-ede obere ọnụọgụ ị na-ejighị n'aka."
+  ],
+  "example": "Na bọọdụ 4 × 4, akara jikọtara igbe atọ n'otu ahịrị: nke mbụ erughị nke abụọ, nke abụọ erughịkwa nke atọ. Nke mbụ agaghị abụli 3 ma ọ bụ 4, n'ihi na ọnụọgụ abụọ ka ya ukwuu ga-esorịrị ya.",
+  "faqs": [
+    {
+      "q": "M ga-atụ nkọ mgbe ọ bụla?",
+      "a": "Mba. Tupu ị hụ mgbagwoju, egwuregwu ahụ na-edozi ya nzọụkwụ site na nzọụkwụ site n'ihe a na-ahụ na bọọdụ. Nzọụkwụ ọ bụla doro anya, ya mere e nwere naanị otu azịza."
+    },
+    {
+      "q": "Gịnị ka ndụmọdụ na-agwa m?",
+      "a": "Ndụmọdụ na-egosi otu igbe, gosi ọnụọgụ ya doro anya na-esote ma kwuo ihe mere. Pịa bọtịnụ ahụ ọzọ iji dee ya. Ọ bụrụ na ọnụọgụ ezighi ezi, ndụmọdụ ga-ebu ụzọ gosi ya."
+    },
+    {
+      "q": "Kedu ihe dị iche n'etiti dị mfe na siri ike?",
+      "a": "Na dị mfe, otu igbe na ahịrị ya, kọlụm ya na akara ya na-ezu mgbe niile iji chọta ọnụọgụ na-esote. Na siri ike, ị ga-atụlekwa igbe niile nke ahịrị ma ọ bụ kọlụm."
+    },
+    {
+      "q": "Kedu ka Futoshiki si dị iche na Sudoku?",
+      "a": "E nweghị igbe ukwu 3 × 3. Kama, akara dị n'etiti igbe ndị gbakọtara na-egosi ọnụọgụ ka ukwuu, bọọdụ ndị ahụ dịkwa obere, ya mere ọtụtụ mgbagwoju na-ewe naanị nkeji ole na ole."
+    },
+    {
+      "q": "Kedu ka m ga-esi soro enyi zọọ?",
+      "a": "Dozie mgbagwoju wee pịa “Kekọrịta nsonaazụ”. Njikọ ahụ ga-emepe otu mgbagwoju ahụ na oge gị ọ ga-agba mbọ imeri. Ọ naghị egosi azịza ya."
+    },
+    {
+      "q": "Gịnị bụ mgbagwoju ụbọchị?",
+      "a": "Otu mgbagwoju 6 × 6 nke bụ otu maka onye ọ bụla ma na-agbanwe n'etiti abalị: dị mfe site na Mọnde ruo Fraịde, siri ike na ngwụsị izu."
+    },
+    {
+      "q": "Gịnị ka egwuregwu a na-echekwa?",
+      "a": "Mgbagwoju gị ndị a na-emechabeghị (otu maka nha na ọkwa ọ bụla, nke ụbọchị na otu si n'aka enyi), nhọrọ ikpeazụ gị, oge kacha mma gị n'enweghị ndụmọdụ na ụbọchị gị n'usoro, naanị n'ihe nchọgharị a."
+    }
+  ],
+  "ui": {
+    "allGames": "Egwuregwu niile",
+    "languageLabel": "Asụsụ",
+    "skipToContent": "Gaa n'egwuregwu",
+    "machineDraftNotice": "Ntụgharị igwe nke a bụ. Nyocha na aro dị mma.",
+    "enableJs": "JavaScript dị mkpa iji gwuo egwu.",
+    "howToPlay": "Otu esi egwu egwu",
+    "exampleLabel": "Ihe atụ",
+    "relatedGames": "Egwuregwu yiri ya",
+    "newGame": "Mgbagwoju ọhụrụ",
+    "share": "Kekọrịta nsonaazụ",
+    "resultShared": "Nsonaazụ dị njikere ikekọrịta.",
+    "shareUnavailable": "Ịkekọrịta adịghị na ihe nchọgharị a.",
+    "fullscreen": "Ihuenyo zuru ezu",
+    "you": "Gị",
+    "best": "Kacha elu",
+    "size": "Nha",
+    "friend": "Enyi",
+    "newBest": "Oge kacha mma ọhụrụ!",
+    "undo": "Weghachi",
+    "processedLocally": "Ọganihu gị na-anọ na ngwaọrụ a ma ọ bụrụ na ị kesaghị njikọ.",
+    "daily": "Nke ụbọchị",
+    "solved": "Edoziela ya!",
+    "time": "Oge",
+    "hint": "Ndụmọdụ",
+    "hints": "Ndụmọdụ ejiri",
+    "fillIn": "Mee ya",
+    "dayStreak": "Ụbọchị n'usoro",
+    "nextDaily": "Mgbagwoju ụbọchị na-esote ga-abịa n'etiti abalị.",
+    "row": "Ahịrị",
+    "column": "Kọlụm",
+    "level": "Ọkwa",
+    "easy": "Dị mfe",
+    "hard": "Siri ike",
+    "gameName": "Futoshiki",
+    "boardLabel": "Futoshiki",
+    "tapHint": "Pịa igbe, wee pịa ọnụọgụ.",
+    "notes": "Ndetu",
+    "erase": "Hichaa",
+    "whyLast": "Ahịrị na kọlụm a enweelarị ọnụọgụ ndị ọzọ niile.",
+    "whyWrong": "Ọnụọgụ a ezighi ezi.",
+    "whySign": "Site n'akara ndị a, naanị ọnụọgụ a fọdụrụ ebe a.",
+    "whyPlace": "N'ahịrị ma ọ bụ kọlụm a, naanị ebe a ka ọnụọgụ a dabara.",
+    "whyPair": "Igbe abụọ a kara chọrọ otu ọnụọgụ abụọ ahụ, ya mere naanị nke a fọdụrụ.",
+    "clash": "Otu ọnụọgụ dị ebe abụọ, ma ọ bụ otu akara abụghị eziokwu.",
+    "less": "Erughị",
+    "more": "Karịrị",
+    "given": "Ọnụọgụ na-adịgide"
+  }
+}
