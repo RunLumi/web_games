@@ -377,8 +377,15 @@ for (const part of [0, 1, 2]) {
   test(`everything fits a narrow phone in every language, part ${part + 1}`, async ({ page }) => {
     test.setTimeout(180_000);
     await page.setViewportSize({ width: 320, height: 640 });
-    // Every language starts afresh.
-    await page.addInitScript(() => localStorage.clear());
+    // Every language starts afresh, with the same codes: now and then a hint guesses a random one,
+    // and a finished round has no keys to measure.
+    await page.addInitScript(() => {
+      localStorage.clear();
+      Object.defineProperty(crypto, 'getRandomValues', {
+        configurable: true,
+        value: (values: Uint32Array) => values.fill(7),
+      });
+    });
     for (const { id } of locales.filter((_, index) => index % 3 === part)) {
       await open(page, `/webgames/${id === 'en' ? '' : `${id}/`}code-breaker`);
       const found = await page.evaluate(async () => {
