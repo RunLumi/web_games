@@ -1,0 +1,91 @@
+{
+  "name": "İkili Bulmaca",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "İkili Bulmaca Online | Ücretsiz 0 ve 1, Her Gün Yeni",
+  "summary": "Tahtayı 0 ve 1 ile doldur; aynı rakamdan üçü yan yana gelmesin.",
+  "description": "İkili bulmacayı ücretsiz ve tahminsiz oyna: 6×6, 8×8 ve 10×10, kolay ve zor, her gün yeni bulmaca, adımları açıklayan ipuçları ve arkadaşla yarış linki.",
+  "keywords": "ikili bulmaca, ikili bulmaca online, ikili sudoku, 0 ve 1 bulmacası, sıfır bir oyunu, ikili bulmaca 8x8, günlük ikili bulmaca",
+  "steps": [
+    "Her kareyi 0 ya da 1 ile doldur. Bir satırda veya sütunda aynı rakamdan üçünü asla yan yana koyma.",
+    "Her satırda ve sütunda 0 sayısı 1 sayısına eşittir: 6 × 6 tahtada her birinden üçer tane. Hiçbir iki satır aynı olmaz, iki sütun da.",
+    "Bir kareye 0 için bir kez, 1 için iki kez dokun; üçüncü dokunuş boşaltır. Köşesi kesik kareler bulmacaya aittir ve değişmez."
+  ],
+  "example": "Altı karelik bir satır 1, 1 ile başlıyor. Üçüncü kare 0 olmalı, yoksa üç tane 1 yan yana gelir. Beşinci kare de 1 ise satırdaki üç 1 tamamdır, yani dördüncü ve altıncı kare 0 olur.",
+  "faqs": [
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Sen bir bulmacayı görmeden önce oyun onu tahtada görünenlerden adım adım çözer. Her adım kesindir, bu yüzden tek bir çözüm vardır."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu bir kareyi işaretler, 0 mı 1 mi olduğunu gösterir ve nedenini söyler. Yazmak için düğmeye yeniden bas. Yanlış bir kare varsa ipucu önce onu gösterir."
+    },
+    {
+      "q": "Kolay ile zor arasındaki fark ne?",
+      "a": "Kolayda birbirine yakın iki üç kare ya da tek bir satır veya sütundaki 0 ve 1 sayısı her zaman yeter. Zorda bütün bir satırı ya da sütunu da düşünmen veya onu dolu bir tanesiyle karşılaştırman gerekir."
+    },
+    {
+      "q": "İkili bulmacanın Sudoku’dan farkı nedir?",
+      "a": "Yalnızca iki rakam var ve kutu yok. Çiftleri ve boşlukları arar, 0 ile 1’leri sayarsın; bu yüzden küçük not yazmaya gerek kalmaz ve küçük bir tahta yalnızca birkaç dakika sürer."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir bulmacayı çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı, geçilmesi gereken sürenle açar. Çözümü göstermez."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 8 × 8 boyutunda tek bir bulmaca: pazartesiden cumaya kolay, hafta sonu zor."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yarım kalan bulmacalarını (her boyut ve seviyeden bir tane, günün bulmacası ve bir arkadaştan gelen bir tane), son seçimini, ipucusuz en iyi sürelerini ve üst üste gün sayını, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "undo": "Geri al",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "hard": "Zor",
+    "gameName": "İkili Bulmaca",
+    "boardLabel": "İkili Bulmaca",
+    "tapHint": "Kareye dokun: 0 için bir, 1 için iki kez.",
+    "whyWrong": "Bu rakam yanlış.",
+    "whyPair": "İki aynı rakam yan yana, o yüzden yanlarındaki kare öteki rakam.",
+    "clash": "Üçü yan yana, bir rakam fazla ya da iki aynı satır veya sütun.",
+    "given": "Sabit rakam",
+    "empty": "Boş",
+    "whyGap": "İki aynı rakamın arasında kalıyor, o yüzden öteki rakam.",
+    "whyFull": "Bu satır veya sütunda bütün 0’lar ya da bütün 1’ler zaten var.",
+    "whyLine": "Burada öteki rakam olsa bu satır veya sütun tamamlanamazdı.",
+    "whyTwin": "Burada öteki rakam olsa işaretli satır veya sütunla aynı olurdu."
+  }
+}

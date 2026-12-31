@@ -1,0 +1,91 @@
+{
+  "name": "Teka-Teki Binari",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Teka-Teki Binari Online | Percuma, Baharu Setiap Hari",
+  "summary": "Isi papan dengan 0 dan 1, jangan biar tiga digit sama bersebelahan.",
+  "description": "Main teka-teki binari percuma tanpa meneka: 6×6, 8×8, 10×10, mudah dan sukar, baharu setiap hari, petunjuk yang menerangkan dan pautan lawan kawan.",
+  "keywords": "teka-teki binari, teka-teki binari online, sudoku binari, teka-teki 0 dan 1, teka-teki sifar dan satu, teka-teki binari 8x8, teka-teki binari harian",
+  "steps": [
+    "Isi setiap petak dengan 0 atau 1. Jangan letak tiga digit yang sama bersebelahan dalam satu baris atau lajur.",
+    "Setiap baris dan lajur mempunyai bilangan 0 sama dengan 1: tiga setiap satu pada papan 6 × 6. Tiada dua baris yang sama, begitu juga dua lajur.",
+    "Ketik petak sekali untuk 0, dua kali untuk 1, dan kali ketiga untuk mengosongkannya. Petak dengan bucu terpotong ialah sebahagian daripada teka-teki dan kekal."
+  ],
+  "example": "Satu baris enam petak bermula dengan 1, 1. Petak ketiga mesti 0, jika tidak akan ada tiga 1 berturutan. Jika petak kelima juga 1, baris itu sudah cukup tiga 1, jadi petak keempat dan keenam ialah 0.",
+  "faqs": [
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum teka-teki dipaparkan, permainan menyelesaikannya langkah demi langkah daripada apa yang kelihatan pada papan. Setiap langkah pasti, jadi hanya ada satu penyelesaian."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda sebuah petak, menunjukkan sama ada ia 0 atau 1 dan menerangkan sebabnya. Tekan butang itu sekali lagi untuk menulisnya. Jika ada petak yang salah, itu ditunjukkan dahulu."
+    },
+    {
+      "q": "Apakah beza antara mudah dan sukar?",
+      "a": "Pada tahap mudah, dua atau tiga petak berdekatan, atau kiraan 0 dan 1 dalam satu garisan, sentiasa mencukupi. Pada tahap sukar, anda juga perlu memikirkan seluruh baris atau lajur, atau membandingkannya dengan yang sudah lengkap."
+    },
+    {
+      "q": "Apakah beza teka-teki binari dengan Sudoku?",
+      "a": "Hanya ada dua digit dan tiada kotak blok. Anda mencari pasangan dan celah serta mengira 0 dan 1, jadi tiada apa yang perlu dicatat kecil-kecil, dan papan kecil siap dalam beberapa minit sahaja."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki 8 × 8 yang sama untuk semua orang dan bertukar pada tengah malam: mudah dari Isnin hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Teka-teki yang belum selesai (satu bagi setiap saiz dan tahap, cabaran harian dan satu daripada rakan), pilihan terakhir anda, masa terbaik tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "hard": "Sukar",
+    "gameName": "Teka-Teki Binari",
+    "boardLabel": "Teka-Teki Binari",
+    "tapHint": "Ketik petak: sekali 0, dua kali 1.",
+    "whyWrong": "Digit ini salah.",
+    "whyPair": "Dua digit sama bersebelahan, jadi petak di tepinya digit yang satu lagi.",
+    "clash": "Tiga berturutan, satu digit terlalu banyak, atau dua garisan yang sama.",
+    "given": "Digit tetap",
+    "empty": "Kosong",
+    "whyGap": "Ia berada antara dua digit yang sama, jadi ia digit yang satu lagi.",
+    "whyFull": "Baris atau lajur ini sudah cukup semua 0 atau semua 1.",
+    "whyLine": "Dengan digit satu lagi di sini, baris atau lajur ini tidak dapat disiapkan.",
+    "whyTwin": "Dengan digit satu lagi, ia akan sama dengan baris atau lajur bertanda."
+  }
+}

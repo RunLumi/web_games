@@ -1,0 +1,91 @@
+{
+  "name": "Puzzle nga Binary",
+  "categoryName": "Mga puzzle sa lohika ug grid",
+  "title": "Puzzle nga Binary Online | Libre, Bag-o Kada Adlaw",
+  "summary": "Pun-a ang board ug 0 ug 1, walay tulo nga parehong digit nga magsunod.",
+  "description": "Dula og puzzle nga binary nga libre, walay tagna-tagna: 6×6, 8×8, 10×10, sayon ug lisod, bag-o kada adlaw, tabang nga mopasabot, ug link sa lumba sa higala.",
+  "keywords": "puzzle nga binary, puzzle nga binary online, binary sudoku, puzzle sa 0 ug 1, puzzle nga sero ug uno, puzzle nga binary 8x8, puzzle nga binary kada adlaw",
+  "steps": [
+    "Sudli ang matag kahon ug 0 o 1. Ayaw ibutang ang tulo ka parehong digit nga magtupad sa usa ka laray o kolum.",
+    "Ang matag laray ug kolum adunay parehong gidaghanon sa 0 ug 1: tag-tulo sa board nga 6 × 6. Walay duha ka laray nga pareho, ug walay duha ka kolum.",
+    "Tapika ang kahon kausa para sa 0, kaduha para sa 1, ug ikatulo aron hawanan. Ang mga kahon nga giputlan ug eskina bahin sa puzzle ug dili mausab."
+  ],
+  "example": "Ang usa ka laray nga unom ka kahon nagsugod sa 1, 1. Ang ikatulong kahon kinahanglan 0, kay kon dili magsunod ang tulo ka 1. Kon ang ikalimang kahon 1 usab, kompleto na ang tulo ka 1 sa laray, busa ang ikaupat ug ikaunom nga kahon 0.",
+  "faqs": [
+    {
+      "q": "Kinahanglan ba gyod ko motag-an?",
+      "a": "Dili. Sa dili pa nimo makita ang puzzle, sulbaron una kini sa dula sa tagsa-tagsa ka lakang gikan sa makita sa board. Sigurado ang matag lakang, busa usa ra ang solusyon."
+    },
+    {
+      "q": "Unsa ang isulti sa mga tabang?",
+      "a": "Ang tabang magmarka ug usa ka kahon, magpakita kon 0 ba kini o 1 ug mosulti kon ngano. Pinduta pag-usab aron isulat kini. Kon adunay sayop nga kahon, kana una ang ipakita."
+    },
+    {
+      "q": "Unsa ang kalainan sa sayon ug lisod?",
+      "a": "Sa sayon, igo kanunay ang duha o tulo ka kahon nga magkaduol, o ang ihap sa 0 ug 1 sa usa ka linya. Sa lisod, kinahanglan usab nimong hunahunaon ang tibuok laray o kolum, o itandi kini sa nahuman na."
+    },
+    {
+      "q": "Unsa ang kalainan sa puzzle nga binary ug Sudoku?",
+      "a": "Duha ra ka digit ug walay mga bloke. Mangita ka ug mga pares ug gintang ug mag-ihap sa 0 ug 1, busa walay gagmayng digit nga isulat, ug ang gamayng board mahuman sulod sa pipila ka minuto."
+    },
+    {
+      "q": "Unsaon pagdula batok sa higala?",
+      "a": "Sulbara ang usa ka puzzle ug pinduta ang “Ipaambit ang resulta”. Ang link moabli sa samang puzzle uban ang imong oras nga pildihon. Dili niini ipakita ang solusyon."
+    },
+    {
+      "q": "Unsa ang puzzle kada adlaw?",
+      "a": "Usa ka 8 × 8 nga puzzle nga parehas alang sa tanan ug mausab inig tungang gabii: sayon gikan Lunes hangtod Biyernes ug lisod sa hinapos sa semana."
+    },
+    {
+      "q": "Unsa ang i-save sa dula?",
+      "a": "Ang imong wala pa mahuman nga mga puzzle (usa sa matag gidak-on ug lebel, ang puzzle karon ug usa gikan sa higala), ang imong katapusang gipili, labing paspas nimong oras nga walay tabang ug sunodsunod nimong mga adlaw, dinhi ra sa browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tanang dula",
+    "languageLabel": "Pinulongan",
+    "skipToContent": "Adto sa dula",
+    "machineDraftNotice": "Burador nga gihubad sa makina. Dawaton ang pagsusi ug mga komento.",
+    "enableJs": "Kinahanglan ang JavaScript aron makadula.",
+    "howToPlay": "Paagi sa pagdula",
+    "exampleLabel": "Pananglitan",
+    "relatedGames": "Susamang dula",
+    "newGame": "Bag-ong puzzle",
+    "share": "Ipaambit ang resulta",
+    "resultShared": "Andam na ipaambit ang resulta.",
+    "shareUnavailable": "Dili mahimo ang pagpaambit niini nga browser.",
+    "fullscreen": "Tibuok screen",
+    "you": "Ikaw",
+    "best": "Labing paspas",
+    "size": "Gidak-on",
+    "friend": "Higala",
+    "newBest": "Bag-ong labing paspas nga oras!",
+    "undo": "Bawia",
+    "processedLocally": "Magpabilin ang imong progreso niining device gawas kon mopaambit ka ug link.",
+    "daily": "Puzzle karon",
+    "solved": "Nasulbad!",
+    "time": "Oras",
+    "hint": "Tabang",
+    "hints": "Gigamit nga tabang",
+    "fillIn": "Buhata",
+    "dayStreak": "Sunodsunod nga adlaw",
+    "nextDaily": "Ang sunod nga puzzle moabot inig tungang gabii.",
+    "row": "Laray",
+    "column": "Kolum",
+    "level": "Lebel",
+    "easy": "Sayon",
+    "hard": "Lisod",
+    "gameName": "Puzzle nga Binary",
+    "boardLabel": "Puzzle nga Binary",
+    "tapHint": "Tapika ang kahon: kausa 0, kaduha 1.",
+    "whyWrong": "Sayop kining digita.",
+    "whyPair": "Duha ka pareho ang magtupad, busa ang kahon sa kilid ang laing digit.",
+    "clash": "Tulo nga magsunod, sobra ang usa ka digit, o duha ka parehong linya.",
+    "given": "Pirmi nga digit",
+    "empty": "Walay sulod",
+    "whyGap": "Naa kini taliwala sa duha ka pareho, busa kini ang laing digit.",
+    "whyFull": "Kompleto na sa laray o kolum nga kini ang tanang 0 o tanang 1.",
+    "whyLine": "Kon laing digit dinhi, dili na mahuman kining laray o kolum.",
+    "whyTwin": "Kon laing digit dinhi, mapareho kini sa gimarkahang laray o kolum."
+  }
+}

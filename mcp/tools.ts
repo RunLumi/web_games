@@ -148,6 +148,16 @@ import {
   waysOf as sumWaysOf,
 } from '../src/apps/kakuro/rules.ts';
 import {
+  binaryPuzzle,
+  packMarks as packBits,
+  unpackMarks as unpackBits,
+} from '../src/apps/binary-puzzle/puzzle.ts';
+import {
+  clashesOf as bitClashesOf,
+  createPuzzle as createBinaryPuzzle,
+  kindOf as bitsKindOf,
+} from '../src/apps/binary-puzzle/rules.ts';
+import {
   packMarks as packStones,
   readyHint as readyStoneHint,
   unpackMarks as unpackStones,
@@ -1561,6 +1571,69 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid Futoshiki request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'binary-puzzle',
+    {
+      title: 'Binary puzzle (0 and 1) rules, without guessing',
+      description:
+        'Make a binary puzzle from a seed that never needs a guess, and get the next deduction with its reason. Every row and column has as many 0s as 1s, never three of the same side by side, and no two rows and no two columns are the same. size chooses the board: 6, 8 or 10; level is easy or hard. Cells are numbered row by row from 0. givens and cells have one sign for each cell: 0, 1, or a dot for an empty one. Send cells to go on from there, the givens included; leave it out for a new puzzle. clashes names the cells that break a rule. next is the next certain cell: reason is pair (two of the same beside it), gap (between two of the same), full (the line has all of that digit), line (the other digit would leave no way to finish the line), twin (the other digit would make two lines the same) or wrong (this cell must be emptied; its bit is then -1), because lists the cells that show it, and cells is the board after it. The solution is returned only with solve: true.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => bitsKindOf(size, 'easy') >= 0, 'Use 6, 8 or 10.')
+          .default(6),
+        level: z.enum(['easy', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        cells: z
+          .string()
+          .max(100)
+          .regex(/^[01.]*$/)
+          .optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, cells: sent, solve }) => {
+      try {
+        const puzzle = createBinaryPuzzle(bitsKindOf(size, level), seed);
+        const marks = sent === undefined ? puzzle.givens : unpackBits(puzzle, sent);
+        if (!marks) {
+          throw new RangeError(
+            `cells needs ${size * size} signs, each 0, 1 or a dot, and must keep the givens.`,
+          );
+        }
+        const hint = binaryPuzzle.hintFor(puzzle, marks);
+        const result = {
+          size,
+          level,
+          seed,
+          givens: packBits(puzzle.givens),
+          cells: packBits(marks),
+          clashes: [...bitClashesOf(puzzle, marks)],
+          solved: binaryPuzzle.isSolved(puzzle, marks),
+          next: hint && {
+            reason: hint.reason,
+            cell: hint.cell,
+            bit: hint.bit,
+            because: hint.cells,
+            cells: packBits(binaryPuzzle.applyHint(marks, hint)),
+          },
+          ...(solve ? { solution: packBits(puzzle.solution) } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid binary puzzle request.',
             },
           ],
         };

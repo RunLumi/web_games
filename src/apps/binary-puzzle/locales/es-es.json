@@ -1,0 +1,91 @@
+{
+  "name": "Puzzle binario",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Puzzle binario online | Lógica de 0 y 1, gratis cada día",
+  "summary": "Rellena el tablero con 0 y 1, sin poner nunca tres iguales juntos.",
+  "description": "Juega gratis al puzzle binario sin adivinar: 6×6, 8×8 y 10×10, fácil y difícil, uno nuevo cada día, pistas explicadas y un enlace para retar a un amigo.",
+  "keywords": "puzzle binario, puzzle binario online, sudoku binario, pasatiempo de 0 y 1, puzzle de ceros y unos, puzzle binario 8x8, puzzle binario diario",
+  "steps": [
+    "Rellena cada casilla con 0 o 1. Nunca pongas tres iguales seguidos en una fila o en una columna.",
+    "Cada fila y cada columna tiene tantos 0 como 1: tres de cada uno en un tablero de 6 × 6. No hay dos filas iguales ni dos columnas iguales.",
+    "Toca una casilla una vez para el 0, dos para el 1 y una tercera para vaciarla. Las casillas con una esquina cortada son del pasatiempo y no se mueven."
+  ],
+  "example": "Una fila de seis empieza con 1, 1. La tercera casilla debe ser 0, o habría tres 1 juntos. Si la quinta también es 1, la fila ya tiene sus tres 1, así que la cuarta y la sexta son 0.",
+  "faqs": [
+    {
+      "q": "¿Hay que adivinar alguna vez?",
+      "a": "No. Antes de enseñarte un tablero, el juego lo resuelve paso a paso a partir de lo que se ve en él. Cada paso es seguro, así que solo hay una solución."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca una casilla, muestra si es 0 o 1 y explica por qué. Pulsa el botón otra vez para escribirlo. Si una casilla está mal, la pista lo muestra primero."
+    },
+    {
+      "q": "¿Qué diferencia hay entre fácil y difícil?",
+      "a": "En fácil, siempre bastan dos o tres casillas cercanas, o el recuento de 0 y 1 de una línea. En difícil, además hay que estudiar toda una fila o columna, o compararla con una ya completa."
+    },
+    {
+      "q": "¿En qué se diferencia un puzzle binario del sudoku?",
+      "a": "Solo hay dos cifras y no hay cajas. Se buscan parejas y huecos y se cuentan los 0 y los 1, así que no hay que anotar nada en pequeño y un tablero pequeño lleva pocos minutos."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y pulsa «Compartir resultado». El enlace abre el mismo tablero con tu tiempo por batir. No muestra la solución."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de 8 × 8 igual para todos que cambia a medianoche: fácil de lunes a viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Tus puzles sin terminar (uno de cada tamaño y nivel, el del día y uno de un amigo), tu última elección, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Nuevo tablero",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nueva mejor marca!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu progreso se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El próximo reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Puzzle binario",
+    "boardLabel": "Puzzle binario",
+    "tapHint": "Toca una casilla: una vez 0, dos veces 1.",
+    "whyWrong": "Esta cifra es incorrecta.",
+    "whyPair": "Hay dos iguales juntos, así que la casilla de al lado lleva la otra cifra.",
+    "clash": "Tres juntas, demasiadas de una cifra o dos líneas iguales.",
+    "given": "Cifra fija",
+    "empty": "Vacía",
+    "whyGap": "Está entre dos iguales, así que es la otra cifra.",
+    "whyFull": "Esta fila o columna ya tiene todos sus 0 o todos sus 1.",
+    "whyLine": "Con la otra cifra aquí, no se podría completar esta fila o columna.",
+    "whyTwin": "Con la otra cifra aquí, sería igual que la fila o columna marcada."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Puzzle binar",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Puzzle binar online | Gratuit, cu 0 și 1, nou zilnic",
+  "summary": "Completează tabla cu 0 și 1, fără să pui vreodată trei la fel alăturate.",
+  "description": "Joacă puzzle binar gratuit, fără ghicit: 6×6, 8×8 și 10×10, ușor și greu, joc nou zilnic, indicii care explică fiecare pas și un link pentru un prieten.",
+  "keywords": "puzzle binar, puzzle binar online, sudoku binar, joc cu 0 și 1, joc cu zero și unu, puzzle binar 8x8, puzzle binar zilnic",
+  "steps": [
+    "Completează fiecare căsuță cu 0 sau 1. Nu pune niciodată trei cifre la fel alăturate pe un rând sau pe o coloană.",
+    "Fiecare rând și coloană are tot atâția de 0 cât de 1: câte trei pe o tablă de 6 × 6. Nu există două rânduri identice și nici două coloane identice.",
+    "Atinge o căsuță o dată pentru 0, de două ori pentru 1 și a treia oară ca s-o golești. Căsuțele cu un colț tăiat fac parte din joc și rămân."
+  ],
+  "example": "Un rând de șase începe cu 1, 1. A treia căsuță trebuie să fie 0, altfel ar fi trei de 1 la rând. Dacă și a cincea este 1, rândul are deja cei trei de 1, deci a patra și a șasea sunt 0.",
+  "faqs": [
+    {
+      "q": "Trebuie să ghicesc vreodată?",
+      "a": "Nu. Înainte să vezi o tablă, jocul o rezolvă pas cu pas pornind de la ce se vede pe ea. Fiecare pas este sigur, deci există o singură soluție."
+    },
+    {
+      "q": "Ce îmi spun indiciile?",
+      "a": "Un indiciu marchează o căsuță, arată dacă este 0 sau 1 și spune de ce. Apasă din nou butonul ca s-o completezi. Dacă o căsuță este greșită, indiciul arată mai întâi asta."
+    },
+    {
+      "q": "Care este diferența dintre ușor și greu?",
+      "a": "La ușor, ajung mereu două sau trei căsuțe apropiate ori numărul de 0 și 1 dintr-o linie. La greu, trebuie să analizezi și un rând sau o coloană întreagă ori să o compari cu una completă."
+    },
+    {
+      "q": "Prin ce diferă un puzzle binar de Sudoku?",
+      "a": "Sunt doar două cifre și nu există blocuri. Cauți perechi și goluri și numeri cifrele 0 și 1, deci nu ai nimic de notat mărunt, iar o tablă mică durează doar câteva minute."
+    },
+    {
+      "q": "Cum joc împotriva unui prieten?",
+      "a": "Rezolvă o tablă și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă, cu timpul tău de bătut. Nu arată soluția."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "O tablă de 8 × 8, aceeași pentru toți, care se schimbă la miezul nopții: ușoară de luni până vineri și grea în weekend."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Jocurile tale neterminate (câte unul de fiecare mărime și nivel, cel al zilei și unul de la un prieten), ultima alegere, cei mai buni timpi fără indicii și zilele la rând, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Mărime",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "undo": "Anulează",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "row": "Rândul",
+    "column": "Coloana",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "hard": "Greu",
+    "gameName": "Puzzle binar",
+    "boardLabel": "Puzzle binar",
+    "tapHint": "Atinge o căsuță: o dată 0, de două ori 1.",
+    "whyWrong": "Această cifră este greșită.",
+    "whyPair": "Două cifre la fel sunt alăturate, deci căsuța de lângă ele are cealaltă cifră.",
+    "clash": "Trei la rând, prea multe dintr-o cifră sau două linii identice.",
+    "given": "Cifră fixă",
+    "empty": "Goală",
+    "whyGap": "Stă între două cifre la fel, deci este cealaltă cifră.",
+    "whyFull": "Acest rând sau coloană are deja toate cifrele 0 sau toate cifrele 1.",
+    "whyLine": "Cu cealaltă cifră aici, rândul sau coloana nu s-ar mai putea completa.",
+    "whyTwin": "Cu cealaltă cifră aici, ar fi identică cu rândul sau coloana marcată."
+  }
+}

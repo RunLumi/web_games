@@ -1,0 +1,91 @@
+{
+  "name": "Binärrätsl",
+  "categoryName": "Logik- und Rasterrätsel",
+  "title": "Binärrätsl auf Boarisch | Gratis mit 0 und 1, jedn Dog neie",
+  "summary": "Füll des Feld mit 0 und 1, nia drei gleiche Ziffern nebaranand.",
+  "description": "Spui Binärrätsl umasonst und ohne Rotn: 6×6, 8×8 und 10×10, leicht und schwaar, jedn Dog a neis, Tipps zu jedm Schritt und a Link fia a Wettrenna.",
+  "keywords": "binärrätsl, binärrätsl online, binärrätsel boarisch, binär sudoku, 0 und 1 rätsl, binärrätsl 8x8, deglich binärrätsl",
+  "steps": [
+    "Füll jeds Feld mit 0 oder 1. In a Zeiln oder Spoitn derfan nia drei gleiche Ziffern direkt nebaranand steh.",
+    "Jede Zeiln und jede Spoitn hod gleich vui 0 wia 1: auf 6 × 6 je drei. Koane zwoa Zeiln san gleich und koane zwoa Spoitn.",
+    "Tipp oamoi auf a Feld fia 0, zwoamoi fia 1 und a drittsmoi, dass’s leer is. Felder mit am farbign Eck ghern zum Rätsl und bleim steh."
+  ],
+  "example": "A Zeiln mit sechs Felder fangt mit 1, 1 o. Des dritte muass 0 sei, sunst standn drei 1 nebaranand. Is des fümfte aa a 1, hod d’Zeiln olle drei 1, oiso san des vierte und des sechste 0.",
+  "faqs": [
+    {
+      "q": "Muass i jemois ratn?",
+      "a": "Naa. Bevor du a Rätsl siagst, löst des Spui des Schritt fia Schritt bloß mit dem, wos ma aufm Feld sigt. Jeda Schritt is sicha, drum gibt’s bloß oa Lösung."
+    },
+    {
+      "q": "Wos song ma de Tipps?",
+      "a": "A Tipp markiert a Feld, zoagt, ob do 0 oder 1 hikimmt, und sogt warum. Druck nomoi auf den Knopf, dass de Ziffer eitrogn werd. Is a Feld foisch, zoagt da Tipp des zerscht."
+    },
+    {
+      "q": "Wos is da Untaschied zwischn Leicht und Schwaar?",
+      "a": "Bei Leicht glanga oiwei zwoa oder drei Felder, de eng beinand san, oder de Zoih vo de 0 und 1 in oana Linie. Bei Schwaar muasst aa a ganze Zeiln oder Spoitn durchdenga oder mit a fertign vagleicha."
+    },
+    {
+      "q": "Wos is bei am Binärrätsl anders wia bei Sudoku?",
+      "a": "Es gibt bloß zwoa Ziffern und koane Blöck. Du suachst Paarl und Luckn und zählst 0 und 1, drum muasst nix kloa aufschreim, und a kloans Feld dauat bloß a paar Minutn."
+    },
+    {
+      "q": "Wia spui i gega an Spezl?",
+      "a": "Mach a Rätsl fertig und druck auf „Ergebnis teilen“. Da Link macht des gleiche Rätsl auf, mit deina Zeit zum Schlong. De Lösung zoagt a ned."
+    },
+    {
+      "q": "Wos is des Tagesrätsl?",
+      "a": "A Rätsl mit 8 × 8, des fia olle gleich is und um Mitternacht wechslt: leicht vo Montog bis Freidog und schwaar am Wochnend."
+    },
+    {
+      "q": "Wos speichat des Spui?",
+      "a": "Deine ogfangtn Rätsl (von jeda Greß und Stuf oans, des vom Dog und oans von am Spezl), dei letzte Wahl, deine bestn Zeitn ohne Tipps und deine Dog hintaranand, bloß in dem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf; Rückmeldungen san willkommen.",
+    "enableJs": "Zum Spielen muaß JavaScript aktiv sei.",
+    "howToPlay": "So wird gspielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neis Rätsl",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis is zum Teilen bereit.",
+    "shareUnavailable": "Der Browser kann ned teilen.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Greß",
+    "friend": "Spezl",
+    "newBest": "Neie Bestzeit!",
+    "undo": "Zrucknehma",
+    "processedLocally": "Dei Spuistand bleibt auf dem Gerät, außa du teilst an Link.",
+    "daily": "Tagesrätsl",
+    "solved": "Glöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps braucht",
+    "fillIn": "Mach’s",
+    "dayStreak": "Dog hintaranand",
+    "nextDaily": "Des nächste Tagesrätsl kimmt um Mitternacht.",
+    "row": "Zeiln",
+    "column": "Spoitn",
+    "level": "Stufn",
+    "easy": "Leicht",
+    "hard": "Schwaar",
+    "gameName": "Binärrätsl",
+    "boardLabel": "Binärrätsl",
+    "tapHint": "Tipp a Feld o: oamoi 0, zwoamoi 1.",
+    "whyWrong": "De Ziffer is foisch.",
+    "whyPair": "Zwoa gleiche san nebaranand, oiso kimmt danebn de ander Ziffer.",
+    "clash": "Drei nebaranand, a Ziffer z’oft oder zwoa gleiche Linien.",
+    "given": "Feste Ziffer",
+    "empty": "Leer",
+    "whyGap": "Es liegt zwischn zwoa gleiche, oiso is de ander Ziffer.",
+    "whyFull": "De Zeiln oder Spoitn hod scho olle 0 oder olle 1.",
+    "whyLine": "Mit da andan Ziffer do gang de Zeiln oder Spoitn nimma auf.",
+    "whyTwin": "Mit da andan Ziffer warats gleich wia de markierte Zeiln oder Spoitn."
+  }
+}

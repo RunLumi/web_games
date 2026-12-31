@@ -107,9 +107,15 @@ export function isGameMeta(meta: Meta): meta is GameMeta {
   return meta.kind === 'game';
 }
 
+/**
+ * Games are not made in Vietnamese any more (owner, 31 December 2026). Every other language is
+ * required. The games published before still have their Vietnamese pages.
+ */
+export const requiredGameLocaleIds: readonly LocaleId[] = localeIds.filter((locale) => locale !== 'vi');
+
 export function hasFullLocaleCoverage(available: readonly LocaleId[]): boolean {
   const covered = new Set(available);
-  return localeIds.every((locale) => covered.has(locale));
+  return requiredGameLocaleIds.every((locale) => covered.has(locale));
 }
 
 export type Game = GameMeta & {

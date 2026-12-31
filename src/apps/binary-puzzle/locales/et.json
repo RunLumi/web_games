@@ -1,0 +1,91 @@
+{
+  "name": "Binaarmõistatus",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Binaarmõistatus veebis | Tasuta 0 ja 1 loogika iga päev",
+  "summary": "Täida laud numbritega 0 ja 1, kunagi mitte kolm ühesugust kõrvuti.",
+  "description": "Lahenda binaarmõistatusi tasuta ja arvamata: 6×6, 8×8 ja 10×10, kerge ja raske, iga päev uus, iga sammu selgitavad vihjed ja link võidu lahendamiseks.",
+  "keywords": "binaarmõistatus, binaarmõistatus veebis, binaarne sudoku, 0 ja 1 mõistatus, nullid ja ühed, binaarmõistatus 8x8, päeva binaarmõistatus",
+  "steps": [
+    "Täida iga ruut numbriga 0 või 1. Ära pane reas ega veerus kunagi kolme ühesugust numbrit kõrvuti.",
+    "Igas reas ja veerus on 0 ja 1 võrdselt: laual 6 × 6 kumbagi kolm. Kaks rida ega kaks veergu pole ühesugused.",
+    "Puuduta ruutu üks kord, et saada 0, kaks korda, et saada 1, ja kolmandat korda, et see tühjendada. Värvilise nurgaga ruudud kuuluvad mõistatusse ja jäävad paika."
+  ],
+  "example": "Kuue ruuduga rida algab 1, 1. Kolmas ruut peab olema 0, muidu oleks kolm 1 kõrvuti. Kui ka viies on 1, on real kõik kolm 1 olemas, seega on neljas ja kuues ruut 0.",
+  "faqs": [
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui mõistatust näed, lahendab mäng selle samm-sammult selle põhjal, mis laual näha on. Iga samm on kindel, seega on lahendusi ainult üks."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib ruudu, näitab, kas seal on 0 või 1, ja ütleb, miks. Vajuta nuppu uuesti, et see kirja panna. Kui mõni ruut on vale, näitab vihje kõigepealt seda."
+    },
+    {
+      "q": "Mis vahe on kergel ja raskel?",
+      "a": "Kergel tasemel piisab alati kahest või kolmest lähestikku ruudust või ühe joone 0 ja 1 arvust. Raskel pead ka terve rea või veeru läbi mõtlema või võrdlema seda valmis joonega."
+    },
+    {
+      "q": "Mille poolest erineb binaarmõistatus sudokust?",
+      "a": "Numbreid on ainult kaks ja plokke pole. Otsid paare ja auke ning loed 0 ja 1, nii et väikseid märkmeid pole vaja ning väike laud võtab vaid mõne minuti."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Lahendust see ei näita."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama 8 × 8 mõistatus, mis vahetub keskööl: esmaspäevast reedeni kerge ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu pooleli mõistatused (üks igas suuruses ja tasemel, päeva mõistatus ja üks sõbralt), sinu viimase valiku, parimad ajad ilma vihjeteta ja järjestikused päevad, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "level": "Tase",
+    "easy": "Kerge",
+    "hard": "Raske",
+    "gameName": "Binaarmõistatus",
+    "boardLabel": "Binaarmõistatus",
+    "tapHint": "Puuduta ruutu: üks kord 0, kaks korda 1.",
+    "whyWrong": "See number on vale.",
+    "whyPair": "Kaks ühesugust on kõrvuti, seega nende kõrval on teine number.",
+    "clash": "Kolm kõrvuti, üht numbrit liiga palju või kaks ühesugust joont.",
+    "given": "Kindel number",
+    "empty": "Tühi",
+    "whyGap": "Ruut on kahe ühesuguse vahel, seega on seal teine number.",
+    "whyFull": "Selles reas või veerus on juba kõik selle 0 või kõik selle 1.",
+    "whyLine": "Teise numbriga siin ei saaks seda rida või veergu lõpuni täita.",
+    "whyTwin": "Teise numbriga oleks see sama mis märgitud rida või veerg."
+  }
+}

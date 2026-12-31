@@ -55,6 +55,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'code-breaker',
       'star-battle',
       'futoshiki',
+      'binary-puzzle',
       'minesweeper',
       'mobile-aim-trainer',
       'perfect-circle',

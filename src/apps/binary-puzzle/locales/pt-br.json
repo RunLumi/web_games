@@ -1,0 +1,91 @@
+{
+  "name": "Sudoku binário",
+  "categoryName": "Lógica e grades",
+  "title": "Sudoku binário online | Grátis, 0 e 1, novo todo dia",
+  "summary": "Preencha o tabuleiro com 0 e 1, sem nunca juntar três iguais.",
+  "description": "Jogue sudoku binário grátis, sem chutar: 6×6, 8×8 e 10×10, fácil e difícil, um jogo novo por dia, dicas passo a passo e link para desafiar um amigo.",
+  "keywords": "sudoku binário, sudoku binário online, jogo binário, jogo de 0 e 1, quebra-cabeça de zeros e uns, sudoku binário 8x8, sudoku binário diário",
+  "steps": [
+    "Preencha cada casa com 0 ou 1. Nunca coloque três iguais lado a lado em uma linha ou coluna.",
+    "Cada linha e cada coluna tem a mesma quantidade de 0 e de 1: três de cada em um tabuleiro 6 × 6. Não há duas linhas iguais nem duas colunas iguais.",
+    "Toque em uma casa uma vez para 0, duas para 1 e uma terceira para esvaziar. As casas com um canto cortado fazem parte do jogo e não mudam."
+  ],
+  "example": "Uma linha de seis começa com 1, 1. A terceira casa deve ser 0, ou haveria três 1 juntos. Se a quinta também for 1, a linha já tem seus três 1, então a quarta e a sexta são 0.",
+  "faqs": [
+    {
+      "q": "Preciso chutar em algum momento?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo o resolve passo a passo a partir do que se vê nele. Cada passo é certo, então existe apenas uma solução."
+    },
+    {
+      "q": "O que as dicas mostram?",
+      "a": "Uma dica marca uma casa, mostra se ela é 0 ou 1 e explica o motivo. Aperte o botão de novo para escrever. Se uma casa estiver errada, a dica mostra isso primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, duas ou três casas próximas, ou a contagem de 0 e 1 de uma linha, sempre bastam. No difícil, você também precisa analisar uma linha ou coluna inteira, ou compará-la com uma já completa."
+    },
+    {
+      "q": "Qual é a diferença entre o sudoku binário e o sudoku comum?",
+      "a": "São só dois dígitos e não há blocos. Você procura pares e vãos e conta os 0 e os 1, então não há nada para anotar em letra pequena, e um tabuleiro pequeno leva poucos minutos."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e aperte “Compartilhar resultado”. O link abre o mesmo tabuleiro com o seu tempo a ser batido. Ele não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 8 × 8 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil no fim de semana."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Seus jogos não terminados (um de cada tamanho e nível, o do dia e um de um amigo), sua última escolha, seus melhores tempos sem dicas e seus dias seguidos, somente neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Desfazer",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Dica",
+    "hints": "Dicas usadas",
+    "fillIn": "Fazer isso",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "gameName": "Sudoku binário",
+    "boardLabel": "Sudoku binário",
+    "tapHint": "Toque na casa: uma vez 0, duas vezes 1.",
+    "whyWrong": "Este dígito está errado.",
+    "whyPair": "Há dois iguais lado a lado, então a casa ao lado é o outro dígito.",
+    "clash": "Três juntos, dígito em excesso ou duas linhas iguais.",
+    "given": "Dígito fixo",
+    "empty": "Vazia",
+    "whyGap": "Ela fica entre dois iguais, então é o outro dígito.",
+    "whyFull": "Esta linha ou coluna já tem todos os seus 0 ou todos os seus 1.",
+    "whyLine": "Com o outro dígito aqui, não daria para completar esta linha ou coluna.",
+    "whyTwin": "Com o outro dígito aqui, ela ficaria igual à linha ou coluna marcada."
+  }
+}

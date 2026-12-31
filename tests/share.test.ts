@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { buildShareMessage, shareMessage } from '../src/lib/game/share.ts';
 import { marksGrid } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
-import { localeIds } from '../src/lib/i18n/locales.ts';
+import { localesOf } from './game-locales.ts';
 
 const sharingGames = [
   'dots-and-boxes',
@@ -26,6 +26,7 @@ const sharingGames = [
   'code-breaker',
   'star-battle',
   'futoshiki',
+  'binary-puzzle',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];
@@ -95,9 +96,9 @@ test('the daily word grid shows marks but never letters', () => {
   assert.equal(grid, '\u2066🟩🟨⬛⬛⬛🟩\u2069\n\u2066🟩🟩🟩🟩🟩🟩\u2069');
 });
 
-test('every game with a share button has its share copy in all 86 locales', () => {
+test('every game with a share button has its share copy in all its locales', () => {
   for (const slug of sharingGames) {
-    for (const locale of localeIds) {
+    for (const { id: locale } of localesOf(slug)) {
       const file = new URL(`../src/apps/${slug}/locales/${locale}.json`, import.meta.url);
       const { ui } = JSON.parse(readFileSync(file, 'utf8'));
       for (const key of ['gameName', 'share', 'resultShared', 'shareUnavailable']) {

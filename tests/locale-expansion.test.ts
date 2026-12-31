@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { locales } from '../src/lib/i18n/locales.ts';
+import { localesOf } from './game-locales.ts';
 import { topSpeakerLanguageTargets2026 } from '../src/lib/i18n/top-speaker-languages-2026.ts';
 
 const addedLocaleIds = [
@@ -59,6 +60,7 @@ const gameSlugs = [
   'code-breaker',
   'star-battle',
   'futoshiki',
+  'binary-puzzle',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',
@@ -321,16 +323,26 @@ test('36 added locale packs use their declared writing system with complete tran
   }
 });
 
-test('every published game has a distinct title for each of the 122 locale routes', () => {
+test('no new game is made in Vietnamese', () => {
+  // The owner's rule of 31 December 2026. The 28 games published before it still have theirs, and so
+  // do the eight inherited utilities, which are not in the catalog.
+  const made = readdirSync('src/apps').filter((slug) => existsSync(`src/apps/${slug}/locales/vi.json`));
+  assert.ok(made.length <= 28 + 8, `one of these is new: ${made.join(', ')}`);
+  assert.ok(!made.includes('binary-puzzle'));
+});
+
+test('every published game has a distinct title for each of its locale routes', () => {
   for (const slug of gameSlugs) {
     const localeDir = join('src/apps', slug, 'locales');
-    const titles = locales.map((locale) => {
+    const routes = localesOf(slug);
+    assert.ok(routes.length >= locales.length - 1, `${slug} misses a language`);
+    const titles = routes.map((locale) => {
       const copy = JSON.parse(readFileSync(join(localeDir, `${locale.id}.json`), 'utf8')) as {
         title: string;
       };
       return copy.title;
     });
-    assert.equal(new Set(titles).size, locales.length, `${slug} has duplicate localized titles`);
+    assert.equal(new Set(titles).size, routes.length, `${slug} has duplicate localized titles`);
   }
 });
 

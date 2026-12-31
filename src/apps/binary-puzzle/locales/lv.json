@@ -1,0 +1,91 @@
+{
+  "name": "Binārā mīkla",
+  "categoryName": "Loģikas un režģa mīklas",
+  "title": "Binārā mīkla tiešsaistē | Bezmaksas, katru dienu jauna",
+  "summary": "Aizpildi laukumu ar 0 un 1, nekad neliekot blakus trīs vienādus ciparus.",
+  "description": "Spēlē bināro mīklu bez maksas un bez minēšanas: 6×6, 8×8 un 10×10, viegls un grūts, katru dienu jauna, padomi katram solim un saite sacensībai.",
+  "keywords": "binārā mīkla, binārā mīkla tiešsaistē, binārais sudoku, 0 un 1 mīkla, nuļļu un vieninieku mīkla, binārā mīkla 8x8, dienas binārā mīkla",
+  "steps": [
+    "Aizpildi katru rūtiņu ar 0 vai 1. Nekad neliec rindā vai kolonnā blakus trīs vienādus ciparus.",
+    "Katrā rindā un kolonnā 0 ir tikpat, cik 1: laukumā 6 × 6 pa trim. Nav divu vienādu rindu un nav divu vienādu kolonnu.",
+    "Pieskaries rūtiņai vienreiz, lai būtu 0, divreiz, lai būtu 1, un trešo reizi, lai to iztukšotu. Rūtiņas ar krāsainu stūrīti pieder mīklai un paliek."
+  ],
+  "example": "Sešu rūtiņu rinda sākas ar 1, 1. Trešajā jābūt 0, citādi blakus būtu trīs 1. Ja arī piektajā ir 1, rindā jau ir visi trīs 1, tāpēc ceturtajā un sestajā rūtiņā ir 0.",
+  "faqs": [
+    {
+      "q": "Vai kādreiz ir jāmin?",
+      "a": "Nē. Pirms tu redzi mīklu, spēle to atrisina soli pa solim, izmantojot tikai to, kas redzams laukumā. Katrs solis ir drošs, tāpēc atrisinājums ir tikai viens."
+    },
+    {
+      "q": "Ko pasaka padomi?",
+      "a": "Padoms iezīmē rūtiņu, parāda, vai tur ir 0 vai 1, un paskaidro, kāpēc. Nospied pogu vēlreiz, lai to ierakstītu. Ja kāda rūtiņa ir nepareiza, vispirms parāda to."
+    },
+    {
+      "q": "Ar ko viegls līmenis atšķiras no grūta?",
+      "a": "Vieglajā līmenī vienmēr pietiek ar divām vai trim tuvām rūtiņām vai ar 0 un 1 skaitu vienā līnijā. Grūtajā jāizdomā arī visa rinda vai kolonna, vai tā jāsalīdzina ar pabeigtu."
+    },
+    {
+      "q": "Ar ko binārā mīkla atšķiras no sudoku?",
+      "a": "Ir tikai divi cipari un nav bloku. Tu meklē pārus un spraugas un skaiti 0 un 1, tāpēc sīkas piezīmes nav vajadzīgas, un mazs laukums aizņem tikai dažas minūtes."
+    },
+    {
+      "q": "Kā spēlēt pret draugu?",
+      "a": "Atrisini mīklu un spied „Kopīgot rezultātu”. Saite atver to pašu mīklu ar tavu laiku, kas jāpārspēj. Atrisinājumu tā neparāda."
+    },
+    {
+      "q": "Kas ir dienas mīkla?",
+      "a": "Viena 8 × 8 mīkla, visiem vienāda, kas mainās pusnaktī: viegla no pirmdienas līdz piektdienai un grūta nedēļas nogalē."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Nepabeigtās mīklas (pa vienai katram izmēram un līmenim, dienas mīklu un vienu no drauga), pēdējo izvēli, labākos laikus bez padomiem un dienas pēc kārtas, tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna mīkla",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "you": "Tu",
+    "best": "Rekords",
+    "size": "Izmērs",
+    "friend": "Draugs",
+    "newBest": "Jauns labākais laiks!",
+    "undo": "Atsaukt",
+    "processedLocally": "Progress paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "daily": "Dienas mīkla",
+    "solved": "Atrisināts!",
+    "time": "Laiks",
+    "hint": "Padoms",
+    "hints": "Izmantotie padomi",
+    "fillIn": "Izdarīt",
+    "dayStreak": "Dienas pēc kārtas",
+    "nextDaily": "Nākamā dienas mīkla būs pusnaktī.",
+    "row": "Rinda",
+    "column": "Kolonna",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "hard": "Grūts",
+    "gameName": "Binārā mīkla",
+    "boardLabel": "Binārā mīkla",
+    "tapHint": "Pieskaries rūtiņai: vienreiz 0, divreiz 1.",
+    "whyWrong": "Šis cipars ir nepareizs.",
+    "whyPair": "Divi vienādi ir blakus, tāpēc rūtiņā pie tiem ir otrs cipars.",
+    "clash": "Trīs blakus, par daudz viena cipara vai divas vienādas līnijas.",
+    "given": "Dotais cipars",
+    "empty": "Tukša",
+    "whyGap": "Rūtiņa ir starp diviem vienādiem, tāpēc tajā ir otrs cipars.",
+    "whyFull": "Šajā rindā vai kolonnā jau ir visi tās 0 vai visi tās 1.",
+    "whyLine": "Ar otru ciparu šeit šo rindu vai kolonnu nevarētu pabeigt.",
+    "whyTwin": "Ar otru ciparu tā būtu tāda pati kā iezīmētā rinda vai kolonna."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Binær sudoku",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Binær sudoku på nett | Gratis med 0 og 1, ny hver dag",
+  "summary": "Fyll brettet med 0 og 1, aldri tre like siffer ved siden av hverandre.",
+  "description": "Spill binær sudoku gratis uten å gjette: 6×6, 8×8 og 10×10, lett og vanskelig, ny oppgave hver dag, hint til hvert steg og en lenke til kappløp.",
+  "keywords": "binær sudoku, binær sudoku på nett, binære oppgaver, 0 og 1 sudoku, nuller og enere, binær sudoku 8x8, daglig binær sudoku",
+  "steps": [
+    "Fyll hver rute med 0 eller 1. Sett aldri tre like siffer ved siden av hverandre i en rad eller kolonne.",
+    "Hver rad og kolonne har like mange 0 som 1: tre av hver på 6 × 6. Ingen to rader er like, og ingen to kolonner.",
+    "Trykk én gang på en rute for 0, to ganger for 1 og en tredje gang for å tømme den. Ruter med et farget hjørne hører til oppgaven og blir stående."
+  ],
+  "example": "En rad på seks begynner med 1, 1. Den tredje ruten må være 0, ellers står tre 1 etter hverandre. Er den femte også 1, har raden alle sine tre 1, så den fjerde og sjette ruten er 0.",
+  "faqs": [
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Før du får se en oppgave, løser spillet den steg for steg ut fra det som synes på brettet. Hvert steg er sikkert, så det finnes bare én løsning."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer en rute, viser om den er 0 eller 1, og forklarer hvorfor. Trykk på knappen igjen for å skrive det. Er en rute feil, viser hintet det først."
+    },
+    {
+      "q": "Hva er forskjellen på lett og vanskelig?",
+      "a": "På lett holder det alltid med to eller tre ruter nær hverandre, eller antallet 0 og 1 i én linje. På vanskelig må du også tenke gjennom en hel rad eller kolonne, eller sammenligne den med en ferdig."
+    },
+    {
+      "q": "Hva er forskjellen på binær sudoku og vanlig sudoku?",
+      "a": "Det er bare to siffer og ingen bokser. Du ser etter par og hull og teller 0 og 1, så du trenger ikke notere noe smått, og et lite brett tar bare noen minutter."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven med tiden din å slå. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "En oppgave på 8 × 8 som er lik for alle og byttes ved midnatt: lett fra mandag til fredag og vanskelig i helgen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Uferdige oppgaver (én av hver størrelse og hvert nivå, dagens oppgave og én fra en venn), det siste valget ditt, bestetidene uten hint og dager på rad, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "undo": "Angre",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "level": "Nivå",
+    "easy": "Lett",
+    "hard": "Vanskelig",
+    "gameName": "Binær sudoku",
+    "boardLabel": "Binær sudoku",
+    "tapHint": "Trykk på en rute: én gang 0, to ganger 1.",
+    "whyWrong": "Dette sifferet er feil.",
+    "whyPair": "To like står ved siden av hverandre, så ruten inntil har det andre sifferet.",
+    "clash": "Tre på rad, for mange av ett siffer eller to like linjer.",
+    "given": "Fast siffer",
+    "empty": "Tom",
+    "whyGap": "Den ligger mellom to like, så den er det andre sifferet.",
+    "whyFull": "Denne raden eller kolonnen har allerede alle sine 0 eller alle sine 1.",
+    "whyLine": "Med det andre sifferet her kan raden eller kolonnen ikke fullføres.",
+    "whyTwin": "Med det andre sifferet blir den lik den merkede raden eller kolonnen."
+  }
+}

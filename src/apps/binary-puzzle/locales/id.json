@@ -1,0 +1,91 @@
+{
+  "name": "Teka-Teki Biner",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Teka-Teki Biner Online | Gratis, Baru Tiap Hari",
+  "summary": "Isi papan dengan 0 dan 1, jangan sampai tiga angka sama berjejer.",
+  "description": "Main teka-teki biner gratis tanpa menebak: 6×6, 8×8, 10×10, mudah dan sulit, soal baru tiap hari, petunjuk yang menjelaskan, dan tautan adu dengan teman.",
+  "keywords": "teka-teki biner, teka-teki biner online, sudoku biner, puzzle angka 0 dan 1, puzzle nol dan satu, teka-teki biner 8x8, teka-teki biner harian",
+  "steps": [
+    "Isi setiap kotak dengan 0 atau 1. Jangan menaruh tiga angka yang sama berdampingan dalam satu baris atau kolom.",
+    "Setiap baris dan kolom memuat 0 sebanyak 1: masing-masing tiga di papan 6 × 6. Tidak ada dua baris yang sama, begitu juga dua kolom.",
+    "Ketuk kotak sekali untuk 0, dua kali untuk 1, dan ketiga kali untuk mengosongkannya. Kotak dengan sudut terpotong bagian dari soal dan tidak berubah."
+  ],
+  "example": "Satu baris berisi enam kotak diawali 1, 1. Kotak ketiga harus 0, kalau tidak akan ada tiga 1 berjejer. Jika kotak kelima juga 1, ketiga angka 1 di baris itu sudah lengkap, jadi kotak keempat dan keenam 0.",
+  "faqs": [
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Sebelum teka-teki ditampilkan, game menyelesaikannya langkah demi langkah dari apa yang terlihat di papan. Setiap langkah pasti, jadi solusinya hanya satu."
+    },
+    {
+      "q": "Apa yang ditunjukkan petunjuk?",
+      "a": "Petunjuk menandai satu kotak, menunjukkan apakah isinya 0 atau 1, dan menjelaskan alasannya. Tekan tombolnya lagi untuk menulisnya. Jika ada kotak yang salah, itu ditunjukkan lebih dulu."
+    },
+    {
+      "q": "Apa bedanya mudah dan sulit?",
+      "a": "Di tingkat mudah, dua atau tiga kotak berdekatan, atau jumlah 0 dan 1 dalam satu jalur, selalu cukup. Di tingkat sulit, kamu juga harus memikirkan satu baris atau kolom penuh, atau membandingkannya dengan yang sudah terisi."
+    },
+    {
+      "q": "Apa bedanya teka-teki biner dengan Sudoku?",
+      "a": "Hanya ada dua angka dan tidak ada blok. Kamu mencari pasangan dan celah serta menghitung 0 dan 1, jadi tidak perlu mencatat angka kecil, dan papan kecil selesai dalam beberapa menit."
+    },
+    {
+      "q": "Bagaimana cara bermain melawan teman?",
+      "a": "Selesaikan sebuah teka-teki lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dengan waktumu untuk dikalahkan. Solusinya tidak ditampilkan."
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Satu teka-teki 8 × 8 yang sama untuk semua orang dan berganti tengah malam: mudah dari Senin sampai Jumat dan sulit di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Soal yang belum selesai (satu untuk tiap ukuran dan tingkat, soal harian, dan satu dari teman), pilihan terakhirmu, waktu terbaik tanpa petunjuk, dan jumlah hari berturut-turut, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "undo": "Urungkan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "hard": "Sulit",
+    "gameName": "Teka-Teki Biner",
+    "boardLabel": "Teka-Teki Biner",
+    "tapHint": "Ketuk kotak: sekali 0, dua kali 1.",
+    "whyWrong": "Angka ini salah.",
+    "whyPair": "Dua angka sama berdampingan, jadi kotak di sebelahnya angka lainnya.",
+    "clash": "Tiga berjejer, satu angka kebanyakan, atau dua jalur yang sama.",
+    "given": "Angka tetap",
+    "empty": "Kosong",
+    "whyGap": "Letaknya di antara dua angka yang sama, jadi isinya angka lainnya.",
+    "whyFull": "Baris atau kolom ini sudah punya semua 0 atau semua 1-nya.",
+    "whyLine": "Dengan angka lainnya di sini, baris atau kolom ini tak bisa diselesaikan.",
+    "whyTwin": "Dengan angka lainnya, isinya akan sama dengan baris atau kolom bertanda."
+  }
+}

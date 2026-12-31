@@ -1,0 +1,91 @@
+{
+  "name": "Wasan 0 da 1",
+  "categoryName": "Wasannin dabaru da grid",
+  "title": "Wasan 0 da 1 Online | Kyauta, Sabo Kullum",
+  "summary": "Cika allon da 0 da 1, kada uku iri ɗaya su jeru.",
+  "description": "Buga wasan 0 da 1 kyauta ba tare da zato ba: 6×6, 8×8 da 10×10, sauƙi da wuya, sabon wasa kullum, shawarwari masu bayani, da hanyar haɗi don gasa.",
+  "keywords": "wasan 0 da 1, wasan 0 da 1 online, sudoku na 0 da 1, wasan sifili da ɗaya, wasan dabaru 8x8, wasan lambobi na yau",
+  "steps": [
+    "Cika kowane akwati da 0 ko 1. Kada ka taɓa jera lambobi uku iri ɗaya a layi ko shafi.",
+    "Kowane layi da kowane shafi suna da adadin 0 da 1 daidai: uku na kowanne a allon 6 × 6. Babu layuka biyu iri ɗaya, haka ma shafuka biyu.",
+    "Taɓa akwati sau ɗaya don 0, sau biyu don 1, sau na uku don barinsa fanko. Akwatunan da aka yanke kusurwarsu na wasan ne, suna nan."
+  ],
+  "example": "Layi mai akwatuna shida ya fara da 1, 1. Na uku dole ya zama 0, in ba haka ba 1 uku za su jeru. Idan na biyar ma 1 ne, layin yana da 1 nasa duka uku, don haka na huɗu da na shida 0 ne.",
+  "faqs": [
+    {
+      "q": "Shin akwai lokacin da sai na yi zato?",
+      "a": "A'a. Kafin ka ga wasa, na'urar tana warware shi mataki-mataki daga abin da ake gani a kan allon. Kowane mataki tabbatacce ne, don haka mafita ɗaya ce kawai."
+    },
+    {
+      "q": "Me shawarwari ke gaya mini?",
+      "a": "Shawara tana alamta akwati, tana nuna ko 0 ne ko 1 kuma tana faɗin dalili. Sake danna maɓallin don rubuta ta. Idan wani akwati ba daidai ba ne, shawarar tana nuna shi tukuna."
+    },
+    {
+      "q": "Menene bambanci tsakanin sauƙi da wuya?",
+      "a": "A matakin Sauƙi, akwatuna biyu ko uku da ke kusa, ko ƙidayar 0 da 1 a layi ɗaya, sun isa koyaushe. A matakin Wuya, dole ne kuma ka yi tunanin layi ko shafi gaba ɗaya, ko ka kwatanta shi da wanda ya cika."
+    },
+    {
+      "q": "Yaya wasan 0 da 1 ya bambanta da Sudoku?",
+      "a": "Lambobi biyu ne kawai, kuma babu manyan akwatuna. Kana neman nau'i-nau'i da gurabe kana ƙidaya 0 da 1, don haka babu abin da za ka rubuta ƙanana, kuma ƙaramin allo yana ɗaukar ’yan mintuna kawai."
+    },
+    {
+      "q": "Yaya zan yi gasa da aboki?",
+      "a": "Warware wasa sai ka danna “Raba sakamako”. Hanyar haɗin tana buɗe wannan wasan tare da lokacinka da za a doke. Ba ta nuna mafitar."
+    },
+    {
+      "q": "Menene wasan yau?",
+      "a": "Wasa ɗaya na 8 × 8 da yake iri ɗaya ga kowa kuma yana canjawa da tsakar dare: sauƙi daga Litinin zuwa Juma'a, da wuya a ƙarshen mako."
+    },
+    {
+      "q": "Menene wasan ke adanawa?",
+      "a": "Wasanninka da ba a gama ba (ɗaya na kowane girma da mataki, na yau da ɗaya daga aboki), zaɓinka na ƙarshe, mafi kyawun lokutanka ba tare da shawara ba, da kwanakinka a jere, a wannan burauzar kawai."
+    }
+  ],
+  "ui": {
+    "allGames": "Duk wasanni",
+    "languageLabel": "Harshe",
+    "skipToContent": "Je zuwa wasa",
+    "machineDraftNotice": "Daftarin fassarar na'ura. Ana maraba da dubawa da gyara.",
+    "enableJs": "Ana buƙatar JavaScript don wasa.",
+    "howToPlay": "Yadda ake wasa",
+    "exampleLabel": "Misali",
+    "relatedGames": "Wasanni masu kama",
+    "newGame": "Sabon wasa",
+    "share": "Raba sakamako",
+    "resultShared": "Sakamakon ya shirya a raba.",
+    "shareUnavailable": "Ba a iya rabawa a wannan burauzar.",
+    "fullscreen": "Cikakken allo",
+    "you": "Kai",
+    "best": "Mafi kyau",
+    "size": "Girma",
+    "friend": "Aboki",
+    "newBest": "Sabon lokaci mafi kyau!",
+    "undo": "Janye",
+    "processedLocally": "Ci gabanka yana nan a wannan na'ura sai dai idan ka raba hanyar haɗi.",
+    "daily": "Wasan yau",
+    "solved": "An warware!",
+    "time": "Lokaci",
+    "hint": "Shawara",
+    "hints": "Shawarwarin da aka yi",
+    "fillIn": "Yi haka",
+    "dayStreak": "Kwanaki a jere",
+    "nextDaily": "Wasan yau na gaba yana zuwa da tsakar dare.",
+    "row": "Layi",
+    "column": "Shafi",
+    "level": "Mataki",
+    "easy": "Sauƙi",
+    "hard": "Wuya",
+    "gameName": "Wasan 0 da 1",
+    "boardLabel": "Wasan 0 da 1",
+    "tapHint": "Taɓa akwati: sau ɗaya 0, sau biyu 1.",
+    "whyWrong": "Wannan lambar ba daidai ba ce.",
+    "whyPair": "Biyu iri ɗaya suna kusa da juna, don haka na gefensu ɗayar lambar ne.",
+    "clash": "Uku a jere, lamba ta yi yawa, ko layuka biyu iri ɗaya.",
+    "given": "Tabbatacciyar lamba",
+    "empty": "Fanko",
+    "whyGap": "Yana tsakanin biyu iri ɗaya, don haka ɗayar lambar ne.",
+    "whyFull": "Wannan layi ko shafi ya riga ya samu duk 0 ko duk 1 nasa.",
+    "whyLine": "Da ɗayar lambar a nan, ba za a iya kammala wannan layi ko shafi ba.",
+    "whyTwin": "Da ɗayar lambar a nan, zai zama iri ɗaya da wanda aka alamta."
+  }
+}

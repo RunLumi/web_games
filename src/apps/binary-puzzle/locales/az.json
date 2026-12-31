@@ -1,0 +1,91 @@
+{
+  "name": "İkili tapmaca",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "İkili tapmaca onlayn | Pulsuz 0 və 1, hər gün yeni",
+  "summary": "Lövhəni 0 və 1 ilə doldur, üç eyni rəqəm yan-yana olmasın.",
+  "description": "İkili tapmacanı pulsuz və təxminsiz oyna: 6×6, 8×8 və 10×10, asan və çətin, hər gün yeni tapmaca, addımları izah edən ipucular və dostla yarış linki.",
+  "keywords": "ikili tapmaca, ikili tapmaca onlayn, ikili sudoku, 0 və 1 tapmacası, sıfır və bir oyunu, ikili tapmaca 8x8, gündəlik ikili tapmaca",
+  "steps": [
+    "Hər xananı 0 və ya 1 ilə doldur. Sətirdə və ya sütunda heç vaxt üç eyni rəqəmi yan-yana qoyma.",
+    "Hər sətirdə və sütunda 0-ların sayı 1-lərin sayına bərabərdir: 6 × 6 lövhədə hərəsindən üç. İki eyni sətir və iki eyni sütun olmur.",
+    "Xanaya 0 üçün bir dəfə, 1 üçün iki dəfə toxun; üçüncü toxunuş onu boşaldır. Küncü kəsik xanalar tapmacaya aiddir və qalır."
+  ],
+  "example": "Altı xanalı sətir 1, 1 ilə başlayır. Üçüncü xana 0 olmalıdır, yoxsa üç 1 yan-yana düşər. Beşinci xana da 1-dirsə, sətirdə üç 1-in hamısı var, deməli dördüncü və altıncı xanalar 0-dır.",
+  "faqs": [
+    {
+      "q": "Nə vaxtsa təxmin etməli olacağam?",
+      "a": "Xeyr. Sən tapmacanı görməzdən əvvəl oyun onu lövhədə görünənlərə əsasən addım-addım həll edir. Hər addım dəqiqdir, ona görə yalnız bir həll var."
+    },
+    {
+      "q": "İpucular mənə nə deyir?",
+      "a": "İpucu bir xananı işarələyir, onun 0, yoxsa 1 olduğunu göstərir və səbəbini deyir. Rəqəmi yazmaq üçün düyməni yenidən bas. Səhv xana varsa, ipucu əvvəlcə onu göstərir."
+    },
+    {
+      "q": "Asan və çətin arasında nə fərq var?",
+      "a": "Asan səviyyədə bir-birinə yaxın iki-üç xana, ya da bir sətirdə və ya sütunda 0 və 1-lərin sayı həmişə kifayətdir. Çətində bütöv sətir və ya sütun üzərində də düşünməli, yaxud onu dolu olanla müqayisə etməlisən."
+    },
+    {
+      "q": "İkili tapmaca Sudokudan nə ilə fərqlənir?",
+      "a": "Cəmi iki rəqəm var, kvadrat bloklar yoxdur. Cütləri və boşluqları axtarır, 0 və 1-ləri sayırsan, ona görə xırda qeydlərə ehtiyac yoxdur, kiçik lövhə isə cəmi bir neçə dəqiqə çəkir."
+    },
+    {
+      "q": "Dostuma qarşı necə oynayım?",
+      "a": "Tapmacanı həll et və “Nəticəni paylaş” düyməsini bas. Keçid eyni tapmacanı keçilməli vaxtınla açır. Həlli göstərmir."
+    },
+    {
+      "q": "Günün tapmacası nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən 8 × 8 ölçülü bir tapmaca: bazar ertəsindən cüməyə asan, həftə sonu çətin."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yarımçıq tapmacalarını (hər ölçü və səviyyədən bir, günün tapmacası və dostdan gələn bir), son seçimini, ipucusuz ən yaxşı vaxtlarını və ardıcıl günlərini, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni tapmaca",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "best": "Rekord",
+    "size": "Ölçü",
+    "friend": "Dost",
+    "newBest": "Yeni rekord!",
+    "undo": "Geri al",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Yerinə yetir",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "row": "Sətir",
+    "column": "Sütun",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "hard": "Çətin",
+    "gameName": "İkili tapmaca",
+    "boardLabel": "İkili tapmaca",
+    "tapHint": "Xanaya toxun: 0 üçün bir, 1 üçün iki dəfə.",
+    "whyWrong": "Bu rəqəm səhvdir.",
+    "whyPair": "İki eyni rəqəm yan-yanadır, deməli qonşu xana o biri rəqəmdir.",
+    "clash": "Üçü yan-yana, bir rəqəm artıqdır, ya da iki eyni sətir və ya sütun.",
+    "given": "Sabit rəqəm",
+    "empty": "Boş",
+    "whyGap": "Bu xana iki eyni rəqəmin arasındadır, deməli o biri rəqəmdir.",
+    "whyFull": "Bu sətirdə və ya sütunda artıq bütün 0-lar və ya 1-lər var.",
+    "whyLine": "Burada o biri rəqəm olsa, bu sətri və ya sütunu bitirmək olmaz.",
+    "whyTwin": "O biri rəqəm olsa, işarələnmiş sətir və ya sütunla eyni alınar."
+  }
+}

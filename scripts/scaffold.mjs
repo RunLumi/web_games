@@ -1,12 +1,18 @@
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
-import { categoryIds, defaultLocale, isCategoryId, localeIds, reservedSlugs } from '../src/lib/model.ts';
+import {
+  categoryIds,
+  defaultLocale,
+  isCategoryId,
+  requiredGameLocaleIds,
+  reservedSlugs,
+} from '../src/lib/model.ts';
 
 export function createApp(
   root,
   slug,
   category,
   fixture = 0,
-  extraLocales = localeIds.filter((lang) => lang !== defaultLocale),
+  extraLocales = requiredGameLocaleIds.filter((lang) => lang !== defaultLocale),
 ) {
   if (
     !slug ||

@@ -12,6 +12,7 @@ const lifecycle = {
     G300: 'code-breaker',
     G016: 'star-battle',
     G009: 'futoshiki',
+    G013: 'binary-puzzle',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',

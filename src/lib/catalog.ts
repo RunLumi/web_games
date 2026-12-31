@@ -8,6 +8,7 @@ import {
   isGameMeta,
   isLocaleId,
   localeIds,
+  requiredGameLocaleIds,
   reservedSlugs,
   type GameLocaleCopy,
   type Card,
@@ -135,7 +136,7 @@ for (const game of games) {
     throw new Error(`Published game ${game.slug} needs a translationStatus value.`);
   }
   if (!hasFullLocaleCoverage(game.availableLocales)) {
-    const missing = localeIds.filter((locale) => !game.availableLocales.includes(locale));
+    const missing = requiredGameLocaleIds.filter((locale) => !game.availableLocales.includes(locale));
     throw new Error(`Published game ${game.slug} is missing locale copy: ${missing.join(', ')}`);
   }
 

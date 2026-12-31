@@ -98,6 +98,11 @@ test('published games must have complete packs for every registered locale route
   assert.equal(localeIds.length, 122);
   assert.equal(hasFullLocaleCoverage(localeIds), true);
   assert.equal(hasFullLocaleCoverage(['en', 'vi']), false);
+  // Vietnamese is the only language that a game may leave out.
+  for (const locale of localeIds) {
+    const others = localeIds.filter((id) => id !== locale);
+    assert.equal(hasFullLocaleCoverage(others), locale === 'vi', locale);
+  }
 });
 
 test('game directory pagination covers 500 games once across twelve categories', () => {

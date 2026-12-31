@@ -24,22 +24,23 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Gomoku                      | Play a game of Gomoku against the computer or another person on one phone.        |
 | Ultimate Tic-Tac-Toe        | Play a game of Ultimate Tic-Tac-Toe against the computer or another person.       |
 | Four in a Row               | Play the standard board to a result; then try a few moves on the large board.     |
-| Reversi                     | Play the small board to a result against the computer or another person.         |
-| Mancala                     | Play one game to a result; then try a few moves in avalanche mode.               |
-| Checkers                    | Play one game to a result with the rules you know; say if a rule surprised you.  |
-| Nine Men's Morris           | Play one game to a result; say when you first understood what a mill does.       |
-| Sea Battle                  | Two people share one phone to a result; say if you ever saw the other ships.     |
-| Schulte Table               | Play three 5 × 5 tables; say what the two bars above the table mean.             |
-| Backgammon                  | Play one game to a result with the rules you know; say when a turn ends.         |
-| Sea Battle Solitaire        | Solve one 6 × 6 puzzle; say what the numbers mean and why you marked a square.   |
-| Sequence Memory             | Play one game to a mistake; say how you knew when to watch and when to tap.      |
-| Nonogram                    | Finish one 5 × 5 and one 10 × 10 picture; drag, and say what a hint told you.    |
-| Hashi                       | Solve one 7 × 7 and one 8 × 11 puzzle; swipe, and say what a hint told you.     |
-| Kakuro                      | Solve one 6 × 6 and one 8 × 10 puzzle; use a note, and say what a hint told you. |
-| Code Breaker                | Break one easy code, then make one for a friend; say what the dots told you.     |
-| Star Battle                 | Solve one easy puzzle; say what a cross means and how a star gets there.         |
-| Futoshiki                   | Solve one easy 5 × 5 puzzle; say which side of a sign has the larger digit.      |
-| Minesweeper                 | Clear one 9 × 9 board; put a flag, and say what a mine and a hint told you.      |
+| Reversi                     | Play the small board to a result against the computer or another person.          |
+| Mancala                     | Play one game to a result; then try a few moves in avalanche mode.                |
+| Checkers                    | Play one game to a result with the rules you know; say if a rule surprised you.   |
+| Nine Men's Morris           | Play one game to a result; say when you first understood what a mill does.        |
+| Sea Battle                  | Two people share one phone to a result; say if you ever saw the other ships.      |
+| Schulte Table               | Play three 5 × 5 tables; say what the two bars above the table mean.              |
+| Backgammon                  | Play one game to a result with the rules you know; say when a turn ends.          |
+| Sea Battle Solitaire        | Solve one 6 × 6 puzzle; say what the numbers mean and why you marked a square.    |
+| Sequence Memory             | Play one game to a mistake; say how you knew when to watch and when to tap.       |
+| Nonogram                    | Finish one 5 × 5 and one 10 × 10 picture; drag, and say what a hint told you.     |
+| Hashi                       | Solve one 7 × 7 and one 8 × 11 puzzle; swipe, and say what a hint told you.       |
+| Kakuro                      | Solve one 6 × 6 and one 8 × 10 puzzle; use a note, and say what a hint told you.  |
+| Code Breaker                | Break one easy code, then make one for a friend; say what the dots told you.      |
+| Star Battle                 | Solve one easy puzzle; say what a cross means and how a star gets there.          |
+| Futoshiki                   | Solve one easy 5 × 5 puzzle; say which side of a sign has the larger digit.       |
+| Binary Puzzle               | Solve one easy 6 × 6 puzzle; say why one cell had to be 0.                        |
+| Minesweeper                 | Clear one 9 × 9 board; put a flag, and say what a mine and a hint told you.       |
 | Chinese Checkers            | Play the short game to a result; say what the lines on the board showed you.      |
 
 ## Phone checks
