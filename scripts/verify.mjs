@@ -33,6 +33,25 @@ function assertPreview(file) {
   assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630], file);
   previews.add(file);
 }
+const analyticsScript = read(`${dist}/landing-analytics.js`);
+assert(analyticsScript.includes('G-V8Y0WNBFML'), 'site analytics asset uses the shared measurement ID');
+assert(
+  analyticsScript.includes('location.pathname') &&
+    !analyticsScript.includes('location.search') &&
+    !analyticsScript.includes('location.hash'),
+  'analytics page URLs omit query and fragment values',
+);
+assert(
+  analyticsScript.includes('globalPrivacyControl === true') &&
+    analyticsScript.includes("navigator.doNotTrack === '1'") &&
+    analyticsScript.includes("window.doNotTrack === '1'"),
+  'site analytics honors Global Privacy Control and Do Not Track',
+);
+assert(
+  analyticsScript.includes('allow_google_signals: false') &&
+    analyticsScript.includes('allow_ad_personalization_signals: false'),
+  'site analytics disables Google Signals and ad personalization',
+);
 const siteHeaders = read('scripts/headers');
 assert(
   siteHeaders.includes('https://www.googletagmanager.com') &&
