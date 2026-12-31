@@ -1,0 +1,103 @@
+{
+  "name": "Sudoku Killer",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Sudoku Killer online | Gratis, diario y sin adivinar",
+  "summary": "Un sudoku con sumas en lugar de cifras dadas. Nunca hace falta adivinar.",
+  "description": "Juega gratis al Sudoku Killer sin adivinar: 6 × 6 o 9 × 9, fácil o difícil, uno nuevo al día, pistas que explican y las combinaciones de cada jaula.",
+  "keywords": "sudoku killer, killer sudoku online, sudoku de sumas, sudoku killer 6x6, combinaciones sudoku killer, sudoku killer fácil, sudoku killer diario",
+  "steps": [
+    "Rellena el tablero de modo que cada fila, cada columna y cada bloque de borde grueso tengan cada cifra una sola vez: del 1 al 9, o del 1 al 6 en el tablero pequeño.",
+    "Las casillas rodeadas por una línea de puntos forman una jaula. Sus cifras suman el número pequeño de la esquina y ninguna se repite dentro de la jaula.",
+    "Toca una casilla y luego una cifra; la misma cifra otra vez la borra. Con «Notas» escribes en pequeño las cifras de las que dudas."
+  ],
+  "example": "Una jaula de dos casillas suma 3, así que contiene 1 y 2. Si las dos casillas están en la misma fila, ninguna otra casilla de esa fila puede ser 1 ni 2.",
+  "faqs": [
+    {
+      "q": "¿Qué diferencia hay entre el Sudoku y el Sudoku Killer?",
+      "a": "En el Sudoku Killer no se da ninguna cifra al principio. A cambio, el tablero está dividido en jaulas y sabes cuánto suman las cifras de cada una."
+    },
+    {
+      "q": "¿Hay que adivinar alguna vez?",
+      "a": "No. Antes de enseñarte un tablero, el juego lo resuelve paso a paso a partir de lo que se ve en él. Cada paso es seguro, así que solo hay una solución."
+    },
+    {
+      "q": "¿Qué cifras puede haber en una jaula?",
+      "a": "Toca una casilla y el juego muestra todas las combinaciones que aún pueden dar la suma de su jaula, por ejemplo 7+9 para 16 en dos casillas. No dice dónde va cada cifra."
+    },
+    {
+      "q": "¿Qué es la regla del 45?",
+      "a": "Las cifras del 1 al 9 suman 45, así que cada fila, columna y bloque completos también. Si las jaulas de una fila suman 38 y sobra una casilla, esa casilla es un 7. En el tablero de 6 × 6 el total es 21."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca una casilla, muestra su siguiente cifra segura y explica por qué. Pulsa el botón otra vez para escribirla. Si hay una cifra errónea, la pista la señala primero."
+    },
+    {
+      "q": "¿Qué diferencia hay entre fácil y difícil?",
+      "a": "En fácil basta con mirar una casilla, fila, columna o bloque cada vez. En difícil, además hay que comparar todas las formas de rellenar jaulas enteras."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y pulsa «Compartir resultado». El enlace abre el mismo tablero con tu tiempo por batir. No muestra la solución."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de 9 × 9 igual para todos que cambia a medianoche: fácil de lunes a viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Un tablero sin terminar de cada tamaño y nivel, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Nuevo tablero",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nueva mejor marca!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu progreso se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El próximo reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "tapHint": "Toca una casilla y luego una cifra.",
+    "notes": "Notas",
+    "erase": "Borrar",
+    "whyWrong": "Esta cifra es incorrecta.",
+    "broken": "Una suma ya no cuadra.",
+    "gameName": "Sudoku Killer",
+    "boardLabel": "Sudoku Killer",
+    "box": "Bloque",
+    "cage": "Jaula",
+    "twice": "Esta cifra está repetida.",
+    "whyLast": "Es la última casilla vacía de su jaula.",
+    "whyOnly": "Fila, columna, bloque y jaula solo dejan esta cifra.",
+    "whyPlace": "En la fila, columna o bloque marcado, solo cabe aquí.",
+    "whyRest": "Una fila, columna o bloque suma {total}. Las sumas de las jaulas solo dejan esta cifra aquí.",
+    "whySum": "Solo esta cifra cuadra la suma de la jaula aquí.",
+    "whyTaken": "Las jaulas marcadas necesitan ciertas cifras. Así, aquí solo cabe esta."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Teka-teki logika lan kothak",
+  "title": "Killer Sudoku | Gratis, Anyar Saben Dina, Tanpa Ngira-ira",
+  "summary": "Sudoku nganggo gunggung, dudu angka wiwitan. Ora perlu ngira-ira.",
+  "description": "Dolanan Killer Sudoku gratis tanpa ngira-ira: 6 × 6 utawa 9 × 9, gampang utawa angel, soal anyar saben dina, pituduh lan sebabe, kombinasi saben kurungan.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku gunggung, killer sudoku 6x6, kombinasi killer sudoku, killer sudoku gampang, killer sudoku saben dina",
+  "steps": [
+    "Isenana papan supaya saben baris, kolom, lan blok sing garise kandel ngemot saben angka sepisan: 1 nganti 9, utawa 1 nganti 6 ing papan cilik.",
+    "Kothak ing njero garis pedhot-pedhot iku siji kurungan. Gunggung angkane padha karo wilangan cilik ing pojoke, lan ora ana angka kaping pindho ing siji kurungan.",
+    "Tutul kothak banjur angka; angka sing padha maneh mbusak. Nganggo “Cathet” kowe nulis angka cilik sing durung mesthi."
+  ],
+  "example": "Kurungan rong kothak gunggunge 3, dadi isine 1 lan 2. Yen kothak loro kuwi ana ing baris sing padha, kothak liyane ing baris kuwi ora bisa 1 utawa 2.",
+  "faqs": [
+    {
+      "q": "Apa bedane Sudoku lan Killer Sudoku?",
+      "a": "Ing Killer Sudoku ora ana angka sing diwenehake ing wiwitan. Minangka gantine, papan dipérang dadi kurungan, lan kowe dikandhani gunggung angka saben kurungan."
+    },
+    {
+      "q": "Apa aku kudu tau ngira-ira?",
+      "a": "Ora. Sadurunge teka-teki dituduhake, dolanan iki ngrampungake dhisik selangkah mbaka selangkah saka apa sing katon ing papan. Saben langkah mesthi, dadi jawabane mung siji."
+    },
+    {
+      "q": "Angka apa wae sing bisa ana ing kurungan?",
+      "a": "Tutul kothak lan dolanan iki nuduhake kabeh kombinasi sing isih bisa ngasilake gunggung kurungane, contone 7+9 kanggo 16 ing rong kothak. Ora dituduhake angka endi manggon ing ngendi."
+    },
+    {
+      "q": "Apa iku aturan 45?",
+      "a": "Angka 1 nganti 9 gunggunge 45, semono uga saben baris, kolom, lan blok sing wutuh. Yen kurungan ing njero siji baris gunggunge 38 lan kari siji kothak, kothak kuwi isine 7. Ing papan 6 × 6 gunggunge 21."
+    },
+    {
+      "q": "Pituduh iku nuduhake apa?",
+      "a": "Pituduh nandhani siji kothak, nuduhake angka sabanjure sing mesthi lan nerangake sebabe. Pencet tombole maneh kanggo nulis. Yen ana angka sing salah, iku dituduhake dhisik."
+    },
+    {
+      "q": "Apa bedane gampang lan angel?",
+      "a": "Ing tingkat gampang, cukup ndeleng siji kothak, baris, kolom, utawa blok saben wektu. Ing tingkat angel, kowe uga kudu mbandhingake kabeh cara ngisi kurungan kanthi wutuh."
+    },
+    {
+      "q": "Piye carane dolanan nglawan kanca?",
+      "a": "Rampungna siji teka-teki banjur pencet “Nuduhake asil”. Tautane mbukak teka-teki sing padha karo wektumu sing kudu dikalahake. Jawabane ora dituduhake."
+    },
+    {
+      "q": "Apa iku teka-teki saben dina?",
+      "a": "Siji teka-teki 9 × 9 sing padha kanggo kabeh wong lan ganti ing tengah wengi: gampang saka Senin nganti Jumuah lan angel ing akhir minggu."
+    },
+    {
+      "q": "Apa sing disimpen dolanan iki?",
+      "a": "Siji teka-teki sing durung rampung kanggo saben ukuran lan tingkat, wektu paling apikmu tanpa pituduh lan cacahe dina urut, mung ing browser iki."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabeh dolanan",
+    "languageLabel": "Basa",
+    "skipToContent": "Menyang dolanan",
+    "machineDraftNotice": "Draf terjemahan mesin. Umpan balik lan koreksi ditampa.",
+    "enableJs": "JavaScript dibutuhake kanggo main.",
+    "howToPlay": "Cara main",
+    "exampleLabel": "Tuladha",
+    "relatedGames": "Dolanan sing gegandhengan",
+    "newGame": "Soal anyar",
+    "share": "Nuduhake asil",
+    "resultShared": "Asil wis siap dienggo bareng.",
+    "shareUnavailable": "Ora bisa nuduhake ing browser iki.",
+    "fullscreen": "Layar wutuh",
+    "you": "Kowe",
+    "best": "Rekor",
+    "size": "Ukuran",
+    "friend": "Kanca",
+    "newBest": "Rekor wektu anyar!",
+    "undo": "Batalke",
+    "processedLocally": "Kemajuanmu tetep ing piranti iki, kejaba kowe mbagekake tautan.",
+    "daily": "Soal dina iki",
+    "solved": "Rampung!",
+    "time": "Wektu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dienggo",
+    "fillIn": "Tindakna",
+    "dayStreak": "Dina urut",
+    "nextDaily": "Teka-teki dina sabanjure teka ing tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Angel",
+    "tapHint": "Tutul kothak, banjur angka.",
+    "notes": "Cathet",
+    "erase": "Busak",
+    "whyWrong": "Angka iki salah.",
+    "broken": "Ana gunggung sing wis ora bisa pas.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blok",
+    "cage": "Kurungan",
+    "twice": "Angka iki ana loro.",
+    "whyLast": "Iki kothak kosong pungkasan kurungane.",
+    "whyOnly": "Baris, kolom, blok, lan kurungan mung nyisakake angka iki.",
+    "whyPlace": "Ing baris/kolom/blok tandha, iki mung cocog ing kene.",
+    "whyRest": "Baris, kolom, utawa blok wutuh gunggunge {total}. Gunggung kurungan mung nyisakake iki.",
+    "whySum": "Mung angka iki sing nggawe gunggung kurungan pas.",
+    "whyTaken": "Kurungan sing ditandhani butuh sawetara angka dhewe. Mula mung iki sing cocog."
+  }
+}

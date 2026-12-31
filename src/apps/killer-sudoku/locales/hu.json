@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Killer Sudoku online | Ingyen, naponta új, találgatás nélkül",
+  "summary": "Sudoku, ahol megadott számjegyek helyett összegek vannak. Sosem kell tippelni.",
+  "description": "Ingyenes Killer Sudoku találgatás nélkül: 6 × 6 vagy 9 × 9, könnyű vagy nehéz, naponta új rejtvény, magyarázó tippek és minden ketrec kombinációi.",
+  "keywords": "killer sudoku, killer sudoku online, összeg sudoku, killer sudoku 6x6, killer sudoku kombinációk, könnyű killer sudoku, napi killer sudoku",
+  "steps": [
+    "Töltsd ki a táblát úgy, hogy minden sorban, oszlopban és vastag keretes blokkban minden számjegy egyszer szerepeljen: 1-től 9-ig, a kis táblán 1-től 6-ig.",
+    "A pontozott vonalon belüli mezők egy ketrecet alkotnak. Számjegyeik összege a sarokban lévő kis szám, és egy ketrecben egy számjegy sem ismétlődik.",
+    "Koppints egy mezőre, majd egy számjegyre; ugyanaz a számjegy még egyszer eltünteti. A „Jegyzet” gombbal apró számjegyeket írhatsz, amelyekben még nem vagy biztos."
+  ],
+  "example": "Egy kétmezős ketrec összege 3, tehát az 1 és a 2 van benne. Ha mindkét mező ugyanabban a sorban van, a sor többi mezőjében nem lehet 1 vagy 2.",
+  "faqs": [
+    {
+      "q": "Mi a különbség a Sudoku és a Killer Sudoku között?",
+      "a": "A Killer Sudokuban az elején egyetlen számjegy sincs megadva. Helyette a tábla ketrecekre van osztva, és tudod, mennyi az egyes ketrecek számjegyeinek összege."
+    },
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy rejtvényt, a játék lépésenként megfejti abból, ami a táblán látható. Minden lépés biztos, így csak egy megoldás van."
+    },
+    {
+      "q": "Mely számjegyek lehetnek egy ketrecben?",
+      "a": "Koppints egy mezőre, és a játék felsorolja az összes kombinációt, amellyel még kijöhet a ketrec összege, például 7+9, ha két mezőben 16. Azt nem árulja el, melyik hova kerül."
+    },
+    {
+      "q": "Mi a 45-ös szabály?",
+      "a": "Az 1–9 számjegyek összege 45, így minden teljes soré, oszlopé és blokké is. Ha egy soron belüli ketrecek összege 38, és egy mező kimarad, abba 7 kerül. A 6 × 6-os táblán az összeg 21."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöl egy mezőt, megmutatja a következő biztos számjegyét, és megindokolja. Nyomd meg újra a gombot, hogy beíródjon. Ha egy számjegy hibás, a tipp először azt mutatja."
+    },
+    {
+      "q": "Mi a különbség a könnyű és a nehéz között?",
+      "a": "Könnyű szinten elég egyszerre egy mezőt, sort, oszlopot vagy blokkot nézni. Nehéz szinten egész ketrecek összes kitöltési módját is össze kell vetned."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy mindenkinek azonos, 9 × 9 méretű rejtvény, amely éjfélkor cserélődik: hétfőtől péntekig könnyű, hétvégén nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Méretenként és szintenként egy befejezetlen rejtvényt, a tippek nélküli legjobb idődet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "hard": "Nehéz",
+    "tapHint": "Koppints egy mezőre, majd egy számjegyre.",
+    "notes": "Jegyzet",
+    "erase": "Törlés",
+    "whyWrong": "Ez a számjegy hibás.",
+    "broken": "Egy összeg már nem jöhet ki.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blokk",
+    "cage": "Ketrec",
+    "twice": "Ez a számjegy kétszer van.",
+    "whyLast": "Ez a ketrec utolsó üres mezője.",
+    "whyOnly": "A sor, oszlop, blokk és ketrec csak ezt engedi.",
+    "whyPlace": "A jelölt sorban, oszlopban vagy blokkban csak ide fér.",
+    "whyRest": "Egy teljes sor, oszlop vagy blokk {total}. A ketrecösszegek itt csak ezt engedik.",
+    "whySum": "Itt csak ezzel jön ki a ketrec összege.",
+    "whyTaken": "A jelölt ketreceknek kell néhány számjegy. Így ide csak ez fér be."
+  }
+}

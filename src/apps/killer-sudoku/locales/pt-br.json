@@ -1,0 +1,103 @@
+{
+  "name": "Sudoku Killer",
+  "categoryName": "Lógica e grades",
+  "title": "Sudoku Killer online | Grátis, novo todo dia, sem chute",
+  "summary": "Sudoku com somas no lugar dos dígitos iniciais. Você nunca precisa chutar.",
+  "description": "Jogue Sudoku Killer grátis, sem chutar: 6 × 6 ou 9 × 9, fácil ou difícil, um jogo novo por dia, dicas que explicam e as combinações de cada jaula.",
+  "keywords": "sudoku killer, killer sudoku online, sudoku de somas, sudoku killer 6x6, combinações killer sudoku, sudoku killer fácil, sudoku killer diário",
+  "steps": [
+    "Preencha o tabuleiro de modo que cada linha, cada coluna e cada bloco de borda grossa tenha cada dígito uma vez: de 1 a 9, ou de 1 a 6 no tabuleiro pequeno.",
+    "As casas dentro de uma linha pontilhada formam uma jaula. Os dígitos somam o número pequeno no canto, e nenhum dígito se repete na jaula.",
+    "Toque em uma casa e depois em um dígito; o mesmo dígito de novo o apaga. Com “Notas” você escreve dígitos pequenos sobre os quais tem dúvida."
+  ],
+  "example": "Uma jaula de duas casas tem soma 3, então contém 1 e 2. Se as duas casas estiverem na mesma linha, nenhuma outra casa dessa linha pode ser 1 ou 2.",
+  "faqs": [
+    {
+      "q": "Qual é a diferença entre Sudoku e Sudoku Killer?",
+      "a": "No Sudoku Killer nenhum dígito é dado no começo. Em vez disso, o tabuleiro é dividido em jaulas, e você sabe quanto somam os dígitos de cada uma."
+    },
+    {
+      "q": "Preciso chutar em algum momento?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo o resolve passo a passo a partir do que se vê nele. Cada passo é certo, então existe apenas uma solução."
+    },
+    {
+      "q": "Quais dígitos podem ficar em uma jaula?",
+      "a": "Toque em uma casa e o jogo lista todas as combinações que ainda podem dar a soma da jaula, por exemplo 7+9 para 16 em duas casas. Ele não diz onde vai cada dígito."
+    },
+    {
+      "q": "O que é a regra do 45?",
+      "a": "Os dígitos de 1 a 9 somam 45, portanto toda linha, coluna e bloco completos também. Se as jaulas dentro de uma linha somam 38 e sobra uma casa, essa casa é 7. No tabuleiro 6 × 6 o total é 21."
+    },
+    {
+      "q": "O que as dicas mostram?",
+      "a": "Uma dica marca uma casa, mostra o próximo dígito certo dela e explica o motivo. Aperte o botão de novo para escrevê-lo. Se houver um dígito errado, a dica mostra isso primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, basta olhar uma casa, linha, coluna ou bloco de cada vez. No difícil, você também precisa comparar todos os jeitos de preencher jaulas inteiras."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e aperte “Compartilhar resultado”. O link abre o mesmo tabuleiro com o seu tempo a ser batido. Ele não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 9 × 9 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil no fim de semana."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Um tabuleiro não terminado de cada tamanho e nível, seus melhores tempos sem dicas e seus dias seguidos, somente neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Desfazer",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Dica",
+    "hints": "Dicas usadas",
+    "fillIn": "Fazer isso",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "tapHint": "Toque em uma casa e depois em um dígito.",
+    "notes": "Notas",
+    "erase": "Apagar",
+    "whyWrong": "Este dígito está errado.",
+    "broken": "Uma soma não dá mais certo.",
+    "gameName": "Sudoku Killer",
+    "boardLabel": "Sudoku Killer",
+    "box": "Bloco",
+    "cage": "Jaula",
+    "twice": "Este dígito está repetido.",
+    "whyLast": "Esta é a última casa vazia da jaula.",
+    "whyOnly": "Linha, coluna, bloco e jaula só deixam este dígito.",
+    "whyPlace": "Na linha, coluna ou bloco marcado, ele só cabe aqui.",
+    "whyRest": "Linha, coluna ou bloco completo soma {total}. As somas das jaulas só deixam este dígito aqui.",
+    "whySum": "Só este dígito fecha a soma da jaula aqui.",
+    "whyTaken": "As jaulas marcadas precisam de alguns dígitos. Depois, só este cabe aqui."
+  }
+}

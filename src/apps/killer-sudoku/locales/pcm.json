@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logic and grid games",
+  "title": "Killer Sudoku Online | Free, New One Every Day, No Guess",
+  "summary": "Sudoku wey use total instead of numbers wey dem give you. You no need guess at all.",
+  "description": "Play Killer Sudoku free, no guess work: 6 × 6 or 9 × 9, easy or strong, new puzzle every day, hints wey talk why, and all di number mix for every cage.",
+  "keywords": "killer sudoku, killer sudoku online, sum sudoku, killer sudoku 6x6, killer sudoku combinations, easy killer sudoku, daily killer sudoku",
+  "steps": [
+    "Fill di board make every row, every column and every block wey get thick line get each number one time: 1 to 9, or 1 to 6 for di small board.",
+    "Box dem wey dey inside dotted line na one cage. Dia numbers add up to di small number for im corner, and no number fit show two times inside one cage.",
+    "Tap one box then one number; tap di same number again to comot am. With “Small mark” you fit write small numbers wey you never sure of."
+  ],
+  "example": "One cage wey get two box get total of 3, so na 1 and 2 dey inside. If di two box dey di same row, no other box for dat row fit be 1 or 2.",
+  "faqs": [
+    {
+      "q": "Wetin be di difference between Sudoku and Killer Sudoku?",
+      "a": "For Killer Sudoku dem no give any number for start. Instead, dem divide di board into cages, and dem tell you wetin di numbers for each cage add up to."
+    },
+    {
+      "q": "I go need guess at all?",
+      "a": "No. Before you see any puzzle, di game don solve am step by step from wetin person fit see for di board. Every step sure, so na only one answer dey."
+    },
+    {
+      "q": "Which numbers fit dey inside one cage?",
+      "a": "Tap one box and di game go list every number mix wey still fit make di total of im cage, like 7+9 for 16 inside two box. E no talk where each number go enter."
+    },
+    {
+      "q": "Wetin be di rule of 45?",
+      "a": "Numbers 1 to 9 add up to 45, so every full row, column and block do di same. If di cages inside one row add up to 38 and one box remain, dat box na 7. For di 6 × 6 board di total na 21."
+    },
+    {
+      "q": "Wetin di hint dey tell me?",
+      "a": "Hint go mark one box, show di next number wey sure and talk why. Press di button again to write am. If one number no correct, hint go show dat one first."
+    },
+    {
+      "q": "Wetin be di difference between easy and strong?",
+      "a": "For easy, e do make you look one box, row, column or block at a time. For strong, you must also compare all di way dem wey fit fill whole cages."
+    },
+    {
+      "q": "How I go play against my padi?",
+      "a": "Solve one puzzle and press “Send result”. Di link go open di same puzzle with your time wey im go try beat. E no go show di answer."
+    },
+    {
+      "q": "Wetin be di puzzle for today?",
+      "a": "Na one 9 × 9 puzzle wey be di same for everybody and e dey change for midnight: easy from Monday to Friday and strong for weekend."
+    },
+    {
+      "q": "Wetin di game dey save?",
+      "a": "One puzzle wey you never finish for each size and stage, your best time wey you no use hint and your days back to back, only inside dis browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All di game dem",
+    "languageLabel": "Lang wey you dey use",
+    "skipToContent": "Skip go game",
+    "machineDraftNotice": "Na machine translation draft; correction dey welcome.",
+    "enableJs": "JavaScript must dey on before you fit play.",
+    "howToPlay": "How for play am",
+    "exampleLabel": "Sample",
+    "relatedGames": "Other games",
+    "newGame": "Anoda puzzle",
+    "share": "Send result",
+    "resultShared": "Result don ready to share.",
+    "shareUnavailable": "This browser no fit share am.",
+    "fullscreen": "Big screen",
+    "you": "Yu",
+    "best": "Di best",
+    "size": "Di size",
+    "friend": "Padi",
+    "newBest": "New time wey beat all!",
+    "undo": "Return am",
+    "processedLocally": "Your progress dey dis device unless you share link.",
+    "daily": "Today puzzle",
+    "solved": "You don solve am!",
+    "time": "Your time",
+    "hint": "Give hint",
+    "hints": "Hint wey you use",
+    "fillIn": "Do am",
+    "dayStreak": "Days back to back",
+    "nextDaily": "Di next daily puzzle go land for midnight.",
+    "row": "Row number",
+    "column": "Column number",
+    "level": "Stage",
+    "easy": "Easy one",
+    "hard": "Strong one",
+    "tapHint": "Tap one box, then one number.",
+    "notes": "Small mark",
+    "erase": "Clean am",
+    "whyWrong": "Dis number no correct.",
+    "broken": "One total no dey work again.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Block",
+    "cage": "Di cage",
+    "twice": "Dis number dey two times.",
+    "whyLast": "Dis na di last empty box for im cage.",
+    "whyOnly": "Row, column, block and cage leave only dis number.",
+    "whyPlace": "For di marked row, column or block, na only here e fit.",
+    "whyRest": "Full row, column or block na {total}. Di cage totals leave only dis number here.",
+    "whySum": "Na only dis number make di cage total work here.",
+    "whyTaken": "Di marked cages need some numbers for demself. After dat, only dis one fit here."
+  }
+}

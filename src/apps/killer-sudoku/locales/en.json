@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Killer Sudoku Online | Free, New Every Day, No Guessing",
+  "summary": "Sudoku with sums instead of given digits. You never have to guess.",
+  "description": "Play Killer Sudoku free, with no guessing: 6 × 6 or 9 × 9, easy or hard, a new puzzle every day, hints that say why, and the combinations for every cage.",
+  "keywords": "killer sudoku, killer sudoku online, sum sudoku, killer sudoku 6x6, killer sudoku combinations, killer sudoku easy, daily killer sudoku",
+  "steps": [
+    "Fill the board so that every row, every column and every box with a thick border has each digit once: 1 to 9, or 1 to 6 on the small board.",
+    "Cells inside a dotted line are a cage. Their digits add up to the small number in its corner, and no digit appears twice in a cage.",
+    "Tap a cell and then a digit; the same digit again takes it away. With “Notes” you write small digits that you are not sure about."
+  ],
+  "example": "A cage of two cells has the sum 3, so it holds 1 and 2. If both cells are in the same row, no other cell of that row can be 1 or 2.",
+  "faqs": [
+    {
+      "q": "What is the difference between Sudoku and Killer Sudoku?",
+      "a": "In Killer Sudoku no digits are given at the start. Instead, the board is divided into cages, and you are told what the digits of each cage add up to."
+    },
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Before you see a puzzle, the game solves it step by step from what is visible on the board. Each step is certain, so there is only one solution."
+    },
+    {
+      "q": "Which digits can be in a cage?",
+      "a": "Tap a cell and the game lists every combination that can still make the sum of its cage, for example 7+9 for 16 in two cells. It does not say where each digit goes."
+    },
+    {
+      "q": "What is the rule of 45?",
+      "a": "The digits 1 to 9 add up to 45, so every full row, column and box does too. If the cages inside a row add up to 38 and one cell is left over, that cell is 7. On the 6 × 6 board the total is 21."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks a cell, shows its next certain digit and says why. Press the button again to write it. If a digit is wrong, the hint shows that first."
+    },
+    {
+      "q": "What is the difference between easy and hard?",
+      "a": "On easy, it is enough to look at one cell, row, column or box at a time. On hard, you also have to compare all the ways to fill whole cages."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle with your time to beat. It does not show the solution."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One 9 × 9 puzzle that is the same for everyone and changes at midnight: easy from Monday to Friday and hard at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "One unfinished puzzle of each size and level, your best times without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "undo": "Undo",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "level": "Level",
+    "easy": "Easy",
+    "hard": "Hard",
+    "tapHint": "Tap a cell, then a digit.",
+    "notes": "Notes",
+    "erase": "Erase",
+    "whyWrong": "This digit is wrong.",
+    "broken": "A sum no longer works.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Box",
+    "cage": "Cage",
+    "twice": "This digit is there twice.",
+    "whyLast": "This is the last empty cell of its cage.",
+    "whyOnly": "The row, the column, the box and the cage leave only this digit.",
+    "whyPlace": "In the marked row, column or box, this digit fits only here.",
+    "whyRest": "A full row, column or box adds up to {total}. The cage sums leave only this digit here.",
+    "whySum": "Only this digit makes the sum of the cage work here.",
+    "whyTaken": "The marked cages need some digits for themselves. After that, only this one fits here."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Wasannin dabaru da grid",
+  "title": "Killer Sudoku Online | Kyauta, Sabo Kullum, Babu Zato",
+  "summary": "Sudoku mai jimloli maimakon lambobin da aka bayar. Ba sai ka yi zato ba.",
+  "description": "Buga Killer Sudoku kyauta ba tare da zato ba: 6 × 6 ko 9 × 9, sauƙi ko wuya, sabon wasa kullum, shawarwari masu bayyana dalili da haɗe-haɗen kowane keji.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku na jimla, killer sudoku 6x6, haɗe-haɗen killer sudoku, killer sudoku mai sauƙi, killer sudoku na yau",
+  "steps": [
+    "Cika allon don kowane layi, kowane shafi da kowane bulo mai kauri iyaka ya ƙunshi kowace lamba sau ɗaya: 1 zuwa 9, ko 1 zuwa 6 a ƙaramin allo.",
+    "Akwatunan da ke cikin layin ɗigo keji ne. Lambobinsu suna haɗuwa zuwa ƙaramar lambar da ke kusurwarsa, kuma babu lambar da ke fitowa sau biyu a keji.",
+    "Taɓa akwati sannan lamba; sake taɓa lambar yana cire ta. Da “Bayanai” kana rubuta ƙananan lambobin da ba ka tabbatar ba."
+  ],
+  "example": "Keji mai akwatuna biyu yana da jimlar 3, don haka yana ɗauke da 1 da 2. Idan duka akwatunan suna layi ɗaya, babu wani akwati a wannan layin da zai iya zama 1 ko 2.",
+  "faqs": [
+    {
+      "q": "Menene bambanci tsakanin Sudoku da Killer Sudoku?",
+      "a": "A Killer Sudoku ba a ba da kowace lamba a farko. Maimakon haka, an raba allon zuwa kejuna, kuma ana gaya maka jimlar lambobin kowane keji."
+    },
+    {
+      "q": "Shin akwai lokacin da sai na yi zato?",
+      "a": "A'a. Kafin ka ga wasa, na'urar tana warware shi mataki-mataki daga abin da ake gani a kan allon. Kowane mataki tabbatacce ne, don haka mafita ɗaya ce kawai."
+    },
+    {
+      "q": "Waɗanne lambobi za su iya kasancewa a keji?",
+      "a": "Taɓa akwati, wasan zai jera kowane haɗi da har yanzu zai iya ba da jimlar kejinsa, misali 7+9 don 16 a akwatuna biyu. Ba ya faɗin inda kowace lamba za ta shiga."
+    },
+    {
+      "q": "Menene dokar 45?",
+      "a": "Lambobi 1 zuwa 9 jimlarsu 45 ce, haka ma kowane cikakken layi, shafi da bulo. Idan kejunan da ke cikin layi sun kai 38 kuma akwati ɗaya ya rage, wannan akwatin 7 ne. A allon 6 × 6 jimlar 21 ce."
+    },
+    {
+      "q": "Me shawarwari ke gaya mini?",
+      "a": "Shawara tana alamta akwati, tana nuna lambarsa ta gaba da aka tabbatar kuma tana faɗin dalili. Sake danna maɓallin don rubuta ta. Idan wata lamba ba daidai ba ce, shawarar tana nuna ta tukuna."
+    },
+    {
+      "q": "Menene bambanci tsakanin sauƙi da wuya?",
+      "a": "A matakin sauƙi, ya isa ka duba akwati, layi, shafi ko bulo ɗaya a lokaci guda. A matakin wuya, dole ne kuma ka kwatanta duk hanyoyin cika kejuna gaba ɗaya."
+    },
+    {
+      "q": "Yaya zan yi gasa da aboki?",
+      "a": "Warware wasa sai ka danna “Raba sakamako”. Hanyar haɗin tana buɗe wannan wasan tare da lokacinka da za a doke. Ba ta nuna mafitar."
+    },
+    {
+      "q": "Menene wasan yau?",
+      "a": "Wasa ɗaya na 9 × 9 da yake iri ɗaya ga kowa kuma yana canjawa da tsakar dare: sauƙi daga Litinin zuwa Juma'a, da wuya a ƙarshen mako."
+    },
+    {
+      "q": "Menene wasan ke adanawa?",
+      "a": "Wasa ɗaya da ba a gama ba na kowane girma da mataki, mafi kyawun lokutanka ba tare da shawara ba da kwanakinka a jere, a cikin wannan burauzar kawai."
+    }
+  ],
+  "ui": {
+    "allGames": "Duk wasanni",
+    "languageLabel": "Harshe",
+    "skipToContent": "Je zuwa wasa",
+    "machineDraftNotice": "Daftarin fassarar na'ura. Ana maraba da dubawa da gyara.",
+    "enableJs": "Ana buƙatar JavaScript don wasa.",
+    "howToPlay": "Yadda ake wasa",
+    "exampleLabel": "Misali",
+    "relatedGames": "Wasanni masu kama",
+    "newGame": "Sabon wasa",
+    "share": "Raba sakamako",
+    "resultShared": "Sakamakon ya shirya a raba.",
+    "shareUnavailable": "Ba a iya rabawa a wannan burauzar.",
+    "fullscreen": "Cikakken allo",
+    "you": "Kai",
+    "best": "Mafi kyau",
+    "size": "Girma",
+    "friend": "Aboki",
+    "newBest": "Sabon lokaci mafi kyau!",
+    "undo": "Janye",
+    "processedLocally": "Ci gabanka yana nan a wannan na'ura sai dai idan ka raba hanyar haɗi.",
+    "daily": "Wasan yau",
+    "solved": "An warware!",
+    "time": "Lokaci",
+    "hint": "Shawara",
+    "hints": "Shawarwarin da aka yi",
+    "fillIn": "Yi haka",
+    "dayStreak": "Kwanaki a jere",
+    "nextDaily": "Wasan yau na gaba yana zuwa da tsakar dare.",
+    "row": "Layi",
+    "column": "Shafi",
+    "level": "Mataki",
+    "easy": "Sauƙi",
+    "hard": "Wuya",
+    "tapHint": "Taɓa akwati, sannan lamba.",
+    "notes": "Bayanai",
+    "erase": "Goge",
+    "whyWrong": "Wannan lambar ba daidai ba ce.",
+    "broken": "Wata jimla ba za ta yiwu ba kuma.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Bulo",
+    "cage": "Keji",
+    "twice": "Wannan lambar tana nan sau biyu.",
+    "whyLast": "Wannan ne akwati fanko na ƙarshe a kejinsa.",
+    "whyOnly": "Layi, shafi, bulo da keji sun bar wannan lambar kawai.",
+    "whyPlace": "A layi, shafi ko bulon da aka alamta, lambar nan kaɗai ta dace.",
+    "whyRest": "Cikakken layi, shafi ko bulo {total} ne. Jimlolin keji sun bar wannan lambar kawai.",
+    "whySum": "Wannan lambar kaɗai ke cika jimlar keji a nan.",
+    "whyTaken": "Kejunan da aka alamta suna buƙatar wasu lambobi. Bayan haka, wannan kaɗai ya dace."
+  }
+}

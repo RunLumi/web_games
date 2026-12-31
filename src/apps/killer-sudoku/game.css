@@ -1,0 +1,475 @@
+/* A sheet of stamps: a pistachio album page, pale paper, perforated cages, and postmark red for everything a hint says. */
+.sheet-game {
+  --page: #c5dda0;
+  --leaf: #e6f2d2;
+  --ink: #17301f;
+  --paper: #fffef9;
+  --edge: #6d8a45;
+  --mark: #a0163a;
+  --most: 3.25rem;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: var(--page);
+  color: var(--ink);
+}
+.workbench .sheet-game p,
+.workbench .sheet-game strong {
+  margin: 0;
+  color: inherit;
+}
+.sheet-top,
+.sheet-result,
+.sheet-actions,
+.sheet-choices {
+  width: min(100%, 34rem);
+}
+.sheet-game button {
+  color: inherit;
+}
+.sheet-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.sheet-game .sheet-daily {
+  min-width: 0;
+  min-height: 44px;
+  margin-inline-end: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--mark);
+  border-radius: 1.5rem;
+  color: var(--mark);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: start;
+}
+.sheet-game svg {
+  flex: none;
+}
+.sheet-daily span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.sheet-game .sheet-daily[aria-pressed='true'] {
+  background: var(--mark);
+  color: #fff;
+}
+.sheet-time {
+  font: 650 1.1875rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.sheet-full {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--edge);
+  border-radius: 1.5rem;
+}
+.sheet-rival {
+  text-align: center;
+}
+.sheet-stage {
+  width: 100%;
+  container-type: inline-size;
+}
+.sheet-board {
+  --cell: min(var(--most), 100cqi / var(--size));
+  position: relative;
+  width: calc(var(--cell) * var(--size));
+  display: grid;
+  grid-template-columns: repeat(var(--size), var(--cell));
+  grid-auto-rows: var(--cell);
+  margin-inline: auto;
+  background: var(--paper);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+/* Four pale papers, so that no two cages side by side have the same one. */
+.sheet-game .sheet-cell {
+  --tint: #fff3c9;
+  --shade: transparent;
+  position: relative;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0.5px solid #8b9a86;
+  border-radius: 0;
+  background: linear-gradient(var(--shade), var(--shade)) var(--tint);
+  color: var(--ink);
+  touch-action: manipulation;
+  scroll-margin: 2rem 1rem 16rem;
+}
+.sheet-game .sheet-cell[data-tint='1'] {
+  --tint: #d9eafc;
+}
+.sheet-game .sheet-cell[data-tint='2'] {
+  --tint: #fbdfe3;
+}
+.sheet-game .sheet-cell[data-tint='3'] {
+  --tint: #fffef9;
+}
+.sheet-game .sheet-cell.is-near {
+  --shade: rgb(23 48 31 / 12%);
+}
+.sheet-game .sheet-cell.is-same {
+  --shade: rgb(23 48 31 / 30%);
+}
+/* The perforation of the cages and the thick lines of the boxes. They lie on the cells. */
+.sheet-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  fill: none;
+  stroke: var(--ink);
+}
+.sheet-lines path {
+  vector-effect: non-scaling-stroke;
+}
+.sheet-cages {
+  stroke-width: 1.25px;
+  stroke-dasharray: 3 2.5;
+}
+.sheet-boxes {
+  stroke-width: 2.5px;
+  stroke-linecap: square;
+}
+.sheet-sum {
+  position: absolute;
+  z-index: 1;
+  top: 2%;
+  left: 2%;
+  padding: 0.06em 0.12em 0.02em 0.16em;
+  background: linear-gradient(var(--shade), var(--shade)) var(--tint);
+  font: 700 calc(var(--cell) * 0.29) / 1 var(--mono);
+  letter-spacing: -0.05em;
+}
+/* Lighter in weight, not in colour, so that it stays readable on every shade. */
+.sheet-game .sheet-sum.is-done {
+  font-weight: 450;
+}
+/* A sum that cannot work any more: a dark plate with a line through it, not only another colour. */
+.sheet-game .sheet-sum.is-wrong {
+  background: var(--mark);
+  color: #fff;
+  text-decoration: line-through;
+}
+.sheet-digit {
+  margin-top: 16%;
+  font: 650 calc(var(--cell) * 0.56) / 1 var(--mono);
+}
+.is-clash .sheet-digit {
+  color: var(--mark);
+  text-decoration: underline wavy 1.5px;
+  text-underline-offset: 0.08em;
+}
+.sheet-notes {
+  position: absolute;
+  inset: 28% 10% 10%;
+  display: grid;
+  grid-template: repeat(3, minmax(0, 1fr)) / repeat(3, minmax(0, 1fr));
+  place-items: center;
+}
+.sheet-notes i {
+  font: 600 calc(var(--cell) * 0.23) / 1 var(--mono);
+  color: #33483a;
+}
+.sheet-digit.is-hint,
+.sheet-notes.is-hint i {
+  color: var(--mark);
+}
+.sheet-digit.is-hint {
+  text-decoration: underline dotted 2px;
+  text-underline-offset: 0.12em;
+}
+.sheet-game .sheet-cell.is-chosen {
+  --tint: #ffd24a;
+  --shade: transparent;
+  box-shadow: inset 0 0 0 max(2px, calc(var(--cell) * 0.07)) var(--ink);
+}
+.sheet-game .sheet-cell.is-because {
+  --tint: #ffffff;
+  --shade: transparent;
+  box-shadow: inset 0 0 0 max(2px, calc(var(--cell) * 0.07)) var(--mark);
+}
+.sheet-game .sheet-cell.is-wrong {
+  --tint: #ffc2b0;
+  --shade: transparent;
+  box-shadow: inset 0 0 0 max(2px, calc(var(--cell) * 0.07)) var(--mark);
+}
+.sheet-cell.is-wrong .sheet-digit {
+  text-decoration: line-through;
+}
+.sheet-game .sheet-cell:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: -3px;
+}
+@media (hover: hover) {
+  .sheet-board:not(.is-done) .sheet-cell:not(.is-chosen, .is-because, .is-wrong):hover {
+    --shade: rgb(23 48 31 / 20%);
+  }
+}
+.sheet-game .sheet-board.is-done .sheet-cell {
+  cursor: default;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sheet-board.is-done .sheet-digit {
+    animation: sheet-shine 700ms ease-out;
+  }
+}
+@keyframes sheet-shine {
+  from {
+    opacity: 0.25;
+  }
+}
+.sheet-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  text-align: center;
+  scroll-margin-block: 1rem 2rem;
+}
+.sheet-result:focus {
+  outline: none;
+}
+.sheet-solved {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.workbench .sheet-game .sheet-record {
+  padding: 0.25rem 0.875rem;
+  background: var(--paper);
+  font-weight: 700;
+}
+.sheet-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  padding-block: 0.5rem;
+  background: var(--page);
+}
+.sheet-news,
+.sheet-room i {
+  font-weight: 550;
+  line-height: 1.35;
+}
+.sheet-bar > .sheet-room {
+  width: min(100%, 34rem);
+  min-height: 3.1rem;
+}
+/* The text lies on invisible copies of every text that can stand there, in the font of the device. */
+.sheet-room {
+  display: grid;
+  align-items: center;
+  text-align: center;
+}
+.sheet-room > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.sheet-room i {
+  font-style: normal;
+  visibility: hidden;
+}
+.sheet-room i::before {
+  content: attr(data-text);
+}
+.sheet-button .sheet-room i {
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.sheet-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.375rem;
+}
+.sheet-game .sheet-actions .sheet-button {
+  min-height: 50px;
+  padding-block: 0.125rem;
+  flex-direction: column;
+  gap: 0;
+  padding-inline: 0.25rem;
+  border-radius: 0.75rem;
+  font-size: 0.9375rem;
+}
+.sheet-game .sheet-pencil[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+/* Every key is wider than a thumb: five and five, or four and three with a wide one to erase. */
+.sheet-keys {
+  width: min(100%, 34rem);
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.25rem;
+}
+.sheet-keys[data-size='6'] {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.sheet-keys[data-size='6'] [data-key='0'] {
+  grid-column: span 2;
+}
+.sheet-game .sheet-keys .is-used {
+  border-style: dashed;
+  background: transparent;
+}
+.sheet-game .sheet-keys button {
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 0.5rem;
+  background: var(--paper);
+  font: 650 1.375rem/1 var(--mono);
+}
+.sheet-game .sheet-keys button:hover {
+  background: var(--leaf);
+}
+.sheet-keys button:active {
+  transform: translateY(1px);
+}
+.sheet-keys button:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: 1px;
+}
+/* Two lines of combinations; the edge of a third one shows that there are more to scroll to. */
+.workbench .sheet-game .sheet-ways {
+  max-height: 3.1rem;
+  align-self: start;
+  overflow-y: auto;
+  scrollbar-width: none;
+  font: 500 0.9375rem/1.4 var(--mono);
+  text-align: start;
+}
+.sheet-ways span:not(.sr-only) {
+  display: inline-block;
+  margin-inline-start: 0.75em;
+}
+.sheet-ways b {
+  font-weight: 750;
+}
+.sheet-choices {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+.sheet-button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.sheet-game .sheet-choices button[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+.sheet-game .sheet-button {
+  min-height: 48px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.sheet-game .sheet-button.is-main {
+  padding-inline: 0.625rem;
+  border-color: var(--mark);
+  background: var(--mark);
+  color: #fff;
+}
+.sheet-game .sheet-button[aria-disabled='true'] {
+  border-color: var(--edge);
+  color: #3f5426;
+  cursor: default;
+}
+.sheet-game :is(.sheet-button, .sheet-full):not([aria-disabled='true']):hover {
+  border-color: var(--mark);
+}
+.sheet-button:active {
+  transform: translateY(1px);
+}
+.sheet-game :is(.sheet-button, .sheet-daily, .sheet-full):focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: 2px;
+}
+.sheet-notice {
+  text-align: center;
+}
+/* It stays in the page while empty, so that screen readers announce what comes into it. */
+.sheet-notice:empty {
+  position: absolute;
+}
+.sheet-choices button {
+  min-height: 44px;
+  padding: 0.375rem 0.125rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.sheet-choices button + button {
+  border-inline-start: 2px solid var(--ink);
+}
+.sheet-choices button:not([aria-pressed='true']):hover {
+  background: var(--leaf);
+}
+.sheet-choices button:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: -4px;
+}
+.sheet-game:fullscreen,
+.sheet-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+}
+/* In full screen the whole board is on the screen when its cells stay large enough. */
+.sheet-game:is(:fullscreen, .game-fullscreen-fallback) .sheet-board {
+  --most: max(1.875rem, min(5rem, (100dvh - 21rem) / var(--size)));
+}
+/* On a phone the game fills its frame, so the squares are as large as they can be. */
+@media (max-width: 480px) {
+  .sheet-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .sheet-game {
+    gap: 0.5rem;
+    padding: 0.5rem 0.25rem 0.75rem;
+  }
+  .sheet-top,
+  .sheet-bar {
+    padding-inline: 0.25rem;
+  }
+}
+@media (min-width: 48rem) {
+  .sheet-game:not(:fullscreen, .game-fullscreen-fallback) {
+    --most: 3.5rem;
+  }
+}

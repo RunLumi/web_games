@@ -1,0 +1,103 @@
+{
+  "name": "Killersudoku",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Killersudoku online | Gratis, ny varje dag, inga gissningar",
+  "summary": "Sudoku med summor i stället för givna siffror. Du behöver aldrig gissa.",
+  "description": "Spela killersudoku gratis utan gissningar: 6 × 6 eller 9 × 9, lätt eller svår, nytt varje dag, tips som förklarar och kombinationerna för varje bur.",
+  "keywords": "killersudoku, killer sudoku, killer sudoku online, summasudoku, killer sudoku 6x6, killer sudoku kombinationer, killer sudoku lätt",
+  "steps": [
+    "Fyll brädet så att varje rad, varje kolumn och varje block med tjock ram har varje siffra en gång: 1 till 9, eller 1 till 6 på det lilla brädet.",
+    "Rutorna innanför en prickad linje är en bur. Deras siffror blir tillsammans det lilla talet i hörnet, och ingen siffra förekommer två gånger i en bur.",
+    "Tryck på en ruta och sedan på en siffra; samma siffra igen tar bort den. Med ”Anteckna” skriver du små siffror som du inte är säker på."
+  ],
+  "example": "En bur med två rutor har summan 3, alltså innehåller den 1 och 2. Om båda rutorna ligger på samma rad kan ingen annan ruta på den raden vara 1 eller 2.",
+  "faqs": [
+    {
+      "q": "Vad är skillnaden mellan sudoku och killersudoku?",
+      "a": "I killersudoku finns inga siffror från början. I stället är brädet indelat i burar, och du får veta vad siffrorna i varje bur blir tillsammans."
+    },
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se ett pussel löser spelet det steg för steg utifrån det som syns på brädet. Varje steg är säkert, så det finns bara en lösning."
+    },
+    {
+      "q": "Vilka siffror kan finnas i en bur?",
+      "a": "Tryck på en ruta så listar spelet alla kombinationer som fortfarande kan ge burens summa, till exempel 7+9 för 16 i två rutor. Det säger inte var varje siffra ska stå."
+    },
+    {
+      "q": "Vad är 45-regeln?",
+      "a": "Siffrorna 1 till 9 blir tillsammans 45, och det gäller varje full rad, kolumn och block. Om burarna i en rad blir 38 och en ruta blir över är den rutan 7. På brädet med 6 × 6 är summan 21."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar en ruta, visar rutans nästa säkra siffra och förklarar varför. Tryck på knappen igen för att skriva in den. Om en siffra är fel visar tipset det först."
+    },
+    {
+      "q": "Vad är skillnaden mellan lätt och svår?",
+      "a": "På lätt räcker det att titta på en ruta, rad, kolumn eller ett block i taget. På svår måste du också jämföra alla sätt att fylla hela burar."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 9 × 9 som är detsamma för alla och byts vid midnatt: lätt måndag till fredag och svårt på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Ett oavslutat pussel för varje storlek och nivå, dina bästa tider utan tips och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "hard": "Svår",
+    "tapHint": "Tryck på en ruta och sedan på en siffra.",
+    "notes": "Anteckna",
+    "erase": "Sudda",
+    "whyWrong": "Den här siffran är fel.",
+    "broken": "En summa går inte längre ihop.",
+    "gameName": "Killersudoku",
+    "boardLabel": "Killersudoku",
+    "box": "Block",
+    "cage": "Bur",
+    "twice": "Den här siffran finns två gånger.",
+    "whyLast": "Det här är burens sista tomma ruta.",
+    "whyOnly": "Raden, kolumnen, blocket och buren lämnar bara den här siffran.",
+    "whyPlace": "I markerad rad, kolumn eller block passar siffran bara här.",
+    "whyRest": "Full rad, kolumn eller block: {total}. Bursummorna lämnar bara denna.",
+    "whySum": "Bara den här siffran får burens summa att gå ihop.",
+    "whyTaken": "De markerade burarna behöver vissa siffror. Sedan passar bara denna här."
+  }
+}

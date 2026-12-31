@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Míreanna mearaí loighic agus eangaí",
+  "title": "Killer Sudoku ar líne | Saor in aisce gach lá, gan tomhas",
+  "summary": "Sudoku le suimeanna in áit digití tugtha. Ní gá duit buille faoi thuairim a thabhairt riamh.",
+  "description": "Imir Killer Sudoku saor in aisce, gan tomhas: 6 × 6 nó 9 × 9, éasca nó deacair, puzal nua gach lá, leideanna le míniú agus teaglamaí gach caighin.",
+  "keywords": "killer sudoku, killer sudoku ar líne, sudoku suimeanna, killer sudoku 6x6, teaglamaí killer sudoku, killer sudoku éasca, killer sudoku laethúil",
+  "steps": [
+    "Líon an clár sa chaoi go mbeidh gach digit uair amháin i ngach ró, i ngach colún agus i ngach bosca le himlíne thiubh: 1 go 9, nó 1 go 6 ar an gclár beag.",
+    "Is caighean iad na cealla taobh istigh de líne phoncaithe. Is ionann suim a ndigití agus an uimhir bheag sa chúinne, agus ní bhíonn digit faoi dhó i gcaighean.",
+    "Tapáil cill agus ansin digit; baineann an digit chéanna arís í. Le “Nótaí” scríobhann tú digití beaga nach bhfuil tú cinnte fúthu."
+  ],
+  "example": "Tá suim 3 ag caighean dhá chill, mar sin tá 1 agus 2 ann. Má tá an dá chill sa ró céanna, ní féidir 1 ná 2 a bheith in aon chill eile sa ró sin.",
+  "faqs": [
+    {
+      "q": "Cad é an difríocht idir Sudoku agus Killer Sudoku?",
+      "a": "In Killer Sudoku ní thugtar aon digit ag an tús. Ina áit sin, tá an clár roinnte ina chaighin, agus insítear duit suim dhigití gach caighin."
+    },
+    {
+      "q": "An mbeidh orm buille faoi thuairim a thabhairt riamh?",
+      "a": "Ní bheidh. Sula bhfeiceann tú puzal, réitíonn an cluiche céim ar chéim é ón méid atá le feiceáil ar an gclár. Tá gach céim cinnte, mar sin níl ach réiteach amháin ann."
+    },
+    {
+      "q": "Cé na digití is féidir a bheith i gcaighean?",
+      "a": "Tapáil cill agus liostaíonn an cluiche gach teaglaim a d’fhéadfadh suim a caighin a dhéanamh fós, mar shampla 7+9 do 16 in dhá chill. Ní deir sé cá dtéann gach digit."
+    },
+    {
+      "q": "Cad í riail an 45?",
+      "a": "Is é 45 suim na ndigití 1 go 9, agus mar sin suim gach ró, colúin agus bosca iomláin freisin. Má tá suim 38 ag na caighin i ró agus cill amháin fágtha, is é 7 atá inti. Ar an gclár 6 × 6 is é 21 an t-iomlán."
+    },
+    {
+      "q": "Cad a insíonn na leideanna dom?",
+      "a": "Marcálann leid cill, taispeánann sí an chéad digit chinnte eile inti agus deir sí cén fáth. Brúigh an cnaipe arís chun í a scríobh. Má tá digit mhícheart ann, taispeánann an leid é sin ar dtús."
+    },
+    {
+      "q": "Cad é an difríocht idir éasca agus deacair?",
+      "a": "Ar an leibhéal éasca, is leor féachaint ar chill, ró, colún nó bosca amháin ag an am. Ar an leibhéal deacair, ní mór duit gach bealach chun caighin iomlána a líonadh a chur i gcomparáid freisin."
+    },
+    {
+      "q": "Conas a imrím in aghaidh carad?",
+      "a": "Réitigh puzal agus brúigh “Comhroinn toradh”. Osclaíonn an nasc an puzal céanna le d’am le sárú. Ní thaispeánann sé an réiteach."
+    },
+    {
+      "q": "Cad é an puzal laethúil?",
+      "a": "Puzal 9 × 9 amháin atá mar an gcéanna do chách agus a athraíonn ag meán oíche: éasca ó Luan go hAoine agus deacair ag an deireadh seachtaine."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Puzal neamhchríochnaithe amháin de gach méid agus leibhéal, na hamanna is fearr atá agat gan leideanna agus do laethanta as a chéile, sa bhrabhsálaí seo amháin."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "newGame": "Puzal nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "you": "Tusa",
+    "best": "Is fearr",
+    "size": "Méid",
+    "friend": "Cara",
+    "newBest": "Am is fearr nua!",
+    "undo": "Cealaigh",
+    "processedLocally": "Fanann do dhul chun cinn ar an ngléas seo mura gcomhroinneann tú nasc.",
+    "daily": "Puzal an lae",
+    "solved": "Réitithe!",
+    "time": "Am",
+    "hint": "Leid",
+    "hints": "Leideanna úsáidte",
+    "fillIn": "Déan é",
+    "dayStreak": "Laethanta as a chéile",
+    "nextDaily": "Tiocfaidh an chéad phuzal laethúil eile ag meán oíche.",
+    "row": "Ró",
+    "column": "Colún",
+    "level": "Leibhéal",
+    "easy": "Éasca",
+    "hard": "Deacair",
+    "tapHint": "Tapáil cill, ansin digit.",
+    "notes": "Nótaí",
+    "erase": "Scrios",
+    "whyWrong": "Tá an digit seo mícheart.",
+    "broken": "Níl suim amháin ag obair a thuilleadh.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Bosca",
+    "cage": "Caighean",
+    "twice": "Tá an digit seo ann faoi dhó.",
+    "whyLast": "Seo í an chill fholamh dheireanach ina caighean.",
+    "whyOnly": "Ní fhágann ró, colún, bosca ná caighean ach an digit seo.",
+    "whyPlace": "Sa ró, colún nó bosca marcáilte, ní oireann sí ach anseo.",
+    "whyRest": "Is é {total} suim ró, colúin nó bosca. Ní fhágann na caighin ach í seo.",
+    "whySum": "Ní oibríonn suim an chaighin anseo ach leis an digit seo.",
+    "whyTaken": "Teastaíonn digití áirithe ó na caighin mharcáilte. Ní oireann ach í seo ansin."
+  }
+}

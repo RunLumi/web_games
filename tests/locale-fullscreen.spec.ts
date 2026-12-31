@@ -41,6 +41,7 @@ for (const slug of [
   'star-battle',
   'futoshiki',
   'binary-puzzle',
+  'killer-sudoku',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',

@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Killer Sudoku veebis | Tasuta, iga päev uus, arvamata",
+  "summary": "Sudoku, kus etteantud numbrite asemel on summad. Arvata pole kunagi vaja.",
+  "description": "Mängi Killer Sudokut tasuta ja arvamata: 6 × 6 või 9 × 9, kerge või raske, iga päev uus, põhjendavad vihjed ja iga puuri kombinatsioonid.",
+  "keywords": "killer sudoku, killer sudoku veebis, summasudoku, killer sudoku 6x6, killer sudoku kombinatsioonid, kerge killer sudoku, päeva killer sudoku",
+  "steps": [
+    "Täida laud nii, et igas reas, veerus ja paksu äärega plokis on iga number üks kord: 1 kuni 9 või väikesel laual 1 kuni 6.",
+    "Punktiirjoone sees olevad ruudud on puur. Nende numbrid annavad kokku nurgas oleva väikese arvu ja ükski number ei esine puuris kaks korda.",
+    "Puuduta ruutu ja siis numbrit; sama number uuesti võtab selle ära. Valikuga „Märkmed“ kirjutad väikseid numbreid, milles sa kindel pole."
+  ],
+  "example": "Kahe ruuduga puuri summa on 3, seega on seal 1 ja 2. Kui mõlemad ruudud on samas reas, ei saa ükski teine selle rea ruut olla 1 ega 2.",
+  "faqs": [
+    {
+      "q": "Mis vahe on Sudokul ja Killer Sudokul?",
+      "a": "Killer Sudokus pole alguses ühtegi numbrit ette antud. Selle asemel on laud jagatud puurideks ja iga puuri kohta on teada, mis on selle numbrite summa."
+    },
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui mõistatust näed, lahendab mäng selle samm-sammult selle põhjal, mis laual näha on. Iga samm on kindel, seega on lahendusi ainult üks."
+    },
+    {
+      "q": "Millised numbrid võivad puuris olla?",
+      "a": "Puuduta ruutu ja mäng loetleb kõik kombinatsioonid, mis võivad veel anda selle puuri summa, näiteks 7+9, kui kahes ruudus on 16. Kuhu iga number käib, seda mäng ei ütle."
+    },
+    {
+      "q": "Mis on 45 reegel?",
+      "a": "Numbrid 1 kuni 9 annavad kokku 45, seega ka iga täis rida, veerg ja plokk. Kui rea sees olevad puurid annavad 38 ja üks ruut jääb üle, on selles 7. Laual 6 × 6 on summa 21."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib ruudu, näitab selle järgmist kindlat numbrit ja ütleb, miks. Vajuta nuppu uuesti, et see kirja panna. Kui mõni number on vale, näitab vihje kõigepealt seda."
+    },
+    {
+      "q": "Mis vahe on kergel ja raskel?",
+      "a": "Kergel tasemel piisab, kui vaatad korraga ühte ruutu, rida, veergu või plokki. Raskel tasemel pead võrdlema ka kõiki viise, kuidas täita terveid puure."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Lahendust see ei näita."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama 9 × 9 mõistatus, mis vahetub keskööl: esmaspäevast reedeni kerge ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ühe pooleli mõistatuse iga suuruse ja taseme kohta, parimad ajad ilma vihjeteta ja päevad järjest, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "level": "Tase",
+    "easy": "Kerge",
+    "hard": "Raske",
+    "tapHint": "Puuduta ruutu ja siis numbrit.",
+    "notes": "Märkmed",
+    "erase": "Kustuta",
+    "whyWrong": "See number on vale.",
+    "broken": "Üks summa ei saa enam klappida.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Plokk",
+    "cage": "Puur",
+    "twice": "See number on seal kaks korda.",
+    "whyLast": "See on oma puuri viimane tühi ruut.",
+    "whyOnly": "Rida, veerg, plokk ja puur jätavad alles ainult selle numbri.",
+    "whyPlace": "Märgitud reas, veerus või plokis sobib see number ainult siia.",
+    "whyRest": "Täis rida, veerg või plokk annab {total}. Puuride summad lubavad vaid seda.",
+    "whySum": "Ainult selle numbriga tuleb puuri summa siin välja.",
+    "whyTaken": "Märgitud puurid vajavad osa numbreid endale. Siis sobib siia vaid see."
+  }
+}

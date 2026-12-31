@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Mga puzzle sa lohika ug grid",
+  "title": "Killer Sudoku Online | Libre, Bag-o Kada Adlaw, Walay Tag-an",
+  "summary": "Sudoku nga adunay mga suma imbes gihatag nga digit. Dili kinahanglang motag-an.",
+  "description": "Libre nga Killer Sudoku nga walay tag-an: 6 × 6 o 9 × 9, sayon o lisod, bag-ong puzzle kada adlaw, tabang nga mopasabot, ug kombinasyon sa matag hawla.",
+  "keywords": "killer sudoku, killer sudoku online, sum sudoku, killer sudoku 6x6, kombinasyon sa killer sudoku, sayon nga killer sudoku, killer sudoku kada adlaw",
+  "steps": [
+    "Sudli ang board aron ang matag laray, kolum ug bloke nga baga ang utlanan adunay matag digit sa makausa: 1 hangtod 9, o 1 hangtod 6 sa gamay nga board.",
+    "Ang mga kahon sulod sa putol-putol nga linya usa ka hawla. Ang suma sa mga digit niini mao ang gamayng numero sa suok, ug walay digit nga masubli sa usa ka hawla.",
+    "Tapika ang kahon ug dayon ang digit; ang samang digit pag-usab motangtang niini. Sa “Nota”, magsulat ka ug gagmayng digit nga dili pa nimo sigurado."
+  ],
+  "example": "Ang hawla nga duha ka kahon adunay suma nga 3, busa 1 ug 2 ang sulod niini. Kon anaa sa samang laray ang duha ka kahon, dili mahimong 1 o 2 ang ubang kahon sa maong laray.",
+  "faqs": [
+    {
+      "q": "Unsa ang kalainan sa Sudoku ug Killer Sudoku?",
+      "a": "Sa Killer Sudoku, walay digit nga gihatag sa sinugdan. Hinuon, gibahin ang board ngadto sa mga hawla, ug gisultihan ka sa suma sa mga digit sa matag hawla."
+    },
+    {
+      "q": "Kinahanglan ba gyod ko motag-an?",
+      "a": "Dili. Sa dili pa nimo makita ang puzzle, sulbaron una kini sa dula sa tagsa-tagsa ka lakang gikan sa makita sa board. Sigurado ang matag lakang, busa usa ra ang solusyon."
+    },
+    {
+      "q": "Unsang mga digit ang mahimo sa usa ka hawla?",
+      "a": "Tapika ang kahon ug ilista sa dula ang tanang kombinasyon nga mahimo pa sa suma sa hawla niini, pananglitan 7+9 alang sa 16 sa duha ka kahon. Dili kini mosulti kon asa ibutang ang matag digit."
+    },
+    {
+      "q": "Unsa ang lagda sa 45?",
+      "a": "Ang mga digit 1 hangtod 9 adunay suma nga 45, busa mao usab ang matag tibuok laray, kolum ug bloke. Kon 38 ang suma sa mga hawla sulod sa usa ka laray ug usa ka kahon ang nahibilin, 7 kanang kahona. Sa 6 × 6 nga board, 21 ang kinatibuk-an."
+    },
+    {
+      "q": "Unsa ang isulti sa mga tabang?",
+      "a": "Ang tabang magmarka ug usa ka kahon, magpakita sa sunod niining sigurado nga digit ug mosulti kon ngano. Pinduta pag-usab aron isulat kini. Kon adunay sayop nga digit, kana una ang ipakita."
+    },
+    {
+      "q": "Unsa ang kalainan sa sayon ug lisod?",
+      "a": "Sa sayon, igo na nga motan-aw sa usa ka kahon, laray, kolum o bloke matag higayon. Sa lisod, kinahanglan usab nimong itandi ang tanang paagi sa pagsulod sa tibuok hawla."
+    },
+    {
+      "q": "Unsaon pagdula batok sa higala?",
+      "a": "Sulbara ang usa ka puzzle ug pinduta ang “Ipaambit ang resulta”. Ang link moabli sa samang puzzle uban ang imong oras nga pildihon. Dili niini ipakita ang solusyon."
+    },
+    {
+      "q": "Unsa ang puzzle kada adlaw?",
+      "a": "Usa ka 9 × 9 nga puzzle nga parehas alang sa tanan ug mausab inig tungang gabii: sayon gikan Lunes hangtod Biyernes ug lisod sa hinapos sa semana."
+    },
+    {
+      "q": "Unsa ang i-save sa dula?",
+      "a": "Usa ka wala pa nahuman nga puzzle sa matag gidak-on ug lebel, imong labing paspas nga oras nga walay tabang ug sunodsunod nimong adlaw, niining browser lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Tanang dula",
+    "languageLabel": "Pinulongan",
+    "skipToContent": "Adto sa dula",
+    "machineDraftNotice": "Burador nga gihubad sa makina. Dawaton ang pagsusi ug mga komento.",
+    "enableJs": "Kinahanglan ang JavaScript aron makadula.",
+    "howToPlay": "Paagi sa pagdula",
+    "exampleLabel": "Pananglitan",
+    "relatedGames": "Susamang dula",
+    "newGame": "Bag-ong puzzle",
+    "share": "Ipaambit ang resulta",
+    "resultShared": "Andam na ipaambit ang resulta.",
+    "shareUnavailable": "Dili mahimo ang pagpaambit niini nga browser.",
+    "fullscreen": "Tibuok screen",
+    "you": "Ikaw",
+    "best": "Labing paspas",
+    "size": "Gidak-on",
+    "friend": "Higala",
+    "newBest": "Bag-ong labing paspas nga oras!",
+    "undo": "Bawia",
+    "processedLocally": "Magpabilin ang imong progreso niining device gawas kon mopaambit ka ug link.",
+    "daily": "Puzzle karon",
+    "solved": "Nasulbad!",
+    "time": "Oras",
+    "hint": "Tabang",
+    "hints": "Gigamit nga tabang",
+    "fillIn": "Buhata",
+    "dayStreak": "Sunodsunod nga adlaw",
+    "nextDaily": "Ang sunod nga puzzle moabot inig tungang gabii.",
+    "row": "Laray",
+    "column": "Kolum",
+    "level": "Lebel",
+    "easy": "Sayon",
+    "hard": "Lisod",
+    "tapHint": "Tapika ang kahon, dayon ang digit.",
+    "notes": "Nota",
+    "erase": "Papasa",
+    "whyWrong": "Sayop kining digita.",
+    "broken": "Naay suma nga dili na mahimo.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Bloke",
+    "cage": "Hawla",
+    "twice": "Nasubli kining digita.",
+    "whyLast": "Kataposang blangko nga kahon sa hawla.",
+    "whyOnly": "Kini ra ang nahibilin sa laray, kolum, bloke ug hawla.",
+    "whyPlace": "Sa gimarkahang laray, kolum o bloke, dinhi ra kini haom.",
+    "whyRest": "{total} ang suma sa tibuok laray, kolum o bloke. Sa suma sa mga hawla, kini ra dinhi.",
+    "whySum": "Kini ra ang mohaom sa suma sa hawla dinhi.",
+    "whyTaken": "Adunay digit nga para ra sa gimarkahang hawla. Busa kini ra ang haom dinhi."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Killer Sudoku netissä | Ilmainen, joka päivä, ei arvailua",
+  "summary": "Sudoku, jossa annettujen numeroiden tilalla on summat. Arvata ei tarvitse.",
+  "description": "Pelaa Killer Sudokua ilmaiseksi ilman arvailua: 6 × 6 tai 9 × 9, helppo tai vaikea, uusi joka päivä, perustellut vihjeet ja joka häkin yhdistelmät.",
+  "keywords": "killer sudoku, killer sudoku netissä, summasudoku, killer sudoku 6x6, killer sudoku yhdistelmät, helppo killer sudoku, päivän killer sudoku",
+  "steps": [
+    "Täytä lauta niin, että jokaisella rivillä, sarakkeessa ja paksureunaisessa lohkossa on jokainen numero kerran: 1–9 tai pienellä laudalla 1–6.",
+    "Katkoviivan sisällä olevat ruudut muodostavat häkin. Niiden numeroiden summa on häkin kulmassa oleva pieni luku, eikä sama numero esiinny häkissä kahdesti.",
+    "Napauta ruutua ja sitten numeroa; sama numero uudelleen poistaa sen. ”Merkinnät”-tilassa kirjoitat pieniä numeroita, joista et ole varma."
+  ],
+  "example": "Kahden ruudun häkin summa on 3, joten siinä ovat 1 ja 2. Jos molemmat ruudut ovat samalla rivillä, mikään muu sen rivin ruutu ei voi olla 1 tai 2.",
+  "faqs": [
+    {
+      "q": "Mitä eroa on Sudokulla ja Killer Sudokulla?",
+      "a": "Killer Sudokussa ei anneta alussa yhtään numeroa. Sen sijaan lauta on jaettu häkkeihin, ja jokaisesta häkistä kerrotaan sen numeroiden summa."
+    },
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Ennen kuin näet pulman, peli ratkaisee sen askel kerrallaan laudalla näkyvien tietojen perusteella. Jokainen askel on varma, joten ratkaisuja on vain yksi."
+    },
+    {
+      "q": "Mitä numeroita häkissä voi olla?",
+      "a": "Napauta ruutua, niin peli luettelee kaikki yhdistelmät, joilla häkin summa voi vielä toteutua, esimerkiksi 7+9, kun summa on 16 kahdessa ruudussa. Se ei kerro, mihin kukin numero kuuluu."
+    },
+    {
+      "q": "Mikä on 45:n sääntö?",
+      "a": "Numeroiden 1–9 summa on 45, joten sama pätee jokaiseen täyteen riviin, sarakkeeseen ja lohkoon. Jos rivin häkkien summa on 38 ja yksi ruutu jää yli, se on 7. Laudalla 6 × 6 summa on 21."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee ruudun, näyttää sen seuraavan varman numeron ja kertoo, miksi. Paina painiketta uudelleen, niin numero kirjoitetaan. Jos jokin numero on väärä, vihje näyttää ensin sen."
+    },
+    {
+      "q": "Mitä eroa on helpolla ja vaikealla?",
+      "a": "Helpolla riittää tarkastella yhtä ruutua, riviä, saraketta tai lohkoa kerrallaan. Vaikealla täytyy myös vertailla kaikkia tapoja täyttää kokonaisia häkkejä."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää voitettavan aikasi. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kaikille sama 9 × 9 -pulma, joka vaihtuu keskiyöllä: helppo maanantaista perjantaihin ja vaikea viikonloppuna."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Yhden keskeneräisen pulman kustakin koosta ja tasosta, parhaat aikasi ilman vihjeitä ja peräkkäiset päiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "undo": "Kumoa",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "level": "Taso",
+    "easy": "Helppo",
+    "hard": "Vaikea",
+    "tapHint": "Napauta ruutua ja sitten numeroa.",
+    "notes": "Merkinnät",
+    "erase": "Pyyhi",
+    "whyWrong": "Tämä numero on väärä.",
+    "broken": "Jokin summa ei voi enää täsmätä.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Lohko",
+    "cage": "Häkki",
+    "twice": "Tämä numero on kahdesti.",
+    "whyLast": "Tämä on häkkinsä viimeinen tyhjä ruutu.",
+    "whyOnly": "Rivi, sarake, lohko ja häkki sallivat vain tämän numeron.",
+    "whyPlace": "Merkityllä rivillä, sarakkeessa tai lohkossa se sopii vain tähän.",
+    "whyRest": "Täysi rivi, sarake tai lohko on {total}. Häkkien summat sallivat vain tämän.",
+    "whySum": "Vain tällä numerolla häkin summa toteutuu tässä.",
+    "whyTaken": "Merkityt häkit tarvitsevat osan numeroista. Silloin vain tämä sopii."
+  }
+}

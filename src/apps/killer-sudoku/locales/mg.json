@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Piozila lojika sy tabilao",
+  "title": "Killer Sudoku Online | Maimaim-poana, vaovao isan’andro",
+  "summary": "Sudoku misy fitambarana fa tsy misy isa omena. Tsy mila maminavina mihitsy.",
+  "description": "Killer Sudoku maimaim-poana tsy ilana vinavina: 6 × 6 na 9 × 9, mora na sarotra, vaovao isan’andro, torohevitra manazava, ary ny fitambaran’ny vala.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku fitambarana, killer sudoku 6x6, killer sudoku fitambaran’isa, killer sudoku mora, killer sudoku isan’andro",
+  "steps": [
+    "Fenoy ny kianja mba hisy indray mandeha ny tarehimarika tsirairay isaky ny andalana, tsanganana ary faritra matevin-tsisiny: 1 hatramin’ny 9, na 1 hatramin’ny 6 amin’ny kianja kely.",
+    "Vala iray ny efajoro ao anatin’ny tsipika teboteboka. Ny fitambaran’ny tarehimarika ao aminy dia ilay isa kely eo an-jorony, ary tsy misy tarehimarika miverina ao anaty vala.",
+    "Tsindrio ny efajoro dia ny tarehimarika; esorina izy raha tsindriana indray. Amin’ny “Naoty” no anoratanao tarehimarika kely mbola tsy azonao antoka."
+  ],
+  "example": "Vala misy efajoro roa no 3 ny fitambarany, ka 1 sy 2 no ao. Raha ao amin’ny andalana iray ireo efajoro roa, dia tsy mety ho 1 na 2 ny efajoro hafa amin’io andalana io.",
+  "faqs": [
+    {
+      "q": "Inona no maha samy hafa ny Sudoku sy ny Killer Sudoku?",
+      "a": "Ao amin’ny Killer Sudoku dia tsy misy isa omena eo am-piandohana. Zaraina ho vala ny kianja, ary ambara aminao ny fitambaran’ny tarehimarika ao amin’ny vala tsirairay."
+    },
+    {
+      "q": "Mila maminavina ve aho indraindray?",
+      "a": "Tsia. Alohan'ny ahitanao ny ankamantatra, vahan'ny lalao tsikelikely aloha izy araka izay hita eo amin'ny kianja. Azo antoka ny dingana tsirairay, ka vahaolana iray ihany no misy."
+    },
+    {
+      "q": "Tarehimarika inona no mety ho ao anaty vala?",
+      "a": "Tsindrio ny efajoro iray dia tanisain’ny lalao ny fitambaran’isa rehetra mbola mahatratra ny fitambaran’ny valany, ohatra 7+9 ho an’ny 16 amin’ny efajoro roa. Tsy lazainy hoe aiza no alehan’ny tsirairay."
+    },
+    {
+      "q": "Inona ny fitsipiky ny 45?",
+      "a": "45 ny fitambaran’ny tarehimarika 1 hatramin’ny 9, ka izany koa ny andalana, tsanganana ary faritra feno tsirairay. Raha 38 ny fitambaran’ny vala ao anaty andalana iray ary misy efajoro iray sisa, dia 7 io efajoro io. Amin’ny kianja 6 × 6 dia 21 ny totaliny."
+    },
+    {
+      "q": "Inona no lazain'ny torohevitra?",
+      "a": "Manamarika efajoro iray ny torohevitra, mampiseho ny tarehimarika azo antoka manaraka ary milaza ny antony. Tsindrio indray ny bokotra hanoratana azy. Raha misy tarehimarika diso, izay no aseho aloha."
+    },
+    {
+      "q": "Inona no maha samy hafa ny mora sy ny sarotra?",
+      "a": "Amin’ny mora, ampy ny mijery efajoro, andalana, tsanganana na faritra iray isaky ny mandeha. Amin’ny sarotra, mila ampitahainao koa ny fomba rehetra hamenoana ny vala iray manontolo."
+    },
+    {
+      "q": "Ahoana no ilalaovana amin'ny namana?",
+      "a": "Vahao ny ankamantatra iray ary tsindrio ny “Zarao ny vokatra”. Manokatra io ankamantatra io ihany ny rohy miaraka amin'ny fotoananao tokony horesena. Tsy aseho ny vahaolana."
+    },
+    {
+      "q": "Inona ny ankamantatra isan'andro?",
+      "a": "Ankamantatra 9 × 9 iray mitovy ho an'ny rehetra ary miova amin'ny misasakalina: mora ny Alatsinainy ka hatramin'ny Zoma ary sarotra amin'ny faran'ny herinandro."
+    },
+    {
+      "q": "Inona no tehirizin'ny lalao?",
+      "a": "Ankamantatra iray tsy mbola vita isaky ny habe sy ambaratonga, ny fotoana tsara indrindra nataonao tsy nisy torohevitra ary ny andro nifanesy, ao amin'ity navigateur ity ihany."
+    }
+  ],
+  "ui": {
+    "allGames": "Lalao rehetra",
+    "languageLabel": "Fiteny",
+    "skipToContent": "Mankanesa amin’ny lalao",
+    "machineDraftNotice": "Drafitra voadika amin’ny milina; raisina ny fanitsiana.",
+    "enableJs": "Alefaso ny JavaScript raha te hilalao.",
+    "howToPlay": "Fomba filalaovana",
+    "exampleLabel": "Ohatra",
+    "relatedGames": "Lalao mifandray",
+    "newGame": "Lalao vaovao",
+    "share": "Zarao ny vokatra",
+    "resultShared": "Vonona hozaraina ny vokatra.",
+    "shareUnavailable": "Tsy afaka mizara amin’ity mpitety tranonkala ity.",
+    "fullscreen": "Efijery feno",
+    "you": "Ianao",
+    "best": "Tsara indrindra",
+    "size": "Habe",
+    "friend": "Namana",
+    "newBest": "Fotoana tsara indrindra vaovao!",
+    "undo": "Averina",
+    "processedLocally": "Mijanona amin'ity fitaovana ity ny fandrosoanao raha tsy mizara rohy ianao.",
+    "daily": "Lalao anio",
+    "solved": "Voavaha!",
+    "time": "Fotoana",
+    "hint": "Torohevitra",
+    "hints": "Torohevitra lany",
+    "fillIn": "Ataovy",
+    "dayStreak": "Andro nifanesy",
+    "nextDaily": "Ho tonga amin'ny misasakalina ny ankamantatra manaraka.",
+    "row": "Andalana",
+    "column": "Tsanganana",
+    "level": "Ambaratonga",
+    "easy": "Mora",
+    "hard": "Sarotra",
+    "tapHint": "Tsindrio ny efajoro, avy eo ny isa.",
+    "notes": "Naoty",
+    "erase": "Fafao",
+    "whyWrong": "Diso ity tarehimarika ity.",
+    "broken": "Misy fitambarana tsy mety intsony.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Faritra",
+    "cage": "Vala",
+    "twice": "Miverina ity isa ity.",
+    "whyLast": "Efajoro banga farany ao amin’ny vala.",
+    "whyOnly": "Io ihany no avelan’ny andalana, tsanganana, faritra sy vala.",
+    "whyPlace": "Amin’ny andalana, tsanganana na faritra marika, eto ihany.",
+    "whyRest": "{total} ny andalana, tsanganana na faritra feno. Araka ny vala, io sisa eto.",
+    "whySum": "Io ihany no mahafeno ny fitambaran’ny vala eto.",
+    "whyTaken": "Mila isa sasany ho azy ny vala voamarika. Dia io ihany sisa no mety eto."
+  }
+}

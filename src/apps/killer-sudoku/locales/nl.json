@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Killer Sudoku online | Gratis, elke dag nieuw, zonder gokken",
+  "summary": "Sudoku met sommen in plaats van gegeven cijfers. Gokken hoeft nooit.",
+  "description": "Speel Killer Sudoku gratis zonder gokken: 6 × 6 of 9 × 9, makkelijk of moeilijk, elke dag nieuw, hints met uitleg en alle combinaties per kooi.",
+  "keywords": "killer sudoku, killer sudoku online, som sudoku, killer sudoku 6x6, killer sudoku combinaties, killer sudoku makkelijk, dagelijkse killer sudoku",
+  "steps": [
+    "Vul het bord zo in dat elke rij, elke kolom en elk blok met een dikke rand elk cijfer één keer bevat: 1 tot en met 9, of 1 tot en met 6 op het kleine bord.",
+    "Vakjes binnen een stippellijn vormen een kooi. Hun cijfers zijn samen het kleine getal in de hoek, en in een kooi komt geen cijfer twee keer voor.",
+    "Tik op een vakje en dan op een cijfer; hetzelfde cijfer nog eens haalt het weg. Met ‘Notities’ schrijf je kleine cijfers waarover je niet zeker bent."
+  ],
+  "example": "Een kooi van twee vakjes heeft som 3, dus er staan een 1 en een 2 in. Liggen beide vakjes in dezelfde rij, dan kan geen ander vakje van die rij een 1 of 2 zijn.",
+  "faqs": [
+    {
+      "q": "Wat is het verschil tussen Sudoku en Killer Sudoku?",
+      "a": "Bij Killer Sudoku zijn er aan het begin geen cijfers gegeven. Het bord is verdeeld in kooien en bij elke kooi staat wat de cijfers samen moeten zijn."
+    },
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Voordat je een puzzel ziet, lost het spel hem stap voor stap op met wat op het bord te zien is. Elke stap is zeker, dus er is maar één oplossing."
+    },
+    {
+      "q": "Welke cijfers kunnen in een kooi staan?",
+      "a": "Tik op een vakje en het spel toont alle combinaties die nog de som van zijn kooi kunnen geven, bijvoorbeeld 7+9 voor 16 in twee vakjes. Het zegt niet welk cijfer waar komt."
+    },
+    {
+      "q": "Wat is de regel van 45?",
+      "a": "De cijfers 1 tot en met 9 zijn samen 45, dus elke volle rij, kolom en elk blok ook. Zijn de kooien binnen een rij samen 38 en blijft er één vakje over, dan is dat een 7. Op het bord van 6 × 6 is het totaal 21."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert een vakje, toont het volgende zekere cijfer en zegt waarom. Druk nog eens op de knop om het in te vullen. Is een cijfer fout, dan toont de hint dat eerst."
+    },
+    {
+      "q": "Wat is het verschil tussen makkelijk en moeilijk?",
+      "a": "Bij makkelijk is het genoeg om telkens naar één vakje, rij, kolom of blok te kijken. Bij moeilijk moet je ook alle manieren vergelijken om hele kooien te vullen."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met jouw tijd om te verbeteren. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van 9 × 9 die voor iedereen gelijk is en om middernacht wisselt: makkelijk van maandag tot en met vrijdag en moeilijk in het weekend."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Eén onafgemaakte puzzel per grootte en niveau, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "undo": "Terugnemen",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "hard": "Moeilijk",
+    "tapHint": "Tik op een vakje en dan op een cijfer.",
+    "notes": "Notities",
+    "erase": "Wissen",
+    "whyWrong": "Dit cijfer is fout.",
+    "broken": "Een som kan niet meer kloppen.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blok",
+    "cage": "Kooi",
+    "twice": "Dit cijfer staat er twee keer.",
+    "whyLast": "Dit is het laatste lege vakje van zijn kooi.",
+    "whyOnly": "Rij, kolom, blok en kooi laten alleen dit cijfer over.",
+    "whyPlace": "In de gemarkeerde rij, kolom of blok past dit cijfer alleen hier.",
+    "whyRest": "Een volle rij, kolom of blok is {total}. De kooien laten alleen dit toe.",
+    "whySum": "Alleen met dit cijfer klopt de som van de kooi hier.",
+    "whyTaken": "De gemarkeerde kooien claimen enkele cijfers. Dan past alleen dit hier."
+  }
+}

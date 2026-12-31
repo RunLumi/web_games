@@ -1,0 +1,103 @@
+{
+  "name": "Killer sudoku",
+  "categoryName": "Logické a mriežkové hádanky",
+  "title": "Killer sudoku zadarmo online – každý deň nové, bez tipovania",
+  "summary": "Sudoku so súčtami namiesto zadaných číslic. Nikdy nemusíte hádať.",
+  "description": "Hrajte killer sudoku zadarmo a bez hádania: 6 × 6 alebo 9 × 9, ľahké či ťažké, denne nová úloha, nápovedy s vysvetlením a kombinácie pre každú klietku.",
+  "keywords": "killer sudoku, killer sudoku online, súčtové sudoku, sudoku so súčtami, killer sudoku 6x6, killer sudoku kombinácie, ľahké killer sudoku",
+  "steps": [
+    "Vyplňte plochu tak, aby v každom riadku, stĺpci a bloku s hrubým okrajom bola každá číslica raz: 1 až 9, na malej ploche 1 až 6.",
+    "Políčka vnútri bodkovanej čiary tvoria klietku. Ich číslice dávajú spolu malé číslo v rohu a žiadna číslica sa v klietke neopakuje.",
+    "Ťuknite na políčko a potom na číslicu; tá istá číslica ju znova zmaže. V režime „Poznámky“ píšete malé číslice, ktorými si nie ste istí."
+  ],
+  "example": "Klietka s dvoma políčkami má súčet 3, takže obsahuje 1 a 2. Ak sú obe políčka v rovnakom riadku, žiadne iné políčko tohto riadka nemôže byť 1 ani 2.",
+  "faqs": [
+    {
+      "q": "Aký je rozdiel medzi sudoku a killer sudoku?",
+      "a": "V killer sudoku nie sú na začiatku žiadne číslice. Namiesto toho je plocha rozdelená na klietky a pri každej je uvedené, koľko dávajú jej číslice spolu."
+    },
+    {
+      "q": "Musím niekedy hádať?",
+      "a": "Nie. Skôr než úlohu uvidíte, hra ju vyrieši krok za krokom len z toho, čo je vidno na hracej ploche. Každý krok je istý, takže riešenie je jediné."
+    },
+    {
+      "q": "Ktoré číslice môžu byť v klietke?",
+      "a": "Ťuknite na políčko a hra vypíše všetky kombinácie, ktoré ešte dávajú súčet jeho klietky, napríklad 7+9 pre 16 v dvoch políčkach. Nepovie, kam ktorá číslica patrí."
+    },
+    {
+      "q": "Čo je pravidlo 45?",
+      "a": "Číslice od 1 do 9 dávajú spolu 45, takže rovnako dáva aj každý celý riadok, stĺpec a blok. Ak klietky vnútri riadka dávajú 38 a zostáva jedno políčko, je v ňom 7. Na ploche 6 × 6 je súčet 21."
+    },
+    {
+      "q": "Čo prezradia nápovede?",
+      "a": "Nápoveda označí políčko, ukáže jeho ďalšiu istú číslicu a vysvetlí prečo. Ďalším stlačením tlačidla ju zapíšete. Ak je niektorá číslica zle, nápoveda najprv ukáže to."
+    },
+    {
+      "q": "Aký je rozdiel medzi ľahkou a ťažkou úrovňou?",
+      "a": "Pri ľahkej stačí sledovať vždy jedno políčko, riadok, stĺpec alebo blok. Pri ťažkej treba porovnať aj všetky spôsoby, ako vyplniť celé klietky."
+    },
+    {
+      "q": "Ako hrať proti kamarátovi?",
+      "a": "Vyriešte úlohu a stlačte „Zdieľať výsledok“. Odkaz otvorí rovnakú úlohu s vaším časom na prekonanie. Riešenie neukazuje."
+    },
+    {
+      "q": "Čo je denná úloha?",
+      "a": "Jedna úloha 9 × 9, rovnaká pre všetkých, ktorá sa mení o polnoci: ľahká od pondelka do piatka a ťažká cez víkend."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Po jednej rozohratej úlohe z každej veľkosti a úrovne, najlepšie časy bez nápovedí a počet dní za sebou – iba v tomto prehliadači."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Veľkosť",
+    "friend": "Kamarát",
+    "newBest": "Nový najlepší čas!",
+    "undo": "Späť",
+    "processedLocally": "Váš postup zostáva v tomto zariadení, kým nezdieľate odkaz.",
+    "daily": "Denná úloha",
+    "solved": "Vyriešené!",
+    "time": "Čas",
+    "hint": "Nápoveda",
+    "hints": "Použité nápovede",
+    "fillIn": "Vykonať",
+    "dayStreak": "Dni za sebou",
+    "nextDaily": "Ďalšia denná úloha príde o polnoci.",
+    "row": "Riadok",
+    "column": "Stĺpec",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "hard": "Ťažká",
+    "tapHint": "Ťuknite na políčko a potom na číslicu.",
+    "notes": "Poznámky",
+    "erase": "Zmazať",
+    "whyWrong": "Táto číslica je zle.",
+    "broken": "Jeden súčet už nemôže vyjsť.",
+    "gameName": "Killer sudoku",
+    "boardLabel": "Killer sudoku",
+    "box": "Blok",
+    "cage": "Klietka",
+    "twice": "Táto číslica je tu dvakrát.",
+    "whyLast": "Toto je posledné prázdne políčko klietky.",
+    "whyOnly": "Riadok, stĺpec, blok aj klietka nechávajú len túto číslicu.",
+    "whyPlace": "V označenom riadku, stĺpci či bloku sa hodí len sem.",
+    "whyRest": "Celý riadok, stĺpec či blok dáva {total}. Súčty klietok tu nechávajú len túto číslicu.",
+    "whySum": "Len s touto číslicou tu vyjde súčet klietky.",
+    "whyTaken": "Označené klietky potrebujú niektoré číslice pre seba. Sem sa potom hodí len táto."
+  }
+}

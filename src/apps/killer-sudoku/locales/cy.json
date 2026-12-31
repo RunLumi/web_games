@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logic a phosau grid",
+  "title": "Killer Sudoku Ar-lein | Am ddim, newydd bob dydd, dim dyfalu",
+  "summary": "Sudoku â symiau yn lle digidau wedi’u rhoi. Does byth angen dyfalu.",
+  "description": "Chwaraewch Killer Sudoku am ddim heb ddyfalu: 6 × 6 neu 9 × 9, hawdd neu anodd, pos newydd bob dydd, awgrymiadau sy’n esbonio a chyfuniadau pob cawell.",
+  "keywords": "killer sudoku, killer sudoku ar-lein, sudoku symiau, killer sudoku 6x6, cyfuniadau killer sudoku, killer sudoku hawdd, killer sudoku dyddiol",
+  "steps": [
+    "Llenwch y bwrdd fel bod pob rhes, pob colofn a phob blwch ag ymyl drwchus yn cynnwys pob digid unwaith: 1 i 9, neu 1 i 6 ar y bwrdd bach.",
+    "Cawell yw’r celloedd y tu mewn i linell ddotiog. Mae eu digidau’n adio i’r rhif bach yn ei gornel, ac nid oes yr un digid yn ymddangos ddwywaith mewn cawell.",
+    "Tapiwch gell ac yna ddigid; mae’r un digid eto yn ei dynnu. Gyda ‘Nodiadau’ rydych yn ysgrifennu digidau bach nad ydych yn siŵr ohonynt."
+  ],
+  "example": "Swm cawell dwy gell yw 3, felly mae’n cynnwys 1 a 2. Os yw’r ddwy gell yn yr un rhes, ni all yr un gell arall yn y rhes honno fod yn 1 na 2.",
+  "faqs": [
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng Sudoku a Killer Sudoku?",
+      "a": "Yn Killer Sudoku ni roddir yr un digid ar y dechrau. Yn hytrach, rhennir y bwrdd yn gewyll, a dywedir wrthych beth yw swm digidau pob cawell."
+    },
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld pos, mae’r gêm yn ei ddatrys gam wrth gam o’r hyn sydd i’w weld ar y bwrdd. Mae pob cam yn sicr, felly dim ond un ateb sydd."
+    },
+    {
+      "q": "Pa ddigidau all fod mewn cawell?",
+      "a": "Tapiwch gell ac mae’r gêm yn rhestru pob cyfuniad all wneud swm ei chawell o hyd, er enghraifft 7+9 am 16 mewn dwy gell. Nid yw’n dweud ble mae pob digid yn mynd."
+    },
+    {
+      "q": "Beth yw rheol 45?",
+      "a": "Mae’r digidau 1 i 9 yn adio i 45, felly hefyd bob rhes, colofn a blwch llawn. Os yw’r cewyll y tu mewn i res yn adio i 38 ac un gell dros ben, 7 yw’r gell honno. Ar y bwrdd 6 × 6 y cyfanswm yw 21."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio cell, yn dangos ei digid sicr nesaf ac yn dweud pam. Pwyswch y botwm eto i’w ysgrifennu. Os yw digid yn anghywir, mae’r awgrym yn dangos hynny’n gyntaf."
+    },
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng hawdd ac anodd?",
+      "a": "Ar hawdd, mae’n ddigon edrych ar un gell, rhes, colofn neu flwch ar y tro. Ar anodd, rhaid i chi hefyd gymharu’r holl ffyrdd o lenwi cewyll cyfan."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos 9 × 9 sydd yr un fath i bawb ac yn newid am hanner nos: hawdd o ddydd Llun i ddydd Gwener ac anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Un pos anorffenedig o bob maint a lefel, eich amserau gorau heb awgrymiadau a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "hard": "Anodd",
+    "tapHint": "Tapiwch gell, yna digid.",
+    "notes": "Nodiadau",
+    "erase": "Dileu",
+    "whyWrong": "Mae’r digid hwn yn anghywir.",
+    "broken": "Nid yw un swm yn gweithio bellach.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blwch",
+    "cage": "Cawell",
+    "twice": "Mae’r digid hwn yno ddwywaith.",
+    "whyLast": "Dyma’r gell wag olaf yn ei chawell.",
+    "whyOnly": "Dim ond y digid hwn mae’r rhes, colofn, blwch a chawell yn ei adael.",
+    "whyPlace": "Yn y rhes, colofn neu flwch a nodwyd, dim ond yma mae’n ffitio.",
+    "whyRest": "Mae rhes, colofn neu flwch llawn yn {total}. Dim ond hwn mae’r cewyll yn ei adael.",
+    "whySum": "Dim ond y digid hwn sy’n gwneud swm y cawell yma.",
+    "whyTaken": "Mae angen rhai digidau ar y cewyll a nodwyd. Wedyn, dim ond hwn sy’n ffitio."
+  }
+}

@@ -1,3 +1,4 @@
+import { packMarks, unpackMarks as unpack } from '../../lib/game/digit-marks.ts';
 import type { SoloRules } from '../../lib/game/use-solo-puzzle.ts';
 import {
   createPuzzle,
@@ -12,7 +13,6 @@ import {
   type Marks,
   type Puzzle,
 } from './rules.ts';
-import { EVERY_DIGIT } from './solver.ts';
 
 /** 25 December 2026 is puzzle 1. */
 const FIRST_DAY = Date.UTC(2026, 11, 25) / 86_400_000;
@@ -29,23 +29,11 @@ export function dailyPuzzleOf(day: number): { kind: Kind; seed: number } {
 
 export const dailyNumber = (day: number): number => Math.max(1, day - FIRST_DAY + 1);
 
-/** One digit for each cell, and after a dot two signs for the notes of each cell, if there are any. */
-export function packMarks({ digits, notes }: Marks): string {
-  const written = digits.join('');
-  if (!notes.some(Boolean)) return written;
-  return `${written}.${notes.map((note) => note.toString(36).padStart(2, '0')).join('')}`;
-}
+export { packMarks };
 
 /** The stored marks, or null when they do not fit this puzzle. */
-export function unpackMarks({ cells }: Pick<Puzzle, 'cells'>, text: string): Marks | null {
-  const [written, small, ...more] = text.split('.');
-  if (more.length || written.length !== cells.length || !/^\d*$/.test(written)) return null;
-  const digits = [...written].map(Number);
-  if (small === undefined) return { digits, notes: cells.map(() => 0) };
-  if (small.length !== cells.length * 2 || !/^[0-9a-z]*$/.test(small)) return null;
-  const notes = cells.map((_, cell) => Number.parseInt(small.slice(cell * 2, cell * 2 + 2), 36));
-  return notes.every((note) => note <= EVERY_DIGIT) ? { digits, notes } : null;
-}
+export const unpackMarks = ({ cells }: Pick<Puzzle, 'cells'>, text: string): Marks | null =>
+  unpack(cells.length, text);
 
 export const LINK_PREFIX = '#k=';
 

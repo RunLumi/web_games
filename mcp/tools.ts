@@ -148,6 +148,19 @@ import {
   waysOf as sumWaysOf,
 } from '../src/apps/kakuro/rules.ts';
 import {
+  readyHint as readyCageHint,
+  unpackMarks as unpackCages,
+} from '../src/apps/killer-sudoku/puzzle.ts';
+import {
+  clashesOf as cageClashesOf,
+  createPuzzle as createKiller,
+  isSolved as isKillerSolved,
+  kindOf as killerKindOf,
+  startMarks as startKiller,
+  stateOf as cageStateOf,
+  waysOf as cageWaysOf,
+} from '../src/apps/killer-sudoku/rules.ts';
+import {
   binaryPuzzle,
   packMarks as packBits,
   unpackMarks as unpackBits,
@@ -1571,6 +1584,70 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid Futoshiki request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'killer-sudoku',
+    {
+      title: 'Killer Sudoku rules, without guessing',
+      description:
+        'Make a Killer Sudoku from a seed that never needs a guess, and get the next deduction with its reason. size is 6 (digits 1 to 6, boxes of 2 rows and 3 columns) or 9 (digits 1 to 9, boxes of 3 by 3); level is easy or hard. Cells count from 0, row by row from the top left. cages lists every cage with its cells, its sum, its state (open, done or wrong) and ways, the sets of digits that can still fill its empty cells. digits is one digit for each cell, 0 for an empty one; leave it out for a new puzzle. No digit appears twice in a row, column, box or cage; clashes lists the cells that break this. A wrong digit is the first thing the hint names, with digit 0. because lists the cells that show the reason. solution is included only when solve is true. Pure computation: nothing is stored.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => killerKindOf(size, 'easy') >= 0, 'Use 6 or 9.')
+          .default(6),
+        level: z.enum(['easy', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        digits: z.string().max(81).regex(/^\d*$/).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, digits: sent, solve }) => {
+      try {
+        const puzzle = createKiller(killerKindOf(size, level), seed);
+        const marks = sent === undefined ? startKiller(puzzle) : unpackCages(puzzle, sent);
+        if (!marks) {
+          throw new RangeError(
+            `digits needs ${size * size} digits from 0 to ${size}, 0 for an empty cell.`,
+          );
+        }
+        const hint = readyCageHint(puzzle, marks);
+        const result = {
+          size,
+          level,
+          seed,
+          cages: puzzle.cages.map(({ cells, sum }, cage) => ({
+            cells,
+            sum,
+            state: cageStateOf(puzzle, marks, cage),
+            ways: cageWaysOf(puzzle, marks, cage).map((ways) => ways.join('')),
+          })),
+          digits: marks.digits.join(''),
+          clashes: [...cageClashesOf(puzzle, marks)].toSorted((one, two) => one - two),
+          solved: isKillerSolved(puzzle, marks),
+          next: hint && {
+            reason: hint.reason,
+            cell: hint.cell,
+            digit: hint.digit,
+            because: [...new Set(hint.because)],
+            digits: hint.after.digits.join(''),
+          },
+          ...(solve ? { solution: puzzle.solution.join('') } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid Killer Sudoku request.',
             },
           ],
         };

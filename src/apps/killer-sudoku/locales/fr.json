@@ -1,0 +1,103 @@
+{
+  "name": "Sudoku Killer",
+  "categoryName": "Logique et grilles",
+  "title": "Sudoku Killer en ligne | Gratuit, chaque jour, sans hasard",
+  "summary": "Un sudoku avec des sommes à la place des chiffres donnés. Jamais besoin de deviner.",
+  "description": "Sudoku Killer gratuit, sans deviner : 6 × 6 ou 9 × 9, facile ou difficile, une grille par jour, des indices expliqués et les combinaisons de chaque cage.",
+  "keywords": "sudoku killer, killer sudoku en ligne, sudoku sommes, sudoku killer 6x6, combinaisons sudoku killer, sudoku killer facile, sudoku killer du jour",
+  "steps": [
+    "Remplissez la grille pour que chaque ligne, chaque colonne et chaque bloc au bord épais contienne chaque chiffre une fois : de 1 à 9, ou de 1 à 6 sur la petite grille.",
+    "Les cases entourées de pointillés forment une cage. Leurs chiffres ont pour somme le petit nombre du coin, et aucun chiffre ne se répète dans une cage.",
+    "Touchez une case puis un chiffre ; le même chiffre à nouveau l’efface. Avec « Notes », vous écrivez en petit les chiffres dont vous doutez."
+  ],
+  "example": "Une cage de deux cases a pour somme 3 : elle contient donc 1 et 2. Si les deux cases sont sur la même ligne, aucune autre case de cette ligne ne peut valoir 1 ou 2.",
+  "faqs": [
+    {
+      "q": "Quelle est la différence entre le Sudoku et le Sudoku Killer ?",
+      "a": "Au Sudoku Killer, aucun chiffre n’est donné au départ. La grille est divisée en cages, et l’on vous indique la somme des chiffres de chaque cage."
+    },
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout pas à pas à partir de ce qui est visible sur le plateau. Chaque étape est certaine : il n’y a donc qu’une seule solution."
+    },
+    {
+      "q": "Quels chiffres peuvent aller dans une cage ?",
+      "a": "Touchez une case et le jeu liste toutes les combinaisons qui peuvent encore donner la somme de sa cage, par exemple 7+9 pour 16 en deux cases. Il ne dit pas où va chaque chiffre."
+    },
+    {
+      "q": "Qu’est-ce que la règle des 45 ?",
+      "a": "Les chiffres de 1 à 9 totalisent 45, donc chaque ligne, colonne et bloc complets aussi. Si les cages d’une ligne totalisent 38 et qu’il reste une case, elle vaut 7. Sur la grille 6 × 6, le total est 21."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Un indice désigne une case, montre son prochain chiffre certain et explique pourquoi. Appuyez à nouveau sur le bouton pour l’écrire. Si un chiffre est faux, l’indice le signale d’abord."
+    },
+    {
+      "q": "Quelle est la différence entre facile et difficile ?",
+      "a": "En facile, il suffit d’examiner une case, une ligne, une colonne ou un bloc à la fois. En difficile, il faut aussi comparer toutes les façons de remplir des cages entières."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille de 9 × 9, identique pour tous, qui change à minuit : facile du lundi au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Une grille inachevée par taille et par niveau, vos meilleurs temps sans indice et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "level": "Niveau",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "tapHint": "Touchez une case, puis un chiffre.",
+    "notes": "Notes",
+    "erase": "Effacer",
+    "whyWrong": "Ce chiffre est faux.",
+    "broken": "Une somme ne tombe plus juste.",
+    "gameName": "Sudoku Killer",
+    "boardLabel": "Sudoku Killer",
+    "box": "Bloc",
+    "cage": "Cage",
+    "twice": "Ce chiffre est en double.",
+    "whyLast": "C’est la dernière case vide de sa cage.",
+    "whyOnly": "Ligne, colonne, bloc et cage ne laissent que ce chiffre.",
+    "whyPlace": "Dans la ligne, colonne ou bloc marqué, il ne va qu’ici.",
+    "whyRest": "Une ligne, colonne ou bloc totalise {total}. Les sommes des cages ne laissent ici que ce chiffre.",
+    "whySum": "Seul ce chiffre permet ici la somme de la cage.",
+    "whyTaken": "Les cages marquées réservent certains chiffres. Ensuite, seul celui-ci va ici."
+  }
+}

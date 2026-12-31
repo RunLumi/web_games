@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Killer Sudoku online | Falas, çdo ditë, pa hamendësime",
+  "summary": "Sudoku me shuma në vend të shifrave të dhëna. Nuk duhet të hamendësoni kurrë.",
+  "description": "Luani Killer Sudoku falas, pa hamendësime: 6 × 6 ose 9 × 9, lehtë ose vështirë, enigmë e re çdo ditë, ndihma me shpjegim dhe kombinimet e çdo kafazi.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku me shuma, killer sudoku 6x6, kombinimet killer sudoku, killer sudoku lehtë, killer sudoku i ditës",
+  "steps": [
+    "Mbushni fushën që çdo rresht, çdo kolonë dhe çdo bllok me kufi të trashë ta ketë secilën shifër një herë: nga 1 te 9, ose nga 1 te 6 në fushën e vogël.",
+    "Kutitë brenda një vije me pika formojnë një kafaz. Shifrat e tyre japin shumën e shënuar me numrin e vogël në cep dhe asnjë shifër nuk përsëritet në kafaz.",
+    "Prekni një kuti e pastaj një shifër; e njëjta shifër sërish e heq. Me “Shënime” shkruani shifra të vogla për të cilat nuk jeni të sigurt."
+  ],
+  "example": "Një kafaz me dy kuti ka shumën 3, pra përmban 1 dhe 2. Nëse të dy kutitë janë në të njëjtin rresht, asnjë kuti tjetër e atij rreshti nuk mund të jetë 1 ose 2.",
+  "faqs": [
+    {
+      "q": "Cili është ndryshimi mes Sudoku dhe Killer Sudoku?",
+      "a": "Te Killer Sudoku nuk jepet asnjë shifër në fillim. Në vend të kësaj, fusha ndahet në kafaze dhe tregohet shuma e shifrave të secilit."
+    },
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni enigmën, loja e zgjidh hap pas hapi nga ajo që duket në fushë. Çdo hap është i sigurt, prandaj ka vetëm një zgjidhje."
+    },
+    {
+      "q": "Cilat shifra mund të jenë në një kafaz?",
+      "a": "Prekni një kuti dhe loja liston çdo kombinim që mund ta japë ende shumën e kafazit të saj, p.sh. 7+9 për 16 në dy kuti. Nuk tregon se ku shkon secila shifër."
+    },
+    {
+      "q": "Çfarë është rregulli i 45-s?",
+      "a": "Shifrat nga 1 te 9 japin shumën 45, ndaj kështu është edhe çdo rresht, kolonë e bllok i plotë. Nëse kafazet brenda një rreshti japin 38 dhe mbetet një kuti, ajo kuti është 7. Në fushën 6 × 6 totali është 21."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon një kuti, tregon shifrën e saj tjetër të sigurt dhe shpjegon pse. Shtypni sërish butonin për ta shkruar. Nëse një shifër është gabim, ndihma e tregon atë së pari."
+    },
+    {
+      "q": "Cili është ndryshimi mes lehtë dhe vështirë?",
+      "a": "Te niveli i lehtë mjafton të shihni një kuti, rresht, kolonë ose bllok në një herë. Te i vështiri duhet të krahasoni edhe të gjitha mënyrat për të mbushur kafaze të tëra."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 9 × 9 e njëjtë për të gjithë që ndryshon në mesnatë: e lehtë nga e hëna në të premte dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Një enigmë të papërfunduar për çdo madhësi e nivel, kohët tuaja më të mira pa ndihmë dhe ditët radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "hard": "Vështirë",
+    "tapHint": "Prekni një kuti, pastaj një shifër.",
+    "notes": "Shënime",
+    "erase": "Fshi",
+    "whyWrong": "Kjo shifër është gabim.",
+    "broken": "Një shumë nuk del më.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blloku",
+    "cage": "Kafazi",
+    "twice": "Kjo shifër është dy herë.",
+    "whyLast": "Kjo është kutia e fundit bosh e kafazit.",
+    "whyOnly": "Rreshti, kolona, blloku e kafazi lënë vetëm këtë.",
+    "whyPlace": "Në rreshtin, kolonën a bllokun e shënuar, hyn vetëm këtu.",
+    "whyRest": "Një rresht, kolonë a bllok jep {total}. Shumat e kafazeve lënë këtu vetëm këtë shifër.",
+    "whySum": "Vetëm kjo shifër e jep këtu shumën e kafazit.",
+    "whyTaken": "Kafazet e shënuar i duan disa shifra për vete. Pastaj, këtu hyn vetëm kjo."
+  }
+}

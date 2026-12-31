@@ -1,0 +1,103 @@
+{
+  "name": "Sudoku Killer",
+  "categoryName": "Lógica e grelhas",
+  "title": "Sudoku Killer grátis | Um novo por dia, sem adivinhar",
+  "summary": "Sudoku com somas em vez de algarismos dados. Nunca é preciso adivinhar.",
+  "description": "Jogue Sudoku Killer grátis, sem adivinhar: 6 × 6 ou 9 × 9, fácil ou difícil, um puzzle novo por dia, pistas explicadas e as combinações de cada jaula.",
+  "keywords": "sudoku killer, killer sudoku online, sudoku de somas, sudoku killer 6x6, combinações de sudoku killer, sudoku killer fácil, sudoku killer diário",
+  "steps": [
+    "Preencha o tabuleiro de modo que cada linha, cada coluna e cada bloco de contorno grosso tenha cada algarismo uma vez: de 1 a 9, ou de 1 a 6 no tabuleiro pequeno.",
+    "As casas dentro de uma linha tracejada formam uma jaula. Os algarismos somam o número pequeno no canto e nenhum se repete dentro da jaula.",
+    "Toque numa casa e depois num algarismo; o mesmo algarismo outra vez apaga-o. Com “Notas” escreve em pequeno os algarismos de que tem dúvidas."
+  ],
+  "example": "Uma jaula de duas casas tem a soma 3, por isso contém 1 e 2. Se as duas casas estiverem na mesma linha, nenhuma outra casa dessa linha pode ser 1 ou 2.",
+  "faqs": [
+    {
+      "q": "Qual é a diferença entre o Sudoku e o Sudoku Killer?",
+      "a": "No Sudoku Killer não há algarismos dados no início. Em vez disso, o tabuleiro está dividido em jaulas e sabe quanto somam os algarismos de cada uma."
+    },
+    {
+      "q": "Alguma vez é preciso adivinhar?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo resolve-o passo a passo a partir do que se vê nele. Cada passo é certo, por isso existe uma única solução."
+    },
+    {
+      "q": "Que algarismos pode ter uma jaula?",
+      "a": "Toque numa casa e o jogo indica todas as combinações que ainda podem dar a soma da jaula, por exemplo 7+9 para 16 em duas casas. Não diz onde fica cada algarismo."
+    },
+    {
+      "q": "O que é a regra dos 45?",
+      "a": "Os algarismos de 1 a 9 somam 45, por isso cada linha, coluna e bloco completos também. Se as jaulas dentro de uma linha somam 38 e sobra uma casa, essa casa é 7. No tabuleiro 6 × 6 o total é 21."
+    },
+    {
+      "q": "O que dizem as pistas?",
+      "a": "Uma pista assinala uma casa, mostra o próximo algarismo certo e explica porquê. Prima o botão outra vez para o escrever. Se houver um algarismo errado, a pista mostra-o primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, basta olhar para uma casa, linha, coluna ou bloco de cada vez. No difícil, também é preciso comparar todas as formas de preencher jaulas inteiras."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro com o seu tempo para bater. Não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 9 × 9 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil ao fim de semana."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Um tabuleiro por acabar de cada tamanho e nível, os melhores tempos sem pistas e os dias seguidos, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Anular",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "tapHint": "Toque numa casa e depois num algarismo.",
+    "notes": "Notas",
+    "erase": "Apagar",
+    "whyWrong": "Este algarismo está errado.",
+    "broken": "Há uma soma que já não bate certo.",
+    "gameName": "Sudoku Killer",
+    "boardLabel": "Sudoku Killer",
+    "box": "Bloco",
+    "cage": "Jaula",
+    "twice": "Este algarismo está repetido.",
+    "whyLast": "Esta é a última casa vazia da jaula.",
+    "whyOnly": "Linha, coluna, bloco e jaula só deixam este algarismo.",
+    "whyPlace": "Na linha, coluna ou bloco marcado, só cabe aqui.",
+    "whyRest": "Linha, coluna ou bloco completo soma {total}. As somas das jaulas só deixam aqui este algarismo.",
+    "whySum": "Só este algarismo acerta a soma da jaula aqui.",
+    "whyTaken": "As jaulas marcadas precisam de alguns algarismos. Depois, só este cabe aqui."
+  }
+}

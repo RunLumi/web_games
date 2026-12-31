@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Sudoku Killer online za darmo – co dzień nowe, bez zgadywania",
+  "summary": "Sudoku, w którym zamiast cyfr na start są sumy. Nigdy nie musisz zgadywać.",
+  "description": "Graj w Killer Sudoku za darmo i bez zgadywania: 6 × 6 lub 9 × 9, łatwe i trudne, nowa zagadka co dzień, podpowiedzi z wyjaśnieniem i kombinacje sum.",
+  "keywords": "killer sudoku, sudoku killer, sudoku killer online, sudoku z sumami, killer sudoku 6x6, killer sudoku kombinacje, łatwe sudoku killer",
+  "steps": [
+    "Wypełnij planszę tak, aby w każdym wierszu, kolumnie i bloku z grubą ramką każda cyfra wystąpiła raz: od 1 do 9, a na małej planszy od 1 do 6.",
+    "Pola wewnątrz przerywanej linii tworzą klatkę. Ich cyfry dają w sumie małą liczbę w rogu i żadna cyfra nie powtarza się w klatce.",
+    "Stuknij pole, a potem cyfrę; ta sama cyfra jeszcze raz ją usuwa. W trybie „Notatki” wpisujesz małe cyfry, których nie jesteś pewien."
+  ],
+  "example": "Klatka z dwóch pól ma sumę 3, więc są w niej 1 i 2. Jeśli oba pola leżą w tym samym wierszu, żadne inne pole tego wiersza nie może być 1 ani 2.",
+  "faqs": [
+    {
+      "q": "Czym różni się Sudoku od Killer Sudoku?",
+      "a": "W Killer Sudoku na początku nie ma żadnych cyfr. Zamiast tego plansza jest podzielona na klatki, a dla każdej podana jest suma jej cyfr."
+    },
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Zanim zobaczysz zagadkę, gra rozwiązuje ją krok po kroku tylko na podstawie tego, co widać na planszy. Każdy krok jest pewny, więc rozwiązanie jest tylko jedno."
+    },
+    {
+      "q": "Jakie cyfry mogą być w klatce?",
+      "a": "Stuknij pole, a gra wypisze wszystkie kombinacje, które nadal dają sumę jego klatki, na przykład 7+9 dla 16 w dwóch polach. Nie mówi, gdzie trafia która cyfra."
+    },
+    {
+      "q": "Na czym polega reguła 45?",
+      "a": "Cyfry od 1 do 9 dają razem 45, więc tyle samo daje każdy pełny wiersz, kolumna i blok. Jeśli klatki w wierszu dają 38 i zostaje jedno pole, jest w nim 7. Na planszy 6 × 6 suma wynosi 21."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź zaznacza pole, pokazuje jego następną pewną cyfrę i wyjaśnia dlaczego. Naciśnij przycisk ponownie, aby ją wpisać. Jeśli któraś cyfra jest błędna, podpowiedź najpierw pokaże właśnie to."
+    },
+    {
+      "q": "Czym różni się poziom łatwy od trudnego?",
+      "a": "Na łatwym wystarczy patrzeć na jedno pole, wiersz, kolumnę lub blok naraz. Na trudnym trzeba też porównać wszystkie sposoby wypełnienia całych klatek."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę z twoim czasem do pobicia. Nie pokazuje rozwiązania."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jedna zagadka 9 × 9, taka sama dla wszystkich, zmieniana o północy: łatwa od poniedziałku do piątku i trudna w weekend."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Po jednej niedokończonej zagadce każdego rozmiaru i poziomu, najlepsze czasy bez podpowiedzi i liczbę dni z rzędu – tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "undo": "Cofnij",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "hard": "Trudny",
+    "tapHint": "Stuknij pole, potem cyfrę.",
+    "notes": "Notatki",
+    "erase": "Usuń",
+    "whyWrong": "Ta cyfra jest błędna.",
+    "broken": "Jedna z sum już nie może się zgodzić.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blok",
+    "cage": "Klatka",
+    "twice": "Ta cyfra jest tu dwa razy.",
+    "whyLast": "To ostatnie puste pole w swojej klatce.",
+    "whyOnly": "Wiersz, kolumna, blok i klatka zostawiają tylko tę cyfrę.",
+    "whyPlace": "W zaznaczonym wierszu, kolumnie lub bloku pasuje tylko tu.",
+    "whyRest": "Pełny wiersz, kolumna lub blok to {total}. Sumy klatek zostawiają tu tylko tę cyfrę.",
+    "whySum": "Tylko z tą cyfrą suma klatki się tu zgodzi.",
+    "whyTaken": "Zaznaczone klatki potrzebują części cyfr dla siebie. Tu pasuje już tylko ta."
+  }
+}
