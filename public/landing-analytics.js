@@ -1,5 +1,12 @@
 (() => {
   if (!/^(?:(?:www|tiniapps)\.)?runlumi\.app$/.test(location.hostname)) return;
+  if (
+    navigator.globalPrivacyControl === true ||
+    navigator.doNotTrack === '1' ||
+    window.doNotTrack === '1'
+  ) {
+    return;
+  }
 
   const pageLocation = () => location.origin + location.pathname;
   const pageReferrer = () => {
