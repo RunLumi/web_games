@@ -13,7 +13,7 @@ A copper wire is laid in a dark metal plate that rests on the pale green which o
 - The wire is copper `#f0965a` with a thin light `#ffd2ac` along its middle. It is wide and has round ends and corners.
 - Numbers stand on cream terminals `#fdf3dc`. A terminal with a wire on it has a copper ring.
 - Walls are thick cream bars. They are the only straight bars on the board, so they are never taken for the wire.
-- Hints are ice blue `#a8ecff`: a frame around the square, dots where the wire must go, and a dashed frame around a square that would be stuck. A wrong piece has white dots. Numbers out of order get a dashed ring.
+- Hints are ice blue `#a8ecff`: a frame around the square, dots where the wire must go, and a dashed frame around a square that would be stuck. A wrong piece turns dark with white dots. Numbers out of order get a dashed ring.
 - Burnt copper `#8a3510` belongs to the main button and the daily puzzle.
 - Geist Mono for numbers and the clock, Geist for words. No sound.
 
@@ -36,7 +36,7 @@ Changing how puzzles are made changes every link already sent and the puzzle of 
 
 ## Board and touch
 
-6 × 6, 7 × 7 and 8 × 8. A square is about 52 px, 44 px and 39 px at 320 px. Drag to draw. A corner of a square does not count as reaching it, so a slanting finger does not catch a wrong one. One drag is one step for Undo.
+6 × 6, 7 × 7 and 8 × 8. A square is about 52 px, 44 px and 39 px at 320 px. Drag to draw. A corner of a square does not count as reaching it, so a slanting finger does not catch a wrong one, and near the border of a row or column the finger is still in the one it comes from. One drag is one step for Undo.
 
 - From the end of a line, going back takes it away. Elsewhere on a line the finger only follows it.
 - A line that leaves a square which has both its lines already cuts off the part behind it. The part that comes from number 1 stays.
