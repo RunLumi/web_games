@@ -1,0 +1,105 @@
+{
+  "name": "Caminho dos Números",
+  "categoryName": "Lógica e grelhas",
+  "title": "Caminho dos Números online | Grátis, sem limite, um novo por dia",
+  "summary": "Desenhe uma só linha por todas as casas e passe pelos números por ordem. Sem adivinhar.",
+  "description": "Jogue Caminho dos Números grátis: uma linha por todas as casas, com os números por ordem. Tabuleiros sem limite, um novo por dia e pistas que explicam porquê.",
+  "keywords": "caminho dos números, ligar os números por ordem, jogo de unir números, preencher todas as casas com uma linha, puzzle de uma só linha, puzzle de caminhos online, puzzle diário de números",
+  "steps": [
+    "Desenhe uma só linha que começa no 1, passa pelos números por ordem e acaba no mais alto.",
+    "A linha passa por todas as casas exatamente uma vez: para cima, para baixo, para a esquerda ou para a direita, nunca na diagonal nem através de uma parede grossa.",
+    "Arraste de casa em casa ou toque em duas casas lado a lado. Pode começar em qualquer sítio e unir os pedaços depois. Arraste para trás a partir da ponta de uma linha para a apagar."
+  ],
+  "example": "Uma casa de canto sem número só tem duas entradas e saídas, por isso a linha usa as duas. Pode desenhar esse canto antes de saber como a linha lá chega.",
+  "faqs": [
+    {
+      "q": "Como se resolve um puzzle de caminho dos números?",
+      "a": "Procure as casas com poucas saídas. A linha entra e sai de todas as casas, exceto no primeiro e no último número. Se as paredes, a margem ou outras linhas só deixarem dois caminhos, a linha usa os dois. Os cantos são um bom começo."
+    },
+    {
+      "q": "Tenho de começar no 1?",
+      "a": "Não. Pode desenhar qualquer pedaço de que tenha a certeza, em qualquer parte do tabuleiro, e unir os pedaços mais tarde."
+    },
+    {
+      "q": "Alguma vez é preciso adivinhar?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo resolve-o passo a passo a partir do que se vê nele. Cada passo é certo, por isso existe uma única solução."
+    },
+    {
+      "q": "O que dizem as pistas?",
+      "a": "Uma pista assinala uma casa, mostra com pontos por onde a linha tem de passar e explica porquê. Prima o botão outra vez para a desenhar. Se um pedaço da sua linha estiver errado, a pista mostra-o primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, basta olhar para uma casa e contar as saídas. No difícil, há menos números e, pelo menos uma vez, é preciso ver que uma linha deixaria outra casa sem saída."
+    },
+    {
+      "q": "Quantos puzzles há?",
+      "a": "Tantos quantos quiser. “Novo tabuleiro” cria um novo de cada vez, com 6 × 6, 7 × 7 ou 8 × 8 casas, sem limite diário."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro com o seu tempo para bater. Não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um puzzle 7 × 7 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil ao fim de semana."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Um tabuleiro por acabar de cada tamanho e nível, os melhores tempos sem pistas e os dias seguidos, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Anular",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "tapHint": "Arraste de uma casa para a seguinte para desenhar.",
+    "whyWrong": "Este pedaço da linha está errado.",
+    "gameName": "Caminho dos Números",
+    "boardLabel": "Caminho dos Números",
+    "clear": "Limpar",
+    "squares": "Casas",
+    "line": "Linha",
+    "wall": "Parede",
+    "up": "cima",
+    "down": "baixo",
+    "left": "esquerda",
+    "right": "direita",
+    "blocked": "A linha não pode ir para aí.",
+    "order": "Os números não estão por ordem.",
+    "whyWays": "Paredes, margem e casas completas só deixam o caminho a pontos.",
+    "whyEarly": "Os outros caminhos estão tapados ou fechariam a linha cedo demais.",
+    "whyOrder": "Os outros caminhos estão tapados, fecham a linha cedo demais ou trocam a ordem dos números.",
+    "whyTrap": "Outro caminho deixaria uma casa de contorno tracejado com poucas saídas."
+  }
+}

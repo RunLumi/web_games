@@ -1,0 +1,105 @@
+{
+  "name": "Drumul numerelor",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Drumul numerelor online | Gratuit, nelimitat, zilnic ceva nou",
+  "summary": "Trasează o singură linie prin toate căsuțele și treci prin numere în ordine. Nu trebuie să ghicești niciodată.",
+  "description": "Joacă gratuit Drumul numerelor: o linie prin toate căsuțele și numerele în ordine. Table nelimitate, una nouă zilnic și indicii care spun de ce.",
+  "keywords": "drumul numerelor, unește numerele în ordine, joc de unit numere, umple toate căsuțele cu o linie, joc dintr-o singură linie, puzzle cu trasee online, puzzle zilnic",
+  "steps": [
+    "Trasează o singură linie care pornește de la 1, trece prin numere în ordine și se termină la cel mai mare.",
+    "Linia trece exact o dată prin fiecare căsuță: în sus, în jos, la stânga sau la dreapta, niciodată pe diagonală și niciodată printr-un perete gros.",
+    "Trage de la o căsuță la alta sau atinge două căsuțe alăturate. Poți începe oriunde, iar bucățile se unesc mai târziu. Trage înapoi de la capătul unei linii ca s-o ștergi."
+  ],
+  "example": "O căsuță din colț fără număr are doar două intrări și ieșiri, așa că linia le folosește pe amândouă. Poți desena colțul înainte să știi cum ajunge linia acolo.",
+  "faqs": [
+    {
+      "q": "Cum se rezolvă drumul numerelor?",
+      "a": "Caută căsuțele cu puține ieșiri. Linia intră și iese din fiecare căsuță, în afară de primul și ultimul număr. Dacă pereții, marginea sau alte linii lasă doar două drumuri, linia le folosește pe amândouă. Colțurile sunt un început bun."
+    },
+    {
+      "q": "Trebuie să încep de la 1?",
+      "a": "Nu. Poți desena orice bucată de care ești sigur, oriunde pe tablă, și unești bucățile mai târziu."
+    },
+    {
+      "q": "Trebuie să ghicesc vreodată?",
+      "a": "Nu. Înainte să vezi o tablă, jocul o rezolvă pas cu pas pornind de la ce se vede pe ea. Fiecare pas este sigur, deci există o singură soluție."
+    },
+    {
+      "q": "Ce îmi spun indiciile?",
+      "a": "Un indiciu marchează o căsuță, arată cu puncte pe unde trebuie să meargă linia și spune de ce. Apasă din nou butonul ca s-o desenezi. Dacă o bucată din linie este greșită, indiciul arată mai întâi asta."
+    },
+    {
+      "q": "Care este diferența dintre ușor și greu?",
+      "a": "La ușor, este de ajuns să te uiți la o căsuță și să-i numeri ieșirile. La greu sunt mai puține numere și cel puțin o dată trebuie să vezi că o linie ar lăsa blocată altă căsuță."
+    },
+    {
+      "q": "Câte table există?",
+      "a": "Câte vrei. „Tablă nouă” creează de fiecare dată una nouă de 6 × 6, 7 × 7 sau 8 × 8 căsuțe, fără limită zilnică."
+    },
+    {
+      "q": "Cum joc împotriva unui prieten?",
+      "a": "Rezolvă o tablă și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă, cu timpul tău de bătut. Nu arată soluția."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "O tablă de 7 × 7, aceeași pentru toți, care se schimbă la miezul nopții: ușoară de luni până vineri și grea în weekend."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Câte o tablă neterminată pentru fiecare mărime și nivel, cei mai buni timpi fără indicii și zilele la rând, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Mărime",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "undo": "Anulează",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "row": "Rândul",
+    "column": "Coloana",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "hard": "Greu",
+    "tapHint": "Trage de la o căsuță la următoarea ca să desenezi.",
+    "whyWrong": "Această bucată de linie este greșită.",
+    "gameName": "Drumul numerelor",
+    "boardLabel": "Drumul numerelor",
+    "clear": "Șterge tot",
+    "squares": "Căsuțe",
+    "line": "Linie",
+    "wall": "Perete",
+    "up": "sus",
+    "down": "jos",
+    "left": "stânga",
+    "right": "dreapta",
+    "blocked": "Linia nu poate merge acolo.",
+    "order": "Numerele nu sunt în ordine.",
+    "whyWays": "Pereții, marginea și căsuțele gata lasă doar drumul punctat.",
+    "whyEarly": "Orice alt drum este blocat sau ar închide linia prea devreme.",
+    "whyOrder": "Alte drumuri sunt blocate, închid linia prea devreme sau strică ordinea numerelor.",
+    "whyTrap": "Alt drum ar lăsa prea puține ieșiri unei căsuțe cu chenar întrerupt."
+  }
+}

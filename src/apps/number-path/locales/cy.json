@@ -1,0 +1,105 @@
+{
+  "name": "Llwybr Rhifau",
+  "categoryName": "Logic a phosau grid",
+  "title": "Pos Llwybr Rhifau Ar-lein | Am ddim, diderfyn, newydd bob dydd",
+  "summary": "Tynnwch un llinell drwy bob sgwâr gan gyrraedd y rhifau yn eu trefn. Does byth angen dyfalu.",
+  "description": "Chwaraewch Llwybr Rhifau am ddim: un llinell drwy bob sgwâr, a’r rhifau yn eu trefn. Posau diderfyn, un newydd bob dydd, ac awgrymiadau sy’n esbonio pam.",
+  "keywords": "pos llwybr rhifau, gêm llwybr rhifau, cysylltu rhifau yn eu trefn, llenwi pob sgwâr ag un llinell, pos un llinell, pos llwybr ar-lein, pos llwybr dyddiol",
+  "steps": [
+    "Tynnwch un llinell sy’n dechrau yn 1, yn cyrraedd y rhifau yn eu trefn ac yn gorffen yn yr un uchaf.",
+    "Mae’r llinell yn mynd drwy bob sgwâr unwaith yn union: i fyny, i lawr, i’r chwith neu i’r dde, byth yn groeslin a byth drwy wal drwchus.",
+    "Llusgwch o sgwâr i sgwâr, neu tapiwch ddau sgwâr wrth ymyl ei gilydd. Gallwch ddechrau unrhyw le, ac mae’r darnau’n uno wedyn. Llusgwch yn ôl o ben llinell i’w thynnu."
+  ],
+  "example": "Dim ond dwy ffordd i mewn ac allan sydd gan sgwâr cornel heb rif, felly mae’r llinell yn defnyddio’r ddwy. Gallwch dynnu’r gornel honno cyn gwybod sut mae’r llinell yn ei chyrraedd.",
+  "faqs": [
+    {
+      "q": "Sut mae datrys pos llwybr rhifau?",
+      "a": "Chwiliwch am sgwariau ag ychydig o ffyrdd allan. Mae’r llinell yn mynd i mewn ac allan o bob sgwâr, heblaw’r rhif cyntaf a’r olaf. Os yw waliau, yr ymyl neu linellau eraill yn gadael dwy ffordd yn unig, mae’r llinell yn defnyddio’r ddwy. Mae corneli’n fan cychwyn da."
+    },
+    {
+      "q": "Oes rhaid dechrau yn 1?",
+      "a": "Nac oes. Gallwch dynnu unrhyw ddarn rydych yn siŵr ohono, unrhyw le ar y bwrdd, ac uno’r darnau wedyn."
+    },
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld pos, mae’r gêm yn ei ddatrys gam wrth gam o’r hyn sydd i’w weld ar y bwrdd. Mae pob cam yn sicr, felly dim ond un ateb sydd."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio sgwâr, yn dangos â dotiau i ble mae’n rhaid i’r llinell fynd ac yn dweud pam. Pwyswch y botwm eto i’w thynnu. Os yw darn o’ch llinell yn anghywir, mae’r awgrym yn dangos hwnnw yn gyntaf."
+    },
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng hawdd ac anodd?",
+      "a": "Ar lefel hawdd, mae’n ddigon edrych ar un sgwâr a chyfri ei ffyrdd allan. Ar lefel anodd, mae llai o rifau, ac o leiaf unwaith rhaid gweld y byddai llinell yn gadael sgwâr arall yn sownd."
+    },
+    {
+      "q": "Faint o bosau sydd?",
+      "a": "Cynifer ag y mynnwch. Mae ‘Pos newydd’ yn creu un newydd bob tro ar 6 × 6, 7 × 7 neu 8 × 8 sgwâr, heb derfyn dyddiol."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos 7 × 7 sydd yr un fath i bawb ac yn newid am hanner nos: hawdd o ddydd Llun i ddydd Gwener ac anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Un pos anorffenedig o bob maint a lefel, eich amserau gorau heb awgrymiadau a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "hard": "Anodd",
+    "tapHint": "Llusgwch o un sgwâr i’r nesaf i dynnu llinell.",
+    "whyWrong": "Mae’r darn hwn o’r llinell yn anghywir.",
+    "gameName": "Llwybr Rhifau",
+    "boardLabel": "Llwybr Rhifau",
+    "clear": "Clirio",
+    "squares": "Sgwariau",
+    "line": "Llinell",
+    "wall": "Wal",
+    "up": "i fyny",
+    "down": "i lawr",
+    "left": "i’r chwith",
+    "right": "i’r dde",
+    "blocked": "All y llinell ddim mynd yno.",
+    "order": "Dydy’r rhifau ddim yn eu trefn.",
+    "whyWays": "Mae waliau, ymyl a sgwariau gorffenedig yn gadael y ffordd ddotiog yn unig.",
+    "whyEarly": "Mae pob ffordd arall ar gau neu’n cau’r llinell yn rhy gynnar.",
+    "whyOrder": "Mae pob ffordd arall ar gau, yn cau’r llinell yn rhy gynnar neu’n torri trefn y rhifau.",
+    "whyTrap": "Byddai ffordd arall yn gadael rhy ychydig o ffyrdd allan o sgwâr ag ymyl doredig."
+  }
+}

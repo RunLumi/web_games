@@ -1,0 +1,105 @@
+{
+  "name": "Numeropolku",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Numeropolku-pulma netissä | Ilmainen, rajaton, päivittäin uusi",
+  "summary": "Piirrä yksi viiva jokaisen ruudun läpi ja käy numerot järjestyksessä. Arvata ei tarvitse koskaan.",
+  "description": "Pelaa Numeropolkua ilmaiseksi: piirrä yksi viiva kaikkien ruutujen läpi numerojärjestyksessä. Rajattomasti pulmia, joka päivä uusi ja perustellut vihjeet.",
+  "keywords": "numeropolku, numeropolku peli, yhdistä numerot järjestyksessä, yhden viivan pulma, täytä kaikki ruudut yhdellä viivalla, polkupulma netissä, päivän polkupulma",
+  "steps": [
+    "Piirrä yksi viiva, joka alkaa ykkösestä, käy numerot järjestyksessä ja päättyy suurimpaan.",
+    "Viiva kulkee jokaisen ruudun läpi tasan kerran: ylös, alas, vasemmalle tai oikealle, ei koskaan vinottain eikä paksun seinän läpi.",
+    "Vedä ruudusta ruutuun tai napauta kahta vierekkäistä ruutua. Voit aloittaa mistä vain, ja pätkät yhdistyvät myöhemmin. Poista viivaa vetämällä sen päästä takaisin."
+  ],
+  "example": "Numerottomassa kulmaruudussa on vain kaksi tietä sisään ja ulos, joten viiva käyttää molempia. Voit piirtää kulman ennen kuin tiedät, miten viiva sinne päätyy.",
+  "faqs": [
+    {
+      "q": "Miten numeropolkupulma ratkaistaan?",
+      "a": "Etsi ruutuja, joista on vähän teitä ulos. Viiva tulee jokaiseen ruutuun ja lähtee siitä, paitsi ensimmäisessä ja viimeisessä numerossa. Jos seinät, reuna tai muut viivat jättävät vain kaksi tietä, viiva käyttää molemmat. Kulmista on hyvä aloittaa."
+    },
+    {
+      "q": "Täytyykö aloittaa ykkösestä?",
+      "a": "Ei. Voit piirtää minkä tahansa varman pätkän mihin tahansa laudalla ja yhdistää pätkät myöhemmin."
+    },
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Ennen kuin näet pulman, peli ratkaisee sen askel kerrallaan laudalla näkyvien tietojen perusteella. Jokainen askel on varma, joten ratkaisuja on vain yksi."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee ruudun, näyttää pisteillä, minne viivan on mentävä, ja kertoo, miksi. Paina painiketta uudelleen, niin viiva piirretään. Jos jokin viivasi pätkä on väärä, vihje näyttää ensin sen."
+    },
+    {
+      "q": "Mitä eroa on helpolla ja vaikealla?",
+      "a": "Helpolla tasolla riittää katsoa yhtä ruutua ja laskea sen ulospääsyt. Vaikealla numeroita on vähemmän, ja ainakin kerran täytyy huomata, että viiva jättäisi toisen ruudun jumiin."
+    },
+    {
+      "q": "Montako pulmaa on?",
+      "a": "Niin monta kuin haluat. ”Uusi pulma” tekee joka kerta uuden 6 × 6, 7 × 7 tai 8 × 8 ruudun pulman ilman päivärajaa."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää voitettavan aikasi. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kaikille sama 7 × 7 -pulma, joka vaihtuu keskiyöllä: helppo maanantaista perjantaihin ja vaikea viikonloppuna."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Yhden keskeneräisen pulman kustakin koosta ja tasosta, parhaat aikasi ilman vihjeitä ja peräkkäiset päiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "undo": "Kumoa",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "level": "Taso",
+    "easy": "Helppo",
+    "hard": "Vaikea",
+    "tapHint": "Piirrä vetämällä ruudusta viereiseen.",
+    "whyWrong": "Tämä viivan pätkä on väärä.",
+    "gameName": "Numeropolku",
+    "boardLabel": "Numeropolku",
+    "clear": "Tyhjennä",
+    "squares": "Ruudut",
+    "line": "Viiva",
+    "wall": "Seinä",
+    "up": "ylös",
+    "down": "alas",
+    "left": "vasemmalle",
+    "right": "oikealle",
+    "blocked": "Viiva ei voi mennä sinne.",
+    "order": "Numerot eivät ole järjestyksessä.",
+    "whyWays": "Seinät, reuna ja valmiit ruudut jättävät vain pisteillä merkityn tien.",
+    "whyEarly": "Muut tiet on tukittu tai ne sulkisivat viivan liian aikaisin.",
+    "whyOrder": "Muut tiet on tukittu, sulkevat viivan liian aikaisin tai rikkovat numerojärjestyksen.",
+    "whyTrap": "Muu tie jättäisi katkoviivalla rajatulle ruudulle liian vähän ulospääsyjä."
+  }
+}

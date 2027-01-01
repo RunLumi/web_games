@@ -1,0 +1,105 @@
+{
+  "name": "Zenbakien bidea",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Zenbakien bidea puzzlea online | Doan, mugagabe, egunero",
+  "summary": "Marraztu marra bakar bat lauki guztietatik, zenbakiak hurrenez hurren. Ez duzu inoiz asmatu beharrik.",
+  "description": "Jolastu Zenbakien bidea doan: marra bakarra lauki guztietatik, zenbakiak ordenan. Puzzle mugagabeak, egunero bat berria eta zergatia azaltzen duten pistak.",
+  "keywords": "zenbakien bidea, zenbakiak ordenan lotu, marra bakarreko puzzlea, lauki guztiak marra batekin bete, bide puzzlea online, eguneko bide puzzlea, logika jokoak euskaraz",
+  "steps": [
+    "Marraztu marra bakar bat 1ean hasi, zenbakietatik hurrenez hurren pasatu eta handienean amaitzen dena.",
+    "Marra lauki bakoitzetik behin bakarrik pasatzen da: gora, behera, ezkerrera edo eskuinera, inoiz ez diagonalean eta inoiz ez horma lodi batetik.",
+    "Arrastatu laukiz lauki, edo ukitu elkarren ondoko bi lauki. Edonon has zaitezke, eta zatiak gero elkartzen dira. Arrastatu atzera marraren muturretik hura kentzeko."
+  ],
+  "example": "Zenbakirik gabeko izkinako lauki batek sarbide eta irteera bi baino ez ditu, beraz marrak biak erabiltzen ditu. Izkina hori marraz dezakezu marra hara nola iristen den jakin aurretik.",
+  "faqs": [
+    {
+      "q": "Nola ebazten da zenbakien bidearen puzzle bat?",
+      "a": "Bilatu irteera gutxiko laukiak. Marra lauki guztietan sartu eta irten egiten da, lehen eta azken zenbakietan izan ezik. Hormek, ertzak edo beste marrek bi bide bakarrik uzten badituzte, marrak biak erabiltzen ditu. Izkinak hasiera ona dira."
+    },
+    {
+      "q": "1etik hasi behar dut?",
+      "a": "Ez. Ziur zauden edozein zati marraz dezakezu, taulako edozein lekutan, eta zatiak gero elkartu."
+    },
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bat erakutsi aurretik, jokoak urratsez urrats ebazten du, taulan ikusten denetik abiatuta. Urrats bakoitza segurua da, eta, beraz, soluzio bakarra dago."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Pistak lauki bat markatzen du, puntuekin erakusten du marrak nondik joan behar duen eta zergatik. Sakatu botoia berriro marrazteko. Zure marraren zati bat gaizki badago, pistak hori erakusten du lehenik."
+    },
+    {
+      "q": "Zer alde dago errazaren eta zailaren artean?",
+      "a": "Errazean, nahikoa da lauki bati begiratu eta haren irteerak zenbatzea. Zailean zenbaki gutxiago daude, eta gutxienez behin ikusi behar da marra batek beste lauki bat trabatuta utziko lukeela."
+    },
+    {
+      "q": "Zenbat puzzle daude?",
+      "a": "Nahi adina. «Puzzle berria» botoiak aldiro berri bat sortzen du 6 × 6, 7 × 7 edo 8 × 8 laukitan, eguneko mugarik gabe."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Ebatzi puzzle bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du, zure denbora gainditzeko. Ez du soluzioa erakusten."
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den 7 × 7 puzzle bat, gauerdian aldatzen dena: erraza astelehenetik ostiralera eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Tamaina eta maila bakoitzeko amaitu gabeko puzzle bat, pistarik gabeko denbora onenak eta jarraian egindako egunak, nabigatzaile honetan soilik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "level": "Maila",
+    "easy": "Erraza",
+    "hard": "Zaila",
+    "tapHint": "Arrastatu lauki batetik hurrengora marrazteko.",
+    "whyWrong": "Marraren zati hau gaizki dago.",
+    "gameName": "Zenbakien bidea",
+    "boardLabel": "Zenbakien bidea",
+    "clear": "Garbitu",
+    "squares": "Laukiak",
+    "line": "Marra",
+    "wall": "Horma",
+    "up": "gora",
+    "down": "behera",
+    "left": "ezkerrera",
+    "right": "eskuinera",
+    "blocked": "Marra ezin da hara joan.",
+    "order": "Zenbakiak ez daude ordenan.",
+    "whyWays": "Hormek, ertzak eta osatutako laukiek bide puntukatua baino ez dute uzten.",
+    "whyEarly": "Beste bideak itxita daude edo marra goizegi ixten dute.",
+    "whyOrder": "Beste bideak itxita daude, marra goizegi ixten dute edo zenbakien ordena hausten dute.",
+    "whyTrap": "Beste edozein bidek irteera gutxiegi utziko lioke ertz etendun lauki bati."
+  }
+}

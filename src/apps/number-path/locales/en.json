@@ -1,0 +1,105 @@
+{
+  "name": "Number Path",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Number Path Puzzle Online | Free, Unlimited, New Every Day",
+  "summary": "Draw one line through every square and meet the numbers in order. You never have to guess.",
+  "description": "Play Number Path free: draw one line through every square and meet the numbers in order. Unlimited puzzles, a new one every day, and hints that say why.",
+  "keywords": "number path puzzle, number path game, connect numbers in order, fill every square with one line, one line puzzle, path puzzle online, daily path puzzle, unlimited path puzzle",
+  "steps": [
+    "Draw one line that starts at 1, meets the numbers in order and ends at the highest one.",
+    "The line goes through every square exactly once: up, down, left or right, never diagonally and never through a thick wall.",
+    "Drag from square to square, or tap two squares side by side. You can start anywhere, and the pieces join later. Drag back from the end of a line to take it away."
+  ],
+  "example": "A corner square without a number has only two ways in and out, so the line uses both. You can draw that corner before you know how the line gets there.",
+  "faqs": [
+    {
+      "q": "How do I solve a number path puzzle?",
+      "a": "Look for squares with few ways out. The line enters and leaves every square, except the first and the last number. If walls, the edge or other lines leave only two ways, the line uses both. Corners are a good start."
+    },
+    {
+      "q": "Do I have to start at 1?",
+      "a": "No. You can draw any piece that you are sure about, anywhere on the board, and join the pieces later."
+    },
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Before you see a puzzle, the game solves it step by step from what is visible on the board. Each step is certain, so there is only one solution."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks a square, shows with dots where the line must go and says why. Press the button again to draw it. If a piece of your line is wrong, the hint shows that first."
+    },
+    {
+      "q": "What is the difference between easy and hard?",
+      "a": "On easy, it is enough to look at one square and count its ways out. On hard, there are fewer numbers, and at least once you have to see that a line would leave another square stuck."
+    },
+    {
+      "q": "How many puzzles are there?",
+      "a": "As many as you like. “New puzzle” makes a new one each time on 6 × 6, 7 × 7 or 8 × 8 squares, with no daily limit."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle with your time to beat. It does not show the solution."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One 7 × 7 puzzle that is the same for everyone and changes at midnight: easy from Monday to Friday and hard at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "One unfinished puzzle of each size and level, your best times without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "undo": "Undo",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "level": "Level",
+    "easy": "Easy",
+    "hard": "Hard",
+    "tapHint": "Drag from one square to the next to draw.",
+    "whyWrong": "This piece of the line is wrong.",
+    "gameName": "Number Path",
+    "boardLabel": "Number Path",
+    "clear": "Clear",
+    "squares": "Squares",
+    "line": "Line",
+    "wall": "Wall",
+    "up": "up",
+    "down": "down",
+    "left": "left",
+    "right": "right",
+    "blocked": "The line cannot go there.",
+    "order": "The numbers are not in order.",
+    "whyWays": "Walls, the edge and finished squares leave only the dotted way.",
+    "whyEarly": "Every other way is blocked or would close the line too early.",
+    "whyOrder": "Every other way is blocked, closes the line too early or breaks the order of the numbers.",
+    "whyTrap": "Any other way would leave too few ways out of a square with a dashed border."
+  }
+}

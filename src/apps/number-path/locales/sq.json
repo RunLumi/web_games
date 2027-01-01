@@ -1,0 +1,105 @@
+{
+  "name": "Shtegu i numrave",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Shtegu i numrave online | Falas, pa kufi, i ri çdo ditë",
+  "summary": "Vizatoni një vijë nëpër të gjitha kutitë dhe kaloni numrat me radhë. Nuk duhet të hamendësoni kurrë.",
+  "description": "Luani Shtegu i numrave falas: një vijë nëpër çdo kuti, numrat me radhë. Enigma pa kufi, një e re çdo ditë dhe ndihma që tregojnë pse.",
+  "keywords": "shtegu i numrave, loja shtegu i numrave, lidh numrat me radhë, mbush çdo kuti me një vijë, enigmë me një vijë, enigmë me shteg online, shtegu i ditës",
+  "steps": [
+    "Vizatoni një vijë që nis te 1, kalon numrat me radhë dhe mbaron te më i madhi.",
+    "Vija kalon nëpër çdo kuti saktësisht një herë: lart, poshtë, majtas ose djathtas, kurrë diagonalisht dhe kurrë përmes një muri të trashë.",
+    "Tërhiqni nga kutia në kuti, ose prekni dy kuti ngjitur. Mund të filloni kudo dhe pjesët bashkohen më vonë. Tërhiqni mbrapsht nga fundi i vijës për ta hequr."
+  ],
+  "example": "Një kuti në qoshe pa numër ka vetëm dy rrugë për të hyrë e dalë, prandaj vija i përdor të dyja. Mund ta vizatoni atë qoshe para se ta dini si arrin vija atje.",
+  "faqs": [
+    {
+      "q": "Si zgjidhet një enigmë me shteg numrash?",
+      "a": "Kërkoni kutitë me pak dalje. Vija hyn dhe del nga çdo kuti, përveç te numri i parë dhe i fundit. Nëse muret, buza ose vijat e tjera lënë vetëm dy rrugë, vija i përdor të dyja. Qoshet janë fillim i mirë."
+    },
+    {
+      "q": "A duhet të filloj te 1?",
+      "a": "Jo. Mund të vizatoni çdo pjesë për të cilën jeni të sigurt, kudo në fushë, dhe t’i bashkoni pjesët më vonë."
+    },
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni enigmën, loja e zgjidh hap pas hapi nga ajo që duket në fushë. Çdo hap është i sigurt, prandaj ka vetëm një zgjidhje."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Ndihma shënon një kuti, tregon me pika ku duhet të shkojë vija dhe shpjegon pse. Shtypni butonin përsëri për ta vizatuar. Nëse një pjesë e vijës suaj është gabim, ndihma e tregon atë të parën."
+    },
+    {
+      "q": "Cili është ndryshimi mes lehtë dhe vështirë?",
+      "a": "Te niveli i lehtë mjafton të shihni një kuti dhe të numëroni daljet e saj. Te i vështiri ka më pak numra dhe të paktën një herë duhet të vini re se një vijë do të linte një kuti tjetër të bllokuar."
+    },
+    {
+      "q": "Sa enigma ka?",
+      "a": "Sa të doni. “Enigmë e re” krijon çdo herë një të re me 6 × 6, 7 × 7 ose 8 × 8 kuti, pa kufi ditor."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 7 × 7 e njëjtë për të gjithë që ndryshon në mesnatë: e lehtë nga e hëna në të premte dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Një enigmë të papërfunduar për çdo madhësi e nivel, kohët tuaja më të mira pa ndihmë dhe ditët radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "hard": "Vështirë",
+    "tapHint": "Tërhiqni nga një kuti te tjetra për të vizatuar.",
+    "whyWrong": "Kjo pjesë e vijës është gabim.",
+    "gameName": "Shtegu i numrave",
+    "boardLabel": "Shtegu i numrave",
+    "clear": "Pastro",
+    "squares": "Kuti",
+    "line": "Vija",
+    "wall": "Muri",
+    "up": "lart",
+    "down": "poshtë",
+    "left": "majtas",
+    "right": "djathtas",
+    "blocked": "Vija nuk mund të shkojë atje.",
+    "order": "Numrat nuk janë me radhë.",
+    "whyWays": "Muret, buza dhe kutitë e plota lënë vetëm rrugën me pika.",
+    "whyEarly": "Çdo rrugë tjetër është e zënë ose do ta mbyllte vijën shumë herët.",
+    "whyOrder": "Çdo rrugë tjetër është e zënë, e mbyll vijën herët ose prish radhën e numrave.",
+    "whyTrap": "Rrugë tjetër do t’i linte pak dalje një kutie me kufi të ndërprerë."
+  }
+}

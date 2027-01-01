@@ -81,6 +81,7 @@ for (const mode of ['stdio', 'http'])
         'futoshiki',
         'killer-sudoku',
         'jigsaw-sudoku',
+        'number-path',
         'binary-puzzle',
         'minesweeper',
         'mobile-aim-trainer',
@@ -803,6 +804,35 @@ for (const mode of ['stdio', 'http'])
       { digits: 'x'.repeat(36) },
     ]) {
       assert.equal((await shore(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const wire = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'number-path', arguments: args });
+    const met = new Set<string>();
+    for (const args of [examples['number-path'], { size: 8, level: 'hard', seed: 2 }]) {
+      let plate = JSON.parse(textContent(await wire(args)));
+      assert.deepEqual([plate.reached, plate.solved, plate.clashes], [0, false, []]);
+      assert.equal('solution' in plate || 'path' in plate, false);
+      for (let step = 0; plate.next && step < 64; step++) {
+        met.add(plate.next.reason);
+        plate = JSON.parse(textContent(await wire({ ...args, lines: plate.next.lines })));
+      }
+      assert.deepEqual([plate.solved, plate.reached], [true, plate.numbers.length]);
+      const told = JSON.parse(textContent(await wire({ ...args, solve: true })));
+      assert.equal(told.solution, plate.lines);
+      assert.equal(new Set(told.path).size, plate.numbers.length);
+    }
+    assert.ok(met.has('trap'), [...met].join());
+    for (const bad of [
+      { size: 9 },
+      { level: 'expert' },
+      { seed: -1 },
+      { lines: '01' },
+      // Off the board on the right.
+      { lines: '000001' + '0'.repeat(30) },
+      { lines: '4'.repeat(36) },
+    ]) {
+      assert.equal((await wire(bad)).isError, true, JSON.stringify(bad));
     }
 
     const quilt = async (args: Record<string, unknown>) =>

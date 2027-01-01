@@ -1,0 +1,105 @@
+{
+  "name": "Raqamlar yo‘li",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Raqamlar yo‘li onlayn: bepul, cheksiz, har kuni yangi",
+  "summary": "Har bir katakdan bitta chiziq o‘tkazing va sonlardan tartib bilan o‘ting. Taxmin qilish shart emas.",
+  "description": "Raqamlar yo‘li o‘yinini bepul o‘ynang: har bir katakdan bitta chiziq o‘tkazib, sonlardan tartib bilan o‘ting. Cheksiz boshqotirma, har kuni yangisi, maslahatlar.",
+  "keywords": "raqamlar yo‘li, raqamlarni ulash o‘yini, sonlarni tartib bilan ulash, bir chiziqli boshqotirma, barcha kataklarni bitta chiziq bilan to‘ldirish, yo‘l boshqotirmasi onlayn, kunlik yo‘l boshqotirmasi",
+  "steps": [
+    "1 dan boshlanib, sonlardan tartib bilan o‘tadigan va eng kattasida tugaydigan bitta chiziq torting.",
+    "Chiziq har bir katakdan roppa-rosa bir marta o‘tadi: yuqoriga, pastga, chapga yoki o‘ngga, hech qachon diagonal bo‘yicha va qalin devor orqali emas.",
+    "Katakdan katakka suring yoki yonma-yon ikki katakni bosing. Istalgan joydan boshlash mumkin, bo‘laklar keyin ulanadi. Chiziqni olib tashlash uchun uning uchidan orqaga suring."
+  ],
+  "example": "Sonsiz burchak katagiga kirib-chiqishning faqat ikki yo‘li bor, demak chiziq ikkalasidan ham foydalanadi. Chiziq u yerga qanday kelishini bilmasdan turib ham burchakni chizish mumkin.",
+  "faqs": [
+    {
+      "q": "Raqamlar yo‘li boshqotirmasi qanday yechiladi?",
+      "a": "Chiqish yo‘li kam kataklarni qidiring. Birinchi va oxirgi sondan tashqari har bir katakka chiziq kiradi va undan chiqadi. Devorlar, chet yoki boshqa chiziqlar faqat ikki yo‘l qoldirsa, chiziq ikkalasidan ham o‘tadi. Burchaklardan boshlash qulay."
+    },
+    {
+      "q": "1 dan boshlash shartmi?",
+      "a": "Yo‘q. Maydonning istalgan joyida ishonchingiz komil bo‘lgan bo‘lakni chizib, bo‘laklarni keyin ulashingiz mumkin."
+    },
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz boshqotirmani ko‘rishdan oldin o‘yin uni maydonda ko‘rinib turgan narsalarga qarab qadamma-qadam yechadi. Har bir qadam aniq, shuning uchun yechim bitta."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat katakni belgilaydi, chiziq qayerga borishi kerakligini nuqtalar bilan ko‘rsatadi va sababini aytadi. Uni chizish uchun tugmani yana bosing. Chizig‘ingizning biror bo‘lagi noto‘g‘ri bo‘lsa, maslahat avval uni ko‘rsatadi."
+    },
+    {
+      "q": "Oson va qiyin o‘rtasida qanday farq bor?",
+      "a": "Oson darajada bitta katakka qarab, chiqish yo‘llarini sanash yetarli. Qiyin darajada sonlar kamroq va kamida bir marta biror chiziq boshqa katakni berk qoldirishini payqash kerak."
+    },
+    {
+      "q": "Nechta boshqotirma bor?",
+      "a": "Xohlaganingizcha. “Yangi boshqotirma” har safar 6 × 6, 7 × 7 yoki 8 × 8 katakli yangisini yaratadi, kunlik cheklov yo‘q."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Boshqotirmani yeching va “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Yechimni ko‘rsatmaydi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta 7 × 7 boshqotirma: dushanbadan jumagacha oson, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Har bir o‘lcham va darajadan bitta tugallanmagan boshqotirma, maslahatsiz eng yaxshi vaqtlaringiz va ketma-ket kunlar faqat shu brauzerda saqlanadi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "level": "Daraja",
+    "easy": "Oson",
+    "hard": "Qiyin",
+    "tapHint": "Chizish uchun katakdan yonidagisiga suring.",
+    "whyWrong": "Chiziqning bu bo‘lagi noto‘g‘ri.",
+    "gameName": "Raqamlar yo‘li",
+    "boardLabel": "Raqamlar yo‘li",
+    "clear": "Tozalash",
+    "squares": "Kataklar",
+    "line": "Chiziq",
+    "wall": "Devor",
+    "up": "yuqoriga",
+    "down": "pastga",
+    "left": "chapga",
+    "right": "o‘ngga",
+    "blocked": "Chiziq u yerga bora olmaydi.",
+    "order": "Sonlar tartib bilan emas.",
+    "whyWays": "Devorlar, chet va tayyor kataklar faqat nuqtali yo‘lni qoldiradi.",
+    "whyEarly": "Boshqa yo‘llar yopiq yoki chiziqni juda erta tutashtiradi.",
+    "whyOrder": "Boshqa yo‘llar yopiq, chiziqni erta tutashtiradi yoki sonlar tartibini buzadi.",
+    "whyTrap": "Boshqa yo‘l uzuq chegarali katakka juda kam chiqish qoldiradi."
+  }
+}

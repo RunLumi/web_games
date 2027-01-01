@@ -1,0 +1,105 @@
+{
+  "name": "Getallenpad",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Getallenpad-puzzel online | Gratis, onbeperkt, elke dag nieuw",
+  "summary": "Trek één lijn door elk vakje en kom de getallen op volgorde langs. Gokken hoeft nooit.",
+  "description": "Speel Getallenpad gratis: trek één lijn door elk vakje en kom de getallen op volgorde langs. Onbeperkt puzzels, elke dag een nieuwe en hints met uitleg.",
+  "keywords": "getallenpad puzzel, getallenpad spel, getallen op volgorde verbinden, alle vakjes met één lijn, één lijn puzzel, padpuzzel online, dagelijkse padpuzzel",
+  "steps": [
+    "Trek één lijn die bij 1 begint, de getallen op volgorde langsgaat en bij het hoogste eindigt.",
+    "De lijn gaat precies één keer door elk vakje: omhoog, omlaag, naar links of rechts, nooit schuin en nooit door een dikke muur.",
+    "Sleep van vakje naar vakje of tik op twee vakjes naast elkaar. Je mag overal beginnen, de stukken sluiten later aan. Sleep terug vanaf het eind van een lijn om die weg te halen."
+  ],
+  "example": "Een hoekvakje zonder getal heeft maar twee wegen in en uit, dus de lijn gebruikt ze allebei. Die hoek kun je al tekenen voordat je weet hoe de lijn daar komt.",
+  "faqs": [
+    {
+      "q": "Hoe los ik een getallenpad-puzzel op?",
+      "a": "Zoek vakjes met weinig uitwegen. De lijn komt in elk vakje binnen en gaat er weer uit, behalve bij het eerste en het laatste getal. Laten muren, de rand of andere lijnen maar twee wegen over, dan gebruikt de lijn beide. Hoeken zijn een goed begin."
+    },
+    {
+      "q": "Moet ik bij 1 beginnen?",
+      "a": "Nee. Je mag elk stuk waar je zeker van bent overal op het bord tekenen en de stukken later verbinden."
+    },
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Voordat je een puzzel ziet, lost het spel hem stap voor stap op met wat op het bord te zien is. Elke stap is zeker, dus er is maar één oplossing."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert een vakje, toont met stippen waar de lijn heen moet en zegt waarom. Druk nog eens op de knop om hem te tekenen. Is een stuk van je lijn fout, dan toont de hint dat eerst."
+    },
+    {
+      "q": "Wat is het verschil tussen makkelijk en moeilijk?",
+      "a": "Bij makkelijk is het genoeg om naar één vakje te kijken en de uitwegen te tellen. Bij moeilijk zijn er minder getallen, en minstens één keer moet je zien dat een lijn een ander vakje zou laten vastlopen."
+    },
+    {
+      "q": "Hoeveel puzzels zijn er?",
+      "a": "Zoveel als je wilt. ‘Nieuwe puzzel’ maakt telkens een nieuwe van 6 × 6, 7 × 7 of 8 × 8 vakjes, zonder daglimiet."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met jouw tijd om te verbeteren. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van 7 × 7 die voor iedereen gelijk is en om middernacht wisselt: makkelijk van maandag tot en met vrijdag en moeilijk in het weekend."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Eén onafgemaakte puzzel per grootte en niveau, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "undo": "Terugnemen",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "hard": "Moeilijk",
+    "tapHint": "Sleep van vakje naar vakje om te tekenen.",
+    "whyWrong": "Dit stuk van de lijn is fout.",
+    "gameName": "Getallenpad",
+    "boardLabel": "Getallenpad",
+    "clear": "Alles wissen",
+    "squares": "Vakjes",
+    "line": "Lijn",
+    "wall": "Muur",
+    "up": "omhoog",
+    "down": "omlaag",
+    "left": "links",
+    "right": "rechts",
+    "blocked": "De lijn kan daar niet heen.",
+    "order": "De getallen staan niet op volgorde.",
+    "whyWays": "Muren, de rand en volle vakjes laten alleen de gestippelde weg over.",
+    "whyEarly": "Elke andere weg is dicht of zou de lijn te vroeg sluiten.",
+    "whyOrder": "Elke andere weg is dicht, sluit de lijn te vroeg of breekt de getallenvolgorde.",
+    "whyTrap": "Een andere weg laat te weinig uitwegen voor een vakje met stippelrand."
+  }
+}

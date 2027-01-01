@@ -42,6 +42,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Binary Puzzle               | Solve one easy 6 × 6 puzzle; say why one cell had to be 0.                        |
 | Killer Sudoku               | Solve one easy 6 × 6 puzzle; say what the small number in a dotted cage means.    |
 | Jigsaw Sudoku               | Solve one easy 6 × 6 puzzle; say what the coloured areas are for.                 |
+| Number Path                 | Solve one easy 6 × 6 puzzle; say what the thick bars are for.                     |
 | Minesweeper                 | Clear one 9 × 9 board; put a flag, and say what a mine and a hint told you.       |
 | Chinese Checkers            | Play the short game to a result; say what the lines on the board showed you.      |
 

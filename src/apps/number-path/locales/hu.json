@@ -1,0 +1,105 @@
+{
+  "name": "Számösvény",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Számösvény rejtvény online | Ingyen, korlátlanul, naponta új",
+  "summary": "Húzz egyetlen vonalat minden mezőn át, és érintsd sorban a számokat. Sosem kell tippelni.",
+  "description": "Játssz ingyen a Számösvénnyel: egy vonal minden mezőn át, a számokat sorrendben. Korlátlan rejtvény, naponta egy új, és tippek, amelyek megindokolják a lépést.",
+  "keywords": "számösvény, számok összekötése sorban, egyvonalas rejtvény, töltsd ki a mezőket egy vonallal, útvonal rejtvény online, logikai játék számokkal, napi útvonal rejtvény",
+  "steps": [
+    "Húzz egyetlen vonalat, amely az 1-nél indul, sorban érinti a számokat, és a legnagyobbnál ér véget.",
+    "A vonal minden mezőn pontosan egyszer halad át: fel, le, balra vagy jobbra, átlósan soha, és vastag falon sem.",
+    "Húzd az ujjad mezőről mezőre, vagy koppints két szomszédos mezőre. Bárhol kezdhetsz, a darabok később összeérnek. A vonal végéről visszahúzva törölheted."
+  ],
+  "example": "Egy szám nélküli sarokmezőnek csak két be- és kijárata van, ezért a vonal mindkettőt használja. Ezt a sarkot már akkor megrajzolhatod, amikor még nem tudod, hogyan jut oda a vonal.",
+  "faqs": [
+    {
+      "q": "Hogyan kell megfejteni a Számösvényt?",
+      "a": "Keresd azokat a mezőket, amelyekből kevés út vezet ki. A vonal minden mezőbe belép és ki is lép belőle, kivéve az első és az utolsó számot. Ha a falak, a szél vagy más vonalak csak két utat hagynak, a vonal mindkettőt használja. A sarkoknál érdemes kezdeni."
+    },
+    {
+      "q": "Az 1-nél kell kezdenem?",
+      "a": "Nem. A tábla bármely részén megrajzolhatsz minden darabot, amelyben biztos vagy, és később összekötheted őket."
+    },
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy rejtvényt, a játék lépésenként megfejti abból, ami a táblán látható. Minden lépés biztos, így csak egy megoldás van."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöl egy mezőt, pontokkal mutatja, merre kell mennie a vonalnak, és megindokolja. Nyomd meg újra a gombot, hogy meg is rajzolja. Ha a vonalad egyik darabja hibás, a tipp először azt mutatja meg."
+    },
+    {
+      "q": "Mi a különbség a könnyű és a nehéz között?",
+      "a": "Könnyű fokozaton elég egyetlen mezőt megnézni és megszámolni, hány út vezet ki belőle. Nehéz fokozaton kevesebb a szám, és legalább egyszer észre kell venned, hogy egy vonal beszorítana egy másik mezőt."
+    },
+    {
+      "q": "Hány rejtvény van?",
+      "a": "Amennyit csak szeretnél. Az „Új rejtvény” gomb mindig újat készít 6 × 6, 7 × 7 vagy 8 × 8 mezőn, napi korlát nélkül."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy 7 × 7-es rejtvény, amely mindenkinek ugyanaz, és éjfélkor cserélődik: hétfőtől péntekig könnyű, hétvégén nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Méretenként és szintenként egy befejezetlen rejtvényt, a tippek nélküli legjobb idődet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "hard": "Nehéz",
+    "tapHint": "A rajzoláshoz húzz egyik mezőről a következőre.",
+    "whyWrong": "A vonalnak ez a darabja hibás.",
+    "gameName": "Számösvény",
+    "boardLabel": "Számösvény",
+    "clear": "Törlés",
+    "squares": "Mezők",
+    "line": "Vonal",
+    "wall": "Fal",
+    "up": "fel",
+    "down": "le",
+    "left": "balra",
+    "right": "jobbra",
+    "blocked": "Oda nem mehet a vonal.",
+    "order": "A számok nincsenek sorrendben.",
+    "whyWays": "A falak, a szél és a kész mezők csak a pontozott utat hagyják.",
+    "whyEarly": "Minden más út zárva van, vagy túl korán zárná le a vonalat.",
+    "whyOrder": "Minden más út zárva, túl korán zárja a vonalat, vagy megtöri a számok sorrendjét.",
+    "whyTrap": "Bármely más út után egy szaggatott keretű mezőnek túl kevés kijárata maradna."
+  }
+}

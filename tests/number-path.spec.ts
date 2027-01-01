@@ -1,0 +1,442 @@
+import { test, expect, type Page } from '@playwright/test';
+import { dailyPuzzleOf, LINK_PREFIX } from '../src/apps/number-path/puzzle.ts';
+import { edgeBetween } from '../src/apps/number-path/grid.ts';
+import {
+  applyHint,
+  createPuzzle,
+  hintFor,
+  kindOf,
+  linesAlong,
+  noLines,
+  packLines,
+  type Puzzle,
+} from '../src/apps/number-path/rules.ts';
+import { dayNumber } from '../src/lib/game/days.ts';
+import { challengeFragment } from '../src/lib/game/solo-saves.ts';
+import { localesOf } from './game-locales.ts';
+
+const KEY = 'lumi.webgames.number-path.v1';
+/** A Friday, at noon on the player's clock. */
+const NOON = new Date(2027, 0, 1, 12);
+
+async function open(page: Page, path = '') {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: { writeText: async (text: string) => void (window.copiedResult = text) },
+    });
+  });
+  expect((await page.goto(path || '/webgames/number-path'))?.status()).toBe(200);
+  await ready(page);
+}
+
+const state = async (page: Page) =>
+  JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+const ready = (page: Page) =>
+  expect.poll(async () => (await state(page)).mode).toMatch(/playing|solved/);
+const press = (page: Page, name: string) =>
+  page.locator('.wire-game').getByRole('button', { name, exact: true }).click();
+const cell = (page: Page, index: number) => page.locator(`[data-cell="${index}"]`);
+const lines = async (page: Page): Promise<string> => (await state(page)).lines;
+
+async function puzzleOf(page: Page): Promise<Puzzle> {
+  const { kind, seed } = await state(page);
+  return createPuzzle(kind, seed);
+}
+
+/** Drag through the middles of these cells. With few `steps` the finger is so quick that it skips some. */
+async function drag(page: Page, cells: readonly number[], steps = 4) {
+  await cell(page, cells[0]).scrollIntoViewIfNeeded();
+  const box = (await page.locator('.wire-board').boundingBox())!;
+  const size = Math.sqrt(await page.locator('.wire-cell').count());
+  const middle = (at: number) =>
+    [
+      box.x + (((at % size) + 0.5) * box.width) / size,
+      box.y + ((Math.floor(at / size) + 0.5) * box.height) / size,
+    ] as const;
+  await page.mouse.move(...middle(cells[0]));
+  await page.mouse.down();
+  for (const at of cells.slice(1)) await page.mouse.move(...middle(at), { steps });
+  await page.mouse.up();
+}
+
+const solve = async (page: Page) => {
+  await drag(page, (await puzzleOf(page)).path, 1);
+  await expect.poll(async () => (await state(page)).mode).toBe('solved');
+};
+
+async function choose(page: Page, size: number, level: 'easy' | 'hard') {
+  await page.locator(`[data-size-choice="${size}"]`).click();
+  await page.locator(`[data-level-choice="${level}"]`).click();
+  await expect.poll(async () => (await state(page)).kind).toBe(kindOf(size, level));
+}
+
+const sendTo = (page: Page, kind: number, seed: number) =>
+  page.evaluate(
+    (hash) => void (location.hash = hash),
+    challengeFragment(LINK_PREFIX, { kind, seed, time: 100, hints: 0 }),
+  );
+
+let errors: string[] = [];
+test.beforeEach(async ({ page }) => {
+  errors = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  await page.setViewportSize({ width: 375, height: 812 });
+});
+test.afterEach(() => expect(errors).toEqual([]));
+
+test('a drag draws, going back takes away, and one Undo takes back the whole drag', async ({ page }) => {
+  await open(page);
+  await expect(page.locator('.wire-news')).toHaveText('Drag from one square to the next to draw.');
+  const { path, size } = await puzzleOf(page);
+  const empty = await lines(page);
+  const part = path.slice(0, 7);
+  await drag(page, part);
+  expect(await lines(page)).toBe(packLines(linesAlong(size, part)));
+  await expect(page.locator('.wire-count')).toHaveText('7/36');
+  // Back over two cells in the same drag, then on again.
+  await drag(page, [path[6], path[5], path[4]]);
+  expect(await lines(page)).toBe(packLines(linesAlong(size, part.slice(0, 5))));
+  await press(page, 'Undo');
+  expect(await lines(page)).toBe(packLines(linesAlong(size, part)));
+  // From 1 along the line that is there, and on from its end.
+  await drag(page, path.slice(0, 9));
+  expect(await lines(page)).toBe(packLines(linesAlong(size, path.slice(0, 9))));
+  await press(page, 'Undo');
+  await press(page, 'Undo');
+  expect(await lines(page)).toBe(empty);
+  await expect(page.getByRole('button', { name: 'Undo', exact: true })).toHaveAttribute(
+    'aria-disabled',
+    'true',
+  );
+
+  await drag(page, part);
+  await press(page, 'Clear');
+  expect(await lines(page)).toBe(empty);
+  await press(page, 'Undo');
+  expect(await lines(page)).toBe(packLines(linesAlong(size, part)));
+});
+
+test('overshooting the last number can be taken back in the same drag', async ({ page }) => {
+  await open(page);
+  const { path, size } = await puzzleOf(page);
+  await drag(page, [...path.slice(-4), path.at(-2)!]);
+  expect(await lines(page)).toBe(packLines(linesAlong(size, path.slice(-4, -1))));
+});
+
+test('the line can be drawn in pieces from anywhere, also by two taps', async ({ page }) => {
+  await open(page);
+  const { path, size } = await puzzleOf(page);
+  await drag(page, path.slice(20));
+  await drag(page, path.slice(0, 12).toReversed());
+  await cell(page, path[14]).click();
+  await cell(page, path[15]).click();
+  expect((await state(page)).reached).toBe(36 - 20 + 12 + 2);
+  // The same two again take it away.
+  await cell(page, path[14]).click();
+  expect((await state(page)).reached).toBe(28);
+  await drag(page, path.slice(11, 21));
+  await expect.poll(async () => (await state(page)).mode).toBe('solved');
+  expect(await lines(page)).toBe(packLines(linesAlong(size, path)));
+  await expect(page.locator('.wire-result')).toBeFocused();
+  // Nothing can be drawn any more.
+  await drag(page, path.slice(0, 3).toReversed());
+  expect((await state(page)).mode).toBe('solved');
+});
+
+test('walls stop the line, and numbers out of order are marked', async ({ page }) => {
+  await open(page);
+  await choose(page, 7, 'easy');
+  const puzzle = await puzzleOf(page);
+  const [wall] = puzzle.walls;
+  const from = wall >> 1;
+  const to = wall % 2 ? from + puzzle.size : from + 1;
+  const empty = await lines(page);
+  await drag(page, [from, to]);
+  expect(await lines(page)).toBe(empty);
+  await expect(page.locator('.wire-news')).toHaveText('The line cannot go there.');
+  await expect(page.locator('.wire-said')).toHaveText('The line cannot go there.');
+  await expect(cell(page, from)).toHaveAttribute('aria-label', /Wall: .*(right|down)/);
+
+  // A way from 1 to a number that is not 2, past no other one.
+  const { numbers, size, walls } = puzzle;
+  const start = numbers.indexOf(1);
+  const ways = [[start]];
+  const seen = new Set(ways[0]);
+  let wrong: number[] | undefined;
+  for (const way of ways) {
+    const last = way.at(-1)!;
+    if (numbers[last] > 2) wrong ??= way;
+    if (numbers[last] > 1) continue;
+    for (const next of numbers.keys()) {
+      const edge = edgeBetween(size, last, next);
+      if (edge === null || walls.has(edge) || seen.has(next)) continue;
+      seen.add(next);
+      ways.push([...way, next]);
+    }
+  }
+  await drag(page, wrong!);
+  await expect(page.locator('.wire-cell.is-clash')).toHaveCount(2);
+  await expect(page.locator('.wire-news')).toHaveText('The numbers are not in order.');
+  await expect(page.locator('.wire-said')).toContainText('The numbers are not in order.');
+});
+
+test('a hint gives its reason first and is carried out second, without moving the buttons', async ({
+  page,
+}) => {
+  await open(page);
+  const hard = kindOf(8, 'hard');
+  const seed = Array.from({ length: 50 }, (_, index) => index + 1).find((one) => {
+    const puzzle = createPuzzle(hard, one);
+    let now = noLines(puzzle);
+    const met = new Set<string>();
+    for (let hint = hintFor(puzzle, now); hint; hint = hintFor(puzzle, now)) {
+      met.add(hint.reason);
+      now = applyHint(now, hint);
+    }
+    return met.size === 4;
+  })!;
+  await sendTo(page, hard, seed);
+  await expect.poll(async () => (await state(page)).seed).toBe(seed);
+  const heightOf = async () => (await page.locator('.wire-bar').boundingBox())!.height;
+  const height = await heightOf();
+  const says: Record<string, string> = {
+    ways: 'leave only the dotted way.',
+    early: 'would close the line too early.',
+    order: 'breaks the order of the numbers.',
+    trap: 'a square with a dashed border.',
+  };
+  const met = new Set<string>();
+  while (met.size < 4) {
+    const before = await lines(page);
+    await press(page, 'Hint');
+    const { hint, lines: same } = await state(page);
+    expect(same).toBe(before);
+    await expect(page.locator('.wire-news')).toContainText(says[hint.reason]);
+    await expect(page.locator('.wire-next')).toHaveCount(hint.edges.length);
+    await expect(page.locator('.is-stuck')).toHaveCount(
+      hint.because.filter((at: number) => at !== hint.cell).length,
+    );
+    await expect(cell(page, hint.cell)).toHaveAttribute('aria-label', /Hint: (up|down|left|right)/);
+    expect(await heightOf()).toBe(height);
+    met.add(hint.reason);
+    await press(page, 'Do it');
+    expect(await lines(page)).not.toBe(before);
+  }
+
+  // A wrong piece comes before everything else, and the hint takes it away.
+  await press(page, 'Clear');
+  const puzzle = await puzzleOf(page);
+  const answer = linesAlong(8, puzzle.path);
+  const wrong = [...puzzle.numbers.keys()].find(
+    (at) => at % 8 < 7 && !answer[2 * at] && !puzzle.walls.has(2 * at),
+  )!;
+  const empty = await lines(page);
+  await drag(page, [wrong, wrong + 1]);
+  expect(await lines(page)).not.toBe(empty);
+  await press(page, 'Hint');
+  await expect(page.locator('.wire-news')).toHaveText('This piece of the line is wrong.');
+  await expect(page.locator('.wire-wrong')).toHaveCount(1);
+  await press(page, 'Do it');
+  expect(await lines(page)).toBe(empty);
+});
+
+test('a puzzle can be finished with the keyboard alone', async ({ page }) => {
+  await open(page);
+  const { path, size } = await puzzleOf(page);
+  const arrow = (from: number, to: number) =>
+    to === from + 1 ? 'ArrowRight' : to === from - 1 ? 'ArrowLeft' : to > from ? 'ArrowDown' : 'ArrowUp';
+  // The Tab stop is number 1.
+  await expect(page.locator('.wire-cell[tabindex="0"]')).toHaveAttribute('data-cell', String(path[0]));
+  await cell(page, path[0]).focus();
+  // Two squares with Space, and then the rest with Shift.
+  await page.keyboard.press('Space');
+  await page.keyboard.press(arrow(path[0], path[1]));
+  expect((await state(page)).reached).toBe(0);
+  await page.keyboard.press('Space');
+  expect(await lines(page)).toBe(packLines(linesAlong(size, path.slice(0, 2))));
+  for (let index = 2; index < path.length; index++) {
+    await page.keyboard.press(`Shift+${arrow(path[index - 1], path[index])}`);
+    if (index < path.length - 1) await expect(cell(page, path[index])).toBeFocused();
+  }
+  expect((await state(page)).mode).toBe('solved');
+  await expect(page.locator('.wire-result')).toBeFocused();
+});
+
+test('a finger draws on a phone without scrolling the page', async ({ browser }) => {
+  const context = await browser.newContext({
+    viewport: { width: 320, height: 640 },
+    hasTouch: true,
+    isMobile: true,
+  });
+  try {
+    const page = await context.newPage();
+    await open(page);
+    const { path, size } = await puzzleOf(page);
+    await page.locator('.wire-board').scrollIntoViewIfNeeded();
+    const box = (await page.locator('.wire-board').boundingBox())!;
+    const before = await page.evaluate(() => window.scrollY);
+    const client = await context.newCDPSession(page);
+    const at = (place: number) => ({
+      x: box.x + (((place % size) + 0.5) * box.width) / size,
+      y: box.y + ((Math.floor(place / size) + 0.5) * box.height) / size,
+    });
+    await client.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [at(path[0])] });
+    for (const place of path.slice(1)) {
+      await client.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [at(place)] });
+    }
+    await client.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    await expect.poll(async () => (await state(page)).mode).toBe('solved');
+    expect(Math.abs((await page.evaluate(() => window.scrollY)) - before)).toBeLessThan(300);
+  } finally {
+    await context.close();
+  }
+});
+
+test('a finished puzzle keeps its time, and a link sends the same one to a friend', async ({
+  page,
+  browser,
+}) => {
+  await open(page);
+  await choose(page, 6, 'hard');
+  await drag(page, (await puzzleOf(page)).path.slice(0, 3));
+  await page.evaluate(() => window.advanceTime?.(83_000));
+  await solve(page);
+  const { seed, time } = await state(page);
+  expect(time).toBeGreaterThanOrEqual(8_300);
+  await expect(page.locator('.wire-result')).toContainText('New best time!');
+  const saved = JSON.parse((await page.evaluate((key) => localStorage.getItem(key), KEY))!);
+  expect(saved).toMatchObject({ best: { [kindOf(6, 'hard')]: time } });
+
+  await press(page, 'Share result');
+  await expect(page.getByText('Result ready to share.')).toBeVisible();
+  const text = await page.evaluate(() => window.copiedResult ?? '');
+  expect(text).toMatch(/^Number Path\n6 × 6 · Hard\nTime: 1:\d\d\nHints used: 0\nhttp/);
+
+  const context = await browser.newContext({ viewport: { width: 320, height: 640 } });
+  try {
+    const friend = await context.newPage();
+    const requests: string[] = [];
+    friend.on('request', (request) => requests.push(request.url() + (request.postData() ?? '')));
+    const link = text.split('\n').at(-1)!;
+    await open(friend, link);
+    await expect.poll(async () => (await state(friend)).seed).toBe(seed);
+    await expect(friend.locator('.wire-rival')).toContainText('Friend: 1:');
+    await solve(friend);
+    await expect(friend.locator('.wire-result')).toContainText('<');
+    // The puzzle in the link stays on the device.
+    const secret = new URL(link).hash.slice(LINK_PREFIX.length);
+    expect(requests.filter((request) => request.includes(secret))).toEqual([]);
+  } finally {
+    await context.close();
+  }
+});
+
+test('unfinished puzzles come back, and the daily one counts a run of days', async ({ page }) => {
+  await page.clock.install({ time: NOON });
+  await open(page);
+  await choose(page, 8, 'easy');
+  await drag(page, (await puzzleOf(page)).path.slice(3, 9));
+  const { seed } = await state(page);
+  const mine = await lines(page);
+  await page.reload();
+  await ready(page);
+  expect(await state(page)).toMatchObject({ seed, lines: mine });
+
+  await press(page, 'Daily puzzle');
+  await expect.poll(async () => (await state(page)).daily).toBe(1);
+  expect(await state(page)).toMatchObject(dailyPuzzleOf(dayNumber(NOON)));
+  await solve(page);
+  await expect(page.locator('.wire-result')).toContainText('Days in a row: 1');
+  await press(page, 'Share result');
+  expect(await page.evaluate(() => window.copiedResult)).toContain('Number Path #1\n7 × 7 · Easy\n');
+  await press(page, 'New puzzle');
+  await expect.poll(async () => (await state(page)).seed).toBe(seed);
+  expect(await lines(page)).toBe(mine);
+
+  await page.clock.setFixedTime(new Date(2027, 0, 2, 0, 5));
+  await press(page, 'Daily puzzle');
+  await expect.poll(async () => (await state(page)).daily).toBe(2);
+  expect((await state(page)).kind).toBe(kindOf(7, 'hard'));
+  await solve(page);
+  expect((await state(page)).streak).toBe(2);
+});
+
+test('a damaged link and damaged storage open a normal puzzle', async ({ page }) => {
+  await open(page, '/webgames/number-path#n=v1.broken');
+  expect(await state(page)).toMatchObject({ mode: 'playing', kind: 0, rival: null });
+  await page.goto('about:blank');
+  // As many digits as there are squares, but the lines make rings.
+  const board = { kind: 0, seed: 1, marks: '3'.repeat(36), time: 5, hints: 0, rival: null };
+  await page.addInitScript(
+    ([key, text]) => localStorage.setItem(key, text),
+    [KEY, JSON.stringify({ kind: 0, last: 'free', free: { 0: board } })],
+  );
+  await open(page);
+  expect(await lines(page)).toBe('0'.repeat(36));
+});
+
+// Three parts, so that they can run side by side.
+for (const part of [0, 1, 2]) {
+  test(`everything fits a narrow phone in every language, part ${part + 1}`, async ({ page }) => {
+    test.setTimeout(180_000);
+    await page.setViewportSize({ width: 320, height: 640 });
+    // Every language starts afresh, or the hints would finish the same puzzle.
+    await page.addInitScript(() => localStorage.clear());
+    for (const { id } of localesOf('number-path').filter((_, index) => index % 3 === part)) {
+      await open(page, `/webgames/${id === 'en' ? '' : `${id}/`}number-path`);
+      const found = await page.evaluate(async () => {
+        const find = <Item extends Element>(selector: string) => document.querySelector<Item>(selector)!;
+        const drawn = () =>
+          new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+        const game = find<HTMLElement>('.wire-game');
+        const main = () => find<HTMLButtonElement>('.wire-bar .is-main');
+        find<HTMLButtonElement>('[data-size-choice="8"]').click();
+        await drawn();
+        const problems: string[] = [];
+        if (find('.wire-cell').getBoundingClientRect().width < 37) problems.push('small squares');
+        for (const number of document.querySelectorAll<HTMLElement>('.is-number span')) {
+          if (number.scrollWidth > number.clientWidth)
+            problems.push(`${number.textContent} is too wide`);
+        }
+        // Other systems have wider fonts, so everything is also tried with wider letters.
+        for (const spacing of ['0px', '1px']) {
+          game.style.letterSpacing = spacing;
+          const bar = () => find('.wire-bar').getBoundingClientRect().height;
+          const before = bar();
+          main().click();
+          await drawn();
+          if (!document.querySelector('.wire-next')) problems.push('no hint');
+          if (Math.abs(bar() - before) > 1) problems.push(`${spacing}: the hint moved the buttons`);
+          if (before > 215) problems.push(`${spacing}: the bar is ${before} px high`);
+          for (const button of game.querySelectorAll('button')) {
+            if (button.scrollWidth > button.clientWidth + 1) {
+              problems.push(`${spacing}: ${button.textContent} is cut`);
+            }
+          }
+          if (document.documentElement.scrollWidth > 320) problems.push(`${spacing}: too wide`);
+          main().click();
+          await drawn();
+        }
+        return problems;
+      });
+      expect.soft(found, id).toEqual([]);
+    }
+  });
+}
+
+test('the largest board fits a computer screen in full screen', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await open(page);
+  await choose(page, 8, 'easy');
+  await page.locator('[data-fullscreen-toggle]').click();
+  await expect.poll(async () => (await state(page)).fullScreen).toBe(true);
+  const box = (await page.locator('.wire-board').boundingBox())!;
+  expect(box.y).toBeGreaterThanOrEqual(0);
+  expect(box.y + box.height).toBeLessThanOrEqual(900);
+  await page.keyboard.press('Escape');
+});

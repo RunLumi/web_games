@@ -1,0 +1,105 @@
+{
+  "name": "Skaičių takas",
+  "categoryName": "Loginiai ir tinklelio galvosūkiai",
+  "title": "Skaičių takas internete | Nemokamai, be ribų, kasdien naujas",
+  "summary": "Nubrėžk vieną liniją per visus langelius ir aplankyk skaičius iš eilės. Spėlioti niekada nereikia.",
+  "description": "Žaisk „Skaičių taką“ nemokamai: viena linija per visus langelius, skaičiai iš eilės. Galvosūkių be ribų, kasdien naujas, o užuominos paaiškina kodėl.",
+  "keywords": "skaičių takas, sujunk skaičius iš eilės, viena linija per visus langelius, vienos linijos galvosūkis, kelio galvosūkis internete, loginis žaidimas su skaičiais, dienos galvosūkis",
+  "steps": [
+    "Nubrėžk vieną liniją, kuri prasideda nuo 1, iš eilės aplanko skaičius ir baigiasi ties didžiausiu.",
+    "Linija kiekvieną langelį pereina lygiai kartą: aukštyn, žemyn, kairėn ar dešinėn, niekada įstrižai ir niekada per storą sieną.",
+    "Vilk nuo langelio prie langelio arba bakstelėk du gretimus. Pradėti gali bet kur, o atkarpos susijungs vėliau. Norėdamas pašalinti, vilk atgal nuo linijos galo."
+  ],
+  "example": "Kampinis langelis be skaičiaus turi tik du kelius įeiti ir išeiti, todėl linija naudoja abu. Šį kampą gali nubrėžti dar nežinodamas, kaip linija iki jo ateis.",
+  "faqs": [
+    {
+      "q": "Kaip išspręsti „Skaičių taką“?",
+      "a": "Ieškok langelių, iš kurių mažai kelių išeiti. Linija įeina į kiekvieną langelį ir išeina iš jo, išskyrus pirmąjį ir paskutinįjį skaičių. Jei sienos, kraštas ar kitos linijos palieka tik du kelius, linija naudoja abu. Gera pradžia – kampai."
+    },
+    {
+      "q": "Ar būtina pradėti nuo 1?",
+      "a": "Ne. Bet kurioje lentos vietoje gali nubrėžti atkarpą, dėl kurios esi tikras, o atkarpas sujungti vėliau."
+    },
+    {
+      "q": "Ar kada nors reikia spėlioti?",
+      "a": "Ne. Prieš parodydamas galvosūkį, žaidimas jį išsprendžia žingsnis po žingsnio pagal tai, kas matyti lentoje. Kiekvienas žingsnis tikras, tad sprendimas tik vienas."
+    },
+    {
+      "q": "Ką pasako užuominos?",
+      "a": "Užuomina pažymi langelį, taškais parodo, kur turi eiti linija, ir paaiškina kodėl. Paspausk mygtuką dar kartą, kad ji būtų nubrėžta. Jei kuri nors tavo linijos atkarpa klaidinga, užuomina pirmiausia parodo ją."
+    },
+    {
+      "q": "Kuo skiriasi lengvas ir sunkus lygiai?",
+      "a": "Lengvame lygyje pakanka pažiūrėti į vieną langelį ir suskaičiuoti jo išėjimus. Sunkiame skaičių mažiau ir bent kartą reikia pamatyti, kad linija įkalintų kitą langelį."
+    },
+    {
+      "q": "Kiek yra galvosūkių?",
+      "a": "Kiek tik nori. „Naujas galvosūkis“ kaskart sukuria naują 6 × 6, 7 × 7 ar 8 × 8 langelių lentoje, be dienos limito."
+    },
+    {
+      "q": "Kaip žaisti prieš draugą?",
+      "a": "Išspręsk galvosūkį ir paspausk „Bendrinti rezultatą“. Nuoroda atveria tą patį galvosūkį su tavo laiku, kurį reikia pagerinti. Sprendimo ji nerodo."
+    },
+    {
+      "q": "Kas yra dienos galvosūkis?",
+      "a": "Vienas 7 × 7 galvosūkis, visiems toks pat ir pasikeičiantis vidurnaktį: nuo pirmadienio iki penktadienio lengvas, savaitgalį sunkus."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Po vieną nebaigtą kiekvieno dydžio ir lygio galvosūkį, geriausius laikus be užuominų ir dienas iš eilės – tik šioje naršyklėje."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "newGame": "Naujas galvosūkis",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "you": "Tu",
+    "best": "Rekordas",
+    "size": "Dydis",
+    "friend": "Draugas",
+    "newBest": "Naujas geriausias laikas!",
+    "undo": "Atšaukti",
+    "processedLocally": "Pažanga lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
+    "daily": "Dienos galvosūkis",
+    "solved": "Išspręsta!",
+    "time": "Laikas",
+    "hint": "Užuomina",
+    "hints": "Panaudotos užuominos",
+    "fillIn": "Atlikti",
+    "dayStreak": "Dienos iš eilės",
+    "nextDaily": "Kitas dienos galvosūkis pasirodys vidurnaktį.",
+    "row": "Eilutė",
+    "column": "Stulpelis",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "hard": "Sunkus",
+    "tapHint": "Braižyk vilkdamas nuo langelio prie kito.",
+    "whyWrong": "Ši linijos atkarpa klaidinga.",
+    "gameName": "Skaičių takas",
+    "boardLabel": "Skaičių takas",
+    "clear": "Išvalyti",
+    "squares": "Langeliai",
+    "line": "Linija",
+    "wall": "Siena",
+    "up": "aukštyn",
+    "down": "žemyn",
+    "left": "kairėn",
+    "right": "dešinėn",
+    "blocked": "Linija ten eiti negali.",
+    "order": "Skaičiai ne iš eilės.",
+    "whyWays": "Sienos, kraštas ir baigti langeliai palieka tik taškais pažymėtą kelią.",
+    "whyEarly": "Visi kiti keliai užtverti arba per anksti uždarytų liniją.",
+    "whyOrder": "Kiti keliai užtverti, per anksti uždaro liniją arba sugadina skaičių eilę.",
+    "whyTrap": "Kitu keliu langeliui su punktyriniu rėmeliu liktų per mažai išėjimų."
+  }
+}

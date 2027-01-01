@@ -212,6 +212,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'number-path',
+    replay: 'New puzzle',
+    finish: async (page) => {
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.wire-bar .is-main').click();
+      }
+    },
+  },
+  {
     slug: 'star-battle',
     replay: 'New puzzle',
     finish: async (page) => {

@@ -43,6 +43,7 @@ for (const slug of [
   'binary-puzzle',
   'killer-sudoku',
   'jigsaw-sudoku',
+  'number-path',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',

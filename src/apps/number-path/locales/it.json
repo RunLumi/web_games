@@ -1,0 +1,105 @@
+{
+  "name": "Percorso di numeri",
+  "categoryName": "Logica e griglie",
+  "title": "Percorso di numeri online | Gratis, illimitato, nuovo ogni giorno",
+  "summary": "Traccia un’unica linea per tutte le caselle e tocca i numeri in ordine. Non serve mai indovinare.",
+  "description": "Gioca gratis a Percorso di numeri: un’unica linea per tutte le caselle, con i numeri in ordine. Schemi illimitati, uno nuovo al giorno e aiuti che spiegano il perché.",
+  "keywords": "percorso di numeri, gioco percorso numerico, collega i numeri in ordine, riempi tutte le caselle con una linea, rompicapo una sola linea, puzzle percorso online, percorso del giorno",
+  "steps": [
+    "Traccia un’unica linea che parte da 1, tocca i numeri in ordine e finisce sul più alto.",
+    "La linea passa per ogni casella esattamente una volta: su, giù, a sinistra o a destra, mai in diagonale e mai attraverso un muro spesso.",
+    "Trascina da una casella all’altra, oppure tocca due caselle vicine. Puoi iniziare ovunque e unire i pezzi più tardi. Trascina all’indietro dall’estremità di una linea per toglierla."
+  ],
+  "example": "Una casella d’angolo senza numero ha solo due vie per entrare e uscire, quindi la linea le usa entrambe. Puoi disegnare quell’angolo prima di sapere come la linea ci arriva.",
+  "faqs": [
+    {
+      "q": "Come si risolve un percorso di numeri?",
+      "a": "Cerca le caselle con poche uscite. La linea entra ed esce da ogni casella, tranne quelle del primo e dell’ultimo numero. Se muri, bordo o altre linee lasciano solo due vie, la linea le usa entrambe. Gli angoli sono un buon inizio."
+    },
+    {
+      "q": "Devo per forza iniziare da 1?",
+      "a": "No. Puoi disegnare qualsiasi pezzo di cui sei sicuro, in qualunque punto dello schema, e unire i pezzi più tardi."
+    },
+    {
+      "q": "Bisogna mai tirare a indovinare?",
+      "a": "No. Prima di mostrarti uno schema, il gioco lo risolve passo dopo passo partendo da ciò che si vede. Ogni passo è certo, quindi la soluzione è una sola."
+    },
+    {
+      "q": "Che cosa dicono gli aiuti?",
+      "a": "Un aiuto segna una casella, mostra con dei puntini dove deve andare la linea e spiega perché. Premi di nuovo il pulsante per disegnarla. Se un pezzo della tua linea è sbagliato, l’aiuto mostra prima quello."
+    },
+    {
+      "q": "Che differenza c’è tra facile e difficile?",
+      "a": "In facile basta guardare una casella e contarne le uscite. In difficile ci sono meno numeri e almeno una volta devi capire che una linea bloccherebbe un’altra casella."
+    },
+    {
+      "q": "Quanti schemi ci sono?",
+      "a": "Quanti ne vuoi. “Nuovo schema” ne crea ogni volta uno nuovo di 6 × 6, 7 × 7 o 8 × 8 caselle, senza limiti giornalieri."
+    },
+    {
+      "q": "Come gioco contro un amico?",
+      "a": "Risolvi uno schema e premi “Condividi risultato”. Il link apre lo stesso schema con il tuo tempo da battere. Non mostra la soluzione."
+    },
+    {
+      "q": "Che cos’è la sfida del giorno?",
+      "a": "Uno schema 7 × 7 uguale per tutti che cambia a mezzanotte: facile dal lunedì al venerdì e difficile nel fine settimana."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Uno schema non finito per ogni grandezza e livello, i tempi migliori senza aiuti e i giorni di fila, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "newGame": "Nuovo schema",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Grandezza",
+    "friend": "Amico",
+    "newBest": "Nuovo tempo record!",
+    "undo": "Annulla",
+    "processedLocally": "I tuoi progressi restano su questo dispositivo, salvo se condividi un link.",
+    "daily": "Sfida del giorno",
+    "solved": "Risolto!",
+    "time": "Tempo",
+    "hint": "Aiuto",
+    "hints": "Aiuti usati",
+    "fillIn": "Applica",
+    "dayStreak": "Giorni di fila",
+    "nextDaily": "La prossima sfida del giorno arriva a mezzanotte.",
+    "row": "Riga",
+    "column": "Colonna",
+    "level": "Livello",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "tapHint": "Trascina da una casella alla successiva per disegnare.",
+    "whyWrong": "Questo pezzo di linea è sbagliato.",
+    "gameName": "Percorso di numeri",
+    "boardLabel": "Percorso di numeri",
+    "clear": "Cancella tutto",
+    "squares": "Caselle",
+    "line": "Linea",
+    "wall": "Muro",
+    "up": "su",
+    "down": "giù",
+    "left": "sinistra",
+    "right": "destra",
+    "blocked": "La linea non può andare lì.",
+    "order": "I numeri non sono in ordine.",
+    "whyWays": "Muri, bordo e caselle complete lasciano solo la via a puntini.",
+    "whyEarly": "Ogni altra via è bloccata o chiuderebbe la linea troppo presto.",
+    "whyOrder": "Ogni altra via è bloccata, chiude la linea troppo presto o rompe l’ordine dei numeri.",
+    "whyTrap": "Un’altra via lascerebbe troppe poche uscite a una casella col bordo tratteggiato."
+  }
+}

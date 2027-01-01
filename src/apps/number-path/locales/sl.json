@@ -1,0 +1,105 @@
+{
+  "name": "Številska pot",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Številska pot na spletu | Zastonj, brez omejitev, vsak dan nova",
+  "summary": "Nariši eno črto skozi vsa polja in obišči številke po vrsti. Nikoli ti ni treba ugibati.",
+  "description": "Igraj Številsko pot zastonj: ena črta skozi vsa polja, številke po vrsti. Neomejeno ugank, vsak dan nova in namigi, ki povedo, zakaj.",
+  "keywords": "številska pot, poveži številke po vrsti, igra s povezovanjem številk, zapolni vsa polja z eno črto, uganka z eno črto, uganke s potmi na spletu, dnevna številska uganka",
+  "steps": [
+    "Nariši eno črto, ki se začne pri 1, obišče številke po vrsti in se konča pri največji.",
+    "Črta gre skozi vsako polje natanko enkrat: gor, dol, levo ali desno, nikoli poševno in nikoli skozi debelo steno.",
+    "Vleci od polja do polja ali tapni dve sosednji polji. Začneš lahko kjer koli, koščke pa povežeš pozneje. Črto odstraniš tako, da vlečeš nazaj od njenega konca."
+  ],
+  "example": "Kotno polje brez številke ima le dva vhoda oziroma izhoda, zato črta uporabi oba. Ta kot lahko narišeš, še preden veš, kako črta pride do njega.",
+  "faqs": [
+    {
+      "q": "Kako rešim uganko s številsko potjo?",
+      "a": "Poišči polja z malo izhodi. Črta v vsako polje vstopi in iz njega izstopi, razen pri prvi in zadnji številki. Če stene, rob ali druge črte pustijo le dve smeri, črta uporabi obe. Dober začetek so koti."
+    },
+    {
+      "q": "Ali moram začeti pri 1?",
+      "a": "Ne. Kjer koli na plošči lahko narišeš kateri koli košček, o katerem si prepričan, in koščke povežeš pozneje."
+    },
+    {
+      "q": "Ali je kdaj treba ugibati?",
+      "a": "Ne. Preden vidiš uganko, jo igra reši korak za korakom samo iz tega, kar je vidno na plošči. Vsak korak je zanesljiv, zato je rešitev ena sama."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi polje, s pikami pokaže, kod mora črta, in pove, zakaj. Znova pritisni gumb, da jo nariše. Če je kak košček tvoje črte napačen, namig najprej pokaže to."
+    },
+    {
+      "q": "Kakšna je razlika med lahko in težko stopnjo?",
+      "a": "Pri lahki stopnji je dovolj, da pogledaš eno polje in prešteješ njegove izhode. Pri težki je številk manj in vsaj enkrat moraš videti, da bi črta drugo polje pustila v slepi ulici."
+    },
+    {
+      "q": "Koliko ugank je na voljo?",
+      "a": "Kolikor želiš. »Nova uganka« vsakič naredi novo na 6 × 6, 7 × 7 ali 8 × 8 poljih, brez dnevne omejitve."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena uganka 7 × 7, enaka za vse, ki se zamenja opolnoči: lahka od ponedeljka do petka in težka ob koncu tedna."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Po eno nedokončano uganko vsake velikosti in stopnje, najboljše čase brez namigov in število zaporednih dni – samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "hard": "Težka",
+    "tapHint": "Za risanje vleci z enega polja na naslednje.",
+    "whyWrong": "Ta del črte je napačen.",
+    "gameName": "Številska pot",
+    "boardLabel": "Številska pot",
+    "clear": "Počisti",
+    "squares": "Polja",
+    "line": "Črta",
+    "wall": "Stena",
+    "up": "gor",
+    "down": "dol",
+    "left": "levo",
+    "right": "desno",
+    "blocked": "Črta ne more tja.",
+    "order": "Številke niso v pravem vrstnem redu.",
+    "whyWays": "Stene, rob in dokončana polja pustijo le pikčasto pot.",
+    "whyEarly": "Vse druge poti so zaprte ali bi črto prezgodaj sklenile.",
+    "whyOrder": "Druge poti so zaprte, prezgodaj sklenejo črto ali pokvarijo vrstni red številk.",
+    "whyTrap": "Druga pot bi polju s črtkanim robom pustila premalo izhodov."
+  }
+}

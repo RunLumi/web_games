@@ -1,0 +1,105 @@
+{
+  "name": "Číselná cesta",
+  "categoryName": "Logické a mriežkové hádanky",
+  "title": "Číselná cesta online | Zadarmo, bez limitu, každý deň nová",
+  "summary": "Nakreslite jednu čiaru cez všetky políčka a prejdite čísla po poradí. Nikdy nemusíte hádať.",
+  "description": "Hrajte Číselnú cestu zadarmo: jedna čiara cez všetky políčka, čísla po poradí. Neobmedzený počet úloh, každý deň nová a nápovedy, ktoré vysvetlia prečo.",
+  "keywords": "číselná cesta, spoj čísla po poradí, hlavolam jedným ťahom, vyplň políčka jednou čiarou, hlavolam s cestou online, logická hra s číslami, denný hlavolam s cestou",
+  "steps": [
+    "Nakreslite jednu čiaru, ktorá sa začína pri 1, prechádza čísla po poradí a končí sa pri najvyššom.",
+    "Čiara prejde každým políčkom práve raz: hore, dole, doľava alebo doprava, nikdy šikmo a nikdy cez hrubú stenu.",
+    "Ťahajte z políčka na políčko alebo ťuknite na dve susedné. Začať môžete kdekoľvek a kúsky sa spoja neskôr. Čiaru odstránite ťahaním späť od jej konca."
+  ],
+  "example": "Rohové políčko bez čísla má len dve cesty dnu a von, takže čiara použije obe. Tento roh môžete nakresliť skôr, než budete vedieť, ako sa k nemu čiara dostane.",
+  "faqs": [
+    {
+      "q": "Ako vyriešiť Číselnú cestu?",
+      "a": "Hľadajte políčka, z ktorých vedie málo ciest. Čiara do každého políčka vojde a zase z neho vyjde, okrem prvého a posledného čísla. Ak steny, okraj alebo iné čiary nechávajú len dve cesty, čiara použije obe. Dobré je začať v rohoch."
+    },
+    {
+      "q": "Musím začať pri 1?",
+      "a": "Nie. Môžete nakresliť ľubovoľný kúsok, ktorým ste si istí, kdekoľvek na ploche, a kúsky spojiť neskôr."
+    },
+    {
+      "q": "Musím niekedy hádať?",
+      "a": "Nie. Skôr než úlohu uvidíte, hra ju vyrieši krok za krokom len z toho, čo je vidno na hracej ploche. Každý krok je istý, takže riešenie je jediné."
+    },
+    {
+      "q": "Čo prezradia nápovede?",
+      "a": "Nápoveda označí políčko, bodkami ukáže, kadiaľ musí čiara viesť, a povie prečo. Ďalším stlačením tlačidla sa čiara nakreslí. Ak je niektorý kúsok vašej čiary zle, nápoveda ukáže najprv ten."
+    },
+    {
+      "q": "Aký je rozdiel medzi ľahkou a ťažkou úrovňou?",
+      "a": "Pri ľahkej úrovni stačí pozrieť sa na jedno políčko a spočítať, koľko ciest z neho vedie. Pri ťažkej je čísel menej a aspoň raz treba vidieť, že by čiara uväznila iné políčko."
+    },
+    {
+      "q": "Koľko je tu úloh?",
+      "a": "Koľko len chcete. Tlačidlo „Nová úloha“ vytvorí zakaždým novú na ploche 6 × 6, 7 × 7 alebo 8 × 8, bez denného limitu."
+    },
+    {
+      "q": "Ako hrať proti kamarátovi?",
+      "a": "Vyriešte úlohu a stlačte „Zdieľať výsledok“. Odkaz otvorí rovnakú úlohu s vaším časom na prekonanie. Riešenie neukazuje."
+    },
+    {
+      "q": "Čo je denná úloha?",
+      "a": "Jedna úloha 7 × 7, rovnaká pre všetkých, ktorá sa mení o polnoci: od pondelka do piatka ľahká a cez víkend ťažká."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Po jednej rozohratej úlohe z každej veľkosti a úrovne, najlepšie časy bez nápovedí a počet dní za sebou – iba v tomto prehliadači."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Veľkosť",
+    "friend": "Kamarát",
+    "newBest": "Nový najlepší čas!",
+    "undo": "Späť",
+    "processedLocally": "Váš postup zostáva v tomto zariadení, kým nezdieľate odkaz.",
+    "daily": "Denná úloha",
+    "solved": "Vyriešené!",
+    "time": "Čas",
+    "hint": "Nápoveda",
+    "hints": "Použité nápovede",
+    "fillIn": "Vykonať",
+    "dayStreak": "Dni za sebou",
+    "nextDaily": "Ďalšia denná úloha príde o polnoci.",
+    "row": "Riadok",
+    "column": "Stĺpec",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "hard": "Ťažká",
+    "tapHint": "Kreslite ťahaním z políčka na ďalšie.",
+    "whyWrong": "Tento kúsok čiary je zle.",
+    "gameName": "Číselná cesta",
+    "boardLabel": "Číselná cesta",
+    "clear": "Vymazať",
+    "squares": "Políčka",
+    "line": "Čiara",
+    "wall": "Stena",
+    "up": "hore",
+    "down": "dole",
+    "left": "vľavo",
+    "right": "vpravo",
+    "blocked": "Tam čiara nemôže ísť.",
+    "order": "Čísla nejdú po poradí.",
+    "whyWays": "Steny, okraj a hotové políčka nechávajú len bodkovanú cestu.",
+    "whyEarly": "Ostatné cesty sú zahradené alebo by čiaru uzavreli priskoro.",
+    "whyOrder": "Iné cesty sú zahradené, uzavrú čiaru priskoro alebo porušia poradie čísel.",
+    "whyTrap": "Inou cestou by políčku s čiarkovaným okrajom ostalo primálo východov."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Talstien",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Talstien online | Gratis talpuslespil, ubegrænset og nyt hver dag",
+  "summary": "Tegn én streg gennem alle felter, og mød tallene i rækkefølge. Du behøver aldrig gætte.",
+  "description": "Spil Talstien gratis: tegn én streg gennem alle felter, og tag tallene i rækkefølge. Ubegrænset med opgaver, en ny hver dag og hints, der forklarer hvorfor.",
+  "keywords": "talsti, forbind tallene i rækkefølge, én streg gennem alle felter, talpuslespil online, logikspil med tal, tegn med en streg, daglig talopgave",
+  "steps": [
+    "Tegn én streg, der starter ved 1, møder tallene i rækkefølge og slutter ved det højeste.",
+    "Stregen går gennem hvert felt præcis én gang: op, ned, til venstre eller til højre, aldrig skråt og aldrig gennem en tyk mur.",
+    "Træk fra felt til felt, eller tryk på to felter ved siden af hinanden. Du kan starte hvor som helst og samle stykkerne senere. Træk baglæns fra enden af en streg for at fjerne den."
+  ],
+  "example": "Et hjørnefelt uden tal har kun to veje ind og ud, så stregen bruger dem begge. Du kan tegne det hjørne, før du ved, hvordan stregen kommer derhen.",
+  "faqs": [
+    {
+      "q": "Hvordan løser jeg Talstien?",
+      "a": "Kig efter felter med få veje ud. Stregen går ind i og ud af hvert felt undtagen det første og det sidste tal. Hvis mure, kanten eller andre streger kun efterlader to veje, bruger stregen dem begge. Hjørnerne er et godt sted at begynde."
+    },
+    {
+      "q": "Skal jeg starte ved 1?",
+      "a": "Nej. Du kan tegne ethvert stykke, du er sikker på, hvor som helst på brættet og samle stykkerne senere."
+    },
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Før du ser en opgave, løser spillet den trin for trin ud fra det, der kan ses på brættet. Hvert trin er sikkert, så der er kun én løsning."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer et felt, viser med prikker, hvor stregen skal gå, og forklarer hvorfor. Tryk på knappen igen for at tegne den. Hvis et stykke af din streg er forkert, viser hintet det først."
+    },
+    {
+      "q": "Hvad er forskellen på let og svær?",
+      "a": "På let er det nok at se på ét felt og tælle vejene ud. På svær er der færre tal, og mindst én gang skal du kunne se, at en streg ville spærre et andet felt inde."
+    },
+    {
+      "q": "Hvor mange opgaver er der?",
+      "a": "Så mange du vil. ”Ny opgave” laver en ny hver gang på 6 × 6, 7 × 7 eller 8 × 8 felter, uden nogen daglig grænse."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave med din tid, der skal slås. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "Én opgave på 7 × 7, som er den samme for alle og skifter ved midnat: let fra mandag til fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Én ufærdig opgave for hver størrelse og niveau, dine bedste tider uden hints og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "undo": "Fortryd",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "level": "Niveau",
+    "easy": "Let",
+    "hard": "Svær",
+    "tapHint": "Træk fra et felt til det næste for at tegne.",
+    "whyWrong": "Dette stykke af stregen er forkert.",
+    "gameName": "Talstien",
+    "boardLabel": "Talstien",
+    "clear": "Ryd",
+    "squares": "Felter",
+    "line": "Streg",
+    "wall": "Mur",
+    "up": "op",
+    "down": "ned",
+    "left": "venstre",
+    "right": "højre",
+    "blocked": "Stregen kan ikke gå derhen.",
+    "order": "Tallene er ikke i rækkefølge.",
+    "whyWays": "Mure, kanten og færdige felter lader kun den prikkede vej være tilbage.",
+    "whyEarly": "Alle andre veje er spærret eller ville lukke stregen for tidligt.",
+    "whyOrder": "Alle andre veje er spærret, lukker stregen for tidligt eller bryder tallenes rækkefølge.",
+    "whyTrap": "Enhver anden vej ville give et felt med stiplet kant for få veje ud."
+  }
+}
