@@ -1,0 +1,102 @@
+{
+  "name": "Jigsaw Sudoku",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Jigsaw Sudoku Online | Free, New Every Day, No Guessing",
+  "summary": "Sudoku with crooked areas instead of square boxes. You never have to guess.",
+  "description": "Play Jigsaw Sudoku (irregular Sudoku) free, with no guessing: 6 × 6, 7 × 7 or 9 × 9, easy or hard, a new puzzle every day, and hints that say why.",
+  "keywords": "jigsaw sudoku, jigsaw sudoku online, irregular sudoku, squiggly sudoku, chaos sudoku, jigsaw sudoku 6x6, daily jigsaw sudoku",
+  "steps": [
+    "Fill the board so that every row and every column has each digit once: 1 to 9, 1 to 7 or 1 to 6, depending on the size.",
+    "The coloured areas with a thick border take the place of the boxes. Each area has as many cells as a row and also needs each digit once.",
+    "Tap a cell and then a digit; the same digit again takes it away. With “Notes” you write small digits that you are not sure about."
+  ],
+  "example": "On the 6 × 6 board, an area has 1, 2, 3, 4 and 5 already, so its last cell is 6, whatever the shape of the area.",
+  "faqs": [
+    {
+      "q": "What is the difference between Sudoku and Jigsaw Sudoku?",
+      "a": "Only the boxes. In Jigsaw Sudoku they are areas with a crooked border, different in every puzzle. Rows, columns and digits work as usual. It is also called irregular Sudoku, squiggly Sudoku or chaos Sudoku."
+    },
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Before you see a puzzle, the game solves it step by step from what is visible on the board. Each step is certain, so there is only one solution."
+    },
+    {
+      "q": "Is there a trick that only works in Jigsaw Sudoku?",
+      "a": "Yes, comparing lines with areas. Three full rows have the same digits as three full areas. If the areas cover the rows except for one cell inside and one outside, these two cells have the same digit. Every hard puzzle has such a pair of cells."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks a cell, shows its next certain digit and says why. Press the button again to write it. If a digit is wrong, the hint shows that first."
+    },
+    {
+      "q": "What is the difference between easy and hard?",
+      "a": "On easy, it is enough to look at one cell, row, column or area at a time. On hard, you also have to compare them with each other, and notes help."
+    },
+    {
+      "q": "Why is there a 7 × 7 board?",
+      "a": "Seven cells cannot make a square or oblong box that fits a board of 7 × 7, so normal Sudoku skips this size. Crooked areas can have any number of cells. It takes longer than 6 × 6 and is quicker than 9 × 9."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle with your time to beat. It does not show the solution."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One 9 × 9 puzzle that is the same for everyone and changes at midnight: easy from Monday to Friday and hard at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "One unfinished puzzle of each size and level, your best times without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "undo": "Undo",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "level": "Level",
+    "easy": "Easy",
+    "hard": "Hard",
+    "tapHint": "Tap a cell, then a digit.",
+    "notes": "Notes",
+    "erase": "Erase",
+    "whyWrong": "This digit is wrong.",
+    "gameName": "Jigsaw Sudoku",
+    "boardLabel": "Jigsaw Sudoku",
+    "twice": "This digit is there twice.",
+    "whyLast": "This is the last empty cell of the marked row, column or area.",
+    "whyOnly": "The row, the column and the area leave only this digit.",
+    "whyPlace": "In the marked row, column or area, this digit fits only here.",
+    "whyTaken": "The cells with small digits need those digits for themselves. After that, only this digit fits here.",
+    "area": "Area",
+    "given": "This digit is given.",
+    "whyTwin": "Compare the marked rows or columns with as many areas. Only two cells are left over, so both have the same digit.",
+    "whyKept": "The cells with small digits need this digit for themselves. So in the marked row, column or area it fits only here."
+  }
+}

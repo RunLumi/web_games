@@ -1,0 +1,102 @@
+{
+  "name": "Jigsaw Sudoku",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Jigsaw Sudoku online | Gratis, ny hver dag, uden gætteri",
+  "summary": "Sudoku med skæve områder i stedet for firkantede bokse. Du behøver aldrig gætte.",
+  "description": "Spil Jigsaw Sudoku (uregelmæssig sudoku) gratis uden gætteri: 6 × 6, 7 × 7 eller 9 × 9, let eller svær, ny opgave hver dag, hints med forklaring.",
+  "keywords": "jigsaw sudoku, jigsaw sudoku online, uregelmæssig sudoku, kaos sudoku, puslespils sudoku, jigsaw sudoku 6x6, dagens jigsaw sudoku",
+  "steps": [
+    "Udfyld brættet, så hver række og hver kolonne har hvert ciffer én gang: 1 til 9, 1 til 7 eller 1 til 6, afhængigt af størrelsen.",
+    "De farvede områder med tyk kant træder i stedet for boksene. Hvert område har lige så mange felter som en række og skal også have hvert ciffer én gang.",
+    "Tryk på et felt og så på et ciffer; samme ciffer igen fjerner det. Med ”Noter” skriver du små cifre, som du ikke er sikker på."
+  ],
+  "example": "På brættet med 6 × 6 har et område allerede 1, 2, 3, 4 og 5, så dets sidste felt er 6, uanset hvilken form området har.",
+  "faqs": [
+    {
+      "q": "Hvad er forskellen på Sudoku og Jigsaw Sudoku?",
+      "a": "Kun boksene. I Jigsaw Sudoku er de områder med en skæv kant, forskellige i hver opgave. Rækker, kolonner og cifre virker som normalt. Det kaldes også uregelmæssig sudoku eller kaos-sudoku."
+    },
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Før du ser en opgave, løser spillet den trin for trin ud fra det, der kan ses på brættet. Hvert trin er sikkert, så der er kun én løsning."
+    },
+    {
+      "q": "Findes der et trick, der kun virker i Jigsaw Sudoku?",
+      "a": "Ja, at sammenligne linjer med områder. Tre fulde rækker har de samme cifre som tre fulde områder. Dækker områderne rækkerne på nær ét felt og stikker kun ét felt uden for dem, har de to felter det samme ciffer. Hver svær opgave har sådan et par felter."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer et felt, viser feltets næste sikre ciffer og forklarer hvorfor. Tryk på knappen igen for at skrive det. Hvis et ciffer er forkert, viser hintet det først."
+    },
+    {
+      "q": "Hvad er forskellen på let og svær?",
+      "a": "På let er det nok at se på ét felt, én række, kolonne eller ét område ad gangen. På svær skal du også sammenligne dem med hinanden, og noter hjælper."
+    },
+    {
+      "q": "Hvorfor er der et bræt på 7 × 7?",
+      "a": "Syv felter kan ikke danne en kvadratisk eller aflang boks, der passer på et bræt på 7 × 7, så almindelig sudoku springer den størrelse over. Skæve områder kan have et hvilket som helst antal felter. Det tager længere tid end 6 × 6 og går hurtigere end 9 × 9."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave med din tid, der skal slås. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "En opgave på 9 × 9, der er ens for alle og skifter ved midnat: let fra mandag til fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Én ufærdig opgave for hver størrelse og niveau, dine bedste tider uden hints og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "undo": "Fortryd",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "level": "Niveau",
+    "easy": "Let",
+    "hard": "Svær",
+    "tapHint": "Tryk på et felt og så på et ciffer.",
+    "notes": "Noter",
+    "erase": "Slet",
+    "whyWrong": "Dette ciffer er forkert.",
+    "gameName": "Jigsaw Sudoku",
+    "boardLabel": "Jigsaw Sudoku",
+    "twice": "Dette ciffer står der to gange.",
+    "whyLast": "Det er det sidste tomme felt i markeret række, kolonne eller område.",
+    "whyOnly": "Rækken, kolonnen og området giver kun dette ciffer.",
+    "whyPlace": "I markeret række, kolonne eller område passer cifferet kun her.",
+    "whyTaken": "Felterne med små cifre skal selv bruge de cifre. Så passer kun dette her.",
+    "area": "Område",
+    "given": "Dette ciffer er givet.",
+    "whyTwin": "Sammenlign markerede rækker eller kolonner med lige så mange områder. Kun to felter er til overs: samme ciffer.",
+    "whyKept": "Felterne med små cifre skal selv bruge dette ciffer. I rækken, kolonnen eller området passer det derfor kun her."
+  }
+}

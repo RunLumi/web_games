@@ -405,11 +405,12 @@ export default function App({ lang, ui, next }: AppProps) {
       setPlaying(true);
     }
     const isFinished = isSolved(changed.puzzle, changed.marks);
+    // Stopped before it is read, so that the stored time is the one on the screen.
+    if (isFinished) clock.stop();
     const spent = readTime();
     let after = changed;
     let kept = readSaved(savedRef.current);
     if (isFinished) {
-      clock.stop();
       setPlaying(false);
       setTime(spent);
       after = { ...after, isDone: true };

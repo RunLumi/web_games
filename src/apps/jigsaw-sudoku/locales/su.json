@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku Jigsaw",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Sudoku Jigsaw Online | Haratis, Anyar Tiap Poé, Teu Nebak",
+  "summary": "Sudoku kalayan wewengkon béngkok, sanés blok pasagi. Teu kedah nebak.",
+  "description": "Ulin Sudoku Jigsaw haratis, teu nebak: 6 × 6, 7 × 7 atanapi 9 × 9, gampang atanapi hésé, soal anyar unggal poé, pituduh anu ngajelaskeun.",
+  "keywords": "sudoku jigsaw, sudoku jigsaw online, sudoku teu beraturan, sudoku chaos, sudoku jigsaw 6x6, sudoku jigsaw unggal poé, jigsaw sudoku",
+  "steps": [
+    "Eusian papan sangkan unggal baris sareng unggal kolom ngandung unggal angka sakali: 1 dugi ka 9, 1 dugi ka 7, atanapi 1 dugi ka 6, gumantung ukuranana.",
+    "Wewengkon warna anu garisna kandel ngagentos blok. Unggal wewengkon kotakna sami seueurna sareng sabaris, sarta kedah ngandung unggal angka sakali.",
+    "Toél kotak teras angka; angka anu sami deui mupusna. Ku “Catet” anjeun nyerat angka alit anu teu acan pasti."
+  ],
+  "example": "Dina papan 6 × 6, hiji wewengkon parantos gaduh 1, 2, 3, 4 sareng 5, janten kotak panungtungna 6, kumaha waé wangun wewengkonna.",
+  "faqs": [
+    {
+      "q": "Naon bédana Sudoku sareng Sudoku Jigsaw?",
+      "a": "Ngan blokna. Dina Sudoku Jigsaw, blok robah janten wewengkon anu garisna béngkok, béda dina unggal soal. Baris, kolom sareng angka sapertos biasa. Disebut ogé sudoku teu beraturan."
+    },
+    {
+      "q": "Naha kantos kedah nebak?",
+      "a": "Henteu. Saméméh teka-teki ditémbongkeun, kaulinan ngaréngsékeunana heula léngkah demi léngkah tina naon anu katingali dina papan. Unggal léngkah pasti, janten jawabanana ngan hiji."
+    },
+    {
+      "q": "Naha aya trik anu ngan lumaku dina Sudoku Jigsaw?",
+      "a": "Aya, nyaéta ngabandingkeun garis sareng wewengkon. Tilu baris pinuh eusina angka anu sami sareng tilu wewengkon pinuh. Upami éta wewengkon nutupan barisna iwal hiji kotak di jero sareng hiji di luar, éta dua kotak angkana sami. Unggal soal hésé gaduh pasangan kotak sapertos kitu."
+    },
+    {
+      "q": "Naon anu dituduhkeun ku pituduh?",
+      "a": "Pituduh nandaan hiji kotak, némbongkeun angka pasti salajengna sareng ngajelaskeun sababna. Pencét deui tombolna pikeun nyeratna. Upami aya angka anu salah, éta ditémbongkeun heula."
+    },
+    {
+      "q": "Naon bédana gampang sareng hésé?",
+      "a": "Dina tingkat gampang, cekap ningali hiji kotak, baris, kolom atanapi wewengkon sakali jalan. Dina tingkat hésé, anjeun ogé kedah ngabandingkeunana hiji sareng anu sanés, sareng catetan ngabantu pisan."
+    },
+    {
+      "q": "Naha aya papan 7 × 7?",
+      "a": "Tujuh kotak teu tiasa ngawangun blok pasagi atanapi pasagi panjang anu pas dina papan 7 × 7, janten Sudoku biasa ngaliwat ukuran ieu. Wewengkon béngkok tiasa diwangun ku sabaraha waé kotak. Waktosna langkung lami tibatan 6 × 6 sareng langkung gancang tibatan 9 × 9."
+    },
+    {
+      "q": "Kumaha carana ulin ngalawan babaturan?",
+      "a": "Réngsékeun hiji teka-teki teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng waktos anjeun pikeun diéléhkeun. Jawabanana henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Hiji teka-teki 9 × 9 anu sami pikeun sadaya jalma sareng gentos tengah wengi: gampang ti Senén dugi ka Jumaah sareng hésé dina akhir minggu."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Hiji teka-teki anu can réngsé pikeun unggal ukuran sareng tingkat, waktos pangsaéna anjeun tanpa pituduh sareng jumlah dinten padeukeut, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "undo": "Bolaykeun",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Hésé",
+    "tapHint": "Toél kotak, teras angka.",
+    "notes": "Catet",
+    "erase": "Pupus",
+    "whyWrong": "Angka ieu salah.",
+    "gameName": "Sudoku Jigsaw",
+    "boardLabel": "Sudoku Jigsaw",
+    "twice": "Angka ieu aya dua.",
+    "whyLast": "Kotak kosong panungtung dina baris, kolom atanapi wewengkon ditandaan.",
+    "whyOnly": "Baris, kolom sareng wewengkon ngan nyésakeun angka ieu.",
+    "whyPlace": "Dina baris/kolom/wewengkon ditandaan, angka ieu ngan pas di dieu.",
+    "whyTaken": "Kotak anu aya angka alit peryogi angka éta. Janten ngan angka ieu anu pas di dieu.",
+    "area": "Wewengkon",
+    "given": "Angka ieu parantos aya ti awal.",
+    "whyTwin": "Bandingkeun baris atanapi kolom ditandaan sareng wewengkon sami seueurna. Nyésa dua kotak, angkana sami.",
+    "whyKept": "Kotak angka alit peryogi angka ieu. Janten dina baris/kolom/wewengkon ditandaan, ngan pas di dieu."
+  }
+}

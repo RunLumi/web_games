@@ -1,0 +1,102 @@
+{
+  "name": "Szabálytalan Sudoku",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Szabálytalan Sudoku online | Ingyen, naponta, találgatás nélkül",
+  "summary": "Sudoku négyzetes blokkok helyett kacskaringós területekkel. Sosem kell tippelni.",
+  "description": "Ingyenes szabálytalan Sudoku (jigsaw) találgatás nélkül: 6 × 6, 7 × 7 vagy 9 × 9, könnyű vagy nehéz, naponta új rejtvény és magyarázó tippek.",
+  "keywords": "szabálytalan sudoku, szabálytalan sudoku online, jigsaw sudoku, puzzle sudoku, káosz sudoku, szabálytalan sudoku 6x6, napi szabálytalan sudoku",
+  "steps": [
+    "Töltsd ki a táblát úgy, hogy minden sorban és oszlopban minden számjegy egyszer szerepeljen: a mérettől függően 1-től 9-ig, 7-ig vagy 6-ig.",
+    "A vastag keretes, színes területek a blokkok helyét veszik át. Minden területen annyi mező van, mint egy sorban, és ott is minden számjegy egyszer kell.",
+    "Koppints egy mezőre, majd egy számjegyre; ugyanaz a számjegy még egyszer eltünteti. A „Jegyzet” gombbal apró számjegyeket írhatsz, amelyekben még nem vagy biztos."
+  ],
+  "example": "A 6 × 6-os táblán az egyik területen már ott az 1, 2, 3, 4 és 5, így az utolsó mezőjébe 6 kerül, bármilyen alakú is a terület.",
+  "faqs": [
+    {
+      "q": "Mi a különbség a Sudoku és a szabálytalan Sudoku között?",
+      "a": "Csak a blokkok. A szabálytalan Sudokuban ezek tört vonalú keretes területek, minden rejtvényben mások. A sorok, oszlopok és számjegyek a megszokott módon működnek. Jigsaw vagy káosz Sudoku néven is ismert."
+    },
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy rejtvényt, a játék lépésenként megfejti abból, ami a táblán látható. Minden lépés biztos, így csak egy megoldás van."
+    },
+    {
+      "q": "Van olyan trükk, amely csak a szabálytalan Sudokuban működik?",
+      "a": "Igen, a sorok és a területek összevetése. Három teljes sorban ugyanazok a számjegyek vannak, mint három teljes területen. Ha a területek a sorokat egy belső mező kivételével lefedik, és egy mezőjük kilóg, akkor ebben a két mezőben ugyanaz a számjegy áll. Minden nehéz rejtvényben van ilyen mezőpár."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöl egy mezőt, megmutatja a következő biztos számjegyét, és megindokolja. Nyomd meg újra a gombot, hogy beíródjon. Ha egy számjegy hibás, a tipp először azt mutatja."
+    },
+    {
+      "q": "Mi a különbség a könnyű és a nehéz között?",
+      "a": "Könnyű szinten elég egyszerre egy mezőt, sort, oszlopot vagy területet nézni. Nehéz szinten egymással is össze kell vetni őket, és a jegyzetek segítenek."
+    },
+    {
+      "q": "Miért van 7 × 7-es tábla?",
+      "a": "Hét mezőből nem lehet a 7 × 7-es táblához illő négyzetes vagy téglalap alakú blokkot kirakni, ezért a hagyományos Sudoku kihagyja ezt a méretet. A kacskaringós területek bármennyi mezőből állhatnak. Tovább tart, mint a 6 × 6, és gyorsabb, mint a 9 × 9."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy mindenkinek azonos, 9 × 9 méretű rejtvény, amely éjfélkor cserélődik: hétfőtől péntekig könnyű, hétvégén nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Méretenként és szintenként egy befejezetlen rejtvényt, a tippek nélküli legjobb idődet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "hard": "Nehéz",
+    "tapHint": "Koppints egy mezőre, majd egy számjegyre.",
+    "notes": "Jegyzet",
+    "erase": "Törlés",
+    "whyWrong": "Ez a számjegy hibás.",
+    "gameName": "Szabálytalan Sudoku",
+    "boardLabel": "Szabálytalan Sudoku",
+    "twice": "Ez a számjegy kétszer van.",
+    "whyLast": "Ez a jelölt sor, oszlop vagy terület utolsó üres mezője.",
+    "whyOnly": "A sor, az oszlop és a terület csak ezt a számjegyet engedi.",
+    "whyPlace": "A jelölt sorban, oszlopban vagy területen ez a számjegy csak ide fér.",
+    "whyTaken": "Az apró számjegyes mezőknek kellenek azok a számjegyek. Így ide csak ez fér be.",
+    "area": "Terület",
+    "given": "Ez a számjegy eleve meg van adva.",
+    "whyTwin": "Vesd össze a jelölt sorokat vagy oszlopokat ugyanennyi területtel. Csak két mező marad ki – bennük ugyanaz a számjegy.",
+    "whyKept": "Az apró számjegyes mezőknek kell ez a számjegy. Így a jelölt sorban, oszlopban vagy területen csak ide fér."
+  }
+}

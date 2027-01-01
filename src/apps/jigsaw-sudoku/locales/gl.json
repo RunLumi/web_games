@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku irregular",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Sudoku irregular en liña | De balde, cada día e sen adiviñar",
+  "summary": "Un sudoku con zonas tortas en vez de bloques cadrados. Nunca tes que adiviñar.",
+  "description": "Xoga de balde ao Sudoku irregular (jigsaw) sen adiviñar: 6 × 6, 7 × 7 ou 9 × 9, fácil ou difícil, un novo cada día e pistas que explican por que.",
+  "keywords": "sudoku irregular, sudoku irregular en liña, jigsaw sudoku, sudoku caos, sudoku de zonas irregulares, sudoku irregular 6x6, sudoku irregular diario",
+  "steps": [
+    "Enche o taboleiro de xeito que cada fila e cada columna teñan cada díxito unha soa vez: do 1 ao 9, do 1 ao 7 ou do 1 ao 6, segundo o tamaño.",
+    "As zonas de cores con bordo groso ocupan o lugar dos bloques. Cada zona ten tantos cadros coma unha fila e tamén precisa cada díxito unha vez.",
+    "Toca un cadro e despois un díxito; o mesmo díxito outra vez bórrao. Con «Notas» escribes en pequeno os díxitos dos que dubidas."
+  ],
+  "example": "No taboleiro de 6 × 6, unha zona xa ten 1, 2, 3, 4 e 5, así que o seu último cadro é un 6, sexa cal sexa a forma da zona.",
+  "faqs": [
+    {
+      "q": "Que diferenza hai entre o Sudoku e o Sudoku irregular?",
+      "a": "Só os bloques. No Sudoku irregular son zonas de contorno torto, distintas en cada taboleiro. As filas, as columnas e os díxitos funcionan coma sempre. Tamén se chama Sudoku jigsaw ou Sudoku caos."
+    },
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Antes de amosarche un taboleiro, o xogo resólveo paso a paso a partir do que se ve nel. Cada paso é seguro, así que só hai unha solución."
+    },
+    {
+      "q": "Hai algún truco que só funcione no Sudoku irregular?",
+      "a": "Si, comparar filas con zonas. Tres filas enteiras teñen os mesmos díxitos ca tres zonas enteiras. Se as zonas cobren as filas agás un cadro de dentro e un de fóra, eses dous cadros teñen o mesmo díxito. Todo taboleiro difícil ten unha parella de cadros así."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Unha pista marca un cadro, amosa o seu seguinte díxito seguro e explica por que. Preme outra vez o botón para escribilo. Se hai un díxito errado, a pista amósao primeiro."
+    },
+    {
+      "q": "Que diferenza hai entre fácil e difícil?",
+      "a": "En fácil abonda con mirar un cadro, fila, columna ou zona de cada vez. En difícil, tamén hai que comparalos entre si, e as notas axudan."
+    },
+    {
+      "q": "Por que hai un taboleiro de 7 × 7?",
+      "a": "Con sete cadros non se pode facer un bloque cadrado ou rectangular que encaixe nun taboleiro de 7 × 7, así que o Sudoku normal salta este tamaño. As zonas tortas poden ter calquera número de cadros. Leva máis tempo ca o de 6 × 6 e menos ca o de 9 × 9."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co teu tempo para superar. Non amosa a solución."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un taboleiro de 9 × 9 igual para todos que cambia á medianoite: fácil de luns a venres e difícil na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Un taboleiro sen rematar de cada tamaño e nivel, os mellores tempos sen pistas e os días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "undo": "Desfacer",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "tapHint": "Toca un cadro e despois un díxito.",
+    "notes": "Notas",
+    "erase": "Borrar",
+    "whyWrong": "Este díxito está mal.",
+    "gameName": "Sudoku irregular",
+    "boardLabel": "Sudoku irregular",
+    "twice": "Este díxito está repetido.",
+    "whyLast": "É o último cadro baleiro da fila, columna ou zona marcada.",
+    "whyOnly": "A fila, a columna e a zona só deixan este díxito.",
+    "whyPlace": "Na fila, columna ou zona marcada, este díxito só cabe aquí.",
+    "whyTaken": "Os cadros con díxitos pequenos precisan eses díxitos. Despois, aquí só cabe este.",
+    "area": "Zona",
+    "given": "Este díxito vén dado.",
+    "whyTwin": "Compara as filas ou columnas marcadas con outras tantas zonas. Sobran só dous cadros: mesmo díxito.",
+    "whyKept": "Os cadros con díxitos pequenos precisan este. Na fila, columna ou zona marcada só cabe aquí."
+  }
+}

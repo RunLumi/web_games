@@ -1,0 +1,102 @@
+{
+  "name": "Jigsaw Sudoku",
+  "categoryName": "Mga puzzle sa lohika ug grid",
+  "title": "Jigsaw Sudoku Online | Libre, Bag-o Kada Adlaw, Walay Tag-an",
+  "summary": "Sudoku nga adunay liko-likong rehiyon imbes kuwadradong bloke. Walay tag-an.",
+  "description": "Libre nga Jigsaw Sudoku (irregular Sudoku) nga walay tag-an: 6 × 6, 7 × 7 o 9 × 9, sayon o lisod, bag-ong puzzle kada adlaw, tabang nga mopasabot.",
+  "keywords": "jigsaw sudoku, jigsaw sudoku online, irregular sudoku, chaos sudoku, jigsaw sudoku 6x6, jigsaw sudoku kada adlaw, libre nga jigsaw sudoku",
+  "steps": [
+    "Sudli ang board aron ang matag laray ug matag kolum adunay matag digit sa makausa: 1 hangtod 9, 1 hangtod 7 o 1 hangtod 6, depende sa gidak-on.",
+    "Ang mga koloradong rehiyon nga baga ang utlanan mopuli sa mga bloke. Ang matag rehiyon adunay kahon nga sama kadaghan sa usa ka laray, ug kausa usab ang matag digit.",
+    "Tapika ang kahon ug dayon ang digit; ang samang digit pag-usab motangtang niini. Sa “Nota”, magsulat ka ug gagmayng digit nga dili pa nimo sigurado."
+  ],
+  "example": "Sa 6 × 6 nga board, adunay na 1, 2, 3, 4 ug 5 ang usa ka rehiyon, busa 6 ang kataposang kahon niini, bisan unsa pay porma sa rehiyon.",
+  "faqs": [
+    {
+      "q": "Unsay kalainan sa Sudoku ug Jigsaw Sudoku?",
+      "a": "Ang mga bloke ra. Sa Jigsaw Sudoku, mga rehiyon kini nga liko-liko ang utlanan, lahi sa matag puzzle. Ang mga laray, kolum ug digit sama ra sa naandan. Gitawag usab kini nga irregular Sudoku o chaos Sudoku."
+    },
+    {
+      "q": "Kinahanglan ba gyod ko motag-an?",
+      "a": "Dili. Sa dili pa nimo makita ang puzzle, sulbaron una kini sa dula sa tagsa-tagsa ka lakang gikan sa makita sa board. Sigurado ang matag lakang, busa usa ra ang solusyon."
+    },
+    {
+      "q": "Aduna bay teknik nga sa Jigsaw Sudoku ra mogana?",
+      "a": "Oo, ang pagtandi sa mga linya ug mga rehiyon. Ang tulo ka tibuok laray adunay samang mga digit sa tulo ka tibuok rehiyon. Kon ang mga rehiyon motabon sa mga laray gawas sa usa ka kahon sa sulod ug usa sa gawas, sama ang digit niining duha ka kahon. Ang matag lisod nga puzzle adunay ingon niini nga pares."
+    },
+    {
+      "q": "Unsa ang isulti sa mga tabang?",
+      "a": "Ang tabang magmarka ug usa ka kahon, magpakita sa sunod niining sigurado nga digit ug mosulti kon ngano. Pinduta pag-usab aron isulat kini. Kon adunay sayop nga digit, kana una ang ipakita."
+    },
+    {
+      "q": "Unsa ang kalainan sa sayon ug lisod?",
+      "a": "Sa sayon, igo na nga motan-aw sa usa ka kahon, laray, kolum o rehiyon matag higayon. Sa lisod, kinahanglan usab nimo silang itandi sa usag usa, ug makatabang ang mga nota."
+    },
+    {
+      "q": "Nganong adunay 7 × 7 nga board?",
+      "a": "Ang pito ka kahon dili makahimo ug kuwadrado o taas nga bloke nga mohaom sa 7 × 7 nga board, busa gilaktawan kini sa naandang Sudoku. Ang liko-likong rehiyon mahimong adunay bisan pilay kahon. Mas dugay kini kay sa 6 × 6 ug mas paspas kay sa 9 × 9."
+    },
+    {
+      "q": "Unsaon pagdula batok sa higala?",
+      "a": "Sulbara ang usa ka puzzle ug pinduta ang “Ipaambit ang resulta”. Ang link moabli sa samang puzzle uban ang imong oras nga pildihon. Dili niini ipakita ang solusyon."
+    },
+    {
+      "q": "Unsa ang puzzle kada adlaw?",
+      "a": "Usa ka 9 × 9 nga puzzle nga parehas alang sa tanan ug mausab inig tungang gabii: sayon gikan Lunes hangtod Biyernes ug lisod sa hinapos sa semana."
+    },
+    {
+      "q": "Unsa ang i-save sa dula?",
+      "a": "Usa ka wala pa nahuman nga puzzle sa matag gidak-on ug lebel, imong labing paspas nga oras nga walay tabang ug sunodsunod nimong adlaw, niining browser lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Tanang dula",
+    "languageLabel": "Pinulongan",
+    "skipToContent": "Adto sa dula",
+    "machineDraftNotice": "Burador nga gihubad sa makina. Dawaton ang pagsusi ug mga komento.",
+    "enableJs": "Kinahanglan ang JavaScript aron makadula.",
+    "howToPlay": "Paagi sa pagdula",
+    "exampleLabel": "Pananglitan",
+    "relatedGames": "Susamang dula",
+    "newGame": "Bag-ong puzzle",
+    "share": "Ipaambit ang resulta",
+    "resultShared": "Andam na ipaambit ang resulta.",
+    "shareUnavailable": "Dili mahimo ang pagpaambit niini nga browser.",
+    "fullscreen": "Tibuok screen",
+    "you": "Ikaw",
+    "best": "Labing paspas",
+    "size": "Gidak-on",
+    "friend": "Higala",
+    "newBest": "Bag-ong labing paspas nga oras!",
+    "undo": "Bawia",
+    "processedLocally": "Magpabilin ang imong progreso niining device gawas kon mopaambit ka ug link.",
+    "daily": "Puzzle karon",
+    "solved": "Nasulbad!",
+    "time": "Oras",
+    "hint": "Tabang",
+    "hints": "Gigamit nga tabang",
+    "fillIn": "Buhata",
+    "dayStreak": "Sunodsunod nga adlaw",
+    "nextDaily": "Ang sunod nga puzzle moabot inig tungang gabii.",
+    "row": "Laray",
+    "column": "Kolum",
+    "level": "Lebel",
+    "easy": "Sayon",
+    "hard": "Lisod",
+    "tapHint": "Tapika ang kahon, dayon ang digit.",
+    "notes": "Nota",
+    "erase": "Papasa",
+    "whyWrong": "Sayop kining digita.",
+    "gameName": "Jigsaw Sudoku",
+    "boardLabel": "Jigsaw Sudoku",
+    "twice": "Nasubli kining digita.",
+    "whyLast": "Kataposang blangko nga kahon sa gimarkahang laray, kolum o rehiyon.",
+    "whyOnly": "Kini ra nga digit ang gibilin sa laray, kolum ug rehiyon.",
+    "whyPlace": "Sa gimarkahang laray, kolum o rehiyon, dinhi ra haom kining digita.",
+    "whyTaken": "Gikinahanglan kadtong mga digit sa mga kahong may gagmayng digit. Busa kini ra ang haom dinhi.",
+    "area": "Rehiyon",
+    "given": "Gihatag na kining digita sa sinugdan.",
+    "whyTwin": "Itandi ang gimarkahang laray o kolum sa samang gidaghanon nga rehiyon. Duha ra ka kahon ang sobra, sama ang digit.",
+    "whyKept": "Para kini sa mga kahong may gagmayng digit. Busa sa gimarkahang laray, kolum o rehiyon, dinhi ra kini."
+  }
+}

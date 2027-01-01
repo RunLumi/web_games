@@ -1,0 +1,102 @@
+{
+  "name": "Jigsaw Sudoku",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Jigsaw Sudoku online | Gratis, elke dag nieuw, zonder gokken",
+  "summary": "Sudoku met grillige gebieden in plaats van vierkante blokken. Gokken hoeft nooit.",
+  "description": "Speel Jigsaw Sudoku (onregelmatige sudoku) gratis zonder gokken: 6 × 6, 7 × 7 of 9 × 9, makkelijk of moeilijk, elke dag nieuw, hints met uitleg.",
+  "keywords": "jigsaw sudoku, jigsaw sudoku online, onregelmatige sudoku, chaos sudoku, puzzelstuk sudoku, jigsaw sudoku 6x6, dagelijkse jigsaw sudoku",
+  "steps": [
+    "Vul het bord zo in dat elke rij en elke kolom elk cijfer één keer bevat: 1 tot en met 9, 1 tot en met 7 of 1 tot en met 6, afhankelijk van de grootte.",
+    "De gekleurde gebieden met een dikke rand komen in de plaats van de blokken. Elk gebied heeft evenveel vakjes als een rij en bevat ook elk cijfer één keer.",
+    "Tik op een vakje en dan op een cijfer; hetzelfde cijfer nog eens haalt het weg. Met ‘Notities’ schrijf je kleine cijfers waarover je niet zeker bent."
+  ],
+  "example": "Op het bord van 6 × 6 heeft een gebied al 1, 2, 3, 4 en 5, dus het laatste vakje is een 6, welke vorm het gebied ook heeft.",
+  "faqs": [
+    {
+      "q": "Wat is het verschil tussen Sudoku en Jigsaw Sudoku?",
+      "a": "Alleen de blokken. Bij Jigsaw Sudoku zijn het gebieden met een grillige rand, in elke puzzel anders. Rijen, kolommen en cijfers werken zoals gewoonlijk. Het heet ook onregelmatige sudoku of chaos-sudoku."
+    },
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Voordat je een puzzel ziet, lost het spel hem stap voor stap op met wat op het bord te zien is. Elke stap is zeker, dus er is maar één oplossing."
+    },
+    {
+      "q": "Is er een truc die alleen bij Jigsaw Sudoku werkt?",
+      "a": "Ja, lijnen met gebieden vergelijken. Drie volle rijen bevatten dezelfde cijfers als drie volle gebieden. Bedekken de gebieden de rijen op één vakje na en steken ze er met maar één vakje buiten, dan staat in die twee vakjes hetzelfde cijfer. Elke moeilijke puzzel heeft zo'n paar vakjes."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert een vakje, toont het volgende zekere cijfer en zegt waarom. Druk nog eens op de knop om het in te vullen. Is een cijfer fout, dan toont de hint dat eerst."
+    },
+    {
+      "q": "Wat is het verschil tussen makkelijk en moeilijk?",
+      "a": "Bij makkelijk is het genoeg om telkens naar één vakje, rij, kolom of gebied te kijken. Bij moeilijk moet je ze ook met elkaar vergelijken, en notities helpen."
+    },
+    {
+      "q": "Waarom is er een bord van 7 × 7?",
+      "a": "Van zeven vakjes kun je geen vierkant of rechthoekig blok maken dat op een bord van 7 × 7 past, dus slaat de gewone sudoku deze grootte over. Grillige gebieden kunnen elk aantal vakjes hebben. Het duurt langer dan 6 × 6 en gaat sneller dan 9 × 9."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met jouw tijd om te verbeteren. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van 9 × 9 die voor iedereen gelijk is en om middernacht wisselt: makkelijk van maandag tot en met vrijdag en moeilijk in het weekend."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Eén onafgemaakte puzzel per grootte en niveau, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "undo": "Terugnemen",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "hard": "Moeilijk",
+    "tapHint": "Tik op een vakje en dan op een cijfer.",
+    "notes": "Notities",
+    "erase": "Wissen",
+    "whyWrong": "Dit cijfer is fout.",
+    "gameName": "Jigsaw Sudoku",
+    "boardLabel": "Jigsaw Sudoku",
+    "twice": "Dit cijfer staat er twee keer.",
+    "whyLast": "Dit is het laatste lege vakje van de gemarkeerde rij, kolom of gebied.",
+    "whyOnly": "De rij, de kolom en het gebied laten alleen dit cijfer over.",
+    "whyPlace": "In de gemarkeerde rij, kolom of gebied past dit cijfer alleen hier.",
+    "whyTaken": "De vakjes met kleine cijfers hebben die cijfers zelf nodig. Dan past alleen dit hier.",
+    "area": "Gebied",
+    "given": "Dit cijfer is gegeven.",
+    "whyTwin": "Vergelijk de gemarkeerde rijen of kolommen met evenveel gebieden. Er blijven maar twee vakjes over: zelfde cijfer.",
+    "whyKept": "De vakjes met kleine cijfers hebben dit cijfer nodig. Dus in die rij, kolom of gebied past het alleen hier."
+  }
+}

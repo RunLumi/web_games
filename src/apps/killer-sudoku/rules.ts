@@ -1,6 +1,7 @@
 import { emptyMarks, writeDigit, type Marks } from '../../lib/game/digit-marks.ts';
-import { bitOf, digitsIn } from '../../lib/game/digit-sets.ts';
+import { digitsIn } from '../../lib/game/digit-sets.ts';
 import { createRandom } from '../../lib/game/random.ts';
+import { fillGrid, isJoined, neighboursOf, pick, shuffled, type Grid } from '../../lib/game/sudoku.ts';
 import {
   makeGrid,
   nextStep,
@@ -9,7 +10,6 @@ import {
   solve,
   type Cage,
   type Digits,
-  type Grid,
   type Net,
   type Step,
 } from './solver.ts';
@@ -56,63 +56,6 @@ export const isSeed = (value: unknown): value is number =>
 /** The kind with this size and level. */
 export const kindOf = (size: number, level: Level): Kind =>
   kinds.findIndex((shape) => shape.size === size && shape.level === level);
-
-const pick = <Item>(random: Random, items: readonly Item[]): Item =>
-  items[Math.floor(random() * items.length)];
-
-function shuffled<Item>(items: readonly Item[], random: Random): Item[] {
-  const mixed = [...items];
-  for (let last = mixed.length - 1; last > 0; last--) {
-    const other = Math.floor(random() * (last + 1));
-    [mixed[last], mixed[other]] = [mixed[other], mixed[last]];
-  }
-  return mixed;
-}
-
-/** A full board without cages: the emptiest choice first, so it hardly ever has to go back. */
-function makeSolution({ size, houses, housesOf }: Grid, random: Random): number[] {
-  const digits = housesOf.map(() => 0);
-  const every = (1 << size) - 1;
-  const used = houses.map(() => 0);
-  const visit = (): boolean => {
-    let [best, open, fewest] = [-1, 0, size + 1];
-    for (const [cell, mine] of housesOf.entries()) {
-      if (digits[cell]) continue;
-      const free = every & ~mine.reduce((all, house) => all | used[house], 0);
-      const count = digitsIn(free).length;
-      if (count < fewest) [best, open, fewest] = [cell, free, count];
-    }
-    if (best < 0) return true;
-    for (const digit of shuffled(digitsIn(open), random)) {
-      digits[best] = digit;
-      for (const house of housesOf[best]) used[house] |= bitOf(digit);
-      if (visit()) return true;
-      for (const house of housesOf[best]) used[house] &= ~bitOf(digit);
-    }
-    digits[best] = 0;
-    return false;
-  };
-  visit();
-  return digits;
-}
-
-export function neighboursOf(size: number, cell: number): number[] {
-  const column = cell % size;
-  return [
-    ...(cell >= size ? [cell - size] : []),
-    ...(column > 0 ? [cell - 1] : []),
-    ...(column < size - 1 ? [cell + 1] : []),
-    ...(cell < size * (size - 1) ? [cell + size] : []),
-  ];
-}
-
-function isJoined(size: number, cells: readonly number[]): boolean {
-  const seen = new Set(cells.slice(0, 1));
-  for (const cell of seen) {
-    for (const next of neighboursOf(size, cell)) if (cells.includes(next)) seen.add(next);
-  }
-  return seen.size === cells.length;
-}
 
 type Cages = readonly (readonly number[])[];
 
@@ -210,7 +153,7 @@ export function createPuzzle(kind: Kind, seed: number): Puzzle {
   const random = createRandom(seed);
   const grid = makeGrid(shape.size);
   for (;;) {
-    const solution = makeSolution(grid, random);
+    const solution = fillGrid(grid, random)!;
     const net = makeSolvable(shape, grid, solution, random);
     if (net) return { ...net, kind, seed, solution };
   }

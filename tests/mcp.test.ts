@@ -79,6 +79,7 @@ for (const mode of ['stdio', 'http'])
         'star-battle',
         'futoshiki',
         'killer-sudoku',
+        'jigsaw-sudoku',
         'binary-puzzle',
         'minesweeper',
         'mobile-aim-trainer',
@@ -770,6 +771,37 @@ for (const mode of ['stdio', 'http'])
       { digits: 'x'.repeat(36) },
     ]) {
       assert.equal((await stamps(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const shore = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'jigsaw-sudoku', arguments: args });
+    const sand = JSON.parse(textContent(await shore(examples['jigsaw-sudoku'])));
+    assert.deepEqual([sand.digits, sand.solved, sand.clashes], [sand.givens, false, []]);
+    assert.equal('solution' in sand, false);
+    assert.match(sand.areas, /^[0-5]{36}$/);
+    const told = new Set<string>();
+    for (const args of [examples['jigsaw-sudoku'], { size: 9, level: 'hard', seed: 2 }]) {
+      let glass = JSON.parse(textContent(await shore(args)));
+      for (let step = 0; glass.next && step < 81; step++) {
+        told.add(glass.next.reason);
+        if (glass.next.keeps) assert.ok(glass.next.keeps[0].digits.length);
+        glass = JSON.parse(textContent(await shore({ ...args, digits: glass.next.digits })));
+      }
+      assert.equal(glass.solved, true);
+    }
+    assert.ok(told.has('taken') || told.has('kept'), [...told].join());
+    const sevens = { size: 7, level: 'hard', seed: 2, solve: true };
+    assert.match(JSON.parse(textContent(await shore(sevens))).solution, /^[1-7]{49}$/);
+    for (const bad of [
+      { size: 8 },
+      { level: 'expert' },
+      { seed: -1 },
+      { digits: '01' },
+      // The given digits are missing.
+      { digits: '0'.repeat(36) },
+      { digits: 'x'.repeat(36) },
+    ]) {
+      assert.equal((await shore(bad)).isError, true, JSON.stringify(bad));
     }
 
     const quilt = async (args: Record<string, unknown>) =>

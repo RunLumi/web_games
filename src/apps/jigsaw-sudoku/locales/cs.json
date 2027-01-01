@@ -1,0 +1,102 @@
+{
+  "name": "Nepravidelné sudoku",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Nepravidelné sudoku online zdarma – denně nové, bez hádání",
+  "summary": "Sudoku s klikatými oblastmi místo čtvercových bloků. Nikdy nemusíte hádat.",
+  "description": "Hrajte nepravidelné sudoku (jigsaw sudoku) zdarma a bez hádání: 6 × 6, 7 × 7 nebo 9 × 9, lehké i těžké, každý den nová úloha a nápovědy s vysvětlením.",
+  "keywords": "nepravidelné sudoku, jigsaw sudoku, nepravidelné sudoku online, sudoku s nepravidelnými oblastmi, jigsaw sudoku online, nepravidelné sudoku 6x6",
+  "steps": [
+    "Vyplňte plochu tak, aby v každém řádku a sloupci byla každá číslice jednou: 1 až 9, 1 až 7 nebo 1 až 6, podle velikosti.",
+    "Barevné oblasti se silným okrajem nahrazují bloky. Každá oblast má tolik políček jako řádek a také v ní musí být každá číslice jednou.",
+    "Klepněte na políčko a pak na číslici; stejná číslice ji znovu smaže. V režimu „Poznámky“ píšete malé číslice, kterými si nejste jistí."
+  ],
+  "example": "Na ploše 6 × 6 už jedna oblast má 1, 2, 3, 4 a 5, takže v posledním políčku je 6, ať má oblast jakýkoli tvar.",
+  "faqs": [
+    {
+      "q": "Jaký je rozdíl mezi sudoku a nepravidelným sudoku?",
+      "a": "Jen v blocích. V nepravidelném sudoku jsou to oblasti s lomeným okrajem, v každé úloze jiné. Řádky, sloupce a číslice fungují jako obvykle. Říká se mu také jigsaw sudoku."
+    },
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Než úlohu uvidíte, hra ji vyřeší krok za krokem jen z toho, co je vidět na hrací ploše. Každý krok je jistý, takže řešení je jediné."
+    },
+    {
+      "q": "Existuje trik, který funguje jen v nepravidelném sudoku?",
+      "a": "Ano, porovnávání řádků s oblastmi. Tři celé řádky mají stejné číslice jako tři celé oblasti. Pokud oblasti pokrývají řádky kromě jednoho políčka uvnitř a jedno jejich políčko vyčnívá ven, je v těchto dvou políčkách stejná číslice. Každá těžká úloha takovou dvojici políček má."
+    },
+    {
+      "q": "Co prozradí nápovědy?",
+      "a": "Nápověda označí políčko, ukáže jeho další jistou číslici a vysvětlí proč. Dalším stisknutím tlačítka ji zapíšete. Pokud je některá číslice špatně, nápověda nejdřív ukáže to."
+    },
+    {
+      "q": "Jaký je rozdíl mezi lehkou a těžkou úrovní?",
+      "a": "U lehké úrovně stačí dívat se vždy na jedno políčko, řádek, sloupec nebo oblast. U těžké je musíte také porovnávat mezi sebou a pomáhají poznámky."
+    },
+    {
+      "q": "Proč existuje plocha 7 × 7?",
+      "a": "Ze sedmi políček nelze sestavit čtvercový ani obdélníkový blok, který by se hodil na plochu 7 × 7, proto běžné sudoku tuto velikost vynechává. Klikaté oblasti mohou mít libovolný počet políček. Trvá déle než 6 × 6 a méně než 9 × 9."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu s vaším časem k překonání. Řešení neukazuje."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna úloha 9 × 9, stejná pro všechny, která se mění o půlnoci: lehká od pondělí do pátku a těžká o víkendu."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Po jedné rozehrané úloze každé velikosti a úrovně, nejlepší časy bez nápověd a počet dní v řadě – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "undo": "Zpět",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "hard": "Těžká",
+    "tapHint": "Klepněte na políčko a pak na číslici.",
+    "notes": "Poznámky",
+    "erase": "Smazat",
+    "whyWrong": "Tato číslice je špatně.",
+    "gameName": "Nepravidelné sudoku",
+    "boardLabel": "Nepravidelné sudoku",
+    "twice": "Tato číslice je tu dvakrát.",
+    "whyLast": "Toto je poslední prázdné políčko v označeném řádku, sloupci či oblasti.",
+    "whyOnly": "Řádek, sloupec a oblast nechávají jen tuto číslici.",
+    "whyPlace": "V označeném řádku, sloupci či oblasti se tato číslice hodí jen sem.",
+    "whyTaken": "Políčka s malými číslicemi potřebují tyto číslice pro sebe. Sem se pak hodí jen tato.",
+    "area": "Oblast",
+    "given": "Tato číslice je zadaná od začátku.",
+    "whyTwin": "Porovnejte označené řádky či sloupce se stejným počtem oblastí. Zbudou jen dvě políčka – se stejnou číslicí.",
+    "whyKept": "Políčka s malými číslicemi potřebují tuto číslici. V označeném řádku, sloupci či oblasti se tak hodí jen sem."
+  }
+}

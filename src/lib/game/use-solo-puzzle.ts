@@ -311,11 +311,12 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
       setPlaying(true);
     }
     const isFinished = rules.isSolved(changed.puzzle, changed.marks);
+    // The clock stops before it is read, or the stored time could differ from the one on the screen.
+    if (isFinished) clock.stop();
     const spent = readTime();
     let after = changed;
     let kept = readSaved(savedRef.current);
     if (isFinished) {
-      clock.stop();
       setPlaying(false);
       setTime(spent);
       after = { ...after, isDone: true };

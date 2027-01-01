@@ -1,0 +1,102 @@
+{
+  "name": "Nepravilni sudoku",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Nepravilni sudoku na spletu – zastonj, vsak dan, brez ugibanja",
+  "summary": "Sudoku z vijugastimi območji namesto kvadratnih blokov. Nikoli ti ni treba ugibati.",
+  "description": "Igraj nepravilni sudoku (jigsaw sudoku) zastonj in brez ugibanja: 6 × 6, 7 × 7 ali 9 × 9, lahek ali težek, vsak dan nova uganka in namigi z razlago.",
+  "keywords": "nepravilni sudoku, jigsaw sudoku, nepravilni sudoku na spletu, sudoku z nepravilnimi območji, jigsaw sudoku 6x6, dnevni nepravilni sudoku",
+  "steps": [
+    "Izpolni ploščo tako, da je v vsaki vrstici in stolpcu vsaka števka enkrat: od 1 do 9, od 1 do 7 ali od 1 do 6, odvisno od velikosti.",
+    "Obarvana območja z debelim robom nadomeščajo bloke. Vsako območje ima toliko polj kot vrstica in tudi v njem mora biti vsaka števka enkrat.",
+    "Tapni polje in nato števko; ista števka jo znova odstrani. V načinu »Zapiski« pišeš majhne števke, o katerih nisi prepričan."
+  ],
+  "example": "Na plošči 6 × 6 so v nekem območju že 1, 2, 3, 4 in 5, zato je v zadnjem polju 6, ne glede na obliko območja.",
+  "faqs": [
+    {
+      "q": "Kakšna je razlika med sudokujem in nepravilnim sudokujem?",
+      "a": "Le v blokih. V nepravilnem sudokuju so to območja z lomljeno mejo, v vsaki uganki drugačna. Vrstice, stolpci in števke so kot običajno. Pravijo mu tudi jigsaw sudoku."
+    },
+    {
+      "q": "Ali je kdaj treba ugibati?",
+      "a": "Ne. Preden vidiš uganko, jo igra reši korak za korakom samo iz tega, kar je vidno na plošči. Vsak korak je zanesljiv, zato je rešitev ena sama."
+    },
+    {
+      "q": "Ali obstaja trik, ki deluje le v nepravilnem sudokuju?",
+      "a": "Da, primerjava vrstic z območji. V treh polnih vrsticah so iste števke kot v treh polnih območjih. Če območja pokrijejo vrstice razen enega polja znotraj, eno njihovo polje pa štrli ven, je v teh dveh poljih ista števka. Vsaka težka uganka ima tak par polj."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi polje, pokaže njegovo naslednjo zanesljivo števko in pove, zakaj. Znova pritisni gumb, da jo vpišeš. Če je katera števka napačna, namig najprej pokaže to."
+    },
+    {
+      "q": "Kakšna je razlika med lahko in težko stopnjo?",
+      "a": "Pri lahki stopnji je dovolj, da gledaš po eno polje, vrstico, stolpec ali območje. Pri težki jih moraš tudi primerjati med seboj in zapiski pomagajo."
+    },
+    {
+      "q": "Zakaj obstaja plošča 7 × 7?",
+      "a": "Iz sedmih polj ni mogoče sestaviti kvadratnega ali pravokotnega bloka, ki bi ustrezal plošči 7 × 7, zato navadni sudoku to velikost preskoči. Vijugasta območja imajo lahko poljubno število polj. Traja dlje kot 6 × 6 in manj kot 9 × 9."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena uganka 9 × 9, enaka za vse, ki se zamenja opolnoči: lahka od ponedeljka do petka in težka ob koncu tedna."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Po eno nedokončano uganko vsake velikosti in stopnje, najboljše čase brez namigov in število zaporednih dni – samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "hard": "Težka",
+    "tapHint": "Tapni polje, nato števko.",
+    "notes": "Zapiski",
+    "erase": "Izbriši",
+    "whyWrong": "Ta števka je napačna.",
+    "gameName": "Nepravilni sudoku",
+    "boardLabel": "Nepravilni sudoku",
+    "twice": "Ta števka je tu dvakrat.",
+    "whyLast": "To je zadnje prazno polje v označeni vrstici, stolpcu ali območju.",
+    "whyOnly": "Vrstica, stolpec in območje pustijo le to števko.",
+    "whyPlace": "V označeni vrstici, stolpcu ali območju gre ta števka le sem.",
+    "whyTaken": "Polja z majhnimi števkami potrebujejo te števke zase. Potem sem sodi le še ta.",
+    "area": "Območje",
+    "given": "Ta števka je podana že na začetku.",
+    "whyTwin": "Primerjaj označene vrstice ali stolpce z enakim številom območij. Ostaneta le dve polji – z isto števko.",
+    "whyKept": "Polja z majhnimi števkami potrebujejo to števko zase. Zato gre v označeni vrstici, stolpcu ali območju le sem."
+  }
+}

@@ -1,15 +1,8 @@
 import { bitOf, digitOf, fitsOf, isSingle, setsBySum } from '../../lib/game/digit-sets.ts';
+import { gridOf, type Grid } from '../../lib/game/sudoku.ts';
 
 /** Cells inside one dotted line, and what their digits add up to. */
 export type Cage = { cells: readonly number[]; sum: number };
-export type Grid = {
-  /** The number of rows, columns, boxes and digits. */
-  size: number;
-  /** Every row, then every column, then every box. */
-  houses: readonly (readonly number[])[];
-  /** For each cell, its row, its column and its box. */
-  housesOf: readonly (readonly number[])[];
-};
 type Rests = readonly (Cage & { because: readonly number[] })[];
 export type Net = Grid & { cages: readonly Cage[]; cageOf: readonly number[]; rests: Rests };
 /** One digit for each cell, 0 while it is empty. */
@@ -29,15 +22,11 @@ const shapes: Record<number, readonly [rows: number, columns: number]> = { 6: [2
 
 export function makeGrid(size: number): Grid {
   const [tall, wide] = shapes[size];
-  const across = Array.from({ length: size }, (_, index) => index);
-  const boxAt = (row: number, column: number) =>
-    Math.floor(row / tall) * tall + Math.floor(column / wide);
-  const cells = across.flatMap((row) => across.map((column) => ({ row, column })));
-  const housesOf = cells.map(({ row, column }) => [row, size + column, 2 * size + boxAt(row, column)]);
-  const houses = Array.from({ length: 3 * size }, (_, house) =>
-    [...cells.keys()].filter((cell) => housesOf[cell].includes(house)),
-  );
-  return { size, houses, housesOf };
+  const boxes = Array.from({ length: size * size }, (_, cell) => {
+    const [row, column] = [Math.floor(cell / size), cell % size];
+    return Math.floor(row / tall) * tall + Math.floor(column / wide);
+  });
+  return gridOf(size, boxes);
 }
 
 /** What a whole row, column or box adds up to. */

@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku nieregularne",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Sudoku nieregularne online za darmo – codziennie, bez zgadywania",
+  "summary": "Sudoku z krętymi obszarami zamiast kwadratowych bloków. Nigdy nie musisz zgadywać.",
+  "description": "Graj w sudoku nieregularne (jigsaw) za darmo i bez zgadywania: 6 × 6, 7 × 7 lub 9 × 9, łatwe i trudne, nowa zagadka co dzień i podpowiedzi z wyjaśnieniem.",
+  "keywords": "sudoku nieregularne, sudoku nieregularne online, jigsaw sudoku, sudoku puzzle, sudoku z nieregularnymi obszarami, sudoku nieregularne 6x6",
+  "steps": [
+    "Wypełnij planszę tak, aby w każdym wierszu i kolumnie każda cyfra wystąpiła raz: od 1 do 9, od 1 do 7 lub od 1 do 6, zależnie od rozmiaru.",
+    "Kolorowe obszary z grubą ramką zastępują bloki. Każdy obszar ma tyle pól co wiersz i w nim także każda cyfra musi wystąpić raz.",
+    "Stuknij pole, a potem cyfrę; ta sama cyfra jeszcze raz ją usuwa. W trybie „Notatki” wpisujesz małe cyfry, których nie jesteś pewien."
+  ],
+  "example": "Na planszy 6 × 6 w jednym obszarze są już 1, 2, 3, 4 i 5, więc w ostatnim polu jest 6, bez względu na kształt obszaru.",
+  "faqs": [
+    {
+      "q": "Czym różni się sudoku nieregularne od zwykłego?",
+      "a": "Tylko blokami. W sudoku nieregularnym są to obszary o łamanej granicy, inne w każdej zagadce. Wiersze, kolumny i cyfry działają jak zwykle. Nazywa się je też jigsaw sudoku."
+    },
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Zanim zobaczysz zagadkę, gra rozwiązuje ją krok po kroku tylko na podstawie tego, co widać na planszy. Każdy krok jest pewny, więc rozwiązanie jest tylko jedno."
+    },
+    {
+      "q": "Czy jest sztuczka, która działa tylko w sudoku nieregularnym?",
+      "a": "Tak, porównywanie wierszy z obszarami. Trzy pełne wiersze mają te same cyfry co trzy pełne obszary. Jeśli obszary pokrywają wiersze poza jednym polem w środku, a jedno ich pole wystaje na zewnątrz, to w tych dwóch polach jest ta sama cyfra. Każda trudna zagadka ma taką parę pól."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź zaznacza pole, pokazuje jego następną pewną cyfrę i wyjaśnia dlaczego. Naciśnij przycisk ponownie, aby ją wpisać. Jeśli któraś cyfra jest błędna, podpowiedź najpierw pokaże właśnie to."
+    },
+    {
+      "q": "Czym różni się poziom łatwy od trudnego?",
+      "a": "Na łatwym poziomie wystarczy patrzeć na jedno pole, wiersz, kolumnę lub obszar naraz. Na trudnym trzeba je też porównywać ze sobą, a notatki pomagają."
+    },
+    {
+      "q": "Skąd się wzięła plansza 7 × 7?",
+      "a": "Z siedmiu pól nie da się ułożyć kwadratowego ani prostokątnego bloku pasującego do planszy 7 × 7, więc zwykłe sudoku pomija ten rozmiar. Kręte obszary mogą mieć dowolną liczbę pól. Rozwiązuje się ją dłużej niż 6 × 6, a krócej niż 9 × 9."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę z twoim czasem do pobicia. Nie pokazuje rozwiązania."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jedna zagadka 9 × 9, taka sama dla wszystkich, zmieniana o północy: łatwa od poniedziałku do piątku i trudna w weekend."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Po jednej niedokończonej zagadce każdego rozmiaru i poziomu, najlepsze czasy bez podpowiedzi i liczbę dni z rzędu – tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "undo": "Cofnij",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "hard": "Trudny",
+    "tapHint": "Stuknij pole, potem cyfrę.",
+    "notes": "Notatki",
+    "erase": "Usuń",
+    "whyWrong": "Ta cyfra jest błędna.",
+    "gameName": "Sudoku nieregularne",
+    "boardLabel": "Sudoku nieregularne",
+    "twice": "Ta cyfra jest tu dwa razy.",
+    "whyLast": "To ostatnie puste pole w zaznaczonym wierszu, kolumnie lub obszarze.",
+    "whyOnly": "Wiersz, kolumna i obszar zostawiają tylko tę cyfrę.",
+    "whyPlace": "W zaznaczonym wierszu, kolumnie lub obszarze ta cyfra pasuje tylko tu.",
+    "whyTaken": "Pola z małymi cyframi potrzebują tych cyfr dla siebie. Tu pasuje już tylko ta.",
+    "area": "Obszar",
+    "given": "Ta cyfra jest podana od początku.",
+    "whyTwin": "Porównaj zaznaczone wiersze lub kolumny z tyloma samymi obszarami. Zostają tylko dwa pola – z tą samą cyfrą.",
+    "whyKept": "Pola z małymi cyframi potrzebują tej cyfry. W zaznaczonym wierszu, kolumnie lub obszarze pasuje tylko tu."
+  }
+}

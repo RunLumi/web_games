@@ -1,0 +1,102 @@
+{
+  "name": "Düzensiz Sudoku",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Düzensiz Sudoku Oyna | Ücretsiz, her gün yeni, tahminsiz",
+  "summary": "Kare bloklar yerine eğri büğrü bölgeleri olan sudoku. Hiç tahmin yürütmen gerekmez.",
+  "description": "Ücretsiz Düzensiz Sudoku (Jigsaw Sudoku), tahminsiz: 6 × 6, 7 × 7 veya 9 × 9, kolay ya da zor, her gün yeni bulmaca, nedenini söyleyen ipuçları.",
+  "keywords": "düzensiz sudoku, jigsaw sudoku, düzensiz sudoku oyna, yapboz sudoku, şekilli sudoku, düzensiz sudoku 6x6, günlük düzensiz sudoku",
+  "steps": [
+    "Tahtayı her satırda ve her sütunda her rakam bir kez olacak şekilde doldur: boyuta göre 1’den 9’a, 1’den 7’ye veya 1’den 6’ya.",
+    "Kalın çerçeveli renkli bölgeler blokların yerini alır. Her bölgede bir satırdaki kadar kare vardır ve bölgede de her rakam bir kez olmalıdır.",
+    "Önce bir kareye, sonra bir rakama dokun; aynı rakama tekrar dokunmak onu siler. “Notlar” ile emin olmadığın rakamları küçük yazarsın."
+  ],
+  "example": "6 × 6 tahtada bir bölgede 1, 2, 3, 4 ve 5 zaten varsa, bölgenin şekli ne olursa olsun son karesi 6’dır.",
+  "faqs": [
+    {
+      "q": "Sudoku ile Düzensiz Sudoku arasındaki fark ne?",
+      "a": "Yalnızca bloklar. Düzensiz Sudoku’da onların yerinde, her bulmacada farklı, eğri çerçeveli bölgeler vardır. Satırlar, sütunlar ve rakamlar her zamanki gibidir. Jigsaw Sudoku veya yapboz sudoku olarak da bilinir."
+    },
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Sen bir bulmacayı görmeden önce oyun onu tahtada görünenlerden adım adım çözer. Her adım kesindir, bu yüzden tek bir çözüm vardır."
+    },
+    {
+      "q": "Yalnızca Düzensiz Sudoku’da işe yarayan bir püf noktası var mı?",
+      "a": "Evet, sıraları bölgelerle karşılaştırmak. Üç tam satırda, üç tam bölgedekiyle aynı rakamlar bulunur. Bölgeler, biri içeride biri dışarıda kalan iki kare dışında satırları örtüyorsa bu iki karede aynı rakam vardır. Her zor bulmacada böyle bir kare çifti bulunur."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu bir kareyi işaretler, oradaki sıradaki kesin rakamı gösterir ve nedenini söyler. Yazmak için düğmeye yeniden bas. Yanlış bir rakam varsa ipucu önce onu gösterir."
+    },
+    {
+      "q": "Kolay ile zor arasındaki fark ne?",
+      "a": "Kolayda bir seferde tek bir kareye, satıra, sütuna veya bölgeye bakmak yeter. Zorda bunları birbiriyle de karşılaştırman gerekir; not almak işe yarar."
+    },
+    {
+      "q": "Neden 7 × 7 tahta var?",
+      "a": "Yedi kareden 7 × 7 tahtaya oturan kare ya da dikdörtgen bir blok yapılamaz; bu yüzden normal sudokuda bu boyut yoktur. Eğri bölgelerde ise istenen sayıda kare olabilir. 6 × 6’dan uzun, 9 × 9’dan kısa sürer."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir bulmacayı çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı, geçilmesi gereken sürenle açar. Çözümü göstermez."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 9 × 9 boyutunda tek bir bulmaca: pazartesiden cumaya kolay, hafta sonu zor."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Her boyut ve seviyeden yarım kalan bir bulmacayı, ipucusuz en iyi sürelerini ve art arda oynadığın günleri, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "undo": "Geri al",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "hard": "Zor",
+    "tapHint": "Bir kareye, sonra bir rakama dokun.",
+    "notes": "Notlar",
+    "erase": "Sil",
+    "whyWrong": "Bu rakam yanlış.",
+    "gameName": "Düzensiz Sudoku",
+    "boardLabel": "Düzensiz Sudoku",
+    "twice": "Bu rakam iki kez var.",
+    "whyLast": "Bu, işaretli satır, sütun veya bölgedeki son boş kare.",
+    "whyOnly": "Satır, sütun ve bölge yalnızca bu rakamı bırakıyor.",
+    "whyPlace": "İşaretli satır, sütun veya bölgede bu rakam yalnız buraya uyuyor.",
+    "whyTaken": "Küçük rakamlı karelere o rakamlar gerekiyor. Geriye buraya yalnız bu uyuyor.",
+    "area": "Bölge",
+    "given": "Bu rakam baştan verilmiş.",
+    "whyTwin": "İşaretli satır ya da sütunları aynı sayıda bölgeyle karşılaştır. Artan yalnız iki kare var, ikisinde aynı rakam.",
+    "whyKept": "Küçük rakamlı karelere bu rakam gerekiyor. İşaretli satır, sütun veya bölgede yalnız buraya uyuyor."
+  }
+}

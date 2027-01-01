@@ -1,0 +1,102 @@
+{
+  "name": "Nepravilni sudoku",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Nepravilni sudoku online – besplatno svaki dan, bez pogađanja",
+  "summary": "Sudoku s krivudavim područjima umjesto kvadratnih blokova. Nikad ne moraš pogađati.",
+  "description": "Igraj nepravilni sudoku (jigsaw sudoku) besplatno i bez pogađanja: 6 × 6, 7 × 7 ili 9 × 9, lako ili teško, svaki dan nova zagonetka i savjeti s objašnjenjem.",
+  "keywords": "nepravilni sudoku, jigsaw sudoku, nepravilni sudoku online, sudoku s nepravilnim područjima, jigsaw sudoku online, nepravilni sudoku 6x6",
+  "steps": [
+    "Ispuni ploču tako da se u svakom retku i stupcu svaka znamenka javlja jednom: od 1 do 9, od 1 do 7 ili od 1 do 6, ovisno o veličini.",
+    "Obojena područja s debelim rubom zamjenjuju blokove. Svako područje ima onoliko polja koliko i redak te se u njemu svaka znamenka također javlja jednom.",
+    "Dodirni polje, pa znamenku; ista znamenka ponovno je briše. Uz „Bilješke” pišeš male znamenke u koje nisi siguran."
+  ],
+  "example": "Na ploči 6 × 6 jedno područje već ima 1, 2, 3, 4 i 5, pa je u posljednjem polju 6, kakvog god oblika područje bilo.",
+  "faqs": [
+    {
+      "q": "Po čemu se nepravilni sudoku razlikuje od običnog?",
+      "a": "Samo po blokovima. U nepravilnom sudokuu to su područja s izlomljenom granicom, drukčija u svakoj zagonetki. Retci, stupci i znamenke su kao i obično. Zovu ga i jigsaw sudoku."
+    },
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš zagonetku, igra je rješava korak po korak samo na temelju onoga što se vidi na ploči. Svaki je korak siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Postoji li trik koji vrijedi samo u nepravilnom sudokuu?",
+      "a": "Da, usporedba redaka s područjima. Tri cijela retka imaju iste znamenke kao tri cijela područja. Ako područja pokrivaju retke osim jednog polja unutra, a jedno njihovo polje strši van, u ta je dva polja ista znamenka. Svaka teška zagonetka ima takav par polja."
+    },
+    {
+      "q": "Što pokazuju savjeti?",
+      "a": "Savjet označi polje, pokaže njegovu sljedeću sigurnu znamenku i kaže zašto. Pritisni gumb ponovno da je upišeš. Ako je neka znamenka pogrešna, savjet najprije pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lake i teške razine?",
+      "a": "Na lakoj razini dovoljno je gledati jedno polje, redak, stupac ili područje. Na teškoj ih trebaš i međusobno uspoređivati, a bilješke pomažu."
+    },
+    {
+      "q": "Zašto postoji ploča 7 × 7?",
+      "a": "Od sedam polja ne može se složiti kvadratni ni pravokutni blok koji odgovara ploči 7 × 7, pa obični sudoku preskače tu veličinu. Krivudava područja mogu imati bilo koji broj polja. Traje dulje od 6 × 6, a kraće od 9 × 9."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Riješi zagonetku i pritisni „Podijeli rezultat“. Poveznica otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Jedna zagonetka 9 × 9, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Po jednu nedovršenu zagonetku svake veličine i razine, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Poništi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "level": "Razina",
+    "easy": "Lako",
+    "hard": "Teško",
+    "tapHint": "Dodirni polje, pa znamenku.",
+    "notes": "Bilješke",
+    "erase": "Obriši",
+    "whyWrong": "Ova znamenka je pogrešna.",
+    "gameName": "Nepravilni sudoku",
+    "boardLabel": "Nepravilni sudoku",
+    "twice": "Ova je znamenka tu dvaput.",
+    "whyLast": "Ovo je posljednje prazno polje u označenom retku, stupcu ili području.",
+    "whyOnly": "Redak, stupac i područje ostavljaju samo ovu znamenku.",
+    "whyPlace": "U označenom retku, stupcu ili području ova znamenka ide samo ovdje.",
+    "whyTaken": "Polja s malim znamenkama trebaju te znamenke za sebe. Zatim ovdje odgovara samo ova.",
+    "area": "Područje",
+    "given": "Ova je znamenka zadana od početka.",
+    "whyTwin": "Usporedi označene retke ili stupce s istim brojem područja. Preostaju samo dva polja – s istom znamenkom.",
+    "whyKept": "Polja s malim znamenkama trebaju ovu znamenku za sebe. Zato u označenom retku, stupcu ili području ide samo ovdje."
+  }
+}

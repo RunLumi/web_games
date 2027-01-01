@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku Jigsaw",
+  "categoryName": "Teka-teki logika lan kothak",
+  "title": "Sudoku Jigsaw | Gratis, Anyar Saben Dina, Tanpa Ngira-ira",
+  "summary": "Sudoku nganggo wilayah menggak-menggok, dudu blok kothak. Ora perlu ngira-ira.",
+  "description": "Dolanan Sudoku Jigsaw gratis tanpa ngira-ira: 6 × 6, 7 × 7, utawa 9 × 9, gampang utawa angel, soal anyar saben dina, pituduh lan sebabe.",
+  "keywords": "sudoku jigsaw, sudoku jigsaw online, sudoku ora beraturan, sudoku chaos, sudoku jigsaw 6x6, sudoku jigsaw saben dina, jigsaw sudoku",
+  "steps": [
+    "Isenana papan supaya saben baris lan saben kolom ngemot saben angka sepisan: 1 nganti 9, 1 nganti 7, utawa 1 nganti 6, miturut ukurane.",
+    "Wilayah warna sing garise kandel dadi gantine blok. Saben wilayah duwe kothak padha akehe karo sak baris lan uga kudu ngemot saben angka sepisan.",
+    "Tutul kothak banjur angka; angka sing padha maneh mbusak. Nganggo “Cathet” kowe nulis angka cilik sing durung mesthi."
+  ],
+  "example": "Ing papan 6 × 6, ana wilayah sing wis duwe 1, 2, 3, 4, lan 5, mula kothak pungkasane 6, apa wae wujud wilayahe.",
+  "faqs": [
+    {
+      "q": "Apa bedane Sudoku lan Sudoku Jigsaw?",
+      "a": "Mung bloke. Ing Sudoku Jigsaw, blok dadi wilayah sing garise menggak-menggok, beda ing saben soal. Baris, kolom, lan angka lakune kaya biasane. Uga diarani sudoku ora beraturan."
+    },
+    {
+      "q": "Apa aku kudu tau ngira-ira?",
+      "a": "Ora. Sadurunge teka-teki dituduhake, dolanan iki ngrampungake dhisik selangkah mbaka selangkah saka apa sing katon ing papan. Saben langkah mesthi, dadi jawabane mung siji."
+    },
+    {
+      "q": "Apa ana cara sing mung kanggo Sudoku Jigsaw?",
+      "a": "Ana, yaiku mbandhingake garis karo wilayah. Telung baris wutuh isine angka padha karo telung wilayah wutuh. Yen wilayah kuwi nutupi baris-baris mau kajaba siji kothak ing njero lan siji ing njaba, kothak loro iku angkane padha. Saben soal angel duwe pasangan kothak kaya ngono."
+    },
+    {
+      "q": "Pituduh iku nuduhake apa?",
+      "a": "Pituduh nandhani siji kothak, nuduhake angka sabanjure sing mesthi lan nerangake sebabe. Pencet tombole maneh kanggo nulis. Yen ana angka sing salah, iku dituduhake dhisik."
+    },
+    {
+      "q": "Apa bedane gampang lan angel?",
+      "a": "Ing tingkat gampang, cukup ndeleng siji kothak, baris, kolom, utawa wilayah saben wektu. Ing tingkat angel, kowe uga kudu mbandhingake siji lan sijine, lan cathetan mbantu banget."
+    },
+    {
+      "q": "Ngapa ana papan 7 × 7?",
+      "a": "Pitung kothak ora bisa dadi blok pesagi utawa dawa sing pas ing papan 7 × 7, mula Sudoku biasa ngliwati ukuran iki. Wilayah menggak-menggok bisa isi pira wae kothake. Wektune luwih suwe tinimbang 6 × 6 lan luwih cepet tinimbang 9 × 9."
+    },
+    {
+      "q": "Piye carane dolanan nglawan kanca?",
+      "a": "Rampungna siji teka-teki banjur pencet “Nuduhake asil”. Tautane mbukak teka-teki sing padha karo wektumu sing kudu dikalahake. Jawabane ora dituduhake."
+    },
+    {
+      "q": "Apa iku teka-teki saben dina?",
+      "a": "Siji teka-teki 9 × 9 sing padha kanggo kabeh wong lan ganti ing tengah wengi: gampang saka Senin nganti Jumuah lan angel ing akhir minggu."
+    },
+    {
+      "q": "Apa sing disimpen dolanan iki?",
+      "a": "Siji teka-teki sing durung rampung kanggo saben ukuran lan tingkat, wektu paling apikmu tanpa pituduh lan cacahe dina urut, mung ing browser iki."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabeh dolanan",
+    "languageLabel": "Basa",
+    "skipToContent": "Menyang dolanan",
+    "machineDraftNotice": "Draf terjemahan mesin. Umpan balik lan koreksi ditampa.",
+    "enableJs": "JavaScript dibutuhake kanggo main.",
+    "howToPlay": "Cara main",
+    "exampleLabel": "Tuladha",
+    "relatedGames": "Dolanan sing gegandhengan",
+    "newGame": "Soal anyar",
+    "share": "Nuduhake asil",
+    "resultShared": "Asil wis siap dienggo bareng.",
+    "shareUnavailable": "Ora bisa nuduhake ing browser iki.",
+    "fullscreen": "Layar wutuh",
+    "you": "Kowe",
+    "best": "Rekor",
+    "size": "Ukuran",
+    "friend": "Kanca",
+    "newBest": "Rekor wektu anyar!",
+    "undo": "Batalke",
+    "processedLocally": "Kemajuanmu tetep ing piranti iki, kejaba kowe mbagekake tautan.",
+    "daily": "Soal dina iki",
+    "solved": "Rampung!",
+    "time": "Wektu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dienggo",
+    "fillIn": "Tindakna",
+    "dayStreak": "Dina urut",
+    "nextDaily": "Teka-teki dina sabanjure teka ing tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Angel",
+    "tapHint": "Tutul kothak, banjur angka.",
+    "notes": "Cathet",
+    "erase": "Busak",
+    "whyWrong": "Angka iki salah.",
+    "gameName": "Sudoku Jigsaw",
+    "boardLabel": "Sudoku Jigsaw",
+    "twice": "Angka iki ana loro.",
+    "whyLast": "Iki kothak kosong pungkasan ing baris, kolom, utawa wilayah tandha.",
+    "whyOnly": "Baris, kolom, lan wilayah mung nyisakake angka iki.",
+    "whyPlace": "Ing baris/kolom/wilayah tandha, angka iki mung cocog ing kene.",
+    "whyTaken": "Kothak sing ana angka cilike butuh angka kuwi dhewe. Mula mung angka iki sing cocog ing kene.",
+    "area": "Wilayah",
+    "given": "Angka iki wis ana wiwit awal.",
+    "whyTwin": "Bandhingna baris utawa kolom tandha karo wilayah sing padha akehe. Kari rong kothak, dadi angkane padha.",
+    "whyKept": "Kothak angka cilik butuh angka iki dhewe. Mula ing baris/kolom/wilayah tandha, mung cocog ing kene."
+  }
+}

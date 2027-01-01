@@ -1,0 +1,102 @@
+{
+  "name": "Fiqurlu Sudoku",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "Fiqurlu Sudoku onlayn | Pulsuz, hər gün yeni, təxminsiz",
+  "summary": "Kvadrat bloklar əvəzinə əyri-üyrü sahələri olan sudoku. Heç vaxt təxmin etməli olmursan.",
+  "description": "Fiqurlu Sudoku (Jigsaw Sudoku) pulsuz və təxminsiz: 6 × 6, 7 × 7 və ya 9 × 9, asan və ya çətin, hər gün yeni tapmaca və səbəbini deyən ipucular.",
+  "keywords": "fiqurlu sudoku, jigsaw sudoku, fiqurlu sudoku onlayn, qeyri-müntəzəm sudoku, fiqurlu sudoku 6x6, asan fiqurlu sudoku, gündəlik sudoku",
+  "steps": [
+    "Lövhəni elə doldur ki, hər sətirdə və hər sütunda hər rəqəm bir dəfə olsun: ölçüdən asılı olaraq 1-dən 9-a, 1-dən 7-yə və ya 1-dən 6-ya.",
+    "Qalın haşiyəli rəngli sahələr blokların yerini tutur. Hər sahədə bir sətirdəki qədər xana var və sahədə də hər rəqəm bir dəfə olmalıdır.",
+    "Xanaya, sonra rəqəmə toxun; eyni rəqəmə yenə toxunsan, silinir. “Qeydlər” ilə əmin olmadığın rəqəmləri kiçik yazırsan."
+  ],
+  "example": "6 × 6 lövhədə bir sahədə artıq 1, 2, 3, 4 və 5 var, deməli, sahənin forması necə olursa olsun, sonuncu xanası 6-dır.",
+  "faqs": [
+    {
+      "q": "Sudoku ilə Fiqurlu Sudoku arasında nə fərq var?",
+      "a": "Yalnız bloklar. Fiqurlu Sudoku-da onların yerinə əyri haşiyəli sahələr var, hər tapmacada fərqli. Sətirlər, sütunlar və rəqəmlər adi qaydadadır. Ona qeyri-müntəzəm sudoku və ya Jigsaw Sudoku da deyilir."
+    },
+    {
+      "q": "Nə vaxtsa təxmin etməli olacağam?",
+      "a": "Xeyr. Sən tapmacanı görməzdən əvvəl oyun onu lövhədə görünənlərə əsasən addım-addım həll edir. Hər addım dəqiqdir, ona görə yalnız bir həll var."
+    },
+    {
+      "q": "Yalnız Fiqurlu Sudoku-da işləyən bir üsul varmı?",
+      "a": "Bəli, xətləri sahələrlə müqayisə etmək. Üç tam sətirdəki rəqəmlər üç tam sahədəki rəqəmlərlə eynidir. Sahələr biri içəridə, biri çöldə qalan xanalardan başqa sətirləri örtürsə, bu iki xanada eyni rəqəm olur. Hər çətin tapmacada belə bir xana cütü var."
+    },
+    {
+      "q": "İpucular mənə nə deyir?",
+      "a": "İpucu bir xananı işarələyir, onun növbəti dəqiq rəqəmini göstərir və səbəbini deyir. Onu yazmaq üçün düyməni yenidən bas. Səhv rəqəm varsa, ipucu əvvəlcə onu göstərir."
+    },
+    {
+      "q": "Asan və çətin arasında nə fərq var?",
+      "a": "Asan səviyyədə bir dəfəyə bir xanaya, sətrə, sütuna və ya sahəyə baxmaq kifayətdir. Çətində onları bir-biri ilə də müqayisə etməlisən, qeydlər kömək edir."
+    },
+    {
+      "q": "Nə üçün 7 × 7 lövhə var?",
+      "a": "Yeddi xanadan 7 × 7 lövhəyə sığan kvadrat və ya düzbucaqlı blok düzəltmək olmur, ona görə adi sudokuda bu ölçü yoxdur. Əyri sahələrdə isə istənilən sayda xana ola bilər. O, 6 × 6-dan uzun, 9 × 9-dan qısa çəkir."
+    },
+    {
+      "q": "Dostuma qarşı necə oynayım?",
+      "a": "Tapmacanı həll et və “Nəticəni paylaş” düyməsini bas. Keçid eyni tapmacanı keçilməli vaxtınla açır. Həlli göstərmir."
+    },
+    {
+      "q": "Günün tapmacası nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən 9 × 9 ölçülü bir tapmaca: bazar ertəsindən cüməyə asan, həftə sonu çətin."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Hər ölçü və səviyyədən bir yarımçıq tapmacanı, ipucusuz ən yaxşı vaxtlarını və ardıcıl günlərini, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni tapmaca",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "best": "Rekord",
+    "size": "Ölçü",
+    "friend": "Dost",
+    "newBest": "Yeni rekord!",
+    "undo": "Geri al",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Yerinə yetir",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "row": "Sətir",
+    "column": "Sütun",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "hard": "Çətin",
+    "tapHint": "Xanaya, sonra rəqəmə toxun.",
+    "notes": "Qeydlər",
+    "erase": "Sil",
+    "whyWrong": "Bu rəqəm səhvdir.",
+    "gameName": "Fiqurlu Sudoku",
+    "boardLabel": "Fiqurlu Sudoku",
+    "twice": "Bu rəqəm iki dəfə var.",
+    "whyLast": "Bu, işarəli sətrin, sütunun və ya sahənin sonuncu boş xanasıdır.",
+    "whyOnly": "Sətir, sütun və sahə yalnız bu rəqəmi saxlayır.",
+    "whyPlace": "İşarəli sətir, sütun və ya sahədə bu rəqəm yalnız bura uyğundur.",
+    "whyTaken": "Kiçik rəqəmli xanalara həmin rəqəmlər lazımdır. Sonra bura yalnız bu uyğundur.",
+    "area": "Sahə",
+    "given": "Bu rəqəm əvvəlcədən verilib.",
+    "whyTwin": "İşarəli sətir və ya sütunları eyni sayda sahə ilə müqayisə et. Yalnız iki xana artıq qalır, ikisində eyni rəqəm.",
+    "whyKept": "Kiçik rəqəmli xanalara bu rəqəm lazımdır. Ona görə işarəli sətir, sütun və ya sahədə yalnız bura uyğundur."
+  }
+}

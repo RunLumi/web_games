@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku irregular",
+  "categoryName": "Lógica e grelhas",
+  "title": "Sudoku irregular grátis | Um novo por dia, sem adivinhar",
+  "summary": "Sudoku com regiões tortas em vez de blocos quadrados. Nunca é preciso adivinhar.",
+  "description": "Jogue Sudoku irregular (jigsaw) grátis, sem adivinhar: 6 × 6, 7 × 7 ou 9 × 9, fácil ou difícil, um puzzle novo por dia e pistas que explicam porquê.",
+  "keywords": "sudoku irregular, sudoku irregular online, jigsaw sudoku, sudoku de regiões irregulares, sudoku irregular grátis, sudoku irregular 6x6, sudoku irregular diário",
+  "steps": [
+    "Preencha o tabuleiro de modo que cada linha e cada coluna tenha cada algarismo uma vez: de 1 a 9, de 1 a 7 ou de 1 a 6, consoante o tamanho.",
+    "As regiões coloridas de contorno grosso substituem os blocos. Cada região tem tantas casas como uma linha e também precisa de cada algarismo uma vez.",
+    "Toque numa casa e depois num algarismo; o mesmo algarismo outra vez apaga-o. Com “Notas” escreve em pequeno os algarismos de que tem dúvidas."
+  ],
+  "example": "No tabuleiro 6 × 6, uma região já tem 1, 2, 3, 4 e 5, por isso a sua última casa é 6, seja qual for a forma da região.",
+  "faqs": [
+    {
+      "q": "Qual é a diferença entre o Sudoku e o Sudoku irregular?",
+      "a": "Apenas os blocos. No Sudoku irregular são regiões de contorno torto, diferentes em cada puzzle. Linhas, colunas e algarismos funcionam como de costume. Também se chama Sudoku jigsaw ou Sudoku caos."
+    },
+    {
+      "q": "Alguma vez é preciso adivinhar?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo resolve-o passo a passo a partir do que se vê nele. Cada passo é certo, por isso existe uma única solução."
+    },
+    {
+      "q": "Há algum truque que só funcione no Sudoku irregular?",
+      "a": "Sim, comparar linhas com regiões. Três linhas completas têm os mesmos algarismos que três regiões completas. Se as regiões cobrirem as linhas exceto por uma casa de dentro e uma de fora, essas duas casas têm o mesmo algarismo. Todos os puzzles difíceis têm um par de casas assim."
+    },
+    {
+      "q": "O que dizem as pistas?",
+      "a": "Uma pista assinala uma casa, mostra o próximo algarismo certo e explica porquê. Prima o botão outra vez para o escrever. Se houver um algarismo errado, a pista mostra-o primeiro."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, basta olhar para uma casa, linha, coluna ou região de cada vez. No difícil, também é preciso compará-las entre si, e as notas ajudam."
+    },
+    {
+      "q": "Porque é que há um tabuleiro 7 × 7?",
+      "a": "Com sete casas não se faz um bloco quadrado ou retangular que caiba num tabuleiro 7 × 7, por isso o Sudoku normal salta este tamanho. As regiões tortas podem ter qualquer número de casas. Demora mais do que o 6 × 6 e menos do que o 9 × 9."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro com o seu tempo para bater. Não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 9 × 9 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil ao fim de semana."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Um tabuleiro por acabar de cada tamanho e nível, os melhores tempos sem pistas e os dias seguidos, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Anular",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "tapHint": "Toque numa casa e depois num algarismo.",
+    "notes": "Notas",
+    "erase": "Apagar",
+    "whyWrong": "Este algarismo está errado.",
+    "gameName": "Sudoku irregular",
+    "boardLabel": "Sudoku irregular",
+    "twice": "Este algarismo está repetido.",
+    "whyLast": "Esta é a última casa vazia da linha, coluna ou região marcada.",
+    "whyOnly": "A linha, a coluna e a região só deixam este algarismo.",
+    "whyPlace": "Na linha, coluna ou região marcada, este algarismo só cabe aqui.",
+    "whyTaken": "As casas com algarismos pequenos precisam deles para si. Depois, só este cabe aqui.",
+    "area": "Região",
+    "given": "Este algarismo é dado.",
+    "whyTwin": "Compare as linhas ou colunas marcadas com igual número de regiões. Sobram só duas casas: mesmo algarismo.",
+    "whyKept": "As casas com algarismos pequenos precisam deste. Na linha, coluna ou região marcada, só cabe aqui."
+  }
+}

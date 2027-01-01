@@ -1,0 +1,102 @@
+{
+  "name": "Chaos-Sudoku",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Chaos-Sudoku online | Kostenlos, täglich neu, ohne Raten",
+  "summary": "Sudoku mit krummen Gebieten statt quadratischer Blöcke. Raten musst du nie.",
+  "description": "Chaos-Sudoku (unregelmäßiges Sudoku) kostenlos und ohne Raten: 6 × 6, 7 × 7 oder 9 × 9, leicht oder schwer, jeden Tag neu, Tipps mit Begründung.",
+  "keywords": "chaos sudoku, chaos sudoku online, jigsaw sudoku, unregelmäßiges sudoku, puzzle sudoku, chaos sudoku 6x6, tägliches chaos sudoku",
+  "steps": [
+    "Füll das Spielfeld so, dass jede Zeile und jede Spalte jede Ziffer genau einmal enthält: 1 bis 9, 1 bis 7 oder 1 bis 6, je nach Größe.",
+    "Die farbigen, dick umrandeten Gebiete ersetzen die Blöcke. Jedes Gebiet hat so viele Felder wie eine Zeile und braucht ebenfalls jede Ziffer genau einmal.",
+    "Tipp ein Feld an und dann eine Ziffer; dieselbe Ziffer noch einmal nimmt sie wieder weg. Mit „Notizen“ schreibst du kleine Ziffern, bei denen du noch nicht sicher bist."
+  ],
+  "example": "Auf dem Feld mit 6 × 6 hat ein Gebiet schon 1, 2, 3, 4 und 5. Sein letztes Feld ist also eine 6, egal welche Form das Gebiet hat.",
+  "faqs": [
+    {
+      "q": "Was ist der Unterschied zwischen Sudoku und Chaos-Sudoku?",
+      "a": "Nur die Blöcke. Beim Chaos-Sudoku sind sie Gebiete mit krummem Rand, in jedem Rätsel anders. Zeilen, Spalten und Ziffern funktionieren wie gewohnt. Man nennt es auch unregelmäßiges Sudoku, Puzzle-Sudoku oder Jigsaw-Sudoku."
+    },
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es Schritt für Schritt nur mit dem, was auf dem Spielfeld zu sehen ist. Jeder Schritt ist sicher, also gibt es nur eine Lösung."
+    },
+    {
+      "q": "Gibt es einen Trick, der nur beim Chaos-Sudoku funktioniert?",
+      "a": "Ja, Linien mit Gebieten vergleichen. Drei volle Zeilen enthalten dieselben Ziffern wie drei volle Gebiete. Decken die Gebiete die Zeilen bis auf ein Feld ab und ragen sie nur mit einem Feld darüber hinaus, haben diese zwei Felder dieselbe Ziffer. Jedes schwere Rätsel hat so ein Feldpaar."
+    },
+    {
+      "q": "Was sagen mir die Tipps?",
+      "a": "Ein Tipp markiert ein Feld, zeigt dessen nächste sichere Ziffer und erklärt warum. Drück die Taste noch einmal, um sie einzutragen. Ist eine Ziffer falsch, zeigt der Tipp das zuerst."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Leicht und Schwer?",
+      "a": "Bei Leicht genügt es, immer nur ein Feld, eine Zeile, eine Spalte oder ein Gebiet zu betrachten. Bei Schwer musst du sie auch miteinander vergleichen, und Notizen helfen."
+    },
+    {
+      "q": "Warum gibt es ein Feld mit 7 × 7?",
+      "a": "Aus sieben Feldern lässt sich kein quadratischer oder rechteckiger Block bilden, der auf ein Feld mit 7 × 7 passt, deshalb lässt normales Sudoku diese Größe aus. Krumme Gebiete können beliebig viele Felder haben. Es dauert länger als 6 × 6 und geht schneller als 9 × 9."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel in 9 × 9, das für alle gleich ist und um Mitternacht wechselt: leicht von Montag bis Freitag und schwer am Wochenende."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Je ein angefangenes Rätsel pro Größe und Stufe, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "hard": "Schwer",
+    "tapHint": "Tipp ein Feld an, dann eine Ziffer.",
+    "notes": "Notizen",
+    "erase": "Löschen",
+    "whyWrong": "Diese Ziffer ist falsch.",
+    "gameName": "Chaos-Sudoku",
+    "boardLabel": "Chaos-Sudoku",
+    "twice": "Diese Ziffer steht doppelt da.",
+    "whyLast": "Das ist das letzte leere Feld der markierten Zeile, Spalte oder des Gebiets.",
+    "whyOnly": "Zeile, Spalte und Gebiet lassen nur diese Ziffer zu.",
+    "whyPlace": "In der markierten Zeile, Spalte oder im Gebiet passt diese Ziffer nur hier.",
+    "whyTaken": "Die Felder mit kleinen Ziffern brauchen diese Ziffern selbst. Dann passt hier nur diese.",
+    "area": "Gebiet",
+    "given": "Diese Ziffer ist vorgegeben.",
+    "whyTwin": "Vergleich die markierten Zeilen oder Spalten mit gleich vielen Gebieten. Zwei Felder bleiben übrig: gleiche Ziffer.",
+    "whyKept": "Die Felder mit kleinen Ziffern brauchen diese Ziffer. In Zeile, Spalte oder Gebiet passt sie also nur hier."
+  }
+}

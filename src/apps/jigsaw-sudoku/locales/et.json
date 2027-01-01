@@ -1,0 +1,102 @@
+{
+  "name": "Ebakorrapärane Sudoku",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Ebakorrapärane Sudoku veebis | Tasuta, iga päev uus, arvamata",
+  "summary": "Sudoku, kus ruudukujuliste plokkide asemel on käänulised alad. Arvata pole vaja.",
+  "description": "Mängi ebakorrapärast Sudokut (jigsaw) tasuta ja arvamata: 6 × 6, 7 × 7 või 9 × 9, kerge või raske, iga päev uus ja põhjendavad vihjed.",
+  "keywords": "ebakorrapärane sudoku, ebakorrapärane sudoku veebis, jigsaw sudoku, pusle sudoku, kujundsudoku, ebakorrapärane sudoku 6x6, päeva sudoku",
+  "steps": [
+    "Täida laud nii, et igas reas ja veerus on iga number üks kord: 1 kuni 9, 1 kuni 7 või 1 kuni 6, olenevalt suurusest.",
+    "Paksu äärega värvilised alad asendavad plokke. Igas alas on sama palju ruute kui reas ja ka seal peab iga number olema üks kord.",
+    "Puuduta ruutu ja siis numbrit; sama number uuesti võtab selle ära. Valikuga „Märkmed“ kirjutad väikseid numbreid, milles sa kindel pole."
+  ],
+  "example": "Laual 6 × 6 on ühes alas juba 1, 2, 3, 4 ja 5, seega on viimases ruudus 6, olgu ala kuju milline tahes.",
+  "faqs": [
+    {
+      "q": "Mille poolest erineb ebakorrapärane Sudoku tavalisest?",
+      "a": "Ainult plokkide poolest. Ebakorrapärases Sudokus on need murtud piirjoonega alad, igas mõistatuses erinevad. Read, veerud ja numbrid toimivad nagu tavaliselt. Seda nimetatakse ka jigsaw sudokuks."
+    },
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui mõistatust näed, lahendab mäng selle samm-sammult selle põhjal, mis laual näha on. Iga samm on kindel, seega on lahendusi ainult üks."
+    },
+    {
+      "q": "Kas on nipp, mis toimib ainult ebakorrapärases Sudokus?",
+      "a": "Jah, ridade võrdlemine aladega. Kolmes täis reas on samad numbrid kui kolmes täis alas. Kui alad katavad read, välja arvatud üks ruut sees, ja üks nende ruut ulatub välja, on neis kahes ruudus sama number. Igas raskes mõistatuses on selline ruutude paar."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib ruudu, näitab selle järgmist kindlat numbrit ja ütleb, miks. Vajuta nuppu uuesti, et see kirja panna. Kui mõni number on vale, näitab vihje kõigepealt seda."
+    },
+    {
+      "q": "Mis vahe on kergel ja raskel?",
+      "a": "Kergel tasemel piisab, kui vaatad korraga üht ruutu, rida, veergu või ala. Raskel tuleb neid ka omavahel võrrelda ja märkmetest on abi."
+    },
+    {
+      "q": "Miks on olemas laud 7 × 7?",
+      "a": "Seitsmest ruudust ei saa teha ruudu- ega ristkülikukujulist plokki, mis sobiks lauale 7 × 7, seetõttu jätab tavaline Sudoku selle suuruse vahele. Käänulistes alades võib olla suvaline arv ruute. See võtab kauem aega kui 6 × 6 ja vähem kui 9 × 9."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Lahendust see ei näita."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama 9 × 9 mõistatus, mis vahetub keskööl: esmaspäevast reedeni kerge ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ühe pooleli mõistatuse iga suuruse ja taseme kohta, parimad ajad ilma vihjeteta ja päevad järjest, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "level": "Tase",
+    "easy": "Kerge",
+    "hard": "Raske",
+    "tapHint": "Puuduta ruutu ja siis numbrit.",
+    "notes": "Märkmed",
+    "erase": "Kustuta",
+    "whyWrong": "See number on vale.",
+    "gameName": "Ebakorrapärane Sudoku",
+    "boardLabel": "Ebakorrapärane Sudoku",
+    "twice": "See number on seal kaks korda.",
+    "whyLast": "See on märgitud rea, veeru või ala viimane tühi ruut.",
+    "whyOnly": "Rida, veerg ja ala jätavad alles ainult selle numbri.",
+    "whyPlace": "Märgitud reas, veerus või alas sobib see number ainult siia.",
+    "whyTaken": "Väikeste numbritega ruudud vajavad neid numbreid endale. Siis sobib siia vaid see.",
+    "area": "Ala",
+    "given": "See number on algusest peale ette antud.",
+    "whyTwin": "Võrdle märgitud ridu või veerge sama paljude aladega. Üle jääb vaid kaks ruutu – neis on sama number.",
+    "whyKept": "Väikeste numbritega ruudud vajavad seda numbrit endale. Seega sobib see märgitud reas, veerus või alas vaid siia."
+  }
+}

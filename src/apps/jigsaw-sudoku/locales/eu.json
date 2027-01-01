@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku irregularra",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Sudoku irregularra online | Doan, egunero berria, asmatu gabe",
+  "summary": "Kutxa karratuen ordez eremu bihurriak dituen sudokua. Ez duzu inoiz zoriz asmatu behar.",
+  "description": "Jolastu Sudoku irregularra (jigsaw) doan, zoriz asmatu gabe: 6 × 6, 7 × 7 edo 9 × 9, erraza edo zaila, egunero berria eta zergatia esaten duten pistak.",
+  "keywords": "sudoku irregularra, sudoku irregularra online, jigsaw sudoku, kaos sudokua, eremu irregularreko sudokua, sudoku irregularra 6x6, eguneko sudoku irregularra",
+  "steps": [
+    "Bete taula, errenkada eta zutabe bakoitzak digitu bakoitza behin izan dezan: 1etik 9ra, 1etik 7ra edo 1etik 6ra, tamainaren arabera.",
+    "Ertz lodiko eremu koloredunek kutxen lekua hartzen dute. Eremu bakoitzak errenkada batek adina gelaxka ditu, eta digitu bakoitza behin behar du.",
+    "Ukitu gelaxka bat eta gero digitu bat; digitu bera berriro ukituz gero, kendu egiten da. «Oharrak» erabilita, ziur ez zauden digitu txikiak idazten dituzu."
+  ],
+  "example": "6 × 6 taulan, eremu batek 1, 2, 3, 4 eta 5 ditu jada; beraz, haren azken gelaxka 6 da, eremuak edozein forma duela ere.",
+  "faqs": [
+    {
+      "q": "Zer alde dago Sudokuaren eta Sudoku irregularraren artean?",
+      "a": "Kutxak bakarrik. Sudoku irregularrean ertz bihurriko eremuak dira, puzzle bakoitzean desberdinak. Errenkadak, zutabeak eta digituak beti bezala dabiltza. Jigsaw sudoku edo kaos sudoku ere esaten zaio."
+    },
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bat erakutsi aurretik, jokoak urratsez urrats ebazten du, taulan ikusten denetik abiatuta. Urrats bakoitza segurua da, eta, beraz, soluzio bakarra dago."
+    },
+    {
+      "q": "Ba al dago Sudoku irregularrean bakarrik balio duen trikimailurik?",
+      "a": "Bai, lerroak eremuekin alderatzea. Hiru errenkada osok hiru eremu osoren digitu berak dituzte. Eremuek errenkadak estaltzen badituzte, barruko gelaxka bat eta kanpoko bat izan ezik, bi gelaxka horiek digitu bera dute. Puzzle zail guztiek dute horrelako gelaxka bikote bat."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Pista batek gelaxka bat markatzen du, haren hurrengo digitu segurua erakusten du eta zergatia azaltzen du. Sakatu botoia berriro idazteko. Digitu bat oker badago, pistak hori erakusten du lehenik."
+    },
+    {
+      "q": "Zer alde dago errazaren eta zailaren artean?",
+      "a": "Errazean, nahikoa da aldi berean gelaxka, errenkada, zutabe edo eremu bati begiratzea. Zailean, elkarren artean ere alderatu behar dira, eta oharrek laguntzen dute."
+    },
+    {
+      "q": "Zergatik dago 7 × 7 taula bat?",
+      "a": "Zazpi gelaxkarekin ezin da 7 × 7 taulan sartzen den kutxa karratu edo laukizuzenik egin, eta horregatik Sudoku arruntak tamaina hori saltatzen du. Eremu bihurriek edozein gelaxka kopuru izan dezakete. 6 × 6 baino luzeagoa da, eta 9 × 9 baino azkarragoa."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Ebatzi puzzle bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du, zure denbora gainditzeko. Ez du soluzioa erakusten."
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den 9 × 9 puzzle bat, gauerdian aldatzen dena: erraza astelehenetik ostiralera eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Tamaina eta maila bakoitzeko amaitu gabeko puzzle bat, pistarik gabeko denbora onenak eta jarraian egindako egunak, nabigatzaile honetan soilik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "level": "Maila",
+    "easy": "Erraza",
+    "hard": "Zaila",
+    "tapHint": "Ukitu gelaxka bat, gero digitu bat.",
+    "notes": "Oharrak",
+    "erase": "Ezabatu",
+    "whyWrong": "Digitu hau okerra da.",
+    "gameName": "Sudoku irregularra",
+    "boardLabel": "Sudoku irregularra",
+    "twice": "Digitu hau bi aldiz dago.",
+    "whyLast": "Hau da markatutako errenkada, zutabe edo eremuko azken gelaxka hutsa.",
+    "whyOnly": "Errenkadak, zutabeak eta eremuak digitu hau baino ez dute uzten.",
+    "whyPlace": "Markatutako errenkada, zutabe edo eremuan, digitu hau hemen bakarrik sartzen da.",
+    "whyTaken": "Digitu txikidun gelaxkek digitu horiek behar dituzte. Gero, hemen hau bakarrik sartzen da.",
+    "area": "Eremua",
+    "given": "Digitu hau emanda dago.",
+    "whyTwin": "Alderatu markatutako errenkada edo zutabeak beste hainbeste eremurekin. Bi gelaxka soberan: digitu bera.",
+    "whyKept": "Digitu txikidun gelaxkek hau behar dute. Markatutako errenkada, zutabe edo eremuan, hemen bakarrik."
+  }
+}

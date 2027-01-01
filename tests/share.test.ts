@@ -28,6 +28,7 @@ const sharingGames = [
   'futoshiki',
   'binary-puzzle',
   'killer-sudoku',
+  'jigsaw-sudoku',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

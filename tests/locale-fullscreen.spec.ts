@@ -42,6 +42,7 @@ for (const slug of [
   'futoshiki',
   'binary-puzzle',
   'killer-sudoku',
+  'jigsaw-sudoku',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',

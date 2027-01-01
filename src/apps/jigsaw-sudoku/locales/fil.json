@@ -1,0 +1,102 @@
+{
+  "name": "Jigsaw Sudoku",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Jigsaw Sudoku Online | Libre, Bago Araw-araw, Walang Hula",
+  "summary": "Sudoku na liko-liko ang mga rehiyon sa halip na kuwadradong bloke. Walang hulaan.",
+  "description": "Libreng Jigsaw Sudoku (irregular Sudoku) na walang hulaan: 6 × 6, 7 × 7 o 9 × 9, madali o mahirap, bagong puzzle araw-araw, may paliwanag na pahiwatig.",
+  "keywords": "jigsaw sudoku, jigsaw sudoku online, irregular sudoku, chaos sudoku, jigsaw sudoku 6x6, araw-araw na jigsaw sudoku, libreng jigsaw sudoku",
+  "steps": [
+    "Punan ang board para minsan lang ang bawat digit sa bawat hanay at bawat kolum: 1 hanggang 9, 1 hanggang 7 o 1 hanggang 6, depende sa laki.",
+    "Ang mga may kulay na rehiyong makapal ang gilid ang kapalit ng mga bloke. Kasindami ng kahon ng isang hanay ang bawat rehiyon, at minsan din ang bawat digit dito.",
+    "I-tap ang kahon at saka ang digit; ang parehong digit ulit ay mag-aalis nito. Sa “Tala”, maliliit na digit na hindi ka pa sigurado ang isinusulat mo."
+  ],
+  "example": "Sa board na 6 × 6, may 1, 2, 3, 4 at 5 na ang isang rehiyon, kaya 6 ang huling kahon nito, anuman ang hugis ng rehiyon.",
+  "faqs": [
+    {
+      "q": "Ano ang pagkakaiba ng Sudoku at Jigsaw Sudoku?",
+      "a": "Ang mga bloke lang. Sa Jigsaw Sudoku, mga rehiyong liko-liko ang gilid ang mga ito, na iba sa bawat puzzle. Gaya ng dati ang mga hanay, kolum at digit. Tinatawag din itong irregular Sudoku o chaos Sudoku."
+    },
+    {
+      "q": "Kailangan ko bang manghula kailanman?",
+      "a": "Hindi. Bago mo makita ang puzzle, nilulutas muna ito ng laro nang paisa-isang hakbang mula sa nakikita sa board. Tiyak ang bawat hakbang, kaya iisa lang ang solusyon."
+    },
+    {
+      "q": "May teknik ba na sa Jigsaw Sudoku lang gumagana?",
+      "a": "Oo, ang paghahambing ng mga linya sa mga rehiyon. Ang tatlong buong hanay ay may parehong mga digit gaya ng tatlong buong rehiyon. Kung natatakpan ng mga rehiyon ang mga hanay maliban sa isang kahon sa loob at isa sa labas, pareho ang digit ng dalawang kahong ito. May ganitong pares ang bawat mahirap na puzzle."
+    },
+    {
+      "q": "Ano ang sinasabi ng mga pahiwatig?",
+      "a": "Minamarkahan ng pahiwatig ang isang kahon, ipinapakita ang susunod nitong tiyak na digit at sinasabi kung bakit. Pindutin ulit para isulat ito. Kung may maling digit, iyon muna ang ipapakita."
+    },
+    {
+      "q": "Ano ang pagkakaiba ng madali at mahirap?",
+      "a": "Sa madali, sapat nang tumingin sa isang kahon, hanay, kolum o rehiyon sa bawat pagkakataon. Sa mahirap, kailangan mo ring paghambingin ang mga ito, at nakakatulong ang mga tala."
+    },
+    {
+      "q": "Bakit may board na 7 × 7?",
+      "a": "Hindi makakabuo ang pitong kahon ng kuwadrado o parihabang blokeng kasya sa board na 7 × 7, kaya nilalaktawan ng karaniwang Sudoku ang laking ito. Puwedeng kahit ilang kahon ang liko-likong rehiyon. Mas matagal ito kaysa 6 × 6 at mas mabilis kaysa 9 × 9."
+    },
+    {
+      "q": "Paano maglaro laban sa kaibigan?",
+      "a": "Lutasin ang isang puzzle at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang parehong puzzle kasama ang oras mong tatalunin. Hindi nito ipinapakita ang solusyon."
+    },
+    {
+      "q": "Ano ang puzzle ng araw?",
+      "a": "Isang 9 × 9 na puzzle na pareho para sa lahat at nagpapalit tuwing hatinggabi: madali mula Lunes hanggang Biyernes at mahirap tuwing Sabado at Linggo."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Isang hindi pa tapos na puzzle sa bawat laki at antas, pinakamabibilis mong oras nang walang pahiwatig at sunod-sunod mong araw, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong puzzle",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "size": "Laki",
+    "friend": "Kaibigan",
+    "newBest": "Bagong pinakamabilis na oras!",
+    "undo": "Bawiin",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "daily": "Puzzle ngayon",
+    "solved": "Nalutas!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Gawin na",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na puzzle ng araw.",
+    "row": "Hanay",
+    "column": "Kolum",
+    "level": "Antas",
+    "easy": "Madali",
+    "hard": "Mahirap",
+    "tapHint": "I-tap ang kahon, saka ang digit.",
+    "notes": "Tala",
+    "erase": "Burahin",
+    "whyWrong": "Mali ang digit na ito.",
+    "gameName": "Jigsaw Sudoku",
+    "boardLabel": "Jigsaw Sudoku",
+    "twice": "Dalawa ang digit na ito.",
+    "whyLast": "Huling bakanteng kahon ito ng markadong hanay, kolum o rehiyon.",
+    "whyOnly": "Ito na lang ang iniiwan ng hanay, kolum at rehiyon.",
+    "whyPlace": "Sa markadong hanay, kolum o rehiyon, dito lang bagay ang digit na ito.",
+    "whyTaken": "Kailangan ng mga kahong may maliliit na digit ang mga iyon. Kaya ito na lang ang bagay rito.",
+    "area": "Rehiyon",
+    "given": "Nakabigay na ang digit na ito.",
+    "whyTwin": "Ihambing ang markadong hanay o kolum sa kasindaming rehiyon. Dalawang kahon ang sobra, kaya pareho ang digit.",
+    "whyKept": "Para sa mga kahong may maliliit na digit ito. Kaya sa markadong hanay, kolum o rehiyon, dito lang ito."
+  }
+}
