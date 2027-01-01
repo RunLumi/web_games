@@ -294,6 +294,8 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
       window.removeEventListener('storage', follow);
       window.removeEventListener('pagehide', keepTime);
       document.removeEventListener('visibilitychange', leave);
+      // A page can also put something else in the place of the game.
+      keepTime();
       setPlaying(false);
     };
     // The helpers only use refs and setters, which never change; this runs once.

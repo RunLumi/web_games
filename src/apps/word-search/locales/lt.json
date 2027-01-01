@@ -1,0 +1,108 @@
+{
+  "name": "Žodžių paieška",
+  "categoryName": "Žodžiai ir viktorinos",
+  "title": "Žodžių paieška internetu: nemokamai, spausdink ar kurk savo",
+  "summary": "Rask paslėptus žodžius arba iš savo žodžių sukurk žaidimą, kurį galėsi nusiųsti ar išspausdinti.",
+  "description": "Nemokama žodžių paieška pagal temas ir kasdien vis nauja. Sukurk savo iš bet kokių žodžių, nusiųsk nuorodą arba išspausdink su atsakymais. Be paskyros.",
+  "keywords": "žodžių paieška, žodžių paieška internetu, žodžių paieškos žaidimas, rask žodžius, paslėpti žodžiai, žodžių paieška vaikams, žodžių paieška spausdinimui, sukurti žodžių paiešką",
+  "steps": [
+    "Tarp raidžių ieškok sąrašo žodžių. Jie eina horizontaliai arba vertikaliai, o didesnėse lentose ir įstrižai ar atbulai.",
+    "Brauk nuo pirmos žodžio raidės iki paskutinės arba bakstelėk abi raides.",
+    "Norėdamas sukurti savo žaidimą, surašyk žodžius, kiekvieną naujoje eilutėje. Tada nusiųsk nuorodą arba išspausdink."
+  ],
+  "example": "Jei ieškai žodžio TIGRAS, pirmiausia rask T. Tada gretimuose langeliuose ieškok I: tik viena kryptis veda prie viso žodžio.",
+  "faqs": [
+    {
+      "q": "Kaip sukurti savo žodžių paiešką?",
+      "a": "Paspausk „Sukurkite savo žaidimą“, įrašyk nuo 2 iki 20 žodžių ir pasirink lygį. Galvosūkis iškart paruoštas. Gali jį žaisti, nusiųsti nuorodą arba išspausdinti."
+    },
+    {
+      "q": "Ar žodžių paiešką galima išspausdinti?",
+      "a": "Taip. „Spausdinti“ galvosūkį ir žodžių sąrašą sudeda į vieną puslapį, o atsakymus į kitą. Tai veikia ir su paruoštais, ir su tavo galvosūkiais."
+    },
+    {
+      "q": "Kokiomis kryptimis eina žodžiai?",
+      "a": "Lengvame lygyje horizontaliai ir vertikaliai. Vidutiniame ir įstrižai. Sunkiame jie gali eiti visomis aštuoniomis kryptimis, todėl kai kurie parašyti atbulai."
+    },
+    {
+      "q": "Kaip greičiau rasti žodžius?",
+      "a": "Pirmiausia ieškok retų raidžių arba dviejų gretimų raidžių, kurios krinta į akis. Peržiūrėk lentą eilutę po eilutės galvodamas apie vieną žodį."
+    },
+    {
+      "q": "Ką daro užuomina?",
+      "a": "Pirmas paspaudimas pažymi langelį, kuriame prasideda žodis. Antras parodo visą žodį."
+    },
+    {
+      "q": "Kas yra dienos galvosūkis?",
+      "a": "Vienas galvosūkis, toks pat visiems, kas žaidžia lietuviškai. Jis keičiasi vidurnaktį: kasdien nauja tema, o savaitgalį didesnė lenta."
+    },
+    {
+      "q": "Kas mato mano įrašytus žodžius?",
+      "a": "Jie lieka tavo naršyklėje, kol nepasidaliji nuoroda. Nuorodoje yra tavo žodžiai, todėl juos gali perskaityti kiekvienas, kas ją turi."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Nebaigtus galvosūkius, geriausius tavo laikus be užuominų ir dienas iš eilės – tik šioje naršyklėje."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "newGame": "Naujas galvosūkis",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "you": "Tu",
+    "best": "Rekordas",
+    "friend": "Draugas",
+    "newBest": "Naujas geriausias laikas!",
+    "daily": "Dienos galvosūkis",
+    "solved": "Išspręsta!",
+    "time": "Laikas",
+    "hint": "Užuomina",
+    "hints": "Panaudotos užuominos",
+    "dayStreak": "Dienos iš eilės",
+    "nextDaily": "Kitas dienos galvosūkis pasirodys vidurnaktį.",
+    "row": "Eilutė",
+    "column": "Stulpelis",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "words": "Žodžiai",
+    "playReady": "Žaisti",
+    "makeOwn": "Sukurkite savo žaidimą",
+    "linkShared": "Galvosūkio nuoroda paruošta bendrinti.",
+    "clear": "Išvalyti",
+    "gameName": "Žodžių paieška",
+    "boardLabel": "Žodžių paieškos lenta",
+    "processedLocally": "Pažanga ir tavo žodžiai lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
+    "theme": "Tema",
+    "mixed": "Įvairūs",
+    "tapHint": "Brauk per žodį arba bakstelėk pirmą ir paskutinę jo raides.",
+    "notWord": "Tokio žodžio sąraše nėra.",
+    "hintText": "Prasideda pažymėtame langelyje.",
+    "showWord": "Rodyti žodį",
+    "foundWords": "Rasti žodžiai",
+    "print": "Spausdinti",
+    "answers": "Atsakymai",
+    "titleLabel": "Pavadinimas (neprivaloma)",
+    "wordsHelp": "Po vieną žodį eilutėje, nuo 2 iki 20 žodžių.",
+    "makePuzzle": "Kurti galvosūkį",
+    "errorFew": "Įrašyk bent du skirtingus žodžius.",
+    "errorMany": "Įrašyk ne daugiau kaip 20 žodžių.",
+    "errorLength": "Žodį turi sudaryti nuo 2 iki 15 raidžių.",
+    "errorRoom": "Šie žodžiai netelpa vienoje lentoje. Išimk kurį nors ilgą.",
+    "badLink": "Šio galvosūkio nuoroda sugadinta.",
+    "sharePuzzle": "Bendrinti galvosūkį",
+    "editWords": "Keisti žodžius",
+    "linkNote": "Nuorodoje yra tavo žodžiai. Juos gali perskaityti kiekvienas, kas ją turi."
+  }
+}

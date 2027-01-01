@@ -173,6 +173,14 @@ import {
   reached as pathReached,
   unpackLines,
 } from '../src/apps/number-path/rules.ts';
+import { ownFragment } from '../src/apps/word-search/puzzle.ts';
+import {
+  createOwn,
+  MAX_TEXT,
+  MAX_WORDS,
+  shapes as searchShapes,
+  wordAt,
+} from '../src/apps/word-search/rules.ts';
 import {
   readyHint as readyCageHint,
   unpackMarks as unpackCages,
@@ -1807,6 +1815,59 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid number path request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'word-search',
+    {
+      title: 'Word search from your own words',
+      description:
+        'Make a word search from 2 to 20 words in any language, each with 2 to 15 letters, and get a link that opens it in the browser. level easy runs across and down, medium also diagonally, hard in all eight directions. The same input gives the same board. rows has the letters of each row in reading order, separated by spaces; in Arabic and Hebrew the reading order starts at the right. Cells count from 0, row by row. line checks the two end cells of a line: found is the word that stands there, or null. answers is there only with solve. The link holds the words and where they lie, so anyone who has it can read them.',
+      inputSchema: {
+        words: z.array(z.string().max(MAX_TEXT)).min(2).max(MAX_WORDS),
+        title: z.string().trim().max(60).default(''),
+        level: z.enum(['easy', 'medium', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        language: z
+          .string()
+          .regex(/^[a-z]{2,3}$/)
+          .default('en')
+          .describe('Only Turkish (tr) and Azerbaijani (az) write their capitals in another way.'),
+        line: z.tuple([z.number().int().min(0).max(255), z.number().int().min(0).max(255)]).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ words, title, level, seed, language, line, solve }) => {
+      try {
+        const shape = searchShapes.findIndex((one) => one.level === level);
+        const puzzle = createOwn(words, shape, seed, language);
+        const { size, cells, entries } = puzzle;
+        const found = line && wordAt(puzzle, line);
+        const result = {
+          title,
+          size,
+          level,
+          seed,
+          words: entries.map(({ text }) => text),
+          rows: Array.from({ length: size }, (_, row) =>
+            cells.slice(row * size, (row + 1) * size).join(' '),
+          ),
+          ...(found === undefined ? {} : { found: entries[found]?.text ?? null }),
+          ...(solve ? { answers: entries.map(({ text, line: at }) => ({ word: text, line: at })) } : {}),
+          url: `https://runlumi.app/webgames/word-search${ownFragment({ title, puzzle })}`,
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid word search request.',
             },
           ],
         };
