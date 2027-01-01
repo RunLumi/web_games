@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { isDeepStrictEqual } from 'node:util';
 import { once } from 'node:events';
+import { request as httpRequest } from 'node:http';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
@@ -1055,3 +1056,107 @@ for (const mode of ['stdio', 'http'])
       assert.equal((await fleet(bad)).isError, true, JSON.stringify(bad));
     }
   });
+
+test('local MCP HTTP server enforces worker parity limits, headers, and validation', async (t) => {
+  const server = httpServer().listen(0, '127.0.0.1');
+  t.after(() => {
+    server.closeAllConnections();
+    server.close();
+  });
+  await once(server, 'listening');
+  const address = server.address();
+  assert.ok(address && typeof address === 'object');
+  const baseUrl = `http://127.0.0.1:${address.port}/mcp`;
+
+  const ok = await fetch(baseUrl, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'Application/JSON; charset=utf-8',
+      Accept: 'application/json, text/event-stream',
+    },
+    body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'ping' }),
+  });
+  assert.equal(ok.status, 200);
+  assert.equal(ok.headers.get('cache-control'), 'private, no-store');
+  assert.equal(ok.headers.get('x-content-type-options'), 'nosniff');
+  assert.equal(ok.headers.get('referrer-policy'), 'no-referrer');
+  assert.equal(ok.headers.get('x-robots-tag'), 'noindex');
+  assert.equal(ok.headers.get('content-security-policy'), "default-src 'none'; frame-ancestors 'none'");
+
+  assert.equal((await fetch(`${baseUrl}?x=1`, { method: 'POST' })).status, 400);
+  assert.equal(
+    (
+      await fetch(baseUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Content-Encoding': 'gzip' },
+        body: '{}',
+      })
+    ).status,
+    415,
+  );
+  assert.equal(
+    (
+      await fetch(baseUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain' },
+        body: '{}',
+      })
+    ).status,
+    415,
+  );
+  for (const body of [
+    new Uint8Array([0xff, 0xfe]),
+    JSON.stringify([{ jsonrpc: '2.0', id: 1, method: 'ping' }]),
+    JSON.stringify({ jsonrpc: '2.0', id: 1 }),
+  ]) {
+    const res = await fetch(baseUrl, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body,
+    });
+    assert.equal(res.status, 400);
+  }
+  const oversized = await fetch(baseUrl, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      jsonrpc: '2.0',
+      id: 1,
+      method: 'ping',
+      params: { pad: 'a'.repeat(1_048_576) },
+    }),
+  });
+  assert.equal(oversized.status, 413);
+
+  const precheckStatus = await new Promise<number | undefined>((resolve, reject) => {
+    const req = httpRequest(
+      {
+        hostname: '127.0.0.1',
+        port: address.port,
+        path: '/mcp',
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Content-Length': String(1_048_577),
+        },
+      },
+      (res) => {
+        res.resume();
+        resolve(res.statusCode);
+      },
+    );
+    req.on('error', (err) => {
+      // Server may close the socket right after sending 413 without reading the body.
+      if (
+        (err as NodeJS.ErrnoException).code === 'EPIPE' ||
+        (err as NodeJS.ErrnoException).code === 'ECONNRESET'
+      ) {
+        resolve(413);
+      } else {
+        reject(err);
+      }
+    });
+    req.end();
+  });
+  assert.equal(precheckStatus, 413);
+});
