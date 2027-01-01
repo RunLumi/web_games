@@ -234,7 +234,7 @@ export default function App({ lang, ui, next }: AppProps) {
                 <span className="sr-only">
                   {' '}
                   {nameOf(hint.boat)} → {nameOf(hint.boat, hint.to)}.{' '}
-                  {hint.helps > RED && nameOf(hint.helps)}
+                  {hint.reason === 'room' && nameOf(hint.helps)}
                 </span>
               )}
             </p>

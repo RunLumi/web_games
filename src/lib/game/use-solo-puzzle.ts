@@ -39,6 +39,8 @@ export type SoloRules<Puzzle extends { kind: number; seed: number }, Marks, Hint
   applyHint(marks: Marks, hint: Hint): Marks;
   /** Only for games where fewer turns win: the best result and links then count these, not the time. */
   turnsOf?(marks: Marks): number;
+  /** False when results of different puzzles cannot be compared. Then no best one is stored. */
+  hasBest?: boolean;
 };
 
 export type SoloGame<Puzzle, Marks, Hint> = {
@@ -324,7 +326,7 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
       after = { ...after, isDone: true };
       if (changed.day !== null) kept = { ...kept, days: solvedOn(kept.days, changed.day) };
       // A friend's puzzle can be opened again once it is known, so it never counts as a best.
-      else if (!changed.rival && !changed.hints) {
+      else if (!changed.rival && !changed.hints && rules.hasBest !== false) {
         const result = rules.turnsOf?.(changed.marks) ?? spent;
         const better = saveTime(kept, changed.puzzle.kind, result);
         after = { ...after, isNewBest: better !== kept };

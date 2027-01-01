@@ -25,7 +25,7 @@ Do not copy the art, levels or names of other sliding block games. No cars in a 
 
 ## Board and touch
 
-A cell is about 49 px wide at 320 px. A boat follows the finger along its line, stops at the next boat and settles on the nearest cell. A tap sends it as far as it can go, toward the end that was tapped when both ways are free. The boats do not scroll the page; the water does.
+A cell is about 47 px wide at 320 px. A boat follows the finger along its line, stops at the next boat and settles on the nearest cell. A tap sends it as far as it can go, toward the end that was tapped when both ways are free. A swipe across its line does nothing. The boats do not scroll the page; the water does.
 
 Each boat is a Tab stop. Arrow keys move it one cell; Enter and Space do what a tap does. The board is never mirrored: the gate is on the right in every language.
 
@@ -57,4 +57,4 @@ Each boat says its number, rows and columns. Every move, the reason of a hint wi
 
 ## Data
 
-One unfinished puzzle of each level and one from a friend, the run of days and the last level are kept in `lumi.webgames.sliding-block-puzzle.v1` on the device, with the time spent, which is not shown. A shared link holds the level, the number of the board, the time, the hints and the moves in its fragment, which browsers do not send to the server. A damaged link opens a normal puzzle.
+One unfinished puzzle of each level and one from a friend, today’s puzzle, the run of days and the last level are kept in `lumi.webgames.sliding-block-puzzle.v1` on the device, with the time spent, which is not shown. No best result is kept: boards need different numbers of moves. A shared link holds the level, the number of the board, the time, the hints and the moves in its fragment, which browsers do not send to the server. A damaged link opens a normal puzzle.

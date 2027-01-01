@@ -27,6 +27,8 @@ type Drag = {
   pointer: number;
   /** Where the finger came down and how wide a cell is, in pixels along the line of the boat. */
   from: number;
+  /** The same point across that line. */
+  beside: number;
   cell: number;
   first: number;
   last: number;
@@ -62,6 +64,9 @@ export function Board({ boats, places, hint, isDone, label, nameOf, onSlide }: B
 
   const along = (index: number, event: { clientX: number; clientY: number }) =>
     boats[index].isAcross ? event.clientX : event.clientY;
+
+  const across = (index: number, event: { clientX: number; clientY: number }) =>
+    boats[index].isAcross ? event.clientY : event.clientX;
 
   function placeUnder(now: Drag, event: { clientX: number; clientY: number }): number {
     const moved = (along(now.boat, event) - now.from) / now.cell;
@@ -120,12 +125,14 @@ export function Board({ boats, places, hint, isDone, label, nameOf, onSlide }: B
               const [first, last] = reachOf(boats, places, index);
               const cell = (boat.isAcross ? box.width : box.height) / boat.length;
               event.currentTarget.setPointerCapture(event.pointerId);
-              isSpent.current = false;
+              // Whatever becomes of this press, its click has nothing left to do.
+              isSpent.current = true;
               const from = along(index, event);
               drag.current = {
                 boat: index,
                 pointer: event.pointerId,
                 from,
+                beside: across(index, event),
                 cell,
                 first,
                 last,
@@ -135,7 +142,9 @@ export function Board({ boats, places, hint, isDone, label, nameOf, onSlide }: B
             onPointerMove={(event) => {
               const now = drag.current;
               if (now?.boat !== index || now.pointer !== event.pointerId) return;
-              if (!now.hasMoved && Math.abs(along(index, event) - now.from) < TAP_PX) return;
+              // A swipe across the line is no tap either: the boat stays where it is.
+              const way = Math.hypot(along(index, event) - now.from, across(index, event) - now.beside);
+              if (!now.hasMoved && way < TAP_PX) return;
               now.hasMoved = true;
               setHeld({ boat: index, place: placeUnder(now, event) });
             }}

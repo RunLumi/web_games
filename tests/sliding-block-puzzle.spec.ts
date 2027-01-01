@@ -131,6 +131,46 @@ test('a blocked boat does not move, and arrows work only along its line', async 
   expect(await state(page)).toMatchObject({ places, moves: 0 });
 });
 
+test('a swipe across the line of a boat is no tap', async ({ page }) => {
+  await open(page);
+  const { boats, places } = await state(page);
+  const free = boats.findIndex((_: unknown, one: number) => {
+    const [first, last] = reachOf(boats, places, one);
+    return first < last;
+  });
+  await boat(page, free).evaluate((found) => found.scrollIntoView({ block: 'center' }));
+  const box = (await boat(page, free).boundingBox())!;
+  const [x, y] = [box.x + box.width / 2, box.y + box.height / 2];
+  await page.mouse.move(x, y);
+  await page.mouse.down();
+  const isAcross = boats[free].isAcross;
+  await page.mouse.move(isAcross ? x : x + 90, isAcross ? y + 90 : y, { steps: 5 });
+  await page.mouse.up();
+  expect(await state(page)).toMatchObject({ places, moves: 0 });
+});
+
+test('a board that changes under a pressed mouse gets no second move', async ({ page }) => {
+  await open(page);
+  const { boats, places } = await state(page);
+  const free = boats.findIndex((_: unknown, one: number) => {
+    const [first, last] = reachOf(boats, places, one);
+    return last - first > 1;
+  });
+  expect(free).toBeGreaterThanOrEqual(0);
+  const [first] = reachOf(boats, places, free);
+  const keys = boats[free].isAcross ? ['ArrowLeft', 'ArrowRight'] : ['ArrowUp', 'ArrowDown'];
+  await boat(page, free).evaluate((found) => found.scrollIntoView({ block: 'center' }));
+  await boat(page, free).hover();
+  await page.mouse.down();
+  await boat(page, free).focus();
+  const isBack = first < places[free];
+  await page.keyboard.press(keys[isBack ? 0 : 1]);
+  const after = places.with(free, places[free] + (isBack ? -1 : 1));
+  await expect.poll(async () => (await state(page)).places).toEqual(after);
+  await page.mouse.up();
+  expect(await state(page)).toMatchObject({ places: after, moves: 1 });
+});
+
 test('a hint marks a boat, its place and why, and then moves it', async ({ page }) => {
   await open(page, linkTo(1, 3));
   const height = async () => (await page.locator('.lock-bar').boundingBox())!.height;
@@ -188,6 +228,14 @@ test('the fewest moves are perfect, and a link sends the same board to a friend'
   const result = page.locator('.lock-result');
   await expect(result).toBeFocused();
   await expect(result).toContainText('Perfect! It cannot be done in fewer moves.');
+  // The red boat has left through the gate without making the page wider.
+  await page.setViewportSize({ width: 320, height: 640 });
+  await settled(page);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  // Boards need different numbers of moves, so no best result is stored.
+  const saved = await page.evaluate((key) => localStorage.getItem(key), KEY);
+  expect(JSON.parse(saved!)).toMatchObject({ best: {} });
+  expect(Object.keys(JSON.parse(saved!).best)).toEqual([]);
   // The finished board does not change any more.
   await boat(page, 1).click();
   expect((await state(page)).moves).toBe(moves);

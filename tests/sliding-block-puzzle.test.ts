@@ -28,6 +28,7 @@ import {
   startMarks,
   takeBack,
   type Boat,
+  type Hint,
   type Marks,
   type Puzzle,
 } from '../src/apps/sliding-block-puzzle/rules.ts';
@@ -116,14 +117,39 @@ test('every board is whole, its own, and in the right level', () => {
   }
 });
 
+/**
+ * The boat that is the first to lie in, or cross, a cell that the first of these hints leaves, or
+ * -1. The moves are followed cell by cell, from one place to the next.
+ */
+function userOfRoom(boats: readonly Boat[], places: readonly number[], hints: Hint[]): number {
+  const [first, ...later] = hints;
+  const freed = new Set(cellsOf(boats[first.boat], places[first.boat]));
+  for (const cell of cellsOf(boats[first.boat], first.to)) freed.delete(cell);
+  let now = first.after.places;
+  for (const { boat, to, after } of later) {
+    const step = Math.sign(to - now[boat]);
+    for (let place = now[boat]; boat !== first.boat && place !== to + step; place += step) {
+      if (cellsOf(boats[boat], place).some((cell) => freed.has(cell))) return boat;
+    }
+    now = after.places;
+  }
+  return -1;
+}
+
 test('the fewest moves are right, and hints need exactly as many', () => {
   const reasons = new Set<string>();
   for (const puzzle of some) {
     assert.equal(fewestByDrawing(puzzle), puzzle.fewest, nameOf(puzzle));
     const { boats } = puzzle;
-    let marks = startMarks(puzzle);
-    for (let left = puzzle.fewest; left > 0; left--) {
-      const hint = hintFor(puzzle, marks)!;
+    const steps: Marks[] = [startMarks(puzzle)];
+    const hints: Hint[] = [];
+    for (let hint = hintFor(puzzle, steps[0]); hint; hint = hintFor(puzzle, hint.after)) {
+      hints.push(hint);
+      steps.push(hint.after);
+    }
+    for (const [index, hint] of hints.entries()) {
+      const marks = steps[index];
+      const left = puzzle.fewest - index;
       reasons.add(hint.reason);
       assert.equal(hint.left, left, nameOf(puzzle));
       assert.equal(hint.reason === 'out', left === 1 && hint.boat === RED);
@@ -136,11 +162,14 @@ test('the fewest moves are right, and hints need exactly as many', () => {
       }
       assert.equal(hint.helps >= 0, hint.reason === 'way' || hint.reason === 'room', nameOf(puzzle));
       assert.notEqual(hint.helps, hint.boat);
-      marks = hint.after;
+      if (hint.reason === 'room' || hint.reason === 'pass') {
+        const user = userOfRoom(boats, marks.places, hints.slice(index));
+        assert.equal(user, hint.helps, nameOf(puzzle));
+      }
     }
-    assert.ok(isSolved(puzzle, marks), nameOf(puzzle));
-    assert.equal(movesOf(marks), puzzle.fewest);
-    assert.equal(hintFor(puzzle, marks), null);
+    assert.ok(isSolved(puzzle, steps.at(-1)!), nameOf(puzzle));
+    assert.equal(hints.length, puzzle.fewest);
+    assert.equal(movesOf(steps.at(-1)!), puzzle.fewest);
   }
   assert.deepEqual([...reasons].toSorted(), ['out', 'pass', 'room', 'way']);
 });
@@ -230,6 +259,11 @@ test('stored games come back, and damaged or impossible ones do not', () => {
   ]) {
     assert.equal(unpackMarks(small, bad), null, bad);
   }
+  // Without the first moves any place could be right, but not one that the red boat can never leave.
+  assert.ok(unpackMarks(small, '000.7.'));
+  const shut = { ...small, boats: [boats[0], boats[0]], start: [0, 4] };
+  assert.ok(unpackMarks(shut, '04.0.'));
+  assert.equal(unpackMarks(shut, '03.7.'), null);
 });
 
 test('the daily puzzle is always medium, and none comes twice in 500 days', () => {

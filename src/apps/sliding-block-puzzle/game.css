@@ -87,6 +87,8 @@
 .lock-stage {
   width: 100%;
   container-type: inline-size;
+  /* The red boat leaves through the gate, and must not make the page wider. */
+  overflow-x: clip;
 }
 .lock-basin {
   --most: 4.75rem;

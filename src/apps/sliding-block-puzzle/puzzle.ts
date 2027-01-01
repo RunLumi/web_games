@@ -9,6 +9,7 @@ import {
   MAX_EARLIER,
   MAX_TRAIL,
   movesOf,
+  shortestWay,
   slide,
   startMarks,
   type Hint,
@@ -69,7 +70,9 @@ export function unpackMarks({ boats, start }: Puzzle, text: string): Marks | nul
     marks = before;
   }
   const isWhole = marks.places.every((place, boat) => place === start[boat]);
-  return earlier > 0 || isWhole ? { places, trail, earlier } : null;
+  // The moves before these are not known, but the red boat must still be able to leave.
+  const canCome = isWhole || (earlier > 0 && shortestWay(boats, places) !== null);
+  return canCome ? { places, trail, earlier } : null;
 }
 
 export const LINK_PREFIX = '#b=';
@@ -88,5 +91,7 @@ export const slidingBlockPuzzle: SoloRules<Puzzle, Marks, Hint> = {
   hintFor,
   applyHint: (_, hint) => hint.after,
   // A link holds no larger number.
+  // Boards need different numbers of moves, so the best one of a level would say nothing.
+  hasBest: false,
   turnsOf: (marks) => Math.min(MAX_COUNT, movesOf(marks)),
 };
