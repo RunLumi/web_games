@@ -1,0 +1,108 @@
+{
+  "name": "Cuvinte ascunse",
+  "categoryName": "Jocuri de cuvinte și trivia",
+  "title": "Cuvinte ascunse online: gratis, de printat sau creat de tine",
+  "summary": "Găsește cuvintele ascunse printre litere sau creează un joc din cuvintele tale, de trimis ori de printat.",
+  "description": "Joacă gratis cuvinte ascunse pe teme, cu un joc nou în fiecare zi. Creează unul din cuvintele tale, trimite-l printr-un link sau printează-l cu răspunsuri. Fără cont.",
+  "keywords": "cuvinte ascunse, cuvinte ascunse online, căutare cuvinte, găsește cuvintele ascunse, joc cu cuvinte ascunse, cuvinte ascunse de printat, cuvinte ascunse pentru copii, creează cuvinte ascunse",
+  "steps": [
+    "Caută printre litere cuvintele din listă. Sunt scrise pe orizontală sau pe verticală, iar pe tablele mai mari și pe diagonală sau invers.",
+    "Trage de la prima literă a cuvântului până la ultima sau atinge ambele litere.",
+    "Ca să faci propriul joc, scrie cuvintele, câte unul pe rând. Apoi trimite-l printr-un link sau printează-l."
+  ],
+  "example": "Dacă vrei să găsești TIGRU, caută întâi un T. Apoi vezi dacă în pătratele din jur este un I: o singură direcție poate duce la cuvântul întreg.",
+  "faqs": [
+    {
+      "q": "Cum fac propriul joc de cuvinte ascunse?",
+      "a": "Apasă pe „Creează propriul joc”, scrie între 2 și 20 de cuvinte și alege un nivel. Jocul este gata imediat. Îl poți juca, trimite printr-un link sau printa."
+    },
+    {
+      "q": "Pot să printez un joc de cuvinte ascunse?",
+      "a": "Da. „Printează” pune jocul și lista de cuvinte pe o pagină, iar răspunsurile pe următoarea. Merge și pentru jocurile gata făcute, și pentru ale tale."
+    },
+    {
+      "q": "În ce direcții sunt scrise cuvintele?",
+      "a": "La nivelul ușor, pe orizontală și pe verticală. La mediu, și pe diagonală. La greu pot fi în toate cele opt direcții, așa că unele sunt scrise invers."
+    },
+    {
+      "q": "Cum găsesc cuvintele mai repede?",
+      "a": "Caută întâi literele rare sau două litere alăturate care ies în evidență. Parcurge tabla rând cu rând, cu un singur cuvânt în minte."
+    },
+    {
+      "q": "Ce face indiciul?",
+      "a": "La prima apăsare marchează pătratul în care începe un cuvânt. La a doua arată cuvântul întreg."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "Un joc care este același pentru toți cei care joacă în această limbă. Se schimbă la miezul nopții, cu o temă nouă în fiecare zi și o tablă mai mare în weekend."
+    },
+    {
+      "q": "Cine poate vedea cuvintele pe care le scriu?",
+      "a": "Ele rămân în browserul tău până când distribui linkul. Linkul conține cuvintele, așa că oricine îl are le poate citi."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Jocurile neterminate, cei mai buni timpi ai tăi fără indicii și zilele tale la rând, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "row": "Rândul",
+    "column": "Coloana",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "words": "Cuvinte",
+    "playReady": "Joacă acum",
+    "makeOwn": "Creează propriul joc",
+    "linkShared": "Linkul puzzle-ului este gata de distribuit.",
+    "clear": "Șterge tot",
+    "gameName": "Cuvinte ascunse",
+    "boardLabel": "Tabla cu cuvinte ascunse",
+    "processedLocally": "Progresul și cuvintele tale rămân pe acest dispozitiv, dacă nu distribui un link.",
+    "theme": "Temă",
+    "mixed": "Amestecat",
+    "tapHint": "Trage peste un cuvânt sau atinge prima și ultima lui literă.",
+    "notWord": "Acest cuvânt nu este în listă.",
+    "hintText": "Începe în pătratul marcat.",
+    "showWord": "Arată cuvântul",
+    "foundWords": "Cuvinte găsite",
+    "print": "Printează",
+    "answers": "Răspunsuri",
+    "titleLabel": "Titlu (opțional)",
+    "wordsHelp": "Câte un cuvânt pe rând, între 2 și 20 de cuvinte.",
+    "makePuzzle": "Creează jocul",
+    "errorFew": "Scrie cel puțin două cuvinte diferite.",
+    "errorMany": "Scrie cel mult 20 de cuvinte.",
+    "errorLength": "Un cuvânt trebuie să aibă între 2 și 15 litere.",
+    "errorRoom": "Aceste cuvinte nu încap pe o singură tablă. Scoate unul lung.",
+    "badLink": "Linkul acestui joc este deteriorat.",
+    "sharePuzzle": "Distribuie acest joc",
+    "editWords": "Schimbă cuvintele",
+    "linkNote": "Linkul conține cuvintele tale. Oricine îl are le poate citi."
+  }
+}

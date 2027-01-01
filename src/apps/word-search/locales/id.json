@@ -1,0 +1,108 @@
+{
+  "name": "Cari Kata",
+  "categoryName": "Game kata dan trivia",
+  "title": "Cari Kata Online: Gratis, Bisa Dicetak atau Buat Sendiri",
+  "summary": "Temukan kata yang tersembunyi, atau buat soal dari katamu sendiri untuk dikirim atau dicetak.",
+  "description": "Main teka-teki cari kata gratis per tema, ada yang baru setiap hari. Buat sendiri dari kata apa saja, kirim lewat tautan atau cetak dengan jawabannya. Tanpa akun.",
+  "keywords": "cari kata, game cari kata, teka-teki mencari kata, permainan mencari kata online, buat soal mencari kata, cari kata untuk dicetak, mencari kata untuk anak, kotak huruf mencari kata",
+  "steps": [
+    "Cari kata dari daftar di antara huruf-huruf. Arahnya mendatar atau menurun, dan di papan yang lebih besar juga miring atau terbalik.",
+    "Geser dari huruf pertama sampai huruf terakhir, atau ketuk kedua huruf itu.",
+    "Untuk membuat soal sendiri, ketik katamu, satu kata per baris. Lalu kirim lewat tautan atau cetak."
+  ],
+  "example": "Kalau kamu mencari KUDA, temukan dulu huruf K. Lalu lihat kotak-kotak di sekelilingnya, adakah huruf U: hanya satu arah yang membentuk kata lengkapnya.",
+  "faqs": [
+    {
+      "q": "Bagaimana cara membuat soal cari kata sendiri?",
+      "a": "Tekan “Buat soal sendiri”, ketik 2 sampai 20 kata, lalu pilih tingkatnya. Soalnya langsung jadi. Kamu bisa memainkannya, mengirimnya lewat tautan, atau mencetaknya."
+    },
+    {
+      "q": "Apakah soalnya bisa dicetak?",
+      "a": "Bisa. “Cetak” menaruh soal dan daftar katanya di satu halaman, lalu jawabannya di halaman berikutnya. Ini berlaku untuk soal yang sudah ada dan soal buatanmu."
+    },
+    {
+      "q": "Ke arah mana saja kata-katanya?",
+      "a": "Di tingkat mudah, mendatar dan menurun. Di tingkat sedang, juga miring. Di tingkat sulit, kata bisa ke delapan arah, jadi ada yang ditulis terbalik."
+    },
+    {
+      "q": "Bagaimana cara menemukan kata lebih cepat?",
+      "a": "Cari dulu huruf yang jarang muncul, atau dua huruf berdampingan yang mencolok. Telusuri papan baris demi baris sambil mengingat satu kata."
+    },
+    {
+      "q": "Apa fungsi petunjuk?",
+      "a": "Tekanan pertama menandai kotak tempat sebuah kata dimulai. Tekanan kedua menampilkan seluruh kata."
+    },
+    {
+      "q": "Apa itu soal harian?",
+      "a": "Satu soal yang sama untuk semua orang yang bermain dalam bahasa ini. Soalnya berganti tengah malam, dengan tema baru setiap hari dan papan lebih besar di akhir pekan."
+    },
+    {
+      "q": "Siapa yang bisa melihat kata yang saya ketik?",
+      "a": "Kata itu tetap di browsermu sampai kamu membagikan tautannya. Tautan memuat kata-katanya, jadi siapa pun yang punya tautan bisa membacanya."
+    },
+    {
+      "q": "Apa yang disimpan permainan ini?",
+      "a": "Soal yang belum selesai, waktu terbaikmu tanpa petunjuk, dan jumlah hari bermain berturut-turut, hanya di browser ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit",
+    "words": "Kata",
+    "playReady": "Mainkan",
+    "makeOwn": "Buat soal sendiri",
+    "linkShared": "Tautan teka-tekimu siap.",
+    "clear": "Bersihkan",
+    "gameName": "Cari Kata",
+    "boardLabel": "Papan cari kata",
+    "processedLocally": "Kemajuan dan kata-katamu tetap di perangkat ini, kecuali kamu membagikan tautan.",
+    "theme": "Tema",
+    "mixed": "Campuran",
+    "tapHint": "Geser sepanjang kata, atau ketuk huruf pertama dan terakhirnya.",
+    "notWord": "Itu bukan kata dari daftar.",
+    "hintText": "Kata ini dimulai di kotak yang ditandai.",
+    "showWord": "Tampilkan kata",
+    "foundWords": "Kata ditemukan",
+    "print": "Cetak",
+    "answers": "Jawaban",
+    "titleLabel": "Judul (opsional)",
+    "wordsHelp": "Satu kata per baris, 2 sampai 20 kata.",
+    "makePuzzle": "Jadikan soal",
+    "errorFew": "Masukkan minimal dua kata yang berbeda.",
+    "errorMany": "Masukkan paling banyak 20 kata.",
+    "errorLength": "Satu kata harus terdiri dari 2 sampai 15 huruf.",
+    "errorRoom": "Kata-kata ini tidak muat di satu papan. Hapus satu kata yang panjang.",
+    "badLink": "Tautan soal ini rusak.",
+    "sharePuzzle": "Bagikan soal ini",
+    "editWords": "Ubah kata",
+    "linkNote": "Tautan memuat kata-katamu. Siapa pun yang punya tautan bisa membacanya."
+  }
+}

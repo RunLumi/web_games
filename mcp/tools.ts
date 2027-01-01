@@ -159,6 +159,18 @@ import {
   kindOf as jigsawKindOf,
   startMarks as startJigsaw,
 } from '../src/apps/jigsaw-sudoku/rules.ts';
+import { packMarks as packCamp, unpackMarks as unpackCamp } from '../src/apps/tents-and-trees/puzzle.ts';
+import {
+  applyHint as applyCampHint,
+  clashesOf as campClashesOf,
+  createPuzzle as createCamp,
+  hintFor as campHintFor,
+  isSolved as isCampSolved,
+  kindOf as campKindOf,
+  startMarks as startCamp,
+  TENT,
+  tentsOf,
+} from '../src/apps/tents-and-trees/rules.ts';
 import { cellsOf as pathCellsOf } from '../src/apps/number-path/grid.ts';
 import {
   applyHint as applyPathHint,
@@ -173,18 +185,14 @@ import {
   reached as pathReached,
   unpackLines,
 } from '../src/apps/number-path/rules.ts';
-import { packMarks as packCamp, unpackMarks as unpackCamp } from '../src/apps/tents-and-trees/puzzle.ts';
+import { ownFragment } from '../src/apps/word-search/puzzle.ts';
 import {
-  applyHint as applyCampHint,
-  clashesOf as campClashesOf,
-  createPuzzle as createCamp,
-  hintFor as campHintFor,
-  isSolved as isCampSolved,
-  kindOf as campKindOf,
-  startMarks as startCamp,
-  TENT,
-  tentsOf,
-} from '../src/apps/tents-and-trees/rules.ts';
+  createOwn,
+  MAX_TEXT,
+  MAX_WORDS,
+  shapes as searchShapes,
+  wordAt,
+} from '../src/apps/word-search/rules.ts';
 import {
   readyHint as readyCageHint,
   unpackMarks as unpackCages,
@@ -1759,6 +1767,70 @@ export function createServer(remote = false) {
     },
   );
   server.registerTool(
+    'tents-and-trees',
+    {
+      title: 'Tents and Trees rules, without guessing',
+      description:
+        'Make a Tents and Trees puzzle from a seed that never needs a guess, and get the next deduction with its reason. Every tree has a tent of its own directly above, below, left or right of it, no two tents touch, not even at a corner, and rowCounts and columnCounts say how many tents each row and column has. size is 6, 8 or 10; level is easy or hard. Cells count from 0, row by row from the top left. trees lists the cells with a tree. marks has one digit for each cell: 0 for nothing, 1 for grass (no tent here), 2 for a tent; trees stay 0; leave it out for a new puzzle. clashes lists tents that touch, tents in a row or column with too many, and tents without a tree of their own. The reason of the next step is tree (one place is left beside it), rest (the line needs all its free cells), taken (the trees beside these cells have their tents), corner (a tent here would take every place of a tree), must or room (a tent here is needed, or leaves too little room, in a row or column). A wrong mark is the first thing the hint names. solution is included only when solve is true. Pure computation: nothing is stored.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => campKindOf(size, 'easy') >= 0, 'Use 6, 8 or 10.')
+          .default(6),
+        level: z.enum(['easy', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        marks: z
+          .string()
+          .max(100)
+          .regex(/^[0-2]*$/)
+          .optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, marks: sent, solve }) => {
+      try {
+        const puzzle = createCamp(campKindOf(size, level), seed);
+        const marks = sent === undefined ? startCamp(puzzle) : unpackCamp(puzzle, sent);
+        if (!marks) {
+          throw new RangeError(`marks needs ${size * size} digits from 0 to 2, with 0 on every tree.`);
+        }
+        const hint = campHintFor(puzzle, marks);
+        const result = {
+          size,
+          level,
+          seed,
+          trees: puzzle.trees,
+          rowCounts: puzzle.counts.slice(0, size),
+          columnCounts: puzzle.counts.slice(size),
+          marks: packCamp(marks),
+          tents: tentsOf(marks).length,
+          clashes: [...campClashesOf(puzzle, marks)].toSorted((one, two) => one - two),
+          solved: isCampSolved(puzzle, marks),
+          next: hint && {
+            reason: hint.reason,
+            because: hint.cells,
+            cells: hint.adds,
+            mark: hint.reason === 'wrong' ? 0 : hint.isTent ? TENT : 1,
+            marks: packCamp(applyCampHint(marks, hint)),
+          },
+          ...(solve ? { solution: puzzle.solution } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid Tents and Trees request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
     'number-path',
     {
       title: 'Number path rules, without guessing',
@@ -1826,54 +1898,43 @@ export function createServer(remote = false) {
     },
   );
   server.registerTool(
-    'tents-and-trees',
+    'word-search',
     {
-      title: 'Tents and Trees rules, without guessing',
+      title: 'Word search from your own words',
       description:
-        'Make a Tents and Trees puzzle from a seed that never needs a guess, and get the next deduction with its reason. Every tree has a tent of its own directly above, below, left or right of it, no two tents touch, not even at a corner, and rowCounts and columnCounts say how many tents each row and column has. size is 6, 8 or 10; level is easy or hard. Cells count from 0, row by row from the top left. trees lists the cells with a tree. marks has one digit for each cell: 0 for nothing, 1 for grass (no tent here), 2 for a tent; trees stay 0; leave it out for a new puzzle. clashes lists tents that touch, tents in a row or column with too many, and tents without a tree of their own. The reason of the next step is tree (one place is left beside it), rest (the line needs all its free cells), taken (the trees beside these cells have their tents), corner (a tent here would take every place of a tree), must or room (a tent here is needed, or leaves too little room, in a row or column). A wrong mark is the first thing the hint names. solution is included only when solve is true. Pure computation: nothing is stored.',
+        'Make a word search from 2 to 20 words in any language, each with 2 to 15 letters, and get a link that opens it in the browser. level easy runs across and down, medium also diagonally, hard in all eight directions. The same input gives the same board. rows has the letters of each row in reading order, separated by spaces; in Arabic and Hebrew the reading order starts at the right. Cells count from 0, row by row. line checks the two end cells of a line: found is the word that stands there, or null. answers is there only with solve. The link holds the words and where they lie, so anyone who has it can read them.',
       inputSchema: {
-        size: z
-          .number()
-          .int()
-          .refine((size) => campKindOf(size, 'easy') >= 0, 'Use 6, 8 or 10.')
-          .default(6),
-        level: z.enum(['easy', 'hard']).default('easy'),
+        words: z.array(z.string().max(MAX_TEXT)).min(2).max(MAX_WORDS),
+        title: z.string().trim().max(60).default(''),
+        level: z.enum(['easy', 'medium', 'hard']).default('easy'),
         seed: z.number().int().min(0).max(0xffff_ffff).default(1),
-        marks: z
+        language: z
           .string()
-          .max(100)
-          .regex(/^[0-2]*$/)
-          .optional(),
+          .regex(/^[a-z]{2,3}$/)
+          .default('en')
+          .describe('Only Turkish (tr) and Azerbaijani (az) write their capitals in another way.'),
+        line: z.tuple([z.number().int().min(0).max(255), z.number().int().min(0).max(255)]).optional(),
         solve: z.boolean().default(false),
       },
     },
-    ({ size, level, seed, marks: sent, solve }) => {
+    ({ words, title, level, seed, language, line, solve }) => {
       try {
-        const puzzle = createCamp(campKindOf(size, level), seed);
-        const marks = sent === undefined ? startCamp(puzzle) : unpackCamp(puzzle, sent);
-        if (!marks) {
-          throw new RangeError(`marks needs ${size * size} digits from 0 to 2, with 0 on every tree.`);
-        }
-        const hint = campHintFor(puzzle, marks);
+        const shape = searchShapes.findIndex((one) => one.level === level);
+        const puzzle = createOwn(words, shape, seed, language);
+        const { size, cells, entries } = puzzle;
+        const found = line && wordAt(puzzle, line);
         const result = {
+          title,
           size,
           level,
           seed,
-          trees: puzzle.trees,
-          rowCounts: puzzle.counts.slice(0, size),
-          columnCounts: puzzle.counts.slice(size),
-          marks: packCamp(marks),
-          tents: tentsOf(marks).length,
-          clashes: [...campClashesOf(puzzle, marks)].toSorted((one, two) => one - two),
-          solved: isCampSolved(puzzle, marks),
-          next: hint && {
-            reason: hint.reason,
-            because: hint.cells,
-            cells: hint.adds,
-            mark: hint.reason === 'wrong' ? 0 : hint.isTent ? TENT : 1,
-            marks: packCamp(applyCampHint(marks, hint)),
-          },
-          ...(solve ? { solution: puzzle.solution } : {}),
+          words: entries.map(({ text }) => text),
+          rows: Array.from({ length: size }, (_, row) =>
+            cells.slice(row * size, (row + 1) * size).join(' '),
+          ),
+          ...(found === undefined ? {} : { found: entries[found]?.text ?? null }),
+          ...(solve ? { answers: entries.map(({ text, line: at }) => ({ word: text, line: at })) } : {}),
+          url: `https://runlumi.app/webgames/word-search${ownFragment({ title, puzzle })}`,
         };
         return { content: [{ type: 'text', text: JSON.stringify(result) }] };
       } catch (error) {
@@ -1882,7 +1943,7 @@ export function createServer(remote = false) {
           content: [
             {
               type: 'text',
-              text: error instanceof Error ? error.message : 'Invalid Tents and Trees request.',
+              text: error instanceof Error ? error.message : 'Invalid word search request.',
             },
           ],
         };

@@ -83,6 +83,7 @@ for (const mode of ['stdio', 'http'])
         'jigsaw-sudoku',
         'number-path',
         'tents-and-trees',
+        'word-search',
         'binary-puzzle',
         'minesweeper',
         'mobile-aim-trainer',
@@ -805,6 +806,32 @@ for (const mode of ['stdio', 'http'])
       { digits: 'x'.repeat(36) },
     ]) {
       assert.equal((await shore(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const search = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'word-search', arguments: args });
+    const summer = JSON.parse(textContent(await search(examples['word-search'])));
+    assert.deepEqual([summer.size, summer.rows.length, 'answers' in summer], [8, 8, false]);
+    assert.ok(summer.words.includes('ICE CREAM'));
+    assert.match(summer.url, /^https:\/\/runlumi\.app\/webgames\/word-search#o=v1\./);
+    const answered = JSON.parse(textContent(await search({ ...examples['word-search'], solve: true })));
+    assert.deepEqual(answered.rows, summer.rows);
+    for (const { word, line } of answered.answers) {
+      const tried = JSON.parse(textContent(await search({ ...examples['word-search'], line })));
+      assert.equal(tried.found, word);
+    }
+    const missed = await search({ ...examples['word-search'], line: [0, 10] });
+    assert.equal(JSON.parse(textContent(missed)).found, null);
+    for (const bad of [
+      { words: ['one'] },
+      { words: ['same', 'Same'] },
+      { words: ['a', 'bee'] },
+      { words: ['abcdefghijklmnop', 'bee'] },
+      { words: Array.from({ length: 21 }, (_, index) => `word${index}`) },
+      { words: ['sun', 'moon'], level: 'expert' },
+      { words: ['sun', 'moon'], seed: -1 },
+    ]) {
+      assert.equal((await search(bad)).isError, true, JSON.stringify(bad));
     }
 
     const wire = async (args: Record<string, unknown>) =>

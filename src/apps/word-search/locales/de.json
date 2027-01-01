@@ -1,0 +1,108 @@
+{
+  "name": "Wortsuchrätsel",
+  "categoryName": "Wortspiele und Quiz",
+  "title": "Wortsuchrätsel online: kostenlos, zum Ausdrucken & selbst machen",
+  "summary": "Finde die versteckten Wörter oder mache aus eigenen Wörtern ein Suchrätsel zum Verschicken oder Ausdrucken.",
+  "description": "Spiele kostenlos Wortsuchrätsel nach Themen, jeden Tag ein neues. Erstelle eigene aus beliebigen Wörtern, zum Verschicken per Link oder Drucken mit Lösung. Ohne Konto.",
+  "keywords": "wortsuchrätsel, wortsuchrätsel online, wortsuchrätsel erstellen, wortsuchrätsel zum ausdrucken, buchstabensalat, suchsel erstellen, wörter suchen spiel, wortsuchrätsel für kinder",
+  "steps": [
+    "Suche die Wörter der Liste zwischen den Buchstaben. Sie stehen waagerecht oder senkrecht, auf größeren Feldern auch diagonal oder rückwärts.",
+    "Ziehe vom ersten bis zum letzten Buchstaben eines Wortes oder tippe beide an.",
+    "Für ein eigenes Rätsel schreibst du deine Wörter auf, eines pro Zeile. Dann verschickst du es per Link oder druckst es aus."
+  ],
+  "example": "Wenn du TIGER suchst, finde zuerst ein T. Dann schau, ob in den Kästchen darum herum ein I steht: Nur eine Richtung kann zum ganzen Wort führen.",
+  "faqs": [
+    {
+      "q": "Wie mache ich ein eigenes Wortsuchrätsel?",
+      "a": "Drücke auf „Eigenes Rätsel erstellen“, gib 2 bis 20 Wörter ein und wähle eine Stufe. Das Rätsel ist sofort fertig. Du kannst es spielen, per Link verschicken oder drucken."
+    },
+    {
+      "q": "Kann ich ein Wortsuchrätsel ausdrucken?",
+      "a": "Ja. „Drucken“ bringt das Rätsel mit seiner Wortliste auf eine Seite und die Lösung auf die nächste. Das geht mit den fertigen Rätseln und mit deinen eigenen."
+    },
+    {
+      "q": "In welche Richtungen laufen die Wörter?",
+      "a": "Bei „Leicht“ waagerecht und senkrecht. Bei „Mittel“ auch diagonal. Bei „Schwer“ sind alle acht Richtungen möglich, manche Wörter stehen also rückwärts da."
+    },
+    {
+      "q": "Wie finde ich die Wörter schneller?",
+      "a": "Suche zuerst nach seltenen Buchstaben oder nach zwei auffälligen Buchstaben nebeneinander. Geh das Feld Zeile für Zeile durch und denk dabei nur an ein Wort."
+    },
+    {
+      "q": "Was macht der Tipp?",
+      "a": "Beim ersten Drücken markiert er das Kästchen, in dem ein Wort beginnt. Beim zweiten zeigt er das ganze Wort."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel, das für alle gleich ist, die in dieser Sprache spielen. Es wechselt um Mitternacht, mit einem neuen Thema jeden Tag und einem größeren Feld am Wochenende."
+    },
+    {
+      "q": "Wer kann die Wörter sehen, die ich eingebe?",
+      "a": "Sie bleiben in deinem Browser, bis du den Link teilst. Die Wörter stecken im Link, also kann sie jeder lesen, der ihn hat."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Angefangene Rätsel, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "words": "Wörter",
+    "playReady": "Rätsel spielen",
+    "makeOwn": "Eigenes Rätsel erstellen",
+    "linkShared": "Dein Rätsellink ist bereit.",
+    "clear": "Leeren",
+    "gameName": "Wortsuchrätsel",
+    "boardLabel": "Spielfeld des Wortsuchrätsels",
+    "processedLocally": "Dein Fortschritt und deine Wörter bleiben auf diesem Gerät, außer du teilst einen Link.",
+    "theme": "Thema",
+    "mixed": "Gemischt",
+    "tapHint": "Ziehe über ein Wort oder tippe auf den ersten und den letzten Buchstaben.",
+    "notWord": "Dieses Wort steht nicht auf der Liste.",
+    "hintText": "Es beginnt im markierten Kästchen.",
+    "showWord": "Wort zeigen",
+    "foundWords": "Gefundene Wörter",
+    "print": "Drucken",
+    "answers": "Lösung",
+    "titleLabel": "Titel (optional)",
+    "wordsHelp": "Ein Wort pro Zeile, 2 bis 20 Wörter.",
+    "makePuzzle": "Rätsel erstellen",
+    "errorFew": "Gib mindestens zwei verschiedene Wörter ein.",
+    "errorMany": "Gib höchstens 20 Wörter ein.",
+    "errorLength": "Ein Wort braucht 2 bis 15 Buchstaben.",
+    "errorRoom": "Diese Wörter passen nicht auf ein Feld. Nimm ein langes heraus.",
+    "badLink": "Dieser Rätsel-Link ist beschädigt.",
+    "sharePuzzle": "Dieses Rätsel teilen",
+    "editWords": "Wörter ändern",
+    "linkNote": "Der Link enthält deine Wörter. Jeder, der ihn hat, kann sie lesen."
+  }
+}

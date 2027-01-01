@@ -65,6 +65,7 @@ const gameSlugs = [
   'jigsaw-sudoku',
   'number-path',
   'tents-and-trees',
+  'word-search',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',
@@ -339,6 +340,7 @@ test('no new game is made in Vietnamese', () => {
   assert.ok(!made.includes('jigsaw-sudoku'));
   assert.ok(!made.includes('number-path'));
   assert.ok(!made.includes('tents-and-trees'));
+  assert.ok(!made.includes('word-search'));
 });
 
 test('every published game has a distinct title for each of its locale routes', () => {

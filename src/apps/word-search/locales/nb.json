@@ -1,0 +1,108 @@
+{
+  "name": "Ordleting",
+  "categoryName": "Ord og quiz",
+  "title": "Ordleting på nett: spill gratis, skriv ut eller lag din egen",
+  "summary": "Finn de skjulte ordene, eller lag en ordleting med egne ord som du kan sende eller skrive ut.",
+  "description": "Spill gratis ordleting etter tema, med en ny oppgave hver dag. Lag din egen med de ordene du vil, send den med lenke eller skriv den ut med fasit. Uten konto.",
+  "keywords": "ordleting, ordleting på nett, lag ordleting, lag din egen ordleting, ordleting til utskrift, ordleting for barn, gratis ordleting, finn ordene",
+  "steps": [
+    "Let etter ordene fra lista blant bokstavene. De går bortover eller nedover, og på større brett også på skrå eller baklengs.",
+    "Dra fra den første bokstaven i ordet til den siste, eller trykk på begge bokstavene.",
+    "Vil du lage din egen oppgave, skriver du inn ordene dine, ett på hver linje. Send den så med lenke, eller skriv den ut."
+  ],
+  "example": "Leter du etter HEST, finner du først en H. Se så etter en E i rutene rundt: Bare én retning kan føre videre til hele ordet.",
+  "faqs": [
+    {
+      "q": "Hvordan lager jeg min egen ordleting?",
+      "a": "Trykk på «Lag din egen oppgave», skriv inn 2 til 20 ord og velg nivå. Oppgaven er klar med en gang. Du kan spille den, sende den med lenke eller skrive den ut."
+    },
+    {
+      "q": "Kan jeg skrive ut en ordleting?",
+      "a": "Ja. «Skriv ut» setter oppgaven og ordlista på én side og fasiten på den neste. Det virker både for de ferdige oppgavene og for dine egne."
+    },
+    {
+      "q": "Hvilke retninger går ordene i?",
+      "a": "På lett går de bortover og nedover. På middels går de også på skrå. På vanskelig kan de gå i alle åtte retninger, så noen står baklengs."
+    },
+    {
+      "q": "Hvordan finner jeg ordene raskere?",
+      "a": "Let først etter sjeldne bokstaver, eller etter to bokstaver ved siden av hverandre som skiller seg ut. Gå gjennom brettet rad for rad med ett ord i tankene."
+    },
+    {
+      "q": "Hva gjør hintet?",
+      "a": "Første trykk markerer ruta der et ord begynner. Andre trykk viser hele ordet."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "Én oppgave som er lik for alle som spiller på norsk. Den byttes ut ved midnatt, med nytt tema hver dag og et større brett i helgene."
+    },
+    {
+      "q": "Hvem kan se ordene jeg skriver?",
+      "a": "De blir i nettleseren din til du deler lenken. Lenken inneholder ordene, så alle som har den, kan lese dem."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Uferdige oppgaver, de beste tidene dine uten hint og hvor mange dager på rad du har spilt, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "words": "Ord",
+    "playReady": "Spill en oppgave",
+    "makeOwn": "Lag din egen oppgave",
+    "linkShared": "Oppgavelinken er klar til å deles.",
+    "clear": "Tøm",
+    "gameName": "Ordleting",
+    "boardLabel": "Brett med bokstaver",
+    "processedLocally": "Fremgangen og ordene dine blir på denne enheten hvis du ikke deler en lenke.",
+    "theme": "Tema",
+    "mixed": "Blandet",
+    "tapHint": "Dra over et ord, eller trykk på den første og den siste bokstaven.",
+    "notWord": "Det er ikke et ord fra lista.",
+    "hintText": "Det begynner i den markerte ruta.",
+    "showWord": "Vis ordet",
+    "foundWords": "Ord funnet",
+    "print": "Skriv ut",
+    "answers": "Fasit",
+    "titleLabel": "Tittel (valgfritt)",
+    "wordsHelp": "Ett ord på hver linje, 2 til 20 ord.",
+    "makePuzzle": "Lag oppgaven",
+    "errorFew": "Skriv inn minst to forskjellige ord.",
+    "errorMany": "Skriv inn høyst 20 ord.",
+    "errorLength": "Et ord må ha 2 til 15 bokstaver.",
+    "errorRoom": "Ordene får ikke plass på ett brett. Ta bort et langt ord.",
+    "badLink": "Lenken til oppgaven er ødelagt.",
+    "sharePuzzle": "Del oppgaven",
+    "editWords": "Endre ordene",
+    "linkNote": "Lenken inneholder ordene dine. Alle som har den, kan lese dem."
+  }
+}

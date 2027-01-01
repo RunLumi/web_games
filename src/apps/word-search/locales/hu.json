@@ -1,0 +1,108 @@
+{
+  "name": "Szókereső",
+  "categoryName": "Szójátékok és kvízek",
+  "title": "Szókereső online: ingyenes, nyomtatható, sajátot is készíthetsz",
+  "summary": "Találd meg az elrejtett szavakat, vagy készíts szókeresőt a saját szavaidból, és küldd el vagy nyomtasd ki.",
+  "description": "Ingyenes szókereső témák szerint, minden nap egy újjal. Készíts sajátot bármilyen szavakból, küldd el linken, vagy nyomtasd ki a megoldással. Fiók nélkül.",
+  "keywords": "szókereső, szókereső online, ingyenes szókereső, nyomtatható szókereső, szókereső gyerekeknek, szókereső készítő, szókereső készítése, napi szókereső",
+  "steps": [
+    "Keresd meg a betűk között a lista szavait. Vízszintesen vagy függőlegesen futnak, a nagyobb táblákon átlósan vagy visszafelé is.",
+    "Húzd végig az ujjad a szó első betűjétől az utolsóig, vagy koppints mindkét betűre.",
+    "Saját szókeresőhöz írd be a szavaidat, mindegyiket új sorba. Utána küldd el linken, vagy nyomtasd ki."
+  ],
+  "example": "Ha a TIGRIS szót keresed, először keress egy T betűt. Aztán nézd meg, hol van mellette I: csak egy irány vezet el a teljes szóhoz.",
+  "faqs": [
+    {
+      "q": "Hogyan készíthetek saját szókeresőt?",
+      "a": "Nyomd meg a „Készíts saját játékot” gombot, írj be 2–20 szót, és válassz szintet. A szókereső azonnal kész. Játszhatsz vele, elküldheted linken, vagy kinyomtathatod."
+    },
+    {
+      "q": "Ki lehet nyomtatni a szókeresőt?",
+      "a": "Igen. A „Nyomtatás” gomb egy oldalra teszi a rejtvényt és a szavak listáját, a következőre pedig a megoldást. A kész és a saját rejtvényekkel is működik."
+    },
+    {
+      "q": "Milyen irányban futnak a szavak?",
+      "a": "Könnyű szinten vízszintesen és függőlegesen. Közepes szinten átlósan is. Nehéz szinten mind a nyolc irányban, így némelyik visszafelé van írva."
+    },
+    {
+      "q": "Hogyan találom meg gyorsabban a szavakat?",
+      "a": "Először a ritka betűket keresd, vagy két egymás melletti betűt, amely kitűnik a többi közül. Menj végig a táblán sorról sorra, és egyszerre csak egy szóra figyelj."
+    },
+    {
+      "q": "Mit csinál a tipp?",
+      "a": "Az első megnyomás megjelöli azt a mezőt, ahol egy szó kezdődik. A második megmutatja az egész szót."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy rejtvény, amely mindenkinek ugyanaz, aki magyarul játszik. Éjfélkor cserélődik, minden nap új témával, hétvégén nagyobb táblával."
+    },
+    {
+      "q": "Ki látja a szavakat, amelyeket beírok?",
+      "a": "A böngésződben maradnak, amíg meg nem osztod a linket. A link tartalmazza a szavakat, így bárki elolvashatja őket, akinél megvan."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A befejezetlen rejtvényeket, a tippek nélküli legjobb idődet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "words": "Szavak",
+    "playReady": "Játék indítása",
+    "makeOwn": "Készíts saját játékot",
+    "linkShared": "A rejtvény linkje készen áll.",
+    "clear": "Törlés",
+    "gameName": "Szókereső",
+    "boardLabel": "Szókereső tábla",
+    "processedLocally": "A haladásod és a szavaid ezen az eszközön maradnak, hacsak nem osztasz meg linket.",
+    "theme": "Téma",
+    "mixed": "Vegyes",
+    "tapHint": "Húzd végig az ujjad a szón, vagy koppints az első és az utolsó betűjére.",
+    "notWord": "Ez a szó nincs a listán.",
+    "hintText": "A megjelölt mezőn kezdődik.",
+    "showWord": "Szó mutatása",
+    "foundWords": "Megtalált szavak",
+    "print": "Nyomtatás",
+    "answers": "Megoldás",
+    "titleLabel": "Cím (nem kötelező)",
+    "wordsHelp": "Soronként egy szó, összesen 2–20 szó.",
+    "makePuzzle": "Szókereső készítése",
+    "errorFew": "Írj be legalább két különböző szót.",
+    "errorMany": "Legfeljebb 20 szót írj be.",
+    "errorLength": "Egy szó 2–15 betűből állhat.",
+    "errorRoom": "Ezek a szavak nem férnek el egy táblán. Vegyél ki egy hosszút.",
+    "badLink": "A rejtvény linkje sérült.",
+    "sharePuzzle": "Rejtvény megosztása",
+    "editWords": "Szavak módosítása",
+    "linkNote": "A link tartalmazza a szavaidat. Bárki elolvashatja őket, akinél megvan."
+  }
+}

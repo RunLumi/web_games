@@ -1,0 +1,108 @@
+{
+  "name": "Vārdu meklēšana",
+  "categoryName": "Vārdi un viktorīnas",
+  "title": "Vārdu meklēšana tiešsaistē: bez maksas, drukā vai veido savu",
+  "summary": "Atrodi paslēptos vārdus vai izveido spēli no saviem vārdiem, ko nosūtīt vai izdrukāt.",
+  "description": "Bezmaksas vārdu meklēšana pa tēmām un katru dienu jauna mīkla. Izveido savu no jebkuriem vārdiem, nosūti saiti vai izdrukā ar atbildēm. Bez konta.",
+  "keywords": "vārdu meklēšana, vārdu meklēšanas spēle, atrodi vārdus, paslēptie vārdi, vārdu meklēšana bērniem, vārdu meklēšana izdrukāšanai, izveidot vārdu meklēšanu, vārdu spēles tiešsaistē",
+  "steps": [
+    "Meklē starp burtiem saraksta vārdus. Tie iet horizontāli vai vertikāli, bet lielākos laukumos arī pa diagonāli vai atpakaļgaitā.",
+    "Velc no vārda pirmā burta līdz pēdējam vai pieskaries abiem burtiem.",
+    "Lai izveidotu savu mīklu, ieraksti vārdus, katru jaunā rindā. Pēc tam nosūti saiti vai izdrukā."
+  ],
+  "example": "Ja meklē vārdu ZEBRA, vispirms atrodi Z. Tad blakus rūtiņās meklē E: tikai viens virziens ved pie visa vārda.",
+  "faqs": [
+    {
+      "q": "Kā izveidot savu vārdu meklēšanu?",
+      "a": "Nospied „Izveidojiet savu spēli”, ieraksti no 2 līdz 20 vārdiem un izvēlies līmeni. Mīkla ir uzreiz gatava. Vari to spēlēt, nosūtīt saiti vai izdrukāt."
+    },
+    {
+      "q": "Vai vārdu meklēšanu var izdrukāt?",
+      "a": "Jā. „Drukāt” ievieto mīklu un vārdu sarakstu vienā lapā, bet atbildes nākamajā. Tas darbojas gan ar gatavajām mīklām, gan ar tavējām."
+    },
+    {
+      "q": "Kādos virzienos iet vārdi?",
+      "a": "Vieglajā līmenī horizontāli un vertikāli. Vidējā arī pa diagonāli. Grūtajā tie var iet visos astoņos virzienos, tāpēc daži ir rakstīti atpakaļgaitā."
+    },
+    {
+      "q": "Kā ātrāk atrast vārdus?",
+      "a": "Vispirms meklē retus burtus vai divus blakus burtus, kas krīt acīs. Pārlūko laukumu rindu pēc rindas, domājot par vienu vārdu."
+    },
+    {
+      "q": "Ko dara padoms?",
+      "a": "Pirmais spiediens atzīmē rūtiņu, kurā vārds sākas. Otrais parāda visu vārdu."
+    },
+    {
+      "q": "Kas ir dienas mīkla?",
+      "a": "Viena mīkla, vienāda visiem, kas spēlē latviski. Tā mainās pusnaktī: katru dienu jauna tēma, bet nedēļas nogalē lielāks laukums."
+    },
+    {
+      "q": "Kas redz vārdus, ko ierakstu?",
+      "a": "Tie paliek tavā pārlūkā, līdz kopīgo saiti. Saitē ir tavi vārdi, tāpēc tos var izlasīt ikviens, kam tā ir."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Nepabeigtās mīklas, tavus labākos laikus bez padomiem un dienu sēriju – tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna mīkla",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "you": "Tu",
+    "best": "Rekords",
+    "friend": "Draugs",
+    "newBest": "Jauns labākais laiks!",
+    "daily": "Dienas mīkla",
+    "solved": "Atrisināts!",
+    "time": "Laiks",
+    "hint": "Padoms",
+    "hints": "Izmantotie padomi",
+    "dayStreak": "Dienas pēc kārtas",
+    "nextDaily": "Nākamā dienas mīkla būs pusnaktī.",
+    "row": "Rinda",
+    "column": "Kolonna",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "words": "Vārdi",
+    "playReady": "Spēlēt",
+    "makeOwn": "Izveidojiet savu spēli",
+    "linkShared": "Mīklas saite ir gatava kopīgošanai.",
+    "clear": "Notīrīt",
+    "gameName": "Vārdu meklēšana",
+    "boardLabel": "Vārdu meklēšanas laukums",
+    "processedLocally": "Progress un tavi vārdi paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "theme": "Tēma",
+    "mixed": "Dažādi",
+    "tapHint": "Velc pāri vārdam vai pieskaries tā pirmajam un pēdējam burtam.",
+    "notWord": "Šāda vārda sarakstā nav.",
+    "hintText": "Sākas atzīmētajā rūtiņā.",
+    "showWord": "Parādīt vārdu",
+    "foundWords": "Atrastie vārdi",
+    "print": "Drukāt",
+    "answers": "Atbildes",
+    "titleLabel": "Nosaukums (nav obligāts)",
+    "wordsHelp": "Katrā rindā viens vārds, no 2 līdz 20 vārdiem.",
+    "makePuzzle": "Izveidot mīklu",
+    "errorFew": "Ieraksti vismaz divus dažādus vārdus.",
+    "errorMany": "Ieraksti ne vairāk kā 20 vārdus.",
+    "errorLength": "Vārdā jābūt no 2 līdz 15 burtiem.",
+    "errorRoom": "Šie vārdi neietilpst vienā laukumā. Izņem kādu garu vārdu.",
+    "badLink": "Šīs mīklas saite ir bojāta.",
+    "sharePuzzle": "Kopīgot mīklu",
+    "editWords": "Mainīt vārdus",
+    "linkNote": "Saitē ir tavi vārdi. Tos var izlasīt ikviens, kam tā ir."
+  }
+}

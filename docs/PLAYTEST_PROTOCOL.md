@@ -44,6 +44,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Jigsaw Sudoku               | Solve one easy 6 × 6 puzzle; say what the coloured areas are for.                 |
 | Number Path                 | Solve one easy 6 × 6 puzzle; say what the thick bars are for.                     |
 | Tents and Trees             | Solve one easy 6 × 6 puzzle; say where a tent may not stand.                      |
+| Word Search                 | Find three words of an easy puzzle; make one with your own words.                 |
 | Minesweeper                 | Clear one 9 × 9 board; put a flag, and say what a mine and a hint told you.       |
 | Chinese Checkers            | Play the short game to a result; say what the lines on the board showed you.      |
 

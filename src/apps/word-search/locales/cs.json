@@ -1,0 +1,108 @@
+{
+  "name": "Osmisměrka",
+  "categoryName": "Slova a kvízy",
+  "title": "Osmisměrka online zdarma: hrajte, tiskněte, vytvořte si vlastní",
+  "summary": "Najděte skrytá slova, nebo si z vlastních slov vytvořte osmisměrku k odeslání či vytištění.",
+  "description": "Osmisměrky zdarma podle témat a každý den jedna nová. Vytvořte si vlastní z libovolných slov, pošlete ji odkazem nebo vytiskněte i s řešením. Bez účtu.",
+  "keywords": "osmisměrka, osmisměrky online, osmisměrky zdarma, osmisměrky k vytištění, osmisměrky pro děti, vytvořit osmisměrku, generátor osmisměrek, hledání slov",
+  "steps": [
+    "Hledejte mezi písmeny slova ze seznamu. Vedou vodorovně nebo svisle, na větších plochách také šikmo nebo pozpátku.",
+    "Táhněte od prvního písmene slova k poslednímu, nebo na obě písmena klepněte.",
+    "Chcete vlastní osmisměrku? Napište slova, každé na nový řádek. Pak ji pošlete odkazem nebo vytiskněte."
+  ],
+  "example": "Hledáte-li slovo TYGR, najděte nejdřív T. Pak se na políčkách kolem něj podívejte po Y: k celému slovu vede jen jeden směr.",
+  "faqs": [
+    {
+      "q": "Jak si vytvořím vlastní osmisměrku?",
+      "a": "Stiskněte „Vytvořte si vlastní hru“, napište 2 až 20 slov a vyberte úroveň. Osmisměrka je hned hotová. Můžete si ji zahrát, poslat odkazem nebo vytisknout."
+    },
+    {
+      "q": "Dá se osmisměrka vytisknout?",
+      "a": "Ano. „Vytisknout“ dá osmisměrku se seznamem slov na jednu stránku a řešení na další. Funguje to u hotových osmisměrek i u těch vašich."
+    },
+    {
+      "q": "Kterými směry slova vedou?",
+      "a": "Na lehké úrovni vodorovně a svisle. Na střední také šikmo. Na těžké mohou vést všemi osmi směry, takže některá jsou napsaná pozpátku."
+    },
+    {
+      "q": "Jak najdu slova rychleji?",
+      "a": "Hledejte nejdřív málo běžná písmena nebo nápadné dvojice vedle sebe. Procházejte plochu řádek po řádku a myslete jen na jedno slovo."
+    },
+    {
+      "q": "Co udělá nápověda?",
+      "a": "První stisknutí označí políčko, kde slovo začíná. Druhé ukáže celé slovo."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna osmisměrka, stejná pro všechny, kdo hrají v češtině. Mění se o půlnoci, každý den má nové téma a o víkendu větší plochu."
+    },
+    {
+      "q": "Kdo uvidí slova, která napíšu?",
+      "a": "Zůstanou ve vašem prohlížeči, dokud nebudete sdílet odkaz. Ten slova obsahuje, takže si je přečte každý, kdo ho má."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Rozehrané osmisměrky, vaše nejlepší časy bez nápověd a počet dní v řadě – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "words": "Slova",
+    "playReady": "Hrát",
+    "makeOwn": "Vytvořte si vlastní hru",
+    "linkShared": "Odkaz na hádanku je připraven.",
+    "clear": "Vymazat",
+    "gameName": "Osmisměrka",
+    "boardLabel": "Hrací plocha osmisměrky",
+    "processedLocally": "Váš postup i slova zůstávají v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "theme": "Téma",
+    "mixed": "Mix",
+    "tapHint": "Táhněte přes slovo, nebo klepněte na jeho první a poslední písmeno.",
+    "notWord": "Tohle slovo v seznamu není.",
+    "hintText": "Začíná na označeném políčku.",
+    "showWord": "Ukázat slovo",
+    "foundWords": "Nalezená slova",
+    "print": "Vytisknout",
+    "answers": "Řešení",
+    "titleLabel": "Název (nepovinný)",
+    "wordsHelp": "Každé slovo na nový řádek, 2 až 20 slov.",
+    "makePuzzle": "Vytvořit osmisměrku",
+    "errorFew": "Zadejte aspoň dvě různá slova.",
+    "errorMany": "Zadejte nejvýše 20 slov.",
+    "errorLength": "Slovo musí mít 2 až 15 písmen.",
+    "errorRoom": "Tato slova se na jednu plochu nevejdou. Některé dlouhé vynechte.",
+    "badLink": "Odkaz na tuto osmisměrku je poškozený.",
+    "sharePuzzle": "Sdílet osmisměrku",
+    "editWords": "Změnit slova",
+    "linkNote": "Odkaz obsahuje vaše slova. Přečte si je každý, kdo ho má."
+  }
+}

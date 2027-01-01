@@ -1,0 +1,108 @@
+{
+  "name": "Mots mêlés",
+  "categoryName": "Mots et quiz",
+  "title": "Mots mêlés en ligne : gratuits, à imprimer ou à créer",
+  "summary": "Trouvez les mots cachés, ou créez une grille de mots mêlés avec vos propres mots, à envoyer ou à imprimer.",
+  "description": "Jouez gratuitement à des mots mêlés par thème, avec une nouvelle grille chaque jour. Créez la vôtre, envoyez-la par lien ou imprimez-la avec les solutions. Sans compte.",
+  "keywords": "mots mêlés, mots mêlés en ligne, mots mêlés gratuits, mots mêlés à imprimer, créer des mots mêlés, générateur de mots mêlés, mots mêlés pour enfants, mots cachés",
+  "steps": [
+    "Cherchez les mots de la liste parmi les lettres. Ils sont à l’horizontale ou à la verticale et, dans les grandes grilles, aussi en diagonale ou à l’envers.",
+    "Faites glisser le doigt ou la souris de la première à la dernière lettre du mot, ou touchez ces deux lettres.",
+    "Pour créer votre grille, écrivez vos mots, un par ligne. Envoyez-la ensuite par lien ou imprimez-la."
+  ],
+  "example": "Si vous cherchez TIGRE, trouvez d’abord un T. Regardez ensuite s’il y a un I dans les cases autour : une seule direction peut mener au mot entier.",
+  "faqs": [
+    {
+      "q": "Comment créer mes propres mots mêlés ?",
+      "a": "Appuyez sur « Créer ma propre grille », écrivez de 2 à 20 mots et choisissez un niveau. La grille est prête aussitôt. Vous pouvez y jouer, l’envoyer par lien ou l’imprimer."
+    },
+    {
+      "q": "Peut-on imprimer une grille de mots mêlés ?",
+      "a": "Oui. « Imprimer » met la grille et sa liste de mots sur une page, et les solutions sur la suivante. Cela marche pour les grilles prêtes et pour les vôtres."
+    },
+    {
+      "q": "Dans quels sens les mots sont-ils écrits ?",
+      "a": "En facile, à l’horizontale et à la verticale. En moyen, aussi en diagonale. En difficile, les huit directions sont possibles : certains mots sont donc écrits à l’envers."
+    },
+    {
+      "q": "Comment trouver les mots plus vite ?",
+      "a": "Cherchez d’abord les lettres rares, ou deux lettres voisines qui sautent aux yeux. Parcourez la grille ligne par ligne en pensant à un seul mot."
+    },
+    {
+      "q": "À quoi sert l’indice ?",
+      "a": "Au premier appui, il marque la case où commence un mot. Au deuxième, il montre le mot entier."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille identique pour tous ceux qui jouent dans cette langue. Elle change à minuit, avec un nouveau thème chaque jour et une grille plus grande le week-end."
+    },
+    {
+      "q": "Qui peut voir les mots que j’écris ?",
+      "a": "Ils restent dans votre navigateur tant que vous ne partagez pas le lien. Le lien contient les mots : toute personne qui l’a peut donc les lire."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Les grilles non terminées, vos meilleurs temps sans indice et vos jours d’affilée, seulement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "words": "Mots",
+    "playReady": "Jouer à une grille",
+    "makeOwn": "Créer ma propre grille",
+    "linkShared": "Le lien de votre puzzle est prêt.",
+    "clear": "Tout effacer",
+    "gameName": "Mots mêlés",
+    "boardLabel": "Grille de mots mêlés",
+    "processedLocally": "Votre progression et vos mots restent sur cet appareil, sauf si vous partagez un lien.",
+    "theme": "Thème",
+    "mixed": "Mélange",
+    "tapHint": "Glissez sur un mot, ou touchez sa première et sa dernière lettre.",
+    "notWord": "Ce mot n’est pas dans la liste.",
+    "hintText": "Il commence dans la case marquée.",
+    "showWord": "Montrer le mot",
+    "foundWords": "Mots trouvés",
+    "print": "Imprimer",
+    "answers": "Solutions",
+    "titleLabel": "Titre (facultatif)",
+    "wordsHelp": "Un mot par ligne, de 2 à 20 mots.",
+    "makePuzzle": "Créer la grille",
+    "errorFew": "Écrivez au moins deux mots différents.",
+    "errorMany": "Écrivez 20 mots au maximum.",
+    "errorLength": "Un mot doit avoir de 2 à 15 lettres.",
+    "errorRoom": "Ces mots ne tiennent pas dans une seule grille. Retirez un mot long.",
+    "badLink": "Le lien de cette grille est abîmé.",
+    "sharePuzzle": "Partager cette grille",
+    "editWords": "Modifier les mots",
+    "linkNote": "Le lien contient vos mots. Toute personne qui l’a peut les lire."
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Sõnarägastik",
+  "categoryName": "Sõnad ja viktoriinid",
+  "title": "Sõnarägastik veebis: mängi tasuta, prindi või loo oma",
+  "summary": "Leia peidetud sõnad või tee oma sõnadest sõnarägastik, mida saata või printida.",
+  "description": "Lahenda tasuta sõnarägastikke teemade kaupa, iga päev uus. Tee oma sõnadest päris enda rägastik, saada see lingiga või prindi koos vastustega. Kontot pole vaja.",
+  "keywords": "sõnarägastik, sõnarägastik veebis, loo oma sõnarägastik, sõnarägastiku koostamine, prinditav sõnarägastik, sõnarägastik lastele, tasuta sõnarägastik, sõnaotsing",
+  "steps": [
+    "Otsi tähtede seast nimekirjas olevaid sõnu. Need jooksevad rida või veergu pidi, suurematel väljadel ka diagonaalis või tagurpidi.",
+    "Lohista sõna esimeselt tähelt viimasele või puuduta mõlemat tähte.",
+    "Oma rägastiku tegemiseks kirjuta sõnad, igaüks eraldi reale. Seejärel saada see lingiga või prindi välja."
+  ],
+  "example": "Kui otsid sõna HOBUNE, leia kõigepealt H. Siis vaata, kas selle ümber on mõni O: ainult üks suund saab viia terve sõnani.",
+  "faqs": [
+    {
+      "q": "Kuidas teha oma sõnarägastikku?",
+      "a": "Vajuta „Loo oma mäng“, kirjuta 2 kuni 20 sõna ja vali tase. Rägastik on kohe valmis. Saad seda mängida, lingiga saata või välja printida."
+    },
+    {
+      "q": "Kas sõnarägastikku saab printida?",
+      "a": "Jah. „Prindi“ paneb rägastiku ja sõnade nimekirja ühele lehele ning vastused järgmisele. See toimib nii valmis kui ka sinu enda rägastikega."
+    },
+    {
+      "q": "Mis suundades sõnad jooksevad?",
+      "a": "Kergel tasemel rida ja veergu pidi. Keskmisel tasemel ka diagonaalis. Raskel tasemel kõigis kaheksas suunas, nii et mõni sõna on tagurpidi."
+    },
+    {
+      "q": "Kuidas sõnu kiiremini leida?",
+      "a": "Otsi kõigepealt haruldasi tähti või kahte kõrvuti tähte, mis silma hakkavad. Käi väli rida-realt läbi, üks sõna korraga meeles."
+    },
+    {
+      "q": "Mida vihje teeb?",
+      "a": "Esimene vajutus märgib ruudu, kust sõna algab. Teine vajutus näitab tervet sõna."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks rägastik, mis on kõigile eesti keeles mängijatele sama. See vahetub keskööl: iga päev on uus teema ja nädalavahetusel suurem väli."
+    },
+    {
+      "q": "Kes näeb sõnu, mille ma kirjutan?",
+      "a": "Need jäävad sinu brauserisse, kuni sa linki jagad. Link sisaldab sõnu, nii et igaüks, kellel see on, saab neid lugeda."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Pooleli rägastikud, sinu parimad ajad ilma vihjeteta ja järjest mängitud päevad, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "words": "Sõnad",
+    "playReady": "Mängi",
+    "makeOwn": "Loo oma mäng",
+    "linkShared": "Sinu mõistatuse link on valmis.",
+    "clear": "Tühjenda",
+    "gameName": "Sõnarägastik",
+    "boardLabel": "Sõnarägastiku väli",
+    "processedLocally": "Sinu edenemine ja sõnad jäävad sellesse seadmesse, kui sa linki ei jaga.",
+    "theme": "Teema",
+    "mixed": "Segamini",
+    "tapHint": "Lohista üle sõna või puuduta selle esimest ja viimast tähte.",
+    "notWord": "Seda sõna nimekirjas ei ole.",
+    "hintText": "See algab märgitud ruudust.",
+    "showWord": "Näita sõna",
+    "foundWords": "Leitud sõnad",
+    "print": "Prindi",
+    "answers": "Vastused",
+    "titleLabel": "Pealkiri (valikuline)",
+    "wordsHelp": "Igale reale üks sõna, 2 kuni 20 sõna.",
+    "makePuzzle": "Loo rägastik",
+    "errorFew": "Kirjuta vähemalt kaks erinevat sõna.",
+    "errorMany": "Kirjuta kõige rohkem 20 sõna.",
+    "errorLength": "Sõnas peab olema 2 kuni 15 tähte.",
+    "errorRoom": "Need sõnad ei mahu ühele väljale. Võta mõni pikk sõna välja.",
+    "badLink": "Selle rägastiku link on vigane.",
+    "sharePuzzle": "Jaga rägastikku",
+    "editWords": "Muuda sõnu",
+    "linkNote": "Link sisaldab sinu sõnu. Igaüks, kellel see on, saab neid lugeda."
+  }
+}

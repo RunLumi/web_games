@@ -61,12 +61,15 @@ test('loads GA4 on runlumi.app with stripped URL/referrer and ad signals disable
   const config = calls.find((entry) => entry[0] === 'config');
   assert.ok(config);
   assert.equal(config[1], 'G-V8Y0WNBFML');
-  assert.deepEqual({ ...(config[2] as Record<string, unknown>) }, {
-    page_location: 'https://runlumi.app/webgames/gomoku',
-    page_referrer: 'https://runlumi.app/webgames/binary-puzzle',
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false,
-  });
+  assert.deepEqual(
+    { ...(config[2] as Record<string, unknown>) },
+    {
+      page_location: 'https://runlumi.app/webgames/gomoku',
+      page_referrer: 'https://runlumi.app/webgames/binary-puzzle',
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    },
+  );
 });
 
 test('reduces cross-origin referrer to origin and handles malformed referrers', () => {

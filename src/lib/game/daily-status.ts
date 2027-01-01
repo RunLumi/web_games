@@ -7,6 +7,9 @@ export const DAILY_HASH = '#daily';
 /** This game also counts a lost round, and has its own words in each language. */
 const WORD_GROUPS = 'word-group-maker';
 
+/** It has its own words in each language too, but keeps its days like the other puzzles. */
+const WORD_SEARCH = 'word-search';
+
 /** Its saved guesses do not say whether the round is over, and its day ends at midnight UTC. */
 const UNREADABLE = 'vietnamese-daily-word-guess';
 
@@ -16,8 +19,10 @@ export const hasReadableDaily = (slug: string): boolean => slug !== UNREADABLE;
 export type DailyStatus = { isDone: boolean; streak: number };
 
 /** Where a game keeps its run of days on the device. */
-export const dailyKey = (slug: string, lang: string): string =>
-  slug === WORD_GROUPS ? `lumi.webgames.${slug}.daily.v1.${lang}` : `lumi.webgames.${slug}.v1`;
+export const dailyKey = (slug: string, lang: string): string => {
+  if (slug === WORD_GROUPS) return `lumi.webgames.${slug}.daily.v1.${lang}`;
+  return `lumi.webgames.${slug}.v1${slug === WORD_SEARCH ? `.${lang}` : ''}`;
+};
 
 const isCount = (value: unknown): value is number =>
   Number.isInteger(value) && (value as number) >= 0 && (value as number) <= 99_999;
