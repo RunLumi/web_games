@@ -44,9 +44,13 @@ jobs:
       matrix:
         include:
           - part: languages 1
-            tests: --grep=@languages --shard=1/2
+            tests: --grep=@languages --shard=1/4
           - part: languages 2
-            tests: --grep=@languages --shard=2/2
+            tests: --grep=@languages --shard=2/4
+          - part: languages 3
+            tests: --grep=@languages --shard=3/4
+          - part: languages 4
+            tests: --grep=@languages --shard=4/4
           - part: games 1
             tests: --grep-invert=@languages --shard=1/3
           - part: games 2
