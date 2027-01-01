@@ -1,0 +1,105 @@
+{
+  "name": "Rəqəm yolu",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "Rəqəm yolu tapmacası onlayn | Pulsuz, limitsiz, hər gün yeni",
+  "summary": "Bütün xanalardan keçən və rəqəmləri sıra ilə birləşdirən bir xətt çək. Heç vaxt təxmin etməli olmursan.",
+  "description": "Rəqəm yolu oyununu pulsuz oyna: bütün xanalardan bir xətt çək, rəqəmləri sıra ilə keç. Limitsiz tapmaca, hər gün yenisi və səbəbini deyən ipucular.",
+  "keywords": "rəqəm yolu tapmacası, rəqəmləri sıra ilə birləşdir, bir xəttlə bütün xanaları doldur, bir xətt oyunu, yol tapmacası onlayn, rəqəm birləşdirmə oyunu, gündəlik tapmaca",
+  "steps": [
+    "1-dən başlayan, rəqəmləri sıra ilə keçən və ən böyük rəqəmdə bitən bir xətt çək.",
+    "Xətt hər xanadan düz bir dəfə keçir: yuxarı, aşağı, sola və ya sağa, heç vaxt diaqonal deyil və qalın divardan keçmir.",
+    "Xanadan xanaya sürüşdür və ya yan-yana iki xanaya toxun. İstənilən yerdən başlaya bilərsən, parçalar sonra birləşir. Xətti silmək üçün ucundan geriyə sürüşdür."
+  ],
+  "example": "Rəqəmsiz künc xanasının cəmi iki giriş-çıxışı var, ona görə xətt hər ikisindən istifadə edir. Xəttin ora necə çatdığını bilməzdən əvvəl o küncü çəkə bilərsən.",
+  "faqs": [
+    {
+      "q": "Rəqəm yolu tapmacası necə həll olunur?",
+      "a": "Çıxışı az olan xanaları axtar. Birinci və sonuncu rəqəmdən başqa hər xanaya xətt girir və oradan çıxır. Divarlar, kənar və ya başqa xətlər yalnız iki yol saxlayırsa, xətt hər ikisindən keçir. Künclərdən başlamaq yaxşıdır."
+    },
+    {
+      "q": "1-dən başlamalıyam?",
+      "a": "Xeyr. Lövhənin istənilən yerində əmin olduğun parçanı çəkib sonra parçaları birləşdirə bilərsən."
+    },
+    {
+      "q": "Nə vaxtsa təxmin etməli olacağam?",
+      "a": "Xeyr. Sən tapmacanı görməzdən əvvəl oyun onu lövhədə görünənlərə əsasən addım-addım həll edir. Hər addım dəqiqdir, ona görə yalnız bir həll var."
+    },
+    {
+      "q": "İpucular mənə nə deyir?",
+      "a": "İpucu bir xananı işarələyir, xəttin hara getməli olduğunu nöqtələrlə göstərir və səbəbini deyir. Onu çəkmək üçün düyməni yenidən bas. Xəttin bir parçası səhvdirsə, ipucu əvvəlcə onu göstərir."
+    },
+    {
+      "q": "Asan və çətin arasında nə fərq var?",
+      "a": "Asan səviyyədə bir xanaya baxıb çıxışlarını saymaq kifayətdir. Çətində rəqəmlər azdır və ən azı bir dəfə xəttin başqa bir xananı dalanda qoyacağını görməlisən."
+    },
+    {
+      "q": "Neçə tapmaca var?",
+      "a": "İstədiyin qədər. “Yeni tapmaca” hər dəfə 6 × 6, 7 × 7 və ya 8 × 8 xanalıq yenisini yaradır, gündəlik limit yoxdur."
+    },
+    {
+      "q": "Dostuma qarşı necə oynayım?",
+      "a": "Tapmacanı həll et və “Nəticəni paylaş” düyməsini bas. Keçid eyni tapmacanı keçilməli vaxtınla açır. Həlli göstərmir."
+    },
+    {
+      "q": "Günün tapmacası nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən bir 7 × 7 tapmaca: bazar ertəsindən cüməyə asan, həftə sonu çətin."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Hər ölçü və səviyyədən bir yarımçıq tapmacanı, ipucusuz ən yaxşı vaxtlarını və ardıcıl günlərini, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni tapmaca",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "best": "Rekord",
+    "size": "Ölçü",
+    "friend": "Dost",
+    "newBest": "Yeni rekord!",
+    "undo": "Geri al",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Yerinə yetir",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "row": "Sətir",
+    "column": "Sütun",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "hard": "Çətin",
+    "tapHint": "Çəkmək üçün xanadan qonşu xanaya sürüşdür.",
+    "whyWrong": "Xəttin bu parçası səhvdir.",
+    "gameName": "Rəqəm yolu",
+    "boardLabel": "Rəqəm yolu",
+    "clear": "Təmizlə",
+    "squares": "Xanalar",
+    "line": "Xətt",
+    "wall": "Divar",
+    "up": "yuxarı",
+    "down": "aşağı",
+    "left": "sola",
+    "right": "sağa",
+    "blocked": "Xətt ora gedə bilməz.",
+    "order": "Rəqəmlər sıra ilə deyil.",
+    "whyWays": "Divarlar, kənar və hazır xanalar yalnız nöqtəli yolu saxlayır.",
+    "whyEarly": "Qalan yollar ya bağlıdır, ya da xətti tez qapadar.",
+    "whyOrder": "Qalan yollar ya bağlıdır, ya xətti tez qapadır, ya da rəqəm sırasını pozur.",
+    "whyTrap": "Qalan yollar ya bağlıdır, ya da qırıq haşiyəli xanada kifayət qədər çıxış saxlamaz."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Sayı Yolu",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Sayı Yolu Bulmacası Oyna | Ücretsiz, sınırsız, her gün yeni",
+  "summary": "Bütün karelerden tek bir çizgi geçir ve sayılara sırayla uğra. Hiç tahmin yürütmen gerekmez.",
+  "description": "Sayı Yolu’nu ücretsiz oyna: her kareden geçen tek çizgi, sayılar sırayla. Sınırsız bulmaca, her gün yeni bir tane ve nedenini söyleyen ipuçları.",
+  "keywords": "sayı yolu bulmacası, sayı yolu oyunu, sayıları sırayla birleştir, tek çizgiyle tüm kareleri doldur, tek çizgi bulmacası, yol bulmaca oyna, günlük yol bulmacası",
+  "steps": [
+    "1’den başlayan, sayılara sırayla uğrayan ve en büyük sayıda biten tek bir çizgi çiz.",
+    "Çizgi her kareden tam bir kez geçer: yukarı, aşağı, sola veya sağa; asla çapraz gitmez ve kalın duvardan geçmez.",
+    "Kareden kareye sürükle ya da yan yana iki kareye dokun. İstediğin yerden başlayabilirsin, parçalar sonra birleşir. Silmek için çizginin ucundan geriye doğru sürükle."
+  ],
+  "example": "Sayısız bir köşe karesinin yalnızca iki giriş çıkış yolu vardır, bu yüzden çizgi ikisini de kullanır. Çizginin oraya nasıl geleceğini bilmeden o köşeyi çizebilirsin.",
+  "faqs": [
+    {
+      "q": "Sayı yolu bulmacası nasıl çözülür?",
+      "a": "Az çıkışı olan karelere bak. Çizgi, ilk ve son sayı dışında her kareye girer ve çıkar. Duvarlar, kenar veya başka çizgiler yalnızca iki yol bırakıyorsa çizgi ikisini de kullanır. Köşeler iyi bir başlangıçtır."
+    },
+    {
+      "q": "1’den başlamak zorunda mıyım?",
+      "a": "Hayır. Tahtanın herhangi bir yerine emin olduğun bir parçayı çizebilir, parçaları sonra birleştirebilirsin."
+    },
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Sen bir bulmacayı görmeden önce oyun onu tahtada görünenlerden adım adım çözer. Her adım kesindir, bu yüzden tek bir çözüm vardır."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu bir kareyi işaretler, çizginin nereye gitmesi gerektiğini noktalarla gösterir ve nedenini söyler. Çizmek için düğmeye tekrar bas. Çizginin bir parçası yanlışsa ipucu önce onu gösterir."
+    },
+    {
+      "q": "Kolay ile zor arasındaki fark ne?",
+      "a": "Kolayda tek bir kareye bakıp çıkışlarını saymak yeter. Zorda sayılar daha azdır ve en az bir kez, bir çizginin başka bir kareyi çıkmazda bırakacağını görmen gerekir."
+    },
+    {
+      "q": "Kaç bulmaca var?",
+      "a": "İstediğin kadar. “Yeni bulmaca” her seferinde 6 × 6, 7 × 7 veya 8 × 8 karelik yeni bir tane üretir; günlük sınır yoktur."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir bulmacayı çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı, geçilmesi gereken sürenle açar. Çözümü göstermez."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 7 × 7 boyutunda tek bir bulmaca: pazartesiden cumaya kolay, hafta sonu zor."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Her boyut ve seviyeden yarım kalan bir bulmacayı, ipucusuz en iyi sürelerini ve art arda oynadığın günleri, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "undo": "Geri al",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "hard": "Zor",
+    "tapHint": "Çizmek için bir kareden yanındakine sürükle.",
+    "whyWrong": "Çizginin bu parçası yanlış.",
+    "gameName": "Sayı Yolu",
+    "boardLabel": "Sayı Yolu",
+    "clear": "Temizle",
+    "squares": "Kare",
+    "line": "Çizgi",
+    "wall": "Duvar",
+    "up": "yukarı",
+    "down": "aşağı",
+    "left": "sol",
+    "right": "sağ",
+    "blocked": "Çizgi oraya gidemez.",
+    "order": "Sayılar sırada değil.",
+    "whyWays": "Duvarlar, kenar ve biten kareler yalnızca noktalı yolu bırakıyor.",
+    "whyEarly": "Diğer yollar kapalı ya da çizgiyi çok erken kapatır.",
+    "whyOrder": "Diğer yollar kapalı, çizgiyi erken kapatıyor ya da sayı sırasını bozuyor.",
+    "whyTrap": "Diğer yollar kapalı ya da kesik çerçeveli bir karede yeterli çıkış bırakmaz."
+  }
+}

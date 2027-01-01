@@ -1,0 +1,105 @@
+{
+  "name": "Číselná cesta",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Číselná cesta online | Zdarma, bez omezení, denně nová",
+  "summary": "Veďte jednu čáru všemi políčky a projděte čísla popořadě. Nikdy nemusíte hádat.",
+  "description": "Hrajte Číselnou cestu zdarma: jedna čára vede každým políčkem a čísly popořadě. Neomezeně úloh, každý den nová a nápovědy, které vysvětlí proč.",
+  "keywords": "číselná cesta, hlavolam spoj čísla, spojování čísel popořadě, jedním tahem hra, vyplň všechna políčka jednou čárou, hlavolam s cestou online, denní hlavolam",
+  "steps": [
+    "Nakreslete jednu čáru, která začíná v 1, prochází čísla popořadě a končí na nejvyšším.",
+    "Čára projde každým políčkem právě jednou: nahoru, dolů, doleva nebo doprava, nikdy šikmo a nikdy přes silnou zeď.",
+    "Táhněte z políčka na políčko, nebo klepněte na dvě sousední. Začít můžete kdekoli a úseky se spojí později. Tažením zpět od konce čáry ji smažete."
+  ],
+  "example": "Rohové políčko bez čísla má jen dvě cesty dovnitř a ven, takže čára použije obě. Ten roh můžete nakreslit dřív, než víte, jak se k němu čára dostane.",
+  "faqs": [
+    {
+      "q": "Jak vyřešit číselnou cestu?",
+      "a": "Hledejte políčka s málo východy. Čára do každého políčka vstupuje a zase z něj vychází, kromě prvního a posledního čísla. Pokud zdi, okraj nebo jiné čáry nechávají jen dvě cesty, čára použije obě. Dobré je začít v rozích."
+    },
+    {
+      "q": "Musím začít v 1?",
+      "a": "Ne. Můžete nakreslit jakýkoli úsek, kterým jste si jistí, kdekoli na ploše a úseky spojit později."
+    },
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Než úlohu uvidíte, hra ji vyřeší krok za krokem jen z toho, co je vidět na hrací ploše. Každý krok je jistý, takže řešení je jediné."
+    },
+    {
+      "q": "Co prozradí nápovědy?",
+      "a": "Nápověda označí políčko, tečkami ukáže, kudy musí čára vést, a vysvětlí proč. Dalším stisknutím tlačítka ji nakreslíte. Pokud je některý úsek čáry špatně, nápověda nejdřív ukáže to."
+    },
+    {
+      "q": "Jaký je rozdíl mezi lehkou a těžkou úrovní?",
+      "a": "U lehké úrovně stačí podívat se na jedno políčko a spočítat jeho východy. U těžké je čísel méně a aspoň jednou musíte vidět, že by některá čára uvěznila jiné políčko."
+    },
+    {
+      "q": "Kolik je tu úloh?",
+      "a": "Kolik chcete. Tlačítko „Nová úloha“ pokaždé vytvoří novou na ploše 6 × 6, 7 × 7 nebo 8 × 8, bez denního omezení."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu s vaším časem k překonání. Řešení neukazuje."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna úloha 7 × 7, stejná pro všechny, která se mění o půlnoci: lehká od pondělí do pátku a těžká o víkendu."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Po jedné rozehrané úloze každé velikosti a úrovně, nejlepší časy bez nápověd a počet dní v řadě – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "undo": "Zpět",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "hard": "Těžká",
+    "tapHint": "Kreslete tažením z políčka na další.",
+    "whyWrong": "Tento úsek čáry je špatně.",
+    "gameName": "Číselná cesta",
+    "boardLabel": "Číselná cesta",
+    "clear": "Vymazat",
+    "squares": "Políčka",
+    "line": "Čára",
+    "wall": "Zeď",
+    "up": "nahoru",
+    "down": "dolů",
+    "left": "doleva",
+    "right": "doprava",
+    "blocked": "Tudy čára vést nemůže.",
+    "order": "Čísla nejdou popořadě.",
+    "whyWays": "Zdi, okraj a hotová políčka nechávají jen tečkovanou cestu.",
+    "whyEarly": "Ostatní cesty jsou zavřené, nebo by čáru uzavřely příliš brzy.",
+    "whyOrder": "Ostatní cesty jsou zavřené, uzavřou čáru brzy nebo poruší pořadí čísel.",
+    "whyTrap": "Ostatní cesty jsou zavřené, nebo by políčku s čárkovaným rámečkem nechaly málo východů."
+  }
+}

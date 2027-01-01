@@ -1,0 +1,105 @@
+{
+  "name": "Numbrirada",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Numbrirada veebis | Tasuta, piiramatult, iga päev uus",
+  "summary": "Tõmba üks joon läbi kõigi ruutude ja läbi numbrid järjekorras. Arvata pole kunagi vaja.",
+  "description": "Mängi Numbrirada tasuta: üks joon läbi iga ruudu, numbrid järjekorras. Piiramatult mõistatusi, iga päev uus ja vihjed, mis ütlevad miks.",
+  "keywords": "numbrirada, numbrite ühendamise mäng, ühenda numbrid järjekorras, ühe joonega mõistatus, täida kõik ruudud ühe joonega, rajamõistatus veebis, päeva mõistatus",
+  "steps": [
+    "Tõmba üks joon, mis algab 1 juurest, läbib numbrid järjekorras ja lõpeb suurima juures.",
+    "Joon läbib iga ruudu täpselt ühe korra: üles, alla, vasakule või paremale, mitte kunagi diagonaalis ega läbi paksu seina.",
+    "Lohista ruudust ruutu või puuduta kahte kõrvuti ruutu. Alustada võib kust tahes, tükid ühinevad hiljem. Joone eemaldamiseks lohista selle otsast tagasi."
+  ],
+  "example": "Numbrita nurgaruudul on sisse ja välja ainult kaks teed, seega kasutab joon mõlemat. Selle nurga saad joonistada enne, kui tead, kuidas joon sinna jõuab.",
+  "faqs": [
+    {
+      "q": "Kuidas numbrirada lahendada?",
+      "a": "Otsi ruute, millel on vähe väljapääse. Joon siseneb igasse ruutu ja väljub sealt, välja arvatud esimese ja viimase numbri juures. Kui seinad, serv või teised jooned jätavad ainult kaks teed, kasutab joon mõlemat. Nurgad on hea algus."
+    },
+    {
+      "q": "Kas pean alustama 1 juurest?",
+      "a": "Ei. Võid joonistada laual ükskõik kuhu iga tüki, milles oled kindel, ja tükid hiljem ühendada."
+    },
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui mõistatust näed, lahendab mäng selle samm-sammult selle põhjal, mis laual näha on. Iga samm on kindel, seega on lahendusi ainult üks."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib ruudu, näitab täppidega, kuhu joon peab minema, ja ütleb, miks. Vajuta nuppu uuesti, et see joonistada. Kui mõni joone tükk on vale, näitab vihje kõigepealt seda."
+    },
+    {
+      "q": "Mis vahe on kergel ja raskel?",
+      "a": "Kergel tasemel piisab, kui vaatad üht ruutu ja loed selle väljapääsud. Raskel on numbreid vähem ja vähemalt korra tuleb märgata, et mõni joon jätaks teise ruudu lõksu."
+    },
+    {
+      "q": "Kui palju mõistatusi on?",
+      "a": "Nii palju, kui soovid. „Uus mõistatus“ teeb iga kord uue 6 × 6, 7 × 7 või 8 × 8 ruuduga mõistatuse, päevalimiiti pole."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Lahendust see ei näita."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama 7 × 7 mõistatus, mis vahetub keskööl: esmaspäevast reedeni kerge ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ühe pooleli mõistatuse iga suuruse ja taseme kohta, parimad ajad ilma vihjeteta ja päevad järjest, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "level": "Tase",
+    "easy": "Kerge",
+    "hard": "Raske",
+    "tapHint": "Joonistamiseks lohista ruudust järgmisse.",
+    "whyWrong": "See joone tükk on vale.",
+    "gameName": "Numbrirada",
+    "boardLabel": "Numbrirada",
+    "clear": "Tühjenda",
+    "squares": "Ruudud",
+    "line": "Joon",
+    "wall": "Sein",
+    "up": "üles",
+    "down": "alla",
+    "left": "vasakule",
+    "right": "paremale",
+    "blocked": "Joon ei saa sinna minna.",
+    "order": "Numbrid pole järjekorras.",
+    "whyWays": "Seinad, serv ja valmis ruudud jätavad alles vaid täpitee.",
+    "whyEarly": "Iga muu tee on suletud või sulgeks joone liiga vara.",
+    "whyOrder": "Muud teed on suletud, sulgevad joone liiga vara või rikuvad järjekorda.",
+    "whyTrap": "Iga muu tee on suletud või jätaks katkendäärisega ruudule liiga vähe väljapääse."
+  }
+}

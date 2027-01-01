@@ -333,11 +333,12 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
     show(after);
   }
 
-  /** The player's next marks. They can be undone. */
-  function mark(marks: Marks) {
+  /** The player's next marks. They can be undone, together with the last ones in the same turn. */
+  function mark(marks: Marks, isSameTurn = false) {
     const now = gameRef.current;
     if (now.isDone) return;
-    play({ ...now, marks, past: [...now.past, now.marks].slice(-MAX_UNDO), hint: null });
+    const past = isSameTurn ? now.past : [...now.past, now.marks].slice(-MAX_UNDO);
+    play({ ...now, marks, past, hint: null });
   }
 
   function undo() {

@@ -159,6 +159,20 @@ import {
   kindOf as jigsawKindOf,
   startMarks as startJigsaw,
 } from '../src/apps/jigsaw-sudoku/rules.ts';
+import { cellsOf as pathCellsOf } from '../src/apps/number-path/grid.ts';
+import {
+  applyHint as applyPathHint,
+  clashesOf as pathClashesOf,
+  createPuzzle as createPath,
+  hintFor as pathHintFor,
+  isSolved as isPathSolved,
+  kindOf as pathKindOf,
+  linesAlong,
+  noLines,
+  packLines,
+  reached as pathReached,
+  unpackLines,
+} from '../src/apps/number-path/rules.ts';
 import {
   readyHint as readyCageHint,
   unpackMarks as unpackCages,
@@ -1726,6 +1740,73 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid Jigsaw Sudoku request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'number-path',
+    {
+      title: 'Number path rules, without guessing',
+      description:
+        'Make a number path puzzle from a seed that never needs a guess, and get the next deduction with its reason. One line goes through every cell once, only up, down, left or right, starts at 1, meets the numbers in order and ends at the highest. size is 6, 7 or 8; level is easy or hard. Cells count from 0, row by row from the top left. numbers has the number of each cell, 0 for none. walls lists pairs of cells that the line may not cross between. lines has one digit for each cell: 1 for a line to the cell on the right, 2 for a line to the cell below, 3 for both, 0 for neither; leave it out for a new puzzle. reached counts the cells with a line. clashes lists cells with numbers out of order. next is a certain step: reason is ways (walls, the edge and finished cells leave no other way), early (another way would make a ring or join both ends too soon), order (another way would break the order), trap (another way would leave a cell in because stuck) or wrong (this line must go); cell is the cell it is about, steps the pairs of cells to join or, for wrong, to part, and lines the board after it. Set solve to true to get the whole path too.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => pathKindOf(size, 'easy') >= 0, 'Use 6, 7 or 8.')
+          .default(6),
+        level: z.enum(['easy', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        lines: z
+          .string()
+          .max(64)
+          .regex(/^[0-3]*$/)
+          .optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, lines: sent, solve }) => {
+      try {
+        const puzzle = createPath(pathKindOf(size, level), seed);
+        const lines = sent === undefined ? noLines(puzzle) : unpackLines(puzzle, sent);
+        if (!lines) {
+          throw new RangeError(
+            `lines needs ${size * size} digits from 0 to 3, without a line through a wall or off the board, a ring, or more lines in a cell than can meet there.`,
+          );
+        }
+        const pairsOf = (edges: Iterable<number>) =>
+          [...edges].toSorted((one, two) => one - two).map((edge) => pathCellsOf(size, edge));
+        const hint = pathHintFor(puzzle, lines);
+        const result = {
+          size,
+          level,
+          seed,
+          numbers: puzzle.numbers,
+          walls: pairsOf(puzzle.walls),
+          lines: packLines(lines),
+          reached: pathReached(puzzle, lines),
+          clashes: [...pathClashesOf(puzzle, lines)].toSorted((one, two) => one - two),
+          solved: isPathSolved(puzzle, lines),
+          next: hint && {
+            reason: hint.reason,
+            cell: hint.cell,
+            steps: pairsOf(hint.edges),
+            because: hint.because,
+            lines: packLines(applyPathHint(lines, hint)),
+          },
+          ...(solve ? { solution: packLines(linesAlong(size, puzzle.path)), path: puzzle.path } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid number path request.',
             },
           ],
         };

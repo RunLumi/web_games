@@ -1,0 +1,105 @@
+{
+  "name": "Staza brojeva",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Staza brojeva onlajn | Besplatno, neograničeno, svaki dan",
+  "summary": "Povuci jednu liniju kroz sva polja i obiđi brojeve redom. Nikad ne moraš da pogađaš.",
+  "description": "Igraj Stazu brojeva besplatno: jedna linija kroz svako polje, brojevi redom. Bezbroj zagonetki, svaki dan nova i saveti koji kažu zašto.",
+  "keywords": "staza brojeva, igra poveži brojeve, povezivanje brojeva redom, mozgalica jednom linijom, popuni sva polja jednom linijom, zagonetka sa putanjom onlajn, dnevna mozgalica",
+  "steps": [
+    "Nacrtaj jednu liniju koja kreće od 1, prolazi brojeve redom i završava se na najvećem.",
+    "Linija prolazi kroz svako polje tačno jednom: gore, dole, levo ili desno, nikad dijagonalno i nikad kroz debeli zid.",
+    "Prevlači od polja do polja ili dodirni dva susedna polja. Možeš da počneš bilo gde, a delovi se spoje kasnije. Prevuci unazad od kraja linije da je ukloniš."
+  ],
+  "example": "Ugaono polje bez broja ima samo dva puta za ulaz i izlaz, pa linija koristi oba. Taj ugao možeš da nacrtaš pre nego što znaš kako linija stiže do njega.",
+  "faqs": [
+    {
+      "q": "Kako se rešava staza brojeva?",
+      "a": "Traži polja sa malo izlaza. Linija u svako polje ulazi i iz njega izlazi, osim kod prvog i poslednjeg broja. Ako zidovi, ivica ili druge linije ostavljaju samo dva puta, linija koristi oba. Uglovi su dobar početak."
+    },
+    {
+      "q": "Da li moram da počnem od 1?",
+      "a": "Ne. Možeš da nacrtaš bilo koji deo u koji si siguran, bilo gde na tabli, i kasnije da spojiš delove."
+    },
+    {
+      "q": "Da li ikad moram da pogađam?",
+      "a": "Ne. Pre nego što vidiš zagonetku, igra je rešava korak po korak samo na osnovu onoga što se vidi na tabli. Svaki korak je siguran, pa postoji samo jedno rešenje."
+    },
+    {
+      "q": "Šta pokazuju saveti?",
+      "a": "Savet označi polje, tačkicama pokaže kuda linija mora da ide i kaže zašto. Pritisni dugme ponovo da je nacrtaš. Ako je neki deo tvoje linije pogrešan, savet prvo pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lakog i teškog nivoa?",
+      "a": "Na lakom nivou dovoljno je da pogledaš jedno polje i prebrojiš njegove izlaze. Na teškom ima manje brojeva i bar jednom moraš da uočiš da bi neka linija zarobila drugo polje."
+    },
+    {
+      "q": "Koliko ima zagonetki?",
+      "a": "Koliko god želiš. „Nova zagonetka“ svaki put pravi novu na tabli 6 × 6, 7 × 7 ili 8 × 8, bez dnevnog ograničenja."
+    },
+    {
+      "q": "Kako da igram protiv druga?",
+      "a": "Reši zagonetku i pritisni „Podeli rezultat“. Link otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rešenje ne pokazuje."
+    },
+    {
+      "q": "Šta je dnevna zagonetka?",
+      "a": "Jedna zagonetka 7 × 7, ista za sve, koja se menja u ponoć: laka od ponedeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Po jednu nezavršenu zagonetku svake veličine i nivoa, najbolja vremena bez saveta i broj dana zaredom, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Drug",
+    "newBest": "Novo najbolje vreme!",
+    "undo": "Opozovi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Rešeno!",
+    "time": "Vreme",
+    "hint": "Savet",
+    "hints": "Iskorišćeni saveti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "level": "Nivo",
+    "easy": "Lako",
+    "hard": "Teško",
+    "tapHint": "Prevuci s polja na sledeće da crtaš.",
+    "whyWrong": "Ovaj deo linije je pogrešan.",
+    "gameName": "Staza brojeva",
+    "boardLabel": "Staza brojeva",
+    "clear": "Obriši sve",
+    "squares": "Polja",
+    "line": "Linija",
+    "wall": "Zid",
+    "up": "gore",
+    "down": "dole",
+    "left": "levo",
+    "right": "desno",
+    "blocked": "Linija ne može tamo.",
+    "order": "Brojevi nisu po redu.",
+    "whyWays": "Zidovi, ivica i gotova polja ostavljaju samo put s tačkicama.",
+    "whyEarly": "Svi drugi putevi su zatvoreni ili bi prerano zatvorili liniju.",
+    "whyOrder": "Drugi putevi su zatvoreni, prerano zatvaraju liniju ili kvare redosled.",
+    "whyTrap": "Svi drugi putevi su zatvoreni ili bi polju s isprekidanim okvirom ostavili premalo izlaza."
+  }
+}

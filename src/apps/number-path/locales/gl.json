@@ -1,0 +1,105 @@
+{
+  "name": "Camiño de números",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Camiño de números en liña | De balde, sen límite, cada día",
+  "summary": "Traza unha soa liña por todos os cadros e pasa polos números en orde. Nunca tes que adiviñar.",
+  "description": "Xoga de balde a Camiño de números: unha liña por todos os cadros, cos números en orde. Taboleiros sen límite, un novo cada día e pistas que explican por que.",
+  "keywords": "camiño de números, unir números en orde, xogo dunha soa liña, encher todos os cadros cunha liña, crebacabezas de camiños, xogos de lóxica en galego, reto diario de números",
+  "steps": [
+    "Traza unha soa liña que comece no 1, pase polos números en orde e remate no máis alto.",
+    "A liña pasa por cada cadro exactamente unha vez: arriba, abaixo, á esquerda ou á dereita, nunca en diagonal nin a través dun muro groso.",
+    "Arrastra dun cadro a outro ou toca dous cadros veciños. Podes comezar onde queiras e os anacos únense despois. Arrastra cara atrás desde o extremo dunha liña para quitala."
+  ],
+  "example": "Un cadro de esquina sen número só ten dúas maneiras de entrar e saír, así que a liña usa as dúas. Podes trazar esa esquina antes de saber como chega a liña ata alí.",
+  "faqs": [
+    {
+      "q": "Como se resolve un camiño de números?",
+      "a": "Busca os cadros con poucas saídas. A liña entra e sae de todos os cadros, agás do primeiro e do último número. Se os muros, o bordo ou outras liñas só deixan dúas vías, a liña usa as dúas. As esquinas son un bo comezo."
+    },
+    {
+      "q": "Teño que comezar polo 1?",
+      "a": "Non. Podes trazar calquera anaco do que esteas seguro, en calquera parte do taboleiro, e unir os anacos despois."
+    },
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Antes de amosarche un taboleiro, o xogo resólveo paso a paso a partir do que se ve nel. Cada paso é seguro, así que só hai unha solución."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "A pista marca un cadro, mostra con puntos por onde ten que ir a liña e di por que. Preme o botón outra vez para trazala. Se algún anaco da túa liña está mal, a pista mostra iso primeiro."
+    },
+    {
+      "q": "Que diferenza hai entre fácil e difícil?",
+      "a": "No fácil abonda con mirar un cadro e contar as súas saídas. No difícil hai menos números e, polo menos unha vez, tes que ver que unha liña deixaría outro cadro atrapado."
+    },
+    {
+      "q": "Cantos taboleiros hai?",
+      "a": "Os que queiras. «Novo taboleiro» crea un novo cada vez con 6 × 6, 7 × 7 ou 8 × 8 cadros, sen límite diario."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co teu tempo para superar. Non amosa a solución."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un taboleiro de 7 × 7 igual para todos que cambia á medianoite: fácil de luns a venres e difícil na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Un taboleiro sen rematar de cada tamaño e nivel, os mellores tempos sen pistas e os días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "undo": "Desfacer",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "tapHint": "Arrastra dun cadro ao seguinte para trazar.",
+    "whyWrong": "Este anaco da liña está mal.",
+    "gameName": "Camiño de números",
+    "boardLabel": "Camiño de números",
+    "clear": "Limpar",
+    "squares": "Cadros",
+    "line": "Liña",
+    "wall": "Muro",
+    "up": "arriba",
+    "down": "abaixo",
+    "left": "á esquerda",
+    "right": "á dereita",
+    "blocked": "A liña non pode ir por aí.",
+    "order": "Os números non están en orde.",
+    "whyWays": "Muros, bordo e cadros completos só deixan a vía de puntos.",
+    "whyEarly": "As demais vías están pechadas ou pecharían a liña antes de tempo.",
+    "whyOrder": "As demais vías están pechadas, pechan a liña antes de tempo ou rompen a orde dos números.",
+    "whyTrap": "As demais vías están pechadas ou deixarían sen saídas abondas un cadro de bordo descontinuo."
+  }
+}

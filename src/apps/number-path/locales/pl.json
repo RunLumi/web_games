@@ -1,0 +1,105 @@
+{
+  "name": "Ścieżka liczb",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Ścieżka liczb online | Za darmo, bez limitu, codziennie nowa",
+  "summary": "Narysuj jedną linię przez wszystkie pola i odwiedź liczby po kolei. Nigdy nie musisz zgadywać.",
+  "description": "Graj w Ścieżkę liczb za darmo: jedna linia przez wszystkie pola, liczby po kolei. Zagadki bez limitu, nowa każdego dnia i podpowiedzi z wyjaśnieniem.",
+  "keywords": "ścieżka liczb, łączenie liczb po kolei, gra w jedną linię, wypełnij wszystkie pola jedną linią, łamigłówka jedną kreską, łamigłówki logiczne online, codzienna łamigłówka z liczbami",
+  "steps": [
+    "Narysuj jedną linię, która zaczyna się na 1, przechodzi przez liczby po kolei i kończy na największej.",
+    "Linia przechodzi przez każde pole dokładnie raz: w górę, w dół, w lewo lub w prawo, nigdy po skosie i nigdy przez grubą ścianę.",
+    "Przeciągaj od pola do pola albo stuknij dwa sąsiednie pola. Możesz zacząć w dowolnym miejscu, a kawałki połączą się później. Przeciągnij wstecz od końca linii, aby ją usunąć."
+  ],
+  "example": "Narożne pole bez liczby ma tylko dwie drogi wejścia i wyjścia, więc linia korzysta z obu. Możesz narysować ten narożnik, zanim dowiesz się, jak linia tam dotrze.",
+  "faqs": [
+    {
+      "q": "Jak rozwiązać ścieżkę liczb?",
+      "a": "Szukaj pól z małą liczbą wyjść. Linia wchodzi do każdego pola i z niego wychodzi, z wyjątkiem pierwszej i ostatniej liczby. Jeśli ściany, krawędź lub inne linie zostawiają tylko dwie drogi, linia korzysta z obu. Narożniki to dobry początek."
+    },
+    {
+      "q": "Czy muszę zaczynać od 1?",
+      "a": "Nie. Możesz narysować dowolny kawałek, którego jesteś pewien, w każdym miejscu planszy, a kawałki połączyć później."
+    },
+    {
+      "q": "Czy trzeba czasem zgadywać?",
+      "a": "Nie. Zanim zobaczysz zagadkę, gra rozwiązuje ją krok po kroku tylko na podstawie tego, co widać na planszy. Każdy krok jest pewny, więc rozwiązanie jest tylko jedno."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź zaznacza pole, pokazuje kropkami, którędy musi iść linia, i mówi dlaczego. Naciśnij przycisk jeszcze raz, aby ją narysować. Jeśli jakiś kawałek twojej linii jest błędny, podpowiedź najpierw pokaże właśnie go."
+    },
+    {
+      "q": "Czym różni się poziom łatwy od trudnego?",
+      "a": "Na poziomie łatwym wystarczy spojrzeć na jedno pole i policzyć jego wyjścia. Na trudnym liczb jest mniej i przynajmniej raz trzeba zauważyć, że jakaś linia zablokowałaby inne pole."
+    },
+    {
+      "q": "Ile jest zagadek?",
+      "a": "Ile tylko chcesz. „Nowa zagadka” za każdym razem tworzy nową na 6 × 6, 7 × 7 lub 8 × 8 pól, bez dziennego limitu."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę z twoim czasem do pobicia. Nie pokazuje rozwiązania."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "Jedna zagadka 7 × 7, taka sama dla wszystkich, zmieniana o północy: łatwa od poniedziałku do piątku i trudna w weekend."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Po jednej niedokończonej zagadce każdego rozmiaru i poziomu, najlepsze czasy bez podpowiedzi i liczbę dni z rzędu – tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "undo": "Cofnij",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "hard": "Trudny",
+    "tapHint": "Przeciągnij z pola na sąsiednie, aby rysować.",
+    "whyWrong": "Ten kawałek linii jest błędny.",
+    "gameName": "Ścieżka liczb",
+    "boardLabel": "Ścieżka liczb",
+    "clear": "Wyczyść",
+    "squares": "Pola",
+    "line": "Linia",
+    "wall": "Ściana",
+    "up": "w górę",
+    "down": "w dół",
+    "left": "w lewo",
+    "right": "w prawo",
+    "blocked": "Linia nie może tam pójść.",
+    "order": "Liczby nie są po kolei.",
+    "whyWays": "Ściany, krawędź i gotowe pola zostawiają tylko drogę z kropek.",
+    "whyEarly": "Inne drogi są zablokowane albo zamknęłyby linię za wcześnie.",
+    "whyOrder": "Inne drogi są zablokowane, zamykają linię za wcześnie albo psują kolejność liczb.",
+    "whyTrap": "Inne drogi są zablokowane albo zostawiłyby za mało wyjść z pola z przerywaną ramką."
+  }
+}

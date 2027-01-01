@@ -1,0 +1,105 @@
+{
+  "name": "Sifferstigen",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Sifferstigen online | Gratis sifferpussel, obegränsat och dagligt",
+  "summary": "Dra en enda linje genom alla rutor och ta siffrorna i ordning. Du behöver aldrig gissa.",
+  "description": "Spela Sifferstigen gratis: dra en linje genom alla rutor och ta talen i ordning. Obegränsat med pussel, ett nytt varje dag och tips som förklarar varför.",
+  "keywords": "sifferstig, förbind siffrorna i ordning, en linje genom alla rutor, rita med ett streck, vägpussel online, logikspel med siffror, dagligt sifferpussel",
+  "steps": [
+    "Dra en enda linje som börjar vid 1, går till talen i ordning och slutar vid det högsta.",
+    "Linjen går genom varje ruta exakt en gång: uppåt, nedåt, åt vänster eller höger, aldrig snett och aldrig genom en tjock vägg.",
+    "Dra från ruta till ruta, eller tryck på två rutor bredvid varandra. Du kan börja var som helst och koppla ihop bitarna senare. Dra bakåt från änden av en linje för att ta bort den."
+  ],
+  "example": "En hörnruta utan siffra har bara två vägar in och ut, så linjen använder båda. Du kan rita det hörnet innan du vet hur linjen tar sig dit.",
+  "faqs": [
+    {
+      "q": "Hur löser jag Sifferstigen?",
+      "a": "Leta efter rutor med få vägar ut. Linjen går in i och ut ur varje ruta utom vid det första och det sista talet. Om väggar, kanten eller andra linjer bara lämnar två vägar, använder linjen båda. Hörnen är en bra början."
+    },
+    {
+      "q": "Måste jag börja vid 1?",
+      "a": "Nej. Du kan rita vilken bit som helst som du är säker på, var som helst på brädet, och koppla ihop bitarna senare."
+    },
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se ett pussel löser spelet det steg för steg utifrån det som syns på brädet. Varje steg är säkert, så det finns bara en lösning."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar en ruta, visar med prickar vart linjen måste gå och säger varför. Tryck på knappen igen för att rita den. Om en bit av din linje är fel visar tipset det först."
+    },
+    {
+      "q": "Vad är skillnaden mellan lätt och svår?",
+      "a": "På lätt räcker det att titta på en ruta och räkna vägarna ut. På svår finns det färre tal, och minst en gång måste du se att en linje skulle stänga in en annan ruta."
+    },
+    {
+      "q": "Hur många pussel finns det?",
+      "a": "Så många du vill. ”Nytt pussel” skapar ett nytt varje gång med 6 × 6, 7 × 7 eller 8 × 8 rutor, utan någon daglig gräns."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 7 × 7 som är likadant för alla och byts vid midnatt: lätt från måndag till fredag och svårt på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Ett oavslutat pussel för varje storlek och nivå, dina bästa tider utan tips och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "hard": "Svår",
+    "tapHint": "Dra från en ruta till nästa för att rita.",
+    "whyWrong": "Den här biten av linjen är fel.",
+    "gameName": "Sifferstigen",
+    "boardLabel": "Sifferstigen",
+    "clear": "Rensa",
+    "squares": "Rutor",
+    "line": "Linje",
+    "wall": "Vägg",
+    "up": "uppåt",
+    "down": "nedåt",
+    "left": "vänster",
+    "right": "höger",
+    "blocked": "Linjen kan inte gå dit.",
+    "order": "Talen kommer inte i ordning.",
+    "whyWays": "Väggar, kanten och färdiga rutor lämnar bara den prickade vägen.",
+    "whyEarly": "Alla andra vägar är spärrade eller skulle sluta linjen för tidigt.",
+    "whyOrder": "Alla andra vägar är spärrade, sluter linjen för tidigt eller bryter talens ordning.",
+    "whyTrap": "Alla andra vägar är spärrade eller skulle ge en ruta med streckad kant för få vägar ut."
+  }
+}

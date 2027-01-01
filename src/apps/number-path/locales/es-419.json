@@ -1,0 +1,105 @@
+{
+  "name": "Camino de números",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Camino de números en línea | Gratis, sin límite, nuevo cada día",
+  "summary": "Traza una sola línea por todas las casillas y pasa por los números en orden. Nunca tienes que adivinar.",
+  "description": "Juega Camino de números gratis: una sola línea por todas las casillas y los números en orden. Juegos sin límite, uno nuevo cada día y pistas que explican por qué.",
+  "keywords": "camino de números, unir números en orden, juego de unir los números, llenar todas las casillas con una línea, juego de una sola línea, rompecabezas de caminos, reto diario",
+  "steps": [
+    "Traza una sola línea que empiece en el 1, pase por los números en orden y termine en el más alto.",
+    "La línea pasa exactamente una vez por cada casilla: arriba, abajo, izquierda o derecha, nunca en diagonal ni a través de una pared gruesa.",
+    "Arrastra de casilla en casilla, o toca dos casillas que estén juntas. Puedes empezar donde quieras y los tramos se unen después. Arrastra hacia atrás desde la punta de una línea para borrarla."
+  ],
+  "example": "Una casilla de esquina sin número solo tiene dos entradas o salidas, así que la línea usa las dos. Puedes dibujar esa esquina antes de saber cómo llega la línea hasta ahí.",
+  "faqs": [
+    {
+      "q": "¿Cómo se resuelve un camino de números?",
+      "a": "Busca las casillas con pocas salidas. La línea entra y sale de todas las casillas, menos del primer y el último número. Si las paredes, el borde u otras líneas dejan solo dos caminos, la línea usa los dos. Las esquinas son un buen comienzo."
+    },
+    {
+      "q": "¿Tengo que empezar en el 1?",
+      "a": "No. Puedes dibujar cualquier tramo del que estés seguro, en cualquier parte del tablero, y unir los tramos después."
+    },
+    {
+      "q": "¿Alguna vez hay que adivinar?",
+      "a": "No. Antes de mostrarte un tablero, el juego lo resuelve paso a paso a partir de lo que se ve en él. Cada paso es seguro, así que solo hay una solución."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca una casilla, muestra con puntos por dónde debe ir la línea y explica por qué. Presiona el botón otra vez para dibujarla. Si un tramo de tu línea está mal, la pista lo señala primero."
+    },
+    {
+      "q": "¿Qué diferencia hay entre fácil y difícil?",
+      "a": "En fácil alcanza con mirar una casilla y contar sus salidas. En difícil hay menos números y, al menos una vez, tienes que ver que una línea dejaría atorada otra casilla."
+    },
+    {
+      "q": "¿Cuántos juegos hay?",
+      "a": "Todos los que quieras. “Juego nuevo” crea uno distinto cada vez, de 6 × 6, 7 × 7 u 8 × 8 casillas, sin límite diario."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y presiona “Compartir resultado”. El enlace abre el mismo tablero con tu tiempo a superar. No muestra la solución."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un juego de 7 × 7 igual para todos que cambia a medianoche: fácil de lunes a viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Un tablero sin terminar de cada tamaño y nivel, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nuevo mejor tiempo!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu avance se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El siguiente reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "tapHint": "Arrastra de una casilla a la siguiente para dibujar.",
+    "whyWrong": "Este tramo de la línea está mal.",
+    "gameName": "Camino de números",
+    "boardLabel": "Camino de números",
+    "clear": "Borrar todo",
+    "squares": "Casillas",
+    "line": "Línea",
+    "wall": "Pared",
+    "up": "arriba",
+    "down": "abajo",
+    "left": "izquierda",
+    "right": "derecha",
+    "blocked": "La línea no puede ir ahí.",
+    "order": "Los números no están en orden.",
+    "whyWays": "Las paredes, el borde y las casillas listas solo dejan el camino punteado.",
+    "whyEarly": "Los demás caminos están bloqueados o cerrarían la línea demasiado pronto.",
+    "whyOrder": "Los demás caminos están bloqueados, cierran la línea antes de tiempo o rompen el orden.",
+    "whyTrap": "Los demás caminos están bloqueados o dejarían sin salidas suficientes una casilla de borde punteado."
+  }
+}

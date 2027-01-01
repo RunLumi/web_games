@@ -1,0 +1,105 @@
+{
+  "name": "Skaitļu ceļš",
+  "categoryName": "Loģikas un režģa mīklas",
+  "title": "Skaitļu ceļš tiešsaistē | Bez maksas, bez limita, ik dienu jauns",
+  "summary": "Novelc vienu līniju caur visām rūtiņām un apmeklē skaitļus pēc kārtas. Minēt nevajag nekad.",
+  "description": "Spēlē Skaitļu ceļš bez maksas: novelc vienu līniju caur visām rūtiņām, ejot skaitļus pēc kārtas. Neierobežotas mīklas, ik dienu jauna un padomi ar iemeslu.",
+  "keywords": "skaitļu ceļš, skaitļu ceļa mīkla, savieno skaitļus pēc kārtas, vienas līnijas mīkla, aizpildi visas rūtiņas ar vienu līniju, ceļa mīkla tiešsaistē, dienas ceļa mīkla",
+  "steps": [
+    "Novelc vienu līniju, kas sākas pie 1, iet caur skaitļiem pēc kārtas un beidzas pie lielākā.",
+    "Līnija iet caur katru rūtiņu tieši vienu reizi: augšup, lejup, pa kreisi vai pa labi, nekad pa diagonāli un nekad caur biezu sienu.",
+    "Velc no rūtiņas uz rūtiņu vai pieskaries divām blakus rūtiņām. Sākt var jebkur, posmi savienosies vēlāk. Lai līniju noņemtu, velc atpakaļ no tās gala."
+  ],
+  "example": "Stūra rūtiņai bez skaitļa ir tikai divi ceļi, pa kuriem ieiet un iziet, tāpēc līnija izmanto abus. Šo stūri var novilkt, vēl nezinot, kā līnija līdz tam nonāks.",
+  "faqs": [
+    {
+      "q": "Kā atrisināt skaitļu ceļa mīklu?",
+      "a": "Meklē rūtiņas ar maz izejām. Līnija ieiet katrā rūtiņā un iziet no tās, izņemot pirmo un pēdējo skaitli. Ja sienas, mala vai citas līnijas atstāj tikai divus ceļus, līnija izmanto abus. Stūri ir labs sākums."
+    },
+    {
+      "q": "Vai jāsāk pie 1?",
+      "a": "Nē. Vari novilkt jebkuru posmu, par kuru esi drošs, jebkurā laukuma vietā un posmus savienot vēlāk."
+    },
+    {
+      "q": "Vai kādreiz ir jāmin?",
+      "a": "Nē. Pirms tu redzi mīklu, spēle to atrisina soli pa solim, izmantojot tikai to, kas redzams laukumā. Katrs solis ir drošs, tāpēc atrisinājums ir tikai viens."
+    },
+    {
+      "q": "Ko pasaka padomi?",
+      "a": "Padoms iezīmē rūtiņu, ar punktiem parāda, kur līnijai jāiet, un paskaidro, kāpēc. Nospied pogu vēlreiz, lai to novilktu. Ja kāds tavas līnijas posms ir nepareizs, vispirms parāda to."
+    },
+    {
+      "q": "Ar ko viegls līmenis atšķiras no grūta?",
+      "a": "Vieglajā līmenī pietiek apskatīt vienu rūtiņu un saskaitīt tās izejas. Grūtajā skaitļu ir mazāk, un vismaz reizi jāpamana, ka līnija atstātu citu rūtiņu strupceļā."
+    },
+    {
+      "q": "Cik ir mīklu?",
+      "a": "Cik vien vēlies. „Jauna mīkla” katru reizi izveido jaunu ar 6 × 6, 7 × 7 vai 8 × 8 rūtiņām, bez dienas limita."
+    },
+    {
+      "q": "Kā spēlēt pret draugu?",
+      "a": "Atrisini mīklu un spied „Kopīgot rezultātu”. Saite atver to pašu mīklu ar tavu laiku, kas jāpārspēj. Atrisinājumu tā neparāda."
+    },
+    {
+      "q": "Kas ir dienas mīkla?",
+      "a": "Viena 7 × 7 mīkla, visiem vienāda, kas mainās pusnaktī: viegla no pirmdienas līdz piektdienai un grūta nedēļas nogalē."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Pa vienai nepabeigtai mīklai katram izmēram un līmenim, labākos laikus bez padomiem un dienu sēriju – tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna mīkla",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "you": "Tu",
+    "best": "Rekords",
+    "size": "Izmērs",
+    "friend": "Draugs",
+    "newBest": "Jauns labākais laiks!",
+    "undo": "Atsaukt",
+    "processedLocally": "Progress paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "daily": "Dienas mīkla",
+    "solved": "Atrisināts!",
+    "time": "Laiks",
+    "hint": "Padoms",
+    "hints": "Izmantotie padomi",
+    "fillIn": "Izdarīt",
+    "dayStreak": "Dienas pēc kārtas",
+    "nextDaily": "Nākamā dienas mīkla būs pusnaktī.",
+    "row": "Rinda",
+    "column": "Kolonna",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "hard": "Grūts",
+    "tapHint": "Zīmē, velkot no rūtiņas uz blakus rūtiņu.",
+    "whyWrong": "Šis līnijas posms ir nepareizs.",
+    "gameName": "Skaitļu ceļš",
+    "boardLabel": "Skaitļu ceļš",
+    "clear": "Notīrīt",
+    "squares": "Rūtiņas",
+    "line": "Līnija",
+    "wall": "Siena",
+    "up": "augšup",
+    "down": "lejup",
+    "left": "pa kreisi",
+    "right": "pa labi",
+    "blocked": "Līnija tur nevar iet.",
+    "order": "Skaitļi nav pēc kārtas.",
+    "whyWays": "Sienas, mala un pabeigtās rūtiņas atstāj tikai punktēto ceļu.",
+    "whyEarly": "Citi ceļi ir slēgti vai noslēgtu līniju par agru.",
+    "whyOrder": "Citi ceļi ir slēgti, noslēdz līniju par agru vai jauc skaitļu secību.",
+    "whyTrap": "Citi ceļi ir slēgti vai atstātu rūtiņai ar raustīto malu par maz izeju."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Laluan Nombor",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Teka-teki Laluan Nombor Percuma | Tanpa Had, Baharu Tiap Hari",
+  "summary": "Lukis satu garisan melalui setiap petak dan lalui nombor mengikut turutan. Tidak perlu meneka.",
+  "description": "Main Laluan Nombor percuma: satu garisan melalui semua petak, nombor ikut turutan. Teka-teki tanpa had, yang baharu setiap hari dan petunjuk berserta sebab.",
+  "keywords": "teka-teki laluan nombor, permainan laluan nombor, sambung nombor ikut turutan, isi semua petak dengan satu garisan, puzzle satu garisan, puzzle laluan online, teka-teki nombor harian",
+  "steps": [
+    "Lukis satu garisan yang bermula di 1, melalui nombor mengikut turutan dan berakhir di nombor terbesar.",
+    "Garisan melalui setiap petak tepat sekali: ke atas, bawah, kiri atau kanan, tidak sekali-kali menyerong atau menembusi dinding tebal.",
+    "Seret dari petak ke petak, atau ketik dua petak yang bersebelahan. Anda boleh mula di mana-mana, dan cantumkan bahagiannya kemudian. Seret berundur dari hujung garisan untuk membuangnya."
+  ],
+  "example": "Petak penjuru tanpa nombor hanya ada dua jalan masuk dan keluar, jadi garisan menggunakan kedua-duanya. Anda boleh melukis penjuru itu sebelum tahu bagaimana garisan sampai ke situ.",
+  "faqs": [
+    {
+      "q": "Bagaimana menyelesaikan teka-teki laluan nombor?",
+      "a": "Cari petak yang sedikit jalan keluarnya. Garisan masuk dan keluar dari setiap petak, kecuali pada nombor pertama dan terakhir. Jika dinding, tepi atau garisan lain hanya meninggalkan dua jalan, garisan guna kedua-duanya. Penjuru ialah permulaan yang baik."
+    },
+    {
+      "q": "Adakah saya perlu bermula di 1?",
+      "a": "Tidak. Anda boleh melukis mana-mana bahagian yang anda pasti, di mana-mana pada papan, dan mencantumkannya kemudian."
+    },
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum teka-teki dipaparkan, permainan menyelesaikannya langkah demi langkah daripada apa yang kelihatan pada papan. Setiap langkah pasti, jadi hanya ada satu penyelesaian."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda sebuah petak, menunjukkan dengan titik arah yang mesti dilalui garisan dan menerangkan sebabnya. Tekan butang itu sekali lagi untuk melukisnya. Jika ada bahagian garisan anda yang salah, itu ditunjukkan dahulu."
+    },
+    {
+      "q": "Apakah beza antara mudah dan sukar?",
+      "a": "Pada tahap mudah, memadai melihat satu petak dan mengira jalan keluarnya. Pada tahap sukar, nombornya lebih sedikit, dan sekurang-kurangnya sekali anda perlu nampak bahawa sesuatu garisan akan membuat petak lain buntu."
+    },
+    {
+      "q": "Berapa banyak teka-teki yang ada?",
+      "a": "Sebanyak yang anda mahu. “Teka-teki baharu” membuat yang baharu setiap kali dengan 6 × 6, 7 × 7 atau 8 × 8 petak, tanpa had harian."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki 7 × 7 yang sama untuk semua orang dan bertukar pada tengah malam: mudah dari Isnin hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Satu teka-teki belum siap bagi setiap saiz dan tahap, masa terbaik anda tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "hard": "Sukar",
+    "tapHint": "Seret dari satu petak ke petak seterusnya untuk melukis.",
+    "whyWrong": "Bahagian garisan ini salah.",
+    "gameName": "Laluan Nombor",
+    "boardLabel": "Laluan Nombor",
+    "clear": "Kosongkan",
+    "squares": "Petak",
+    "line": "Garisan",
+    "wall": "Dinding",
+    "up": "atas",
+    "down": "bawah",
+    "left": "kiri",
+    "right": "kanan",
+    "blocked": "Garisan tidak boleh ke situ.",
+    "order": "Nombor tidak mengikut turutan.",
+    "whyWays": "Dinding, tepi dan petak siap hanya tinggalkan jalan bertitik.",
+    "whyEarly": "Jalan lain terhalang atau akan menutup garisan terlalu awal.",
+    "whyOrder": "Jalan lain terhalang, menutup garisan terlalu awal atau merosakkan turutan nombor.",
+    "whyTrap": "Jalan lain terhalang atau menyebabkan petak bersempadan putus-putus kurang jalan keluar."
+  }
+}

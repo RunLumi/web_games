@@ -1,0 +1,105 @@
+{
+  "name": "Put brojeva",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Put brojeva online | Besplatno, bez ograničenja, svaki dan",
+  "summary": "Povuci jednu crtu kroz sva polja i prođi brojeve po redu. Nikad ne moraš pogađati.",
+  "description": "Igraj Put brojeva besplatno: jedna crta kroz svako polje i brojevi po redu. Neograničeno zagonetki, svaki dan nova i savjeti koji kažu zašto.",
+  "keywords": "put brojeva, zagonetka spoji brojeve, spajanje brojeva po redu, igra jednim potezom, ispuni sva polja jednom crtom, zagonetka s putem online, dnevna zagonetka",
+  "steps": [
+    "Nacrtaj jednu crtu koja počinje na 1, prolazi brojeve po redu i završava na najvećem.",
+    "Crta prolazi kroz svako polje točno jednom: gore, dolje, lijevo ili desno, nikad dijagonalno i nikad kroz debeli zid.",
+    "Povlači od polja do polja ili dodirni dva susjedna polja. Možeš početi bilo gdje, a dijelovi se spoje kasnije. Povuci unatrag s kraja crte da je makneš."
+  ],
+  "example": "Kutno polje bez broja ima samo dva puta unutra i van, pa crta koristi oba. Taj kut možeš nacrtati prije nego što znaš kako crta dolazi do njega.",
+  "faqs": [
+    {
+      "q": "Kako riješiti put brojeva?",
+      "a": "Traži polja s malo izlaza. Crta u svako polje ulazi i iz njega izlazi, osim kod prvog i posljednjeg broja. Ako zidovi, rub ili druge crte ostavljaju samo dva puta, crta koristi oba. Kutovi su dobar početak."
+    },
+    {
+      "q": "Moram li početi od 1?",
+      "a": "Ne. Možeš nacrtati bilo koji dio u koji si siguran, bilo gdje na ploči, i kasnije spojiti dijelove."
+    },
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš zagonetku, igra je rješava korak po korak samo na temelju onoga što se vidi na ploči. Svaki je korak siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Što pokazuju savjeti?",
+      "a": "Savjet označi polje, točkicama pokaže kuda crta mora ići i kaže zašto. Pritisni gumb ponovno da je nacrtaš. Ako je neki dio tvoje crte pogrešan, savjet najprije pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lake i teške razine?",
+      "a": "Na lakoj razini dovoljno je pogledati jedno polje i prebrojiti njegove izlaze. Na teškoj je brojeva manje i barem jednom moraš uočiti da bi neka crta zarobila drugo polje."
+    },
+    {
+      "q": "Koliko ima zagonetki?",
+      "a": "Koliko god želiš. „Nova zagonetka” svaki put stvara novu na ploči 6 × 6, 7 × 7 ili 8 × 8, bez dnevnog ograničenja."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Riješi zagonetku i pritisni „Podijeli rezultat“. Poveznica otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Jedna zagonetka 7 × 7, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Po jednu nedovršenu zagonetku svake veličine i razine, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Poništi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "level": "Razina",
+    "easy": "Lako",
+    "hard": "Teško",
+    "tapHint": "Povuci s jednog polja na drugo za crtanje.",
+    "whyWrong": "Ovaj dio crte je pogrešan.",
+    "gameName": "Put brojeva",
+    "boardLabel": "Put brojeva",
+    "clear": "Obriši sve",
+    "squares": "Polja",
+    "line": "Crta",
+    "wall": "Zid",
+    "up": "gore",
+    "down": "dolje",
+    "left": "lijevo",
+    "right": "desno",
+    "blocked": "Crta ne može onamo.",
+    "order": "Brojevi nisu po redu.",
+    "whyWays": "Zidovi, rub i gotova polja ostavljaju samo put s točkicama.",
+    "whyEarly": "Svi ostali putovi su zatvoreni ili bi prerano zatvorili crtu.",
+    "whyOrder": "Ostali putovi su zatvoreni, prerano zatvaraju crtu ili kvare redoslijed brojeva.",
+    "whyTrap": "Svi ostali putovi su zatvoreni ili bi ostavili premalo izlaza polju s iscrtkanim rubom."
+  }
+}

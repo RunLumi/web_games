@@ -1,0 +1,105 @@
+{
+  "name": "Tallstien",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Tallstien på nett | Gratis, ubegrenset, ny oppgave hver dag",
+  "summary": "Tegn én strek gjennom alle rutene og ta tallene i rekkefølge. Du trenger aldri å gjette.",
+  "description": "Spill Tallstien gratis: tegn én strek gjennom alle rutene og ta tallene i rekkefølge. Ubegrenset med oppgaver, en ny hver dag og hint som forklarer hvorfor.",
+  "keywords": "tallsti, koble tallene i rekkefølge, strekspill med tall, fyll alle rutene med én strek, tegn én strek uten å løfte, logikkspill på nett, dagens tallnøtt",
+  "steps": [
+    "Tegn én strek som starter på 1, tar tallene i rekkefølge og ender på det høyeste.",
+    "Streken går gjennom hver rute nøyaktig én gang: opp, ned, til venstre eller til høyre, aldri på skrå og aldri gjennom en tykk vegg.",
+    "Dra fra rute til rute, eller trykk på to ruter ved siden av hverandre. Du kan starte hvor som helst, og bitene kobles sammen senere. Dra bakover fra enden av en strek for å fjerne den."
+  ],
+  "example": "En hjørnerute uten tall har bare to veier inn og ut, så streken bruker begge. Du kan tegne det hjørnet før du vet hvordan streken kommer dit.",
+  "faqs": [
+    {
+      "q": "Hvordan løser jeg en tallsti?",
+      "a": "Se etter ruter med få veier ut. Streken går inn og ut av hver rute, unntatt det første og det siste tallet. Hvis vegger, kanten eller andre streker bare lar to veier stå igjen, bruker streken begge. Hjørnene er en god start."
+    },
+    {
+      "q": "Må jeg starte på 1?",
+      "a": "Nei. Du kan tegne en hvilken som helst bit du er sikker på, hvor som helst på brettet, og koble bitene sammen senere."
+    },
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Før du får se en oppgave, løser spillet den steg for steg ut fra det som synes på brettet. Hvert steg er sikkert, så det finnes bare én løsning."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer en rute, viser med prikker hvor streken må gå, og sier hvorfor. Trykk på knappen igjen for å tegne den. Hvis en bit av streken din er feil, viser hintet det først."
+    },
+    {
+      "q": "Hva er forskjellen på lett og vanskelig?",
+      "a": "På lett holder det å se på én rute og telle veiene ut. På vanskelig er det færre tall, og minst én gang må du se at en strek ville ha stengt inne en annen rute."
+    },
+    {
+      "q": "Hvor mange oppgaver finnes det?",
+      "a": "Så mange du vil. «Ny oppgave» lager en ny hver gang på 6 × 6, 7 × 7 eller 8 × 8 ruter, uten daglig grense."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven med tiden din å slå. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "En oppgave på 7 × 7 som er lik for alle og byttes ved midnatt: lett fra mandag til fredag og vanskelig i helgen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Én uferdig oppgave for hver størrelse og hvert nivå, bestetidene dine uten hint og dager på rad, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "undo": "Angre",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "level": "Nivå",
+    "easy": "Lett",
+    "hard": "Vanskelig",
+    "tapHint": "Dra fra en rute til den neste for å tegne.",
+    "whyWrong": "Denne biten av streken er feil.",
+    "gameName": "Tallstien",
+    "boardLabel": "Tallstien",
+    "clear": "Tøm",
+    "squares": "Ruter",
+    "line": "Strek",
+    "wall": "Vegg",
+    "up": "opp",
+    "down": "ned",
+    "left": "venstre",
+    "right": "høyre",
+    "blocked": "Streken kan ikke gå dit.",
+    "order": "Tallene er ikke i rekkefølge.",
+    "whyWays": "Vegger, kanten og ferdige ruter lar bare den prikkede veien stå igjen.",
+    "whyEarly": "Alle andre veier er stengt eller lukker streken for tidlig.",
+    "whyOrder": "Alle andre veier er stengt, lukker streken for tidlig eller bryter tallrekkefølgen.",
+    "whyTrap": "Alle andre veier er stengt eller ville gitt en rute med stiplet ramme for få veier ut."
+  }
+}

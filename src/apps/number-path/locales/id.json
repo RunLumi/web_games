@@ -1,0 +1,105 @@
+{
+  "name": "Jalur Angka",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Teka-teki Jalur Angka Online | Gratis, Tanpa Batas, Tiap Hari",
+  "summary": "Tarik satu garis melewati semua kotak dan lalui angka secara berurutan. Tanpa perlu menebak.",
+  "description": "Main Jalur Angka gratis: satu garis melewati semua kotak, angka berurutan. Teka-teki tanpa batas, satu yang baru tiap hari, dan petunjuk beserta alasannya.",
+  "keywords": "teka-teki jalur angka, game jalur angka, hubungkan angka berurutan, isi semua kotak dengan satu garis, puzzle satu garis, puzzle jalur online, puzzle angka harian",
+  "steps": [
+    "Tarik satu garis yang mulai dari 1, melewati angka secara berurutan, dan berakhir di angka terbesar.",
+    "Garis melewati setiap kotak tepat satu kali: ke atas, bawah, kiri, atau kanan, tidak pernah diagonal dan tidak menembus dinding tebal.",
+    "Seret dari kotak ke kotak, atau ketuk dua kotak yang bersebelahan. Kamu boleh mulai dari mana saja, potongannya disambung nanti. Seret mundur dari ujung garis untuk menghapusnya."
+  ],
+  "example": "Kotak sudut tanpa angka hanya punya dua jalan masuk dan keluar, jadi garis memakai keduanya. Sudut itu bisa digambar sebelum kamu tahu bagaimana garis sampai ke sana.",
+  "faqs": [
+    {
+      "q": "Bagaimana cara menyelesaikan teka-teki jalur angka?",
+      "a": "Cari kotak yang jalan keluarnya sedikit. Garis masuk dan keluar di setiap kotak, kecuali di angka pertama dan terakhir. Jika dinding, tepi, atau garis lain hanya menyisakan dua jalan, garis memakai keduanya. Sudut adalah awal yang baik."
+    },
+    {
+      "q": "Apakah harus mulai dari 1?",
+      "a": "Tidak. Kamu boleh menggambar potongan mana pun yang sudah kamu yakini, di mana saja di papan, lalu menyambungnya nanti."
+    },
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Sebelum teka-teki ditampilkan, game menyelesaikannya langkah demi langkah dari apa yang terlihat di papan. Setiap langkah pasti, jadi solusinya hanya satu."
+    },
+    {
+      "q": "Apa yang ditunjukkan petunjuk?",
+      "a": "Petunjuk menandai satu kotak, menunjukkan dengan titik-titik ke mana garis harus lewat, dan menjelaskan alasannya. Tekan tombolnya lagi untuk menggambarnya. Jika ada potongan garismu yang salah, itu ditunjukkan lebih dulu."
+    },
+    {
+      "q": "Apa bedanya mudah dan sulit?",
+      "a": "Pada tingkat mudah, cukup melihat satu kotak dan menghitung jalan keluarnya. Pada tingkat sulit, angkanya lebih sedikit, dan setidaknya sekali kamu harus melihat bahwa suatu garis akan membuat kotak lain buntu."
+    },
+    {
+      "q": "Ada berapa teka-teki?",
+      "a": "Sebanyak yang kamu mau. “Soal baru” membuat yang baru setiap kali dengan 6 × 6, 7 × 7, atau 8 × 8 kotak, tanpa batas harian."
+    },
+    {
+      "q": "Bagaimana cara bermain melawan teman?",
+      "a": "Selesaikan sebuah teka-teki lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dengan waktumu untuk dikalahkan. Solusinya tidak ditampilkan."
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Satu teka-teki 7 × 7 yang sama untuk semua orang dan berganti tengah malam: mudah dari Senin sampai Jumat dan sulit di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Satu teka-teki belum selesai untuk tiap ukuran dan tingkat, waktu terbaikmu tanpa petunjuk, dan jumlah hari beruntun, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "undo": "Urungkan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "hard": "Sulit",
+    "tapHint": "Seret dari satu kotak ke kotak berikutnya untuk menggambar.",
+    "whyWrong": "Potongan garis ini salah.",
+    "gameName": "Jalur Angka",
+    "boardLabel": "Jalur Angka",
+    "clear": "Bersihkan",
+    "squares": "Kotak",
+    "line": "Garis",
+    "wall": "Dinding",
+    "up": "atas",
+    "down": "bawah",
+    "left": "kiri",
+    "right": "kanan",
+    "blocked": "Garis tidak bisa ke sana.",
+    "order": "Angkanya tidak berurutan.",
+    "whyWays": "Dinding, tepi, dan kotak penuh hanya menyisakan jalan bertitik.",
+    "whyEarly": "Jalan lain tertutup atau akan menutup garis terlalu cepat.",
+    "whyOrder": "Jalan lain tertutup, menutup garis terlalu cepat, atau merusak urutan angka.",
+    "whyTrap": "Jalan lain tertutup atau membuat kotak bergaris putus-putus kekurangan jalan keluar."
+  }
+}

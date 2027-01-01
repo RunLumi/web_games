@@ -1,0 +1,105 @@
+{
+  "name": "Zahlenpfad",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Zahlenpfad-Rätsel online | Kostenlos, endlos, täglich neu",
+  "summary": "Zieh eine Linie durch alle Felder und triff die Zahlen der Reihe nach. Raten musst du nie.",
+  "description": "Zahlenpfad kostenlos spielen: eine Linie durch alle Felder, die Zahlen der Reihe nach. Endlos Rätsel, jeden Tag ein neues und Tipps, die erklären, warum.",
+  "keywords": "zahlenpfad rätsel, zahlen verbinden, zahlen der reihe nach verbinden, alle felder mit einer linie ausfüllen, ein linien rätsel, wegrätsel online, tägliches zahlenrätsel",
+  "steps": [
+    "Zieh eine einzige Linie, die bei 1 beginnt, die Zahlen der Reihe nach durchläuft und bei der höchsten endet.",
+    "Die Linie geht durch jedes Feld genau einmal: nach oben, unten, links oder rechts, nie schräg und nie durch eine dicke Wand.",
+    "Zieh von Feld zu Feld oder tipp zwei benachbarte Felder an. Du kannst überall anfangen, die Stücke verbinden sich später. Zieh vom Ende einer Linie zurück, um sie zu entfernen."
+  ],
+  "example": "Ein Eckfeld ohne Zahl hat nur zwei Zugänge, also nutzt die Linie beide. Diese Ecke kannst du zeichnen, bevor du weißt, wie die Linie dorthin kommt.",
+  "faqs": [
+    {
+      "q": "Wie löst man ein Zahlenpfad-Rätsel?",
+      "a": "Such nach Feldern mit wenigen Auswegen. Die Linie geht in jedes Feld hinein und wieder hinaus, außer bei der ersten und letzten Zahl. Lassen Wände, Rand oder andere Linien nur zwei Wege, nutzt sie beide. Ecken sind ein guter Anfang."
+    },
+    {
+      "q": "Muss ich bei 1 anfangen?",
+      "a": "Nein. Du kannst jedes Stück, bei dem du sicher bist, irgendwo auf dem Feld zeichnen und die Stücke später verbinden."
+    },
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es Schritt für Schritt nur mit dem, was auf dem Spielfeld zu sehen ist. Jeder Schritt ist sicher, also gibt es nur eine Lösung."
+    },
+    {
+      "q": "Was sagen mir die Tipps?",
+      "a": "Ein Tipp markiert ein Feld, zeigt mit Punkten, wo die Linie langgehen muss, und erklärt warum. Drück die Taste noch einmal, um sie zu zeichnen. Ist ein Stück deiner Linie falsch, zeigt der Tipp das zuerst."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Leicht und Schwer?",
+      "a": "Bei Leicht genügt es, ein Feld zu betrachten und seine Auswege zu zählen. Bei Schwer gibt es weniger Zahlen, und mindestens einmal musst du erkennen, dass eine Linie ein anderes Feld in eine Sackgasse verwandeln würde."
+    },
+    {
+      "q": "Wie viele Rätsel gibt es?",
+      "a": "So viele du willst. „Neues Rätsel“ erstellt jedes Mal ein neues mit 6 × 6, 7 × 7 oder 8 × 8 Feldern, ohne Tageslimit."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel in 7 × 7, das für alle gleich ist und um Mitternacht wechselt: leicht von Montag bis Freitag und schwer am Wochenende."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Je ein angefangenes Rätsel pro Größe und Stufe, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "hard": "Schwer",
+    "tapHint": "Zieh von einem Feld zum nächsten, um zu zeichnen.",
+    "whyWrong": "Dieses Linienstück ist falsch.",
+    "gameName": "Zahlenpfad",
+    "boardLabel": "Zahlenpfad",
+    "clear": "Leeren",
+    "squares": "Felder",
+    "line": "Linie",
+    "wall": "Wand",
+    "up": "oben",
+    "down": "unten",
+    "left": "links",
+    "right": "rechts",
+    "blocked": "Dahin kann die Linie nicht.",
+    "order": "Die Zahlen sind nicht in der richtigen Reihenfolge.",
+    "whyWays": "Wände, Rand und fertige Felder lassen nur den gepunkteten Weg.",
+    "whyEarly": "Jeder andere Weg ist versperrt oder würde die Linie zu früh schließen.",
+    "whyOrder": "Jeder andere Weg ist versperrt, schließt die Linie zu früh oder bricht die Zahlenfolge.",
+    "whyTrap": "Jeder andere Weg ist versperrt oder ließe einem gestrichelt umrandeten Feld zu wenige Auswege."
+  }
+}

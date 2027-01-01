@@ -1,0 +1,105 @@
+{
+  "name": "Chemin des nombres",
+  "categoryName": "Logique et grilles",
+  "title": "Chemin des nombres en ligne | Gratuit, illimité, chaque jour",
+  "summary": "Tracez une seule ligne par toutes les cases en suivant les nombres dans l’ordre. Jamais besoin de deviner.",
+  "description": "Jouez gratuitement au Chemin des nombres : une ligne par toutes les cases, les nombres dans l’ordre. Grilles illimitées, une nouvelle par jour, indices expliqués.",
+  "keywords": "jeu de chemin de nombres, relier les nombres dans l’ordre, remplir toutes les cases d’une seule ligne, jeu à un seul trait, puzzle de chemin en ligne, chemin de nombres gratuit, casse-tête chemin du jour",
+  "steps": [
+    "Tracez une ligne qui part du 1, passe par les nombres dans l’ordre et finit au plus grand.",
+    "La ligne passe exactement une fois par chaque case : vers le haut, le bas, la gauche ou la droite, jamais en diagonale ni à travers un mur épais.",
+    "Glissez de case en case, ou touchez deux cases voisines. Commencez où vous voulez : les morceaux se rejoignent ensuite. Revenez en arrière depuis le bout d’une ligne pour l’effacer."
+  ],
+  "example": "Une case de coin sans nombre n’a que deux passages pour entrer et sortir : la ligne emprunte donc les deux. Vous pouvez tracer ce coin avant de savoir comment la ligne y arrive.",
+  "faqs": [
+    {
+      "q": "Comment résoudre un chemin des nombres ?",
+      "a": "Cherchez les cases qui ont peu de sorties. La ligne entre dans chaque case et en ressort, sauf au premier et au dernier nombre. Si les murs, le bord ou d’autres lignes ne laissent que deux passages, la ligne emprunte les deux. Les coins sont un bon début."
+    },
+    {
+      "q": "Faut-il commencer au 1 ?",
+      "a": "Non. Vous pouvez tracer n’importe quel morceau dont vous êtes sûr, n’importe où sur la grille, et relier les morceaux plus tard."
+    },
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout pas à pas à partir de ce qui est visible sur le plateau. Chaque étape est certaine : il n’y a donc qu’une seule solution."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Un indice désigne une case, montre par des points où la ligne doit aller et explique pourquoi. Appuyez à nouveau sur le bouton pour la tracer. Si un morceau de votre ligne est faux, l’indice le signale d’abord."
+    },
+    {
+      "q": "Quelle est la différence entre facile et difficile ?",
+      "a": "En facile, il suffit d’examiner une case et de compter ses sorties. En difficile, il y a moins de nombres, et au moins une fois il faut voir qu’une ligne laisserait une autre case en impasse."
+    },
+    {
+      "q": "Combien de grilles y a-t-il ?",
+      "a": "Autant que vous voulez. « Nouvelle grille » en crée une à chaque fois, en 6 × 6, 7 × 7 ou 8 × 8 cases, sans limite quotidienne."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille 7 × 7, la même pour tous, qui change à minuit : facile du lundi au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Une grille inachevée par taille et par niveau, vos meilleurs temps sans indice et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "level": "Niveau",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "tapHint": "Glissez d’une case à la suivante pour tracer.",
+    "whyWrong": "Ce morceau de la ligne est faux.",
+    "gameName": "Chemin des nombres",
+    "boardLabel": "Chemin des nombres",
+    "clear": "Tout effacer",
+    "squares": "Cases",
+    "line": "Ligne",
+    "wall": "Mur",
+    "up": "haut",
+    "down": "bas",
+    "left": "gauche",
+    "right": "droite",
+    "blocked": "La ligne ne peut pas aller là.",
+    "order": "Les nombres ne sont pas dans l’ordre.",
+    "whyWays": "Murs, bord et cases terminées ne laissent que le passage en pointillés.",
+    "whyEarly": "Tout autre passage est bloqué ou fermerait la ligne trop tôt.",
+    "whyOrder": "Tout autre passage est bloqué, ferme la ligne trop tôt ou rompt l’ordre des nombres.",
+    "whyTrap": "Tout autre passage est bloqué ou laisserait trop peu de sorties à une case au bord en tirets."
+  }
+}

@@ -29,6 +29,7 @@ const sharingGames = [
   'binary-puzzle',
   'killer-sudoku',
   'jigsaw-sudoku',
+  'number-path',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];
