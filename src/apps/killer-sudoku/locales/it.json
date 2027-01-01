@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logica e griglie",
+  "title": "Killer Sudoku online | Gratis ogni giorno, senza tentativi",
+  "summary": "Un sudoku con le somme al posto delle cifre iniziali. Non serve mai indovinare.",
+  "description": "Gioca a Killer Sudoku gratis, senza indovinare: 6 × 6 o 9 × 9, facile o difficile, uno schema nuovo al giorno, aiuti spiegati e le combinazioni.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku con somme, killer sudoku 6x6, combinazioni killer sudoku, killer sudoku facile, killer sudoku del giorno",
+  "steps": [
+    "Riempi lo schema in modo che ogni riga, ogni colonna e ogni riquadro dal bordo spesso contenga ciascuna cifra una sola volta: da 1 a 9, o da 1 a 6 nello schema piccolo.",
+    "Le caselle dentro una linea tratteggiata formano una gabbia. Le loro cifre danno come somma il numerino nell’angolo e nessuna cifra si ripete nella gabbia.",
+    "Tocca una casella e poi una cifra; la stessa cifra di nuovo la cancella. Con “Note” scrivi in piccolo le cifre di cui non sei sicuro."
+  ],
+  "example": "Una gabbia di due caselle ha somma 3, quindi contiene 1 e 2. Se entrambe le caselle sono nella stessa riga, nessun’altra casella di quella riga può essere 1 o 2.",
+  "faqs": [
+    {
+      "q": "Che differenza c’è tra Sudoku e Killer Sudoku?",
+      "a": "Nel Killer Sudoku all’inizio non ci sono cifre. Lo schema è invece diviso in gabbie e sai quanto fa la somma delle cifre di ciascuna."
+    },
+    {
+      "q": "Bisogna mai tirare a indovinare?",
+      "a": "No. Prima di mostrarti uno schema, il gioco lo risolve passo dopo passo partendo da ciò che si vede. Ogni passo è certo, quindi la soluzione è una sola."
+    },
+    {
+      "q": "Quali cifre possono stare in una gabbia?",
+      "a": "Tocca una casella e il gioco elenca tutte le combinazioni che possono ancora dare la somma della sua gabbia, per esempio 7+9 per fare 16 in due caselle. Non dice dove va ogni cifra."
+    },
+    {
+      "q": "Che cos’è la regola del 45?",
+      "a": "Le cifre da 1 a 9 danno 45, quindi lo stesso vale per ogni riga, colonna e riquadro completi. Se le gabbie dentro una riga fanno 38 e avanza una casella, quella casella è 7. Nello schema 6 × 6 il totale è 21."
+    },
+    {
+      "q": "Che cosa dicono gli aiuti?",
+      "a": "Un aiuto segna una casella, mostra la prossima cifra sicura e spiega perché. Premi di nuovo il pulsante per scriverla. Se una cifra è sbagliata, l’aiuto mostra prima quella."
+    },
+    {
+      "q": "Che differenza c’è tra facile e difficile?",
+      "a": "In facile basta guardare una casella, riga, colonna o riquadro alla volta. In difficile devi anche confrontare tutti i modi di riempire intere gabbie."
+    },
+    {
+      "q": "Come gioco contro un amico?",
+      "a": "Risolvi uno schema e premi “Condividi risultato”. Il link apre lo stesso schema con il tuo tempo da battere. Non mostra la soluzione."
+    },
+    {
+      "q": "Che cos’è la sfida del giorno?",
+      "a": "Uno schema 9 × 9 uguale per tutti che cambia a mezzanotte: facile dal lunedì al venerdì e difficile nel fine settimana."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Uno schema non finito per ogni grandezza e livello, i tempi migliori senza aiuti e i giorni di fila, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "newGame": "Nuovo schema",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Grandezza",
+    "friend": "Amico",
+    "newBest": "Nuovo tempo record!",
+    "undo": "Annulla",
+    "processedLocally": "I tuoi progressi restano su questo dispositivo, salvo se condividi un link.",
+    "daily": "Sfida del giorno",
+    "solved": "Risolto!",
+    "time": "Tempo",
+    "hint": "Aiuto",
+    "hints": "Aiuti usati",
+    "fillIn": "Applica",
+    "dayStreak": "Giorni di fila",
+    "nextDaily": "La prossima sfida del giorno arriva a mezzanotte.",
+    "row": "Riga",
+    "column": "Colonna",
+    "level": "Livello",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "tapHint": "Tocca una casella, poi una cifra.",
+    "notes": "Note",
+    "erase": "Cancella",
+    "whyWrong": "Questa cifra è sbagliata.",
+    "broken": "Una somma non torna più.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Riquadro",
+    "cage": "Gabbia",
+    "twice": "Questa cifra compare due volte.",
+    "whyLast": "È l’ultima casella vuota della sua gabbia.",
+    "whyOnly": "Riga, colonna, riquadro e gabbia lasciano solo questa.",
+    "whyPlace": "Nella riga, colonna o riquadro segnato, sta solo qui.",
+    "whyRest": "Riga, colonna o riquadro pieno fa {total}. Le somme delle gabbie lasciano qui solo questa cifra.",
+    "whySum": "Qui solo questa cifra dà la somma della gabbia.",
+    "whyTaken": "Le gabbie segnate vogliono alcune cifre per sé. Poi qui sta solo questa."
+  }
+}

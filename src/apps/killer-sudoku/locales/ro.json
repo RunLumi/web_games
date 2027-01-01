@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Killer Sudoku online | Gratuit, zilnic și fără ghicit",
+  "summary": "Sudoku cu sume în loc de cifre date. Nu trebuie să ghicești niciodată.",
+  "description": "Joacă Killer Sudoku gratuit, fără ghicit: 6 × 6 sau 9 × 9, ușor sau greu, joc nou zilnic, indicii explicate și combinațiile pentru fiecare cușcă.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku cu sume, killer sudoku 6x6, combinații killer sudoku, killer sudoku ușor, killer sudoku zilnic",
+  "steps": [
+    "Completează tabla astfel încât fiecare rând, fiecare coloană și fiecare bloc cu chenar gros să aibă fiecare cifră o singură dată: de la 1 la 9, sau de la 1 la 6 pe tabla mică.",
+    "Căsuțele dintr-o linie punctată formează o cușcă. Cifrele lor adunate dau numărul mic din colț și nicio cifră nu se repetă într-o cușcă.",
+    "Atinge o căsuță și apoi o cifră; aceeași cifră din nou o șterge. Cu „Note” scrii mic cifrele de care nu ești sigur."
+  ],
+  "example": "O cușcă de două căsuțe are suma 3, deci conține 1 și 2. Dacă ambele căsuțe sunt pe același rând, nicio altă căsuță de pe acel rând nu poate fi 1 sau 2.",
+  "faqs": [
+    {
+      "q": "Care este diferența dintre Sudoku și Killer Sudoku?",
+      "a": "La Killer Sudoku nu se dă nicio cifră la început. În schimb, tabla este împărțită în cuști și afli cât dau adunate cifrele din fiecare."
+    },
+    {
+      "q": "Trebuie să ghicesc vreodată?",
+      "a": "Nu. Înainte să vezi o tablă, jocul o rezolvă pas cu pas pornind de la ce se vede pe ea. Fiecare pas este sigur, deci există o singură soluție."
+    },
+    {
+      "q": "Ce cifre pot fi într-o cușcă?",
+      "a": "Atinge o căsuță și jocul arată toate combinațiile care mai pot da suma cuștii ei, de exemplu 7+9 pentru 16 în două căsuțe. Nu spune unde vine fiecare cifră."
+    },
+    {
+      "q": "Ce este regula lui 45?",
+      "a": "Cifrele de la 1 la 9 dau împreună 45, deci la fel orice rând, coloană și bloc complet. Dacă cuștile dintr-un rând dau 38 și rămâne o căsuță, acea căsuță este 7. Pe tabla de 6 × 6 totalul este 21."
+    },
+    {
+      "q": "Ce îmi spun indiciile?",
+      "a": "Un indiciu marchează o căsuță, arată următoarea ei cifră sigură și spune de ce. Apasă din nou butonul ca s-o scrii. Dacă o cifră este greșită, indiciul arată mai întâi asta."
+    },
+    {
+      "q": "Care este diferența dintre ușor și greu?",
+      "a": "La ușor, este de ajuns să te uiți la o singură căsuță, rând, coloană sau bloc odată. La greu, trebuie să compari și toate felurile de a umple cuști întregi."
+    },
+    {
+      "q": "Cum joc împotriva unui prieten?",
+      "a": "Rezolvă o tablă și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă, cu timpul tău de bătut. Nu arată soluția."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "O tablă de 9 × 9, aceeași pentru toți, care se schimbă la miezul nopții: ușoară de luni până vineri și grea în weekend."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Câte o tablă neterminată pentru fiecare mărime și nivel, cei mai buni timpi fără indicii și zilele la rând, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Mărime",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "undo": "Anulează",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "row": "Rândul",
+    "column": "Coloana",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "hard": "Greu",
+    "tapHint": "Atinge o căsuță, apoi o cifră.",
+    "notes": "Note",
+    "erase": "Șterge",
+    "whyWrong": "Această cifră este greșită.",
+    "broken": "O sumă nu mai iese.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Bloc",
+    "cage": "Cușcă",
+    "twice": "Cifra apare de două ori.",
+    "whyLast": "Este ultima căsuță goală din cușca ei.",
+    "whyOnly": "Rândul, coloana, blocul și cușca lasă doar această cifră.",
+    "whyPlace": "În rândul, coloana sau blocul marcat, intră doar aici.",
+    "whyRest": "Un rând, coloană sau bloc dă {total}. Sumele cuștilor lasă aici doar această cifră.",
+    "whySum": "Doar această cifră face aici suma cuștii.",
+    "whyTaken": "Cuștile marcate își cer unele cifre. Apoi, aici intră doar aceasta."
+  }
+}

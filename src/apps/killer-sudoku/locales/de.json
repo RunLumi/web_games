@@ -1,0 +1,103 @@
+{
+  "name": "Killer-Sudoku",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Killer-Sudoku online | Kostenlos, täglich neu, ohne Raten",
+  "summary": "Sudoku mit Summen statt vorgegebener Ziffern. Raten musst du nie.",
+  "description": "Killer-Sudoku kostenlos und ohne Raten: 6 × 6 oder 9 × 9, leicht oder schwer, jeden Tag neu, Tipps mit Begründung und alle Kombinationen je Käfig.",
+  "keywords": "killer sudoku, killer sudoku online, summen sudoku, killer sudoku 6x6, killer sudoku kombinationen, killer sudoku leicht, tägliches killer sudoku",
+  "steps": [
+    "Füll das Spielfeld so, dass jede Zeile, jede Spalte und jeder dick umrandete Block jede Ziffer genau einmal enthält: 1 bis 9, auf dem kleinen Feld 1 bis 6.",
+    "Felder innerhalb einer gepunkteten Linie bilden einen Käfig. Ihre Ziffern ergeben zusammen die kleine Zahl in seiner Ecke, und keine Ziffer kommt in einem Käfig zweimal vor.",
+    "Tipp ein Feld an und dann eine Ziffer; dieselbe Ziffer noch einmal nimmt sie wieder weg. Mit „Notizen“ schreibst du kleine Ziffern, bei denen du noch nicht sicher bist."
+  ],
+  "example": "Ein Käfig aus zwei Feldern hat die Summe 3, also enthält er 1 und 2. Liegen beide Felder in derselben Zeile, kann in keinem anderen Feld dieser Zeile 1 oder 2 stehen.",
+  "faqs": [
+    {
+      "q": "Was ist der Unterschied zwischen Sudoku und Killer-Sudoku?",
+      "a": "Beim Killer-Sudoku sind am Anfang keine Ziffern vorgegeben. Stattdessen ist das Spielfeld in Käfige unterteilt, und du erfährst, welche Summe die Ziffern jedes Käfigs ergeben."
+    },
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es Schritt für Schritt nur mit dem, was auf dem Spielfeld zu sehen ist. Jeder Schritt ist sicher, also gibt es nur eine Lösung."
+    },
+    {
+      "q": "Welche Ziffern können in einem Käfig stehen?",
+      "a": "Tipp ein Feld an, und das Spiel zeigt alle Kombinationen, die noch die Summe seines Käfigs ergeben können, etwa 7+9 für 16 in zwei Feldern. Wo welche Ziffer hingehört, verrät es nicht."
+    },
+    {
+      "q": "Was ist die 45er-Regel?",
+      "a": "Die Ziffern 1 bis 9 ergeben zusammen 45, also auch jede volle Zeile, jede Spalte und jeder Block. Ergeben die Käfige in einer Zeile 38 und ein Feld bleibt übrig, steht dort eine 7. Auf dem Feld mit 6 × 6 ist die Summe 21."
+    },
+    {
+      "q": "Was sagen mir die Tipps?",
+      "a": "Ein Tipp markiert ein Feld, zeigt dessen nächste sichere Ziffer und erklärt warum. Drück die Taste noch einmal, um sie einzutragen. Ist eine Ziffer falsch, zeigt der Tipp das zuerst."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Leicht und Schwer?",
+      "a": "Bei Leicht genügt es, immer nur ein Feld, eine Zeile, eine Spalte oder einen Block zu betrachten. Bei Schwer musst du auch alle Möglichkeiten vergleichen, ganze Käfige zu füllen."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel in 9 × 9, das für alle gleich ist und um Mitternacht wechselt: leicht von Montag bis Freitag und schwer am Wochenende."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Je ein angefangenes Rätsel pro Größe und Stufe, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "hard": "Schwer",
+    "tapHint": "Tipp ein Feld an, dann eine Ziffer.",
+    "notes": "Notizen",
+    "erase": "Löschen",
+    "whyWrong": "Diese Ziffer ist falsch.",
+    "broken": "Eine Summe geht nicht mehr auf.",
+    "gameName": "Killer-Sudoku",
+    "boardLabel": "Killer-Sudoku",
+    "box": "Block",
+    "cage": "Käfig",
+    "twice": "Diese Ziffer steht doppelt da.",
+    "whyLast": "Das ist das letzte leere Feld seines Käfigs.",
+    "whyOnly": "Zeile, Spalte, Block und Käfig lassen nur diese Ziffer zu.",
+    "whyPlace": "In der markierten Zeile, Spalte oder im Block passt sie nur hier.",
+    "whyRest": "Volle Zeile, Spalte oder Block: {total}. Die Käfigsummen lassen nur diese.",
+    "whySum": "Nur mit dieser Ziffer geht die Käfigsumme hier auf.",
+    "whyTaken": "Markierte Käfige brauchen manche Ziffern selbst. Dann passt nur diese."
+  }
+}

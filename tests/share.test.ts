@@ -27,6 +27,7 @@ const sharingGames = [
   'star-battle',
   'futoshiki',
   'binary-puzzle',
+  'killer-sudoku',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

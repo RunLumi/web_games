@@ -61,6 +61,7 @@ const gameSlugs = [
   'star-battle',
   'futoshiki',
   'binary-puzzle',
+  'killer-sudoku',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',
@@ -158,6 +159,7 @@ const allowedSharedTerms = new Set([
   'Nonogram',
   'Hashi',
   'Kakuro',
+  'Killer Sudoku',
   'Star Battle',
   'Futoshiki',
   'Google',
@@ -329,6 +331,7 @@ test('no new game is made in Vietnamese', () => {
   const made = readdirSync('src/apps').filter((slug) => existsSync(`src/apps/${slug}/locales/vi.json`));
   assert.ok(made.length <= 28 + 8, `one of these is new: ${made.join(', ')}`);
   assert.ok(!made.includes('binary-puzzle'));
+  assert.ok(!made.includes('killer-sudoku'));
 });
 
 test('every published game has a distinct title for each of its locale routes', () => {

@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Killer Sudoku onlayn: bepul, har kuni yangi, taxminsiz",
+  "summary": "Tayyor raqamlar o‘rniga yig‘indilar berilgan sudoku. Taxmin qilish shart emas.",
+  "description": "Killer Sudoku’ni bepul va taxminsiz o‘ynang: 6 × 6 yoki 9 × 9, oson yoki qiyin, har kuni yangi boshqotirma, izohli maslahatlar va hudud kombinatsiyalari.",
+  "keywords": "killer sudoku, killer sudoku onlayn, yig‘indili sudoku, killer sudoku 6x6, killer sudoku kombinatsiyalari, oson killer sudoku, kunlik killer sudoku",
+  "steps": [
+    "Maydonni har bir qator, ustun va qalin chegarali blokda har bir raqam bir martadan kelsin qilib to‘ldiring: 1 dan 9 gacha, kichik maydonda 1 dan 6 gacha.",
+    "Punktir chiziq ichidagi kataklar bitta hudud. Ularning raqamlari burchakdagi kichik sonni beradi va hududda raqam takrorlanmaydi.",
+    "Katakni, so‘ng raqamni bosing; o‘sha raqamni yana bossangiz, o‘chadi. “Qaydlar” bilan ishonchingiz komil bo‘lmagan raqamlarni mayda yozasiz."
+  ],
+  "example": "Ikki katakli hududning yig‘indisi 3, demak unda 1 va 2 bor. Ikkala katak bir qatorda bo‘lsa, shu qatorning boshqa katagida 1 yoki 2 bo‘lolmaydi.",
+  "faqs": [
+    {
+      "q": "Sudoku bilan Killer Sudoku o‘rtasida qanday farq bor?",
+      "a": "Killer Sudoku’da boshida hech qanday raqam berilmaydi. Buning o‘rniga maydon hududlarga bo‘lingan va har birining raqamlari yig‘indisi ko‘rsatilgan."
+    },
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz boshqotirmani ko‘rishdan oldin o‘yin uni maydonda ko‘rinib turgan narsalarga qarab qadamma-qadam yechadi. Har bir qadam aniq, shuning uchun yechim bitta."
+    },
+    {
+      "q": "Hududda qaysi raqamlar bo‘lishi mumkin?",
+      "a": "Katakni bosing, o‘yin uning hududi yig‘indisini hali bera oladigan barcha kombinatsiyalarni sanaydi, masalan ikki katakdagi 16 uchun 7+9. Qaysi raqam qayerga tushishini aytmaydi."
+    },
+    {
+      "q": "45 qoidasi nima?",
+      "a": "1 dan 9 gacha raqamlar yig‘indisi 45, demak har bir to‘liq qator, ustun va blok ham shuncha. Qator ichidagi hududlar 38 bersa va bitta katak qolsa, unda 7 bor. 6 × 6 maydonda yig‘indi 21."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat katakni belgilaydi, uning keyingi aniq raqamini ko‘rsatadi va sababini aytadi. Uni yozish uchun tugmani yana bosing. Noto‘g‘ri raqam bo‘lsa, maslahat avval uni ko‘rsatadi."
+    },
+    {
+      "q": "Oson va qiyin o‘rtasida qanday farq bor?",
+      "a": "Oson darajada bir vaqtda bitta katak, qator, ustun yoki blokka qarash yetarli. Qiyin darajada butun hududlarni to‘ldirishning barcha yo‘llarini ham solishtirasiz."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Boshqotirmani yeching va “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Yechimni ko‘rsatmaydi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta 9 × 9 boshqotirma: dushanbadan jumagacha oson, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Har bir o‘lcham va darajadan bitta tugallanmagan boshqotirma, maslahatsiz eng yaxshi vaqtlaringiz va ketma-ket kunlar faqat shu brauzerda saqlanadi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "level": "Daraja",
+    "easy": "Oson",
+    "hard": "Qiyin",
+    "tapHint": "Katakni, so‘ng raqamni bosing.",
+    "notes": "Qaydlar",
+    "erase": "O‘chirish",
+    "whyWrong": "Bu raqam noto‘g‘ri.",
+    "broken": "Bir yig‘indi endi to‘g‘ri chiqmaydi.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blok",
+    "cage": "Hudud",
+    "twice": "Bu raqam ikki marta turibdi.",
+    "whyLast": "Bu hududdagi oxirgi bo‘sh katak.",
+    "whyOnly": "Qator, ustun, blok va hudud faqat shu raqamni qoldiradi.",
+    "whyPlace": "Belgilangan qator, ustun yoki blokda u faqat shu yerga tushadi.",
+    "whyRest": "To‘liq qator, ustun yoki blok {total} beradi. Hudud yig‘indilari faqat shuni qoldiradi.",
+    "whySum": "Bu yerda hudud yig‘indisini faqat shu raqam chiqaradi.",
+    "whyTaken": "Belgilangan hududlarga ayrim raqamlar kerak. Shunda bu yerga faqat shu tushadi."
+  }
+}

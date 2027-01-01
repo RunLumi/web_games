@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Killer Sudoku online | B’xejn, kuljum u bla ma taqta’",
+  "summary": "Sudoku b’somom minflok ċifri mogħtija. Qatt ma jkollok taqta’.",
+  "description": "Ilgħab Killer Sudoku b’xejn, bla ma taqta’: 6 × 6 jew 9 × 9, faċli jew iebes, puzzle ġdid kuljum, ħjiel li jispjega u l-kombinazzjonijiet ta’ kull gaġġa.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku bis-somom, killer sudoku 6x6, kombinazzjonijiet killer sudoku, killer sudoku faċli, killer sudoku ta’ kuljum",
+  "steps": [
+    "Imla l-bord b’mod li kull ringiela, kull kolonna u kull blokka b’bordura ħoxna jkollhom kull ċifra darba: minn 1 sa 9, jew minn 1 sa 6 fuq il-bord iż-żgħir.",
+    "Il-kaxex ġewwa linja bit-tikek huma gaġġa. Iċ-ċifri tagħhom jingħaddu għan-numru ż-żgħir fir-rokna, u l-ebda ċifra ma tidher darbtejn f’gaġġa.",
+    "Agħfas kaxxa u mbagħad ċifra; l-istess ċifra mill-ġdid tneħħiha. Bi “Noti” tikteb ċifri żgħar li m’intix ċert minnhom."
+  ],
+  "example": "Gaġġa ta’ żewġ kaxex għandha s-somma 3, għalhekk fiha 1 u 2. Jekk iż-żewġ kaxex ikunu fl-istess ringiela, l-ebda kaxxa oħra ta’ dik ir-ringiela ma tista’ tkun 1 jew 2.",
+  "faqs": [
+    {
+      "q": "X’differenza hemm bejn Sudoku u Killer Sudoku?",
+      "a": "F’Killer Sudoku ma tingħata l-ebda ċifra fil-bidu. Minflok, il-bord huwa maqsum f’gaġeġ, u tkun taf kemm jagħtu flimkien iċ-ċifri ta’ kull waħda."
+    },
+    {
+      "q": "Qatt ikolli naqta’?",
+      "a": "Le. Qabel tara puzzle, il-logħba ssolvih pass pass minn dak li jidher fuq il-bord. Kull pass huwa ċert, għalhekk hemm soluzzjoni waħda biss."
+    },
+    {
+      "q": "Liema ċifri jistgħu jkunu f’gaġġa?",
+      "a": "Agħfas kaxxa u l-logħba turik kull kombinazzjoni li għad tista’ tagħti s-somma tal-gaġġa tagħha, pereżempju 7+9 għal 16 f’żewġ kaxex. Ma tgħidx fejn tmur kull ċifra."
+    },
+    {
+      "q": "X’inhi r-regola tal-45?",
+      "a": "Iċ-ċifri minn 1 sa 9 jagħtu 45 flimkien, għalhekk kull ringiela, kolonna u blokka sħiħa wkoll. Jekk il-gaġeġ ġewwa ringiela jagħtu 38 u tibqa’ kaxxa waħda, dik il-kaxxa hija 7. Fuq il-bord 6 × 6 it-total huwa 21."
+    },
+    {
+      "q": "X’jgħidli l-ħjiel?",
+      "a": "Il-ħjiel jimmarka kaxxa, juri ċ-ċifra ċerta li jmiss tagħha u jgħid għaliex. Erġa’ agħfas il-buttuna biex tiktibha. Jekk ċifra tkun ħażina, il-ħjiel juri dik l-ewwel."
+    },
+    {
+      "q": "X’differenza hemm bejn faċli u iebes?",
+      "a": "Fil-livell faċli, biżżejjed tħares lejn kaxxa, ringiela, kolonna jew blokka waħda kull darba. Fl-iebes trid tqabbel ukoll il-modi kollha kif timla gaġeġ sħaħ."
+    },
+    {
+      "q": "Kif nilgħab kontra ħabib?",
+      "a": "Solvi puzzle u agħfas “Aqsam ir-riżultat”. Il-link jiftaħ l-istess puzzle bil-ħin tiegħek x’jingħeleb. Ma jurix is-soluzzjoni."
+    },
+    {
+      "q": "X’inhu l-puzzle ta’ kuljum?",
+      "a": "Puzzle wieħed ta’ 9 × 9 li huwa l-istess għal kulħadd u jinbidel f’nofsillejl: faċli mit-Tnejn sal-Ġimgħa u iebes fi tmiem il-ġimgħa."
+    },
+    {
+      "q": "X’taħżen il-logħba?",
+      "a": "Puzzle wieħed mhux lest ta’ kull daqs u livell, l-aħjar ħinijiet tiegħek bla ħjiel u l-jiem wara xulxin, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Puzzle ġdid",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "size": "Daqs",
+    "friend": "Ħabib",
+    "newBest": "Rekord ġdid!",
+    "undo": "Annulla",
+    "processedLocally": "Il-progress tiegħek jibqa’ fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "daily": "Puzzle tal-jum",
+    "solved": "Solvut!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "fillIn": "Agħmilha",
+    "dayStreak": "Jiem wara xulxin",
+    "nextDaily": "Il-puzzle ta’ kuljum li jmiss jasal f’nofsillejl.",
+    "row": "Ringiela",
+    "column": "Kolonna",
+    "level": "Livell",
+    "easy": "Faċli",
+    "hard": "Iebes",
+    "tapHint": "Agħfas kaxxa, imbagħad ċifra.",
+    "notes": "Noti",
+    "erase": "Ħassar",
+    "whyWrong": "Din iċ-ċifra hija ħażina.",
+    "broken": "Hemm somma li m’għadhiex toħroġ.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blokka",
+    "cage": "Gaġġa",
+    "twice": "Din iċ-ċifra tidher darbtejn.",
+    "whyLast": "Din l-aħħar kaxxa vojta tal-gaġġa tagħha.",
+    "whyOnly": "Ringiela, kolonna, blokka u gaġġa jħallu din biss.",
+    "whyPlace": "Fir-ringiela, kolonna jew blokka mmarkata, toqgħod hawn biss.",
+    "whyRest": "Ringiela, kolonna jew blokka sħiħa tagħti {total}. Is-somom tal-gaġeġ iħallu hawn din iċ-ċifra biss.",
+    "whySum": "Din iċ-ċifra biss tagħti s-somma tal-gaġġa hawn.",
+    "whyTaken": "Il-gaġeġ immarkati jridu xi ċifri għalihom. Wara, din biss toqgħod hawn."
+  }
+}

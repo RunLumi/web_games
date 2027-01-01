@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Killer Sudoku online | Gratis, ny hver dag, uden gætteri",
+  "summary": "Sudoku med summer i stedet for givne cifre. Du behøver aldrig gætte.",
+  "description": "Spil Killer Sudoku gratis uden gætteri: 6 × 6 eller 9 × 9, let eller svær, ny opgave hver dag, hints med forklaring og kombinationer for hvert bur.",
+  "keywords": "killer sudoku, killer sudoku online, sum sudoku, killer sudoku 6x6, killer sudoku kombinationer, killer sudoku let, dagens killer sudoku",
+  "steps": [
+    "Udfyld brættet, så hver række, hver kolonne og hver boks med tyk kant har hvert ciffer én gang: 1 til 9, eller 1 til 6 på det lille bræt.",
+    "Felterne inden for en prikket linje er et bur. Deres cifre giver tilsammen det lille tal i hjørnet, og intet ciffer står to gange i et bur.",
+    "Tryk på et felt og så på et ciffer; samme ciffer igen fjerner det. Med ”Noter” skriver du små cifre, som du ikke er sikker på."
+  ],
+  "example": "Et bur med to felter har summen 3, så det indeholder 1 og 2. Ligger begge felter i samme række, kan intet andet felt i den række være 1 eller 2.",
+  "faqs": [
+    {
+      "q": "Hvad er forskellen på Sudoku og Killer Sudoku?",
+      "a": "I Killer Sudoku er der ingen cifre givet fra start. I stedet er brættet delt op i bure, og du får at vide, hvad cifrene i hvert bur giver tilsammen."
+    },
+    {
+      "q": "Skal jeg nogensinde gætte?",
+      "a": "Nej. Før du ser en opgave, løser spillet den trin for trin ud fra det, der kan ses på brættet. Hvert trin er sikkert, så der er kun én løsning."
+    },
+    {
+      "q": "Hvilke cifre kan stå i et bur?",
+      "a": "Tryk på et felt, og spillet viser alle kombinationer, der stadig kan give burets sum, for eksempel 7+9 for 16 i to felter. Det siger ikke, hvor hvert ciffer skal stå."
+    },
+    {
+      "q": "Hvad er 45-reglen?",
+      "a": "Cifrene 1 til 9 giver tilsammen 45, og det gør hver fuld række, kolonne og boks også. Giver burene i en række 38, og er der ét felt tilbage, er feltet 7. På brættet med 6 × 6 er summen 21."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer et felt, viser feltets næste sikre ciffer og forklarer hvorfor. Tryk på knappen igen for at skrive det. Hvis et ciffer er forkert, viser hintet det først."
+    },
+    {
+      "q": "Hvad er forskellen på let og svær?",
+      "a": "På let er det nok at se på ét felt, én række, kolonne eller boks ad gangen. På svær skal du også sammenligne alle måder at udfylde hele bure på."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave med din tid, der skal slås. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "En opgave på 9 × 9, der er ens for alle og skifter ved midnat: let fra mandag til fredag og svær i weekenden."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Én ufærdig opgave for hver størrelse og niveau, dine bedste tider uden hints og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "undo": "Fortryd",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "level": "Niveau",
+    "easy": "Let",
+    "hard": "Svær",
+    "tapHint": "Tryk på et felt og så på et ciffer.",
+    "notes": "Noter",
+    "erase": "Slet",
+    "whyWrong": "Dette ciffer er forkert.",
+    "broken": "En sum går ikke længere op.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Boks",
+    "cage": "Bur",
+    "twice": "Dette ciffer står der to gange.",
+    "whyLast": "Det er det sidste tomme felt i buret.",
+    "whyOnly": "Rækken, kolonnen, boksen og buret giver kun dette ciffer.",
+    "whyPlace": "I markeret række, kolonne eller boks passer cifferet kun her.",
+    "whyRest": "Fuld række, kolonne eller boks giver {total}. Bursummerne tillader kun dette.",
+    "whySum": "Kun dette ciffer får burets sum til at gå op her.",
+    "whyTaken": "De markerede bure skal selv bruge nogle cifre. Så passer kun dette her."
+  }
+}

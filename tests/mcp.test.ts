@@ -78,6 +78,7 @@ for (const mode of ['stdio', 'http'])
         'code-breaker',
         'star-battle',
         'futoshiki',
+        'killer-sudoku',
         'binary-puzzle',
         'minesweeper',
         'mobile-aim-trainer',
@@ -734,6 +735,41 @@ for (const mode of ['stdio', 'http'])
       { size: 6, cells: '2'.repeat(36) },
     ]) {
       assert.equal((await tape(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const stamps = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'killer-sudoku', arguments: args });
+    const album = JSON.parse(textContent(await stamps(examples['killer-sudoku'])));
+    assert.deepEqual([album.digits, album.solved, album.clashes], ['0'.repeat(36), false, []]);
+    assert.equal('solution' in album, false);
+    assert.equal(
+      album.cages.reduce((all: number, { sum }: { sum: number }) => all + sum, 0),
+      6 * 21,
+    );
+    let sheet = album;
+    for (let step = 0; sheet.next && step < 36; step++) {
+      const { digits } = sheet.next;
+      sheet = JSON.parse(textContent(await stamps({ ...examples['killer-sudoku'], digits })));
+    }
+    assert.equal(sheet.solved, true);
+    assert.ok(sheet.cages.every(({ state }: { state: string }) => state === 'done'));
+    const album9 = { size: 9, level: 'hard', seed: 2, solve: true };
+    assert.match(JSON.parse(textContent(await stamps(album9))).solution, /^[1-9]{81}$/);
+    const misprint = String((Number(sheet.digits[0]) % 6) + 1) + '0'.repeat(35);
+    const found = JSON.parse(
+      textContent(await stamps({ ...examples['killer-sudoku'], digits: misprint })),
+    );
+    assert.deepEqual([found.next.reason, found.next.cell, found.next.digit], ['wrong', 0, 0]);
+    assert.equal(found.next.digits, album.digits);
+    for (const bad of [
+      { size: 7 },
+      { level: 'expert' },
+      { seed: -1 },
+      { digits: '01' },
+      { digits: '7'.repeat(36) },
+      { digits: 'x'.repeat(36) },
+    ]) {
+      assert.equal((await stamps(bad)).isError, true, JSON.stringify(bad));
     }
 
     const quilt = async (args: Record<string, unknown>) =>

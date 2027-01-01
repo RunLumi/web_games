@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Killer Sudoku Online | Libre, Bago Araw-araw, Walang Hula",
+  "summary": "Sudoku na may mga suma sa halip na nakabigay na digit. Hindi kailangang manghula.",
+  "description": "Libreng Killer Sudoku na walang hulaan: 6 × 6 o 9 × 9, madali o mahirap, bagong puzzle araw-araw, pahiwatig na may paliwanag, at kombinasyon ng hawla.",
+  "keywords": "killer sudoku, killer sudoku online, sum sudoku, killer sudoku 6x6, killer sudoku kombinasyon, madaling killer sudoku, araw-araw na killer sudoku",
+  "steps": [
+    "Punan ang board para minsan lang ang bawat digit sa bawat hanay, kolum at blokeng makapal ang gilid: 1 hanggang 9, o 1 hanggang 6 sa maliit na board.",
+    "Ang mga kahon sa loob ng putol-putol na linya ay isang hawla. Ang suma ng mga digit nito ay ang maliit na numero sa sulok, at walang digit na umuulit sa hawla.",
+    "I-tap ang kahon at saka ang digit; ang parehong digit ulit ay mag-aalis nito. Sa “Tala”, maliliit na digit na hindi ka pa sigurado ang isinusulat mo."
+  ],
+  "example": "Ang hawlang may dalawang kahon ay may sumang 3, kaya 1 at 2 ang laman nito. Kung nasa iisang hanay ang dalawang kahon, hindi puwedeng 1 o 2 ang ibang kahon sa hanay.",
+  "faqs": [
+    {
+      "q": "Ano ang pagkakaiba ng Sudoku at Killer Sudoku?",
+      "a": "Sa Killer Sudoku, walang digit na nakabigay sa simula. Sa halip, hinati sa mga hawla ang board, at sinasabi sa iyo ang suma ng mga digit sa bawat hawla."
+    },
+    {
+      "q": "Kailangan ko bang manghula kailanman?",
+      "a": "Hindi. Bago mo makita ang puzzle, nilulutas muna ito ng laro nang paisa-isang hakbang mula sa nakikita sa board. Tiyak ang bawat hakbang, kaya iisa lang ang solusyon."
+    },
+    {
+      "q": "Aling mga digit ang puwede sa isang hawla?",
+      "a": "I-tap ang kahon at ililista ng laro ang bawat kombinasyong puwede pa sa suma ng hawla nito, halimbawa 7+9 para sa 16 sa dalawang kahon. Hindi nito sinasabi kung saan ilalagay ang bawat digit."
+    },
+    {
+      "q": "Ano ang tuntunin ng 45?",
+      "a": "Ang mga digit 1 hanggang 9 ay may sumang 45, kaya ganoon din ang bawat buong hanay, kolum at bloke. Kung 38 ang suma ng mga hawla sa isang hanay at may isang kahong natira, 7 ang kahong iyon. Sa 6 × 6 na board, 21 ang kabuuan."
+    },
+    {
+      "q": "Ano ang sinasabi ng mga pahiwatig?",
+      "a": "Minamarkahan ng pahiwatig ang isang kahon, ipinapakita ang susunod nitong tiyak na digit at sinasabi kung bakit. Pindutin ulit para isulat ito. Kung may maling digit, iyon muna ang ipapakita."
+    },
+    {
+      "q": "Ano ang pagkakaiba ng madali at mahirap?",
+      "a": "Sa madali, sapat nang tumingin sa isang kahon, hanay, kolum o bloke sa bawat pagkakataon. Sa mahirap, kailangan mo ring paghambingin ang lahat ng paraan ng pagpuno sa buong hawla."
+    },
+    {
+      "q": "Paano maglaro laban sa kaibigan?",
+      "a": "Lutasin ang isang puzzle at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang parehong puzzle kasama ang oras mong tatalunin. Hindi nito ipinapakita ang solusyon."
+    },
+    {
+      "q": "Ano ang puzzle ng araw?",
+      "a": "Isang 9 × 9 na puzzle na pareho para sa lahat at nagpapalit tuwing hatinggabi: madali mula Lunes hanggang Biyernes at mahirap tuwing Sabado at Linggo."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Isang hindi pa tapos na puzzle sa bawat laki at antas, pinakamabibilis mong oras nang walang pahiwatig at sunod-sunod mong araw, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong puzzle",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "size": "Laki",
+    "friend": "Kaibigan",
+    "newBest": "Bagong pinakamabilis na oras!",
+    "undo": "Bawiin",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "daily": "Puzzle ngayon",
+    "solved": "Nalutas!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Gawin na",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na puzzle ng araw.",
+    "row": "Hanay",
+    "column": "Kolum",
+    "level": "Antas",
+    "easy": "Madali",
+    "hard": "Mahirap",
+    "tapHint": "I-tap ang kahon, saka ang digit.",
+    "notes": "Tala",
+    "erase": "Burahin",
+    "whyWrong": "Mali ang digit na ito.",
+    "broken": "May sumang hindi na mabubuo.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Bloke",
+    "cage": "Hawla",
+    "twice": "Dalawa ang digit na ito.",
+    "whyLast": "Huling bakanteng kahon ito ng hawla.",
+    "whyOnly": "Ito na lang ang puwede sa hanay, kolum, bloke at hawla.",
+    "whyPlace": "Sa markadong hanay, kolum o bloke, dito lang ito bagay.",
+    "whyRest": "{total} ang suma ng buong hanay, kolum o bloke. Sa suma ng mga hawla, ito na lang dito.",
+    "whySum": "Ito lang ang bubuo sa suma ng hawla rito.",
+    "whyTaken": "May digit na para lang sa markadong hawla. Kaya ito na lang ang bagay rito."
+  }
+}

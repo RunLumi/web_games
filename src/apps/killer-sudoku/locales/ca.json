@@ -1,0 +1,103 @@
+{
+  "name": "Sudoku Killer",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Sudoku Killer en línia | Gratis cada dia, sense endevinar",
+  "summary": "Un sudoku amb sumes en lloc de xifres donades. Mai no cal endevinar.",
+  "description": "Juga gratis al Sudoku Killer sense endevinar: 6 × 6 o 9 × 9, fàcil o difícil, un de nou cada dia, pistes que expliquen i les combinacions de cada gàbia.",
+  "keywords": "sudoku killer, killer sudoku en línia, sudoku de sumes, sudoku killer 6x6, combinacions sudoku killer, sudoku killer fàcil, sudoku killer diari",
+  "steps": [
+    "Omple el tauler de manera que cada fila, cada columna i cada bloc de vora gruixuda tinguin cada xifra una sola vegada: de l’1 al 9, o de l’1 al 6 al tauler petit.",
+    "Les caselles dins d’una línia de punts formen una gàbia. Les seves xifres sumen el nombre petit de la cantonada i cap xifra no es repeteix dins la gàbia.",
+    "Toca una casella i després una xifra; la mateixa xifra un altre cop l’esborra. Amb «Notes» escrius en petit les xifres de les quals dubtes."
+  ],
+  "example": "Una gàbia de dues caselles suma 3, així que conté 1 i 2. Si totes dues caselles són a la mateixa fila, cap altra casella d’aquella fila no pot ser 1 ni 2.",
+  "faqs": [
+    {
+      "q": "Quina diferència hi ha entre el Sudoku i el Sudoku Killer?",
+      "a": "Al Sudoku Killer no es dona cap xifra al començament. En canvi, el tauler està dividit en gàbies i saps quant sumen les xifres de cadascuna."
+    },
+    {
+      "q": "Cal endevinar alguna vegada?",
+      "a": "No. Abans de mostrar-te un tauler, el joc el resol pas a pas a partir del que s’hi veu. Cada pas és segur, de manera que només hi ha una solució."
+    },
+    {
+      "q": "Quines xifres pot haver-hi en una gàbia?",
+      "a": "Toca una casella i el joc mostra totes les combinacions que encara poden fer la suma de la seva gàbia, per exemple 7+9 per fer 16 en dues caselles. No diu on va cada xifra."
+    },
+    {
+      "q": "Què és la regla del 45?",
+      "a": "Les xifres de l’1 al 9 sumen 45, i per tant també cada fila, columna i bloc complets. Si les gàbies d’una fila sumen 38 i sobra una casella, aquesta casella és un 7. Al tauler de 6 × 6 el total és 21."
+    },
+    {
+      "q": "Què diuen les pistes?",
+      "a": "Una pista marca una casella, mostra la següent xifra segura i explica per què. Torna a prémer el botó per escriure-la. Si hi ha una xifra errònia, la pista la mostra primer."
+    },
+    {
+      "q": "Quina diferència hi ha entre fàcil i difícil?",
+      "a": "En fàcil n’hi ha prou de mirar una casella, fila, columna o bloc cada vegada. En difícil, també cal comparar totes les maneres d’omplir gàbies senceres."
+    },
+    {
+      "q": "Com jugo contra un amic?",
+      "a": "Resol un tauler i prem «Comparteix el resultat». L’enllaç obre el mateix tauler amb el teu temps per superar. No mostra la solució."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Un tauler de 9 × 9 igual per a tothom que canvia a mitjanit: fàcil de dilluns a divendres i difícil el cap de setmana."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Un tauler per acabar de cada mida i nivell, els millors temps sense pistes i els dies seguits, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "size": "Mida",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "undo": "Desfés",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Fes-ho",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "hard": "Difícil",
+    "tapHint": "Toca una casella i després una xifra.",
+    "notes": "Notes",
+    "erase": "Esborra",
+    "whyWrong": "Aquesta xifra és errònia.",
+    "broken": "Hi ha una suma que ja no quadra.",
+    "gameName": "Sudoku Killer",
+    "boardLabel": "Sudoku Killer",
+    "box": "Bloc",
+    "cage": "Gàbia",
+    "twice": "Aquesta xifra està repetida.",
+    "whyLast": "És l’última casella buida de la seva gàbia.",
+    "whyOnly": "Fila, columna, bloc i gàbia només deixen aquesta xifra.",
+    "whyPlace": "A la fila, columna o bloc marcat, només hi cap aquí.",
+    "whyRest": "Una fila, columna o bloc suma {total}. Les sumes de les gàbies només deixen aquí aquesta xifra.",
+    "whySum": "Només aquesta xifra fa la suma de la gàbia aquí.",
+    "whyTaken": "Les gàbies marcades necessiten algunes xifres. Llavors aquí només hi cap aquesta."
+  }
+}

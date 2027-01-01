@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Egwuregwu uche na grid",
+  "title": "Killer Sudoku n'Ịntanetị | N'efu Kwa Ụbọchị, Enweghị Ịtụ Nkọ",
+  "summary": "Sudoku nwere mgbakọ kama ọnụọgụ enyere. Ị gaghị atụ nkọ ma ọlị.",
+  "description": "Gwuo Killer Sudoku n'efu na-atụghị nkọ: 6 × 6 ma ọ bụ 9 × 9, dị mfe ma ọ bụ siri ike, nke ọhụrụ kwa ụbọchị, ndụmọdụ na-akọwa ihe mere na nchikota ngịga.",
+  "keywords": "killer sudoku, killer sudoku n'ịntanetị, sudoku mgbakọ, killer sudoku 6x6, nchikota killer sudoku, killer sudoku dị mfe, killer sudoku kwa ụbọchị",
+  "steps": [
+    "Dejupụta bọọdụ ka ahịrị ọ bụla, kọlụm ọ bụla na blọk ọ bụla nwere oke siri ike nwee ọnụọgụ ọ bụla otu ugboro: 1 ruo 9, ma ọ bụ 1 ruo 6 n'obere bọọdụ.",
+    "Igbe ndị dị n'ime ahịrị ntụpọ bụ ngịga. Ọnụọgụ ha na-agbakọta ghọọ obere nọmba dị na nkuku ya, ọ dịghịkwa ọnụọgụ na-apụta ugboro abụọ n'otu ngịga.",
+    "Pịa igbe wee pịa ọnụọgụ; ịpịa otu ọnụọgụ ahụ ọzọ na-ewepụ ya. Site na “Ndetu” ị na-ede obere ọnụọgụ ị na-ejighị n'aka."
+  ],
+  "example": "Ngịga nwere igbe abụọ nwere mgbakọ 3, ya mere o nwere 1 na 2. Ọ bụrụ na igbe abụọ ahụ dị n'otu ahịrị, igbe ọzọ ọ bụla n'ahịrị ahụ enweghị ike ịbụ 1 ma ọ bụ 2.",
+  "faqs": [
+    {
+      "q": "Kedu ihe dị iche n'etiti Sudoku na Killer Sudoku?",
+      "a": "Na Killer Sudoku anaghị enye ọnụọgụ ọ bụla na mmalite. Kama, e kewara bọọdụ ahụ na ngịga, a na-agwa gị ihe ọnụọgụ ngịga nke ọ bụla gbakọtara."
+    },
+    {
+      "q": "M ga-atụ nkọ mgbe ọ bụla?",
+      "a": "Mba. Tupu ị hụ mgbagwoju, egwuregwu ahụ na-edozi ya nzọụkwụ site na nzọụkwụ site n'ihe a na-ahụ na bọọdụ. Nzọụkwụ ọ bụla doro anya, ya mere e nwere naanị otu azịza."
+    },
+    {
+      "q": "Kedu ọnụọgụ ndị pụrụ ịdị n'otu ngịga?",
+      "a": "Pịa igbe, egwuregwu ahụ ga-edepụta nchikota niile ka nwere ike imezu mgbakọ ngịga ya, dịka 7+9 maka 16 n'igbe abụọ. Ọ naghị ekwu ebe ọnụọgụ nke ọ bụla ga-aga."
+    },
+    {
+      "q": "Gịnị bụ iwu 45?",
+      "a": "Ọnụọgụ 1 ruo 9 gbakọtara bụ 45, otu a ka ahịrị, kọlụm na blọk ọ bụla juru eju dị. Ọ bụrụ na ngịga dị n'otu ahịrị gbakọtara bụrụ 38 ma otu igbe fọdụrụ, igbe ahụ bụ 7. Na bọọdụ 6 × 6 mgbakọ ahụ bụ 21."
+    },
+    {
+      "q": "Gịnị ka ndụmọdụ na-agwa m?",
+      "a": "Ndụmọdụ na-egosi otu igbe, gosi ọnụọgụ ya doro anya na-esote ma kwuo ihe mere. Pịa bọtịnụ ahụ ọzọ iji dee ya. Ọ bụrụ na ọnụọgụ ezighi ezi, ndụmọdụ ga-ebu ụzọ gosi ya."
+    },
+    {
+      "q": "Kedu ihe dị iche n'etiti dị mfe na siri ike?",
+      "a": "Na dị mfe, o zuru ile otu igbe, ahịrị, kọlụm ma ọ bụ blọk n'otu oge. Na siri ike, ị ga-atụlekwa ụzọ niile e si ejupụta ngịga niile."
+    },
+    {
+      "q": "Kedu ka m ga-esi soro enyi zọọ?",
+      "a": "Dozie mgbagwoju wee pịa “Kekọrịta nsonaazụ”. Njikọ ahụ ga-emepe otu mgbagwoju ahụ na oge gị ọ ga-agba mbọ imeri. Ọ naghị egosi azịza ya."
+    },
+    {
+      "q": "Gịnị bụ mgbagwoju ụbọchị?",
+      "a": "Otu mgbagwoju 9 × 9 nke bụ otu maka onye ọ bụla ma na-agbanwe n'etiti abalị: dị mfe site na Mọnde ruo Fraịde, siri ike na ngwụsị izu."
+    },
+    {
+      "q": "Gịnị ka egwuregwu a na-echekwa?",
+      "a": "Otu mgbagwoju a na-emechabeghị maka nha na ọkwa ọ bụla, oge gị kacha mma na-enweghị ndụmọdụ na ụbọchị gị n'usoro, naanị na ihe nchọgharị a."
+    }
+  ],
+  "ui": {
+    "allGames": "Egwuregwu niile",
+    "languageLabel": "Asụsụ",
+    "skipToContent": "Gaa n'egwuregwu",
+    "machineDraftNotice": "Ntụgharị igwe nke a bụ. Nyocha na aro dị mma.",
+    "enableJs": "JavaScript dị mkpa iji gwuo egwu.",
+    "howToPlay": "Otu esi egwu egwu",
+    "exampleLabel": "Ihe atụ",
+    "relatedGames": "Egwuregwu yiri ya",
+    "newGame": "Mgbagwoju ọhụrụ",
+    "share": "Kekọrịta nsonaazụ",
+    "resultShared": "Nsonaazụ dị njikere ikekọrịta.",
+    "shareUnavailable": "Ịkekọrịta adịghị na ihe nchọgharị a.",
+    "fullscreen": "Ihuenyo zuru ezu",
+    "you": "Gị",
+    "best": "Kacha elu",
+    "size": "Nha",
+    "friend": "Enyi",
+    "newBest": "Oge kacha mma ọhụrụ!",
+    "undo": "Weghachi",
+    "processedLocally": "Ọganihu gị na-anọ na ngwaọrụ a ma ọ bụrụ na ị kesaghị njikọ.",
+    "daily": "Nke ụbọchị",
+    "solved": "Edoziela ya!",
+    "time": "Oge",
+    "hint": "Ndụmọdụ",
+    "hints": "Ndụmọdụ ejiri",
+    "fillIn": "Mee ya",
+    "dayStreak": "Ụbọchị n'usoro",
+    "nextDaily": "Mgbagwoju ụbọchị na-esote ga-abịa n'etiti abalị.",
+    "row": "Ahịrị",
+    "column": "Kọlụm",
+    "level": "Ọkwa",
+    "easy": "Dị mfe",
+    "hard": "Siri ike",
+    "tapHint": "Pịa igbe, wee pịa ọnụọgụ.",
+    "notes": "Ndetu",
+    "erase": "Hichaa",
+    "whyWrong": "Ọnụọgụ a ezighi ezi.",
+    "broken": "Otu mgbakọ agaghịzi emezu.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blọk",
+    "cage": "Ngịga",
+    "twice": "Ọnụọgụ a dị ebe abụọ.",
+    "whyLast": "Nke a bụ igbe tọgbọrọ ikpeazụ na ngịga ya.",
+    "whyOnly": "Ahịrị, kọlụm, blọk na ngịga hapụrụ naanị ọnụọgụ a.",
+    "whyPlace": "N'ahịrị, kọlụm ma ọ bụ blọk akara, ọ dabara naanị ebe a.",
+    "whyRest": "Ahịrị, kọlụm ma ọ bụ blọk juru bụ {total}. Mgbakọ ngịga hapụrụ naanị ọnụọgụ a.",
+    "whySum": "Naanị ọnụọgụ a ga-emezu mgbakọ ngịga ebe a.",
+    "whyTaken": "Ngịga ndị a kara akara chọrọ ụfọdụ ọnụọgụ maka onwe ha. Mgbe ahụ, naanị nke a dabara."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Killer Sudoku Online | Gratis, Baru Tiap Hari, Tanpa Tebak",
+  "summary": "Sudoku dengan jumlah, bukan angka awal. Kamu tidak perlu menebak.",
+  "description": "Main Killer Sudoku gratis tanpa menebak: 6 × 6 atau 9 × 9, mudah atau sulit, soal baru tiap hari, petunjuk beralasan, dan kombinasi tiap kandang.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku jumlah, killer sudoku 6x6, kombinasi killer sudoku, killer sudoku mudah, killer sudoku harian",
+  "steps": [
+    "Isi papan sehingga setiap baris, kolom, dan blok bergaris tebal memuat tiap angka satu kali: 1 sampai 9, atau 1 sampai 6 di papan kecil.",
+    "Kotak di dalam garis putus-putus adalah satu kandang. Jumlah angkanya sama dengan bilangan kecil di sudutnya, dan tidak ada angka dua kali dalam satu kandang.",
+    "Ketuk kotak lalu angka; angka yang sama sekali lagi menghapusnya. Dengan “Catatan” kamu menulis angka kecil yang belum kamu yakini."
+  ],
+  "example": "Kandang berisi dua kotak berjumlah 3, jadi isinya 1 dan 2. Jika kedua kotak ada di baris yang sama, tidak ada kotak lain di baris itu yang bisa berisi 1 atau 2.",
+  "faqs": [
+    {
+      "q": "Apa beda Sudoku dan Killer Sudoku?",
+      "a": "Di Killer Sudoku tidak ada angka yang diberikan di awal. Sebagai gantinya, papan dibagi menjadi kandang, dan kamu diberi tahu jumlah angka di tiap kandang."
+    },
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Sebelum teka-teki ditampilkan, game menyelesaikannya langkah demi langkah dari apa yang terlihat di papan. Setiap langkah pasti, jadi solusinya hanya satu."
+    },
+    {
+      "q": "Angka apa saja yang bisa ada di kandang?",
+      "a": "Ketuk sebuah kotak dan game menampilkan semua kombinasi yang masih bisa menghasilkan jumlah kandangnya, misalnya 7+9 untuk 16 dalam dua kotak. Letak tiap angka tidak diberitahukan."
+    },
+    {
+      "q": "Apa itu aturan 45?",
+      "a": "Angka 1 sampai 9 berjumlah 45, begitu juga setiap baris, kolom, dan blok penuh. Jika kandang di dalam satu baris berjumlah 38 dan tersisa satu kotak, kotak itu berisi 7. Di papan 6 × 6 totalnya 21."
+    },
+    {
+      "q": "Apa yang ditunjukkan petunjuk?",
+      "a": "Petunjuk menandai satu kotak, menunjukkan angka pasti berikutnya, dan menjelaskan alasannya. Tekan tombolnya lagi untuk menulisnya. Jika ada angka yang salah, itu ditunjukkan lebih dulu."
+    },
+    {
+      "q": "Apa bedanya mudah dan sulit?",
+      "a": "Pada tingkat mudah, cukup melihat satu kotak, baris, kolom, atau blok setiap kali. Pada tingkat sulit, kamu juga harus membandingkan semua cara mengisi kandang secara utuh."
+    },
+    {
+      "q": "Bagaimana cara bermain melawan teman?",
+      "a": "Selesaikan sebuah teka-teki lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dengan waktumu untuk dikalahkan. Solusinya tidak ditampilkan."
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Satu teka-teki 9 × 9 yang sama untuk semua orang dan berganti tengah malam: mudah dari Senin sampai Jumat dan sulit di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Satu teka-teki belum selesai untuk tiap ukuran dan tingkat, waktu terbaikmu tanpa petunjuk, dan jumlah hari beruntun, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "undo": "Urungkan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "hard": "Sulit",
+    "tapHint": "Ketuk kotak, lalu angka.",
+    "notes": "Catatan",
+    "erase": "Hapus",
+    "whyWrong": "Angka ini salah.",
+    "broken": "Ada jumlah yang tidak bisa cocok lagi.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blok",
+    "cage": "Kandang",
+    "twice": "Angka ini muncul dua kali.",
+    "whyLast": "Ini kotak kosong terakhir di kandangnya.",
+    "whyOnly": "Baris, kolom, blok, dan kandang hanya menyisakan angka ini.",
+    "whyPlace": "Di baris/kolom/blok bertanda, angka ini hanya pas di sini.",
+    "whyRest": "Baris, kolom, atau blok penuh berjumlah {total}. Jumlah kandang hanya menyisakan angka ini.",
+    "whySum": "Hanya angka ini yang membuat jumlah kandang pas.",
+    "whyTaken": "Kandang bertanda butuh beberapa angka sendiri. Jadi hanya ini yang pas."
+  }
+}

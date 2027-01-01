@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logika- en roosterraaisels",
+  "title": "Killer Sudoku aanlyn | Gratis, elke dag nuut, sonder raai",
+  "summary": "Sudoku met somme in plaas van gegewe syfers. Jy hoef nooit te raai nie.",
+  "description": "Speel Killer Sudoku gratis, sonder raai: 6 × 6 of 9 × 9, maklik of moeilik, elke dag nuut, wenke wat sê hoekom en die kombinasies vir elke hok.",
+  "keywords": "killer sudoku, killer sudoku aanlyn, som sudoku, killer sudoku 6x6, killer sudoku kombinasies, maklike killer sudoku, daaglikse killer sudoku",
+  "steps": [
+    "Vul die bord so in dat elke ry, elke kolom en elke blok met ’n dik rand elke syfer een keer het: 1 tot 9, of 1 tot 6 op die klein bord.",
+    "Blokkies binne ’n stippellyn is ’n hok. Hul syfers tel op tot die klein getal in die hoek, en geen syfer kom twee keer in ’n hok voor nie.",
+    "Tik op ’n blokkie en dan op ’n syfer; dieselfde syfer weer haal dit weg. Met “Notas” skryf jy klein syfers waaroor jy nie seker is nie."
+  ],
+  "example": "’n Hok van twee blokkies het die som 3, dus bevat dit 1 en 2. As albei blokkies in dieselfde ry is, kan geen ander blokkie in daardie ry 1 of 2 wees nie.",
+  "faqs": [
+    {
+      "q": "Wat is die verskil tussen Sudoku en Killer Sudoku?",
+      "a": "In Killer Sudoku word geen syfers aan die begin gegee nie. Die bord is in hokke verdeel, en jy hoor waartoe die syfers van elke hok optel."
+    },
+    {
+      "q": "Moet ek ooit raai?",
+      "a": "Nee. Voordat jy ’n legkaart sien, los die speletjie dit stap vir stap op uit wat op die bord sigbaar is. Elke stap is seker, dus is daar net een oplossing."
+    },
+    {
+      "q": "Watter syfers kan in ’n hok wees?",
+      "a": "Tik op ’n blokkie en die speletjie lys elke kombinasie wat nog die som van sy hok kan maak, byvoorbeeld 7+9 vir 16 in twee blokkies. Dit sê nie waar elke syfer hoort nie."
+    },
+    {
+      "q": "Wat is die reël van 45?",
+      "a": "Die syfers 1 tot 9 tel op tot 45, dus ook elke vol ry, kolom en blok. As die hokke binne ’n ry tot 38 optel en een blokkie oorbly, is daardie blokkie 7. Op die bord van 6 × 6 is die totaal 21."
+    },
+    {
+      "q": "Wat sê die wenke vir my?",
+      "a": "’n Wenk merk ’n blokkie, wys die volgende seker syfer daarvan en sê hoekom. Druk die knoppie weer om dit in te skryf. As ’n syfer verkeerd is, wys die wenk dit eerste."
+    },
+    {
+      "q": "Wat is die verskil tussen maklik en moeilik?",
+      "a": "Op maklik is dit genoeg om na een blokkie, ry, kolom of blok op ’n slag te kyk. Op moeilik moet jy ook al die maniere vergelyk om hele hokke te vul."
+    },
+    {
+      "q": "Hoe speel ek teen ’n vriend?",
+      "a": "Los ’n legkaart op en druk “Deel uitslag”. Die skakel maak dieselfde legkaart oop met jou tyd om te klop. Dit wys nie die oplossing nie."
+    },
+    {
+      "q": "Wat is die daaglikse legkaart?",
+      "a": "Een legkaart van 9 × 9 wat vir almal dieselfde is en om middernag verander: maklik van Maandag tot Vrydag en moeilik oor die naweek."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Een onvoltooide legkaart van elke grootte en vlak, jou beste tye sonder wenke en jou dae na mekaar, net in hierdie blaaier."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "newGame": "Nuwe legkaart",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "you": "Jy",
+    "best": "Rekord",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nuwe beste tyd!",
+    "undo": "Ontdoen",
+    "processedLocally": "Jou vordering bly op hierdie toestel, tensy jy ’n skakel deel.",
+    "daily": "Daaglikse legkaart",
+    "solved": "Opgelos!",
+    "time": "Tyd",
+    "hint": "Wenk",
+    "hints": "Wenke gebruik",
+    "fillIn": "Doen dit",
+    "dayStreak": "Dae na mekaar",
+    "nextDaily": "Die volgende daaglikse legkaart kom om middernag.",
+    "row": "Ry",
+    "column": "Kolom",
+    "level": "Vlak",
+    "easy": "Maklik",
+    "hard": "Moeilik",
+    "tapHint": "Tik op ’n blokkie en dan op ’n syfer.",
+    "notes": "Notas",
+    "erase": "Vee uit",
+    "whyWrong": "Hierdie syfer is verkeerd.",
+    "broken": "’n Som kan nie meer klop nie.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blok",
+    "cage": "Hok",
+    "twice": "Hierdie syfer is twee keer daar.",
+    "whyLast": "Dit is die laaste leë blokkie van sy hok.",
+    "whyOnly": "Die ry, kolom, blok en hok laat net hierdie syfer oor.",
+    "whyPlace": "In die gemerkte ry, kolom of blok pas hierdie syfer net hier.",
+    "whyRest": "’n Vol ry, kolom of blok is {total}. Die hoksomme laat net dié een hier.",
+    "whySum": "Net met hierdie syfer klop die som van die hok hier.",
+    "whyTaken": "Gemerkte hokke eis sommige syfers op. Daarna pas net hierdie een hier."
+  }
+}

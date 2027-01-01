@@ -1,0 +1,103 @@
+{
+  "name": "Killer sudoku",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Killer sudoku online zdarma – denně nové, bez hádání",
+  "summary": "Sudoku se součty místo zadaných číslic. Nikdy nemusíte hádat.",
+  "description": "Hrajte killer sudoku zdarma a bez hádání: 6 × 6 nebo 9 × 9, lehké i těžké, každý den nová úloha, nápovědy s vysvětlením a kombinace pro každou klec.",
+  "keywords": "killer sudoku, killer sudoku online, součtové sudoku, sudoku se součty, killer sudoku 6x6, killer sudoku kombinace, lehké killer sudoku",
+  "steps": [
+    "Vyplňte plochu tak, aby v každém řádku, sloupci a bloku se silným okrajem byla každá číslice jednou: 1 až 9, na malé ploše 1 až 6.",
+    "Políčka uvnitř tečkované čáry tvoří klec. Jejich číslice dávají dohromady malé číslo v rohu a žádná číslice se v kleci neopakuje.",
+    "Klepněte na políčko a pak na číslici; stejná číslice ji znovu smaže. V režimu „Poznámky“ píšete malé číslice, kterými si nejste jistí."
+  ],
+  "example": "Klec o dvou políčkách má součet 3, takže obsahuje 1 a 2. Jsou-li obě políčka ve stejném řádku, žádné jiné políčko tohoto řádku nemůže být 1 ani 2.",
+  "faqs": [
+    {
+      "q": "Jaký je rozdíl mezi sudoku a killer sudoku?",
+      "a": "V killer sudoku nejsou na začátku žádné číslice. Plocha je místo toho rozdělena na klece a u každé je uvedeno, kolik dávají její číslice dohromady."
+    },
+    {
+      "q": "Musím někdy hádat?",
+      "a": "Ne. Než úlohu uvidíte, hra ji vyřeší krok za krokem jen z toho, co je vidět na hrací ploše. Každý krok je jistý, takže řešení je jediné."
+    },
+    {
+      "q": "Které číslice mohou být v kleci?",
+      "a": "Klepněte na políčko a hra vypíše všechny kombinace, které ještě dávají součet jeho klece, například 7+9 pro 16 ve dvou políčkách. Neřekne, kam která číslice patří."
+    },
+    {
+      "q": "Co je pravidlo 45?",
+      "a": "Číslice od 1 do 9 dávají dohromady 45, takže stejně dává i každý celý řádek, sloupec a blok. Když klece uvnitř řádku dávají 38 a zbývá jedno políčko, je v něm 7. Na ploše 6 × 6 je součet 21."
+    },
+    {
+      "q": "Co prozradí nápovědy?",
+      "a": "Nápověda označí políčko, ukáže jeho další jistou číslici a vysvětlí proč. Dalším stisknutím tlačítka ji zapíšete. Pokud je některá číslice špatně, nápověda nejdřív ukáže to."
+    },
+    {
+      "q": "Jaký je rozdíl mezi lehkou a těžkou úrovní?",
+      "a": "U lehké stačí sledovat vždy jedno políčko, řádek, sloupec nebo blok. U těžké je potřeba porovnat i všechny způsoby, jak vyplnit celé klece."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu s vaším časem k překonání. Řešení neukazuje."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna úloha 9 × 9, stejná pro všechny, která se mění o půlnoci: lehká od pondělí do pátku a těžká o víkendu."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Po jedné rozehrané úloze každé velikosti a úrovně, nejlepší časy bez nápověd a počet dní v řadě – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "undo": "Zpět",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "hard": "Těžká",
+    "tapHint": "Klepněte na políčko a pak na číslici.",
+    "notes": "Poznámky",
+    "erase": "Smazat",
+    "whyWrong": "Tato číslice je špatně.",
+    "broken": "Jeden součet už nemůže vyjít.",
+    "gameName": "Killer sudoku",
+    "boardLabel": "Killer sudoku",
+    "box": "Blok",
+    "cage": "Klec",
+    "twice": "Tato číslice je tu dvakrát.",
+    "whyLast": "Toto je poslední prázdné políčko klece.",
+    "whyOnly": "Řádek, sloupec, blok i klec nechávají jen tuto číslici.",
+    "whyPlace": "V označeném řádku, sloupci či bloku se hodí jen sem.",
+    "whyRest": "Celý řádek, sloupec či blok dává {total}. Součty klecí tu nechávají jen tuto číslici.",
+    "whySum": "Jen s touto číslicí tady vyjde součet klece.",
+    "whyTaken": "Označené klece potřebují některé číslice pro sebe. Sem se pak hodí jen tato."
+  }
+}

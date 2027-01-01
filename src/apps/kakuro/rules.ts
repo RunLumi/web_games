@@ -1,3 +1,4 @@
+import { emptyMarks, toggleNote, writeDigit, type Marks } from '../../lib/game/digit-marks.ts';
 import { createRandom } from '../../lib/game/random.ts';
 import {
   bitOf,
@@ -48,8 +49,7 @@ export type Puzzle = Net & {
   /** The only finished state. */
   solution: Digits;
 };
-/** What the player has written: a digit for each cell, and small notes as a set of digits. */
-export type Marks = { digits: Digits; notes: readonly number[] };
+export { toggleNote, type Marks };
 export type Hint = Step | { reason: 'wrong'; cell: number; digit: 0; run: number };
 
 type Random = () => number;
@@ -218,36 +218,14 @@ export function createPuzzle(kind: Kind, seed: number): Puzzle {
   }
 }
 
-export const startMarks = ({ cells }: Pick<Puzzle, 'cells'>): Marks => ({
-  digits: cells.map(() => 0),
-  notes: cells.map(() => 0),
-});
+export const startMarks = ({ cells }: Pick<Puzzle, 'cells'>): Marks => emptyMarks(cells.length);
 
 export const isSolved = ({ solution }: Puzzle, { digits }: Marks): boolean =>
   digits.every((digit, cell) => digit === solution[cell]);
 
-/**
- * Write a digit, or take it away when it is there already or is 0. The same digit leaves the notes
- * of the other cells in both sums.
- */
-export function write({ runs, runsOf }: Net, marks: Marks, cell: number, digit: number): Marks {
-  const old = marks.digits[cell];
-  if (!digit && !old) return { ...marks, notes: marks.notes.with(cell, 0) };
-  const next = digit === old ? 0 : digit;
-  const digits = marks.digits.with(cell, next);
-  if (!next) return { ...marks, digits };
-  const near = new Set(runsOf[cell].flatMap((run) => runs[run].cells));
-  const notes = marks.notes.map((note, other) =>
-    other !== cell && near.has(other) ? note & ~bitOf(next) : note,
-  );
-  return { digits, notes };
-}
-
-/** Add a small note to an empty cell, or take it away. */
-export const toggleNote = (marks: Marks, cell: number, digit: number): Marks =>
-  marks.digits[cell]
-    ? marks
-    : { ...marks, notes: marks.notes.with(cell, marks.notes[cell] ^ bitOf(digit)) };
+/** Write a digit or take it away; the notes of the other cells in both its sums follow. */
+export const write = ({ runs, runsOf }: Net, marks: Marks, cell: number, digit: number): Marks =>
+  writeDigit(marks, cell, digit, new Set(runsOf[cell].flatMap((run) => runs[run].cells)));
 
 export type RunState = 'open' | 'done' | 'wrong';
 

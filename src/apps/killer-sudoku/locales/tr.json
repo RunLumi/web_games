@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Killer Sudoku Oyna | Ücretsiz, her gün yeni, tahminsiz",
+  "summary": "Verilen rakamlar yerine toplamlarla sudoku. Hiç tahmin yürütmen gerekmez.",
+  "description": "Ücretsiz Killer Sudoku, tahminsiz: 6 × 6 veya 9 × 9, kolay ya da zor, her gün yeni bulmaca, nedenini söyleyen ipuçları ve her kafesin kombinasyonları.",
+  "keywords": "killer sudoku, killer sudoku oyna, toplamlı sudoku, killer sudoku 6x6, killer sudoku kombinasyonları, kolay killer sudoku, günlük killer sudoku",
+  "steps": [
+    "Tahtayı her satırda, her sütunda ve kalın çerçeveli her blokta her rakam bir kez olacak şekilde doldur: 1’den 9’a, küçük tahtada 1’den 6’ya.",
+    "Noktalı çizginin içindeki kareler bir kafestir. Rakamlarının toplamı köşedeki küçük sayıya eşittir ve bir kafeste hiçbir rakam iki kez geçmez.",
+    "Önce bir kareye, sonra bir rakama dokun; aynı rakama tekrar dokunmak onu siler. “Notlar” ile emin olmadığın rakamları küçük yazarsın."
+  ],
+  "example": "İki karelik bir kafesin toplamı 3 ise içinde 1 ve 2 vardır. İki kare de aynı satırdaysa o satırın başka hiçbir karesi 1 veya 2 olamaz.",
+  "faqs": [
+    {
+      "q": "Sudoku ile Killer Sudoku arasındaki fark ne?",
+      "a": "Killer Sudoku’da başlangıçta hiç rakam verilmez. Bunun yerine tahta kafeslere bölünür ve her kafesteki rakamların toplamı söylenir."
+    },
+    {
+      "q": "Hiç tahmin yürütmem gerekir mi?",
+      "a": "Hayır. Sen bir bulmacayı görmeden önce oyun onu tahtada görünenlerden adım adım çözer. Her adım kesindir, bu yüzden tek bir çözüm vardır."
+    },
+    {
+      "q": "Bir kafeste hangi rakamlar olabilir?",
+      "a": "Bir kareye dokun, oyun kafesinin toplamını hâlâ verebilen bütün kombinasyonları listeler; örneğin iki karede 16 için 7+9. Hangi rakamın nereye gideceğini söylemez."
+    },
+    {
+      "q": "45 kuralı nedir?",
+      "a": "1’den 9’a kadar rakamların toplamı 45’tir; her tam satır, sütun ve blok da öyle. Bir satırın içindeki kafesler 38 ediyor ve bir kare artıyorsa o kare 7’dir. 6 × 6 tahtada toplam 21’dir."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu bir kareyi işaretler, oradaki sıradaki kesin rakamı gösterir ve nedenini söyler. Yazmak için düğmeye yeniden bas. Yanlış bir rakam varsa ipucu önce onu gösterir."
+    },
+    {
+      "q": "Kolay ile zor arasındaki fark ne?",
+      "a": "Kolayda bir seferde tek bir kareye, satıra, sütuna veya bloka bakmak yeter. Zorda bütün kafesleri doldurmanın tüm yollarını da karşılaştırman gerekir."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir bulmacayı çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı, geçilmesi gereken sürenle açar. Çözümü göstermez."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 9 × 9 boyutunda tek bir bulmaca: pazartesiden cumaya kolay, hafta sonu zor."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Her boyut ve seviyeden yarım kalan bir bulmacayı, ipucusuz en iyi sürelerini ve art arda oynadığın günleri, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "undo": "Geri al",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "hard": "Zor",
+    "tapHint": "Bir kareye, sonra bir rakama dokun.",
+    "notes": "Notlar",
+    "erase": "Sil",
+    "whyWrong": "Bu rakam yanlış.",
+    "broken": "Bir toplam artık tutmuyor.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blok",
+    "cage": "Kafes",
+    "twice": "Bu rakam iki kez var.",
+    "whyLast": "Bu, kafesindeki son boş kare.",
+    "whyOnly": "Satır, sütun, blok ve kafes yalnızca bunu bırakıyor.",
+    "whyPlace": "İşaretli satır, sütun veya blokta yalnız buraya uyuyor.",
+    "whyRest": "Tam bir satır, sütun veya blok {total} eder. Kafes toplamları burada yalnız bunu bırakıyor.",
+    "whySum": "Burada kafesin toplamını yalnız bu tutturuyor.",
+    "whyTaken": "İşaretli kafeslere bazı rakamlar gerek. Geriye buraya yalnız bu uyuyor."
+  }
+}

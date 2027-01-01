@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Killer Sudoku Online | Haratis, Anyar Tiap Poé, Teu Nebak",
+  "summary": "Sudoku anu maké jumlah, sanés angka anu parantos aya. Teu kedah nebak.",
+  "description": "Ulin Killer Sudoku haratis, teu nebak: 6 × 6 atanapi 9 × 9, gampang atanapi hésé, soal anyar unggal poé, pituduh anu ngajelaskeun, jeung kombinasi kandang.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku jumlah, killer sudoku 6x6, kombinasi killer sudoku, killer sudoku gampang, killer sudoku unggal poé",
+  "steps": [
+    "Eusian papan sangkan unggal baris, kolom sareng blok anu garisna kandel ngandung unggal angka sakali: 1 dugi ka 9, atanapi 1 dugi ka 6 dina papan leutik.",
+    "Kotak di jero garis putus-putus téh hiji kandang. Jumlah angkana sami sareng angka alit di juruna, sareng angka teu kenging dua kali dina hiji kandang.",
+    "Toél kotak teras angka; angka anu sami deui mupusna. Ku “Catet” anjeun nyerat angka alit anu teu acan pasti."
+  ],
+  "example": "Kandang dua kotak jumlahna 3, janten eusina 1 sareng 2. Upami dua kotak éta aya dina baris anu sami, kotak séjén dina baris éta teu tiasa 1 atanapi 2.",
+  "faqs": [
+    {
+      "q": "Naon bédana Sudoku sareng Killer Sudoku?",
+      "a": "Dina Killer Sudoku teu aya angka anu dipasihkeun ti mimiti. Papanna dibagi kana kandang-kandang, sareng anjeun dibéjaan jumlah angka unggal kandang."
+    },
+    {
+      "q": "Naha kantos kedah nebak?",
+      "a": "Henteu. Saméméh teka-teki ditémbongkeun, kaulinan ngaréngsékeunana heula léngkah demi léngkah tina naon anu katingali dina papan. Unggal léngkah pasti, janten jawabanana ngan hiji."
+    },
+    {
+      "q": "Angka mana anu tiasa aya dina hiji kandang?",
+      "a": "Toél kotak, kaulinan némbongkeun sadaya kombinasi anu masih bisa ngabentuk jumlah kandangna, contona 7+9 pikeun 16 dina dua kotak. Henteu disebatkeun angka mana perenahna di mana."
+    },
+    {
+      "q": "Naon ari aturan 45?",
+      "a": "Angka 1 dugi ka 9 jumlahna 45, janten unggal baris, kolom sareng blok anu pinuh ogé sami. Upami kandang di jero hiji baris jumlahna 38 sareng nyésa hiji kotak, kotak éta 7. Dina papan 6 × 6 jumlahna 21."
+    },
+    {
+      "q": "Naon anu dituduhkeun ku pituduh?",
+      "a": "Pituduh nandaan hiji kotak, némbongkeun angka pasti salajengna sareng ngajelaskeun sababna. Pencét deui tombolna pikeun nyeratna. Upami aya angka anu salah, éta ditémbongkeun heula."
+    },
+    {
+      "q": "Naon bédana gampang sareng hésé?",
+      "a": "Dina tingkat gampang, cekap ningali hiji kotak, baris, kolom atanapi blok sakali jalan. Dina tingkat hésé, anjeun ogé kedah ngabandingkeun sadaya cara ngeusian sakumna kandang."
+    },
+    {
+      "q": "Kumaha carana ulin ngalawan babaturan?",
+      "a": "Réngsékeun hiji teka-teki teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng waktos anjeun pikeun diéléhkeun. Jawabanana henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Hiji teka-teki 9 × 9 anu sami pikeun sadaya jalma sareng gentos tengah wengi: gampang ti Senén dugi ka Jumaah sareng hésé dina akhir minggu."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Hiji teka-teki anu can réngsé pikeun unggal ukuran sareng tingkat, waktos pangsaéna anjeun tanpa pituduh sareng jumlah dinten padeukeut, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "undo": "Bolaykeun",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Hésé",
+    "tapHint": "Toél kotak, teras angka.",
+    "notes": "Catet",
+    "erase": "Pupus",
+    "whyWrong": "Angka ieu salah.",
+    "broken": "Aya jumlah anu moal tiasa pas deui.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blok",
+    "cage": "Kandang",
+    "twice": "Angka ieu aya dua.",
+    "whyLast": "Kotak kosong panungtung dina kandangna.",
+    "whyOnly": "Baris, kolom, blok sareng kandang ngan nyésakeun angka ieu.",
+    "whyPlace": "Dina baris, kolom atanapi blok anu ditandaan, ngan di dieu.",
+    "whyRest": "Baris, kolom atanapi blok pinuh jumlahna {total}. Tina jumlah kandang, nyésa ieu.",
+    "whySum": "Ngan angka ieu anu pas kana jumlah kandang di dieu.",
+    "whyTaken": "Kandang anu ditandaan nyandak sababaraha angka. Janten ngan ieu anu pas di dieu."
+  }
+}

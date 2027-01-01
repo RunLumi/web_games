@@ -1,0 +1,103 @@
+{
+  "name": "Killer sudoku",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Killer sudoku na spletu – zastonj, vsak dan, brez ugibanja",
+  "summary": "Sudoku z vsotami namesto vnaprej danih števk. Nikoli ti ni treba ugibati.",
+  "description": "Igraj killer sudoku zastonj in brez ugibanja: 6 × 6 ali 9 × 9, lahek ali težek, vsak dan nova uganka, namigi z razlago in kombinacije za vsako kletko.",
+  "keywords": "killer sudoku, killer sudoku na spletu, sudoku z vsotami, morilski sudoku, killer sudoku 6x6, killer sudoku kombinacije, lahek killer sudoku",
+  "steps": [
+    "Izpolni ploščo tako, da je v vsaki vrstici, stolpcu in bloku z debelim robom vsaka števka enkrat: od 1 do 9, na mali plošči od 1 do 6.",
+    "Polja znotraj pikčaste črte so kletka. Njihove števke dajo vsoto, ki je zapisana v kotu, in v kletki se nobena števka ne ponovi.",
+    "Tapni polje in nato števko; ista števka jo znova odstrani. V načinu »Zapiski« pišeš majhne števke, o katerih nisi prepričan."
+  ],
+  "example": "Kletka z dvema poljema ima vsoto 3, zato sta v njej 1 in 2. Če sta obe polji v isti vrstici, nobeno drugo polje te vrstice ne more biti 1 ali 2.",
+  "faqs": [
+    {
+      "q": "Kakšna je razlika med sudokujem in killer sudokujem?",
+      "a": "V killer sudokuju na začetku ni nobene števke. Namesto tega je plošča razdeljena na kletke in za vsako je podana vsota njenih števk."
+    },
+    {
+      "q": "Ali je kdaj treba ugibati?",
+      "a": "Ne. Preden vidiš uganko, jo igra reši korak za korakom samo iz tega, kar je vidno na plošči. Vsak korak je zanesljiv, zato je rešitev ena sama."
+    },
+    {
+      "q": "Katere števke so lahko v kletki?",
+      "a": "Tapni polje in igra našteje vse kombinacije, ki še dajo vsoto njegove kletke, na primer 7+9 za 16 v dveh poljih. Ne pove, kam spada katera števka."
+    },
+    {
+      "q": "Kaj je pravilo 45?",
+      "a": "Števke od 1 do 9 dajo skupaj 45, zato toliko da tudi vsaka polna vrstica, stolpec in blok. Če kletke v vrstici dajo 38 in ostane eno polje, je v njem 7. Na plošči 6 × 6 je vsota 21."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi polje, pokaže njegovo naslednjo zanesljivo števko in pove, zakaj. Znova pritisni gumb, da jo vpišeš. Če je katera števka napačna, namig najprej pokaže to."
+    },
+    {
+      "q": "Kakšna je razlika med lahko in težko stopnjo?",
+      "a": "Pri lahki je dovolj, da hkrati gledaš eno polje, vrstico, stolpec ali blok. Pri težki moraš primerjati še vse načine, kako izpolniti cele kletke."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena uganka 9 × 9, enaka za vse, ki se zamenja opolnoči: lahka od ponedeljka do petka in težka ob koncu tedna."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Po eno nedokončano uganko vsake velikosti in stopnje, najboljše čase brez namigov in število zaporednih dni – samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "hard": "Težka",
+    "tapHint": "Tapni polje, nato števko.",
+    "notes": "Zapiski",
+    "erase": "Izbriši",
+    "whyWrong": "Ta števka je napačna.",
+    "broken": "Ena vsota se ne more več iziti.",
+    "gameName": "Killer sudoku",
+    "boardLabel": "Killer sudoku",
+    "box": "Blok",
+    "cage": "Kletka",
+    "twice": "Ta števka je tu dvakrat.",
+    "whyLast": "To je zadnje prazno polje v svoji kletki.",
+    "whyOnly": "Vrstica, stolpec, blok in kletka pustijo le to števko.",
+    "whyPlace": "V označeni vrstici, stolpcu ali bloku gre le sem.",
+    "whyRest": "Polna vrstica, stolpec ali blok da {total}. Vsote kletk tu pustijo le to števko.",
+    "whySum": "Le s to števko se vsota kletke tukaj izide.",
+    "whyTaken": "Označene kletke potrebujejo nekaj števk zase. Potem sem sodi le še ta."
+  }
+}

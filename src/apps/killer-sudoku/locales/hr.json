@@ -1,0 +1,103 @@
+{
+  "name": "Killer sudoku",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Killer sudoku online – besplatno svaki dan, bez pogađanja",
+  "summary": "Sudoku sa zbrojevima umjesto zadanih znamenki. Nikad ne moraš pogađati.",
+  "description": "Igraj killer sudoku besplatno i bez pogađanja: 6 × 6 ili 9 × 9, lako ili teško, svaki dan nova zagonetka, savjeti s objašnjenjem i kombinacije za kaveze.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku sa zbrojevima, killer sudoku 6x6, killer sudoku kombinacije, laki killer sudoku, dnevni killer sudoku",
+  "steps": [
+    "Ispuni ploču tako da se u svakom retku, stupcu i bloku s debelim rubom svaka znamenka javlja jednom: od 1 do 9, a na maloj ploči od 1 do 6.",
+    "Polja unutar točkaste crte čine kavez. Njihove znamenke zbrojene daju mali broj u kutu i nijedna se znamenka u kavezu ne ponavlja.",
+    "Dodirni polje, pa znamenku; ista znamenka ponovno je briše. Uz „Bilješke” pišeš male znamenke u koje nisi siguran."
+  ],
+  "example": "Kavez od dva polja ima zbroj 3, pa su u njemu 1 i 2. Ako su oba polja u istom retku, nijedno drugo polje tog retka ne može biti 1 ni 2.",
+  "faqs": [
+    {
+      "q": "Koja je razlika između sudokua i killer sudokua?",
+      "a": "U killer sudokuu na početku nema zadanih znamenki. Umjesto toga ploča je podijeljena na kaveze, a za svaki je zadan zbroj njegovih znamenki."
+    },
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš zagonetku, igra je rješava korak po korak samo na temelju onoga što se vidi na ploči. Svaki je korak siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Koje znamenke mogu biti u kavezu?",
+      "a": "Dodirni polje i igra će navesti sve kombinacije koje još daju zbroj njegova kaveza, primjerice 7+9 za 16 u dva polja. Ne kaže kamo ide koja znamenka."
+    },
+    {
+      "q": "Što je pravilo 45?",
+      "a": "Znamenke od 1 do 9 zajedno daju 45, pa toliko daje i svaki puni redak, stupac i blok. Ako kavezi unutar retka daju 38 i ostane jedno polje, u njemu je 7. Na ploči 6 × 6 zbroj je 21."
+    },
+    {
+      "q": "Što pokazuju savjeti?",
+      "a": "Savjet označi polje, pokaže njegovu sljedeću sigurnu znamenku i kaže zašto. Pritisni gumb ponovno da je upišeš. Ako je neka znamenka pogrešna, savjet najprije pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lake i teške razine?",
+      "a": "Na lakoj je dovoljno gledati jedno po jedno polje, redak, stupac ili blok. Na teškoj moraš usporediti i sve načine popunjavanja cijelih kaveza."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Riješi zagonetku i pritisni „Podijeli rezultat“. Poveznica otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Jedna zagonetka 9 × 9, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Po jednu nedovršenu zagonetku svake veličine i razine, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Poništi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "level": "Razina",
+    "easy": "Lako",
+    "hard": "Teško",
+    "tapHint": "Dodirni polje, pa znamenku.",
+    "notes": "Bilješke",
+    "erase": "Obriši",
+    "whyWrong": "Ova znamenka je pogrešna.",
+    "broken": "Jedan zbroj više ne može izaći.",
+    "gameName": "Killer sudoku",
+    "boardLabel": "Killer sudoku",
+    "box": "Blok",
+    "cage": "Kavez",
+    "twice": "Ova je znamenka tu dvaput.",
+    "whyLast": "Ovo je posljednje prazno polje u kavezu.",
+    "whyOnly": "Redak, stupac, blok i kavez ostavljaju samo ovu znamenku.",
+    "whyPlace": "U označenom retku, stupcu ili bloku ide samo ovdje.",
+    "whyRest": "Puni redak, stupac ili blok daje {total}. Zbrojevi kaveza ovdje ostavljaju samo ovu.",
+    "whySum": "Samo s ovom znamenkom zbroj kaveza ovdje izlazi.",
+    "whyTaken": "Označeni kavezi trebaju neke znamenke za sebe. Zatim ovdje odgovara samo ova."
+  }
+}

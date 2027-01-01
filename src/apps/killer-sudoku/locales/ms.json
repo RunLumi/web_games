@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Killer Sudoku Percuma | Baharu Setiap Hari Tanpa Meneka",
+  "summary": "Sudoku dengan hasil tambah, bukan digit permulaan. Anda tidak perlu meneka.",
+  "description": "Main Killer Sudoku percuma tanpa meneka: 6 × 6 atau 9 × 9, mudah atau sukar, teka-teki baharu setiap hari, petunjuk bersebab dan gabungan setiap sangkar.",
+  "keywords": "killer sudoku, killer sudoku online, sudoku hasil tambah, killer sudoku 6x6, gabungan killer sudoku, killer sudoku mudah, killer sudoku harian",
+  "steps": [
+    "Isi papan supaya setiap baris, lajur dan blok bersempadan tebal mengandungi setiap digit sekali: 1 hingga 9, atau 1 hingga 6 pada papan kecil.",
+    "Petak di dalam garisan putus-putus ialah satu sangkar. Digitnya berjumlah nombor kecil di bucunya, dan tiada digit muncul dua kali dalam satu sangkar.",
+    "Ketik petak kemudian digit; digit yang sama sekali lagi akan membuangnya. Dengan “Nota” anda menulis digit kecil yang anda belum pasti."
+  ],
+  "example": "Sangkar dua petak berjumlah 3, jadi isinya 1 dan 2. Jika kedua-dua petak berada dalam baris yang sama, tiada petak lain dalam baris itu boleh jadi 1 atau 2.",
+  "faqs": [
+    {
+      "q": "Apakah beza antara Sudoku dan Killer Sudoku?",
+      "a": "Dalam Killer Sudoku tiada digit diberikan pada permulaan. Sebaliknya, papan dibahagikan kepada sangkar, dan anda diberitahu hasil tambah digit setiap sangkar."
+    },
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum teka-teki dipaparkan, permainan menyelesaikannya langkah demi langkah daripada apa yang kelihatan pada papan. Setiap langkah pasti, jadi hanya ada satu penyelesaian."
+    },
+    {
+      "q": "Digit manakah boleh berada dalam sangkar?",
+      "a": "Ketik sebuah petak dan permainan menyenaraikan setiap gabungan yang masih boleh memberi hasil tambah sangkarnya, contohnya 7+9 bagi 16 dalam dua petak. Ia tidak memberitahu kedudukan setiap digit."
+    },
+    {
+      "q": "Apakah peraturan 45?",
+      "a": "Digit 1 hingga 9 berjumlah 45, begitu juga setiap baris, lajur dan blok yang penuh. Jika sangkar di dalam satu baris berjumlah 38 dan tinggal satu petak, petak itu ialah 7. Pada papan 6 × 6 jumlahnya 21."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda sebuah petak, menunjukkan digit pasti yang seterusnya dan menerangkan sebabnya. Tekan butang itu sekali lagi untuk menulisnya. Jika ada digit yang salah, itu ditunjukkan dahulu."
+    },
+    {
+      "q": "Apakah beza antara mudah dan sukar?",
+      "a": "Pada tahap mudah, memadai melihat satu petak, baris, lajur atau blok pada satu masa. Pada tahap sukar, anda juga perlu membandingkan semua cara mengisi sangkar sepenuhnya."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki 9 × 9 yang sama untuk semua orang dan bertukar pada tengah malam: mudah dari Isnin hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Satu teka-teki belum siap bagi setiap saiz dan tahap, masa terbaik anda tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "hard": "Sukar",
+    "tapHint": "Ketik petak, kemudian digit.",
+    "notes": "Nota",
+    "erase": "Padam",
+    "whyWrong": "Digit ini salah.",
+    "broken": "Ada hasil tambah yang tidak lagi menjadi.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Blok",
+    "cage": "Sangkar",
+    "twice": "Digit ini ada dua kali.",
+    "whyLast": "Ini petak kosong terakhir sangkarnya.",
+    "whyOnly": "Baris, lajur, blok dan sangkar hanya tinggalkan digit ini.",
+    "whyPlace": "Dalam baris/lajur/blok bertanda, hanya muat di sini.",
+    "whyRest": "Baris, lajur atau blok penuh berjumlah {total}. Jumlah sangkar tinggalkan digit ini saja.",
+    "whySum": "Hanya digit ini menjadikan jumlah sangkar betul.",
+    "whyTaken": "Sangkar bertanda perlukan sesetengah digit. Jadi hanya ini muat di sini."
+  }
+}

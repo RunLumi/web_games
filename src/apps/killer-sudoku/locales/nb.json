@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Killer Sudoku på nett | Gratis, ny hver dag, uten gjetting",
+  "summary": "Sudoku med summer i stedet for oppgitte siffer. Du trenger aldri å gjette.",
+  "description": "Spill Killer Sudoku gratis uten gjetting: 6 × 6 eller 9 × 9, lett eller vanskelig, ny hver dag, hint som forklarer og kombinasjonene for hvert bur.",
+  "keywords": "killer sudoku, killer sudoku på nett, sum sudoku, killer sudoku 6x6, killer sudoku kombinasjoner, killer sudoku lett, daglig killer sudoku",
+  "steps": [
+    "Fyll brettet slik at hver rad, hver kolonne og hver boks med tykk ramme har hvert siffer én gang: 1 til 9, eller 1 til 6 på det lille brettet.",
+    "Rutene innenfor en prikket linje er et bur. Sifrene blir til sammen det lille tallet i hjørnet, og ingen siffer står to ganger i et bur.",
+    "Trykk på en rute og så på et siffer; samme siffer en gang til fjerner det. Med «Notater» skriver du små siffer som du ikke er sikker på."
+  ],
+  "example": "Et bur på to ruter har summen 3, altså inneholder det 1 og 2. Ligger begge rutene i samme rad, kan ingen annen rute i den raden være 1 eller 2.",
+  "faqs": [
+    {
+      "q": "Hva er forskjellen på Sudoku og Killer Sudoku?",
+      "a": "I Killer Sudoku er ingen siffer oppgitt fra start. I stedet er brettet delt inn i bur, og du får vite hva sifrene i hvert bur blir til sammen."
+    },
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Før du får se en oppgave, løser spillet den steg for steg ut fra det som synes på brettet. Hvert steg er sikkert, så det finnes bare én løsning."
+    },
+    {
+      "q": "Hvilke siffer kan stå i et bur?",
+      "a": "Trykk på en rute, så viser spillet alle kombinasjoner som fortsatt kan gi summen til buret, for eksempel 7+9 for 16 i to ruter. Det sier ikke hvor hvert siffer skal stå."
+    },
+    {
+      "q": "Hva er 45-regelen?",
+      "a": "Sifrene 1 til 9 blir til sammen 45, og det gjør også hver full rad, kolonne og boks. Blir burene i en rad 38 og én rute er til overs, er den ruten 7. På brettet med 6 × 6 er summen 21."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer en rute, viser det neste sikre sifferet der og forklarer hvorfor. Trykk på knappen igjen for å skrive det. Er et siffer feil, viser hintet det først."
+    },
+    {
+      "q": "Hva er forskjellen på lett og vanskelig?",
+      "a": "På lett holder det å se på én rute, rad, kolonne eller boks om gangen. På vanskelig må du også sammenligne alle måtene å fylle hele bur på."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven med tiden din å slå. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "En oppgave på 9 × 9 som er lik for alle og byttes ved midnatt: lett fra mandag til fredag og vanskelig i helgen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Én uferdig oppgave for hver størrelse og hvert nivå, bestetidene dine uten hint og dager på rad, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "undo": "Angre",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "level": "Nivå",
+    "easy": "Lett",
+    "hard": "Vanskelig",
+    "tapHint": "Trykk på en rute og så på et siffer.",
+    "notes": "Notater",
+    "erase": "Slett",
+    "whyWrong": "Dette sifferet er feil.",
+    "broken": "En sum går ikke lenger opp.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Boks",
+    "cage": "Bur",
+    "twice": "Dette sifferet står to ganger.",
+    "whyLast": "Dette er den siste tomme ruten i buret.",
+    "whyOnly": "Raden, kolonnen, boksen og buret gir bare dette sifferet.",
+    "whyPlace": "I markert rad, kolonne eller boks passer sifferet bare her.",
+    "whyRest": "Full rad, kolonne eller boks blir {total}. Bursummene gir bare dette her.",
+    "whySum": "Bare dette sifferet får summen i buret til å gå opp her.",
+    "whyTaken": "De markerte burene trenger noen siffer selv. Da passer bare dette her."
+  }
+}

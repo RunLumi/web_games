@@ -1,3 +1,7 @@
+import { bitOf, digitOf, fitsOf, isSingle, setsBySum } from '../../lib/game/digit-sets.ts';
+
+export { bitOf, digitsIn, EVERY_DIGIT } from '../../lib/game/digit-sets.ts';
+
 /** A row or column of cells between two clues. */
 export type Run = { cells: readonly number[]; sum: number; isRow: boolean };
 export type Net = {
@@ -10,23 +14,6 @@ export type Digits = readonly number[];
 export type Reason = 'last' | 'cross' | 'sum';
 /** The next certain digit. `run` is the sum that shows it; `cross` needs both sums of the cell. */
 export type Step = { reason: Reason; cell: number; digit: number; run: number };
-
-export const EVERY_DIGIT = 0b1_1111_1111;
-export const bitOf = (digit: number): number => 1 << (digit - 1);
-export const digitsIn = (mask: number): number[] =>
-  [1, 2, 3, 4, 5, 6, 7, 8, 9].filter((digit) => mask & bitOf(digit));
-const isSingle = (mask: number) => mask !== 0 && (mask & (mask - 1)) === 0;
-const digitOf = (mask: number) => 32 - Math.clz32(mask);
-
-/** All sets of different digits, by how many there are and by their sum. */
-const sets: readonly (readonly (readonly number[])[])[] = (() => {
-  const table = Array.from({ length: 10 }, () => Array.from({ length: 46 }, (): number[] => []));
-  for (let mask = 0; mask <= EVERY_DIGIT; mask++) {
-    const digits = digitsIn(mask);
-    table[digits.length][digits.reduce((sum, digit) => sum + digit, 0)].push(mask);
-  }
-  return table;
-})();
 
 type Rest = { empty: readonly number[]; sets: readonly number[] };
 
@@ -41,7 +28,7 @@ export function restOf(net: Net, digits: Digits, run: number): Rest {
       used |= bitOf(digits[cell]);
     } else empty.push(cell);
   }
-  return { empty, sets: (sets[empty.length][left] ?? []).filter((set) => !(set & used)) };
+  return { empty, sets: (setsBySum[empty.length][left] ?? []).filter((set) => !(set & used)) };
 }
 
 /** Every digit that some set of this many digits with this sum has, without the used ones. */
@@ -50,7 +37,7 @@ function allowedIn(count: number, left: number, used: number): number {
   const key = (count * 46 + left) * 512 + used;
   let mask = allowed.get(key);
   if (mask === undefined) {
-    mask = sets[count][left].reduce((all, set) => (set & used ? all : all | set), 0);
+    mask = setsBySum[count][left].reduce((all, set) => (set & used ? all : all | set), 0);
     allowed.set(key, mask);
   }
   return mask;
@@ -69,30 +56,6 @@ export function candidatesOf(net: Net, digits: Digits): number[] {
     return left < 0 ? 0 : allowedIn(count, left, used);
   });
   return net.runsOf.map(([across, down], cell) => (digits[cell] ? 0 : open[across] & open[down]));
-}
-
-/** For each empty cell of a run, the digits that are left when all of them have to add up. */
-function fitsOf({ empty, sets: fills }: Rest, candidates: readonly number[]): number[] {
-  const fits = empty.map(() => 0);
-  /** What is known about the digits left; how many there are says which cell comes next. */
-  const known = new Map<number, boolean>();
-  /** Whether the cells from `index` on can take exactly the digits of `left`. */
-  const visit = (index: number, left: number): boolean => {
-    if (index === empty.length) return true;
-    const before = known.get(left);
-    if (before !== undefined) return before;
-    let isPossible = false;
-    for (let open = left & candidates[empty[index]]; open; open &= open - 1) {
-      const digit = open & -open;
-      if (!visit(index + 1, left ^ digit)) continue;
-      fits[index] |= digit;
-      isPossible = true;
-    }
-    known.set(left, isPossible);
-    return isPossible;
-  };
-  for (const set of fills) visit(0, set);
-  return fits;
 }
 
 /** A digit that follows from the two sums of one cell alone. */
@@ -120,7 +83,10 @@ function runStep(net: Net, digits: Digits, candidates: readonly number[]): Step 
     const size = net.runs[run].cells.filter((cell) => !digits[cell]).length;
     if (!size || size > MOST_EMPTY || (best && best.size <= size)) continue;
     const rest = restOf(net, digits, run);
-    const fits = fitsOf(rest, candidates);
+    const fits = fitsOf(
+      rest.sets,
+      rest.empty.map((cell) => candidates[cell]),
+    );
     const index = fits.findIndex(isSingle);
     if (index < 0) continue;
     const cell = rest.empty[index];

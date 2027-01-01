@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Killer Sudoku online | Doan, egunero berria, asmatu gabe",
+  "summary": "Emandako digituen ordez batuketak dituen sudokua. Ez duzu inoiz zoriz asmatu behar.",
+  "description": "Jolastu Killer Sudoku doan, zoriz asmatu gabe: 6 × 6 edo 9 × 9, erraza edo zaila, egunero berria, azaldutako pistak eta kaiola bakoitzeko konbinazioak.",
+  "keywords": "killer sudoku, killer sudoku online, batuketa sudokua, killer sudoku 6x6, killer sudoku konbinazioak, killer sudoku erraza, eguneko killer sudoku",
+  "steps": [
+    "Bete taula, errenkada, zutabe eta ertz lodiko kutxa bakoitzak digitu bakoitza behin izan dezan: 1etik 9ra, edo 1etik 6ra taula txikian.",
+    "Puntuzko lerro baten barruko gelaxkak kaiola bat dira. Haien digituek izkinako zenbaki txikia batzen dute, eta kaiola batean ez da digiturik errepikatzen.",
+    "Ukitu gelaxka bat eta gero digitu bat; digitu bera berriro ukituz gero, kendu egiten da. «Oharrak» erabilita, ziur ez zauden digitu txikiak idazten dituzu."
+  ],
+  "example": "Bi gelaxkako kaiola baten batura 3 da, beraz 1 eta 2 ditu. Bi gelaxkak errenkada berean badaude, errenkada horretako beste gelaxkarik ezin da 1 edo 2 izan.",
+  "faqs": [
+    {
+      "q": "Zer alde dago Sudokuaren eta Killer Sudokuaren artean?",
+      "a": "Killer Sudokuan ez da digiturik ematen hasieran. Horren ordez, taula kaioletan banatuta dago, eta kaiola bakoitzeko digituen batura esaten zaizu."
+    },
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bat erakutsi aurretik, jokoak urratsez urrats ebazten du, taulan ikusten denetik abiatuta. Urrats bakoitza segurua da, eta, beraz, soluzio bakarra dago."
+    },
+    {
+      "q": "Zein digitu egon daitezke kaiola batean?",
+      "a": "Ukitu gelaxka bat, eta jokoak haren kaiolaren batura oraindik osa dezaketen konbinazio guztiak zerrendatzen ditu, adibidez 7+9 bi gelaxkatan 16 lortzeko. Ez du esaten digitu bakoitza non doan."
+    },
+    {
+      "q": "Zer da 45en araua?",
+      "a": "1etik 9rako digituek 45 batzen dute, eta beraz errenkada, zutabe eta kutxa oso bakoitzak ere bai. Errenkada barruko kaiolek 38 batzen badute eta gelaxka bat soberan badago, gelaxka hori 7 da. 6 × 6 taulan batura 21 da."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Pista batek gelaxka bat markatzen du, haren hurrengo digitu segurua erakusten du eta zergatia azaltzen du. Sakatu botoia berriro idazteko. Digitu bat oker badago, pistak hori erakusten du lehenik."
+    },
+    {
+      "q": "Zer alde dago errazaren eta zailaren artean?",
+      "a": "Errazean, nahikoa da aldi berean gelaxka, errenkada, zutabe edo kutxa bati begiratzea. Zailean, kaiola osoak betetzeko modu guztiak ere alderatu behar dira."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Ebatzi puzzle bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du, zure denbora gainditzeko. Ez du soluzioa erakusten."
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den 9 × 9 puzzle bat, gauerdian aldatzen dena: erraza astelehenetik ostiralera eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Tamaina eta maila bakoitzeko amaitu gabeko puzzle bat, pistarik gabeko denbora onenak eta jarraian egindako egunak, nabigatzaile honetan soilik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "level": "Maila",
+    "easy": "Erraza",
+    "hard": "Zaila",
+    "tapHint": "Ukitu gelaxka bat, gero digitu bat.",
+    "notes": "Oharrak",
+    "erase": "Ezabatu",
+    "whyWrong": "Digitu hau okerra da.",
+    "broken": "Batura bat ezin da jada zuzen atera.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Kutxa",
+    "cage": "Kaiola",
+    "twice": "Digitu hau bi aldiz dago.",
+    "whyLast": "Hau da bere kaiolaren azken gelaxka hutsa.",
+    "whyOnly": "Errenkadak, zutabeak, kutxak eta kaiolak hau baino ez dute uzten.",
+    "whyPlace": "Markatutako errenkada, zutabe edo kutxan hemen bakarrik sartzen da.",
+    "whyRest": "Errenkada, zutabe edo kutxa osoa: {total}. Kaiolek hau baino ez dute uzten.",
+    "whySum": "Digitu honekin bakarrik ateratzen da hemen kaiolaren batura.",
+    "whyTaken": "Markatutako kaiolek digitu batzuk behar dituzte. Gero, hau bakarrik sartzen da."
+  }
+}

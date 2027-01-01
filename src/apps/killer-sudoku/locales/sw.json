@@ -1,0 +1,103 @@
+{
+  "name": "Killer Sudoku",
+  "categoryName": "Mafumbo ya mantiki na gridi",
+  "title": "Killer Sudoku Mtandaoni | Bure, Mpya Kila Siku, Bila Kukisia",
+  "summary": "Sudoku yenye jumla badala ya tarakimu ulizopewa. Huhitaji kukisia kamwe.",
+  "description": "Cheza Killer Sudoku bure bila kukisia: 6 × 6 au 9 × 9, rahisi au ngumu, fumbo jipya kila siku, vidokezo vyenye sababu na michanganyiko ya kila kizimba.",
+  "keywords": "killer sudoku, killer sudoku mtandaoni, sudoku ya kujumlisha, killer sudoku 6x6, michanganyiko ya killer sudoku, killer sudoku rahisi, killer sudoku ya kila siku",
+  "steps": [
+    "Jaza ubao ili kila safu mlalo, kila safu wima na kila boksi lenye mpaka mnene liwe na kila tarakimu mara moja: 1 hadi 9, au 1 hadi 6 kwenye ubao mdogo.",
+    "Visanduku vilivyo ndani ya mstari wa nukta ni kizimba. Tarakimu zake zinajumlishwa kuwa namba ndogo iliyo kwenye kona yake, na hakuna tarakimu inayorudiwa ndani ya kizimba.",
+    "Gusa kisanduku kisha tarakimu; tarakimu ileile tena huiondoa. Kwa “Madokezo” unaandika tarakimu ndogo ambazo huna uhakika nazo."
+  ],
+  "example": "Kizimba chenye visanduku viwili kina jumla ya 3, kwa hivyo kina 1 na 2. Ikiwa visanduku vyote viwili viko katika safu mlalo moja, hakuna kisanduku kingine cha safu hiyo kinachoweza kuwa 1 au 2.",
+  "faqs": [
+    {
+      "q": "Kuna tofauti gani kati ya Sudoku na Killer Sudoku?",
+      "a": "Katika Killer Sudoku hupewi tarakimu yoyote mwanzoni. Badala yake, ubao umegawanywa katika vizimba, na unaambiwa jumla ya tarakimu za kila kizimba."
+    },
+    {
+      "q": "Je, kuna wakati lazima nikisie?",
+      "a": "Hapana. Kabla hujaona fumbo, mchezo hulitatua hatua kwa hatua kwa kutumia kinachoonekana kwenye ubao. Kila hatua ni ya uhakika, kwa hivyo kuna suluhisho moja tu."
+    },
+    {
+      "q": "Ni tarakimu gani zinaweza kuwa ndani ya kizimba?",
+      "a": "Gusa kisanduku na mchezo unaorodhesha kila mchanganyiko unaoweza bado kutimiza jumla ya kizimba chake, kwa mfano 7+9 kwa 16 katika visanduku viwili. Hausemi kila tarakimu inaenda wapi."
+    },
+    {
+      "q": "Kanuni ya 45 ni nini?",
+      "a": "Tarakimu 1 hadi 9 zinajumlishwa kuwa 45, kwa hivyo kila safu mlalo, safu wima na boksi lililojaa pia. Ikiwa vizimba vilivyo ndani ya safu mlalo vinajumlishwa kuwa 38 na kisanduku kimoja kimebaki, kisanduku hicho ni 7. Kwenye ubao wa 6 × 6 jumla ni 21."
+    },
+    {
+      "q": "Vidokezo vinaniambia nini?",
+      "a": "Kidokezo huweka alama kwenye kisanduku, huonyesha tarakimu yake inayofuata ya uhakika na kueleza sababu. Bonyeza kitufe tena kuiandika. Ikiwa tarakimu fulani si sahihi, kidokezo huionyesha kwanza."
+    },
+    {
+      "q": "Kuna tofauti gani kati ya rahisi na ngumu?",
+      "a": "Kwenye rahisi, inatosha kuangalia kisanduku, safu mlalo, safu wima au boksi moja kwa wakati. Kwenye ngumu, unapaswa pia kulinganisha njia zote za kujaza vizimba vizima."
+    },
+    {
+      "q": "Nitacheza vipi dhidi ya rafiki?",
+      "a": "Tatua fumbo kisha bonyeza “Shiriki matokeo”. Kiungo kinafungua fumbo hilohilo pamoja na muda wako wa kushinda. Hakionyeshi suluhisho."
+    },
+    {
+      "q": "Fumbo la kila siku ni nini?",
+      "a": "Fumbo moja la 9 × 9 ambalo ni lilelile kwa kila mtu na hubadilika usiku wa manane: rahisi Jumatatu hadi Ijumaa na gumu wikendi."
+    },
+    {
+      "q": "Mchezo unahifadhi nini?",
+      "a": "Fumbo moja ambalo hujamaliza la kila ukubwa na kiwango, muda wako bora bila vidokezo na siku zako mfululizo, kwenye kivinjari hiki tu."
+    }
+  ],
+  "ui": {
+    "allGames": "Michezo yote",
+    "languageLabel": "Lugha",
+    "skipToContent": "Nenda kwenye mchezo",
+    "machineDraftNotice": "Rasimu iliyotafsiriwa na mashine. Tunakaribisha ukaguzi na maoni.",
+    "enableJs": "JavaScript inahitajika kucheza.",
+    "howToPlay": "Jinsi ya kucheza",
+    "exampleLabel": "Mfano",
+    "relatedGames": "Michezo inayohusiana",
+    "newGame": "Fumbo jipya",
+    "share": "Shiriki matokeo",
+    "resultShared": "Matokeo yako tayari kushirikiwa.",
+    "shareUnavailable": "Kushiriki hakupatikani kwenye kivinjari hiki.",
+    "fullscreen": "Skrini nzima",
+    "you": "Wewe",
+    "best": "Rekodi",
+    "size": "Ukubwa",
+    "friend": "Rafiki",
+    "newBest": "Rekodi mpya ya muda!",
+    "undo": "Tendua",
+    "processedLocally": "Maendeleo yako yanabaki kwenye kifaa hiki isipokuwa ukishiriki kiungo.",
+    "daily": "Fumbo la leo",
+    "solved": "Umetatua!",
+    "time": "Muda",
+    "hint": "Kidokezo",
+    "hints": "Vidokezo vilivyotumika",
+    "fillIn": "Fanya hivyo",
+    "dayStreak": "Siku mfululizo",
+    "nextDaily": "Fumbo la kila siku linalofuata linakuja usiku wa manane.",
+    "row": "Safu mlalo",
+    "column": "Safu wima",
+    "level": "Kiwango",
+    "easy": "Rahisi",
+    "hard": "Ngumu",
+    "tapHint": "Gusa kisanduku, kisha tarakimu.",
+    "notes": "Madokezo",
+    "erase": "Futa",
+    "whyWrong": "Tarakimu hii si sahihi.",
+    "broken": "Jumla moja haiwezekani tena.",
+    "gameName": "Killer Sudoku",
+    "boardLabel": "Killer Sudoku",
+    "box": "Boksi",
+    "cage": "Kizimba",
+    "twice": "Tarakimu hii imo mara mbili.",
+    "whyLast": "Hiki ni kisanduku tupu cha mwisho cha kizimba.",
+    "whyOnly": "Safu mlalo, safu wima, boksi na kizimba vinaacha tarakimu hii tu.",
+    "whyPlace": "Katika safu au boksi lililowekwa alama, tarakimu hii inafaa hapa tu.",
+    "whyRest": "Safu au boksi lililojaa ni {total}. Jumla za vizimba zinaacha tarakimu hii tu.",
+    "whySum": "Tarakimu hii tu inatimiza jumla ya kizimba hapa.",
+    "whyTaken": "Vizimba vilivyowekwa alama vinahitaji tarakimu fulani. Kisha hii tu inafaa hapa."
+  }
+}
