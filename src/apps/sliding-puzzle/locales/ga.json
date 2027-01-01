@@ -1,0 +1,84 @@
+{
+  "name": "Puzal sleamhnáin uimhreacha",
+  "categoryName": "Míreanna mearaí loighic agus eangaí",
+  "title": "Puzal 15 ar líne | Puzal sleamhnáin 3×3, 4×4, 5×5, saor",
+  "summary": "Sleamhnaigh na tíleanna go dtí go mbeidh na huimhreacha in ord.",
+  "description": "Imir an puzal 15 saor in aisce: cuir na huimhreacha in ord ar 3×3, 4×4 nó 5×5. Bog rónna iomlána le tapáil amháin, faigh leideanna agus bain triail as puzal an lae.",
+  "keywords": "puzal 15, puzal 15 ar líne, puzal sleamhnáin, puzal uimhreacha, cluiche uimhreacha, puzal 8, cluiche 15",
+  "steps": [
+    "Cuir na huimhreacha in ord, ró ar ró, ón gcúinne clé thuas. Críochnaíonn an bhearna sa chúinne deas thíos.",
+    "Tapáil tíl sa ró nó sa cholún céanna leis an mbearna. Sleamhnaíonn sí, agus gach tíl eatarthu chomh maith.",
+    "Éiríonn tíl gorm nuair atá sí ina háit féin. Níos déanaí, b’fhéidir go mbeidh ort í a bhogadh arís ar feadh tamaill."
+  ],
+  "example": "Tá an bhearna ag ceann deas ró a léann 5, 6, 7. Tapáil an 5: sleamhnaíonn na trí thíl ar dheis, agus tá an bhearna ag an gceann clé anois. Áirítear é sin mar thrí bheart.",
+  "faqs": [
+    {
+      "q": "An féidir gach puzal a réiteach?",
+      "a": "Is féidir. Ní féidir leath de na socruithe uile a réiteach choíche, mar sin seiceálann an cluiche gach puzal sula bhfeiceann tú é."
+    },
+    {
+      "q": "Conas a réitím an puzal 15?",
+      "a": "Críochnaigh an ró uachtair, ansin an chéad cheann eile. Téann an dá thíl dheireanacha de ró isteach le chéile. Nuair nach bhfuil ach dhá ró fágtha, oibrigh colún ar cholún ón taobh clé. Ansin cas na trí thíl dheireanacha i gciorcal go dtí go n-oireann siad."
+    },
+    {
+      "q": "Cad a insíonn na leideanna dom?",
+      "a": "Marcálann leid na tíleanna atá le teacht agus na háiteanna ar leo iad. Brúigh an cnaipe arís agus sleamhnaíonn an cluiche ann iad, go bhfeicfidh tú conas a dhéantar é. Is féidir leat an méid leideanna is mian leat a fháil."
+    },
+    {
+      "q": "Cad é an líon is lú beart?",
+      "a": "Ar 3×3, insíonn an cluiche duit tar éis gach puzail cé chomh beag beart a bhí indéanta. Ní bhíonn sé níos mó ná 31 riamh. Ar chláir níos mó tógann sé rófhada é a ríomh, mar sin ní thaispeántar ach do bhearta féin."
+    },
+    {
+      "q": "Cad é an puzal laethúil?",
+      "a": "Puzal 4×4 amháin atá mar an gcéanna do chách agus a athraíonn ag meán oíche."
+    },
+    {
+      "q": "Conas a imrím in aghaidh carad?",
+      "a": "Réitigh puzal agus brúigh “Comhroinn toradh”. Osclaíonn an nasc an puzal céanna le d’am le sárú. Ní thaispeánann sé an réiteach."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Puzail nach bhfuil críochnaithe, na hamanna is fearr agat gan leideanna agus do laethanta as a chéile, sa bhrabhsálaí seo amháin."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "newGame": "Puzal nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "you": "Tusa",
+    "best": "Is fearr",
+    "size": "Méid",
+    "friend": "Cara",
+    "newBest": "Am is fearr nua!",
+    "processedLocally": "Fanann do dhul chun cinn ar an ngléas seo mura gcomhroinneann tú nasc.",
+    "daily": "Puzal an lae",
+    "solved": "Réitithe!",
+    "time": "Am",
+    "hint": "Leid",
+    "hints": "Leideanna úsáidte",
+    "fillIn": "Déan é",
+    "dayStreak": "Laethanta as a chéile",
+    "nextDaily": "Tiocfaidh an chéad phuzal laethúil eile ag meán oíche.",
+    "row": "Ró",
+    "column": "Colún",
+    "empty": "Folamh",
+    "moves": "Céimeanna",
+    "gameName": "Puzal sleamhnáin uimhreacha",
+    "boardLabel": "Puzal sleamhnáin uimhreacha",
+    "tapHint": "Tapáil tíl atá i líne leis an mbearna chun í a shleamhnú.",
+    "fewest": "Líon is lú beart is féidir",
+    "whyTile": "An tíl mharcáilte an chéad cheann eile. Tabhair go dtí an áit bhriste í.",
+    "whyPair": "Ní oireann an dá thíl seo ach le chéile, ceann díreach i ndiaidh an chinn eile.",
+    "whyEnd": "Níl ach trí thíl fágtha. Cas i gciorcal iad go dtí go n-oireann siad."
+  }
+}

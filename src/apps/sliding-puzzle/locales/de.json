@@ -1,0 +1,84 @@
+{
+  "name": "15-Puzzle",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "15-Puzzle online | Schiebepuzzle 3×3, 4×4, 5×5, gratis",
+  "summary": "Schieb die Steine, bis die Zahlen in der richtigen Reihenfolge stehen.",
+  "description": "Spiel das 15-Puzzle gratis: Bring die Zahlen in 3×3, 4×4 oder 5×5 in Reihenfolge. Ganze Reihen mit einem Tipp schieben, Tipps für den nächsten Schritt und Tagesrätsel.",
+  "keywords": "15 puzzle, 15er puzzle, schiebepuzzle, schiebepuzzle online, zahlenschiebespiel, schiebespiel mit zahlen, 8 puzzle, 24 puzzle",
+  "steps": [
+    "Bring die Zahlen in die richtige Reihenfolge, Zeile für Zeile ab oben links. Die Lücke liegt am Ende unten rechts.",
+    "Tippe auf einen Stein in derselben Zeile oder Spalte wie die Lücke. Er rutscht, und alle Steine dazwischen rutschen mit.",
+    "Ein Stein wird blau, wenn er am richtigen Platz liegt. Später musst du ihn vielleicht kurz wieder wegschieben."
+  ],
+  "example": "Die Lücke liegt am rechten Ende einer Zeile mit 5, 6, 7. Tippe auf die 5: Alle drei Steine rutschen nach rechts, und die Lücke ist jetzt am linken Ende. Das zählt als drei Züge.",
+  "faqs": [
+    {
+      "q": "Ist jedes Rätsel lösbar?",
+      "a": "Ja. Die Hälfte aller möglichen Anordnungen ist unlösbar, deshalb prüft das Spiel jedes Rätsel, bevor du es siehst."
+    },
+    {
+      "q": "Wie löse ich das 15-Puzzle?",
+      "a": "Mach zuerst die oberste Zeile fertig, dann die nächste. Die letzten zwei Steine einer Zeile kommen zusammen hinein. Sind nur noch zwei Zeilen übrig, arbeite Spalte für Spalte von links. Die letzten drei Steine drehst du dann im Kreis, bis sie passen."
+    },
+    {
+      "q": "Was zeigen mir die Tipps?",
+      "a": "Ein Tipp markiert die Steine, die als Nächstes dran sind, und die Plätze, an die sie gehören. Drück die Taste noch einmal, und das Spiel schiebt sie dorthin, damit du siehst, wie es geht. Du kannst beliebig viele Tipps nehmen."
+    },
+    {
+      "q": "Was ist die kleinste Zahl an Zügen?",
+      "a": "Bei 3×3 sagt dir das Spiel nach jedem Rätsel, wie wenige Züge möglich waren. Es sind nie mehr als 31. Bei größeren Feldern dauert die Berechnung zu lange, deshalb werden nur deine eigenen Züge angezeigt."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel in 4×4, das für alle gleich ist und um Mitternacht wechselt."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Angefangene Rätsel, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "empty": "Leer",
+    "moves": "Züge",
+    "gameName": "15-Puzzle",
+    "boardLabel": "15-Puzzle",
+    "tapHint": "Tippe auf einen Stein in einer Linie mit der Lücke, um ihn zu schieben.",
+    "fewest": "Mindestens nötige Züge",
+    "whyTile": "Der markierte Stein ist als Nächstes dran. Bring ihn auf das gestrichelte Feld.",
+    "whyPair": "Diese zwei Steine passen nur zusammen hinein, direkt hintereinander.",
+    "whyEnd": "Nur noch drei Steine. Dreh sie im Kreis, bis sie passen."
+  }
+}

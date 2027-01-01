@@ -1,0 +1,84 @@
+{
+  "name": "15-puzzel",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "15-puzzel online | Schuifpuzzel 3×3, 4×4, 5×5, gratis",
+  "summary": "Schuif de steentjes tot de getallen op volgorde staan.",
+  "description": "Speel de 15-puzzel gratis: zet de getallen op volgorde in 3×3, 4×4 of 5×5. Schuif hele rijen met één tik, vraag hints voor de volgende stap en speel de dagpuzzel.",
+  "keywords": "15 puzzel, 15-puzzel online, schuifpuzzel, schuifpuzzel online, schuifpuzzel met cijfers, getallen schuifpuzzel, 8 puzzel, 24 puzzel",
+  "steps": [
+    "Zet de getallen op volgorde, rij voor rij vanaf linksboven. Het lege vakje komt rechtsonder uit.",
+    "Tik op een steentje in dezelfde rij of kolom als het lege vakje. Het schuift op, samen met alle steentjes ertussen.",
+    "Een steentje wordt blauw als het op zijn plek ligt. Later moet je het misschien even weer wegschuiven."
+  ],
+  "example": "Het lege vakje zit rechts aan het eind van een rij met 5, 6, 7. Tik op de 5: alle drie de steentjes schuiven naar rechts en het lege vakje zit nu links. Dat telt als drie zetten.",
+  "faqs": [
+    {
+      "q": "Is elke puzzel op te lossen?",
+      "a": "Ja. De helft van alle mogelijke volgordes is niet op te lossen, daarom controleert het spel elke puzzel voordat je hem ziet."
+    },
+    {
+      "q": "Hoe los ik de 15-puzzel op?",
+      "a": "Maak eerst de bovenste rij af, dan de volgende. De laatste twee steentjes van een rij gaan er samen in. Zijn er nog twee rijen over, werk dan kolom voor kolom vanaf links. Draai de laatste drie steentjes daarna in een cirkel tot ze passen."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert de steentjes die nu aan de beurt zijn en de plekken waar ze horen. Druk nog eens op de knop en het spel schuift ze erheen, zodat je ziet hoe het moet. Je mag zoveel hints vragen als je wilt."
+    },
+    {
+      "q": "Wat is het kleinste aantal zetten?",
+      "a": "Bij 3×3 zegt het spel na elke puzzel met hoe weinig zetten het kon. Dat zijn er nooit meer dan 31. Bij grotere borden duurt dat uitrekenen te lang, dus zie je alleen je eigen zetten."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van 4×4 die voor iedereen gelijk is en om middernacht wisselt."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met jouw tijd om te verbeteren. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Puzzels die nog niet af zijn, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "empty": "Leeg",
+    "moves": "Zetten",
+    "gameName": "15-puzzel",
+    "boardLabel": "15-puzzel",
+    "tapHint": "Tik op een steentje in lijn met het lege vakje om het te schuiven.",
+    "fewest": "Minimaal aantal zetten",
+    "whyTile": "Het gemarkeerde steentje is nu aan de beurt. Breng het naar het gestippelde vakje.",
+    "whyPair": "Deze twee steentjes passen er alleen samen in, vlak achter elkaar.",
+    "whyEnd": "Nog maar drie steentjes. Draai ze in een cirkel tot ze passen."
+  }
+}

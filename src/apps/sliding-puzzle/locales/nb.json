@@ -1,0 +1,84 @@
+{
+  "name": "15-spillet",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "15-spillet på nett | Skyvepuslespill 3×3, 4×4, 5×5, gratis",
+  "summary": "Skyv brikkene til tallene står i rekkefølge.",
+  "description": "Spill 15-spillet gratis: få tallene i rekkefølge på 3×3, 4×4 eller 5×5. Flytt hele rader med ett trykk, få hint om neste steg og prøv dagens oppgave.",
+  "keywords": "15-spillet, 15 spill, 15-spillet på nett, skyvepuslespill, skyvepuslespill med tall, tallpuslespill, 8-spillet, 24-spillet",
+  "steps": [
+    "Sett tallene i rekkefølge, rad for rad fra øverst til venstre. Den tomme plassen ender nederst til høyre.",
+    "Trykk på en brikke i samme rad eller kolonne som den tomme plassen. Den sklir, og alle brikkene imellom følger med.",
+    "En brikke blir blå når den ligger på plassen sin. Senere må du kanskje flytte den bort igjen en liten stund."
+  ],
+  "example": "Den tomme plassen er helt til høyre i en rad med 5, 6, 7. Trykk på 5: alle tre brikkene sklir mot høyre, og den tomme plassen er nå helt til venstre. Det teller som tre trekk.",
+  "faqs": [
+    {
+      "q": "Kan alle oppgavene løses?",
+      "a": "Ja. Halvparten av alle mulige rekkefølger kan aldri løses, så spillet sjekker hver oppgave før du får se den."
+    },
+    {
+      "q": "Hvordan løser jeg 15-spillet?",
+      "a": "Gjør ferdig øverste rad først, så den neste. De to siste brikkene i en rad går inn sammen. Når det bare er to rader igjen, tar du kolonne for kolonne fra venstre. De tre siste brikkene dreier du så rundt til de passer."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer brikkene som står for tur, og plassene de hører til. Trykk på knappen igjen, så skyver spillet dem dit, slik at du ser hvordan det gjøres. Du kan ta så mange hint du vil."
+    },
+    {
+      "q": "Hva er færrest mulig trekk?",
+      "a": "På 3×3 forteller spillet etter hver oppgave hvor få trekk som var mulig. Det er aldri mer enn 31. På større brett tar det for lang tid å regne ut, så der vises bare dine egne trekk."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "En oppgave på 4×4 som er lik for alle og byttes ved midnatt."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven med tiden din å slå. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Uferdige oppgaver, de beste tidene dine uten hint og hvor mange dager på rad du har spilt, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "empty": "Tom",
+    "moves": "Trekk",
+    "gameName": "15-spillet",
+    "boardLabel": "15-spillet",
+    "tapHint": "Trykk på en brikke på linje med den tomme plassen for å skyve den.",
+    "fewest": "Færrest mulig trekk",
+    "whyTile": "Den markerte brikken står for tur. Flytt den til den stiplede plassen.",
+    "whyPair": "Disse to brikkene kan bare settes inn sammen, rett etter hverandre.",
+    "whyEnd": "Bare tre brikker igjen. Drei dem rundt til de passer."
+  }
+}

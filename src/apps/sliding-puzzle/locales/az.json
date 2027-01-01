@@ -1,0 +1,84 @@
+{
+  "name": "Sürüşdürmə rəqəm tapmacası",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "15 oyunu onlayn | Sürüşdürmə tapmacası 3×3, 4×4, 5×5, pulsuz",
+  "summary": "Rəqəmlər sıraya düzülənə qədər daşları sürüşdür.",
+  "description": "15 oyununu pulsuz oyna: rəqəmləri 3×3, 4×4 və ya 5×5 lövhədə sıraya düz. Bir toxunuşla bütöv sıranı sürüşdür, ipucu al və günün tapmacasını sına.",
+  "keywords": "15 oyunu, 15 tapmacası, pyatnaşka, sürüşdürmə tapmacası, rəqəm tapmacası, rəqəm düzmə oyunu, 8 tapmacası",
+  "steps": [
+    "Rəqəmləri yuxarı soldan başlayaraq sətir-sətir sıraya düz. Boşluq sonda aşağı sağ küncdə qalır.",
+    "Boşluqla eyni sətirdə və ya sütunda olan daşa toxun. O, aradakı bütün daşlarla birlikdə sürüşür.",
+    "Daş öz yerində olanda göy rəngə dönür. Sonradan onu qısa müddətə yenidən tərpətməli ola bilərsən."
+  ],
+  "example": "Boşluq 5, 6, 7 yazılan sətrin sağ ucundadır. 5 daşına toxun: üç daşın hamısı sağa sürüşür və boşluq indi sol ucda olur. Bu, üç gediş sayılır.",
+  "faqs": [
+    {
+      "q": "Hər tapmacanı həll etmək olar?",
+      "a": "Bəli. Mümkün düzülüşlərin yarısını heç vaxt həll etmək olmur, ona görə oyun hər tapmacanı sənə göstərməzdən əvvəl yoxlayır."
+    },
+    {
+      "q": "15 oyunu necə həll edilir?",
+      "a": "Yuxarı sətri, sonra növbətini tamamla. Sətrin son iki daşı birlikdə yerinə girir. Yalnız iki sətir qalanda soldan sütun-sütun işlə. Sonda qalan üç daşı yerinə düşənə qədər dairə üzrə fırlat."
+    },
+    {
+      "q": "İpucular mənə nə deyir?",
+      "a": "İpucu növbəti daşları və onların yerlərini işarələyir. Düyməni yenidən bas, oyun onları oraya sürüşdürəcək və bunun necə edildiyini görəcəksən. İstədiyin qədər ipucu ala bilərsən."
+    },
+    {
+      "q": "Ən az gediş sayı nə qədərdir?",
+      "a": "3×3 lövhədə oyun hər tapmacadan sonra ən azı neçə gedişlə mümkün olduğunu deyir. Bu, heç vaxt 31-dən çox olmur. Böyük lövhələrdə hesablamaq çox uzun çəkir, ona görə yalnız sənin gedişlərin göstərilir."
+    },
+    {
+      "q": "Günün tapmacası nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən 4×4 ölçülü bir tapmaca."
+    },
+    {
+      "q": "Dostuma qarşı necə oynayım?",
+      "a": "Tapmacanı həll et və “Nəticəni paylaş” düyməsini bas. Keçid eyni tapmacanı keçilməli vaxtınla açır. Həlli göstərmir."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yarımçıq tapmacaları, ipucusuz ən yaxşı vaxtlarınızı və ardıcıl oynadığınız günləri, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni tapmaca",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "best": "Rekord",
+    "size": "Ölçü",
+    "friend": "Dost",
+    "newBest": "Yeni rekord!",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "time": "Vaxt",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Yerinə yetir",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "row": "Sətir",
+    "column": "Sütun",
+    "empty": "Boş",
+    "moves": "Gedişlər",
+    "gameName": "Sürüşdürmə rəqəm tapmacası",
+    "boardLabel": "Sürüşdürmə rəqəm tapmacası",
+    "tapHint": "Sürüşdürmək üçün boşluqla bir xətdə olan daşa toxun.",
+    "fewest": "Mümkün ən az gediş",
+    "whyTile": "Növbə işarəli daşındır. Onu qırıq xətli yerə gətir.",
+    "whyPair": "Bu iki daş yalnız birlikdə, biri o birinin düz ardınca yerinə girir.",
+    "whyEnd": "Yalnız üç daş qalıb. Yerinə düşənə qədər onları dairə üzrə fırlat."
+  }
+}

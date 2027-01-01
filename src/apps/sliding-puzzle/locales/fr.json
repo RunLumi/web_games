@@ -1,0 +1,84 @@
+{
+  "name": "Taquin",
+  "categoryName": "Logique et grilles",
+  "title": "Taquin en ligne | Puzzle à glissement 3×3, 4×4, 5×5, gratuit",
+  "summary": "Faites glisser les tuiles jusqu’à remettre les nombres dans l’ordre.",
+  "description": "Jouez au taquin gratuitement : rangez les nombres en 3×3, 4×4 ou 5×5. Déplacez des rangées entières d’un geste, suivez les indices et tentez la grille du jour.",
+  "keywords": "taquin, taquin en ligne, jeu du taquin, puzzle à glissement, puzzle coulissant avec chiffres, jeu du 15, taquin 3x3, taquin 5x5",
+  "steps": [
+    "Rangez les nombres dans l’ordre, ligne par ligne depuis le haut à gauche. La case vide finit en bas à droite.",
+    "Touchez une tuile sur la même ligne ou colonne que la case vide. Elle glisse, avec toutes les tuiles entre les deux.",
+    "Une tuile devient bleue quand elle est à sa place. Plus tard, il faudra peut-être la déplacer un instant."
+  ],
+  "example": "La case vide est au bout droit d’une ligne où l’on lit 5, 6, 7. Touchez le 5 : les trois tuiles glissent vers la droite et la case vide est maintenant au bout gauche. Cela compte pour trois coups.",
+  "faqs": [
+    {
+      "q": "Toutes les grilles ont-elles une solution ?",
+      "a": "Oui. La moitié des dispositions possibles sont insolubles : le jeu vérifie donc chaque grille avant de vous la montrer."
+    },
+    {
+      "q": "Comment résoudre le taquin ?",
+      "a": "Terminez la ligne du haut, puis la suivante. Les deux dernières tuiles d’une ligne se placent ensemble. Quand il ne reste que deux lignes, avancez colonne par colonne depuis la gauche. Les trois dernières tuiles tournent ensuite en rond jusqu’à leur place."
+    },
+    {
+      "q": "Que montrent les indices ?",
+      "a": "Un indice désigne les tuiles à placer ensuite et les cases où elles vont. Appuyez à nouveau sur le bouton et le jeu les y amène, pour que vous voyiez comment faire. Vous pouvez demander autant d’indices que vous voulez."
+    },
+    {
+      "q": "Quel est le nombre minimal de coups ?",
+      "a": "En 3×3, le jeu indique après chaque grille le nombre de coups minimal. Il ne dépasse jamais 31. Sur les grilles plus grandes, ce calcul est trop long : seuls vos propres coups sont affichés."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille de 4×4, identique pour tous, qui change à minuit."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Les grilles non terminées, vos meilleurs temps sans indice et vos jours d’affilée, seulement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "empty": "Vide",
+    "moves": "Coups",
+    "gameName": "Taquin",
+    "boardLabel": "Taquin",
+    "tapHint": "Touchez une tuile alignée avec la case vide pour la faire glisser.",
+    "fewest": "Nombre minimal de coups",
+    "whyTile": "La tuile désignée est la suivante. Amenez-la sur la case en pointillés.",
+    "whyPair": "Ces deux tuiles ne se placent qu’ensemble, l’une juste derrière l’autre.",
+    "whyEnd": "Plus que trois tuiles. Faites-les tourner en rond jusqu’à leur place."
+  }
+}

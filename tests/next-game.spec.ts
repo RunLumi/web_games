@@ -230,6 +230,17 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'sliding-puzzle',
+    replay: 'New puzzle',
+    finish: async (page) => {
+      // Without motion a hint moves its tiles at once.
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.plate-bar .is-main').click();
+      }
+    },
+  },
+  {
     slug: 'number-path',
     replay: 'New puzzle',
     finish: async (page) => {

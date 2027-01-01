@@ -1,0 +1,84 @@
+{
+  "name": "Puzzle glisant cu numere",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Puzzle 15 online | Puzzle glisant 3×3, 4×4, 5×5, gratuit",
+  "summary": "Glisează piesele până când numerele sunt în ordine.",
+  "description": "Joacă gratis Puzzle 15: pune numerele în ordine pe 3×3, 4×4 sau 5×5. Mută rânduri întregi dintr-o atingere, cere indicii și încearcă provocarea zilei.",
+  "keywords": "puzzle 15, puzzle 15 online, jocul 15, puzzle glisant, puzzle cu numere, puzzle 8, joc cu numere glisante",
+  "steps": [
+    "Pune numerele în ordine, rând cu rând, începând din stânga sus. Locul gol rămâne în colțul din dreapta jos.",
+    "Atinge o piesă de pe același rând sau coloană cu locul gol. Ea alunecă, împreună cu toate piesele dintre ele.",
+    "O piesă devine albastră când este la locul ei. Mai târziu, poate va trebui să o muți din nou pentru puțin timp."
+  ],
+  "example": "Locul gol este în capătul din dreapta al unui rând cu 5, 6, 7. Atinge 5: toate cele trei piese alunecă spre dreapta, iar locul gol ajunge în capătul din stânga. Se numără trei mutări.",
+  "faqs": [
+    {
+      "q": "Se poate rezolva orice puzzle?",
+      "a": "Da. Jumătate din toate așezările posibile nu pot fi rezolvate niciodată, așa că jocul verifică fiecare puzzle înainte să îl vezi."
+    },
+    {
+      "q": "Cum rezolv puzzle-ul 15?",
+      "a": "Termină rândul de sus, apoi pe următorul. Ultimele două piese dintr-un rând intră împreună. Când mai rămân doar două rânduri, lucrează coloană cu coloană, de la stânga. La final, ultimele trei piese se rotesc în cerc până se potrivesc."
+    },
+    {
+      "q": "Ce îmi spun indiciile?",
+      "a": "Un indiciu marchează piesele care urmează și locurile lor. Apasă din nou butonul, iar jocul le mută acolo, ca să vezi cum se face. Poți cere oricâte indicii vrei."
+    },
+    {
+      "q": "Care este numărul minim de mutări?",
+      "a": "La 3×3, jocul îți spune după fiecare puzzle care era numărul minim de mutări. Nu este niciodată mai mare de 31. Pe tablele mai mari, calculul durează prea mult, așa că sunt afișate doar mutările tale."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "Un puzzle 4×4, același pentru toți, care se schimbă la miezul nopții."
+    },
+    {
+      "q": "Cum joc împotriva unui prieten?",
+      "a": "Rezolvă o tablă și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă, cu timpul tău de bătut. Nu arată soluția."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Jocurile neterminate, cei mai buni timpi ai tăi fără indicii și zilele tale la rând, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Mărime",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "row": "Rândul",
+    "column": "Coloana",
+    "empty": "Goală",
+    "moves": "Mutări",
+    "gameName": "Puzzle glisant cu numere",
+    "boardLabel": "Puzzle glisant cu numere",
+    "tapHint": "Atinge o piesă din linie cu locul gol ca să o glisezi.",
+    "fewest": "Minim de mutări posibil",
+    "whyTile": "Urmează piesa marcată. Du-o în locul punctat.",
+    "whyPair": "Aceste două piese intră doar împreună, una imediat după cealaltă.",
+    "whyEnd": "Au rămas doar trei piese. Rotește-le în cerc până se potrivesc."
+  }
+}

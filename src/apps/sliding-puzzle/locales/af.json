@@ -1,0 +1,84 @@
+{
+  "name": "15-legkaart",
+  "categoryName": "Logika- en roosterraaisels",
+  "title": "15-legkaart aanlyn | Skuiflegkaart 3×3, 4×4, 5×5, gratis",
+  "summary": "Skuif die blokkies tot die syfers in volgorde staan.",
+  "description": "Speel die 15-legkaart gratis: kry die syfers in volgorde op 3×3, 4×4 of 5×5. Skuif hele rye met een tik, kry wenke oor die volgende stap en probeer die daaglikse een.",
+  "keywords": "15 legkaart, skuiflegkaart, skuiflegkaart aanlyn, syferlegkaart, getalle skuifspeletjie, 15 puzzle, 8 legkaart, 24 legkaart",
+  "steps": [
+    "Sit die syfers in volgorde, ry vir ry van links bo af. Die oop plek eindig regs onder.",
+    "Tik op ’n blokkie in dieselfde ry of kolom as die oop plek. Dit skuif, en al die blokkies tussenin skuif saam.",
+    "’n Blokkie word blou wanneer dit op sy plek is. Later moet jy dit dalk weer ’n rukkie wegskuif."
+  ],
+  "example": "Die oop plek is aan die regterkant van ’n ry met 5, 6, 7. Tik op die 5: al drie blokkies skuif na regs, en die oop plek is nou aan die linkerkant. Dit tel as drie skuiwe.",
+  "faqs": [
+    {
+      "q": "Kan elke legkaart opgelos word?",
+      "a": "Ja. Die helfte van alle moontlike volgordes kan nooit opgelos word nie, daarom toets die speletjie elke legkaart voordat jy dit sien."
+    },
+    {
+      "q": "Hoe los ek die 15-legkaart op?",
+      "a": "Maak eers die boonste ry klaar, dan die volgende een. Die laaste twee blokkies van ’n ry gaan saam in. Wanneer net twee rye oor is, werk kolom vir kolom van links af. Draai dan die laaste drie blokkies in ’n sirkel tot hulle pas."
+    },
+    {
+      "q": "Wat sê die wenke vir my?",
+      "a": "’n Wenk merk die blokkies wat volgende kom en die plekke waar hulle hoort. Druk die knoppie weer en die speletjie skuif hulle daarheen, sodat jy kan sien hoe dit gedoen word. Jy kan soveel wenke vra as wat jy wil."
+    },
+    {
+      "q": "Wat is die minste aantal skuiwe?",
+      "a": "Op 3×3 sê die speletjie ná elke legkaart hoe min skuiwe moontlik was. Dit is nooit meer as 31 nie. Op groter borde vat dit te lank om uit te werk, daarom word net jou eie skuiwe gewys."
+    },
+    {
+      "q": "Wat is die daaglikse legkaart?",
+      "a": "Een legkaart van 4×4 wat vir almal dieselfde is en om middernag verander."
+    },
+    {
+      "q": "Hoe speel ek teen ’n vriend?",
+      "a": "Los ’n legkaart op en druk “Deel uitslag”. Die skakel maak dieselfde legkaart oop met jou tyd om te klop. Dit wys nie die oplossing nie."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Onvoltooide raaisels, jou beste tye sonder wenke en hoeveel dae jy na mekaar gespeel het, net in hierdie blaaier."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "newGame": "Nuwe legkaart",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "you": "Jy",
+    "best": "Rekord",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nuwe beste tyd!",
+    "processedLocally": "Jou vordering bly op hierdie toestel, tensy jy ’n skakel deel.",
+    "daily": "Daaglikse legkaart",
+    "solved": "Opgelos!",
+    "time": "Tyd",
+    "hint": "Wenk",
+    "hints": "Wenke gebruik",
+    "fillIn": "Doen dit",
+    "dayStreak": "Dae na mekaar",
+    "nextDaily": "Die volgende daaglikse legkaart kom om middernag.",
+    "row": "Ry",
+    "column": "Kolom",
+    "empty": "Leeg",
+    "moves": "Skuiwe",
+    "gameName": "15-legkaart",
+    "boardLabel": "15-legkaart",
+    "tapHint": "Tik op ’n blokkie in lyn met die oop plek om dit te skuif.",
+    "fewest": "Minste moontlike skuiwe",
+    "whyTile": "Die gemerkte blokkie kom volgende. Bring dit na die stippellynplek.",
+    "whyPair": "Hierdie twee blokkies pas net saam in, een kort agter die ander.",
+    "whyEnd": "Net drie blokkies oor. Draai hulle in ’n sirkel tot hulle pas."
+  }
+}

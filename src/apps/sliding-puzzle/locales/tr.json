@@ -1,0 +1,84 @@
+{
+  "name": "Sayı Kaydırma Bulmacası",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "15 Bulmaca Online | Kaydırmalı Bulmaca 3×3, 4×4, 5×5, Ücretsiz",
+  "summary": "Sayılar sıraya girene kadar taşları kaydır.",
+  "description": "15 bulmacasını ücretsiz oyna: sayıları 3×3, 4×4 veya 5×5 tahtada sırala. Tek dokunuşla bütün sırayı kaydır, ipucu al ve günün bulmacasını dene.",
+  "keywords": "15 bulmaca, 15 bulmacası online, kaydırmalı bulmaca, sayı kaydırma oyunu, sayı bulmacası, 8 bulmaca, sayı dizme oyunu",
+  "steps": [
+    "Sayıları sol üstten başlayarak satır satır sırala. Boşluk sonunda sağ alt köşede kalır.",
+    "Boşlukla aynı satırda veya sütunda olan bir taşa dokun. O taş, aradaki bütün taşlarla birlikte kayar.",
+    "Bir taş yerine oturunca maviye döner. Daha sonra onu kısa bir süre yeniden oynatman gerekebilir."
+  ],
+  "example": "Boşluk, 5, 6, 7 yazan bir satırın sağ ucunda. 5 taşına dokun: üç taş da sağa kayar ve boşluk artık sol uçta olur. Bu üç hamle sayılır.",
+  "faqs": [
+    {
+      "q": "Her bulmaca çözülebilir mi?",
+      "a": "Evet. Olası tüm dizilişlerin yarısı hiçbir zaman çözülemez, bu yüzden oyun her bulmacayı sana göstermeden önce kontrol eder."
+    },
+    {
+      "q": "15 bulmacası nasıl çözülür?",
+      "a": "Önce üst satırı, sonra bir alttakini bitir. Bir satırın son iki taşı birlikte yerleşir. Yalnızca iki satır kalınca soldan başlayıp sütun sütun ilerle. Sonda kalan üç taşı yerlerine oturana kadar daire şeklinde döndür."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu, sıradaki taşları ve ait oldukları yerleri işaretler. Düğmeye yeniden bas, oyun onları oraya kaydırsın; böylece nasıl yapıldığını görürsün. İstediğin kadar ipucu alabilirsin."
+    },
+    {
+      "q": "En az hamle sayısı nedir?",
+      "a": "3×3 tahtada oyun, her bulmacadan sonra en az kaç hamleyle çözülebileceğini söyler. Bu sayı hiçbir zaman 31'i geçmez. Daha büyük tahtalarda hesaplamak çok uzun sürdüğü için yalnızca senin hamlelerin gösterilir."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen 4×4 boyutunda tek bir bulmaca."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir bulmacayı çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı, geçilmesi gereken sürenle açar. Çözümü göstermez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yarım kalan bulmacaları, ipucusuz en iyi sürelerini ve üst üste oynadığın günleri, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "size": "Boyut",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "empty": "Boş",
+    "moves": "Hamle",
+    "gameName": "Sayı Kaydırma Bulmacası",
+    "boardLabel": "Sayı Kaydırma Bulmacası",
+    "tapHint": "Kaydırmak için boşlukla aynı hizadaki bir taşa dokun.",
+    "fewest": "Mümkün olan en az hamle",
+    "whyTile": "Sırada işaretli taş var. Onu kesik çizgili yere götür.",
+    "whyPair": "Bu iki taş yalnızca birlikte, biri hemen ötekinin ardından yerleşir.",
+    "whyEnd": "Yalnızca üç taş kaldı. Yerlerine oturana kadar daire şeklinde döndür."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Pos llithro rhifau",
+  "categoryName": "Logic a phosau grid",
+  "title": "Pos 15 ar-lein | Pos llithro 3×3, 4×4, 5×5, am ddim",
+  "summary": "Llithrwch y teils nes bod y rhifau mewn trefn.",
+  "description": "Chwaraewch y pos 15 am ddim: rhowch y rhifau mewn trefn ar 3×3, 4×4 neu 5×5. Symudwch resi cyfan ag un tap, cewch awgrymiadau a rhowch gynnig ar y pos dyddiol.",
+  "keywords": "pos 15, pos 15 ar-lein, pos llithro, pos rhifau, gêm rifau, pos 8, pos llithro rhifau",
+  "steps": [
+    "Rhowch y rhifau mewn trefn, fesul rhes, o’r chwith uchaf. Mae’r bwlch yn gorffen yn y gornel dde isaf.",
+    "Tapiwch deilsen yn yr un rhes neu golofn â’r bwlch. Mae’n llithro, a’r holl deils rhyngddynt hefyd.",
+    "Mae teilsen yn troi’n las pan fydd yn ei lle. Efallai y bydd rhaid ei symud eto am ychydig yn nes ymlaen."
+  ],
+  "example": "Mae’r bwlch ar ben de rhes sy’n darllen 5, 6, 7. Tapiwch y 5: mae’r tair teilsen yn llithro i’r dde, ac mae’r bwlch nawr ar y pen chwith. Mae hynny’n cyfrif fel tri symudiad.",
+  "faqs": [
+    {
+      "q": "Oes modd datrys pob pos?",
+      "a": "Oes. Does dim modd datrys hanner yr holl drefniadau posibl, felly mae’r gêm yn gwirio pob pos cyn i chi ei weld."
+    },
+    {
+      "q": "Sut mae datrys y pos 15?",
+      "a": "Gorffennwch y rhes uchaf, yna’r nesaf. Mae dwy deilsen olaf rhes yn mynd i mewn gyda’i gilydd. Pan fydd dwy res ar ôl, gweithiwch fesul colofn o’r chwith. Yna trowch y tair teilsen olaf mewn cylch nes eu bod yn ffitio."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio’r teils sy’n dod nesaf a’r llefydd lle maen nhw’n perthyn. Pwyswch y botwm eto ac mae’r gêm yn eu llithro yno, i chi weld sut mae gwneud. Cewch gymryd faint a fynnoch o awgrymiadau."
+    },
+    {
+      "q": "Beth yw’r nifer lleiaf o symudiadau?",
+      "a": "Ar 3×3, mae’r gêm yn dweud ar ôl pob pos cyn lleied o symudiadau oedd yn bosibl. Nid yw byth yn fwy na 31. Ar fyrddau mwy mae’n cymryd gormod o amser i’w gyfrifo, felly dim ond eich symudiadau chi a ddangosir."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos 4×4 sydd yr un fath i bawb ac yn newid am hanner nos."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Posau sydd heb eu gorffen, eich amserau gorau heb awgrymiadau a'ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "empty": "Gwag",
+    "moves": "Symudiadau",
+    "gameName": "Pos llithro rhifau",
+    "boardLabel": "Pos llithro rhifau",
+    "tapHint": "Tapiwch deilsen sydd mewn llinell â’r bwlch i’w llithro.",
+    "fewest": "Lleiafswm symudiadau posibl",
+    "whyTile": "Y deilsen a farciwyd sydd nesaf. Dewch â hi i’r lle toredig.",
+    "whyPair": "Dim ond gyda’i gilydd mae’r ddwy deilsen yn ffitio, un yn syth ar ôl y llall.",
+    "whyEnd": "Dim ond tair teilsen sydd ar ôl. Trowch nhw mewn cylch nes eu bod yn ffitio."
+  }
+}

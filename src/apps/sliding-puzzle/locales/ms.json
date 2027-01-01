@@ -1,0 +1,84 @@
+{
+  "name": "Teka-Teki Gelongsor Nombor",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Puzzle 15 Dalam Talian | Puzzle Gelongsor 3×3, 4×4, 5×5, Percuma",
+  "summary": "Luncurkan jubin sehingga nombor tersusun mengikut urutan.",
+  "description": "Main puzzle 15 percuma: susun nombor pada 3×3, 4×4 atau 5×5. Gerakkan sederet jubin dengan satu ketik, lihat langkah seterusnya melalui petunjuk, ada cabaran harian.",
+  "keywords": "puzzle 15, teka-teki 15, puzzle gelongsor, teka-teki gelongsor, teka-teki nombor, puzzle 8, permainan susun nombor",
+  "steps": [
+    "Susun nombor mengikut urutan, baris demi baris dari kiri atas. Ruang kosong berakhir di sudut kanan bawah.",
+    "Ketik jubin yang sebaris atau selajur dengan ruang kosong. Jubin itu meluncur, begitu juga semua jubin di antaranya.",
+    "Jubin bertukar biru apabila berada di tempatnya. Kemudian anda mungkin perlu mengalihkannya sekejap."
+  ],
+  "example": "Ruang kosong berada di hujung kanan baris 5, 6, 7. Ketik 5: ketiga-tiga jubin meluncur ke kanan, dan ruang kosong kini di hujung kiri. Itu dikira tiga gerakan.",
+  "faqs": [
+    {
+      "q": "Bolehkah setiap teka-teki diselesaikan?",
+      "a": "Ya. Separuh daripada semua susunan tidak akan dapat diselesaikan, jadi permainan memeriksa setiap teka-teki sebelum anda melihatnya."
+    },
+    {
+      "q": "Bagaimana menyelesaikan puzzle 15?",
+      "a": "Siapkan baris paling atas, kemudian baris seterusnya. Dua jubin terakhir dalam satu baris dimasukkan bersama. Apabila tinggal dua baris, susun lajur demi lajur dari kiri. Tiga jubin terakhir kemudian diputar dalam bulatan sehingga muat."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda jubin yang seterusnya dan tempat sepatutnya. Tekan butang itu sekali lagi dan permainan meluncurkannya ke situ, jadi anda boleh lihat caranya. Anda boleh ambil petunjuk sebanyak yang mahu."
+    },
+    {
+      "q": "Apakah bilangan gerakan paling sedikit?",
+      "a": "Pada 3×3, permainan memberitahu selepas setiap teka-teki berapa gerakan paling sedikit yang boleh dibuat. Ia tidak pernah melebihi 31. Pada papan lebih besar, pengiraannya terlalu lama, jadi hanya gerakan anda ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki 4×4 yang sama untuk semua orang dan bertukar pada tengah malam."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Teka-teki yang belum siap, masa terbaik anda tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "empty": "Kosong",
+    "moves": "Gerakan",
+    "gameName": "Teka-Teki Gelongsor Nombor",
+    "boardLabel": "Teka-Teki Gelongsor Nombor",
+    "tapHint": "Ketik jubin yang segaris dengan ruang kosong untuk meluncurkannya.",
+    "fewest": "Gerakan paling sedikit",
+    "whyTile": "Jubin bertanda ini seterusnya. Bawa ke tempat bergaris putus-putus.",
+    "whyPair": "Dua jubin ini hanya boleh masuk bersama, satu betul-betul di belakang yang lain.",
+    "whyEnd": "Tinggal tiga jubin. Putarkan dalam bulatan sehingga muat."
+  }
+}

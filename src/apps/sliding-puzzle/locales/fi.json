@@ -1,0 +1,84 @@
+{
+  "name": "15-peli",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "15-peli netissä | Liukupalapeli 3×3, 4×4, 5×5, ilmainen",
+  "summary": "Liu’uta laattoja, kunnes numerot ovat järjestyksessä.",
+  "description": "Pelaa 15-peliä ilmaiseksi: järjestä numerot 3×3-, 4×4- tai 5×5-laudalla. Siirrä koko rivi yhdellä napautuksella, ota vihjeitä ja kokeile päivän pulmaa.",
+  "keywords": "15-peli, 15 peli netissä, liukupalapeli, numeropeli, siirtopeli, 8-peli, numeropalapeli",
+  "steps": [
+    "Järjestä numerot rivi riviltä vasemmasta yläkulmasta alkaen. Aukko jää oikeaan alakulmaan.",
+    "Napauta laattaa, joka on aukon kanssa samalla rivillä tai sarakkeessa. Se liukuu, samoin kaikki niiden väliset laatat.",
+    "Laatta muuttuu siniseksi, kun se on paikallaan. Myöhemmin sitä voi joutua vielä siirtämään hetkeksi pois."
+  ],
+  "example": "Aukko on oikeassa päässä riviä, jossa on 5, 6, 7. Napauta laattaa 5: kaikki kolme laattaa liukuvat oikealle, ja aukko on nyt vasemmassa päässä. Se lasketaan kolmeksi siirroksi.",
+  "faqs": [
+    {
+      "q": "Voiko jokaisen pulman ratkaista?",
+      "a": "Kyllä. Puolta kaikista mahdollisista järjestyksistä ei voi koskaan ratkaista, joten peli tarkistaa jokaisen pulman ennen kuin näet sen."
+    },
+    {
+      "q": "Miten 15-peli ratkaistaan?",
+      "a": "Tee ensin ylin rivi valmiiksi, sitten seuraava. Rivin kaksi viimeistä laattaa viedään paikalleen yhdessä. Kun jäljellä on enää kaksi riviä, etene sarake kerrallaan vasemmalta. Lopuksi kolmea viimeistä laattaa kierrätetään, kunnes ne sopivat."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee seuraavaksi vuorossa olevat laatat ja niiden paikat. Paina painiketta uudelleen, niin peli liu’uttaa ne sinne ja näet, miten se tehdään. Vihjeitä saa ottaa niin monta kuin haluaa."
+    },
+    {
+      "q": "Mikä on pienin siirtomäärä?",
+      "a": "3×3-laudalla peli kertoo jokaisen pulman jälkeen, kuinka vähillä siirroilla se olisi onnistunut. Määrä on aina enintään 31. Isommilla laudoilla laskeminen kestää liian kauan, joten näet vain omat siirtosi."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kaikille sama 4×4-pulma, joka vaihtuu keskiyöllä."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää voitettavan aikasi. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Keskeneräiset sanasokkelot, parhaat aikasi ilman vihjeitä ja peräkkäiset pelipäiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "empty": "Tyhjä",
+    "moves": "Siirrot",
+    "gameName": "15-peli",
+    "boardLabel": "15-peli",
+    "tapHint": "Napauta aukon kanssa samassa linjassa olevaa laattaa.",
+    "fewest": "Pienin mahdollinen siirtomäärä",
+    "whyTile": "Merkitty laatta on seuraavana. Vie se katkoviivalla merkittyyn paikkaan.",
+    "whyPair": "Nämä kaksi laattaa sopivat paikoilleen vain yhdessä, peräkkäin.",
+    "whyEnd": "Jäljellä on vain kolme laattaa. Kierrätä niitä, kunnes ne sopivat."
+  }
+}

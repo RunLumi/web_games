@@ -1,0 +1,84 @@
+{
+  "name": "15-spelet",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "15-spelet online | Skjutpussel 3×3, 4×4, 5×5, gratis",
+  "summary": "Skjut brickorna tills siffrorna står i ordning.",
+  "description": "Spela 15-spelet gratis: få siffrorna i ordning på 3×3, 4×4 eller 5×5. Flytta hela rader med ett tryck, få tips om nästa steg och testa dagens pussel.",
+  "keywords": "15-spelet, 15 spel, 15-spelet online, skjutpussel, skjutpussel med siffror, sifferpussel, 8-spelet, 24-spelet",
+  "steps": [
+    "Lägg siffrorna i ordning, rad för rad från övre vänstra hörnet. Den tomma platsen hamnar längst ner till höger.",
+    "Tryck på en bricka i samma rad eller kolumn som den tomma platsen. Den glider, och alla brickor däremellan följer med.",
+    "En bricka blir blå när den ligger på rätt plats. Senare kan du behöva flytta bort den igen en stund."
+  ],
+  "example": "Den tomma platsen är längst till höger i en rad med 5, 6, 7. Tryck på 5: alla tre brickorna glider åt höger och den tomma platsen är nu längst till vänster. Det räknas som tre drag.",
+  "faqs": [
+    {
+      "q": "Går alla pussel att lösa?",
+      "a": "Ja. Hälften av alla möjliga ordningar går aldrig att lösa, så spelet kontrollerar varje pussel innan du får se det."
+    },
+    {
+      "q": "Hur löser jag 15-spelet?",
+      "a": "Gör klart översta raden först och sedan nästa. De två sista brickorna i en rad går in tillsammans. När bara två rader återstår tar du kolumn för kolumn från vänster. De tre sista brickorna snurrar du sedan runt tills de passar."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar brickorna som står på tur och platserna där de ska ligga. Tryck på knappen igen så skjuter spelet dit dem, så att du ser hur det går till. Du kan ta hur många tips du vill."
+    },
+    {
+      "q": "Vilket är det minsta antalet drag?",
+      "a": "På 3×3 berättar spelet efter varje pussel hur få drag som var möjliga. Det är aldrig fler än 31. På större bräden tar det för lång tid att räkna ut, så där visas bara dina egna drag."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 4×4 som är detsamma för alla och byts vid midnatt."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Påbörjade ordflätor, dina bästa tider utan tips och hur många dagar i rad du har spelat, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "empty": "Tom",
+    "moves": "Drag",
+    "gameName": "15-spelet",
+    "boardLabel": "15-spelet",
+    "tapHint": "Tryck på en bricka i linje med den tomma platsen för att skjuta den.",
+    "fewest": "Minsta möjliga antal drag",
+    "whyTile": "Den markerade brickan står på tur. Flytta den till den streckade platsen.",
+    "whyPair": "De här två brickorna kan bara läggas in tillsammans, tätt efter varandra.",
+    "whyEnd": "Bara tre brickor kvar. Snurra dem runt tills de passar."
+  }
+}

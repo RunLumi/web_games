@@ -171,6 +171,20 @@ import {
   TENT,
   tentsOf,
 } from '../src/apps/tents-and-trees/rules.ts';
+import {
+  packMarks as packPlates,
+  unpackMarks as unpackPlates,
+} from '../src/apps/sliding-puzzle/puzzle.ts';
+import {
+  applyHint as applyPlateHint,
+  createPuzzle as createPlates,
+  fewestMoves,
+  hintFor as plateHintFor,
+  isSolved as arePlatesSolved,
+  kindOf as plateKindOf,
+  slide as slidePlate,
+  startMarks as startPlates,
+} from '../src/apps/sliding-puzzle/rules.ts';
 import { cellsOf as pathCellsOf } from '../src/apps/number-path/grid.ts';
 import {
   applyHint as applyPathHint,
@@ -1891,6 +1905,70 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid Tents and Trees request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'sliding-puzzle',
+    {
+      title: 'Sliding number puzzle (15 puzzle) rules',
+      description:
+        'Make a 15 puzzle from a seed that can always be solved, slide tiles, and get the next tiles to bring home with the slides that do it. size is 3, 4 or 5. Cells count from 0, row by row from the top left. tiles lists the tile in each cell and 0 for the gap, which ends in the last cell. marks is the board as text: one sign for each cell (0 for the gap, 1 to 9, then a for 10 to o for 24), a dot and the number of moves so far; leave it out for a new puzzle. press lists cells whose tile is pressed, one after the other: it slides into the gap with all tiles between, and each tile counts as one move; a cell that is not in the row or column of the gap is refused. next says which tiles come next, where they belong, why (tile: one goes home; pair: two only fit together; end: the last three turn in a circle), the cells to press and the board after them. It is a safe way, not the shortest for the whole puzzle. For size 3, fewestMoves is the exact least number of moves from this board; for larger boards it is null.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => plateKindOf(size) >= 0, 'Use 3, 4 or 5.')
+          .default(3),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        marks: z
+          .string()
+          .max(31)
+          .regex(/^[0-9a-o]+\.\d{1,5}$/)
+          .optional(),
+        press: z.array(z.number().int().min(0).max(24)).max(200).default([]),
+      },
+    },
+    ({ size, seed, marks: sent, press }) => {
+      try {
+        const puzzle = createPlates(plateKindOf(size), seed);
+        const before = sent === undefined ? startPlates(puzzle) : unpackPlates(puzzle, sent);
+        if (!before) {
+          throw new RangeError('marks is no board of this size that can be solved.');
+        }
+        const marks = press.reduce((now, cell) => {
+          const after = slidePlate(size, now, cell);
+          if (after === now) throw new RangeError(`The tile in cell ${cell} cannot slide.`);
+          return after;
+        }, before);
+        const hint = plateHintFor(puzzle, marks);
+        const result = {
+          size,
+          seed,
+          tiles: marks.tiles,
+          marks: packPlates(marks),
+          moves: marks.moves,
+          solved: arePlatesSolved(puzzle, marks),
+          fewestMoves: fewestMoves(size, marks.tiles),
+          next: hint && {
+            reason: hint.reason,
+            tiles: hint.tiles,
+            goals: hint.goals,
+            press: hint.path,
+            marks: packPlates(applyPlateHint(size, marks, hint)),
+          },
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid sliding puzzle request.',
             },
           ],
         };

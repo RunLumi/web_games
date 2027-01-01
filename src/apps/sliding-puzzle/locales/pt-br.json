@@ -1,0 +1,84 @@
+{
+  "name": "Jogo do 15",
+  "categoryName": "Lógica e grades",
+  "title": "Jogo do 15 online | Quebra-cabeça deslizante 3×3, 4×4, 5×5 grátis",
+  "summary": "Deslize as peças até os números ficarem em ordem.",
+  "description": "Jogue o jogo do 15 grátis: ordene os números em 3×3, 4×4 ou 5×5. Mova fileiras inteiras com um toque, veja dicas do próximo passo e tente o desafio diário.",
+  "keywords": "jogo do 15, jogo do 15 online, quebra-cabeça deslizante, quebra-cabeça de números, puzzle deslizante, jogo de ordenar números, jogo do 8, jogo do 24",
+  "steps": [
+    "Coloque os números em ordem, linha por linha a partir do canto superior esquerdo. O espaço vazio termina no canto inferior direito.",
+    "Toque em uma peça na mesma linha ou coluna do espaço vazio. Ela desliza, junto com todas as peças no meio.",
+    "Uma peça fica azul quando está no lugar dela. Mais tarde talvez você precise tirá-la de lá por um momento."
+  ],
+  "example": "O espaço vazio está na ponta direita de uma linha com 5, 6, 7. Toque no 5: as três peças deslizam para a direita e o espaço vazio fica na ponta esquerda. Isso conta como três movimentos.",
+  "faqs": [
+    {
+      "q": "Todo tabuleiro tem solução?",
+      "a": "Sim. Metade de todas as disposições possíveis não tem solução, por isso o jogo verifica cada tabuleiro antes de mostrá-lo."
+    },
+    {
+      "q": "Como resolver o jogo do 15?",
+      "a": "Termine a linha de cima e depois a seguinte. As duas últimas peças de uma linha entram juntas. Quando restarem só duas linhas, siga coluna por coluna a partir da esquerda. Depois, gire as três últimas peças em círculo até encaixarem."
+    },
+    {
+      "q": "O que as dicas mostram?",
+      "a": "Uma dica marca as peças da vez e as casas onde elas devem ficar. Aperte o botão de novo e o jogo as leva até lá, para você ver como se faz. Você pode pedir quantas dicas quiser."
+    },
+    {
+      "q": "Qual é o menor número de movimentos?",
+      "a": "No 3×3, o jogo diz depois de cada tabuleiro com quão poucos movimentos dava para resolver. Nunca passa de 31. Em tabuleiros maiores esse cálculo demora demais, então só aparecem os seus movimentos."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 4×4 igual para todos, que muda à meia-noite."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e aperte “Compartilhar resultado”. O link abre o mesmo tabuleiro com o seu tempo a ser batido. Ele não mostra a solução."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Os jogos não terminados, os seus melhores tempos sem dicas e os seus dias seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Dica",
+    "hints": "Dicas usadas",
+    "fillIn": "Fazer isso",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "empty": "Vazia",
+    "moves": "Jogadas",
+    "gameName": "Jogo do 15",
+    "boardLabel": "Jogo do 15",
+    "tapHint": "Toque em uma peça alinhada com o espaço vazio para deslizá-la.",
+    "fewest": "Mínimo de movimentos possível",
+    "whyTile": "A peça marcada é a próxima. Leve-a até a casa tracejada.",
+    "whyPair": "Estas duas peças só entram juntas, uma logo atrás da outra.",
+    "whyEnd": "Restam só três peças. Gire-as em círculo até encaixarem."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "15-spillet",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "15-spillet online | Skydepuslespil 3×3, 4×4, 5×5, gratis",
+  "summary": "Skub brikkerne, til tallene står i rækkefølge.",
+  "description": "Spil 15-spillet gratis: få tallene i rækkefølge på 3×3, 4×4 eller 5×5. Flyt hele rækker med ét tryk, få hints om næste skridt og prøv dagens opgave.",
+  "keywords": "15-spillet, 15 puslespil, 15-spillet online, skydepuslespil, skydepuslespil med tal, talpuslespil, 8-spillet, 24-spillet",
+  "steps": [
+    "Sæt tallene i rækkefølge, række for række fra øverst til venstre. Det tomme felt ender nederst til højre.",
+    "Tryk på en brik i samme række eller kolonne som det tomme felt. Den glider, og alle brikker imellem følger med.",
+    "En brik bliver blå, når den ligger på sin plads. Senere må du måske flytte den væk igen et øjeblik."
+  ],
+  "example": "Det tomme felt er yderst til højre i en række med 5, 6, 7. Tryk på 5: alle tre brikker glider mod højre, og det tomme felt er nu yderst til venstre. Det tæller som tre træk.",
+  "faqs": [
+    {
+      "q": "Kan alle opgaver løses?",
+      "a": "Ja. Halvdelen af alle mulige rækkefølger kan aldrig løses, så spillet tjekker hver opgave, før du ser den."
+    },
+    {
+      "q": "Hvordan løser jeg 15-spillet?",
+      "a": "Gør øverste række færdig først og så den næste. De sidste to brikker i en række sættes ind sammen. Når der kun er to rækker tilbage, tager du kolonne for kolonne fra venstre. De sidste tre brikker drejer du så rundt, til de passer."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer de brikker, der står for tur, og de pladser, de hører til. Tryk på knappen igen, så skubber spillet dem derhen, så du kan se, hvordan det gøres. Du kan tage så mange hints, du vil."
+    },
+    {
+      "q": "Hvad er det mindste antal træk?",
+      "a": "På 3×3 fortæller spillet efter hver opgave, hvor få træk der var mulige. Det er aldrig mere end 31. På større brætter tager det for lang tid at regne ud, så der vises kun dine egne træk."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "En opgave på 4×4, der er ens for alle og skifter ved midnat."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave med din tid, der skal slås. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Opgaver, du ikke er færdig med, dine bedste tider uden hint og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "empty": "Tom",
+    "moves": "Træk",
+    "gameName": "15-spillet",
+    "boardLabel": "15-spillet",
+    "tapHint": "Tryk på en brik på linje med det tomme felt for at skubbe den.",
+    "fewest": "Færrest mulige træk",
+    "whyTile": "Den markerede brik står for tur. Flyt den hen til det stiplede felt.",
+    "whyPair": "Disse to brikker kan kun sættes ind sammen, lige efter hinanden.",
+    "whyEnd": "Kun tre brikker tilbage. Drej dem rundt, til de passer."
+  }
+}

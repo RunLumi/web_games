@@ -1,0 +1,84 @@
+{
+  "name": "Patnáctka",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Patnáctka online | Posuvné puzzle 3×3, 4×4, 5×5 zdarma",
+  "summary": "Posouvejte dílky, dokud nebudou čísla popořadě.",
+  "description": "Hrajte patnáctku zdarma: seřaďte čísla na desce 3×3, 4×4 nebo 5×5. Jedním klepnutím posunete celou řadu, nápovědy poradí další krok a čeká i denní úloha.",
+  "keywords": "patnáctka, patnáctka online, hra patnáctka, posuvné puzzle, Loydova patnáctka, hlavolam s čísly, posouvací hlavolam, osmička",
+  "steps": [
+    "Seřaďte čísla popořadě, řádek po řádku od levého horního rohu. Prázdné místo má skončit vpravo dole.",
+    "Klepněte na dílek ve stejném řádku nebo sloupci, jako je prázdné místo. Posune se i se všemi dílky mezi nimi.",
+    "Dílek zmodrá, když je na svém místě. Později ho možná budete muset na chvíli odsunout."
+  ],
+  "example": "Prázdné místo je na pravém konci řádku s čísly 5, 6, 7. Klepněte na 5: všechny tři dílky se posunou doprava a prázdné místo bude vlevo. Počítá se to jako tři tahy.",
+  "faqs": [
+    {
+      "q": "Dá se každá úloha vyřešit?",
+      "a": "Ano. Polovinu všech možných rozložení vyřešit nelze, a proto hra každou úlohu zkontroluje, než ji uvidíte."
+    },
+    {
+      "q": "Jak se skládá patnáctka?",
+      "a": "Složte horní řádek, potom další. Poslední dva dílky řádku se zasouvají společně. Když zbývají dva řádky, skládejte po sloupcích zleva. Poslední tři dílky pak točte dokola, dokud nezapadnou."
+    },
+    {
+      "q": "Co prozradí nápovědy?",
+      "a": "Nápověda označí dílky, které jsou na řadě, a místa, kam patří. Stiskněte tlačítko znovu a hra je tam posune, takže uvidíte, jak se to dělá. Nápověd si můžete vzít, kolik chcete."
+    },
+    {
+      "q": "Jaký je nejmenší počet tahů?",
+      "a": "Na desce 3×3 vám hra po každé úloze řekne, na kolik tahů ji šlo vyřešit. Nikdy to není víc než 31. Na větších deskách by výpočet trval příliš dlouho, proto se ukazují jen vaše tahy."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna úloha 4×4, stejná pro všechny, která se mění o půlnoci."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu s vaším časem k překonání. Řešení neukazuje."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Rozehrané osmisměrky, vaše nejlepší časy bez nápověd a počet dní v řadě – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "empty": "Prázdné",
+    "moves": "Tahy",
+    "gameName": "Patnáctka",
+    "boardLabel": "Patnáctka",
+    "tapHint": "Klepněte na dílek v řadě s prázdným místem a posune se.",
+    "fewest": "Nejmenší možný počet tahů",
+    "whyTile": "Na řadě je označený dílek. Dostaňte ho na čárkované místo.",
+    "whyPair": "Tyto dva dílky zapadnou jen společně, jeden hned za druhým.",
+    "whyEnd": "Zbývají tři dílky. Točte je dokola, dokud nezapadnou."
+  }
+}

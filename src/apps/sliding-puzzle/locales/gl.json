@@ -1,0 +1,84 @@
+{
+  "name": "Quebracabezas deslizante",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Xogo do 15 en liña | Puzzle deslizante 3×3, 4×4, 5×5, de balde",
+  "summary": "Despraza as fichas ata que os números queden en orde.",
+  "description": "Xoga de balde ao xogo do 15: ordena os números en 3×3, 4×4 ou 5×5. Move filas enteiras cun só toque, pide pistas para o seguinte paso e proba o reto diario.",
+  "keywords": "xogo do 15, xogo do 15 en liña, quebracabezas deslizante, puzzle deslizante, quebracabezas de números, xogo do 8, ordenar números",
+  "steps": [
+    "Ordena os números, fila por fila, comezando arriba á esquerda. O oco ten que quedar abaixo á dereita.",
+    "Toca unha ficha da mesma fila ou columna ca o oco. A ficha deslízase, e tamén todas as que hai entre eles.",
+    "Unha ficha vólvese azul cando está no seu sitio. Máis tarde quizais teñas que movela de novo un momento."
+  ],
+  "example": "O oco está no extremo dereito dunha fila que di 5, 6, 7. Toca o 5: as tres fichas deslízanse á dereita e o oco queda agora no extremo esquerdo. Conta como tres movementos.",
+  "faqs": [
+    {
+      "q": "Todos os quebracabezas teñen solución?",
+      "a": "Si. A metade de todas as posicións posibles non se pode resolver nunca, así que o xogo comproba cada quebracabezas antes de que o vexas."
+    },
+    {
+      "q": "Como se resolve o xogo do 15?",
+      "a": "Completa a fila de arriba e despois a seguinte. As dúas últimas fichas dunha fila entran xuntas. Cando só queden dúas filas, vai columna por columna desde a esquerda. Ao final, as tres últimas fichas xiran en círculo ata encaixar."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Unha pista marca as fichas que veñen agora e os sitios onde van. Preme outra vez o botón e o xogo lévaas alí, para que vexas como se fai. Podes pedir todas as pistas que queiras."
+    },
+    {
+      "q": "Cal é o menor número de movementos?",
+      "a": "En 3×3, o xogo dische despois de cada quebracabezas cantos movementos chegaban como mínimo. Nunca son máis de 31. En taboleiros maiores leva demasiado tempo calculalo, así que só se amosan os teus movementos."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un quebracabezas de 4×4 igual para todos que cambia á medianoite."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co teu tempo para superar. Non amosa a solución."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "As sopas de letras sen rematar, os teus mellores tempos sen pistas e os teus días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "empty": "Baleira",
+    "moves": "Movementos",
+    "gameName": "Quebracabezas deslizante",
+    "boardLabel": "Quebracabezas deslizante",
+    "tapHint": "Toca unha ficha en liña co oco para deslizala.",
+    "fewest": "Mínimo de movementos posible",
+    "whyTile": "Agora vai a ficha marcada. Lévaa ao sitio con liña descontinua.",
+    "whyPair": "Estas dúas fichas só entran xuntas, unha xusto detrás da outra.",
+    "whyEnd": "Só quedan tres fichas. Fainas xirar en círculo ata que encaixen."
+  }
+}
