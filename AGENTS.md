@@ -14,6 +14,7 @@ Ship small mobile browser games under `https://runlumi.app/webgames` that each c
 - **Phone first:** portrait, one hand, touch targets of at least 44 × 44 px, and working keyboard play wherever the mechanic allows.
 - **Own visual identity:** every game has a distinct `src/apps/<slug>/DESIGN.md` for palette, type, shapes, motion, sound, icons and accessibility. Do not ship the same generic game skin under different titles.
 - **Full screen:** every published game has an obvious full-screen toggle, an Escape path out and a layout that uses the screen well on mobile.
+- **No Vietnamese in games** (owner, 31 December 2026: "we don't support Vietnamese language, in games and store description/title"). Do not add `vi` to a game's text, title, description, keywords or `locales/` folder. Wherever this file or the docs ask for every language or locale of a game, that means every one except `vi`; `requiredGameLocaleIds` in `src/lib/model.ts` is the list. The Vietnamese pages of the 28 games published before this rule stay live and working until the owner decides otherwise.
 - **Visual first:** prefer a clear board, icons and short labels over paragraphs in the play area. Keep detailed rules below the board for search and assistive technology.
 
 ## Agent support is a release requirement
@@ -28,7 +29,7 @@ Update `mcp/tools.ts`, `mcp/examples.json` and `tests/mcp.test.ts` together. Ver
 
 - Read [README.md](README.md), the [roadmap](docs/ROADMAP.md), the registry row for the idea (ID, growth engine, backend, keywords) and a neighbouring game. State the player, the situation, the search term or share path, the round length, and how a playtester shows it works. Prefer a new mode of an existing game (a daily mode, a link duel, a board size) over a near-duplicate page.
 - Run `npm ci` on Node 24. Create a draft with `npm run new -- <slug> <category>`. Keep slugs stable. No central route registration is needed.
-- Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) before adding locales, changing routing or SEO, or adding to the shared game kit in `src/lib/game/`. The 86 ranked language targets and the 122 preserved locale routes live in `src/lib/i18n/`; site UI and categories live in `src/i18n/`, and per-game translations live in `src/apps/<slug>/locales/<id>.json`. Never inject AdSense scripts on Tier 4 routes.
+- Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) before adding locales, changing routing or SEO, or adding to the shared game kit in `src/lib/game/`. The 86 ranked language targets and the 122 preserved locale routes live in `src/lib/i18n/`; a game covers all of them except Vietnamese (`vi`); site UI and categories live in `src/i18n/`, and per-game translations live in `src/apps/<slug>/locales/<id>.json`. Never inject AdSense scripts on Tier 4 routes.
 - Read the [distribution plan](docs/DISTRIBUTION.md) before adding platform hooks or preparing exports. The shared adapter is a game-facing seam; vendor SDKs, upload artifacts and submissions are separate work and must be verified for each target.
 - Use the [Lumi brand system](https://github.com/RunLumi/brand.runlumi/blob/main/DESIGN.md), the supplied marks and [their ownership notice](public/brand/NOTICE.md). Directory pages keep the warm paper, white surfaces, navy headings, blue actions, self-hosted Geist and Tabler Outline icons. Inside the play area, a game may have its own palette, built on the Lumi colour tokens, as long as contrast and colour-blind safety hold.
 
@@ -62,7 +63,7 @@ Split work between planning and execution models:
 
 - Each game page carries crawlable HTML before hydration: what the game is, how to play, a worked example or starting position, limits and real FAQs. Title it with the generic term players search for, localized by intent.
 - Reuse `Site.astro`, catalog and URL helpers for canonical URLs, reciprocal alternates, Open Graph, structured data (`GameApplication`) and the scoped sitemap. Never invent ratings, reviews, player counts or leaderboards.
-- Do not publish near-duplicate keyword pages or untranslated fallbacks. **No Vietnamese in new games** (owner, 31 December 2026): “every locale” means every one except `vi`; `requiredGameLocaleIds` in `src/lib/model.ts` is that list and a test guards it. Zero-text games are localized first. A complete machine-generated translation may publish with `translationStatus: 'machine-draft'`; collect native tester feedback and change it to `reviewed` after correction. Word games still need a valid native word list per language.
+- Do not publish near-duplicate keyword pages or untranslated fallbacks. Games have no Vietnamese (see the non-negotiables), and a test guards it. Zero-text games are localized first. A complete machine-generated translation may publish with `translationStatus: 'machine-draft'`; collect native tester feedback and change it to `reviewed` after correction. Word games still need a valid native word list per language.
 - When publishing or retiring a game, check that each localized category hub promises only games available in that locale. Do not promise rankings or AI citations.
 
 ## Implementation
