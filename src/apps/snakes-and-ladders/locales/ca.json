@@ -1,0 +1,104 @@
+{
+  "name": "Serps i escales",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Serps i escales en línia: crea el teu propi tauler",
+  "summary": "Juga de 2 a 6 jugadors o crea un tauler amb les teves preguntes per enviar-lo o imprimir-lo.",
+  "description": "Juga a serps i escales en una pantalla o contra l’ordinador. Crea el teu tauler amb preguntes o reptes, envia’l amb un enllaç o imprimeix-lo. Gratis.",
+  "keywords": "serps i escales, serps i escales en línia, joc de serps i escales, crear serps i escales, serps i escales per imprimir, serps i escales amb preguntes, joc de l’escala",
+  "steps": [
+    "Tria quants jugueu. Toca un jugador perquè l’ordinador jugui per ell.",
+    "Toca «Tira el dau». Una escala fa pujar la fitxa i una serp la fa baixar. Guanya el primer que arriba a l’última casella.",
+    "Per fer el teu tauler, escriu preguntes o reptes, un a cada línia. Després juga-hi, envia’l amb un enllaç o imprimeix-lo."
+  ],
+  "example": "Una fitxa és a la casella 12 i surt un 5, així que va a la 17. Si una escala puja de la 17 a la 38, la fitxa puja de seguida a la 38.",
+  "faqs": [
+    {
+      "q": "Com puc fer el meu tauler de serps i escales?",
+      "a": "Prem «Crea el teu tauler». Escriu les teves preguntes o reptes i, si vols, canvia les escales i les serps. El tauler està llest a l’instant."
+    },
+    {
+      "q": "Puc imprimir el tauler?",
+      "a": "Sí. «Imprimeix» posa el tauler en una pàgina. Les solucions i les preguntes llargues van en una segona pàgina."
+    },
+    {
+      "q": "El puc fer servir en una classe?",
+      "a": "Sí. Afegeix taules de multiplicar o sumes amb un toc, o escriu preguntes de qualsevol matèria. Després d’una resposta equivocada, «Torna enrere» retorna la fitxa on era."
+    },
+    {
+      "q": "Com poden jugar els amics amb els seus mòbils?",
+      "a": "Envia’ls el tauler amb un enllaç. Tothom rep el mateix tauler i hi juga la seva pròpia partida. Una mateixa partida no es pot compartir entre diversos mòbils."
+    },
+    {
+      "q": "Què passa si l’última tirada és massa alta?",
+      "a": "La fitxa arriba a l’última casella i recula el que sobra de la tirada. Desactiva «Cal arribar amb el número exacte» i guanyarà qualsevol tirada prou alta."
+    },
+    {
+      "q": "Quant dura una partida?",
+      "a": "Sota el tauler veus quantes tirades necessita de mitjana un jugador. Un tauler més petit o amb més escales fa la partida més curta."
+    },
+    {
+      "q": "Qui pot veure les meves preguntes?",
+      "a": "Es queden al teu navegador fins que comparteixis l’enllaç. L’enllaç conté les preguntes i les respostes, així que qualsevol que el tingui les pot llegir."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "La partida actual i el teu últim tauler propi, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nova partida",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "player": "Jugador",
+    "computer": "Ordinador",
+    "players": "Jugadors",
+    "winner": "Guanya:",
+    "size": "Mida",
+    "newBoard": "Nou tauler",
+    "goBack": "Torna enrere",
+    "print": "Imprimeix",
+    "answers": "Solucions",
+    "titleLabel": "Títol (opcional)",
+    "resultShared": "L’enllaç del trencaclosques està a punt.",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "gameName": "Serps i escales",
+    "boardLabel": "Tauler de serps i escales",
+    "throwDie": "Tira el dau",
+    "ladder": "Escala",
+    "snake": "Serp",
+    "square": "Casella",
+    "done": "Fet",
+    "showAnswer": "Mostra la solució",
+    "exact": "Cal arribar amb el número exacte",
+    "again": "Torna a tirar després d’un sis",
+    "average": "Tirades fins al final, de mitjana",
+    "makeOwn": "Crea el teu tauler",
+    "editBoard": "Canvia aquest tauler",
+    "share": "Comparteix aquest tauler",
+    "backToGame": "Torna al joc",
+    "questions": "Preguntes o reptes",
+    "questionsHelp": "Un a cada línia. Pots afegir una resposta després de | i una casella al principi, per exemple:",
+    "jumps": "Escales i serps",
+    "jumpsHelp": "4-25 és una escala que puja fins al 25. 27-5 és una serp que baixa fins al 5.",
+    "mix": "Torna a barrejar",
+    "addTimes": "Afegeix taules de multiplicar",
+    "addSums": "Afegeix sumes",
+    "makeBoard": "Crea el tauler",
+    "errorJumps": "Aquesta escala o serp no hi cap:",
+    "errorStuck": "Amb aquestes serps ningú no pot arribar a l’última casella.",
+    "errorMany": "Hi ha massa preguntes per a aquest tauler. El màxim és 40.",
+    "errorLength": "Aquesta línia és buida o massa llarga:",
+    "errorSquare": "Aquesta casella no és lliure:",
+    "errorLong": "Les preguntes són massa llargues per a un sol enllaç. Escurça’n algunes.",
+    "badLink": "L’enllaç d’aquest tauler està malmès.",
+    "linkNote": "L’enllaç conté les teves preguntes i respostes. Qualsevol que el tingui les pot llegir."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Șerpi și scări",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Șerpi și scări online: creează propria tablă de joc",
+  "summary": "Joacă în 2 până la 6 jucători sau creează o tablă cu întrebările tale, de trimis sau de printat.",
+  "description": "Joacă șerpi și scări pe un singur ecran sau contra calculatorului. Creează o tablă cu întrebări sau sarcini, trimite-o prin link sau printeaz-o. Gratuit.",
+  "keywords": "șerpi și scări, șerpi și scări online, joc șerpi și scări, creează joc șerpi și scări, șerpi și scări de printat, șerpi și scări cu întrebări, șerpi și scări în 2",
+  "steps": [
+    "Alege câți joacă. Atinge un jucător ca să joace calculatorul în locul lui.",
+    "Atinge „Aruncă zarul”. O scară urcă pionul, un șarpe îl coboară. Câștigă primul care ajunge pe ultimul pătrat.",
+    "Pentru tabla ta, scrie întrebări sau sarcini, câte una pe rând. Apoi joacă, trimite tabla prin link sau printeaz-o."
+  ],
+  "example": "Un pion stă pe pătratul 12 și zarul arată 5, așa că merge la 17. Dacă o scară duce de la 17 la 38, pionul urcă imediat la 38.",
+  "faqs": [
+    {
+      "q": "Cum îmi fac propria tablă de șerpi și scări?",
+      "a": "Apasă „Creează tabla ta”. Scrie întrebările sau sarcinile și, dacă vrei, schimbă scările și șerpii. Tabla este gata imediat."
+    },
+    {
+      "q": "Pot să printez tabla?",
+      "a": "Da. „Printează” pune tabla pe o pagină. Răspunsurile și întrebările lungi apar pe a doua pagină."
+    },
+    {
+      "q": "Pot să o folosesc la o lecție?",
+      "a": "Da. Adaugă tabla înmulțirii sau adunări dintr-o atingere sau scrie întrebări din orice materie. După un răspuns greșit, „Înapoi” duce pionul unde era."
+    },
+    {
+      "q": "Cum pot juca prietenii pe telefoanele lor?",
+      "a": "Trimite-le tabla prin link. Toți primesc aceeași tablă și fiecare joacă propriul joc pe ea. Același joc nu poate fi împărțit între mai multe telefoane."
+    },
+    {
+      "q": "Ce se întâmplă dacă ultima aruncare este prea mare?",
+      "a": "Pionul merge până la ultimul pătrat și apoi înapoi cu restul aruncării. Dezactivează „Termină cu numărul exact” și câștigă orice aruncare destul de mare."
+    },
+    {
+      "q": "Cât durează un joc?",
+      "a": "Sub tablă vezi de câte aruncări are nevoie un jucător în medie. O tablă mai mică sau cu mai multe scări face jocul mai scurt."
+    },
+    {
+      "q": "Cine îmi poate vedea întrebările?",
+      "a": "Rămân în browserul tău până când distribui linkul. Linkul conține întrebările și răspunsurile, așa că oricine îl are le poate citi."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Jocul în curs și ultima ta tablă proprie, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Joc nou",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "player": "Jucător",
+    "computer": "Calculator",
+    "players": "Jucători",
+    "winner": "Câștigă:",
+    "size": "Mărime",
+    "newBoard": "Tablă nouă",
+    "goBack": "Înapoi",
+    "print": "Printează",
+    "answers": "Răspunsuri",
+    "titleLabel": "Titlu (opțional)",
+    "resultShared": "Linkul puzzle-ului este gata de distribuit.",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "gameName": "Șerpi și scări",
+    "boardLabel": "Tablă de șerpi și scări",
+    "throwDie": "Aruncă zarul",
+    "ladder": "Scară",
+    "snake": "Șarpe",
+    "square": "Pătrat",
+    "done": "Gata",
+    "showAnswer": "Arată răspunsul",
+    "exact": "Termină cu numărul exact",
+    "again": "Aruncă din nou după un șase",
+    "average": "Aruncări până la final, în medie",
+    "makeOwn": "Creează tabla ta",
+    "editBoard": "Modifică această tablă",
+    "share": "Distribuie această tablă",
+    "backToGame": "Înapoi la joc",
+    "questions": "Întrebări sau sarcini",
+    "questionsHelp": "Câte una pe rând. Poți adăuga un răspuns după | și un pătrat la început, de exemplu:",
+    "jumps": "Scări și șerpi",
+    "jumpsHelp": "4-25 este o scară care urcă până la 25. 27-5 este un șarpe care coboară până la 5.",
+    "mix": "Amestecă din nou",
+    "addTimes": "Adaugă tabla înmulțirii",
+    "addSums": "Adaugă adunări",
+    "makeBoard": "Fă tabla",
+    "errorJumps": "Această scară sau acest șarpe nu se potrivește:",
+    "errorStuck": "Cu acești șerpi nimeni nu poate ajunge la ultimul pătrat.",
+    "errorMany": "Sunt prea multe întrebări pentru această tablă. Maximul este 40.",
+    "errorLength": "Acest rând este gol sau prea lung:",
+    "errorSquare": "Acest pătrat nu este liber:",
+    "errorLong": "Întrebările sunt prea lungi pentru un singur link. Scurtează câteva.",
+    "badLink": "Linkul acestei table este stricat.",
+    "linkNote": "Linkul conține întrebările și răspunsurile tale. Oricine îl are le poate citi."
+  }
+}

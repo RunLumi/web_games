@@ -1,0 +1,104 @@
+{
+  "name": "Serpientes y escaleras",
+  "categoryName": "Juegos para dos",
+  "title": "Serpientes y escaleras online: crea tu propio tablero",
+  "summary": "Juega de 2 a 6 jugadores o crea un tablero con tus propias preguntas para enviarlo o imprimirlo.",
+  "description": "Juega serpientes y escaleras en una pantalla o contra la computadora. Crea tu tablero con preguntas o retos, envíalo por enlace o imprímelo. Gratis.",
+  "keywords": "serpientes y escaleras, serpientes y escaleras online, juego de serpientes y escaleras, crear serpientes y escaleras, serpientes y escaleras para imprimir, serpientes y escaleras con preguntas, serpientes y escaleras 2 jugadores",
+  "steps": [
+    "Elige cuántos juegan. Toca un jugador para que la computadora juegue por él.",
+    "Toca “Tirar el dado”. Una escalera sube la ficha y una serpiente la baja. Gana quien llegue primero a la última casilla.",
+    "Para tu propio tablero, escribe preguntas o retos, uno en cada línea. Después juégalo, envíalo por enlace o imprímelo."
+  ],
+  "example": "Una ficha está en la casilla 12 y sale un 5, así que avanza a la 17. Si una escalera va de la 17 a la 38, la ficha sube enseguida a la 38.",
+  "faqs": [
+    {
+      "q": "¿Cómo hago mi propio tablero de serpientes y escaleras?",
+      "a": "Presiona “Crea tu tablero”. Escribe tus preguntas o retos y, si quieres, cambia las escaleras y serpientes. El tablero queda listo al instante."
+    },
+    {
+      "q": "¿Puedo imprimir el tablero?",
+      "a": "Sí. “Imprimir” pone el tablero en una página. Las respuestas y las preguntas largas salen en una segunda página."
+    },
+    {
+      "q": "¿Puedo usarlo en una clase?",
+      "a": "Sí. Agrega tablas de multiplicar o sumas con un toque, o escribe preguntas de cualquier materia. Después de una respuesta equivocada, “Volver atrás” regresa la ficha a donde estaba."
+    },
+    {
+      "q": "¿Cómo pueden jugar mis amigos en sus teléfonos?",
+      "a": "Envíales el tablero por enlace. Todos reciben el mismo tablero y cada quien juega su propia partida en él. Una misma partida no se puede compartir entre varios teléfonos."
+    },
+    {
+      "q": "¿Qué pasa si el último tiro es demasiado alto?",
+      "a": "La ficha llega a la última casilla y retrocede lo que sobra del tiro. Desactiva “Llegar con el número exacto” y ganará cualquier tiro que alcance."
+    },
+    {
+      "q": "¿Cuánto dura una partida?",
+      "a": "Debajo del tablero ves cuántos tiros necesita en promedio un jugador. Un tablero más chico o con más escaleras hace la partida más corta."
+    },
+    {
+      "q": "¿Quién puede ver mis preguntas?",
+      "a": "Se quedan en tu navegador hasta que compartas el enlace. El enlace contiene las preguntas y respuestas, así que cualquiera que lo tenga puede leerlas."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "La partida actual y tu último tablero propio, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Juego nuevo",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "player": "Jugador",
+    "computer": "Computadora",
+    "players": "Jugadores",
+    "winner": "Gana:",
+    "size": "Tamaño",
+    "newBoard": "Tablero nuevo",
+    "goBack": "Volver atrás",
+    "print": "Imprimir",
+    "answers": "Respuestas",
+    "titleLabel": "Título (opcional)",
+    "resultShared": "Tu enlace del rompecabezas está listo.",
+    "processedLocally": "Tu avance se queda en este dispositivo salvo que compartas un enlace.",
+    "gameName": "Serpientes y escaleras",
+    "boardLabel": "Tablero de serpientes y escaleras",
+    "throwDie": "Tirar el dado",
+    "ladder": "Escalera",
+    "snake": "Serpiente",
+    "square": "Casilla",
+    "done": "Listo",
+    "showAnswer": "Ver la respuesta",
+    "exact": "Llegar con el número exacto",
+    "again": "Tirar otra vez después de un seis",
+    "average": "Tiros hasta el final, en promedio",
+    "makeOwn": "Crea tu tablero",
+    "editBoard": "Cambiar este tablero",
+    "share": "Compartir este tablero",
+    "backToGame": "Regresar al juego",
+    "questions": "Preguntas o retos",
+    "questionsHelp": "Uno en cada línea. Puedes agregar una respuesta después de | y una casilla al principio, por ejemplo:",
+    "jumps": "Escaleras y serpientes",
+    "jumpsHelp": "4-25 es una escalera que sube al 25. 27-5 es una serpiente que baja al 5.",
+    "mix": "Mezclar de nuevo",
+    "addTimes": "Agregar tablas de multiplicar",
+    "addSums": "Agregar sumas",
+    "makeBoard": "Crear el tablero",
+    "errorJumps": "Esta escalera o serpiente no cabe:",
+    "errorStuck": "Con estas serpientes nadie puede llegar a la última casilla.",
+    "errorMany": "Hay demasiadas preguntas para este tablero. El máximo es 40.",
+    "errorLength": "Esta línea está vacía o es demasiado larga:",
+    "errorSquare": "Esta casilla no está libre:",
+    "errorLong": "Las preguntas son demasiado largas para un solo enlace. Acorta algunas.",
+    "badLink": "El enlace de este tablero está dañado.",
+    "linkNote": "El enlace contiene tus preguntas y respuestas. Cualquiera que lo tenga puede leerlas."
+  }
+}

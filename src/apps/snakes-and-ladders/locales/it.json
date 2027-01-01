@@ -1,0 +1,104 @@
+{
+  "name": "Scale e serpenti",
+  "categoryName": "Giochi per due",
+  "title": "Scale e serpenti online: crea il tuo tabellone",
+  "summary": "Gioca da 2 a 6 giocatori o crea un tabellone con le tue domande da inviare o stampare.",
+  "description": "Gioca a scale e serpenti su un solo schermo o contro il PC. Crea il tuo tabellone con domande o prove, invialo con un link o stampalo. Gratis.",
+  "keywords": "scale e serpenti, scale e serpenti online, gioco scale e serpenti, crea scale e serpenti, scale e serpenti da stampare, scale e serpenti con domande, scale e serpenti 2 giocatori",
+  "steps": [
+    "Scegli quanti giocano. Tocca un giocatore per far giocare il PC al suo posto.",
+    "Tocca «Tira il dado». Una scala fa salire la pedina, un serpente la fa scendere. Vince chi arriva per primo all’ultima casella.",
+    "Per un tabellone tutto tuo, scrivi domande o prove, una per riga. Poi giocaci, invialo con un link o stampalo."
+  ],
+  "example": "Una pedina è sulla casella 12 ed esce 5, quindi va sulla 17. Se una scala porta dalla 17 alla 38, la pedina sale subito alla 38.",
+  "faqs": [
+    {
+      "q": "Come creo il mio tabellone di scale e serpenti?",
+      "a": "Premi «Crea il tabellone». Scrivi le tue domande o prove e, se vuoi, cambia scale e serpenti. Il tabellone è subito pronto."
+    },
+    {
+      "q": "Posso stampare il tabellone?",
+      "a": "Sì. «Stampa» mette il tabellone su una pagina. Le soluzioni e le domande lunghe vanno su una seconda pagina."
+    },
+    {
+      "q": "Posso usarlo in una lezione?",
+      "a": "Sì. Aggiungi tabelline o addizioni con un tocco, oppure scrivi domande su qualsiasi materia. Dopo una risposta sbagliata, «Torna indietro» riporta la pedina dov’era."
+    },
+    {
+      "q": "Come possono giocare gli amici sui loro telefoni?",
+      "a": "Manda loro il tabellone con un link. Tutti ricevono lo stesso tabellone e ognuno ci gioca la propria partita. Una stessa partita non si può condividere tra più telefoni."
+    },
+    {
+      "q": "Cosa succede se l’ultimo tiro è troppo alto?",
+      "a": "La pedina arriva all’ultima casella e torna indietro per il resto del tiro. Disattiva «Arrivo solo con il numero esatto» e vince qualsiasi tiro abbastanza alto."
+    },
+    {
+      "q": "Quanto dura una partita?",
+      "a": "Sotto il tabellone vedi quanti tiri servono in media a un giocatore. Un tabellone più piccolo o con più scale rende la partita più breve."
+    },
+    {
+      "q": "Chi può vedere le mie domande?",
+      "a": "Restano nel tuo browser finché non condividi il link. Il link contiene domande e risposte, quindi chiunque lo abbia può leggerle."
+    },
+    {
+      "q": "Cosa salva il gioco?",
+      "a": "La partita in corso e l’ultimo tabellone creato da te, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "newGame": "Nuova partita",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "player": "Giocatore",
+    "computer": "PC",
+    "players": "Giocatori",
+    "winner": "Vince:",
+    "size": "Grandezza",
+    "newBoard": "Nuovo tabellone",
+    "goBack": "Torna indietro",
+    "print": "Stampa",
+    "answers": "Soluzioni",
+    "titleLabel": "Titolo (facoltativo)",
+    "resultShared": "Il link del puzzle è pronto.",
+    "processedLocally": "I tuoi progressi restano su questo dispositivo, salvo se condividi un link.",
+    "gameName": "Scale e serpenti",
+    "boardLabel": "Tabellone di scale e serpenti",
+    "throwDie": "Tira il dado",
+    "ladder": "Scala",
+    "snake": "Serpente",
+    "square": "Casella",
+    "done": "Fatto",
+    "showAnswer": "Mostra la soluzione",
+    "exact": "Arrivo solo con il numero esatto",
+    "again": "Tira di nuovo dopo un sei",
+    "average": "Tiri per arrivare alla fine, in media",
+    "makeOwn": "Crea il tabellone",
+    "editBoard": "Modifica questo tabellone",
+    "share": "Condividi questo tabellone",
+    "backToGame": "Torna al gioco",
+    "questions": "Domande o prove",
+    "questionsHelp": "Una per riga. Puoi aggiungere una risposta dopo | e una casella all’inizio, per esempio:",
+    "jumps": "Scale e serpenti",
+    "jumpsHelp": "4-25 è una scala che sale fino a 25. 27-5 è un serpente che scende fino a 5.",
+    "mix": "Rimescola",
+    "addTimes": "Aggiungi tabelline",
+    "addSums": "Aggiungi addizioni",
+    "makeBoard": "Prepara il tabellone",
+    "errorJumps": "Questa scala o questo serpente non ci sta:",
+    "errorStuck": "Con questi serpenti nessuno può arrivare all’ultima casella.",
+    "errorMany": "Ci sono troppe domande per questo tabellone. Il massimo è 40.",
+    "errorLength": "Questa riga è vuota o troppo lunga:",
+    "errorSquare": "Questa casella non è libera:",
+    "errorLong": "Le domande sono troppo lunghe per un solo link. Accorciane alcune.",
+    "badLink": "Il link di questo tabellone è danneggiato.",
+    "linkNote": "Il link contiene le tue domande e risposte. Chiunque lo abbia può leggerle."
+  }
+}

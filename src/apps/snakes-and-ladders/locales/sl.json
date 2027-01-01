@@ -1,0 +1,104 @@
+{
+  "name": "Kače in lestve",
+  "categoryName": "Igre za dva",
+  "title": "Kače in lestve na spletu: igrajte ali ustvarite svojo ploščo",
+  "summary": "Igrajte z 2 do 6 igralci ali ustvarite ploščo s svojimi vprašanji, ki jo pošljete ali natisnete.",
+  "description": "Igrajte kače in lestve s prijatelji na enem zaslonu ali proti računalniku. Ustvarite ploščo z vprašanji ali nalogami, pošljite povezavo ali jo natisnite. Brezplačno.",
+  "keywords": "kače in lestve, kače in lestve na spletu, igra kače in lestve, naredi svoje kače in lestve, kače in lestve za tiskanje, kače in lestve z vprašanji, kače in lestve igralna plošča, kače in lestve za 2 igralca",
+  "steps": [
+    "Izberite, koliko igralcev bo igralo. Tapnite igralca, da zanj igra računalnik.",
+    "Tapnite „Vrzi“. Lestev popelje figuro navzgor, kača navzdol. Zmaga, kdor prvi pride na zadnje polje.",
+    "Za svojo ploščo vpišite vprašanja ali naloge, po eno v vrstico. Nato igrajte, pošljite povezavo ali ploščo natisnite."
+  ],
+  "example": "Figura stoji na polju 12 in met je 5, zato gre na 17. Če s polja 17 vodi lestev na 38, figura takoj spleza na 38.",
+  "faqs": [
+    {
+      "q": "Kako naredim svojo ploščo za kače in lestve?",
+      "a": "Pritisnite „Ustvari svojo ploščo“. Vpišite svoja vprašanja ali naloge in po želji spremenite lestve in kače. Plošča je takoj pripravljena."
+    },
+    {
+      "q": "Ali lahko ploščo natisnem?",
+      "a": "Da. „Natisni“ postavi ploščo na eno stran. Rešitve in dolga vprašanja so na drugi strani."
+    },
+    {
+      "q": "Ali jo lahko uporabim pri pouku?",
+      "a": "Da. Z enim dotikom dodajte poštevanko ali račune seštevanja ali vpišite vprašanja iz katerega koli predmeta. Po napačnem odgovoru „Nazaj“ vrne figuro tja, kjer je bila."
+    },
+    {
+      "q": "Kako lahko prijatelji igrajo na svojih telefonih?",
+      "a": "Pošljite jim ploščo s povezavo. Vsi dobijo isto ploščo in na njej igrajo svojo igro. Ene igre ni mogoče deliti med več telefoni."
+    },
+    {
+      "q": "Kaj se zgodi, če je zadnji met previsok?",
+      "a": "Figura gre na zadnje polje in nato za preostanek meta nazaj. Izklopite „Cilj le z natančnim metom“ in zmaga vsak dovolj visok met."
+    },
+    {
+      "q": "Kako dolgo traja igra?",
+      "a": "Pod ploščo vidite, koliko metov v povprečju potrebuje en igralec. Manjša plošča ali več lestev igro skrajša."
+    },
+    {
+      "q": "Kdo lahko vidi moja vprašanja?",
+      "a": "Ostanejo v vašem brskalniku, dokler ne delite povezave. Povezava vsebuje vprašanja in odgovore, zato jih lahko prebere vsak, ki jo ima."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Trenutno igro in vašo zadnjo lastno ploščo, samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova igra",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "player": "Igralec",
+    "computer": "Računalnik",
+    "players": "Igralci",
+    "winner": "Zmaga:",
+    "size": "Velikost",
+    "newBoard": "Nova plošča",
+    "goBack": "Nazaj",
+    "print": "Natisni",
+    "answers": "Rešitve",
+    "titleLabel": "Naslov (neobvezno)",
+    "resultShared": "Povezava do uganke je pripravljena za deljenje.",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "gameName": "Kače in lestve",
+    "boardLabel": "Igralna plošča za kače in lestve",
+    "throwDie": "Vrzi",
+    "ladder": "Lestev",
+    "snake": "Kača",
+    "square": "Polje",
+    "done": "Končano",
+    "showAnswer": "Pokaži odgovor",
+    "exact": "Cilj le z natančnim metom",
+    "again": "Po šestici vrzi še enkrat",
+    "average": "Povprečno število metov do konca",
+    "makeOwn": "Ustvari svojo ploščo",
+    "editBoard": "Spremeni to ploščo",
+    "share": "Deli to ploščo",
+    "backToGame": "Nazaj na igro",
+    "questions": "Vprašanja ali naloge",
+    "questionsHelp": "Po eno v vrstico. Za znakom | lahko dodate odgovor, na začetku pa številko polja, na primer:",
+    "jumps": "Lestve in kače",
+    "jumpsHelp": "4-25 je lestev navzgor na 25. 27-5 je kača navzdol na 5.",
+    "mix": "Znova premešaj",
+    "addTimes": "Dodaj poštevanko",
+    "addSums": "Dodaj seštevanje",
+    "makeBoard": "Naredi ploščo",
+    "errorJumps": "Ta lestev ali kača ne ustreza:",
+    "errorStuck": "S temi kačami nihče ne more priti na zadnje polje.",
+    "errorMany": "Za to ploščo je preveč vprašanj. Največ jih je lahko 40.",
+    "errorLength": "Ta vrstica je prazna ali predolga:",
+    "errorSquare": "To polje ni prosto:",
+    "errorLong": "Vprašanja so predolga za eno povezavo. Nekatera skrajšajte.",
+    "badLink": "Ta povezava do plošče je poškodovana.",
+    "linkNote": "Povezava vsebuje vaša vprašanja in odgovore. Prebere jih lahko vsak, ki jo ima."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Kígyók és létrák",
+  "categoryName": "Kétszemélyes játékok",
+  "title": "Kígyók és létrák online: játssz vagy készíts saját táblát",
+  "summary": "Játsszatok 2–6 játékossal, vagy készíts saját kérdéses táblát, amit elküldhetsz vagy kinyomtathatsz.",
+  "description": "Kígyók és létrák barátokkal egy képernyőn vagy a gép ellen. Készíts saját táblát kérdésekkel vagy feladatokkal, küldd el linkként vagy nyomtasd ki. Ingyenes.",
+  "keywords": "kígyók és létrák, kígyók és létrák online, kígyós létrás társasjáték, saját kígyók és létrák, kígyók és létrák nyomtatható, kígyók és létrák kérdésekkel, kígyók és létrák tábla, kígyók és létrák 2 játékos",
+  "steps": [
+    "Válaszd ki, hányan játszanak. Koppints egy játékosra, és a gép fog játszani helyette.",
+    "Koppints a „Dobás” gombra. A létra felfelé viszi a bábut, a kígyó lefelé. Az nyer, aki először ér az utolsó mezőre.",
+    "Saját táblához írj kérdéseket vagy feladatokat, soronként egyet. Aztán játssz vele, küldd el linkként vagy nyomtasd ki."
+  ],
+  "example": "Egy bábu a 12 mezőn áll, és a dobás 5, így a 17 mezőre lép. Ha a 17 mezőről létra visz a 38 mezőre, a bábu rögtön felmászik a 38 mezőre.",
+  "faqs": [
+    {
+      "q": "Hogyan készíthetek saját Kígyók és létrák táblát?",
+      "a": "Nyomd meg a „Saját tábla készítése” gombot. Írd be a kérdéseidet vagy feladataidat, és ha szeretnéd, módosítsd a létrákat és a kígyókat. A tábla azonnal kész."
+    },
+    {
+      "q": "Kinyomtathatom a táblát?",
+      "a": "Igen. A „Nyomtatás” egy oldalra teszi a táblát. A megoldások és a hosszú kérdések egy második oldalra kerülnek."
+    },
+    {
+      "q": "Használhatom tanórán?",
+      "a": "Igen. Egy koppintással adj hozzá szorzótáblát vagy összeadásokat, vagy írj kérdéseket bármilyen témából. Rossz válasz után a „Vissza” oda teszi vissza a bábut, ahol volt."
+    },
+    {
+      "q": "Hogyan játszhatnak a barátok a saját telefonjukon?",
+      "a": "Küldd el nekik a táblát linkként. Mindenki ugyanazt a táblát kapja, és a saját játékát játssza rajta. Egy játékot nem lehet több telefon között megosztani."
+    },
+    {
+      "q": "Mi történik, ha az utolsó dobás túl nagy?",
+      "a": "A bábu az utolsó mezőre lép, majd a dobás maradékával visszafelé halad. Kapcsold ki a „Célba csak pontos dobással” beállítást, és bármely elég nagy dobás nyer."
+    },
+    {
+      "q": "Mennyi ideig tart egy játék?",
+      "a": "A tábla alatt látod, átlagosan hány dobás kell egy játékosnak. A kisebb tábla vagy a több létra rövidebbé teszi a játékot."
+    },
+    {
+      "q": "Ki láthatja a kérdéseimet?",
+      "a": "A böngésződben maradnak, amíg meg nem osztod a linket. A link tartalmazza a kérdéseket és a válaszokat, ezért bárki elolvashatja őket, akinél megvan."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Az aktuális játékot és az utolsó saját tábládat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új játék",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "player": "Játékos",
+    "computer": "Gép",
+    "players": "Játékosok",
+    "winner": "Nyertes:",
+    "size": "Méret",
+    "newBoard": "Új tábla",
+    "goBack": "Vissza",
+    "print": "Nyomtatás",
+    "answers": "Megoldás",
+    "titleLabel": "Cím (nem kötelező)",
+    "resultShared": "A rejtvény linkje készen áll.",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "gameName": "Kígyók és létrák",
+    "boardLabel": "Kígyók és létrák tábla",
+    "throwDie": "Dobás",
+    "ladder": "Létra",
+    "snake": "Kígyó",
+    "square": "Mező",
+    "done": "Kész",
+    "showAnswer": "Válasz mutatása",
+    "exact": "Célba csak pontos dobással",
+    "again": "Hatos után újra dobhatsz",
+    "average": "Átlagos dobásszám a végéig",
+    "makeOwn": "Saját tábla készítése",
+    "editBoard": "Tábla módosítása",
+    "share": "Tábla megosztása",
+    "backToGame": "Vissza a játékhoz",
+    "questions": "Kérdések vagy feladatok",
+    "questionsHelp": "Soronként egy. A | jel után választ, az elejére pedig mezőszámot írhatsz, például:",
+    "jumps": "Létrák és kígyók",
+    "jumpsHelp": "A 4-25 egy létra fel a 25 mezőre. A 27-5 egy kígyó le az 5 mezőre.",
+    "mix": "Újrakeverés",
+    "addTimes": "Szorzótábla hozzáadása",
+    "addSums": "Összeadás hozzáadása",
+    "makeBoard": "Tábla elkészítése",
+    "errorJumps": "Ez a létra vagy kígyó nem fér el:",
+    "errorStuck": "Ezekkel a kígyókkal senki sem éri el az utolsó mezőt.",
+    "errorMany": "Túl sok a kérdés ehhez a táblához. Legfeljebb 40 lehet.",
+    "errorLength": "Ez a sor üres vagy túl hosszú:",
+    "errorSquare": "Ez a mező nem szabad:",
+    "errorLong": "A kérdések túl hosszúak egy linkhez. Rövidíts le néhányat.",
+    "badLink": "Ez a táblalink sérült.",
+    "linkNote": "A link tartalmazza a kérdéseidet és válaszaidat. Bárki elolvashatja őket, akinél megvan."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Stigespillet",
+  "categoryName": "Spill for to",
+  "title": "Stigespillet online: spill eller lag ditt eget brett",
+  "summary": "Spill 2 til 6 spillere, eller lag et brett med egne spørsmål som du kan sende eller skrive ut.",
+  "description": "Spill stigespillet med venner på én skjerm eller mot datamaskinen. Lag ditt eget brett med spørsmål eller oppgaver, send det som lenke eller skriv det ut. Gratis.",
+  "keywords": "stigespillet, stigespill, stigespillet online, stigespill på nett, slanger og stiger, lag eget stigespill, stigespill med spørsmål, stigespill til utskrift, stigespill for 2 spillere",
+  "steps": [
+    "Velg hvor mange som skal spille. Trykk på en spiller for å la datamaskinen spille for den.",
+    "Trykk på «Kast». En stige tar brikken opp, en slange tar den ned. Den som først kommer til siste rute, vinner.",
+    "Til ditt eget brett skriver du spørsmål eller oppgaver, én på hver linje. Så kan du spille det, sende det som lenke eller skrive det ut."
+  ],
+  "example": "En brikke står på rute 12 og du kaster 5, så den går til 17. Hvis en stige går fra 17 til 38, klatrer brikken til 38 med en gang.",
+  "faqs": [
+    {
+      "q": "Hvordan lager jeg mitt eget stigespill?",
+      "a": "Trykk på «Lag ditt eget brett». Skriv spørsmålene eller oppgavene dine, og endre stigene og slangene hvis du vil. Brettet er klart med en gang."
+    },
+    {
+      "q": "Kan jeg skrive ut brettet?",
+      "a": "Ja. «Skriv ut» setter brettet på én side. Fasit og lange spørsmål kommer på en side nummer to."
+    },
+    {
+      "q": "Kan jeg bruke det i en time på skolen?",
+      "a": "Ja. Legg til gangetabellen eller plussestykker med ett trykk, eller skriv spørsmål om et hvilket som helst fag. Etter et feil svar setter «Gå tilbake» brikken der den sto."
+    },
+    {
+      "q": "Hvordan kan venner spille på hver sin telefon?",
+      "a": "Send dem brettet som lenke. Alle får det samme brettet og spiller sitt eget spill på det. Ett spill kan ikke deles mellom flere telefoner."
+    },
+    {
+      "q": "Hva skjer hvis det siste kastet er for høyt?",
+      "a": "Brikken går til siste rute og så tilbake resten av kastet. Slå av «Avslutt med nøyaktig kast», så vinner alle kast som er høye nok."
+    },
+    {
+      "q": "Hvor lang tid tar et spill?",
+      "a": "Under brettet ser du hvor mange kast én spiller trenger i gjennomsnitt. Et mindre brett eller flere stiger gjør spillet kortere."
+    },
+    {
+      "q": "Hvem kan se spørsmålene mine?",
+      "a": "De blir i nettleseren din til du deler lenken. Lenken inneholder spørsmålene og svarene, så alle som har den, kan lese dem."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Spillet som pågår og det siste brettet du laget selv, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Nytt spill",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "player": "Spiller",
+    "computer": "Datamaskin",
+    "players": "Spillere",
+    "winner": "Vinner:",
+    "size": "Størrelse",
+    "newBoard": "Nytt brett",
+    "goBack": "Gå tilbake",
+    "print": "Skriv ut",
+    "answers": "Fasit",
+    "titleLabel": "Tittel (valgfritt)",
+    "resultShared": "Oppgavelinken er klar til å deles.",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "gameName": "Stigespillet",
+    "boardLabel": "Brett til stigespillet",
+    "throwDie": "Kast",
+    "ladder": "Stige",
+    "snake": "Slange",
+    "square": "Rute",
+    "done": "Ferdig",
+    "showAnswer": "Vis svaret",
+    "exact": "Avslutt med nøyaktig kast",
+    "again": "Kast en gang til etter en sekser",
+    "average": "Kast til mål, i gjennomsnitt",
+    "makeOwn": "Lag ditt eget brett",
+    "editBoard": "Endre dette brettet",
+    "share": "Del dette brettet",
+    "backToGame": "Tilbake til spillet",
+    "questions": "Spørsmål eller oppgaver",
+    "questionsHelp": "Én på hver linje. Du kan legge til et svar etter | og en rute i starten, for eksempel:",
+    "jumps": "Stiger og slanger",
+    "jumpsHelp": "4-25 er en stige opp til 25. 27-5 er en slange ned til 5.",
+    "mix": "Bland på nytt",
+    "addTimes": "Legg til gangetabellen",
+    "addSums": "Legg til plussestykker",
+    "makeBoard": "Lag brettet",
+    "errorJumps": "Denne stigen eller slangen passer ikke:",
+    "errorStuck": "Med disse slangene kan ingen nå siste rute.",
+    "errorMany": "Det er for mange spørsmål til dette brettet. Du kan ha høyst 40.",
+    "errorLength": "Denne linjen er tom eller for lang:",
+    "errorSquare": "Denne ruten er ikke ledig:",
+    "errorLong": "Spørsmålene er for lange for én lenke. Gjør noen av dem kortere.",
+    "badLink": "Denne brettlenken er ødelagt.",
+    "linkNote": "Lenken inneholder spørsmålene og svarene dine. Alle som har den, kan lese dem."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Hadi a žebříky",
+  "categoryName": "Hry pro dva",
+  "title": "Hadi a žebříky online: hrajte nebo si vytvořte vlastní plán",
+  "summary": "Hrajte ve 2 až 6 hráčích, nebo si vytvořte plán s vlastními otázkami k poslání či vytištění.",
+  "description": "Hrajte hady a žebříky s přáteli na jedné obrazovce nebo proti počítači. Vytvořte si plán s otázkami či úkoly, pošlete ho odkazem nebo vytiskněte. Zdarma.",
+  "keywords": "hadi a žebříky, hadi a žebříky online, hra hadi a žebříky, vlastní hadi a žebříky, hadi a žebříky k vytisknutí, hadi a žebříky s otázkami, hadi a žebříky herní plán, hadi a žebříky pro 2 hráče",
+  "steps": [
+    "Vyberte, kolik hráčů bude hrát. Klepněte na hráče a bude za něj hrát počítač.",
+    "Klepněte na „Hodit“. Žebřík vezme figurku nahoru, had dolů. Vyhrává ten, kdo je první na posledním poli.",
+    "Pro vlastní plán napište otázky nebo úkoly, každý na jeden řádek. Pak si zahrajte, pošlete ho odkazem nebo vytiskněte."
+  ],
+  "example": "Figurka stojí na poli 12 a padne 5, takže jde na 17. Pokud z pole 17 vede žebřík na 38, figurka hned vyšplhá na 38.",
+  "faqs": [
+    {
+      "q": "Jak si vytvořím vlastní hru Hadi a žebříky?",
+      "a": "Stiskněte „Vytvořit vlastní plán“. Napište své otázky nebo úkoly a pokud chcete, změňte žebříky a hady. Plán je hned hotový."
+    },
+    {
+      "q": "Můžu si plán vytisknout?",
+      "a": "Ano. „Vytisknout“ umístí plán na jednu stránku. Řešení a dlouhé otázky budou na druhé stránce."
+    },
+    {
+      "q": "Můžu hru použít ve vyučování?",
+      "a": "Ano. Jedním klepnutím přidejte násobilku nebo sčítání, případně napište otázky z libovolného předmětu. Po špatné odpovědi „Vrátit se“ posune figurku tam, kde byla."
+    },
+    {
+      "q": "Jak mohou kamarádi hrát na svých telefonech?",
+      "a": "Pošlete jim plán odkazem. Všichni dostanou stejný plán a hrají na něm svou vlastní hru. Jednu hru nelze sdílet mezi více telefony."
+    },
+    {
+      "q": "Co se stane, když je poslední hod příliš vysoký?",
+      "a": "Figurka dojde na poslední pole a zbytek hodu jde zpět. Vypněte „Do cíle jen přesným hodem“ a vyhraje každý dost vysoký hod."
+    },
+    {
+      "q": "Jak dlouho hra trvá?",
+      "a": "Pod plánem vidíte, kolik hodů v průměru potřebuje jeden hráč. Menší plán nebo víc žebříků hru zkrátí."
+    },
+    {
+      "q": "Kdo uvidí moje otázky?",
+      "a": "Zůstávají ve vašem prohlížeči, dokud nenasdílíte odkaz. Odkaz obsahuje otázky i odpovědi, takže si je přečte každý, kdo ho má."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Rozehranou hru a váš poslední vlastní plán, jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová hra",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "player": "Hráč",
+    "computer": "Počítač",
+    "players": "Hráči",
+    "winner": "Vyhrává:",
+    "size": "Velikost",
+    "newBoard": "Nový plán",
+    "goBack": "Vrátit se",
+    "print": "Vytisknout",
+    "answers": "Řešení",
+    "titleLabel": "Název (nepovinný)",
+    "resultShared": "Odkaz na hádanku je připraven.",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "gameName": "Hadi a žebříky",
+    "boardLabel": "Herní plán Hadi a žebříky",
+    "throwDie": "Hodit",
+    "ladder": "Žebřík",
+    "snake": "Had",
+    "square": "Pole",
+    "done": "Hotovo",
+    "showAnswer": "Ukázat odpověď",
+    "exact": "Do cíle jen přesným hodem",
+    "again": "Po šestce házet znovu",
+    "average": "Průměrný počet hodů do cíle",
+    "makeOwn": "Vytvořit vlastní plán",
+    "editBoard": "Upravit tento plán",
+    "share": "Sdílet tento plán",
+    "backToGame": "Zpět ke hře",
+    "questions": "Otázky nebo úkoly",
+    "questionsHelp": "Každý na jeden řádek. Za znak | můžete přidat odpověď a na začátek číslo pole, například:",
+    "jumps": "Žebříky a hadi",
+    "jumpsHelp": "4-25 je žebřík nahoru na 25. 27-5 je had dolů na 5.",
+    "mix": "Znovu zamíchat",
+    "addTimes": "Přidat násobilku",
+    "addSums": "Přidat sčítání",
+    "makeBoard": "Vytvořit plán",
+    "errorJumps": "Tento žebřík nebo had se nehodí:",
+    "errorStuck": "S těmito hady se nikdo nedostane na poslední pole.",
+    "errorMany": "Na tento plán je otázek příliš. Nejvýše jich může být 40.",
+    "errorLength": "Tento řádek je prázdný nebo příliš dlouhý:",
+    "errorSquare": "Toto pole není volné:",
+    "errorLong": "Otázky jsou na jeden odkaz příliš dlouhé. Některé zkraťte.",
+    "badLink": "Tento odkaz na plán je poškozený.",
+    "linkNote": "Odkaz obsahuje vaše otázky a odpovědi. Přečte si je každý, kdo ho má."
+  }
+}
