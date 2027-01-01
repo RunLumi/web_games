@@ -1,0 +1,95 @@
+{
+  "name": "Çadra dhe pemë",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Çadra dhe pemë online | Enigmë logjike falas, pa limit",
+  "summary": "Vendosni një çadër pranë çdo peme. Çadrat nuk preken.",
+  "description": "Luani falas Çadra dhe pemë: një çadër pranë çdo peme dhe asnjë nuk preket. Enigma pa limit, një e re çdo ditë, ndihma që shpjegojnë dhe pa hamendësime.",
+  "keywords": "çadra dhe pemë, çadra dhe pemë online, enigmë me çadra, çadra dhe pemë falas, lojë logjike me çadra, enigmë kampingu, enigma ditore me çadra",
+  "steps": [
+    "Çdo pemë merr çadrën e vet: drejt mbi të, poshtë, majtas ose djathtas saj, kurrë diagonalisht.",
+    "Numrat tregojnë sa çadra ka në çdo rresht dhe kolonë. Çadrat nuk preken kurrë, as në qoshe.",
+    "Prekni një kuti një herë për çadër dhe sërish për bar. Tërhiqni mbi kutitë për të vënë bar në disa përnjëherë. Loja vë vetë bar aty ku nuk mund të qëndrojë asnjë çadër."
+  ],
+  "example": "Një pemë ndodhet në këndin e sipërm majtas, prandaj çadra e saj është ose djathtas ose poshtë saj. Nëse numri i rreshtit të parë është 0, çadra është poshtë pemës.",
+  "faqs": [
+    {
+      "q": "A mund të qëndrojë një çadër pranë dy pemëve?",
+      "a": "Po, por i përket vetëm njërës prej tyre. Pema tjetër ka nevojë për çadrën e vet, prandaj çadrat janë gjithmonë aq sa pemët."
+    },
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni enigmën, loja e zgjidh hap pas hapi nga ajo që duket në fushë. Çdo hap është i sigurt, prandaj ka vetëm një zgjidhje."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon kutitë që duhen parë, tregon çfarë del prej tyre dhe shpjegon pse. Shtypni sërish butonin për ta bërë. Nëse një shenjë juaja është gabim, ndihma e tregon atë së pari. Mund të merrni sa ndihma të doni."
+    },
+    {
+      "q": "Cili është ndryshimi mes lehtë dhe vështirë?",
+      "a": "Te niveli i lehtë mjafton të shihni një pemë ose të numëroni kutitë e lira të një rreshti a kolone. Te i vështiri duhet të shihni edhe ku çadrat do të pengonin njëra-tjetrën."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 8 × 8 e njëjtë për të gjithë që ndryshon në mesnatë: e lehtë nga e hëna në të premte dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Enigmat tuaja të papërfunduara (një për çdo madhësi e nivel, atë të ditës dhe një nga një shok), zgjedhjen tuaj të fundit, kohët tuaja më të mira pa ndihmë dhe ditët tuaja radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "whyWrong": "Kjo shenjë është gabim.",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "hard": "Vështirë",
+    "empty": "Bosh",
+    "gameName": "Çadra dhe pemë",
+    "boardLabel": "Çadra dhe pemë",
+    "tapHint": "Prekni një herë për çadër, dy herë për bar.",
+    "tent": "Çadër",
+    "tents": "Çadra",
+    "tree": "Pemë",
+    "grass": "Bar",
+    "whyTree": "Për çadrën e pemës së shënuar ka mbetur vetëm ky vend.",
+    "whyRest": "Këtu çdo kuti e lirë duhet të ketë çadër.",
+    "whyTaken": "Pemët e shënuara i kanë tashmë çadrat.",
+    "whyCorner": "Një çadër këtu s’i lë vend çadrës së pemës së shënuar.",
+    "whyMust": "Pa çadër këtu, kutitë e shënuara nuk mjaftojnë.",
+    "whyRoom": "Një çadër këtu lë shumë pak vend në kutitë e shënuara.",
+    "clash": "Çadra që preken, shumë në një vijë, ose pa pemën e vet."
+  }
+}

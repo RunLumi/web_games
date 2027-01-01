@@ -221,6 +221,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'tents-and-trees',
+    replay: 'New puzzle',
+    finish: async (page) => {
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.camp-bar .is-main').click();
+      }
+    },
+  },
+  {
     slug: 'number-path',
     replay: 'New puzzle',
     finish: async (page) => {

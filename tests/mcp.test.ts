@@ -82,6 +82,7 @@ for (const mode of ['stdio', 'http'])
         'killer-sudoku',
         'jigsaw-sudoku',
         'number-path',
+        'tents-and-trees',
         'word-search',
         'binary-puzzle',
         'minesweeper',
@@ -862,6 +863,46 @@ for (const mode of ['stdio', 'http'])
       { lines: '3300001' + '0'.repeat(29) },
     ]) {
       assert.equal((await wire(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const camp = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'tents-and-trees', arguments: args });
+    const seen = new Set<string>();
+    for (const args of [examples['tents-and-trees'], { size: 10, level: 'hard', seed: 27 }]) {
+      let site = JSON.parse(textContent(await camp(args)));
+      assert.deepEqual([site.tents, site.solved, site.clashes], [0, false, []]);
+      assert.equal('solution' in site, false);
+      assert.equal(
+        site.rowCounts.reduce((sum: number, count: number) => sum + count),
+        site.trees.length,
+      );
+      for (let step = 0; site.next && step < 100; step++) {
+        seen.add(site.next.reason);
+        site = JSON.parse(textContent(await camp({ ...args, marks: site.next.marks })));
+      }
+      assert.deepEqual([site.solved, site.tents, site.clashes], [true, site.trees.length, []]);
+      const told = JSON.parse(textContent(await camp({ ...args, solve: true })));
+      assert.ok(told.solution.every((cell: number) => site.marks[cell] === '2'));
+      // A tent in a wrong place is named before anything else.
+      const wrong = [...site.marks].findIndex(
+        (_, cell) => ![...told.solution, ...told.trees].includes(cell),
+      );
+      const marks = [...told.marks].map((mark, cell) => (cell === wrong ? '2' : mark)).join('');
+      const { next } = JSON.parse(textContent(await camp({ ...args, marks })));
+      assert.deepEqual([next.reason, next.cells, next.marks], ['wrong', [wrong], told.marks]);
+    }
+    assert.ok(seen.has('tree') && seen.has('room'), [...seen].join());
+    const { trees } = JSON.parse(textContent(await camp({})));
+    for (const bad of [
+      { size: 7 },
+      { level: 'expert' },
+      { seed: 2 ** 32 },
+      { marks: '00' },
+      { marks: '3'.repeat(36) },
+      // A tent on a tree.
+      { marks: '0'.repeat(trees[0]) + '2' + '0'.repeat(35 - trees[0]) },
+    ]) {
+      assert.equal((await camp(bad)).isError, true, JSON.stringify(bad));
     }
 
     const quilt = async (args: Record<string, unknown>) =>

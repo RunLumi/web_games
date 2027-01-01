@@ -1,0 +1,95 @@
+{
+  "name": "Teltis un koki",
+  "categoryName": "Loģikas un režģa mīklas",
+  "title": "Teltis un koki tiešsaistē | Bezmaksas loģikas mīkla katru dienu",
+  "summary": "Liec telti pie katra koka. Teltis nedrīkst saskarties.",
+  "description": "Spēlē Teltis un koki bez maksas: liec telti pie katra koka tā, lai teltis nesaskaras. Neierobežotas mīklas, katru dienu jauna, padomi ar skaidrojumu un bez minēšanas.",
+  "keywords": "teltis un koki, teltis un koki tiešsaistē, telšu mīkla, telšu spēle bez maksas, loģikas mīkla ar teltīm, kempinga loģikas spēle, dienas telšu mīkla",
+  "steps": [
+    "Katram kokam ir sava telts: tieši virs tā, zem tā, pa kreisi vai pa labi no tā, nekad pa diagonāli.",
+    "Skaitļi rāda, cik teļšu ir katrā rindā un kolonnā. Teltis nekad nesaskaras, pat ne ar stūri.",
+    "Pieskaries rūtiņai vienreiz, lai liktu telti, un vēlreiz, lai liktu zāli. Velc, lai liktu zāli vairākās rūtiņās. Spēle pati ieliek zāli, kur telts nevar stāvēt."
+  ],
+  "example": "Koks ir augšējā kreisajā stūrī, tātad tā telts ir vai nu pa labi no tā, vai zem tā. Ja pirmās rindas skaitlis ir 0, telts ir zem koka.",
+  "faqs": [
+    {
+      "q": "Vai telts var stāvēt blakus diviem kokiem?",
+      "a": "Jā, bet tā pieder tikai vienam no tiem. Otram kokam vajag savu telti, tāpēc teļšu vienmēr ir tikpat, cik koku."
+    },
+    {
+      "q": "Vai kādreiz ir jāmin?",
+      "a": "Nē. Pirms tu redzi mīklu, spēle to atrisina soli pa solim, izmantojot tikai to, kas redzams laukumā. Katrs solis ir drošs, tāpēc atrisinājums ir tikai viens."
+    },
+    {
+      "q": "Ko pasaka padomi?",
+      "a": "Padoms iezīmē rūtiņas, kurās jāskatās, parāda, kas no tām izriet, un paskaidro, kāpēc. Nospied pogu vēlreiz, lai to izdarītu. Ja kāda tava atzīme ir nepareiza, padoms vispirms parāda to. Padomus vari ņemt, cik vien gribi."
+    },
+    {
+      "q": "Ar ko viegls līmenis atšķiras no grūta?",
+      "a": "Vieglajā pietiek aplūkot vienu koku vai saskaitīt brīvās rūtiņas vienā rindā vai kolonnā. Grūtajā jāredz arī, kur teltis cita citai traucētu."
+    },
+    {
+      "q": "Kā spēlēt pret draugu?",
+      "a": "Atrisini mīklu un spied „Kopīgot rezultātu”. Saite atver to pašu mīklu ar tavu laiku, kas jāpārspēj. Atrisinājumu tā neparāda."
+    },
+    {
+      "q": "Kas ir dienas mīkla?",
+      "a": "Viena 8 × 8 mīkla, visiem vienāda, kas mainās pusnaktī: viegla no pirmdienas līdz piektdienai un grūta nedēļas nogalē."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Nepabeigtās mīklas (pa vienai katram izmēram un līmenim, dienas mīklu un vienu no drauga), pēdējo izvēli, labākos laikus bez padomiem un dienas pēc kārtas, tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna mīkla",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "you": "Tu",
+    "best": "Rekords",
+    "size": "Izmērs",
+    "friend": "Draugs",
+    "newBest": "Jauns labākais laiks!",
+    "undo": "Atsaukt",
+    "processedLocally": "Progress paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "daily": "Dienas mīkla",
+    "solved": "Atrisināts!",
+    "time": "Laiks",
+    "hint": "Padoms",
+    "hints": "Izmantotie padomi",
+    "fillIn": "Izdarīt",
+    "dayStreak": "Dienas pēc kārtas",
+    "nextDaily": "Nākamā dienas mīkla būs pusnaktī.",
+    "row": "Rinda",
+    "column": "Kolonna",
+    "whyWrong": "Šī atzīme ir nepareiza.",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "hard": "Grūts",
+    "empty": "Tukšs",
+    "gameName": "Teltis un koki",
+    "boardLabel": "Teltis un koki",
+    "tapHint": "Pieskaries vienreiz teltij, divreiz zālei.",
+    "tent": "Telts",
+    "tents": "Teltis",
+    "tree": "Koks",
+    "grass": "Zāle",
+    "whyTree": "Iezīmētā koka teltij atlikusi tikai šī vieta.",
+    "whyRest": "Šeit katrā brīvajā rūtiņā vajag telti.",
+    "whyTaken": "Iezīmētajiem kokiem teltis jau ir.",
+    "whyCorner": "Telts šeit atņemtu visas vietas iezīmētā koka teltij.",
+    "whyMust": "Bez telts šeit iezīmētajās rūtiņās būtu par maz vietas.",
+    "whyRoom": "Telts šeit atstātu iezīmētajās rūtiņās par maz vietas.",
+    "clash": "Teltis saskaras, rindā to ir par daudz vai teltij nav sava koka."
+  }
+}

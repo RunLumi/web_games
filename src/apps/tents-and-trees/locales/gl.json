@@ -1,0 +1,95 @@
+{
+  "name": "Tendas e árbores",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Tendas e árbores en liña | De balde, sen límite e cada día",
+  "summary": "Pon unha tenda ao lado de cada árbore. Dúas tendas nunca se tocan.",
+  "description": "Xoga de balde a Tendas e árbores: unha tenda ao lado de cada árbore sen que se toquen. Quebracabezas sen límite, un novo cada día, pistas explicadas e sen adiviñar.",
+  "keywords": "tendas e árbores, tendas e árbores en liña, xogo das tendas, xogo das tendas de balde, xogo de lóxica con tendas, quebracabezas de acampada, tendas e árbores diario",
+  "steps": [
+    "Cada árbore ten a súa propia tenda: xusto enriba, debaixo, á esquerda ou á dereita dela, nunca en diagonal.",
+    "Os números din cantas tendas hai en cada fila e columna. As tendas nunca se tocan, nin sequera por unha esquina.",
+    "Toca unha cela unha vez para unha tenda e outra vez para herba. Arrastra para poñer herba en varias celas. O xogo pon herba onde non cabe ningunha tenda."
+  ],
+  "example": "Hai unha árbore na esquina superior esquerda, así que a súa tenda está á dereita ou debaixo dela. Se o número da primeira fila é 0, a tenda está debaixo da árbore.",
+  "faqs": [
+    {
+      "q": "Pode unha tenda estar ao lado de dúas árbores?",
+      "a": "Si, pero só pertence a unha delas. A outra árbore precisa a súa propia tenda, así que sempre hai tantas tendas coma árbores."
+    },
+    {
+      "q": "Hai que adiviñar algunha vez?",
+      "a": "Non. Antes de amosarche un taboleiro, o xogo resólveo paso a paso a partir do que se ve nel. Cada paso é seguro, así que só hai unha solución."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Unha pista marca as celas nas que te fixar, amosa o que se deduce delas e explica por que. Preme outra vez o botón para facelo. Se unha das túas marcas está mal, a pista amósaa primeiro. Podes pedir todas as pistas que queiras."
+    },
+    {
+      "q": "Que diferenza hai entre fácil e difícil?",
+      "a": "En fácil, abonda con mirar unha árbore ou contar as celas libres dunha fila ou columna. En difícil, tamén hai que ver onde as tendas se estorbarían entre si."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro co teu tempo para superar. Non amosa a solución."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un taboleiro de 8 × 8 igual para todos que cambia á medianoite: fácil de luns a venres e difícil na fin de semana."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Os teus xogos sen rematar (un de cada tamaño e nivel, o do día e un dun amigo), a túa última escolla, os teus mellores tempos sen pistas e os teus días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "undo": "Desfacer",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Esta marca está mal.",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "empty": "Baleira",
+    "gameName": "Tendas e árbores",
+    "boardLabel": "Tendas e árbores",
+    "tapHint": "Toca unha vez para tenda, dúas para herba.",
+    "tent": "Tenda",
+    "tents": "Tendas",
+    "tree": "Árbore",
+    "grass": "Herba",
+    "whyTree": "Á árbore marcada só lle queda este sitio para a súa tenda.",
+    "whyRest": "Cada cela libre desta fila ou columna precisa unha tenda.",
+    "whyTaken": "As árbores marcadas xa teñen as súas tendas.",
+    "whyCorner": "Unha tenda aquí non deixaría sitio á da árbore marcada.",
+    "whyMust": "Sen unha tenda aquí, faltaría sitio nas celas marcadas.",
+    "whyRoom": "Unha tenda aquí deixaría pouco sitio nas celas marcadas.",
+    "clash": "Tendas que se tocan, de máis nunha liña ou sen árbore propia."
+  }
+}

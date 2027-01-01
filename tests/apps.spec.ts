@@ -111,7 +111,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(33);
+  await expect(page.locator('.card')).toHaveCount(34);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
@@ -187,7 +187,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 33);
+    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 34);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -331,6 +331,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
     'killer-sudoku',
     'jigsaw-sudoku',
     'number-path',
+    'tents-and-trees',
     'word-search',
     'mobile-aim-trainer',
     'perfect-circle',
@@ -343,9 +344,14 @@ test('all game locales are indexed and inherited utility pages stay out', async 
         const response = await request.get(root + '/' + locale + '/' + slug);
         const isMade =
           locale !== 'vi' ||
-          !['binary-puzzle', 'killer-sudoku', 'jigsaw-sudoku', 'number-path', 'word-search'].includes(
-            slug,
-          );
+          ![
+            'binary-puzzle',
+            'killer-sudoku',
+            'jigsaw-sudoku',
+            'number-path',
+            'tents-and-trees',
+            'word-search',
+          ].includes(slug);
         expect(response.status(), locale + '/' + slug).toBe(isMade ? 200 : 404);
       }),
     );
@@ -1190,6 +1196,7 @@ for (const slug of [
   'killer-sudoku',
   'jigsaw-sudoku',
   'number-path',
+  'tents-and-trees',
   'word-search',
   'mobile-aim-trainer',
   'perfect-circle',
@@ -1239,7 +1246,7 @@ for (const slug of [
   });
 }
 
-test('all thirty-three games accept phone touch input', async ({ browser }) => {
+test('all thirty-four games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
     baseURL: localOrigin,
     viewport: { width: 320, height: 640 },
@@ -1439,6 +1446,12 @@ test('all thirty-three games accept phone touch input', async ({ browser }) => {
     await page.locator('[data-key="5"]').tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state.marks[gap]).toBe('5');
+
+    await open(page, '/tents-and-trees');
+    const pitch = page.locator('.camp-cell:not(.is-tree, .is-grass)').first();
+    await pitch.tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.marks).toContain('2');
 
     await open(page, '/number-path');
     for (const at of [0, 1]) await page.locator(`[data-cell="${at}"]`).tap();

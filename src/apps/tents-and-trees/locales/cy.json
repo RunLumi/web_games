@@ -1,0 +1,95 @@
+{
+  "name": "Pebyll a Choed",
+  "categoryName": "Logic a phosau grid",
+  "title": "Pos Pebyll a Choed Ar-lein | Am Ddim, Un Newydd Bob Dydd",
+  "summary": "Rhowch babell wrth ymyl pob coeden. Ni chaiff dwy babell gyffwrdd.",
+  "description": "Chwaraewch Pebyll a Choed am ddim: pabell wrth bob coeden, heb i ddwy gyffwrdd. Posau di-ben-draw, un newydd bob dydd, awgrymiadau sy’n esbonio, a dim dyfalu.",
+  "keywords": "pebyll a choed, pos pebyll, pos pebyll a choed ar-lein, pos rhesymeg gwersylla, pos pebyll dyddiol, pos rhesymeg am ddim",
+  "steps": [
+    "Mae pob coeden yn cael ei phabell ei hun: yn union uwchben, islaw, i’r chwith neu i’r dde ohoni, byth yn groeslinol.",
+    "Mae’r rhifau’n dweud sawl pabell sydd ym mhob rhes a cholofn. Nid yw pebyll byth yn cyffwrdd, hyd yn oed wrth gornel.",
+    "Tapiwch sgwâr unwaith am babell ac eto am laswellt. Llusgwch i roi glaswellt ar sawl sgwâr. Mae’r gêm yn llenwi glaswellt lle na all pabell sefyll."
+  ],
+  "example": "Mae coeden yn y gornel chwith uchaf, felly mae ei phabell naill ai i’r dde ohoni neu oddi tani. Os 0 yw rhif y rhes gyntaf, mae’r babell o dan y goeden.",
+  "faqs": [
+    {
+      "q": "A all pabell sefyll wrth ymyl dwy goeden?",
+      "a": "Gall, ond i un ohonynt yn unig y mae’n perthyn. Mae angen ei phabell ei hun ar y goeden arall, felly mae cynifer o bebyll â choed bob amser."
+    },
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld pos, mae’r gêm yn ei ddatrys gam wrth gam o’r hyn sydd i’w weld ar y bwrdd. Mae pob cam yn sicr, felly dim ond un ateb sydd."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio’r celloedd i edrych arnynt, yn dangos beth sy’n dilyn ohonynt ac yn dweud pam. Pwyswch y botwm eto i’w wneud. Os yw un o’ch marciau’n anghywir, mae’r awgrym yn dangos hwnnw’n gyntaf. Cewch gymryd faint a fynnoch o awgrymiadau."
+    },
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng hawdd ac anodd?",
+      "a": "Ar y lefel hawdd, mae’n ddigon edrych ar un goeden, neu gyfrif sgwariau rhydd un rhes neu golofn. Ar y lefel anodd, rhaid gweld hefyd ble byddai pebyll yn rhwystro’i gilydd."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos 8 × 8 sydd yr un fath i bawb ac yn newid am hanner nos: hawdd o ddydd Llun i ddydd Gwener ac anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Eich posau anorffenedig (un o bob maint a lefel, yr un dyddiol ac un gan ffrind), eich dewis diwethaf, eich amseroedd gorau heb awgrymiadau a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "whyWrong": "Mae’r marc hwn yn anghywir.",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "hard": "Anodd",
+    "empty": "Gwag",
+    "gameName": "Pebyll a Choed",
+    "boardLabel": "Pebyll a Choed",
+    "tapHint": "Tapiwch unwaith am babell, ddwywaith am laswellt.",
+    "tent": "Pabell",
+    "tents": "Pebyll",
+    "tree": "Coeden",
+    "grass": "Glaswellt",
+    "whyTree": "Dim ond y lle hwn sydd ar ôl i babell y goeden a farciwyd.",
+    "whyRest": "Mae angen pabell ar bob sgwâr rhydd yn y rhes neu’r golofn hon.",
+    "whyTaken": "Mae gan y coed a farciwyd eu pebyll yn barod.",
+    "whyCorner": "Byddai pabell yma’n gadael dim lle i babell y goeden a farciwyd.",
+    "whyMust": "Heb babell yma, byddai rhy ychydig o le yn y sgwariau a farciwyd.",
+    "whyRoom": "Byddai pabell yma’n gadael rhy ychydig o le yn y sgwariau a farciwyd.",
+    "clash": "Pebyll sy’n cyffwrdd, gormod mewn llinell, neu babell heb ei choeden ei hun."
+  }
+}

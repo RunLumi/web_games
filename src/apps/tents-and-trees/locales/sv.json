@@ -1,0 +1,95 @@
+{
+  "name": "Tält och träd",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Tält och träd online | Gratis logikpussel, obegränsat, dagligen",
+  "summary": "Sätt ett tält vid varje träd. Två tält får aldrig röra varandra.",
+  "description": "Spela Tält och träd gratis: sätt ett tält vid varje träd så att inga två rör varandra. Obegränsat med pussel, ett nytt varje dag, tips som förklarar och inga gissningar.",
+  "keywords": "tält och träd, tält och träd online, tältpussel, tältpussel gratis, logikpussel med tält, campingpussel, dagens tältpussel",
+  "steps": [
+    "Varje träd får ett eget tält: direkt ovanför, nedanför, till vänster eller till höger om det, aldrig snett.",
+    "Siffrorna visar hur många tält som står i varje rad och kolumn. Tält rör aldrig varandra, inte ens i ett hörn.",
+    "Tryck en gång på en ruta för ett tält och en gång till för gräs. Dra för att lägga gräs på flera rutor. Spelet fyller i gräs där inget tält kan stå."
+  ],
+  "example": "Ett träd står i det övre vänstra hörnet, så dess tält står antingen till höger om det eller nedanför. Om första radens siffra är 0 står tältet nedanför trädet.",
+  "faqs": [
+    {
+      "q": "Kan ett tält stå bredvid två träd?",
+      "a": "Ja, men det hör bara till ett av dem. Det andra trädet behöver ett eget tält, så det finns alltid lika många tält som träd."
+    },
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se ett pussel löser spelet det steg för steg utifrån det som syns på brädet. Varje steg är säkert, så det finns bara en lösning."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar rutorna du ska titta på, visar vad som följer av dem och förklarar varför. Tryck på knappen igen för att göra det. Om något av dina märken är fel visar tipset det först. Du kan ta hur många tips du vill."
+    },
+    {
+      "q": "Vad är skillnaden mellan lätt och svår?",
+      "a": "På lätt räcker det att titta på ett träd, eller att räkna de lediga rutorna i en rad eller kolumn. På svår måste du också se var tälten skulle komma i vägen för varandra."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 8 × 8 som är detsamma för alla och byts vid midnatt: lätt måndag till fredag och svårt på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Dina oavslutade pussel (ett av varje storlek och nivå, dagens pussel och ett från en vän), ditt senaste val, dina bästa tider utan tips och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "whyWrong": "Det här märket är fel.",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "hard": "Svår",
+    "empty": "Tom",
+    "gameName": "Tält och träd",
+    "boardLabel": "Tält och träd",
+    "tapHint": "Tryck en gång för tält, två gånger för gräs.",
+    "tent": "Tält",
+    "tents": "Tält",
+    "tree": "Träd",
+    "grass": "Gräs",
+    "whyTree": "Det markerade trädet har bara den här platsen kvar för sitt tält.",
+    "whyRest": "Här behöver varje ledig ruta ett tält.",
+    "whyTaken": "De markerade träden har redan sina tält.",
+    "whyCorner": "Ett tält här lämnar ingen plats för det markerade trädets tält.",
+    "whyMust": "Utan ett tält här får de markerade rutorna för lite plats.",
+    "whyRoom": "Ett tält här ger för lite plats i de markerade rutorna.",
+    "clash": "Tält som rör varandra, för många i en linje eller utan eget träd."
+  }
+}

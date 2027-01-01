@@ -1,0 +1,95 @@
+{
+  "name": "Palapinės ir medžiai",
+  "categoryName": "Loginiai ir tinklelio galvosūkiai",
+  "title": "Palapinės ir medžiai internete | Nemokamas loginis galvosūkis",
+  "summary": "Prie kiekvieno medžio pastatyk palapinę. Jos negali liestis.",
+  "description": "Žaisk Palapinės ir medžiai nemokamai: prie kiekvieno medžio pastatyk palapinę, kad jos nesiliestų. Neriboti galvosūkiai, kasdien naujas, užuominos ir jokio spėliojimo.",
+  "keywords": "palapinės ir medžiai, palapinės ir medžiai internete, palapinių galvosūkis, palapinių žaidimas nemokamai, loginis žaidimas su palapinėmis, stovyklavietės galvosūkis, dienos galvosūkis",
+  "steps": [
+    "Kiekvienas medis gauna savo palapinę: tiesiai virš jo, po juo, kairėje arba dešinėje, niekada įstrižai.",
+    "Skaičiai rodo, kiek palapinių stovi kiekvienoje eilutėje ir stulpelyje. Palapinės niekada nesiliečia, net kampais.",
+    "Paliesk langelį kartą – bus palapinė, dar kartą – žolė. Braukdamas pažymėsi žole kelis langelius. Žaidimas pats įrašo žolę ten, kur palapinė stovėti negali."
+  ],
+  "example": "Medis stovi viršutiniame kairiajame kampe, todėl jo palapinė yra jam iš dešinės arba po juo. Jei pirmos eilutės skaičius yra 0, palapinė yra po medžiu.",
+  "faqs": [
+    {
+      "q": "Ar palapinė gali stovėti prie dviejų medžių?",
+      "a": "Taip, bet ji priklauso tik vienam iš jų. Kitam medžiui reikia savo palapinės, todėl palapinių visada yra tiek, kiek medžių."
+    },
+    {
+      "q": "Ar kada nors reikia spėlioti?",
+      "a": "Ne. Prieš parodydamas galvosūkį, žaidimas jį išsprendžia žingsnis po žingsnio pagal tai, kas matyti lentoje. Kiekvienas žingsnis tikras, tad sprendimas tik vienas."
+    },
+    {
+      "q": "Ką pasako užuominos?",
+      "a": "Užuomina pažymi langelius, į kuriuos reikia pažiūrėti, parodo, kas iš jų išplaukia, ir paaiškina kodėl. Dar kartą paspausk mygtuką, kad tai atliktum. Jei kuris tavo žymėjimas klaidingas, pirmiausia parodomas jis. Užuominų gali imti kiek nori."
+    },
+    {
+      "q": "Kuo skiriasi lengvas ir sunkus lygiai?",
+      "a": "Lengvame užtenka pažiūrėti į vieną medį arba suskaičiuoti vienos eilutės ar stulpelio laisvus langelius. Sunkiame dar reikia pamatyti, kur palapinės viena kitai trukdytų."
+    },
+    {
+      "q": "Kaip žaisti prieš draugą?",
+      "a": "Išspręsk galvosūkį ir paspausk „Bendrinti rezultatą“. Nuoroda atveria tą patį galvosūkį su tavo laiku, kurį reikia pagerinti. Sprendimo ji nerodo."
+    },
+    {
+      "q": "Kas yra dienos galvosūkis?",
+      "a": "Vienas 8 × 8 galvosūkis, visiems vienodas ir keičiamas vidurnaktį: lengvas nuo pirmadienio iki penktadienio ir sunkus savaitgalį."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Nebaigtus galvosūkius (po vieną kiekvieno dydžio ir lygio, dienos galvosūkį ir vieną nuo draugo), paskutinį pasirinkimą, geriausius laikus be užuominų ir dienas iš eilės, tik šioje naršyklėje."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "newGame": "Naujas galvosūkis",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "you": "Tu",
+    "best": "Rekordas",
+    "size": "Dydis",
+    "friend": "Draugas",
+    "newBest": "Naujas geriausias laikas!",
+    "undo": "Atšaukti",
+    "processedLocally": "Pažanga lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
+    "daily": "Dienos galvosūkis",
+    "solved": "Išspręsta!",
+    "time": "Laikas",
+    "hint": "Užuomina",
+    "hints": "Panaudotos užuominos",
+    "fillIn": "Atlikti",
+    "dayStreak": "Dienos iš eilės",
+    "nextDaily": "Kitas dienos galvosūkis pasirodys vidurnaktį.",
+    "row": "Eilutė",
+    "column": "Stulpelis",
+    "whyWrong": "Šis žymėjimas neteisingas.",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "hard": "Sunkus",
+    "empty": "Tuščia",
+    "gameName": "Palapinės ir medžiai",
+    "boardLabel": "Palapinės ir medžiai",
+    "tapHint": "Paliesk kartą – palapinė, du kartus – žolė.",
+    "tent": "Palapinė",
+    "tents": "Palapinės",
+    "tree": "Medis",
+    "grass": "Žolė",
+    "whyTree": "Pažymėto medžio palapinei liko tik ši vieta.",
+    "whyRest": "Čia kiekviename laisvame langelyje reikia palapinės.",
+    "whyTaken": "Pažymėti medžiai jau turi savo palapines.",
+    "whyCorner": "Palapinė čia nepaliktų vietos pažymėto medžio palapinei.",
+    "whyMust": "Be palapinės čia pažymėtuose langeliuose būtų per mažai vietos.",
+    "whyRoom": "Palapinė čia paliktų per mažai vietos pažymėtuose langeliuose.",
+    "clash": "Palapinės liečiasi, jų eilėje per daug arba viena be savo medžio."
+  }
+}

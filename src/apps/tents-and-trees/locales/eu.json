@@ -1,0 +1,95 @@
+{
+  "name": "Kanpadendak eta zuhaitzak",
+  "categoryName": "Logika eta sareko puzzleak",
+  "title": "Kanpadendak eta zuhaitzak online | Doan, mugarik gabe, egunero",
+  "summary": "Jarri kanpadenda bat zuhaitz bakoitzaren ondoan. Ez dute elkar ukitzen.",
+  "description": "Jolastu doan: jarri kanpadenda bat zuhaitz bakoitzaren ondoan, elkar ukitu gabe. Puzzle mugagabeak, berri bat egunero, azalpendun pistak eta zoriz asmatu gabe.",
+  "keywords": "kanpadendak eta zuhaitzak, kanpadendak eta zuhaitzak online, kanpadenden jokoa, kanpadenden puzzlea doan, logika jokoa kanpadendekin, kanpin logika puzzlea, eguneko kanpaden puzzlea",
+  "steps": [
+    "Zuhaitz bakoitzak bere kanpadenda du: zuzenean gainean, azpian, ezkerrean edo eskuinean, inoiz ez diagonalean.",
+    "Zenbakiek errenkada eta zutabe bakoitzean zenbat kanpadenda dauden esaten dute. Kanpadendek ez dute inoiz elkar ukitzen, ezta izkinetatik ere.",
+    "Ukitu gelaxka bat behin kanpadenda jartzeko, eta berriro belarra jartzeko. Arrastatu belarra hainbatetan jartzeko. Kanpadendarik egon ezin den tokian jokoak jartzen du belarra."
+  ],
+  "example": "Zuhaitz bat goiko ezkerreko izkinan dago; beraz, haren kanpadenda eskuinean edo azpian dago. Lehen errenkadako zenbakia 0 bada, kanpadenda zuhaitzaren azpian dago.",
+  "faqs": [
+    {
+      "q": "Kanpadenda bat bi zuhaitzen ondoan egon daiteke?",
+      "a": "Bai, baina haietako bakar batena da. Beste zuhaitzak bere kanpadenda behar du; beraz, beti daude zuhaitz adina kanpadenda."
+    },
+    {
+      "q": "Inoiz asmatu behar al da zoriz?",
+      "a": "Ez. Puzzle bat erakutsi aurretik, jokoak urratsez urrats ebazten du, taulan ikusten denetik abiatuta. Urrats bakoitza segurua da, eta, beraz, soluzio bakarra dago."
+    },
+    {
+      "q": "Zer esaten dute pistek?",
+      "a": "Pista batek begiratu beharreko gelaxkak markatzen ditu, haietatik zer ondorioztatzen den erakusten du eta zergatia azaltzen du. Sakatu botoia berriro hori egiteko. Zure markaren bat oker badago, pistak hori erakusten du lehenik. Nahi adina pista eska ditzakezu."
+    },
+    {
+      "q": "Zer alde dago errazaren eta zailaren artean?",
+      "a": "Errazean, nahikoa da zuhaitz bati begiratzea, edo errenkada edo zutabe bateko gelaxka libreak zenbatzea. Zailean, kanpadendek non eragotziko luketen elkar ere ikusi behar da."
+    },
+    {
+      "q": "Nola jokatu lagun baten aurka?",
+      "a": "Ebatzi puzzle bat eta sakatu «Partekatu emaitza». Estekak puzzle bera irekitzen du, zure denbora gainditzeko. Ez du soluzioa erakusten."
+    },
+    {
+      "q": "Zer da eguneko erronka?",
+      "a": "Guztientzat berdina den 8 × 8 puzzle bat, gauerdian aldatzen dena: erraza astelehenetik ostiralera eta zaila asteburuan."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Amaitu gabeko zure puzzleak (tamaina eta maila bakoitzeko bat, egunekoa eta lagun baten bat), azken aukera, pistarik gabeko denbora onenak eta jarraian jokatutako egunak, nabigatzaile honetan bakarrik."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Puzzle berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "you": "Zu",
+    "best": "Onena",
+    "size": "Tamaina",
+    "friend": "Laguna",
+    "newBest": "Marka berria!",
+    "undo": "Desegin",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "daily": "Eguneko erronka",
+    "solved": "Ebatzita!",
+    "time": "Denbora",
+    "hint": "Pista",
+    "hints": "Erabilitako pistak",
+    "fillIn": "Egin",
+    "dayStreak": "Egunak jarraian",
+    "nextDaily": "Hurrengo eguneko erronka gauerdian dator.",
+    "row": "Errenkada",
+    "column": "Zutabea",
+    "whyWrong": "Marka hau okerra da.",
+    "level": "Maila",
+    "easy": "Erraza",
+    "hard": "Zaila",
+    "empty": "Hutsik",
+    "gameName": "Kanpadendak eta zuhaitzak",
+    "boardLabel": "Kanpadendak eta zuhaitzak",
+    "tapHint": "Ukitu behin kanpadendarako, birritan belarrerako.",
+    "tent": "Kanpadenda",
+    "tents": "Kanpadendak",
+    "tree": "Zuhaitza",
+    "grass": "Belarra",
+    "whyTree": "Markatutako zuhaitzak leku hau baino ez du bere kanpadendarako.",
+    "whyRest": "Lerro honetako gelaxka libre bakoitzak kanpadenda behar du.",
+    "whyTaken": "Markatutako zuhaitzek badituzte beren kanpadendak.",
+    "whyCorner": "Hemen jarrita, markatutako zuhaitzaren kanpadendak ez luke lekurik.",
+    "whyMust": "Hemen kanpadendarik gabe, markatutako gelaxketan leku gutxiegi legoke.",
+    "whyRoom": "Hemen kanpadenda batek leku gutxiegi utziko luke markatutako gelaxketan.",
+    "clash": "Kanpadendak elkar ukitzen, lerroan gehiegi, edo zuhaitzik gabe."
+  }
+}

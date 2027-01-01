@@ -1,0 +1,95 @@
+{
+  "name": "Tendas e árvores",
+  "categoryName": "Lógica e grelhas",
+  "title": "Tendas e árvores: puzzle online grátis, sem limites e diário",
+  "summary": "Ponha uma tenda ao lado de cada árvore. Duas nunca se tocam.",
+  "description": "Jogue Tendas e árvores grátis: uma tenda junto a cada árvore, sem que se toquem. Puzzles sem limite, um novo por dia, pistas explicadas e sem adivinhar.",
+  "keywords": "tendas e árvores, tendas e árvores online, puzzle das tendas, puzzle das tendas grátis, jogo de lógica com tendas, puzzle de campismo, puzzle de tendas diário",
+  "steps": [
+    "Cada árvore tem a sua própria tenda: logo acima, abaixo, à esquerda ou à direita dela, nunca na diagonal.",
+    "Os números indicam quantas tendas há em cada linha e coluna. As tendas nunca se tocam, nem sequer num canto.",
+    "Toque numa casa uma vez para tenda e outra vez para relva. Arraste para pôr relva em várias casas. O jogo põe relva onde não cabe nenhuma tenda."
+  ],
+  "example": "Há uma árvore no canto superior esquerdo, por isso a sua tenda fica à direita ou abaixo dela. Se o número da primeira linha for 0, a tenda fica abaixo da árvore.",
+  "faqs": [
+    {
+      "q": "Uma tenda pode ficar ao lado de duas árvores?",
+      "a": "Sim, mas pertence apenas a uma delas. A outra árvore precisa de uma tenda própria, por isso há sempre tantas tendas como árvores."
+    },
+    {
+      "q": "Alguma vez é preciso adivinhar?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo resolve-o passo a passo a partir do que se vê nele. Cada passo é certo, por isso existe uma única solução."
+    },
+    {
+      "q": "O que dizem as pistas?",
+      "a": "Uma pista assinala as casas a observar, mostra o que se conclui delas e explica porquê. Prima o botão outra vez para o fazer. Se uma das suas marcas estiver errada, a pista mostra-a primeiro. Pode pedir as pistas que quiser."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, basta olhar para uma árvore ou contar as casas livres de uma linha ou coluna. No difícil, também é preciso ver onde as tendas se atrapalhariam."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro com o seu tempo para bater. Não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 8 × 8 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil ao fim de semana."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Os seus puzzles por terminar (um de cada tamanho e nível, o do dia e um de um amigo), a sua última escolha, os seus melhores tempos sem pistas e os seus dias seguidos, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Anular",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "whyWrong": "Esta marca está errada.",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "empty": "Vazia",
+    "gameName": "Tendas e árvores",
+    "boardLabel": "Tendas e árvores",
+    "tapHint": "Toque uma vez para tenda, duas para relva.",
+    "tent": "Tenda",
+    "tents": "Tendas",
+    "tree": "Árvore",
+    "grass": "Relva",
+    "whyTree": "A árvore assinalada só tem este lugar para a sua tenda.",
+    "whyRest": "Cada casa livre desta linha ou coluna precisa de uma tenda.",
+    "whyTaken": "As árvores assinaladas já têm as suas tendas.",
+    "whyCorner": "Uma tenda aqui não deixaria lugar para a da árvore assinalada.",
+    "whyMust": "Sem uma tenda aqui, faltaria espaço nas casas assinaladas.",
+    "whyRoom": "Uma tenda aqui deixaria pouco espaço nas casas assinaladas.",
+    "clash": "Tendas a tocar-se, a mais numa linha ou sem árvore própria."
+  }
+}

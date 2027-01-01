@@ -14,6 +14,7 @@ const SOLO = [
   'kakuro',
   'jigsaw-sudoku',
   'number-path',
+  'tents-and-trees',
   'word-search',
   'killer-sudoku',
   'minesweeper',

@@ -1,0 +1,95 @@
+{
+  "name": "Barracas e árvores",
+  "categoryName": "Lógica e grades",
+  "title": "Barracas e árvores online | Grátis, ilimitado e diário",
+  "summary": "Coloque uma barraca ao lado de cada árvore. Duas nunca se tocam.",
+  "description": "Jogue Barracas e árvores grátis: uma barraca ao lado de cada árvore, sem que se toquem. Jogos ilimitados, um novo por dia, dicas que explicam e sem chutes.",
+  "keywords": "barracas e árvores, barracas e árvores online, jogo das barracas, jogo das barracas grátis, jogo de lógica com barracas, jogo de lógica de acampamento, barracas e árvores diário",
+  "steps": [
+    "Cada árvore ganha sua própria barraca: logo acima, abaixo, à esquerda ou à direita dela, nunca na diagonal.",
+    "Os números dizem quantas barracas há em cada linha e coluna. As barracas nunca se tocam, nem pelo canto.",
+    "Toque em uma casa uma vez para barraca e de novo para grama. Arraste para pôr grama em várias casas. O jogo põe grama onde nenhuma barraca cabe."
+  ],
+  "example": "Há uma árvore no canto superior esquerdo, então a barraca dela fica à direita ou abaixo dela. Se o número da primeira linha for 0, a barraca fica abaixo da árvore.",
+  "faqs": [
+    {
+      "q": "Uma barraca pode ficar ao lado de duas árvores?",
+      "a": "Sim, mas ela pertence a apenas uma delas. A outra árvore precisa da própria barraca, então sempre há tantas barracas quanto árvores."
+    },
+    {
+      "q": "Preciso chutar em algum momento?",
+      "a": "Não. Antes de mostrar um tabuleiro, o jogo o resolve passo a passo a partir do que se vê nele. Cada passo é certo, então existe apenas uma solução."
+    },
+    {
+      "q": "O que as dicas mostram?",
+      "a": "Uma dica marca as casas para observar, mostra o que se conclui delas e explica o motivo. Aperte o botão de novo para fazer isso. Se uma das suas marcas estiver errada, a dica mostra isso primeiro. Você pode pedir quantas dicas quiser."
+    },
+    {
+      "q": "Qual é a diferença entre fácil e difícil?",
+      "a": "No fácil, basta olhar uma árvore ou contar as casas livres de uma linha ou coluna. No difícil, você também precisa ver onde as barracas atrapalhariam umas às outras."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e aperte “Compartilhar resultado”. O link abre o mesmo tabuleiro com o seu tempo a ser batido. Ele não mostra a solução."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro 8 × 8 igual para todos, que muda à meia-noite: fácil de segunda a sexta e difícil no fim de semana."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Seus jogos não terminados (um de cada tamanho e nível, o do dia e um de um amigo), sua última escolha, seus melhores tempos sem dicas e seus dias seguidos, somente neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "undo": "Desfazer",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Dica",
+    "hints": "Dicas usadas",
+    "fillIn": "Fazer isso",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "whyWrong": "Esta marca está errada.",
+    "level": "Nível",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "empty": "Vazia",
+    "gameName": "Barracas e árvores",
+    "boardLabel": "Barracas e árvores",
+    "tapHint": "Toque uma vez para barraca, duas para grama.",
+    "tent": "Barraca",
+    "tents": "Barracas",
+    "tree": "Árvore",
+    "grass": "Grama",
+    "whyTree": "A árvore marcada só tem este lugar para a barraca dela.",
+    "whyRest": "Toda casa livre desta linha ou coluna precisa de uma barraca.",
+    "whyTaken": "As árvores marcadas já têm suas barracas.",
+    "whyCorner": "Uma barraca aqui não deixaria lugar para a da árvore marcada.",
+    "whyMust": "Sem uma barraca aqui, faltaria espaço nas casas marcadas.",
+    "whyRoom": "Uma barraca aqui deixaria pouco espaço nas casas marcadas.",
+    "clash": "Barracas que se tocam, demais numa linha ou sem árvore própria."
+  }
+}
