@@ -1,0 +1,89 @@
+{
+  "name": "Klodsskydepuslespil",
+  "categoryName": "Logik- og gitteropgaver",
+  "title": "Klodsskydepuslespil online | Gratis, dagens opgave og hints",
+  "summary": "Skub bådene til side, og få den røde ud.",
+  "description": "Spil klodsskydepuslespil gratis: Skub bådene til side, og gør vejen fri for den røde. 1.500 opgaver på tre niveauer, en daglig opgave og hints, der forklarer hvorfor.",
+  "keywords": "klodsskydepuslespil, klodsskydespil, skydepuslespil med klodser, skub klodserne spil, unblock puzzle, skydespil med klodser, dagens opgave",
+  "steps": [
+    "Få den røde båd ud gennem porten til højre.",
+    "Træk en båd frem eller tilbage. Den drejer aldrig og kan ikke sejle gennem en anden båd. Et tryk sender den så langt, den kan komme.",
+    "Prøv ikke at bruge flere træk end tallet over brættet. At skubbe én båd tæller som ét træk, uanset hvor langt den sejler."
+  ],
+  "example": "En lang båd ligger på tværs af den røde båds række, og en kort ligger nedenunder. Flyt den korte båd til venstre og derefter den lange nedad. Vejen er fri, og den røde båd sejler ud: tre træk.",
+  "faqs": [
+    {
+      "q": "Kan alle opgaver løses?",
+      "a": "Ja. Ved hver opgave er tallet over brættet det færrest mulige antal træk. En computer har gennemgået alle stillinger for at finde det."
+    },
+    {
+      "q": "Hvordan løser jeg et klodsskydepuslespil?",
+      "a": "Tænk baglæns. Se, hvilken båd der spærrer for den røde, derefter hvad den båd skal bruge for at komme af vejen, og så videre. En båd må tit først væk fra sit mål."
+    },
+    {
+      "q": "Hvad fortæller hints mig?",
+      "a": "Et hint markerer den båd, du skal flytte, viser, hvor den skal hen, og siger, hvilken båd den gør plads til. Tryk på knappen igen, så laver spillet trækket. Det er altid en del af en korteste løsning fra der, hvor du står."
+    },
+    {
+      "q": "Hvordan tælles trækkene?",
+      "a": "At skubbe én båd er ét træk, uanset hvor langt den sejler, og hvor tit du stopper. ”Fortryd” trækker trækket fra igen."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "En opgave i mellemsværhedsgraden, der er ens for alle og skifter ved midnat."
+    },
+    {
+      "q": "Hvordan spiller jeg mod en ven?",
+      "a": "Løs en opgave og tryk på ”Del resultat”. Linket åbner den samme opgave og viser dit antal træk. Det viser ikke løsningen."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Uafsluttede opgaver og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "friend": "Ven",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "fillIn": "Gør det",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "moves": "Træk",
+    "gameName": "Klodsskydepuslespil",
+    "boardLabel": "Klodsskydepuslespil",
+    "tapHint": "Skub bådene, og få den røde ud gennem porten.",
+    "fewest": "Færrest mulige træk",
+    "undo": "Fortryd",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "level": "Niveau",
+    "restart": "Start forfra",
+    "redBoat": "Rød båd",
+    "boat": "Båd",
+    "whyOut": "Vejen er fri. Den røde båd kan sejle ud.",
+    "whyWay": "Den markerede båd spærrer for den røde. Flyt den til den stiplede plads.",
+    "whyRoom": "Den markerede båd skal gøre plads til båden med den hvide stiplede linje.",
+    "whyPass": "Den markerede båd skal forbi nu, før en anden spærrer vejen for den.",
+    "perfect": "Perfekt! Det kan ikke gøres i færre træk."
+  }
+}

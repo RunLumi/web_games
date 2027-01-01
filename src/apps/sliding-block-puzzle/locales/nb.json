@@ -1,0 +1,89 @@
+{
+  "name": "Klosseskyvepuslespill",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Klosseskyvepuslespill på nett | Gratis, daglig, med hint",
+  "summary": "Skyv båtene til side og få ut den røde.",
+  "description": "Spill klosseskyvepuslespill gratis: Flytt båtene til side og rydd veien for den røde. 1 500 oppgaver på tre nivåer, en daglig oppgave og hint som forklarer hvorfor.",
+  "keywords": "klosseskyvepuslespill, skyvepuslespill med klosser, klossespill på nett, flytt klossene spill, unblock puzzle, skyvespill med klosser, dagens oppgave",
+  "steps": [
+    "Få den røde båten ut gjennom porten til høyre.",
+    "Dra en båt fram eller tilbake. Den snur aldri og kommer ikke gjennom en annen båt. Et trykk sender den så langt den kan komme.",
+    "Prøv å ikke bruke flere trekk enn tallet over brettet. Å skyve én båt teller som ett trekk, uansett hvor langt den går."
+  ],
+  "example": "En lang båt ligger på tvers av raden til den røde båten, og en kort ligger nedenfor. Flytt den korte båten til venstre og så den lange nedover. Veien er fri, og den røde båten kjører ut: tre trekk.",
+  "faqs": [
+    {
+      "q": "Kan alle oppgavene løses?",
+      "a": "Ja. For hver oppgave er tallet over brettet det færreste antallet trekk som er mulig. En datamaskin har gått gjennom alle stillinger for å finne det."
+    },
+    {
+      "q": "Hvordan løser jeg et klosseskyvepuslespill?",
+      "a": "Tenk baklengs. Se hvilken båt som sperrer for den røde, så hva den båten trenger for å komme seg unna, og så videre. En båt må ofte først bort fra målet sitt."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer båten du skal flytte, viser hvor den skal, og sier hvilken båt den gir plass til. Trykk på knappen igjen, så gjør spillet trekket. Det er alltid en del av en korteste løsning derfra du er."
+    },
+    {
+      "q": "Hvordan telles trekkene?",
+      "a": "Å skyve én båt er ett trekk, uansett hvor langt den går og hvor ofte du stopper. «Angre» tar trekket bort fra tellingen igjen."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "Én middels vanskelig oppgave som er lik for alle og byttes ved midnatt."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven og viser antall trekk du brukte. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Uferdige oppgaver og dagene dine på rad, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "friend": "Venn",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "moves": "Trekk",
+    "gameName": "Klosseskyvepuslespill",
+    "boardLabel": "Klosseskyvepuslespill",
+    "tapHint": "Skyv båtene og få den røde ut gjennom porten.",
+    "fewest": "Færrest mulig trekk",
+    "undo": "Angre",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "level": "Nivå",
+    "restart": "Start på nytt",
+    "redBoat": "Rød båt",
+    "boat": "Båt",
+    "whyOut": "Veien er fri. Den røde båten kan kjøre ut.",
+    "whyWay": "Den markerte båten sperrer for den røde. Flytt den til den stiplede plassen.",
+    "whyRoom": "Den markerte båten må gi plass til båten med den hvite stiplede linjen.",
+    "whyPass": "Den markerte båten må forbi nå, før en annen sperrer veien for den.",
+    "perfect": "Perfekt! Det går ikke med færre trekk."
+  }
+}

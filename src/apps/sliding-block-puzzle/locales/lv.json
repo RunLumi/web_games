@@ -1,0 +1,89 @@
+{
+  "name": "Bīdāmo bloku mīkla",
+  "categoryName": "Loģikas un režģa mīklas",
+  "title": "Bīdāmo bloku mīkla | Bez maksas, katru dienu, ar padomiem",
+  "summary": "Pabīdi laivas malā un izved sarkano.",
+  "description": "Spēlē bīdāmo bloku mīklu bez maksas: pabīdi laivas un atbrīvo ceļu sarkanajai. 1500 mīklas trīs līmeņos, dienas mīkla un padomi, kas paskaidro, kāpēc.",
+  "keywords": "bīdāmo bloku mīkla, bīdāmie bloki, bloku bīdīšanas spēle, izved sarkano bloku, atbloķē ceļu, loģikas spēle ar blokiem, mīkla tiešsaistē, dienas mīkla",
+  "steps": [
+    "Izved sarkano laivu pa vārtiem labajā pusē.",
+    "Velc laivu uz priekšu vai atpakaļ. Tā nekad negriežas un nevar izbraukt cauri citai laivai. Pieskāriens to aizsūta tik tālu, cik var.",
+    "Mēģini iztikt ar ne vairāk gājieniem, kā rāda skaitlis virs laukuma. Vienas laivas pabīdīšana ir viens gājiens, lai cik tālu tā brauktu."
+  ],
+  "example": "Gara laiva stāv šķērsām sarkanās laivas rindai, un zem tās ir īsa. Pabīdi īso pa kreisi, tad garo uz leju. Ceļš ir brīvs, un sarkanā laiva aizbrauc: trīs gājieni.",
+  "faqs": [
+    {
+      "q": "Vai katru mīklu var atrisināt?",
+      "a": "Jā. Katrai mīklai skaitlis virs laukuma ir mazākais iespējamais gājienu skaits. Lai to atrastu, dators ir pārbaudījis visas pozīcijas."
+    },
+    {
+      "q": "Kā atrisināt bīdāmo bloku mīklu?",
+      "a": "Domā no beigām. Paskaties, kura laiva aizšķērso ceļu sarkanajai, tad kas šai laivai vajadzīgs, lai tā pavirzītos malā, un tā tālāk. Bieži laivai vispirms jāattālinās no sava mērķa."
+    },
+    {
+      "q": "Ko pasaka padomi?",
+      "a": "Padoms iezīmē laivu, kas jāpabīda, parāda, kurp tā jābrauc, un pasaka, kurai laivai tā atbrīvo vietu. Nospied pogu vēlreiz, un spēle izdarīs gājienu. Tas vienmēr ir daļa no īsākā atrisinājuma no tavas pozīcijas."
+    },
+    {
+      "q": "Kā skaita gājienus?",
+      "a": "Vienas laivas pabīdīšana ir viens gājiens, lai cik tālu tā brauktu un cik reižu tu apstātos. „Atsaukt” šo gājienu atkal atņem."
+    },
+    {
+      "q": "Kas ir dienas mīkla?",
+      "a": "Viena vidēji grūta mīkla, visiem vienāda, kas mainās pusnaktī."
+    },
+    {
+      "q": "Kā spēlēt pret draugu?",
+      "a": "Atrisini mīklu un spied „Kopīgot rezultātu”. Saite atver to pašu mīklu un parāda tavu gājienu skaitu. Atrisinājumu tā neparāda."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Nepabeigtās mīklas un dienu sēriju, tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna mīkla",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "you": "Tu",
+    "friend": "Draugs",
+    "processedLocally": "Progress paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "daily": "Dienas mīkla",
+    "solved": "Atrisināts!",
+    "hint": "Padoms",
+    "hints": "Izmantotie padomi",
+    "fillIn": "Izdarīt",
+    "dayStreak": "Dienas pēc kārtas",
+    "nextDaily": "Nākamā dienas mīkla būs pusnaktī.",
+    "row": "Rinda",
+    "column": "Kolonna",
+    "moves": "Gājieni",
+    "gameName": "Bīdāmo bloku mīkla",
+    "boardLabel": "Bīdāmo bloku mīkla",
+    "tapHint": "Bīdi laivas un izved sarkano pa vārtiem.",
+    "fewest": "Mazākais iespējamais gājienu skaits",
+    "undo": "Atsaukt",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "level": "Līmenis",
+    "restart": "Sākt no jauna",
+    "redBoat": "Sarkanā laiva",
+    "boat": "Laiva",
+    "whyOut": "Ceļš ir brīvs. Sarkanā laiva var aizbraukt.",
+    "whyWay": "Iezīmētā laiva aizšķērso ceļu sarkanajai. Pabīdi to uz raustīto vietu.",
+    "whyRoom": "Iezīmētajai laivai jāatbrīvo vieta laivai ar balto raustīto līniju.",
+    "whyPass": "Iezīmētajai laivai jāpaiet garām tagad, pirms cita aizšķērso tai ceļu.",
+    "perfect": "Lieliski! Ar mazāk gājieniem to izdarīt nevar."
+  }
+}

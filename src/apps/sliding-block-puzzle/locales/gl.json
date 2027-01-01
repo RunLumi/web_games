@@ -1,0 +1,89 @@
+{
+  "name": "Quebracabezas de bloques deslizantes",
+  "categoryName": "Crebacabezas lóxicos e de cuadrícula",
+  "title": "Quebracabezas de bloques deslizantes | De balde, diario, pistas",
+  "summary": "Aparta as barcas e saca a vermella.",
+  "description": "Xoga de balde a un quebracabezas de bloques deslizantes: aparta as barcas e abre paso á vermella. 1.500 taboleiros en tres niveis, un reto diario e pistas co porqué.",
+  "keywords": "quebracabezas de bloques deslizantes, xogo de bloques deslizantes, puzzle de bloques en liña, xogo de desbloquear bloques, mover os bloques, xogo de bloques, reto diario",
+  "steps": [
+    "Saca a barca vermella pola porta da dereita.",
+    "Arrastra unha barca cara a diante ou cara a atrás. Nunca vira nin pode atravesar outra barca. Cun toque avanza todo o que pode.",
+    "Intenta non precisar máis movementos ca o número que hai sobre o taboleiro. Deslizar unha barca conta como un movemento, por moito que avance."
+  ],
+  "example": "Unha barca longa atravesa a fila da barca vermella, e debaixo hai unha curta. Move a barca curta á esquerda e despois a longa cara a abaixo. O camiño queda libre e a barca vermella sae: tres movementos.",
+  "faqs": [
+    {
+      "q": "Todos os quebracabezas teñen solución?",
+      "a": "Si. En cada quebracabezas, o número sobre o taboleiro é o mínimo de movementos posible. Un ordenador revisou todas as posicións para atopalo."
+    },
+    {
+      "q": "Como se resolve un quebracabezas de bloques deslizantes?",
+      "a": "Pensa cara a atrás. Mira que barca bloquea a vermella, despois que precisa esa barca para apartarse, e así sucesivamente. Moitas veces unha barca ten que afastarse primeiro do seu destino."
+    },
+    {
+      "q": "Que din as pistas?",
+      "a": "Unha pista marca a barca que hai que mover, amosa onde vai e di a que barca lle deixa sitio. Preme outra vez o botón e o xogo fai o movemento. Sempre forma parte dunha solución mínima desde onde estás."
+    },
+    {
+      "q": "Como se contan os movementos?",
+      "a": "Deslizar unha barca é un movemento, por moito que avance e por moitas veces que pares. «Desfacer» volve restar o movemento da conta."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un quebracabezas de dificultade media, igual para todos, que cambia á medianoite."
+    },
+    {
+      "q": "Como xogo contra un amigo?",
+      "a": "Resolve un taboleiro e preme «Compartir resultado». A ligazón abre o mesmo taboleiro e amosa o teu número de movementos. Non amosa a solución."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Os quebracabezas sen rematar e os teus días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "friend": "Amigo",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Facelo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "moves": "Movementos",
+    "gameName": "Quebracabezas de bloques deslizantes",
+    "boardLabel": "Quebracabezas de bloques deslizantes",
+    "tapHint": "Desliza as barcas e saca a vermella pola porta.",
+    "fewest": "Mínimo de movementos posible",
+    "undo": "Desfacer",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "level": "Nivel",
+    "restart": "Comezar de novo",
+    "redBoat": "Barca vermella",
+    "boat": "Barca",
+    "whyOut": "O camiño está libre. A barca vermella pode saír.",
+    "whyWay": "A barca marcada bloquea a vermella. Lévaa ao sitio con liña descontinua.",
+    "whyRoom": "A barca marcada ten que deixar sitio á barca coa liña branca descontinua.",
+    "whyPass": "A barca marcada ten que pasar agora, antes de que outra lle peche o paso.",
+    "perfect": "Perfecto! Non se pode facer en menos movementos."
+  }
+}

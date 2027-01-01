@@ -1,0 +1,89 @@
+{
+  "name": "Rompecabezas de bloques deslizantes",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Rompecabezas de bloques deslizantes | Gratis, diario y pistas",
+  "summary": "Haz a un lado los botes y saca el rojo.",
+  "description": "Juega gratis un rompecabezas de bloques deslizantes: mueve los botes y abre paso al rojo. 1,500 tableros en tres niveles, un reto diario y pistas que explican por qué.",
+  "keywords": "rompecabezas de bloques deslizantes, puzzle de bloques en línea, juego de deslizar bloques, juego de desbloquear bloques, mover los bloques, juego de bloques, reto diario",
+  "steps": [
+    "Saca el bote rojo por la puerta de la derecha.",
+    "Arrastra un bote hacia adelante o hacia atrás. Nunca gira y no puede atravesar otro bote. Con un toque avanza todo lo que puede.",
+    "Intenta no necesitar más movimientos que el número que está sobre el tablero. Deslizar un bote cuenta como un movimiento, sin importar cuánto avance."
+  ],
+  "example": "Un bote largo atraviesa la fila del bote rojo, y debajo hay uno corto. Mueve el bote corto a la izquierda y luego el largo hacia abajo. El camino queda libre y el bote rojo sale: tres movimientos.",
+  "faqs": [
+    {
+      "q": "¿Todos los tableros tienen solución?",
+      "a": "Sí. En cada tablero, el número de arriba es el mínimo de movimientos posible. Una computadora revisó todas las posiciones para encontrarlo."
+    },
+    {
+      "q": "¿Cómo se resuelve un rompecabezas de bloques deslizantes?",
+      "a": "Piensa hacia atrás. Mira qué bote bloquea al rojo, luego qué necesita ese bote para quitarse del camino, y así sucesivamente. Muchas veces un bote primero tiene que alejarse de su destino."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca el bote que hay que mover, muestra adónde va y dice a qué bote le deja espacio. Presiona el botón otra vez y el juego hace el movimiento. Siempre es parte de una solución mínima desde donde estás."
+    },
+    {
+      "q": "¿Cómo se cuentan los movimientos?",
+      "a": "Deslizar un bote es un movimiento, sin importar cuánto avance ni cuántas veces te detengas. “Deshacer” vuelve a restar ese movimiento."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de dificultad media, igual para todos, que cambia a medianoche."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y presiona “Compartir resultado”. El enlace abre el mismo tablero y muestra tu número de movimientos. No muestra la solución."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Los tableros sin terminar y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "friend": "Amigo",
+    "processedLocally": "Tu avance se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El siguiente reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "moves": "Jugadas",
+    "gameName": "Rompecabezas de bloques deslizantes",
+    "boardLabel": "Rompecabezas de bloques deslizantes",
+    "tapHint": "Desliza los botes y saca el rojo por la puerta.",
+    "fewest": "Mínimo de movimientos posible",
+    "undo": "Deshacer",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "level": "Nivel",
+    "restart": "Empezar de nuevo",
+    "redBoat": "Bote rojo",
+    "boat": "Bote",
+    "whyOut": "El camino está libre. El bote rojo puede salir.",
+    "whyWay": "El bote marcado bloquea al rojo. Muévelo al lugar punteado.",
+    "whyRoom": "El bote marcado tiene que dejar espacio al bote con la línea blanca punteada.",
+    "whyPass": "El bote marcado tiene que pasar ahora, antes de que otro le cierre el paso.",
+    "perfect": "¡Perfecto! No se puede hacer en menos movimientos."
+  }
+}

@@ -84,6 +84,7 @@ for (const mode of ['stdio', 'http'])
         'number-path',
         'tents-and-trees',
         'sliding-puzzle',
+        'sliding-block-puzzle',
         'word-search',
         'binary-puzzle',
         'minesweeper',
@@ -933,6 +934,34 @@ for (const mode of ['stdio', 'http'])
       { marks: '123456780.0', press: [0] },
     ]) {
       assert.equal((await plates(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const basin = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'sliding-block-puzzle', arguments: args });
+    for (const args of [examples['sliding-block-puzzle'], { level: 'hard', seed: 7 }]) {
+      let canal = JSON.parse(textContent(await basin(args)));
+      assert.deepEqual([canal.moves, canal.solved], [0, false]);
+      assert.equal(canal.board.join('').length, 36);
+      assert.match(canal.board[2], /00/);
+      const { fewestMoves: fewest } = canal;
+      for (let left = fewest; canal.next; left--) {
+        const { marks, next } = canal;
+        assert.equal(next.movesLeft, left);
+        const slides = [{ boat: next.boat, to: next.to }];
+        canal = JSON.parse(textContent(await basin({ ...args, marks, slides })));
+        assert.equal(canal.marks, next.marks);
+      }
+      assert.deepEqual([canal.solved, canal.moves], [true, fewest]);
+      assert.match(canal.board[2], /00$/);
+    }
+    for (const bad of [
+      { level: 'expert' },
+      { seed: -1 },
+      { marks: '0.0.' },
+      { slides: [{ boat: 0, to: 4 }] },
+      { slides: [{ boat: 35, to: 0 }] },
+    ]) {
+      assert.equal((await basin(bad)).isError, true, JSON.stringify(bad));
     }
 
     const quilt = async (args: Record<string, unknown>) =>

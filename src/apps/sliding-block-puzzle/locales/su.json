@@ -1,0 +1,89 @@
+{
+  "name": "Teka-Teki Geser Balok",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Teka-Teki Geser Balok | Haratis, Poéan, Aya Pituduh",
+  "summary": "Geser parahu anu ngahalangan tur kaluarkeun parahu beureum.",
+  "description": "Ulin teka-teki geser balok haratis: singkirkeun parahu sareng buka jalan pikeun nu beureum. 1.500 soal dina tilu level, soal poéan, jeung pituduh nu nerangkeun sababna.",
+  "keywords": "teka-teki geser balok, puzzle geser balok, puzzle geser balok online, kaulinan geser balok, unblock puzzle, puzzle balok",
+  "steps": [
+    "Kaluarkeun parahu beureum ngaliwatan gerbang di beulah katuhu.",
+    "Sered parahu ka hareup atawa ka tukang. Parahu tara méngkol sareng teu tiasa nembus parahu séjén. Ku sakali toél, parahu maju sajauh-jauhna.",
+    "Usahakeun léngkah anjeun henteu langkung ti angka di luhureun papan. Ngagésér hiji parahu diitung hiji léngkah, sajauh naon waé."
+  ],
+  "example": "Aya parahu panjang malang dina baris parahu beureum, sareng parahu pondok aya di handapeunana. Geser parahu pondok ka kénca, teras nu panjang ka handap. Jalanna kabuka sareng parahu beureum kaluar: tilu léngkah.",
+  "faqs": [
+    {
+      "q": "Naha unggal teka-teki tiasa diréngsékeun?",
+      "a": "Tiasa. Dina unggal teka-teki, angka di luhureun papan téh jumlah léngkah pangsaeutikna anu mungkin. Komputer parantos mariksa sadaya posisi pikeun mendakanana."
+    },
+    {
+      "q": "Kumaha cara ngaréngsékeun teka-teki geser balok?",
+      "a": "Pikirkeun ti tukang. Tingali parahu mana anu ngahalangan nu beureum, teras naon anu diperyogikeun ku parahu éta sangkan tiasa nyingkah, jeung saterasna. Sering parahu kedah ngajauhan tujuanana heula."
+    },
+    {
+      "q": "Naon anu dibéjakeun ku pituduh?",
+      "a": "Pituduh nandaan parahu anu kedah digeser, nunjukkeun ka mana, sareng nyebatkeun parahu mana anu dipasihan rohangan. Pencét deui tombolna, kaulinan bakal ngalakukeun léngkah éta. Léngkah éta salawasna bagian tina cara pangpondokna ti posisi anjeun."
+    },
+    {
+      "q": "Kumaha léngkah diitung?",
+      "a": "Ngagésér hiji parahu téh hiji léngkah, sajauh naon waé sareng sababaraha kali waé anjeun eureun. “Bolaykeun” ngurangan deui léngkah éta tina itungan."
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Hiji teka-teki tingkat sedeng anu sami pikeun sadaya jalma sareng gentos tengah wengi."
+    },
+    {
+      "q": "Kumaha carana ulin ngalawan babaturan?",
+      "a": "Réngsékeun hiji teka-teki teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng nunjukkeun jumlah léngkah anjeun. Jawabanana henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon nu disimpen ku kaulinan ieu?",
+      "a": "Soal nu can réngsé jeung jumlah poé maén nu nuluy, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "friend": "Babaturan",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "moves": "Léngkah",
+    "gameName": "Teka-Teki Geser Balok",
+    "boardLabel": "Teka-Teki Geser Balok",
+    "tapHint": "Geser parahu tur kaluarkeun parahu beureum ngaliwatan gerbang.",
+    "fewest": "Léngkah pangsaeutikna",
+    "undo": "Bolaykeun",
+    "easy": "Gampang",
+    "medium": "Sedeng",
+    "hard": "Hésé",
+    "level": "Tingkat",
+    "restart": "Mimitian deui",
+    "redBoat": "Parahu beureum",
+    "boat": "Parahu",
+    "whyOut": "Jalanna parantos kabuka. Parahu beureum tiasa kaluar.",
+    "whyWay": "Parahu anu ditandaan ngahalangan nu beureum. Pindahkeun ka tempat anu garisna pegat-pegat.",
+    "whyRoom": "Parahu anu ditandaan kedah méré rohangan pikeun parahu anu garisna bodas pegat-pegat.",
+    "whyPass": "Parahu anu ditandaan kudu ngaliwat ayeuna, saméméh parahu séjén ngahalangan jalanna.",
+    "perfect": "Sampurna! Teu tiasa ku léngkah anu langkung saeutik."
+  }
+}

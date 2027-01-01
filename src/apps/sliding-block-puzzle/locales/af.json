@@ -1,0 +1,89 @@
+{
+  "name": "Blokskuiflegkaart",
+  "categoryName": "Logika- en roosterraaisels",
+  "title": "Blokskuiflegkaart aanlyn | Gratis, daagliks, met wenke",
+  "summary": "Skuif die bote uit die pad en kry die rooi een uit.",
+  "description": "Speel ’n blokskuiflegkaart gratis: skuif die bote weg en maak die pad oop vir die rooi een. 1 500 legkaarte in drie vlakke, ’n daaglikse legkaart en wenke wat sê hoekom.",
+  "keywords": "blokskuiflegkaart, blokskuiflegkaart aanlyn, skuiflegkaart met blokke, skuif die blokke speletjie, blokkiespel, unblock puzzle, daaglikse legkaart",
+  "steps": [
+    "Kry die rooi boot uit deur die hek aan die regterkant.",
+    "Sleep ’n boot vorentoe of agtertoe. Dit draai nooit nie en kan nie deur ’n ander boot gaan nie. ’n Tik stuur dit so ver as wat dit kan gaan.",
+    "Probeer om nie meer skuiwe te gebruik as die getal bo die bord nie. Om een boot te skuif tel as een skuif, maak nie saak hoe ver dit gaan nie."
+  ],
+  "example": "’n Lang boot lê dwars oor die ry van die rooi boot, en ’n korte lê daaronder. Skuif die kort boot na links en dan die lange afwaarts. Die pad is oop en die rooi boot vaar uit: drie skuiwe.",
+  "faqs": [
+    {
+      "q": "Kan elke legkaart opgelos word?",
+      "a": "Ja. By elke legkaart is die getal bo die bord die minste skuiwe wat moontlik is. ’n Rekenaar het na elke posisie gekyk om dit te vind."
+    },
+    {
+      "q": "Hoe los ek ’n blokskuiflegkaart op?",
+      "a": "Dink agteruit. Kyk watter boot die rooi een blokkeer, dan wat daardie boot nodig het om uit die pad te kom, ensovoorts. ’n Boot moet dikwels eers van sy doel af wegbeweeg."
+    },
+    {
+      "q": "Wat sê die wenke vir my?",
+      "a": "’n Wenk merk die boot wat jy moet skuif, wys waarheen dit gaan en sê vir watter boot dit plek maak. Druk die knoppie weer en die speletjie maak die skuif. Dit is altyd deel van ’n kortste oplossing van waar jy nou is."
+    },
+    {
+      "q": "Hoe word die skuiwe getel?",
+      "a": "Om een boot te skuif is een skuif, hoe ver dit ook al gaan en hoe dikwels jy ook al stop. “Ontdoen” haal die skuif weer van die telling af."
+    },
+    {
+      "q": "Wat is die daaglikse legkaart?",
+      "a": "Een legkaart van medium moeilikheid wat vir almal dieselfde is en om middernag verander."
+    },
+    {
+      "q": "Hoe speel ek teen ’n vriend?",
+      "a": "Los ’n legkaart op en druk “Deel uitslag”. Die skakel maak dieselfde legkaart oop en wys jou aantal skuiwe. Dit wys nie die oplossing nie."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Onvoltooide legkaarte en jou dae na mekaar, net in hierdie blaaier."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "newGame": "Nuwe legkaart",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "you": "Jy",
+    "friend": "Vriend",
+    "processedLocally": "Jou vordering bly op hierdie toestel, tensy jy ’n skakel deel.",
+    "daily": "Daaglikse legkaart",
+    "solved": "Opgelos!",
+    "hint": "Wenk",
+    "hints": "Wenke gebruik",
+    "fillIn": "Doen dit",
+    "dayStreak": "Dae na mekaar",
+    "nextDaily": "Die volgende daaglikse legkaart kom om middernag.",
+    "row": "Ry",
+    "column": "Kolom",
+    "moves": "Skuiwe",
+    "gameName": "Blokskuiflegkaart",
+    "boardLabel": "Blokskuiflegkaart",
+    "tapHint": "Skuif die bote en kry die rooi een deur die hek uit.",
+    "fewest": "Minste moontlike skuiwe",
+    "undo": "Ontdoen",
+    "easy": "Maklik",
+    "medium": "Gemiddeld",
+    "hard": "Moeilik",
+    "level": "Vlak",
+    "restart": "Begin oor",
+    "redBoat": "Rooi boot",
+    "boat": "Boot",
+    "whyOut": "Die pad is oop. Die rooi boot kan uitvaar.",
+    "whyWay": "Die gemerkte boot blokkeer die rooi een. Skuif dit na die stippellynplek.",
+    "whyRoom": "Die gemerkte boot moet plek maak vir die boot met die wit stippellyn.",
+    "whyPass": "Die gemerkte boot moet nou verby, voordat ’n ander een sy pad blokkeer.",
+    "perfect": "Perfek! Dit kan nie in minder skuiwe gedoen word nie."
+  }
+}

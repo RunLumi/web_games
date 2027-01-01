@@ -1,0 +1,89 @@
+{
+  "name": "Puzzle cu blocuri glisante",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Puzzle cu blocuri glisante online | Gratuit, zilnic, cu indicii",
+  "summary": "Dă bărcile la o parte și scoate barca roșie.",
+  "description": "Joacă gratuit un puzzle cu blocuri glisante: mută bărcile și fă loc celei roșii. 1.500 de table pe trei niveluri, o provocare zilnică și indicii care explică de ce.",
+  "keywords": "puzzle cu blocuri glisante, joc cu blocuri glisante, deblochează blocurile joc, puzzle cu blocuri online, mută blocurile, joc cu blocuri, provocarea zilei",
+  "steps": [
+    "Scoate barca roșie prin poarta din dreapta.",
+    "Trage o barcă înainte sau înapoi. Nu se întoarce niciodată și nu poate trece prin altă barcă. O atingere o trimite cât de departe poate merge.",
+    "Încearcă să nu folosești mai multe mutări decât numărul de deasupra tablei. Glisarea unei bărci se numără ca o mutare, oricât de departe ar merge."
+  ],
+  "example": "O barcă lungă stă de-a curmezișul rândului bărcii roșii, iar dedesubt este una scurtă. Mută barca scurtă la stânga, apoi pe cea lungă în jos. Drumul e liber și barca roșie iese: trei mutări.",
+  "faqs": [
+    {
+      "q": "Se poate rezolva orice puzzle?",
+      "a": "Da. La fiecare puzzle, numărul de deasupra tablei este numărul minim de mutări posibil. Un calculator a verificat toate pozițiile ca să îl găsească."
+    },
+    {
+      "q": "Cum rezolv un puzzle cu blocuri glisante?",
+      "a": "Gândește invers. Vezi ce barcă o blochează pe cea roșie, apoi de ce are nevoie acea barcă pentru a se da la o parte și tot așa. Adesea, o barcă trebuie mai întâi să se îndepărteze de ținta ei."
+    },
+    {
+      "q": "Ce îmi spun indiciile?",
+      "a": "Un indiciu marchează barca pe care trebuie să o muți, arată unde ajunge și spune cărei bărci îi face loc. Apasă din nou butonul, iar jocul face mutarea. Ea face mereu parte dintr-o soluție dintre cele mai scurte din poziția în care ești."
+    },
+    {
+      "q": "Cum se numără mutările?",
+      "a": "Glisarea unei bărci este o mutare, oricât de departe ar merge și oricât de des te-ai opri. „Anulează” scade din nou mutarea din numărătoare."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "Un puzzle de dificultate medie, același pentru toți, care se schimbă la miezul nopții."
+    },
+    {
+      "q": "Cum joc împotriva unui prieten?",
+      "a": "Rezolvă o tablă și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă și arată numărul tău de mutări. Nu arată soluția."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Puzzle-urile neterminate și zilele tale la rând, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "friend": "Prieten",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "row": "Rândul",
+    "column": "Coloana",
+    "moves": "Mutări",
+    "gameName": "Puzzle cu blocuri glisante",
+    "boardLabel": "Puzzle cu blocuri glisante",
+    "tapHint": "Glisează bărcile și scoate barca roșie prin poartă.",
+    "fewest": "Minim de mutări posibil",
+    "undo": "Anulează",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "level": "Nivel",
+    "restart": "Ia-o de la capăt",
+    "redBoat": "Barca roșie",
+    "boat": "Barca",
+    "whyOut": "Drumul e liber. Barca roșie poate ieși.",
+    "whyWay": "Barca marcată o blochează pe cea roșie. Mut-o în locul punctat.",
+    "whyRoom": "Barca marcată trebuie să facă loc bărcii cu linia albă punctată.",
+    "whyPass": "Barca marcată trebuie să treacă acum, înainte ca alta să-i închidă drumul.",
+    "perfect": "Perfect! Nu se poate cu mai puține mutări."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Pos llithro blociau",
+  "categoryName": "Logic a phosau grid",
+  "title": "Pos llithro blociau | Am ddim, pos dyddiol ac awgrymiadau",
+  "summary": "Llithrwch y cychod o’r ffordd a dewch â’r un coch allan.",
+  "description": "Chwaraewch bos llithro blociau am ddim: symudwch y cychod a chliriwch y ffordd i’r un coch. 1,500 o bosau ar dair lefel, pos dyddiol ac awgrymiadau sy’n dweud pam.",
+  "keywords": "pos llithro blociau, pos llithro blociau ar-lein, gêm llithro blociau, pos blociau, gêm bos am ddim, pos dyddiol",
+  "steps": [
+    "Dewch â’r cwch coch allan drwy’r giât ar y dde.",
+    "Llusgwch gwch ymlaen neu yn ôl. Nid yw byth yn troi, ac ni all fynd drwy gwch arall. Mae tap yn ei anfon mor bell ag y gall fynd.",
+    "Ceisiwch beidio â defnyddio mwy o symudiadau na’r rhif uwchben y bwrdd. Mae llithro un cwch yn cyfrif fel un symudiad, waeth pa mor bell yr aiff."
+  ],
+  "example": "Mae cwch hir yn gorwedd ar draws rhes y cwch coch, ac mae un byr oddi tano. Symudwch y cwch byr i’r chwith, yna’r un hir i lawr. Mae’r ffordd yn glir ac mae’r cwch coch yn gadael: tri symudiad.",
+  "faqs": [
+    {
+      "q": "Oes modd datrys pob pos?",
+      "a": "Oes. Ar gyfer pob pos, y rhif uwchben y bwrdd yw’r nifer lleiaf o symudiadau posibl. Mae cyfrifiadur wedi edrych ar bob safle i’w ganfod."
+    },
+    {
+      "q": "Sut mae datrys pos llithro blociau?",
+      "a": "Meddyliwch tuag yn ôl. Edrychwch pa gwch sy’n rhwystro’r un coch, yna beth sydd ei angen ar y cwch hwnnw i symud o’r ffordd, ac yn y blaen. Yn aml rhaid i gwch symud oddi wrth ei nod yn gyntaf."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio’r cwch i’w symud, yn dangos i ble mae’n mynd ac yn dweud i ba gwch mae’n gwneud lle. Pwyswch y botwm eto ac mae’r gêm yn gwneud y symudiad. Mae bob amser yn rhan o ateb byrraf o’r man lle rydych chi."
+    },
+    {
+      "q": "Sut mae’r symudiadau’n cael eu cyfrif?",
+      "a": "Un symudiad yw llithro un cwch, pa mor bell bynnag yr aiff a pha mor aml bynnag y stopiwch. Mae ‘Dadwneud’ yn tynnu’r symudiad oddi ar y cyfrif eto."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos o anhawster canolig sydd yr un fath i bawb ac yn newid am hanner nos."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos ac yn dangos eich nifer o symudiadau. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Posau sydd heb eu gorffen a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "friend": "Ffrind",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "moves": "Symudiadau",
+    "gameName": "Pos llithro blociau",
+    "boardLabel": "Pos llithro blociau",
+    "tapHint": "Llithrwch y cychod a dewch â’r cwch coch allan drwy’r giât.",
+    "fewest": "Lleiafswm symudiadau posibl",
+    "undo": "Dadwneud",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "level": "Lefel",
+    "restart": "Dechrau eto",
+    "redBoat": "Cwch coch",
+    "boat": "Cwch",
+    "whyOut": "Mae’r ffordd yn glir. Gall y cwch coch adael.",
+    "whyWay": "Mae’r cwch a farciwyd yn rhwystro’r un coch. Symudwch ef i’r lle toredig.",
+    "whyRoom": "Rhaid i’r cwch a farciwyd wneud lle i’r cwch â’r llinell doredig wen.",
+    "whyPass": "Rhaid i’r cwch a farciwyd fynd heibio nawr, cyn i un arall gau ei ffordd.",
+    "perfect": "Perffaith! Does dim modd ei wneud mewn llai o symudiadau."
+  }
+}

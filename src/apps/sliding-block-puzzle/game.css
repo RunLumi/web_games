@@ -1,0 +1,464 @@
+/* Narrowboats in a canal basin, seen from a bridge. Only the red one wants to leave. */
+.lock-game {
+  --quay: #ebe5d8;
+  --stone: #b9ae99;
+  --ink: #16282b;
+  --water: #27666b;
+  --deep: #1d5257;
+  --red: #b3261e;
+  --brass: #ffcf4a;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: var(--quay);
+  color: var(--ink);
+}
+.workbench .lock-game p,
+.workbench .lock-game strong {
+  margin: 0;
+  color: inherit;
+}
+.lock-top,
+.lock-result,
+.lock-choices {
+  width: min(100%, 34rem);
+}
+.lock-game button {
+  color: inherit;
+}
+.lock-game svg {
+  flex: none;
+}
+.lock-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.lock-game .lock-daily {
+  min-width: 0;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--deep);
+  border-radius: 1.375rem;
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: start;
+}
+.lock-daily span,
+.lock-button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lock-game .lock-daily[aria-pressed='true'] {
+  background: var(--deep);
+  color: #fff;
+}
+.lock-full {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--stone);
+  border-radius: 50%;
+}
+.lock-count {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.125rem 1.25rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.lock-rival {
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.lock-stage {
+  width: 100%;
+  container-type: inline-size;
+  /* The red boat leaves through the gate, and must not make the page wider. */
+  overflow-x: clip;
+}
+.lock-basin {
+  --most: 4.75rem;
+  --frame: 10px;
+  --cell: min(var(--most), (100cqi - 2 * var(--frame)) / var(--size));
+  position: relative;
+  box-sizing: content-box;
+  width: calc(var(--cell) * var(--size));
+  height: calc(var(--cell) * var(--size));
+  margin-inline: auto;
+  border: var(--frame) solid var(--stone);
+  border-radius: 0.75rem;
+  /* Small waves, two rows in each cell. */
+  background:
+    radial-gradient(ellipse 40% 18% at 30% 30%, rgb(255 255 255 / 9%) 0 60%, transparent 62%) 0 0 /
+      var(--cell) var(--cell),
+    radial-gradient(ellipse 30% 12% at 72% 76%, rgb(0 0 0 / 12%) 0 60%, transparent 62%) 0 0 /
+      var(--cell) var(--cell),
+    var(--water);
+  box-shadow: inset 0 4px 10px rgb(0 0 0 / 45%);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  scroll-margin: 1rem 1rem 11rem;
+}
+/* The open gate: water where the wall would be, between two brass posts. */
+.lock-gate {
+  position: absolute;
+  top: calc(var(--cell) * var(--exit));
+  left: 100%;
+  width: var(--frame);
+  height: var(--cell);
+  background: var(--water);
+  box-shadow:
+    0 -4px 0 var(--ink),
+    0 4px 0 var(--ink);
+}
+.lock-gate::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 0;
+  height: 0;
+  border-block: 7px solid transparent;
+  border-inline-start: 8px solid var(--brass);
+}
+.lock-game .lock-boat,
+.lock-goal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  transform: translate(calc(var(--column) * var(--cell)), calc(var(--row) * var(--cell)));
+}
+.lock-game :is(.lock-boat, .lock-goal).is-across {
+  width: calc(var(--cell) * var(--length));
+  height: var(--cell);
+}
+.lock-game :is(.lock-boat, .lock-goal).is-down {
+  width: var(--cell);
+  height: calc(var(--cell) * var(--length));
+}
+.lock-game .lock-boat {
+  --hull: #22363f;
+  --roof: #d9a441;
+  cursor: grab;
+  touch-action: none;
+}
+.lock-game .lock-boat.is-down {
+  --roof: #8fb8a8;
+}
+.lock-game .lock-boat.is-long {
+  --hull: #3a2a24;
+  --roof: #c98a5b;
+}
+.lock-game .lock-boat.is-long.is-down {
+  --roof: #a9b6d3;
+}
+.lock-game .lock-boat.is-held {
+  cursor: grabbing;
+  z-index: 2;
+}
+/* The hull is a little smaller than its cells, so that a finger never falls between two. */
+.lock-boat > span {
+  position: absolute;
+  inset: 3px;
+  border-radius: calc(var(--cell) * 0.34);
+  background: var(--hull);
+  box-shadow:
+    0 3px 5px rgb(0 0 0 / 45%),
+    inset 0 0 0 2px rgb(255 255 255 / 30%);
+}
+/* The cabin roof with a light line down its middle. */
+.lock-boat > span::before {
+  content: '';
+  position: absolute;
+  border-radius: calc(var(--cell) * 0.12);
+}
+.lock-boat.is-across > span::before {
+  inset: 20% calc(var(--cell) * 0.26);
+  background: linear-gradient(transparent 44%, rgb(255 255 255 / 55%) 44% 56%, transparent 56%)
+    var(--roof);
+}
+.lock-boat.is-down > span::before {
+  inset: calc(var(--cell) * 0.26) 20%;
+  background: linear-gradient(90deg, transparent 44%, rgb(255 255 255 / 55%) 44% 56%, transparent 56%)
+    var(--roof);
+}
+.lock-game .lock-boat.is-red > span {
+  background: var(--red);
+  box-shadow:
+    0 3px 5px rgb(0 0 0 / 45%),
+    inset 0 0 0 3px #fff;
+}
+/* Two white arrows, so that the red boat is not known by its colour alone. */
+.lock-boat.is-red > span::before {
+  inset: 24% calc(var(--cell) * 0.36);
+  border-radius: 0;
+  background: #fff;
+  clip-path: polygon(
+    0 0,
+    28% 0,
+    50% 50%,
+    28% 100%,
+    0 100%,
+    22% 50%,
+    0 0,
+    50% 0,
+    78% 0,
+    100% 50%,
+    78% 100%,
+    50% 100%,
+    72% 50%,
+    50% 0
+  );
+}
+.lock-boat.is-hint > span {
+  outline: 4px solid var(--brass);
+  outline-offset: -1px;
+}
+.lock-boat.is-helped > span {
+  outline: 3px dashed #fff;
+  outline-offset: -1px;
+}
+/* Where the boat of a hint goes: a dashed brass shape on the water. */
+.lock-goal {
+  pointer-events: none;
+}
+.lock-goal::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 3px dashed var(--brass);
+  border-radius: calc(var(--cell) * 0.34);
+}
+.lock-game .lock-boat:focus-visible {
+  outline: none;
+  z-index: 1;
+}
+.lock-game .lock-boat:focus-visible > span {
+  outline: 3px solid #fff;
+  outline-offset: 0;
+  box-shadow: 0 0 0 6px var(--ink);
+}
+.lock-basin.is-done .lock-boat {
+  cursor: default;
+}
+.lock-basin.is-done .lock-boat.is-red {
+  opacity: 0;
+  transform: translate(calc((var(--column) + 1.5) * var(--cell)), calc(var(--row) * var(--cell)));
+}
+@media (hover: hover) {
+  .lock-basin:not(.is-done) .lock-boat:hover > span {
+    filter: brightness(1.12);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lock-game .lock-boat:not(.is-held) {
+    transition: transform 160ms ease-out;
+  }
+  .lock-game .lock-basin.is-done .lock-boat.is-red {
+    transition:
+      transform 800ms ease-in,
+      opacity 300ms 550ms;
+  }
+}
+.lock-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  text-align: center;
+  scroll-margin-block: 1rem 2rem;
+}
+.lock-result:focus {
+  outline: none;
+}
+.lock-solved {
+  font-size: 1.375rem;
+}
+.workbench .lock-game .lock-solved strong {
+  font-weight: 750;
+}
+.workbench .lock-game .lock-perfect {
+  padding: 0.25rem 0.875rem;
+  border-radius: 1rem;
+  background: var(--brass);
+  font-weight: 700;
+}
+.lock-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  padding-block: 0.5rem;
+  background: var(--quay);
+}
+.lock-news,
+.lock-room i {
+  font-weight: 550;
+  line-height: 1.35;
+}
+.lock-bar > .lock-room {
+  width: min(100%, 34rem);
+  min-height: 2.75rem;
+}
+/* The text lies on invisible copies of every text that can stand there, in the font of the device. */
+.lock-room {
+  display: grid;
+  align-items: center;
+  text-align: center;
+}
+.lock-room > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.lock-room i {
+  font-style: normal;
+  visibility: hidden;
+}
+.lock-room i::before {
+  content: attr(data-text);
+}
+.lock-button .lock-room i {
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.lock-tools,
+.lock-more {
+  width: min(100%, 26rem);
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+}
+.lock-game .lock-button {
+  min-height: 48px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--deep);
+  border-radius: 1.5rem;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.lock-game .lock-button.is-main {
+  border-color: var(--red);
+  background: var(--red);
+  color: #fff;
+}
+.lock-game .lock-button:disabled {
+  border-color: var(--stone);
+  color: #5d6663;
+  cursor: default;
+}
+.lock-game :is(.lock-button:not(:disabled), .lock-full):hover {
+  border-color: var(--ink);
+}
+.lock-button:not(:disabled):active {
+  transform: translateY(1px);
+}
+.lock-game :is(.lock-button, .lock-daily, .lock-full):focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+.lock-notice {
+  text-align: center;
+}
+/* It stays in the page while empty, so that screen readers announce what comes into it. */
+.lock-notice:empty {
+  position: absolute;
+}
+.lock-choices {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+.lock-choices button {
+  min-height: 44px;
+  padding: 0.375rem 0.25rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.lock-choices button + button {
+  border-inline-start: 2px solid var(--ink);
+}
+.lock-game .lock-choices button[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+.lock-choices button:not([aria-pressed='true']):hover {
+  background: #fff;
+}
+.lock-choices button:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: -5px;
+}
+.lock-choices button[aria-pressed='true']:focus-visible {
+  outline-color: var(--brass);
+}
+.lock-game:fullscreen,
+.lock-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+}
+/* In full screen the whole board is on the screen when its boats stay large enough. */
+.lock-game:is(:fullscreen, .game-fullscreen-fallback) .lock-basin {
+  --most: max(2.75rem, min(7.5rem, (100dvh - 19rem) / var(--size)));
+}
+/* On a phone the game fills its frame, so the boats are as large as they can be. */
+@media (max-width: 480px) {
+  .lock-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .lock-game {
+    gap: 0.5rem;
+    padding: 0.5rem 0.25rem 0.75rem;
+  }
+  .lock-top,
+  .lock-bar,
+  .lock-more {
+    padding-inline: 0.25rem;
+  }
+}
+/* The narrowest phones need the room for the words. */
+@media (max-width: 359px) {
+  .lock-game .lock-daily {
+    padding-inline: 0.625rem;
+  }
+  .lock-daily svg {
+    display: none;
+  }
+}

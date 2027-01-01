@@ -1,0 +1,89 @@
+{
+  "name": "Klotside nihutamise pusle",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Klotside nihutamise pusle | Tasuta, päeva mõistatus, vihjed",
+  "summary": "Nihuta paadid eest ja vii punane välja.",
+  "description": "Mängi klotside nihutamise puslet tasuta: nihuta paadid eest ja vabasta punase tee. 1500 mõistatust kolmel tasemel, päeva mõistatus ja vihjed, mis ütlevad, miks.",
+  "keywords": "klotside nihutamise pusle, klotside nihutamine, nihutamispusle veebis, vii punane klots välja, klotsimäng, vabasta tee, loogikamäng klotsidega, päeva mõistatus",
+  "steps": [
+    "Vii punane paat paremal asuvast väravast välja.",
+    "Lohista paati edasi või tagasi. See ei pööra kunagi ega pääse teisest paadist läbi. Puudutus saadab selle nii kaugele, kui saab.",
+    "Püüa hakkama saada mitte rohkema käikude arvuga, kui näitab number laua kohal. Ühe paadi nihutamine on üks käik, ükskõik kui kaugele see läheb."
+  ],
+  "example": "Pikk paat on risti ees punase paadi real ja selle all on lühike. Nihuta lühike vasakule, siis pikk alla. Tee on vaba ja punane paat lahkub: kolm käiku.",
+  "faqs": [
+    {
+      "q": "Kas iga mõistatust saab lahendada?",
+      "a": "Jah. Iga mõistatuse juures on number laua kohal väikseim võimalik käikude arv. Selle leidmiseks vaatas arvuti läbi kõik seisud."
+    },
+    {
+      "q": "Kuidas klotside nihutamise puslet lahendada?",
+      "a": "Mõtle tagantpoolt ettepoole. Vaata, milline paat blokeerib punast, siis mida vajab see paat, et eest ära saada, ja nii edasi. Sageli peab paat kõigepealt oma sihist eemale liikuma."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib paadi, mida nihutada, näitab, kuhu see läheb, ja ütleb, millisele paadile see ruumi teeb. Vajuta nuppu uuesti ja mäng teeb käigu ära. See on alati osa lühimast lahendusest sinu seisust."
+    },
+    {
+      "q": "Kuidas käike loetakse?",
+      "a": "Ühe paadi nihutamine on üks käik, ükskõik kui kaugele see läheb ja mitu korda sa peatud. „Võta tagasi“ arvab selle käigu jälle maha."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks keskmise raskusega mõistatus, mis on kõigile sama ja vahetub keskööl."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse ja näitab sinu käikude arvu. Lahendust see ei näita."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Pooleli mõistatused ja järjest mängitud päevad, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "friend": "Sõber",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "moves": "Käigud",
+    "gameName": "Klotside nihutamise pusle",
+    "boardLabel": "Klotside nihutamise pusle",
+    "tapHint": "Nihuta paate ja vii punane väravast välja.",
+    "fewest": "Vähim võimalik käikude arv",
+    "undo": "Võta tagasi",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "level": "Tase",
+    "restart": "Alusta uuesti",
+    "redBoat": "Punane paat",
+    "boat": "Paat",
+    "whyOut": "Tee on vaba. Punane paat saab lahkuda.",
+    "whyWay": "Märgitud paat blokeerib punast. Nihuta see katkendjoonega kohale.",
+    "whyRoom": "Märgitud paat peab tegema ruumi valge katkendjoonega paadile.",
+    "whyPass": "Märgitud paat peab nüüd mööduma, enne kui teine tema tee sulgeb.",
+    "perfect": "Suurepärane! Vähemate käikudega pole võimalik."
+  }
+}

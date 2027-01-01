@@ -1,0 +1,89 @@
+{
+  "name": "Blockschiebepuzzle",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Blockschiebepuzzle online | Gratis, Tagesrätsel, Tipps",
+  "summary": "Schieb die Boote beiseite und bring das rote hinaus.",
+  "description": "Blockschiebepuzzle gratis spielen: Schieb die Boote beiseite und mach dem roten den Weg frei. 1.500 Rätsel in drei Stufen, Tagesrätsel und Tipps, die das Warum erklären.",
+  "keywords": "blockschiebepuzzle, blockschiebepuzzle online, schiebepuzzle mit blöcken, klötze schieben spiel, blockschiebespiel, unblock puzzle, schieberätsel, tagesrätsel",
+  "steps": [
+    "Bring das rote Boot durch das Tor auf der rechten Seite hinaus.",
+    "Zieh ein Boot vor oder zurück. Es dreht sich nie und kommt nicht durch ein anderes Boot hindurch. Tippst du es an, fährt es so weit, wie es geht.",
+    "Versuch, nicht mehr Züge zu brauchen, als die Zahl über dem Spielfeld angibt. Ein Boot zu schieben zählt als ein Zug, egal wie weit es fährt."
+  ],
+  "example": "Ein langes Boot liegt quer in der Reihe des roten Boots, und darunter liegt ein kurzes. Schieb das kurze Boot nach links und dann das lange nach unten. Der Weg ist frei, und das rote Boot fährt hinaus: drei Züge.",
+  "faqs": [
+    {
+      "q": "Ist jedes Rätsel lösbar?",
+      "a": "Ja. Bei jedem Rätsel ist die Zahl über dem Spielfeld die kleinste mögliche Zahl an Zügen. Ein Computer hat jede Stellung durchgerechnet, um sie zu finden."
+    },
+    {
+      "q": "Wie löse ich ein Blockschiebepuzzle?",
+      "a": "Denk rückwärts. Schau, welches Boot das rote blockiert, dann, was dieses Boot braucht, um aus dem Weg zu gehen, und so weiter. Oft muss ein Boot sich zuerst von seinem Ziel entfernen."
+    },
+    {
+      "q": "Was zeigen mir die Tipps?",
+      "a": "Ein Tipp markiert das Boot, das du bewegen sollst, zeigt, wohin es fährt, und sagt, welchem Boot es damit Platz macht. Drück die Taste noch einmal, und das Spiel macht den Zug. Er gehört immer zu einer kürzesten Lösung von deiner Stellung aus."
+    },
+    {
+      "q": "Wie werden die Züge gezählt?",
+      "a": "Ein Boot zu schieben ist ein Zug, egal wie weit es fährt und wie oft du anhältst. Mit „Rückgängig“ wird der Zug wieder abgezogen."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein mittelschweres Rätsel, das für alle gleich ist und um Mitternacht wechselt."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel und zeigt deine Zahl an Zügen. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Angefangene Rätsel und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "friend": "Freund",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "moves": "Züge",
+    "gameName": "Blockschiebepuzzle",
+    "boardLabel": "Blockschiebepuzzle",
+    "tapHint": "Schieb die Boote und bring das rote durch das Tor hinaus.",
+    "fewest": "Mindestens nötige Züge",
+    "undo": "Rückgängig",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "level": "Stufe",
+    "restart": "Neu anfangen",
+    "redBoat": "Rotes Boot",
+    "boat": "Boot",
+    "whyOut": "Der Weg ist frei. Das rote Boot kann hinaus.",
+    "whyWay": "Das markierte Boot blockiert das rote. Schieb es auf den gestrichelten Platz.",
+    "whyRoom": "Das markierte Boot muss Platz machen für das Boot mit der weißen gestrichelten Linie.",
+    "whyPass": "Das markierte Boot muss jetzt vorbei, bevor ihm ein anderes den Weg versperrt.",
+    "perfect": "Perfekt! Mit weniger Zügen geht es nicht."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Skjutklosspussel",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Skjutklosspussel online | Gratis, dagens pussel och tips",
+  "summary": "Skjut båtarna åt sidan och få ut den röda.",
+  "description": "Spela skjutklosspussel gratis: flytta undan båtarna och gör vägen fri för den röda. 1 500 pussel på tre nivåer, ett dagligt pussel och tips som förklarar varför.",
+  "keywords": "skjutklosspussel, skjutpussel med klossar, klosspussel online, flytta klossarna spel, unblock puzzle, skjutspel med klossar, dagens pussel",
+  "steps": [
+    "Få ut den röda båten genom porten till höger.",
+    "Dra en båt framåt eller bakåt. Den svänger aldrig och kan inte ta sig genom en annan båt. Ett tryck skickar den så långt det går.",
+    "Försök att inte behöva fler drag än talet ovanför brädet. Att skjuta en båt räknas som ett drag, hur långt den än åker."
+  ],
+  "example": "En lång båt ligger tvärs över den röda båtens rad, och en kort ligger nedanför. Flytta den korta båten åt vänster och sedan den långa nedåt. Vägen är fri och den röda båten åker ut: tre drag.",
+  "faqs": [
+    {
+      "q": "Går alla pussel att lösa?",
+      "a": "Ja. För varje pussel är talet ovanför brädet det minsta antal drag som går. En dator har gått igenom alla ställningar för att hitta det."
+    },
+    {
+      "q": "Hur löser jag ett skjutklosspussel?",
+      "a": "Tänk baklänges. Se vilken båt som blockerar den röda, sedan vad den båten behöver för att komma ur vägen, och så vidare. En båt måste ofta först bort från sitt mål."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar båten du ska flytta, visar vart den ska och säger vilken båt den gör plats för. Tryck på knappen igen så gör spelet draget. Det ingår alltid i en kortaste lösning från där du är."
+    },
+    {
+      "q": "Hur räknas dragen?",
+      "a": "Att skjuta en båt är ett drag, hur långt den än åker och hur ofta du än stannar. ”Ångra” tar bort draget från räkningen igen."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett medelsvårt pussel som är detsamma för alla och byts vid midnatt."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel och visar ditt antal drag. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Oavslutade pussel och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "friend": "Vän",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "moves": "Drag",
+    "gameName": "Skjutklosspussel",
+    "boardLabel": "Skjutklosspussel",
+    "tapHint": "Skjut båtarna och få ut den röda genom porten.",
+    "fewest": "Minsta möjliga antal drag",
+    "undo": "Ångra",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "level": "Nivå",
+    "restart": "Börja om",
+    "redBoat": "Röd båt",
+    "boat": "Båt",
+    "whyOut": "Vägen är fri. Den röda båten kan åka ut.",
+    "whyWay": "Den markerade båten blockerar den röda. Flytta den till den streckade platsen.",
+    "whyRoom": "Den markerade båten måste ge plats åt båten med den vita streckade linjen.",
+    "whyPass": "Den markerade båten måste förbi nu, innan en annan spärrar vägen för den.",
+    "perfect": "Perfekt! Det går inte med färre drag."
+  }
+}
