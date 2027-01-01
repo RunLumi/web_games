@@ -1,0 +1,111 @@
+{
+  "name": "Crossword Maker",
+  "categoryName": "Word & trivia",
+  "title": "Crossword Maker: Free, Printable, With Your Own Clues",
+  "summary": "Make a crossword from your own words and clues to send or print, or solve picture crosswords.",
+  "description": "Make a crossword from your own words and clues. Play it online, send it by link or print it with the answers. Free, no account. Daily picture crosswords too.",
+  "keywords": "crossword maker, free crossword maker, crossword puzzle maker, make your own crossword, printable crossword maker, crossword generator, picture crossword, crossword for kids",
+  "steps": [
+    "Press “Make your own crossword” and type each word with its clue. You can also paste a list.",
+    "Press “Make the puzzle”. The words are crossed and numbered for you. Send the link, or print the puzzle with its answers.",
+    "To solve a puzzle, tap a square, read the clue and tap the letters. In the ready puzzles each clue is a picture."
+  ],
+  "example": "Type PARIS with the clue “Capital of France” and SPAIN with the clue “Madrid is its capital”. The two words cross at a letter they share, such as the P.",
+  "faqs": [
+    {
+      "q": "How do I make my own crossword?",
+      "a": "Type 2 to 20 words and a clue for each one. The puzzle is ready at once. You can play it, send it by link or print it, without an account."
+    },
+    {
+      "q": "Can I print the crossword?",
+      "a": "Yes. “Print” puts the empty puzzle and its clues on one page and the answers on the next. It works for the ready puzzles too."
+    },
+    {
+      "q": "What happens when a word does not cross any other?",
+      "a": "It is still used. It gets its own place on the board, beside the words that cross."
+    },
+    {
+      "q": "Can I paste a list of words and clues?",
+      "a": "Yes. Put one word on each line, then a colon or a tab, then its clue. Two columns copied from a spreadsheet work as well."
+    },
+    {
+      "q": "What does the hint do?",
+      "a": "It puts one right letter into the word that you are solving. If a letter there is wrong, it corrects that one first."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One picture crossword that is the same for everyone who plays in this language. It changes at midnight, and it is larger at the weekend."
+    },
+    {
+      "q": "Who can see the words that I type?",
+      "a": "They stay in your browser until you share the link. The link contains the words, so anyone who has it can read them."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Unfinished puzzles, your best times without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "words": "Words",
+    "playReady": "Play a puzzle",
+    "linkShared": "Link ready to share.",
+    "clear": "Clear",
+    "processedLocally": "Your progress and your words stay on this device unless you share a link.",
+    "print": "Print",
+    "answers": "Answers",
+    "titleLabel": "Title (optional)",
+    "makePuzzle": "Make the puzzle",
+    "errorFew": "Enter at least two different words.",
+    "errorMany": "Enter 20 words at most.",
+    "errorLength": "A word needs 2 to 15 letters.",
+    "badLink": "This puzzle link is damaged.",
+    "sharePuzzle": "Share this puzzle",
+    "editWords": "Change the words",
+    "linkNote": "The link contains your words. Anyone who has it can read them.",
+    "gameName": "Crossword Maker",
+    "makeOwn": "Make your own crossword",
+    "boardLabel": "Crossword board",
+    "across": "Across",
+    "down": "Down",
+    "word": "Word",
+    "clue": "Clue",
+    "letters": "Letters",
+    "deleteLetter": "Delete letter",
+    "emptySquare": "empty",
+    "someWrong": "All squares are full, but some letters are wrong.",
+    "makerHelp": "Type each word with its clue, up to 20 words. You can also paste a list.",
+    "errorClue": "This word needs a clue:",
+    "errorTwice": "This word is there twice:",
+    "errorRoom": "This is too much for one link. Shorten the clues."
+  }
+}

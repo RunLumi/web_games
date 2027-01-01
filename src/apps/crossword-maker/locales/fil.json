@@ -1,0 +1,111 @@
+{
+  "name": "Gumawa ng Crossword",
+  "categoryName": "Mga word game at trivia",
+  "title": "Gumawa ng Crossword Puzzle: Libre, Puwedeng I-print",
+  "summary": "Gumawa ng crossword mula sa sarili mong mga salita at clue, o sagutan ang may mga larawan.",
+  "description": "Gumawa ng crossword mula sa sarili mong mga salita at clue. Laruin online, ipadala ang link o i-print kasama ang sagot. Libre, walang account.",
+  "keywords": "gumawa ng crossword puzzle, crossword maker, libreng crossword puzzle, crossword puzzle na puwedeng i-print, palaisipan, crossword generator, crossword pambata",
+  "steps": [
+    "Pindutin ang “Gumawa ng sarili mong crossword” at i-type ang bawat salita at ang clue nito. Puwede ring mag-paste ng listahan.",
+    "Pindutin ang “Gawin ang palaisipan”. Kusang pagkakrusin at bibilangan ang mga salita. Ipadala ang link, o i-print ang palaisipan kasama ang mga sagot.",
+    "Para sumagot, pindutin ang isang kahon, basahin ang clue at pindutin ang mga letra. Sa mga nakahandang palaisipan, larawan ang bawat clue."
+  ],
+  "example": "I-type ang BAHAY na may clue na “Tirahan ng pamilya” at ang BUWAN na may clue na “Lumiliwanag sa gabi”. Nagkakrus ang dalawang salita sa letrang pareho sa kanila, gaya ng B.",
+  "faqs": [
+    {
+      "q": "Paano gumawa ng sarili kong crossword?",
+      "a": "Mag-type ng 2 hanggang 20 salita at isang clue sa bawat isa. Handa na agad ang palaisipan. Puwede mo itong laruin, ipadala bilang link o i-print, kahit walang account."
+    },
+    {
+      "q": "Puwede bang i-print ang crossword?",
+      "a": "Oo. Inilalagay ng “I-print” ang blangkong palaisipan at mga clue sa isang pahina at ang mga sagot sa kasunod. Gumagana rin ito sa mga nakahandang palaisipan."
+    },
+    {
+      "q": "Paano kung may salitang hindi tumatawid sa iba?",
+      "a": "Gagamitin pa rin ito. May sarili itong puwesto sa board, katabi ng mga salitang nagkakrus."
+    },
+    {
+      "q": "Puwede ba akong mag-paste ng listahan ng mga salita at clue?",
+      "a": "Oo. Isang salita sa bawat linya, saka tutuldok-tuldok (:) o tab, saka ang clue. Gumagana rin ang dalawang column na kinopya mula sa spreadsheet."
+    },
+    {
+      "q": "Ano ang ginagawa ng pahiwatig?",
+      "a": "Naglalagay ito ng isang tamang letra sa salitang sinasagutan mo. Kung may maling letra roon, iyon muna ang itatama."
+    },
+    {
+      "q": "Ano ang puzzle ngayon?",
+      "a": "Isang crossword na may mga larawan na pareho para sa lahat ng naglalaro sa wikang ito. Nagbabago ito tuwing hatinggabi, at mas malaki tuwing Sabado at Linggo."
+    },
+    {
+      "q": "Sino ang makakakita sa mga salitang tina-type ko?",
+      "a": "Nananatili ang mga ito sa browser mo hanggang sa ibahagi mo ang link. Nasa link ang mga salita, kaya mababasa ito ng sinumang may link."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga palaisipang hindi pa tapos, ang pinakamabilis mong oras nang walang pahiwatig at ang sunod-sunod na araw ng paglalaro mo, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong puzzle",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "best": "Pinakamabilis",
+    "friend": "Kaibigan",
+    "newBest": "Bagong pinakamabilis na oras!",
+    "daily": "Puzzle ngayon",
+    "solved": "Nalutas!",
+    "time": "Oras",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na puzzle ng araw.",
+    "row": "Hanay",
+    "column": "Kolum",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "words": "Mga salita",
+    "playReady": "Maglaro na",
+    "linkShared": "Handa na ang link ng palaisipan.",
+    "clear": "Alisin lahat",
+    "processedLocally": "Nananatili sa device na ito ang progreso at mga salita mo, maliban kung magbahagi ka ng link.",
+    "print": "I-print",
+    "answers": "Mga sagot",
+    "titleLabel": "Pamagat (opsiyonal)",
+    "makePuzzle": "Gawin ang palaisipan",
+    "errorFew": "Maglagay ng hindi bababa sa dalawang magkaibang salita.",
+    "errorMany": "Hanggang 20 salita lang ang puwede.",
+    "errorLength": "Dapat may 2 hanggang 15 letra ang isang salita.",
+    "badLink": "Sira ang link ng palaisipang ito.",
+    "sharePuzzle": "Ibahagi ang palaisipan",
+    "editWords": "Palitan ang mga salita",
+    "linkNote": "Nasa link ang mga salita mo. Mababasa ito ng sinumang may link.",
+    "gameName": "Gumawa ng Crossword",
+    "makeOwn": "Gumawa ng sarili mong crossword",
+    "boardLabel": "Board ng crossword",
+    "across": "Pahalang",
+    "down": "Pababa",
+    "word": "Salita",
+    "clue": "Clue",
+    "letters": "Mga letra",
+    "deleteLetter": "Burahin ang letra",
+    "emptySquare": "blangko",
+    "someWrong": "Puno na ang lahat ng kahon, pero may maling letra.",
+    "makerHelp": "I-type ang bawat salita at clue nito, hanggang 20 salita. Puwede ring mag-paste ng listahan.",
+    "errorClue": "Kailangan ng clue ang salitang ito:",
+    "errorTwice": "Dalawang beses nakalagay ang salitang ito:",
+    "errorRoom": "Masyadong mahaba para sa isang link. Paikliin ang mga clue."
+  }
+}

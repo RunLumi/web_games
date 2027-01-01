@@ -1,0 +1,111 @@
+{
+  "name": "Ħallieq ta’ Tisliba",
+  "categoryName": "Kliem u kwizzijiet",
+  "title": "Oħloq tisliba: b’xejn, tista’ tistampaha, bil-ħjiel tiegħek",
+  "summary": "Agħmel tisliba bil-kliem u l-ħjiel tiegħek, jew solvi tislibiet bl-istampi.",
+  "description": "Oħloq tisliba bil-kliem u l-ħjiel tiegħek. Ilgħabha online, ibgħatha b’link jew stampaha bir-risposti. B’xejn, mingħajr kont. Kuljum tisliba bl-istampi.",
+  "keywords": "oħloq tisliba, agħmel tisliba, ġeneratur ta’ tislibiet, tisliba għall-istampar, tislibiet b’xejn, tisliba bl-istampi, tisliba għat-tfal, crossword bil-Malti",
+  "steps": [
+    "Agħfas “Oħloq it-tisliba tiegħek” u ikteb kull kelma bil-ħjiel tagħha. Tista’ wkoll twaħħal lista.",
+    "Agħfas “Oħloq it-tisliba”. Il-kliem jiġi msallab u nnumerat għalik. Ibgħat il-link, jew stampa t-tisliba bir-risposti.",
+    "Biex issolvi tisliba, tektek kaxxa, aqra l-ħjiel u tektek l-ittri. Fit-tislibiet lesti kull ħjiel huwa stampa."
+  ],
+  "example": "Ikteb XEMX bil-ħjiel “Tiddi binhar” u QAMAR bil-ħjiel “Jiddi billejl”. Iż-żewġ kelmiet jaqsmu lil xulxin f’ittra li għandhom it-tnejn, bħall-M.",
+  "faqs": [
+    {
+      "q": "Kif nagħmel it-tisliba tiegħi?",
+      "a": "Ikteb minn 2 sa 20 kelma u ħjiel għal kull waħda. It-tisliba tkun lesta mill-ewwel. Tista’ tilgħabha, tibgħatha b’link jew tistampaha, mingħajr kont."
+    },
+    {
+      "q": "Nista’ nistampa t-tisliba?",
+      "a": "Iva. “Stampa” jpoġġi t-tisliba vojta u l-ħjiel f’paġna waħda u r-risposti f’ta’ wara. Jaħdem ukoll għat-tislibiet lesti."
+    },
+    {
+      "q": "X’jiġri meta kelma ma taqsam lil ebda oħra?",
+      "a": "Xorta tintuża. Tingħata postha fit-tabella, ħdejn il-kliem li jaqsam lil xulxin."
+    },
+    {
+      "q": "Nista’ nwaħħal lista ta’ kliem u ħjiel?",
+      "a": "Iva. Poġġi kelma f’kull linja, imbagħad żewġ tikek jew tab, imbagħad il-ħjiel. Jaħdmu wkoll żewġ kolonni kkupjati minn spreadsheet."
+    },
+    {
+      "q": "X’jagħmel il-ħjiel tal-buttuna?",
+      "a": "Ipoġġi ittra tajba waħda fil-kelma li qed issolvi. Jekk hemm ittra ħażina, l-ewwel jikkoreġi dik."
+    },
+    {
+      "q": "X’inhu l-puzzle tal-jum?",
+      "a": "Tisliba bl-istampi li hija l-istess għal kull min jilgħab b’din il-lingwa. Tinbidel f’nofsillejl, u fi tmiem il-ġimgħa tkun akbar."
+    },
+    {
+      "q": "Min jista’ jara l-kliem li nikteb?",
+      "a": "Jibqa’ fil-browser tiegħek sakemm taqsam il-link. Il-link fih il-kliem, u għalhekk kull min għandu l-link jista’ jaqrah."
+    },
+    {
+      "q": "X’taħżen il-logħba?",
+      "a": "It-tislibiet mhux lesti, l-aħjar ħinijiet tiegħek bla ħjiel u l-jiem wara xulxin, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Puzzle ġdid",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "friend": "Ħabib",
+    "newBest": "Rekord ġdid!",
+    "daily": "Puzzle tal-jum",
+    "solved": "Solvut!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "dayStreak": "Jiem wara xulxin",
+    "nextDaily": "Il-puzzle ta’ kuljum li jmiss jasal f’nofsillejl.",
+    "row": "Ringiela",
+    "column": "Kolonna",
+    "level": "Livell",
+    "easy": "Faċli",
+    "medium": "Medju",
+    "hard": "Iebes",
+    "words": "Kliem",
+    "playReady": "Ilgħab tisliba",
+    "linkShared": "Il-link tat-tisliba lest biex jinqasam.",
+    "clear": "Ħassar kollox",
+    "processedLocally": "Il-progress u l-kliem tiegħek jibqgħu fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "print": "Stampa",
+    "answers": "Risposti",
+    "titleLabel": "Titlu (mhux obbligatorju)",
+    "makePuzzle": "Oħloq it-tisliba",
+    "errorFew": "Ikteb mill-inqas żewġ kelmiet differenti.",
+    "errorMany": "Ikteb mhux aktar minn 20 kelma.",
+    "errorLength": "Kelma jrid ikollha minn 2 sa 15-il ittra.",
+    "badLink": "Il-link ta’ din it-tisliba għandu ħsara.",
+    "sharePuzzle": "Aqsam din it-tisliba",
+    "editWords": "Ibdel il-kliem",
+    "linkNote": "Il-link fih il-kliem tiegħek. Kull min għandu l-link jista’ jaqrah.",
+    "gameName": "Ħallieq ta’ Tisliba",
+    "makeOwn": "Oħloq it-tisliba tiegħek",
+    "boardLabel": "Tabella tat-tisliba",
+    "across": "Mimduda",
+    "down": "Weqfin",
+    "word": "Kelma",
+    "clue": "Ħjiel",
+    "letters": "Ittri",
+    "deleteLetter": "Ħassar ittra",
+    "emptySquare": "vojta",
+    "someWrong": "Il-kaxex kollha mimlijin, imma xi ittri huma ħżiena.",
+    "makerHelp": "Ikteb kull kelma bil-ħjiel tagħha, sa 20 kelma. Tista’ wkoll twaħħal lista.",
+    "errorClue": "Din il-kelma teħtieġ ħjiel:",
+    "errorTwice": "Din il-kelma tinsab darbtejn:",
+    "errorRoom": "Dan huwa wisq għal link wieħed. Qassar il-ħjiel."
+  }
+}

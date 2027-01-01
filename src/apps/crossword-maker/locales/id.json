@@ -1,0 +1,111 @@
+{
+  "name": "Pembuat TTS",
+  "categoryName": "Game kata dan trivia",
+  "title": "Pembuat TTS: Teka-Teki Silang Gratis, Bisa Dicetak",
+  "summary": "Buat TTS dari kata dan petunjukmu sendiri untuk dikirim atau dicetak, atau isi TTS bergambar.",
+  "description": "Buat teka-teki silang dari kata dan petunjukmu. Mainkan online, kirim lewat tautan atau cetak dengan jawaban. Gratis, tanpa akun. Ada TTS bergambar harian.",
+  "keywords": "pembuat tts, buat teka teki silang, cara membuat tts sendiri, pembuat teka teki silang gratis, tts bisa dicetak, crossword maker, tts bergambar, tts untuk anak",
+  "steps": [
+    "Tekan “Buat TTS sendiri” lalu ketik tiap kata beserta petunjuknya. Kamu juga bisa menempel daftar.",
+    "Tekan “Jadikan soal”. Kata-katanya disilangkan dan diberi nomor untukmu. Kirim tautannya, atau cetak TTS beserta jawabannya.",
+    "Untuk mengisi, ketuk sebuah kotak, baca petunjuknya, lalu ketuk hurufnya. Di TTS yang sudah jadi, tiap petunjuk berupa gambar."
+  ],
+  "example": "Ketik BUKU dengan petunjuk “Kamu membacanya” dan SUSU dengan petunjuk “Minuman berwarna putih”. Kedua kata bersilang di huruf yang sama, misalnya U.",
+  "faqs": [
+    {
+      "q": "Bagaimana cara membuat TTS sendiri?",
+      "a": "Ketik 2 sampai 20 kata dan petunjuk untuk masing-masing. TTS langsung jadi. Kamu bisa mengisinya, mengirimnya lewat tautan, atau mencetaknya, tanpa akun."
+    },
+    {
+      "q": "Apakah TTS-nya bisa dicetak?",
+      "a": "Bisa. “Cetak” menaruh TTS kosong beserta petunjuknya di satu halaman dan jawabannya di halaman berikutnya. Ini juga berlaku untuk TTS yang sudah jadi."
+    },
+    {
+      "q": "Bagaimana jika ada kata yang tidak bersilang dengan kata lain?",
+      "a": "Kata itu tetap dipakai. Ia mendapat tempat sendiri di papan, di samping kata-kata yang bersilang."
+    },
+    {
+      "q": "Bisakah saya menempel daftar kata dan petunjuk?",
+      "a": "Bisa. Tulis satu kata per baris, lalu titik dua atau tab, lalu petunjuknya. Dua kolom yang disalin dari spreadsheet juga bisa."
+    },
+    {
+      "q": "Apa fungsi tombol petunjuk?",
+      "a": "Tombol itu mengisikan satu huruf yang benar ke kata yang sedang kamu kerjakan. Jika ada huruf yang salah, huruf itu diperbaiki dulu."
+    },
+    {
+      "q": "Apa itu soal harian?",
+      "a": "Satu TTS bergambar yang sama untuk semua orang yang bermain dalam bahasa ini. Soalnya berganti tengah malam, dan lebih besar di akhir pekan."
+    },
+    {
+      "q": "Siapa yang bisa melihat kata yang saya ketik?",
+      "a": "Kata itu tetap di browsermu sampai kamu membagikan tautannya. Tautan memuat kata-katanya, jadi siapa pun yang punya tautan bisa membacanya."
+    },
+    {
+      "q": "Apa yang disimpan permainan ini?",
+      "a": "Soal yang belum selesai, waktu terbaikmu tanpa petunjuk, dan jumlah hari bermain berturut-turut, hanya di browser ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit",
+    "words": "Kata",
+    "playReady": "Mainkan",
+    "linkShared": "Tautan teka-tekimu siap.",
+    "clear": "Bersihkan",
+    "processedLocally": "Kemajuan dan kata-katamu tetap di perangkat ini, kecuali kamu membagikan tautan.",
+    "print": "Cetak",
+    "answers": "Jawaban",
+    "titleLabel": "Judul (opsional)",
+    "makePuzzle": "Jadikan soal",
+    "errorFew": "Masukkan minimal dua kata yang berbeda.",
+    "errorMany": "Masukkan paling banyak 20 kata.",
+    "errorLength": "Satu kata harus terdiri dari 2 sampai 15 huruf.",
+    "badLink": "Tautan soal ini rusak.",
+    "sharePuzzle": "Bagikan soal ini",
+    "editWords": "Ubah kata",
+    "linkNote": "Tautan memuat kata-katamu. Siapa pun yang punya tautan bisa membacanya.",
+    "gameName": "Pembuat TTS",
+    "makeOwn": "Buat TTS sendiri",
+    "boardLabel": "Papan teka-teki silang",
+    "across": "Mendatar",
+    "down": "Menurun",
+    "word": "Kata",
+    "clue": "Petunjuk",
+    "letters": "Huruf",
+    "deleteLetter": "Hapus huruf",
+    "emptySquare": "kosong",
+    "someWrong": "Semua kotak sudah terisi, tetapi ada huruf yang salah.",
+    "makerHelp": "Ketik tiap kata beserta petunjuknya, paling banyak 20 kata. Kamu juga bisa menempel daftar.",
+    "errorClue": "Kata ini perlu petunjuk:",
+    "errorTwice": "Kata ini muncul dua kali:",
+    "errorRoom": "Ini terlalu panjang untuk satu tautan. Persingkat petunjuknya."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Ristikkogeneraattori",
+  "categoryName": "Sanat ja tietovisat",
+  "title": "Ristikkogeneraattori: tee oma ristikko ja tulosta ilmaiseksi",
+  "summary": "Tee ristikko omista sanoista, lähetä tai tulosta se, tai ratkaise kuvaristikoita.",
+  "description": "Tee ristikko omista sanoista ja vihjeistä. Pelaa netissä, jaa linkkinä tai tulosta ratkaisun kanssa. Ilmainen, ei tiliä. Joka päivä myös kuvaristikko.",
+  "keywords": "ristikkogeneraattori, tee oma ristikko, ristikon teko, ilmainen ristikko, tulostettava ristikko, sanaristikko, kuvaristikko, ristikko lapsille",
+  "steps": [
+    "Paina ”Tee oma ristikko” ja kirjoita jokainen sana ja sen vihje. Voit myös liittää listan.",
+    "Paina ”Luo ristikko”. Sanat risteytetään ja numeroidaan puolestasi. Lähetä linkki tai tulosta ristikko ratkaisuineen.",
+    "Ratkaise ristikkoa napauttamalla ruutua, lue vihje ja napauta kirjaimia. Valmiissa ristikoissa jokainen vihje on kuva."
+  ],
+  "example": "Kirjoita KISSA ja vihjeeksi ”Naukuva lemmikki” sekä KALA ja vihjeeksi ”Ui vedessä”. Sanat risteävät yhteisen kirjaimen, esimerkiksi K:n, kohdalla.",
+  "faqs": [
+    {
+      "q": "Miten teen oman ristikon?",
+      "a": "Kirjoita 2–20 sanaa ja jokaiselle vihje. Ristikko on heti valmis. Voit pelata sitä, lähettää sen linkkinä tai tulostaa sen ilman tiliä."
+    },
+    {
+      "q": "Voiko ristikon tulostaa?",
+      "a": "Voi. ”Tulosta” laittaa tyhjän ristikon ja vihjeet yhdelle sivulle ja ratkaisun seuraavalle. Se toimii myös valmiissa ristikoissa."
+    },
+    {
+      "q": "Mitä tapahtuu, jos sana ei risteä minkään muun kanssa?",
+      "a": "Se on silti mukana. Se saa oman paikkansa ruudukosta risteävien sanojen vierestä."
+    },
+    {
+      "q": "Voinko liittää listan sanoista ja vihjeistä?",
+      "a": "Voit. Kirjoita yksi sana riville, sitten kaksoispiste tai sarkain ja sen vihje. Myös taulukosta kopioidut kaksi saraketta käyvät."
+    },
+    {
+      "q": "Mitä Vihje-nappi tekee?",
+      "a": "Se lisää yhden oikean kirjaimen sanaan, jota olet ratkaisemassa. Jos sanassa on väärä kirjain, se korjataan ensin."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kuvaristikko, joka on sama kaikille tällä kielellä pelaaville. Se vaihtuu keskiyöllä, ja viikonloppuisin se on isompi."
+    },
+    {
+      "q": "Kuka näkee kirjoittamani sanat?",
+      "a": "Ne pysyvät selaimessasi, kunnes jaat linkin. Linkki sisältää sanat, joten jokainen, jolla se on, voi lukea ne."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Keskeneräiset ristikot, parhaat aikasi ilman vihjeitä ja peräkkäiset pelipäiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "words": "Sanat",
+    "playReady": "Pelaa",
+    "linkShared": "Pulman linkki on valmis.",
+    "clear": "Tyhjennä",
+    "processedLocally": "Edistymisesi ja sanasi pysyvät tällä laitteella, ellet jaa linkkiä.",
+    "print": "Tulosta",
+    "answers": "Ratkaisu",
+    "titleLabel": "Otsikko (valinnainen)",
+    "makePuzzle": "Luo ristikko",
+    "errorFew": "Kirjoita vähintään kaksi eri sanaa.",
+    "errorMany": "Kirjoita enintään 20 sanaa.",
+    "errorLength": "Sanassa pitää olla 2–15 kirjainta.",
+    "badLink": "Ristikon linkki on viallinen.",
+    "sharePuzzle": "Jaa ristikko",
+    "editWords": "Muuta sanoja",
+    "linkNote": "Linkki sisältää sanasi. Jokainen, jolla se on, voi lukea ne.",
+    "gameName": "Ristikkogeneraattori",
+    "makeOwn": "Tee oma ristikko",
+    "boardLabel": "Ristikkoruudukko",
+    "across": "Vaakaan",
+    "down": "Pystyyn",
+    "word": "Sana",
+    "clue": "Vihje",
+    "letters": "Kirjaimet",
+    "deleteLetter": "Poista kirjain",
+    "emptySquare": "tyhjä",
+    "someWrong": "Kaikki ruudut ovat täynnä, mutta osa kirjaimista on väärin.",
+    "makerHelp": "Kirjoita jokainen sana ja sen vihje, enintään 20 sanaa. Voit myös liittää listan.",
+    "errorClue": "Tältä sanalta puuttuu vihje:",
+    "errorTwice": "Tämä sana on kahdesti:",
+    "errorRoom": "Tämä on liikaa yhteen linkkiin. Lyhennä vihjeitä."
+  }
+}

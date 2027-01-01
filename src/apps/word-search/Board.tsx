@@ -8,7 +8,7 @@ import {
   type PointerEvent,
 } from 'react';
 import { widestPart } from '../../lib/game/word-size';
-import { isRightToLeft } from './letters';
+import { isRightToLeft } from '../../lib/game/letters';
 import { cellsAlong, type Hint, type Line, type Marks, type Puzzle } from './rules';
 
 type BoardProps = {

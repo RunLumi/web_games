@@ -1,0 +1,111 @@
+{
+  "name": "Créateur de mots croisés",
+  "categoryName": "Mots et quiz",
+  "title": "Créer des mots croisés gratuits à imprimer",
+  "summary": "Créez une grille avec vos mots à envoyer ou imprimer, ou résolvez des mots croisés en images.",
+  "description": "Créez des mots croisés avec vos mots et définitions. Jouez en ligne, envoyez un lien ou imprimez avec solutions. Gratuit, sans compte. Une grille par jour.",
+  "keywords": "créer mots croisés, créateur de mots croisés, générateur de mots croisés gratuit, mots croisés à imprimer, faire ses mots croisés, mots croisés en images, mots croisés enfants",
+  "steps": [
+    "Appuyez sur « Créer mes mots croisés » et écrivez chaque mot avec sa définition. Vous pouvez aussi coller une liste.",
+    "Appuyez sur « Créer la grille ». Les mots sont croisés et numérotés pour vous. Envoyez le lien ou imprimez la grille avec ses solutions.",
+    "Pour résoudre une grille, touchez une case, lisez la définition et touchez les lettres. Dans les grilles prêtes, chaque définition est une image."
+  ],
+  "example": "Écrivez CHAT avec la définition « Il fait miaou » et ARBRE avec la définition « Il a des feuilles ». Les deux mots se croisent sur une lettre commune, comme le A.",
+  "faqs": [
+    {
+      "q": "Comment créer mes propres mots croisés ?",
+      "a": "Écrivez de 2 à 20 mots et une définition pour chacun. La grille est prête aussitôt. Vous pouvez y jouer, l’envoyer par lien ou l’imprimer, sans compte."
+    },
+    {
+      "q": "Peut-on imprimer les mots croisés ?",
+      "a": "Oui. « Imprimer » met la grille vide et ses définitions sur une page, et les solutions sur la suivante. Cela marche aussi pour les grilles prêtes."
+    },
+    {
+      "q": "Que se passe-t-il si un mot n’en croise aucun autre ?",
+      "a": "Il est quand même utilisé. Il a sa propre place sur la grille, à côté des mots qui se croisent."
+    },
+    {
+      "q": "Puis-je coller une liste de mots et de définitions ?",
+      "a": "Oui. Mettez un mot par ligne, puis deux-points ou une tabulation, puis sa définition. Deux colonnes copiées d’un tableur conviennent aussi."
+    },
+    {
+      "q": "À quoi sert l’indice ?",
+      "a": "Il place une bonne lettre dans le mot que vous cherchez. Si une lettre y est fausse, il la corrige d’abord."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Des mots croisés en images, les mêmes pour tous ceux qui jouent dans cette langue. La grille change à minuit et elle est plus grande le week-end."
+    },
+    {
+      "q": "Qui peut voir les mots que j’écris ?",
+      "a": "Ils restent dans votre navigateur tant que vous ne partagez pas le lien. Le lien contient les mots : toute personne qui l’a peut donc les lire."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Les grilles non terminées, vos meilleurs temps sans indice et vos jours d’affilée, seulement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "words": "Mots",
+    "playReady": "Jouer à une grille",
+    "linkShared": "Le lien de votre grille est prêt.",
+    "clear": "Tout effacer",
+    "processedLocally": "Votre progression et vos mots restent sur cet appareil, sauf si vous partagez un lien.",
+    "print": "Imprimer",
+    "answers": "Solutions",
+    "titleLabel": "Titre (facultatif)",
+    "makePuzzle": "Créer la grille",
+    "errorFew": "Écrivez au moins deux mots différents.",
+    "errorMany": "Écrivez 20 mots au maximum.",
+    "errorLength": "Un mot doit avoir de 2 à 15 lettres.",
+    "badLink": "Le lien de cette grille est abîmé.",
+    "sharePuzzle": "Partager cette grille",
+    "editWords": "Modifier les mots",
+    "linkNote": "Le lien contient vos mots. Toute personne qui l’a peut les lire.",
+    "gameName": "Créateur de mots croisés",
+    "makeOwn": "Créer mes mots croisés",
+    "boardLabel": "Grille de mots croisés",
+    "across": "Horizontal",
+    "down": "Vertical",
+    "word": "Mot",
+    "clue": "Définition",
+    "letters": "Lettres",
+    "deleteLetter": "Effacer",
+    "emptySquare": "vide",
+    "someWrong": "Toutes les cases sont remplies, mais des lettres sont fausses.",
+    "makerHelp": "Écrivez chaque mot avec sa définition, jusqu’à 20 mots. Vous pouvez aussi coller une liste.",
+    "errorClue": "Ce mot n’a pas de définition :",
+    "errorTwice": "Ce mot est en double :",
+    "errorRoom": "C’est trop long pour un seul lien. Raccourcissez les définitions."
+  }
+}

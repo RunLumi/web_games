@@ -1,0 +1,17 @@
+---
+import App from './App';
+import type { AppProps as Props } from '../../lib/model';
+
+// Only the words of this page's language go into it, so the first puzzle needs no second request.
+const files = import.meta.glob<{ default: string[] }>('./words/*.json', { eager: true });
+const words = files[`./words/${Astro.props.lang}.json`].default;
+---
+
+<App
+  lang={Astro.props.lang}
+  ui={Astro.props.ui}
+  common={Astro.props.common}
+  next={Astro.props.next}
+  words={words}
+  client:load
+/>

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
-import { capitals, isRightToLeft, lettersOf } from '../src/apps/word-search/letters.ts';
+import { capitals, isRightToLeft, lettersOf } from '../src/lib/game/letters.ts';
 import {
   dailyPuzzleOf,
   isDamagedLink,

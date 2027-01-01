@@ -1,0 +1,111 @@
+{
+  "name": "Kryžiažodžių kūrėjas",
+  "categoryName": "Žodžiai ir viktorinos",
+  "title": "Kryžiažodžių kūrimas: nemokamai, su savo klausimais",
+  "summary": "Sukurk kryžiažodį iš savo žodžių ir klausimų arba spręsk kryžiažodžius su paveikslėliais.",
+  "description": "Sukurk kryžiažodį iš savo žodžių ir klausimų. Spręsk internete, siųsk nuorodą ar spausdink su atsakymais. Nemokamai, be paskyros. Kasdien ir paveikslėlių.",
+  "keywords": "kryžiažodžių kūrimas, sukurti kryžiažodį, kryžiažodžių generatorius, nemokami kryžiažodžiai, spausdinami kryžiažodžiai, kryžiažodžiai vaikams",
+  "steps": [
+    "Paspausk „Sukurkite savo kryžiažodį“ ir įrašyk kiekvieną žodį su jo klausimu. Galima ir įklijuoti sąrašą.",
+    "Paspausk „Kurti galvosūkį“. Žodžiai bus sukryžiuoti ir sunumeruoti. Nusiųsk nuorodą arba išspausdink kryžiažodį su atsakymais.",
+    "Norėdamas spręsti, paliesk langelį, perskaityk klausimą ir spaudyk raides. Paruoštuose kryžiažodžiuose kiekvienas klausimas yra paveikslėlis."
+  ],
+  "example": "Įrašyk SAULĖ su klausimu „Šviečia dieną“ ir MĖNULIS su klausimu „Šviečia naktį“. Žodžiai susikerta ties bendra raide, pavyzdžiui, L.",
+  "faqs": [
+    {
+      "q": "Kaip sukurti savo kryžiažodį?",
+      "a": "Įrašyk nuo 2 iki 20 žodžių ir po klausimą kiekvienam. Kryžiažodis iškart paruoštas. Gali jį spręsti, nusiųsti nuorodą arba išspausdinti, be paskyros."
+    },
+    {
+      "q": "Ar kryžiažodį galima išspausdinti?",
+      "a": "Taip. „Spausdinti“ tuščią kryžiažodį ir klausimus sudeda į vieną puslapį, o atsakymus į kitą. Tai veikia ir su paruoštais kryžiažodžiais."
+    },
+    {
+      "q": "Kas nutinka, jei žodis nesikerta su jokiu kitu?",
+      "a": "Jis vis tiek panaudojamas. Jis gauna savo vietą lentoje, šalia susikertančių žodžių."
+    },
+    {
+      "q": "Ar galima įklijuoti žodžių ir klausimų sąrašą?",
+      "a": "Taip. Kiekvienoje eilutėje įrašyk vieną žodį, tada dvitaškį arba tabuliaciją ir klausimą. Tinka ir du stulpeliai, nukopijuoti iš skaičiuoklės."
+    },
+    {
+      "q": "Ką daro užuomina?",
+      "a": "Ji įrašo vieną teisingą raidę į sprendžiamą žodį. Jei kuri nors raidė jame neteisinga, pirmiausia pataiso ją."
+    },
+    {
+      "q": "Kas yra dienos galvosūkis?",
+      "a": "Tai kryžiažodis su paveikslėliais, vienodas visiems, žaidžiantiems šia kalba. Jis pasikeičia vidurnaktį, o savaitgalį būna didesnis."
+    },
+    {
+      "q": "Kas mato mano įrašytus žodžius?",
+      "a": "Jie lieka tavo naršyklėje, kol nepasidaliji nuoroda. Nuorodoje yra tavo žodžiai, todėl juos gali perskaityti kiekvienas, kas ją turi."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Nebaigtus galvosūkius, geriausius tavo laikus be užuominų ir dienas iš eilės – tik šioje naršyklėje."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "newGame": "Naujas galvosūkis",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "you": "Tu",
+    "best": "Rekordas",
+    "friend": "Draugas",
+    "newBest": "Naujas geriausias laikas!",
+    "daily": "Dienos galvosūkis",
+    "solved": "Išspręsta!",
+    "time": "Laikas",
+    "hint": "Užuomina",
+    "hints": "Panaudotos užuominos",
+    "dayStreak": "Dienos iš eilės",
+    "nextDaily": "Kitas dienos galvosūkis pasirodys vidurnaktį.",
+    "row": "Eilutė",
+    "column": "Stulpelis",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "words": "Žodžiai",
+    "playReady": "Žaisti",
+    "linkShared": "Galvosūkio nuoroda paruošta bendrinti.",
+    "clear": "Išvalyti",
+    "processedLocally": "Pažanga ir tavo žodžiai lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
+    "print": "Spausdinti",
+    "answers": "Atsakymai",
+    "titleLabel": "Pavadinimas (neprivaloma)",
+    "makePuzzle": "Kurti galvosūkį",
+    "errorFew": "Įrašyk bent du skirtingus žodžius.",
+    "errorMany": "Įrašyk ne daugiau kaip 20 žodžių.",
+    "errorLength": "Žodį turi sudaryti nuo 2 iki 15 raidžių.",
+    "badLink": "Šio galvosūkio nuoroda sugadinta.",
+    "sharePuzzle": "Bendrinti galvosūkį",
+    "editWords": "Keisti žodžius",
+    "linkNote": "Nuorodoje yra tavo žodžiai. Juos gali perskaityti kiekvienas, kas ją turi.",
+    "gameName": "Kryžiažodžių kūrėjas",
+    "makeOwn": "Sukurkite savo kryžiažodį",
+    "boardLabel": "Kryžiažodžio lenta",
+    "across": "Horizontaliai",
+    "down": "Vertikaliai",
+    "word": "Žodis",
+    "clue": "Klausimas",
+    "letters": "Raidės",
+    "deleteLetter": "Trinti raidę",
+    "emptySquare": "tuščia",
+    "someWrong": "Visi langeliai užpildyti, bet kai kurios raidės neteisingos.",
+    "makerHelp": "Įrašyk kiekvieną žodį su klausimu, iki 20 žodžių. Galima ir įklijuoti sąrašą.",
+    "errorClue": "Šiam žodžiui reikia klausimo:",
+    "errorTwice": "Šis žodis įrašytas du kartus:",
+    "errorRoom": "Vienai nuorodai to per daug. Sutrumpink klausimus."
+  }
+}

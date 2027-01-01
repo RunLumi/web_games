@@ -1,0 +1,111 @@
+{
+  "name": "Kryssordmaker",
+  "categoryName": "Ord og quiz",
+  "title": "Lag kryssord gratis, med egne hint og utskrift",
+  "summary": "Lag et kryssord av egne ord til å sende eller skrive ut, eller løs bildekryssord.",
+  "description": "Lag kryssord med egne ord og hint. Spill på nett, send en lenke eller skriv ut med fasit. Gratis og uten konto. Nytt bildekryssord hver dag.",
+  "keywords": "lage kryssord, lag ditt eget kryssord, kryssordmaker, kryssordgenerator gratis, kryssord til utskrift, bildekryssord, kryssord for barn",
+  "steps": [
+    "Trykk på «Lag ditt eget kryssord» og skriv inn hvert ord med hint. Du kan også lime inn en liste.",
+    "Trykk på «Lag oppgaven». Ordene blir krysset og nummerert for deg. Send lenken eller skriv ut kryssordet med fasit.",
+    "For å løse et kryssord trykker du på en rute, leser hintet og trykker på bokstavene. I de ferdige kryssordene er hvert hint et bilde."
+  ],
+  "example": "Skriv KATT med hintet «Sier mjau» og TRE med hintet «Har stamme og blader». De to ordene krysser i en bokstav de har felles, for eksempel T.",
+  "faqs": [
+    {
+      "q": "Hvordan lager jeg mitt eget kryssord?",
+      "a": "Skriv inn 2 til 20 ord og et hint til hvert. Kryssordet er klart med en gang. Du kan spille det, sende det med lenke eller skrive det ut, uten konto."
+    },
+    {
+      "q": "Kan jeg skrive ut kryssordet?",
+      "a": "Ja. «Skriv ut» setter det tomme kryssordet og hintene på én side og fasiten på den neste. Det virker også for de ferdige kryssordene."
+    },
+    {
+      "q": "Hva skjer hvis et ord ikke krysser noe annet?",
+      "a": "Det blir brukt likevel. Det får sin egen plass på brettet, ved siden av ordene som krysser."
+    },
+    {
+      "q": "Kan jeg lime inn en liste med ord og hint?",
+      "a": "Ja. Skriv ett ord på hver linje, så kolon eller tabulator og deretter hintet. To kolonner kopiert fra et regneark går også fint."
+    },
+    {
+      "q": "Hva gjør hintknappen?",
+      "a": "Den setter inn én riktig bokstav i ordet du løser. Hvis en bokstav der er feil, rettes den først."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "Et bildekryssord som er likt for alle som spiller på dette språket. Det byttes ved midnatt og er større i helgen."
+    },
+    {
+      "q": "Hvem kan se ordene jeg skriver?",
+      "a": "De blir i nettleseren din til du deler lenken. Lenken inneholder ordene, så alle som har den, kan lese dem."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Uferdige oppgaver, de beste tidene dine uten hint og hvor mange dager på rad du har spilt, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "words": "Ord",
+    "playReady": "Spill en oppgave",
+    "linkShared": "Oppgavelinken er klar til å deles.",
+    "clear": "Tøm",
+    "processedLocally": "Fremgangen og ordene dine blir på denne enheten hvis du ikke deler en lenke.",
+    "print": "Skriv ut",
+    "answers": "Fasit",
+    "titleLabel": "Tittel (valgfritt)",
+    "makePuzzle": "Lag oppgaven",
+    "errorFew": "Skriv inn minst to forskjellige ord.",
+    "errorMany": "Skriv inn høyst 20 ord.",
+    "errorLength": "Et ord må ha 2 til 15 bokstaver.",
+    "badLink": "Lenken til oppgaven er ødelagt.",
+    "sharePuzzle": "Del oppgaven",
+    "editWords": "Endre ordene",
+    "linkNote": "Lenken inneholder ordene dine. Alle som har den, kan lese dem.",
+    "gameName": "Kryssordmaker",
+    "makeOwn": "Lag ditt eget kryssord",
+    "boardLabel": "Kryssordbrett",
+    "across": "Vannrett",
+    "down": "Loddrett",
+    "word": "Ord",
+    "clue": "Hint",
+    "letters": "Bokstaver",
+    "deleteLetter": "Slett",
+    "emptySquare": "tom",
+    "someWrong": "Alle rutene er fylt, men noen bokstaver er feil.",
+    "makerHelp": "Skriv inn hvert ord med hint, opptil 20 ord. Du kan også lime inn en liste.",
+    "errorClue": "Dette ordet mangler et hint:",
+    "errorTwice": "Dette ordet står to ganger:",
+    "errorRoom": "Dette er for mye for én lenke. Gjør hintene kortere."
+  }
+}

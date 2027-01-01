@@ -1,0 +1,561 @@
+/* A lido on a hot day: white tiles in turquoise water, numbers like depth marks, a coral cap. */
+.pool-game {
+  --page: #8fdbe3;
+  --leaf: #d8f3f5;
+  --ink: #0b2b45;
+  --paper: #ffffff;
+  --edge: #1f6f86;
+  --mark: #a8211a;
+  --word: #fff0a6;
+  --here: #ffc83d;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 0.5rem;
+  background: var(--page);
+  color: var(--ink);
+}
+.workbench .pool-game :is(p, strong, b) {
+  margin: 0;
+  color: inherit;
+}
+.pool-game button {
+  color: inherit;
+}
+.pool-game svg {
+  flex: none;
+}
+.pool-top,
+.pool-title,
+.pool-actions,
+.pool-choices,
+.pool-maker {
+  width: min(100%, 36rem);
+}
+.pool-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.pool-game .pool-daily {
+  min-width: 0;
+  min-height: 44px;
+  margin-inline-end: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--mark);
+  border-radius: 0.5rem;
+  color: var(--mark);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: start;
+}
+.pool-daily span,
+.pool-button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.pool-game .pool-daily[aria-pressed='true'] {
+  background: var(--mark);
+  color: #fff;
+}
+.pool-time {
+  font: 650 1.1875rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.pool-full {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--edge);
+  border-radius: 0.5rem;
+}
+.pool-round {
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+}
+.pool-title {
+  text-align: center;
+  font-size: 1.0625rem;
+  overflow-wrap: anywhere;
+}
+.pool-stage {
+  width: 100%;
+  overflow-x: auto;
+  container-type: inline-size;
+}
+.pool-board {
+  --cell: max(1.5rem, min(var(--most, 3.25rem), 100cqi / var(--columns)));
+  width: calc(var(--cell) * var(--columns));
+  display: grid;
+  grid-template-columns: repeat(var(--columns), var(--cell));
+  grid-auto-rows: var(--cell);
+  margin-inline: auto;
+}
+.pool-game .pool-cell {
+  position: relative;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--edge);
+  border-radius: 12%;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: calc(var(--cell) * 0.58);
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  scroll-margin: 5rem 1rem 18rem;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+.pool-game .pool-cell.is-wide {
+  font-size: calc(var(--cell) * 0.46);
+}
+.pool-game .pool-cell.is-widest {
+  font-size: calc(var(--cell) * 0.34);
+}
+.pool-cell small {
+  position: absolute;
+  inset-block-start: 4%;
+  inset-inline-start: 7%;
+  color: var(--ink);
+  font-size: max(0.5625rem, calc(var(--cell) * 0.24));
+  font-weight: 650;
+  line-height: 1;
+}
+.pool-cell > span {
+  padding-block-start: 12%;
+}
+.pool-game .pool-cell.is-word {
+  background: var(--word);
+}
+.pool-game .pool-cell.is-chosen {
+  background: var(--here);
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+.pool-game .pool-cell.is-given {
+  color: var(--mark);
+}
+.pool-game .pool-cell:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: -3px;
+}
+.pool-pad {
+  position: sticky;
+  z-index: 2;
+  bottom: 0;
+  width: min(100%, 36rem);
+  display: grid;
+  gap: 0.375rem;
+  padding: 0.5rem;
+  border-radius: 0.75rem 0.75rem 0 0;
+  background: var(--page);
+}
+.pool-now {
+  min-height: 2.75rem;
+  display: block;
+  align-content: center;
+  text-align: center;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.pool-now .pool-clue {
+  font-size: 1.0625rem;
+  font-weight: 650;
+}
+.workbench .pool-game .pool-now.is-wrong {
+  color: #8c1710;
+  font-weight: 700;
+}
+.pool-game .pool-clue.is-picture {
+  display: inline-block;
+  font-size: 2rem;
+  line-height: 1;
+  vertical-align: middle;
+}
+.pool-keys {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(44px, 1fr));
+  gap: 0.25rem;
+}
+.pool-game .pool-keys button {
+  min-width: 0;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-block-end: 3px solid #b9d9de;
+  border-radius: 0.5rem;
+  background: var(--paper);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+  touch-action: manipulation;
+}
+.pool-game .pool-keys button:hover {
+  background: var(--word);
+}
+.pool-game .pool-keys .is-delete {
+  background: var(--ink);
+  border-color: #000;
+  color: #fff;
+}
+.pool-game .pool-keys .is-delete:hover {
+  background: var(--edge);
+}
+.pool-game .pool-keys button:active {
+  transform: translateY(2px);
+}
+.pool-game :is(.pool-keys, .pool-clues) button:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: 0;
+}
+.pool-clues {
+  width: min(100%, 36rem);
+  display: grid;
+  gap: 0.75rem;
+}
+.workbench .pool-game .pool-clues h3 {
+  margin: 0 0 0.25rem;
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 750;
+}
+.workbench .pool-game :is(.pool-clues ol, .pool-rows) {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.workbench .pool-game :is(.pool-clues, .pool-rows) li {
+  min-width: 0;
+  margin: 0;
+}
+.pool-game .pool-clues button {
+  width: 100%;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.625rem;
+  border: 2px solid transparent;
+  border-radius: 0.5rem;
+  background: var(--leaf);
+  line-height: 1.3;
+  text-align: start;
+}
+.pool-clues button b {
+  min-width: 1.5rem;
+  font-family: var(--mono);
+}
+.pool-clues button .pool-clue {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.pool-game .pool-clues button.is-full {
+  border-color: var(--leaf);
+  background: transparent;
+}
+.pool-game .pool-clues button[aria-current='true'] {
+  border-color: var(--ink);
+  background: var(--word);
+}
+.pool-game .pool-clues button:hover {
+  border-color: var(--edge);
+}
+.pool-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  text-align: center;
+  scroll-margin-block: 1rem 2rem;
+}
+.pool-result:focus {
+  outline: none;
+}
+.workbench .pool-game .pool-solved {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.workbench .pool-game .pool-record {
+  padding: 0.25rem 0.875rem;
+  background: var(--paper);
+  font-weight: 700;
+}
+.pool-actions {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+}
+.pool-game .pool-button {
+  min-height: 48px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--ink);
+  border-radius: 0.5rem;
+  background: var(--leaf);
+  font-weight: 650;
+  line-height: 1.15;
+}
+.pool-game .pool-button.is-main {
+  border-color: var(--mark);
+  background: var(--mark);
+  color: #fff;
+}
+.pool-game :is(.pool-button, .pool-full):hover {
+  border-color: var(--mark);
+}
+.pool-button:active {
+  transform: translateY(1px);
+}
+.pool-game :is(.pool-button, .pool-daily, .pool-full):focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: 2px;
+}
+.pool-notice,
+.pool-note {
+  text-align: center;
+}
+/* They stay in the page while empty, so that screen readers announce what comes into them. */
+.pool-notice:empty {
+  position: absolute;
+}
+.pool-choices {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 2px solid var(--ink);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.pool-choices button {
+  min-height: 44px;
+  padding: 0.375rem 0.25rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.pool-choices button + button {
+  border-inline-start: 2px solid var(--ink);
+}
+.pool-game .pool-choices button[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+.pool-game .pool-choices button:not([aria-pressed='true']):hover {
+  background: var(--leaf);
+}
+.pool-game .pool-choices button:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: -4px;
+}
+.pool-maker {
+  display: grid;
+  gap: 0.75rem;
+}
+.pool-field {
+  display: grid;
+  gap: 0.25rem;
+}
+.pool-field label {
+  color: var(--ink);
+  font-weight: 650;
+}
+.pool-rows li {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: 0.375rem;
+}
+.pool-rows b {
+  font-family: var(--mono);
+}
+.pool-game .pool-maker input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.5rem 0.625rem;
+  border: 2px solid var(--edge);
+  border-radius: 0.5rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.pool-game .pool-maker input::placeholder {
+  color: #4d6b7a;
+  opacity: 1;
+}
+.pool-game .pool-maker input[aria-invalid='true'] {
+  border-color: var(--mark);
+}
+.pool-game .pool-maker input:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: 1px;
+}
+.workbench .pool-game .pool-problem {
+  color: #8c1710;
+  font-weight: 650;
+}
+.pool-game:fullscreen,
+.pool-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+}
+.pool-game:is(:fullscreen, .game-fullscreen-fallback) {
+  --most: 4.25rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pool-cell.is-given > span {
+    animation: pool-drop 220ms ease-out;
+  }
+}
+@keyframes pool-drop {
+  from {
+    transform: translateY(-40%);
+    opacity: 0;
+  }
+}
+/* On a phone the board fills the screen, so its squares are as large as they can be. */
+@media (max-width: 480px) {
+  .pool-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .pool-game {
+    gap: 0.5rem;
+    padding: 0.5rem;
+  }
+  .pool-pad {
+    padding-inline: 0;
+  }
+}
+@media (min-width: 60rem) {
+  .pool-round {
+    grid-template-columns: minmax(0, 3fr) minmax(16rem, 2fr);
+    column-gap: 1.5rem;
+    align-items: start;
+  }
+  .pool-round > * {
+    grid-column: 1;
+  }
+  .pool-round > .pool-clues {
+    grid-column: 2;
+    grid-row: 1 / span 6;
+  }
+}
+
+/* The sheets of paper replace the whole page in print. */
+.pool-sheets {
+  display: none;
+}
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  body:has(> .pool-sheets) {
+    background: #fff;
+  }
+  body:has(> .pool-sheets) > :not(.pool-sheets) {
+    display: none !important;
+  }
+  .pool-sheets {
+    display: block;
+    color: #000;
+    font-family: inherit;
+  }
+  .pool-page + .pool-page {
+    break-before: page;
+  }
+  .pool-page :is(h1, h2, p, b) {
+    margin: 0;
+    color: #000;
+  }
+  .pool-page h1 {
+    margin-block-end: 5mm;
+    font-size: 20pt;
+    text-align: center;
+  }
+  .pool-page h2 {
+    margin-block-end: 1.5mm;
+    font-size: 13pt;
+  }
+  .pool-print-board {
+    --cell: min(11mm, 180mm / var(--columns), 150mm / var(--rows));
+    width: calc(var(--cell) * var(--columns));
+    display: grid;
+    grid-template-columns: repeat(var(--columns), var(--cell));
+    grid-auto-rows: var(--cell);
+    margin-inline: auto;
+    break-inside: avoid;
+  }
+  .pool-print-board span {
+    position: relative;
+    display: grid;
+    place-items: center;
+    margin: 0 -0.3mm -0.3mm 0;
+    border: 0.3mm solid #000;
+    font-size: calc(var(--cell) * 0.55);
+    font-weight: 600;
+    line-height: 1;
+  }
+  .pool-print-board .is-wide {
+    font-size: calc(var(--cell) * 0.44);
+  }
+  .pool-print-board .is-widest {
+    font-size: calc(var(--cell) * 0.32);
+  }
+  .pool-print-board small {
+    position: absolute;
+    inset-block-start: 0.4mm;
+    inset-inline-start: 0.6mm;
+    font-size: max(5.5pt, calc(var(--cell) * 0.24));
+    font-weight: 500;
+  }
+  .pool-print-clues {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8mm;
+    margin-block: 6mm 4mm;
+  }
+  .pool-print-clues p {
+    margin-block-end: 1.5mm;
+    font-size: 12pt;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+    break-inside: avoid;
+  }
+  .pool-print-clues .is-picture {
+    font-size: 20pt;
+  }
+  .pool-page .pool-address {
+    color: #444;
+    font-size: 9pt;
+    text-align: center;
+  }
+}

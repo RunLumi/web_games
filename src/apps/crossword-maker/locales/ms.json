@@ -1,0 +1,111 @@
+{
+  "name": "Pembina Teka Silang Kata",
+  "categoryName": "Permainan kata dan trivia",
+  "title": "Buat Teka Silang Kata Sendiri: Percuma, Boleh Dicetak",
+  "summary": "Buat teka silang kata daripada perkataan dan klu sendiri, atau selesaikan yang bergambar.",
+  "description": "Buat teka silang kata daripada perkataan dan klu anda. Main dalam talian, hantar pautan atau cetak dengan jawapan. Percuma, tanpa akaun.",
+  "keywords": "buat teka silang kata, teka silang kata percuma, pembina teka silang kata, teka silang kata boleh cetak, teka silang kata bergambar, teka silang kata kanak-kanak, crossword",
+  "steps": [
+    "Tekan “Buat silang kata sendiri” dan taip setiap perkataan bersama klunya. Anda juga boleh menampal senarai.",
+    "Tekan “Jana teka-teki”. Perkataan disilangkan dan dinomborkan untuk anda. Hantar pautan, atau cetak teka-teki bersama jawapannya.",
+    "Untuk menyelesaikan teka-teki, tekan satu petak, baca klu dan tekan hurufnya. Dalam teka-teki sedia ada, setiap klu ialah gambar."
+  ],
+  "example": "Taip RUMAH dengan klu “Tempat tinggal” dan BULAN dengan klu “Bersinar pada waktu malam”. Kedua-dua perkataan bersilang pada huruf yang dikongsi, seperti U.",
+  "faqs": [
+    {
+      "q": "Bagaimanakah cara membuat teka silang kata sendiri?",
+      "a": "Taip 2 hingga 20 perkataan dan satu klu bagi setiap satu. Teka-teki terus siap. Anda boleh memainkannya, menghantarnya melalui pautan atau mencetaknya, tanpa akaun."
+    },
+    {
+      "q": "Bolehkah teka silang kata ini dicetak?",
+      "a": "Boleh. “Cetak” meletakkan teka-teki kosong dan klunya pada satu halaman, dan jawapannya pada halaman seterusnya. Boleh juga untuk teka-teki sedia ada."
+    },
+    {
+      "q": "Bagaimana jika satu perkataan tidak bersilang dengan yang lain?",
+      "a": "Perkataan itu tetap digunakan. Ia mendapat tempat sendiri pada papan, di sebelah perkataan yang bersilang."
+    },
+    {
+      "q": "Bolehkah saya menampal senarai perkataan dan klu?",
+      "a": "Boleh. Letakkan satu perkataan pada setiap baris, kemudian titik bertindih atau tab, kemudian klunya. Dua lajur yang disalin daripada hamparan juga boleh."
+    },
+    {
+      "q": "Apakah fungsi petunjuk?",
+      "a": "Ia meletakkan satu huruf yang betul dalam perkataan yang sedang anda selesaikan. Jika ada huruf yang salah, huruf itu dibetulkan dahulu."
+    },
+    {
+      "q": "Apakah cabaran harian?",
+      "a": "Satu teka silang kata bergambar yang sama untuk semua pemain dalam bahasa ini. Ia bertukar pada tengah malam, dan lebih besar pada hujung minggu."
+    },
+    {
+      "q": "Siapakah yang boleh melihat perkataan yang saya taip?",
+      "a": "Perkataan itu kekal dalam pelayar anda sehingga anda berkongsi pautan. Pautan mengandungi perkataan tersebut, jadi sesiapa yang memilikinya boleh membacanya."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Teka-teki yang belum siap, masa terbaik anda tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "words": "Perkataan",
+    "playReady": "Main sekarang",
+    "linkShared": "Pautan teka-teki sedia untuk dikongsi.",
+    "clear": "Kosongkan",
+    "processedLocally": "Kemajuan dan perkataan anda kekal pada peranti ini, kecuali jika anda berkongsi pautan.",
+    "print": "Cetak",
+    "answers": "Jawapan",
+    "titleLabel": "Tajuk (pilihan)",
+    "makePuzzle": "Jana teka-teki",
+    "errorFew": "Masukkan sekurang-kurangnya dua perkataan berbeza.",
+    "errorMany": "Masukkan paling banyak 20 perkataan.",
+    "errorLength": "Satu perkataan perlu ada 2 hingga 15 huruf.",
+    "badLink": "Pautan teka-teki ini rosak.",
+    "sharePuzzle": "Kongsi teka-teki ini",
+    "editWords": "Ubah perkataan",
+    "linkNote": "Pautan mengandungi perkataan anda. Sesiapa yang memilikinya boleh membacanya.",
+    "gameName": "Pembina Teka Silang Kata",
+    "makeOwn": "Buat silang kata sendiri",
+    "boardLabel": "Papan silang kata",
+    "across": "Melintang",
+    "down": "Menegak",
+    "word": "Perkataan",
+    "clue": "Klu",
+    "letters": "Huruf",
+    "deleteLetter": "Padam huruf",
+    "emptySquare": "kosong",
+    "someWrong": "Semua petak sudah penuh, tetapi ada huruf yang salah.",
+    "makerHelp": "Taip setiap perkataan bersama klunya, sehingga 20 perkataan. Anda juga boleh menampal senarai.",
+    "errorClue": "Perkataan ini memerlukan klu:",
+    "errorTwice": "Perkataan ini ada dua kali:",
+    "errorRoom": "Ini terlalu panjang untuk satu pautan. Pendekkan klu."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Criador de palavras cruzadas",
+  "categoryName": "Palavras e perguntas",
+  "title": "Palavras cruzadas para imprimir: crie as suas grátis",
+  "summary": "Faça palavras cruzadas com palavras suas para enviar ou imprimir, ou resolva as de imagens.",
+  "description": "Crie palavras cruzadas com palavras e pistas suas. Jogue online, envie a ligação ou imprima com soluções. Grátis, sem conta. Há umas com imagens por dia.",
+  "keywords": "criar palavras cruzadas, fazer palavras cruzadas online, criador de palavras cruzadas, gerador de palavras cruzadas, palavras cruzadas para imprimir, palavras cruzadas para crianças",
+  "steps": [
+    "Prima “Crie as suas cruzadas” e escreva cada palavra com a sua pista. Também pode colar uma lista.",
+    "Prima “Criar palavras cruzadas”. As palavras são cruzadas e numeradas por si. Envie a ligação ou imprima o jogo com as soluções.",
+    "Para resolver, toque num quadrado, leia a pista e toque nas letras. Nos jogos já prontos, cada pista é uma imagem."
+  ],
+  "example": "Escreva GATO com a pista “Faz miau” e LUA com a pista “Brilha à noite”. As duas palavras cruzam-se numa letra que têm em comum, como o A.",
+  "faqs": [
+    {
+      "q": "Como faço as minhas próprias palavras cruzadas?",
+      "a": "Escreva entre 2 e 20 palavras e uma pista para cada uma. O jogo fica logo pronto. Pode jogá-lo, enviá-lo por ligação ou imprimi-lo, sem conta."
+    },
+    {
+      "q": "Posso imprimir as palavras cruzadas?",
+      "a": "Sim. “Imprimir” põe a grelha vazia e as pistas numa página e as soluções na seguinte. Também funciona com os jogos já prontos."
+    },
+    {
+      "q": "O que acontece se uma palavra não cruzar com nenhuma outra?",
+      "a": "É usada na mesma. Fica num lugar próprio no tabuleiro, ao lado das palavras que se cruzam."
+    },
+    {
+      "q": "Posso colar uma lista de palavras e pistas?",
+      "a": "Sim. Ponha uma palavra por linha, depois dois pontos ou uma tabulação e a seguir a pista. Duas colunas copiadas de uma folha de cálculo também funcionam."
+    },
+    {
+      "q": "O que faz a pista?",
+      "a": "O botão coloca uma letra certa na palavra que está a resolver. Se houver aí uma letra errada, corrige essa primeiro."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Umas palavras cruzadas com imagens, iguais para todos os que jogam nesta língua. Mudam à meia-noite e são maiores ao fim de semana."
+    },
+    {
+      "q": "Quem pode ver as palavras que escrevo?",
+      "a": "Ficam no seu navegador até partilhar a ligação. A ligação contém as palavras, por isso quem a tiver pode lê-las."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Os jogos por acabar, os seus melhores tempos sem pistas e os seus dias seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "best": "Recorde",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "words": "Palavras",
+    "playReady": "Jogar um desafio",
+    "linkShared": "A ligação do jogo está pronta para partilhar.",
+    "clear": "Limpar",
+    "processedLocally": "O seu progresso e as suas palavras ficam neste dispositivo, a não ser que partilhe uma ligação.",
+    "print": "Imprimir",
+    "answers": "Soluções",
+    "titleLabel": "Título (opcional)",
+    "makePuzzle": "Criar palavras cruzadas",
+    "errorFew": "Escreva pelo menos duas palavras diferentes.",
+    "errorMany": "Escreva no máximo 20 palavras.",
+    "errorLength": "Cada palavra deve ter entre 2 e 15 letras.",
+    "badLink": "A ligação deste jogo está danificada.",
+    "sharePuzzle": "Partilhar este jogo",
+    "editWords": "Alterar as palavras",
+    "linkNote": "A ligação contém as suas palavras. Quem a tiver pode lê-las.",
+    "gameName": "Criador de palavras cruzadas",
+    "makeOwn": "Crie as suas cruzadas",
+    "boardLabel": "Tabuleiro das palavras cruzadas",
+    "across": "Horizontais",
+    "down": "Verticais",
+    "word": "Palavra",
+    "clue": "Pista",
+    "letters": "Letras",
+    "deleteLetter": "Apagar letra",
+    "emptySquare": "vazio",
+    "someWrong": "Os quadrados estão todos preenchidos, mas há letras erradas.",
+    "makerHelp": "Escreva cada palavra com a sua pista, até 20 palavras. Também pode colar uma lista.",
+    "errorClue": "Falta uma pista a esta palavra:",
+    "errorTwice": "Esta palavra está repetida:",
+    "errorRoom": "É demasiado para uma só ligação. Encurte as pistas."
+  }
+}
