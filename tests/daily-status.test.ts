@@ -39,7 +39,7 @@ test('the word groups are daily exactly in the languages that have daily words',
   const packs = readdirSync('src/apps/word-group-maker/daily-packs').map((f) => f.replace('.json', ''));
   assert.deepEqual([...(meta.dailyIn as string[])].sort(), packs.sort());
   assert.equal(isDailyIn(meta, 'de'), true);
-  assert.equal(isDailyIn(meta, 'pl'), false);
+  assert.equal(isDailyIn(meta, 'cs'), false);
 });
 
 test('the daily directory lists at least ten games a reader of any language can play today', async () => {
