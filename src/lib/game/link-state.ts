@@ -39,6 +39,13 @@ export function encodeLinkState(value: unknown) {
   return encoded;
 }
 
+/** Look up an untrusted array index without string coercion, floats, or prototype keys. */
+export function pickAt<T>(items: readonly T[], index: unknown): T | undefined {
+  return typeof index === 'number' && Number.isInteger(index) && index >= 0 && index < items.length
+    ? items[index]
+    : undefined;
+}
+
 /** Decode bounded, versioned URL state. Callers must validate the returned shape. */
 export function decodeLinkState<T = unknown>(value: string): T {
   if (typeof value !== 'string' || value.length > MAX_LINK_STATE_FRAGMENT_CHARS) {

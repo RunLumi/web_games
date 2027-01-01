@@ -1,4 +1,4 @@
-import { decodeLinkState, encodeLinkState } from '../../lib/game/link-state.ts';
+import { decodeLinkState, encodeLinkState, pickAt } from '../../lib/game/link-state.ts';
 import { levels, type Level } from '../../lib/game/turns.ts';
 import { rules, type Rule } from './rules.ts';
 
@@ -33,14 +33,15 @@ export function challengeFragment(challenge: Challenge): string {
 export function readChallenge(fragment: string): Challenge | null {
   if (!fragment.startsWith(CHALLENGE_PREFIX)) return null;
   try {
-    const value = decodeLinkState<Partial<Record<'r' | 'l' | 's' | 'n', unknown>> | null>(
-      fragment.slice(CHALLENGE_PREFIX.length),
-    );
+    const value = decodeLinkState<unknown>(fragment.slice(CHALLENGE_PREFIX.length));
+    if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
+    if (!['r', 'l', 's', 'n'].every((key) => Object.hasOwn(value, key))) return null;
+    const raw = value as Record<'r' | 'l' | 's' | 'n', unknown>;
     const challenge = {
-      rule: typeof value?.r === 'number' ? rules[value.r] : undefined,
-      level: typeof value?.l === 'number' ? levels[value.l] : undefined,
-      seed: value?.s as number,
-      turns: value?.n as number,
+      rule: pickAt(rules, raw.r),
+      level: pickAt(levels, raw.l),
+      seed: raw.s as number,
+      turns: raw.n as number,
     };
     return isChallenge(challenge) ? (challenge as Challenge) : null;
   } catch {

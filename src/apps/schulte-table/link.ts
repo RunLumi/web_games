@@ -1,4 +1,4 @@
-import { decodeLinkState, encodeLinkState } from '../../lib/game/link-state.ts';
+import { decodeLinkState, encodeLinkState, pickAt } from '../../lib/game/link-state.ts';
 import { isOrder, isRun, isSeed, isSize, orders, type Setup } from './rules.ts';
 
 /** A friend's table and the times at which they found each number. */
@@ -20,7 +20,7 @@ export function readChallenge(fragment: string): Challenge | null {
     const value = decodeLinkState(fragment.slice(PREFIX.length));
     if (!Array.isArray(value)) return null;
     const [size, orderIndex, seed, ...gaps] = value as unknown[];
-    const order = orders[orderIndex as number];
+    const order = pickAt(orders, orderIndex);
     if (!isSize(size) || !isOrder(order) || !isSeed(seed) || gaps.length !== size * size) return null;
     if (!gaps.every((gap) => Number.isInteger(gap) && (gap as number) >= 0)) return null;
     let time = 0;

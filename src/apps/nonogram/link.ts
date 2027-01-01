@@ -1,4 +1,4 @@
-import { decodeLinkState, encodeLinkState } from '../../lib/game/link-state.ts';
+import { decodeLinkState, encodeLinkState, pickAt } from '../../lib/game/link-state.ts';
 import { isSeed, isSize, sizes, type Size } from './rules.ts';
 import { isCount, isTime } from './saved.ts';
 
@@ -19,7 +19,7 @@ export function readChallenge(fragment: string): Challenge | null {
     const value = decodeLinkState(fragment.slice(PREFIX.length));
     if (!Array.isArray(value) || value.length !== 4) return null;
     const [sizeIndex, seed, time, hints] = value as unknown[];
-    const size = typeof sizeIndex === 'number' ? sizes[sizeIndex] : null;
+    const size = pickAt(sizes, sizeIndex);
     if (!isSize(size) || !isSeed(seed) || !isTime(time) || !isCount(hints)) return null;
     return { size, seed, time, hints };
   } catch {
