@@ -335,5 +335,10 @@ test('every language has the same buttons and quotes them as they are', () => {
     assert.ok(faqs[4].a.includes(ui.exact), file);
     for (const number of ['12', '5', '17', '38']) assert.ok(example.includes(number), file);
     assert.ok(ui.questionsHelp.includes('|'), file);
+    // Other games call a new puzzle "new", and this one has boards.
+    const puzzles = new URL(`../../word-search/locales/${file}`, folder);
+    const puzzle = JSON.parse(readFileSync(puzzles, 'utf8')).ui.newGame;
+    const sameWord = ['ca', 'es-es', 'gl', 'pt-br', 'pt-pt', 'ro'];
+    if (!sameWord.includes(file.replace('.json', ''))) assert.notEqual(ui.newBoard, puzzle, file);
   }
 });
