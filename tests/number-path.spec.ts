@@ -498,6 +498,11 @@ for (const part of [0, 1, 2]) {
         for (const number of document.querySelectorAll<HTMLElement>('.is-number span')) {
           if (number.scrollWidth > number.clientWidth)
             problems.push(`${number.textContent} is too wide`);
+          // Digits without a font are drawn as boxes, which are as wide as they are high.
+          const width = number.textContent.length * parseFloat(getComputedStyle(number).fontSize);
+          if (!/^[0-9]+$/.test(number.textContent) && width > number.clientWidth) {
+            problems.push(`${number.textContent} is too wide as boxes`);
+          }
         }
         // Other systems have wider fonts, so everything is also tried with wider letters.
         for (const spacing of ['0px', '1px']) {

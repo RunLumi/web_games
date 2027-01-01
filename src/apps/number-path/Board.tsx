@@ -278,6 +278,8 @@ export function Board(props: BoardProps) {
           'wire-cell',
           number > 0 && 'is-number',
           number > 0 && degrees[cell] > 0 && 'is-tied',
+          // Two digits of other scripts are wide, most of all where the font is missing.
+          number > 9 && !/^[0-9]+$/.test(format(number)) && 'is-wide',
           clashes.has(cell) && 'is-clash',
           chosen === cell && !isDone && 'is-chosen',
         ];

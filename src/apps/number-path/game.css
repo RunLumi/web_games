@@ -181,6 +181,9 @@
   background: #fdf3dc;
   font: 750 calc(var(--cell) * 0.36) / 1 var(--mono);
 }
+.wire-cell.is-wide span {
+  font-size: calc(var(--cell) * 0.28);
+}
 .wire-cell.is-tied span {
   box-shadow: 0 0 0 calc(var(--cell) * 0.06) #f0965a;
 }
