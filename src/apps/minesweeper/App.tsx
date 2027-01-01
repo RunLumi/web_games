@@ -400,11 +400,12 @@ export default function App({ lang, ui, next }: AppProps) {
       setPlaying(true);
     }
     const isSolved = isCleared(changed.puzzle, changed.seen);
+    // Stopped before it is read, so that the stored time is the one on the screen.
+    if (isSolved || changed.hit !== null) clock.stop();
     const spent = readTime();
     let after = changed;
     let kept = readSaved(savedRef.current);
     if (isSolved || changed.hit !== null) {
-      clock.stop();
       setPlaying(false);
       setTime(spent);
     }

@@ -334,6 +334,20 @@ test('a finished puzzle keeps its time, and a link sends the same one to a frien
   }
 });
 
+test('the best time that is stored is the time on the screen', async ({ page }) => {
+  // A slow device: each look at the clock takes 7 ms, so two looks never show the same time.
+  await page.addInitScript(() => {
+    const now = performance.now.bind(performance);
+    let looks = 0;
+    performance.now = () => now() + 7 * looks++;
+  });
+  await open(page);
+  await solve(page);
+  const { kind, time } = await state(page);
+  const saved = JSON.parse((await page.evaluate((key) => localStorage.getItem(key), KEY))!);
+  expect(saved.best[kind]).toBe(time);
+});
+
 test('an unfinished puzzle comes back after a reload, the daily one and a friend’s', async ({
   page,
 }) => {

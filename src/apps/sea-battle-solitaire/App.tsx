@@ -334,11 +334,12 @@ export default function App({ lang, ui, next }: AppProps) {
       setPlaying(true);
     }
     const solved = isSolved(changed.puzzle, changed.marks);
+    // Stopped before it is read, so that the stored time is the one on the screen.
+    if (solved) clock.stop();
     const spent = readTime();
     let after: Game = { ...changed, hint: null };
     let kept = readSaved(savedRef.current);
     if (solved) {
-      clock.stop();
       setPlaying(false);
       setTime(spent);
       after = { ...after, marks: changed.puzzle.answer, history: [], isDone: true };
