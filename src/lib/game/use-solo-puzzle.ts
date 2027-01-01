@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { DAILY_HASH } from './daily-status';
 import { currentStreak, dayNumber, solvedOn } from './days';
 import { platform } from './platform';
 import {
@@ -220,6 +221,12 @@ export function useSoloPuzzle<Puzzle extends { kind: number; seed: number }, Mar
         // The Back button has left the friend's puzzle.
         openedLink.current = '';
         openOwn(savedRef.current.kind);
+        return true;
+      }
+      if (hash === DAILY_HASH) {
+        if (openedLink.current === hash) return false;
+        openedLink.current = hash;
+        showDaily();
         return true;
       }
       const linked = readChallenge(rules.linkPrefix, hash, rules.kindCount, rules.turnsOf !== undefined);

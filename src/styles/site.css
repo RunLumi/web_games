@@ -468,6 +468,51 @@ kbd {
 .switch button:hover {
   color: var(--navy);
 }
+.daily-progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-bottom: 18px;
+}
+.daily-progress p {
+  margin: 0;
+  color: var(--navy);
+  font-weight: 560;
+}
+.daily-progress strong {
+  display: inline-block;
+  margin-inline-start: 6px;
+  font-family: var(--mono);
+  white-space: nowrap;
+}
+.daily-progress > span {
+  display: flex;
+  flex: 0 1 300px;
+  gap: 5px;
+}
+.daily-progress i {
+  flex: 1;
+  height: 8px;
+  background: var(--strong);
+  border-radius: 2px;
+}
+.daily-progress .is-done {
+  background: var(--blue);
+}
+.daily-state {
+  display: grid;
+  gap: 3px;
+}
+.daily-state > span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.daily-state.is-done {
+  color: var(--navy);
+}
 .cards {
   padding: 0;
   display: grid;

@@ -5,7 +5,9 @@ import {
   directories,
   hasFullLocaleCoverage,
   isCategoryId,
+  isDailyIn,
   isGameMeta,
+  isInCategory,
   isLocaleId,
   localeIds,
   requiredGameLocaleIds,
@@ -169,7 +171,9 @@ function registerPathLocale(path: string, lang: LocaleId) {
 }
 
 for (const lang of activeLocales) {
-  const localizedGames = games.filter((t) => Boolean(t.locales[lang]));
+  const localizedGames = games
+    .filter((t) => Boolean(t.locales[lang]))
+    .map((t) => ({ ...t, daily: isDailyIn(t, lang) }));
   const localizedSections = hasSiteLocale(lang)
     ? directories(localizedGames)
     : directories(localizedGames).filter((section) => !section.category);
@@ -194,7 +198,7 @@ export function sectionsForLocale(lang: LocaleId): DirectorySection<Game>[] {
 
 export function categoriesForLocale(lang: LocaleId) {
   const localized = gamesForLocale(lang);
-  return categoryIds.filter((c) => localized.some((t) => t.category === c));
+  return categoryIds.filter((c) => localized.some((t) => isInCategory(t, c)));
 }
 
 export function localesForPath(path: string): LocaleId[] {
@@ -217,6 +221,7 @@ export function card(game: Game, lang: LocaleId): Card {
     summary: copy.summary,
     keywords: copy.keywords,
     tags: game.tags,
+    daily: isDailyIn(game, lang),
   };
 }
 

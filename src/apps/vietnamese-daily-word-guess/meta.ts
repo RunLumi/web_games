@@ -5,6 +5,7 @@ export default {
   published: true,
   translationStatus: 'machine-draft',
   playableIn: ['vi'],
+  dailyIn: ['vi'],
   category: 'daily',
   tags: ['daily-word', 'vietnamese', 'word-guess', 'short-round', 'no-backend'],
   order: 1005,

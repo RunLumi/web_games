@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import type { AstroInstance } from 'astro';
 import { IconArrowRight, IconChevronRight, IconLock } from '@tabler/icons-react';
 import Blueprint from '../components/Blueprint.astro';
-import Directory from '../components/Directory';
+import Directory, { type DailyLabels } from '../components/Directory';
 import Site from '../layouts/Site.astro';
 import {
   activeLocales,
@@ -14,6 +14,7 @@ import {
   sectionsForLocale,
   gamesForLocale,
 } from '../lib/catalog';
+import { DAILY_HASH, hasReadableDaily } from '../lib/game/daily-status';
 import { earlyTapScript } from '../lib/game/early-taps';
 import { getCategoryLabels, getCategoryPack, getSiteUi, hasSiteLocale } from '../lib/i18n/ui';
 import {
@@ -29,7 +30,9 @@ import {
   type DirectorySection,
   type LocaleId,
   type Game,
+  type NextGame,
 } from '../lib/model';
+import wordGroupsDailyCopy from '../apps/word-group-maker/daily-copy.json';
 import { buildDirectorySchema, buildGameSchema } from '../lib/seo';
 
 export function getStaticPaths() {
@@ -128,10 +131,49 @@ const views = import.meta.glob<AstroInstance['default']>('../apps/*/View.astro',
 });
 const View = game ? await views[`../apps/${game.slug}/View.astro`]() : null;
 const related = game ? relatedGames(game, localizedGames) : [];
-const next = nextGames(related, lang).map((t) => ({
-  href: url(lang, t.slug),
+const openDaily = (t: Game) => ({
+  href: url(lang, t.slug) + DAILY_HASH,
   name: getGameCopy(t, lang).name,
-}));
+  daily: t.slug,
+});
+/** Every other daily puzzle, from the one after this game on, so that they lead through them all. */
+function otherDailies(slug: string): NextGame[] {
+  const daily = localizedGames.filter((t) => t.daily);
+  const here = daily.findIndex((t) => t.slug === slug);
+  if (here < 0) return [];
+  const all = categoryPack
+    ? [{ href: url(lang, browse('daily')), name: categoryPack.daily.name, daily: 'all' }]
+    : [];
+  return [
+    ...[...daily.slice(here + 1), ...daily.slice(0, here)]
+      .filter((t) => hasReadableDaily(t.slug))
+      .map(openDaily),
+    ...all,
+  ];
+}
+const next: NextGame[] = [
+  ...nextGames(related, lang).map((t) => ({
+    href: url(lang, t.slug),
+    name: getGameCopy(t, lang).name,
+  })),
+  ...(game ? otherDailies(game.slug) : []),
+];
+/** The words of each game for its finished daily puzzle and its run of days. */
+const dailyLabels: Record<string, DailyLabels> | undefined =
+  section?.category === 'daily'
+    ? Object.fromEntries(
+        section.items.flatMap((t) => {
+          const { solved, dayStreak } = getGameCopy(t, lang).ui;
+          const wordGroups = (
+            wordGroupsDailyCopy as Partial<Record<string, { result: string; streak: string }>>
+          )[lang];
+          if (t.slug === 'word-group-maker') {
+            return wordGroups ? [[t.slug, { done: wordGroups.result, streak: wordGroups.streak }]] : [];
+          }
+          return solved && dayStreak ? [[t.slug, { done: solved, streak: dayStreak }]] : [];
+        }),
+      )
+    : undefined;
 const gameChrome = shellCopy
   ? {
       homeHref: url(lang),
@@ -167,6 +209,7 @@ const gameChrome = shellCopy
             ui={uiPack!.directory}
             common={uiPack!.controls}
             categoryLabels={categoryLabels!}
+            {dailyLabels}
           />
         </>
       ) : hubCopies.length > 0 && hubCopy ? (

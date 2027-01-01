@@ -467,7 +467,9 @@ export default function App({ lang, ui, next }: AppProps) {
           </div>
         </>
       )}
-      {isDone && !made && <NextGames label={ui.relatedGames} games={next} />}
+      {isDone && !made && (
+        <NextGames label={ui.relatedGames} games={next} lang={lang} isDaily={isToday} />
+      )}
     </section>
   );
 }

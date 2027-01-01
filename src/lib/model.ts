@@ -94,6 +94,8 @@ export type GameMeta = {
   translationStatus: 'machine-draft' | 'reviewed';
   /** Set when a round needs one language, such as a word bank. Omit when anyone can play. */
   playableIn?: LocaleId[];
+  /** Set when the game has a new puzzle every day: in every language, or only in these. */
+  dailyIn?: 'all' | LocaleId[];
   category: CategoryId;
   tags: string[];
   order: number;
@@ -122,6 +124,8 @@ export type Game = GameMeta & {
   slug: string;
   locales: Partial<Record<LocaleId, GameLocaleCopy>>;
   availableLocales: LocaleId[];
+  /** Whether there is a daily puzzle in the language this entry was made for. */
+  daily?: boolean;
 };
 
 export type Card = {
@@ -132,10 +136,14 @@ export type Card = {
   summary: string;
   keywords: string;
   tags: string[];
+  daily?: boolean;
 };
 
-/** A link to another game, offered when a round ends. */
-export type NextGame = { href: string; name: string };
+/**
+ * A link to another game, offered when a round ends. `daily` is the slug when the link opens today's
+ * puzzle, or `all` for the page with every daily puzzle.
+ */
+export type NextGame = { href: string; name: string; daily?: string };
 
 export type AppProps<
   Ui extends Record<string, string> = Record<string, string>,
@@ -218,9 +226,21 @@ export const ogImagePath = (path = '', lang: LocaleId = defaultLocale): string =
 export const localeSitemapPath = (lang: LocaleId): string => `${base}/sitemaps/${lang}.xml`;
 export const catalogJsonPath = (lang: LocaleId): string => `${base}/catalog-${lang}.json`;
 
-export function directories<T extends { category: CategoryId }>(games: T[]): DirectorySection<T>[] {
+export const isDailyIn = ({ dailyIn }: Pick<GameMeta, 'dailyIn'>, lang: LocaleId): boolean =>
+  dailyIn === 'all' || Boolean(dailyIn?.includes(lang));
+
+/** The daily category lists every game with a daily puzzle, which also stays in its own category. */
+export const isInCategory = (
+  game: { category: CategoryId; daily?: boolean },
+  category: CategoryId,
+): boolean =>
+  category === 'daily' ? (game.daily ?? game.category === 'daily') : game.category === category;
+
+export function directories<T extends { category: CategoryId; daily?: boolean }>(
+  games: T[],
+): DirectorySection<T>[] {
   return [undefined, ...categoryIds].flatMap((category) => {
-    const members = category ? games.filter((game) => game.category === category) : games;
+    const members = category ? games.filter((game) => isInCategory(game, category)) : games;
     if (category && !members.length) return [];
     const pages = Math.max(1, Math.ceil(members.length / pageSize));
     return Array.from({ length: pages }, (_, i) => ({
