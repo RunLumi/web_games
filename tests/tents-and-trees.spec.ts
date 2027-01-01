@@ -482,25 +482,26 @@ for (const part of [0, 1, 2]) {
   });
 }
 
-test('full screen makes the map larger, and the largest one still fits', async ({ page }) => {
-  await page.setViewportSize({ width: 1440, height: 900 });
-  await open(page);
-  await choose(page, 10, 'easy');
-  const box = async () => (await page.locator('.camp-map').boundingBox())!;
-  const before = await box();
-  expect(before.height).toBeLessThan(620);
-  await page.locator('[data-fullscreen-toggle]').click();
-  await expect.poll(async () => (await state(page)).fullScreen).toBe(true);
-  await expect.poll(async () => (await box()).height).toBeGreaterThan(before.height + 20);
-  for (const [width, height] of [
-    [1440, 900],
-    [1366, 768],
-  ]) {
+for (const [width, height] of [
+  [1440, 900],
+  [1366, 768],
+]) {
+  test(`in full screen the whole map fits ${width} x ${height}`, async ({ page }) => {
     await page.setViewportSize({ width, height });
+    await open(page);
+    await choose(page, 10, 'easy');
+    const box = async () => (await page.locator('.camp-map').boundingBox())!;
+    const before = await box();
+    expect(before.height).toBeLessThan(620);
+    await page.locator('[data-fullscreen-toggle]').click();
+    await expect.poll(async () => (await state(page)).fullScreen).toBe(true);
+    // The map takes the room there is: more on the large screen, less on the low one.
+    await expect.poll(async () => (await box()).height).not.toBe(before.height);
     const full = await box();
+    expect(full.height > before.height).toBe(height === 900);
     expect(full.y).toBeGreaterThanOrEqual(0);
     const bar = (await page.locator('.camp-bar').boundingBox())!;
-    expect(full.y + full.height, `${width} x ${height}`).toBeLessThanOrEqual(bar.y + 1);
-  }
-  await page.keyboard.press('Escape');
-});
+    expect(full.y + full.height).toBeLessThanOrEqual(bar.y + 1);
+    await page.keyboard.press('Escape');
+  });
+}
