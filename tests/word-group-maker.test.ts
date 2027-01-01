@@ -287,8 +287,11 @@ test('daily puzzles exist only where a month of them is ready, and none repeats 
     'fr',
     'it',
     'nl',
+    'pl',
     'pt-br',
     'pt-pt',
+    'ru',
+    'sv',
     'tr',
   ]);
   const copy = JSON.parse(
