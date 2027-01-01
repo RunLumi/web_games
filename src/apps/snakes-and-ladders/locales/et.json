@@ -1,0 +1,104 @@
+{
+  "name": "Maod ja redelid",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Maod ja redelid veebis: mängi või tee oma mänguväli",
+  "summary": "Mängi 2 kuni 6 mängijaga või tee oma küsimustega mänguväli, mida saata või printida.",
+  "description": "Mängi madusid ja redeleid sõpradega ühel ekraanil või arvuti vastu. Tee küsimuste või ülesannetega oma mänguväli, saada see lingiga või prindi välja. Tasuta.",
+  "keywords": "maod ja redelid, maod ja redelid veebis, redelimäng, madude ja redelite mäng, tee oma lauamäng, maod ja redelid küsimustega, prinditav redelimäng, maod ja redelid 2 mängijale",
+  "steps": [
+    "Vali, mitu mängijat mängib. Puuduta mängijat, et arvuti mängiks tema eest.",
+    "Puuduta „Viska“. Redel viib nupu üles, madu viib alla. Võidab see, kes jõuab esimesena viimasele ruudule.",
+    "Oma mänguvälja jaoks kirjuta küsimused või ülesanded, igale reale üks. Seejärel mängi, saada see lingiga või prindi välja."
+  ],
+  "example": "Nupp on ruudul 12 ja viskad 5, seega liigub see ruudule 17. Kui ruudult 17 viib redel ruudule 38, ronib nupp kohe ruudule 38.",
+  "faqs": [
+    {
+      "q": "Kuidas teha oma madude ja redelite mänguväli?",
+      "a": "Vajuta „Tee oma mänguväli“. Kirjuta oma küsimused või ülesanded ning soovi korral muuda redeleid ja madusid. Mänguväli on kohe valmis."
+    },
+    {
+      "q": "Kas ma saan mänguvälja printida?",
+      "a": "Jah. „Prindi“ paigutab mänguvälja ühele lehele. Vastused ja pikad küsimused tulevad teisele lehele."
+    },
+    {
+      "q": "Kas seda saab kasutada tunnis?",
+      "a": "Jah. Lisa ühe puudutusega korrutustabel või liitmisülesanded või kirjuta küsimusi mis tahes teema kohta. Pärast valet vastust viib „Mine tagasi“ nupu sinna, kus see oli."
+    },
+    {
+      "q": "Kuidas saavad sõbrad mängida oma telefonides?",
+      "a": "Saada neile mänguväli lingiga. Kõik saavad sama mänguvälja ja mängivad sellel oma mängu. Ühte mängu ei saa mitme telefoni vahel jagada."
+    },
+    {
+      "q": "Mis juhtub, kui viimane vise on liiga suur?",
+      "a": "Nupp läheb viimasele ruudule ja siis ülejäänud silmade võrra tagasi. Lülita „Lõpeta täpse viskega“ välja ja siis võidab iga piisavalt suur vise."
+    },
+    {
+      "q": "Kui kaua mäng kestab?",
+      "a": "Mänguvälja all näed, mitu viset vajab üks mängija keskmiselt. Väiksem mänguväli või rohkem redeleid teeb mängu lühemaks."
+    },
+    {
+      "q": "Kes näeb minu küsimusi?",
+      "a": "Need püsivad sinu brauseris, kuni jagad linki. Link sisaldab küsimusi ja vastuseid, seega saavad kõik, kellel see on, neid lugeda."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Pooleli oleva mängu ja sinu viimase oma mänguvälja, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mäng",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "player": "Mängija",
+    "computer": "Arvuti",
+    "players": "Mängijad",
+    "winner": "Võidab:",
+    "size": "Suurus",
+    "newBoard": "Uus väli",
+    "goBack": "Mine tagasi",
+    "print": "Prindi",
+    "answers": "Vastused",
+    "titleLabel": "Pealkiri (valikuline)",
+    "resultShared": "Sinu mõistatuse link on valmis.",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "gameName": "Maod ja redelid",
+    "boardLabel": "Madude ja redelite mänguväli",
+    "throwDie": "Viska",
+    "ladder": "Redel",
+    "snake": "Madu",
+    "square": "Ruut",
+    "done": "Valmis",
+    "showAnswer": "Näita vastust",
+    "exact": "Lõpeta täpse viskega",
+    "again": "Kuue järel viska uuesti",
+    "average": "Viskeid lõpuni keskmiselt",
+    "makeOwn": "Tee oma mänguväli",
+    "editBoard": "Muuda seda välja",
+    "share": "Jaga seda välja",
+    "backToGame": "Tagasi mängu juurde",
+    "questions": "Küsimused või ülesanded",
+    "questionsHelp": "Igale reale üks. Võid lisada vastuse pärast märki | ja ruudu numbri algusesse, näiteks:",
+    "jumps": "Redelid ja maod",
+    "jumpsHelp": "4-25 on redel üles ruudule 25. 27-5 on madu alla ruudule 5.",
+    "mix": "Sega uuesti",
+    "addTimes": "Lisa korrutustabel",
+    "addSums": "Lisa liitmisülesanded",
+    "makeBoard": "Loo mänguväli",
+    "errorJumps": "See redel või madu ei sobi:",
+    "errorStuck": "Nende madudega ei saa keegi viimasele ruudule.",
+    "errorMany": "Selle välja jaoks on liiga palju küsimusi. Kõige rohkem võib olla 40.",
+    "errorLength": "See rida on tühi või liiga pikk:",
+    "errorSquare": "See ruut pole vaba:",
+    "errorLong": "Küsimused on ühe lingi jaoks liiga pikad. Tee mõned neist lühemaks.",
+    "badLink": "See mänguvälja link on vigane.",
+    "linkNote": "Link sisaldab sinu küsimusi ja vastuseid. Kõik, kellel see on, saavad neid lugeda."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Ular Tangga",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Ular Tangga Online: Main atau Buat Papan Sendiri",
+  "summary": "Main dengan 2 sampai 6 pemain, atau buat papan berisi pertanyaanmu sendiri untuk dikirim atau dicetak.",
+  "description": "Main ular tangga bersama teman di satu layar atau lawan komputer. Buat papan sendiri berisi soal atau tugas, kirim lewat tautan atau cetak. Gratis.",
+  "keywords": "ular tangga, ular tangga online, buat ular tangga, membuat ular tangga sendiri, ular tangga custom, cetak ular tangga, ular tangga 2 pemain, ular tangga dengan pertanyaan",
+  "steps": [
+    "Pilih berapa orang yang main. Ketuk seorang pemain supaya komputer yang bermain untuknya.",
+    "Ketuk “Lempar”. Tangga membawa bidak naik, ular membawanya turun. Yang pertama sampai di kotak terakhir menang.",
+    "Untuk papan sendiri, ketik pertanyaan atau tugas, satu di tiap baris. Lalu mainkan, kirim lewat tautan, atau cetak."
+  ],
+  "example": "Sebuah bidak ada di kotak 12 dan lemparannya 5, jadi bidak pindah ke 17. Kalau ada tangga dari 17 ke 38, bidak langsung naik ke 38.",
+  "faqs": [
+    {
+      "q": "Bagaimana cara membuat papan ular tangga sendiri?",
+      "a": "Tekan “Buat papan sendiri”. Ketik pertanyaan atau tugasmu, lalu ubah tangga dan ular kalau mau. Papan langsung siap."
+    },
+    {
+      "q": "Bisakah papannya dicetak?",
+      "a": "Bisa. “Cetak” menaruh papan di satu halaman. Jawaban dan pertanyaan yang panjang ada di halaman kedua."
+    },
+    {
+      "q": "Bisakah dipakai saat pelajaran?",
+      "a": "Bisa. Tambahkan perkalian atau penjumlahan dengan sekali ketuk, atau ketik pertanyaan tentang pelajaran apa saja. Setelah jawaban salah, “Kembali” mengembalikan bidak ke tempat semula."
+    },
+    {
+      "q": "Bagaimana teman-teman bisa main di ponsel masing-masing?",
+      "a": "Kirim papannya lewat tautan. Semua mendapat papan yang sama dan memainkan gimnya sendiri di papan itu. Satu permainan tidak bisa dibagi ke beberapa ponsel."
+    },
+    {
+      "q": "Apa yang terjadi kalau lemparan terakhir terlalu besar?",
+      "a": "Bidak maju sampai kotak terakhir lalu mundur sebanyak sisa lemparan. Matikan “Harus pas untuk menang”, maka lemparan apa pun yang cukup besar akan menang."
+    },
+    {
+      "q": "Berapa lama satu permainan?",
+      "a": "Di bawah papan terlihat berapa lemparan yang rata-rata dibutuhkan satu pemain. Papan yang lebih kecil atau tangga yang lebih banyak membuat permainan lebih singkat."
+    },
+    {
+      "q": "Siapa yang bisa melihat pertanyaanku?",
+      "a": "Pertanyaan tetap ada di peramban sampai kamu membagikan tautannya. Tautan itu berisi pertanyaan dan jawaban, jadi siapa pun yang memilikinya bisa membacanya."
+    },
+    {
+      "q": "Apa yang disimpan oleh gim ini?",
+      "a": "Permainan yang sedang berlangsung dan papan buatanmu yang terakhir, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Gim baru",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "player": "Pemain",
+    "computer": "Komputer",
+    "players": "Pemain",
+    "winner": "Menang:",
+    "size": "Ukuran",
+    "newBoard": "Papan baru",
+    "goBack": "Kembali",
+    "print": "Cetak",
+    "answers": "Jawaban",
+    "titleLabel": "Judul (opsional)",
+    "resultShared": "Tautan teka-tekimu siap.",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "gameName": "Ular Tangga",
+    "boardLabel": "Papan ular tangga",
+    "throwDie": "Lempar",
+    "ladder": "Tangga",
+    "snake": "Ular",
+    "square": "Kotak",
+    "done": "Selesai",
+    "showAnswer": "Lihat jawaban",
+    "exact": "Harus pas untuk menang",
+    "again": "Lempar lagi setelah dapat enam",
+    "average": "Rata-rata lemparan sampai selesai",
+    "makeOwn": "Buat papan sendiri",
+    "editBoard": "Ubah papan ini",
+    "share": "Bagikan papan ini",
+    "backToGame": "Kembali ke permainan",
+    "questions": "Pertanyaan atau tugas",
+    "questionsHelp": "Satu di tiap baris. Kamu bisa menambah jawaban setelah | dan nomor kotak di awal, contohnya:",
+    "jumps": "Tangga dan ular",
+    "jumpsHelp": "4-25 adalah tangga naik ke 25. 27-5 adalah ular turun ke 5.",
+    "mix": "Acak lagi",
+    "addTimes": "Tambah perkalian",
+    "addSums": "Tambah penjumlahan",
+    "makeBoard": "Buat papannya",
+    "errorJumps": "Tangga atau ular ini tidak bisa dipasang:",
+    "errorStuck": "Dengan ular sebanyak ini, tidak ada yang bisa sampai ke kotak terakhir.",
+    "errorMany": "Pertanyaan terlalu banyak untuk papan ini. Paling banyak 40.",
+    "errorLength": "Baris ini kosong atau terlalu panjang:",
+    "errorSquare": "Kotak ini tidak kosong:",
+    "errorLong": "Pertanyaannya terlalu panjang untuk satu tautan. Pendekkan beberapa.",
+    "badLink": "Tautan papan ini rusak.",
+    "linkNote": "Tautan ini berisi pertanyaan dan jawabanmu. Siapa pun yang memilikinya bisa membacanya."
+  }
+}

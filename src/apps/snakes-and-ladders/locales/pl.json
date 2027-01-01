@@ -1,0 +1,104 @@
+{
+  "name": "Węże i drabiny",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Węże i drabiny online: graj lub stwórz własną planszę",
+  "summary": "Graj w 2 do 6 osób albo stwórz planszę z własnymi pytaniami, by ją wysłać lub wydrukować.",
+  "description": "Graj w węże i drabiny ze znajomymi na jednym ekranie lub z komputerem. Stwórz planszę z pytaniami lub zadaniami, wyślij link albo wydrukuj. Za darmo.",
+  "keywords": "węże i drabiny, węże i drabiny online, gra węże i drabiny, węże i drabiny do druku, stwórz własne węże i drabiny, węże i drabiny z pytaniami, węże i drabiny plansza, węże i drabiny dla 2 osób",
+  "steps": [
+    "Wybierz liczbę graczy. Dotknij gracza, aby grał za niego komputer.",
+    "Dotknij „Rzuć”. Drabina prowadzi pionek w górę, a wąż w dół. Wygrywa ten, kto pierwszy dotrze na ostatnie pole.",
+    "Do własnej planszy wpisz pytania lub zadania, po jednym w wierszu. Potem zagraj, wyślij link lub wydrukuj."
+  ],
+  "example": "Pionek stoi na polu 12 i wypada 5, więc idzie na 17. Jeśli z pola 17 prowadzi drabina na 38, pionek od razu wspina się na 38.",
+  "faqs": [
+    {
+      "q": "Jak zrobić własną planszę do gry w węże i drabiny?",
+      "a": "Naciśnij „Stwórz własną planszę”. Wpisz pytania lub zadania i jeśli chcesz, zmień drabiny i węże. Plansza jest od razu gotowa."
+    },
+    {
+      "q": "Czy mogę wydrukować planszę?",
+      "a": "Tak. „Drukuj” umieszcza planszę na jednej stronie. Odpowiedzi i długie pytania trafiają na drugą stronę."
+    },
+    {
+      "q": "Czy mogę użyć gry na lekcji?",
+      "a": "Tak. Dodaj tabliczkę mnożenia lub dodawanie jednym dotknięciem albo wpisz pytania z dowolnego przedmiotu. Po złej odpowiedzi „Wróć” cofa pionek tam, gdzie stał."
+    },
+    {
+      "q": "Jak znajomi mogą grać na swoich telefonach?",
+      "a": "Wyślij im link do planszy. Wszyscy dostają tę samą planszę i rozgrywają na niej własne gry. Jednej rozgrywki nie da się dzielić między kilka telefonów."
+    },
+    {
+      "q": "Co się dzieje, gdy ostatni rzut jest za duży?",
+      "a": "Pionek idzie na ostatnie pole, a potem cofa się o resztę rzutu. Wyłącz „Meta tylko dokładnym rzutem”, a wygra każdy wystarczająco duży rzut."
+    },
+    {
+      "q": "Ile trwa jedna gra?",
+      "a": "Pod planszą widać, ile rzutów potrzebuje średnio jeden gracz. Mniejsza plansza lub więcej drabin skraca grę."
+    },
+    {
+      "q": "Kto może zobaczyć moje pytania?",
+      "a": "Zostają w twojej przeglądarce, dopóki nie udostępnisz linku. Link zawiera pytania i odpowiedzi, więc każdy, kto go ma, może je przeczytać."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Bieżącą grę i twoją ostatnią własną planszę, tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa gra",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "player": "Gracz",
+    "computer": "Komputer",
+    "players": "Gracze",
+    "winner": "Wygrywa:",
+    "size": "Rozmiar",
+    "newBoard": "Nowa plansza",
+    "goBack": "Wróć",
+    "print": "Drukuj",
+    "answers": "Odpowiedzi",
+    "titleLabel": "Tytuł (opcjonalnie)",
+    "resultShared": "Link do łamigłówki jest gotowy do udostępnienia.",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "gameName": "Węże i drabiny",
+    "boardLabel": "Plansza do gry w węże i drabiny",
+    "throwDie": "Rzuć",
+    "ladder": "Drabina",
+    "snake": "Wąż",
+    "square": "Pole",
+    "done": "Gotowe",
+    "showAnswer": "Pokaż odpowiedź",
+    "exact": "Meta tylko dokładnym rzutem",
+    "again": "Dodatkowy rzut po szóstce",
+    "average": "Średnia liczba rzutów do końca",
+    "makeOwn": "Stwórz własną planszę",
+    "editBoard": "Zmień tę planszę",
+    "share": "Udostępnij planszę",
+    "backToGame": "Wróć do gry",
+    "questions": "Pytania lub zadania",
+    "questionsHelp": "Po jednym w wierszu. Możesz dodać odpowiedź po znaku | i numer pola na początku, na przykład:",
+    "jumps": "Drabiny i węże",
+    "jumpsHelp": "4-25 to drabina w górę na 25. 27-5 to wąż w dół na 5.",
+    "mix": "Wymieszaj od nowa",
+    "addTimes": "Dodaj mnożenie",
+    "addSums": "Dodaj dodawanie",
+    "makeBoard": "Utwórz planszę",
+    "errorJumps": "Ta drabina lub ten wąż nie pasuje:",
+    "errorStuck": "Przy tych wężach nikt nie dotrze na ostatnie pole.",
+    "errorMany": "Za dużo pytań na tę planszę. Może ich być najwyżej 40.",
+    "errorLength": "Ten wiersz jest pusty lub za długi:",
+    "errorSquare": "To pole nie jest wolne:",
+    "errorLong": "Pytania są za długie na jeden link. Skróć niektóre z nich.",
+    "badLink": "Ten link do planszy jest uszkodzony.",
+    "linkNote": "Link zawiera twoje pytania i odpowiedzi. Każdy, kto go ma, może je przeczytać."
+  }
+}

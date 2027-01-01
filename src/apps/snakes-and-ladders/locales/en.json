@@ -1,0 +1,104 @@
+{
+  "name": "Snakes and Ladders",
+  "categoryName": "Two-player games",
+  "title": "Snakes and Ladders Online: Play or Make Your Own Board",
+  "summary": "Play with 2 to 6 players, or make a board with your own questions to send or print.",
+  "description": "Play snakes and ladders with friends on one screen or against the computer. Make your own board with questions or tasks, send it by link or print it. Free.",
+  "keywords": "snakes and ladders, snakes and ladders online, snakes and ladders maker, make your own snakes and ladders, custom snakes and ladders, printable snakes and ladders, snakes and ladders 2 player, snakes and ladders with questions",
+  "steps": [
+    "Choose how many play. Tap a player to let the computer play for them.",
+    "Tap “Throw”. A ladder takes the piece up, a snake takes it down. The first on the last square wins.",
+    "For your own board, type questions or tasks, one on each line. Then play it, send it by link or print it."
+  ],
+  "example": "A piece stands on square 12 and the throw is 5, so it goes to 17. If a ladder leads from 17 to 38, the piece climbs to 38 at once.",
+  "faqs": [
+    {
+      "q": "How do I make my own snakes and ladders board?",
+      "a": "Press “Make your own board”. Type your questions or tasks and change the ladders and snakes if you like. The board is ready at once."
+    },
+    {
+      "q": "Can I print the board?",
+      "a": "Yes. “Print” puts the board on one page. Answers and long questions come on a second page."
+    },
+    {
+      "q": "Can I use it in a lesson?",
+      "a": "Yes. Add times tables or sums with one tap, or type questions about any subject. After a wrong answer, “Go back” returns the piece to where it was."
+    },
+    {
+      "q": "How can friends play on their own phones?",
+      "a": "Send them the board by link. Everyone gets the same board and plays their own game on it. One game cannot be shared between several phones."
+    },
+    {
+      "q": "What happens if the last throw is too high?",
+      "a": "The piece goes to the last square and then back for the rest of the throw. Turn off “Finish with an exact throw” and any throw that is high enough wins."
+    },
+    {
+      "q": "How long does a game take?",
+      "a": "Under the board you see how many throws one player needs on average. A smaller board or more ladders makes the game shorter."
+    },
+    {
+      "q": "Who can see my questions?",
+      "a": "They stay in your browser until you share the link. The link contains the questions and answers, so anyone who has it can read them."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "The current game and your last own board, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New game",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "player": "Player",
+    "computer": "Computer",
+    "players": "Players",
+    "winner": "Wins:",
+    "size": "Size",
+    "newBoard": "New board",
+    "goBack": "Go back",
+    "print": "Print",
+    "answers": "Answers",
+    "titleLabel": "Title (optional)",
+    "resultShared": "Link ready to share.",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "gameName": "Snakes and Ladders",
+    "boardLabel": "Snakes and ladders board",
+    "throwDie": "Throw",
+    "ladder": "Ladder",
+    "snake": "Snake",
+    "square": "Square",
+    "done": "Done",
+    "showAnswer": "Show the answer",
+    "exact": "Finish with an exact throw",
+    "again": "Throw again after a six",
+    "average": "Throws to the end, on average",
+    "makeOwn": "Make your own board",
+    "editBoard": "Change this board",
+    "share": "Share this board",
+    "backToGame": "Back to the game",
+    "questions": "Questions or tasks",
+    "questionsHelp": "One on each line. You can add an answer after | and a square at the start, for example:",
+    "jumps": "Ladders and snakes",
+    "jumpsHelp": "4-25 is a ladder up to 25. 27-5 is a snake down to 5.",
+    "mix": "Mix again",
+    "addTimes": "Add times tables",
+    "addSums": "Add sums",
+    "makeBoard": "Make the board",
+    "errorJumps": "This ladder or snake does not fit:",
+    "errorStuck": "With these snakes nobody can reach the last square.",
+    "errorMany": "There are too many questions for this board. 40 is the most.",
+    "errorLength": "This line is empty or too long:",
+    "errorSquare": "This square is not free:",
+    "errorLong": "The questions are too long for one link. Make some of them shorter.",
+    "badLink": "This board link is damaged.",
+    "linkNote": "The link contains your questions and answers. Anyone who has it can read them."
+  }
+}

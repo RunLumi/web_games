@@ -19,6 +19,7 @@ const lifecycle = {
     G019: 'tents-and-trees',
     G427: 'sliding-puzzle',
     G400: 'sliding-block-puzzle',
+    G315: 'snakes-and-ladders',
     G322: 'word-search',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',

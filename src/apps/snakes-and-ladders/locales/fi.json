@@ -1,0 +1,104 @@
+{
+  "name": "Käärmeet ja tikapuut",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Käärmeet ja tikapuut netissä: pelaa tai tee oma pelilauta",
+  "summary": "Pelaa 2–6 pelaajan kesken tai tee omista kysymyksistä pelilauta, jonka voit lähettää tai tulostaa.",
+  "description": "Pelaa Käärmeet ja tikapuut -peliä kavereiden kanssa samalla näytöllä tai tietokonetta vastaan. Tee oma lauta kysymyksillä, lähetä se linkkinä tai tulosta. Ilmainen.",
+  "keywords": "käärmeet ja tikapuut, käärmeet ja tikapuut netissä, käärmeet ja tikkaat, tikapuupeli, tee oma käärmeet ja tikapuut, käärmeet ja tikapuut tulostettava, lautapeli kysymyksillä, käärmeet ja tikapuut 2 pelaajaa",
+  "steps": [
+    "Valitse pelaajien määrä. Napauta pelaajaa, niin tietokone pelaa hänen puolestaan.",
+    "Napauta ”Heitä”. Tikapuut vievät nappulaa ylöspäin ja käärme alaspäin. Ensimmäisenä viimeiseen ruutuun päässyt voittaa.",
+    "Omaa lautaa varten kirjoita kysymyksiä tai tehtäviä, yksi kullekin riville. Sitten voit pelata sillä, lähettää sen linkkinä tai tulostaa sen."
+  ],
+  "example": "Nappula on ruudussa 12 ja heitto on 5, joten se siirtyy ruutuun 17. Jos ruudusta 17 vievät tikapuut ruutuun 38, nappula kiipeää heti ruutuun 38.",
+  "faqs": [
+    {
+      "q": "Miten teen oman Käärmeet ja tikapuut -pelilaudan?",
+      "a": "Paina ”Tee oma pelilauta”. Kirjoita kysymyksesi tai tehtäväsi ja muuta halutessasi tikapuita ja käärmeitä. Lauta on heti valmis."
+    },
+    {
+      "q": "Voinko tulostaa pelilaudan?",
+      "a": "Kyllä. ”Tulosta” sijoittaa laudan yhdelle sivulle. Vastaukset ja pitkät kysymykset tulevat toiselle sivulle."
+    },
+    {
+      "q": "Voinko käyttää peliä oppitunnilla?",
+      "a": "Kyllä. Lisää kertotauluja tai yhteenlaskuja yhdellä napautuksella tai kirjoita kysymyksiä mistä tahansa aiheesta. Väärän vastauksen jälkeen ”Palaa takaisin” palauttaa nappulan sinne, missä se oli."
+    },
+    {
+      "q": "Miten kaverit voivat pelata omilla puhelimillaan?",
+      "a": "Lähetä heille lauta linkkinä. Kaikki saavat saman laudan ja pelaavat sillä omaa peliään. Yhtä peliä ei voi jakaa usean puhelimen kesken."
+    },
+    {
+      "q": "Mitä tapahtuu, jos viimeinen heitto on liian suuri?",
+      "a": "Nappula menee viimeiseen ruutuun ja sitten takaisinpäin heiton loppuosan verran. Poista käytöstä ”Maaliin tasaheitolla”, niin mikä tahansa riittävän suuri heitto voittaa."
+    },
+    {
+      "q": "Kauanko peli kestää?",
+      "a": "Laudan alta näet, montako heittoa yksi pelaaja tarvitsee keskimäärin. Pienempi lauta tai useammat tikapuut lyhentävät peliä."
+    },
+    {
+      "q": "Kuka näkee kysymykseni?",
+      "a": "Ne pysyvät selaimessasi, kunnes jaat linkin. Linkki sisältää kysymykset ja vastaukset, joten jokainen, jolla on linkki, voi lukea ne."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Meneillään olevan pelin ja viimeisimmän oman lautasi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi peli",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "player": "Pelaaja",
+    "computer": "Tietokone",
+    "players": "Pelaajat",
+    "winner": "Voittaja:",
+    "size": "Koko",
+    "newBoard": "Uusi kenttä",
+    "goBack": "Palaa takaisin",
+    "print": "Tulosta",
+    "answers": "Ratkaisu",
+    "titleLabel": "Otsikko (valinnainen)",
+    "resultShared": "Pulman linkki on valmis.",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "gameName": "Käärmeet ja tikapuut",
+    "boardLabel": "Käärmeet ja tikapuut -pelilauta",
+    "throwDie": "Heitä",
+    "ladder": "Tikapuut",
+    "snake": "Käärme",
+    "square": "Ruutu",
+    "done": "Valmis",
+    "showAnswer": "Näytä vastaus",
+    "exact": "Maaliin tasaheitolla",
+    "again": "Heitä uudelleen kuutosen jälkeen",
+    "average": "Heittoja maaliin keskimäärin",
+    "makeOwn": "Tee oma pelilauta",
+    "editBoard": "Muuta tätä lautaa",
+    "share": "Jaa tämä lauta",
+    "backToGame": "Takaisin peliin",
+    "questions": "Kysymykset tai tehtävät",
+    "questionsHelp": "Yksi kullekin riville. Voit lisätä vastauksen merkin | jälkeen ja ruudun numeron alkuun, esimerkiksi:",
+    "jumps": "Tikapuut ja käärmeet",
+    "jumpsHelp": "4-25 on tikapuut ylös ruutuun 25. 27-5 on käärme alas ruutuun 5.",
+    "mix": "Sekoita uudelleen",
+    "addTimes": "Lisää kertotauluja",
+    "addSums": "Lisää yhteenlaskuja",
+    "makeBoard": "Luo pelilauta",
+    "errorJumps": "Nämä tikapuut tai tämä käärme eivät sovi:",
+    "errorStuck": "Näiden käärmeiden kanssa kukaan ei pääse viimeiseen ruutuun.",
+    "errorMany": "Tälle laudalle on liikaa kysymyksiä. Enintään 40 mahtuu.",
+    "errorLength": "Tämä rivi on tyhjä tai liian pitkä:",
+    "errorSquare": "Tämä ruutu ei ole vapaa:",
+    "errorLong": "Kysymykset ovat liian pitkiä yhteen linkkiin. Lyhennä joitakin niistä.",
+    "badLink": "Tämä pelilaudan linkki on vioittunut.",
+    "linkNote": "Linkki sisältää kysymyksesi ja vastauksesi. Jokainen, jolla on linkki, voi lukea ne."
+  }
+}

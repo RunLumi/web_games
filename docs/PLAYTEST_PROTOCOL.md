@@ -46,6 +46,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Tents and Trees             | Solve one easy 6 × 6 puzzle; say where a tent may not stand.                          |
 | Sliding Number Puzzle       | Solve one 3 × 3 puzzle; say what happens when you tap a tile two away from the gap.   |
 | Sliding Block Puzzle        | Solve one puzzle; say when you first knew how a boat moves and whether a hint helped. |
+| Snakes and Ladders          | Two people play one game; make a board with three questions and send it.              |
 | Word Search                 | Find three words of an easy puzzle; make one with your own words.                     |
 | Minesweeper                 | Clear one 9 × 9 board; put a flag, and say what a mine and a hint told you.           |
 | Chinese Checkers            | Play the short game to a result; say what the lines on the board showed you.          |

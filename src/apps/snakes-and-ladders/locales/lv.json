@@ -1,0 +1,104 @@
+{
+  "name": "Čūskas un kāpnes",
+  "categoryName": "Spēles diviem",
+  "title": "Čūskas un kāpnes tiešsaistē: spēlē vai veido savu laukumu",
+  "summary": "Spēlējiet 2 līdz 6 spēlētāji vai izveidojiet laukumu ar saviem jautājumiem, ko nosūtīt vai drukāt.",
+  "description": "Spēlējiet Čūskas un kāpnes ar draugiem vienā ekrānā vai pret datoru. Izveidojiet savu laukumu ar jautājumiem, nosūtiet to kā saiti vai izdrukājiet. Bez maksas.",
+  "keywords": "čūskas un kāpnes, čūskas un kāpnes tiešsaistē, čūskas un trepes, spēle čūskas un kāpnes, izveido savu galda spēli, čūskas un kāpnes ar jautājumiem, čūskas un kāpnes izdrukai, čūskas un kāpnes 2 spēlētājiem",
+  "steps": [
+    "Izvēlieties, cik spēlētāju spēlēs. Pieskarieties spēlētājam, lai viņa vietā spēlētu dators.",
+    "Pieskarieties „Mest”. Kāpnes ved kauliņu augšup, čūska ved lejup. Uzvar tas, kurš pirmais nonāk pēdējā lauciņā.",
+    "Savam laukumam ierakstiet jautājumus vai uzdevumus, katru savā rindā. Tad spēlējiet, nosūtiet to kā saiti vai izdrukājiet."
+  ],
+  "example": "Figūriņa stāv 12. lauciņā, un uzmests 5, tāpēc tā iet uz 17. Ja no 17 kāpnes ved uz 38, figūriņa uzreiz uzkāpj uz 38.",
+  "faqs": [
+    {
+      "q": "Kā izveidot savu spēles Čūskas un kāpnes laukumu?",
+      "a": "Nospiediet „Izveidot savu laukumu”. Ierakstiet savus jautājumus vai uzdevumus un, ja vēlaties, mainiet kāpnes un čūskas. Laukums ir uzreiz gatavs."
+    },
+    {
+      "q": "Vai laukumu var izdrukāt?",
+      "a": "Jā. „Drukāt” novieto laukumu vienā lapā. Atbildes un garie jautājumi ir otrā lapā."
+    },
+    {
+      "q": "Vai to var izmantot mācību stundā?",
+      "a": "Jā. Ar vienu pieskārienu pievienojiet reizrēķinu vai saskaitīšanas piemērus, vai arī ierakstiet jautājumus par jebkuru tēmu. Pēc nepareizas atbildes „Atgriezties” noliek figūriņu atpakaļ, kur tā bija."
+    },
+    {
+      "q": "Kā draugi var spēlēt savos tālruņos?",
+      "a": "Nosūtiet viņiem laukumu kā saiti. Visi saņem vienu un to pašu laukumu un spēlē tajā savu spēli. Vienu spēli nevar dalīt starp vairākiem tālruņiem."
+    },
+    {
+      "q": "Kas notiek, ja pēdējais metiens ir par lielu?",
+      "a": "Figūriņa aiziet līdz pēdējam lauciņam un tad par atlikušo metienu atpakaļ. Izslēdziet „Finišēt ar precīzu metienu”, un uzvarēs jebkurš pietiekami liels metiens."
+    },
+    {
+      "q": "Cik ilgi ilgst spēle?",
+      "a": "Zem laukuma redzams, cik metienu vienam spēlētājam vajag vidēji. Mazāks laukums vai vairāk kāpņu padara spēli īsāku."
+    },
+    {
+      "q": "Kas var redzēt manus jautājumus?",
+      "a": "Tie paliek jūsu pārlūkā, līdz dalāties ar saiti. Saitē ir jautājumi un atbildes, tāpēc ikviens, kam tā ir, var tos izlasīt."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Pašreizējo spēli un jūsu pēdējo paša veidoto laukumu, tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna spēle",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "player": "Spēlētājs",
+    "computer": "Dators",
+    "players": "Spēlētāji",
+    "winner": "Uzvar:",
+    "size": "Izmērs",
+    "newBoard": "Jauns laukums",
+    "goBack": "Atgriezties",
+    "print": "Drukāt",
+    "answers": "Atbildes",
+    "titleLabel": "Nosaukums (nav obligāts)",
+    "resultShared": "Mīklas saite ir gatava kopīgošanai.",
+    "processedLocally": "Progress paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "gameName": "Čūskas un kāpnes",
+    "boardLabel": "Spēles Čūskas un kāpnes laukums",
+    "throwDie": "Mest",
+    "ladder": "Kāpnes",
+    "snake": "Čūska",
+    "square": "Lauciņš",
+    "done": "Gatavs",
+    "showAnswer": "Parādīt atbildi",
+    "exact": "Finišēt ar precīzu metienu",
+    "again": "Mest vēlreiz pēc sešinieka",
+    "average": "Metieni līdz finišam vidēji",
+    "makeOwn": "Izveidot savu laukumu",
+    "editBoard": "Mainīt šo laukumu",
+    "share": "Dalīties ar šo laukumu",
+    "backToGame": "Atpakaļ uz spēli",
+    "questions": "Jautājumi vai uzdevumi",
+    "questionsHelp": "Katrs savā rindā. Varat pievienot atbildi aiz zīmes | un lauciņa numuru sākumā, piemēram:",
+    "jumps": "Kāpnes un čūskas",
+    "jumpsHelp": "4-25 ir kāpnes augšup līdz 25. 27-5 ir čūska lejup līdz 5.",
+    "mix": "Sajaukt vēlreiz",
+    "addTimes": "Pievienot reizrēķinu",
+    "addSums": "Pievienot saskaitīšanu",
+    "makeBoard": "Izveidot laukumu",
+    "errorJumps": "Šīs kāpnes vai čūska neder:",
+    "errorStuck": "Ar šīm čūskām neviens nevar tikt līdz pēdējam lauciņam.",
+    "errorMany": "Šim laukumam ir pārāk daudz jautājumu. Lielākais skaits ir 40.",
+    "errorLength": "Šī rinda ir tukša vai pārāk gara:",
+    "errorSquare": "Šis lauciņš nav brīvs:",
+    "errorLong": "Jautājumi ir pārāk gari vienai saitei. Saīsiniet dažus no tiem.",
+    "badLink": "Šī laukuma saite ir bojāta.",
+    "linkNote": "Saitē ir jūsu jautājumi un atbildes. Ikviens, kam tā ir, var tos izlasīt."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Ormar och stegar",
+  "categoryName": "Spel för två",
+  "title": "Ormar och stegar online: spela eller gör en egen spelplan",
+  "summary": "Spela 2 till 6 spelare, eller gör en spelplan med egna frågor att skicka eller skriva ut.",
+  "description": "Spela Ormar och stegar med vänner på samma skärm eller mot datorn. Gör en egen spelplan med frågor eller uppgifter, skicka den som länk eller skriv ut den. Gratis.",
+  "keywords": "ormar och stegar, ormar och stegar online, spelet ormar och stegar, gör eget ormar och stegar, ormar och stegar med frågor, ormar och stegar att skriva ut, ormar och stegar mall, ormar och stegar 2 spelare",
+  "steps": [
+    "Välj hur många som ska spela. Tryck på en spelare så spelar datorn åt den.",
+    "Tryck på ”Kasta”. En stege tar pjäsen uppåt, en orm tar den nedåt. Den som först når sista rutan vinner.",
+    "För en egen spelplan skriver du frågor eller uppgifter, en på varje rad. Spela den sedan, skicka den som länk eller skriv ut den."
+  ],
+  "example": "En pjäs står på ruta 12 och tärningen visar 5, så den går till 17. Om en stege leder från 17 till 38 klättrar pjäsen direkt till 38.",
+  "faqs": [
+    {
+      "q": "Hur gör jag en egen spelplan till Ormar och stegar?",
+      "a": "Tryck på ”Gör en egen spelplan”. Skriv dina frågor eller uppgifter och ändra stegarna och ormarna om du vill. Spelplanen är klar direkt."
+    },
+    {
+      "q": "Kan jag skriva ut spelplanen?",
+      "a": "Ja. ”Skriv ut” lägger spelplanen på en sida. Facit och långa frågor hamnar på en andra sida."
+    },
+    {
+      "q": "Kan jag använda spelet på en lektion?",
+      "a": "Ja. Lägg till multiplikationstabeller eller plustal med ett tryck, eller skriv frågor om vilket ämne som helst. Efter ett fel svar flyttar ”Gå tillbaka” pjäsen dit den stod."
+    },
+    {
+      "q": "Hur kan vänner spela på sina egna mobiler?",
+      "a": "Skicka spelplanen till dem som länk. Alla får samma spelplan och spelar sin egen omgång på den. En och samma omgång kan inte delas mellan flera mobiler."
+    },
+    {
+      "q": "Vad händer om det sista kastet är för högt?",
+      "a": "Pjäsen går till sista rutan och sedan bakåt resten av kastet. Stäng av ”Gå i mål med exakt kast” så vinner varje kast som är tillräckligt högt."
+    },
+    {
+      "q": "Hur lång tid tar ett spel?",
+      "a": "Under spelplanen ser du hur många kast en spelare behöver i genomsnitt. En mindre spelplan eller fler stegar gör spelet kortare."
+    },
+    {
+      "q": "Vem kan se mina frågor?",
+      "a": "De stannar i din webbläsare tills du delar länken. Länken innehåller frågorna och svaren, så alla som har den kan läsa dem."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Det pågående spelet och din senaste egna spelplan, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt spel",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "player": "Spelare",
+    "computer": "Datorn",
+    "players": "Spelare",
+    "winner": "Vinner:",
+    "size": "Storlek",
+    "newBoard": "Ny bana",
+    "goBack": "Gå tillbaka",
+    "print": "Skriv ut",
+    "answers": "Facit",
+    "titleLabel": "Rubrik (valfritt)",
+    "resultShared": "Pussellänken är redo att delas.",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "gameName": "Ormar och stegar",
+    "boardLabel": "Spelplan för Ormar och stegar",
+    "throwDie": "Kasta",
+    "ladder": "Stege",
+    "snake": "Orm",
+    "square": "Ruta",
+    "done": "Klar",
+    "showAnswer": "Visa svaret",
+    "exact": "Gå i mål med exakt kast",
+    "again": "Kasta igen efter en sexa",
+    "average": "Kast till målet, i genomsnitt",
+    "makeOwn": "Gör en egen spelplan",
+    "editBoard": "Ändra spelplanen",
+    "share": "Dela spelplanen",
+    "backToGame": "Tillbaka till spelet",
+    "questions": "Frågor eller uppgifter",
+    "questionsHelp": "En på varje rad. Du kan lägga till ett svar efter | och en ruta i början, till exempel:",
+    "jumps": "Stegar och ormar",
+    "jumpsHelp": "4-25 är en stege upp till 25. 27-5 är en orm ner till 5.",
+    "mix": "Blanda om",
+    "addTimes": "Lägg till gångertabeller",
+    "addSums": "Lägg till plustal",
+    "makeBoard": "Skapa spelplanen",
+    "errorJumps": "Den här stegen eller ormen passar inte:",
+    "errorStuck": "Med de här ormarna kan ingen nå sista rutan.",
+    "errorMany": "Det finns för många frågor för den här spelplanen. Högst 40 går bra.",
+    "errorLength": "Den här raden är tom eller för lång:",
+    "errorSquare": "Den här rutan är inte ledig:",
+    "errorLong": "Frågorna är för långa för en länk. Gör några av dem kortare.",
+    "badLink": "Länken till spelplanen är trasig.",
+    "linkNote": "Länken innehåller dina frågor och svar. Alla som har den kan läsa dem."
+  }
+}

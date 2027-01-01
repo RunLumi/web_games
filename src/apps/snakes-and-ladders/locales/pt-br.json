@@ -1,0 +1,104 @@
+{
+  "name": "Cobras e Escadas",
+  "categoryName": "Jogos para duas pessoas",
+  "title": "Cobras e Escadas online: crie o seu próprio tabuleiro",
+  "summary": "Jogue com 2 a 6 jogadores ou crie um tabuleiro com suas perguntas para enviar ou imprimir.",
+  "description": "Jogue cobras e escadas na mesma tela ou contra o computador. Crie um tabuleiro com perguntas ou tarefas, envie por link ou imprima. Grátis.",
+  "keywords": "cobras e escadas, jogo cobras e escadas online, criar jogo cobras e escadas, cobras e escadas para imprimir, cobras e escadas com perguntas, jogo de trilha escadas e serpentes, cobras e escadas 2 jogadores",
+  "steps": [
+    "Escolha quantos vão jogar. Toque em um jogador para o computador jogar por ele.",
+    "Toque em “Jogar o dado”. A escada sobe a peça e a cobra desce. Ganha quem chegar primeiro à última casa.",
+    "Para o seu próprio tabuleiro, digite perguntas ou tarefas, uma em cada linha. Depois jogue, envie por link ou imprima."
+  ],
+  "example": "Uma peça está na casa 12 e o dado tira 5, então ela vai para a 17. Se uma escada leva da 17 à 38, a peça sobe na hora para a 38.",
+  "faqs": [
+    {
+      "q": "Como faço meu próprio tabuleiro de cobras e escadas?",
+      "a": "Aperte “Crie seu tabuleiro”. Digite suas perguntas ou tarefas e, se quiser, mude as escadas e as cobras. O tabuleiro fica pronto na hora."
+    },
+    {
+      "q": "Posso imprimir o tabuleiro?",
+      "a": "Sim. “Imprimir” coloca o tabuleiro em uma página. As respostas e as perguntas longas vão em uma segunda página."
+    },
+    {
+      "q": "Posso usar em uma aula?",
+      "a": "Sim. Adicione tabuadas ou somas com um toque, ou digite perguntas de qualquer matéria. Depois de uma resposta errada, “Voltar” leva a peça de volta para onde estava."
+    },
+    {
+      "q": "Como os amigos podem jogar nos próprios celulares?",
+      "a": "Envie o tabuleiro por link. Todos recebem o mesmo tabuleiro e cada um joga a própria partida nele. Uma mesma partida não pode ser dividida entre vários celulares."
+    },
+    {
+      "q": "O que acontece se o último número for alto demais?",
+      "a": "A peça vai até a última casa e volta o que sobrou. Desligue “Terminar com o número exato” e qualquer número alto o bastante vence."
+    },
+    {
+      "q": "Quanto tempo dura uma partida?",
+      "a": "Embaixo do tabuleiro aparece de quantas jogadas um jogador precisa, em média. Um tabuleiro menor ou com mais escadas deixa o jogo mais curto."
+    },
+    {
+      "q": "Quem pode ver minhas perguntas?",
+      "a": "Elas ficam no seu navegador até você compartilhar o link. O link contém as perguntas e as respostas, então quem tiver o link pode ler."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "A partida atual e o seu último tabuleiro próprio, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo jogo",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "player": "Jogador",
+    "computer": "Computador",
+    "players": "Jogadores",
+    "winner": "Vence:",
+    "size": "Tamanho",
+    "newBoard": "Novo tabuleiro",
+    "goBack": "Voltar",
+    "print": "Imprimir",
+    "answers": "Respostas",
+    "titleLabel": "Título (opcional)",
+    "resultShared": "O link do desafio está pronto para compartilhar.",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "gameName": "Cobras e Escadas",
+    "boardLabel": "Tabuleiro de cobras e escadas",
+    "throwDie": "Jogar o dado",
+    "ladder": "Escada",
+    "snake": "Cobra",
+    "square": "Casa",
+    "done": "Pronto",
+    "showAnswer": "Mostrar a resposta",
+    "exact": "Terminar com o número exato",
+    "again": "Jogar de novo depois de um seis",
+    "average": "Jogadas até o fim, em média",
+    "makeOwn": "Crie seu tabuleiro",
+    "editBoard": "Mudar este tabuleiro",
+    "share": "Compartilhar este tabuleiro",
+    "backToGame": "Voltar ao jogo",
+    "questions": "Perguntas ou tarefas",
+    "questionsHelp": "Uma em cada linha. Você pode colocar uma resposta depois de | e uma casa no começo, por exemplo:",
+    "jumps": "Escadas e cobras",
+    "jumpsHelp": "4-25 é uma escada que sobe até a 25. 27-5 é uma cobra que desce até a 5.",
+    "mix": "Misturar de novo",
+    "addTimes": "Adicionar tabuadas",
+    "addSums": "Adicionar somas",
+    "makeBoard": "Montar o tabuleiro",
+    "errorJumps": "Esta escada ou cobra não cabe:",
+    "errorStuck": "Com estas cobras ninguém consegue chegar à última casa.",
+    "errorMany": "Há perguntas demais para este tabuleiro. O máximo é 40.",
+    "errorLength": "Esta linha está vazia ou longa demais:",
+    "errorSquare": "Esta casa não está livre:",
+    "errorLong": "As perguntas são longas demais para um só link. Encurte algumas.",
+    "badLink": "O link deste tabuleiro está com defeito.",
+    "linkNote": "O link contém suas perguntas e respostas. Quem tiver o link pode ler."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Slangen en ladders",
+  "categoryName": "Spellen voor twee",
+  "title": "Slangen en ladders online: speel of maak je eigen bord",
+  "summary": "Speel met 2 tot 6 spelers, of maak een bord met je eigen vragen om te versturen of te printen.",
+  "description": "Speel slangen en ladders op één scherm of tegen de computer. Maak je eigen bord met vragen of opdrachten, verstuur het met een link of print het. Gratis.",
+  "keywords": "slangen en ladders, slangen en ladders online, ladderspel, ladderspel online, slangen en ladders maken, slangen en ladders printen, ladderspel met vragen, eigen ganzenbord met ladders maken",
+  "steps": [
+    "Kies met hoeveel jullie spelen. Tik op een speler om de computer voor die speler te laten spelen.",
+    "Tik op “Dobbelen”. Een ladder brengt de pion omhoog, een slang omlaag. Wie het eerst op het laatste vakje staat, wint.",
+    "Voor je eigen bord typ je vragen of opdrachten, één per regel. Speel het daarna, verstuur het met een link of print het."
+  ],
+  "example": "Een pion staat op vakje 12 en je gooit 5, dus hij gaat naar 17. Loopt er een ladder van 17 naar 38, dan klimt de pion meteen naar 38.",
+  "faqs": [
+    {
+      "q": "Hoe maak ik mijn eigen bord met slangen en ladders?",
+      "a": "Druk op “Maak je eigen bord”. Typ je vragen of opdrachten en verander de ladders en slangen als je wilt. Het bord is meteen klaar."
+    },
+    {
+      "q": "Kan ik het bord printen?",
+      "a": "Ja. “Printen” zet het bord op één pagina. Antwoorden en lange vragen komen op een tweede pagina."
+    },
+    {
+      "q": "Kan ik het in een les gebruiken?",
+      "a": "Ja. Voeg met één tik tafels of plussommen toe, of typ vragen over elk vak. Na een fout antwoord zet “Ga terug” de pion weer waar hij stond."
+    },
+    {
+      "q": "Hoe kunnen vrienden op hun eigen telefoon spelen?",
+      "a": "Stuur ze het bord met een link. Iedereen krijgt hetzelfde bord en speelt daarop een eigen spel. Eén spel kan niet over meerdere telefoons worden gedeeld."
+    },
+    {
+      "q": "Wat gebeurt er als de laatste worp te hoog is?",
+      "a": "De pion gaat naar het laatste vakje en dan de rest van de worp terug. Zet “Precies uitgooien” uit en elke worp die hoog genoeg is wint."
+    },
+    {
+      "q": "Hoe lang duurt een spel?",
+      "a": "Onder het bord zie je hoeveel worpen een speler gemiddeld nodig heeft. Een kleiner bord of meer ladders maakt het spel korter."
+    },
+    {
+      "q": "Wie kan mijn vragen zien?",
+      "a": "Ze blijven in je browser tot je de link deelt. In de link staan de vragen en antwoorden, dus iedereen die de link heeft kan ze lezen."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Het huidige spel en je laatste eigen bord, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuw spel",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "player": "Speler",
+    "computer": "De computer",
+    "players": "Spelers",
+    "winner": "Wint:",
+    "size": "Grootte",
+    "newBoard": "Nieuwe puzzel",
+    "goBack": "Ga terug",
+    "print": "Printen",
+    "answers": "Antwoorden",
+    "titleLabel": "Titel (niet verplicht)",
+    "resultShared": "De puzzellink is klaar om te delen.",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "gameName": "Slangen en ladders",
+    "boardLabel": "Bord met slangen en ladders",
+    "throwDie": "Dobbelen",
+    "ladder": "Ladder",
+    "snake": "Slang",
+    "square": "Vakje",
+    "done": "Klaar",
+    "showAnswer": "Toon het antwoord",
+    "exact": "Precies uitgooien",
+    "again": "Nog een keer gooien na een zes",
+    "average": "Worpen tot het einde, gemiddeld",
+    "makeOwn": "Maak je eigen bord",
+    "editBoard": "Dit bord aanpassen",
+    "share": "Dit bord delen",
+    "backToGame": "Terug naar het spel",
+    "questions": "Vragen of opdrachten",
+    "questionsHelp": "Eén per regel. Na | kun je een antwoord toevoegen en aan het begin een vakje, bijvoorbeeld:",
+    "jumps": "Ladders en slangen",
+    "jumpsHelp": "4-25 is een ladder omhoog naar 25. 27-5 is een slang omlaag naar 5.",
+    "mix": "Opnieuw husselen",
+    "addTimes": "Tafels toevoegen",
+    "addSums": "Plussommen toevoegen",
+    "makeBoard": "Bord maken",
+    "errorJumps": "Deze ladder of slang past niet:",
+    "errorStuck": "Met deze slangen kan niemand het laatste vakje halen.",
+    "errorMany": "Er zijn te veel vragen voor dit bord. Het maximum is 40.",
+    "errorLength": "Deze regel is leeg of te lang:",
+    "errorSquare": "Dit vakje is niet vrij:",
+    "errorLong": "De vragen zijn te lang voor één link. Maak er een paar korter.",
+    "badLink": "De link naar dit bord is beschadigd.",
+    "linkNote": "In de link staan je vragen en antwoorden. Iedereen die de link heeft kan ze lezen."
+  }
+}

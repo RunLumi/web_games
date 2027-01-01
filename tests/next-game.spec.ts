@@ -249,6 +249,16 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
       }
     },
   },
+  {
+    slug: 'snakes-and-ladders',
+    replay: 'New game',
+    finish: async (page) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.locator('[data-size-choice="6"]').click();
+      await page.locator('[data-seat-choice="1"]').click();
+      while ((await gameState(page)).mode === 'playing') await page.locator('.climb-throw').click();
+    },
+  },
 
   {
     slug: 'number-path',

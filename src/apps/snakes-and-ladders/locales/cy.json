@@ -1,0 +1,104 @@
+{
+  "name": "Nadroedd ac Ysgolion",
+  "categoryName": "Gemau i ddau",
+  "title": "Nadroedd ac Ysgolion Ar-lein: Chwarae neu Greu Bwrdd",
+  "summary": "Chwaraewch gyda 2 i 6 chwaraewr, neu crëwch fwrdd gyda'ch cwestiynau eich hun i'w anfon neu ei argraffu.",
+  "description": "Chwaraewch nadroedd ac ysgolion gyda ffrindiau ar un sgrin neu yn erbyn y cyfrifiadur. Crëwch fwrdd gyda chwestiynau, anfonwch ddolen neu argraffwch. Am ddim.",
+  "keywords": "nadroedd ac ysgolion, nadroedd ac ysgolion ar-lein, creu gêm nadroedd ac ysgolion, creu bwrdd nadroedd ac ysgolion, nadroedd ac ysgolion i'w argraffu, nadroedd ac ysgolion 2 chwaraewr, nadroedd ac ysgolion gyda chwestiynau",
+  "steps": [
+    "Dewiswch faint sy'n chwarae. Tapiwch chwaraewr i adael i'r cyfrifiadur chwarae drosto.",
+    "Tapiwch ‘Taflu’. Mae ysgol yn mynd â'r darn i fyny, mae neidr yn mynd ag ef i lawr. Y cyntaf ar y sgwâr olaf sy'n ennill.",
+    "Ar gyfer eich bwrdd eich hun, teipiwch gwestiynau neu dasgau, un ar bob llinell. Yna chwaraewch arno, anfonwch ddolen neu argraffwch ef."
+  ],
+  "example": "Mae darn ar sgwâr 12 a'r tafliad yn 5, felly mae'n mynd i 17. Os oes ysgol yn arwain o 17 i 38, mae'r darn yn dringo i 38 ar unwaith.",
+  "faqs": [
+    {
+      "q": "Sut mae creu fy mwrdd nadroedd ac ysgolion fy hun?",
+      "a": "Pwyswch ‘Crëwch eich bwrdd eich hun’. Teipiwch eich cwestiynau neu dasgau a newidiwch yr ysgolion a'r nadroedd os hoffech. Mae'r bwrdd yn barod ar unwaith."
+    },
+    {
+      "q": "Alla i argraffu'r bwrdd?",
+      "a": "Gallwch. Mae ‘Argraffu’ yn rhoi'r bwrdd ar un dudalen. Daw'r atebion a'r cwestiynau hir ar ail dudalen."
+    },
+    {
+      "q": "Alla i ei ddefnyddio mewn gwers?",
+      "a": "Gallwch. Ychwanegwch dablau lluosi neu symiau ag un tap, neu teipiwch gwestiynau am unrhyw bwnc. Ar ôl ateb anghywir, mae ‘Mynd yn ôl’ yn dychwelyd y darn i ble'r oedd."
+    },
+    {
+      "q": "Sut gall ffrindiau chwarae ar eu ffonau eu hunain?",
+      "a": "Anfonwch y bwrdd atyn nhw drwy ddolen. Mae pawb yn cael yr un bwrdd ac yn chwarae eu gêm eu hunain arno. Does dim modd rhannu un gêm rhwng sawl ffôn."
+    },
+    {
+      "q": "Beth sy'n digwydd os yw'r tafliad olaf yn rhy uchel?",
+      "a": "Mae'r darn yn mynd i'r sgwâr olaf ac yna yn ôl am weddill y tafliad. Diffoddwch ‘Gorffen gyda thafliad union’ ac mae unrhyw dafliad digon uchel yn ennill."
+    },
+    {
+      "q": "Pa mor hir mae gêm yn para?",
+      "a": "O dan y bwrdd fe welwch sawl tafliad sydd ei angen ar un chwaraewr ar gyfartaledd. Mae bwrdd llai neu fwy o ysgolion yn gwneud y gêm yn fyrrach."
+    },
+    {
+      "q": "Pwy all weld fy nghwestiynau?",
+      "a": "Maen nhw'n aros yn eich porwr nes i chi rannu'r ddolen. Mae'r ddolen yn cynnwys y cwestiynau a'r atebion, felly gall unrhyw un sydd â hi eu darllen."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Y gêm bresennol a'ch bwrdd diwethaf eich hun, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Gêm newydd",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "player": "Chwaraewr",
+    "computer": "Cyfrifiadur",
+    "players": "Chwaraewyr",
+    "winner": "Enillydd:",
+    "size": "Maint",
+    "newBoard": "Bwrdd newydd",
+    "goBack": "Mynd yn ôl",
+    "print": "Argraffu",
+    "answers": "Atebion",
+    "titleLabel": "Teitl (dewisol)",
+    "resultShared": "Mae dolen eich pos yn barod.",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "gameName": "Nadroedd ac Ysgolion",
+    "boardLabel": "Bwrdd nadroedd ac ysgolion",
+    "throwDie": "Taflu",
+    "ladder": "Ysgol",
+    "snake": "Neidr",
+    "square": "Sgwâr",
+    "done": "Wedi gorffen",
+    "showAnswer": "Dangos yr ateb",
+    "exact": "Gorffen gyda thafliad union",
+    "again": "Taflu eto ar ôl chwech",
+    "average": "Tafliadau i'r diwedd, ar gyfartaledd",
+    "makeOwn": "Crëwch eich bwrdd eich hun",
+    "editBoard": "Newid y bwrdd hwn",
+    "share": "Rhannu'r bwrdd hwn",
+    "backToGame": "Yn ôl i'r gêm",
+    "questions": "Cwestiynau neu dasgau",
+    "questionsHelp": "Un ar bob llinell. Gallwch ychwanegu ateb ar ôl | a sgwâr ar y dechrau, er enghraifft:",
+    "jumps": "Ysgolion a nadroedd",
+    "jumpsHelp": "Mae 4-25 yn ysgol i fyny i 25. Mae 27-5 yn neidr i lawr i 5.",
+    "mix": "Cymysgu eto",
+    "addTimes": "Ychwanegu tablau",
+    "addSums": "Ychwanegu symiau",
+    "makeBoard": "Creu'r bwrdd",
+    "errorJumps": "Dyw'r ysgol neu'r neidr hon ddim yn ffitio:",
+    "errorStuck": "Gyda'r nadroedd hyn does neb yn gallu cyrraedd y sgwâr olaf.",
+    "errorMany": "Mae gormod o gwestiynau i'r bwrdd hwn. 40 yw'r mwyaf.",
+    "errorLength": "Mae'r llinell hon yn wag neu'n rhy hir:",
+    "errorSquare": "Dyw'r sgwâr hwn ddim yn rhydd:",
+    "errorLong": "Mae'r cwestiynau'n rhy hir i un ddolen. Byrhewch rai ohonyn nhw.",
+    "badLink": "Mae dolen y bwrdd hwn wedi torri.",
+    "linkNote": "Mae'r ddolen yn cynnwys eich cwestiynau a'ch atebion. Gall unrhyw un sydd â hi eu darllen."
+  }
+}
