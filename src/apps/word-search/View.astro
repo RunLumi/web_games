@@ -1,0 +1,18 @@
+---
+import App from './App';
+import type { AppProps as Props } from '../../lib/model';
+import type { WordPack } from './rules';
+
+// Only the words of this page's language go into it, so the first puzzle needs no second request.
+const packs = import.meta.glob<{ default: WordPack }>('./words/*.json', { eager: true });
+const pack = packs[`./words/${Astro.props.lang}.json`].default;
+---
+
+<App
+  lang={Astro.props.lang}
+  ui={Astro.props.ui}
+  common={Astro.props.common}
+  next={Astro.props.next}
+  pack={pack}
+  client:load
+/>

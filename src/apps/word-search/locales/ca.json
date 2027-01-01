@@ -1,0 +1,108 @@
+{
+  "name": "Sopa de lletres",
+  "categoryName": "Jocs de paraules i preguntes",
+  "title": "Sopa de lletres en línia: gratis, per imprimir o crear la teva",
+  "summary": "Troba les paraules amagades o crea una sopa de lletres amb les teves paraules per enviar-la o imprimir-la.",
+  "description": "Juga gratis a sopes de lletres per temes, amb una de nova cada dia. Crea la teva, envia-la amb un enllaç o imprimeix-la amb les solucions. Sense compte.",
+  "keywords": "sopa de lletres, sopa de lletres en línia, sopa de lletres gratis, crear sopa de lletres, generador de sopes de lletres, sopa de lletres per imprimir, sopa de lletres per a nens, sopa de lletres en català",
+  "steps": [
+    "Busca entre les lletres les paraules de la llista. Van en horitzontal o en vertical i, als taulers més grans, també en diagonal o al revés.",
+    "Arrossega des de la primera lletra de la paraula fins a l’última, o toca totes dues lletres.",
+    "Per fer la teva sopa de lletres, escriu les paraules, una a cada línia. Després envia-la amb un enllaç o imprimeix-la."
+  ],
+  "example": "Si busques TIGRE, troba primer una T. Després mira si a les caselles del voltant hi ha una I: només una direcció et pot portar a la paraula sencera.",
+  "faqs": [
+    {
+      "q": "Com puc fer la meva pròpia sopa de lletres?",
+      "a": "Prem «Crea el teu joc», escriu de 2 a 20 paraules i tria un nivell. La sopa de lletres queda feta a l’instant. Pots jugar-hi, enviar-la amb un enllaç o imprimir-la."
+    },
+    {
+      "q": "Puc imprimir una sopa de lletres?",
+      "a": "Sí. «Imprimeix» posa la sopa de lletres i la llista de paraules en una pàgina i les solucions a la següent. Funciona amb les que ja estan fetes i amb les teves."
+    },
+    {
+      "q": "En quines direccions van les paraules?",
+      "a": "En fàcil van en horitzontal i en vertical. En mitjà, també en diagonal. En difícil poden anar en les vuit direccions, i per això n’hi ha d’escrites al revés."
+    },
+    {
+      "q": "Com puc trobar les paraules més de pressa?",
+      "a": "Busca primer les lletres poc freqüents, o dues lletres de costat que destaquin. Repassa el tauler fila per fila pensant en una sola paraula."
+    },
+    {
+      "q": "Què fa la pista?",
+      "a": "El primer cop que la prems, marca la casella on comença una paraula. El segon cop, mostra la paraula sencera."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Una sopa de lletres igual per a tothom que juga en aquesta llengua. Canvia a mitjanit, amb un tema nou cada dia i un tauler més gran el cap de setmana."
+    },
+    {
+      "q": "Qui pot veure les paraules que escric?",
+      "a": "Es queden al teu navegador fins que comparteixes l’enllaç. L’enllaç conté les paraules, de manera que qui el tingui les pot llegir."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Les sopes de lletres a mitges, els teus millors temps sense pistes i els teus dies seguits, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "words": "Paraules",
+    "playReady": "Juga una partida",
+    "makeOwn": "Crea el teu joc",
+    "linkShared": "L’enllaç del trencaclosques està a punt.",
+    "clear": "Esborra-ho tot",
+    "gameName": "Sopa de lletres",
+    "boardLabel": "Tauler de la sopa de lletres",
+    "processedLocally": "El teu progrés i les teves paraules es queden en aquest dispositiu, tret que comparteixis un enllaç.",
+    "theme": "Tema",
+    "mixed": "Barreja",
+    "tapHint": "Arrossega per sobre d’una paraula, o toca’n la primera i l’última lletra.",
+    "notWord": "Aquesta paraula no és a la llista.",
+    "hintText": "Comença a la casella marcada.",
+    "showWord": "Mostra la paraula",
+    "foundWords": "Paraules trobades",
+    "print": "Imprimeix",
+    "answers": "Solucions",
+    "titleLabel": "Títol (opcional)",
+    "wordsHelp": "Una paraula a cada línia, de 2 a 20 paraules.",
+    "makePuzzle": "Crea la sopa de lletres",
+    "errorFew": "Escriu com a mínim dues paraules diferents.",
+    "errorMany": "Escriu com a màxim 20 paraules.",
+    "errorLength": "Cada paraula ha de tenir de 2 a 15 lletres.",
+    "errorRoom": "Aquestes paraules no caben en un sol tauler. Treu-ne una de llarga.",
+    "badLink": "L’enllaç d’aquesta sopa de lletres està malmès.",
+    "sharePuzzle": "Comparteix aquest joc",
+    "editWords": "Canvia les paraules",
+    "linkNote": "L’enllaç conté les teves paraules. Qui el tingui les pot llegir."
+  }
+}

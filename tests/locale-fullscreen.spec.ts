@@ -44,6 +44,7 @@ for (const slug of [
   'killer-sudoku',
   'jigsaw-sudoku',
   'number-path',
+  'word-search',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',

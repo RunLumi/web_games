@@ -16,6 +16,7 @@ const lifecycle = {
     G003: 'killer-sudoku',
     G044: 'jigsaw-sudoku',
     G017: 'number-path',
+    G322: 'word-search',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',
@@ -40,6 +41,7 @@ const lifecycle = {
   },
   merged: {
     G484: 'minesweeper',
+    G321: 'word-search',
     G296: 'checkers',
     G301: 'code-breaker',
     G302: 'sea-battle',

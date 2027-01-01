@@ -1,0 +1,108 @@
+{
+  "name": "Cari Perkataan",
+  "categoryName": "Permainan kata dan trivia",
+  "title": "Cari Perkataan: Percuma, Boleh Dicetak atau Buat Sendiri",
+  "summary": "Cari perkataan yang tersembunyi, atau buat teka-teki daripada perkataan anda untuk dihantar atau dicetak.",
+  "description": "Main teka-teki cari perkataan percuma ikut tema, yang baharu setiap hari. Buat sendiri daripada perkataan anda, hantar pautan atau cetak dengan jawapan. Tanpa akaun.",
+  "keywords": "cari perkataan, permainan cari perkataan, cari kata, teka-teki cari perkataan, cari perkataan dalam talian, buat cari perkataan sendiri, cari perkataan untuk dicetak, cari perkataan untuk kanak-kanak",
+  "steps": [
+    "Cari perkataan dalam senarai di celah-celah huruf. Arahnya melintang atau menegak, dan pada papan yang lebih besar juga menyerong atau terbalik.",
+    "Seret dari huruf pertama hingga huruf terakhir, atau ketik kedua-dua huruf itu.",
+    "Untuk teka-teki sendiri, taip perkataan anda, satu pada setiap baris. Kemudian hantar melalui pautan atau cetak."
+  ],
+  "example": "Jika anda mencari KUDA, cari huruf K dahulu. Kemudian periksa petak di sekelilingnya untuk huruf U: hanya satu arah yang membawa kepada perkataan penuh.",
+  "faqs": [
+    {
+      "q": "Bagaimanakah cara membuat cari perkataan sendiri?",
+      "a": "Tekan “Buat teka-teki sendiri”, taip 2 hingga 20 perkataan dan pilih tahapnya. Teka-teki terus siap. Anda boleh memainkannya, menghantarnya melalui pautan atau mencetaknya."
+    },
+    {
+      "q": "Bolehkah teka-teki ini dicetak?",
+      "a": "Boleh. “Cetak” meletakkan teka-teki dan senarai perkataannya pada satu halaman, dan jawapannya pada halaman seterusnya. Boleh digunakan untuk teka-teki sedia ada dan teka-teki anda sendiri."
+    },
+    {
+      "q": "Ke arah manakah perkataan disusun?",
+      "a": "Pada tahap mudah, melintang dan menegak. Pada tahap sederhana, menyerong juga. Pada tahap sukar, perkataan boleh menghala ke lapan arah, jadi ada yang ditulis terbalik."
+    },
+    {
+      "q": "Bagaimanakah cara mencari perkataan dengan lebih cepat?",
+      "a": "Cari huruf yang jarang digunakan dahulu, atau dua huruf bersebelahan yang mudah dilihat. Semak papan baris demi baris sambil mengingati satu perkataan."
+    },
+    {
+      "q": "Apakah fungsi petunjuk?",
+      "a": "Tekanan pertama menandakan petak tempat sesuatu perkataan bermula. Tekanan kedua menunjukkan seluruh perkataan."
+    },
+    {
+      "q": "Apakah cabaran harian?",
+      "a": "Satu teka-teki yang sama untuk semua orang yang bermain dalam bahasa ini. Ia bertukar pada tengah malam, dengan tema baharu setiap hari dan papan lebih besar pada hujung minggu."
+    },
+    {
+      "q": "Siapakah yang boleh melihat perkataan yang saya taip?",
+      "a": "Perkataan itu kekal dalam pelayar anda sehingga anda berkongsi pautan. Pautan mengandungi perkataan tersebut, jadi sesiapa yang memilikinya boleh membacanya."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Teka-teki yang belum siap, masa terbaik anda tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "words": "Perkataan",
+    "playReady": "Main sekarang",
+    "makeOwn": "Buat teka-teki sendiri",
+    "linkShared": "Pautan teka-teki sedia untuk dikongsi.",
+    "clear": "Kosongkan",
+    "gameName": "Cari Perkataan",
+    "boardLabel": "Papan cari perkataan",
+    "processedLocally": "Kemajuan dan perkataan anda kekal pada peranti ini, kecuali jika anda berkongsi pautan.",
+    "theme": "Tema",
+    "mixed": "Campuran",
+    "tapHint": "Seret sepanjang perkataan, atau ketik huruf pertama dan terakhirnya.",
+    "notWord": "Itu bukan perkataan dalam senarai.",
+    "hintText": "Ia bermula di petak yang ditandakan.",
+    "showWord": "Tunjukkan perkataan",
+    "foundWords": "Perkataan ditemui",
+    "print": "Cetak",
+    "answers": "Jawapan",
+    "titleLabel": "Tajuk (pilihan)",
+    "wordsHelp": "Satu perkataan pada setiap baris, 2 hingga 20 perkataan.",
+    "makePuzzle": "Jana teka-teki",
+    "errorFew": "Masukkan sekurang-kurangnya dua perkataan berbeza.",
+    "errorMany": "Masukkan paling banyak 20 perkataan.",
+    "errorLength": "Satu perkataan perlu ada 2 hingga 15 huruf.",
+    "errorRoom": "Perkataan ini tidak muat pada satu papan. Buang satu yang panjang.",
+    "badLink": "Pautan teka-teki ini rosak.",
+    "sharePuzzle": "Kongsi teka-teki ini",
+    "editWords": "Ubah perkataan",
+    "linkNote": "Pautan mengandungi perkataan anda. Sesiapa yang memilikinya boleh membacanya."
+  }
+}

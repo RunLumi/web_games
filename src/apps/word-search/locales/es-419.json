@@ -1,0 +1,108 @@
+{
+  "name": "Sopa de letras",
+  "categoryName": "Palabras y trivia",
+  "title": "Sopa de letras online: gratis, para imprimir o crear la tuya",
+  "summary": "Encuentra las palabras escondidas, o crea una sopa de letras con tus propias palabras para enviarla o imprimirla.",
+  "description": "Juega sopas de letras gratis por tema, con una nueva al día. Crea la tuya con las palabras que quieras, envíala con un enlace o imprímela con las respuestas. Sin cuenta.",
+  "keywords": "sopa de letras, sopa de letras online, crear sopa de letras, generador de sopa de letras, sopa de letras para imprimir, sopa de letras para niños, sopa de letras gratis, sopa de letras diaria",
+  "steps": [
+    "Busca entre las letras las palabras de la lista. Van en horizontal o en vertical y, en los tableros más grandes, también en diagonal o al revés.",
+    "Arrastra desde la primera letra de la palabra hasta la última, o toca las dos letras.",
+    "Para crear tu propia sopa de letras, escribe tus palabras, una en cada línea. Después envíala con un enlace o imprímela."
+  ],
+  "example": "Si buscas TIGRE, encuentra primero una T. Luego mira si en las casillas de alrededor hay una I: solo una dirección puede llevarte a la palabra completa.",
+  "faqs": [
+    {
+      "q": "¿Cómo hago mi propia sopa de letras?",
+      "a": "Presiona “Crea tu propio juego”, escribe de 2 a 20 palabras y elige un nivel. La sopa de letras queda lista al instante. Puedes jugarla, enviarla con un enlace o imprimirla."
+    },
+    {
+      "q": "¿Puedo imprimir una sopa de letras?",
+      "a": "Sí. “Imprimir” pone la sopa de letras y su lista de palabras en una página y las respuestas en la siguiente. Funciona con las que ya están listas y con las tuyas."
+    },
+    {
+      "q": "¿En qué direcciones van las palabras?",
+      "a": "En fácil van en horizontal y en vertical. En medio también van en diagonal. En difícil pueden ir en las ocho direcciones, así que algunas están escritas al revés."
+    },
+    {
+      "q": "¿Cómo encuentro las palabras más rápido?",
+      "a": "Busca primero las letras poco comunes, o dos letras juntas que llamen la atención. Recorre el tablero fila por fila con una sola palabra en mente."
+    },
+    {
+      "q": "¿Qué hace la pista?",
+      "a": "La primera vez que la presionas, marca la casilla donde empieza una palabra. La segunda vez, muestra la palabra completa."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Una sopa de letras igual para todos los que juegan en este idioma. Cambia a la medianoche, con un tema nuevo cada día y un tablero más grande el fin de semana."
+    },
+    {
+      "q": "¿Quién puede ver las palabras que escribo?",
+      "a": "Se quedan en tu navegador hasta que compartes el enlace. El enlace contiene las palabras, así que cualquiera que lo tenga puede leerlas."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Las sopas de letras sin terminar, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "friend": "Amigo",
+    "newBest": "¡Nuevo mejor tiempo!",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El siguiente reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "words": "Palabras",
+    "playReady": "Jugar una partida",
+    "makeOwn": "Crea tu propio juego",
+    "linkShared": "Tu enlace del rompecabezas está listo.",
+    "clear": "Borrar todo",
+    "gameName": "Sopa de letras",
+    "boardLabel": "Tablero de la sopa de letras",
+    "processedLocally": "Tu progreso y tus palabras se quedan en este dispositivo, a menos que compartas un enlace.",
+    "theme": "Tema",
+    "mixed": "Variado",
+    "tapHint": "Arrastra sobre una palabra, o toca su primera y su última letra.",
+    "notWord": "Esa palabra no está en la lista.",
+    "hintText": "Empieza en la casilla marcada.",
+    "showWord": "Mostrar la palabra",
+    "foundWords": "Palabras encontradas",
+    "print": "Imprimir",
+    "answers": "Respuestas",
+    "titleLabel": "Título (opcional)",
+    "wordsHelp": "Una palabra en cada línea, de 2 a 20 palabras.",
+    "makePuzzle": "Crear sopa de letras",
+    "errorFew": "Escribe al menos dos palabras distintas.",
+    "errorMany": "Escribe 20 palabras como máximo.",
+    "errorLength": "Cada palabra debe tener de 2 a 15 letras.",
+    "errorRoom": "Estas palabras no caben en un solo tablero. Quita una larga.",
+    "badLink": "El enlace de esta sopa de letras está dañado.",
+    "sharePuzzle": "Compartir este juego",
+    "editWords": "Cambiar las palabras",
+    "linkNote": "El enlace contiene tus palabras. Cualquiera que lo tenga puede leerlas."
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Kelime Avı",
+  "categoryName": "Kelime ve bilgi oyunları",
+  "title": "Kelime Avı: ücretsiz oyna, yazdır ya da kendin hazırla",
+  "summary": "Gizli kelimeleri bul ya da kendi kelimelerinle bir kelime avı hazırla, gönder veya yazdır.",
+  "description": "Temalara göre ücretsiz kelime avı oyna, her gün yeni bir bulmaca çöz. Kendi kelimelerinle bir tane hazırla, linkle gönder ya da cevaplarıyla yazdır. Üyelik gerekmez.",
+  "keywords": "kelime avı, kelime avı oyunu, kelime bulmaca, kelime avı oluşturma, kelime avı hazırla, yazdırılabilir kelime avı, çocuklar için kelime avı, sözcük avı",
+  "steps": [
+    "Listedeki kelimeleri harflerin arasında ara. Yatay ya da dikey dururlar, büyük tahtalarda çapraz veya tersten de olabilirler.",
+    "Kelimenin ilk harfinden son harfine sürükle ya da iki harfe de dokun.",
+    "Kendi bulmacanı hazırlamak için kelimelerini her satıra bir tane gelecek şekilde yaz. Sonra linkle gönder ya da yazdır."
+  ],
+  "example": "KAPLAN kelimesini arıyorsan önce bir K bul. Sonra çevresindeki karelerde A ara: Yalnızca tek bir yön seni kelimenin tamamına götürebilir.",
+  "faqs": [
+    {
+      "q": "Kendi kelime avımı nasıl hazırlarım?",
+      "a": "“Kendi bulmacanı oluştur” düğmesine bas, 2 ile 20 arasında kelime yaz ve bir seviye seç. Bulmaca hemen hazır olur. Oynayabilir, linkle gönderebilir ya da yazdırabilirsin."
+    },
+    {
+      "q": "Kelime avını yazdırabilir miyim?",
+      "a": "Evet. “Yazdır” düğmesi bulmacayı ve kelime listesini bir sayfaya, cevapları sonraki sayfaya koyar. Hem hazır bulmacalarda hem de kendi hazırladıklarında çalışır."
+    },
+    {
+      "q": "Kelimeler hangi yönlerde yazılır?",
+      "a": "Kolay seviyede yatay ve dikey yazılır. Orta seviyede çapraz da olur. Zor seviyede sekiz yönün hepsinde olabilir, yani bazıları tersten yazılıdır."
+    },
+    {
+      "q": "Kelimeleri nasıl daha hızlı bulurum?",
+      "a": "Önce az görülen harfleri ya da yan yana dikkat çeken iki harfi ara. Aklında tek bir kelimeyle tahtayı satır satır tara."
+    },
+    {
+      "q": "İpucu ne işe yarar?",
+      "a": "İlk basışta bir kelimenin başladığı kare işaretlenir. İkinci basışta kelimenin tamamı gösterilir."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Türkçe oynayan herkes için aynı olan tek bir bulmacadır. Gece yarısı değişir. Her gün yeni bir tema, hafta sonu ise daha büyük bir tahta gelir."
+    },
+    {
+      "q": "Yazdığım kelimeleri kim görebilir?",
+      "a": "Linki paylaşana kadar tarayıcında kalırlar. Kelimeler linkin içindedir, bu yüzden linke sahip olan herkes onları okuyabilir."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yarım kalan bulmacaları, ipucusuz en iyi sürelerini ve üst üste oynadığın günleri, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "best": "En iyi",
+    "friend": "Arkadaşın",
+    "newBest": "Yeni rekor!",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "time": "Süre",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "words": "Kelimeler",
+    "playReady": "Bulmaca oyna",
+    "makeOwn": "Kendi bulmacanı oluştur",
+    "linkShared": "Bulmaca bağlantısı paylaşmaya hazır.",
+    "clear": "Temizle",
+    "gameName": "Kelime Avı",
+    "boardLabel": "Kelime avı tahtası",
+    "processedLocally": "Link paylaşmadığın sürece ilerlemen ve kelimelerin bu cihazda kalır.",
+    "theme": "Tema",
+    "mixed": "Karışık",
+    "tapHint": "Kelimenin üzerinde sürükle ya da ilk ve son harfine dokun.",
+    "notWord": "Bu, listedeki bir kelime değil.",
+    "hintText": "İşaretli karede başlıyor.",
+    "showWord": "Kelimeyi göster",
+    "foundWords": "Bulunan kelimeler",
+    "print": "Yazdır",
+    "answers": "Cevaplar",
+    "titleLabel": "Başlık (isteğe bağlı)",
+    "wordsHelp": "Her satıra bir kelime, 2 ile 20 arası kelime.",
+    "makePuzzle": "Bulmacayı oluştur",
+    "errorFew": "En az iki farklı kelime yaz.",
+    "errorMany": "En fazla 20 kelime yaz.",
+    "errorLength": "Bir kelime 2 ile 15 harf arasında olmalı.",
+    "errorRoom": "Bu kelimeler tek bir tahtaya sığmıyor. Uzun bir kelimeyi çıkar.",
+    "badLink": "Bu bulmacanın linki bozuk.",
+    "sharePuzzle": "Bulmacayı paylaş",
+    "editWords": "Kelimeleri değiştir",
+    "linkNote": "Kelimelerin linkin içinde. Linke sahip olan herkes onları okuyabilir."
+  }
+}

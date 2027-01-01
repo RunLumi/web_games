@@ -1,0 +1,532 @@
+/* A puzzle page and a tin of highlighter pens. */
+.seek-game {
+  --page: #ffe9a8;
+  --leaf: #fff5d6;
+  --ink: #211a3f;
+  --paper: #fffdf5;
+  --edge: #7a6a33;
+  --mark: #57289c;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 0.5rem;
+  background: var(--page);
+  color: var(--ink);
+}
+.is-pen-0 {
+  --pen: #ffd83d;
+}
+.is-pen-1 {
+  --pen: #ffb0cf;
+}
+.is-pen-2 {
+  --pen: #a5e89a;
+}
+.is-pen-3 {
+  --pen: #9bd9ff;
+}
+.is-pen-4 {
+  --pen: #ffc08a;
+}
+.is-pen-5 {
+  --pen: #d2bcff;
+}
+.workbench .seek-game :is(p, strong) {
+  margin: 0;
+  color: inherit;
+}
+.seek-game button {
+  color: inherit;
+}
+.seek-game svg {
+  flex: none;
+}
+.seek-top,
+.seek-actions,
+.seek-choices,
+.seek-themes,
+.seek-maker {
+  width: min(100%, 36rem);
+}
+.seek-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.seek-game .seek-daily {
+  min-width: 0;
+  min-height: 44px;
+  margin-inline-end: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--mark);
+  border-radius: 0.5rem;
+  color: var(--mark);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: start;
+}
+.seek-daily span,
+.seek-button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.seek-game .seek-daily[aria-pressed='true'] {
+  background: var(--mark);
+  color: #fff;
+}
+.seek-time {
+  font: 650 1.1875rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.seek-full {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--edge);
+  border-radius: 0.5rem;
+}
+.seek-round {
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+}
+.seek-play,
+.seek-side {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 0.5rem;
+}
+.seek-line {
+  width: min(100%, 36rem);
+  min-height: 3rem;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font-weight: 550;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.workbench .seek-game .seek-line:not(.is-read) {
+  display: block;
+  align-content: center;
+}
+.workbench .seek-game .seek-line.is-read {
+  color: var(--mark);
+  font-size: 1.25rem;
+  font-weight: 750;
+}
+.seek-stage {
+  width: 100%;
+  container-type: inline-size;
+}
+.seek-board {
+  --cell: min(var(--most, 3.5rem), 100cqi / var(--size));
+  position: relative;
+  width: calc(var(--cell) * var(--size));
+  display: grid;
+  grid-template-columns: repeat(var(--size), var(--cell));
+  grid-auto-rows: var(--cell);
+  margin-inline: auto;
+  border-radius: 0.25rem;
+  background: var(--paper);
+  box-shadow: 0 2px 0 #d9bf6a;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: none;
+}
+/* The strokes lie below the letters, as ink does that has dried. */
+.seek-ink {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.seek-stroke,
+.seek-aim {
+  stroke-width: 0.74;
+  stroke-linecap: round;
+}
+.seek-stroke {
+  stroke: var(--pen);
+  mix-blend-mode: multiply;
+}
+.seek-aim {
+  stroke: #cdb9f0;
+}
+.seek-start {
+  fill: none;
+  stroke: var(--mark);
+  stroke-width: 0.08;
+  stroke-dasharray: 0.16 0.13;
+}
+.seek-game .seek-cell {
+  position: relative;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: calc(var(--cell) * 0.6);
+  font-weight: 650;
+  line-height: 1;
+  cursor: pointer;
+  scroll-margin: 5rem 1rem 2rem;
+}
+.seek-game .seek-cell.is-wide {
+  font-size: calc(var(--cell) * 0.5);
+}
+.seek-game .seek-cell.is-widest {
+  font-size: calc(var(--cell) * 0.36);
+}
+.seek-cell.is-chosen::before {
+  content: '';
+  position: absolute;
+  inset: 8%;
+  border: max(2px, calc(var(--cell) * 0.07)) solid var(--mark);
+  border-radius: 50%;
+}
+.seek-game .seek-cell:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: -3px;
+}
+.seek-game .seek-board.is-done .seek-cell {
+  cursor: default;
+}
+.seek-title {
+  width: min(100%, 36rem);
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 1.0625rem;
+}
+.seek-title strong {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.seek-title span {
+  font: 650 1rem/1.5 var(--mono);
+}
+.workbench .seek-game .seek-words {
+  width: min(100%, 36rem);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.375rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.workbench .seek-game .seek-words li {
+  max-width: 100%;
+  margin: 0;
+  padding: 0.125rem 0.5rem;
+  border-radius: 1rem;
+  background: var(--leaf);
+  color: var(--ink);
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.workbench .seek-game .seek-words li.is-found {
+  background: var(--pen);
+}
+.seek-words .is-found span {
+  text-decoration: line-through 2px;
+}
+.seek-words .is-wanted {
+  outline: 2px dashed var(--mark);
+}
+.seek-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  text-align: center;
+  scroll-margin-block: 1rem 2rem;
+}
+.seek-result:focus {
+  outline: none;
+}
+.workbench .seek-game .seek-solved {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.workbench .seek-game .seek-record {
+  padding: 0.25rem 0.875rem;
+  background: var(--paper);
+  font-weight: 700;
+}
+.seek-actions {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+}
+.seek-game .seek-button {
+  min-height: 48px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--ink);
+  border-radius: 0.5rem;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.seek-game .seek-button.is-main {
+  border-color: var(--mark);
+  background: var(--mark);
+  color: #fff;
+}
+.seek-game :is(.seek-button, .seek-full):hover {
+  border-color: var(--mark);
+}
+.seek-button:active {
+  transform: translateY(1px);
+}
+.seek-game :is(.seek-button, .seek-daily, .seek-full):focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: 2px;
+}
+.seek-notice,
+.seek-note {
+  text-align: center;
+}
+/* They stay in the page while empty, so that screen readers announce what comes into them. */
+.seek-notice:empty {
+  position: absolute;
+}
+.seek-choices {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 2px solid var(--ink);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.seek-choices button,
+.seek-themes button {
+  min-height: 44px;
+  padding: 0.375rem 0.25rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.seek-choices button + button {
+  border-inline-start: 2px solid var(--ink);
+}
+.seek-themes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.375rem;
+}
+.seek-game .seek-themes button {
+  padding-inline: 0.75rem;
+  border: 2px solid var(--edge);
+  border-radius: 1.5rem;
+}
+.seek-game :is(.seek-choices, .seek-themes) button[aria-pressed='true'] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+.seek-game :is(.seek-choices, .seek-themes) button:not([aria-pressed='true']):hover {
+  background: var(--leaf);
+}
+.seek-game :is(.seek-choices, .seek-themes) button:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: -4px;
+}
+.seek-maker {
+  display: grid;
+  gap: 0.75rem;
+}
+.seek-maker .seek-choices {
+  width: 100%;
+}
+.seek-field {
+  display: grid;
+  gap: 0.25rem;
+}
+.seek-field label {
+  color: var(--ink);
+  font-weight: 650;
+}
+.seek-game .seek-maker :is(input, textarea) {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.625rem 0.75rem;
+  border: 2px solid var(--edge);
+  border-radius: 0.5rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  resize: vertical;
+}
+.seek-game .seek-maker :is(input, textarea):focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: 1px;
+}
+.workbench .seek-game .seek-problem {
+  color: #9c1230;
+  font-weight: 650;
+}
+.seek-game:fullscreen,
+.seek-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+}
+/* In full screen the whole board is on the screen when its squares stay large enough. */
+.seek-game:is(:fullscreen, .game-fullscreen-fallback) {
+  --most: 4.5rem;
+}
+.seek-game:is(:fullscreen, .game-fullscreen-fallback) .seek-board {
+  --cell: max(1.5rem, min(var(--most), 100cqi / var(--size), (100dvh - 10rem) / var(--size)));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .seek-stroke {
+    animation: seek-dry 300ms ease-out;
+  }
+}
+@keyframes seek-dry {
+  from {
+    opacity: 0.35;
+  }
+}
+/* On a phone the board fills the screen, so its squares are as large as they can be. */
+@media (max-width: 480px) {
+  .seek-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .seek-game {
+    gap: 0.5rem;
+    padding: 0.5rem 0 0.75rem;
+  }
+  .seek-game > *:not(.seek-round),
+  .seek-side,
+  .seek-line {
+    padding-inline: 0.5rem;
+  }
+  .seek-game > .seek-choices {
+    width: calc(100% - 1rem);
+    padding-inline: 0;
+  }
+}
+@media (min-width: 60rem) {
+  .seek-top {
+    width: 100%;
+  }
+  .seek-round {
+    grid-template-columns: minmax(0, 3fr) minmax(14rem, 2fr);
+    gap: 1.5rem;
+    align-items: start;
+  }
+  .seek-side {
+    padding-block-start: 3.5rem;
+  }
+}
+
+/* The sheets of paper replace the whole page in print. */
+.seek-sheets {
+  display: none;
+}
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  body:has(> .seek-sheets) {
+    background: #fff;
+  }
+  body:has(> .seek-sheets) > :not(.seek-sheets) {
+    display: none !important;
+  }
+  .seek-sheets {
+    display: block;
+    color: #000;
+    font-family: inherit;
+  }
+  .seek-page {
+    break-inside: avoid;
+  }
+  .seek-page + .seek-page {
+    break-before: page;
+  }
+  .seek-page h1 {
+    margin: 0 0 6mm;
+    color: #000;
+    font-size: 20pt;
+    text-align: center;
+  }
+  .seek-print-board {
+    --cell: min(15mm, 170mm / var(--size));
+    position: relative;
+    width: calc(var(--cell) * var(--size));
+    display: grid;
+    grid-template-columns: repeat(var(--size), var(--cell));
+    grid-auto-rows: var(--cell);
+    margin-inline: auto;
+    outline: 0.5mm solid #000;
+  }
+  .seek-print-board svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .seek-print-board .seek-stroke {
+    stroke: #bbb;
+    animation: none;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .seek-print-board span {
+    position: relative;
+    display: grid;
+    place-items: center;
+    font-size: calc(var(--cell) * 0.58);
+    font-weight: 600;
+    line-height: 1;
+  }
+  .seek-page ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1mm 6mm;
+    margin: 7mm 0 5mm;
+    padding: 0;
+    list-style: none;
+    font-size: 14pt;
+  }
+  .seek-page p {
+    margin: 0;
+    color: #444;
+    font-size: 9pt;
+    text-align: center;
+  }
+}

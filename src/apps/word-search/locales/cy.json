@@ -1,0 +1,108 @@
+{
+  "name": "Chwilair",
+  "categoryName": "Geiriau a chwisiau",
+  "title": "Chwilair ar-lein: am ddim, i'w argraffu neu crëwch eich un chi",
+  "summary": "Dewch o hyd i'r geiriau cudd, neu crëwch chwilair o'ch geiriau eich hun i'w anfon neu ei argraffu.",
+  "description": "Chwaraewch chwileiriau am ddim yn ôl thema, gydag un newydd bob dydd. Crëwch un o'ch geiriau eich hun, a'i anfon drwy ddolen neu ei argraffu gyda'r atebion. Heb gyfrif.",
+  "keywords": "chwilair, chwilair ar-lein, creu chwilair, chwilair Cymraeg, chwilair i'w argraffu, chwilair i blant, chwileiriau am ddim, chwilair dyddiol",
+  "steps": [
+    "Chwiliwch am eiriau'r rhestr ymhlith y llythrennau. Maen nhw'n rhedeg ar draws neu i lawr, ac ar fyrddau mwy hefyd yn groeslinol neu am yn ôl.",
+    "Llusgwch o lythyren gyntaf gair i'r un olaf, neu tapiwch y ddwy lythyren.",
+    "I greu eich pos eich hun, teipiwch eich geiriau, un ar bob llinell. Yna anfonwch ef drwy ddolen neu ei argraffu."
+  ],
+  "example": "Os ydych chi'n chwilio am CATH, chwiliwch am C yn gyntaf. Yna edrychwch am A yn y sgwariau o'i chwmpas: dim ond un cyfeiriad all arwain at y gair cyfan.",
+  "faqs": [
+    {
+      "q": "Sut mae creu fy chwilair fy hun?",
+      "a": "Pwyswch “Crëwch eich pos eich hun”, teipiwch 2 i 20 gair a dewiswch lefel. Bydd y pos yn barod ar unwaith. Gallwch ei chwarae, ei anfon drwy ddolen neu ei argraffu."
+    },
+    {
+      "q": "Alla i argraffu chwilair?",
+      "a": "Gallwch. Mae “Argraffu” yn rhoi'r pos a'i restr eiriau ar un dudalen a'r atebion ar y nesaf. Mae'n gweithio gyda'r posau parod a'ch rhai chi."
+    },
+    {
+      "q": "I ba gyfeiriadau mae'r geiriau'n rhedeg?",
+      "a": "Ar y lefel hawdd maen nhw'n rhedeg ar draws ac i lawr. Ar y lefel ganolig maen nhw hefyd yn rhedeg yn groeslinol. Ar y lefel anodd gallan nhw redeg i bob un o'r wyth cyfeiriad, felly mae rhai am yn ôl."
+    },
+    {
+      "q": "Sut mae dod o hyd i'r geiriau'n gynt?",
+      "a": "Chwiliwch am lythrennau prin yn gyntaf, neu am ddwy lythyren ochr yn ochr sy'n tynnu sylw. Ewch drwy'r bwrdd fesul rhes gydag un gair mewn cof."
+    },
+    {
+      "q": "Beth mae'r awgrym yn ei wneud?",
+      "a": "Mae'r pwysiad cyntaf yn marcio'r sgwâr lle mae gair yn dechrau. Mae'r ail bwysiad yn dangos y gair cyfan."
+    },
+    {
+      "q": "Beth yw'r pos dyddiol?",
+      "a": "Un pos sydd yr un fath i bawb sy'n chwarae yn Gymraeg. Mae'n newid am hanner nos, gyda thema newydd bob dydd a bwrdd mwy ar y penwythnos."
+    },
+    {
+      "q": "Pwy all weld y geiriau rwy'n eu teipio?",
+      "a": "Maen nhw'n aros yn eich porwr nes i chi rannu'r ddolen. Mae'r geiriau yn y ddolen, felly gall unrhyw un sydd â hi eu darllen."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Posau sydd heb eu gorffen, eich amserau gorau heb awgrymiadau a'ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "words": "Geiriau",
+    "playReady": "Chwarae pos",
+    "makeOwn": "Crëwch eich pos eich hun",
+    "linkShared": "Mae dolen eich pos yn barod.",
+    "clear": "Clirio",
+    "gameName": "Chwilair",
+    "boardLabel": "Bwrdd chwilair",
+    "processedLocally": "Mae eich cynnydd a'ch geiriau'n aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "theme": "Thema",
+    "mixed": "Cymysg",
+    "tapHint": "Llusgwch ar draws gair, neu tapiwch ei lythyren gyntaf a'i lythyren olaf.",
+    "notWord": "Dyw hwnna ddim yn air o'r rhestr.",
+    "hintText": "Mae'n dechrau yn y sgwâr sydd wedi'i farcio.",
+    "showWord": "Dangos y gair",
+    "foundWords": "Geiriau a gafwyd",
+    "print": "Argraffu",
+    "answers": "Atebion",
+    "titleLabel": "Teitl (dewisol)",
+    "wordsHelp": "Un gair ar bob llinell, 2 i 20 gair.",
+    "makePuzzle": "Creu'r pos",
+    "errorFew": "Rhowch o leiaf ddau air gwahanol.",
+    "errorMany": "Rhowch 20 gair ar y mwyaf.",
+    "errorLength": "Mae angen 2 i 15 llythyren mewn gair.",
+    "errorRoom": "Dyw'r geiriau hyn ddim yn ffitio ar un bwrdd. Tynnwch un hir allan.",
+    "badLink": "Mae dolen y pos hwn wedi'i difrodi.",
+    "sharePuzzle": "Rhannu'r pos",
+    "editWords": "Newid y geiriau",
+    "linkNote": "Mae eich geiriau yn y ddolen. Gall unrhyw un sydd â hi eu darllen."
+  }
+}

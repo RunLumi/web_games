@@ -1,0 +1,108 @@
+{
+  "name": "Sanasokkelo",
+  "categoryName": "Sanat ja tietovisat",
+  "title": "Sanasokkelo netissä: pelaa ilmaiseksi, tulosta tai tee oma",
+  "summary": "Etsi piilotetut sanat tai tee omista sanoistasi sanasokkelo, jonka voit lähettää tai tulostaa.",
+  "description": "Pelaa ilmaisia sanasokkeloita aiheittain, joka päivä uusi. Tee oma mistä tahansa sanoista, lähetä se linkkinä tai tulosta se ratkaisuineen. Ei tiliä.",
+  "keywords": "sanasokkelo, sanasokkelo netissä, tee oma sanasokkelo, tulostettava sanasokkelo, sanasokkelo lapsille, ilmainen sanasokkelo, sanojen etsintä, etsi sanat",
+  "steps": [
+    "Etsi listan sanat kirjainten joukosta. Ne kulkevat vaakaan tai pystyyn, isommissa ruudukoissa myös vinosti tai takaperin.",
+    "Vedä sanan ensimmäisestä kirjaimesta viimeiseen tai napauta molempia kirjaimia.",
+    "Jos haluat tehdä oman sanasokkelon, kirjoita sanasi, yksi joka riville. Lähetä se sitten linkkinä tai tulosta se."
+  ],
+  "example": "Jos etsit sanaa KARHU, etsi ensin K. Katso sitten, onko sen ympärillä A: vain yksi suunta voi johtaa koko sanaan.",
+  "faqs": [
+    {
+      "q": "Miten teen oman sanasokkelon?",
+      "a": "Paina ”Tee oma peli”, kirjoita 2–20 sanaa ja valitse taso. Sanasokkelo on heti valmis. Voit pelata sitä, lähettää sen linkkinä tai tulostaa sen."
+    },
+    {
+      "q": "Voiko sanasokkelon tulostaa?",
+      "a": "Voi. ”Tulosta” laittaa sokkelon ja sanalistan yhdelle sivulle ja ratkaisun seuraavalle. Se toimii sekä valmiissa että omissa sanasokkeloissa."
+    },
+    {
+      "q": "Mihin suuntiin sanat kulkevat?",
+      "a": "Helpolla tasolla vaakaan ja pystyyn. Keskitasolla myös vinosti. Vaikealla tasolla mihin tahansa kahdeksasta suunnasta, joten osa sanoista on takaperin."
+    },
+    {
+      "q": "Miten löydän sanat nopeammin?",
+      "a": "Etsi ensin harvinaisia kirjaimia tai kahta vierekkäistä kirjainta, jotka erottuvat. Käy ruudukko läpi rivi kerrallaan yksi sana mielessä."
+    },
+    {
+      "q": "Mitä vihje tekee?",
+      "a": "Ensimmäinen painallus merkitsee ruudun, josta sana alkaa. Toinen painallus näyttää koko sanan."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi sanasokkelo, joka on sama kaikille suomeksi pelaaville. Se vaihtuu keskiyöllä: joka päivä on uusi aihe ja viikonloppuna isompi ruudukko."
+    },
+    {
+      "q": "Kuka näkee kirjoittamani sanat?",
+      "a": "Ne pysyvät selaimessasi, kunnes jaat linkin. Linkki sisältää sanat, joten jokainen, jolla se on, voi lukea ne."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Keskeneräiset sanasokkelot, parhaat aikasi ilman vihjeitä ja peräkkäiset pelipäiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "words": "Sanat",
+    "playReady": "Pelaa",
+    "makeOwn": "Tee oma peli",
+    "linkShared": "Pulman linkki on valmis.",
+    "clear": "Tyhjennä",
+    "gameName": "Sanasokkelo",
+    "boardLabel": "Kirjainruudukko",
+    "processedLocally": "Edistymisesi ja sanasi pysyvät tällä laitteella, ellet jaa linkkiä.",
+    "theme": "Aihe",
+    "mixed": "Sekalaista",
+    "tapHint": "Vedä sanan yli tai napauta sen ensimmäistä ja viimeistä kirjainta.",
+    "notWord": "Tuo ei ole listan sana.",
+    "hintText": "Se alkaa merkitystä ruudusta.",
+    "showWord": "Näytä sana",
+    "foundWords": "Löydetyt sanat",
+    "print": "Tulosta",
+    "answers": "Ratkaisu",
+    "titleLabel": "Otsikko (valinnainen)",
+    "wordsHelp": "Yksi sana joka riville, 2–20 sanaa.",
+    "makePuzzle": "Luo sanasokkelo",
+    "errorFew": "Kirjoita vähintään kaksi eri sanaa.",
+    "errorMany": "Kirjoita enintään 20 sanaa.",
+    "errorLength": "Sanassa pitää olla 2–15 kirjainta.",
+    "errorRoom": "Sanat eivät mahdu samaan ruudukkoon. Poista jokin pitkä sana.",
+    "badLink": "Sanasokkelon linkki on viallinen.",
+    "sharePuzzle": "Jaa sanasokkelo",
+    "editWords": "Muuta sanoja",
+    "linkNote": "Linkki sisältää sanasi. Jokainen, jolla se on, voi lukea ne."
+  }
+}

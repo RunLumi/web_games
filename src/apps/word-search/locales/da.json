@@ -1,0 +1,108 @@
+{
+  "name": "Ordsøgning",
+  "categoryName": "Ord og quiz",
+  "title": "Ordsøgning online: spil gratis, print eller lav din egen",
+  "summary": "Find de skjulte ord, eller lav en ordsøgning med dine egne ord, som du kan sende eller printe.",
+  "description": "Spil gratis ordsøgning efter tema, med en ny opgave hver dag. Lav din egen med lige de ord, du vil, send den med et link, eller print den med facit. Uden konto.",
+  "keywords": "ordsøgning, ordsøgning online, lav ordsøgning, lav din egen ordsøgning, ordsøgning til print, ordsøgning for børn, gratis ordsøgning, find ordene",
+  "steps": [
+    "Led efter ordene fra listen mellem bogstaverne. De står vandret eller lodret, og på større plader også på skrå eller baglæns.",
+    "Træk fra ordets første bogstav til det sidste, eller tryk på begge bogstaver.",
+    "Vil du lave din egen opgave, skriver du dine ord, ét på hver linje. Send den så med et link, eller print den."
+  ],
+  "example": "Leder du efter HEST, så find først et H. Kig så efter et E i felterne omkring det: Kun én retning kan føre videre til hele ordet.",
+  "faqs": [
+    {
+      "q": "Hvordan laver jeg min egen ordsøgning?",
+      "a": "Tryk på “Lav dit egen opgave”, skriv 2 til 20 ord, og vælg et niveau. Opgaven er klar med det samme. Du kan spille den, sende den med et link eller printe den."
+    },
+    {
+      "q": "Kan jeg printe en ordsøgning?",
+      "a": "Ja. “Print” sætter opgaven og ordlisten på én side og facit på den næste. Det virker både med de færdige opgaver og med dine egne."
+    },
+    {
+      "q": "I hvilke retninger står ordene?",
+      "a": "På let står de vandret og lodret. På mellem står de også på skrå. På svær kan de stå i alle otte retninger, så nogle er skrevet baglæns."
+    },
+    {
+      "q": "Hvordan finder jeg ordene hurtigere?",
+      "a": "Led først efter sjældne bogstaver, eller efter to bogstaver ved siden af hinanden, der skiller sig ud. Gå pladen igennem række for række med ét ord i tankerne."
+    },
+    {
+      "q": "Hvad gør hintet?",
+      "a": "Første tryk markerer det felt, hvor et ord begynder. Andet tryk viser hele ordet."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "Én opgave, der er ens for alle, som spiller på dansk. Den skifter ved midnat, med et nyt tema hver dag og en større plade i weekenden."
+    },
+    {
+      "q": "Hvem kan se de ord, jeg skriver?",
+      "a": "De bliver i din browser, indtil du deler linket. Linket indeholder ordene, så alle, der har det, kan læse dem."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Opgaver, du ikke er færdig med, dine bedste tider uden hint og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "words": "Ord",
+    "playReady": "Spil en opgave",
+    "makeOwn": "Lav dit egen opgave",
+    "linkShared": "Dit puslespilslink er klar.",
+    "clear": "Ryd",
+    "gameName": "Ordsøgning",
+    "boardLabel": "Plade med bogstaver",
+    "processedLocally": "Dine fremskridt og dine ord bliver på denne enhed, medmindre du deler et link.",
+    "theme": "Tema",
+    "mixed": "Blandet",
+    "tapHint": "Træk hen over et ord, eller tryk på dets første og sidste bogstav.",
+    "notWord": "Det er ikke et ord fra listen.",
+    "hintText": "Det begynder i det markerede felt.",
+    "showWord": "Vis ordet",
+    "foundWords": "Fundne ord",
+    "print": "Print",
+    "answers": "Facit",
+    "titleLabel": "Titel (valgfri)",
+    "wordsHelp": "Ét ord på hver linje, 2 til 20 ord.",
+    "makePuzzle": "Lav opgaven",
+    "errorFew": "Skriv mindst to forskellige ord.",
+    "errorMany": "Skriv højst 20 ord.",
+    "errorLength": "Et ord skal have 2 til 15 bogstaver.",
+    "errorRoom": "Ordene kan ikke være på én plade. Fjern et langt ord.",
+    "badLink": "Linket til opgaven er beskadiget.",
+    "sharePuzzle": "Del opgaven",
+    "editWords": "Ret ordene",
+    "linkNote": "Linket indeholder dine ord. Alle, der har det, kan læse dem."
+  }
+}
