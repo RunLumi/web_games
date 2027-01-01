@@ -831,6 +831,8 @@ for (const mode of ['stdio', 'http'])
       // Off the board on the right.
       { lines: '000001' + '0'.repeat(30) },
       { lines: '4'.repeat(36) },
+      // A ring with a tail, which must not be followed for ever.
+      { lines: '3300001' + '0'.repeat(29) },
     ]) {
       assert.equal((await wire(bad)).isError, true, JSON.stringify(bad));
     }

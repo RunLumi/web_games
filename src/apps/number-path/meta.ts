@@ -2,7 +2,7 @@ import type { Meta } from '../../lib/model';
 
 export default {
   kind: 'game',
-  published: false,
+  published: true,
   translationStatus: 'machine-draft',
   dailyIn: 'all',
   category: 'logic',

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { cellsOf, edgeBetween, viewOf, type Lines } from '../src/apps/number-path/grid.ts';
 import { dailyNumber, dailyPuzzleOf, numberPath } from '../src/apps/number-path/puzzle.ts';
 import {
@@ -140,17 +140,45 @@ test('hints lead to the end, and each reason is true for what is on the board', 
         return !lines[edge] && !edges.includes(edge) && degrees[to] < roomOf(to);
       });
       if (reason === 'ways') assert.deepEqual(others, [], 'another way is open');
+      const isOut = (from: number, to: number, now: Lines) =>
+        clashesOf(puzzle, now.with(edgeBetween(puzzle.size, from, to)!, true)).size > 0;
+      const isEarly = (from: number, to: number, now: Lines) => {
+        const view = viewOf(puzzle, now).pieceOf;
+        if (view[from] === view[to]) return true;
+        const ends = [...view[from].numbers, ...view[to].numbers];
+        const length = view[from].cells.length + view[to].cells.length;
+        return ends.includes(1) && ends.includes(last) && length < puzzle.numbers.length;
+      };
+      const isBanned = (from: number, to: number, now: Lines) =>
+        isEarly(from, to, now) || isOut(from, to, now);
       if (reason === 'early') {
-        assert.ok(others.length);
-        for (const to of others) {
-          const ends = [...pieceOf[cell].numbers, ...pieceOf[to].numbers];
-          assert.ok(pieceOf[to] === pieceOf[cell] || (ends.includes(1) && ends.includes(last)));
-        }
+        assert.ok(others.length && others.every((to) => isEarly(cell, to, lines)), nameOf(puzzle));
       }
       if (reason === 'order') {
-        const isOut = (to: number) =>
-          clashesOf(puzzle, lines.with(edgeBetween(puzzle.size, cell, to)!, true)).size > 0;
-        assert.ok(others.some((to) => pieceOf[to] !== pieceOf[cell] && isOut(to)));
+        assert.ok(
+          others.every((to) => isBanned(cell, to, lines)),
+          nameOf(puzzle),
+        );
+        assert.ok(others.some((to) => pieceOf[to] !== pieceOf[cell] && isOut(cell, to, lines)));
+      }
+      if (reason === 'trap') {
+        const free = others.filter((to) => !isBanned(cell, to, lines));
+        assert.ok(free.length);
+        for (const to of free) {
+          // After this line one of the named cells has too few ways that the rules allow.
+          const then = lines.with(edgeBetween(puzzle.size, cell, to)!, true);
+          const after = viewOf(puzzle, then).degrees;
+          const isStuck = because.some((one) => {
+            const ways = openTo(puzzle, one).filter(
+              (next) =>
+                !then[edgeBetween(puzzle.size, one, next)!] &&
+                after[next] < roomOf(next) &&
+                !isBanned(one, next, then),
+            );
+            return ways.length < roomOf(one) - after[one];
+          });
+          assert.ok(isStuck, nameOf(puzzle));
+        }
       }
       assert.equal(because.length > 0, reason === 'trap');
       assert.ok(!because.some((one) => degrees[one] >= roomOf(one)), 'a finished cell is not stuck');
@@ -207,7 +235,7 @@ test('numbers out of order are marked, and the end counts only when all is right
   const order = { ...small, numbers: [1, 3, 0, 0, 2, 0, 0, 0, 4], walls: new Set<number>() };
   assert.deepEqual([...clashesOf(order, along(0, 1, 2))].sort(), [0, 1]);
   assert.equal(clashesOf(order, along(0, 3, 4, 1)).size, 0);
-  // 1, 2, then back to 1 cannot be, but 2, 3 and 2 is caught on the way from 3.
+  // Downwards, from 3 to 2, is in order too.
   assert.equal(clashesOf(order, along(1, 4, 3)).size, 0);
   const whole = { ...small, walls: new Set<number>() };
   const end = along(0, 1, 2, 5, 4, 3, 6, 7, 8);
@@ -236,6 +264,9 @@ test('stored lines come back, and damaged ones do not', () => {
     '000000020',
     '300000000',
     '000320100',
+    // A ring with a tail: following it would never end.
+    '330100000',
+    '032010000',
   ]) {
     assert.equal(unpackLines(small, bad), null, bad);
   }
@@ -255,4 +286,21 @@ test('the daily puzzle is 7 x 7, hard at the weekend, and differs from day to da
   );
   assert.equal(new Set(week.map(({ seed }) => seed)).size, 7);
   assert.deepEqual([dailyNumber(friday), dailyNumber(friday + 30), dailyNumber(1)], [1, 31, 1]);
+});
+
+test('every language has short, separate copy, and no brand in it', () => {
+  const folder = new URL('../src/apps/number-path/locales/', import.meta.url);
+  const files = readdirSync(folder);
+  assert.ok(!files.includes('vi.json'));
+  const titles = new Set<string>();
+  for (const file of files) {
+    const text = readFileSync(new URL(file, folder), 'utf8');
+    const { title, description, ui } = JSON.parse(text);
+    assert.ok(title.length <= 65, `${file}: ${title.length} characters`);
+    assert.ok(description.length <= 170, `${file}: ${description.length} characters`);
+    assert.equal(new Set([ui.up, ui.down, ui.left, ui.right]).size, 4, file);
+    assert.doesNotMatch(text, /\b(zip|linkedin|hidato|numbrix)\b/i, file);
+    titles.add(title);
+  }
+  assert.equal(titles.size, files.length);
 });

@@ -65,10 +65,20 @@ export type View = {
   pieceOf: readonly Piece[];
 };
 
-/** Follow every piece of line. A cell never has more than two lines, and there is no ring. */
+/** Lines that meet in each cell. */
+const degreesOf = (size: number, lines: Lines): number[] =>
+  waysOf(size).map((list) => list.reduce((sum, { edge }) => sum + Number(lines[edge]), 0));
+
+/** Whether no cell has more lines than it may have. Check this before anything follows the lines. */
+export function isWithinRooms(shape: Shape, lines: Lines): boolean {
+  const rooms = roomsOf(shape);
+  return degreesOf(shape.size, lines).every((degree, cell) => degree <= rooms[cell]);
+}
+
+/** Follow every piece of line. No cell may have more than two lines. Cells of a ring get no piece. */
 export function viewOf({ size, numbers }: Shape, lines: Lines): View {
   const ways = waysOf(size);
-  const degrees = ways.map((list) => list.reduce((sum, { edge }) => sum + Number(lines[edge]), 0));
+  const degrees = degreesOf(size, lines);
   const pieceOf: Piece[] = [];
   for (const start of ways.keys()) {
     if (pieceOf[start] || degrees[start] > 1) continue;

@@ -17,7 +17,7 @@ import { useSoloPuzzle } from '../../lib/game/use-solo-puzzle';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import { Board } from './Board';
-import { edgeBetween, viewOf, type Lines } from './grid';
+import { cellsOf, edgeBetween, viewOf, type Lines } from './grid';
 import { dailyNumber, numberPath } from './puzzle';
 import {
   clashesOf,
@@ -145,7 +145,8 @@ export default function App({ lang, ui, next }: AppProps) {
     if (edge !== null && now[edge]) {
       // Going back from the end of a line takes it away. Elsewhere the finger only follows it.
       const isEnd = viewOf(puzzle, now).degrees[from] === 1;
-      const isStart = from === drag.start && puzzle.numbers[from] > 0;
+      // The way from 1 along a line that is there must not rub it out.
+      const isStart = from === drag.start && puzzle.numbers[from] === 1;
       if (isEnd && !isStart) {
         change(erase(now, edge), to, hasDrawn.current);
         hasDrawn.current = true;
@@ -182,6 +183,11 @@ export default function App({ lang, ui, next }: AppProps) {
     trap: ui.whyTrap,
     wrong: ui.whyWrong,
   };
+  /** Where a hint is, for players who cannot see it: the stuck squares first, as in the sentence. */
+  const spell = ({ reason, cell, edges, because }: Hint) => {
+    if (reason === 'wrong') return cellsOf(puzzle.size, edges[0])!.map(place).join(' – ');
+    return [...because.map(place), `${ui.hint}: ${place(cell)}`].join('. ');
+  };
   const isClash = useMemo(() => clashesOf(puzzle, lines).size > 0, [puzzle, lines]);
   const message = hint ? why[hint.reason] : isBlocked ? ui.blocked : isClash ? ui.order : ui.tapHint;
   const { level, size } = kinds[puzzle.kind];
@@ -200,7 +206,12 @@ export default function App({ lang, ui, next }: AppProps) {
           <IconCalendar size={20} aria-hidden="true" />
           <span>{ui.daily}</span>
         </button>
-        <span className="wire-count" aria-label={ui.squares} role="img">
+        <span
+          className="wire-count"
+          dir="ltr"
+          role="img"
+          aria-label={`${ui.squares}: ${format(reached(puzzle, lines))} / ${format(puzzle.numbers.length)}`}
+        >
           {format(reached(puzzle, lines))}/{format(puzzle.numbers.length)}
         </span>
         <span className="wire-time" role="timer" aria-label={ui.time}>
@@ -237,6 +248,7 @@ export default function App({ lang, ui, next }: AppProps) {
           chosen={chosen}
           ui={ui}
           format={format}
+          readLines={solo.readMarks}
           onChoose={choose}
           onDrag={dragTo}
           onToggle={toggle}
@@ -280,7 +292,7 @@ export default function App({ lang, ui, next }: AppProps) {
             {room([...Object.values(why), ui.blocked, ui.order, ui.tapHint])}
           </div>
           <span className="wire-said sr-only" role="status">
-            {hint ? `${why[hint.reason]} ${place(hint.cell)}` : news}
+            {hint ? `${why[hint.reason]} ${spell(hint)}` : news}
           </span>
           <div className="wire-actions">
             <button
@@ -293,6 +305,7 @@ export default function App({ lang, ui, next }: AppProps) {
                 // The same text twice in a row would not be read out again.
                 setNews(news === ui.undo ? `${ui.undo}\u00a0` : ui.undo);
                 setIsBlocked(false);
+                hasDrawn.current = false;
                 solo.undo();
               }}
             >
@@ -308,6 +321,7 @@ export default function App({ lang, ui, next }: AppProps) {
                 if (!lines.includes(true)) return;
                 setIsBlocked(false);
                 setNews(ui.clear);
+                hasDrawn.current = false;
                 solo.mark(noLines(puzzle));
               }}
             >
@@ -319,7 +333,8 @@ export default function App({ lang, ui, next }: AppProps) {
               type="button"
               onClick={() => {
                 setIsBlocked(false);
-                setNews(hint ? place(hint.cell) : '');
+                setNews(hint ? spell(hint) : '');
+                hasDrawn.current = false;
                 solo.takeHint();
               }}
             >

@@ -100,6 +100,6 @@
     "whyWays": "Walls, the edge and finished squares leave only the dotted way.",
     "whyEarly": "Every other way is blocked or would close the line too early.",
     "whyOrder": "Every other way is blocked, closes the line too early or breaks the order of the numbers.",
-    "whyTrap": "Any other way would leave too few ways out of a square with a dashed border."
+    "whyTrap": "Every other way is blocked or would leave too few open ways for a square with a dashed border."
   }
 }

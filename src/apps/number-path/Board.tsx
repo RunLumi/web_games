@@ -20,6 +20,8 @@ type BoardProps = {
   chosen: number | null;
   ui: Record<string, string>;
   format: (value: number) => string;
+  /** The lines now, also between two moves that come faster than the board is drawn. */
+  readLines: () => Lines;
   onChoose: (cell: number | null) => void;
   /** A finger went on to the next cell. The answer is the cell where the line is now. */
   onDrag: (from: number, to: number, drag: { start: number; isFirst: boolean }) => number;
@@ -27,7 +29,15 @@ type BoardProps = {
   onToggle: (from: number, to: number) => void;
 };
 type Point = { x: number; y: number };
-type Drag = { id: number; start: number; at: number; last: Point; before: number | null };
+type Drag = {
+  id: number;
+  start: number;
+  at: number;
+  last: Point;
+  /** The cell that was chosen before. */
+  before: number | null;
+  hasMoved: boolean;
+};
 
 const steps: Record<string, readonly [down: number, right: number]> = {
   ArrowUp: [-1, 0],
@@ -41,12 +51,11 @@ const SAMPLE = 0.2;
 
 /** The plate with its wire. It is one Tab stop; the arrow keys go from cell to cell. */
 export function Board(props: BoardProps) {
-  const { puzzle, lines, hint, isDone, chosen, ui, format, onChoose, onDrag, onToggle } = props;
+  const { puzzle, lines, hint, isDone, chosen, ui, format } = props;
+  const { readLines, onChoose, onDrag, onToggle } = props;
   const { size, numbers, walls } = puzzle;
   const board = useRef<HTMLDivElement | null>(null);
   const drag = useRef<Drag | null>(null);
-  /** The pointer has done its work, so the click that follows does nothing. */
-  const isSpent = useRef(false);
   const [focused, setFocused] = useState(() => numbers.indexOf(1));
   const tabStop = focused < numbers.length ? focused : 0;
   const { degrees, pieceOf } = useMemo(() => viewOf(puzzle, lines), [puzzle, lines]);
@@ -75,21 +84,30 @@ export function Board(props: BoardProps) {
     };
   }
 
-  /** The cell under a finger. `reach` is how far from its middle the finger may be. */
-  function cellAt({ x, y }: Point, reach: number): number | null {
-    const [column, row] = [Math.floor(x), Math.floor(y)];
-    if (column < 0 || row < 0 || column >= size || row >= size) return null;
-    const isNear = Math.abs(x - column - 0.5) <= reach && Math.abs(y - row - 0.5) <= reach;
-    return isNear ? row * size + column : null;
+  /**
+   * The cell under a finger that comes from the cell `from`. Near the border between two rows or
+   * columns it is still in the one it comes from, and otherwise in none yet.
+   */
+  function cellAt({ x, y }: Point, from: number): number | null {
+    const along = (place: number, old: number) => {
+      const index = Math.floor(place);
+      if (index < 0 || index >= size) return null;
+      if (Math.abs(place - index - 0.5) <= REACH) return index;
+      return Math.abs(place - old - 0.5) < 1 ? old : null;
+    };
+    const column = along(x, from % size);
+    const row = along(y, Math.floor(from / size));
+    return column === null || row === null ? null : row * size + column;
   }
 
   function press(event: PointerEvent) {
-    isSpent.current = false;
-    if (isDone || drag.current || !event.isPrimary || event.button > 0) return;
+    // A second finger on the board does nothing until the first one is gone.
+    if (isDone || drag.current || event.button > 0) return;
     const last = pointOf(event);
-    const at = cellAt(last, 1);
-    if (at === null) return;
-    drag.current = { id: event.pointerId, start: at, at, last, before: chosen };
+    const [column, row] = [Math.floor(last.x), Math.floor(last.y)];
+    if (column < 0 || row < 0 || column >= size || row >= size) return;
+    const at = row * size + column;
+    drag.current = { id: event.pointerId, start: at, at, last, before: chosen, hasMoved: false };
     board.current!.setPointerCapture(event.pointerId);
     onChoose(at);
   }
@@ -103,7 +121,7 @@ export function Board(props: BoardProps) {
     const count = Math.ceil(Math.hypot(goal.x - x, goal.y - y) / SAMPLE);
     for (let index = 1; index <= count; index++) {
       const part = index / count;
-      const cell = cellAt({ x: x + (goal.x - x) * part, y: y + (goal.y - y) * part }, REACH);
+      const cell = cellAt({ x: x + (goal.x - x) * part, y: y + (goal.y - y) * part }, now.at);
       if (cell !== null && cell !== now.at) follow(now, cell);
     }
     now.last = goal;
@@ -111,9 +129,8 @@ export function Board(props: BoardProps) {
 
   function follow(now: Drag, cell: number) {
     const go = (to: number) => {
-      const isFirst = !isSpent.current;
-      const at = onDrag(now.at, to, { start: now.start, isFirst });
-      isSpent.current = true;
+      const at = onDrag(now.at, to, { start: now.start, isFirst: !now.hasMoved });
+      now.hasMoved = true;
       now.at = at;
       return at === to;
     };
@@ -121,12 +138,18 @@ export function Board(props: BoardProps) {
     const [fromRow, fromColumn] = [Math.floor(now.at / size), now.at % size];
     const [down, right] = [Math.abs(row - fromRow), Math.abs(column - fromColumn)];
     if (down + right === 1) go(cell);
-    // Straight across a corner: go round it on the side that is free.
+    // Straight across a corner: back along the line, or round it on the side that is free.
     else if (down === 1 && right === 1) {
       const sides = [fromRow * size + column, row * size + fromColumn];
-      const isOpen = (side: number) =>
-        !walls.has(edgeBetween(size, now.at, side)!) && !walls.has(edgeBetween(size, side, cell)!);
-      const side = sides.find((one) => isOpen(one) && !degrees[one]) ?? sides.find(isOpen);
+      const drawn = readLines();
+      const view = viewOf(puzzle, drawn);
+      const edgesBy = (side: number) =>
+        [edgeBetween(size, now.at, side)!, edgeBetween(size, side, cell)!] as const;
+      const isOpen = (side: number) => !edgesBy(side).some((edge) => walls.has(edge));
+      const side =
+        sides.find((one) => edgesBy(one).every((edge) => drawn[edge])) ??
+        sides.find((one) => isOpen(one) && !view.degrees[one]) ??
+        sides.find(isOpen);
       if (side !== undefined && go(side)) go(cell);
     }
   }
@@ -135,8 +158,7 @@ export function Board(props: BoardProps) {
     const now = drag.current;
     if (now?.id !== event.pointerId) return;
     drag.current = null;
-    if (!isSpent.current && event.type === 'pointerup') tap(now.start, now.before);
-    isSpent.current = true;
+    if (!now.hasMoved && event.type === 'pointerup') tap(now.start, now.before);
   }
 
   /** Two taps on cells side by side draw a line between them, or take it away. */
@@ -182,6 +204,7 @@ export function Board(props: BoardProps) {
       line && `${ui.line}: ${line}`,
       wall && `${ui.wall}: ${wall}`,
       next && `${ui.hint}: ${next}`,
+      clashes.has(cell) && ui.order.replace(/[.。।]$/u, ''),
     ]
       .filter(Boolean)
       .join('. ');
@@ -238,11 +261,15 @@ export function Board(props: BoardProps) {
           </g>
         ))}
         {hint?.edges.map((edge) => (
-          <path
-            key={edge}
-            className={hint.reason === 'wrong' ? 'wire-wrong' : 'wire-next'}
-            d={trace(cellsOf(size, edge)!)}
-          />
+          <g key={edge}>
+            {hint.reason === 'wrong' && (
+              <path className="wire-wrong-ground" d={trace(cellsOf(size, edge)!)} />
+            )}
+            <path
+              className={hint.reason === 'wrong' ? 'wire-wrong' : 'wire-next'}
+              d={trace(cellsOf(size, edge)!)}
+            />
+          </g>
         ))}
         <path className="wire-walls" d={wallPath} />
       </svg>

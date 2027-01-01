@@ -3,6 +3,7 @@ import {
   cellsOf,
   edgeBetween,
   isInOrder,
+  isWithinRooms,
   roomsOf,
   viewOf,
   waysOf,
@@ -88,7 +89,9 @@ function numbersOn(path: readonly number[], count: number, random: () => number)
 const count = (lines: Lines) => lines.filter(Boolean).length;
 
 /** After these, one look ahead is enough. */
-const MAX_ATTEMPTS = 30;
+const MAX_ATTEMPTS = 12;
+/** Never reached in tests. It only makes sure that there is an end. */
+const LAST_ATTEMPT = 500;
 
 /** The same seed always gives the same puzzle. Certain steps finish it, so it has one solution. */
 export function createPuzzle(kind: Kind, seed: number): Puzzle {
@@ -127,7 +130,8 @@ export function createPuzzle(kind: Kind, seed: number): Puzzle {
     if (!best || result.traps > best.traps) {
       best = { traps: result.traps, puzzle: { kind, seed, size, numbers, walls, path } };
     }
-    if (best.traps >= traps || (best.traps && attempt >= MAX_ATTEMPTS)) return best.puzzle;
+    const isEnough = best.traps >= (attempt < MAX_ATTEMPTS ? traps : Math.min(traps, 1));
+    if (isEnough || attempt >= LAST_ATTEMPT) return best.puzzle;
   }
 }
 
@@ -229,9 +233,9 @@ export function unpackLines(shape: Shape, text: string): Lines | null {
   const lines = [...text].flatMap((digit) => [Number(digit) % 2 > 0, Number(digit) > 1]);
   const isLoose = lines.some((isDrawn, edge) => isDrawn && (walls.has(edge) || !cellsOf(size, edge)));
   if (isLoose) return null;
-  const rooms = roomsOf(shape);
-  const { degrees, pieceOf } = viewOf(shape, lines);
+  // Lines that branch cannot be followed, so they must be ruled out first.
+  if (!isWithinRooms(shape, lines)) return null;
   // A ring has no end, so nothing leads to its cells.
-  const isSound = degrees.every((degree, cell) => degree <= rooms[cell] && pieceOf[cell]);
-  return isSound ? lines : null;
+  const { pieceOf } = viewOf(shape, lines);
+  return lines.every((_, edge) => pieceOf[edge >> 1]) ? lines : null;
 }

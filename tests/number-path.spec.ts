@@ -121,6 +121,103 @@ test('a drag draws, going back takes away, and one Undo takes back the whole dra
   expect(await lines(page)).toBe(packLines(linesAlong(size, part)));
 });
 
+/** A way over the board in cells, from the top left corner, with a mouse button held. */
+async function slide(page: Page, points: readonly (readonly [x: number, y: number])[]) {
+  await page.locator('.wire-board').scrollIntoViewIfNeeded();
+  const box = (await page.locator('.wire-board').boundingBox())!;
+  const size = Math.sqrt(await page.locator('.wire-cell').count());
+  const at = ([x, y]: readonly [number, number]) =>
+    [box.x + (x * box.width) / size, box.y + (y * box.height) / size] as const;
+  await page.mouse.move(...at(points[0]));
+  await page.mouse.down();
+  for (const point of points.slice(1)) await page.mouse.move(...at(point), { steps: 6 });
+  await page.mouse.up();
+}
+
+test('a slanting finger goes back along its line and is not lost at a border', async ({ page }) => {
+  await open(page);
+  const { numbers, size, walls } = await puzzleOf(page);
+  const isFree = (...cells: number[]) =>
+    cells.every((at, index) => {
+      const edge = index ? edgeBetween(size, cells[index - 1], at) : 0;
+      return !numbers[at] && edge !== null && !(index && walls.has(edge));
+    });
+  // Right and down, then straight back across the corner.
+  const corner = [...numbers.keys()].find(
+    (at) => at % size < size - 1 && isFree(at, at + 1, at + 1 + size),
+  )!;
+  const middle = (at: number) => [(at % size) + 0.5, Math.floor(at / size) + 0.5] as const;
+  await slide(page, [corner, corner + 1, corner + 1 + size, corner].map(middle));
+  expect((await state(page)).reached).toBe(0);
+  await expect(page.locator('.wire-news')).toHaveText('Drag from one square to the next to draw.');
+
+  // Along the lower border of a row the finger stays in that row.
+  const row = [...numbers.keys()].find((at) => at % size < size - 2 && isFree(at, at + 1, at + 2))!;
+  const [x, y] = middle(row);
+  await slide(page, [
+    [x, y],
+    [x, y + 0.49],
+    [x + 2, y + 0.49],
+    [x + 2, y],
+  ]);
+  expect(await lines(page)).toBe(packLines(linesAlong(size, [row, row + 1, row + 2])));
+  await press(page, 'Undo');
+  expect((await state(page)).reached).toBe(0);
+});
+
+test('a line that ends on a number can be taken back from there', async ({ page }) => {
+  await open(page);
+  const { path, numbers, size } = await puzzleOf(page);
+  const two = path.findIndex((at) => numbers[at] === 2);
+  await drag(page, path.slice(0, two + 1));
+  await drag(page, [path[two], path[two - 1]]);
+  expect(await lines(page)).toBe(packLines(linesAlong(size, path.slice(0, two))));
+});
+
+test('a second finger changes nothing while the first one draws', async ({ page }) => {
+  await open(page);
+  const { path, size } = await puzzleOf(page);
+  await page.locator('.wire-board').scrollIntoViewIfNeeded();
+  const send = (type: string, pointerId: number, at: number) =>
+    page.evaluate(
+      ([type, pointerId, at, size]) => {
+        const board = document.querySelector<HTMLElement>('.wire-board')!;
+        // A made-up pointer cannot be captured.
+        board.setPointerCapture = () => {};
+        const box = board.getBoundingClientRect();
+        board.dispatchEvent(
+          new PointerEvent(type as string, {
+            pointerId: pointerId as number,
+            pointerType: 'touch',
+            bubbles: true,
+            isPrimary: pointerId === 1,
+            clientX:
+              box.x + ((((at as number) % (size as number)) + 0.5) * box.width) / (size as number),
+            clientY:
+              box.y +
+              ((Math.floor((at as number) / (size as number)) + 0.5) * box.height) / (size as number),
+          }),
+        );
+      },
+      [type, pointerId, at, size] as const,
+    );
+  await send('pointerdown', 1, path[5]);
+  await send('pointermove', 1, path[6]);
+  await send('pointerdown', 2, path[20]);
+  await send('pointermove', 2, path[21]);
+  await send('pointerup', 2, path[21]);
+  await send('pointermove', 1, path[7]);
+  await send('pointercancel', 1, path[7]);
+  expect(await lines(page)).toBe(packLines(linesAlong(size, path.slice(5, 8))));
+  await press(page, 'Undo');
+  expect((await state(page)).reached).toBe(0);
+  // A finger that rests elsewhere on the page does not keep this one from drawing.
+  await send('pointerdown', 3, path[5]);
+  await send('pointermove', 3, path[6]);
+  await send('pointerup', 3, path[6]);
+  expect((await state(page)).reached).toBe(2);
+});
+
 test('overshooting the last number can be taken back in the same drag', async ({ page }) => {
   await open(page);
   const { path, size } = await puzzleOf(page);
@@ -218,9 +315,7 @@ test('a hint gives its reason first and is carried out second, without moving th
     expect(same).toBe(before);
     await expect(page.locator('.wire-news')).toContainText(says[hint.reason]);
     await expect(page.locator('.wire-next')).toHaveCount(hint.edges.length);
-    await expect(page.locator('.is-stuck')).toHaveCount(
-      hint.because.filter((at: number) => at !== hint.cell).length,
-    );
+    await expect(page.locator('.is-stuck')).toHaveCount(hint.because.length);
     await expect(cell(page, hint.cell)).toHaveAttribute('aria-label', /Hint: (up|down|left|right)/);
     expect(await heightOf()).toBe(height);
     met.add(hint.reason);
@@ -370,8 +465,9 @@ test('a damaged link and damaged storage open a normal puzzle', async ({ page })
   await open(page, '/webgames/number-path#n=v1.broken');
   expect(await state(page)).toMatchObject({ mode: 'playing', kind: 0, rival: null });
   await page.goto('about:blank');
-  // As many digits as there are squares, but the lines make rings.
-  const board = { kind: 0, seed: 1, marks: '3'.repeat(36), time: 5, hints: 0, rival: null };
+  // As many digits as there are squares, but the lines make a ring with a tail.
+  const marks = '3300001' + '0'.repeat(29);
+  const board = { kind: 0, seed: 1, marks, time: 5, hints: 0, rival: null };
   await page.addInitScript(
     ([key, text]) => localStorage.setItem(key, text),
     [KEY, JSON.stringify({ kind: 0, last: 'free', free: { 0: board } })],
