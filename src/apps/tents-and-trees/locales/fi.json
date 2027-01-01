@@ -1,0 +1,95 @@
+{
+  "name": "Teltat ja puut",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Teltat ja puut netissä | Ilmainen logiikkapulma, joka päivä",
+  "summary": "Laita teltta jokaisen puun viereen. Teltat eivät saa koskettaa toisiaan.",
+  "description": "Pelaa Teltat ja puut ilmaiseksi: teltta jokaisen puun viereen niin, etteivät teltat kosketa. Rajattomasti pulmia, joka päivä uusi, perustelevat vihjeet, ei arvailua.",
+  "keywords": "teltat ja puut, teltat ja puut netissä, telttapulma, telttapeli ilmainen, logiikkapulma teltoilla, leirintäalue logiikkapeli, päivän telttapulma",
+  "steps": [
+    "Jokainen puu saa oman teltan suoraan ylä- tai alapuolelleen taikka vasemmalle tai oikealle puolelleen, ei koskaan vinosti.",
+    "Numerot kertovat, montako telttaa on kullakin rivillä ja sarakkeessa. Teltat eivät koskaan kosketa toisiaan, eivät edes kulmista.",
+    "Napauta ruutua kerran, niin saat teltan, ja uudelleen, niin saat ruohoa. Vedä laittaaksesi ruohoa moneen ruutuun. Peli lisää ruohon sinne, mihin teltta ei voi tulla."
+  ],
+  "example": "Puu on vasemmassa yläkulmassa, joten sen teltta on joko sen oikealla puolella tai alapuolella. Jos ensimmäisen rivin numero on 0, teltta on puun alapuolella.",
+  "faqs": [
+    {
+      "q": "Voiko teltta olla kahden puun vieressä?",
+      "a": "Kyllä, mutta se kuuluu vain toiselle niistä. Toinen puu tarvitsee oman telttansa, joten telttoja on aina yhtä monta kuin puita."
+    },
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Ennen kuin näet pulman, peli ratkaisee sen askel kerrallaan laudalla näkyvien tietojen perusteella. Jokainen askel on varma, joten ratkaisuja on vain yksi."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee ruudut, joita kannattaa katsoa, näyttää, mitä niistä seuraa, ja kertoo, miksi. Paina painiketta uudelleen, niin se tehdään. Jos jokin merkintäsi on väärä, vihje näyttää ensin sen. Vihjeitä saa ottaa niin monta kuin haluaa."
+    },
+    {
+      "q": "Mitä eroa on helpolla ja vaikealla?",
+      "a": "Helpolla riittää, että tarkastelet yhtä puuta tai lasket yhden rivin tai sarakkeen vapaat ruudut. Vaikealla pitää myös nähdä, missä teltat olisivat toistensa tiellä."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää voitettavan aikasi. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kaikille sama 8 × 8 -pulma, joka vaihtuu keskiyöllä: helppo maanantaista perjantaihin ja vaikea viikonloppuna."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Keskeneräiset pulmasi (yhden joka koosta ja tasosta, päivän pulman ja yhden kaverilta), viimeisimmän valintasi, parhaat aikasi ilman vihjeitä ja peräkkäiset päiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "undo": "Kumoa",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "whyWrong": "Tämä merkintä on väärä.",
+    "level": "Taso",
+    "easy": "Helppo",
+    "hard": "Vaikea",
+    "empty": "Tyhjä",
+    "gameName": "Teltat ja puut",
+    "boardLabel": "Teltat ja puut",
+    "tapHint": "Napauta kerran telttaa, kahdesti ruohoa varten.",
+    "tent": "Teltta",
+    "tents": "Teltat",
+    "tree": "Puu",
+    "grass": "Ruoho",
+    "whyTree": "Merkityn puun teltalle on enää tämä paikka.",
+    "whyRest": "Tässä jokaiseen vapaaseen ruutuun tarvitaan teltta.",
+    "whyTaken": "Merkityillä puilla on jo telttansa.",
+    "whyCorner": "Teltta tässä veisi merkityn puun teltalta kaikki paikat.",
+    "whyMust": "Ilman telttaa tässä merkityissä ruuduissa olisi liian vähän tilaa.",
+    "whyRoom": "Teltta tässä jättäisi merkittyihin ruutuihin liian vähän tilaa.",
+    "clash": "Teltat koskettavat, niitä on liikaa tai yhdeltä puuttuu oma puu."
+  }
+}

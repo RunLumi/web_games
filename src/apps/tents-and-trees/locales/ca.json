@@ -1,0 +1,95 @@
+{
+  "name": "Tendes i arbres",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Tendes i arbres en línia | Gratis, sense límit i cada dia",
+  "summary": "Posa una tenda al costat de cada arbre. Dues tendes no es toquen mai.",
+  "description": "Juga gratis a Tendes i arbres: una tenda al costat de cada arbre sense que es toquin. Taulers il·limitats, un de nou cada dia, pistes que ho expliquen i sense atzar.",
+  "keywords": "tendes i arbres, tendes i arbres en línia, joc de les tendes, joc de tendes gratis, joc de lògica amb tendes, trencaclosques de càmping, tendes i arbres diari",
+  "steps": [
+    "Cada arbre té la seva pròpia tenda: just a sobre, a sota, a l’esquerra o a la dreta, mai en diagonal.",
+    "Els nombres diuen quantes tendes hi ha a cada fila i columna. Les tendes no es toquen mai, ni tan sols per una cantonada.",
+    "Toca una casella un cop per posar-hi una tenda i un altre cop per posar-hi herba. Arrossega per posar herba a diverses. El joc posa herba on no hi cap cap tenda."
+  ],
+  "example": "Hi ha un arbre a la cantonada superior esquerra, així que la seva tenda és a la dreta o a sota. Si el nombre de la primera fila és 0, la tenda és a sota de l’arbre.",
+  "faqs": [
+    {
+      "q": "Pot una tenda estar al costat de dos arbres?",
+      "a": "Sí, però només pertany a un d’ells. L’altre arbre necessita la seva pròpia tenda, així que sempre hi ha tantes tendes com arbres."
+    },
+    {
+      "q": "Cal endevinar alguna vegada?",
+      "a": "No. Abans de mostrar-te un tauler, el joc el resol pas a pas a partir del que s’hi veu. Cada pas és segur, de manera que només hi ha una solució."
+    },
+    {
+      "q": "Què diuen les pistes?",
+      "a": "Una pista marca les caselles on cal mirar, mostra què se’n dedueix i explica per què. Torna a prémer el botó per fer-ho. Si una de les teves marques és errònia, la pista la mostra primer. Pots demanar tantes pistes com vulguis."
+    },
+    {
+      "q": "Quina diferència hi ha entre fàcil i difícil?",
+      "a": "En fàcil, n’hi ha prou de mirar un arbre o comptar les caselles lliures d’una fila o columna. En difícil, també cal veure on les tendes es farien nosa."
+    },
+    {
+      "q": "Com jugo contra un amic?",
+      "a": "Resol un tauler i prem «Comparteix el resultat». L’enllaç obre el mateix tauler amb el teu temps per superar. No mostra la solució."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Un tauler de 8 × 8 igual per a tothom que canvia a mitjanit: fàcil de dilluns a divendres i difícil el cap de setmana."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Els teus jocs sense acabar (un de cada mida i nivell, el del dia i un d’un amic), l’última tria, els millors temps sense pistes i els dies seguits, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "size": "Mida",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "undo": "Desfés",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Fes-ho",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Aquesta marca és errònia.",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "hard": "Difícil",
+    "empty": "Buida",
+    "gameName": "Tendes i arbres",
+    "boardLabel": "Tendes i arbres",
+    "tapHint": "Toca un cop per a tenda, dos per a herba.",
+    "tent": "Tenda",
+    "tents": "Tendes",
+    "tree": "Arbre",
+    "grass": "Herba",
+    "whyTree": "A l’arbre marcat només li queda aquest lloc per a la tenda.",
+    "whyRest": "Cada casella lliure d’aquesta fila o columna necessita una tenda.",
+    "whyTaken": "Els arbres marcats ja tenen les seves tendes.",
+    "whyCorner": "Una tenda aquí no deixaria lloc per a la de l’arbre marcat.",
+    "whyMust": "Sense una tenda aquí, faltaria espai a les caselles marcades.",
+    "whyRoom": "Una tenda aquí deixaria massa poc espai a les caselles marcades.",
+    "clash": "Tendes que es toquen, massa en una línia o sense arbre propi."
+  }
+}

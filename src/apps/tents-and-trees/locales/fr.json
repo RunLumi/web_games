@@ -1,0 +1,95 @@
+{
+  "name": "Tentes et arbres",
+  "categoryName": "Logique et grilles",
+  "title": "Tentes et arbres en ligne | Gratuit, illimité, chaque jour",
+  "summary": "Placez une tente à côté de chaque arbre. Deux tentes ne se touchent jamais.",
+  "description": "Jouez à Tentes et arbres gratuitement : une tente à côté de chaque arbre, sans contact. Grilles illimitées, une nouvelle par jour, indices expliqués, sans deviner.",
+  "keywords": "tentes et arbres, tentes et arbres en ligne, jeu des tentes, jeu des tentes gratuit, jeu de logique avec tentes, puzzle camping logique, tentes et arbres du jour",
+  "steps": [
+    "Chaque arbre a sa propre tente : juste au-dessus, au-dessous, à gauche ou à droite de lui, jamais en diagonale.",
+    "Les nombres indiquent combien de tentes il y a dans chaque ligne et colonne. Les tentes ne se touchent jamais, même par un coin.",
+    "Touchez une case une fois pour une tente, puis encore pour de l’herbe. Faites glisser pour mettre de l’herbe sur plusieurs cases. Le jeu en met là où aucune tente ne peut aller."
+  ],
+  "example": "Un arbre est dans le coin en haut à gauche : sa tente est donc à sa droite ou en dessous. Si le nombre de la première ligne est 0, la tente est sous l’arbre.",
+  "faqs": [
+    {
+      "q": "Une tente peut-elle être à côté de deux arbres ?",
+      "a": "Oui, mais elle n’appartient qu’à un seul. L’autre arbre a besoin de sa propre tente : il y a donc toujours autant de tentes que d’arbres."
+    },
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout pas à pas à partir de ce qui est visible sur le plateau. Chaque étape est certaine : il n’y a donc qu’une seule solution."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Un indice désigne les cases à regarder, montre ce qu’on en déduit et explique pourquoi. Appuyez à nouveau sur le bouton pour le faire. Si une de vos marques est fausse, l’indice la signale d’abord. Vous pouvez demander autant d’indices que vous voulez."
+    },
+    {
+      "q": "Quelle est la différence entre facile et difficile ?",
+      "a": "En facile, il suffit de regarder un arbre ou de compter les cases libres d’une ligne ou d’une colonne. En difficile, il faut aussi voir où les tentes se gêneraient."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille de 8 × 8, identique pour tous, qui change à minuit : facile du lundi au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Vos grilles non terminées (une par taille et par niveau, celle du jour et celle d’un ami), votre dernier choix, vos meilleurs temps sans indices et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "whyWrong": "Cette marque est fausse.",
+    "level": "Niveau",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "empty": "Vide",
+    "gameName": "Tentes et arbres",
+    "boardLabel": "Tentes et arbres",
+    "tapHint": "Touchez une fois : tente, deux fois : herbe.",
+    "tent": "Tente",
+    "tents": "Tentes",
+    "tree": "Arbre",
+    "grass": "Herbe",
+    "whyTree": "L’arbre désigné n’a plus que cette place pour sa tente.",
+    "whyRest": "Chaque case libre de cette ligne ou colonne doit avoir une tente.",
+    "whyTaken": "Les arbres désignés ont déjà leurs tentes.",
+    "whyCorner": "Une tente ici ne laisserait aucune place à celle de l’arbre désigné.",
+    "whyMust": "Sans tente ici, les cases désignées manqueraient de place.",
+    "whyRoom": "Une tente ici laisserait trop peu de place dans les cases désignées.",
+    "clash": "Tentes qui se touchent, en trop sur une ligne ou sans arbre."
+  }
+}

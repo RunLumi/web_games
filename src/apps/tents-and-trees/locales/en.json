@@ -1,0 +1,95 @@
+{
+  "name": "Tents and Trees",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Tents and Trees Puzzle Online | Free, Unlimited, Daily",
+  "summary": "Put a tent beside every tree. No two tents may touch.",
+  "description": "Play Tents and Trees free: put a tent beside every tree so that no two touch. Unlimited puzzles, a new one every day, hints that say why, and no guessing.",
+  "keywords": "tents and trees, tents and trees online, tents puzzle, tents puzzle free, tents logic puzzle, camping logic puzzle, daily tents puzzle",
+  "steps": [
+    "Every tree gets a tent of its own: directly above, below, left or right of it, never diagonally.",
+    "The numbers say how many tents stand in each row and column. Tents never touch, not even at a corner.",
+    "Tap a square once for a tent and again for grass. Drag to lay grass on several squares. The game fills in grass where no tent can stand."
+  ],
+  "example": "A tree stands in the top left corner, so its tent is either to its right or below it. If the number of the first row is 0, the tent is below the tree.",
+  "faqs": [
+    {
+      "q": "Can a tent stand beside two trees?",
+      "a": "Yes, but it belongs to only one of them. The other tree needs a tent of its own, so there are always as many tents as trees."
+    },
+    {
+      "q": "Do I ever have to guess?",
+      "a": "No. Before you see a puzzle, the game solves it step by step from what is visible on the board. Each step is certain, so there is only one solution."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks the cells to look at, shows what follows from them and says why. Press the button again to do it. If one of your marks is wrong, the hint shows that first. You can take as many hints as you like."
+    },
+    {
+      "q": "What is the difference between easy and hard?",
+      "a": "On easy, it is enough to look at one tree, or to count the free squares of one row or column. On hard, you also have to see where tents would get in each other’s way."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle with your time to beat. It does not show the solution."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One 8 × 8 puzzle that is the same for everyone and changes at midnight: easy from Monday to Friday and hard at the weekend."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Your unfinished puzzles (one of each size and level, the daily one and one from a friend), your last choice, your best times without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "undo": "Undo",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "whyWrong": "This mark is wrong.",
+    "level": "Level",
+    "easy": "Easy",
+    "hard": "Hard",
+    "empty": "Empty",
+    "gameName": "Tents and Trees",
+    "boardLabel": "Tents and Trees",
+    "tapHint": "Tap once for a tent, twice for grass.",
+    "tent": "Tent",
+    "tents": "Tents",
+    "tree": "Tree",
+    "grass": "Grass",
+    "whyTree": "The marked tree has only this place left for its tent.",
+    "whyRest": "This row or column needs a tent on every free square.",
+    "whyTaken": "The marked trees already have their tents.",
+    "whyCorner": "A tent here would leave no place for the tent of the marked tree.",
+    "whyMust": "Without a tent here, the marked squares would have too little room.",
+    "whyRoom": "A tent here would leave too little room in the marked squares.",
+    "clash": "Tents that touch, too many in a line, or no tree of their own."
+  }
+}

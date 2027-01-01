@@ -1,0 +1,95 @@
+{
+  "name": "Tenten en bomen",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Tenten en bomen online | Gratis puzzel, onbeperkt en dagelijks",
+  "summary": "Zet naast elke boom een tent. Twee tenten raken elkaar nooit.",
+  "description": "Speel Tenten en bomen gratis: naast elke boom een tent, zonder dat tenten elkaar raken. Onbeperkt puzzels, elke dag een nieuwe, hints met uitleg en nooit gokken.",
+  "keywords": "tenten en bomen, tenten en bomen online, tentenpuzzel, tentenpuzzel gratis, logische puzzel met tenten, camping logicapuzzel, dagelijkse tentenpuzzel",
+  "steps": [
+    "Elke boom krijgt een eigen tent: direct erboven, eronder, links of rechts ervan, nooit schuin.",
+    "De getallen zeggen hoeveel tenten er in elke rij en kolom staan. Tenten raken elkaar nooit, ook niet op een hoek.",
+    "Tik één keer op een vakje voor een tent en nog eens voor gras. Sleep om gras op meerdere vakjes te leggen. Het spel legt gras waar geen tent kan staan."
+  ],
+  "example": "Een boom staat in de hoek linksboven, dus zijn tent staat rechts ervan of eronder. Is het getal van de eerste rij 0, dan staat de tent onder de boom.",
+  "faqs": [
+    {
+      "q": "Kan een tent naast twee bomen staan?",
+      "a": "Ja, maar hij hoort bij maar één ervan. De andere boom heeft een eigen tent nodig, dus er zijn altijd evenveel tenten als bomen."
+    },
+    {
+      "q": "Moet ik ooit gokken?",
+      "a": "Nee. Voordat je een puzzel ziet, lost het spel hem stap voor stap op met wat op het bord te zien is. Elke stap is zeker, dus er is maar één oplossing."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert de vakjes waar je naar moet kijken, toont wat daaruit volgt en zegt waarom. Druk nog eens op de knop om het uit te voeren. Is een van je tekens fout, dan toont de hint dat eerst. Je mag zoveel hints vragen als je wilt."
+    },
+    {
+      "q": "Wat is het verschil tussen makkelijk en moeilijk?",
+      "a": "Bij makkelijk is het genoeg om naar één boom te kijken of de vrije vakjes van een rij of kolom te tellen. Bij moeilijk moet je ook zien waar tenten elkaar in de weg zitten."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel met jouw tijd om te verbeteren. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van 8 × 8 die voor iedereen gelijk is en om middernacht wisselt: makkelijk van maandag tot en met vrijdag en moeilijk in het weekend."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Je onafgemaakte puzzels (één per formaat en niveau, de dagpuzzel en een van een vriend), je laatste keuze, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "undo": "Terugnemen",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "whyWrong": "Dit teken is fout.",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "hard": "Moeilijk",
+    "empty": "Leeg",
+    "gameName": "Tenten en bomen",
+    "boardLabel": "Tenten en bomen",
+    "tapHint": "Tik één keer voor een tent, twee keer voor gras.",
+    "tent": "Tent",
+    "tents": "Tenten",
+    "tree": "Boom",
+    "grass": "Gras",
+    "whyTree": "De gemarkeerde boom heeft alleen deze plek nog voor zijn tent.",
+    "whyRest": "Elk vrij vakje in deze rij of kolom heeft een tent nodig.",
+    "whyTaken": "De gemarkeerde bomen hebben hun tenten al.",
+    "whyCorner": "Een tent hier laat geen plek voor de tent van de gemarkeerde boom.",
+    "whyMust": "Zonder tent hier is er te weinig ruimte in de gemarkeerde vakjes.",
+    "whyRoom": "Een tent hier laat te weinig ruimte in de gemarkeerde vakjes.",
+    "clash": "Tenten die raken, te veel in een lijn of zonder eigen boom."
+  }
+}

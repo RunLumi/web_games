@@ -1,0 +1,95 @@
+{
+  "name": "Stany a stromy",
+  "categoryName": "Logické a mriežkové hádanky",
+  "title": "Stany a stromy online | Logický hlavolam zadarmo, bez limitu",
+  "summary": "Postavte ku každému stromu stan. Stany sa nesmú dotýkať.",
+  "description": "Hrajte Stany a stromy zadarmo: postavte ku každému stromu stan tak, aby sa žiadne dva nedotýkali. Neobmedzene úloh, denne nová, nápovedy s vysvetlením a bez hádania.",
+  "keywords": "stany a stromy, stany a stromy online, hlavolam so stanmi, hra so stanmi zadarmo, logická hra stany, kempovanie logická hra, denný hlavolam stany",
+  "steps": [
+    "Každý strom dostane vlastný stan: priamo nad sebou, pod sebou, vľavo alebo vpravo, nikdy šikmo.",
+    "Čísla hovoria, koľko stanov stojí v každom riadku a stĺpci. Stany sa nikdy nedotýkajú, ani rohom.",
+    "Ťuknite na políčko raz pre stan a znova pre trávu. Potiahnutím položíte trávu na viac políčok. Hra sama doplní trávu tam, kde stan stáť nemôže."
+  ],
+  "example": "Strom stojí v ľavom hornom rohu, takže jeho stan je buď vpravo od neho, alebo pod ním. Ak je číslo prvého riadka 0, stan je pod stromom.",
+  "faqs": [
+    {
+      "q": "Môže stan stáť vedľa dvoch stromov?",
+      "a": "Áno, ale patrí len k jednému z nich. Druhý strom potrebuje vlastný stan, takže stanov je vždy toľko ako stromov."
+    },
+    {
+      "q": "Musím niekedy hádať?",
+      "a": "Nie. Skôr než úlohu uvidíte, hra ju vyrieši krok za krokom len z toho, čo je vidno na hracej ploche. Každý krok je istý, takže riešenie je jediné."
+    },
+    {
+      "q": "Čo prezradia nápovede?",
+      "a": "Nápoveda označí políčka, na ktoré sa treba pozrieť, ukáže, čo z nich vyplýva, a vysvetlí prečo. Ďalším stlačením tlačidla to vykonáte. Ak je niektorá vaša značka zle, nápoveda najprv ukáže tú. Nápovied si môžete vziať, koľko chcete."
+    },
+    {
+      "q": "Aký je rozdiel medzi ľahkou a ťažkou úrovňou?",
+      "a": "Pri ľahkej stačí pozerať sa na jeden strom alebo spočítať voľné políčka v jednom riadku či stĺpci. Pri ťažkej treba vidieť aj to, kde by si stany prekážali."
+    },
+    {
+      "q": "Ako hrať proti kamarátovi?",
+      "a": "Vyriešte úlohu a stlačte „Zdieľať výsledok“. Odkaz otvorí rovnakú úlohu s vaším časom na prekonanie. Riešenie neukazuje."
+    },
+    {
+      "q": "Čo je denná úloha?",
+      "a": "Jedna úloha 8 × 8, rovnaká pre všetkých, ktorá sa mení o polnoci: ľahká od pondelka do piatka a ťažká cez víkend."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Vaše rozohrané hlavolamy (z každej veľkosti a úrovne jeden, denný a jeden od kamaráta), váš posledný výber, najlepšie časy bez nápovedy a počet dní po sebe, iba v tomto prehliadači."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Veľkosť",
+    "friend": "Kamarát",
+    "newBest": "Nový najlepší čas!",
+    "undo": "Späť",
+    "processedLocally": "Váš postup zostáva v tomto zariadení, kým nezdieľate odkaz.",
+    "daily": "Denná úloha",
+    "solved": "Vyriešené!",
+    "time": "Čas",
+    "hint": "Nápoveda",
+    "hints": "Použité nápovede",
+    "fillIn": "Vykonať",
+    "dayStreak": "Dni za sebou",
+    "nextDaily": "Ďalšia denná úloha príde o polnoci.",
+    "row": "Riadok",
+    "column": "Stĺpec",
+    "whyWrong": "Táto značka je zle.",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "hard": "Ťažká",
+    "empty": "Prázdne",
+    "gameName": "Stany a stromy",
+    "boardLabel": "Stany a stromy",
+    "tapHint": "Ťuknite raz pre stan, dvakrát pre trávu.",
+    "tent": "Stan",
+    "tents": "Stany",
+    "tree": "Strom",
+    "grass": "Tráva",
+    "whyTree": "Pre stan označeného stromu ostáva už len toto miesto.",
+    "whyRest": "Tu musí byť stan na každom voľnom políčku.",
+    "whyTaken": "Označené stromy už svoje stany majú.",
+    "whyCorner": "Stan tu by nenechal miesto pre stan označeného stromu.",
+    "whyMust": "Bez stanu tu by v označených políčkach nebolo dosť miesta.",
+    "whyRoom": "Stan tu by nechal v označených políčkach primálo miesta.",
+    "clash": "Stany sa dotýkajú, v rade je ich veľa alebo niektorý nemá strom."
+  }
+}

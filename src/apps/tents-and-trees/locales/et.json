@@ -1,0 +1,95 @@
+{
+  "name": "Telgid ja puud",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "Telgid ja puud veebis | Tasuta loogikamõistatus, iga päev uus",
+  "summary": "Pane iga puu kõrvale telk. Telgid ei tohi kokku puutuda.",
+  "description": "Mängi tasuta Telgid ja puud: pane iga puu kõrvale telk, nii et telgid ei puutu kokku. Piiramatult mõistatusi, iga päev uus, põhjendavad vihjed, ei mingit arvamist.",
+  "keywords": "telgid ja puud, telgid ja puud veebis, telkide mõistatus, telkide mäng tasuta, loogikamõistatus telkidega, laagriplatsi loogikamäng, päevane telgimõistatus",
+  "steps": [
+    "Iga puu saab oma telgi: otse puust üles, alla, vasakule või paremale, mitte kunagi diagonaalis.",
+    "Numbrid näitavad, mitu telki on igas reas ja veerus. Telgid ei puutu kunagi kokku, isegi mitte nurgast.",
+    "Puuduta ruutu üks kord telgi ja veel kord muru jaoks. Lohista, et panna muru mitmele ruudule. Mäng lisab ise muru sinna, kuhu telk ei saa tulla."
+  ],
+  "example": "Puu seisab ülemises vasakus nurgas, seega on selle telk kas puust paremal või selle all. Kui esimese rea number on 0, on telk puu all.",
+  "faqs": [
+    {
+      "q": "Kas telk võib olla kahe puu kõrval?",
+      "a": "Jah, aga see kuulub ainult ühele neist. Teine puu vajab oma telki, seega on telke alati sama palju kui puid."
+    },
+    {
+      "q": "Kas pean kunagi arvama?",
+      "a": "Ei. Enne kui mõistatust näed, lahendab mäng selle samm-sammult selle põhjal, mis laual näha on. Iga samm on kindel, seega on lahendusi ainult üks."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib ruudud, mida vaadata, näitab, mis neist järeldub, ja ütleb, miks. Vajuta nuppu uuesti, et see teha. Kui mõni sinu märk on vale, näitab vihje kõigepealt seda. Vihjeid võid võtta nii palju, kui soovid."
+    },
+    {
+      "q": "Mis vahe on kergel ja raskel?",
+      "a": "Kergel tasemel piisab ühe puu vaatamisest või ühe rea või veeru vabade ruutude loendamisest. Raskel tasemel pead ka märkama, kus telgid üksteist segaksid."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Lahendust see ei näita."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama 8 × 8 mõistatus, mis vahetub keskööl: esmaspäevast reedeni kerge ja nädalavahetusel raske."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu pooleli mõistatused (üks igas suuruses ja tasemel, päeva mõistatus ja üks sõbralt), sinu viimase valiku, parimad ajad ilma vihjeteta ja järjestikused päevad, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "undo": "Võta tagasi",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "whyWrong": "See märk on vale.",
+    "level": "Tase",
+    "easy": "Kerge",
+    "hard": "Raske",
+    "empty": "Tühi",
+    "gameName": "Telgid ja puud",
+    "boardLabel": "Telgid ja puud",
+    "tapHint": "Puuduta üks kord telgi, kaks korda muru jaoks.",
+    "tent": "Telk",
+    "tents": "Telgid",
+    "tree": "Puu",
+    "grass": "Muru",
+    "whyTree": "Märgitud puu telgile on jäänud ainult see koht.",
+    "whyRest": "Siin vajab iga vaba ruut telki.",
+    "whyTaken": "Märgitud puudel on telgid juba olemas.",
+    "whyCorner": "Telk siin ei jätaks märgitud puu telgile ühtegi kohta.",
+    "whyMust": "Ilma telgita siin oleks märgitud ruutudes liiga vähe ruumi.",
+    "whyRoom": "Telk siin jätaks märgitud ruutudesse liiga vähe ruumi.",
+    "clash": "Telgid puutuvad, reas on liiga palju või telgil pole oma puud."
+  }
+}

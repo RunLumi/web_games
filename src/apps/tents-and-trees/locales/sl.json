@@ -1,0 +1,95 @@
+{
+  "name": "Šotori in drevesa",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Šotori in drevesa na spletu | Brezplačna logična uganka",
+  "summary": "Ob vsako drevo postavi šotor. Šotori se ne smejo dotikati.",
+  "description": "Igraj Šotori in drevesa brezplačno: ob vsako drevo postavi šotor, da se šotori ne dotikajo. Neomejeno ugank, vsak dan nova, namigi z razlago in brez ugibanja.",
+  "keywords": "šotori in drevesa, šotori in drevesa na spletu, uganka s šotori, igra s šotori brezplačno, logična igra šotori, kampiranje logična uganka, dnevna uganka s šotori",
+  "steps": [
+    "Vsako drevo dobi svoj šotor: neposredno nad seboj, pod seboj, levo ali desno, nikoli poševno.",
+    "Številke povedo, koliko šotorov stoji v vsaki vrstici in stolpcu. Šotori se nikoli ne dotikajo, niti z vogali.",
+    "Polje se dotakni enkrat za šotor in še enkrat za travo. Povleci, da položiš travo na več polj. Igra sama doda travo tja, kjer šotor ne more stati."
+  ],
+  "example": "Drevo stoji v zgornjem levem kotu, zato je njegov šotor desno od njega ali pod njim. Če je število prve vrstice 0, je šotor pod drevesom.",
+  "faqs": [
+    {
+      "q": "Ali lahko šotor stoji ob dveh drevesih?",
+      "a": "Da, vendar pripada le enemu od njiju. Drugo drevo potrebuje svoj šotor, zato je šotorov vedno toliko kot dreves."
+    },
+    {
+      "q": "Ali je kdaj treba ugibati?",
+      "a": "Ne. Preden vidiš uganko, jo igra reši korak za korakom samo iz tega, kar je vidno na plošči. Vsak korak je zanesljiv, zato je rešitev ena sama."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi polja, ki jih je vredno pogledati, pokaže, kaj iz njih sledi, in pove, zakaj. Znova pritisni gumb, da to narediš. Če je katera tvoja oznaka napačna, namig najprej pokaže to. Namigov lahko vzameš, kolikor želiš."
+    },
+    {
+      "q": "Kakšna je razlika med lahko in težko stopnjo?",
+      "a": "Pri lahki je dovolj pogledati eno drevo ali prešteti prosta polja v eni vrstici ali stolpcu. Pri težki moraš tudi videti, kje bi si šotori bili napoti."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena uganka 8 × 8, enaka za vse, ki se zamenja opolnoči: lahka od ponedeljka do petka in težka ob koncu tedna."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Tvoje nedokončane uganke (po eno vsake velikosti in stopnje, dnevno in eno od prijatelja), tvojo zadnjo izbiro, najboljše čase brez namigov in zaporedne dni, samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "undo": "Razveljavi",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "whyWrong": "Ta oznaka je napačna.",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "hard": "Težka",
+    "empty": "Prazno",
+    "gameName": "Šotori in drevesa",
+    "boardLabel": "Šotori in drevesa",
+    "tapHint": "Dotakni se enkrat za šotor, dvakrat za travo.",
+    "tent": "Šotor",
+    "tents": "Šotori",
+    "tree": "Drevo",
+    "grass": "Trava",
+    "whyTree": "Za šotor označenega drevesa je ostalo samo to mesto.",
+    "whyRest": "Tukaj mora biti šotor na vsakem prostem polju.",
+    "whyTaken": "Označena drevesa že imajo svoje šotore.",
+    "whyCorner": "Šotor tukaj ne bi pustil prostora za šotor označenega drevesa.",
+    "whyMust": "Brez šotora tukaj bi bilo v označenih poljih premalo prostora.",
+    "whyRoom": "Šotor tukaj bi pustil premalo prostora v označenih poljih.",
+    "clash": "Šotori se dotikajo, v vrsti jih je preveč ali pa je kdo brez drevesa."
+  }
+}

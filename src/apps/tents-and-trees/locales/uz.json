@@ -1,0 +1,95 @@
+{
+  "name": "Chodirlar va daraxtlar",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Chodirlar va daraxtlar onlayn | Bepul boshqotirma, cheksiz",
+  "summary": "Har bir daraxt yoniga bitta chodir qo‘ying. Chodirlar tegmaydi.",
+  "description": "Chodirlar va daraxtlar bepul: har bir daraxt yonida bitta chodir, ular bir-biriga tegmaydi. Cheksiz boshqotirma, har kuni yangisi, sababli maslahatlar, taxminsiz.",
+  "keywords": "chodirlar va daraxtlar, chodirlar va daraxtlar onlayn, chodir boshqotirmasi, bepul chodir boshqotirmasi, chodirli mantiqiy o‘yin, kemping boshqotirmasi, kunlik chodir o‘yini",
+  "steps": [
+    "Har bir daraxtning o‘z chodiri bo‘ladi: to‘g‘ri ustida, ostida, chapida yoki o‘ngida, hech qachon diagonal bo‘yicha emas.",
+    "Sonlar har bir qator va ustunda nechta chodir turishini ko‘rsatadi. Chodirlar bir-biriga hatto burchagi bilan ham tegmaydi.",
+    "Chodir uchun katakni bir marta, maysa uchun yana bir marta bosing. Bir nechta katakka birdan maysa qo‘yish uchun ustidan suring. Chodir turolmaydigan joyga maysani o‘yinning o‘zi qo‘yadi."
+  ],
+  "example": "Daraxt yuqori chap burchakda turibdi, demak uning chodiri yo o‘ngida, yo ostida. Birinchi qatorning soni 0 bo‘lsa, chodir daraxtning ostida.",
+  "faqs": [
+    {
+      "q": "Chodir ikkita daraxt yonida turishi mumkinmi?",
+      "a": "Ha, lekin u faqat bittasiga tegishli. Ikkinchi daraxtga o‘z chodiri kerak, shuning uchun chodirlar soni doim daraxtlar soniga teng."
+    },
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz boshqotirmani ko‘rishdan oldin o‘yin uni maydonda ko‘rinib turgan narsalarga qarab qadamma-qadam yechadi. Har bir qadam aniq, shuning uchun yechim bitta."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat qarash kerak bo‘lgan kataklarni belgilaydi, ulardan nima kelib chiqishini ko‘rsatadi va sababini aytadi. Buni bajarish uchun tugmani yana bosing. Belgilaringizdan biri noto‘g‘ri bo‘lsa, maslahat avval uni ko‘rsatadi. Xohlagancha maslahat olishingiz mumkin."
+    },
+    {
+      "q": "Oson va qiyin o‘rtasida qanday farq bor?",
+      "a": "Oson darajada bitta daraxtga qarash yoki bitta qator yoxud ustunning bo‘sh kataklarini sanash yetarli. Qiyin darajada chodirlar bir-biriga qayerda xalaqit berishini ham ko‘rish kerak."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Boshqotirmani yeching va “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Yechimni ko‘rsatmaydi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta 8 × 8 boshqotirma: dushanbadan jumagacha oson, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Tugallanmagan boshqotirmalaringizni (har bir o‘lcham va darajadan bittadan, kunlik boshqotirma va do‘stingizdan kelgan bittasi), oxirgi tanlovingizni, maslahatsiz eng yaxshi vaqtlaringizni va ketma-ket kunlaringizni, faqat shu brauzerda."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "whyWrong": "Bu belgi noto‘g‘ri.",
+    "level": "Daraja",
+    "easy": "Oson",
+    "hard": "Qiyin",
+    "empty": "Bo‘sh",
+    "gameName": "Chodirlar va daraxtlar",
+    "boardLabel": "Chodirlar va daraxtlar",
+    "tapHint": "Chodir uchun bir, maysa uchun ikki marta bosing.",
+    "tent": "Chodir",
+    "tents": "Chodirlar",
+    "tree": "Daraxt",
+    "grass": "Maysa",
+    "whyTree": "Belgilangan daraxt chodiriga faqat shu joy qoldi.",
+    "whyRest": "Bu yerda har bir bo‘sh katakka chodir kerak.",
+    "whyTaken": "Belgilangan daraxtlarning chodiri bor.",
+    "whyCorner": "Bu yerdagi chodir belgilangan daraxt chodiriga joy qoldirmaydi.",
+    "whyMust": "Bu yerda chodir bo‘lmasa, belgilangan kataklarda joy yetmaydi.",
+    "whyRoom": "Bu yerga chodir qo‘yilsa, belgilangan kataklarda joy yetmaydi.",
+    "clash": "Chodirlar tegyapti, qatorda ortiqcha yoki daraxtsizi bor."
+  }
+}

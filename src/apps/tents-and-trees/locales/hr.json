@@ -1,0 +1,95 @@
+{
+  "name": "Šatori i drveće",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Šatori i drveće online | Besplatna logička zagonetka svaki dan",
+  "summary": "Uz svako drvo stavi šator. Šatori se ne smiju dodirivati.",
+  "description": "Igraj Šatori i drveće besplatno: uz svako drvo stavi šator tako da se nikoja dva ne dodiruju. Bezbroj zagonetki, svaki dan nova, savjeti s objašnjenjem i bez pogađanja.",
+  "keywords": "šatori i drveće, šatori i drveće online, zagonetka sa šatorima, igra sa šatorima besplatno, logička igra šatori, kampiranje logička zagonetka, dnevna zagonetka sa šatorima",
+  "steps": [
+    "Svako drvo dobiva svoj šator: izravno iznad, ispod, lijevo ili desno od sebe, nikad dijagonalno.",
+    "Brojevi pokazuju koliko šatora stoji u svakom retku i stupcu. Šatori se nikad ne dodiruju, čak ni kutovima.",
+    "Dodirni polje jednom za šator i još jednom za travu. Povuci da staviš travu na više polja. Igra sama stavlja travu ondje gdje šator ne može stajati."
+  ],
+  "example": "Drvo stoji u gornjem lijevom kutu, pa je njegov šator desno od njega ili ispod njega. Ako je broj prvog retka 0, šator je ispod drveta.",
+  "faqs": [
+    {
+      "q": "Može li šator stajati uz dva drveta?",
+      "a": "Da, ali pripada samo jednome od njih. Drugo drvo treba svoj šator, pa šatora uvijek ima koliko i drveća."
+    },
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš zagonetku, igra je rješava korak po korak samo na temelju onoga što se vidi na ploči. Svaki je korak siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Što pokazuju savjeti?",
+      "a": "Savjet označi polja koja treba pogledati, pokaže što iz njih slijedi i kaže zašto. Pritisni gumb ponovno da to napraviš. Ako je neka tvoja oznaka pogrešna, savjet najprije pokazuje nju. Savjeta možeš uzeti koliko god želiš."
+    },
+    {
+      "q": "Koja je razlika između lake i teške razine?",
+      "a": "Na lakoj je dovoljno gledati jedno drvo ili prebrojiti slobodna polja u jednom retku ili stupcu. Na teškoj moraš vidjeti i gdje bi šatori jedan drugome smetali."
+    },
+    {
+      "q": "Kako igrati protiv prijatelja?",
+      "a": "Riješi zagonetku i pritisni „Podijeli rezultat“. Poveznica otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Jedna zagonetka 8 × 8, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Nedovršene zagonetke (po jednu svake veličine i razine, dnevnu i jednu od prijatelja), tvoj zadnji odabir, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Poništi",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš poveznicu.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Napravi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "whyWrong": "Ova je oznaka pogrešna.",
+    "level": "Razina",
+    "easy": "Lako",
+    "hard": "Teško",
+    "empty": "Prazno",
+    "gameName": "Šatori i drveće",
+    "boardLabel": "Šatori i drveće",
+    "tapHint": "Dodirni jednom za šator, dvaput za travu.",
+    "tent": "Šator",
+    "tents": "Šatori",
+    "tree": "Drvo",
+    "grass": "Trava",
+    "whyTree": "Za šator označenog drveta ostalo je samo ovo mjesto.",
+    "whyRest": "Ovdje svako slobodno polje treba šator.",
+    "whyTaken": "Označena drveta već imaju svoje šatore.",
+    "whyCorner": "Šator ovdje ne bi ostavio mjesta za šator označenog drveta.",
+    "whyMust": "Bez šatora ovdje ne bi bilo dovoljno mjesta u označenim poljima.",
+    "whyRoom": "Šator ovdje ostavio bi premalo mjesta u označenim poljima.",
+    "clash": "Šatori se dodiruju, previše ih je u nizu ili neki nema svoje drvo."
+  }
+}

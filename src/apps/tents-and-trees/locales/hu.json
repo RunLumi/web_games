@@ -1,0 +1,95 @@
+{
+  "name": "Sátrak és fák",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Sátrak és fák online | Ingyenes logikai rejtvény, korlátlanul",
+  "summary": "Állíts sátrat minden fa mellé. A sátrak nem érhetnek össze.",
+  "description": "Játssz ingyen a Sátrak és fák rejtvénnyel: minden fa mellé egy sátor, és nem érhetnek össze. Korlátlan pálya, naponta új, indokló tippek, és sosem kell találgatni.",
+  "keywords": "sátrak és fák, sátrak és fák online, sátras rejtvény, sátras játék ingyen, logikai rejtvény sátrakkal, kempinges logikai játék, napi sátras rejtvény",
+  "steps": [
+    "Minden fa saját sátrat kap: közvetlenül fölé, alá, balra vagy jobbra, átlósan soha.",
+    "A számok megmutatják, hány sátor áll az egyes sorokban és oszlopokban. A sátrak sosem érnek össze, még a sarkuknál sem.",
+    "Koppints egy mezőre egyszer a sátorhoz, még egyszer a fűhöz. Húzással több mezőre tehetsz füvet. A játék maga tesz füvet oda, ahol nem állhat sátor."
+  ],
+  "example": "Egy fa a bal felső sarokban áll, így a sátra vagy tőle jobbra, vagy alatta van. Ha az első sor száma 0, a sátor a fa alatt van.",
+  "faqs": [
+    {
+      "q": "Állhat egy sátor két fa mellett?",
+      "a": "Igen, de csak az egyikhez tartozik. A másik fának saját sátor kell, ezért mindig ugyanannyi sátor van, mint fa."
+    },
+    {
+      "q": "Kell valaha találgatnom?",
+      "a": "Nem. Mielőtt meglátsz egy rejtvényt, a játék lépésenként megfejti abból, ami a táblán látható. Minden lépés biztos, így csak egy megoldás van."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöli a vizsgálandó mezőket, megmutatja, mi következik belőlük, és megindokolja. Nyomd meg újra a gombot, hogy megtörténjen. Ha valamelyik jelölésed hibás, a tipp először azt mutatja. Annyi tippet kérhetsz, amennyit csak akarsz."
+    },
+    {
+      "q": "Mi a különbség a könnyű és a nehéz között?",
+      "a": "Könnyű szinten elég egyetlen fát nézni, vagy megszámolni egy sor vagy oszlop szabad mezőit. Nehéz szinten azt is látni kell, hol zavarnák egymást a sátrak."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy mindenkinek azonos, 8 × 8 méretű rejtvény, amely éjfélkor cserélődik: hétfőtől péntekig könnyű, hétvégén nehéz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A befejezetlen rejtvényeidet (méretenként és szintenként egyet, a napit és egy baráttól kapottat), az utolsó választásodat, a tipp nélküli legjobb idejeidet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "undo": "Visszavonás",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "whyWrong": "Ez a jelölés hibás.",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "hard": "Nehéz",
+    "empty": "Üres",
+    "gameName": "Sátrak és fák",
+    "boardLabel": "Sátrak és fák",
+    "tapHint": "Egy koppintás: sátor, kettő: fű.",
+    "tent": "Sátor",
+    "tents": "Sátrak",
+    "tree": "Fa",
+    "grass": "Fű",
+    "whyTree": "A jelölt fa sátrának már csak ez a hely maradt.",
+    "whyRest": "Itt minden szabad mezőre sátor kell.",
+    "whyTaken": "A jelölt fáknak már megvan a sátruk.",
+    "whyCorner": "Itt a sátor elvenné a jelölt fa sátrának minden helyét.",
+    "whyMust": "Sátor nélkül itt túl kevés hely lenne a jelölt mezőkben.",
+    "whyRoom": "Egy sátor itt túl kevés helyet hagyna a jelölt mezőkben.",
+    "clash": "Sátrak összeérnek, túl sok van egy sorban, vagy egynek nincs fája."
+  }
+}

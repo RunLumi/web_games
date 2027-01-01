@@ -1,0 +1,95 @@
+{
+  "name": "Tenda dan Pohon",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Tenda dan Pohon Online | Teka-Teki Gratis, Tanpa Batas, Harian",
+  "summary": "Pasang tenda di samping setiap pohon. Tenda tidak boleh bersentuhan.",
+  "description": "Main Tenda dan Pohon gratis: pasang tenda di samping tiap pohon tanpa ada yang bersentuhan. Soal tanpa batas, baru tiap hari, petunjuk beralasan, tanpa menebak.",
+  "keywords": "tenda dan pohon, game tenda dan pohon, teka-teki tenda, tents and trees online, teka-teki logika tenda, teka-teki logika berkemah, teka-teki tenda harian",
+  "steps": [
+    "Setiap pohon mendapat satu tenda sendiri: tepat di atas, bawah, kiri, atau kanannya, tidak pernah diagonal.",
+    "Angka menunjukkan jumlah tenda di tiap baris dan kolom. Tenda tidak boleh bersentuhan, di sudut pun tidak.",
+    "Ketuk sel sekali untuk tenda, sekali lagi untuk rumput. Geser untuk memberi rumput pada beberapa sel. Game otomatis mengisi rumput di sel yang tidak bisa ditempati tenda."
+  ],
+  "example": "Sebuah pohon berada di pojok kiri atas, jadi tendanya ada di kanannya atau di bawahnya. Jika angka baris pertama 0, tendanya ada di bawah pohon.",
+  "faqs": [
+    {
+      "q": "Bolehkah satu tenda berada di samping dua pohon?",
+      "a": "Boleh, tetapi tenda itu hanya milik salah satunya. Pohon yang lain perlu tenda sendiri, jadi jumlah tenda selalu sama dengan jumlah pohon."
+    },
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Sebelum teka-teki ditampilkan, game menyelesaikannya langkah demi langkah dari apa yang terlihat di papan. Setiap langkah pasti, jadi solusinya hanya satu."
+    },
+    {
+      "q": "Apa yang ditunjukkan petunjuk?",
+      "a": "Petunjuk menandai sel yang perlu dilihat, menunjukkan apa akibatnya, dan menjelaskan alasannya. Tekan tombolnya lagi untuk melakukannya. Jika ada tandamu yang salah, itu ditunjukkan lebih dulu. Petunjuk boleh dipakai sebanyak apa pun."
+    },
+    {
+      "q": "Apa bedanya mudah dan sulit?",
+      "a": "Pada tingkat mudah, cukup melihat satu pohon, atau menghitung sel kosong di satu baris atau kolom. Pada tingkat sulit, kamu juga harus melihat di mana tenda akan saling menghalangi."
+    },
+    {
+      "q": "Bagaimana cara bermain melawan teman?",
+      "a": "Selesaikan sebuah teka-teki lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dengan waktumu untuk dikalahkan. Solusinya tidak ditampilkan."
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Satu teka-teki 8 × 8 yang sama untuk semua orang dan berganti tengah malam: mudah dari Senin sampai Jumat dan sulit di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Soal yang belum selesai (satu untuk tiap ukuran dan tingkat, soal harian, dan satu dari teman), pilihan terakhirmu, waktu terbaik tanpa petunjuk, dan jumlah hari berturut-turut, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "undo": "Urungkan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyWrong": "Tanda ini salah.",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "hard": "Sulit",
+    "empty": "Kosong",
+    "gameName": "Tenda dan Pohon",
+    "boardLabel": "Tenda dan Pohon",
+    "tapHint": "Ketuk sekali untuk tenda, dua kali untuk rumput.",
+    "tent": "Tenda",
+    "tents": "Tenda",
+    "tree": "Pohon",
+    "grass": "Rumput",
+    "whyTree": "Pohon bertanda hanya punya tempat ini untuk tendanya.",
+    "whyRest": "Baris atau kolom ini butuh tenda di setiap sel kosong.",
+    "whyTaken": "Pohon bertanda sudah punya tenda.",
+    "whyCorner": "Tenda di sini tidak menyisakan tempat bagi pohon bertanda.",
+    "whyMust": "Tanpa tenda di sini, sel bertanda kekurangan tempat.",
+    "whyRoom": "Tenda di sini membuat sel bertanda kekurangan tempat.",
+    "clash": "Tenda bersentuhan, terlalu banyak di satu lajur, atau tanpa pohon."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Telt og trær",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Telt og trær på nett | Gratis logikkoppgave, ubegrenset, daglig",
+  "summary": "Sett et telt ved hvert tre. To telt må aldri berøre hverandre.",
+  "description": "Spill Telt og trær gratis: sett et telt ved hvert tre uten at to berører hverandre. Ubegrenset med oppgaver, en ny hver dag, hint med forklaring og ingen gjetting.",
+  "keywords": "telt og trær, telt og trær på nett, teltoppgave, telt spill gratis, logikkoppgave med telt, camping logikkspill, dagens teltoppgave",
+  "steps": [
+    "Hvert tre får sitt eget telt: rett over, under, til venstre eller til høyre for det, aldri på skrå.",
+    "Tallene viser hvor mange telt som står i hver rad og kolonne. Telt berører aldri hverandre, ikke engang i et hjørne.",
+    "Trykk én gang på en rute for et telt og en gang til for gress. Dra for å legge gress på flere ruter. Spillet fyller inn gress der det ikke kan stå telt."
+  ],
+  "example": "Et tre står i øverste venstre hjørne, så teltet står enten til høyre for det eller under det. Er tallet for første rad 0, står teltet under treet.",
+  "faqs": [
+    {
+      "q": "Kan et telt stå inntil to trær?",
+      "a": "Ja, men det hører bare til ett av dem. Det andre treet trenger sitt eget telt, så det er alltid like mange telt som trær."
+    },
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Før du får se en oppgave, løser spillet den steg for steg ut fra det som synes på brettet. Hvert steg er sikkert, så det finnes bare én løsning."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer rutene du skal se på, viser hva som følger av dem og forklarer hvorfor. Trykk på knappen igjen for å gjøre det. Er et av merkene dine feil, viser hintet det først. Du kan ta så mange hint du vil."
+    },
+    {
+      "q": "Hva er forskjellen på lett og vanskelig?",
+      "a": "På lett holder det å se på ett tre, eller å telle de ledige rutene i én rad eller kolonne. På vanskelig må du også se hvor teltene ville komme i veien for hverandre."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven med tiden din å slå. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "En oppgave på 8 × 8 som er lik for alle og byttes ved midnatt: lett fra mandag til fredag og vanskelig i helgen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Uferdige oppgaver (én av hver størrelse og hvert nivå, dagens oppgave og én fra en venn), det siste valget ditt, bestetidene uten hint og dager på rad, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "undo": "Angre",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "whyWrong": "Dette merket er feil.",
+    "level": "Nivå",
+    "easy": "Lett",
+    "hard": "Vanskelig",
+    "empty": "Tom",
+    "gameName": "Telt og trær",
+    "boardLabel": "Telt og trær",
+    "tapHint": "Trykk én gang for telt, to ganger for gress.",
+    "tent": "Telt",
+    "tents": "Telt",
+    "tree": "Tre",
+    "grass": "Gress",
+    "whyTree": "Det markerte treet har bare denne plassen igjen til teltet sitt.",
+    "whyRest": "Her må det stå telt på hver ledige rute.",
+    "whyTaken": "De markerte trærne har allerede teltene sine.",
+    "whyCorner": "Et telt her gir ingen plass til det markerte treets telt.",
+    "whyMust": "Uten et telt her blir det for liten plass i de markerte rutene.",
+    "whyRoom": "Et telt her gir for liten plass i de markerte rutene.",
+    "clash": "Telt som berører hverandre, for mange på en linje eller uten tre."
+  }
+}

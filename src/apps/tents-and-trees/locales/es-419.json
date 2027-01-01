@@ -1,0 +1,95 @@
+{
+  "name": "Carpas y árboles",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Carpas y árboles en línea | Gratis, ilimitado y diario",
+  "summary": "Pon una carpa junto a cada árbol. Dos carpas nunca se tocan.",
+  "description": "Juega Carpas y árboles gratis: pon una carpa junto a cada árbol sin que se toquen. Juegos ilimitados, uno nuevo cada día, pistas explicadas y sin adivinar.",
+  "keywords": "carpas y árboles, carpas y árboles en línea, juego de carpas, juego de carpas gratis, juego de lógica de carpas, juego de lógica de campamento, carpas y árboles diario",
+  "steps": [
+    "Cada árbol recibe su propia carpa: justo arriba, abajo, a la izquierda o a la derecha de él, nunca en diagonal.",
+    "Los números indican cuántas carpas hay en cada fila y columna. Las carpas nunca se tocan, ni siquiera en una esquina.",
+    "Toca una celda una vez para una carpa y otra vez para pasto. Arrastra para poner pasto en varias celdas. El juego pone pasto donde no cabe ninguna carpa."
+  ],
+  "example": "Hay un árbol en la esquina superior izquierda, así que su carpa está a su derecha o debajo de él. Si el número de la primera fila es 0, la carpa está debajo del árbol.",
+  "faqs": [
+    {
+      "q": "¿Puede una carpa estar junto a dos árboles?",
+      "a": "Sí, pero pertenece solo a uno de ellos. El otro árbol necesita su propia carpa, así que siempre hay tantas carpas como árboles."
+    },
+    {
+      "q": "¿Alguna vez hay que adivinar?",
+      "a": "No. Antes de mostrarte un tablero, el juego lo resuelve paso a paso a partir de lo que se ve en él. Cada paso es seguro, así que solo hay una solución."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca las celdas que hay que mirar, muestra lo que se deduce de ellas y explica por qué. Presiona el botón otra vez para hacerlo. Si una de tus marcas está mal, la pista la señala primero. Puedes pedir todas las pistas que quieras."
+    },
+    {
+      "q": "¿Qué diferencia hay entre fácil y difícil?",
+      "a": "En fácil, basta con mirar un árbol o contar las celdas libres de una fila o columna. En difícil, además hay que ver dónde se estorbarían las carpas entre sí."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y presiona “Compartir resultado”. El enlace abre el mismo tablero con tu tiempo a superar. No muestra la solución."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de 8 × 8 igual para todos que cambia a medianoche: fácil de lunes a viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Tus juegos sin terminar (uno de cada tamaño y nivel, el del día y uno de un amigo), tu última elección, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nuevo mejor tiempo!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu avance se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El siguiente reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "whyWrong": "Esta marca está mal.",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "empty": "Vacía",
+    "gameName": "Carpas y árboles",
+    "boardLabel": "Carpas y árboles",
+    "tapHint": "Toca una vez para carpa, dos para pasto.",
+    "tent": "Carpa",
+    "tents": "Carpas",
+    "tree": "Árbol",
+    "grass": "Pasto",
+    "whyTree": "Al árbol marcado solo le queda este lugar para su carpa.",
+    "whyRest": "Cada celda libre de esta fila o columna necesita una carpa.",
+    "whyTaken": "Los árboles marcados ya tienen sus carpas.",
+    "whyCorner": "Una carpa aquí dejaría sin lugar a la carpa del árbol marcado.",
+    "whyMust": "Sin una carpa aquí, faltaría espacio en las celdas marcadas.",
+    "whyRoom": "Una carpa aquí dejaría muy poco espacio en las celdas marcadas.",
+    "clash": "Carpas que se tocan, que sobran en una línea o sin árbol propio."
+  }
+}

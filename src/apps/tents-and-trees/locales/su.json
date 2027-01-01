@@ -1,0 +1,95 @@
+{
+  "name": "Ténda jeung Tangkal",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Ténda jeung Tangkal Online | Teka-Teki Haratis, Tanpa Wates",
+  "summary": "Pasang ténda di gigireun unggal tangkal. Ténda teu kénging antel.",
+  "description": "Ulin Ténda jeung Tangkal haratis: pasang ténda di gigireun unggal tangkal tanpa antel. Soal tanpa wates, anyar unggal poé, pituduh sareng alesanana, tanpa nebak.",
+  "keywords": "ténda jeung tangkal, kaulinan ténda jeung tangkal, teka-teki ténda, tents and trees online, teka-teki logika ténda, teka-teki logika kémping, teka-teki ténda poéan",
+  "steps": [
+    "Unggal tangkal kénging ténda nyalira: pas di luhur, handap, kénca atawa katuhuna, henteu pernah nyerong.",
+    "Angka nuduhkeun sabaraha ténda dina unggal baris jeung kolom. Ténda teu kénging antel, sanajan ukur di juru.",
+    "Toél kotak sakali pikeun ténda, sakali deui pikeun jukut. Sered pikeun nempatkeun jukut dina sababaraha kotak. Kaulinan ngeusian jukut sorangan dina kotak anu teu tiasa dieusian ténda."
+  ],
+  "example": "Aya tangkal di juru kénca luhur, janten téndana aya di katuhuna atawa di handapeunana. Upami angka baris kahiji 0, téndana aya di handapeun tangkal.",
+  "faqs": [
+    {
+      "q": "Naha hiji ténda kénging aya di gigireun dua tangkal?",
+      "a": "Kénging, tapi éta ténda ngan gaduh salah sahiji. Tangkal anu hiji deui peryogi ténda nyalira, janten jumlah ténda salawasna sami sareng jumlah tangkal."
+    },
+    {
+      "q": "Naha kantos kedah nebak?",
+      "a": "Henteu. Saméméh teka-teki ditémbongkeun, kaulinan ngaréngsékeunana heula léngkah demi léngkah tina naon anu katingali dina papan. Unggal léngkah pasti, janten jawabanana ngan hiji."
+    },
+    {
+      "q": "Naon anu dituduhkeun ku pituduh?",
+      "a": "Pituduh nandaan kotak anu kedah ditingali, némbongkeun hasilna sareng ngajelaskeun sababna. Pencét deui tombolna pikeun ngalakukeunana. Upami aya tanda anjeun anu salah, éta ditémbongkeun heula. Pituduh tiasa dicandak sakahoyong."
+    },
+    {
+      "q": "Naon bédana gampang sareng hésé?",
+      "a": "Dina tingkat gampang, cekap ningali hiji tangkal, atawa ngitung kotak kosong dina hiji baris atawa kolom. Dina tingkat hésé, anjeun ogé kedah ningali di mana ténda bakal silih halangan."
+    },
+    {
+      "q": "Kumaha carana ulin ngalawan babaturan?",
+      "a": "Réngsékeun hiji teka-teki teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng waktos anjeun pikeun diéléhkeun. Jawabanana henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Hiji teka-teki 8 × 8 anu sami pikeun sadaya jalma sareng gentos tengah wengi: gampang ti Senén dugi ka Jumaah sareng hésé dina akhir minggu."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Soal anu can réngsé (hiji pikeun unggal ukuran sareng tingkat, soal poé ieu sareng hiji ti babaturan), pilihan anjeun anu pamungkas, waktos pangsaéna tanpa pituduh sareng jumlah poé anu padeukeut, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "undo": "Bolaykeun",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "whyWrong": "Tanda ieu salah.",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "hard": "Hésé",
+    "empty": "Kosong",
+    "gameName": "Ténda jeung Tangkal",
+    "boardLabel": "Ténda jeung Tangkal",
+    "tapHint": "Toél sakali pikeun ténda, dua kali pikeun jukut.",
+    "tent": "Ténda",
+    "tents": "Ténda",
+    "tree": "Tangkal",
+    "grass": "Jukut",
+    "whyTree": "Tangkal anu ditandaan ngan gaduh tempat ieu pikeun téndana.",
+    "whyRest": "Baris atawa kolom ieu peryogi ténda di unggal kotak kosong.",
+    "whyTaken": "Tangkal anu ditandaan parantos gaduh ténda.",
+    "whyCorner": "Ténda di dieu teu nyésakeun tempat pikeun tangkal bertanda.",
+    "whyMust": "Tanpa ténda di dieu, kotak anu ditandaan kakurangan tempat.",
+    "whyRoom": "Ténda di dieu matak kotak anu ditandaan kakurangan tempat.",
+    "clash": "Ténda antel, seueur teuing sajajar, atawa tanpa tangkal."
+  }
+}

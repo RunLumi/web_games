@@ -30,6 +30,7 @@ const sharingGames = [
   'killer-sudoku',
   'jigsaw-sudoku',
   'number-path',
+  'tents-and-trees',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

@@ -1,0 +1,95 @@
+{
+  "name": "Zelte und Bäume",
+  "categoryName": "Logik- und Gitterrätsel",
+  "title": "Zelte und Bäume online | Gratis, unbegrenzt, täglich neu",
+  "summary": "Stell neben jeden Baum ein Zelt. Zwei Zelte berühren sich nie.",
+  "description": "Spiel Zelte und Bäume gratis: ein Zelt neben jeden Baum, ohne dass sich zwei berühren. Unbegrenzte Rätsel, täglich ein neues, Tipps mit Begründung, ohne Raten.",
+  "keywords": "zelte und bäume, zelte und bäume rätsel, zelte und bäume online, zeltlager rätsel, campingplatz rätsel, logikrätsel mit zelten, tägliches logikrätsel",
+  "steps": [
+    "Jeder Baum bekommt sein eigenes Zelt: direkt darüber, darunter, links oder rechts davon, nie diagonal.",
+    "Die Zahlen sagen, wie viele Zelte in jeder Zeile und Spalte stehen. Zelte berühren sich nie, auch nicht an einer Ecke.",
+    "Tippe einmal auf ein Feld für ein Zelt und noch einmal für Gras. Zieh, um Gras auf mehrere Felder zu legen. Das Spiel legt Gras, wo kein Zelt stehen kann."
+  ],
+  "example": "Ein Baum steht in der Ecke oben links, also steht sein Zelt rechts davon oder darunter. Ist die Zahl der ersten Zeile 0, steht das Zelt unter dem Baum.",
+  "faqs": [
+    {
+      "q": "Kann ein Zelt neben zwei Bäumen stehen?",
+      "a": "Ja, aber es gehört nur zu einem davon. Der andere Baum braucht ein eigenes Zelt, also gibt es immer genauso viele Zelte wie Bäume."
+    },
+    {
+      "q": "Muss ich jemals raten?",
+      "a": "Nein. Bevor du ein Rätsel siehst, löst das Spiel es Schritt für Schritt nur mit dem, was auf dem Spielfeld zu sehen ist. Jeder Schritt ist sicher, also gibt es nur eine Lösung."
+    },
+    {
+      "q": "Was sagen mir die Tipps?",
+      "a": "Ein Tipp markiert die Felder, auf die es ankommt, zeigt, was daraus folgt, und erklärt warum. Drück die Taste noch einmal, um es auszuführen. Ist eine deiner Markierungen falsch, zeigt der Tipp das zuerst. Du kannst beliebig viele Tipps nehmen."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Leicht und Schwer?",
+      "a": "Bei Leicht reicht es, einen Baum anzusehen oder die freien Felder einer Zeile oder Spalte zu zählen. Bei Schwer musst du auch sehen, wo sich Zelte im Weg wären."
+    },
+    {
+      "q": "Wie spiele ich gegen Freunde?",
+      "a": "Löse ein Rätsel und drück auf „Ergebnis teilen“. Der Link öffnet dasselbe Rätsel mit deiner Zeit, die es zu schlagen gilt. Die Lösung zeigt er nicht."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Rätsel in 8 × 8, das für alle gleich ist und um Mitternacht wechselt: leicht von Montag bis Freitag und schwer am Wochenende."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Deine angefangenen Rätsel (je Größe und Stufe eines, das Tagesrätsel und eines von Freunden), deine letzte Auswahl, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Größe",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "undo": "Rückgängig",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "fillIn": "Ausführen",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "whyWrong": "Diese Markierung ist falsch.",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "hard": "Schwer",
+    "empty": "Leer",
+    "gameName": "Zelte und Bäume",
+    "boardLabel": "Zelte und Bäume",
+    "tapHint": "Einmal tippen für ein Zelt, zweimal für Gras.",
+    "tent": "Zelt",
+    "tents": "Zelte",
+    "tree": "Baum",
+    "grass": "Gras",
+    "whyTree": "Der markierte Baum hat nur noch diesen Platz für sein Zelt.",
+    "whyRest": "Jedes freie Feld dieser Zeile oder Spalte braucht ein Zelt.",
+    "whyTaken": "Die markierten Bäume haben ihre Zelte schon.",
+    "whyCorner": "Ein Zelt hier ließe dem markierten Baum keinen Platz für seins.",
+    "whyMust": "Ohne Zelt hier wäre in den markierten Feldern zu wenig Platz.",
+    "whyRoom": "Ein Zelt hier ließe in den markierten Feldern zu wenig Platz.",
+    "clash": "Zelte berühren sich, zu viele in einer Reihe oder ohne Baum."
+  }
+}

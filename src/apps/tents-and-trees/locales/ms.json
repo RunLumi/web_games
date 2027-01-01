@@ -1,0 +1,95 @@
+{
+  "name": "Khemah dan Pokok",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Khemah dan Pokok Dalam Talian | Teka-Teki Percuma, Tanpa Had",
+  "summary": "Dirikan khemah di sebelah setiap pokok. Khemah tidak boleh bersentuhan.",
+  "description": "Main Khemah dan Pokok percuma: dirikan khemah di sebelah setiap pokok tanpa bersentuhan. Tanpa had, teka-teki baharu setiap hari, petunjuk bersebab, tanpa meneka.",
+  "keywords": "khemah dan pokok, permainan khemah dan pokok, teka-teki khemah, tents and trees online, teka-teki logik khemah, teka-teki logik perkhemahan, teka-teki khemah harian",
+  "steps": [
+    "Setiap pokok mendapat khemahnya sendiri: betul-betul di atas, bawah, kiri atau kanannya, tidak sekali-kali pepenjuru.",
+    "Nombor menunjukkan bilangan khemah dalam setiap baris dan lajur. Khemah tidak boleh bersentuhan, walaupun di bucu.",
+    "Ketik petak sekali untuk khemah, sekali lagi untuk rumput. Seret untuk meletakkan rumput pada beberapa petak. Permainan mengisi rumput di petak yang tidak boleh ada khemah."
+  ],
+  "example": "Sebatang pokok berada di sudut kiri atas, jadi khemahnya sama ada di sebelah kanan atau di bawahnya. Jika nombor baris pertama ialah 0, khemah itu di bawah pokok.",
+  "faqs": [
+    {
+      "q": "Bolehkah satu khemah berada di sebelah dua pokok?",
+      "a": "Boleh, tetapi ia milik salah satu sahaja. Pokok yang satu lagi perlukan khemah sendiri, jadi bilangan khemah sentiasa sama dengan bilangan pokok."
+    },
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum teka-teki dipaparkan, permainan menyelesaikannya langkah demi langkah daripada apa yang kelihatan pada papan. Setiap langkah pasti, jadi hanya ada satu penyelesaian."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda petak yang perlu dilihat, menunjukkan kesimpulannya dan menerangkan sebabnya. Tekan butang itu sekali lagi untuk melakukannya. Jika ada tanda anda yang salah, itu ditunjukkan dahulu. Anda boleh ambil petunjuk sebanyak yang mahu."
+    },
+    {
+      "q": "Apakah beza antara mudah dan sukar?",
+      "a": "Pada tahap mudah, memadai melihat satu pokok, atau mengira petak kosong dalam satu baris atau lajur. Pada tahap sukar, anda juga perlu melihat di mana khemah akan saling menghalang."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki 8 × 8 yang sama untuk semua orang dan bertukar pada tengah malam: mudah dari Isnin hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Teka-teki yang belum selesai (satu bagi setiap saiz dan tahap, cabaran harian dan satu daripada rakan), pilihan terakhir anda, masa terbaik tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "whyWrong": "Tanda ini salah.",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "hard": "Sukar",
+    "empty": "Kosong",
+    "gameName": "Khemah dan Pokok",
+    "boardLabel": "Khemah dan Pokok",
+    "tapHint": "Ketik sekali untuk khemah, dua kali untuk rumput.",
+    "tent": "Khemah",
+    "tents": "Khemah",
+    "tree": "Pokok",
+    "grass": "Rumput",
+    "whyTree": "Pokok bertanda hanya ada tempat ini untuk khemahnya.",
+    "whyRest": "Baris atau lajur ini perlu khemah di setiap petak kosong.",
+    "whyTaken": "Pokok bertanda sudah ada khemahnya.",
+    "whyCorner": "Khemah di sini tidak meninggalkan tempat untuk pokok bertanda.",
+    "whyMust": "Tanpa khemah di sini, petak bertanda tidak cukup ruang.",
+    "whyRoom": "Khemah di sini menyebabkan petak bertanda tidak cukup ruang.",
+    "clash": "Khemah bersentuhan, terlalu banyak sebaris, atau tiada pokok."
+  }
+}
