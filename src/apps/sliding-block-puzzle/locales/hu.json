@@ -1,0 +1,89 @@
+{
+  "name": "Blokktologatós játék",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Blokktologatós játék online | Ingyen, napi rejtvény, tippek",
+  "summary": "Told félre a csónakokat, és vidd ki a pirosat.",
+  "description": "Játssz ingyen blokktologatós játékot: nyiss utat a piros csónaknak. 1500 rejtvény három szinten, napi rejtvény és tippek, amelyek a miértet is elmondják.",
+  "keywords": "blokktologatós játék, tologatós játék, blokktoló játék online, tologatós logikai játék, blokk kiszabadítós játék, csúsztatós kirakó, napi rejtvény",
+  "steps": [
+    "Vidd ki a piros csónakot a jobb oldali kapun.",
+    "Húzd a csónakot előre vagy hátra. Sosem fordul el, és nem mehet át másik csónakon. Egy koppintásra addig megy, ameddig tud.",
+    "Próbálj legfeljebb annyi lépést használni, amennyi a tábla fölött áll. Egy csónak eltolása egy lépés, akármilyen messzire megy."
+  ],
+  "example": "Egy hosszú csónak keresztben áll a piros csónak sorában, alatta pedig egy rövid fekszik. Told a rövidet balra, majd a hosszút lefelé. Szabad az út, a piros csónak kijut: három lépés.",
+  "faqs": [
+    {
+      "q": "Minden rejtvény megoldható?",
+      "a": "Igen. Minden rejtvénynél a tábla fölötti szám a lehető legkevesebb lépés. Egy számítógép minden állást végignézett, hogy megtalálja."
+    },
+    {
+      "q": "Hogyan kell megoldani egy blokktologatós rejtvényt?",
+      "a": "Gondolkodj visszafelé. Nézd meg, melyik csónak állja el a piros útját, aztán mi kell ahhoz, hogy az félreálljon, és így tovább. Egy csónaknak gyakran először távolodnia kell a céljától."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöli a mozgatandó csónakot, megmutatja, hova megy, és megmondja, melyik csónaknak csinál helyet. Nyomd meg újra a gombot, és a játék meglépi. Ez mindig egy legrövidebb megoldás része onnan, ahol éppen tartasz."
+    },
+    {
+      "q": "Hogyan számolódnak a lépések?",
+      "a": "Egy csónak eltolása egy lépés, akármilyen messzire megy, és akárhányszor állsz meg. A „Visszavonás” a lépést a számlálóból is leveszi."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy közepes nehézségű rejtvény, amely mindenkinek ugyanaz, és éjfélkor cserélődik."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg, és mutatja a lépéseid számát. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A befejezetlen rejtvényeket és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "friend": "Barát",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "moves": "Lépések",
+    "gameName": "Blokktologatós játék",
+    "boardLabel": "Blokktologatós játék",
+    "tapHint": "Tologasd a csónakokat, és vidd ki a pirosat a kapun.",
+    "fewest": "Lehető legkevesebb lépés",
+    "undo": "Visszavonás",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "level": "Szint",
+    "restart": "Újrakezdés",
+    "redBoat": "Piros csónak",
+    "boat": "Csónak",
+    "whyOut": "Szabad az út. A piros csónak kimehet.",
+    "whyWay": "A megjelölt csónak elállja a piros útját. Vidd a szaggatott keretű helyre.",
+    "whyRoom": "A megjelölt csónaknak helyet kell adnia a fehér szaggatott vonalas csónaknak.",
+    "whyPass": "A megjelölt csónaknak most kell átmennie, mielőtt egy másik elállja az útját.",
+    "perfect": "Tökéletes! Ennél kevesebb lépésből nem lehet."
+  }
+}

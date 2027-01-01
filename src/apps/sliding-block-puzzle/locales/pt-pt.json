@@ -1,0 +1,89 @@
+{
+  "name": "Puzzle de blocos deslizantes",
+  "categoryName": "Lógica e grelhas",
+  "title": "Puzzle de blocos deslizantes online | Grátis, diário e pistas",
+  "summary": "Afaste os barcos e tire o vermelho.",
+  "description": "Jogue grátis um puzzle de blocos deslizantes: afaste os barcos e abra caminho ao vermelho. 1500 puzzles em três níveis, um desafio diário e pistas que explicam porquê.",
+  "keywords": "puzzle de blocos deslizantes, puzzle de blocos online, jogo de deslizar blocos, jogo de desbloquear blocos, mover os blocos, jogo de blocos, desafio diário",
+  "steps": [
+    "Tire o barco vermelho pelo portão à direita.",
+    "Arraste um barco para a frente ou para trás. Nunca vira e não consegue atravessar outro barco. Um toque leva-o até onde for possível.",
+    "Tente não precisar de mais jogadas do que o número acima do tabuleiro. Deslizar um barco conta como uma jogada, seja qual for a distância."
+  ],
+  "example": "Um barco comprido atravessa a linha do barco vermelho e há um curto por baixo. Mova o barco curto para a esquerda e depois o comprido para baixo. O caminho fica livre e o barco vermelho sai: três jogadas.",
+  "faqs": [
+    {
+      "q": "Todos os puzzles têm solução?",
+      "a": "Sim. Em cada puzzle, o número acima do tabuleiro é o menor número de jogadas possível. Um computador analisou todas as posições para o encontrar."
+    },
+    {
+      "q": "Como se resolve um puzzle de blocos deslizantes?",
+      "a": "Pense de trás para a frente. Veja que barco bloqueia o vermelho, depois o que esse barco precisa para sair do caminho, e assim por diante. Muitas vezes, um barco tem primeiro de se afastar do destino."
+    },
+    {
+      "q": "O que dizem as pistas?",
+      "a": "Uma pista assinala o barco a mover, mostra para onde vai e diz a que barco abre espaço. Prima o botão outra vez e o jogo faz a jogada. Faz sempre parte de uma solução mais curta a partir do ponto onde está."
+    },
+    {
+      "q": "Como se contam as jogadas?",
+      "a": "Deslizar um barco é uma jogada, seja qual for a distância e por mais vezes que pare. “Anular” volta a retirar a jogada da contagem."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um puzzle de dificuldade média, igual para todos, que muda à meia-noite."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um puzzle e prima “Partilhar resultado”. A ligação abre o mesmo puzzle e mostra o seu número de jogadas. Não mostra a solução."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "Os puzzles por terminar e os seus dias seguidos, apenas neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "friend": "Amigo",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "moves": "Jogadas",
+    "gameName": "Puzzle de blocos deslizantes",
+    "boardLabel": "Puzzle de blocos deslizantes",
+    "tapHint": "Deslize os barcos e tire o vermelho pelo portão.",
+    "fewest": "Mínimo de jogadas possível",
+    "undo": "Anular",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "level": "Nível",
+    "restart": "Recomeçar",
+    "redBoat": "Barco vermelho",
+    "boat": "Barco",
+    "whyOut": "O caminho está livre. O barco vermelho pode sair.",
+    "whyWay": "O barco assinalado bloqueia o vermelho. Leve-o até ao lugar tracejado.",
+    "whyRoom": "O barco assinalado tem de dar espaço ao barco com a linha branca tracejada.",
+    "whyPass": "O barco assinalado tem de passar agora, antes que outro lhe feche o caminho.",
+    "perfect": "Perfeito! Não é possível fazê-lo em menos jogadas."
+  }
+}

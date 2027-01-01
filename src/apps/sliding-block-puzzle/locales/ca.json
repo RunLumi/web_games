@@ -1,0 +1,89 @@
+{
+  "name": "Trencaclosques de blocs lliscants",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Trencaclosques de blocs lliscants | Gratis, diari i amb pistes",
+  "summary": "Aparta les barques i treu la vermella.",
+  "description": "Juga gratis a un trencaclosques de blocs lliscants: aparta les barques i obre pas a la vermella. 1.500 taulers en tres nivells, un repte diari i pistes que diuen per què.",
+  "keywords": "trencaclosques de blocs lliscants, joc de blocs lliscants, puzle de blocs en línia, joc de desbloquejar blocs, moure els blocs, joc de blocs, repte diari",
+  "steps": [
+    "Treu la barca vermella per la porta de la dreta.",
+    "Arrossega una barca endavant o enrere. No gira mai ni pot travessar una altra barca. Amb un toc avança tant com pot.",
+    "Mira de no necessitar més moviments que el nombre de sobre el tauler. Fer lliscar una barca compta com un moviment, per molt que avanci."
+  ],
+  "example": "Una barca llarga travessa la fila de la barca vermella, i a sota n’hi ha una de curta. Mou la barca curta cap a l’esquerra i després la llarga cap avall. El camí queda lliure i la barca vermella surt: tres moviments.",
+  "faqs": [
+    {
+      "q": "Tots els trencaclosques tenen solució?",
+      "a": "Sí. En cada trencaclosques, el nombre de sobre el tauler és el mínim de moviments possible. Un ordinador ha mirat totes les posicions per trobar-lo."
+    },
+    {
+      "q": "Com es resol un trencaclosques de blocs lliscants?",
+      "a": "Pensa cap enrere. Mira quina barca bloqueja la vermella, després què necessita aquella barca per apartar-se, i així successivament. Sovint una barca primer s’ha d’allunyar del seu objectiu."
+    },
+    {
+      "q": "Què diuen les pistes?",
+      "a": "Una pista marca la barca que cal moure, mostra on va i diu a quina barca fa lloc. Torna a prémer el botó i el joc fa el moviment. Sempre forma part d’una solució mínima des d’on ets."
+    },
+    {
+      "q": "Com es compten els moviments?",
+      "a": "Fer lliscar una barca és un moviment, per molt que avanci i per moltes vegades que t’aturis. «Desfés» torna a restar el moviment del recompte."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Un trencaclosques de dificultat mitjana, igual per a tothom, que canvia a mitjanit."
+    },
+    {
+      "q": "Com jugo contra un amic?",
+      "a": "Resol un tauler i prem «Comparteix el resultat». L’enllaç obre el mateix tauler i mostra el teu nombre de moviments. No mostra la solució."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Els trencaclosques sense acabar i els teus dies seguits, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "friend": "Amic",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Fes-ho",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "row": "Fila",
+    "column": "Columna",
+    "moves": "Moviments",
+    "gameName": "Trencaclosques de blocs lliscants",
+    "boardLabel": "Trencaclosques de blocs lliscants",
+    "tapHint": "Fes lliscar les barques i treu la vermella per la porta.",
+    "fewest": "Mínim de moviments possible",
+    "undo": "Desfés",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "level": "Nivell",
+    "restart": "Torna a començar",
+    "redBoat": "Barca vermella",
+    "boat": "Barca",
+    "whyOut": "El camí és lliure. La barca vermella pot sortir.",
+    "whyWay": "La barca marcada bloqueja la vermella. Porta-la al lloc discontinu.",
+    "whyRoom": "La barca marcada ha de fer lloc a la barca amb la línia blanca discontínua.",
+    "whyPass": "La barca marcada ha de passar ara, abans que una altra li tanqui el pas.",
+    "perfect": "Perfecte! No es pot fer amb menys moviments."
+  }
+}

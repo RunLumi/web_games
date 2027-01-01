@@ -1,0 +1,89 @@
+{
+  "name": "Liukupalikkapeli",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Liukupalikkapeli netissä | Ilmainen, päivän pulma ja vihjeet",
+  "summary": "Siirrä veneet syrjään ja vie punainen vene ulos.",
+  "description": "Pelaa liukupalikkapeliä ilmaiseksi: raivaa punaiselle veneelle tie. 1 500 pulmaa kolmella tasolla, päivän pulma ja vihjeet, jotka kertovat, miksi.",
+  "keywords": "liukupalikkapeli, liukupalikkapeli netissä, palikoiden siirtopeli, siirtele palikoita, liukupalikkapulma, palikkapulma, päivän pulma",
+  "steps": [
+    "Vie punainen vene ulos oikealla olevasta portista.",
+    "Vedä venettä eteen- tai taaksepäin. Se ei koskaan käänny eikä pääse toisen veneen läpi. Napautus vie sen niin pitkälle kuin se pääsee.",
+    "Yritä selvitä enintään laudan yläpuolella näkyvällä siirtomäärällä. Yhden veneen liu’uttaminen on yksi siirto, kulkipa se kuinka pitkälle tahansa."
+  ],
+  "example": "Pitkä vene on poikittain punaisen veneen rivillä, ja sen alapuolella on lyhyt vene. Siirrä lyhyt vene vasemmalle ja sitten pitkä alas. Tie on vapaa, ja punainen vene pääsee ulos: kolme siirtoa.",
+  "faqs": [
+    {
+      "q": "Voiko jokaisen pulman ratkaista?",
+      "a": "Kyllä. Jokaisessa pulmassa laudan yläpuolella oleva luku on pienin mahdollinen siirtomäärä. Tietokone on käynyt läpi kaikki asemat sen selvittämiseksi."
+    },
+    {
+      "q": "Miten liukupalikkapeli ratkaistaan?",
+      "a": "Ajattele takaperin. Katso, mikä vene on punaisen tiellä, sitten mitä se tarvitsee päästäkseen pois, ja niin edelleen. Usein veneen täytyy ensin mennä poispäin tavoitteestaan."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee siirrettävän veneen, näyttää, minne se menee, ja kertoo, mille veneelle se tekee tilaa. Paina painiketta uudelleen, niin peli tekee siirron. Se kuuluu aina lyhimpään ratkaisuun siitä, missä olet."
+    },
+    {
+      "q": "Miten siirrot lasketaan?",
+      "a": "Yhden veneen liu’uttaminen on yksi siirto, kulkipa se kuinka pitkälle tahansa ja pysähdyitpä kuinka usein tahansa. ”Kumoa” vähentää siirron taas laskurista."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi keskivaikea pulma, joka on kaikille sama ja vaihtuu keskiyöllä."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää siirtojesi määrän. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Keskeneräiset pulmat ja peräkkäiset pelipäiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "friend": "Kaveri",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "moves": "Siirrot",
+    "gameName": "Liukupalikkapeli",
+    "boardLabel": "Liukupalikkapeli",
+    "tapHint": "Liu’uta veneitä ja vie punainen vene ulos portista.",
+    "fewest": "Pienin mahdollinen siirtomäärä",
+    "undo": "Kumoa",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "level": "Taso",
+    "restart": "Aloita alusta",
+    "redBoat": "Punainen vene",
+    "boat": "Vene",
+    "whyOut": "Tie on vapaa. Punainen vene pääsee ulos.",
+    "whyWay": "Merkitty vene on punaisen tiellä. Siirrä se katkoviivalla merkittyyn paikkaan.",
+    "whyRoom": "Merkityn veneen on tehtävä tilaa veneelle, jossa on valkoinen katkoviiva.",
+    "whyPass": "Merkityn veneen on mentävä ohi nyt, ennen kuin toinen tukkii sen tien.",
+    "perfect": "Täydellistä! Vähemmillä siirroilla se ei onnistu."
+  }
+}

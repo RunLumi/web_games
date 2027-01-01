@@ -1,0 +1,89 @@
+{
+  "name": "Quebra-cabeça de blocos deslizantes",
+  "categoryName": "Lógica e grades",
+  "title": "Quebra-cabeça de blocos deslizantes | Grátis, diário e dicas",
+  "summary": "Afaste os barcos e tire o vermelho.",
+  "description": "Jogue grátis um quebra-cabeça de blocos deslizantes: afaste os barcos e abra caminho para o vermelho. 1.500 tabuleiros em três níveis, desafio diário e dicas explicadas.",
+  "keywords": "quebra-cabeça de blocos deslizantes, jogo de deslizar blocos, jogo de desbloquear blocos, puzzle de blocos online, mover os blocos, jogo de blocos, desafio diário",
+  "steps": [
+    "Tire o barco vermelho pelo portão à direita.",
+    "Arraste um barco para a frente ou para trás. Ele nunca vira e não atravessa outro barco. Um toque o leva até onde der.",
+    "Tente não precisar de mais movimentos do que o número acima do tabuleiro. Deslizar um barco conta como um movimento, não importa a distância."
+  ],
+  "example": "Um barco comprido atravessa a linha do barco vermelho, e há um curto abaixo dele. Mova o barco curto para a esquerda e depois o comprido para baixo. O caminho fica livre e o barco vermelho sai: três movimentos.",
+  "faqs": [
+    {
+      "q": "Todo tabuleiro tem solução?",
+      "a": "Sim. Em cada tabuleiro, o número acima dele é o menor número de movimentos possível. Um computador analisou todas as posições para encontrá-lo."
+    },
+    {
+      "q": "Como resolver um quebra-cabeça de blocos deslizantes?",
+      "a": "Pense de trás para a frente. Veja qual barco bloqueia o vermelho, depois o que esse barco precisa para sair do caminho, e assim por diante. Muitas vezes um barco precisa primeiro se afastar do destino."
+    },
+    {
+      "q": "O que as dicas mostram?",
+      "a": "Uma dica marca o barco a mover, mostra para onde ele vai e diz para qual barco ele abre espaço. Aperte o botão de novo e o jogo faz o movimento. Ele sempre faz parte de uma solução mais curta a partir de onde você está."
+    },
+    {
+      "q": "Como os movimentos são contados?",
+      "a": "Deslizar um barco é um movimento, não importa a distância nem quantas vezes você para. “Desfazer” tira o movimento da contagem."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um tabuleiro de dificuldade média, igual para todos, que muda à meia-noite."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e aperte “Compartilhar resultado”. O link abre o mesmo tabuleiro e mostra o seu número de movimentos. Ele não mostra a solução."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Os tabuleiros não terminados e os seus dias seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "you": "Você",
+    "friend": "Amigo",
+    "processedLocally": "Seu progresso fica neste dispositivo, a menos que você compartilhe um link.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "hint": "Dica",
+    "hints": "Dicas usadas",
+    "fillIn": "Fazer isso",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "moves": "Jogadas",
+    "gameName": "Quebra-cabeça de blocos deslizantes",
+    "boardLabel": "Quebra-cabeça de blocos deslizantes",
+    "tapHint": "Deslize os barcos e tire o vermelho pelo portão.",
+    "fewest": "Mínimo de movimentos possível",
+    "undo": "Desfazer",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "level": "Nível",
+    "restart": "Recomeçar",
+    "redBoat": "Barco vermelho",
+    "boat": "Barco",
+    "whyOut": "O caminho está livre. O barco vermelho pode sair.",
+    "whyWay": "O barco marcado bloqueia o vermelho. Leve-o até o lugar tracejado.",
+    "whyRoom": "O barco marcado precisa abrir espaço para o barco com a linha branca tracejada.",
+    "whyPass": "O barco marcado precisa passar agora, antes que outro feche o caminho dele.",
+    "perfect": "Perfeito! Não dá para fazer em menos movimentos."
+  }
+}

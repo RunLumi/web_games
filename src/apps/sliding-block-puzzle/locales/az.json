@@ -1,0 +1,89 @@
+{
+  "name": "Blok sürüşdürmə tapmacası",
+  "categoryName": "Məntiq və tor tapmacaları",
+  "title": "Blok sürüşdürmə tapmacası | Pulsuz, gündəlik, ipuculu",
+  "summary": "Qayıqları kənara sürüşdür və qırmızı qayığı çıxar.",
+  "description": "Blok sürüşdürmə tapmacasını pulsuz oyna: qayıqları çək, qırmızının yolunu aç. Üç səviyyədə 1.500 tapmaca, günün tapmacası və səbəbini deyən ipucular.",
+  "keywords": "blok sürüşdürmə tapmacası, blok sürüşdürmə oyunu, blokları hərəkət etdirmə oyunu, qırmızı bloku çıxarmaq, yol açmaq oyunu, sürüşdürmə oyunu onlayn, gündəlik tapmaca",
+  "steps": [
+    "Qırmızı qayığı sağdakı darvazadan çıxar.",
+    "Qayığı irəli və ya geri sürü. O heç vaxt dönmür və başqa qayığın içindən keçə bilmir. Toxunsan, gedə bildiyi yerə qədər gedir.",
+    "Lövhənin üstündəki rəqəmdən artıq gediş etməməyə çalış. Bir qayığı sürüşdürmək, nə qədər uzağa getsə də, bir gediş sayılır."
+  ],
+  "example": "Uzun bir qayıq qırmızı qayığın sırasında köndələn durub, altında isə qısa qayıq var. Qısa qayığı sola, sonra uzununu aşağı çək. Yol açılır və qırmızı qayıq çıxır: üç gediş.",
+  "faqs": [
+    {
+      "q": "Hər tapmacanı həll etmək olar?",
+      "a": "Bəli. Hər tapmacada lövhənin üstündəki rəqəm mümkün olan ən az gediş sayıdır. Kompüter onu tapmaq üçün bütün vəziyyətləri yoxlayıb."
+    },
+    {
+      "q": "Blok sürüşdürmə tapmacasını necə həll etmək olar?",
+      "a": "Sondan əvvələ doğru düşün. Qırmızının yolunu hansı qayığın bağladığına, sonra həmin qayığın çəkilməsi üçün nə lazım olduğuna bax və beləcə davam et. Çox vaxt qayıq əvvəlcə hədəfindən uzaqlaşmalıdır."
+    },
+    {
+      "q": "İpucular mənə nə deyir?",
+      "a": "İpucu tərpədiləcək qayığı işarələyir, onun hara gedəcəyini göstərir və hansı qayığa yer açdığını deyir. Düyməni yenidən bas, oyun gedişi etsin. Bu gediş həmişə olduğun vəziyyətdən ən qısa həllin bir hissəsidir."
+    },
+    {
+      "q": "Gedişlər necə sayılır?",
+      "a": "Bir qayığı sürüşdürmək, nə qədər uzağa getsə də və neçə dəfə dayansan da, bir gedişdir. “Geri al” gedişi saydan da çıxarır."
+    },
+    {
+      "q": "Günün tapmacası nədir?",
+      "a": "Hamı üçün eyni olan və gecə yarısı dəyişən orta çətinlikli bir tapmaca."
+    },
+    {
+      "q": "Dostuma qarşı necə oynayım?",
+      "a": "Tapmacanı həll et və “Nəticəni paylaş” düyməsini bas. Keçid eyni tapmacanı açır və gediş sayını göstərir. Həlli göstərmir."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yarımçıq tapmacaları və ardıcıl oynadığın günləri, yalnız bu brauzerdə."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "newGame": "Yeni tapmaca",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "you": "Siz",
+    "friend": "Dost",
+    "processedLocally": "Keçid paylaşmasan, irəliləyişin bu cihazda qalır.",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "hint": "İpucu",
+    "hints": "İşlədilən ipucular",
+    "fillIn": "Yerinə yetir",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "row": "Sətir",
+    "column": "Sütun",
+    "moves": "Gedişlər",
+    "gameName": "Blok sürüşdürmə tapmacası",
+    "boardLabel": "Blok sürüşdürmə tapmacası",
+    "tapHint": "Qayıqları sürüşdür və qırmızı qayığı darvazadan çıxar.",
+    "fewest": "Mümkün ən az gediş",
+    "undo": "Geri al",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "level": "Səviyyə",
+    "restart": "Yenidən başla",
+    "redBoat": "Qırmızı qayıq",
+    "boat": "Qayıq",
+    "whyOut": "Yol açıqdır. Qırmızı qayıq çıxa bilər.",
+    "whyWay": "İşarəli qayıq qırmızının yolunu bağlayır. Onu qırıq xətli yerə apar.",
+    "whyRoom": "İşarəli qayıq ağ qırıq xətli qayığa yer açmalıdır.",
+    "whyPass": "İşarəli qayıq indi keçməlidir, başqası onun yolunu bağlamamış.",
+    "perfect": "Əla! Bundan az gedişlə mümkün deyil."
+  }
+}

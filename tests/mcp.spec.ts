@@ -60,6 +60,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'number-path',
       'tents-and-trees',
       'sliding-puzzle',
+      'sliding-block-puzzle',
       'word-search',
       'binary-puzzle',
       'minesweeper',

@@ -1,0 +1,89 @@
+{
+  "name": "Enigmë me blloqe rrëshqitëse",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Enigmë me blloqe rrëshqitëse | Falas, e përditshme, me ndihma",
+  "summary": "Rrëshqitni varkat mënjanë dhe nxirrni atë të kuqen.",
+  "description": "Luani falas me blloqe rrëshqitëse: lëvizni varkat dhe hapini rrugën së kuqes. 1500 enigma në tri nivele, enigma e ditës dhe ndihma që shpjegojnë pse.",
+  "keywords": "enigmë me blloqe rrëshqitëse, blloqe rrëshqitëse online, puzzle me blloqe, nxirr bllokun e kuq, lojë me lëvizje blloqesh, zhblloko rrugën, lojë logjike me blloqe, enigma e ditës",
+  "steps": [
+    "Nxirreni varkën e kuqe nga porta në të djathtë.",
+    "Tërhiqni një varkë para ose prapa. Ajo nuk kthehet kurrë dhe nuk kalon dot përmes një varke tjetër. Një prekje e çon aq larg sa mundet.",
+    "Përpiquni të mos bëni më shumë lëvizje se numri mbi fushë. Rrëshqitja e një varke numërohet si një lëvizje, sado larg të shkojë."
+  ],
+  "example": "Një varkë e gjatë qëndron tërthor në rreshtin e varkës së kuqe dhe poshtë saj ka një të shkurtër. Lëvizni të shkurtrën majtas, pastaj të gjatën poshtë. Rruga është e lirë dhe varka e kuqe del: tri lëvizje.",
+  "faqs": [
+    {
+      "q": "A zgjidhet çdo enigmë?",
+      "a": "Po. Te çdo enigmë numri mbi fushë është numri më i vogël i mundshëm i lëvizjeve. Një kompjuter i ka parë të gjitha pozicionet për ta gjetur."
+    },
+    {
+      "q": "Si zgjidhet një enigmë me blloqe rrëshqitëse?",
+      "a": "Mendoni mbrapsht. Shihni cila varkë e bllokon të kuqen, pastaj çfarë i duhet asaj varke që të hapë rrugë, e kështu me radhë. Shpesh një varkë duhet së pari të largohet nga synimi i vet."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon varkën që duhet lëvizur, tregon ku shkon dhe thotë cilës varke i bën vend. Shtypni sërish butonin dhe loja e bën lëvizjen. Ajo është gjithmonë pjesë e një zgjidhjeje më të shkurtër nga pozicioni juaj."
+    },
+    {
+      "q": "Si numërohen lëvizjet?",
+      "a": "Rrëshqitja e një varke është një lëvizje, sado larg të shkojë dhe sado herë të ndaleni. “Zhbëj” e heq sërish lëvizjen nga numërimi."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë me vështirësi mesatare, e njëjtë për të gjithë, që ndryshon në mesnatë."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë dhe tregon numrin tuaj të lëvizjeve. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Enigmat e papërfunduara dhe ditët radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "friend": "Shoku",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "moves": "Lëvizje",
+    "gameName": "Enigmë me blloqe rrëshqitëse",
+    "boardLabel": "Enigmë me blloqe rrëshqitëse",
+    "tapHint": "Rrëshqitni varkat dhe nxirrni të kuqen nga porta.",
+    "fewest": "Lëvizjet më të pakta të mundshme",
+    "undo": "Zhbëj",
+    "easy": "Lehtë",
+    "medium": "Mesatar",
+    "hard": "Vështirë",
+    "level": "Niveli",
+    "restart": "Fillo nga e para",
+    "redBoat": "Varka e kuqe",
+    "boat": "Varka",
+    "whyOut": "Rruga është e lirë. Varka e kuqe mund të dalë.",
+    "whyWay": "Varka e shënuar bllokon të kuqen. Çojeni te vendi me vija të ndërprera.",
+    "whyRoom": "Varka e shënuar duhet t’i lirojë vend varkës me vijën e bardhë të ndërprerë.",
+    "whyPass": "Varka e shënuar duhet të kalojë tani, para se një tjetër t’i zërë rrugën.",
+    "perfect": "Shkëlqyeshëm! Nuk bëhet dot me më pak lëvizje."
+  }
+}

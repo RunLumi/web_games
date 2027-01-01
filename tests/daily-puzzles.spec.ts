@@ -16,6 +16,7 @@ const SOLO = [
   'number-path',
   'tents-and-trees',
   'sliding-puzzle',
+  'sliding-block-puzzle',
   'word-search',
   'killer-sudoku',
   'minesweeper',

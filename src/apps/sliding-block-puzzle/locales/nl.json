@@ -1,0 +1,89 @@
+{
+  "name": "Blokkenschuifpuzzel",
+  "categoryName": "Logica- en rasterpuzzels",
+  "title": "Blokkenschuifpuzzel online | Gratis, dagpuzzel, met hints",
+  "summary": "Schuif de boten opzij en breng de rode naar buiten.",
+  "description": "Speel gratis een blokkenschuifpuzzel: schuif de boten opzij en maak de weg vrij voor de rode. 1.500 puzzels in drie niveaus, een dagpuzzel en hints die uitleggen waarom.",
+  "keywords": "blokkenschuifpuzzel, blokkenschuifpuzzel online, schuifpuzzel met blokken, blokken schuiven spel, unblock puzzel, schuifspel, dagelijkse puzzel",
+  "steps": [
+    "Breng de rode boot naar buiten door de poort aan de rechterkant.",
+    "Sleep een boot vooruit of achteruit. Hij draait nooit en kan niet door een andere boot heen. Met een tik vaart hij zo ver als hij kan.",
+    "Probeer niet meer zetten nodig te hebben dan het getal boven het bord. Eén boot verschuiven telt als één zet, hoe ver hij ook gaat."
+  ],
+  "example": "Een lange boot ligt dwars in de rij van de rode boot, en daaronder ligt een korte. Schuif de korte boot naar links en dan de lange naar beneden. De weg is vrij en de rode boot vaart weg: drie zetten.",
+  "faqs": [
+    {
+      "q": "Is elke puzzel op te lossen?",
+      "a": "Ja. Bij elke puzzel is het getal boven het bord het kleinste aantal zetten dat mogelijk is. Een computer heeft elke stand bekeken om het te vinden."
+    },
+    {
+      "q": "Hoe los ik een blokkenschuifpuzzel op?",
+      "a": "Denk achteruit. Kijk welke boot de rode blokkeert, dan wat die boot nodig heeft om uit de weg te gaan, enzovoort. Vaak moet een boot eerst van zijn doel weg."
+    },
+    {
+      "q": "Wat vertellen de hints?",
+      "a": "Een hint markeert de boot die je moet verschuiven, laat zien waar hij heen gaat en zegt voor welke boot hij zo ruimte maakt. Druk nog eens op de knop en het spel doet de zet. Die hoort altijd bij een kortste oplossing vanaf jouw stand."
+    },
+    {
+      "q": "Hoe worden de zetten geteld?",
+      "a": "Eén boot verschuiven is één zet, hoe ver hij ook gaat en hoe vaak je ook stopt. Met ‘Terugnemen’ gaat de zet weer van de telling af."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Eén puzzel van gemiddelde moeilijkheid die voor iedereen gelijk is en om middernacht wisselt."
+    },
+    {
+      "q": "Hoe speel ik tegen een vriend?",
+      "a": "Los een puzzel op en druk op ‘Resultaat delen’. De link opent dezelfde puzzel en laat jouw aantal zetten zien. De oplossing staat er niet in."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Puzzels die nog niet af zijn en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "friend": "Vriend",
+    "processedLocally": "Je voortgang blijft op dit apparaat, tenzij je een link deelt.",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "fillIn": "Voer uit",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "moves": "Zetten",
+    "gameName": "Blokkenschuifpuzzel",
+    "boardLabel": "Blokkenschuifpuzzel",
+    "tapHint": "Schuif de boten en breng de rode door de poort naar buiten.",
+    "fewest": "Minimaal aantal zetten",
+    "undo": "Terugnemen",
+    "easy": "Makkelijk",
+    "medium": "Gemiddeld",
+    "hard": "Moeilijk",
+    "level": "Niveau",
+    "restart": "Opnieuw beginnen",
+    "redBoat": "Rode boot",
+    "boat": "Boot",
+    "whyOut": "De weg is vrij. De rode boot kan weg.",
+    "whyWay": "De gemarkeerde boot blokkeert de rode. Schuif hem naar de gestippelde plek.",
+    "whyRoom": "De gemarkeerde boot moet plaatsmaken voor de boot met de witte stippellijn.",
+    "whyPass": "De gemarkeerde boot moet er nu langs, voordat een andere hem de weg verspert.",
+    "perfect": "Perfect! Met minder zetten kan het niet."
+  }
+}

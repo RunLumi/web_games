@@ -1,0 +1,89 @@
+{
+  "name": "Puzzle de blocs coulissants",
+  "categoryName": "Logique et grilles",
+  "title": "Puzzle de blocs coulissants en ligne | Gratuit, jour, indices",
+  "summary": "Écartez les péniches et faites sortir la rouge.",
+  "description": "Jouez gratuitement à un puzzle de blocs coulissants : écartez les péniches pour libérer la rouge. 1 500 grilles en trois niveaux, grille du jour et indices expliqués.",
+  "keywords": "puzzle de blocs coulissants, jeu de blocs à faire glisser, jeu de déblocage de blocs, puzzle bloc en ligne, déplacer les blocs, casse-tête à blocs coulissants, casse-tête du jour",
+  "steps": [
+    "Faites sortir la péniche rouge par la porte de droite.",
+    "Faites glisser une péniche en avant ou en arrière. Elle ne tourne jamais et ne peut pas traverser une autre péniche. Un appui l’envoie aussi loin que possible.",
+    "Essayez de ne pas dépasser le nombre de coups affiché au-dessus du plateau. Faire glisser une péniche compte pour un coup, quelle que soit la distance."
+  ],
+  "example": "Une longue péniche barre la ligne de la péniche rouge, et une courte se trouve en dessous. Déplacez la courte vers la gauche, puis la longue vers le bas. La voie est libre et la péniche rouge sort : trois coups.",
+  "faqs": [
+    {
+      "q": "Toutes les grilles ont-elles une solution ?",
+      "a": "Oui. Pour chaque grille, le nombre au-dessus du plateau est le nombre minimal de coups possible. Un ordinateur a examiné toutes les positions pour le trouver."
+    },
+    {
+      "q": "Comment résoudre un puzzle de blocs coulissants ?",
+      "a": "Raisonnez à rebours. Regardez quelle péniche bloque la rouge, puis ce qu’il faut à cette péniche pour s’écarter, et ainsi de suite. Souvent, une péniche doit d’abord s’éloigner de son but."
+    },
+    {
+      "q": "Que montrent les indices ?",
+      "a": "Un indice désigne la péniche à déplacer, montre où elle va et dit à quelle péniche elle fait de la place. Appuyez à nouveau sur le bouton et le jeu joue le coup. Il fait toujours partie d’une des solutions les plus courtes à partir de votre position."
+    },
+    {
+      "q": "Comment les coups sont-ils comptés ?",
+      "a": "Faire glisser une péniche compte pour un coup, quelle que soit la distance et quel que soit le nombre d’arrêts. « Annuler » retire ce coup du compte."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille de difficulté moyenne, identique pour tous, qui change à minuit."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille et affiche votre nombre de coups. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Les grilles non terminées et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "friend": "Ami",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "moves": "Coups",
+    "gameName": "Puzzle de blocs coulissants",
+    "boardLabel": "Puzzle de blocs coulissants",
+    "tapHint": "Faites glisser les péniches et sortez la rouge par la porte.",
+    "fewest": "Nombre minimal de coups",
+    "undo": "Annuler",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "level": "Niveau",
+    "restart": "Recommencer",
+    "redBoat": "Péniche rouge",
+    "boat": "Péniche",
+    "whyOut": "La voie est libre. La péniche rouge peut sortir.",
+    "whyWay": "La péniche désignée bloque la rouge. Amenez-la à l’emplacement en pointillés.",
+    "whyRoom": "La péniche désignée doit faire de la place à la péniche au trait blanc en pointillés.",
+    "whyPass": "La péniche désignée doit passer maintenant, avant qu’une autre ne lui barre la route.",
+    "perfect": "Parfait ! Impossible de faire en moins de coups."
+  }
+}

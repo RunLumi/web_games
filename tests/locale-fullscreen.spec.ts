@@ -46,6 +46,7 @@ for (const slug of [
   'number-path',
   'tents-and-trees',
   'sliding-puzzle',
+  'sliding-block-puzzle',
   'word-search',
   'mobile-aim-trainer',
   'perfect-circle',

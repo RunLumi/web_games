@@ -1,0 +1,89 @@
+{
+  "name": "Blok Kaydırma Bulmacası",
+  "categoryName": "Mantık ve ızgara bulmacaları",
+  "title": "Blok Kaydırma Bulmacası Online | Ücretsiz, Günlük, İpuçlu",
+  "summary": "Tekneleri kenara kaydır ve kırmızı tekneyi çıkar.",
+  "description": "Blok kaydırma bulmacasını ücretsiz oyna: tekneleri çek, kırmızının yolunu aç. Üç seviyede 1.500 bulmaca, günün bulmacası ve nedenini söyleyen ipuçları.",
+  "keywords": "blok kaydırma bulmacası, blok kaydırma oyunu, blok çıkarma oyunu, kırmızı bloğu çıkarma oyunu, yol açma oyunu, kaydırmalı blok oyunu online, günlük bulmaca",
+  "steps": [
+    "Kırmızı tekneyi sağdaki kapıdan dışarı çıkar.",
+    "Bir tekneyi ileri veya geri sürükle. Tekne asla dönmez ve başka bir teknenin içinden geçemez. Dokunursan gidebildiği yere kadar gider.",
+    "Tahtanın üstündeki sayıdan fazla hamle yapmamaya çalış. Bir tekneyi kaydırmak, ne kadar uzağa giderse gitsin tek hamle sayılır."
+  ],
+  "example": "Uzun bir tekne kırmızı teknenin sırasında enlemesine duruyor, altında da kısa bir tekne var. Kısa tekneyi sola, sonra uzun olanı aşağıya kaydır. Yol açılır ve kırmızı tekne çıkar: üç hamle.",
+  "faqs": [
+    {
+      "q": "Her bulmaca çözülebilir mi?",
+      "a": "Evet. Her bulmacada tahtanın üstündeki sayı, mümkün olan en az hamle sayısıdır. Bir bilgisayar bunu bulmak için bütün konumlara baktı."
+    },
+    {
+      "q": "Blok kaydırma bulmacası nasıl çözülür?",
+      "a": "Sondan başa doğru düşün. Kırmızının yolunu hangi teknenin kapattığına, sonra o teknenin çekilmesi için ne gerektiğine bak ve böyle devam et. Çoğu zaman bir teknenin önce hedefinden uzaklaşması gerekir."
+    },
+    {
+      "q": "İpuçları bana ne söyler?",
+      "a": "İpucu, oynatılacak tekneyi işaretler, nereye gideceğini gösterir ve hangi tekneye yer açtığını söyler. Düğmeye yeniden bas, oyun hamleyi yapsın. Bu hamle her zaman bulunduğun konumdan en kısa çözümün bir parçasıdır."
+    },
+    {
+      "q": "Hamleler nasıl sayılır?",
+      "a": "Bir tekneyi kaydırmak, ne kadar uzağa giderse gitsin ve kaç kez durursan dur tek hamledir. “Geri al” hamleyi sayıdan da düşer."
+    },
+    {
+      "q": "Günün bulmacası nedir?",
+      "a": "Herkes için aynı olan ve gece yarısı değişen orta zorlukta tek bir bulmaca."
+    },
+    {
+      "q": "Bir arkadaşıma karşı nasıl oynarım?",
+      "a": "Bir bulmacayı çöz ve “Sonucu paylaş” düğmesine bas. Bağlantı aynı bulmacayı açar ve hamle sayını gösterir. Çözümü göstermez."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yarım kalan bulmacaları ve üst üste oynadığın günleri, yalnızca bu tarayıcıda."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni bulmaca",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "you": "Sen",
+    "friend": "Arkadaşın",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "hint": "İpucu",
+    "hints": "Kullanılan ipucu",
+    "fillIn": "Uygula",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "row": "Satır",
+    "column": "Sütun",
+    "moves": "Hamle",
+    "gameName": "Blok Kaydırma Bulmacası",
+    "boardLabel": "Blok Kaydırma Bulmacası",
+    "tapHint": "Tekneleri kaydır ve kırmızı tekneyi kapıdan çıkar.",
+    "fewest": "Mümkün olan en az hamle",
+    "undo": "Geri al",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "level": "Seviye",
+    "restart": "Baştan başla",
+    "redBoat": "Kırmızı tekne",
+    "boat": "Tekne",
+    "whyOut": "Yol açık. Kırmızı tekne çıkabilir.",
+    "whyWay": "İşaretli tekne kırmızının yolunu kapatıyor. Onu kesik çizgili yere götür.",
+    "whyRoom": "İşaretli tekne, beyaz kesik çizgili tekneye yer açmalı.",
+    "whyPass": "İşaretli tekne şimdi geçmeli, başka biri yolunu kapatmadan.",
+    "perfect": "Kusursuz! Daha az hamleyle yapılamaz."
+  }
+}

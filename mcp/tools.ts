@@ -185,6 +185,21 @@ import {
   slide as slidePlate,
   startMarks as startPlates,
 } from '../src/apps/sliding-puzzle/rules.ts';
+import {
+  createPuzzle as createBasin,
+  levels as basinLevels,
+  packMarks as packBasin,
+  unpackMarks as unpackBasin,
+} from '../src/apps/sliding-block-puzzle/puzzle.ts';
+import {
+  boatsIn,
+  hintFor as basinHintFor,
+  isSolved as isBasinSolved,
+  movesOf as basinMovesOf,
+  SIZE as BASIN_SIZE,
+  slide as slideBoat,
+  startMarks as startBasin,
+} from '../src/apps/sliding-block-puzzle/rules.ts';
 import { cellsOf as pathCellsOf } from '../src/apps/number-path/grid.ts';
 import {
   applyHint as applyPathHint,
@@ -1969,6 +1984,76 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid sliding puzzle request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'sliding-block-puzzle',
+    {
+      title: 'Sliding block puzzle rules',
+      description:
+        'Open one of 500 boards of a level of a sliding block puzzle on 6 x 6 cells, slide boats, and get the next move of a shortest solution with its reason. Boats only move along their own line. Boat 0 is the red one; it lies across in the third row and the puzzle is solved when it reaches the right wall. seed names the board (seed modulo 500). board shows six rows from the top: a dot is water and a sign is the number of a boat in base 36. Each boat has its line (the row of a boat that lies across, else the column), its length and its place, the first cell along that line; rows, columns and places count from 0. slides lists boats and their new places, one after the other; a slide through another boat is refused. Slides of one boat without another in between count as one move. marks is the game as text; leave it out for a new puzzle. fewestMoves is the least from the start of the board. next says which boat to move, where to, why (out: the red boat can leave, way: it blocks the red boat, room: the boat in helps needs the room, pass: it must go by before another boat comes between), how many moves are left at least, and the marks after it.',
+      inputSchema: {
+        level: z.enum(basinLevels).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(0),
+        marks: z
+          .string()
+          .max(420)
+          .regex(/^[0-4]+\.\d{1,5}\.(?:[0-9a-z][0-4])*$/)
+          .optional(),
+        slides: z
+          .array(z.object({ boat: z.number().int().min(0).max(35), to: z.number().int().min(0).max(4) }))
+          .max(200)
+          .default([]),
+      },
+    },
+    ({ level, seed, marks: sent, slides }) => {
+      try {
+        const puzzle = createBasin(basinLevels.indexOf(level), seed);
+        const { boats } = puzzle;
+        const before = sent === undefined ? startBasin(puzzle) : unpackBasin(puzzle, sent);
+        if (!before) throw new RangeError('marks does not fit this board.');
+        const marks = slides.reduce((now, { boat, to }) => {
+          const after = slideBoat(boats, now, boat, to);
+          if (after === now) throw new RangeError(`Boat ${boat} cannot slide to place ${to}.`);
+          return after;
+        }, before);
+        const signs = [...boatsIn(boats, marks.places)!].map((boat) =>
+          boat < 0 ? '.' : boat.toString(36),
+        );
+        const hint = basinHintFor(puzzle, marks);
+        const result = {
+          level,
+          seed,
+          board: Array.from({ length: BASIN_SIZE }, (_, row) =>
+            signs.slice(row * BASIN_SIZE, (row + 1) * BASIN_SIZE).join(''),
+          ),
+          boats: boats.map((boat, index) => ({ ...boat, place: marks.places[index] })),
+          marks: packBasin(marks),
+          moves: basinMovesOf(marks),
+          fewestMoves: puzzle.fewest,
+          solved: isBasinSolved(puzzle, marks),
+          next: hint && {
+            boat: hint.boat,
+            to: hint.to,
+            reason: hint.reason,
+            helps: hint.reason === 'room' ? hint.helps : null,
+            movesLeft: hint.left,
+            marks: packBasin(hint.after),
+          },
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid sliding block request.',
             },
           ],
         };

@@ -1,0 +1,89 @@
+{
+  "name": "Premikanje blokov",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Premikanje blokov na spletu | Brezplačno, dnevno, z namigi",
+  "summary": "Umakni čolne in spravi rdečega ven.",
+  "description": "Igraj uganko s premikanjem blokov brezplačno: umakni čolne in sprosti pot rdečemu. 1500 ugank v treh stopnjah, dnevna uganka in namigi, ki povedo, zakaj.",
+  "keywords": "premikanje blokov, uganka s premikanjem blokov, drsni bloki, spravi rdeči blok ven, igra z bloki, odblokiraj pot, logična igra z bloki, dnevna uganka",
+  "steps": [
+    "Spravi rdeči čoln ven skozi vrata na desni.",
+    "Povleci čoln naprej ali nazaj. Nikoli se ne obrne in ne more skozi drug čoln. Z dotikom ga pošlješ tako daleč, kot gre.",
+    "Poskusi ne porabiti več potez, kot kaže številka nad ploščo. Premik enega čolna šteje kot ena poteza, ne glede na razdaljo."
+  ],
+  "example": "Dolg čoln leži prečno čez vrsto rdečega, pod njim pa je kratek. Premakni kratkega v levo, nato dolgega navzdol. Pot je prosta in rdeči čoln odpluje: tri poteze.",
+  "faqs": [
+    {
+      "q": "Ali je vsako uganko mogoče rešiti?",
+      "a": "Da. Pri vsaki uganki je številka nad ploščo najmanjše možno število potez. Računalnik je pregledal vse položaje, da jo je našel."
+    },
+    {
+      "q": "Kako rešim uganko s premikanjem blokov?",
+      "a": "Razmišljaj nazaj. Poglej, kateri čoln zapira pot rdečemu, nato kaj ta čoln potrebuje, da se umakne, in tako naprej. Čoln mora pogosto najprej stran od svojega cilja."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi čoln, ki ga je treba premakniti, pokaže, kam gre, in pove, kateremu čolnu s tem naredi prostor. Znova pritisni gumb in igra naredi potezo. Vedno je del najkrajše rešitve s tvojega položaja."
+    },
+    {
+      "q": "Kako se štejejo poteze?",
+      "a": "Premik enega čolna je ena poteza, ne glede na to, kako daleč gre in kolikokrat se ustaviš. Gumb „Razveljavi“ potezo spet odšteje."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena srednje težka uganka, enaka za vse, ki se zamenja opolnoči."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko in pokaže tvoje število potez. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Nedokončane uganke in število zaporednih dni, samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "friend": "Prijatelj",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "moves": "Poteze",
+    "gameName": "Premikanje blokov",
+    "boardLabel": "Premikanje blokov",
+    "tapHint": "Premikaj čolne in spravi rdečega ven skozi vrata.",
+    "fewest": "Najmanjše možno število potez",
+    "undo": "Razveljavi",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "level": "Stopnja",
+    "restart": "Začni znova",
+    "redBoat": "Rdeči čoln",
+    "boat": "Čoln",
+    "whyOut": "Pot je prosta. Rdeči čoln lahko odpluje.",
+    "whyWay": "Označeni čoln zapira pot rdečemu. Premakni ga na črtkano mesto.",
+    "whyRoom": "Označeni čoln mora narediti prostor čolnu z belo črtkano črto.",
+    "whyPass": "Označeni čoln mora mimo zdaj, preden mu drug zapre pot.",
+    "perfect": "Popolno! Z manj potezami ne gre."
+  }
+}

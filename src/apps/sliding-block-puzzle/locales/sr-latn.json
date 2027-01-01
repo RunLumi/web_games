@@ -1,0 +1,89 @@
+{
+  "name": "Klizni blokovi",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Klizni blokovi onlajn | Besplatno, dnevno, sa savetima",
+  "summary": "Skloni čamce i izvedi crveni napolje.",
+  "description": "Igraj klizne blokove besplatno: skloni čamce i oslobodi put crvenom. 1.500 zagonetki na tri nivoa, dnevna zagonetka i saveti koji objašnjavaju zašto.",
+  "keywords": "klizni blokovi, klizni blokovi onlajn, slagalica sa blokovima, izvedi crveni blok, igra pomeranja blokova, odblokiraj put, logička igra sa blokovima, dnevna zagonetka",
+  "steps": [
+    "Izvedi crveni čamac napolje kroz kapiju na desnoj strani.",
+    "Prevuci čamac napred ili nazad. Nikad se ne okreće i ne može da prođe kroz drugi čamac. Dodir ga šalje koliko god daleko može.",
+    "Pokušaj da ti ne treba više poteza od broja iznad table. Pomeranje jednog čamca je jedan potez, koliko god daleko išao."
+  ],
+  "example": "Dugi čamac leži preko reda crvenog, a ispod njega je kratki. Pomeri kratki ulevo, a zatim dugi nadole. Put je slobodan i crveni čamac isplovljava: tri poteza.",
+  "faqs": [
+    {
+      "q": "Može li svaka zagonetka da se reši?",
+      "a": "Da. Kod svake zagonetke broj iznad table je najmanji mogući broj poteza. Računar je pregledao sve položaje da ga pronađe."
+    },
+    {
+      "q": "Kako se rešavaju klizni blokovi?",
+      "a": "Razmišljaj unazad. Pogledaj koji čamac blokira crveni, zatim šta tom čamcu treba da se skloni, i tako redom. Čamac često prvo mora da ode dalje od svog cilja."
+    },
+    {
+      "q": "Šta pokazuju saveti?",
+      "a": "Savet označi čamac koji treba pomeriti, pokaže gde ide i kaže kom čamcu time pravi mesto. Pritisni dugme ponovo i igra odigra potez. On je uvek deo najkraćeg rešenja iz tvog položaja."
+    },
+    {
+      "q": "Kako se broje potezi?",
+      "a": "Pomeranje jednog čamca je jedan potez, koliko god daleko išao i koliko god puta stao. Dugme „Opozovi“ taj potez ponovo oduzima."
+    },
+    {
+      "q": "Šta je dnevna zagonetka?",
+      "a": "Jedna zagonetka srednje težine, ista za sve, koja se menja u ponoć."
+    },
+    {
+      "q": "Kako da igram protiv druga?",
+      "a": "Reši zagonetku i pritisni „Podeli rezultat“. Link otvara istu zagonetku i pokazuje tvoj broj poteza. Rešenje ne pokazuje."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Nezavršene zagonetke i broj dana zaredom, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "you": "Ti",
+    "friend": "Drug",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Rešeno!",
+    "hint": "Savet",
+    "hints": "Iskorišćeni saveti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "moves": "Potezi",
+    "gameName": "Klizni blokovi",
+    "boardLabel": "Klizni blokovi",
+    "tapHint": "Pomeraj čamce i izvedi crveni kroz kapiju.",
+    "fewest": "Najmanji mogući broj poteza",
+    "undo": "Opozovi",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "level": "Nivo",
+    "restart": "Počni ispočetka",
+    "redBoat": "Crveni čamac",
+    "boat": "Čamac",
+    "whyOut": "Put je slobodan. Crveni čamac može da isplovi.",
+    "whyWay": "Označeni čamac blokira crveni. Pomeri ga na isprekidano mesto.",
+    "whyRoom": "Označeni čamac mora da napravi mesto čamcu s belom isprekidanom linijom.",
+    "whyPass": "Označeni čamac mora da prođe sada, pre nego što mu drugi zatvori put.",
+    "perfect": "Savršeno! Ne može u manje poteza."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Sliding Block Puzzle",
+  "categoryName": "Logic & grid puzzles",
+  "title": "Sliding Block Puzzle Online | Free, Daily, With Hints",
+  "summary": "Slide the boats aside and bring the red one out.",
+  "description": "Play a sliding block puzzle free: move the boats aside and unblock the way for the red one. 1,500 puzzles in three levels, a daily puzzle, and hints that say why.",
+  "keywords": "sliding block puzzle, sliding block puzzle online, unblock puzzle, slide puzzle, block escape puzzle, move the blocks, sliding blocks game, daily puzzle",
+  "steps": [
+    "Bring the red boat out through the gate on the right.",
+    "Drag a boat forward or back. It never turns, and it cannot pass through another boat. A tap sends it as far as it can go.",
+    "Try to need no more moves than the number above the board. Sliding one boat counts as one move, no matter how far it goes."
+  ],
+  "example": "A long boat lies across the row of the red boat, and a short one lies below it. Move the short boat to the left, then the long one down. The way is free, and the red boat leaves: three moves.",
+  "faqs": [
+    {
+      "q": "Can every puzzle be solved?",
+      "a": "Yes. For each puzzle the number above the board is the fewest moves that are possible. A computer has looked at every position to find it."
+    },
+    {
+      "q": "How do I solve a sliding block puzzle?",
+      "a": "Think backwards. Look at which boat blocks the red one, then at what that boat needs to get out of the way, and so on. A boat often has to go away from its goal first."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks the boat to move, shows where it goes and says which boat it makes room for. Press the button again and the game makes the move. It is always part of a shortest solution from where you are."
+    },
+    {
+      "q": "How are the moves counted?",
+      "a": "Sliding one boat is one move, however far it goes and however often you stop. “Undo” takes the move off the count again."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One puzzle of medium difficulty that is the same for everyone and changes at midnight."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle and shows your number of moves. It does not show the solution."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Unfinished puzzles and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "friend": "Friend",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "moves": "Moves",
+    "gameName": "Sliding Block Puzzle",
+    "boardLabel": "Sliding Block Puzzle",
+    "tapHint": "Slide the boats and bring the red one out through the gate.",
+    "fewest": "Fewest possible moves",
+    "undo": "Undo",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "level": "Level",
+    "restart": "Start over",
+    "redBoat": "Red boat",
+    "boat": "Boat",
+    "whyOut": "The way is free. The red boat can leave.",
+    "whyWay": "The marked boat blocks the red one. Move it to the dashed place.",
+    "whyRoom": "The marked boat has to make room for the boat with the white dashed line.",
+    "whyPass": "The marked boat has to pass now, before another one blocks its way.",
+    "perfect": "Perfect! It cannot be done in fewer moves."
+  }
+}

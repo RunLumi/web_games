@@ -1,0 +1,89 @@
+{
+  "name": "Sliding Puzzle ng mga Bloke",
+  "categoryName": "Mga larong lohika at grid",
+  "title": "Sliding Puzzle ng mga Bloke | Libre, Araw-araw, May Pahiwatig",
+  "summary": "Iusog ang mga bangkang nakaharang at ilabas ang pulang bangka.",
+  "description": "Maglaro nang libre: iusog ang mga bangka at buksan ang daan para sa pula. 1,500 puzzle sa tatlong antas, puzzle ng araw, at mga pahiwatig na nagsasabi kung bakit.",
+  "keywords": "sliding block puzzle, sliding puzzle ng mga bloke, unblock puzzle, block puzzle libre, laro ng pag-usog ng bloke, puzzle ng araw",
+  "steps": [
+    "Ilabas ang pulang bangka sa tarangkahan sa kanan.",
+    "Hilahin ang bangka paabante o paatras. Hindi ito lumiliko at hindi makalulusot sa ibang bangka. Sa isang tap, aandar ito hanggang sa pinakamalayong kaya.",
+    "Sikaping hindi lumampas sa numerong nasa itaas ng board. Isang galaw ang pag-usog ng isang bangka, gaano man kalayo."
+  ],
+  "example": "Isang mahabang bangka ang nakahalang sa hanay ng pulang bangka, at may maikling bangka sa ibaba nito. Iusog ang maikli pakaliwa, saka ang mahaba pababa. Bukas na ang daan at lalabas ang pulang bangka: tatlong galaw.",
+  "faqs": [
+    {
+      "q": "Nalulutas ba ang bawat puzzle?",
+      "a": "Oo. Sa bawat puzzle, ang numero sa itaas ng board ang pinakakaunting galaw na posible. Sinuri ng kompyuter ang bawat posisyon para mahanap ito."
+    },
+    {
+      "q": "Paano lutasin ang sliding block puzzle?",
+      "a": "Mag-isip nang paatras. Tingnan kung aling bangka ang humaharang sa pula, saka kung ano ang kailangan nito para makaalis, at iba pa. Madalas, kailangan munang lumayo ng bangka sa pupuntahan nito."
+    },
+    {
+      "q": "Ano ang sinasabi ng mga pahiwatig?",
+      "a": "Minamarkahan ng pahiwatig ang bangkang igagalaw, ipinapakita kung saan ito pupunta at sinasabi kung aling bangka ang binibigyan nito ng puwang. Pindutin ulit ang button at gagawin ng laro ang galaw. Lagi itong bahagi ng pinakamaikling solusyon mula sa puwesto mo."
+    },
+    {
+      "q": "Paano binibilang ang mga galaw?",
+      "a": "Isang galaw ang pag-usog ng isang bangka, gaano man kalayo at ilang beses ka man huminto. Binabawas ulit ng “Bawiin” ang galaw sa bilang."
+    },
+    {
+      "q": "Ano ang puzzle ng araw?",
+      "a": "Isang puzzle na katamtaman ang hirap, pareho para sa lahat at nagpapalit tuwing hatinggabi."
+    },
+    {
+      "q": "Paano maglaro laban sa kaibigan?",
+      "a": "Lutasin ang isang puzzle at pindutin ang “Ibahagi ang resulta”. Bubuksan ng link ang parehong puzzle at ipapakita ang bilang ng galaw mo. Hindi nito ipinapakita ang solusyon."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang mga puzzle na hindi pa tapos at ang sunod-sunod na araw ng paglalaro mo, sa browser na ito lang."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "newGame": "Bagong puzzle",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "you": "Ikaw",
+    "friend": "Kaibigan",
+    "processedLocally": "Nasa device na ito ang progreso mo maliban kung magbahagi ka ng link.",
+    "daily": "Puzzle ngayon",
+    "solved": "Nalutas!",
+    "hint": "Pahiwatig",
+    "hints": "Pahiwatig na gamit",
+    "fillIn": "Gawin na",
+    "dayStreak": "Sunod na araw",
+    "nextDaily": "Darating sa hatinggabi ang susunod na puzzle ng araw.",
+    "row": "Hanay",
+    "column": "Kolum",
+    "moves": "Mga tira",
+    "gameName": "Sliding Puzzle ng mga Bloke",
+    "boardLabel": "Sliding Puzzle ng mga Bloke",
+    "tapHint": "Iusog ang mga bangka at ilabas ang pulang bangka sa tarangkahan.",
+    "fewest": "Pinakakaunting posibleng galaw",
+    "undo": "Bawiin",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "level": "Antas",
+    "restart": "Ulitin",
+    "redBoat": "Pulang bangka",
+    "boat": "Bangka",
+    "whyOut": "Bukas na ang daan. Makalalabas na ang pulang bangka.",
+    "whyWay": "Hinaharangan ng may markang bangka ang pula. Iusog ito sa may putol-putol na guhit.",
+    "whyRoom": "Kailangang magbigay ng puwang ang may markang bangka sa bangkang may putol-putol na puting guhit.",
+    "whyPass": "Kailangang dumaan na ngayon ang may markang bangka, bago ito maharangan ng iba.",
+    "perfect": "Perpekto! Hindi ito kaya sa mas kaunting galaw."
+  }
+}

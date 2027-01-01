@@ -1,0 +1,89 @@
+{
+  "name": "Przesuwanka z klockami",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Przesuwanka z klockami | Za darmo, codziennie, z podpowiedziami",
+  "summary": "Odsuń łodzie na bok i wyprowadź czerwoną.",
+  "description": "Graj w przesuwankę z klockami za darmo: odsuń łodzie i odblokuj drogę czerwonej. 1500 zagadek na trzech poziomach, zagadka dnia i podpowiedzi, które tłumaczą dlaczego.",
+  "keywords": "przesuwanka z klockami, przesuwanka online, odblokuj klocek, łamigłówka z klockami, przesuwanie klocków, wyprowadź czerwony klocek, gra z przesuwaniem bloków, zagadka dnia",
+  "steps": [
+    "Wyprowadź czerwoną łódź przez bramę po prawej stronie.",
+    "Przeciągnij łódź do przodu lub do tyłu. Nigdy nie skręca i nie przepłynie przez inną łódź. Dotknięcie wysyła ją tak daleko, jak się da.",
+    "Spróbuj nie zrobić więcej ruchów, niż wskazuje liczba nad planszą. Przesunięcie jednej łodzi to jeden ruch, bez względu na odległość."
+  ],
+  "example": "Długa łódź stoi w poprzek rzędu czerwonej, a pod nią leży krótka. Przesuń krótką w lewo, a potem długą w dół. Droga jest wolna i czerwona łódź wypływa: trzy ruchy.",
+  "faqs": [
+    {
+      "q": "Czy każdą zagadkę da się rozwiązać?",
+      "a": "Tak. Przy każdej zagadce liczba nad planszą to najmniejsza możliwa liczba ruchów. Komputer sprawdził wszystkie ustawienia, żeby ją znaleźć."
+    },
+    {
+      "q": "Jak rozwiązać przesuwankę z klockami?",
+      "a": "Myśl od końca. Zobacz, która łódź blokuje czerwoną, potem czego ta łódź potrzebuje, żeby zejść z drogi, i tak dalej. Często łódź musi najpierw oddalić się od swojego celu."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź zaznacza łódź, którą trzeba ruszyć, pokazuje, dokąd ma płynąć, i mówi, której łodzi robi miejsce. Naciśnij przycisk ponownie, a gra wykona ten ruch. To zawsze część najkrótszego rozwiązania z obecnej pozycji."
+    },
+    {
+      "q": "Jak liczone są ruchy?",
+      "a": "Przesunięcie jednej łodzi to jeden ruch, bez względu na to, jak daleko płynie i ile razy się zatrzymasz. „Cofnij” odejmuje ten ruch od licznika."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jedna zagadka o średniej trudności, taka sama dla wszystkich, zmieniana o północy."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę i pokaże twoją liczbę ruchów. Nie pokazuje rozwiązania."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Niedokończone zagadki i liczbę dni z rzędu, tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "friend": "Znajomy",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "moves": "Ruchy",
+    "gameName": "Przesuwanka z klockami",
+    "boardLabel": "Przesuwanka z klockami",
+    "tapHint": "Przesuwaj łodzie i wyprowadź czerwoną przez bramę.",
+    "fewest": "Najmniej możliwych ruchów",
+    "undo": "Cofnij",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "level": "Poziom",
+    "restart": "Od nowa",
+    "redBoat": "Czerwona łódź",
+    "boat": "Łódź",
+    "whyOut": "Droga wolna. Czerwona łódź może wypłynąć.",
+    "whyWay": "Zaznaczona łódź blokuje czerwoną. Przesuń ją na przerywane pole.",
+    "whyRoom": "Zaznaczona łódź musi zrobić miejsce łodzi z białą przerywaną linią.",
+    "whyPass": "Zaznaczona łódź musi przepłynąć teraz, zanim inna zablokuje jej drogę.",
+    "perfect": "Idealnie! Nie da się tego zrobić w mniejszej liczbie ruchów."
+  }
+}

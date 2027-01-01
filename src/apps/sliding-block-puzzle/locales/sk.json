@@ -1,0 +1,89 @@
+{
+  "name": "Posuvné bloky",
+  "categoryName": "Logické a mriežkové hádanky",
+  "title": "Posuvné bloky online | Zadarmo, denná úloha a nápovede",
+  "summary": "Odsuňte lode nabok a dostaňte červenú von.",
+  "description": "Hrajte posuvné bloky zadarmo: odsuňte lode a uvoľnite cestu tej červenej. 1500 úloh v troch úrovniach, denná úloha a nápovede, ktoré vysvetlia prečo.",
+  "keywords": "posuvné bloky, posuvné bloky online, hlavolam s posúvaním blokov, dostaň červený blok von, odblokuj cestu, posúvacia hra, logická hra s blokmi, denný hlavolam",
+  "steps": [
+    "Dostaňte červenú loď von bránou vpravo.",
+    "Ťahajte loď dopredu alebo dozadu. Nikdy sa neotáča a nemôže prejsť cez inú loď. Ťuknutím ju pošlete tak ďaleko, ako sa dá.",
+    "Skúste nepotrebovať viac ťahov, než ukazuje číslo nad doskou. Posunutie jednej lode je jeden ťah, nech pláva akokoľvek ďaleko."
+  ],
+  "example": "Cez rad červenej lode leží dlhá loď a pod ňou krátka. Posuňte krátku doľava a potom dlhú nadol. Cesta je voľná a červená loď odpláva: tri ťahy.",
+  "faqs": [
+    {
+      "q": "Dá sa každá úloha vyriešiť?",
+      "a": "Áno. Pri každej úlohe je číslo nad doskou najmenší možný počet ťahov. Počítač prešiel všetky pozície, aby ho našiel."
+    },
+    {
+      "q": "Ako vyriešiť posuvné bloky?",
+      "a": "Premýšľajte odzadu. Pozrite sa, ktorá loď blokuje červenú, potom čo táto loď potrebuje, aby uhla, a tak ďalej. Loď často musí najprv plávať preč od svojho cieľa."
+    },
+    {
+      "q": "Čo prezradia nápovede?",
+      "a": "Nápoveda označí loď, ktorú máte posunúť, ukáže kam a povie, ktorej lodi tým uvoľní miesto. Stlačte tlačidlo znova a hra ťah urobí. Vždy ide o súčasť najkratšieho riešenia z vašej pozície."
+    },
+    {
+      "q": "Ako sa počítajú ťahy?",
+      "a": "Posunutie jednej lode je jeden ťah, nech pláva akokoľvek ďaleko a nech zastavíte koľkokrát chcete. Tlačidlo „Späť“ ťah z počtu zase odpočíta."
+    },
+    {
+      "q": "Čo je denná úloha?",
+      "a": "Jedna stredne ťažká úloha, rovnaká pre všetkých, ktorá sa mení o polnoci."
+    },
+    {
+      "q": "Ako hrať proti kamarátovi?",
+      "a": "Vyriešte úlohu a stlačte „Zdieľať výsledok“. Odkaz otvorí rovnakú úlohu a ukáže váš počet ťahov. Riešenie neukazuje."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Rozohraté úlohy a počet dní za sebou, iba v tomto prehliadači."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "friend": "Kamarát",
+    "processedLocally": "Váš postup zostáva v tomto zariadení, kým nezdieľate odkaz.",
+    "daily": "Denná úloha",
+    "solved": "Vyriešené!",
+    "hint": "Nápoveda",
+    "hints": "Použité nápovede",
+    "fillIn": "Vykonať",
+    "dayStreak": "Dni za sebou",
+    "nextDaily": "Ďalšia denná úloha príde o polnoci.",
+    "row": "Riadok",
+    "column": "Stĺpec",
+    "moves": "Ťahy",
+    "gameName": "Posuvné bloky",
+    "boardLabel": "Posuvné bloky",
+    "tapHint": "Posúvajte lode a dostaňte červenú von bránou.",
+    "fewest": "Najmenší možný počet ťahov",
+    "undo": "Späť",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "level": "Úroveň",
+    "restart": "Začať odznova",
+    "redBoat": "Červená loď",
+    "boat": "Loď",
+    "whyOut": "Cesta je voľná. Červená loď môže odplávať.",
+    "whyWay": "Označená loď blokuje červenú. Posuňte ju na čiarkované miesto.",
+    "whyRoom": "Označená loď musí urobiť miesto lodi s bielou čiarkovanou čiarou.",
+    "whyPass": "Označená loď musí prejsť teraz, kým jej iná nezablokuje cestu.",
+    "perfect": "Perfektné! Na menej ťahov to nejde."
+  }
+}

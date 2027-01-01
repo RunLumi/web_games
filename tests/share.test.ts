@@ -32,6 +32,7 @@ const sharingGames = [
   'number-path',
   'tents-and-trees',
   'sliding-puzzle',
+  'sliding-block-puzzle',
   'word-search',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',

@@ -1,0 +1,89 @@
+{
+  "name": "Puzzle a blocchi scorrevoli",
+  "categoryName": "Logica e griglie",
+  "title": "Puzzle a blocchi scorrevoli online | Gratis, ogni giorno, aiuti",
+  "summary": "Sposta le barche e fai uscire quella rossa.",
+  "description": "Gioca gratis a un puzzle a blocchi scorrevoli: sposta le barche e libera la via a quella rossa. 1.500 schemi in tre livelli, una sfida del giorno e aiuti con il perché.",
+  "keywords": "puzzle a blocchi scorrevoli, gioco dei blocchi scorrevoli, sblocca i blocchi gioco, puzzle con blocchi online, spostare i blocchi, rompicapo a blocchi, sfida del giorno",
+  "steps": [
+    "Fai uscire la barca rossa dal cancello a destra.",
+    "Trascina una barca avanti o indietro. Non gira mai e non può attraversare un’altra barca. Con un tocco va il più lontano possibile.",
+    "Cerca di non usare più mosse del numero sopra il tabellone. Far scorrere una barca conta come una mossa, per quanto vada lontano."
+  ],
+  "example": "Una barca lunga è di traverso sulla riga della barca rossa, e sotto ce n’è una corta. Sposta la barca corta a sinistra, poi quella lunga in basso. La via è libera e la barca rossa esce: tre mosse.",
+  "faqs": [
+    {
+      "q": "Tutti gli schemi si possono risolvere?",
+      "a": "Sì. Per ogni schema il numero sopra il tabellone è il minimo di mosse possibile. Un computer ha esaminato tutte le posizioni per trovarlo."
+    },
+    {
+      "q": "Come si risolve un puzzle a blocchi scorrevoli?",
+      "a": "Ragiona a ritroso. Guarda quale barca blocca quella rossa, poi che cosa serve a quella barca per togliersi di mezzo, e così via. Spesso una barca deve prima allontanarsi dalla sua meta."
+    },
+    {
+      "q": "Che cosa dicono gli aiuti?",
+      "a": "Un aiuto indica la barca da muovere, mostra dove va e dice a quale barca fa spazio. Premi di nuovo il pulsante e il gioco fa la mossa. Fa sempre parte di una delle soluzioni più brevi dal punto in cui sei."
+    },
+    {
+      "q": "Come si contano le mosse?",
+      "a": "Far scorrere una barca è una mossa, per quanto vada lontano e per quante volte ti fermi. “Annulla” toglie di nuovo la mossa dal conteggio."
+    },
+    {
+      "q": "Che cos’è la sfida del giorno?",
+      "a": "Uno schema di media difficoltà, uguale per tutti, che cambia a mezzanotte."
+    },
+    {
+      "q": "Come gioco contro un amico?",
+      "a": "Risolvi uno schema e premi “Condividi risultato”. Il link apre lo stesso schema e mostra il tuo numero di mosse. Non mostra la soluzione."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Gli schemi non finiti e i tuoi giorni di fila, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "newGame": "Nuovo schema",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "you": "Tu",
+    "friend": "Amico",
+    "processedLocally": "I tuoi progressi restano su questo dispositivo, salvo se condividi un link.",
+    "daily": "Sfida del giorno",
+    "solved": "Risolto!",
+    "hint": "Aiuto",
+    "hints": "Aiuti usati",
+    "fillIn": "Applica",
+    "dayStreak": "Giorni di fila",
+    "nextDaily": "La prossima sfida del giorno arriva a mezzanotte.",
+    "row": "Riga",
+    "column": "Colonna",
+    "moves": "Mosse",
+    "gameName": "Puzzle a blocchi scorrevoli",
+    "boardLabel": "Puzzle a blocchi scorrevoli",
+    "tapHint": "Fai scorrere le barche e fai uscire quella rossa dal cancello.",
+    "fewest": "Numero minimo di mosse",
+    "undo": "Annulla",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "level": "Livello",
+    "restart": "Ricomincia",
+    "redBoat": "Barca rossa",
+    "boat": "Barca",
+    "whyOut": "La via è libera. La barca rossa può uscire.",
+    "whyWay": "La barca indicata blocca quella rossa. Spostala nel posto tratteggiato.",
+    "whyRoom": "La barca indicata deve fare spazio alla barca con la linea bianca tratteggiata.",
+    "whyPass": "La barca indicata deve passare adesso, prima che un’altra le chiuda la strada.",
+    "perfect": "Perfetto! Non si può fare con meno mosse."
+  }
+}

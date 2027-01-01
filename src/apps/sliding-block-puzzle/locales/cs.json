@@ -1,0 +1,89 @@
+{
+  "name": "Posuvné bloky",
+  "categoryName": "Logické a mřížkové hádanky",
+  "title": "Posuvné bloky online | Zdarma, denní úloha a nápovědy",
+  "summary": "Odsuňte lodě stranou a dostaňte červenou ven.",
+  "description": "Hrajte posuvné bloky zdarma: odsuňte lodě a uvolněte cestu té červené. 1500 úloh ve třech úrovních, denní úloha a nápovědy, které vysvětlí proč.",
+  "keywords": "posuvné bloky, posuvné bloky online, hlavolam s posouváním bloků, dostaň červený blok ven, odblokuj cestu, posouvací hra, logická hra s bloky, denní hlavolam",
+  "steps": [
+    "Dostaňte červenou loď ven bránou vpravo.",
+    "Táhněte loď dopředu nebo dozadu. Nikdy se neotáčí a nemůže projet jinou lodí. Klepnutím ji pošlete tak daleko, jak to jde.",
+    "Zkuste nepotřebovat víc tahů, než ukazuje číslo nad deskou. Posunutí jedné lodi je jeden tah, ať popluje jakkoli daleko."
+  ],
+  "example": "Přes řadu červené lodi leží dlouhá loď a pod ní krátká. Posuňte krátkou doleva a potom dlouhou dolů. Cesta je volná a červená loď odplouvá: tři tahy.",
+  "faqs": [
+    {
+      "q": "Dá se každá úloha vyřešit?",
+      "a": "Ano. U každé úlohy je číslo nad deskou nejmenší možný počet tahů. Počítač prošel všechny pozice, aby ho našel."
+    },
+    {
+      "q": "Jak vyřešit posuvné bloky?",
+      "a": "Přemýšlejte pozpátku. Podívejte se, která loď blokuje červenou, potom co tato loď potřebuje, aby uhnula, a tak dále. Loď často musí nejprve plout pryč od svého cíle."
+    },
+    {
+      "q": "Co prozradí nápovědy?",
+      "a": "Nápověda označí loď, kterou máte posunout, ukáže kam a řekne, které lodi tím uvolní místo. Stiskněte tlačítko znovu a hra tah provede. Vždy jde o součást nejkratšího řešení z vaší pozice."
+    },
+    {
+      "q": "Jak se počítají tahy?",
+      "a": "Posunutí jedné lodi je jeden tah, ať popluje jakkoli daleko a ať zastavíte kolikrát chcete. Tlačítko „Zpět“ tah z počtu zase odečte."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna středně těžká úloha, stejná pro všechny, která se mění o půlnoci."
+    },
+    {
+      "q": "Jak hrát proti kamarádovi?",
+      "a": "Vyřešte úlohu a stiskněte „Sdílet výsledek“. Odkaz otevře stejnou úlohu a ukáže váš počet tahů. Řešení neukazuje."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Rozehrané úlohy a počet dní v řadě, jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "friend": "Kamarád",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "fillIn": "Provést",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "moves": "Tahy",
+    "gameName": "Posuvné bloky",
+    "boardLabel": "Posuvné bloky",
+    "tapHint": "Posouvejte lodě a dostaňte červenou ven bránou.",
+    "fewest": "Nejmenší možný počet tahů",
+    "undo": "Zpět",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "level": "Úroveň",
+    "restart": "Začít znovu",
+    "redBoat": "Červená loď",
+    "boat": "Loď",
+    "whyOut": "Cesta je volná. Červená loď může odplout.",
+    "whyWay": "Označená loď blokuje červenou. Posuňte ji na čárkované místo.",
+    "whyRoom": "Označená loď musí udělat místo lodi s bílou čárkovanou čarou.",
+    "whyPass": "Označená loď musí projet teď, než jí jiná zablokuje cestu.",
+    "perfect": "Perfektní! Na méně tahů to nejde."
+  }
+}

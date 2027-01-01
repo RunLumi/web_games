@@ -1,0 +1,89 @@
+{
+  "name": "Teka-Teki Gelongsor Blok",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Teka-Teki Gelongsor Blok | Percuma, Harian, Ada Petunjuk",
+  "summary": "Luncurkan bot ke tepi dan keluarkan bot merah.",
+  "description": "Main teka-teki gelongsor blok percuma: alihkan bot dan buka laluan untuk bot merah. 1,500 teka-teki dalam tiga tahap, cabaran harian dan petunjuk yang memberi sebab.",
+  "keywords": "teka-teki gelongsor blok, puzzle gelongsor blok, unblock puzzle, permainan gelongsor blok, puzzle blok, permainan buka laluan",
+  "steps": [
+    "Keluarkan bot merah melalui pintu pagar di sebelah kanan.",
+    "Seret bot ke depan atau ke belakang. Bot tidak pernah membelok dan tidak boleh menembusi bot lain. Satu ketik meluncurkannya sejauh yang boleh.",
+    "Cuba jangan melebihi nombor di atas papan. Meluncurkan satu bot dikira satu gerakan, tidak kira sejauh mana."
+  ],
+  "example": "Sebuah bot panjang melintang di baris bot merah, dan sebuah bot pendek berada di bawahnya. Alihkan bot pendek ke kiri, kemudian bot panjang ke bawah. Laluan terbuka dan bot merah keluar: tiga gerakan.",
+  "faqs": [
+    {
+      "q": "Bolehkah setiap teka-teki diselesaikan?",
+      "a": "Ya. Bagi setiap teka-teki, nombor di atas papan ialah bilangan gerakan paling sedikit yang mungkin. Komputer telah memeriksa setiap kedudukan untuk mencarinya."
+    },
+    {
+      "q": "Bagaimana menyelesaikan teka-teki gelongsor blok?",
+      "a": "Fikir secara terbalik. Lihat bot mana yang menghalang bot merah, kemudian apa yang diperlukan oleh bot itu untuk beralih, dan seterusnya. Selalunya sebuah bot perlu menjauhi matlamatnya dahulu."
+    },
+    {
+      "q": "Apa yang diberitahu oleh petunjuk?",
+      "a": "Petunjuk menanda bot yang perlu digerakkan, menunjukkan ke mana ia pergi dan menyatakan bot mana yang diberi ruang. Tekan butang itu sekali lagi dan permainan membuat gerakan tersebut. Ia sentiasa sebahagian daripada penyelesaian terpendek dari kedudukan anda."
+    },
+    {
+      "q": "Bagaimana gerakan dikira?",
+      "a": "Meluncurkan satu bot ialah satu gerakan, sejauh mana pun dan sekerap mana pun anda berhenti. “Buat asal” menolak semula gerakan itu daripada kiraan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki tahap sederhana yang sama untuk semua orang dan bertukar pada tengah malam."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dan menunjukkan bilangan gerakan anda. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Teka-teki yang belum siap dan bilangan hari berturut-turut anda, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "friend": "Rakan",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "moves": "Gerakan",
+    "gameName": "Teka-Teki Gelongsor Blok",
+    "boardLabel": "Teka-Teki Gelongsor Blok",
+    "tapHint": "Luncurkan bot dan keluarkan bot merah melalui pintu pagar.",
+    "fewest": "Gerakan paling sedikit",
+    "undo": "Buat asal",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "level": "Tahap",
+    "restart": "Mula semula",
+    "redBoat": "Bot merah",
+    "boat": "Bot",
+    "whyOut": "Laluan sudah terbuka. Bot merah boleh keluar.",
+    "whyWay": "Bot bertanda menghalang bot merah. Alihkannya ke tempat bergaris putus-putus.",
+    "whyRoom": "Bot bertanda perlu memberi ruang kepada bot yang bergaris putus-putus putih.",
+    "whyPass": "Bot bertanda mesti lalu sekarang, sebelum bot lain menghalang laluannya.",
+    "perfect": "Sempurna! Tidak boleh dibuat dengan gerakan yang lebih sedikit."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Puzle de bloques deslizantes",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Puzle de bloques deslizantes online | Gratis, diario y pistas",
+  "summary": "Aparta las barcas y saca la roja.",
+  "description": "Juega gratis a un puzle de bloques deslizantes: aparta las barcas y abre paso a la roja. 1500 tableros en tres niveles, un reto diario y pistas que explican el porqué.",
+  "keywords": "puzle de bloques deslizantes, puzzle de bloques online, juego de deslizar bloques, juego de desbloquear bloques, mover los bloques, rompecabezas de bloques, reto diario",
+  "steps": [
+    "Saca la barca roja por la puerta de la derecha.",
+    "Arrastra una barca hacia delante o hacia atrás. Nunca gira ni puede atravesar otra barca. Con un toque avanza todo lo que puede.",
+    "Intenta no necesitar más movimientos que el número que hay sobre el tablero. Deslizar una barca cuenta como un movimiento, por mucho que avance."
+  ],
+  "example": "Una barca larga cruza la fila de la barca roja, y debajo hay una corta. Mueve la barca corta a la izquierda y luego la larga hacia abajo. El camino queda libre y la barca roja sale: tres movimientos.",
+  "faqs": [
+    {
+      "q": "¿Todos los tableros tienen solución?",
+      "a": "Sí. En cada tablero, el número que hay encima es el mínimo de movimientos posible. Un ordenador ha revisado todas las posiciones para encontrarlo."
+    },
+    {
+      "q": "¿Cómo se resuelve un puzle de bloques deslizantes?",
+      "a": "Piensa hacia atrás. Mira qué barca bloquea a la roja, luego qué necesita esa barca para apartarse, y así sucesivamente. A menudo una barca tiene que alejarse primero de su destino."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca la barca que hay que mover, muestra adónde va y dice a qué barca deja sitio. Pulsa el botón otra vez y el juego hace el movimiento. Siempre forma parte de una solución mínima desde donde estás."
+    },
+    {
+      "q": "¿Cómo se cuentan los movimientos?",
+      "a": "Deslizar una barca es un movimiento, por mucho que avance y por muchas veces que pares. «Deshacer» vuelve a restar ese movimiento."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de dificultad media, igual para todos, que cambia a medianoche."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y pulsa «Compartir resultado». El enlace abre el mismo tablero y muestra tu número de movimientos. No muestra la solución."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Los tableros sin terminar y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Nuevo tablero",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "friend": "Amigo",
+    "processedLocally": "Tu progreso se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El próximo reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "moves": "Jugadas",
+    "gameName": "Puzle de bloques deslizantes",
+    "boardLabel": "Puzle de bloques deslizantes",
+    "tapHint": "Desliza las barcas y saca la roja por la puerta.",
+    "fewest": "Mínimo de movimientos posible",
+    "undo": "Deshacer",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "level": "Nivel",
+    "restart": "Volver a empezar",
+    "redBoat": "Barca roja",
+    "boat": "Barca",
+    "whyOut": "El camino está libre. La barca roja puede salir.",
+    "whyWay": "La barca marcada bloquea a la roja. Llévala al hueco punteado.",
+    "whyRoom": "La barca marcada tiene que dejar sitio a la barca con la línea blanca discontinua.",
+    "whyPass": "La barca marcada tiene que pasar ahora, antes de que otra le cierre el paso.",
+    "perfect": "¡Perfecto! No se puede hacer en menos movimientos."
+  }
+}
