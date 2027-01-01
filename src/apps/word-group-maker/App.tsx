@@ -57,6 +57,15 @@ declare global {
 
 type EditorGroup = { label: string; lines: string };
 type Screen = 'maker' | 'ready' | 'play';
+/** What a page address showed when another link replaced it. */
+type KeptView = {
+  screen: Screen;
+  game: GameState | null;
+  puzzle: Puzzle | null;
+  shareUrl: string;
+  isReadyPuzzle: boolean;
+  isDaily: boolean;
+};
 
 const wordPackLoaders = import.meta.glob<{ default: WordPack }>('./word-packs/*.json');
 /** The languages with enough hand-made puzzles for a daily one. */
@@ -77,10 +86,6 @@ function readDailyRecord(lang: string) {
 
 function puzzleUrl(puzzle: Puzzle) {
   return `${window.location.origin}${window.location.pathname}#${encodePuzzleFragment(puzzle)}`;
-}
-
-function clearFragment() {
-  window.history.replaceState(null, '', window.location.pathname + window.location.search);
 }
 
 function hasKeyboardFocus() {
@@ -131,27 +136,30 @@ export default function App({
   const restoreMakerFocus = useRef(false);
   const restoreTileFocus = useRef(false);
   const restoreNewPuzzleFocus = useRef(false);
+  const scrollToBoard = useRef(false);
+  // The fragment that opened what is on the screen. Empty for a puzzle that no link opened.
+  const openedLink = useRef('');
+  // Back and Forward return to these. They last as long as the page.
+  const keptViews = useRef(new Map<string, KeptView>());
+  const followLink = useRef(openLink);
+
+  useEffect(() => {
+    followLink.current = openLink;
+  });
 
   useEffect(() => {
     void platform.gameReady();
-    if (window.location.hash === DAILY_HASH) void playDailyPuzzle();
-    try {
-      const linkedPuzzle = decodePuzzleFragment(window.location.hash);
-      if (linkedPuzzle) {
-        setPuzzle(linkedPuzzle);
-        setGame(createGame(linkedPuzzle));
-        setScreen('play');
-        void platform.gameplayStart();
-      }
-    } catch {
-      setNotice(ui.invalidPuzzle);
-    }
+    followLink.current(window.location.hash);
+    // A link pasted into the open page, and Back, change the fragment without loading the page.
+    const follow = () => followLink.current(window.location.hash, true);
+    window.addEventListener('hashchange', follow);
     return () => {
+      window.removeEventListener('hashchange', follow);
       void platform.gameplayStop();
       delete window.render_game_to_text;
       delete window.advanceTime;
     };
-  }, [ui.invalidPuzzle]);
+  }, []);
 
   // A tab can stay open past midnight, and another tab can play the same day.
   useEffect(() => {
@@ -225,7 +233,7 @@ export default function App({
       newPuzzleButton.current?.focus();
       restoreNewPuzzleFocus.current = false;
     }
-  }, [game?.status, game?.solvedGroups.length]);
+  }, [game?.puzzle, game?.status, game?.solvedGroups.length]);
 
   useEffect(() => {
     if (screen !== 'maker' || !restoreMakerFocus.current) return;
@@ -236,7 +244,8 @@ export default function App({
   // On a phone the board is taller than the space left under the page heading.
   useEffect(() => {
     const section = fullScreen.ref.current;
-    if (!isReadyPuzzle || !section) return;
+    if (!puzzle || !section || (!isReadyPuzzle && !scrollToBoard.current)) return;
+    scrollToBoard.current = false;
     const { top, bottom } = section.getBoundingClientRect();
     if (top < 0 || bottom > window.innerHeight) section.scrollIntoView({ block: 'start' });
   }, [isReadyPuzzle, puzzle, fullScreen.ref]);
@@ -246,6 +255,54 @@ export default function App({
     const timeout = window.setTimeout(() => setFeedback(null), 360);
     return () => window.clearTimeout(timeout);
   }, [feedback]);
+
+  function keepView() {
+    const isDaily = dailyDay !== null;
+    const view = { screen, game, puzzle, shareUrl, isReadyPuzzle, isDaily };
+    keptViews.current.set(openedLink.current, view);
+  }
+
+  function openLink(link: string, isPageOpen = false) {
+    if (link === openedLink.current) return setNotice('');
+    if (link === DAILY_HASH) {
+      if (!loadDailyPack) return;
+      keepView();
+      void playDailyPuzzle();
+      return;
+    }
+    let linkedPuzzle: Puzzle | null = null;
+    try {
+      linkedPuzzle = decodePuzzleFragment(link);
+    } catch {
+      return setNotice(ui.invalidPuzzle);
+    }
+    // Any other fragment, such as the one of a skip link, leaves the game alone.
+    if (link && !linkedPuzzle) return;
+
+    keepView();
+    const kept = keptViews.current.get(link);
+    openedLink.current = link;
+    if (kept?.isDaily) return void playDailyPuzzle();
+    const nextGame = kept?.game ?? (linkedPuzzle && createGame(linkedPuzzle));
+    if (kept?.screen === 'ready') {
+      startOver();
+      setPuzzle(kept.puzzle);
+      setShareUrl(kept.shareUrl);
+      setScreen('ready');
+    } else if (nextGame) {
+      packRequest.current++;
+      scrollToBoard.current = isPageOpen;
+      openPuzzle(nextGame, hasKeyboardFocus());
+      setIsReadyPuzzle(kept?.isReadyPuzzle ?? false);
+      setDailyDay(null);
+    } else startOver();
+  }
+
+  function clearFragment() {
+    keptViews.current.delete(openedLink.current);
+    openedLink.current = '';
+    window.history.replaceState(null, '', window.location.pathname + window.location.search);
+  }
 
   function updateGroup(index: number, key: keyof EditorGroup, value: string) {
     setGroups((current) =>
@@ -314,7 +371,8 @@ export default function App({
       setDaily(record);
       setDailySize(pack.puzzles.length);
       // A page opened at today's puzzle comes back to it after a reload.
-      if (window.location.hash !== DAILY_HASH) clearFragment();
+      if (window.location.hash === DAILY_HASH) openedLink.current = DAILY_HASH;
+      else clearFragment();
       openPuzzle(resumeDaily(pack, day, record), keyboardFocus);
       setDailyDay(day);
     } catch {
