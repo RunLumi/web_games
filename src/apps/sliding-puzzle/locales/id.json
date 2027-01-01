@@ -1,0 +1,84 @@
+{
+  "name": "Puzzle Geser Angka",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Puzzle 15 Online | Puzzle Geser 3×3, 4×4, 5×5, Gratis",
+  "summary": "Geser ubin sampai angkanya berurutan.",
+  "description": "Main puzzle 15 gratis: geser angka agar berurutan di 3×3, 4×4, atau 5×5. Pindahkan sederet ubin sekali ketuk, lihat langkah berikutnya lewat petunjuk, ada soal harian.",
+  "keywords": "puzzle 15, puzzle 15 online, puzzle geser, puzzle geser angka, puzzle angka, puzzle 8, game geser angka",
+  "steps": [
+    "Urutkan angka baris demi baris mulai dari kiri atas. Kotak kosong berakhir di pojok kanan bawah.",
+    "Ketuk ubin yang sebaris atau sekolom dengan kotak kosong. Ubin itu bergeser, begitu juga semua ubin di antaranya.",
+    "Ubin menjadi biru saat sudah di tempatnya. Nanti mungkin kamu harus memindahkannya lagi sebentar."
+  ],
+  "example": "Kotak kosong ada di ujung kanan baris berisi 5, 6, 7. Ketuk 5: ketiga ubin bergeser ke kanan, dan kotak kosong kini di ujung kiri. Itu dihitung tiga langkah.",
+  "faqs": [
+    {
+      "q": "Apakah semua teka-teki bisa diselesaikan?",
+      "a": "Ya. Separuh dari semua susunan yang mungkin tidak akan pernah bisa diselesaikan, jadi game memeriksa setiap teka-teki sebelum kamu melihatnya."
+    },
+    {
+      "q": "Bagaimana cara menyelesaikan puzzle 15?",
+      "a": "Selesaikan baris teratas, lalu baris berikutnya. Dua ubin terakhir di satu baris dimasukkan bersamaan. Saat tinggal dua baris, kerjakan kolom demi kolom dari kiri. Tiga ubin terakhir lalu diputar melingkar sampai pas."
+    },
+    {
+      "q": "Apa yang ditunjukkan petunjuk?",
+      "a": "Petunjuk menandai ubin yang berikutnya dan tempat yang seharusnya. Tekan tombolnya lagi dan game menggesernya ke sana, jadi kamu bisa melihat caranya. Petunjuk boleh dipakai sebanyak apa pun."
+    },
+    {
+      "q": "Berapa langkah paling sedikit?",
+      "a": "Pada 3×3, game memberi tahu setelah tiap teka-teki berapa langkah paling sedikit yang bisa dipakai. Tidak pernah lebih dari 31. Pada papan yang lebih besar perhitungannya terlalu lama, jadi hanya langkahmu yang ditampilkan."
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Satu teka-teki 4×4 yang sama untuk semua orang dan berganti tengah malam."
+    },
+    {
+      "q": "Bagaimana cara bermain melawan teman?",
+      "a": "Selesaikan sebuah teka-teki lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dengan waktumu untuk dikalahkan. Solusinya tidak ditampilkan."
+    },
+    {
+      "q": "Apa yang disimpan permainan ini?",
+      "a": "Soal yang belum selesai, waktu terbaikmu tanpa petunjuk, dan jumlah hari bermain berturut-turut, hanya di browser ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "empty": "Kosong",
+    "moves": "Langkah",
+    "gameName": "Puzzle Geser Angka",
+    "boardLabel": "Puzzle Geser Angka",
+    "tapHint": "Ketuk ubin yang segaris dengan kotak kosong untuk menggesernya.",
+    "fewest": "Langkah paling sedikit",
+    "whyTile": "Ubin bertanda ini berikutnya. Bawa ke tempat bergaris putus-putus.",
+    "whyPair": "Dua ubin ini hanya bisa masuk bersama, yang satu tepat di belakang yang lain.",
+    "whyEnd": "Tinggal tiga ubin. Putar melingkar sampai pas."
+  }
+}

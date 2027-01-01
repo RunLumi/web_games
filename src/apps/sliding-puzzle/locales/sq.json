@@ -1,0 +1,84 @@
+{
+  "name": "Enigmë rrëshqitëse me numra",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Loja 15 online | Puzzle me rrëshqitje 3×3, 4×4, 5×5, falas",
+  "summary": "Rrëshqitni pllakat derisa numrat të vijnë me radhë.",
+  "description": "Luani falas lojën 15: renditni numrat në 3×3, 4×4 ose 5×5. Lëvizni rreshta të tërë me një prekje, merrni ndihma për hapin tjetër dhe provoni enigmën e ditës.",
+  "keywords": "loja 15, loja 15 online, puzzle me rrëshqitje, puzzle me numra, enigmë me numra, puzzle 8, lojë me numra",
+  "steps": [
+    "Renditni numrat rresht pas rreshti, duke nisur lart majtas. Vendi bosh përfundon poshtë djathtas.",
+    "Prekni një pllakë në të njëjtin rresht a kolonë me vendin bosh. Ajo rrëshqet, bashkë me gjithë pllakat mes tyre.",
+    "Një pllakë bëhet blu kur është në vendin e vet. Më vonë mund t’ju duhet ta lëvizni sërish për pak."
+  ],
+  "example": "Vendi bosh është në skajin e djathtë të një rreshti me 5, 6, 7. Prekni 5: të tria pllakat rrëshqasin djathtas dhe vendi bosh tani është në skajin e majtë. Kjo numërohet si tri lëvizje.",
+  "faqs": [
+    {
+      "q": "A zgjidhet çdo enigmë?",
+      "a": "Po. Gjysma e të gjitha renditjeve të mundshme nuk zgjidhet dot kurrë, prandaj loja e kontrollon çdo enigmë para se ta shihni."
+    },
+    {
+      "q": "Si zgjidhet loja 15?",
+      "a": "Përfundoni rreshtin e sipërm, pastaj tjetrin. Dy pllakat e fundit të një rreshti hyjnë bashkë. Kur mbeten vetëm dy rreshta, punoni kolonë pas kolone nga e majta. Në fund, tri pllakat e fundit rrotullohen në rreth derisa të zënë vend."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon pllakat që vijnë më pas dhe vendet ku e kanë vendin. Shtypni sërish butonin dhe loja i rrëshqet atje, që të shihni si bëhet. Mund të merrni sa ndihma të doni."
+    },
+    {
+      "q": "Cili është numri më i vogël i lëvizjeve?",
+      "a": "Në 3×3, pas çdo enigme loja ju tregon me sa pak lëvizje mund të zgjidhej. Nuk janë kurrë më shumë se 31. Në fusha më të mëdha llogaritja zgjat shumë, prandaj shfaqen vetëm lëvizjet tuaja."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 4×4 e njëjtë për të gjithë që ndryshon në mesnatë."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Lojërat e papërfunduara, kohët e tua më të mira pa ndihmë dhe ditët që ke luajtur radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "empty": "Bosh",
+    "moves": "Lëvizje",
+    "gameName": "Enigmë rrëshqitëse me numra",
+    "boardLabel": "Enigmë rrëshqitëse me numra",
+    "tapHint": "Prekni një pllakë në vijë me vendin bosh që ta rrëshqitni.",
+    "fewest": "Lëvizjet më të pakta të mundshme",
+    "whyTile": "Radhën e ka pllaka e shënuar. Çojeni te vendi me vija të ndërprera.",
+    "whyPair": "Këto dy pllaka hyjnë vetëm bashkë, njëra menjëherë pas tjetrës.",
+    "whyEnd": "Kanë mbetur vetëm tri pllaka. Rrotullojini në rreth derisa të zënë vend."
+  }
+}

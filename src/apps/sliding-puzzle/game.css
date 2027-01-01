@@ -1,0 +1,401 @@
+/* House numbers: enamel plates in a slate frame on a pale wall. A plate at home turns cobalt blue. */
+.plate-game {
+  --wall: #efe6da;
+  --ink: #1b2233;
+  --slate: #333b4d;
+  --shade: #9d9182;
+  --cobalt: #173f9e;
+  --enamel: #fdfbf5;
+  --lamp: #ffc52e;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: var(--wall);
+  color: var(--ink);
+}
+.workbench .plate-game p,
+.workbench .plate-game strong {
+  margin: 0;
+  color: inherit;
+}
+.plate-top,
+.plate-result,
+.plate-choices {
+  width: min(100%, 34rem);
+}
+.plate-game button {
+  color: inherit;
+}
+.plate-game svg {
+  flex: none;
+}
+.plate-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.plate-game .plate-daily {
+  min-width: 0;
+  min-height: 44px;
+  margin-inline-end: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--cobalt);
+  border-radius: 0.5rem;
+  color: var(--cobalt);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: start;
+}
+.plate-daily span,
+.plate-button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.plate-game .plate-daily[aria-pressed='true'] {
+  background: var(--cobalt);
+  color: #fff;
+}
+.plate-time {
+  font: 650 1.1875rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.plate-full {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--shade);
+  border-radius: 0.5rem;
+}
+.plate-count,
+.plate-rival {
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.plate-stage {
+  width: 100%;
+  container-type: inline-size;
+}
+.plate-board {
+  --most: min(6.5rem, 25rem / var(--across));
+  --frame: 8px;
+  --cell: min(var(--most), (100cqi - 2 * var(--frame)) / var(--across));
+  position: relative;
+  box-sizing: content-box;
+  width: calc(var(--cell) * var(--across));
+  height: calc(var(--cell) * var(--across));
+  margin-inline: auto;
+  border: var(--frame) solid var(--slate);
+  border-radius: 0.875rem;
+  background: #4a5367;
+  box-shadow: inset 0 3px 8px rgb(0 0 0 / 45%);
+  /* A finger on the board moves plates; the page moves beside it. */
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  scroll-margin: 1rem 1rem 9rem;
+}
+.plate-board:focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: 3px;
+}
+.plate-game .plate,
+.plate-goal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--cell);
+  height: var(--cell);
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  font-size: calc(var(--cell) * 0.44);
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  transform: translate(calc(var(--column) * 100%), calc(var(--row) * 100%));
+}
+.plate-game .plate {
+  border: 0;
+  background: none;
+  cursor: default;
+  transition: none;
+}
+.plate-game .plate.is-free {
+  cursor: pointer;
+}
+/* The plate is a little smaller than its cell, so that a finger never falls between two. */
+.plate > span {
+  position: absolute;
+  inset: 2px;
+  display: grid;
+  place-items: center;
+  border-radius: 0.5rem;
+  /* A screw on each side and a thin line around, as on a street sign. */
+  background:
+    radial-gradient(circle at 9% 50%, #8d8d86 0 3%, transparent 4%),
+    radial-gradient(circle at 91% 50%, #8d8d86 0 3%, transparent 4%), var(--enamel);
+  color: var(--cobalt);
+  box-shadow:
+    inset 0 0 0 3px var(--enamel),
+    inset 0 0 0 5px var(--cobalt),
+    0 2px 3px rgb(0 0 0 / 40%);
+}
+.plate.is-home > span {
+  background:
+    radial-gradient(circle at 9% 50%, #c9d3ee 0 3%, transparent 4%),
+    radial-gradient(circle at 91% 50%, #c9d3ee 0 3%, transparent 4%), var(--cobalt);
+  color: #fff;
+  box-shadow:
+    inset 0 0 0 3px var(--cobalt),
+    inset 0 0 0 5px var(--enamel),
+    0 2px 3px rgb(0 0 0 / 40%);
+}
+.plate.is-hint > span {
+  background: var(--lamp);
+  color: var(--ink);
+  box-shadow:
+    inset 0 0 0 3px var(--lamp),
+    inset 0 0 0 6px var(--ink),
+    0 2px 3px rgb(0 0 0 / 40%);
+}
+/* Where the plates of a hint belong: a dashed frame with the number in its corner. */
+.plate-goal {
+  z-index: 1;
+  pointer-events: none;
+}
+.plate-game .plate-goal {
+  place-items: start end;
+  padding: calc(var(--cell) * 0.08);
+  font-size: max(0.8125rem, calc(var(--cell) * 0.2));
+  font-style: normal;
+}
+.plate-goal::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 4px dashed var(--ink);
+  border-radius: 0.625rem;
+  outline: 2px solid var(--lamp);
+  outline-offset: -6px;
+  z-index: -1;
+}
+.plate-goal {
+  color: var(--ink);
+  text-shadow:
+    0 0 3px var(--lamp),
+    0 0 3px var(--lamp),
+    0 0 4px var(--lamp),
+    0 0 5px var(--lamp);
+}
+.plate-game .plate:focus-visible {
+  outline: none;
+}
+.plate-game .plate:focus-visible > span {
+  outline: 3px solid var(--ink);
+  outline-offset: -9px;
+}
+.plate-game .plate.is-home:focus-visible > span {
+  outline-color: var(--lamp);
+}
+@media (hover: hover) {
+  .plate-board:not(.is-done) .plate.is-free:not(.is-hint):hover > span {
+    filter: brightness(0.93);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .plate-game .plate {
+    transition: transform 110ms ease-out;
+  }
+  .plate-board.is-done .plate > span {
+    animation: plate-shine 600ms ease-out;
+  }
+}
+@keyframes plate-shine {
+  40% {
+    filter: brightness(1.6);
+  }
+}
+.plate-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  text-align: center;
+  scroll-margin-block: 1rem 2rem;
+}
+.plate-result:focus {
+  outline: none;
+}
+.plate-solved {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.workbench .plate-game .plate-record {
+  padding: 0.25rem 0.875rem;
+  border-radius: 0.25rem;
+  background: var(--lamp);
+  font-weight: 700;
+}
+.plate-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  padding-block: 0.5rem;
+  background: var(--wall);
+}
+.plate-news,
+.plate-room i {
+  font-weight: 550;
+  line-height: 1.35;
+}
+.plate-bar > .plate-room {
+  width: min(100%, 34rem);
+  min-height: 2.75rem;
+}
+/* The text lies on invisible copies of every text that can stand there, in the font of the device. */
+.plate-room {
+  display: grid;
+  align-items: center;
+  text-align: center;
+}
+.plate-room > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.plate-room i {
+  font-style: normal;
+  visibility: hidden;
+}
+.plate-room i::before {
+  content: attr(data-text);
+}
+.plate-button .plate-room i {
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.plate-choices {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 2px solid var(--ink);
+  border-radius: 0.625rem;
+  overflow: hidden;
+}
+.plate-game .plate-choices button[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+.plate-game .plate-button {
+  min-height: 48px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 0.625rem;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.plate-game .plate-button.is-main {
+  border-color: var(--cobalt);
+  background: var(--cobalt);
+  color: #fff;
+}
+.plate-bar .plate-button {
+  min-width: min(100%, 16rem);
+}
+.plate-game :is(.plate-button, .plate-full):hover {
+  border-color: var(--cobalt);
+}
+.plate-button:active {
+  transform: translateY(1px);
+}
+.plate-game :is(.plate-button, .plate-daily, .plate-full):focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: 2px;
+}
+.plate-notice {
+  text-align: center;
+}
+/* It stays in the page while empty, so that screen readers announce what comes into it. */
+.plate-notice:empty {
+  position: absolute;
+}
+.plate-choices button {
+  min-height: 44px;
+  padding: 0.375rem 0.125rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.plate-choices button + button {
+  border-inline-start: 2px solid var(--ink);
+}
+.plate-choices button:not([aria-pressed='true']):hover {
+  background: #fff;
+}
+.plate-choices button:focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: -4px;
+}
+.plate-choices button[aria-pressed='true']:focus-visible {
+  outline-color: #fff;
+}
+.plate-game:fullscreen,
+.plate-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+}
+/* In full screen the whole board is on the screen when its plates stay large enough. */
+.plate-game:is(:fullscreen, .game-fullscreen-fallback) .plate-board {
+  --most: max(3rem, min(10rem, (100dvh - 18rem) / var(--across)));
+}
+/* On a phone the game fills its frame, so the plates are as large as they can be. */
+@media (max-width: 480px) {
+  .plate-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .plate-game {
+    gap: 0.5rem;
+    padding: 0.5rem 0.25rem 0.75rem;
+  }
+  .plate-top,
+  .plate-bar {
+    padding-inline: 0.25rem;
+  }
+}
+/* The narrowest phones need the room for the words. */
+@media (max-width: 359px) {
+  .plate-top {
+    gap: 0.5rem;
+  }
+  .plate-game .plate-daily {
+    padding-inline: 0.625rem;
+  }
+  .plate-daily svg {
+    display: none;
+  }
+}

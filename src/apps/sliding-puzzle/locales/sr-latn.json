@@ -1,0 +1,84 @@
+{
+  "name": "Slagalica 15",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Slagalica 15 onlajn | Klizna slagalica 3×3, 4×4, 5×5, besplatno",
+  "summary": "Pomeraj pločice dok brojevi ne budu poređani.",
+  "description": "Igraj slagalicu 15 besplatno: poređaj brojeve na tabli 3×3, 4×4 ili 5×5. Pomeraj cele redove jednim dodirom, koristi savete i probaj dnevnu zagonetku.",
+  "keywords": "slagalica 15, igra 15, klizna slagalica, slagalica sa brojevima, klizna slagalica onlajn, igra sa brojevima, zagonetka 15, slagalica 8",
+  "steps": [
+    "Poređaj brojeve red po red, počevši gore levo. Prazno mesto na kraju mora biti dole desno.",
+    "Dodirni pločicu u istom redu ili koloni kao prazno mesto. Klizne zajedno sa svim pločicama između njih.",
+    "Pločica poplavi kad je na svom mestu. Kasnije ćeš je možda morati nakratko skloniti."
+  ],
+  "example": "Prazno mesto je na desnom kraju reda s brojevima 5, 6, 7. Dodirni 5: sve tri pločice kliznu udesno, a prazno mesto je sada na levom kraju. To se računa kao tri poteza.",
+  "faqs": [
+    {
+      "q": "Može li svaka zagonetka da se reši?",
+      "a": "Da. Polovina svih mogućih rasporeda ne može da se reši, pa igra proveri svaku zagonetku pre nego što je vidiš."
+    },
+    {
+      "q": "Kako se rešava slagalica 15?",
+      "a": "Složi gornji red, zatim sledeći. Poslednje dve pločice u redu ulaze zajedno. Kad ostanu dva reda, slaži kolonu po kolonu sleva. Poslednje tri pločice zatim vrti ukrug dok ne legnu na mesto."
+    },
+    {
+      "q": "Šta pokazuju saveti?",
+      "a": "Savet označi pločice koje su sledeće na redu i mesta gde pripadaju. Pritisni dugme ponovo i igra ih pomeri tamo, pa vidiš kako se to radi. Saveta možeš uzeti koliko god želiš."
+    },
+    {
+      "q": "Koji je najmanji broj poteza?",
+      "a": "Na tabli 3×3 igra ti posle svake zagonetke kaže u koliko poteza je mogla da se reši. Nikad ih nije više od 31. Na većim tablama računanje traje predugo, pa se prikazuju samo tvoji potezi."
+    },
+    {
+      "q": "Šta je dnevna zagonetka?",
+      "a": "Jedna zagonetka 4×4, ista za sve, koja se menja u ponoć."
+    },
+    {
+      "q": "Kako da igram protiv druga?",
+      "a": "Reši zagonetku i pritisni „Podeli rezultat“. Link otvara istu zagonetku s tvojim vremenom koje treba nadmašiti. Rešenje ne pokazuje."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Nezavršene osmosmerke, tvoja najbolja vremena bez saveta i broj dana zaredom, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Drug",
+    "newBest": "Novo najbolje vreme!",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "daily": "Dnevna zagonetka",
+    "solved": "Rešeno!",
+    "time": "Vreme",
+    "hint": "Savet",
+    "hints": "Iskorišćeni saveti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "empty": "Prazno",
+    "moves": "Potezi",
+    "gameName": "Slagalica 15",
+    "boardLabel": "Slagalica 15",
+    "tapHint": "Dodirni pločicu u liniji s praznim mestom da je pomeriš.",
+    "fewest": "Najmanji mogući broj poteza",
+    "whyTile": "Na redu je označena pločica. Dovedi je na isprekidano mesto.",
+    "whyPair": "Ove dve pločice ulaze samo zajedno, jedna odmah iza druge.",
+    "whyEnd": "Ostale su tri pločice. Vrti ih ukrug dok ne legnu na mesto."
+  }
+}

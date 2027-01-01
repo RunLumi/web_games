@@ -1,0 +1,84 @@
+{
+  "name": "Igra 15",
+  "categoryName": "Logične in mrežne uganke",
+  "title": "Igra 15 na spletu | Drsna sestavljanka 3×3, 4×4, 5×5, brezplačno",
+  "summary": "Premikaj ploščice, dokler si številke ne sledijo po vrsti.",
+  "description": "Igraj igro 15 brezplačno: uredi številke na plošči 3×3, 4×4 ali 5×5. Z enim dotikom premakneš celo vrsto, pomagajo namigi, čaka pa te tudi dnevna uganka.",
+  "keywords": "igra 15, petnajstka, drsna sestavljanka, drsna uganka, sestavljanka s številkami, igra s številkami, igra 15 na spletu, uganka 15",
+  "steps": [
+    "Uredi številke po vrsticah, od zgoraj levo. Prazno mesto mora biti na koncu spodaj desno.",
+    "Dotakni se ploščice v isti vrstici ali stolpcu, kot je prazno mesto. Zdrsne skupaj z vsemi ploščicami vmes.",
+    "Ploščica postane modra, ko je na svojem mestu. Pozneje jo boš morda moral za hip spet premakniti."
+  ],
+  "example": "Prazno mesto je na desnem koncu vrstice s številkami 5, 6, 7. Dotakni se 5: vse tri ploščice zdrsnejo v desno, prazno mesto pa je zdaj na levem koncu. To šteje kot tri poteze.",
+  "faqs": [
+    {
+      "q": "Ali je vsako uganko mogoče rešiti?",
+      "a": "Da. Polovice vseh možnih razporeditev ni mogoče rešiti, zato igra vsako uganko preveri, preden jo vidiš."
+    },
+    {
+      "q": "Kako rešim igro 15?",
+      "a": "Sestavi zgornjo vrstico, nato naslednjo. Zadnji ploščici v vrstici gresta noter skupaj. Ko ostaneta dve vrstici, sestavljaj stolpec za stolpcem z leve. Zadnje tri ploščice nato vrti v krogu, dokler ne sedejo."
+    },
+    {
+      "q": "Kaj povedo namigi?",
+      "a": "Namig označi ploščice, ki so na vrsti, in mesta, kamor spadajo. Znova pritisni gumb in igra jih premakne tja, da vidiš, kako se to naredi. Namigov lahko vzameš, kolikor želiš."
+    },
+    {
+      "q": "Kolikšno je najmanjše število potez?",
+      "a": "Pri 3×3 ti igra po vsaki uganki pove, v koliko potezah jo je bilo mogoče rešiti. Nikoli jih ni več kot 31. Na večjih ploščah bi izračun trajal predolgo, zato so prikazane le tvoje poteze."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Ena uganka 4×4, enaka za vse, ki se zamenja opolnoči."
+    },
+    {
+      "q": "Kako igram proti prijatelju?",
+      "a": "Reši uganko in pritisni „Deli rezultat“. Povezava odpre isto uganko s tvojim časom, ki ga je treba premagati. Rešitve ne pokaže."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Nedokončane osmerosmerke, tvoje najboljše čase brez namigov in število zaporednih dni – samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "size": "Velikost",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "processedLocally": "Napredek ostane v tej napravi, razen če deliš povezavo.",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "fillIn": "Izvedi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "empty": "Prazno",
+    "moves": "Poteze",
+    "gameName": "Igra 15",
+    "boardLabel": "Igra 15",
+    "tapHint": "Dotakni se ploščice v liniji s praznim mestom, da jo premakneš.",
+    "fewest": "Najmanjše možno število potez",
+    "whyTile": "Na vrsti je označena ploščica. Spravi jo na črtkano mesto.",
+    "whyPair": "Ti ploščici gresta noter le skupaj, ena tik za drugo.",
+    "whyEnd": "Ostale so tri ploščice. Vrti jih v krogu, dokler ne sedejo."
+  }
+}

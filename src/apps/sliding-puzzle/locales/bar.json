@@ -1,0 +1,84 @@
+{
+  "name": "15er-Puzzle",
+  "categoryName": "Logik- und Rasterrätsel",
+  "title": "15-Puzzle online | Schiabepuzzle 3×3, 4×4, 5×5, umasunst",
+  "summary": "Schiab de Stoana, bis de Zahln in da richtign Reih stehn.",
+  "description": "Spui des 15er-Puzzle umasunst: Bring de Zahln in 3×3, 4×4 oda 5×5 in d’ Reih. Ganze Reihn mit oam Tippa schiam, Tipps fia den nächstn Schritt und a Tagesrätsl.",
+  "keywords": "15 puzzle, 15er puzzle, schiebepuzzle, schiabepuzzle, zahlenschiebespiel, schiebepuzzle boarisch, 8 puzzle, 24 puzzle",
+  "steps": [
+    "Bring de Zahln in d’ Reih, Zeiln fia Zeiln vo links om. De Lückn is am Schluss rechts unt.",
+    "Tipp auf an Stoa in da gleichn Zeiln oda Spoitn wia de Lückn. Da Stoa rutscht, und olle Stoana dazwischn rutschn mit.",
+    "A Stoa werd blau, wenn a am richtign Plotz liegt. Spaata muasst n vielleicht kurz wieda wegschiam."
+  ],
+  "example": "De Lückn is am rechtn End vo oana Zeiln mit 5, 6, 7. Tipp auf de 5: Olle drei Stoana rutschn noch rechts, und de Lückn is jetz am linkn End. Des zählt ois drei Züg.",
+  "faqs": [
+    {
+      "q": "Ko ma jeds Rätsl lösn?",
+      "a": "Jo. De Hälftn vo olle möglichn Reihenfoign ko ma nia lösn, drum prüft des Spui jeds Rätsl, bevor du’s siagst."
+    },
+    {
+      "q": "Wia lös i des 15er-Puzzle?",
+      "a": "Mach zerscht de obaste Zeiln fertig, dann de nächste. De letztn zwoa Stoana vo oana Zeiln kemman mitananda nei. Wenn bloß no zwoa Zeiln üba san, mach Spoitn fia Spoitn vo links. De letztn drei Stoana drahst dann im Kroas, bis s’ passn."
+    },
+    {
+      "q": "Wos song ma de Tipps?",
+      "a": "A Tipp markiert de Stoana, de als nächsts drokemman, und de Plätz, wo s’ higheern. Druck nomoi auf den Knopf, dann schiabt s’ des Spui hi, dass d’ siagst, wia ’s geht. Du kannst so vui Tipps nehma, wia d’ mogst."
+    },
+    {
+      "q": "Wos is de kloanste Zahl an Züg?",
+      "a": "Bei 3×3 sogt da des Spui noch jedm Rätsl, mit wia weng Züg ’s gonga waar. Mehra wia 31 san’s nia. Bei greßane Felda dauert des Ausrechna z’lang, drum siagst bloß deine eignen Züg."
+    },
+    {
+      "q": "Wos is des Tagesrätsl?",
+      "a": "A Rätsl mit 4×4, des fia olle gleich is und um Mitternacht wechslt."
+    },
+    {
+      "q": "Wia spui i gega an Spezl?",
+      "a": "Mach a Rätsl fertig und druck auf „Ergebnis teilen“. Da Link macht des gleiche Rätsl auf, mit deina Zeit zum Schlong. De Lösung zoagt a ned."
+    },
+    {
+      "q": "Wos speichat des Spui?",
+      "a": "Ogfangane Rätsl, deine bestn Zeitn ohne Tipps und deine Dog hintaranand, bloß in dem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf; Rückmeldungen san willkommen.",
+    "enableJs": "Zum Spielen muaß JavaScript aktiv sei.",
+    "howToPlay": "So wird gspielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neis Rätsl",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis is zum Teilen bereit.",
+    "shareUnavailable": "Der Browser kann ned teilen.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Greß",
+    "friend": "Spezl",
+    "newBest": "Neie Bestzeit!",
+    "processedLocally": "Dei Spuistand bleibt auf dem Gerät, außa du teilst an Link.",
+    "daily": "Tagesrätsl",
+    "solved": "Glöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps braucht",
+    "fillIn": "Mach’s",
+    "dayStreak": "Dog hintaranand",
+    "nextDaily": "Des nächste Tagesrätsl kimmt um Mitternacht.",
+    "row": "Zeiln",
+    "column": "Spoitn",
+    "empty": "Laar",
+    "moves": "Züge",
+    "gameName": "15er-Puzzle",
+    "boardLabel": "15er-Puzzle",
+    "tapHint": "Tipp auf an Stoa in oana Linie mit da Lückn, dann rutscht a.",
+    "fewest": "Wenigste möglichn Züg",
+    "whyTile": "Da markierte Stoa kimmt jetz dro. Bring n auf des gstrichlte Feld.",
+    "whyPair": "De zwoa Stoana passn bloß mitananda nei, oana direkt hintam andan.",
+    "whyEnd": "Bloß no drei Stoana. Drah s’ im Kroas, bis s’ passn."
+  }
+}

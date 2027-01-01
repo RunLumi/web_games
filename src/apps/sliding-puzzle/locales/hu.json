@@ -1,0 +1,84 @@
+{
+  "name": "Tili-toli számokkal",
+  "categoryName": "Logikai és rácsos rejtvények",
+  "title": "Tili-toli online (15-ös játék) | 3×3, 4×4, 5×5, ingyen",
+  "summary": "Tologasd a lapkákat, amíg a számok sorba nem állnak.",
+  "description": "Játssz ingyen tili-tolit: rakd sorba a számokat 3×3, 4×4 vagy 5×5 méretben. Egy koppintással egész sort tolhatsz, kérhetsz tippet, és vár a napi rejtvény.",
+  "keywords": "tili-toli, tili-toli online, 15-ös játék, tologatós játék, számos tili-toli, 15-ös puzzle, számkirakó",
+  "steps": [
+    "Rakd sorba a számokat, soronként, a bal felső saroktól. Az üres hely a végén a jobb alsó sarokba kerül.",
+    "Koppints egy lapkára, amely az üres hellyel egy sorban vagy oszlopban van. Elcsúszik a köztük lévőkkel együtt.",
+    "A lapka kékre vált, ha a helyén van. Később lehet, hogy egy pillanatra megint el kell mozdítanod."
+  ],
+  "example": "Az üres hely egy 5, 6, 7 sor jobb szélén van. Koppints az 5-ösre: mindhárom lapka jobbra csúszik, és az üres hely most a bal szélen van. Ez három lépésnek számít.",
+  "faqs": [
+    {
+      "q": "Minden rejtvény megoldható?",
+      "a": "Igen. Az összes lehetséges elrendezés fele sosem oldható meg, ezért a játék minden rejtvényt ellenőriz, mielőtt meglátnád."
+    },
+    {
+      "q": "Hogyan kell kirakni a 15-ös játékot?",
+      "a": "Rakd ki a felső sort, majd a következőt. A sor utolsó két lapkája együtt megy a helyére. Ha már csak két sor maradt, haladj oszloponként balról. A végén az utolsó három lapkát forgasd körbe, amíg a helyükre nem kerülnek."
+    },
+    {
+      "q": "Mit mondanak a tippek?",
+      "a": "A tipp megjelöli a soron következő lapkákat és a helyüket. Nyomd meg újra a gombot, és a játék oda tolja őket, így láthatod, hogyan kell. Annyi tippet kérhetsz, amennyit csak akarsz."
+    },
+    {
+      "q": "Mennyi a lehető legkevesebb lépés?",
+      "a": "3×3 méretben a játék minden rejtvény után megmondja, legkevesebb hány lépésből ment volna. Ez sosem több 31-nél. Nagyobb táblákon túl sokáig tartana kiszámolni, ezért csak a saját lépéseid látszanak."
+    },
+    {
+      "q": "Mi a napi rejtvény?",
+      "a": "Egy mindenkinek azonos, 4×4 méretű rejtvény, amely éjfélkor cserélődik."
+    },
+    {
+      "q": "Hogyan játszhatok egy barát ellen?",
+      "a": "Fejts meg egy rejtvényt, és nyomd meg az „Eredmény megosztása” gombot. A link ugyanazt a rejtvényt nyitja meg a megdöntendő időddel. A megoldást nem mutatja."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "A befejezetlen rejtvényeket, a tippek nélküli legjobb idődet és az egymást követő napjaidat, csak ebben a böngészőben."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új rejtvény",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "you": "Te",
+    "best": "Legjobb",
+    "size": "Méret",
+    "friend": "Barát",
+    "newBest": "Új legjobb idő!",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "time": "Idő",
+    "hint": "Tipp",
+    "hints": "Felhasznált tippek",
+    "fillIn": "Végrehajtás",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "row": "Sor",
+    "column": "Oszlop",
+    "empty": "Üres",
+    "moves": "Lépések",
+    "gameName": "Tili-toli számokkal",
+    "boardLabel": "Tili-toli számokkal",
+    "tapHint": "Koppints az üres hellyel egy vonalban lévő lapkára.",
+    "fewest": "Lehető legkevesebb lépés",
+    "whyTile": "A megjelölt lapka következik. Vidd a szaggatott keretű helyre.",
+    "whyPair": "Ez a két lapka csak együtt fér be, közvetlenül egymás mögött.",
+    "whyEnd": "Már csak három lapka maradt. Forgasd őket körbe, amíg helyükre nem kerülnek."
+  }
+}

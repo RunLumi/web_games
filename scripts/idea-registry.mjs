@@ -17,6 +17,7 @@ const lifecycle = {
     G044: 'jigsaw-sudoku',
     G017: 'number-path',
     G019: 'tents-and-trees',
+    G427: 'sliding-puzzle',
     G322: 'word-search',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',

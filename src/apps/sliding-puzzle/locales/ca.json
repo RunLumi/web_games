@@ -1,0 +1,84 @@
+{
+  "name": "Trencaclosques lliscant",
+  "categoryName": "Reptes de lògica i graella",
+  "title": "Joc del 15 en línia | Puzle lliscant 3×3, 4×4, 5×5, gratis",
+  "summary": "Fes lliscar les fitxes fins que els números quedin en ordre.",
+  "description": "Juga gratis al joc del 15: ordena els números en 3×3, 4×4 o 5×5. Mou files senceres amb un sol toc, demana pistes per al pas següent i prova el repte diari.",
+  "keywords": "joc del 15, joc del 15 en línia, trencaclosques lliscant, puzle lliscant, puzle de números, joc del 8, ordenar números",
+  "steps": [
+    "Ordena els números, fila per fila, començant a dalt a l’esquerra. El forat ha de quedar a baix a la dreta.",
+    "Toca una fitxa de la mateixa fila o columna que el forat. La fitxa llisca, i també totes les que hi ha entremig.",
+    "Una fitxa es torna blava quan és al seu lloc. Més endavant potser l’hauràs de tornar a moure un moment."
+  ],
+  "example": "El forat és a l’extrem dret d’una fila que diu 5, 6, 7. Toca el 5: les tres fitxes llisquen cap a la dreta, i ara el forat és a l’extrem esquerre. Compta com a tres moviments.",
+  "faqs": [
+    {
+      "q": "Tots els trencaclosques tenen solució?",
+      "a": "Sí. La meitat de totes les posicions possibles no es poden resoldre mai, per això el joc comprova cada trencaclosques abans que el vegis."
+    },
+    {
+      "q": "Com es resol el joc del 15?",
+      "a": "Completa la fila de dalt i després la següent. Les dues últimes fitxes d’una fila entren juntes. Quan només quedin dues files, treballa columna per columna des de l’esquerra. Al final, les tres últimes fitxes giren en cercle fins que encaixen."
+    },
+    {
+      "q": "Què diuen les pistes?",
+      "a": "Una pista marca les fitxes que toquen ara i els llocs on van. Torna a prémer el botó i el joc les hi porta, així veus com es fa. Pots demanar tantes pistes com vulguis."
+    },
+    {
+      "q": "Quin és el mínim de moviments?",
+      "a": "En 3×3, el joc et diu després de cada trencaclosques amb quants moviments es podia resoldre com a mínim. Mai són més de 31. En taulers més grans es triga massa a calcular-ho, així que només es mostren els teus moviments."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Un trencaclosques de 4×4 igual per a tothom que canvia a mitjanit."
+    },
+    {
+      "q": "Com jugo contra un amic?",
+      "a": "Resol un tauler i prem «Comparteix el resultat». L’enllaç obre el mateix tauler amb el teu temps per superar. No mostra la solució."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Les sopes de lletres a mitges, els teus millors temps sense pistes i els teus dies seguits, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "size": "Mida",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "processedLocally": "El teu progrés es queda en aquest dispositiu si no comparteixes un enllaç.",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "fillIn": "Fes-ho",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "row": "Fila",
+    "column": "Columna",
+    "empty": "Buida",
+    "moves": "Moviments",
+    "gameName": "Trencaclosques lliscant",
+    "boardLabel": "Trencaclosques lliscant",
+    "tapHint": "Toca una fitxa alineada amb el forat per fer-la lliscar.",
+    "fewest": "Mínim de moviments possible",
+    "whyTile": "Ara toca la fitxa marcada. Porta-la al lloc discontinu.",
+    "whyPair": "Aquestes dues fitxes només entren juntes, l’una just darrere l’altra.",
+    "whyEnd": "Només queden tres fitxes. Fes-les girar en cercle fins que encaixin."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Raqamli surma boshqotirma",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Pyatnashka onlayn | 15 o‘yini 3×3, 4×4, 5×5, bepul",
+  "summary": "Raqamlar tartib bilan turguncha toshlarni suring.",
+  "description": "15 o‘yinini bepul o‘ynang: raqamlarni 3×3, 4×4 yoki 5×5 maydonda tartiblang. Bir bosishda butun qatorni suring, maslahat oling va kunlik boshqotirmani sinang.",
+  "keywords": "pyatnashka, pyatnashka onlayn, 15 o‘yini, surma boshqotirma, raqamli boshqotirma, raqamlarni tartiblash o‘yini, 8 o‘yini",
+  "steps": [
+    "Raqamlarni chap yuqoridan boshlab, qatorma-qator tartiblang. Bo‘sh joy oxirida o‘ng pastki burchakda qoladi.",
+    "Bo‘sh joy bilan bir qator yoki ustundagi toshni bosing. U oradagi barcha toshlar bilan birga suriladi.",
+    "Tosh o‘z joyida bo‘lsa, ko‘k rangga kiradi. Keyinroq uni qisqa vaqtga yana qo‘zg‘atishga to‘g‘ri kelishi mumkin."
+  ],
+  "example": "Bo‘sh joy 5, 6, 7 turgan qatorning o‘ng chetida. 5 toshini bosing: uchala tosh o‘ngga suriladi va bo‘sh joy endi chap chetda bo‘ladi. Bu uchta yurish hisoblanadi.",
+  "faqs": [
+    {
+      "q": "Har bir boshqotirmani yechsa bo‘ladimi?",
+      "a": "Ha. Barcha mumkin bo‘lgan joylashuvlarning yarmini hech qachon yechib bo‘lmaydi, shuning uchun o‘yin har bir boshqotirmani sizga ko‘rsatishdan oldin tekshiradi."
+    },
+    {
+      "q": "15 o‘yini qanday yechiladi?",
+      "a": "Avval yuqori qatorni, keyin navbatdagisini tugating. Qatorning oxirgi ikki toshi birga kiradi. Faqat ikki qator qolganda, chapdan ustunma-ustun ishlang. Oxirida qolgan uchta toshni joyiga tushguncha aylana bo‘ylab suring."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat navbatdagi toshlarni va ularning joylarini belgilaydi. Tugmani yana bosing, o‘yin ularni o‘sha yerga suradi va qanday qilinishini ko‘rasiz. Xohlagancha maslahat olishingiz mumkin."
+    },
+    {
+      "q": "Eng kam yurishlar soni qancha?",
+      "a": "3×3 maydonda o‘yin har bir boshqotirmadan keyin eng kami nechta yurishda yechish mumkin bo‘lganini aytadi. Bu hech qachon 31 dan oshmaydi. Kattaroq maydonlarda hisoblash juda uzoq davom etadi, shuning uchun faqat sizning yurishlaringiz ko‘rsatiladi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta 4×4 boshqotirma."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Boshqotirmani yeching va “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Yechimni ko‘rsatmaydi."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Tugallanmagan boshqotirmalarni, maslahatsiz eng yaxshi vaqtlaringizni va ketma-ket o‘ynagan kunlaringizni, faqat shu brauzerda."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "empty": "Bo‘sh",
+    "moves": "Yurishlar",
+    "gameName": "Raqamli surma boshqotirma",
+    "boardLabel": "Raqamli surma boshqotirma",
+    "tapHint": "Surish uchun bo‘sh joy bilan bir chiziqdagi toshni bosing.",
+    "fewest": "Mumkin bo‘lgan eng kam yurish",
+    "whyTile": "Navbat belgilangan toshda. Uni uzuq chiziqli joyga olib boring.",
+    "whyPair": "Bu ikki tosh faqat birga, biri ikkinchisining ketidan joyiga kiradi.",
+    "whyEnd": "Faqat uchta tosh qoldi. Joyiga tushguncha ularni aylana bo‘ylab suring."
+  }
+}

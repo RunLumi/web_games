@@ -1,0 +1,84 @@
+{
+  "name": "Piętnastka",
+  "categoryName": "Łamigłówki logiczne i siatki",
+  "title": "Piętnastka online | Przesuwanka 3×3, 4×4, 5×5 za darmo",
+  "summary": "Przesuwaj klocki, aż liczby ustawią się po kolei.",
+  "description": "Graj w piętnastkę za darmo: ułóż liczby po kolei na planszy 3×3, 4×4 lub 5×5. Przesuwaj całe rzędy jednym dotknięciem, korzystaj z podpowiedzi i zagadki dnia.",
+  "keywords": "piętnastka, piętnastka online, gra w piętnaście, przesuwanka, układanka 15, puzzle przesuwane, przesuwanka z liczbami, ósemka",
+  "steps": [
+    "Ułóż liczby po kolei, wiersz po wierszu, od lewego górnego rogu. Puste pole ma na końcu być w prawym dolnym rogu.",
+    "Dotknij klocka w tym samym wierszu lub kolumnie co puste pole. Przesunie się razem z klockami pomiędzy nimi.",
+    "Klocek robi się niebieski, gdy jest na swoim miejscu. Później może trzeba go będzie na chwilę ruszyć."
+  ],
+  "example": "Puste pole jest na prawym końcu wiersza z liczbami 5, 6, 7. Dotknij 5: wszystkie trzy klocki przesuną się w prawo, a puste pole znajdzie się po lewej. To liczy się jako trzy ruchy.",
+  "faqs": [
+    {
+      "q": "Czy każdą zagadkę da się rozwiązać?",
+      "a": "Tak. Połowy wszystkich możliwych układów nie da się ułożyć, dlatego gra sprawdza każdą zagadkę, zanim ją zobaczysz."
+    },
+    {
+      "q": "Jak ułożyć piętnastkę?",
+      "a": "Ułóż górny wiersz, potem następny. Dwa ostatnie klocki w wierszu wstawia się razem. Gdy zostaną dwa wiersze, układaj kolumnami od lewej. Trzy ostatnie klocki obracaj w kółko, aż będą pasować."
+    },
+    {
+      "q": "Co mówią podpowiedzi?",
+      "a": "Podpowiedź zaznacza klocki, które są następne w kolejności, i miejsca, w których powinny stać. Naciśnij przycisk ponownie, a gra je tam przesunie i zobaczysz, jak to się robi. Możesz brać tyle podpowiedzi, ile chcesz."
+    },
+    {
+      "q": "Jaka jest najmniejsza liczba ruchów?",
+      "a": "Na planszy 3×3 po każdej zagadce gra mówi, w ilu ruchach można ją było ułożyć. Nigdy nie jest to więcej niż 31. Na większych planszach obliczenia trwają zbyt długo, więc widać tylko twoje ruchy."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jedna zagadka 4×4, taka sama dla wszystkich, zmieniana o północy."
+    },
+    {
+      "q": "Jak zagrać przeciwko znajomemu?",
+      "a": "Rozwiąż zagadkę i naciśnij „Udostępnij wynik”. Link otworzy tę samą zagadkę z twoim czasem do pobicia. Nie pokazuje rozwiązania."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Niedokończone wykreślanki, twoje najlepsze czasy bez podpowiedzi i liczbę dni z rzędu – tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "size": "Rozmiar",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "fillIn": "Zrób to",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "empty": "Puste",
+    "moves": "Ruchy",
+    "gameName": "Piętnastka",
+    "boardLabel": "Piętnastka",
+    "tapHint": "Dotknij klocka w linii z pustym polem, aby go przesunąć.",
+    "fewest": "Najmniej możliwych ruchów",
+    "whyTile": "Teraz kolej na zaznaczony klocek. Przesuń go na przerywane pole.",
+    "whyPair": "Te dwa klocki wejdą na miejsce tylko razem, jeden tuż za drugim.",
+    "whyEnd": "Zostały trzy klocki. Obracaj je w kółko, aż będą pasować."
+  }
+}

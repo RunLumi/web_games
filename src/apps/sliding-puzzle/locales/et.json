@@ -1,0 +1,84 @@
+{
+  "name": "15 mäng",
+  "categoryName": "Loogika- ja võrgumõistatused",
+  "title": "15 mäng veebis | Nihutamispusle 3×3, 4×4, 5×5, tasuta",
+  "summary": "Nihuta klotse, kuni numbrid on järjekorras.",
+  "description": "Mängi 15 mängu tasuta: sea numbrid järjekorda 3×3, 4×4 või 5×5 laual. Nihuta terveid ridu ühe puudutusega, kasuta vihjeid ja proovi päeva mõistatust.",
+  "keywords": "15 mäng, 15 mäng veebis, nihutamispusle, liugpusle, numbripusle, numbrimõistatus, viieteistkümne mäng",
+  "steps": [
+    "Sea numbrid järjekorda rida-realt, alustades üleval vasakul. Tühi koht peab lõpuks jääma alla paremale.",
+    "Puuduta klotsi, mis on tühja kohaga samas reas või veerus. See nihkub koos kõigi vahepealsete klotsidega.",
+    "Klots muutub siniseks, kui see on oma kohal. Hiljem võib olla vaja seda korraks uuesti liigutada."
+  ],
+  "example": "Tühi koht on rea 5, 6, 7 paremas otsas. Puuduta 5: kõik kolm klotsi nihkuvad paremale ja tühi koht on nüüd vasakus otsas. See loetakse kolmeks käiguks.",
+  "faqs": [
+    {
+      "q": "Kas iga mõistatust saab lahendada?",
+      "a": "Jah. Pooli kõigist võimalikest paigutustest ei saa lahendada, seepärast kontrollib mäng iga mõistatust enne, kui sa seda näed."
+    },
+    {
+      "q": "Kuidas 15 mängu lahendada?",
+      "a": "Pane valmis ülemine rida, siis järgmine. Rea kaks viimast klotsi lähevad kohale koos. Kui alles on kaks rida, lao veerg veeru haaval vasakult. Kolm viimast klotsi keeruta ringi, kuni need sobivad."
+    },
+    {
+      "q": "Mida vihjed mulle ütlevad?",
+      "a": "Vihje märgib klotsid, mis on järgmised, ja kohad, kuhu need kuuluvad. Vajuta nuppu uuesti ja mäng nihutab need sinna, nii näed, kuidas seda tehakse. Vihjeid võid võtta nii palju, kui soovid."
+    },
+    {
+      "q": "Mis on väikseim käikude arv?",
+      "a": "3×3 laual ütleb mäng iga mõistatuse järel, mitme käiguga oli võimalik see lahendada. Neid pole kunagi üle 31. Suurematel laudadel võtab arvutamine liiga kaua, seega näidatakse ainult sinu käike."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Üks kõigile sama 4×4 mõistatus, mis vahetub keskööl."
+    },
+    {
+      "q": "Kuidas sõbra vastu mängida?",
+      "a": "Lahenda mõistatus ja vajuta „Jaga tulemust“. Link avab sama mõistatuse koos sinu ajaga, mida ületada. Lahendust see ei näita."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Pooleli rägastikud, sinu parimad ajad ilma vihjeteta ja järjest mängitud päevad, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "size": "Suurus",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "fillIn": "Tee ära",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "empty": "Tühi",
+    "moves": "Käigud",
+    "gameName": "15 mäng",
+    "boardLabel": "15 mäng",
+    "tapHint": "Puuduta tühja kohaga samal joonel olevat klotsi, et seda nihutada.",
+    "fewest": "Vähim võimalik käikude arv",
+    "whyTile": "Järgmine on märgitud klots. Vii see katkendjoonega kohale.",
+    "whyPair": "Need kaks klotsi saab paika ainult koos, üks kohe teise järel.",
+    "whyEnd": "Alles on kolm klotsi. Keeruta neid ringi, kuni need sobivad."
+  }
+}

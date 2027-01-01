@@ -1,0 +1,84 @@
+{
+  "name": "Juego del 15",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Juego del 15 en línea | Rompecabezas 3×3, 4×4, 5×5, gratis",
+  "summary": "Desliza las fichas hasta que los números queden en orden.",
+  "description": "Juega al juego del 15 gratis: ordena los números en 3×3, 4×4 o 5×5. Mueve filas enteras con un toque, pide pistas para el siguiente paso y prueba el reto diario.",
+  "keywords": "juego del 15, juego del 15 en línea, rompecabezas deslizante, rompecabezas de números, puzzle deslizante, juego de ordenar números, juego del 8, juego del 24",
+  "steps": [
+    "Ordena los números, fila por fila desde arriba a la izquierda. El hueco queda al final abajo a la derecha.",
+    "Toca una ficha de la misma fila o columna que el hueco. Se desliza, junto con todas las fichas que hay en medio.",
+    "Una ficha se pone azul cuando está en su lugar. Más tarde quizá tengas que moverla de nuevo un momento."
+  ],
+  "example": "El hueco está en el extremo derecho de una fila con 5, 6, 7. Toca el 5: las tres fichas se deslizan a la derecha y el hueco queda ahora en el extremo izquierdo. Cuenta como tres movimientos.",
+  "faqs": [
+    {
+      "q": "¿Todos los tableros tienen solución?",
+      "a": "Sí. La mitad de todas las combinaciones posibles no tiene solución, así que el juego revisa cada tablero antes de mostrártelo."
+    },
+    {
+      "q": "¿Cómo se resuelve el juego del 15?",
+      "a": "Completa la fila de arriba y después la siguiente. Las dos últimas fichas de una fila entran juntas. Cuando solo queden dos filas, avanza columna por columna desde la izquierda. Las tres últimas fichas se giran entonces en círculo hasta que encajen."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca las fichas que van ahora y las casillas donde deben estar. Presiona el botón otra vez y el juego las lleva hasta allí, para que veas cómo se hace. Puedes pedir todas las pistas que quieras."
+    },
+    {
+      "q": "¿Cuál es el menor número de movimientos?",
+      "a": "En 3×3, el juego te dice después de cada tablero con qué pocos movimientos se podía resolver. Nunca son más de 31. En tableros más grandes, calcularlo tarda demasiado, así que solo se muestran tus movimientos."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de 4×4 igual para todos que cambia a medianoche."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y presiona “Compartir resultado”. El enlace abre el mismo tablero con tu tiempo a superar. No muestra la solución."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Las sopas de letras sin terminar, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nuevo mejor tiempo!",
+    "processedLocally": "Tu avance se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El siguiente reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "empty": "Vacía",
+    "moves": "Jugadas",
+    "gameName": "Juego del 15",
+    "boardLabel": "Juego del 15",
+    "tapHint": "Toca una ficha en línea con el hueco para deslizarla.",
+    "fewest": "Mínimo de movimientos posible",
+    "whyTile": "La ficha marcada es la siguiente. Llévala a la casilla punteada.",
+    "whyPair": "Estas dos fichas solo entran juntas, una justo detrás de la otra.",
+    "whyEnd": "Solo quedan tres fichas. Gíralas en círculo hasta que encajen."
+  }
+}

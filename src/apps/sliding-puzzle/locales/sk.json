@@ -1,0 +1,84 @@
+{
+  "name": "Pätnástka",
+  "categoryName": "Logické a mriežkové hádanky",
+  "title": "Pätnástka online | Posuvné puzzle 3×3, 4×4, 5×5 zadarmo",
+  "summary": "Posúvajte dieliky, kým nebudú čísla po poradí.",
+  "description": "Hrajte pätnástku zadarmo: zoraďte čísla na doske 3×3, 4×4 alebo 5×5. Jedným ťuknutím posuniete celý rad, nápovedy poradia ďalší krok a čaká aj denná úloha.",
+  "keywords": "pätnástka, pätnástka online, hra pätnástka, posuvné puzzle, Loydova pätnástka, hlavolam s číslami, posuvný hlavolam, osmička",
+  "steps": [
+    "Zoraďte čísla po poradí, riadok po riadku od ľavého horného rohu. Prázdne miesto má skončiť vpravo dole.",
+    "Ťuknite na dielik v rovnakom riadku alebo stĺpci, ako je prázdne miesto. Posunie sa aj so všetkými dielikmi medzi nimi.",
+    "Dielik zmodrie, keď je na svojom mieste. Neskôr ho možno budete musieť na chvíľu odsunúť."
+  ],
+  "example": "Prázdne miesto je na pravom konci riadka s číslami 5, 6, 7. Ťuknite na 5: všetky tri dieliky sa posunú doprava a prázdne miesto bude vľavo. Počíta sa to ako tri ťahy.",
+  "faqs": [
+    {
+      "q": "Dá sa každá úloha vyriešiť?",
+      "a": "Áno. Polovicu všetkých možných rozložení vyriešiť nemožno, a preto hra každú úlohu skontroluje, skôr než ju uvidíte."
+    },
+    {
+      "q": "Ako sa skladá pätnástka?",
+      "a": "Zložte horný riadok, potom ďalší. Posledné dva dieliky riadka sa zasúvajú spolu. Keď zostanú dva riadky, skladajte po stĺpcoch zľava. Posledné tri dieliky potom točte dookola, kým nezapadnú."
+    },
+    {
+      "q": "Čo prezradia nápovede?",
+      "a": "Nápoveda označí dieliky, ktoré sú na rade, a miesta, kam patria. Stlačte tlačidlo znova a hra ich tam posunie, takže uvidíte, ako sa to robí. Nápovied si môžete vziať, koľko chcete."
+    },
+    {
+      "q": "Aký je najmenší počet ťahov?",
+      "a": "Na doske 3×3 vám hra po každej úlohe povie, na koľko ťahov sa dala vyriešiť. Nikdy to nie je viac ako 31. Na väčších doskách by výpočet trval príliš dlho, preto sa ukazujú len vaše ťahy."
+    },
+    {
+      "q": "Čo je denná úloha?",
+      "a": "Jedna úloha 4×4, rovnaká pre všetkých, ktorá sa mení o polnoci."
+    },
+    {
+      "q": "Ako hrať proti kamarátovi?",
+      "a": "Vyriešte úlohu a stlačte „Zdieľať výsledok“. Odkaz otvorí rovnakú úlohu s vaším časom na prekonanie. Riešenie neukazuje."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Rozohraté osemsmerovky, vaše najlepšie časy bez nápovedí a počet dní za sebou – iba v tomto prehliadači."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "size": "Veľkosť",
+    "friend": "Kamarát",
+    "newBest": "Nový najlepší čas!",
+    "processedLocally": "Váš postup zostáva v tomto zariadení, kým nezdieľate odkaz.",
+    "daily": "Denná úloha",
+    "solved": "Vyriešené!",
+    "time": "Čas",
+    "hint": "Nápoveda",
+    "hints": "Použité nápovede",
+    "fillIn": "Vykonať",
+    "dayStreak": "Dni za sebou",
+    "nextDaily": "Ďalšia denná úloha príde o polnoci.",
+    "row": "Riadok",
+    "column": "Stĺpec",
+    "empty": "Prázdne",
+    "moves": "Ťahy",
+    "gameName": "Pätnástka",
+    "boardLabel": "Pätnástka",
+    "tapHint": "Ťuknite na dielik v rade s prázdnym miestom a posunie sa.",
+    "fewest": "Najmenší možný počet ťahov",
+    "whyTile": "Na rade je označený dielik. Dostaňte ho na čiarkované miesto.",
+    "whyPair": "Tieto dva dieliky zapadnú len spolu, jeden hneď za druhým.",
+    "whyEnd": "Zostávajú tri dieliky. Točte ich dookola, kým nezapadnú."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Puzzle tan-numri li jiżżerżqu",
+  "categoryName": "Puzzles tal-loġika u tal-grilja",
+  "title": "Puzzle 15 online | Sliding puzzle 3×3, 4×4, 5×5, b’xejn",
+  "summary": "Żerżaq il-biċċiet sakemm in-numri jkunu fl-ordni.",
+  "description": "Ilgħab il-puzzle 15 b’xejn: qiegħed in-numri fl-ordni fuq 3×3, 4×4 jew 5×5. Mexxi ringieli sħaħ b’għafsa waħda, ħu ħjiel u pprova l-puzzle ta’ kuljum.",
+  "keywords": "puzzle 15, puzzle 15 online, sliding puzzle, puzzle tan-numri, logħba tan-numri, puzzle 8, logħba tal-15",
+  "steps": [
+    "Qiegħed in-numri fl-ordni, ringiela b’ringiela, mix-xellug fuq. Il-vojt jispiċċa fir-rokna tal-lemin isfel.",
+    "Agħfas biċċa fl-istess ringiela jew kolonna tal-vojt. Din tiżżerżaq, flimkien mal-biċċiet kollha ta’ bejniethom.",
+    "Biċċa ssir blu meta tkun f’postha. Aktar tard jista’ jkollok terġa’ tmexxiha għal ftit."
+  ],
+  "example": "Il-vojt qiegħed fit-tarf tal-lemin ta’ ringiela li taqra 5, 6, 7. Agħfas il-5: it-tliet biċċiet jiżżerżqu lejn il-lemin, u l-vojt issa qiegħed fit-tarf tax-xellug. Dan jgħodd bħala tliet mossi.",
+  "faqs": [
+    {
+      "q": "Kull puzzle jista’ jiġi solvut?",
+      "a": "Iva. Nofs l-arranġamenti possibbli kollha qatt ma jistgħu jiġu solvuti, għalhekk il-logħba tiċċekkja kull puzzle qabel ma tarah."
+    },
+    {
+      "q": "Kif insolvi l-puzzle 15?",
+      "a": "Lesti r-ringiela ta’ fuq, imbagħad dik ta’ wara. L-aħħar żewġ biċċiet ta’ ringiela jidħlu flimkien. Meta jibqgħu żewġ ringieli biss, aħdem kolonna b’kolonna mix-xellug. Imbagħad dawwar l-aħħar tliet biċċiet f’ċirku sakemm joqogħdu."
+    },
+    {
+      "q": "X’jgħidli l-ħjiel?",
+      "a": "Il-ħjiel jimmarka l-biċċiet li jmiss u l-postijiet fejn imorru. Erġa’ agħfas il-buttuna u l-logħba żżerżaqhom hemm, biex tara kif issir. Tista’ tieħu kemm trid ħjiel."
+    },
+    {
+      "q": "X’inhu l-inqas numru ta’ mossi?",
+      "a": "Fuq 3×3, wara kull puzzle l-logħba tgħidlek kemm kienu l-inqas mossi possibbli. Qatt ma jkunu aktar minn 31. Fuq twavel akbar tieħu wisq żmien biex tinħadem, għalhekk jidhru l-mossi tiegħek biss."
+    },
+    {
+      "q": "X’inhu l-puzzle ta’ kuljum?",
+      "a": "Puzzle wieħed ta’ 4×4 li huwa l-istess għal kulħadd u jinbidel f’nofsillejl."
+    },
+    {
+      "q": "Kif nilgħab kontra ħabib?",
+      "a": "Solvi puzzle u agħfas “Aqsam ir-riżultat”. Il-link jiftaħ l-istess puzzle bil-ħin tiegħek x’jingħeleb. Ma jurix is-soluzzjoni."
+    },
+    {
+      "q": "X’taħżen il-logħba?",
+      "a": "It-tislibiet mhux lesti, l-aħjar ħinijiet tiegħek bla ħjiel u l-jiem wara xulxin, f’dan il-browser biss."
+    }
+  ],
+  "ui": {
+    "allGames": "Il-logħob kollu",
+    "languageLabel": "Lingwa",
+    "skipToContent": "Mur għal-logħba",
+    "machineDraftNotice": "Abbozz tradott bil-magna. Nilqgħu reviżjoni u suġġerimenti.",
+    "enableJs": "JavaScript huwa meħtieġ biex tilgħab.",
+    "howToPlay": "Kif tilgħab",
+    "exampleLabel": "Eżempju",
+    "relatedGames": "Logħob relatat",
+    "newGame": "Puzzle ġdid",
+    "share": "Aqsam ir-riżultat",
+    "resultShared": "Ir-riżultat lest biex jinqasam.",
+    "shareUnavailable": "Ma tistax taqsam f'dan il-browser.",
+    "fullscreen": "Skrin sħiħ",
+    "you": "Int",
+    "best": "L-aħjar",
+    "size": "Daqs",
+    "friend": "Ħabib",
+    "newBest": "Rekord ġdid!",
+    "processedLocally": "Il-progress tiegħek jibqa’ fuq dan it-tagħmir sakemm ma taqsamx link.",
+    "daily": "Puzzle tal-jum",
+    "solved": "Solvut!",
+    "time": "Ħin",
+    "hint": "Ħjiel",
+    "hints": "Ħjiel użat",
+    "fillIn": "Agħmilha",
+    "dayStreak": "Jiem wara xulxin",
+    "nextDaily": "Il-puzzle ta’ kuljum li jmiss jasal f’nofsillejl.",
+    "row": "Ringiela",
+    "column": "Kolonna",
+    "empty": "Vojta",
+    "moves": "Movimenti",
+    "gameName": "Puzzle tan-numri li jiżżerżqu",
+    "boardLabel": "Puzzle tan-numri li jiżżerżqu",
+    "tapHint": "Agħfas biċċa f’linja mal-vojt biex iżżerżaqha.",
+    "fewest": "L-inqas mossi possibbli",
+    "whyTile": "Imiss il-biċċa mmarkata. Ġibha fil-post bil-linji maqtugħin.",
+    "whyPair": "Dawn iż-żewġ biċċiet jidħlu biss flimkien, waħda eżatt wara l-oħra.",
+    "whyEnd": "Fadal tliet biċċiet biss. Dawwarhom f’ċirku sakemm joqogħdu."
+  }
+}

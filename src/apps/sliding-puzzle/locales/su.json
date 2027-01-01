@@ -1,0 +1,84 @@
+{
+  "name": "Teka-Teki Geser Angka",
+  "categoryName": "Tatarucingan logika jeung kotak",
+  "title": "Puzzle 15 Online | Puzzle Geser 3×3, 4×4, 5×5, Haratis",
+  "summary": "Geser ubin dugi ka angkana runtuy.",
+  "description": "Ulin puzzle 15 haratis: geser angka sangkan runtuy dina 3×3, 4×4 atawa 5×5. Pindahkeun sajajar ubin ku sakali toél, aya pituduh léngkah salajengna sareng soal poéan.",
+  "keywords": "puzzle 15, puzzle 15 online, puzzle geser, puzzle angka, teka-teki geser angka, puzzle 8, kaulinan geser angka",
+  "steps": [
+    "Runtuykeun angka baris demi baris ti kénca luhur. Kotak kosong ahirna aya di juru katuhu handap.",
+    "Toél ubin anu sabaris atawa sakolom sareng kotak kosong. Éta ubin ngagésér, kitu ogé sadaya ubin di antawisna.",
+    "Ubin janten biru upami parantos aya di tempatna. Engké panginten kedah dipindahkeun deui sakedap."
+  ],
+  "example": "Kotak kosong aya di tungtung katuhu baris anu eusina 5, 6, 7. Toél 5: tilu ubin sadayana ngagésér ka katuhu, sareng kotak kosong ayeuna di tungtung kénca. Éta diitung tilu léngkah.",
+  "faqs": [
+    {
+      "q": "Naha unggal teka-teki tiasa diréngsékeun?",
+      "a": "Tiasa. Satengah tina sadaya susunan moal tiasa diréngsékeun, janten kaulinan mariksa unggal teka-teki saméméh anjeun ningali."
+    },
+    {
+      "q": "Kumaha cara ngaréngsékeun puzzle 15?",
+      "a": "Réngsékeun baris pangluhurna, teras baris salajengna. Dua ubin pamungkas dina hiji baris diasupkeun babarengan. Upami kantun dua baris, garap kolom demi kolom ti kénca. Tilu ubin pamungkas teras diputer ngurilingan dugi ka pas."
+    },
+    {
+      "q": "Naon anu dituduhkeun ku pituduh?",
+      "a": "Pituduh nandaan ubin anu salajengna sareng tempat anu leresna. Pencét deui tombolna, kaulinan bakal ngagésérkeun ubinna ka dinya, janten anjeun tiasa ningali carana. Pituduh tiasa dicandak sakahoyong."
+    },
+    {
+      "q": "Sabaraha léngkah anu pangsaeutikna?",
+      "a": "Dina 3×3, saatos unggal teka-teki kaulinan nyarioskeun sabaraha léngkah pangsaeutikna anu mungkin. Henteu pernah langkung ti 31. Dina papan anu langkung ageung ngitungna lami teuing, janten ngan léngkah anjeun anu ditémbongkeun."
+    },
+    {
+      "q": "Naon ari teka-teki poéan?",
+      "a": "Hiji teka-teki 4×4 anu sami pikeun sadaya jalma sareng gentos tengah wengi."
+    },
+    {
+      "q": "Kumaha carana ulin ngalawan babaturan?",
+      "a": "Réngsékeun hiji teka-teki teras pencét “Bagikeun hasil”. Tautanana muka teka-teki anu sami sareng waktos anjeun pikeun diéléhkeun. Jawabanana henteu ditémbongkeun."
+    },
+    {
+      "q": "Naon nu disimpen ku kaulinan ieu?",
+      "a": "Soal nu can réngsé, waktu panghadéna tanpa pituduh, jeung jumlah poé maén nu nuluy, ngan dina browser ieu."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "newGame": "Soal anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "you": "Anjeun",
+    "best": "Pangalusna",
+    "size": "Ukuran",
+    "friend": "Babaturan",
+    "newBest": "Rekor waktu anyar!",
+    "processedLocally": "Kamajuan anjeun tetep dina alat ieu, iwal anjeun ngabagikeun tautan.",
+    "daily": "Soal poé ieu",
+    "solved": "Réngsé!",
+    "time": "Waktu",
+    "hint": "Pituduh",
+    "hints": "Pituduh dipaké",
+    "fillIn": "Lakukeun",
+    "dayStreak": "Poé padeukeut",
+    "nextDaily": "Teka-teki poé salajengna sumping tengah wengi.",
+    "row": "Baris",
+    "column": "Kolom",
+    "empty": "Kosong",
+    "moves": "Léngkah",
+    "gameName": "Teka-Teki Geser Angka",
+    "boardLabel": "Teka-Teki Geser Angka",
+    "tapHint": "Toél ubin anu sajajar sareng kotak kosong pikeun ngagésérna.",
+    "fewest": "Léngkah pangsaeutikna",
+    "whyTile": "Ubin anu ditandaan ieu salajengna. Bawa ka tempat anu garisna pegat-pegat.",
+    "whyPair": "Dua ubin ieu ngan tiasa asup babarengan, anu hiji pas di pengkereun anu séjén.",
+    "whyEnd": "Kantun tilu ubin. Puterkeun ngurilingan dugi ka pas."
+  }
+}

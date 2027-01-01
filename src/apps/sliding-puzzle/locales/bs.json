@@ -1,0 +1,84 @@
+{
+  "name": "Slagalica 15",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Igra 15 online | Klizna slagalica 3×3, 4×4, 5×5, besplatno",
+  "summary": "Pomjeraj pločice dok brojevi ne budu poredani.",
+  "description": "Igraj slagalicu 15 besplatno: poredaj brojeve na ploči 3×3, 4×4 ili 5×5. Pomjeraj cijele redove jednim dodirom, koristi savjete i probaj dnevnu mozgalicu.",
+  "keywords": "slagalica 15, igra 15, klizna slagalica, slagalica s brojevima, klizna slagalica online, igra s brojevima, mozgalica 15, slagalica 8",
+  "steps": [
+    "Poredaj brojeve red po red, počevši gore lijevo. Prazno mjesto na kraju mora biti dolje desno.",
+    "Dodirni pločicu u istom redu ili koloni kao prazno mjesto. Klizne zajedno sa svim pločicama između njih.",
+    "Pločica poplavi kad je na svom mjestu. Kasnije ćeš je možda morati nakratko skloniti."
+  ],
+  "example": "Prazno mjesto je na desnom kraju reda s brojevima 5, 6, 7. Dodirni 5: sve tri pločice kliznu udesno, a prazno mjesto je sada na lijevom kraju. To se broji kao tri poteza.",
+  "faqs": [
+    {
+      "q": "Može li se svaka mozgalica riješiti?",
+      "a": "Da. Pola svih mogućih rasporeda ne može se riješiti, pa igra provjeri svaku mozgalicu prije nego što je vidiš."
+    },
+    {
+      "q": "Kako se rješava slagalica 15?",
+      "a": "Složi gornji red, zatim sljedeći. Zadnje dvije pločice u redu ulaze zajedno. Kad ostanu dva reda, slaži kolonu po kolonu slijeva. Zadnje tri pločice zatim vrti ukrug dok ne sjednu na mjesto."
+    },
+    {
+      "q": "Šta pokazuju savjeti?",
+      "a": "Savjet označi pločice koje su sljedeće na redu i mjesta kamo pripadaju. Pritisni dugme ponovo i igra ih pomjeri tamo, pa vidiš kako se to radi. Savjeta možeš uzeti koliko god želiš."
+    },
+    {
+      "q": "Koji je najmanji broj poteza?",
+      "a": "Na ploči 3×3 igra ti nakon svake mozgalice kaže u koliko se poteza mogla riješiti. Nikad ih nije više od 31. Na većim pločama izračun traje predugo, pa se prikazuju samo tvoji potezi."
+    },
+    {
+      "q": "Šta je dnevna mozgalica?",
+      "a": "Jedna mozgalica 4×4, ista za sve, koja se mijenja u ponoć."
+    },
+    {
+      "q": "Kako da igram protiv prijatelja?",
+      "a": "Riješi mozgalicu i pritisni „Podijeli rezultat“. Link otvara istu mozgalicu s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Nezavršene osmosmjerke, tvoja najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova mozgalica",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "you": "Vi",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš link.",
+    "daily": "Dnevna mozgalica",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna mozgalica stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "empty": "Prazno",
+    "moves": "Potezi",
+    "gameName": "Slagalica 15",
+    "boardLabel": "Slagalica 15",
+    "tapHint": "Dodirni pločicu u liniji s praznim mjestom da je pomjeriš.",
+    "fewest": "Najmanji mogući broj poteza",
+    "whyTile": "Na redu je označena pločica. Dovedi je na isprekidano mjesto.",
+    "whyPair": "Ove dvije pločice ulaze samo zajedno, jedna odmah iza druge.",
+    "whyEnd": "Ostale su tri pločice. Vrti ih ukrug dok ne sjednu na mjesto."
+  }
+}

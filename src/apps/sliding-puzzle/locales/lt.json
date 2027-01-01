@@ -1,0 +1,84 @@
+{
+  "name": "Penkiolika",
+  "categoryName": "Loginiai ir tinklelio galvosūkiai",
+  "title": "Penkiolika internete | 15 galvosūkis 3×3, 4×4, 5×5, nemokamai",
+  "summary": "Stumk plyteles, kol skaičiai išsirikiuos iš eilės.",
+  "description": "Žaisk galvosūkį „Penkiolika“ nemokamai: surikiuok skaičius 3×3, 4×4 ar 5×5 lentoje. Vienu palietimu stumk visą eilę, naudokis užuominomis ir išbandyk dienos galvosūkį.",
+  "keywords": "penkiolika, žaidimas penkiolika, 15 galvosūkis, stumdomas galvosūkis, galvosūkis su skaičiais, skaičių dėlionė, penkiolika internete",
+  "steps": [
+    "Surikiuok skaičius eilutė po eilutės, pradėdamas viršuje kairėje. Tuščia vieta pabaigoje turi būti apačioje dešinėje.",
+    "Paliesk plytelę toje pačioje eilutėje ar stulpelyje kaip tuščia vieta. Ji pasislinks kartu su visomis plytelėmis tarp jų.",
+    "Plytelė pamėlsta, kai yra savo vietoje. Vėliau ją gali tekti trumpam patraukti."
+  ],
+  "example": "Tuščia vieta yra dešiniajame eilutės su skaičiais 5, 6, 7 gale. Paliesk 5: visos trys plytelės pasislinks į dešinę, o tuščia vieta atsidurs kairiajame gale. Tai skaičiuojama kaip trys ėjimai.",
+  "faqs": [
+    {
+      "q": "Ar kiekvieną galvosūkį galima išspręsti?",
+      "a": "Taip. Pusės visų galimų išdėstymų išspręsti neįmanoma, todėl žaidimas patikrina kiekvieną galvosūkį prieš tau jį parodydamas."
+    },
+    {
+      "q": "Kaip išspręsti galvosūkį „Penkiolika“?",
+      "a": "Sudėk viršutinę eilutę, tada kitą. Dvi paskutinės eilutės plytelės įstumiamos kartu. Kai lieka dvi eilutės, dėk stulpelis po stulpelio iš kairės. Tris paskutines plyteles suk ratu, kol jos atsistos į vietas."
+    },
+    {
+      "q": "Ką pasako užuominos?",
+      "a": "Užuomina pažymi plyteles, kurios dabar eilėje, ir vietas, kur jos turi būti. Dar kartą paspausk mygtuką, ir žaidimas jas ten nustums, kad pamatytum, kaip tai daroma. Užuominų gali imti kiek nori."
+    },
+    {
+      "q": "Koks mažiausias ėjimų skaičius?",
+      "a": "3×3 lentoje po kiekvieno galvosūkio žaidimas pasako, keliais ėjimais jį buvo galima išspręsti. Niekada ne daugiau kaip 31. Didesnėse lentose skaičiavimas trunka per ilgai, todėl rodomi tik tavo ėjimai."
+    },
+    {
+      "q": "Kas yra dienos galvosūkis?",
+      "a": "Vienas 4×4 galvosūkis, visiems vienodas ir keičiamas vidurnaktį."
+    },
+    {
+      "q": "Kaip žaisti prieš draugą?",
+      "a": "Išspręsk galvosūkį ir paspausk „Bendrinti rezultatą“. Nuoroda atveria tą patį galvosūkį su tavo laiku, kurį reikia pagerinti. Sprendimo ji nerodo."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Nebaigtus galvosūkius, geriausius tavo laikus be užuominų ir dienas iš eilės – tik šioje naršyklėje."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "newGame": "Naujas galvosūkis",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "you": "Tu",
+    "best": "Rekordas",
+    "size": "Dydis",
+    "friend": "Draugas",
+    "newBest": "Naujas geriausias laikas!",
+    "processedLocally": "Pažanga lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
+    "daily": "Dienos galvosūkis",
+    "solved": "Išspręsta!",
+    "time": "Laikas",
+    "hint": "Užuomina",
+    "hints": "Panaudotos užuominos",
+    "fillIn": "Atlikti",
+    "dayStreak": "Dienos iš eilės",
+    "nextDaily": "Kitas dienos galvosūkis pasirodys vidurnaktį.",
+    "row": "Eilutė",
+    "column": "Stulpelis",
+    "empty": "Tuščia",
+    "moves": "Ėjimai",
+    "gameName": "Penkiolika",
+    "boardLabel": "Penkiolika",
+    "tapHint": "Paliesk plytelę vienoje linijoje su tuščia vieta, kad ją pastumtum.",
+    "fewest": "Mažiausias galimas ėjimų skaičius",
+    "whyTile": "Dabar eilė pažymėtai plytelei. Nugabenk ją į punktyrinę vietą.",
+    "whyPair": "Šios dvi plytelės įeina tik kartu, viena iškart paskui kitą.",
+    "whyEnd": "Liko trys plytelės. Suk jas ratu, kol atsistos į vietas."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Sliding Number Puzzle",
+  "categoryName": "Logic & grid puzzles",
+  "title": "15 Puzzle Online | Sliding Puzzle 3×3, 4×4, 5×5, Free",
+  "summary": "Slide the tiles until the numbers stand in order.",
+  "description": "Play the 15 puzzle free: slide the numbers into order on 3×3, 4×4 or 5×5. Move whole rows with one tap, get hints that show the next step, and try the daily puzzle.",
+  "keywords": "15 puzzle, 15 puzzle online, sliding puzzle, sliding number puzzle, slide puzzle, 8 puzzle, 24 puzzle, number slide game",
+  "steps": [
+    "Put the numbers in order, row by row from the top left. The gap ends in the bottom right corner.",
+    "Tap a tile in the same row or column as the gap. It slides, and so do all tiles between them.",
+    "A tile turns blue when it is in its place. Later you may have to move it away again for a moment."
+  ],
+  "example": "The gap is at the right end of a row that reads 5, 6, 7. Tap the 5: all three tiles slide to the right, and the gap is now at the left end. That counts as three moves.",
+  "faqs": [
+    {
+      "q": "Can every puzzle be solved?",
+      "a": "Yes. Half of all possible orders can never be solved, so the game checks each puzzle before you see it."
+    },
+    {
+      "q": "How do I solve the 15 puzzle?",
+      "a": "Finish the top row, then the next one. The last two tiles of a row go in together. When only two rows are left, work column by column from the left. The last three tiles then turn in a circle until they fit."
+    },
+    {
+      "q": "What do the hints tell me?",
+      "a": "A hint marks the tiles that come next and the places where they belong. Press the button again and the game slides them there, so you can watch how it is done. You can take as many hints as you like."
+    },
+    {
+      "q": "What is the fewest number of moves?",
+      "a": "On 3×3 the game tells you after each puzzle how few moves were possible. It is never more than 31. On larger boards this takes too long to work out, so only your own moves are shown."
+    },
+    {
+      "q": "What is the daily puzzle?",
+      "a": "One 4×4 puzzle that is the same for everyone and changes at midnight."
+    },
+    {
+      "q": "How do I play against a friend?",
+      "a": "Solve a puzzle and press “Share result”. The link opens the same puzzle with your time to beat. It does not show the solution."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Unfinished puzzles, your best times without hints and your days in a row, only in this browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "newGame": "New puzzle",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "you": "You",
+    "best": "Best",
+    "size": "Size",
+    "friend": "Friend",
+    "newBest": "New best time!",
+    "processedLocally": "Your progress stays on this device unless you share a link.",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "time": "Time",
+    "hint": "Hint",
+    "hints": "Hints used",
+    "fillIn": "Do it",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "row": "Row",
+    "column": "Column",
+    "empty": "Empty",
+    "moves": "Moves",
+    "gameName": "Sliding Number Puzzle",
+    "boardLabel": "Sliding Number Puzzle",
+    "tapHint": "Tap a tile in line with the gap to slide it.",
+    "fewest": "Fewest possible moves",
+    "whyTile": "The marked tile comes next. Bring it to the dashed place.",
+    "whyPair": "These two tiles only fit in together, one right behind the other.",
+    "whyEnd": "Only three tiles are left. Turn them in a circle until they fit."
+  }
+}

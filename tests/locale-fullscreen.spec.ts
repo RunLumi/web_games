@@ -45,6 +45,7 @@ for (const slug of [
   'jigsaw-sudoku',
   'number-path',
   'tents-and-trees',
+  'sliding-puzzle',
   'word-search',
   'mobile-aim-trainer',
   'perfect-circle',

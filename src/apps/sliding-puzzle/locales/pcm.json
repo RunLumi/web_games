@@ -1,0 +1,84 @@
+{
+  "name": "Slide Number Puzzle",
+  "categoryName": "Logic and grid games",
+  "title": "15 Puzzle Online | Sliding Puzzle 3×3, 4×4, 5×5, Free Play",
+  "summary": "Slide di tiles till di numbers dey stand for order.",
+  "description": "Play 15 puzzle free: arrange numbers for 3×3, 4×4 or 5×5. Move plenty tiles with one tap, get hint wey show di next step, and try di puzzle for today.",
+  "keywords": "15 puzzle, 15 puzzle online, sliding puzzle, sliding number puzzle, slide puzzle, number puzzle game, 8 puzzle, 24 puzzle",
+  "steps": [
+    "Arrange di numbers, row by row, start from top left. Di empty space go end for di bottom right corner.",
+    "Tap one tile wey dey di same row or column as di empty space. E go slide, and all di tiles wey dey between go slide too.",
+    "Tile go turn blue when e dey im correct place. Later you fit need comot am again small time."
+  ],
+  "example": "Di empty space dey di right end of one row wey read 5, 6, 7. Tap di 5: all three tiles go slide go right, and di empty space go dey di left end now. Dat one count as three moves.",
+  "faqs": [
+    {
+      "q": "Person fit solve every puzzle?",
+      "a": "Yes. Half of all di orders wey fit dey no get solution at all, so di game dey check each puzzle before you see am."
+    },
+    {
+      "q": "How I go solve di 15 puzzle?",
+      "a": "Finish di top row first, den di next one. Di last two tiles for one row dey enter togeda. When only two rows remain, do am column by column from left. Den turn di last three tiles for circle till dem fit."
+    },
+    {
+      "q": "Wetin di hint dey tell me?",
+      "a": "Hint go mark di tiles wey dey come next and where dem suppose dey. Press di button again and di game go slide dem go there, make you see how e be. You fit take hint as e be you."
+    },
+    {
+      "q": "Wetin be di smallest number of moves?",
+      "a": "For 3×3, after each puzzle di game go tell you di small moves wey for do am. E no dey ever pass 31. For bigger board, e dey take too long to calculate, so na only your own moves e go show."
+    },
+    {
+      "q": "Wetin be di puzzle for today?",
+      "a": "Na one 4×4 puzzle wey be di same for everybody and e dey change for midnight."
+    },
+    {
+      "q": "How I go play against my padi?",
+      "a": "Solve one puzzle and press “Send result”. Di link go open di same puzzle with your time wey im go try beat. E no go show di answer."
+    },
+    {
+      "q": "Wetin di game dey save?",
+      "a": "Puzzle wey you never finish, your best time without hint and di days wey you don play back to back, only inside dis browser."
+    }
+  ],
+  "ui": {
+    "allGames": "All di game dem",
+    "languageLabel": "Lang wey you dey use",
+    "skipToContent": "Skip go game",
+    "machineDraftNotice": "Na machine translation draft; correction dey welcome.",
+    "enableJs": "JavaScript must dey on before you fit play.",
+    "howToPlay": "How for play am",
+    "exampleLabel": "Sample",
+    "relatedGames": "Other games",
+    "newGame": "Anoda puzzle",
+    "share": "Send result",
+    "resultShared": "Result don ready to share.",
+    "shareUnavailable": "This browser no fit share am.",
+    "fullscreen": "Big screen",
+    "you": "Yu",
+    "best": "Di best",
+    "size": "Di size",
+    "friend": "Padi",
+    "newBest": "New time wey beat all!",
+    "processedLocally": "Your progress dey dis device unless you share link.",
+    "daily": "Today puzzle",
+    "solved": "You don solve am!",
+    "time": "Your time",
+    "hint": "Give hint",
+    "hints": "Hint wey you use",
+    "fillIn": "Do am",
+    "dayStreak": "Days back to back",
+    "nextDaily": "Di next daily puzzle go land for midnight.",
+    "row": "Row number",
+    "column": "Column number",
+    "empty": "Nothing dey",
+    "moves": "How many turns",
+    "gameName": "Slide Number Puzzle",
+    "boardLabel": "Slide Number Puzzle",
+    "tapHint": "Tap tile wey dey line with di empty space make e slide.",
+    "fewest": "Smallest moves wey possible",
+    "whyTile": "Di tile wey dem mark na next. Carry am go di place wey get dash line.",
+    "whyPair": "Dis two tiles fit enter only togeda, one right behind di oda.",
+    "whyEnd": "Na only three tiles remain. Turn dem for circle till dem fit."
+  }
+}

@@ -83,6 +83,7 @@ for (const mode of ['stdio', 'http'])
         'jigsaw-sudoku',
         'number-path',
         'tents-and-trees',
+        'sliding-puzzle',
         'word-search',
         'binary-puzzle',
         'minesweeper',
@@ -903,6 +904,35 @@ for (const mode of ['stdio', 'http'])
       { marks: '0'.repeat(trees[0]) + '2' + '0'.repeat(35 - trees[0]) },
     ]) {
       assert.equal((await camp(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const plates = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'sliding-puzzle', arguments: args });
+    for (const args of [examples['sliding-puzzle'], { size: 5, seed: 7 }]) {
+      let tray = JSON.parse(textContent(await plates(args)));
+      assert.deepEqual([tray.moves, tray.solved], [0, false]);
+      assert.equal(tray.tiles.at(-1), 0);
+      assert.equal(tray.fewestMoves === null, args.size !== 3);
+      const fewest = tray.fewestMoves ?? 0;
+      for (let step = 0; tray.next && step < 40; step++) {
+        const { marks, next } = tray;
+        tray = JSON.parse(textContent(await plates({ ...args, marks, press: next.press })));
+        assert.equal(tray.marks, next.marks);
+      }
+      assert.equal(tray.solved, true);
+      assert.ok(tray.moves >= fewest && tray.moves > 0);
+    }
+    for (const bad of [
+      { size: 6 },
+      { seed: -1 },
+      { marks: '12345678.0' },
+      // Two tiles changed places, so it can never be solved.
+      { marks: '123456870.0' },
+      { marks: '113456780.0' },
+      // A cell away from the row and the column of the gap.
+      { marks: '123456780.0', press: [0] },
+    ]) {
+      assert.equal((await plates(bad)).isError, true, JSON.stringify(bad));
     }
 
     const quilt = async (args: Record<string, unknown>) =>

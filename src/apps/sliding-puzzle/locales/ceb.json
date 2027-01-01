@@ -1,0 +1,84 @@
+{
+  "name": "Sliding Puzzle sa Numero",
+  "categoryName": "Mga puzzle sa lohika ug grid",
+  "title": "15 Puzzle Online | Sliding Puzzle sa Numero 3×3, 4×4, 5×5, Libre",
+  "summary": "I-slide ang mga tile hangtod magkasunod ang mga numero.",
+  "description": "Dulaa nga libre ang 15 puzzle: han-aya ang mga numero sa 3×3, 4×4 o 5×5. Tibuok laray sa usa ka tap, may tabang sa sunod nga lakang, ug may puzzle karon.",
+  "keywords": "15 puzzle, 15 puzzle online, sliding puzzle, sliding number puzzle, slide puzzle libre, 8 puzzle, puzzle sa numero",
+  "steps": [
+    "Han-aya ang mga numero, laray por laray sugod sa ibabaw nga wala. Ang bakante mahiadto sa ubos nga tuo nga kanto.",
+    "I-tap ang tile nga naa sa samang laray o kolum sa bakante. Mobalhin kini, apil ang tanang tile nga anaa sa taliwala.",
+    "Moasul ang tile kon naa na sa iyang lugar. Usahay kinahanglan nimo kining ibalhin pag-usab sa makadiyot."
+  ],
+  "example": "Ang bakante naa sa tuong tumoy sa laray nga may 5, 6, 7. I-tap ang 5: mobalhin pa-tuo ang tulo ka tile, ug ang bakante naa na sa walang tumoy. Tulo ka lihok ang ihap niana.",
+  "faqs": [
+    {
+      "q": "Masulbad ba ang matag puzzle?",
+      "a": "Oo. Katunga sa tanang posibleng han-ay dili gyod masulbad, busa susihon sa dula ang matag puzzle sa dili pa nimo kini makita."
+    },
+    {
+      "q": "Unsaon pagsulbad sa 15 puzzle?",
+      "a": "Humana ang pinakataas nga laray, dayon ang sunod. Dungan nga isulod ang katapusang duha ka tile sa laray. Kon duha na lang ka laray, trabahoa kada kolum gikan sa wala. Dayon patuyoka ang katapusang tulo ka tile hangtod mohaom."
+    },
+    {
+      "q": "Unsa ang isulti sa mga tabang?",
+      "a": "Ang tabang magmarka sa mga tile nga sunod ug sa ilang mga lugar. Pinduta pag-usab ang buton ug ibalhin sila sa dula didto, aron makita nimo kon unsaon. Bisan pila ka tabang mahimo."
+    },
+    {
+      "q": "Pila ang pinakagamay nga lihok?",
+      "a": "Sa 3×3, human sa matag puzzle isulti sa dula kon pila ra ka lihok ang kinahanglan. Dili gyod molapas sa 31. Sa mas dagkong board, dugay kaayo kining kuwentahon, busa imong kaugalingong lihok ra ang ipakita."
+    },
+    {
+      "q": "Unsa ang puzzle kada adlaw?",
+      "a": "Usa ka 4×4 nga puzzle nga parehas alang sa tanan ug mausab inig tungang gabii."
+    },
+    {
+      "q": "Unsaon pagdula batok sa higala?",
+      "a": "Sulbara ang usa ka puzzle ug pinduta ang “Ipaambit ang resulta”. Ang link moabli sa samang puzzle uban ang imong oras nga pildihon. Dili niini ipakita ang solusyon."
+    },
+    {
+      "q": "Unsay gitipigan sa dula?",
+      "a": "Ang mga tigmo nga wala pa mahuman, ang imong labing paspas nga oras nga walay tabang ug ang sunod-sunod nimong adlaw sa pagdula, niini lang nga browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tanang dula",
+    "languageLabel": "Pinulongan",
+    "skipToContent": "Adto sa dula",
+    "machineDraftNotice": "Burador nga gihubad sa makina. Dawaton ang pagsusi ug mga komento.",
+    "enableJs": "Kinahanglan ang JavaScript aron makadula.",
+    "howToPlay": "Paagi sa pagdula",
+    "exampleLabel": "Pananglitan",
+    "relatedGames": "Susamang dula",
+    "newGame": "Bag-ong puzzle",
+    "share": "Ipaambit ang resulta",
+    "resultShared": "Andam na ipaambit ang resulta.",
+    "shareUnavailable": "Dili mahimo ang pagpaambit niini nga browser.",
+    "fullscreen": "Tibuok screen",
+    "you": "Ikaw",
+    "best": "Labing paspas",
+    "size": "Gidak-on",
+    "friend": "Higala",
+    "newBest": "Bag-ong labing paspas nga oras!",
+    "processedLocally": "Magpabilin ang imong progreso niining device gawas kon mopaambit ka ug link.",
+    "daily": "Puzzle karon",
+    "solved": "Nasulbad!",
+    "time": "Oras",
+    "hint": "Tabang",
+    "hints": "Gigamit nga tabang",
+    "fillIn": "Buhata",
+    "dayStreak": "Sunodsunod nga adlaw",
+    "nextDaily": "Ang sunod nga puzzle moabot inig tungang gabii.",
+    "row": "Laray",
+    "column": "Kolum",
+    "empty": "Blangko",
+    "moves": "Mga lihok",
+    "gameName": "Sliding Puzzle sa Numero",
+    "boardLabel": "Sliding Puzzle sa Numero",
+    "tapHint": "I-tap ang tile nga katungod sa bakante aron mobalhin.",
+    "fewest": "Pinakagamay nga posibleng lihok",
+    "whyTile": "Ang gimarkahang tile ang sunod. Dad-a kini sa lugar nga putolputol ang linya.",
+    "whyPair": "Kining duha ka tile masulod lang nga dungan, ang usa nagsunod gyod sa usa.",
+    "whyEnd": "Tulo na lang ka tile. Patuyoka sila hangtod mohaom."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Jogo do 15",
+  "categoryName": "Lógica e grelhas",
+  "title": "Jogo do 15 online | Puzzle deslizante 3×3, 4×4, 5×5, grátis",
+  "summary": "Deslize as peças até os números ficarem por ordem.",
+  "description": "Jogue o jogo do 15 grátis: ordene os números em 3×3, 4×4 ou 5×5. Mova filas inteiras com um toque, veja pistas para o passo seguinte e tente o desafio diário.",
+  "keywords": "jogo do 15, jogo do 15 online, puzzle deslizante, puzzle de números, quebra-cabeças deslizante, jogo de ordenar números, jogo do 8, jogo do 24",
+  "steps": [
+    "Ponha os números por ordem, linha a linha a partir do canto superior esquerdo. O espaço vazio fica no fim no canto inferior direito.",
+    "Toque numa peça na mesma linha ou coluna do espaço vazio. Ela desliza, juntamente com todas as peças pelo meio.",
+    "Uma peça fica azul quando está no seu lugar. Mais tarde talvez tenha de a tirar de lá por um momento."
+  ],
+  "example": "O espaço vazio está na ponta direita de uma linha com 5, 6, 7. Toque no 5: as três peças deslizam para a direita e o espaço vazio fica na ponta esquerda. Isto conta como três jogadas.",
+  "faqs": [
+    {
+      "q": "Todos os puzzles têm solução?",
+      "a": "Sim. Metade de todas as disposições possíveis não tem solução, por isso o jogo verifica cada puzzle antes de o mostrar."
+    },
+    {
+      "q": "Como se resolve o jogo do 15?",
+      "a": "Acabe a linha de cima e depois a seguinte. As duas últimas peças de uma linha entram juntas. Quando só faltarem duas linhas, avance coluna a coluna a partir da esquerda. Depois, rode as três últimas peças em círculo até encaixarem."
+    },
+    {
+      "q": "O que dizem as pistas?",
+      "a": "Uma pista assinala as peças que vêm a seguir e as casas onde devem ficar. Prima o botão outra vez e o jogo leva-as até lá, para ver como se faz. Pode pedir as pistas que quiser."
+    },
+    {
+      "q": "Qual é o menor número de jogadas?",
+      "a": "No 3×3, o jogo diz depois de cada puzzle com quão poucas jogadas era possível resolvê-lo. Nunca são mais de 31. Em tabuleiros maiores, o cálculo demora demasiado, por isso só aparecem as suas jogadas."
+    },
+    {
+      "q": "O que é o desafio diário?",
+      "a": "Um puzzle 4×4 igual para todos, que muda à meia-noite."
+    },
+    {
+      "q": "Como jogo contra um amigo?",
+      "a": "Resolva um tabuleiro e prima “Partilhar resultado”. A ligação abre o mesmo tabuleiro com o seu tempo para bater. Não mostra a solução."
+    },
+    {
+      "q": "O que é que o jogo guarda?",
+      "a": "As sopas de letras por acabar, os seus melhores tempos sem pistas e os seus dias seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Avançar para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. A sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "newGame": "Novo tabuleiro",
+    "share": "Partilhar resultado",
+    "resultShared": "Resultado pronto a partilhar.",
+    "shareUnavailable": "Não é possível partilhar neste navegador.",
+    "fullscreen": "Ecrã inteiro",
+    "you": "Você",
+    "best": "Recorde",
+    "size": "Tamanho",
+    "friend": "Amigo",
+    "newBest": "Novo melhor tempo!",
+    "processedLocally": "O seu progresso fica neste dispositivo, a menos que partilhe uma ligação.",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Aplicar",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "row": "Linha",
+    "column": "Coluna",
+    "empty": "Vazia",
+    "moves": "Jogadas",
+    "gameName": "Jogo do 15",
+    "boardLabel": "Jogo do 15",
+    "tapHint": "Toque numa peça alinhada com o espaço vazio para a deslizar.",
+    "fewest": "Mínimo de jogadas possível",
+    "whyTile": "A peça assinalada é a seguinte. Leve-a até à casa tracejada.",
+    "whyPair": "Estas duas peças só entram juntas, uma logo atrás da outra.",
+    "whyEnd": "Só faltam três peças. Rode-as em círculo até encaixarem."
+  }
+}
