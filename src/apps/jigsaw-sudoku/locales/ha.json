@@ -1,0 +1,102 @@
+{
+  "name": "Jigsaw Sudoku",
+  "categoryName": "Wasannin dabaru da grid",
+  "title": "Jigsaw Sudoku Online | Kyauta, Sabo Kullum, Babu Zato",
+  "summary": "Sudoku mai yankuna karkatattu maimakon bulo masu murabba'i. Ba sai ka yi zato ba.",
+  "description": "Buga Jigsaw Sudoku kyauta ba tare da zato ba: 6 × 6, 7 × 7 ko 9 × 9, sauƙi ko wuya, sabon wasa kullum da shawarwari masu bayyana dalili.",
+  "keywords": "jigsaw sudoku, jigsaw sudoku online, sudoku marar tsari, chaos sudoku, jigsaw sudoku 6x6, jigsaw sudoku na yau, jigsaw sudoku kyauta",
+  "steps": [
+    "Cika allon don kowane layi da kowane shafi ya ƙunshi kowace lamba sau ɗaya: 1 zuwa 9, 1 zuwa 7 ko 1 zuwa 6, gwargwadon girmansa.",
+    "Yankuna masu launi da iyaka mai kauri suna maye gurbin bulo. Kowane yanki yana da akwatuna daidai da na layi, kuma yana buƙatar kowace lamba sau ɗaya.",
+    "Taɓa akwati sannan lamba; sake taɓa lambar yana cire ta. Da “Bayanai” kana rubuta ƙananan lambobin da ba ka tabbatar ba."
+  ],
+  "example": "A allon 6 × 6, wani yanki yana da 1, 2, 3, 4 da 5 tuni, don haka akwatinsa na ƙarshe shi ne 6, ko yaya siffar yankin take.",
+  "faqs": [
+    {
+      "q": "Mene ne bambanci tsakanin Sudoku da Jigsaw Sudoku?",
+      "a": "Bulo kawai. A Jigsaw Sudoku yankuna ne masu karkatacciyar iyaka, daban a kowane wasa. Layi, shafi da lambobi suna aiki kamar yadda aka saba. Ana kuma kiransa Sudoku marar tsari."
+    },
+    {
+      "q": "Shin akwai lokacin da sai na yi zato?",
+      "a": "A'a. Kafin ka ga wasa, na'urar tana warware shi mataki-mataki daga abin da ake gani a kan allon. Kowane mataki tabbatacce ne, don haka mafita ɗaya ce kawai."
+    },
+    {
+      "q": "Akwai dabarar da take aiki a Jigsaw Sudoku kawai?",
+      "a": "Eh, kwatanta layuka da yankuna. Cikakkun layuka uku suna da lambobi iri ɗaya da cikakkun yankuna uku. Idan yankunan sun rufe layukan in ban da akwati ɗaya a ciki da ɗaya a waje, akwatunan biyun suna da lamba ɗaya. Kowane wasa mai wuya yana da irin wannan biyun akwatuna."
+    },
+    {
+      "q": "Me shawarwari ke gaya mini?",
+      "a": "Shawara tana alamta akwati, tana nuna lambarsa ta gaba da aka tabbatar kuma tana faɗin dalili. Sake danna maɓallin don rubuta ta. Idan wata lamba ba daidai ba ce, shawarar tana nuna ta tukuna."
+    },
+    {
+      "q": "Menene bambanci tsakanin sauƙi da wuya?",
+      "a": "A matakin sauƙi, ya isa ka duba akwati, layi, shafi ko yanki ɗaya a lokaci guda. A matakin wuya, dole ne kuma ka kwatanta su da juna, kuma bayanai suna taimakawa."
+    },
+    {
+      "q": "Me ya sa akwai allon 7 × 7?",
+      "a": "Akwatuna bakwai ba za su iya yin bulo mai murabba'i ko mai tsayi da zai dace da allon 7 × 7 ba, don haka Sudoku na yau da kullum yana tsallake wannan girman. Yankuna karkatattu za su iya samun kowane adadin akwatuna. Yana ɗaukar lokaci fiye da 6 × 6, ya fi 9 × 9 sauri."
+    },
+    {
+      "q": "Yaya zan yi gasa da aboki?",
+      "a": "Warware wasa sai ka danna “Raba sakamako”. Hanyar haɗin tana buɗe wannan wasan tare da lokacinka da za a doke. Ba ta nuna mafitar."
+    },
+    {
+      "q": "Menene wasan yau?",
+      "a": "Wasa ɗaya na 9 × 9 da yake iri ɗaya ga kowa kuma yana canjawa da tsakar dare: sauƙi daga Litinin zuwa Juma'a, da wuya a ƙarshen mako."
+    },
+    {
+      "q": "Menene wasan ke adanawa?",
+      "a": "Wasa ɗaya da ba a gama ba na kowane girma da mataki, mafi kyawun lokutanka ba tare da shawara ba da kwanakinka a jere, a cikin wannan burauzar kawai."
+    }
+  ],
+  "ui": {
+    "allGames": "Duk wasanni",
+    "languageLabel": "Harshe",
+    "skipToContent": "Je zuwa wasa",
+    "machineDraftNotice": "Daftarin fassarar na'ura. Ana maraba da dubawa da gyara.",
+    "enableJs": "Ana buƙatar JavaScript don wasa.",
+    "howToPlay": "Yadda ake wasa",
+    "exampleLabel": "Misali",
+    "relatedGames": "Wasanni masu kama",
+    "newGame": "Sabon wasa",
+    "share": "Raba sakamako",
+    "resultShared": "Sakamakon ya shirya a raba.",
+    "shareUnavailable": "Ba a iya rabawa a wannan burauzar.",
+    "fullscreen": "Cikakken allo",
+    "you": "Kai",
+    "best": "Mafi kyau",
+    "size": "Girma",
+    "friend": "Aboki",
+    "newBest": "Sabon lokaci mafi kyau!",
+    "undo": "Janye",
+    "processedLocally": "Ci gabanka yana nan a wannan na'ura sai dai idan ka raba hanyar haɗi.",
+    "daily": "Wasan yau",
+    "solved": "An warware!",
+    "time": "Lokaci",
+    "hint": "Shawara",
+    "hints": "Shawarwarin da aka yi",
+    "fillIn": "Yi haka",
+    "dayStreak": "Kwanaki a jere",
+    "nextDaily": "Wasan yau na gaba yana zuwa da tsakar dare.",
+    "row": "Layi",
+    "column": "Shafi",
+    "level": "Mataki",
+    "easy": "Sauƙi",
+    "hard": "Wuya",
+    "tapHint": "Taɓa akwati, sannan lamba.",
+    "notes": "Bayanai",
+    "erase": "Goge",
+    "whyWrong": "Wannan lambar ba daidai ba ce.",
+    "gameName": "Jigsaw Sudoku",
+    "boardLabel": "Jigsaw Sudoku",
+    "twice": "Wannan lambar tana nan sau biyu.",
+    "whyLast": "Wannan ne akwati fanko na ƙarshe a layi, shafi ko yankin da aka alamta.",
+    "whyOnly": "Layi, shafi da yanki sun bar wannan lambar kawai.",
+    "whyPlace": "A layi, shafi ko yankin da aka alamta, lambar nan kaɗai ta dace.",
+    "whyTaken": "Akwatuna masu ƙananan lambobi suna buƙatarsu. Bayan haka, wannan kaɗai ya dace.",
+    "area": "Yanki",
+    "given": "Wannan lambar an bayar da ita tun farko.",
+    "whyTwin": "Kwatanta layuka ko shafukan da aka alamta da yankuna daidai yawansu. Akwati biyu sun rage, lambarsu ɗaya.",
+    "whyKept": "Akwatuna masu ƙananan lambobi suna buƙatar wannan. Don haka a layi, shafi ko yankin nan kaɗai ta dace."
+  }
+}

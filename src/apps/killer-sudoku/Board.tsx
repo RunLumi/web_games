@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, type CSSProperties, type KeyboardEvent } from 'react';
 import type { Marks } from '../../lib/game/digit-marks';
 import { digitsIn } from '../../lib/game/digit-sets';
-import { cagePath, boxPath, tintsOf } from './lines';
+import { tintsOf } from '../../lib/game/sudoku';
+import { cagePath, boxPath } from './lines';
 import { clashesOf, fitsIn, nearOf, stateOf, type Hint, type Puzzle } from './rules';
 
 type BoardProps = {
@@ -37,7 +38,7 @@ export function Board(props: BoardProps) {
   const { size, cages, cageOf } = puzzle;
   const board = useRef<HTMLDivElement | null>(null);
   const lines = useMemo(() => ({ cages: cagePath(puzzle), boxes: boxPath(puzzle) }), [puzzle]);
-  const tints = useMemo(() => tintsOf(puzzle), [puzzle]);
+  const tints = useMemo(() => tintsOf(size, cageOf), [puzzle]);
   const states = useMemo(() => cages.map((_, cage) => stateOf(puzzle, marks, cage)), [puzzle, marks]);
   const clashes = useMemo(() => clashesOf(puzzle, marks), [puzzle, marks]);
   const fits = useMemo(() => (hint ? fitsIn(marks, hint) : new Map<number, number>()), [marks, hint]);

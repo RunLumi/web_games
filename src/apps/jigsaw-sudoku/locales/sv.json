@@ -1,0 +1,102 @@
+{
+  "name": "Jigsawsudoku",
+  "categoryName": "Logik- och rutnätsproblem",
+  "title": "Jigsawsudoku online | Gratis, ny varje dag, inga gissningar",
+  "summary": "Sudoku med krokiga områden i stället för fyrkantiga block. Du behöver aldrig gissa.",
+  "description": "Spela jigsawsudoku (oregelbundet sudoku) gratis utan gissningar: 6 × 6, 7 × 7 eller 9 × 9, lätt eller svår, nytt varje dag, tips som förklarar.",
+  "keywords": "jigsawsudoku, jigsaw sudoku online, oregelbundet sudoku, kaossudoku, pusselsudoku, jigsawsudoku 6x6, dagens jigsawsudoku",
+  "steps": [
+    "Fyll brädet så att varje rad och varje kolumn har varje siffra en gång: 1 till 9, 1 till 7 eller 1 till 6, beroende på storleken.",
+    "De färgade områdena med tjock ram ersätter blocken. Varje område har lika många rutor som en rad och ska också ha varje siffra en gång.",
+    "Tryck på en ruta och sedan på en siffra; samma siffra igen tar bort den. Med ”Anteckna” skriver du små siffror som du inte är säker på."
+  ],
+  "example": "På brädet med 6 × 6 har ett område redan 1, 2, 3, 4 och 5, så dess sista ruta är 6, vilken form området än har.",
+  "faqs": [
+    {
+      "q": "Vad är skillnaden mellan sudoku och jigsawsudoku?",
+      "a": "Bara blocken. I jigsawsudoku är de områden med krokig kant, olika i varje pussel. Rader, kolumner och siffror fungerar som vanligt. Det kallas också oregelbundet sudoku eller kaossudoku."
+    },
+    {
+      "q": "Måste jag någonsin gissa?",
+      "a": "Nej. Innan du får se ett pussel löser spelet det steg för steg utifrån det som syns på brädet. Varje steg är säkert, så det finns bara en lösning."
+    },
+    {
+      "q": "Finns det ett knep som bara fungerar i jigsawsudoku?",
+      "a": "Ja, att jämföra linjer med områden. Tre hela rader har samma siffror som tre hela områden. Om områdena täcker raderna utom en ruta och bara sticker ut med en ruta, har de två rutorna samma siffra. Varje svårt pussel har ett sådant par av rutor."
+    },
+    {
+      "q": "Vad berättar tipsen?",
+      "a": "Ett tips markerar en ruta, visar rutans nästa säkra siffra och förklarar varför. Tryck på knappen igen för att skriva in den. Om en siffra är fel visar tipset det först."
+    },
+    {
+      "q": "Vad är skillnaden mellan lätt och svår?",
+      "a": "På lätt räcker det att titta på en ruta, rad, kolumn eller ett område i taget. På svår måste du också jämföra dem med varandra, och anteckningar hjälper."
+    },
+    {
+      "q": "Varför finns det ett bräde på 7 × 7?",
+      "a": "Sju rutor kan inte bilda ett kvadratiskt eller avlångt block som passar på ett bräde på 7 × 7, så vanligt sudoku hoppar över den storleken. Krokiga områden kan ha hur många rutor som helst. Det tar längre tid än 6 × 6 och går snabbare än 9 × 9."
+    },
+    {
+      "q": "Hur spelar jag mot en vän?",
+      "a": "Lös ett pussel och tryck på ”Dela resultat”. Länken öppnar samma pussel med din tid att slå. Den visar inte lösningen."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett pussel på 9 × 9 som är detsamma för alla och byts vid midnatt: lätt måndag till fredag och svårt på helgen."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Ett oavslutat pussel för varje storlek och nivå, dina bästa tider utan tips och dina dagar i rad, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "size": "Storlek",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "undo": "Ångra",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "fillIn": "Gör det",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "hard": "Svår",
+    "tapHint": "Tryck på en ruta och sedan på en siffra.",
+    "notes": "Anteckna",
+    "erase": "Sudda",
+    "whyWrong": "Den här siffran är fel.",
+    "gameName": "Jigsawsudoku",
+    "boardLabel": "Jigsawsudoku",
+    "twice": "Den här siffran finns två gånger.",
+    "whyLast": "Det här är sista tomma rutan i markerad rad, kolumn eller område.",
+    "whyOnly": "Raden, kolumnen och området lämnar bara den här siffran.",
+    "whyPlace": "I markerad rad, kolumn eller område passar siffran bara här.",
+    "whyTaken": "Rutorna med små siffror behöver själva de siffrorna. Sedan passar bara denna här.",
+    "area": "Område",
+    "given": "Den här siffran är given.",
+    "whyTwin": "Jämför markerade rader eller kolumner med lika många områden. Bara två rutor blir över: samma siffra.",
+    "whyKept": "Rutorna med små siffror behöver själva siffran. I raden, kolumnen eller området passar den därför bara här."
+  }
+}

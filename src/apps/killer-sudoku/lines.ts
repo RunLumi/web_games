@@ -1,4 +1,3 @@
-import { neighboursOf } from './rules.ts';
 import type { Net } from './solver.ts';
 
 /** How far inside its cells the line of a cage runs, in cells. */
@@ -49,29 +48,4 @@ export function boxPath({ size, housesOf }: Pick<Net, 'size' | 'housesOf'>): str
       .filter((column) => boxAt(column - 1) !== boxAt(column))
       .map((column) => `M${column} 0V${size}`),
   ].join('');
-}
-
-const TINTS = 4;
-
-/** A tint for each cage, different from its neighbours wherever four tints are enough for that. */
-export function tintsOf({ size, cages, cageOf }: Pick<Net, 'size' | 'cages' | 'cageOf'>): number[] {
-  const near = cages.map(({ cells }, cage) => {
-    const all = cells.flatMap((cell) => neighboursOf(size, cell)).map((cell) => cageOf[cell]);
-    return new Set(all.filter((other) => other !== cage));
-  });
-  const tints: number[] = [];
-  /** Enough tries for every board seen; the lines alone also tell the cages apart. */
-  let tries = 20_000;
-  const visit = (cage: number): boolean => {
-    if (cage === cages.length) return true;
-    for (let turn = 0; turn < TINTS && tries-- > 0; turn++) {
-      const tint = (cage + turn) % TINTS;
-      if ([...near[cage]].some((other) => tints[other] === tint)) continue;
-      tints[cage] = tint;
-      if (visit(cage + 1)) return true;
-      tints.length = cage;
-    }
-    return false;
-  };
-  return visit(0) ? tints : cages.map((_, cage) => cage % TINTS);
 }

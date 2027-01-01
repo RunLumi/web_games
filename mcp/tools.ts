@@ -147,6 +147,18 @@ import {
   stateOf as sumStateOf,
   waysOf as sumWaysOf,
 } from '../src/apps/kakuro/rules.ts';
+import { digitsIn } from '../src/lib/game/digit-sets.ts';
+import {
+  readyHint as readyPieceHint,
+  unpackMarks as unpackPieces,
+} from '../src/apps/jigsaw-sudoku/puzzle.ts';
+import {
+  clashesOf as pieceClashesOf,
+  createPuzzle as createJigsaw,
+  isSolved as isJigsawSolved,
+  kindOf as jigsawKindOf,
+  startMarks as startJigsaw,
+} from '../src/apps/jigsaw-sudoku/rules.ts';
 import {
   readyHint as readyCageHint,
   unpackMarks as unpackCages,
@@ -1648,6 +1660,72 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid Killer Sudoku request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'jigsaw-sudoku',
+    {
+      title: 'Jigsaw Sudoku rules, without guessing',
+      description:
+        'Make a Jigsaw Sudoku (irregular Sudoku) from a seed that never needs a guess, and get the next deduction with its reason. size is 6, 7 or 9; level is easy or hard. Cells count from 0, row by row from the top left. areas gives the number of the area of each cell, one digit for each cell; every row, column and area has each digit from 1 to size once. givens and digits have one digit for each cell, 0 for an empty one; leave digits out for a new puzzle, and keep the given digits in it. clashes lists the cells whose digit is there twice. A wrong digit is the first thing the hint names, with digit 0. because lists the cells that show why a digit is certain; keeps lists cells that need the named digits for themselves; twin is a cell that must have the same digit. next.digits is the board after the hint. Set solve to true to get the solution too.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => jigsawKindOf(size, 'easy') >= 0, 'Use 6, 7 or 9.')
+          .default(6),
+        level: z.enum(['easy', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        digits: z.string().max(81).regex(/^\d*$/).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, digits: sent, solve }) => {
+      try {
+        const puzzle = createJigsaw(jigsawKindOf(size, level), seed);
+        const marks = sent === undefined ? startJigsaw(puzzle) : unpackPieces(puzzle, sent);
+        if (!marks) {
+          throw new RangeError(
+            `digits needs ${size * size} digits from 0 to ${size}, 0 for an empty cell, with every given digit in its place.`,
+          );
+        }
+        const hint = readyPieceHint(puzzle, marks);
+        const result = {
+          size,
+          level,
+          seed,
+          areas: puzzle.areas.join(''),
+          givens: puzzle.givens.join(''),
+          digits: marks.digits.join(''),
+          clashes: [...pieceClashesOf(puzzle, marks)].toSorted((one, two) => one - two),
+          solved: isJigsawSolved(puzzle, marks),
+          next: hint && {
+            reason: hint.reason,
+            cell: hint.cell,
+            digit: hint.digit,
+            because: hint.because,
+            ...(hint.reason === 'twin' ? { twin: hint.twin } : {}),
+            ...(hint.reason !== 'wrong' && hint.keeps
+              ? {
+                  keeps: [...hint.keeps].map(([cell, mask]) => ({ cell, digits: digitsIn(mask) })),
+                }
+              : {}),
+            digits: hint.after.digits.join(''),
+          },
+          ...(solve ? { solution: puzzle.solution.join('') } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid Jigsaw Sudoku request.',
             },
           ],
         };

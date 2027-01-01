@@ -62,6 +62,7 @@ const gameSlugs = [
   'futoshiki',
   'binary-puzzle',
   'killer-sudoku',
+  'jigsaw-sudoku',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',
@@ -160,6 +161,7 @@ const allowedSharedTerms = new Set([
   'Hashi',
   'Kakuro',
   'Killer Sudoku',
+  'Jigsaw Sudoku',
   'Star Battle',
   'Futoshiki',
   'Google',
@@ -332,6 +334,7 @@ test('no new game is made in Vietnamese', () => {
   assert.ok(made.length <= 28 + 8, `one of these is new: ${made.join(', ')}`);
   assert.ok(!made.includes('binary-puzzle'));
   assert.ok(!made.includes('killer-sudoku'));
+  assert.ok(!made.includes('jigsaw-sudoku'));
 });
 
 test('every published game has a distinct title for each of its locale routes', () => {

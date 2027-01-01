@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { boxPath, cagePath, tintsOf } from '../src/apps/killer-sudoku/lines.ts';
+import { boxPath, cagePath } from '../src/apps/killer-sudoku/lines.ts';
 import {
   dailyNumber,
   dailyPuzzleOf,
@@ -17,7 +17,6 @@ import {
   isSolved,
   kindOf,
   kinds,
-  neighboursOf,
   startMarks,
   stateOf,
   waysOf,
@@ -29,6 +28,7 @@ import { solve, totalOf } from '../src/apps/killer-sudoku/solver.ts';
 import { dayNumber } from '../src/lib/game/days.ts';
 import { packMarks, toggleNote, type Marks } from '../src/lib/game/digit-marks.ts';
 import { digitsIn } from '../src/lib/game/digit-sets.ts';
+import { neighboursOf, tintsOf } from '../src/lib/game/sudoku.ts';
 
 const allKinds = kinds.map((_, kind) => kind);
 /** Enough seeds to meet every reason, few enough to stay quick. */
@@ -377,7 +377,7 @@ test('the list of ways has every set of digits and nothing else', () => {
 test('neighbouring cages have different papers, and the lines stay on the board', () => {
   for (const puzzle of puzzles) {
     const { size, cageOf } = puzzle;
-    const tints = tintsOf(puzzle);
+    const tints = tintsOf(size, cageOf);
     for (const cell of cageOf.keys()) {
       for (const next of neighboursOf(size, cell)) {
         if (cageOf[cell] === cageOf[next]) continue;

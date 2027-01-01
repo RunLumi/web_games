@@ -14,6 +14,7 @@ const lifecycle = {
     G009: 'futoshiki',
     G013: 'binary-puzzle',
     G003: 'killer-sudoku',
+    G044: 'jigsaw-sudoku',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',

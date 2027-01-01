@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku irrégulier",
+  "categoryName": "Logique et grilles",
+  "title": "Sudoku irrégulier en ligne | Gratuit, chaque jour, sans hasard",
+  "summary": "Un sudoku avec des zones tordues à la place des blocs carrés. Jamais besoin de deviner.",
+  "description": "Sudoku irrégulier (jigsaw) gratuit, sans deviner : 6 × 6, 7 × 7 ou 9 × 9, facile ou difficile, une grille par jour et des indices expliqués.",
+  "keywords": "sudoku irrégulier, sudoku irrégulier en ligne, jigsaw sudoku, sudoku chaos, sudoku à zones irrégulières, sudoku irrégulier 6x6, sudoku irrégulier du jour",
+  "steps": [
+    "Remplissez la grille pour que chaque ligne et chaque colonne contienne chaque chiffre une fois : de 1 à 9, de 1 à 7 ou de 1 à 6, selon la taille.",
+    "Les zones colorées au bord épais remplacent les blocs. Chaque zone compte autant de cases qu’une ligne et doit elle aussi contenir chaque chiffre une fois.",
+    "Touchez une case puis un chiffre ; le même chiffre à nouveau l’efface. Avec « Notes », vous écrivez en petit les chiffres dont vous doutez."
+  ],
+  "example": "Sur la grille 6 × 6, une zone contient déjà 1, 2, 3, 4 et 5 : sa dernière case vaut donc 6, quelle que soit la forme de la zone.",
+  "faqs": [
+    {
+      "q": "Quelle est la différence entre le Sudoku et le Sudoku irrégulier ?",
+      "a": "Seulement les blocs. Au Sudoku irrégulier, ce sont des zones au contour tordu, différentes à chaque grille. Lignes, colonnes et chiffres fonctionnent comme d’habitude. On l’appelle aussi Sudoku jigsaw ou Sudoku chaos."
+    },
+    {
+      "q": "Faut-il parfois deviner ?",
+      "a": "Non. Avant de vous montrer une grille, le jeu la résout pas à pas à partir de ce qui est visible sur le plateau. Chaque étape est certaine : il n’y a donc qu’une seule solution."
+    },
+    {
+      "q": "Existe-t-il une astuce propre au Sudoku irrégulier ?",
+      "a": "Oui, comparer des lignes avec des zones. Trois lignes complètes contiennent les mêmes chiffres que trois zones complètes. Si les zones recouvrent les lignes à l’exception d’une case à l’intérieur et d’une case à l’extérieur, ces deux cases portent le même chiffre. Chaque grille difficile a une telle paire de cases."
+    },
+    {
+      "q": "Que disent les indices ?",
+      "a": "Un indice désigne une case, montre son prochain chiffre certain et explique pourquoi. Appuyez à nouveau sur le bouton pour l’écrire. Si un chiffre est faux, l’indice le signale d’abord."
+    },
+    {
+      "q": "Quelle est la différence entre facile et difficile ?",
+      "a": "En facile, il suffit d’examiner une case, une ligne, une colonne ou une zone à la fois. En difficile, il faut aussi les comparer entre elles, et les notes aident."
+    },
+    {
+      "q": "Pourquoi y a-t-il une grille de 7 × 7 ?",
+      "a": "Sept cases ne peuvent pas former un bloc carré ou rectangulaire qui entre dans une grille de 7 × 7 : le Sudoku classique saute donc cette taille. Les zones tordues peuvent avoir n’importe quel nombre de cases. Elle demande plus de temps que la 6 × 6 et moins que la 9 × 9."
+    },
+    {
+      "q": "Comment jouer contre un ami ?",
+      "a": "Résolvez une grille et appuyez sur « Partager le résultat ». Le lien ouvre la même grille avec votre temps à battre. Il ne montre pas la solution."
+    },
+    {
+      "q": "Qu’est-ce que la grille du jour ?",
+      "a": "Une grille de 9 × 9, identique pour tous, qui change à minuit : facile du lundi au vendredi et difficile le week-end."
+    },
+    {
+      "q": "Qu’enregistre le jeu ?",
+      "a": "Une grille inachevée par taille et par niveau, vos meilleurs temps sans indice et vos jours d’affilée, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle grille",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "you": "Vous",
+    "best": "Record",
+    "size": "Taille",
+    "friend": "Ami",
+    "newBest": "Nouveau record !",
+    "undo": "Annuler",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "time": "Temps",
+    "hint": "Indice",
+    "hints": "Indices utilisés",
+    "fillIn": "Appliquer",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "row": "Ligne",
+    "column": "Colonne",
+    "level": "Niveau",
+    "easy": "Facile",
+    "hard": "Difficile",
+    "tapHint": "Touchez une case, puis un chiffre.",
+    "notes": "Notes",
+    "erase": "Effacer",
+    "whyWrong": "Ce chiffre est faux.",
+    "gameName": "Sudoku irrégulier",
+    "boardLabel": "Sudoku irrégulier",
+    "twice": "Ce chiffre est en double.",
+    "whyLast": "C’est la dernière case vide de la ligne, colonne ou zone marquée.",
+    "whyOnly": "La ligne, la colonne et la zone ne laissent que ce chiffre.",
+    "whyPlace": "Dans la ligne, colonne ou zone marquée, ce chiffre ne va qu’ici.",
+    "whyTaken": "Les cases à petits chiffres ont besoin de ces chiffres. Ensuite, seul celui-ci va ici.",
+    "area": "Zone",
+    "given": "Ce chiffre est donné.",
+    "whyTwin": "Comparez les lignes ou colonnes marquées à autant de zones. Il ne reste que deux cases : même chiffre.",
+    "whyKept": "Les petits chiffres réservent celui-ci. Dans la ligne, colonne ou zone marquée, il ne va qu’ici."
+  }
+}

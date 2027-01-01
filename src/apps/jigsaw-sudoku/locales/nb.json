@@ -1,0 +1,102 @@
+{
+  "name": "Jigsaw Sudoku",
+  "categoryName": "Logikk- og rutenettoppgaver",
+  "title": "Jigsaw Sudoku på nett | Gratis, ny hver dag, uten gjetting",
+  "summary": "Sudoku med skjeve områder i stedet for firkantede bokser. Du trenger aldri å gjette.",
+  "description": "Spill Jigsaw Sudoku (uregelmessig sudoku) gratis uten gjetting: 6 × 6, 7 × 7 eller 9 × 9, lett eller vanskelig, ny hver dag, hint som forklarer.",
+  "keywords": "jigsaw sudoku, jigsaw sudoku på nett, uregelmessig sudoku, kaossudoku, puslespillsudoku, jigsaw sudoku 6x6, daglig jigsaw sudoku",
+  "steps": [
+    "Fyll brettet slik at hver rad og hver kolonne har hvert siffer én gang: 1 til 9, 1 til 7 eller 1 til 6, alt etter størrelsen.",
+    "De fargede områdene med tykk ramme tar plassen til boksene. Hvert område har like mange ruter som en rad og skal også ha hvert siffer én gang.",
+    "Trykk på en rute og så på et siffer; samme siffer en gang til fjerner det. Med «Notater» skriver du små siffer som du ikke er sikker på."
+  ],
+  "example": "På brettet med 6 × 6 har et område allerede 1, 2, 3, 4 og 5, så den siste ruten er 6, uansett hvilken form området har.",
+  "faqs": [
+    {
+      "q": "Hva er forskjellen på Sudoku og Jigsaw Sudoku?",
+      "a": "Bare boksene. I Jigsaw Sudoku er de områder med skjev kant, forskjellige i hver oppgave. Rader, kolonner og siffer virker som vanlig. Det kalles også uregelmessig sudoku eller kaossudoku."
+    },
+    {
+      "q": "Må jeg noen gang gjette?",
+      "a": "Nei. Før du får se en oppgave, løser spillet den steg for steg ut fra det som synes på brettet. Hvert steg er sikkert, så det finnes bare én løsning."
+    },
+    {
+      "q": "Finnes det et knep som bare virker i Jigsaw Sudoku?",
+      "a": "Ja, å sammenligne linjer med områder. Tre fulle rader har de samme sifrene som tre fulle områder. Dekker områdene radene bortsett fra én rute og stikker bare én rute utenfor dem, har de to rutene samme siffer. Hver vanskelige oppgave har et slikt par ruter."
+    },
+    {
+      "q": "Hva forteller hintene?",
+      "a": "Et hint markerer en rute, viser det neste sikre sifferet der og forklarer hvorfor. Trykk på knappen igjen for å skrive det. Er et siffer feil, viser hintet det først."
+    },
+    {
+      "q": "Hva er forskjellen på lett og vanskelig?",
+      "a": "På lett holder det å se på én rute, rad, kolonne eller ett område om gangen. På vanskelig må du også sammenligne dem med hverandre, og notater hjelper."
+    },
+    {
+      "q": "Hvorfor finnes det et brett på 7 × 7?",
+      "a": "Sju ruter kan ikke danne en kvadratisk eller avlang boks som passer på et brett på 7 × 7, så vanlig sudoku hopper over denne størrelsen. Skjeve områder kan ha hvilket som helst antall ruter. Det tar lengre tid enn 6 × 6 og går raskere enn 9 × 9."
+    },
+    {
+      "q": "Hvordan spiller jeg mot en venn?",
+      "a": "Løs en oppgave og trykk på «Del resultat». Lenken åpner den samme oppgaven med tiden din å slå. Den viser ikke løsningen."
+    },
+    {
+      "q": "Hva er dagens oppgave?",
+      "a": "En oppgave på 9 × 9 som er lik for alle og byttes ved midnatt: lett fra mandag til fredag og vanskelig i helgen."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Én uferdig oppgave for hver størrelse og hvert nivå, bestetidene dine uten hint og dager på rad, bare i denne nettleseren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Ny oppgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "you": "Du",
+    "best": "Rekord",
+    "size": "Størrelse",
+    "friend": "Venn",
+    "newBest": "Ny bestetid!",
+    "undo": "Angre",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brukte hint",
+    "fillIn": "Gjør det",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "row": "Rad",
+    "column": "Kolonne",
+    "level": "Nivå",
+    "easy": "Lett",
+    "hard": "Vanskelig",
+    "tapHint": "Trykk på en rute og så på et siffer.",
+    "notes": "Notater",
+    "erase": "Slett",
+    "whyWrong": "Dette sifferet er feil.",
+    "gameName": "Jigsaw Sudoku",
+    "boardLabel": "Jigsaw Sudoku",
+    "twice": "Dette sifferet står to ganger.",
+    "whyLast": "Dette er den siste tomme ruten i markert rad, kolonne eller område.",
+    "whyOnly": "Raden, kolonnen og området gir bare dette sifferet.",
+    "whyPlace": "I markert rad, kolonne eller område passer sifferet bare her.",
+    "whyTaken": "Rutene med små siffer trenger de sifrene selv. Da passer bare dette her.",
+    "area": "Område",
+    "given": "Dette sifferet er oppgitt.",
+    "whyTwin": "Sammenlign markerte rader eller kolonner med like mange områder. Bare to ruter blir til overs: samme siffer.",
+    "whyKept": "Rutene med små siffer trenger dette sifferet selv. I raden, kolonnen eller området passer det derfor bare her."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku neamhrialta",
+  "categoryName": "Míreanna mearaí loighic agus eangaí",
+  "title": "Sudoku neamhrialta ar líne | Saor in aisce gach lá, gan tomhas",
+  "summary": "Sudoku le limistéir cham in áit boscaí cearnacha. Ní gá duit buille faoi thuairim a thabhairt riamh.",
+  "description": "Imir Sudoku neamhrialta (jigsaw) saor in aisce, gan tomhas: 6 × 6, 7 × 7 nó 9 × 9, éasca nó deacair, puzal nua gach lá agus leideanna le míniú.",
+  "keywords": "sudoku neamhrialta, sudoku neamhrialta ar líne, jigsaw sudoku, irregular sudoku, sudoku le limistéir neamhrialta, sudoku neamhrialta 6x6, sudoku neamhrialta laethúil",
+  "steps": [
+    "Líon an clár sa chaoi go mbeidh gach digit uair amháin i ngach ró agus i ngach colún: 1 go 9, 1 go 7 nó 1 go 6, ag brath ar an méid.",
+    "Tagann na limistéir dhaite le himlíne thiubh in áit na mboscaí. Tá an oiread ceall i ngach limistéar is atá i ró, agus ní mór gach digit a bheith ann uair amháin freisin.",
+    "Tapáil cill agus ansin digit; baineann an digit chéanna arís í. Le “Nótaí” scríobhann tú digití beaga nach bhfuil tú cinnte fúthu."
+  ],
+  "example": "Ar an gclár 6 × 6, tá 1, 2, 3, 4 agus 5 i limistéar cheana, mar sin is é 6 atá sa chill dheireanach, is cuma cén cruth atá ar an limistéar.",
+  "faqs": [
+    {
+      "q": "Cad é an difríocht idir Sudoku agus Sudoku neamhrialta?",
+      "a": "Na boscaí amháin. In Sudoku neamhrialta is limistéir le himlíne cham iad, difriúil i ngach puzal. Oibríonn rónna, colúin agus digití mar is gnách. Tugtar Jigsaw Sudoku air freisin."
+    },
+    {
+      "q": "An mbeidh orm buille faoi thuairim a thabhairt riamh?",
+      "a": "Ní bheidh. Sula bhfeiceann tú puzal, réitíonn an cluiche céim ar chéim é ón méid atá le feiceáil ar an gclár. Tá gach céim cinnte, mar sin níl ach réiteach amháin ann."
+    },
+    {
+      "q": "An bhfuil cleas ann nach n-oibríonn ach in Sudoku neamhrialta?",
+      "a": "Tá, línte a chur i gcomparáid le limistéir. Tá na digití céanna i dtrí ró iomlána agus atá i dtrí limistéar iomlána. Má chlúdaíonn na limistéir na rónna ach amháin cill amháin taobh istigh agus cill amháin taobh amuigh, tá an digit chéanna sa dá chill sin. Tá péire ceall mar sin i ngach puzal deacair."
+    },
+    {
+      "q": "Cad a insíonn na leideanna dom?",
+      "a": "Marcálann leid cill, taispeánann sí an chéad digit chinnte eile inti agus deir sí cén fáth. Brúigh an cnaipe arís chun í a scríobh. Má tá digit mhícheart ann, taispeánann an leid é sin ar dtús."
+    },
+    {
+      "q": "Cad é an difríocht idir éasca agus deacair?",
+      "a": "Ar an leibhéal éasca, is leor féachaint ar chill, ró, colún nó limistéar amháin ag an am. Ar an leibhéal deacair, ní mór iad a chur i gcomparáid lena chéile freisin, agus cabhraíonn nótaí."
+    },
+    {
+      "q": "Cén fáth a bhfuil clár 7 × 7 ann?",
+      "a": "Ní féidir le seacht gcill bosca cearnach ná dronuilleogach a dhéanamh a d’oirfeadh do chlár 7 × 7, mar sin fágann an gnáth-Sudoku an méid seo ar lár. Is féidir líon ar bith ceall a bheith i limistéir cham. Tógann sé níos faide ná 6 × 6 agus tá sé níos tapúla ná 9 × 9."
+    },
+    {
+      "q": "Conas a imrím in aghaidh carad?",
+      "a": "Réitigh puzal agus brúigh “Comhroinn toradh”. Osclaíonn an nasc an puzal céanna le d’am le sárú. Ní thaispeánann sé an réiteach."
+    },
+    {
+      "q": "Cad é an puzal laethúil?",
+      "a": "Puzal 9 × 9 amháin atá mar an gcéanna do chách agus a athraíonn ag meán oíche: éasca ó Luan go hAoine agus deacair ag an deireadh seachtaine."
+    },
+    {
+      "q": "Cad a shábhálann an cluiche?",
+      "a": "Puzal neamhchríochnaithe amháin de gach méid agus leibhéal, na hamanna is fearr atá agat gan leideanna agus do laethanta as a chéile, sa bhrabhsálaí seo amháin."
+    }
+  ],
+  "ui": {
+    "allGames": "Gach cluiche",
+    "languageLabel": "Teanga",
+    "skipToContent": "Téigh chuig an gcluiche",
+    "machineDraftNotice": "Dréacht meaisínaistrithe. Fáilte roimh athbhreithniú agus moltaí.",
+    "enableJs": "Tá JavaScript de dhíth chun imirt.",
+    "howToPlay": "Conas a imirt",
+    "exampleLabel": "Sampla",
+    "relatedGames": "Cluichí gaolmhara",
+    "newGame": "Puzal nua",
+    "share": "Comhroinn toradh",
+    "resultShared": "Tá an toradh réidh le comhroinnt.",
+    "shareUnavailable": "Níl comhroinnt ar fáil sa bhrabhsálaí seo.",
+    "fullscreen": "Lánscáileán",
+    "you": "Tusa",
+    "best": "Is fearr",
+    "size": "Méid",
+    "friend": "Cara",
+    "newBest": "Am is fearr nua!",
+    "undo": "Cealaigh",
+    "processedLocally": "Fanann do dhul chun cinn ar an ngléas seo mura gcomhroinneann tú nasc.",
+    "daily": "Puzal an lae",
+    "solved": "Réitithe!",
+    "time": "Am",
+    "hint": "Leid",
+    "hints": "Leideanna úsáidte",
+    "fillIn": "Déan é",
+    "dayStreak": "Laethanta as a chéile",
+    "nextDaily": "Tiocfaidh an chéad phuzal laethúil eile ag meán oíche.",
+    "row": "Ró",
+    "column": "Colún",
+    "level": "Leibhéal",
+    "easy": "Éasca",
+    "hard": "Deacair",
+    "tapHint": "Tapáil cill, ansin digit.",
+    "notes": "Nótaí",
+    "erase": "Scrios",
+    "whyWrong": "Tá an digit seo mícheart.",
+    "gameName": "Sudoku neamhrialta",
+    "boardLabel": "Sudoku neamhrialta",
+    "twice": "Tá an digit seo ann faoi dhó.",
+    "whyLast": "Seo an chill fholamh dheireanach sa ró, colún nó limistéar marcáilte.",
+    "whyOnly": "Ní fhágann an ró, an colún ná an limistéar ach an digit seo.",
+    "whyPlace": "Sa ró, colún nó limistéar marcáilte, ní oireann an digit seo ach anseo.",
+    "whyTaken": "Teastaíonn na digití beaga ó na cealla ina bhfuil siad. Ní oireann ach í seo anseo ansin.",
+    "area": "Limistéar",
+    "given": "Tá an digit seo tugtha.",
+    "whyTwin": "Cuir na rónna nó colúin mharcáilte i gcomparáid le líon céanna limistéar. Dhá chill fágtha: digit chéanna.",
+    "whyKept": "Teastaíonn í seo ó chealla na ndigití beaga. Sa ró, colún nó limistéar marcáilte, anseo amháin."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku Jigsaw",
+  "categoryName": "Teka-teki logika dan kisi",
+  "title": "Sudoku Jigsaw Online | Gratis, Baru Tiap Hari, Tanpa Tebak",
+  "summary": "Sudoku dengan wilayah berliku, bukan blok persegi. Kamu tidak perlu menebak.",
+  "description": "Main Sudoku Jigsaw (sudoku tidak beraturan) gratis tanpa menebak: 6 × 6, 7 × 7, atau 9 × 9, mudah atau sulit, soal baru tiap hari, petunjuk beralasan.",
+  "keywords": "sudoku jigsaw, sudoku jigsaw online, sudoku tidak beraturan, sudoku chaos, sudoku jigsaw 6x6, sudoku jigsaw harian, jigsaw sudoku",
+  "steps": [
+    "Isi papan sehingga setiap baris dan setiap kolom memuat tiap angka satu kali: 1 sampai 9, 1 sampai 7, atau 1 sampai 6, tergantung ukurannya.",
+    "Wilayah berwarna dengan garis tebal menggantikan blok. Setiap wilayah punya kotak sebanyak satu baris dan juga harus memuat tiap angka satu kali.",
+    "Ketuk kotak lalu angka; angka yang sama sekali lagi menghapusnya. Dengan “Catatan” kamu menulis angka kecil yang belum kamu yakini."
+  ],
+  "example": "Di papan 6 × 6, sebuah wilayah sudah berisi 1, 2, 3, 4, dan 5, jadi kotak terakhirnya berisi 6, apa pun bentuk wilayahnya.",
+  "faqs": [
+    {
+      "q": "Apa beda Sudoku dan Sudoku Jigsaw?",
+      "a": "Hanya bloknya. Di Sudoku Jigsaw, blok diganti wilayah bergaris tepi berliku yang berbeda di setiap soal. Baris, kolom, dan angka berlaku seperti biasa. Disebut juga sudoku tidak beraturan atau sudoku chaos."
+    },
+    {
+      "q": "Apakah saya pernah harus menebak?",
+      "a": "Tidak. Sebelum teka-teki ditampilkan, game menyelesaikannya langkah demi langkah dari apa yang terlihat di papan. Setiap langkah pasti, jadi solusinya hanya satu."
+    },
+    {
+      "q": "Adakah trik yang hanya berlaku di Sudoku Jigsaw?",
+      "a": "Ada: membandingkan garis dengan wilayah. Tiga baris penuh memuat angka yang sama dengan tiga wilayah penuh. Jika wilayah itu menutupi baris tersebut kecuali satu kotak di dalam dan satu di luar, kedua kotak itu berisi angka yang sama. Setiap soal sulit punya pasangan kotak seperti itu."
+    },
+    {
+      "q": "Apa yang ditunjukkan petunjuk?",
+      "a": "Petunjuk menandai satu kotak, menunjukkan angka pasti berikutnya, dan menjelaskan alasannya. Tekan tombolnya lagi untuk menulisnya. Jika ada angka yang salah, itu ditunjukkan lebih dulu."
+    },
+    {
+      "q": "Apa bedanya mudah dan sulit?",
+      "a": "Pada tingkat mudah, cukup melihat satu kotak, baris, kolom, atau wilayah setiap kali. Pada tingkat sulit, kamu juga harus membandingkannya satu sama lain, dan catatan sangat membantu."
+    },
+    {
+      "q": "Mengapa ada papan 7 × 7?",
+      "a": "Tujuh kotak tidak bisa membentuk blok persegi atau persegi panjang yang pas di papan 7 × 7, jadi Sudoku biasa melewatkan ukuran ini. Wilayah berliku bisa terdiri dari berapa pun kotak. Waktunya lebih lama daripada 6 × 6 dan lebih cepat daripada 9 × 9."
+    },
+    {
+      "q": "Bagaimana cara bermain melawan teman?",
+      "a": "Selesaikan sebuah teka-teki lalu tekan “Bagikan hasil”. Tautannya membuka teka-teki yang sama dengan waktumu untuk dikalahkan. Solusinya tidak ditampilkan."
+    },
+    {
+      "q": "Apa itu teka-teki harian?",
+      "a": "Satu teka-teki 9 × 9 yang sama untuk semua orang dan berganti tengah malam: mudah dari Senin sampai Jumat dan sulit di akhir pekan."
+    },
+    {
+      "q": "Apa yang disimpan game ini?",
+      "a": "Satu teka-teki belum selesai untuk tiap ukuran dan tingkat, waktu terbaikmu tanpa petunjuk, dan jumlah hari beruntun, hanya di peramban ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Soal baru",
+    "share": "Bagikan hasil",
+    "resultShared": "Hasil siap dibagikan.",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Ukuran",
+    "friend": "Teman",
+    "newBest": "Rekor waktu baru!",
+    "undo": "Urungkan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "time": "Waktu",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk dipakai",
+    "fillIn": "Lakukan",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "row": "Baris",
+    "column": "Kolom",
+    "level": "Tingkat",
+    "easy": "Mudah",
+    "hard": "Sulit",
+    "tapHint": "Ketuk kotak, lalu angka.",
+    "notes": "Catatan",
+    "erase": "Hapus",
+    "whyWrong": "Angka ini salah.",
+    "gameName": "Sudoku Jigsaw",
+    "boardLabel": "Sudoku Jigsaw",
+    "twice": "Angka ini muncul dua kali.",
+    "whyLast": "Ini kotak kosong terakhir di baris, kolom, atau wilayah bertanda.",
+    "whyOnly": "Baris, kolom, dan wilayah hanya menyisakan angka ini.",
+    "whyPlace": "Di baris/kolom/wilayah bertanda, angka ini hanya pas di sini.",
+    "whyTaken": "Kotak berangka kecil butuh angka-angka itu sendiri. Jadi hanya angka ini yang pas di sini.",
+    "area": "Wilayah",
+    "given": "Angka ini sudah ada sejak awal.",
+    "whyTwin": "Bandingkan baris atau kolom bertanda dengan wilayah sebanyak itu. Sisa dua kotak saja, jadi angkanya sama.",
+    "whyKept": "Kotak berangka kecil butuh angka ini sendiri. Jadi di baris/kolom/wilayah bertanda, hanya pas di sini."
+  }
+}

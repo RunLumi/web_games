@@ -56,6 +56,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'star-battle',
       'futoshiki',
       'killer-sudoku',
+      'jigsaw-sudoku',
       'binary-puzzle',
       'minesweeper',
       'mobile-aim-trainer',

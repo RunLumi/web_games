@@ -1,0 +1,102 @@
+{
+  "name": "Onreëlmatige Sudoku",
+  "categoryName": "Logika- en roosterraaisels",
+  "title": "Onreëlmatige Sudoku aanlyn | Gratis, elke dag nuut, sonder raai",
+  "summary": "Sudoku met skewe gebiede in plaas van vierkantige blokke. Jy hoef nooit te raai nie.",
+  "description": "Speel onreëlmatige Sudoku (Jigsaw Sudoku) gratis, sonder raai: 6 × 6, 7 × 7 of 9 × 9, maklik of moeilik, elke dag nuut, met wenke wat sê hoekom.",
+  "keywords": "onreëlmatige sudoku, jigsaw sudoku, jigsaw sudoku aanlyn, legkaart sudoku, chaos sudoku, jigsaw sudoku 6x6, daaglikse jigsaw sudoku",
+  "steps": [
+    "Vul die bord so in dat elke ry en elke kolom elke syfer een keer het: 1 tot 9, 1 tot 7 of 1 tot 6, na gelang van die grootte.",
+    "Die gekleurde gebiede met ’n dik rand neem die plek van die blokke in. Elke gebied het soveel blokkies soos ’n ry en moet ook elke syfer een keer hê.",
+    "Tik op ’n blokkie en dan op ’n syfer; dieselfde syfer weer haal dit weg. Met “Notas” skryf jy klein syfers waaroor jy nie seker is nie."
+  ],
+  "example": "Op die bord van 6 × 6 het ’n gebied reeds 1, 2, 3, 4 en 5, dus is die laaste blokkie 6, wat ook al die vorm van die gebied is.",
+  "faqs": [
+    {
+      "q": "Wat is die verskil tussen Sudoku en onreëlmatige Sudoku?",
+      "a": "Net die blokke. In onreëlmatige Sudoku is hulle gebiede met ’n skewe rand, anders in elke legkaart. Rye, kolomme en syfers werk soos gewoonlik. Dit word ook Jigsaw Sudoku of chaos-Sudoku genoem."
+    },
+    {
+      "q": "Moet ek ooit raai?",
+      "a": "Nee. Voordat jy ’n legkaart sien, los die speletjie dit stap vir stap op uit wat op die bord sigbaar is. Elke stap is seker, dus is daar net een oplossing."
+    },
+    {
+      "q": "Is daar ’n truuk wat net in onreëlmatige Sudoku werk?",
+      "a": "Ja, vergelyk lyne met gebiede. Drie vol rye het dieselfde syfers as drie vol gebiede. As die gebiede die rye bedek behalwe vir een blokkie, en net met een blokkie buite die rye uitsteek, het daardie twee blokkies dieselfde syfer. Elke moeilike legkaart het so ’n paar blokkies."
+    },
+    {
+      "q": "Wat sê die wenke vir my?",
+      "a": "’n Wenk merk ’n blokkie, wys die volgende seker syfer daarvan en sê hoekom. Druk die knoppie weer om dit in te skryf. As ’n syfer verkeerd is, wys die wenk dit eerste."
+    },
+    {
+      "q": "Wat is die verskil tussen maklik en moeilik?",
+      "a": "Op maklik is dit genoeg om na een blokkie, ry, kolom of gebied op ’n slag te kyk. Op moeilik moet jy hulle ook met mekaar vergelyk, en notas help."
+    },
+    {
+      "q": "Hoekom is daar ’n bord van 7 × 7?",
+      "a": "Sewe blokkies kan nie ’n vierkantige of reghoekige blok vorm wat op ’n bord van 7 × 7 pas nie, daarom slaan gewone Sudoku hierdie grootte oor. Skewe gebiede kan enige getal blokkies hê. Dit neem langer as 6 × 6 en is vinniger as 9 × 9."
+    },
+    {
+      "q": "Hoe speel ek teen ’n vriend?",
+      "a": "Los ’n legkaart op en druk “Deel uitslag”. Die skakel maak dieselfde legkaart oop met jou tyd om te klop. Dit wys nie die oplossing nie."
+    },
+    {
+      "q": "Wat is die daaglikse legkaart?",
+      "a": "Een legkaart van 9 × 9 wat vir almal dieselfde is en om middernag verander: maklik van Maandag tot Vrydag en moeilik oor die naweek."
+    },
+    {
+      "q": "Wat stoor die speletjie?",
+      "a": "Een onvoltooide legkaart van elke grootte en vlak, jou beste tye sonder wenke en jou dae na mekaar, net in hierdie blaaier."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle speletjies",
+    "languageLabel": "Taal",
+    "skipToContent": "Gaan na speletjie",
+    "machineDraftNotice": "Masjienvertaalde konsep. Terugvoer en regstellings is welkom.",
+    "enableJs": "JavaScript is nodig om te speel.",
+    "howToPlay": "Hoe om te speel",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Verwante speletjies",
+    "newGame": "Nuwe legkaart",
+    "share": "Deel uitslag",
+    "resultShared": "Uitslag gereed om te deel.",
+    "shareUnavailable": "Deel is nie in hierdie blaaier beskikbaar nie.",
+    "fullscreen": "Volskerm",
+    "you": "Jy",
+    "best": "Rekord",
+    "size": "Grootte",
+    "friend": "Vriend",
+    "newBest": "Nuwe beste tyd!",
+    "undo": "Ontdoen",
+    "processedLocally": "Jou vordering bly op hierdie toestel, tensy jy ’n skakel deel.",
+    "daily": "Daaglikse legkaart",
+    "solved": "Opgelos!",
+    "time": "Tyd",
+    "hint": "Wenk",
+    "hints": "Wenke gebruik",
+    "fillIn": "Doen dit",
+    "dayStreak": "Dae na mekaar",
+    "nextDaily": "Die volgende daaglikse legkaart kom om middernag.",
+    "row": "Ry",
+    "column": "Kolom",
+    "level": "Vlak",
+    "easy": "Maklik",
+    "hard": "Moeilik",
+    "tapHint": "Tik op ’n blokkie en dan op ’n syfer.",
+    "notes": "Notas",
+    "erase": "Vee uit",
+    "whyWrong": "Hierdie syfer is verkeerd.",
+    "gameName": "Onreëlmatige Sudoku",
+    "boardLabel": "Onreëlmatige Sudoku",
+    "twice": "Hierdie syfer is twee keer daar.",
+    "whyLast": "Dit is die laaste leë blokkie van die gemerkte ry, kolom of gebied.",
+    "whyOnly": "Die ry, die kolom en die gebied laat net hierdie syfer oor.",
+    "whyPlace": "In die gemerkte ry, kolom of gebied pas hierdie syfer net hier.",
+    "whyTaken": "Die blokkies met klein syfers het daardie syfers self nodig. Daarna pas net hierdie een hier.",
+    "area": "Gebied",
+    "given": "Hierdie syfer is gegee.",
+    "whyTwin": "Vergelyk die gemerkte rye of kolomme met ewe veel gebiede. Net twee blokkies bly oor: dieselfde syfer.",
+    "whyKept": "Die blokkies met klein syfers het self dié syfer nodig. In die ry, kolom of gebied pas dit dus net hier."
+  }
+}

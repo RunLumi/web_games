@@ -1,0 +1,102 @@
+{
+  "name": "Jigsaw Sudoku",
+  "categoryName": "Mafumbo ya mantiki na gridi",
+  "title": "Jigsaw Sudoku Mtandaoni | Bure, Mpya Kila Siku, Bila Kukisia",
+  "summary": "Sudoku yenye maeneo yaliyopindapinda badala ya maboksi ya mraba. Hakuna kukisia.",
+  "description": "Cheza Jigsaw Sudoku bure bila kukisia: 6 × 6, 7 × 7 au 9 × 9, rahisi au ngumu, fumbo jipya kila siku na vidokezo vinavyoeleza sababu.",
+  "keywords": "jigsaw sudoku, jigsaw sudoku mtandaoni, sudoku isiyo ya kawaida, chaos sudoku, jigsaw sudoku 6x6, jigsaw sudoku ya kila siku, jigsaw sudoku bure",
+  "steps": [
+    "Jaza ubao ili kila safu mlalo na kila safu wima iwe na kila tarakimu mara moja: 1 hadi 9, 1 hadi 7 au 1 hadi 6, kulingana na ukubwa.",
+    "Maeneo ya rangi yenye mpaka mnene yanachukua nafasi ya maboksi. Kila eneo lina visanduku vingi kama safu moja na pia linahitaji kila tarakimu mara moja.",
+    "Gusa kisanduku kisha tarakimu; tarakimu ileile tena huiondoa. Kwa “Madokezo” unaandika tarakimu ndogo ambazo huna uhakika nazo."
+  ],
+  "example": "Kwenye ubao wa 6 × 6, eneo tayari lina 1, 2, 3, 4 na 5, kwa hivyo kisanduku chake cha mwisho ni 6, vyovyote umbo la eneo lilivyo.",
+  "faqs": [
+    {
+      "q": "Kuna tofauti gani kati ya Sudoku na Jigsaw Sudoku?",
+      "a": "Maboksi tu. Katika Jigsaw Sudoku ni maeneo yenye mpaka uliopindapinda, tofauti katika kila fumbo. Safu mlalo, safu wima na tarakimu hufanya kazi kama kawaida. Pia inaitwa Sudoku isiyo ya kawaida."
+    },
+    {
+      "q": "Je, kuna wakati lazima nikisie?",
+      "a": "Hapana. Kabla hujaona fumbo, mchezo hulitatua hatua kwa hatua kwa kutumia kinachoonekana kwenye ubao. Kila hatua ni ya uhakika, kwa hivyo kuna suluhisho moja tu."
+    },
+    {
+      "q": "Je, kuna mbinu inayofanya kazi katika Jigsaw Sudoku tu?",
+      "a": "Ndiyo, kulinganisha mistari na maeneo. Safu mlalo tatu kamili zina tarakimu sawa na maeneo matatu kamili. Maeneo hayo yakifunika safu hizo isipokuwa kisanduku kimoja ndani na kimoja nje, visanduku hivi viwili vina tarakimu ileile. Kila fumbo gumu lina jozi kama hiyo ya visanduku."
+    },
+    {
+      "q": "Vidokezo vinaniambia nini?",
+      "a": "Kidokezo huweka alama kwenye kisanduku, huonyesha tarakimu yake inayofuata ya uhakika na kueleza sababu. Bonyeza kitufe tena kuiandika. Ikiwa tarakimu fulani si sahihi, kidokezo huionyesha kwanza."
+    },
+    {
+      "q": "Kuna tofauti gani kati ya rahisi na ngumu?",
+      "a": "Kwenye rahisi, inatosha kuangalia kisanduku, safu mlalo, safu wima au eneo moja kwa wakati. Kwenye ngumu, unapaswa pia kuvilinganisha, na madokezo husaidia."
+    },
+    {
+      "q": "Kwa nini kuna ubao wa 7 × 7?",
+      "a": "Visanduku saba haviwezi kuunda boksi la mraba au mstatili linalotoshea ubao wa 7 × 7, kwa hivyo Sudoku ya kawaida huruka ukubwa huu. Maeneo yaliyopindapinda yanaweza kuwa na idadi yoyote ya visanduku. Huchukua muda mrefu kuliko 6 × 6 na mfupi kuliko 9 × 9."
+    },
+    {
+      "q": "Nitacheza vipi dhidi ya rafiki?",
+      "a": "Tatua fumbo kisha bonyeza “Shiriki matokeo”. Kiungo kinafungua fumbo hilohilo pamoja na muda wako wa kushinda. Hakionyeshi suluhisho."
+    },
+    {
+      "q": "Fumbo la kila siku ni nini?",
+      "a": "Fumbo moja la 9 × 9 ambalo ni lilelile kwa kila mtu na hubadilika usiku wa manane: rahisi Jumatatu hadi Ijumaa na gumu wikendi."
+    },
+    {
+      "q": "Mchezo unahifadhi nini?",
+      "a": "Fumbo moja ambalo hujamaliza la kila ukubwa na kiwango, muda wako bora bila vidokezo na siku zako mfululizo, kwenye kivinjari hiki tu."
+    }
+  ],
+  "ui": {
+    "allGames": "Michezo yote",
+    "languageLabel": "Lugha",
+    "skipToContent": "Nenda kwenye mchezo",
+    "machineDraftNotice": "Rasimu iliyotafsiriwa na mashine. Tunakaribisha ukaguzi na maoni.",
+    "enableJs": "JavaScript inahitajika kucheza.",
+    "howToPlay": "Jinsi ya kucheza",
+    "exampleLabel": "Mfano",
+    "relatedGames": "Michezo inayohusiana",
+    "newGame": "Fumbo jipya",
+    "share": "Shiriki matokeo",
+    "resultShared": "Matokeo yako tayari kushirikiwa.",
+    "shareUnavailable": "Kushiriki hakupatikani kwenye kivinjari hiki.",
+    "fullscreen": "Skrini nzima",
+    "you": "Wewe",
+    "best": "Rekodi",
+    "size": "Ukubwa",
+    "friend": "Rafiki",
+    "newBest": "Rekodi mpya ya muda!",
+    "undo": "Tendua",
+    "processedLocally": "Maendeleo yako yanabaki kwenye kifaa hiki isipokuwa ukishiriki kiungo.",
+    "daily": "Fumbo la leo",
+    "solved": "Umetatua!",
+    "time": "Muda",
+    "hint": "Kidokezo",
+    "hints": "Vidokezo vilivyotumika",
+    "fillIn": "Fanya hivyo",
+    "dayStreak": "Siku mfululizo",
+    "nextDaily": "Fumbo la kila siku linalofuata linakuja usiku wa manane.",
+    "row": "Safu mlalo",
+    "column": "Safu wima",
+    "level": "Kiwango",
+    "easy": "Rahisi",
+    "hard": "Ngumu",
+    "tapHint": "Gusa kisanduku, kisha tarakimu.",
+    "notes": "Madokezo",
+    "erase": "Futa",
+    "whyWrong": "Tarakimu hii si sahihi.",
+    "gameName": "Jigsaw Sudoku",
+    "boardLabel": "Jigsaw Sudoku",
+    "twice": "Tarakimu hii imo mara mbili.",
+    "whyLast": "Ni kisanduku tupu cha mwisho cha safu au eneo lililowekwa alama.",
+    "whyOnly": "Safu mlalo, safu wima na eneo vinaacha tarakimu hii tu.",
+    "whyPlace": "Katika safu au eneo lililowekwa alama, tarakimu hii inafaa hapa tu.",
+    "whyTaken": "Visanduku vyenye tarakimu ndogo vinazihitaji tarakimu hizo. Kisha hii tu inafaa hapa.",
+    "area": "Eneo",
+    "given": "Tarakimu hii ulipewa tangu mwanzo.",
+    "whyTwin": "Linganisha safu zenye alama na maeneo mengi sawa nazo. Vinabaki visanduku viwili, vyenye tarakimu sawa.",
+    "whyKept": "Visanduku vyenye tarakimu ndogo vinaihitaji hii. Hivyo katika safu au eneo lenye alama, inafaa hapa tu."
+  }
+}

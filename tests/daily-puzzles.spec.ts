@@ -12,6 +12,7 @@ const SOLO = [
   'futoshiki',
   'hashi',
   'kakuro',
+  'jigsaw-sudoku',
   'killer-sudoku',
   'minesweeper',
   'nonogram',

@@ -1,0 +1,102 @@
+{
+  "name": "Nepravilni sudoku",
+  "categoryName": "Logičke i mrežne zagonetke",
+  "title": "Nepravilni sudoku online – besplatno, nova igra dnevno, bez sreće",
+  "summary": "Sudoku s krivudavim oblastima umjesto kvadratnih blokova. Nikad ne moraš pogađati.",
+  "description": "Igraj nepravilni sudoku (jigsaw sudoku) besplatno i bez pogađanja: 6 × 6, 7 × 7 ili 9 × 9, lako ili teško, svaki dan nova mozgalica i savjeti s objašnjenjem.",
+  "keywords": "nepravilni sudoku, jigsaw sudoku, nepravilni sudoku online, sudoku s nepravilnim oblastima, jigsaw sudoku online, nepravilni sudoku 6x6",
+  "steps": [
+    "Popuni ploču tako da se u svakom redu i koloni svaka cifra javlja jednom: od 1 do 9, od 1 do 7 ili od 1 do 6, zavisno od veličine.",
+    "Obojene oblasti s debelim rubom zamjenjuju blokove. Svaka oblast ima onoliko polja koliko i red, i u njoj se svaka cifra također javlja jednom.",
+    "Dodirni polje, pa cifru; ista cifra ponovo je briše. Uz „Bilješke“ pišeš male cifre u koje nisi siguran."
+  ],
+  "example": "Na ploči 6 × 6 jedna oblast već ima 1, 2, 3, 4 i 5, pa je u posljednjem polju 6, ma kakvog oblika oblast bila.",
+  "faqs": [
+    {
+      "q": "Kakva je razlika između običnog i nepravilnog sudokua?",
+      "a": "Samo u blokovima. U nepravilnom sudokuu to su oblasti s izlomljenom granicom, drugačije u svakoj mozgalici. Redovi, kolone i cifre su kao i obično. Naziva se i jigsaw sudoku."
+    },
+    {
+      "q": "Moram li ikad pogađati?",
+      "a": "Ne. Prije nego što vidiš mozgalicu, igra je rješava korak po korak samo na osnovu onoga što se vidi na ploči. Svaki korak je siguran, pa postoji samo jedno rješenje."
+    },
+    {
+      "q": "Ima li trik koji funkcioniše samo u nepravilnom sudokuu?",
+      "a": "Ima, poređenje redova s oblastima. Tri cijela reda imaju iste cifre kao tri cijele oblasti. Ako oblasti pokrivaju redove osim jednog polja unutra, a jedno njihovo polje viri van, u ta dva polja je ista cifra. Svaka teška mozgalica ima takav par polja."
+    },
+    {
+      "q": "Šta pokazuju savjeti?",
+      "a": "Savjet označi polje, pokaže njegovu sljedeću sigurnu cifru i kaže zašto. Pritisni dugme ponovo da je upišeš. Ako je neka cifra pogrešna, savjet prvo pokazuje to."
+    },
+    {
+      "q": "Koja je razlika između lakog i teškog nivoa?",
+      "a": "Na lakom nivou dovoljno je gledati jedno polje, red, kolonu ili oblast. Na teškom ih trebaš i međusobno porediti, a bilješke pomažu."
+    },
+    {
+      "q": "Zašto postoji ploča 7 × 7?",
+      "a": "Od sedam polja ne može se napraviti kvadratni niti pravougaoni blok koji odgovara ploči 7 × 7, pa obični sudoku preskače tu veličinu. Krivudave oblasti mogu imati bilo koji broj polja. Traje duže od 6 × 6, a kraće od 9 × 9."
+    },
+    {
+      "q": "Kako da igram protiv prijatelja?",
+      "a": "Riješi mozgalicu i pritisni „Podijeli rezultat“. Link otvara istu mozgalicu s tvojim vremenom koje treba nadmašiti. Rješenje ne pokazuje."
+    },
+    {
+      "q": "Šta je dnevna mozgalica?",
+      "a": "Jedna mozgalica 9 × 9, ista za sve, koja se mijenja u ponoć: laka od ponedjeljka do petka i teška vikendom."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Po jednu nezavršenu mozgalicu svake veličine i nivoa, najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova mozgalica",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "you": "Vi",
+    "best": "Rekord",
+    "size": "Veličina",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "undo": "Vrati",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš link.",
+    "daily": "Dnevna mozgalica",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "fillIn": "Uradi to",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna mozgalica stiže u ponoć.",
+    "row": "Red",
+    "column": "Kolona",
+    "level": "Nivo",
+    "easy": "Lako",
+    "hard": "Teško",
+    "tapHint": "Dodirni polje, pa cifru.",
+    "notes": "Bilješke",
+    "erase": "Obriši",
+    "whyWrong": "Ova cifra je pogrešna.",
+    "gameName": "Nepravilni sudoku",
+    "boardLabel": "Nepravilni sudoku",
+    "twice": "Ova cifra je tu dvaput.",
+    "whyLast": "Ovo je posljednje prazno polje u označenom redu, koloni ili oblasti.",
+    "whyOnly": "Red, kolona i oblast ostavljaju samo ovu cifru.",
+    "whyPlace": "U označenom redu, koloni ili oblasti ova cifra ide samo ovdje.",
+    "whyTaken": "Polja s malim ciframa trebaju te cifre za sebe. Nakon toga ovdje odgovara samo ova.",
+    "area": "Oblast",
+    "given": "Ova cifra je zadana od početka.",
+    "whyTwin": "Uporedi označene redove ili kolone s istim brojem oblasti. Preostaju samo dva polja – s istom cifrom.",
+    "whyKept": "Polja s malim ciframa trebaju ovu cifru za sebe. Zato u označenom redu, koloni ili oblasti ide samo ovdje."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku i parregullt",
+  "categoryName": "Puzzles logjike dhe rrjeti",
+  "title": "Sudoku i parregullt online | Falas, çdo ditë, pa hamendësime",
+  "summary": "Sudoku me zona të shtrembra në vend të blloqeve katrore. Nuk duhet të hamendësoni kurrë.",
+  "description": "Luani Sudoku të parregullt (jigsaw) falas, pa hamendësime: 6 × 6, 7 × 7 ose 9 × 9, lehtë ose vështirë, enigmë e re çdo ditë dhe ndihma me shpjegim.",
+  "keywords": "sudoku i parregullt, sudoku i parregullt online, jigsaw sudoku, irregular sudoku, sudoku me zona të parregullta, sudoku i parregullt 6x6, sudoku i ditës",
+  "steps": [
+    "Mbushni fushën që çdo rresht dhe çdo kolonë ta ketë secilën shifër një herë: nga 1 te 9, nga 1 te 7 ose nga 1 te 6, sipas madhësisë.",
+    "Zonat me ngjyra dhe kufi të trashë zënë vendin e blloqeve. Çdo zonë ka aq kuti sa një rresht dhe po ashtu i duhet secila shifër një herë.",
+    "Prekni një kuti e pastaj një shifër; e njëjta shifër sërish e heq. Me “Shënime” shkruani shifra të vogla për të cilat nuk jeni të sigurt."
+  ],
+  "example": "Në fushën 6 × 6, një zonë i ka tashmë 1, 2, 3, 4 dhe 5, prandaj kutia e saj e fundit është 6, cilado qoftë forma e zonës.",
+  "faqs": [
+    {
+      "q": "Cili është ndryshimi mes Sudoku dhe Sudoku të parregullt?",
+      "a": "Vetëm blloqet. Te Sudoku i parregullt ato janë zona me kufi të shtrembër, të ndryshme në çdo enigmë. Rreshtat, kolonat dhe shifrat funksionojnë si zakonisht. Quhet edhe Jigsaw Sudoku."
+    },
+    {
+      "q": "A duhet të hamendësoj ndonjëherë?",
+      "a": "Jo. Para se ta shihni enigmën, loja e zgjidh hap pas hapi nga ajo që duket në fushë. Çdo hap është i sigurt, prandaj ka vetëm një zgjidhje."
+    },
+    {
+      "q": "A ka ndonjë teknikë që vlen vetëm te Sudoku i parregullt?",
+      "a": "Po, krahasimi i rreshtave me zonat. Tre rreshta të plotë kanë të njëjtat shifra si tri zona të plota. Nëse zonat i mbulojnë rreshtat përveç një kutie brenda dhe një jashtë, këto dy kuti kanë të njëjtën shifër. Çdo enigmë e vështirë ka një çift të tillë kutish."
+    },
+    {
+      "q": "Çfarë më tregojnë ndihmat?",
+      "a": "Një ndihmë shënon një kuti, tregon shifrën e saj tjetër të sigurt dhe shpjegon pse. Shtypni sërish butonin për ta shkruar. Nëse një shifër është gabim, ndihma e tregon atë së pari."
+    },
+    {
+      "q": "Cili është ndryshimi mes lehtë dhe vështirë?",
+      "a": "Te niveli i lehtë mjafton të shihni një kuti, rresht, kolonë ose zonë në një herë. Te i vështiri duhet t’i krahasoni edhe mes tyre, dhe shënimet ndihmojnë."
+    },
+    {
+      "q": "Pse ka një fushë 7 × 7?",
+      "a": "Shtatë kuti nuk formojnë dot një bllok katror a drejtkëndësh që të zërë vend në një fushë 7 × 7, prandaj Sudoku i zakonshëm e kapërcen këtë madhësi. Zonat e shtrembra mund të kenë çfarëdo numri kutish. Kërkon më shumë kohë se 6 × 6 dhe më pak se 9 × 9."
+    },
+    {
+      "q": "Si të luaj kundër një shoku?",
+      "a": "Zgjidhni një enigmë dhe shtypni “Ndaj rezultatin”. Lidhja hap të njëjtën enigmë me kohën tuaj për t’u mposhtur. Nuk e tregon zgjidhjen."
+    },
+    {
+      "q": "Çfarë është enigma e ditës?",
+      "a": "Një enigmë 9 × 9 e njëjtë për të gjithë që ndryshon në mesnatë: e lehtë nga e hëna në të premte dhe e vështirë në fundjavë."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Një enigmë të papërfunduar për çdo madhësi e nivel, kohët tuaja më të mira pa ndihmë dhe ditët radhazi, vetëm në këtë shfletues."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Enigmë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "you": "Ti",
+    "best": "Rekordi",
+    "size": "Madhësia",
+    "friend": "Shoku",
+    "newBest": "Rekord i ri!",
+    "undo": "Zhbëj",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "daily": "Enigma e ditës",
+    "solved": "U zgjidh!",
+    "time": "Koha",
+    "hint": "Ndihmë",
+    "hints": "Ndihma të përdorura",
+    "fillIn": "Bëje",
+    "dayStreak": "Ditë radhazi",
+    "nextDaily": "Enigma tjetër e ditës vjen në mesnatë.",
+    "row": "Rreshti",
+    "column": "Kolona",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "hard": "Vështirë",
+    "tapHint": "Prekni një kuti, pastaj një shifër.",
+    "notes": "Shënime",
+    "erase": "Fshi",
+    "whyWrong": "Kjo shifër është gabim.",
+    "gameName": "Sudoku i parregullt",
+    "boardLabel": "Sudoku i parregullt",
+    "twice": "Kjo shifër është dy herë.",
+    "whyLast": "Kjo është kutia e fundit bosh e rreshtit, kolonës a zonës së shënuar.",
+    "whyOnly": "Rreshti, kolona dhe zona lënë vetëm këtë shifër.",
+    "whyPlace": "Në rreshtin, kolonën a zonën e shënuar, kjo shifër hyn vetëm këtu.",
+    "whyTaken": "Kutitë me shifra të vogla i duan ato shifra për vete. Pastaj, këtu hyn vetëm kjo.",
+    "area": "Zonë",
+    "given": "Kjo shifër është e dhënë.",
+    "whyTwin": "Krahasoni rreshtat a kolonat e shënuara me po aq zona. Tepërojnë vetëm dy kuti: e njëjta shifër.",
+    "whyKept": "Kutitë me shifra të vogla e duan këtë. Në rreshtin, kolonën a zonën e shënuar hyn vetëm këtu."
+  }
+}

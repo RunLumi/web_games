@@ -1,0 +1,102 @@
+{
+  "name": "Epäsäännöllinen sudoku",
+  "categoryName": "Logiikka- ja ruudukkopulmat",
+  "title": "Epäsäännöllinen sudoku netissä | Ilmainen, päivittäin, arvaamatta",
+  "summary": "Sudoku, jossa neliölohkojen tilalla on mutkikkaat alueet. Arvata ei tarvitse.",
+  "description": "Pelaa epäsäännöllistä sudokua (jigsaw) ilmaiseksi ilman arvailua: 6 × 6, 7 × 7 tai 9 × 9, helppo tai vaikea, uusi joka päivä ja perustellut vihjeet.",
+  "keywords": "epäsäännöllinen sudoku, epäsäännöllinen sudoku netissä, jigsaw sudoku, palapelisudoku, kuviosudoku, epäsäännöllinen sudoku 6x6",
+  "steps": [
+    "Täytä lauta niin, että jokaisella rivillä ja sarakkeessa on jokainen numero kerran: 1–9, 1–7 tai 1–6 laudan koon mukaan.",
+    "Paksureunaiset värilliset alueet korvaavat lohkot. Jokaisessa alueessa on yhtä monta ruutua kuin rivillä, ja siinäkin jokainen numero on kerran.",
+    "Napauta ruutua ja sitten numeroa; sama numero uudelleen poistaa sen. ”Merkinnät”-tilassa kirjoitat pieniä numeroita, joista et ole varma."
+  ],
+  "example": "6 × 6 -laudalla eräällä alueella on jo 1, 2, 3, 4 ja 5, joten sen viimeiseen ruutuun tulee 6, olipa alue minkä muotoinen tahansa.",
+  "faqs": [
+    {
+      "q": "Miten epäsäännöllinen sudoku eroaa tavallisesta sudokusta?",
+      "a": "Vain lohkoissa. Epäsäännöllisessä sudokussa ne ovat mutkareunaisia alueita, jotka ovat joka pulmassa erilaiset. Rivit, sarakkeet ja numerot toimivat kuten tavallisesti. Sitä kutsutaan myös nimellä jigsaw sudoku."
+    },
+    {
+      "q": "Täytyykö joskus arvata?",
+      "a": "Ei. Ennen kuin näet pulman, peli ratkaisee sen askel kerrallaan laudalla näkyvien tietojen perusteella. Jokainen askel on varma, joten ratkaisuja on vain yksi."
+    },
+    {
+      "q": "Onko olemassa kikkaa, joka toimii vain epäsäännöllisessä sudokussa?",
+      "a": "On, rivien vertaaminen alueisiin. Kolmella kokonaisella rivillä on samat numerot kuin kolmella kokonaisella alueella. Jos alueet peittävät rivit yhtä sisäpuolista ruutua lukuun ottamatta ja yksi niiden ruutu työntyy ulos, näissä kahdessa ruudussa on sama numero. Jokaisessa vaikeassa pulmassa on tällainen ruutupari."
+    },
+    {
+      "q": "Mitä vihjeet kertovat?",
+      "a": "Vihje merkitsee ruudun, näyttää sen seuraavan varman numeron ja kertoo, miksi. Paina painiketta uudelleen, niin numero kirjoitetaan. Jos jokin numero on väärä, vihje näyttää ensin sen."
+    },
+    {
+      "q": "Mitä eroa on helpolla ja vaikealla?",
+      "a": "Helpolla tasolla riittää katsoa yhtä ruutua, riviä, saraketta tai aluetta kerrallaan. Vaikealla niitä täytyy myös verrata toisiinsa, ja merkinnät auttavat."
+    },
+    {
+      "q": "Miksi on olemassa 7 × 7 -lauta?",
+      "a": "Seitsemästä ruudusta ei saa neliön eikä suorakulmion muotoista lohkoa, joka sopisi 7 × 7 -laudalle, joten tavallinen sudoku jättää tämän koon väliin. Mutkikkaissa alueissa voi olla mikä tahansa määrä ruutuja. Se kestää kauemmin kuin 6 × 6 ja vähemmän kuin 9 × 9."
+    },
+    {
+      "q": "Miten pelaan kaveria vastaan?",
+      "a": "Ratkaise pulma ja paina ”Jaa tulos”. Linkki avaa saman pulman ja näyttää voitettavan aikasi. Ratkaisua se ei näytä."
+    },
+    {
+      "q": "Mikä on päivän pulma?",
+      "a": "Yksi kaikille sama 9 × 9 -pulma, joka vaihtuu keskiyöllä: helppo maanantaista perjantaihin ja vaikea viikonloppuna."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Yhden keskeneräisen pulman kustakin koosta ja tasosta, parhaat aikasi ilman vihjeitä ja peräkkäiset päiväsi, vain tähän selaimeen."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi pulma",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "you": "Sinä",
+    "best": "Ennätys",
+    "size": "Koko",
+    "friend": "Kaveri",
+    "newBest": "Uusi paras aika!",
+    "undo": "Kumoa",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "time": "Aika",
+    "hint": "Vihje",
+    "hints": "Käytetyt vihjeet",
+    "fillIn": "Tee se",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "row": "Rivi",
+    "column": "Sarake",
+    "level": "Taso",
+    "easy": "Helppo",
+    "hard": "Vaikea",
+    "tapHint": "Napauta ruutua ja sitten numeroa.",
+    "notes": "Merkinnät",
+    "erase": "Pyyhi",
+    "whyWrong": "Tämä numero on väärä.",
+    "gameName": "Epäsäännöllinen sudoku",
+    "boardLabel": "Epäsäännöllinen sudoku",
+    "twice": "Tämä numero on kahdesti.",
+    "whyLast": "Tämä on merkityn rivin, sarakkeen tai alueen viimeinen tyhjä ruutu.",
+    "whyOnly": "Rivi, sarake ja alue sallivat vain tämän numeron.",
+    "whyPlace": "Merkityllä rivillä, sarakkeessa tai alueella tämä numero sopii vain tähän.",
+    "whyTaken": "Pienten numeroiden ruudut tarvitsevat ne numerot itselleen. Silloin tähän sopii vain tämä.",
+    "area": "Alue",
+    "given": "Tämä numero on annettu valmiiksi.",
+    "whyTwin": "Vertaa merkittyjä rivejä tai sarakkeita yhtä moneen alueeseen. Yli jää vain kaksi ruutua – niissä on sama numero.",
+    "whyKept": "Pienten numeroiden ruudut tarvitsevat tämän numeron. Merkityllä rivillä, sarakkeessa tai alueella se sopii vain tähän."
+  }
+}

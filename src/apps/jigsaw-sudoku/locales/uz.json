@@ -1,0 +1,102 @@
+{
+  "name": "Figurali sudoku",
+  "categoryName": "Mantiqiy va katakli boshqotirmalar",
+  "title": "Figurali sudoku onlayn: bepul, har kuni yangi, taxminsiz",
+  "summary": "Kvadrat bloklar o‘rnida egri-bugri hududlari bor sudoku. Taxmin qilish shart emas.",
+  "description": "Figurali sudoku’ni (Jigsaw Sudoku) bepul va taxminsiz o‘ynang: 6 × 6, 7 × 7 yoki 9 × 9, oson yoki qiyin, har kuni yangi boshqotirma, izohli maslahatlar.",
+  "keywords": "figurali sudoku, jigsaw sudoku, figurali sudoku onlayn, noto‘g‘ri shaklli sudoku, figurali sudoku 6x6, oson figurali sudoku, kunlik sudoku",
+  "steps": [
+    "Maydonni har bir qator va ustunda har bir raqam bir martadan kelsin qilib to‘ldiring: o‘lchamga qarab 1 dan 9 gacha, 1 dan 7 gacha yoki 1 dan 6 gacha.",
+    "Qalin chegarali rangli hududlar bloklar o‘rnini bosadi. Har bir hududda bir qatordagicha katak bor va unda ham har bir raqam bir martadan bo‘lishi kerak.",
+    "Katakni, so‘ng raqamni bosing; o‘sha raqamni yana bossangiz, o‘chadi. “Qaydlar” bilan ishonchingiz komil bo‘lmagan raqamlarni mayda yozasiz."
+  ],
+  "example": "6 × 6 maydonda bir hududda 1, 2, 3, 4 va 5 allaqachon bor, demak hududning shakli qanday bo‘lmasin, oxirgi katagi 6.",
+  "faqs": [
+    {
+      "q": "Sudoku bilan figurali sudoku o‘rtasida qanday farq bor?",
+      "a": "Faqat bloklarda. Figurali sudokuda ularning o‘rnida har boshqotirmada boshqacha, egri chegarali hududlar bor. Qatorlar, ustunlar va raqamlar odatdagidek. U Jigsaw Sudoku yoki noto‘g‘ri shaklli sudoku deb ham ataladi."
+    },
+    {
+      "q": "Taxmin qilishga to‘g‘ri keladimi?",
+      "a": "Yo‘q. Siz boshqotirmani ko‘rishdan oldin o‘yin uni maydonda ko‘rinib turgan narsalarga qarab qadamma-qadam yechadi. Har bir qadam aniq, shuning uchun yechim bitta."
+    },
+    {
+      "q": "Faqat figurali sudokuda ishlaydigan usul bormi?",
+      "a": "Ha, chiziqlarni hududlar bilan solishtirish. Uchta to‘liq qatordagi raqamlar uchta to‘liq hududdagi raqamlar bilan bir xil. Agar hududlar bittasi ichkarida, bittasi tashqarida qolgan ikki katakdan boshqa joyda qatorlarni qoplasa, bu ikki katakda bir xil raqam turadi. Har bir qiyin boshqotirmada shunday kataklar juftligi bor."
+    },
+    {
+      "q": "Maslahatlar nimani aytadi?",
+      "a": "Maslahat katakni belgilaydi, uning keyingi aniq raqamini ko‘rsatadi va sababini aytadi. Uni yozish uchun tugmani yana bosing. Noto‘g‘ri raqam bo‘lsa, maslahat avval uni ko‘rsatadi."
+    },
+    {
+      "q": "Oson va qiyin o‘rtasida qanday farq bor?",
+      "a": "Oson darajada bir vaqtda bitta katak, qator, ustun yoki hududga qarash yetarli. Qiyin darajada ularni bir-biri bilan ham solishtirish kerak, qaydlar yordam beradi."
+    },
+    {
+      "q": "Nega 7 × 7 maydon bor?",
+      "a": "Yetti katakdan 7 × 7 maydonga sig‘adigan kvadrat yoki to‘g‘ri to‘rtburchak blok yasab bo‘lmaydi, shuning uchun oddiy sudokuda bu o‘lcham yo‘q. Egri hududlarda esa istalgancha katak bo‘lishi mumkin. U 6 × 6 dan uzoqroq, 9 × 9 dan tezroq yechiladi."
+    },
+    {
+      "q": "Do‘stimga qarshi qanday o‘ynayman?",
+      "a": "Boshqotirmani yeching va “Natijani ulashish” tugmasini bosing. Havola o‘sha boshqotirmani yengish kerak bo‘lgan vaqtingiz bilan ochadi. Yechimni ko‘rsatmaydi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Hamma uchun bir xil bo‘lgan va yarim tunda almashadigan bitta 9 × 9 boshqotirma: dushanbadan jumagacha oson, dam olish kunlari qiyin."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Har bir o‘lcham va darajadan bitta tugallanmagan boshqotirma, maslahatsiz eng yaxshi vaqtlaringiz va ketma-ket kunlar faqat shu brauzerda saqlanadi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "size": "O‘lcham",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "undo": "Qaytarish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "fillIn": "Bajarish",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "level": "Daraja",
+    "easy": "Oson",
+    "hard": "Qiyin",
+    "tapHint": "Katakni, so‘ng raqamni bosing.",
+    "notes": "Qaydlar",
+    "erase": "O‘chirish",
+    "whyWrong": "Bu raqam noto‘g‘ri.",
+    "gameName": "Figurali sudoku",
+    "boardLabel": "Figurali sudoku",
+    "twice": "Bu raqam ikki marta turibdi.",
+    "whyLast": "Bu belgilangan qator, ustun yoki hududdagi oxirgi bo‘sh katak.",
+    "whyOnly": "Qator, ustun va hudud faqat shu raqamni qoldiradi.",
+    "whyPlace": "Belgilangan qator, ustun yoki hududda bu raqam faqat shu yerga tushadi.",
+    "whyTaken": "Mayda raqamli kataklarga o‘sha raqamlarning o‘zi kerak. Shunda bu yerga faqat shu tushadi.",
+    "area": "Hudud",
+    "given": "Bu raqam boshidan berilgan.",
+    "whyTwin": "Belgilangan qator yoki ustunlarni shuncha hudud bilan solishtiring. Faqat ikki katak ortadi, ikkisida bir xil raqam.",
+    "whyKept": "Mayda raqamli kataklarga bu raqam kerak. Shuning uchun belgilangan qator, ustun yoki hududda u faqat shu yerda."
+  }
+}

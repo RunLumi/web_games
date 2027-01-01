@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku Jigsaw",
+  "categoryName": "Teka-teki logik dan grid",
+  "title": "Sudoku Jigsaw Percuma | Baharu Setiap Hari Tanpa Meneka",
+  "summary": "Sudoku dengan kawasan berliku, bukan blok segi empat. Anda tidak perlu meneka.",
+  "description": "Main Sudoku Jigsaw (sudoku tidak sekata) percuma tanpa meneka: 6 × 6, 7 × 7 atau 9 × 9, mudah atau sukar, teka-teki baharu setiap hari, petunjuk bersebab.",
+  "keywords": "sudoku jigsaw, sudoku jigsaw online, sudoku tidak sekata, sudoku chaos, sudoku jigsaw 6x6, sudoku jigsaw harian, jigsaw sudoku",
+  "steps": [
+    "Isi papan supaya setiap baris dan setiap lajur mengandungi setiap digit sekali: 1 hingga 9, 1 hingga 7 atau 1 hingga 6, mengikut saiznya.",
+    "Kawasan berwarna dengan sempadan tebal menggantikan blok. Setiap kawasan mempunyai petak sebanyak satu baris dan juga memerlukan setiap digit sekali.",
+    "Ketik petak kemudian digit; digit yang sama sekali lagi akan membuangnya. Dengan “Nota” anda menulis digit kecil yang anda belum pasti."
+  ],
+  "example": "Pada papan 6 × 6, satu kawasan sudah ada 1, 2, 3, 4 dan 5, jadi petak terakhirnya ialah 6, walau apa pun bentuk kawasan itu.",
+  "faqs": [
+    {
+      "q": "Apakah beza antara Sudoku dan Sudoku Jigsaw?",
+      "a": "Hanya bloknya. Dalam Sudoku Jigsaw, blok menjadi kawasan bersempadan berliku yang berbeza pada setiap teka-teki. Baris, lajur dan digit berfungsi seperti biasa. Ia juga dipanggil sudoku tidak sekata atau sudoku chaos."
+    },
+    {
+      "q": "Pernahkah saya perlu meneka?",
+      "a": "Tidak. Sebelum teka-teki dipaparkan, permainan menyelesaikannya langkah demi langkah daripada apa yang kelihatan pada papan. Setiap langkah pasti, jadi hanya ada satu penyelesaian."
+    },
+    {
+      "q": "Adakah helah yang hanya berfungsi dalam Sudoku Jigsaw?",
+      "a": "Ada, iaitu membandingkan garisan dengan kawasan. Tiga baris penuh mempunyai digit yang sama seperti tiga kawasan penuh. Jika kawasan itu meliputi baris tersebut kecuali satu petak di dalam dan satu di luar, kedua-dua petak itu mempunyai digit yang sama. Setiap teka-teki sukar ada pasangan petak begini."
+    },
+    {
+      "q": "Apa yang ditunjukkan oleh petunjuk?",
+      "a": "Petunjuk menanda sebuah petak, menunjukkan digit pasti yang seterusnya dan menerangkan sebabnya. Tekan butang itu sekali lagi untuk menulisnya. Jika ada digit yang salah, itu ditunjukkan dahulu."
+    },
+    {
+      "q": "Apakah beza antara mudah dan sukar?",
+      "a": "Pada tahap mudah, memadai melihat satu petak, baris, lajur atau kawasan pada satu masa. Pada tahap sukar, anda juga perlu membandingkannya antara satu sama lain, dan nota sangat membantu."
+    },
+    {
+      "q": "Mengapa ada papan 7 × 7?",
+      "a": "Tujuh petak tidak dapat membentuk blok segi empat sama atau bujur yang muat pada papan 7 × 7, jadi Sudoku biasa melangkau saiz ini. Kawasan berliku boleh mempunyai sebarang bilangan petak. Ia mengambil masa lebih lama daripada 6 × 6 dan lebih cepat daripada 9 × 9."
+    },
+    {
+      "q": "Bagaimana bermain menentang rakan?",
+      "a": "Selesaikan satu teka-teki dan tekan “Kongsi keputusan”. Pautan itu membuka teka-teki yang sama dengan masa anda untuk ditewaskan. Penyelesaiannya tidak ditunjukkan."
+    },
+    {
+      "q": "Apakah teka-teki harian?",
+      "a": "Satu teka-teki 9 × 9 yang sama untuk semua orang dan bertukar pada tengah malam: mudah dari Isnin hingga Jumaat dan sukar pada hujung minggu."
+    },
+    {
+      "q": "Apa yang disimpan oleh permainan ini?",
+      "a": "Satu teka-teki belum siap bagi setiap saiz dan tahap, masa terbaik anda tanpa petunjuk dan bilangan hari berturut-turut, hanya dalam pelayar ini."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Teka-teki baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "you": "Anda",
+    "best": "Terbaik",
+    "size": "Saiz",
+    "friend": "Rakan",
+    "newBest": "Masa terbaik baharu!",
+    "undo": "Buat asal",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "daily": "Cabaran harian",
+    "solved": "Selesai!",
+    "time": "Masa",
+    "hint": "Petunjuk",
+    "hints": "Petunjuk diguna",
+    "fillIn": "Buatkan",
+    "dayStreak": "Hari berturut-turut",
+    "nextDaily": "Teka-teki harian seterusnya tiba pada tengah malam.",
+    "row": "Baris",
+    "column": "Lajur",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "hard": "Sukar",
+    "tapHint": "Ketik petak, kemudian digit.",
+    "notes": "Nota",
+    "erase": "Padam",
+    "whyWrong": "Digit ini salah.",
+    "gameName": "Sudoku Jigsaw",
+    "boardLabel": "Sudoku Jigsaw",
+    "twice": "Digit ini ada dua kali.",
+    "whyLast": "Ini petak kosong terakhir baris, lajur atau kawasan bertanda.",
+    "whyOnly": "Baris, lajur dan kawasan hanya tinggalkan digit ini.",
+    "whyPlace": "Dalam baris/lajur/kawasan bertanda, digit ini hanya muat di sini.",
+    "whyTaken": "Petak berdigit kecil perlukan digit itu sendiri. Selepas itu, hanya digit ini muat di sini.",
+    "area": "Kawasan",
+    "given": "Digit ini diberikan sejak awal.",
+    "whyTwin": "Bandingkan baris atau lajur bertanda dengan kawasan sama banyak. Tinggal dua petak, jadi digitnya sama.",
+    "whyKept": "Petak berdigit kecil perlukan digit ini sendiri. Jadi dalam baris/lajur/kawasan bertanda, di sini sahaja."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku neregulat",
+  "categoryName": "Puzzle-uri logice și cu grilă",
+  "title": "Sudoku neregulat online | Gratuit, zilnic și fără ghicit",
+  "summary": "Sudoku cu zone strâmbe în loc de blocuri pătrate. Nu trebuie să ghicești niciodată.",
+  "description": "Joacă Sudoku neregulat (jigsaw) gratuit, fără ghicit: 6 × 6, 7 × 7 sau 9 × 9, ușor sau greu, joc nou zilnic și indicii care spun de ce.",
+  "keywords": "sudoku neregulat, sudoku neregulat online, jigsaw sudoku, sudoku cu forme neregulate, sudoku cu zone neregulate, sudoku neregulat 6x6, sudoku neregulat zilnic",
+  "steps": [
+    "Completează tabla astfel încât fiecare rând și fiecare coloană să aibă fiecare cifră o singură dată: de la 1 la 9, de la 1 la 7 sau de la 1 la 6, după mărime.",
+    "Zonele colorate cu chenar gros țin locul blocurilor. Fiecare zonă are tot atâtea căsuțe cât un rând și trebuie să aibă și ea fiecare cifră o dată.",
+    "Atinge o căsuță și apoi o cifră; aceeași cifră din nou o șterge. Cu „Note” scrii mic cifrele de care nu ești sigur."
+  ],
+  "example": "Pe tabla de 6 × 6, o zonă are deja 1, 2, 3, 4 și 5, deci ultima ei căsuță este 6, oricare ar fi forma zonei.",
+  "faqs": [
+    {
+      "q": "Care este diferența dintre Sudoku și Sudoku neregulat?",
+      "a": "Doar blocurile. La Sudoku neregulat ele sunt zone cu contur strâmb, diferite la fiecare joc. Rândurile, coloanele și cifrele funcționează ca de obicei. I se mai spune Sudoku jigsaw sau Sudoku haos."
+    },
+    {
+      "q": "Trebuie să ghicesc vreodată?",
+      "a": "Nu. Înainte să vezi o tablă, jocul o rezolvă pas cu pas pornind de la ce se vede pe ea. Fiecare pas este sigur, deci există o singură soluție."
+    },
+    {
+      "q": "Există un truc care merge doar la Sudoku neregulat?",
+      "a": "Da, compararea rândurilor cu zonele. Trei rânduri întregi au aceleași cifre ca trei zone întregi. Dacă zonele acoperă rândurile, cu excepția unei căsuțe dinăuntru și a uneia din afară, aceste două căsuțe au aceeași cifră. Fiecare joc greu are o astfel de pereche de căsuțe."
+    },
+    {
+      "q": "Ce îmi spun indiciile?",
+      "a": "Un indiciu marchează o căsuță, arată următoarea ei cifră sigură și spune de ce. Apasă din nou butonul ca s-o scrii. Dacă o cifră este greșită, indiciul arată mai întâi asta."
+    },
+    {
+      "q": "Care este diferența dintre ușor și greu?",
+      "a": "La ușor, este de ajuns să te uiți la o singură căsuță, rând, coloană sau zonă odată. La greu, trebuie să le și compari între ele, iar notele ajută."
+    },
+    {
+      "q": "De ce există o tablă de 7 × 7?",
+      "a": "Șapte căsuțe nu pot forma un bloc pătrat sau dreptunghiular care să încapă într-o tablă de 7 × 7, așa că Sudoku obișnuit sare peste această mărime. Zonele strâmbe pot avea orice număr de căsuțe. Durează mai mult decât la 6 × 6 și mai puțin decât la 9 × 9."
+    },
+    {
+      "q": "Cum joc împotriva unui prieten?",
+      "a": "Rezolvă o tablă și apasă „Distribuie rezultatul”. Linkul deschide aceeași tablă, cu timpul tău de bătut. Nu arată soluția."
+    },
+    {
+      "q": "Ce este provocarea zilei?",
+      "a": "O tablă de 9 × 9, aceeași pentru toți, care se schimbă la miezul nopții: ușoară de luni până vineri și grea în weekend."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Câte o tablă neterminată pentru fiecare mărime și nivel, cei mai buni timpi fără indicii și zilele la rând, doar în acest browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "newGame": "Tablă nouă",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "you": "Tu",
+    "best": "Record",
+    "size": "Mărime",
+    "friend": "Prieten",
+    "newBest": "Nou record de timp!",
+    "undo": "Anulează",
+    "processedLocally": "Progresul rămâne pe acest dispozitiv dacă nu distribui un link.",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "time": "Timp",
+    "hint": "Indiciu",
+    "hints": "Indicii folosite",
+    "fillIn": "Aplică",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "row": "Rândul",
+    "column": "Coloana",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "hard": "Greu",
+    "tapHint": "Atinge o căsuță, apoi o cifră.",
+    "notes": "Note",
+    "erase": "Șterge",
+    "whyWrong": "Această cifră este greșită.",
+    "gameName": "Sudoku neregulat",
+    "boardLabel": "Sudoku neregulat",
+    "twice": "Cifra apare de două ori.",
+    "whyLast": "Este ultima căsuță goală din rândul, coloana sau zona marcată.",
+    "whyOnly": "Rândul, coloana și zona lasă doar această cifră.",
+    "whyPlace": "În rândul, coloana sau zona marcată, cifra aceasta intră doar aici.",
+    "whyTaken": "Căsuțele cu cifre mici își cer acele cifre. Apoi, aici intră doar aceasta.",
+    "area": "Zonă",
+    "given": "Această cifră este dată.",
+    "whyTwin": "Compară rândurile sau coloanele marcate cu tot atâtea zone. Rămân doar două căsuțe: aceeași cifră.",
+    "whyKept": "Căsuțele cu cifre mici își cer cifra aceasta. În rândul, coloana sau zona marcată, intră doar aici."
+  }
+}

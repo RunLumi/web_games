@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku Jig-so",
+  "categoryName": "Logic a phosau grid",
+  "title": "Sudoku Jig-so Ar-lein | Am ddim, newydd bob dydd, dim dyfalu",
+  "summary": "Sudoku ag ardaloedd cam yn lle blychau sgwâr. Does byth angen dyfalu.",
+  "description": "Chwaraewch Sudoku Jig-so (Jigsaw Sudoku) am ddim heb ddyfalu: 6 × 6, 7 × 7 neu 9 × 9, hawdd neu anodd, pos newydd bob dydd ac awgrymiadau’n esbonio.",
+  "keywords": "sudoku jig-so, jigsaw sudoku, sudoku jig-so ar-lein, sudoku afreolaidd, jigsaw sudoku ar-lein, sudoku jig-so 6x6, sudoku jig-so dyddiol",
+  "steps": [
+    "Llenwch y bwrdd fel bod pob rhes a phob colofn yn cynnwys pob digid unwaith: 1 i 9, 1 i 7 neu 1 i 6, yn dibynnu ar y maint.",
+    "Mae’r ardaloedd lliw ag ymyl drwchus yn cymryd lle’r blychau. Mae gan bob ardal gynifer o gelloedd â rhes, ac mae angen pob digid unwaith ynddi hefyd.",
+    "Tapiwch gell ac yna ddigid; mae’r un digid eto yn ei dynnu. Gyda ‘Nodiadau’ rydych yn ysgrifennu digidau bach nad ydych yn siŵr ohonynt."
+  ],
+  "example": "Ar y bwrdd 6 × 6, mae gan ardal 1, 2, 3, 4 a 5 eisoes, felly 6 yw ei chell olaf, beth bynnag yw siâp yr ardal.",
+  "faqs": [
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng Sudoku a Sudoku Jig-so?",
+      "a": "Dim ond y blychau. Yn Sudoku Jig-so, ardaloedd ag ymyl cam ydynt, yn wahanol ym mhob pos. Mae rhesi, colofnau a digidau’n gweithio fel arfer. Fe’i gelwir hefyd yn sudoku afreolaidd."
+    },
+    {
+      "q": "Oes rhaid i mi ddyfalu byth?",
+      "a": "Nac oes. Cyn i chi weld pos, mae’r gêm yn ei ddatrys gam wrth gam o’r hyn sydd i’w weld ar y bwrdd. Mae pob cam yn sicr, felly dim ond un ateb sydd."
+    },
+    {
+      "q": "A oes tric sy’n gweithio yn Sudoku Jig-so yn unig?",
+      "a": "Oes, cymharu llinellau ag ardaloedd. Mae gan dair rhes lawn yr un digidau â thair ardal lawn. Os yw’r ardaloedd yn gorchuddio’r rhesi heblaw am un gell, a dim ond un gell ohonynt y tu allan, mae’r un digid yn y ddwy gell hynny. Mae pâr o gelloedd o’r fath ym mhob pos anodd."
+    },
+    {
+      "q": "Beth mae’r awgrymiadau’n ei ddweud?",
+      "a": "Mae awgrym yn marcio cell, yn dangos ei digid sicr nesaf ac yn dweud pam. Pwyswch y botwm eto i’w ysgrifennu. Os yw digid yn anghywir, mae’r awgrym yn dangos hynny’n gyntaf."
+    },
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng hawdd ac anodd?",
+      "a": "Ar hawdd, mae’n ddigon edrych ar un gell, rhes, colofn neu ardal ar y tro. Ar anodd, rhaid i chi hefyd eu cymharu â’i gilydd, ac mae nodiadau’n helpu."
+    },
+    {
+      "q": "Pam mae bwrdd 7 × 7?",
+      "a": "Ni all saith cell wneud blwch sgwâr neu hirsgwar sy’n ffitio bwrdd 7 × 7, felly mae Sudoku arferol yn hepgor y maint hwn. Gall ardaloedd cam gynnwys unrhyw nifer o gelloedd. Mae’n cymryd mwy o amser na 6 × 6 ac yn gynt na 9 × 9."
+    },
+    {
+      "q": "Sut mae chwarae yn erbyn ffrind?",
+      "a": "Datryswch bos a phwyswch ‘Rhannu canlyniad’. Mae’r ddolen yn agor yr un pos gyda’ch amser i’w guro. Nid yw’n dangos yr ateb."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Un pos 9 × 9 sydd yr un fath i bawb ac yn newid am hanner nos: hawdd o ddydd Llun i ddydd Gwener ac anodd ar y penwythnos."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Un pos anorffenedig o bob maint a lefel, eich amserau gorau heb awgrymiadau a’ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "size": "Maint",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "undo": "Dadwneud",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "fillIn": "Gwnewch hyn",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "hard": "Anodd",
+    "tapHint": "Tapiwch gell, yna digid.",
+    "notes": "Nodiadau",
+    "erase": "Dileu",
+    "whyWrong": "Mae’r digid hwn yn anghywir.",
+    "gameName": "Sudoku Jig-so",
+    "boardLabel": "Sudoku Jig-so",
+    "twice": "Mae’r digid hwn yno ddwywaith.",
+    "whyLast": "Dyma’r gell wag olaf yn y rhes, colofn neu ardal a nodwyd.",
+    "whyOnly": "Dim ond y digid hwn mae’r rhes, y golofn a’r ardal yn ei adael.",
+    "whyPlace": "Yn y rhes, colofn neu ardal a nodwyd, dim ond yma mae’r digid hwn yn ffitio.",
+    "whyTaken": "Mae angen y digidau hynny ar y celloedd â digidau bach. Wedyn, dim ond hwn sy’n ffitio yma.",
+    "area": "Ardal",
+    "given": "Mae’r digid hwn wedi’i roi.",
+    "whyTwin": "Cymharwch y rhesi neu golofnau a nodwyd â’r un nifer o ardaloedd. Dim ond dwy gell sydd dros ben: yr un digid.",
+    "whyKept": "Mae angen y digid hwn ar y celloedd â digidau bach. Felly yn y rhes, colofn neu ardal, dim ond yma mae’n ffitio."
+  }
+}

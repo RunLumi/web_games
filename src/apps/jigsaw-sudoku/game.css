@@ -1,0 +1,447 @@
+/* Sea glass on dry sand: smooth pieces with sand between them, and rust for everything a hint says. */
+.shore-game {
+  --page: #ecd9b0;
+  --leaf: #fbf1da;
+  --ink: #11343f;
+  --paper: #fffdf6;
+  --edge: #8a6d33;
+  --mark: #861f05;
+  --most: 3.25rem;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.75rem, 3vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: var(--page);
+  color: var(--ink);
+}
+.workbench .shore-game p,
+.workbench .shore-game strong {
+  margin: 0;
+  color: inherit;
+}
+.shore-top,
+.shore-result,
+.shore-actions,
+.shore-choices {
+  width: min(100%, 34rem);
+}
+.shore-game button {
+  color: inherit;
+}
+.shore-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.shore-game .shore-daily {
+  min-width: 0;
+  min-height: 44px;
+  margin-inline-end: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border: 2px solid var(--mark);
+  border-radius: 1.5rem;
+  color: var(--mark);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: start;
+}
+.shore-game svg {
+  flex: none;
+}
+.shore-daily span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.shore-game .shore-daily[aria-pressed='true'] {
+  background: var(--mark);
+  color: #fff;
+}
+.shore-time {
+  font: 650 1.1875rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.shore-full {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--edge);
+  border-radius: 1.5rem;
+}
+.shore-rival {
+  text-align: center;
+}
+.shore-stage {
+  width: 100%;
+  container-type: inline-size;
+}
+.shore-board {
+  --cell: min(var(--most), 100cqi / var(--size));
+  position: relative;
+  width: calc(var(--cell) * var(--size));
+  display: grid;
+  grid-template-columns: repeat(var(--size), var(--cell));
+  grid-auto-rows: var(--cell);
+  margin-inline: auto;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+/* One piece of glass for each area. The cells lie on it, and only their shade is their own. */
+.shore-pieces {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.shore-pieces path {
+  fill: #fdfdf7;
+  stroke: var(--ink);
+  stroke-width: 1.75px;
+  vector-effect: non-scaling-stroke;
+}
+.shore-pieces [data-tint='1'] {
+  fill: #bfe8d3;
+}
+.shore-pieces [data-tint='2'] {
+  fill: #c4e2f7;
+}
+.shore-pieces [data-tint='3'] {
+  fill: #e3d8f6;
+}
+.shore-pieces .shore-creases {
+  fill: none;
+  stroke: rgb(17 52 63 / 38%);
+  stroke-width: 1px;
+}
+.shore-game .shore-cell {
+  position: relative;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #0a457a;
+  touch-action: manipulation;
+  scroll-margin: 2rem 1rem 16rem;
+}
+.shore-cell::before {
+  content: '';
+  position: absolute;
+  inset: 7%;
+  border-radius: 18%;
+  background: var(--shade, transparent);
+}
+.shore-cell > * {
+  position: relative;
+}
+.shore-game .shore-cell.is-given {
+  color: var(--ink);
+}
+.shore-cell.is-near {
+  --shade: rgb(17 52 63 / 11%);
+}
+.shore-cell.is-same {
+  --shade: rgb(17 52 63 / 24%);
+}
+.shore-digit {
+  font: 500 calc(var(--cell) * 0.6) / 1 var(--mono);
+}
+/* Given digits are heavier, not only darker. */
+.is-given .shore-digit {
+  font-weight: 800;
+}
+.is-clash .shore-digit {
+  color: var(--mark);
+  text-decoration: underline wavy 1.5px;
+  text-underline-offset: 0.08em;
+}
+.shore-cell > .shore-notes {
+  position: absolute;
+  inset: 11%;
+  display: grid;
+  grid-template: repeat(3, minmax(0, 1fr)) / repeat(3, minmax(0, 1fr));
+  place-items: center;
+}
+.shore-notes i {
+  font: 600 calc(var(--cell) * 0.25) / 1 var(--mono);
+  color: #1d4150;
+}
+.shore-digit.is-hint,
+.shore-notes.is-hint i {
+  color: var(--mark);
+}
+.shore-digit.is-hint {
+  text-decoration: underline dotted 2px;
+  text-underline-offset: 0.12em;
+}
+.shore-cell.is-chosen {
+  --shade: #ffcf5c;
+}
+.shore-cell.is-because {
+  --shade: #fff;
+}
+.shore-cell.is-wrong {
+  --shade: #ffc4b0;
+}
+.shore-cell.is-chosen::before {
+  box-shadow: 0 0 0 max(2px, calc(var(--cell) * 0.05)) var(--ink);
+}
+.shore-cell:is(.is-because, .is-wrong)::before {
+  box-shadow: 0 0 0 max(2px, calc(var(--cell) * 0.06)) var(--mark);
+}
+.shore-cell.is-wrong .shore-digit {
+  text-decoration: line-through;
+}
+.shore-game .shore-cell:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: -3px;
+}
+@media (hover: hover) {
+  .shore-board:not(.is-done) .shore-cell:not(.is-chosen, .is-because, .is-wrong):hover {
+    --shade: rgb(17 52 63 / 17%);
+  }
+}
+.shore-game .shore-board.is-done .shore-cell {
+  cursor: default;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shore-board.is-done .shore-digit {
+    animation: shore-shine 700ms ease-out;
+  }
+}
+@keyframes shore-shine {
+  from {
+    opacity: 0.25;
+  }
+}
+.shore-result {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  text-align: center;
+  scroll-margin-block: 1rem 2rem;
+}
+.shore-result:focus {
+  outline: none;
+}
+.shore-solved {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.workbench .shore-game .shore-record {
+  padding: 0.25rem 0.875rem;
+  background: var(--paper);
+  font-weight: 700;
+}
+.shore-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  padding-block: 0.5rem;
+  background: var(--page);
+}
+.shore-news,
+.shore-room i {
+  font-weight: 550;
+  line-height: 1.35;
+}
+.shore-bar > .shore-room {
+  width: min(100%, 34rem);
+  min-height: 3.1rem;
+}
+/* The text lies on invisible copies of every text that can stand there, in the font of the device. */
+.shore-room {
+  display: grid;
+  align-items: center;
+  text-align: center;
+}
+.shore-room > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.shore-room i {
+  font-style: normal;
+  visibility: hidden;
+}
+.shore-room i::before {
+  content: attr(data-text);
+}
+.shore-button .shore-room i {
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.shore-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.375rem;
+}
+.shore-game .shore-actions .shore-button {
+  min-height: 50px;
+  padding-block: 0.125rem;
+  flex-direction: column;
+  gap: 0;
+  padding-inline: 0.25rem;
+  border-radius: 0.75rem;
+  font-size: 0.9375rem;
+}
+.shore-game .shore-pencil[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+/* Every key is wider than a thumb: five and five, four and four, or four and two with a wide one to erase. */
+.shore-keys {
+  width: min(100%, 34rem);
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.25rem;
+}
+.shore-keys:is([data-size='6'], [data-size='7']) {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.shore-keys[data-size='6'] [data-key='0'] {
+  grid-column: span 2;
+}
+.shore-game .shore-keys .is-used {
+  border-style: dashed;
+  background: transparent;
+}
+.shore-game .shore-keys button {
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 0.5rem;
+  background: var(--paper);
+  font: 650 1.375rem/1 var(--mono);
+}
+.shore-game .shore-keys button:hover {
+  background: var(--leaf);
+}
+.shore-keys button:active {
+  transform: translateY(1px);
+}
+.shore-keys button:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: 1px;
+}
+.shore-choices {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+.shore-button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.shore-game .shore-choices button[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+}
+.shore-game .shore-button {
+  min-height: 48px;
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 1.5rem;
+  font-weight: 650;
+  line-height: 1.15;
+}
+.shore-game .shore-button.is-main {
+  padding-inline: 0.625rem;
+  border-color: var(--mark);
+  background: var(--mark);
+  color: #fff;
+}
+.shore-game .shore-button[aria-disabled='true'] {
+  border-color: var(--edge);
+  color: #5d4720;
+  cursor: default;
+}
+.shore-game :is(.shore-button, .shore-full):not([aria-disabled='true']):hover {
+  border-color: var(--mark);
+}
+.shore-button:active {
+  transform: translateY(1px);
+}
+.shore-game :is(.shore-button, .shore-daily, .shore-full):focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: 2px;
+}
+.shore-notice {
+  text-align: center;
+}
+/* It stays in the page while empty, so that screen readers announce what comes into it. */
+.shore-notice:empty {
+  position: absolute;
+}
+.shore-choices button {
+  min-height: 44px;
+  padding: 0.375rem 0.125rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.shore-choices button + button {
+  border-inline-start: 2px solid var(--ink);
+}
+.shore-choices button:not([aria-pressed='true']):hover {
+  background: var(--leaf);
+}
+.shore-choices button:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: -4px;
+}
+.shore-game:fullscreen,
+.shore-game.game-fullscreen-fallback {
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+}
+/* In full screen the whole board is on the screen when its cells stay large enough. */
+.shore-game:is(:fullscreen, .game-fullscreen-fallback) .shore-board {
+  --most: max(1.875rem, min(5rem, (100dvh - 21rem) / var(--size)));
+}
+/* On a phone the game fills its frame, so the squares are as large as they can be. */
+@media (max-width: 480px) {
+  .shore-game:not(:fullscreen, .game-fullscreen-fallback) {
+    width: calc(100vw - 8px);
+    margin-inline: calc(50% - 50vw + 4px);
+  }
+  .shore-game {
+    gap: 0.5rem;
+    padding: 0.5rem 0.25rem 0.75rem;
+  }
+  .shore-top,
+  .shore-bar {
+    padding-inline: 0.25rem;
+  }
+}
+@media (min-width: 48rem) {
+  .shore-game:not(:fullscreen, .game-fullscreen-fallback) {
+    --most: 3.5rem;
+  }
+}

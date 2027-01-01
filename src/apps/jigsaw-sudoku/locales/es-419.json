@@ -1,0 +1,102 @@
+{
+  "name": "Sudoku irregular",
+  "categoryName": "Lógica y cuadrículas",
+  "title": "Sudoku irregular en línea | Gratis, nuevo cada día, sin azar",
+  "summary": "Sudoku con áreas chuecas en vez de bloques cuadrados. Nunca tienes que adivinar.",
+  "description": "Juega Sudoku irregular (jigsaw) gratis y sin adivinar: 6 × 6, 7 × 7 o 9 × 9, fácil o difícil, un juego nuevo cada día y pistas que explican por qué.",
+  "keywords": "sudoku irregular, sudoku irregular en línea, jigsaw sudoku, sudoku rompecabezas, sudoku con formas irregulares, sudoku irregular 6x6, sudoku irregular diario",
+  "steps": [
+    "Llena el tablero para que cada fila y cada columna tengan cada dígito una vez: del 1 al 9, del 1 al 7 o del 1 al 6, según el tamaño.",
+    "Las áreas de colores con borde grueso reemplazan a los bloques. Cada área tiene tantas casillas como una fila y también necesita cada dígito una vez.",
+    "Toca una casilla y luego un dígito; el mismo dígito otra vez lo borra. Con “Notas” escribes en pequeño los dígitos de los que dudas."
+  ],
+  "example": "En el tablero de 6 × 6, un área ya tiene 1, 2, 3, 4 y 5, así que su última casilla es un 6, sin importar la forma del área.",
+  "faqs": [
+    {
+      "q": "¿Cuál es la diferencia entre el Sudoku y el Sudoku irregular?",
+      "a": "Solo los bloques. En el Sudoku irregular son áreas de contorno chueco, distintas en cada juego. Las filas, las columnas y los dígitos funcionan como siempre. También se le llama Sudoku jigsaw o Sudoku caos."
+    },
+    {
+      "q": "¿Alguna vez hay que adivinar?",
+      "a": "No. Antes de mostrarte un tablero, el juego lo resuelve paso a paso a partir de lo que se ve en él. Cada paso es seguro, así que solo hay una solución."
+    },
+    {
+      "q": "¿Hay algún truco que solo sirva en el Sudoku irregular?",
+      "a": "Sí, comparar filas con áreas. Tres filas completas tienen los mismos dígitos que tres áreas completas. Si las áreas cubren las filas salvo por una casilla de adentro y una de afuera, esas dos casillas tienen el mismo dígito. Todo juego difícil tiene un par de casillas así."
+    },
+    {
+      "q": "¿Qué dicen las pistas?",
+      "a": "Una pista marca una casilla, muestra su siguiente dígito seguro y explica por qué. Presiona el botón otra vez para escribirlo. Si hay un dígito erróneo, la pista lo señala primero."
+    },
+    {
+      "q": "¿Qué diferencia hay entre fácil y difícil?",
+      "a": "En fácil alcanza con mirar una casilla, fila, columna o área a la vez. En difícil, además tienes que compararlas entre sí, y las notas ayudan."
+    },
+    {
+      "q": "¿Por qué hay un tablero de 7 × 7?",
+      "a": "Con siete casillas no se puede formar un bloque cuadrado ni rectangular que quepa en un tablero de 7 × 7, así que el Sudoku normal se salta este tamaño. Las áreas chuecas pueden tener cualquier número de casillas. Toma más tiempo que el de 6 × 6 y menos que el de 9 × 9."
+    },
+    {
+      "q": "¿Cómo juego contra un amigo?",
+      "a": "Resuelve un tablero y presiona “Compartir resultado”. El enlace abre el mismo tablero con tu tiempo a superar. No muestra la solución."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un tablero de 9 × 9 igual para todos que cambia a medianoche: fácil de lunes a viernes y difícil el fin de semana."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Un tablero sin terminar de cada tamaño y nivel, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "size": "Tamaño",
+    "friend": "Amigo",
+    "newBest": "¡Nuevo mejor tiempo!",
+    "undo": "Deshacer",
+    "processedLocally": "Tu avance se queda en este dispositivo salvo que compartas un enlace.",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "fillIn": "Hacerlo",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El siguiente reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "tapHint": "Toca una casilla y luego un dígito.",
+    "notes": "Notas",
+    "erase": "Borrar",
+    "whyWrong": "Este dígito está mal.",
+    "gameName": "Sudoku irregular",
+    "boardLabel": "Sudoku irregular",
+    "twice": "Este dígito está repetido.",
+    "whyLast": "Es la última casilla vacía de la fila, columna o área marcada.",
+    "whyOnly": "La fila, la columna y el área solo dejan este dígito.",
+    "whyPlace": "En la fila, columna o área marcada, este dígito solo va aquí.",
+    "whyTaken": "Las casillas con dígitos pequeños necesitan esos dígitos. Así, aquí solo va este.",
+    "area": "Área",
+    "given": "Este dígito viene dado.",
+    "whyTwin": "Compara las filas o columnas marcadas con igual número de áreas. Sobran solo dos casillas: mismo dígito.",
+    "whyKept": "Las casillas con dígitos pequeños necesitan este. En la fila, columna o área marcada solo va aquí."
+  }
+}
