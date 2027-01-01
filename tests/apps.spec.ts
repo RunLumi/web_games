@@ -6,6 +6,8 @@ import { MAX_DIFFICULTY_LEVEL } from '../src/apps/mental-math-sprint/rules.ts';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import { createGame as createHexGame, findWinningBlocks } from '../src/apps/hex-path-blocker/rules.ts';
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
+import { encodePuzzleFragment } from '../src/apps/word-group-maker/link.ts';
+import { createPuzzle as createWordPuzzle } from '../src/apps/word-group-maker/rules.ts';
 
 const root = '/webgames';
 const localOrigin = `http://127.0.0.1:${process.env.WEBGAMES_E2E_PORT ?? '8787'}`;
@@ -771,6 +773,88 @@ test('ready puzzle words stay whole at 320px and a draft survives a ready puzzle
     await page.locator('.word-make-own').click();
     await expect(page.locator('.word-group-input input').first()).toHaveValue('My group');
   }
+});
+
+test('a word puzzle link pasted into the open page starts that puzzle, and Back leaves it', async ({
+  page,
+}) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  const puzzle = (names: string[]) =>
+    createWordPuzzle(
+      7,
+      names.map((name) => ({ label: `All ${name}`, words: [1, 2, 3, 4].map((n) => `${name}${n}`) })),
+    );
+  const first = encodePuzzleFragment(puzzle(['ant', 'bee', 'cat', 'dog']));
+  const second = encodePuzzleFragment(puzzle(['elm', 'fir', 'oak', 'yew']));
+  // Same page, new fragment: the browser does not load the page again.
+  const paste = (fragment: string) =>
+    page.evaluate((hash) => {
+      window.location.hash = hash;
+    }, fragment);
+  const tile = (name: string) => page.locator('.word-tile').getByText(name, { exact: true });
+
+  await page.setViewportSize({ width: 320, height: 640 });
+  await open(page, '/word-group-maker');
+  await page.locator('.word-group-input input').first().fill('My group');
+  await page.getByRole('button', { name: 'Create link', exact: true }).scrollIntoViewIfNeeded();
+  await paste(first);
+  await expect(page.locator('.word-tile')).toHaveCount(16);
+  await expect(page.locator('.word-play-metrics')).toBeInViewport();
+
+  for (const word of ['ant1', 'ant2', 'ant3', 'ant4']) await tile(word).click();
+  await page.locator('.word-check').click();
+  await expect(page.locator('.word-tile')).toHaveCount(12);
+  // Another fragment of the page, such as a skip link, must not restart the puzzle.
+  await paste('main');
+  await page.goBack();
+  await expect(page.locator('.word-tile')).toHaveCount(12);
+
+  await paste(second);
+  await expect(tile('elm1')).toBeVisible();
+  await expect(page.locator('.word-tile')).toHaveCount(16);
+  await expect(page.locator('.word-metric-groups strong')).toHaveText('0 / 4');
+
+  // A damaged link says so and changes nothing else.
+  await paste('p=v1.broken');
+  await expect(page.locator('.word-notice')).toBeVisible();
+  await page.goBack();
+  await expect(page.locator('.word-notice')).toHaveCount(0);
+
+  await page.goBack();
+  await expect(tile('bee1')).toBeVisible();
+  await expect(page.locator('.word-tile')).toHaveCount(12);
+  await page.goBack();
+  await expect(page.locator('.word-group-input input').first()).toHaveValue('My group');
+  await page.goForward();
+  await expect(page.locator('.word-tile')).toHaveCount(12);
+  await page.goBack();
+
+  await page.locator('.word-play-ready').click();
+  await expect(page.locator('.word-tile')).toHaveCount(16);
+  const ready = await page.locator('.word-tile').allTextContents();
+  await paste(second);
+  await expect(tile('elm1')).toBeVisible();
+  await page.goBack();
+  await expect(page.locator('.word-tile')).toHaveText(ready);
+  expect(errors).toEqual([]);
+});
+
+test('the maker of a word puzzle can try the link in the same tab and go back to share it', async ({
+  page,
+}) => {
+  await open(page, '/word-group-maker');
+  for (const [index, name] of ['ant', 'bee', 'cat', 'dog'].entries()) {
+    const group = page.locator('.word-group-input').nth(index);
+    await group.locator('input').fill(`All ${name}`);
+    await group.locator('textarea').fill([1, 2, 3, 4].map((n) => name + n).join('\n'));
+  }
+  await page.getByRole('button', { name: 'Create link', exact: true }).click();
+  const link = await page.locator('.word-share-url').inputValue();
+  await page.goto(link);
+  await expect(page.locator('.word-tile')).toHaveCount(16);
+  await page.goBack();
+  await expect(page.locator('.word-share-url')).toHaveValue(link);
 });
 
 test('Word Group Maker first input is visible on a narrow phone screen', async ({ page }) => {

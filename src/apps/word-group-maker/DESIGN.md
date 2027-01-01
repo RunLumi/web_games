@@ -50,7 +50,7 @@ Use the shared native Fullscreen API hook. Keep the puzzle tiles, selection coun
 
 ## Localization and link state
 
-In a custom puzzle, the creator provides all 16 words and four group labels in their own language. Ready puzzles use the page's language. A compressed, versioned payload lives in the URL fragment. It contains the answer, has strict byte and shape limits, and is not a private channel. The game makes no network request with puzzle content.
+In a custom puzzle, the creator provides all 16 words and four group labels in their own language. Ready puzzles use the page's language. A compressed, versioned payload lives in the URL fragment. It contains the answer, has strict byte and shape limits, and is not a private channel. The game makes no network request with puzzle content. A link pasted into a tab that already shows the game opens at once, and Back returns to what was there before: the maker, the finished link, or a puzzle with its progress.
 
 ## Performance budget
 

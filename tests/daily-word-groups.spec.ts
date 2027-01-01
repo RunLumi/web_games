@@ -1,6 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
 import { dailyPuzzle, dayNumber, type DailyPack } from '../src/apps/word-group-maker/daily.ts';
+import { encodePuzzleFragment } from '../src/apps/word-group-maker/link.ts';
+import { createPuzzle } from '../src/apps/word-group-maker/rules.ts';
 
 const path = '/webgames/word-group-maker';
 
@@ -132,4 +134,38 @@ test('a language without daily puzzles offers only ready ones', async ({ page })
   await open(page, '/webgames/cs/word-group-maker');
   await expect(page.locator('.word-play-ready')).toBeVisible();
   await expect(page.locator('.word-play-daily')).toHaveCount(0);
+});
+
+test('a linked word puzzle opened over the daily one leaves the daily guesses alone', async ({
+  page,
+}) => {
+  const day = new Date(2026, 11, 24, 9, 0);
+  await page.clock.setFixedTime(day);
+  const groups = puzzleOn('en', day);
+  const names = ['ant', 'bee', 'cat', 'dog'];
+  const linked = createPuzzle(
+    7,
+    names.map((name) => ({ label: `All ${name}`, words: [1, 2, 3, 4].map((n) => `${name}${n}`) })),
+  );
+  for (const address of [`${path}#daily`, path]) {
+    await page.evaluate(() => window.localStorage.clear()).catch(() => undefined);
+    await page.goto('about:blank');
+    await open(page, address);
+    if (address === path) await page.locator('.word-play-daily').click();
+    await check(page, groups[0].words);
+    await expect(page.locator('.word-tile')).toHaveCount(12);
+
+    await page.evaluate((hash) => {
+      window.location.hash = hash;
+    }, encodePuzzleFragment(linked));
+    await expect(page.locator('.word-tile')).toHaveCount(16);
+    await expect(page.locator('.word-daily-title')).toHaveCount(0);
+    await check(page, ['ant1', 'ant2', 'ant3', 'bee1']);
+    await expect(page.locator('.word-metric-mistakes strong')).toHaveText('1 / 4');
+
+    await page.goBack();
+    await expect(page.locator('.word-daily-title')).toHaveText('Daily puzzle #1');
+    await expect(page.locator('.word-tile')).toHaveCount(12);
+    await expect(page.locator('.word-metric-mistakes strong')).toHaveText('0 / 4');
+  }
 });
