@@ -1767,70 +1767,6 @@ export function createServer(remote = false) {
     },
   );
   server.registerTool(
-    'tents-and-trees',
-    {
-      title: 'Tents and Trees rules, without guessing',
-      description:
-        'Make a Tents and Trees puzzle from a seed that never needs a guess, and get the next deduction with its reason. Every tree has a tent of its own directly above, below, left or right of it, no two tents touch, not even at a corner, and rowCounts and columnCounts say how many tents each row and column has. size is 6, 8 or 10; level is easy or hard. Cells count from 0, row by row from the top left. trees lists the cells with a tree. marks has one digit for each cell: 0 for nothing, 1 for grass (no tent here), 2 for a tent; trees stay 0; leave it out for a new puzzle. clashes lists tents that touch, tents in a row or column with too many, and tents without a tree of their own. The reason of the next step is tree (one place is left beside it), rest (the line needs all its free cells), taken (the trees beside these cells have their tents), corner (a tent here would take every place of a tree), must or room (a tent here is needed, or leaves too little room, in a row or column). A wrong mark is the first thing the hint names. solution is included only when solve is true. Pure computation: nothing is stored.',
-      inputSchema: {
-        size: z
-          .number()
-          .int()
-          .refine((size) => campKindOf(size, 'easy') >= 0, 'Use 6, 8 or 10.')
-          .default(6),
-        level: z.enum(['easy', 'hard']).default('easy'),
-        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
-        marks: z
-          .string()
-          .max(100)
-          .regex(/^[0-2]*$/)
-          .optional(),
-        solve: z.boolean().default(false),
-      },
-    },
-    ({ size, level, seed, marks: sent, solve }) => {
-      try {
-        const puzzle = createCamp(campKindOf(size, level), seed);
-        const marks = sent === undefined ? startCamp(puzzle) : unpackCamp(puzzle, sent);
-        if (!marks) {
-          throw new RangeError(`marks needs ${size * size} digits from 0 to 2, with 0 on every tree.`);
-        }
-        const hint = campHintFor(puzzle, marks);
-        const result = {
-          size,
-          level,
-          seed,
-          trees: puzzle.trees,
-          rowCounts: puzzle.counts.slice(0, size),
-          columnCounts: puzzle.counts.slice(size),
-          marks: packCamp(marks),
-          tents: tentsOf(marks).length,
-          clashes: [...campClashesOf(puzzle, marks)].toSorted((one, two) => one - two),
-          solved: isCampSolved(puzzle, marks),
-          next: hint && {
-            reason: hint.reason,
-            because: hint.cells,
-            cells: hint.adds,
-            mark: hint.reason === 'wrong' ? 0 : hint.isTent ? TENT : 1,
-            marks: packCamp(applyCampHint(marks, hint)),
-          },
-          ...(solve ? { solution: puzzle.solution } : {}),
-        };
-        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
-      } catch (error) {
-        return {
-          isError: true,
-          content: [
-            {
-              type: 'text',
-              text: error instanceof Error ? error.message : 'Invalid Tents and Trees request.',
-            },
-          ],
-        };
-      }
-    },
-  );
-  server.registerTool(
     'number-path',
     {
       title: 'Number path rules, without guessing',
@@ -1891,6 +1827,70 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid number path request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'tents-and-trees',
+    {
+      title: 'Tents and Trees rules, without guessing',
+      description:
+        'Make a Tents and Trees puzzle from a seed that never needs a guess, and get the next deduction with its reason. Every tree has a tent of its own directly above, below, left or right of it, no two tents touch, not even at a corner, and rowCounts and columnCounts say how many tents each row and column has. size is 6, 8 or 10; level is easy or hard. Cells count from 0, row by row from the top left. trees lists the cells with a tree. marks has one digit for each cell: 0 for nothing, 1 for grass (no tent here), 2 for a tent; trees stay 0; leave it out for a new puzzle. clashes lists tents that touch, tents in a row or column with too many, and tents without a tree of their own. The reason of the next step is tree (one place is left beside it), rest (the line needs all its free cells), taken (the trees beside these cells have their tents), corner (a tent here would take every place of a tree), must or room (a tent here is needed, or leaves too little room, in a row or column). A wrong mark is the first thing the hint names. solution is included only when solve is true. Pure computation: nothing is stored.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => campKindOf(size, 'easy') >= 0, 'Use 6, 8 or 10.')
+          .default(6),
+        level: z.enum(['easy', 'hard']).default('easy'),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        marks: z
+          .string()
+          .max(100)
+          .regex(/^[0-2]*$/)
+          .optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ size, level, seed, marks: sent, solve }) => {
+      try {
+        const puzzle = createCamp(campKindOf(size, level), seed);
+        const marks = sent === undefined ? startCamp(puzzle) : unpackCamp(puzzle, sent);
+        if (!marks) {
+          throw new RangeError(`marks needs ${size * size} digits from 0 to 2, with 0 on every tree.`);
+        }
+        const hint = campHintFor(puzzle, marks);
+        const result = {
+          size,
+          level,
+          seed,
+          trees: puzzle.trees,
+          rowCounts: puzzle.counts.slice(0, size),
+          columnCounts: puzzle.counts.slice(size),
+          marks: packCamp(marks),
+          tents: tentsOf(marks).length,
+          clashes: [...campClashesOf(puzzle, marks)].toSorted((one, two) => one - two),
+          solved: isCampSolved(puzzle, marks),
+          next: hint && {
+            reason: hint.reason,
+            because: hint.cells,
+            cells: hint.adds,
+            mark: hint.reason === 'wrong' ? 0 : hint.isTent ? TENT : 1,
+            marks: packCamp(applyCampHint(marks, hint)),
+          },
+          ...(solve ? { solution: puzzle.solution } : {}),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid Tents and Trees request.',
             },
           ],
         };
