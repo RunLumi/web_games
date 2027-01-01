@@ -27,7 +27,7 @@ The public handler accepts JSON requests up to 1 MiB and rate-limits by connecti
 From the repository root with Node 24, run `npm ci` including dev dependencies. Choose one transport.
 
 - **Stdio** — use the project [.mcp.json](../.mcp.json) with a client that launches from this directory. For clients with another working directory use the absolute path to `mcp/stdio.ts` in `args`. Launch Node directly or use `npm run --silent mcp` to keep stdout clean.
-- **Streamable HTTP** — run `npm run mcp:http`, then connect a native client to `http://127.0.0.1:8788/mcp`. Stop with Ctrl-C. The endpoint accepts JSON POST requests up to 28 MB. It rejects browser Origin headers and other Host values. Any local process can call it. Prefer stdio on shared machines.
+- **Streamable HTTP** — run `npm run mcp:http`, then connect a native client to `http://127.0.0.1:8788/mcp`. Stop with Ctrl-C. The endpoint accepts uncompressed JSON POST requests up to 1 MiB (matching the public handler) and sends the same `no-store` / `nosniff` security headers. It rejects query strings, batch arrays, browser Origin headers and other Host values. Any local process can call it. Prefer stdio on shared machines.
 
 Both options above run on your device. Never expose this unauthenticated listener through a tunnel. The server accepts inline content only and does not fetch URLs, open user paths or save outputs. Your agent client may send content to a provider or log tool calls. Check its settings before using sensitive data.
 
