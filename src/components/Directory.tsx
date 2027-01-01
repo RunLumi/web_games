@@ -4,6 +4,7 @@ import {
   IconArrowLeft,
   IconArrowRight,
   IconArrowsSort,
+  IconCircleCheckFilled,
   IconBookmark,
   IconBook,
   IconCalendar,
@@ -22,6 +23,9 @@ import {
   IconUsers,
   IconX,
 } from '@tabler/icons-react';
+import { DAILY_HASH, type DailyStatus } from '../lib/game/daily-status';
+import { useDailyStatus } from '../lib/game/use-daily-status';
+import { gameNumberFormatter } from '../lib/i18n/format';
 import type { ControlsUi, DirectoryUi } from '../lib/i18n/ui';
 import {
   base,
@@ -37,6 +41,9 @@ import {
 import { useSaved } from '../lib/preferences';
 import { Bookmark, SaveError } from './Save';
 
+/** A game's own words for its finished daily puzzle and its run of days. */
+export type DailyLabels = { done: string; streak: string };
+
 type Props = {
   lang: LocaleId;
   items: Card[];
@@ -48,6 +55,8 @@ type Props = {
   ui: DirectoryUi;
   common: ControlsUi;
   categoryLabels: Record<CategoryId, string>;
+  /** Only on the page with the daily puzzles, for the games whose progress can be read. */
+  dailyLabels?: Record<string, DailyLabels>;
 };
 
 const icons: Record<CategoryId, typeof IconApps> = {
@@ -67,6 +76,34 @@ const icons: Record<CategoryId, typeof IconApps> = {
 
 const layoutKey = 'lumi.webgames.list';
 
+type DailyFootProps = {
+  labels: DailyLabels;
+  status: DailyStatus;
+  format: (value: number) => string;
+  /** Shown while there is nothing to tell. */
+  fallback: string;
+};
+
+/** What a player has done with today's puzzle of one game. */
+function DailyFoot({ labels, status: { isDone, streak }, format, fallback }: DailyFootProps) {
+  if (!isDone && !streak) return <span>{fallback}</span>;
+  return (
+    <span className={isDone ? 'daily-state is-done' : 'daily-state'}>
+      {isDone && (
+        <span>
+          <IconCircleCheckFilled size={16} aria-hidden />
+          {labels.done}
+        </span>
+      )}
+      {streak > 0 && (
+        <span>
+          {labels.streak}: {format(streak)}
+        </span>
+      )}
+    </span>
+  );
+}
+
 export default function Directory({
   lang,
   items,
@@ -78,6 +115,7 @@ export default function Directory({
   ui,
   common,
   categoryLabels,
+  dailyLabels,
 }: Props) {
   const [query, setQuery] = useState('');
   const [onlySaved, setOnlySaved] = useState(false);
@@ -88,6 +126,11 @@ export default function Directory({
   const [index, setIndex] = useState<Card[] | null>(items.length === count ? items : null);
   const [error, setError] = useState(false);
   const filtering = !!query.trim() || onlySaved;
+  const daily = useDailyStatus(dailyLabels, lang);
+  const { format } = gameNumberFormatter(lang);
+  const showsDaily = dailyLabels !== undefined && !filtering;
+  const dailySlugs = Object.keys(dailyLabels ?? {});
+  const dailyDone = dailySlugs.filter((slug) => daily[slug]?.isDone).length;
 
   useEffect(() => {
     const sync = () => {
@@ -269,10 +312,25 @@ export default function Directory({
           </p>
         </div>
       )}
+      {showsDaily && (
+        <div className="daily-progress">
+          <p>
+            {categoryLabels.daily}{' '}
+            <strong dir="ltr">
+              {format(dailyDone)} / {format(dailySlugs.length)}
+            </strong>
+          </p>
+          <span aria-hidden="true">
+            {dailySlugs.map((slug, index) => (
+              <i key={slug} className={index < dailyDone ? 'is-done' : undefined} />
+            ))}
+          </span>
+        </div>
+      )}
       <ul className={list ? 'cards list' : 'cards'} aria-label={ui.gamesAria}>
         {results.slice(0, limit).map((t) => (
           <li key={t.slug} className="card">
-            <a href={url(lang, t.slug)}>
+            <a href={url(lang, t.slug) + (showsDaily ? DAILY_HASH : '')}>
               <span className="glyph">
                 <img width="30" height="30" src={base + '/icons/' + t.icon + '.svg'} alt="" />
               </span>
@@ -281,7 +339,16 @@ export default function Directory({
                 <p>{t.summary}</p>
               </div>
               <span className="card-foot">
-                <span>{categoryLabels[t.category]}</span>
+                {showsDaily && dailyLabels[t.slug] && daily[t.slug] ? (
+                  <DailyFoot
+                    labels={dailyLabels[t.slug]}
+                    status={daily[t.slug]}
+                    format={format}
+                    fallback={categoryLabels[t.category]}
+                  />
+                ) : (
+                  <span>{categoryLabels[t.category]}</span>
+                )}
                 <IconArrowRight size={20} className="rtl-flip" aria-hidden />
               </span>
             </a>

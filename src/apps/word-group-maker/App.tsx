@@ -14,6 +14,7 @@ import {
   IconX,
 } from '@tabler/icons-react';
 import { useEarlyTaps } from '../../lib/game/early-taps';
+import { DAILY_HASH } from '../../lib/game/daily-status';
 import { NextGames } from '../../lib/game/next-games';
 import { platform } from '../../lib/game/platform';
 import { shareResultLines } from '../../lib/game/share';
@@ -133,6 +134,7 @@ export default function App({
 
   useEffect(() => {
     void platform.gameReady();
+    if (window.location.hash === DAILY_HASH) void playDailyPuzzle();
     try {
       const linkedPuzzle = decodePuzzleFragment(window.location.hash);
       if (linkedPuzzle) {
@@ -277,6 +279,7 @@ export default function App({
       if (request !== packRequest.current) return;
       const ready = nextReadyPuzzle(pack, createSeed(), playedPuzzles.current);
       playedPuzzles.current = ready.played;
+      clearFragment();
       openPuzzle(createGame(ready.puzzle), keyboardFocus);
       setDailyDay(null);
     } catch {
@@ -288,7 +291,6 @@ export default function App({
     const playing = nextGame.status === 'playing';
     restoreTileFocus.current = keyboardFocus && playing;
     restoreNewPuzzleFocus.current = keyboardFocus && !playing;
-    clearFragment();
     setPuzzle(nextGame.puzzle);
     setGame(nextGame);
     setIsReadyPuzzle(true);
@@ -311,6 +313,8 @@ export default function App({
       setToday(day);
       setDaily(record);
       setDailySize(pack.puzzles.length);
+      // A page opened at today's puzzle comes back to it after a reload.
+      if (window.location.hash !== DAILY_HASH) clearFragment();
       openPuzzle(resumeDaily(pack, day, record), keyboardFocus);
       setDailyDay(day);
     } catch {
@@ -726,7 +730,12 @@ export default function App({
                   onFocus={(event) => event.currentTarget.select()}
                 />
               )}
-              <NextGames label={ui.relatedGames} games={next} />
+              <NextGames
+                label={ui.relatedGames}
+                games={next}
+                lang={lang}
+                isDaily={dailyDay !== null && dailyDay === today}
+              />
             </div>
           )}
         </div>

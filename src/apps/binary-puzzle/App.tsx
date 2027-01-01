@@ -303,7 +303,7 @@ export default function App({ lang, ui, next }: AppProps) {
           </button>
         ))}
       </div>
-      {isDone && <NextGames label={ui.relatedGames} games={next} />}
+      {isDone && <NextGames label={ui.relatedGames} games={next} lang={lang} isDaily={isToday} />}
     </section>
   );
 }

@@ -55,7 +55,11 @@ function loadDailyGame(dateKey: string) {
   }
 }
 
-export default function App({ ui, next }: AppProps<Record<string, string>, Record<string, string>>) {
+export default function App({
+  lang,
+  ui,
+  next,
+}: AppProps<Record<string, string>, Record<string, string>>) {
   const fullScreen = useGameFullscreen();
   useEarlyTaps();
   const [game, setGame] = useState(() => createDailyGame(utcDateKey(), wordBank));
@@ -275,7 +279,9 @@ export default function App({ ui, next }: AppProps<Record<string, string>, Recor
           );
         })}
       </div>
-      {game.status !== 'playing' && <NextGames label={ui.relatedGames} games={next} />}
+      {game.status !== 'playing' && (
+        <NextGames label={ui.relatedGames} games={next} lang={lang} isDaily />
+      )}
     </section>
   );
 }

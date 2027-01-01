@@ -8,6 +8,7 @@ import {
   IconRefresh,
   IconShare3,
 } from '@tabler/icons-react';
+import { DAILY_HASH } from '../../lib/game/daily-status';
 import { currentStreak, dayNumber, solvedOn } from '../../lib/game/days';
 import { useEarlyTaps } from '../../lib/game/early-taps';
 import { NextGames } from '../../lib/game/next-games';
@@ -241,6 +242,12 @@ export default function App({ lang, ui, next }: AppProps) {
         // The Back button has left the friend's puzzle.
         openedLink.current = '';
         openFree(savedRef.current.setup);
+        return true;
+      }
+      if (hash === DAILY_HASH) {
+        if (openedLink.current === hash) return false;
+        openedLink.current = hash;
+        openDaily();
         return true;
       }
       const linked = readChallenge(hash);
@@ -574,7 +581,7 @@ export default function App({ lang, ui, next }: AppProps) {
         format={format}
         onChange={changeSetup}
       />
-      {isDone && <NextGames label={ui.relatedGames} games={next} />}
+      {isDone && <NextGames label={ui.relatedGames} games={next} lang={lang} isDaily={isToday} />}
     </section>
   );
 }
