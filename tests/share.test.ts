@@ -33,6 +33,7 @@ const sharingGames = [
   'tents-and-trees',
   'sliding-puzzle',
   'sliding-block-puzzle',
+  'snakes-and-ladders',
   'word-search',
   'crossword-maker',
   'ultimate-tic-tac-toe',

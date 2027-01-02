@@ -250,6 +250,15 @@
     "size": 3,
     "seed": 1
   },
+  "snakes-and-ladders": {
+    "size": 6,
+    "jumps": [
+      [3, 15],
+      [22, 8]
+    ],
+    "title": "Times tables",
+    "questions": [{ "square": 12, "text": "7 × 8 = ?", "answer": "56" }]
+  },
   "sliding-block-puzzle": {
     "level": "easy",
     "seed": 1

@@ -1,0 +1,104 @@
+{
+  "name": "Serpes e escaleiras",
+  "categoryName": "Xogos para dous",
+  "title": "Serpes e escaleiras en liña: crea o teu propio taboleiro",
+  "summary": "Xoga de 2 a 6 xogadores ou crea un taboleiro coas túas preguntas para envialo ou imprimilo.",
+  "description": "Xoga a serpes e escaleiras nunha pantalla ou contra o ordenador. Crea o teu taboleiro con preguntas ou retos, envíao por ligazón ou imprímeo. De balde.",
+  "keywords": "serpes e escaleiras, serpes e escaleiras en liña, xogo de serpes e escaleiras, crear serpes e escaleiras, serpes e escaleiras para imprimir, serpes e escaleiras con preguntas",
+  "steps": [
+    "Escolle cantos xogan. Toca un xogador para que o ordenador xogue por el.",
+    "Toca «Tirar o dado». Unha escaleira sobe a ficha e unha serpe báixaa. Gaña o primeiro que chega á última casa.",
+    "Para o teu propio taboleiro, escribe preguntas ou retos, un en cada liña. Despois xógao, envíao por ligazón ou imprímeo."
+  ],
+  "example": "Unha ficha está na casa 12 e sae un 5, así que vai á 17. Se unha escaleira leva da 17 á 38, a ficha sobe axiña á 38.",
+  "faqs": [
+    {
+      "q": "Como fago o meu propio taboleiro de serpes e escaleiras?",
+      "a": "Preme «Crea o teu taboleiro». Escribe as túas preguntas ou retos e, se queres, cambia as escaleiras e as serpes. O taboleiro está listo ao momento."
+    },
+    {
+      "q": "Podo imprimir o taboleiro?",
+      "a": "Si. «Imprimir» pon o taboleiro nunha páxina. As solucións e as preguntas longas van nunha segunda páxina."
+    },
+    {
+      "q": "Podo usalo nunha clase?",
+      "a": "Si. Engade táboas de multiplicar ou sumas cun toque, ou escribe preguntas de calquera materia. Despois dunha resposta errada, «Volver atrás» devolve a ficha a onde estaba."
+    },
+    {
+      "q": "Como poden xogar os amigos nos seus móbiles?",
+      "a": "Envíalles o taboleiro por ligazón. Todos reciben o mesmo taboleiro e cada un xoga a súa propia partida nel. Unha mesma partida non se pode compartir entre varios móbiles."
+    },
+    {
+      "q": "Que pasa se a última tirada é demasiado alta?",
+      "a": "A ficha chega á última casa e retrocede o que sobra da tirada. Desactiva «Chegar co número exacto» e gañará calquera tirada que abonde."
+    },
+    {
+      "q": "Canto dura unha partida?",
+      "a": "Debaixo do taboleiro ves cantas tiradas precisa de media un xogador. Un taboleiro máis pequeno ou con máis escaleiras fai a partida máis curta."
+    },
+    {
+      "q": "Quen pode ver as miñas preguntas?",
+      "a": "Quedan no teu navegador ata que compartas a ligazón. A ligazón contén as preguntas e as respostas, así que calquera que a teña pode lelas."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "A partida actual e o teu último taboleiro propio, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Nova partida",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "player": "Xogador",
+    "computer": "Ordenador",
+    "players": "Xogadores",
+    "winner": "Gaña:",
+    "size": "Tamaño",
+    "newBoard": "Novo taboleiro",
+    "goBack": "Volver atrás",
+    "print": "Imprimir",
+    "answers": "Solucións",
+    "titleLabel": "Título (opcional)",
+    "resultShared": "A ligazón do enigma está lista.",
+    "processedLocally": "O teu progreso queda neste dispositivo agás que compartas unha ligazón.",
+    "gameName": "Serpes e escaleiras",
+    "boardLabel": "Taboleiro de serpes e escaleiras",
+    "throwDie": "Tirar o dado",
+    "ladder": "Escaleira",
+    "snake": "Serpe",
+    "square": "Casa",
+    "done": "Feito",
+    "showAnswer": "Ver a solución",
+    "exact": "Chegar co número exacto",
+    "again": "Tirar outra vez despois dun seis",
+    "average": "Tiradas ata o final, de media",
+    "makeOwn": "Crea o teu taboleiro",
+    "editBoard": "Cambiar este taboleiro",
+    "share": "Compartir este taboleiro",
+    "backToGame": "Volver ao xogo",
+    "questions": "Preguntas ou retos",
+    "questionsHelp": "Un en cada liña. Podes engadir unha resposta despois de | e unha casa ao principio, por exemplo:",
+    "jumps": "Escaleiras e serpes",
+    "jumpsHelp": "4-25 é unha escaleira que sobe ata o 25. 27-5 é unha serpe que baixa ata o 5.",
+    "mix": "Mesturar de novo",
+    "addTimes": "Engadir táboas de multiplicar",
+    "addSums": "Engadir sumas",
+    "makeBoard": "Crear o taboleiro",
+    "errorJumps": "Esta escaleira ou serpe non cabe:",
+    "errorStuck": "Con estas serpes ninguén pode chegar á última casa.",
+    "errorMany": "Hai demasiadas preguntas para este taboleiro. O máximo é 40.",
+    "errorLength": "Esta liña está baleira ou é demasiado longa:",
+    "errorSquare": "Esta casa non está libre:",
+    "errorLong": "As preguntas son demasiado longas para unha soa ligazón. Acurta algunhas.",
+    "badLink": "A ligazón deste taboleiro está estragada.",
+    "linkNote": "A ligazón contén as túas preguntas e respostas. Calquera que a teña pode lelas."
+  }
+}

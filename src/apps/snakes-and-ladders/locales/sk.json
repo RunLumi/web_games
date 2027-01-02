@@ -1,0 +1,104 @@
+{
+  "name": "Hady a rebríky",
+  "categoryName": "Hry pre dvoch",
+  "title": "Hady a rebríky online: hrajte alebo si vytvorte vlastný plán",
+  "summary": "Hrajte v 2 až 6 hráčoch alebo si vytvorte plán s vlastnými otázkami na poslanie či vytlačenie.",
+  "description": "Hrajte hady a rebríky s priateľmi na jednej obrazovke alebo proti počítaču. Vytvorte si plán s otázkami či úlohami, pošlite ho odkazom alebo vytlačte. Zadarmo.",
+  "keywords": "hady a rebríky, hady a rebríky online, hra hady a rebríky, vlastné hady a rebríky, hady a rebríky na vytlačenie, hady a rebríky s otázkami, hady a rebríky herný plán, hady a rebríky pre 2 hráčov",
+  "steps": [
+    "Vyberte, koľko hráčov bude hrať. Ťuknite na hráča a bude za neho hrať počítač.",
+    "Ťuknite na „Hodiť“. Rebrík vezme figúrku hore, had dole. Vyhráva ten, kto je prvý na poslednom políčku.",
+    "Pre vlastný plán napíšte otázky alebo úlohy, každú na jeden riadok. Potom si zahrajte, pošlite ho odkazom alebo vytlačte."
+  ],
+  "example": "Figúrka stojí na políčku 12 a padne 5, takže ide na 17. Ak z políčka 17 vedie rebrík na 38, figúrka hneď vylezie na 38.",
+  "faqs": [
+    {
+      "q": "Ako si vytvorím vlastnú hru Hady a rebríky?",
+      "a": "Stlačte „Vytvoriť vlastný plán“. Napíšte svoje otázky alebo úlohy a ak chcete, zmeňte rebríky a hady. Plán je hneď hotový."
+    },
+    {
+      "q": "Môžem si plán vytlačiť?",
+      "a": "Áno. „Vytlačiť“ umiestni plán na jednu stranu. Riešenie a dlhé otázky budú na druhej strane."
+    },
+    {
+      "q": "Môžem hru použiť na vyučovaní?",
+      "a": "Áno. Jedným ťuknutím pridajte násobilku alebo sčítanie, prípadne napíšte otázky z ľubovoľného predmetu. Po nesprávnej odpovedi „Vrátiť sa“ vráti figúrku tam, kde bola."
+    },
+    {
+      "q": "Ako môžu kamaráti hrať na svojich telefónoch?",
+      "a": "Pošlite im plán odkazom. Všetci dostanú rovnaký plán a hrajú na ňom svoju vlastnú hru. Jednu hru nemožno zdieľať medzi viacerými telefónmi."
+    },
+    {
+      "q": "Čo sa stane, ak je posledný hod príliš vysoký?",
+      "a": "Figúrka dôjde na posledné políčko a zvyšok hodu ide späť. Vypnite „Do cieľa len presným hodom“ a vyhrá každý dosť vysoký hod."
+    },
+    {
+      "q": "Ako dlho trvá hra?",
+      "a": "Pod plánom vidíte, koľko hodov v priemere potrebuje jeden hráč. Menší plán alebo viac rebríkov hru skráti."
+    },
+    {
+      "q": "Kto uvidí moje otázky?",
+      "a": "Zostávajú vo vašom prehliadači, kým nezdieľate odkaz. Odkaz obsahuje otázky aj odpovede, takže si ich prečíta každý, kto ho má."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Rozohratú hru a váš posledný vlastný plán, len v tomto prehliadači."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová hra",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "player": "Hráč",
+    "computer": "Počítač",
+    "players": "Hráči",
+    "winner": "Vyhráva:",
+    "size": "Veľkosť",
+    "newBoard": "Nový plán",
+    "goBack": "Vrátiť sa",
+    "print": "Vytlačiť",
+    "answers": "Riešenie",
+    "titleLabel": "Názov (nepovinný)",
+    "resultShared": "Odkaz na hádanku je pripravený na zdieľanie.",
+    "processedLocally": "Váš postup zostáva v tomto zariadení, kým nezdieľate odkaz.",
+    "gameName": "Hady a rebríky",
+    "boardLabel": "Herný plán Hady a rebríky",
+    "throwDie": "Hodiť",
+    "ladder": "Rebrík",
+    "snake": "Had",
+    "square": "Políčko",
+    "done": "Hotovo",
+    "showAnswer": "Ukázať odpoveď",
+    "exact": "Do cieľa len presným hodom",
+    "again": "Po šestke hádzať znova",
+    "average": "Priemerný počet hodov do cieľa",
+    "makeOwn": "Vytvoriť vlastný plán",
+    "editBoard": "Upraviť tento plán",
+    "share": "Zdieľať tento plán",
+    "backToGame": "Späť do hry",
+    "questions": "Otázky alebo úlohy",
+    "questionsHelp": "Každú na jeden riadok. Za znak | môžete pridať odpoveď a na začiatok číslo políčka, napríklad:",
+    "jumps": "Rebríky a hady",
+    "jumpsHelp": "4-25 je rebrík hore na 25. 27-5 je had dole na 5.",
+    "mix": "Znova zamiešať",
+    "addTimes": "Pridať násobilku",
+    "addSums": "Pridať sčítanie",
+    "makeBoard": "Vytvoriť plán",
+    "errorJumps": "Tento rebrík alebo had sa nehodí:",
+    "errorStuck": "S týmito hadmi sa nikto nedostane na posledné políčko.",
+    "errorMany": "Na tento plán je otázok priveľa. Najviac ich môže byť 40.",
+    "errorLength": "Tento riadok je prázdny alebo príliš dlhý:",
+    "errorSquare": "Toto políčko nie je voľné:",
+    "errorLong": "Otázky sú na jeden odkaz príliš dlhé. Niektoré skráťte.",
+    "badLink": "Tento odkaz na plán je poškodený.",
+    "linkNote": "Odkaz obsahuje vaše otázky a odpovede. Prečíta si ich každý, kto ho má."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Dam Ular",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Dam Ular Dalam Talian: Main atau Buat Papan Sendiri",
+  "summary": "Main dengan 2 hingga 6 pemain, atau buat papan dengan soalan anda sendiri untuk dihantar atau dicetak.",
+  "description": "Main dam ular bersama kawan pada satu skrin atau lawan komputer. Buat papan sendiri dengan soalan atau tugasan, hantar melalui pautan atau cetak. Percuma.",
+  "keywords": "dam ular, ular dan tangga, dam ular online, buat dam ular, buat papan dam ular sendiri, cetak dam ular, dam ular 2 pemain, dam ular dengan soalan",
+  "steps": [
+    "Pilih bilangan pemain. Ketik seorang pemain supaya komputer bermain untuknya.",
+    "Ketik “Baling”. Tangga membawa buah naik, ular membawanya turun. Yang pertama sampai ke petak terakhir menang.",
+    "Untuk papan sendiri, taip soalan atau tugasan, satu pada setiap baris. Kemudian mainkannya, hantar melalui pautan atau cetak."
+  ],
+  "example": "Sebiji buah berada di petak 12 dan balingannya 5, jadi ia bergerak ke 17. Jika ada tangga dari 17 ke 38, buah itu terus naik ke 38.",
+  "faqs": [
+    {
+      "q": "Bagaimanakah cara membuat papan dam ular sendiri?",
+      "a": "Tekan “Buat papan sendiri”. Taip soalan atau tugasan anda dan ubah tangga serta ular jika mahu. Papan itu terus sedia."
+    },
+    {
+      "q": "Bolehkah saya mencetak papan itu?",
+      "a": "Boleh. “Cetak” meletakkan papan pada satu halaman. Jawapan dan soalan yang panjang ada pada halaman kedua."
+    },
+    {
+      "q": "Bolehkah digunakan dalam pelajaran?",
+      "a": "Boleh. Tambah sifir atau soalan tambah dengan satu ketikan, atau taip soalan tentang apa-apa mata pelajaran. Selepas jawapan salah, “Kembali” membawa buah ke tempat asalnya."
+    },
+    {
+      "q": "Bagaimanakah kawan boleh bermain pada telefon masing-masing?",
+      "a": "Hantar papan itu kepada mereka melalui pautan. Semua orang mendapat papan yang sama dan bermain permainan mereka sendiri. Satu permainan tidak boleh dikongsi antara beberapa telefon."
+    },
+    {
+      "q": "Apa berlaku jika balingan terakhir terlalu besar?",
+      "a": "Buah bergerak ke petak terakhir lalu berundur mengikut baki balingan. Matikan “Mesti tepat untuk menang” dan mana-mana balingan yang cukup besar akan menang."
+    },
+    {
+      "q": "Berapa lamakah satu permainan?",
+      "a": "Di bawah papan anda dapat lihat purata bilangan balingan yang diperlukan oleh seorang pemain. Papan yang lebih kecil atau lebih banyak tangga memendekkan permainan."
+    },
+    {
+      "q": "Siapa boleh melihat soalan saya?",
+      "a": "Soalan kekal dalam pelayar anda sehingga anda berkongsi pautan. Pautan itu mengandungi soalan dan jawapan, jadi sesiapa yang memilikinya boleh membacanya."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Permainan semasa dan papan sendiri yang terakhir, dalam pelayar ini sahaja."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "newGame": "Permainan baharu",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "player": "Pemain",
+    "computer": "Komputer",
+    "players": "Pemain",
+    "winner": "Menang:",
+    "size": "Saiz",
+    "newBoard": "Papan baharu",
+    "goBack": "Kembali",
+    "print": "Cetak",
+    "answers": "Jawapan",
+    "titleLabel": "Tajuk (pilihan)",
+    "resultShared": "Pautan teka-teki sedia untuk dikongsi.",
+    "processedLocally": "Kemajuan anda kekal pada peranti ini kecuali anda berkongsi pautan.",
+    "gameName": "Dam Ular",
+    "boardLabel": "Papan dam ular",
+    "throwDie": "Baling",
+    "ladder": "Tangga",
+    "snake": "Ular",
+    "square": "Petak",
+    "done": "Selesai",
+    "showAnswer": "Tunjukkan jawapan",
+    "exact": "Mesti tepat untuk menang",
+    "again": "Baling lagi selepas dapat enam",
+    "average": "Purata balingan hingga tamat",
+    "makeOwn": "Buat papan sendiri",
+    "editBoard": "Ubah papan ini",
+    "share": "Kongsi papan ini",
+    "backToGame": "Kembali ke permainan",
+    "questions": "Soalan atau tugasan",
+    "questionsHelp": "Satu pada setiap baris. Anda boleh tambah jawapan selepas | dan nombor petak di awal, contohnya:",
+    "jumps": "Tangga dan ular",
+    "jumpsHelp": "4-25 ialah tangga naik ke 25. 27-5 ialah ular turun ke 5.",
+    "mix": "Rombak semula",
+    "addTimes": "Tambah sifir",
+    "addSums": "Tambah soalan tambah",
+    "makeBoard": "Buat papan",
+    "errorJumps": "Tangga atau ular ini tidak muat:",
+    "errorStuck": "Dengan ular sebanyak ini, tiada siapa dapat sampai ke petak terakhir.",
+    "errorMany": "Terlalu banyak soalan untuk papan ini. Paling banyak ialah 40.",
+    "errorLength": "Baris ini kosong atau terlalu panjang:",
+    "errorSquare": "Petak ini tidak kosong:",
+    "errorLong": "Soalan terlalu panjang untuk satu pautan. Pendekkan sebahagiannya.",
+    "badLink": "Pautan papan ini rosak.",
+    "linkNote": "Pautan ini mengandungi soalan dan jawapan anda. Sesiapa yang memilikinya boleh membacanya."
+  }
+}

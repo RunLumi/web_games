@@ -115,7 +115,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(36);
+  await expect(page.locator('.card')).toHaveCount(37);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
@@ -191,7 +191,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 36);
+    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 37);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -201,7 +201,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await open(page, `${prefix}/category/two-player`);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(11);
+    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 11 : 12);
     await expectNoHorizontalOverflow(page, `${locale.id} two-player category hub`);
   }
 
@@ -338,6 +338,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
     'tents-and-trees',
     'sliding-puzzle',
     'sliding-block-puzzle',
+    'snakes-and-ladders',
     'word-search',
     'crossword-maker',
     'mobile-aim-trainer',
@@ -359,6 +360,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
             'tents-and-trees',
             'sliding-puzzle',
             'sliding-block-puzzle',
+            'snakes-and-ladders',
             'word-search',
             'crossword-maker',
           ].includes(slug);
@@ -1291,6 +1293,7 @@ for (const slug of [
   'tents-and-trees',
   'sliding-puzzle',
   'sliding-block-puzzle',
+  'snakes-and-ladders',
   'word-search',
   'crossword-maker',
   'mobile-aim-trainer',
@@ -1563,6 +1566,11 @@ test('all thirty-seven games accept phone touch input', async ({ browser }) => {
     await page.locator(`[data-boat="${free}"]`).tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state.moves).toBe(1);
+
+    await open(page, '/snakes-and-ladders');
+    await page.locator('.climb-throw').tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.throws[0]).toBe(1);
 
     await open(page, '/number-path');
     for (const at of [0, 1]) await page.locator(`[data-cell="${at}"]`).tap();

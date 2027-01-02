@@ -67,6 +67,7 @@ const gameSlugs = [
   'tents-and-trees',
   'sliding-puzzle',
   'sliding-block-puzzle',
+  'snakes-and-ladders',
   'word-search',
   'crossword-maker',
   'dots-and-boxes',
@@ -345,6 +346,7 @@ test('no new game is made in Vietnamese', () => {
   assert.ok(!made.includes('tents-and-trees'));
   assert.ok(!made.includes('sliding-puzzle'));
   assert.ok(!made.includes('sliding-block-puzzle'));
+  assert.ok(!made.includes('snakes-and-ladders'));
   assert.ok(!made.includes('word-search'));
   assert.ok(!made.includes('crossword-maker'));
 });

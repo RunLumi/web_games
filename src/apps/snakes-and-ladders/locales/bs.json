@@ -1,0 +1,104 @@
+{
+  "name": "Zmije i ljestve",
+  "categoryName": "Igre za dvoje",
+  "title": "Zmije i ljestve online: igrajte ili napravite svoju tablu",
+  "summary": "Igrajte sa 2 do 6 igrača ili napravite tablu sa svojim pitanjima za slanje ili štampanje.",
+  "description": "Igrajte zmije i ljestve s prijateljima na jednom ekranu ili protiv računara. Napravite tablu s pitanjima ili zadacima, pošaljite je linkom ili odštampajte. Besplatno.",
+  "keywords": "zmije i ljestve, zmije i ljestve online, zmije i merdevine, igra zmije i ljestve, napravi svoje zmije i ljestve, zmije i ljestve za štampanje, zmije i ljestve s pitanjima, zmije i ljestve za 2 igrača",
+  "steps": [
+    "Izaberite koliko igrača igra. Dodirnite igrača da umjesto njega igra računar.",
+    "Dodirnite „Baci“. Ljestve vode figuru gore, a zmija dolje. Pobjeđuje ko prvi stigne na zadnje polje.",
+    "Za svoju tablu upišite pitanja ili zadatke, po jedno u svaki red. Zatim igrajte, pošaljite je linkom ili odštampajte."
+  ],
+  "example": "Figura stoji na polju 12 i padne 5, pa ide na 17. Ako s polja 17 ljestve vode na 38, figura se odmah penje na 38.",
+  "faqs": [
+    {
+      "q": "Kako napraviti svoju tablu za zmije i ljestve?",
+      "a": "Pritisnite „Napravi svoju tablu“. Upišite svoja pitanja ili zadatke i po želji promijenite ljestve i zmije. Tabla je odmah spremna."
+    },
+    {
+      "q": "Mogu li odštampati tablu?",
+      "a": "Da. „Štampaj“ stavlja tablu na jednu stranicu. Rješenja i duga pitanja dolaze na drugu stranicu."
+    },
+    {
+      "q": "Mogu li igru koristiti na času?",
+      "a": "Da. Jednim dodirom dodajte tablicu množenja ili sabiranje, ili upišite pitanja iz bilo kojeg predmeta. Nakon netačnog odgovora „Vrati se“ vraća figuru tamo gdje je bila."
+    },
+    {
+      "q": "Kako prijatelji mogu igrati na svojim telefonima?",
+      "a": "Pošaljite im tablu linkom. Svi dobiju istu tablu i na njoj igraju svoju igru. Jedna igra se ne može dijeliti između više telefona."
+    },
+    {
+      "q": "Šta ako je zadnje bacanje preveliko?",
+      "a": "Figura ide na zadnje polje, a zatim se za ostatak bacanja vraća nazad. Isključite „Cilj samo tačnim bacanjem“ i pobjeđuje svako dovoljno veliko bacanje."
+    },
+    {
+      "q": "Koliko traje jedna igra?",
+      "a": "Ispod table vidite koliko bacanja u prosjeku treba jednom igraču. Manja tabla ili više ljestava skraćuju igru."
+    },
+    {
+      "q": "Ko može vidjeti moja pitanja?",
+      "a": "Ostaju u vašem pregledniku dok ne podijelite link. Link sadrži pitanja i odgovore, pa ih može pročitati svako ko ga ima."
+    },
+    {
+      "q": "Šta igra sprema?",
+      "a": "Trenutnu igru i vašu zadnju vlastitu tablu, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova igra",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "player": "Igrač",
+    "computer": "Računar",
+    "players": "Igrači",
+    "winner": "Pobjeđuje:",
+    "size": "Veličina",
+    "newBoard": "Nova tabla",
+    "goBack": "Vrati se",
+    "print": "Štampaj",
+    "answers": "Rješenja",
+    "titleLabel": "Naslov (nije obavezno)",
+    "resultShared": "Link zagonetke je spreman.",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš link.",
+    "gameName": "Zmije i ljestve",
+    "boardLabel": "Tabla za zmije i ljestve",
+    "throwDie": "Baci",
+    "ladder": "Ljestve",
+    "snake": "Zmija",
+    "square": "Polje",
+    "done": "Gotovo",
+    "showAnswer": "Prikaži odgovor",
+    "exact": "Cilj samo tačnim bacanjem",
+    "again": "Nakon šestice baci ponovo",
+    "average": "Prosječan broj bacanja do kraja",
+    "makeOwn": "Napravi svoju tablu",
+    "editBoard": "Promijeni ovu tablu",
+    "share": "Podijeli ovu tablu",
+    "backToGame": "Nazad na igru",
+    "questions": "Pitanja ili zadaci",
+    "questionsHelp": "Po jedno u svaki red. Iza znaka | možete dodati odgovor, a na početak broj polja, na primjer:",
+    "jumps": "Ljestve i zmije",
+    "jumpsHelp": "4-25 su ljestve gore do 25. 27-5 je zmija dolje do 5.",
+    "mix": "Promiješaj ponovo",
+    "addTimes": "Dodaj množenje",
+    "addSums": "Dodaj sabiranje",
+    "makeBoard": "Kreiraj tablu",
+    "errorJumps": "Ove ljestve ili zmija ne odgovaraju:",
+    "errorStuck": "S ovim zmijama niko ne može doći do zadnjeg polja.",
+    "errorMany": "Za ovu tablu ima previše pitanja. Najviše ih može biti 40.",
+    "errorLength": "Ovaj red je prazan ili predug:",
+    "errorSquare": "Ovo polje nije slobodno:",
+    "errorLong": "Pitanja su preduga za jedan link. Skratite neka od njih.",
+    "badLink": "Ovaj link za tablu je oštećen.",
+    "linkNote": "Link sadrži vaša pitanja i odgovore. Može ih pročitati svako ko ga ima."
+  }
+}

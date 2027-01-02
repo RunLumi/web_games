@@ -47,6 +47,7 @@ for (const slug of [
   'tents-and-trees',
   'sliding-puzzle',
   'sliding-block-puzzle',
+  'snakes-and-ladders',
   'word-search',
   'crossword-maker',
   'mobile-aim-trainer',

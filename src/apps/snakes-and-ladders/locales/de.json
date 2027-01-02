@@ -1,0 +1,104 @@
+{
+  "name": "Leiterspiel",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Leiterspiel online: spielen oder eigenes Spielfeld erstellen",
+  "summary": "Spiele zu 2 bis 6 oder erstelle ein Spielfeld mit eigenen Fragen zum Verschicken oder Drucken.",
+  "description": "Schlangen und Leitern an einem Bildschirm oder gegen den PC spielen. Eigenes Spielfeld mit Fragen oder Aufgaben erstellen, per Link senden oder drucken. Kostenlos.",
+  "keywords": "Leiterspiel, Leiterspiel online, Schlangen und Leitern, Schlangen und Leitern online, Leiterspiel selber machen, Leiterspiel zum Ausdrucken, Leiterspiel mit Fragen, Leiterspiel Vorlage",
+  "steps": [
+    "Wähle, wie viele mitspielen. Tippe auf einen Spieler, damit der PC für ihn spielt.",
+    "Tippe auf „Würfeln“. Eine Leiter bringt die Figur nach oben, eine Schlange nach unten. Wer zuerst auf dem letzten Feld ist, gewinnt.",
+    "Für dein eigenes Spielfeld schreibst du Fragen oder Aufgaben, eine pro Zeile. Dann spiele es, sende es per Link oder drucke es."
+  ],
+  "example": "Eine Figur steht auf Feld 12 und die Würfelzahl ist 5, also zieht sie auf 17. Führt eine Leiter von 17 nach 38, klettert die Figur sofort auf 38.",
+  "faqs": [
+    {
+      "q": "Wie mache ich mein eigenes Leiterspiel?",
+      "a": "Drücke auf „Eigenes Spielfeld“. Schreibe deine Fragen oder Aufgaben und ändere die Leitern und Schlangen, wenn du magst. Das Spielfeld ist sofort fertig."
+    },
+    {
+      "q": "Kann ich das Spielfeld drucken?",
+      "a": "Ja. „Drucken“ bringt das Spielfeld auf eine Seite. Lösungen und lange Fragen kommen auf eine zweite Seite."
+    },
+    {
+      "q": "Kann ich es im Unterricht verwenden?",
+      "a": "Ja. Füge mit einem Tipp Einmaleins- oder Plusaufgaben hinzu oder schreibe Fragen zu jedem Fach. Nach einer falschen Antwort setzt „Zurück“ die Figur wieder dorthin, wo sie war."
+    },
+    {
+      "q": "Wie können Freunde auf ihren eigenen Handys spielen?",
+      "a": "Schicke ihnen das Spielfeld per Link. Alle bekommen dasselbe Spielfeld und spielen darauf ihr eigenes Spiel. Ein Spiel lässt sich nicht auf mehrere Handys verteilen."
+    },
+    {
+      "q": "Was passiert, wenn der letzte Wurf zu hoch ist?",
+      "a": "Die Figur zieht bis zum letzten Feld und dann um den Rest zurück. Schalte „Nur mit genauem Wurf ins Ziel“ aus, dann gewinnt jeder Wurf, der hoch genug ist."
+    },
+    {
+      "q": "Wie lange dauert ein Spiel?",
+      "a": "Unter dem Spielfeld siehst du, wie viele Würfe ein Spieler im Durchschnitt braucht. Ein kleineres Spielfeld oder mehr Leitern machen das Spiel kürzer."
+    },
+    {
+      "q": "Wer kann meine Fragen sehen?",
+      "a": "Sie bleiben in deinem Browser, bis du den Link teilst. Der Link enthält die Fragen und Antworten. Wer ihn hat, kann sie also lesen."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Das aktuelle Spiel und dein letztes eigenes Spielfeld, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Spiel",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "player": "Spieler",
+    "computer": "PC",
+    "players": "Spieler",
+    "winner": "Gewonnen:",
+    "size": "Größe",
+    "newBoard": "Neues Spielfeld",
+    "goBack": "Zurück",
+    "print": "Drucken",
+    "answers": "Lösung",
+    "titleLabel": "Titel (optional)",
+    "resultShared": "Dein Rätsellink ist bereit.",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "gameName": "Leiterspiel",
+    "boardLabel": "Spielfeld mit Schlangen und Leitern",
+    "throwDie": "Würfeln",
+    "ladder": "Leiter",
+    "snake": "Schlange",
+    "square": "Feld",
+    "done": "Fertig",
+    "showAnswer": "Lösung zeigen",
+    "exact": "Nur mit genauem Wurf ins Ziel",
+    "again": "Nach einer Sechs noch einmal würfeln",
+    "average": "Würfe bis zum Ziel, im Durchschnitt",
+    "makeOwn": "Eigenes Spielfeld",
+    "editBoard": "Dieses Spielfeld ändern",
+    "share": "Dieses Spielfeld teilen",
+    "backToGame": "Zurück zum Spiel",
+    "questions": "Fragen oder Aufgaben",
+    "questionsHelp": "Eine pro Zeile. Nach | kannst du eine Antwort und am Anfang ein Feld angeben, zum Beispiel:",
+    "jumps": "Leitern und Schlangen",
+    "jumpsHelp": "4-25 ist eine Leiter hinauf zu 25. 27-5 ist eine Schlange hinunter zu 5.",
+    "mix": "Neu mischen",
+    "addTimes": "Einmaleins hinzufügen",
+    "addSums": "Plusaufgaben hinzufügen",
+    "makeBoard": "Spielfeld erstellen",
+    "errorJumps": "Diese Leiter oder Schlange passt nicht:",
+    "errorStuck": "Bei diesen Schlangen kann niemand das letzte Feld erreichen.",
+    "errorMany": "Das sind zu viele Fragen für dieses Spielfeld. Höchstens 40 sind möglich.",
+    "errorLength": "Diese Zeile ist leer oder zu lang:",
+    "errorSquare": "Dieses Feld ist nicht frei:",
+    "errorLong": "Die Fragen sind zu lang für einen Link. Kürze einige davon.",
+    "badLink": "Der Link zu diesem Spielfeld ist beschädigt.",
+    "linkNote": "Der Link enthält deine Fragen und Antworten. Wer ihn hat, kann sie lesen."
+  }
+}

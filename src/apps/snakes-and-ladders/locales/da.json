@@ -1,0 +1,104 @@
+{
+  "name": "Stigespillet",
+  "categoryName": "Spil for to",
+  "title": "Stigespillet online: spil eller lav din egen spilleplade",
+  "summary": "Spil 2 til 6 spillere, eller lav en spilleplade med egne spørgsmål, som du kan sende eller printe.",
+  "description": "Spil stigespillet med venner på én skærm eller mod computeren. Lav din egen spilleplade med spørgsmål eller opgaver, send den som link eller print den. Gratis.",
+  "keywords": "stigespillet, stigespil, stigespil online, slanger og stiger, slangespillet, lav dit eget stigespil, stigespil med spørgsmål, stigespil til print, stigespil 2 spillere",
+  "steps": [
+    "Vælg, hvor mange der skal spille. Tryk på en spiller for at lade computeren spille for den.",
+    "Tryk på »Kast«. En stige tager brikken op, en slange tager den ned. Den, der først når det sidste felt, vinder.",
+    "Til din egen spilleplade skriver du spørgsmål eller opgaver, en på hver linje. Så kan du spille på den, sende den som link eller printe den."
+  ],
+  "example": "En brik står på felt 12, og du slår 5, så den går til 17. Hvis en stige fører fra 17 til 38, klatrer brikken straks op til 38.",
+  "faqs": [
+    {
+      "q": "Hvordan laver jeg mit eget stigespil?",
+      "a": "Tryk på »Lav din egen plade«. Skriv dine spørgsmål eller opgaver, og ret stigerne og slangerne, hvis du vil. Spillepladen er klar med det samme."
+    },
+    {
+      "q": "Kan jeg printe spillepladen?",
+      "a": "Ja. »Print« sætter spillepladen på én side. Facit og lange spørgsmål kommer på side to."
+    },
+    {
+      "q": "Kan jeg bruge det i en time i skolen?",
+      "a": "Ja. Tilføj tabeller eller plusstykker med ét tryk, eller skriv spørgsmål om et hvilket som helst fag. Efter et forkert svar sætter »Gå tilbage« brikken tilbage, hvor den stod."
+    },
+    {
+      "q": "Hvordan kan venner spille på hver deres telefon?",
+      "a": "Send spillepladen til dem som link. Alle får den samme spilleplade og spiller deres eget spil på den. Et enkelt spil kan ikke deles mellem flere telefoner."
+    },
+    {
+      "q": "Hvad sker der, hvis det sidste slag er for højt?",
+      "a": "Brikken går til det sidste felt og så tilbage med resten af slaget. Slå »Slut med et præcist slag« fra, så vinder ethvert slag, der er højt nok."
+    },
+    {
+      "q": "Hvor lang tid tager et spil?",
+      "a": "Under spillepladen kan du se, hvor mange kast en spiller i gennemsnit skal bruge. En mindre spilleplade eller flere stiger gør spillet kortere."
+    },
+    {
+      "q": "Hvem kan se mine spørgsmål?",
+      "a": "De bliver i din browser, indtil du deler linket. Linket indeholder spørgsmålene og svarene, så alle, der har det, kan læse dem."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Det igangværende spil og din seneste egen spilleplade, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Nyt spil",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "player": "Spiller",
+    "computer": "Computeren",
+    "players": "Spillere",
+    "winner": "Vinder:",
+    "size": "Størrelse",
+    "newBoard": "Ny plade",
+    "goBack": "Gå tilbage",
+    "print": "Print",
+    "answers": "Facit",
+    "titleLabel": "Titel (valgfri)",
+    "resultShared": "Dit puslespilslink er klar.",
+    "processedLocally": "Dine fremskridt bliver på denne enhed, medmindre du deler et link.",
+    "gameName": "Stigespillet",
+    "boardLabel": "Spilleplade til stigespillet",
+    "throwDie": "Kast",
+    "ladder": "Stige",
+    "snake": "Slange",
+    "square": "Felt",
+    "done": "Færdig",
+    "showAnswer": "Vis svaret",
+    "exact": "Slut med et præcist slag",
+    "again": "Kast igen efter en sekser",
+    "average": "Kast til mål i gennemsnit",
+    "makeOwn": "Lav din egen plade",
+    "editBoard": "Ret denne plade",
+    "share": "Del denne plade",
+    "backToGame": "Tilbage til spillet",
+    "questions": "Spørgsmål eller opgaver",
+    "questionsHelp": "En på hver linje. Du kan tilføje et svar efter | og et felt i starten, for eksempel:",
+    "jumps": "Stiger og slanger",
+    "jumpsHelp": "4-25 er en stige op til 25. 27-5 er en slange ned til 5.",
+    "mix": "Bland igen",
+    "addTimes": "Tilføj tabeller",
+    "addSums": "Tilføj plusstykker",
+    "makeBoard": "Lav pladen",
+    "errorJumps": "Denne stige eller slange passer ikke:",
+    "errorStuck": "Med disse slanger kan ingen nå det sidste felt.",
+    "errorMany": "Der er for mange spørgsmål til denne plade. Der kan højst være 40.",
+    "errorLength": "Denne linje er tom eller for lang:",
+    "errorSquare": "Dette felt er ikke ledigt:",
+    "errorLong": "Spørgsmålene er for lange til ét link. Gør nogle af dem kortere.",
+    "badLink": "Linket til denne plade er beskadiget.",
+    "linkNote": "Linket indeholder dine spørgsmål og svar. Alle, der har det, kan læse dem."
+  }
+}

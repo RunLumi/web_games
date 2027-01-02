@@ -1,0 +1,104 @@
+{
+  "name": "Serpents et échelles",
+  "categoryName": "Jeux à deux",
+  "title": "Serpents et échelles en ligne : créez votre plateau",
+  "summary": "Jouez de 2 à 6 joueurs ou créez un plateau avec vos questions, à envoyer ou à imprimer.",
+  "description": "Jouez à serpents et échelles sur un écran ou contre l’ordinateur. Créez un plateau avec des questions ou des défis, envoyez-le par lien ou imprimez-le. Gratuit.",
+  "keywords": "serpents et échelles, serpents et échelles en ligne, jeu des serpents et échelles, jeu de l’échelle, créer un jeu serpents et échelles, serpents et échelles à imprimer, serpents et échelles avec questions",
+  "steps": [
+    "Choisissez le nombre de joueurs. Touchez un joueur pour que l’ordinateur joue à sa place.",
+    "Touchez « Lancer le dé ». Une échelle fait monter le pion, un serpent le fait descendre. Le premier sur la dernière case gagne.",
+    "Pour votre propre plateau, écrivez des questions ou des défis, un par ligne. Puis jouez, envoyez-le par lien ou imprimez-le."
+  ],
+  "example": "Un pion est sur la case 12 et le dé donne 5 : il va sur la case 17. Si une échelle mène de 17 à 38, le pion monte aussitôt à 38.",
+  "faqs": [
+    {
+      "q": "Comment créer mon propre plateau de serpents et échelles ?",
+      "a": "Appuyez sur « Créer mon plateau ». Écrivez vos questions ou défis et changez les échelles et les serpents si vous voulez. Le plateau est prêt aussitôt."
+    },
+    {
+      "q": "Puis-je imprimer le plateau ?",
+      "a": "Oui. « Imprimer » place le plateau sur une page. Les solutions et les longues questions vont sur une deuxième page."
+    },
+    {
+      "q": "Puis-je l’utiliser en classe ?",
+      "a": "Oui. Ajoutez des tables de multiplication ou des additions d’un seul geste, ou écrivez des questions sur n’importe quelle matière. Après une mauvaise réponse, « Revenir » remet le pion là où il était."
+    },
+    {
+      "q": "Comment mes amis peuvent-ils jouer sur leurs téléphones ?",
+      "a": "Envoyez-leur le plateau par lien. Chacun reçoit le même plateau et y joue sa propre partie. Une même partie ne peut pas être partagée entre plusieurs téléphones."
+    },
+    {
+      "q": "Que se passe-t-il si le dernier lancer est trop grand ?",
+      "a": "Le pion va jusqu’à la dernière case puis recule du reste du lancer. Désactivez « Finir avec le nombre exact » et tout lancer assez grand fait gagner."
+    },
+    {
+      "q": "Combien de temps dure une partie ?",
+      "a": "Sous le plateau, vous voyez combien de lancers un joueur fait en moyenne. Un plateau plus petit ou avec plus d’échelles raccourcit la partie."
+    },
+    {
+      "q": "Qui peut voir mes questions ?",
+      "a": "Elles restent dans votre navigateur tant que vous ne partagez pas le lien. Le lien contient les questions et les réponses : toute personne qui l’a peut les lire."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "La partie en cours et votre dernier plateau personnel, uniquement dans ce navigateur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle partie",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "player": "Joueur",
+    "computer": "Ordinateur",
+    "players": "Joueurs",
+    "winner": "Gagne :",
+    "size": "Taille",
+    "newBoard": "Nouveau plateau",
+    "goBack": "Revenir",
+    "print": "Imprimer",
+    "answers": "Solutions",
+    "titleLabel": "Titre (facultatif)",
+    "resultShared": "Le lien de votre puzzle est prêt.",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "gameName": "Serpents et échelles",
+    "boardLabel": "Plateau de serpents et échelles",
+    "throwDie": "Lancer le dé",
+    "ladder": "Échelle",
+    "snake": "Serpent",
+    "square": "Case",
+    "done": "Terminé",
+    "showAnswer": "Voir la réponse",
+    "exact": "Finir avec le nombre exact",
+    "again": "Rejouer après un six",
+    "average": "Lancers jusqu’à la fin, en moyenne",
+    "makeOwn": "Créer mon plateau",
+    "editBoard": "Modifier ce plateau",
+    "share": "Partager ce plateau",
+    "backToGame": "Retour au jeu",
+    "questions": "Questions ou défis",
+    "questionsHelp": "Un par ligne. Vous pouvez ajouter une réponse après | et une case au début, par exemple :",
+    "jumps": "Échelles et serpents",
+    "jumpsHelp": "4-25 est une échelle qui monte jusqu’à 25. 27-5 est un serpent qui descend jusqu’à 5.",
+    "mix": "Mélanger à nouveau",
+    "addTimes": "Ajouter des tables de multiplication",
+    "addSums": "Ajouter des additions",
+    "makeBoard": "Fabriquer le plateau",
+    "errorJumps": "Cette échelle ou ce serpent ne convient pas :",
+    "errorStuck": "Avec ces serpents, personne ne peut atteindre la dernière case.",
+    "errorMany": "Il y a trop de questions pour ce plateau. Le maximum est 40.",
+    "errorLength": "Cette ligne est vide ou trop longue :",
+    "errorSquare": "Cette case n’est pas libre :",
+    "errorLong": "Les questions sont trop longues pour un seul lien. Raccourcissez-en certaines.",
+    "badLink": "Le lien de ce plateau est abîmé.",
+    "linkNote": "Le lien contient vos questions et réponses. Toute personne qui l’a peut les lire."
+  }
+}

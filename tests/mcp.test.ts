@@ -7,6 +7,7 @@ import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
 import { httpServer } from '../mcp/http.ts';
+import { readBoard as readClimbBoard } from '../src/apps/snakes-and-ladders/board-link.ts';
 import examples from '../mcp/examples.json' with { type: 'json' };
 import { generateQuestion } from '../src/apps/mental-math-sprint/rules.ts';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
@@ -84,6 +85,7 @@ for (const mode of ['stdio', 'http'])
         'number-path',
         'tents-and-trees',
         'sliding-puzzle',
+        'snakes-and-ladders',
         'sliding-block-puzzle',
         'word-search',
         'crossword-maker',
@@ -994,6 +996,40 @@ for (const mode of ['stdio', 'http'])
       { slides: [{ boat: 35, to: 0 }] },
     ]) {
       assert.equal((await basin(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const climb = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'snakes-and-ladders', arguments: args });
+    const cloth = JSON.parse(
+      textContent(await climb({ ...examples['snakes-and-ladders'], from: 10, roll: 5 })),
+    );
+    assert.deepEqual(cloth.move, { steps: [11, 12, 13, 14, 15], landed: 15, to: 15, jump: null });
+    assert.ok(cloth.averageThrows > 5 && cloth.averageThrows < 40);
+    assert.deepEqual(readClimbBoard(new URL(cloth.url).hash), {
+      size: 6,
+      jumps: [
+        [3, 15],
+        [22, 8],
+      ],
+      title: 'Times tables',
+      notes: [{ square: 12, text: '7 × 8 = ?', answer: '56' }],
+    });
+    const bounced = JSON.parse(textContent(await climb({ jumps: [], from: 98, roll: 5 })));
+    assert.deepEqual(bounced.move, { steps: [99, 100, 99, 98, 97], landed: 97, to: 97, jump: null });
+    assert.equal(JSON.parse(textContent(await climb({}))).jumps.length, 14);
+    for (const bad of [
+      { size: 7 },
+      { jumps: [[4, 4]] },
+      { jumps: [[100, 3]] },
+      { size: 6, jumps: [[40, 3]] },
+      { jumps: [12, 13, 14, 15, 16, 17].map((head, index) => [head, index + 2]) },
+      { jumps: [[5, 30]], questions: [{ square: 5, text: 'x' }] },
+      { questions: [{ square: 5, text: ' ' }] },
+      { jumps: [], questions: [{ square: 5, text: 'a\nb' }] },
+      { from: 5 },
+      { size: 6, from: 36, roll: 1 },
+    ]) {
+      assert.equal((await climb(bad)).isError, true, JSON.stringify(bad));
     }
 
     const quilt = async (args: Record<string, unknown>) =>

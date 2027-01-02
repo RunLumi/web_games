@@ -1,0 +1,104 @@
+{
+  "name": "Zmije i merdevine",
+  "categoryName": "Igre za dvoje",
+  "title": "Zmije i merdevine online: igraj ili napravi svoju tablu",
+  "summary": "Igrajte od 2 do 6 igrača ili napravite tablu sa svojim pitanjima za slanje ili štampu.",
+  "description": "Igraj zmije i merdevine s društvom na jednom ekranu ili protiv računara. Napravi tablu s pitanjima ili zadacima, pošalji je linkom ili odštampaj. Besplatno.",
+  "keywords": "zmije i merdevine, zmije i merdevine online, zmije i merdevine igra, napravi svoje zmije i merdevine, zmije i merdevine za štampanje, zmije i merdevine za 2 igrača, zmije i merdevine sa pitanjima, igra sa kockicom",
+  "steps": [
+    "Izaberi koliko igrača igra. Dodirni igrača da bi računar igrao umesto njega.",
+    "Dodirni „Baci kockicu“. Merdevine vode figuru gore, a zmija je spušta dole. Pobeđuje ko prvi stigne na poslednje polje.",
+    "Za svoju tablu upiši pitanja ili zadatke, po jedno u svaki red. Zatim igraj, pošalji tablu linkom ili je odštampaj."
+  ],
+  "example": "Figura stoji na polju 12, a na kockici je 5, pa ide na 17. Ako merdevine vode od 17 do 38, figura se odmah penje na 38.",
+  "faqs": [
+    {
+      "q": "Kako da napravim svoju tablu za zmije i merdevine?",
+      "a": "Pritisni „Napravi svoju tablu“. Upiši pitanja ili zadatke i po želji promeni merdevine i zmije. Tabla je odmah spremna."
+    },
+    {
+      "q": "Mogu li da odštampam tablu?",
+      "a": "Da. „Štampaj“ smešta tablu na jednu stranu. Rešenja i duga pitanja idu na drugu stranu."
+    },
+    {
+      "q": "Mogu li da je koristim na času?",
+      "a": "Da. Jednim dodirom dodaj tablicu množenja ili sabiranje, ili upiši pitanja iz bilo kog predmeta. Posle pogrešnog odgovora, „Vrati se“ vraća figuru tamo gde je bila."
+    },
+    {
+      "q": "Kako prijatelji mogu da igraju na svojim telefonima?",
+      "a": "Pošalji im tablu linkom. Svi dobijaju istu tablu i svako na njoj igra svoju partiju. Jedna partija ne može da se deli između više telefona."
+    },
+    {
+      "q": "Šta ako je poslednje bacanje preveliko?",
+      "a": "Figura ide do poslednjeg polja, pa se vraća nazad za ostatak bacanja. Isključi „Za kraj treba tačan broj“ i pobeđuje svako dovoljno veliko bacanje."
+    },
+    {
+      "q": "Koliko traje jedna partija?",
+      "a": "Ispod table vidiš koliko je bacanja u proseku potrebno jednom igraču. Manja tabla ili više merdevina skraćuju igru."
+    },
+    {
+      "q": "Ko može da vidi moja pitanja?",
+      "a": "Ostaju u tvom pregledaču dok ne podeliš link. Link sadrži pitanja i odgovore, pa svako ko ga ima može da ih pročita."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Trenutnu partiju i tvoju poslednju tablu, samo u ovom pregledaču."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova igra",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "player": "Igrač",
+    "computer": "Računar",
+    "players": "Igrači",
+    "winner": "Pobeđuje:",
+    "size": "Veličina",
+    "newBoard": "Nova tabla",
+    "goBack": "Vrati se",
+    "print": "Štampaj",
+    "answers": "Rešenja",
+    "titleLabel": "Naslov (nije obavezno)",
+    "resultShared": "Link zagonetke je spreman za deljenje.",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podeliš link.",
+    "gameName": "Zmije i merdevine",
+    "boardLabel": "Tabla za zmije i merdevine",
+    "throwDie": "Baci kockicu",
+    "ladder": "Merdevine",
+    "snake": "Zmija",
+    "square": "Polje",
+    "done": "Gotovo",
+    "showAnswer": "Prikaži odgovor",
+    "exact": "Za kraj treba tačan broj",
+    "again": "Posle šestice baci ponovo",
+    "average": "Prosečan broj bacanja do kraja",
+    "makeOwn": "Napravi svoju tablu",
+    "editBoard": "Izmeni ovu tablu",
+    "share": "Podeli ovu tablu",
+    "backToGame": "Nazad na igru",
+    "questions": "Pitanja ili zadaci",
+    "questionsHelp": "Po jedno u svaki red. Možeš dodati odgovor posle znaka | i broj polja na početku, na primer:",
+    "jumps": "Merdevine i zmije",
+    "jumpsHelp": "4-25 su merdevine gore do 25. 27-5 je zmija dole do 5.",
+    "mix": "Promešaj ponovo",
+    "addTimes": "Dodaj množenje",
+    "addSums": "Dodaj sabiranje",
+    "makeBoard": "Napravi tablu",
+    "errorJumps": "Ove merdevine ili zmija ne mogu da stanu:",
+    "errorStuck": "Sa ovim zmijama niko ne može da stigne do poslednjeg polja.",
+    "errorMany": "Previše je pitanja za ovu tablu. Najviše je 40.",
+    "errorLength": "Ovaj red je prazan ili predugačak:",
+    "errorSquare": "Ovo polje nije slobodno:",
+    "errorLong": "Pitanja su preduga za jedan link. Skrati neka od njih.",
+    "badLink": "Link za ovu tablu je oštećen.",
+    "linkNote": "Link sadrži tvoja pitanja i odgovore. Svako ko ga ima može da ih pročita."
+  }
+}

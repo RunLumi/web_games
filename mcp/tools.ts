@@ -186,6 +186,25 @@ import {
   startMarks as startPlates,
 } from '../src/apps/sliding-puzzle/rules.ts';
 import {
+  boardFragment as climbFragment,
+  canHoldNote as canHoldClimbNote,
+  isLine as isClimbLine,
+} from '../src/apps/snakes-and-ladders/board-link.ts';
+import {
+  averageThrows,
+  createJumps,
+  isSize as isClimbSize,
+  MAX_ANSWER as MAX_CLIMB_ANSWER,
+  MAX_JUMPS,
+  MAX_NOTE,
+  MAX_NOTES,
+  MAX_TITLE as MAX_CLIMB_TITLE,
+  moveFrom as climbFrom,
+  problemWith as problemWithJumps,
+  type Jump as ClimbJump,
+  type Size as ClimbSize,
+} from '../src/apps/snakes-and-ladders/rules.ts';
+import {
   createPuzzle as createBasin,
   levels as basinLevels,
   packMarks as packBasin,
@@ -1993,6 +2012,82 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid sliding puzzle request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'snakes-and-ladders',
+    {
+      title: 'Snakes and ladders board maker',
+      description:
+        'Make a snakes and ladders board and get a link that opens it in the browser, to play or print. Squares count from 1, bottom left, in rows that turn at each end; size 6, 8 or 10 gives 36, 64 or 100 squares. jumps are pairs of squares [from, to]: up is a ladder, down is a snake. Leave jumps out for a ready set made from seed. questions put a question or task, and if wanted its answer, on squares where no ladder or snake starts and not on the last square. averageThrows is the average number of throws that one player needs. With from (0 is the start) and roll the result also has the move: the squares passed, where it lands and where it ends. exact: a throw that is too high bounces back from the last square. The link holds the questions and answers, so anyone who has it can read them.',
+      inputSchema: {
+        size: z
+          .number()
+          .int()
+          .refine((size) => isClimbSize(size), 'Use 6, 8 or 10.')
+          .default(10),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        jumps: z
+          .array(z.tuple([z.number().int().min(1).max(100), z.number().int().min(1).max(100)]))
+          .max(MAX_JUMPS)
+          .optional(),
+        title: z.string().trim().max(MAX_CLIMB_TITLE).default(''),
+        questions: z
+          .array(
+            z.object({
+              square: z.number().int().min(1).max(99),
+              text: z.string().trim().min(1).max(MAX_NOTE),
+              answer: z.string().trim().max(MAX_CLIMB_ANSWER).default(''),
+            }),
+          )
+          .max(MAX_NOTES)
+          .default([]),
+        exact: z.boolean().default(true),
+        from: z.number().int().min(0).max(99).optional(),
+        roll: z.number().int().min(1).max(6).optional(),
+      },
+    },
+    ({ size: given, seed, jumps: own, title, questions, exact, from, roll }) => {
+      try {
+        const size = given as ClimbSize;
+        const jumps: ClimbJump[] = own ?? createJumps(size, seed);
+        const problem = problemWithJumps(size, jumps);
+        if (problem?.reason === 'stuck') throw new RangeError('Nobody can reach the last square.');
+        if (problem) throw new RangeError(`This ladder or snake does not fit: ${problem.at}.`);
+        const squares = new Set<number>();
+        for (const { square, text, answer } of questions) {
+          if (!isClimbLine(text, answer)) {
+            throw new RangeError('A question is one line without the sign |.');
+          }
+          if (!canHoldClimbNote(size, jumps, square) || squares.has(square)) {
+            throw new RangeError(`Square ${square} cannot hold this question.`);
+          }
+          squares.add(square);
+        }
+        if ((from === undefined) !== (roll === undefined)) throw new RangeError('Send from and roll.');
+        const board = { size, jumps, title, notes: questions };
+        const result = {
+          size,
+          jumps,
+          title,
+          questions,
+          averageThrows: Math.round(averageThrows(board, exact)! * 10) / 10,
+          ...(from === undefined ? {} : { move: climbFrom(board, from, roll!, exact) }),
+          url: `https://runlumi.app/webgames/snakes-and-ladders${climbFragment(board)}`,
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid snakes and ladders request.',
             },
           ],
         };
