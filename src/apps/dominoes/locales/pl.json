@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Gry dla dwóch osób",
+  "title": "Domino online | Z komputerem: piątki, blok i dobieranie",
+  "summary": "Graj w domino z dobieraniem, blokowane lub Wszystkie piątki z komputerem albo ze znajomym na telefonie.",
+  "description": "Graj w domino za darmo: z dobieraniem, blokowane lub Wszystkie piątki przeciw 1–3 graczom komputerowym albo we dwoje. Stół sam sumuje otwarte końce.",
+  "keywords": "domino online, domino za darmo, domino z komputerem, domino dla 2 osób, domino piątki, gra w domino",
+  "steps": [
+    "Wybierz „Z dobieraniem”, „Blokowane” lub „Wszystkie piątki” i graj z komputerem albo ze znajomym na tym telefonie.",
+    "Stuknij uniesioną kostkę. Jej liczba musi pasować do otwartego końca. Jeśli pasują dwa miejsca, stuknij podświetlony koniec.",
+    "Jeśli żadna kostka nie pasuje, dobierz kostkę, a w wariancie Blokowane spasuj. Kto pierwszy wyłoży wszystkie kostki, dostaje punkty za oczka, które zostały innym."
+  ],
+  "example": "W wariancie Wszystkie piątki otwarte końce to 5 i 4, więc razem dają 9. Dokładasz 4-6 do 4: końce to teraz 5 i 6, czyli 11, i nie ma punktów. Dołóż zamiast tego 4-0: końce dają razem 5, więc zdobywasz 5 punktów.",
+  "faqs": [
+    {
+      "q": "Czym różnią się warianty „Z dobieraniem”, „Blokowane” i „Wszystkie piątki”?",
+      "a": "W wariancie Z dobieraniem gracz bez pasującej kostki dobiera z banku, aż trafi na pasującą. W wariancie Blokowane się nie dobiera i gracz pasuje. Wszystkie piątki to domino z dobieraniem, w którym punktujesz także zawsze, gdy suma otwartych końców jest wielokrotnością pięciu."
+    },
+    {
+      "q": "Jak liczy się punkty w wariancie Wszystkie piątki?",
+      "a": "Po każdej kostce sumuje się otwarte końce. Suma podzielna przez pięć od razu daje punkty. Dublet na końcu liczy się obiema połówkami. Pierwszy dublet staje się rozgałęzieniem, a jego dwa krótkie boki otwierają się, gdy kostki leżą przy obu długich. Na koniec rundy zwycięzca dostaje też oczka pozostałe innym, zaokrąglone do najbliższej wielokrotności pięciu."
+    },
+    {
+      "q": "Jak wygrać grę?",
+      "a": "Rundy trwają, aż ktoś zdobędzie 100 punktów w wariantach Z dobieraniem i Blokowane albo 150 w wariancie Wszystkie piątki. Wygrywa najwyższy wynik."
+    },
+    {
+      "q": "Czy komputer widzi moje kostki?",
+      "a": "Nie. Zna tylko własne kostki, to, co leży na stole, liczbę kostek każdego gracza i to, kto pasował. Tak samo działa podpowiedź."
+    },
+    {
+      "q": "Czy dwie osoby mogą grać na jednym telefonie?",
+      "a": "Tak. Wybierz 1 telefon. Po ruchu kostki są ukrywane, dopóki drugi gracz nie naciśnie przycisku, by pokazać swoje."
+    },
+    {
+      "q": "Co zawiera udostępniony link?",
+      "a": "Po wygranej rundzie z komputerem możesz udostępnić link. Zawiera zasady, liczbę graczy i kod, który rozdaje te same kostki jeszcze raz, oraz wynik do pobicia. Nie zawiera żadnych twoich ruchów."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Tylko twoje ustawienia i serie zwycięstw z komputerem, w tej przeglądarce. Wyjście z rundy z komputerem po wyłożeniu trzech kostek kończy obecną serię."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "processedLocally": "Gra pozostaje na tym urządzeniu.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "turn": "Ruch",
+    "winner": "Wygrywa:",
+    "newGame": "Nowa gra",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "gameName": "Domino",
+    "boardLabel": "Stół do domina",
+    "opponent": "Przeciwnik",
+    "computer": "Komputer",
+    "onePhone": "1 telefon",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "you": "Ty",
+    "streak": "Seria zwycięstw",
+    "best": "Rekord",
+    "rules": "Zasady",
+    "player": "Gracz",
+    "hideAndPass": "Ukryj i podaj",
+    "passTo": "Podaj telefon:",
+    "draw": "Z dobieraniem",
+    "block": "Blokowane",
+    "fives": "Wszystkie piątki",
+    "computers": "Gracze komputerowi",
+    "playTo": "Gra do",
+    "score": "Punkty",
+    "tiles": "Kostki",
+    "yourTiles": "Twoje kostki",
+    "showTiles": "Pokaż moje kostki",
+    "boneyard": "Bank",
+    "drawTile": "Dobierz kostkę",
+    "pass": "Pasuję",
+    "hint": "Podpowiedź",
+    "canPlay": "Można zagrać",
+    "noFit": "Ta kostka nie pasuje",
+    "noMatch": "Nic nie pasuje. Dobierz.",
+    "mustPass": "Nic nie pasuje. Spasuj.",
+    "leadHint": "Stuknij kostkę, by zacząć",
+    "matchHint": "Dopasuj liczbę na którymś końcu",
+    "pickEnd": "Stuknij podświetlony koniec",
+    "leftEnd": "Lewy koniec",
+    "rightEnd": "Prawy koniec",
+    "topEnd": "Górny koniec",
+    "bottomEnd": "Dolny koniec",
+    "openSum": "Suma końców",
+    "drew": "dobrana kostka",
+    "passed": "pas",
+    "blocked": "Blokada: nikt nie może grać",
+    "roundWinner": "Zwycięzca rundy:",
+    "nobody": "Równo w rękach: brak punktów",
+    "nextRound": "Następna runda",
+    "gameWon": "Zwycięzca gry:",
+    "pipsLeft": "Zostało oczek",
+    "target": "Wynik do pobicia",
+    "beaten": "Wynik pobity!",
+    "notBeaten": "Tym razem się nie udało"
+  }
+}

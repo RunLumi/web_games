@@ -315,5 +315,13 @@
     "lang": "en",
     "word": "planet",
     "hint": "It turns"
+  },
+  "dominoes": {
+    "action": "advise",
+    "rule": "fives",
+    "line": [{ "tile": "5-5" }, { "tile": "5-0", "end": "right" }],
+    "hand": ["5-2", "0-0", "1-4"],
+    "others": [4],
+    "level": "medium"
   }
 }

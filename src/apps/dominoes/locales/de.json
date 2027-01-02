@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Zwei-Spieler-Spiele",
+  "title": "Domino online spielen | Gratis gegen den Computer",
+  "summary": "Spiel Domino mit Ziehen, Blocken oder Alle Fünfer gegen den Computer oder zu zweit am Handy.",
+  "description": "Domino gratis spielen: Ziehen, Blocken oder Alle Fünfer gegen 1 bis 3 Computergegner oder zu zweit am Handy. Die offenen Enden werden mitgezählt.",
+  "keywords": "domino online, domino spielen kostenlos, domino gegen computer, domino zu zweit, domino alle fünfer, domino blockspiel",
+  "steps": [
+    "Wähle Ziehen, Blocken oder Alle Fünfer und spiel gegen den Computer oder eine zweite Person an diesem Handy.",
+    "Tipp auf einen angehobenen Stein. Seine Zahl muss zu einem offenen Ende passen. Passt er an zwei Stellen, tipp auf das leuchtende Ende.",
+    "Passt kein Stein, zieh einen oder passe beim Blocken. Wer zuerst alle Steine ablegt, bekommt die Augen aus den anderen Händen."
+  ],
+  "example": "Bei Alle Fünfer sind die offenen Enden 5 und 4, zusammen also 9. Du legst 4-6 an die 4: Die Enden sind jetzt 5 und 6, das ergibt 11 und bringt nichts. Leg stattdessen 4-0: Die Enden ergeben 5, also bekommst du 5 Punkte.",
+  "faqs": [
+    {
+      "q": "Was ist der Unterschied zwischen Ziehen, Blocken und Alle Fünfer?",
+      "a": "Beim Ziehen nimmt, wer keinen passenden Stein hat, Steine aus dem Talon, bis einer passt. Beim Blocken wird nicht gezogen, man passt. Alle Fünfer ist Domino mit Ziehen, bei dem du zusätzlich immer dann punktest, wenn die offenen Enden zusammen ein Vielfaches von fünf ergeben."
+    },
+    {
+      "q": "Wie wird bei Alle Fünfer gezählt?",
+      "a": "Nach jedem Stein werden die offenen Enden addiert. Eine durch fünf teilbare Summe zählt sofort. Ein Pasch an einem Ende zählt mit beiden Hälften. Der erste Pasch wird zum Spinner, und seine beiden kurzen Seiten öffnen sich, sobald an beiden langen Seiten Steine liegen. Am Ende einer Runde bekommt der Sieger außerdem die Augen aus den anderen Händen, gerundet auf die nächste Fünf."
+    },
+    {
+      "q": "Wie gewinnt man das Spiel?",
+      "a": "Es werden Runden gespielt, bis jemand beim Ziehen und Blocken 100 Punkte erreicht, bei Alle Fünfer 150. Die höchste Punktzahl gewinnt."
+    },
+    {
+      "q": "Sieht der Computer meine Steine?",
+      "a": "Nein. Er kennt nur seine eigenen Steine, das, was auf dem Tisch liegt, wie viele Steine jeder hält und wer gepasst hat. Dasselbe gilt für den Tipp."
+    },
+    {
+      "q": "Können zwei Personen an einem Handy spielen?",
+      "a": "Ja. Wähle „Ein Handy“. Nach jedem Zug bleiben die Steine verdeckt, bis die andere Person den Knopf drückt, um ihre zu sehen."
+    },
+    {
+      "q": "Was steckt in einem geteilten Link?",
+      "a": "Wenn du eine Runde gegen den Computer gewonnen hast, kannst du einen Link teilen. Er enthält die Regeln, die Zahl der Spieler und den Code, der genau dieselben Steine wieder austeilt, mit deinen Punkten als Marke zum Schlagen. Deine Züge enthält er nicht."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Nur deine Einstellungen und deine Siegesserien gegen den Computer, in diesem Browser. Brichst du eine Runde gegen den Computer ab, nachdem du drei Steine gelegt hast, endet die aktuelle Serie."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "processedLocally": "Das Spiel bleibt auf diesem Gerät.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "turn": "Zug",
+    "winner": "Gewonnen:",
+    "newGame": "Neues Spiel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "gameName": "Domino",
+    "boardLabel": "Dominotisch",
+    "opponent": "Gegner",
+    "computer": "PC",
+    "onePhone": "Ein Handy",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "you": "Du",
+    "streak": "Siegesserie",
+    "best": "Rekord",
+    "rules": "Regeln",
+    "player": "Spieler",
+    "hideAndPass": "Verbergen und weitergeben",
+    "passTo": "Handy weitergeben an:",
+    "draw": "Ziehen",
+    "block": "Blocken",
+    "fives": "Alle Fünfer",
+    "computers": "Computergegner",
+    "playTo": "Spiel bis",
+    "score": "Punkte",
+    "tiles": "Steine",
+    "yourTiles": "Deine Steine",
+    "showTiles": "Meine Steine zeigen",
+    "boneyard": "Talon",
+    "drawTile": "Stein ziehen",
+    "pass": "Passen",
+    "hint": "Tipp",
+    "canPlay": "Spielbar",
+    "noFit": "Dieser Stein passt nicht",
+    "noMatch": "Kein Stein passt. Zieh einen.",
+    "mustPass": "Kein Stein passt. Passe.",
+    "leadHint": "Tipp einen Stein zum Anspielen an",
+    "matchHint": "Leg die gleiche Zahl an ein Ende",
+    "pickEnd": "Tipp auf ein leuchtendes Ende",
+    "leftEnd": "Linkes Ende",
+    "rightEnd": "Rechtes Ende",
+    "topEnd": "Oberes Ende",
+    "bottomEnd": "Unteres Ende",
+    "openSum": "Summe der Enden",
+    "drew": "Stein gezogen",
+    "passed": "gepasst",
+    "blocked": "Blockiert: Niemand kann legen",
+    "roundWinner": "Rundensieg:",
+    "nobody": "Gleichstand: keine Punkte",
+    "nextRound": "Nächste Runde",
+    "gameWon": "Gesamtsieg:",
+    "pipsLeft": "Augen übrig",
+    "target": "Zu schlagen",
+    "beaten": "Geschafft, überboten!",
+    "notBeaten": "Diesmal nicht geschlagen"
+  }
+}

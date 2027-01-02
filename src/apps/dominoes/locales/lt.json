@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Žaidimai dviem",
+  "title": "Domino internete | Prieš kompiuterį: penketai ir blokas",
+  "summary": "Žaisk domino su ėmimu, blokavimu ar „Visi penketai“ prieš kompiuterį arba su draugu viename telefone.",
+  "description": "Žaisk domino nemokamai: „Su ėmimu“, „Blokavimas“ ar „Visi penketai“ prieš 1–3 kompiuterio žaidėjus arba dviese telefone. Stalas pats sudeda galus.",
+  "keywords": "domino internete, domino žaidimas nemokamai, domino prieš kompiuterį, domino dviese, domino visi penketai, žaisti domino",
+  "steps": [
+    "Pasirink „Su ėmimu“, „Blokavimas“ ar „Visi penketai“ ir žaisk prieš kompiuterį arba draugą šiame telefone.",
+    "Bakstelėk pakeltą kauliuką. Jo skaičius turi sutapti su atviru galu. Jei tinka dvi vietos, bakstelėk pašviestą galą.",
+    "Jei netinka nė vienas kauliukas, paimk naują arba žaidime „Blokavimas“ praleisk ėjimą. Pirmasis, išdėjęs visus kauliukus, gauna taškų už kitų rankose likusias akutes."
+  ],
+  "example": "Žaidime „Visi penketai“ atviri galai yra 5 ir 4, taigi suma 9. Prie 4 dedi 4-6: dabar galai 5 ir 6, iš viso 11, ir taškų negauni. Verčiau dėk 4-0: tada galų suma bus 5 ir gausi 5 taškus.",
+  "faqs": [
+    {
+      "q": "Kuo skiriasi „Su ėmimu“, „Blokavimas“ ir „Visi penketai“?",
+      "a": "Žaidime „Su ėmimu“ žaidėjas, neturintis tinkamo kauliuko, ima iš atsargos, kol kuris nors tinka. Žaidime „Blokavimas“ iš atsargos neimama ir žaidėjas praleidžia ėjimą. „Visi penketai“ – tai domino su ėmimu, kuriame taškų gauni ir kaskart, kai atvirų galų suma dalijasi iš penkių."
+    },
+    {
+      "q": "Kaip skaičiuojami taškai žaidime „Visi penketai“?",
+      "a": "Po kiekvieno kauliuko atviri galai sudedami. Iš penkių besidalijanti suma iškart duoda taškų. Gale gulintis dublis skaičiuojamas abiem pusėmis. Pirmasis dublis tampa kryžkele, o dvi trumposios jo kraštinės atsiveria, kai kauliukai guli prie abiejų ilgųjų. Raundo pabaigoje laimėtojas dar gauna kitų rankose likusias akutes, suapvalintas iki artimiausio penkių kartotinio."
+    },
+    {
+      "q": "Kaip laimėti žaidimą?",
+      "a": "Raundai tęsiasi, kol kas nors surenka 100 taškų žaidimuose „Su ėmimu“ ir „Blokavimas“ arba 150 žaidime „Visi penketai“. Laimi daugiausia taškų turintis žaidėjas."
+    },
+    {
+      "q": "Ar kompiuteris mato mano kauliukus?",
+      "a": "Ne. Jis žino tik savo kauliukus, tai, kas guli ant stalo, kiek kauliukų turi kiekvienas žaidėjas ir kas praleido ėjimą. Tas pats galioja ir patarimui."
+    },
+    {
+      "q": "Ar galima žaisti dviese viename telefone?",
+      "a": "Taip. Pasirink „1 telefonas“. Po ėjimo kauliukai paslepiami, kol kitas žaidėjas paspaudžia mygtuką ir parodo savuosius."
+    },
+    {
+      "q": "Kas yra bendrinamoje nuorodoje?",
+      "a": "Po laimėto raundo prieš kompiuterį gali pasidalyti nuoroda. Joje yra taisyklės, žaidėjų skaičius ir kodas, išdalijantis tuos pačius kauliukus iš naujo, bei taškai, kuriuos reikia viršyti. Tavo ėjimų joje nėra."
+    },
+    {
+      "q": "Ką išsaugo žaidimas?",
+      "a": "Tik tavo nustatymus ir pergalių serijas prieš kompiuterį šioje naršyklėje. Jei paliksi raundą prieš kompiuterį, kai jau padėti trys tavo kauliukai, dabartinė serija nutrūks."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "processedLocally": "Žaidimas lieka šiame įrenginyje.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "turn": "Ėjimas",
+    "winner": "Laimi:",
+    "newGame": "Naujas žaidimas",
+    "share": "Bendrinti rezultatą",
+    "resultShared": "Rezultatas paruoštas bendrinti.",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "gameName": "Domino",
+    "boardLabel": "Domino stalas",
+    "opponent": "Varžovas",
+    "computer": "Kompiuteris",
+    "onePhone": "1 telefonas",
+    "level": "Lygis",
+    "easy": "Lengvas",
+    "medium": "Vidutinis",
+    "hard": "Sunkus",
+    "you": "Tu",
+    "streak": "Pergalių serija",
+    "best": "Rekordas",
+    "rules": "Taisyklės",
+    "player": "Žaidėjas",
+    "hideAndPass": "Paslėpti ir perduoti",
+    "passTo": "Perduok telefoną:",
+    "draw": "Su ėmimu",
+    "block": "Blokavimas",
+    "fives": "Visi penketai",
+    "computers": "Kompiuterio žaidėjai",
+    "playTo": "Žaidžiama iki",
+    "score": "Taškai",
+    "tiles": "Kauliukai",
+    "yourTiles": "Tavo kauliukai",
+    "showTiles": "Rodyti mano kauliukus",
+    "boneyard": "Atsarga",
+    "drawTile": "Imti kauliuką",
+    "pass": "Praleisti",
+    "hint": "Patarimas",
+    "canPlay": "Galima dėti",
+    "noFit": "Šis kauliukas netinka",
+    "noMatch": "Niekas netinka. Imk kauliuką.",
+    "mustPass": "Niekas netinka. Praleisk ėjimą.",
+    "leadHint": "Bakstelėk kauliuką ir pradėk",
+    "matchHint": "Priderink skaičių prie vieno galo",
+    "pickEnd": "Bakstelėk pašviestą galą",
+    "leftEnd": "Kairysis galas",
+    "rightEnd": "Dešinysis galas",
+    "topEnd": "Viršutinis galas",
+    "bottomEnd": "Apatinis galas",
+    "openSum": "Galų suma",
+    "drew": "paimtas kauliukas",
+    "passed": "praleistas ėjimas",
+    "blocked": "Užblokuota: niekas negali dėti",
+    "roundWinner": "Raundo laimėtojas:",
+    "nobody": "Rankose po lygiai: taškų nėra",
+    "nextRound": "Kitas raundas",
+    "gameWon": "Žaidimo laimėtojas:",
+    "pipsLeft": "Likusios akutės",
+    "target": "Reikia viršyti",
+    "beaten": "Rezultatas viršytas!",
+    "notBeaten": "Šį kartą neviršyta"
+  }
+}

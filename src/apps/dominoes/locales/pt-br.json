@@ -1,0 +1,114 @@
+{
+  "name": "Dominó",
+  "categoryName": "Jogos para duas pessoas",
+  "title": "Dominó online grátis | Jogue contra o computador",
+  "summary": "Jogue dominó com compra, bloqueio ou todos os cincos, contra o computador ou um amigo no celular.",
+  "description": "Jogue dominó grátis: Comprar, Bloqueio ou Todos os cincos contra 1 a 3 adversários virtuais, ou em dois num celular. A mesa soma as pontas para você.",
+  "keywords": "dominó online, dominó grátis, dominó contra o computador, dominó de pontos, dominó all fives, jogar dominó",
+  "steps": [
+    "Escolha Comprar, Bloqueio ou Todos os cincos e jogue contra o computador ou um amigo neste celular.",
+    "Toque em uma peça levantada. O número dela precisa combinar com uma ponta aberta. Se couber em dois lugares, toque na ponta acesa.",
+    "Se nenhuma peça servir, compre uma, ou passe no Bloqueio. Quem usar todas as peças primeiro marca os pontos que sobraram nas outras mãos."
+  ],
+  "example": "No Todos os cincos, as pontas abertas são 5 e 4, então somam 9. Você coloca o 4-6 no 4: agora as pontas são 5 e 6, o que dá 11 e não marca nada. Em vez disso, coloque o 4-0: as pontas somam 5, então você marca 5 pontos.",
+  "faqs": [
+    {
+      "q": "Qual é a diferença entre Comprar, Bloqueio e Todos os cincos?",
+      "a": "No Comprar, quem não tem uma peça que sirva pega peças do monte até conseguir uma. No Bloqueio não há compra e o jogador passa. Todos os cincos é o dominó com compra em que você também marca pontos sempre que as pontas abertas somam um múltiplo de cinco."
+    },
+    {
+      "q": "Como funciona a pontuação no Todos os cincos?",
+      "a": "Depois de cada peça, as pontas abertas são somadas. Um total divisível por cinco marca pontos na hora. Uma carroça (peça dupla) numa ponta conta as duas metades. A primeira carroça vira o pião (spinner), e os dois lados curtos dela se abrem quando há peças nos dois lados longos. No fim da rodada, o vencedor também ganha os pontos que sobraram nas outras mãos, arredondados para o múltiplo de cinco mais próximo."
+    },
+    {
+      "q": "Como se ganha o jogo?",
+      "a": "As rodadas continuam até um jogador chegar a 100 pontos no Comprar e no Bloqueio, ou a 150 no Todos os cincos. A maior pontuação vence."
+    },
+    {
+      "q": "O computador vê as minhas peças?",
+      "a": "Não. Ele só conhece as próprias peças, o que está na mesa, quantas peças cada jogador tem e quem passou. O mesmo vale para a dica."
+    },
+    {
+      "q": "Duas pessoas podem jogar em um só celular?",
+      "a": "Sim. Escolha “Um celular”. Depois de cada vez, as peças ficam escondidas até o outro jogador apertar o botão para mostrar as dele."
+    },
+    {
+      "q": "O que vai em um link compartilhado?",
+      "a": "Depois de vencer uma rodada contra o computador, você pode compartilhar um link. Ele leva as regras, o número de jogadores e o código que distribui as mesmas peças de novo, com os seus pontos a superar. Não leva nenhuma das suas jogadas."
+    },
+    {
+      "q": "O que o jogo salva?",
+      "a": "Só as suas configurações e sequências de vitórias contra o computador, neste navegador. Sair de uma rodada contra o computador depois de colocar três peças encerra a sequência atual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "processedLocally": "A partida fica neste dispositivo.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "turn": "Vez",
+    "winner": "Vence:",
+    "newGame": "Novo jogo",
+    "share": "Compartilhar resultado",
+    "resultShared": "Resultado pronto para compartilhar.",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "gameName": "Dominó",
+    "boardLabel": "Mesa de dominó",
+    "opponent": "Adversário",
+    "computer": "Computador",
+    "onePhone": "Um celular",
+    "level": "Nível",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "you": "Você",
+    "streak": "Vitórias seguidas",
+    "best": "Recorde",
+    "rules": "Regras",
+    "player": "Jogador",
+    "hideAndPass": "Ocultar e passar",
+    "passTo": "Passe o celular para:",
+    "draw": "Comprar",
+    "block": "Bloqueio",
+    "fives": "Todos os cincos",
+    "computers": "Adversários virtuais",
+    "playTo": "Jogo até",
+    "score": "Pontos",
+    "tiles": "Peças",
+    "yourTiles": "Suas peças",
+    "showTiles": "Ver minhas peças",
+    "boneyard": "Monte",
+    "drawTile": "Comprar peça",
+    "pass": "Passar",
+    "hint": "Dica",
+    "canPlay": "Pode jogar",
+    "noFit": "Essa peça não encaixa",
+    "noMatch": "Nenhuma peça serve. Compre uma.",
+    "mustPass": "Nenhuma peça serve. Passe.",
+    "leadHint": "Toque numa peça para sair",
+    "matchHint": "Combine o número de uma ponta",
+    "pickEnd": "Toque numa ponta acesa",
+    "leftEnd": "Ponta esquerda",
+    "rightEnd": "Ponta direita",
+    "topEnd": "Ponta de cima",
+    "bottomEnd": "Ponta de baixo",
+    "openSum": "Soma das pontas",
+    "drew": "comprou uma peça",
+    "passed": "passou",
+    "blocked": "Jogo trancado: ninguém joga",
+    "roundWinner": "Rodada para:",
+    "nobody": "Mãos iguais: sem pontos",
+    "nextRound": "Próxima rodada",
+    "gameWon": "Jogo vencido por:",
+    "pipsLeft": "Pontos na mão",
+    "target": "Pontos a superar",
+    "beaten": "Você superou a marca!",
+    "notBeaten": "Não foi desta vez"
+  }
+}

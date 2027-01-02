@@ -1,0 +1,114 @@
+{
+  "name": "Dominó",
+  "categoryName": "Juegos para dos",
+  "title": "Jugar dominó en línea gratis contra la computadora",
+  "summary": "Juega dominó robando, con bloqueo o todo cincos, contra la computadora o con un amigo en un celular.",
+  "description": "Juega dominó gratis: Robar, Bloqueo o Todo cincos contra 1 a 3 rivales virtuales, o dos personas en un celular. La mesa suma las puntas abiertas.",
+  "keywords": "dominó en línea, dominó gratis en línea, jugar dominó contra la computadora, dominó all fives, dominó bloqueado, dominó robando fichas",
+  "steps": [
+    "Elige Robar, Bloqueo o Todo cincos, y juega contra la computadora o con un amigo en este celular.",
+    "Toca una ficha levantada. Su número tiene que coincidir con una punta abierta. Si puede ir en dos lugares, toca la punta iluminada.",
+    "Si ninguna ficha entra, roba una o, en Bloqueo, pasa. El primero que use todas sus fichas se anota los puntos que quedan en las otras manos."
+  ],
+  "example": "En Todo cincos las puntas abiertas son 5 y 4, así que suman 9. Pones el 4-6 en el 4: ahora las puntas son 5 y 6, que suman 11, y no anotas nada. Mejor pon el 4-0: las puntas suman 5, así que anotas 5 puntos.",
+  "faqs": [
+    {
+      "q": "¿En qué se diferencian Robar, Bloqueo y Todo cincos?",
+      "a": "En Robar, el jugador que no tiene una ficha que entre toma fichas del pozo hasta que le salga una. En Bloqueo no se roba y el jugador pasa. Todo cincos es un dominó en el que se roba y además anotas cada vez que las puntas abiertas suman un múltiplo de cinco."
+    },
+    {
+      "q": "¿Cómo se anota en Todo cincos?",
+      "a": "Después de cada ficha se suman las puntas abiertas. Un total divisible entre cinco anota de inmediato. Un doble en una punta cuenta sus dos mitades. El primer doble se vuelve el eje (spinner), y sus dos lados cortos se abren cuando ya hay fichas en los dos lados largos. Al final de la ronda, el ganador también recibe los puntos que quedan en las otras manos, redondeados al cinco más cercano."
+    },
+    {
+      "q": "¿Cómo se gana el juego?",
+      "a": "Las rondas siguen hasta que un jugador llega a 100 puntos en Robar y Bloqueo, o a 150 en Todo cincos. Gana el puntaje más alto."
+    },
+    {
+      "q": "¿La computadora ve mis fichas?",
+      "a": "No. Solo conoce sus propias fichas, lo que está en la mesa, cuántas fichas tiene cada jugador y quién pasó. Lo mismo vale para la pista."
+    },
+    {
+      "q": "¿Pueden jugar dos personas en un celular?",
+      "a": "Sí. Elige “Un teléfono”. Después de cada turno las fichas se ocultan hasta que el otro jugador presiona el botón para mostrar las suyas."
+    },
+    {
+      "q": "¿Qué incluye un enlace compartido?",
+      "a": "Después de ganarle una ronda a la computadora puedes compartir un enlace. Lleva las reglas, el número de jugadores y el código que vuelve a repartir esas mismas fichas, con tus puntos a superar. No lleva ninguna de tus jugadas."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tu configuración y tus rachas de victorias contra la computadora, en este navegador. Si dejas una ronda contra la computadora después de haber puesto tres fichas, se termina la racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Dominó",
+    "boardLabel": "Mesa de dominó",
+    "opponent": "Rival",
+    "computer": "Computadora",
+    "onePhone": "Un teléfono",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "you": "Tú",
+    "streak": "Racha ganadora",
+    "best": "Récord",
+    "rules": "Reglas",
+    "player": "Jugador",
+    "hideAndPass": "Ocultar y pasar",
+    "passTo": "Pasa el celular a:",
+    "draw": "Robar",
+    "block": "Bloqueo",
+    "fives": "Todo cincos",
+    "computers": "Rivales virtuales",
+    "playTo": "Se juega a",
+    "score": "Puntos",
+    "tiles": "Fichas",
+    "yourTiles": "Tus fichas",
+    "showTiles": "Mostrar mis fichas",
+    "boneyard": "Pozo",
+    "drawTile": "Tomar ficha",
+    "pass": "Pasar",
+    "hint": "Pista",
+    "canPlay": "Se puede jugar",
+    "noFit": "Esa ficha no entra",
+    "noMatch": "Ninguna ficha entra. Roba una.",
+    "mustPass": "Ninguna ficha entra. Pasa.",
+    "leadHint": "Toca una ficha para salir",
+    "matchHint": "Iguala un número en una punta",
+    "pickEnd": "Toca una punta iluminada",
+    "leftEnd": "Punta izquierda",
+    "rightEnd": "Punta derecha",
+    "topEnd": "Punta de arriba",
+    "bottomEnd": "Punta de abajo",
+    "openSum": "Las puntas suman",
+    "drew": "ficha robada",
+    "passed": "paso",
+    "blocked": "Trancado: nadie puede jugar",
+    "roundWinner": "La ronda es para:",
+    "nobody": "Manos empatadas: sin puntos",
+    "nextRound": "Otra ronda",
+    "gameWon": "Ganó el juego:",
+    "pipsLeft": "Puntos en mano",
+    "target": "Puntos a superar",
+    "beaten": "¡Lo superaste!",
+    "notBeaten": "Esta vez no lo superaste"
+  }
+}

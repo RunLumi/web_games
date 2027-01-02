@@ -1,0 +1,114 @@
+{
+  "name": "Domine",
+  "categoryName": "Igre za dvoje",
+  "title": "Domine onlajn | Protiv računara: sve petice, blok, uzimanje",
+  "summary": "Igraj domine sa uzimanjem, blokiranjem ili Sve petice protiv računara ili sa drugarom na jednom telefonu.",
+  "description": "Igraj domine besplatno: sa uzimanjem, sa blokiranjem ili Sve petice protiv 1 do 3 računarska igrača ili udvoje. Sto sam sabira otvorene krajeve.",
+  "keywords": "domine onlajn, domine besplatno, domine protiv računara, igra domine za dvoje, domine sve petice, igraj domine",
+  "steps": [
+    "Izaberi „Sa uzimanjem“, „Blokiranje“ ili „Sve petice“, pa igraj protiv računara ili drugara na ovom telefonu.",
+    "Dodirni podignutu pločicu. Njen broj mora da odgovara otvorenom kraju. Ako odgovaraju dva mesta, dodirni osvetljeni kraj.",
+    "Ako nijedna pločica ne odgovara, uzmi novu, a u Blokiranju propusti potez. Ko prvi potroši sve pločice, dobija poene za tačkice koje su ostale drugima."
+  ],
+  "example": "U igri Sve petice otvoreni krajevi su 5 i 4, pa je zbir 9. Staviš 4-6 na 4: krajevi su sada 5 i 6, to je 11 i ne donosi ništa. Bolje stavi 4-0: zbir krajeva je 5, pa osvajaš 5 poena.",
+  "faqs": [
+    {
+      "q": "Koja je razlika između igara „Sa uzimanjem“, „Blokiranje“ i „Sve petice“?",
+      "a": "U igri Sa uzimanjem igrač koji nema odgovarajuću pločicu uzima iz zalihe dok neka ne bude odgovarala. U Blokiranju se ne uzima i igrač propušta potez. Sve petice su domine sa uzimanjem u kojima poene dobijaš i svaki put kada je zbir otvorenih krajeva deljiv sa pet."
+    },
+    {
+      "q": "Kako se boduje u igri Sve petice?",
+      "a": "Posle svake pločice sabiraju se otvoreni krajevi. Zbir deljiv sa pet odmah donosi poene. Kod duple pločice na kraju računaju se obe polovine. Prva dupla pločica postaje raskrsnica, a njene dve kraće strane otvaraju se kada pločice leže uz obe duže. Na kraju runde pobednik dobija i tačkice koje su ostale drugima, zaokružene na najbliži broj deljiv sa pet."
+    },
+    {
+      "q": "Kako se pobeđuje u igri?",
+      "a": "Runde se igraju dok neko ne sakupi 100 poena u igrama Sa uzimanjem i Blokiranje ili 150 u igri Sve petice. Pobeđuje najveći rezultat."
+    },
+    {
+      "q": "Da li računar vidi moje pločice?",
+      "a": "Ne. Zna samo svoje pločice, ono što je na stolu, koliko pločica drži svaki igrač i ko je propustio potez. Isto važi i za savet."
+    },
+    {
+      "q": "Mogu li dve osobe da igraju na jednom telefonu?",
+      "a": "Da. Izaberi Jedan telefon. Posle poteza pločice se sakriju dok drugi igrač ne pritisne dugme i prikaže svoje."
+    },
+    {
+      "q": "Šta sadrži podeljeni link?",
+      "a": "Kada dobiješ rundu protiv računara, možeš da podeliš link. U njemu su pravila, broj igrača i kod koji ponovo deli iste pločice, zajedno sa poenima koje treba nadmašiti. Tvojih poteza u njemu nema."
+    },
+    {
+      "q": "Šta igra čuva?",
+      "a": "Samo tvoja podešavanja i nizove pobeda protiv računara, u ovom pregledaču. Ako napustiš rundu protiv računara kada su tri tvoje pločice već odigrane, trenutni niz se prekida."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "processedLocally": "Igra ostaje na ovom uređaju.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "turn": "Potez",
+    "winner": "Pobeđuje:",
+    "newGame": "Nova igra",
+    "share": "Podeli rezultat",
+    "resultShared": "Rezultat je spreman za deljenje.",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "gameName": "Domine",
+    "boardLabel": "Sto za domine",
+    "opponent": "Protivnik",
+    "computer": "Računar",
+    "onePhone": "Jedan telefon",
+    "level": "Nivo",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "you": "Ti",
+    "streak": "Niz pobeda",
+    "best": "Rekord",
+    "rules": "Pravila",
+    "player": "Igrač",
+    "hideAndPass": "Sakrij i prosledi",
+    "passTo": "Dodaj telefon:",
+    "draw": "Sa uzimanjem",
+    "block": "Blokiranje",
+    "fives": "Sve petice",
+    "computers": "Računarski igrači",
+    "playTo": "Igra se do",
+    "score": "Poeni",
+    "tiles": "Pločice",
+    "yourTiles": "Tvoje pločice",
+    "showTiles": "Prikaži moje pločice",
+    "boneyard": "Zaliha",
+    "drawTile": "Uzmi pločicu",
+    "pass": "Propusti",
+    "hint": "Savet",
+    "canPlay": "Može da se igra",
+    "noFit": "Ta pločica ne odgovara",
+    "noMatch": "Ništa ne odgovara. Uzmi jednu.",
+    "mustPass": "Ništa ne odgovara. Propusti.",
+    "leadHint": "Dodirni pločicu da počneš",
+    "matchHint": "Spoji broj na nekom od krajeva",
+    "pickEnd": "Dodirni osvetljeni kraj",
+    "leftEnd": "Levi kraj",
+    "rightEnd": "Desni kraj",
+    "topEnd": "Gornji kraj",
+    "bottomEnd": "Donji kraj",
+    "openSum": "Zbir krajeva",
+    "drew": "uzeta pločica",
+    "passed": "propušten potez",
+    "blocked": "Blokirano: niko ne može da igra",
+    "roundWinner": "Pobednik runde:",
+    "nobody": "Jednako u rukama: bez poena",
+    "nextRound": "Sledeća runda",
+    "gameWon": "Pobednik igre:",
+    "pipsLeft": "Preostale tačkice",
+    "target": "Poeni za obaranje",
+    "beaten": "Rezultat je oboren!",
+    "notBeaten": "Ovog puta nije oboren"
+  }
+}

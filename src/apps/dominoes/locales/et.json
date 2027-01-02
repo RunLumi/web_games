@@ -1,0 +1,114 @@
+{
+  "name": "Doomino",
+  "categoryName": "Kahe mängija mängud",
+  "title": "Doomino veebis | Arvuti vastu: Kõik viied, blokk ja tõmme",
+  "summary": "Mängi tõmbedoominot, blokkdoominot või mängu Kõik viied arvuti vastu või sõbraga ühes telefonis.",
+  "description": "Mängi doominot tasuta: tõmbedoomino, blokkdoomino või Kõik viied 1–3 arvutivastase vastu või kahekesi ühes telefonis. Laud liidab lahtised otsad ise.",
+  "keywords": "doomino veebis, doomino mäng tasuta, doomino arvuti vastu, doomino kahele, doomino kõik viied, mängi doominot",
+  "steps": [
+    "Vali Tõmbedoomino, Blokkdoomino või Kõik viied ja mängi arvuti või sõbra vastu selles telefonis.",
+    "Puuduta kõrgemale tõstetud kivi. Selle arv peab sobima lahtise otsaga. Kui sobivaid kohti on kaks, puuduta esiletõstetud otsa.",
+    "Kui ükski kivi ei sobi, võta varust uus või jäta Blokkdoominos käik vahele. Kes esimesena kõik kivid ära käib, saab punktideks teiste kätte jäänud silmad."
+  ],
+  "example": "Mängus Kõik viied on lahtised otsad 5 ja 4, seega summa on 9. Paned 4-6 otsa 4 külge: nüüd on otsad 5 ja 6 ehk 11 ning punkte ei saa. Pane hoopis 4-0: siis on otste summa 5 ja saad 5 punkti.",
+  "faqs": [
+    {
+      "q": "Mis vahe on mängudel Tõmbedoomino, Blokkdoomino ja Kõik viied?",
+      "a": "Tõmbedoominos võtab mängija, kellel sobivat kivi pole, varust kive, kuni mõni sobib. Blokkdoominos varust ei võeta ja mängija jätab käigu vahele. Kõik viied on tõmbedoomino, kus saad punkte ka iga kord, kui lahtiste otste summa jagub viiega."
+    },
+    {
+      "q": "Kuidas loetakse punkte mängus Kõik viied?",
+      "a": "Pärast iga kivi liidetakse lahtised otsad. Viiega jaguv summa annab kohe punktid. Otsas olev topeltkivi loeb mõlema poolega. Esimesest topeltkivist saab ristkivi ja selle kaks lühikest külge avanevad, kui mõlemal pikal küljel on kivid. Vooru lõpus saab võitja ka teiste kätte jäänud silmad, ümardatuna lähima viieni."
+    },
+    {
+      "q": "Kuidas mängu võita?",
+      "a": "Voore mängitakse, kuni keegi saab Tõmbedoominos ja Blokkdoominos 100 punkti või mängus Kõik viied 150 punkti. Suurim punktisumma võidab."
+    },
+    {
+      "q": "Kas arvuti näeb minu kive?",
+      "a": "Ei. Ta teab ainult oma kive, seda, mis on laual, mitu kivi igal mängijal on ja kes on käigu vahele jätnud. Sama kehtib vihje kohta."
+    },
+    {
+      "q": "Kas kaks inimest saavad mängida ühes telefonis?",
+      "a": "Jah. Vali Üks telefon. Pärast käiku kivid peidetakse, kuni teine mängija vajutab nuppu, et näha oma kive."
+    },
+    {
+      "q": "Mis on jagatud lingis?",
+      "a": "Pärast arvuti vastu võidetud vooru saad jagada linki. Selles on reeglid, mängijate arv ja kood, mis jagab samad kivid uuesti, koos ületatava punktisummaga. Sinu käike seal pole."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Ainult sinu seaded ja võiduseeriad arvuti vastu, selles brauseris. Kui lahkud arvuti vastu mängitavast voorust pärast kolme kivi käimist, katkeb praegune seeria."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "processedLocally": "Mäng jääb sellesse seadmesse.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "turn": "Käik",
+    "winner": "Võidab:",
+    "newGame": "Uus mäng",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "gameName": "Doomino",
+    "boardLabel": "Doominolaud",
+    "opponent": "Vastane",
+    "computer": "Arvuti",
+    "onePhone": "Üks telefon",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "you": "Sina",
+    "streak": "Võiduseeria",
+    "best": "Parim",
+    "rules": "Reeglid",
+    "player": "Mängija",
+    "hideAndPass": "Peida ja edastage",
+    "passTo": "Anna telefon:",
+    "draw": "Tõmbedoomino",
+    "block": "Blokkdoomino",
+    "fives": "Kõik viied",
+    "computers": "Arvutivastased",
+    "playTo": "Mäng kuni",
+    "score": "Punktid",
+    "tiles": "Kivid",
+    "yourTiles": "Sinu kivid",
+    "showTiles": "Näita mu kive",
+    "boneyard": "Varu",
+    "drawTile": "Võta kivi",
+    "pass": "Jäta vahele",
+    "hint": "Vihje",
+    "canPlay": "Saab käia",
+    "noFit": "See kivi ei sobi",
+    "noMatch": "Ükski ei sobi. Võta kivi.",
+    "mustPass": "Ükski ei sobi. Jäta vahele.",
+    "leadHint": "Alustamiseks puuduta kivi",
+    "matchHint": "Sobita arv ükskõik kumma otsaga",
+    "pickEnd": "Puuduta esiletõstetud otsa",
+    "leftEnd": "Vasak ots",
+    "rightEnd": "Parem ots",
+    "topEnd": "Ülemine ots",
+    "bottomEnd": "Alumine ots",
+    "openSum": "Otste summa",
+    "drew": "kivi võetud",
+    "passed": "käik vahele",
+    "blocked": "Lukus: keegi ei saa käia",
+    "roundWinner": "Vooru võitja:",
+    "nobody": "Käes võrdselt: punkte pole",
+    "nextRound": "Järgmine voor",
+    "gameWon": "Mängu võitja:",
+    "pipsLeft": "Silmi jäänud",
+    "target": "Ületatav tulemus",
+    "beaten": "Sa ületasid selle!",
+    "notBeaten": "Seekord jäi ületamata"
+  }
+}

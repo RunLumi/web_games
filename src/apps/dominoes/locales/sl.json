@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Igre za dva",
+  "title": "Domino online | Proti računalniku: petice in blokada",
+  "summary": "Igraj domino z vlečenjem, z blokado ali Vse petice proti računalniku ali s prijateljem na enem telefonu.",
+  "description": "Brezplačni domino: z vlečenjem, z blokado ali Vse petice proti 1 do 3 računalniškim igralcem ali v dvoje na telefonu. Miza sama sešteje odprte konce.",
+  "keywords": "domino online, domino brezplačno, domino proti računalniku, domino za dva, domino vse petice, igra domino",
+  "steps": [
+    "Izberi „Z vlečenjem“, „Z blokado“ ali „Vse petice“ in igraj proti računalniku ali prijatelju na tem telefonu.",
+    "Tapni dvignjeno ploščico. Njeno število se mora ujemati z odprtim koncem. Če ustrezata dve mesti, tapni osvetljeni konec.",
+    "Če nobena ploščica ne ustreza, vzemi novo iz zaloge, pri igri Z blokado pa preskoči potezo. Kdor prvi porabi vse ploščice, dobi toliko točk, kolikor pik je ostalo drugim."
+  ],
+  "example": "Pri igri Vse petice sta odprta konca 5 in 4, skupaj torej 9. Na 4 položiš 4-6: konca sta zdaj 5 in 6, kar je 11, in točk ni. Raje položi 4-0: konca sta skupaj 5, zato dobiš 5 točk.",
+  "faqs": [
+    {
+      "q": "Kakšna je razlika med igrami „Z vlečenjem“, „Z blokado“ in „Vse petice“?",
+      "a": "Pri igri Z vlečenjem igralec brez ustrezne ploščice jemlje iz zaloge, dokler kakšna ne ustreza. Pri igri Z blokado se ne vleče in igralec preskoči potezo. Vse petice so domino z vlečenjem, kjer dobiš točke tudi vsakič, ko je vsota odprtih koncev večkratnik števila pet."
+    },
+    {
+      "q": "Kako se točkuje pri igri Vse petice?",
+      "a": "Po vsaki ploščici se odprti konci seštejejo. Vsota, deljiva s pet, takoj prinese točke. Pri dvojni ploščici na koncu štejeta obe polovici. Prva dvojna ploščica postane križišče, njeni kratki stranici pa se odpreta, ko ležijo ploščice ob obeh dolgih. Ob koncu runde zmagovalec dobi še pike, ki so ostale drugim, zaokrožene na najbližji večkratnik števila pet."
+    },
+    {
+      "q": "Kako zmagaš v igri?",
+      "a": "Runde se vrstijo, dokler nekdo ne doseže 100 točk pri igrah Z vlečenjem in Z blokado ali 150 pri igri Vse petice. Zmaga najvišji rezultat."
+    },
+    {
+      "q": "Ali računalnik vidi moje ploščice?",
+      "a": "Ne. Pozna le svoje ploščice, tisto, kar leži na mizi, koliko ploščic ima vsak igralec in kdo je preskočil potezo. Enako velja za namig."
+    },
+    {
+      "q": "Ali lahko dva igrata na enem telefonu?",
+      "a": "Da. Izberi En telefon. Po potezi se ploščice skrijejo, dokler drugi igralec ne pritisne gumba in pokaže svojih."
+    },
+    {
+      "q": "Kaj vsebuje deljena povezava?",
+      "a": "Po zmagani rundi proti računalniku lahko deliš povezavo. V njej so pravila, število igralcev in koda, ki znova razdeli iste ploščice, ter točke, ki jih je treba premagati. Tvojih potez v njej ni."
+    },
+    {
+      "q": "Kaj igra shrani?",
+      "a": "Samo tvoje nastavitve in nize zmag proti računalniku, v tem brskalniku. Če zapustiš rundo proti računalniku, ko so tri tvoje ploščice že položene, se trenutni niz konča."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "processedLocally": "Igra ostane v tej napravi.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "turn": "Poteza",
+    "winner": "Zmaga:",
+    "newGame": "Nova igra",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "gameName": "Domino",
+    "boardLabel": "Miza za domino",
+    "opponent": "Nasprotnik",
+    "computer": "Računalnik",
+    "onePhone": "En telefon",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "you": "Ti",
+    "streak": "Niz zmag",
+    "best": "Rekord",
+    "rules": "Pravila",
+    "player": "Igralec",
+    "hideAndPass": "Skrij in podaj naprej",
+    "passTo": "Telefon dobi:",
+    "draw": "Z vlečenjem",
+    "block": "Z blokado",
+    "fives": "Vse petice",
+    "computers": "Računalniški igralci",
+    "playTo": "Igra se do",
+    "score": "Točke",
+    "tiles": "Ploščice",
+    "yourTiles": "Tvoje ploščice",
+    "showTiles": "Pokaži moje ploščice",
+    "boneyard": "Zaloga",
+    "drawTile": "Vzemi ploščico",
+    "pass": "Preskoči",
+    "hint": "Namig",
+    "canPlay": "Lahko položiš",
+    "noFit": "Ta ploščica ne ustreza",
+    "noMatch": "Nobena ne ustreza. Vzemi eno.",
+    "mustPass": "Nobena ne ustreza. Preskoči.",
+    "leadHint": "Tapni ploščico in začni",
+    "matchHint": "Ujemi število na enem od koncev",
+    "pickEnd": "Tapni osvetljeni konec",
+    "leftEnd": "Levi konec",
+    "rightEnd": "Desni konec",
+    "topEnd": "Zgornji konec",
+    "bottomEnd": "Spodnji konec",
+    "openSum": "Vsota koncev",
+    "drew": "vzeta ploščica",
+    "passed": "preskočena poteza",
+    "blocked": "Zaprto: nihče ne more igrati",
+    "roundWinner": "Zmagovalec runde:",
+    "nobody": "Enako v rokah: brez točk",
+    "nextRound": "Naslednja runda",
+    "gameWon": "Zmagovalec igre:",
+    "pipsLeft": "Preostale pike",
+    "target": "Točke za premagati",
+    "beaten": "Rezultat presežen!",
+    "notBeaten": "Tokrat ni presežen"
+  }
+}

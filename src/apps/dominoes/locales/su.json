@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Kaulinan dua pamaén",
+  "title": "Maén Domino Online | Ngalawan Komputer atawa Babaturan",
+  "summary": "Ulin domino Nyokot, Blok, atawa Kalipetan Lima ngalawan komputer, atawa jeung babaturan sa-HP.",
+  "description": "Ulin domino haratis: Nyokot, Blok, atawa Kalipetan Lima ngalawan 1 nepi ka 3 pamaén komputer, atawa duaan sa-HP. Jumlah tungtung anu muka diitungkeun.",
+  "keywords": "domino online, ulin domino haratis, domino lawan komputer, gaplé lawan komputer, domino kalipetan lima, domino duaan",
+  "steps": [
+    "Pilih Nyokot, Blok, atawa Kalipetan Lima, teras lawan komputer atawa babaturan dina HP ieu.",
+    "Toél kartu anu ngangkat. Angkana kedah sami sareng tungtung anu muka. Upami aya dua tempat anu cocog, toél tungtung anu caang.",
+    "Upami teu aya kartu anu cocog, cokot hiji, atawa liwat dina Blok. Anu pangheulana ngabéakkeun sadaya kartuna meunang skor tina titik anu nyésa dina leungeun pamaén sanés."
+  ],
+  "example": "Dina Kalipetan Lima, tungtung anu muka nyaéta 5 sareng 4, janten jumlahna 9. Anjeun nempelkeun 4-6 kana 4: tungtungna ayeuna 5 sareng 6, jumlahna 11, sareng teu meunang skor. Upami nempelkeun 4-0: jumlah tungtungna 5, janten anjeun meunang 5 poin.",
+  "faqs": [
+    {
+      "q": "Naon bédana Nyokot, Blok, sareng Kalipetan Lima?",
+      "a": "Dina Nyokot, pamaén anu teu gaduh kartu anu cocog nyokot kartu tina tumpukan dugi ka kénging anu cocog. Dina Blok, teu aya nyokot kartu sareng pamaén liwat. Kalipetan Lima nyaéta domino anu nganggo nyokot kartu, ditambah meunang skor unggal jumlah tungtung anu muka janten kalipetan lima."
+    },
+    {
+      "q": "Kumaha cara ngitung skor dina Kalipetan Lima?",
+      "a": "Saatos unggal kartu, tungtung anu muka dijumlahkeun. Jumlah anu tiasa dibagi lima langsung janten skor. Balak di tungtung diitung dua palihanana. Balak anu kahiji janten puseur, sareng dua sisi pondokna muka saatos aya kartu dina dua sisi panjangna. Di ahir babak, anu meunang ogé kénging titik anu nyésa dina leungeun pamaén sanés, dibuleudkeun ka kalipetan lima anu pangdeukeutna."
+    },
+    {
+      "q": "Kumaha carana meunang kaulinan?",
+      "a": "Babak diteraskeun dugi ka aya pamaén anu ngahontal 100 poin dina Nyokot sareng Blok, atawa 150 dina Kalipetan Lima. Anu skorna pangluhurna meunang."
+    },
+    {
+      "q": "Naha komputer ningali kartu abdi?",
+      "a": "Henteu. Komputer ngan terang kartuna nyalira, anu aya dina méja, sabaraha kartu anu dicekel unggal pamaén, sareng saha anu parantos liwat. Kitu ogé sareng pituduh."
+    },
+    {
+      "q": "Naha duaan tiasa maén dina hiji HP?",
+      "a": "Tiasa. Pilih “Hiji telepon”. Saatos hiji giliran, kartu disumputkeun dugi ka pamaén sanésna mencét tombol pikeun nembongkeun kartuna."
+    },
+    {
+      "q": "Naon eusi tautan anu dibagikeun?",
+      "a": "Saatos meunang hiji babak ngalawan komputer, anjeun tiasa ngabagikeun tautan. Eusina aturan, jumlah pamaén, sareng kode anu ngabagikeun deui kartu anu sami, katut poin anu kedah diéléhkeun. Teu aya léngkah anjeun di jerona."
+    },
+    {
+      "q": "Naon anu disimpen ku kaulinan ieu?",
+      "a": "Ngan setélan sareng runtuyan kameunangan anjeun ngalawan komputer, dina browser ieu. Ninggalkeun babak ngalawan komputer saatos anjeun nempelkeun tilu kartu bakal mungkas runtuyan ayeuna."
+    }
+  ],
+  "ui": {
+    "allGames": "Kabéh kaulinan",
+    "languageLabel": "Basa",
+    "skipToContent": "Luncat ka kaulinan",
+    "machineDraftNotice": "Draf tarjamahan mesin; saran parobahan ditarima.",
+    "enableJs": "JavaScript kudu dihurungkeun pikeun maén.",
+    "processedLocally": "Kaulinan anjeun tetep dina alat ieu.",
+    "howToPlay": "Cara maén",
+    "exampleLabel": "Conto",
+    "relatedGames": "Kaulinan patali",
+    "turn": "Giliran",
+    "winner": "Juara:",
+    "newGame": "Kaulinan anyar",
+    "share": "Bagikeun hasil",
+    "resultShared": "Hasil siap dibagikeun.",
+    "shareUnavailable": "Panyungsi ieu teu bisa ngabagikeun.",
+    "fullscreen": "Layar pinuh",
+    "gameName": "Domino",
+    "boardLabel": "Méja domino",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Hiji telepon",
+    "level": "Tingkat",
+    "easy": "Gampang",
+    "medium": "Sedeng",
+    "hard": "Hésé",
+    "you": "Anjeun",
+    "streak": "Meunang terus",
+    "best": "Pangalusna",
+    "rules": "Aturan",
+    "player": "Pamaén",
+    "hideAndPass": "Sumputkeun tuluy pasrahkeun telepon",
+    "passTo": "Pasihkeun HP ka:",
+    "draw": "Nyokot",
+    "block": "Blok",
+    "fives": "Kalipetan Lima",
+    "computers": "Pamaén komputer",
+    "playTo": "Maén nepi ka",
+    "score": "Skor",
+    "tiles": "Kartu",
+    "yourTiles": "Kartu anjeun",
+    "showTiles": "Témbongkeun kartu abdi",
+    "boneyard": "Tumpukan",
+    "drawTile": "Cokot kartu",
+    "pass": "Liwat",
+    "hint": "Pituduh",
+    "canPlay": "Tiasa dipasang",
+    "noFit": "Kartu éta teu cocog",
+    "noMatch": "Teu aya nu cocog. Cokot hiji.",
+    "mustPass": "Teu aya nu cocog. Liwat.",
+    "leadHint": "Toél kartu pikeun ngamimitian",
+    "matchHint": "Cocogkeun angka di salah sahiji tungtung",
+    "pickEnd": "Toél tungtung anu caang",
+    "leftEnd": "Tungtung kénca",
+    "rightEnd": "Tungtung katuhu",
+    "topEnd": "Tungtung luhur",
+    "bottomEnd": "Tungtung handap",
+    "openSum": "Jumlah tungtung",
+    "drew": "nyokot kartu",
+    "passed": "liwat",
+    "blocked": "Buntu: teu aya nu bisa jalan",
+    "roundWinner": "Babak ieu keur:",
+    "nobody": "Titikna sarua: teu aya poin",
+    "nextRound": "Babak salajengna",
+    "gameWon": "Nu meunang kaulinan:",
+    "pipsLeft": "Sésa titik",
+    "target": "Poin nu kedah diéléhkeun",
+    "beaten": "Anjeun hasil ngéléhkeun!",
+    "notBeaten": "Ayeuna tacan kaéléhkeun"
+  }
+}

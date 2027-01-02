@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Spel för två",
+  "title": "Domino online | Mot datorn: femmor, block och dragdomino",
+  "summary": "Spela dragdomino, blockdomino eller Femmorna mot datorn, eller med en vän på en mobil.",
+  "description": "Spela domino gratis: dragdomino, blockdomino eller Femmorna mot 1 till 3 datorspelare, eller två på en mobil. Bordet räknar ihop de öppna ändarna.",
+  "keywords": "domino online, spela domino gratis, domino mot datorn, femdomino, blockdomino, domino 2 spelare",
+  "steps": [
+    "Välj Dragdomino, Blockdomino eller Femmorna och spela mot datorn eller mot en vän på den här mobilen.",
+    "Tryck på en upplyft bricka. Talet måste passa mot en öppen ände. Passar den på två ställen trycker du på den ände som lyser.",
+    "Om ingen bricka passar drar du en, eller står över i Blockdomino. Den som först blir av med alla brickor får poäng för prickarna som finns kvar på de andras händer."
+  ],
+  "example": "I Femmorna är de öppna ändarna 5 och 4, så summan är 9. Du lägger 4-6 mot 4:an: nu är ändarna 5 och 6, alltså 11, vilket inte ger något. Lägg 4-0 i stället: då blir summan 5 och du får 5 poäng.",
+  "faqs": [
+    {
+      "q": "Vad är skillnaden mellan Dragdomino, Blockdomino och Femmorna?",
+      "a": "I Dragdomino tar den som inte har någon bricka som passar nya brickor ur talongen tills en passar. I Blockdomino drar man inga brickor, utan spelaren står över. Femmorna är dragdomino där du dessutom får poäng varje gång de öppna ändarna tillsammans går att dela med fem."
+    },
+    {
+      "q": "Hur räknas poängen i Femmorna?",
+      "a": "Efter varje bricka läggs de öppna ändarna ihop. En summa som är jämnt delbar med fem ger poäng direkt. En dubbel i en ände räknas med båda halvorna. Den första dubbeln blir en korsbricka, och dess två kortsidor öppnas när det ligger brickor mot båda långsidorna. När rundan är slut får vinnaren också prickarna på de andras händer, avrundat till närmaste femtal."
+    },
+    {
+      "q": "Hur vinner man spelet?",
+      "a": "Man spelar runda efter runda tills någon når 100 poäng i Dragdomino och Blockdomino, eller 150 i Femmorna. Högst poäng vinner."
+    },
+    {
+      "q": "Ser datorn mina brickor?",
+      "a": "Nej. Den känner bara till sina egna brickor, vad som ligger på bordet, hur många brickor varje spelare har och vem som har stått över. Detsamma gäller tipset."
+    },
+    {
+      "q": "Kan två spela på en mobil?",
+      "a": "Ja. Välj En mobil. Efter varje drag göms brickorna tills den andra spelaren trycker på knappen för att visa sina."
+    },
+    {
+      "q": "Vad innehåller en delad länk?",
+      "a": "När du har vunnit en runda mot datorn kan du dela en länk. Den innehåller reglerna, antalet spelare och koden som delar ut samma brickor igen, tillsammans med poängen att slå. Inga av dina drag följer med."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Bara dina inställningar och dina segersviter mot datorn, i den här webbläsaren. Lämnar du en runda mot datorn efter att du har lagt tre brickor bryts den pågående sviten."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "processedLocally": "Spelet stannar på den här enheten.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "newGame": "Nytt spel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "gameName": "Domino",
+    "boardLabel": "Dominobord",
+    "opponent": "Motståndare",
+    "computer": "Datorn",
+    "onePhone": "En mobil",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "you": "Du",
+    "streak": "Segersvit",
+    "best": "Bästa",
+    "rules": "Regler",
+    "player": "Spelare",
+    "hideAndPass": "Göm och skicka",
+    "passTo": "Ge mobilen till:",
+    "draw": "Dragdomino",
+    "block": "Blockdomino",
+    "fives": "Femmorna",
+    "computers": "Datorspelare",
+    "playTo": "Spelas till",
+    "score": "Poäng",
+    "tiles": "Brickor",
+    "yourTiles": "Dina brickor",
+    "showTiles": "Visa mina brickor",
+    "boneyard": "Talong",
+    "drawTile": "Dra en bricka",
+    "pass": "Stå över",
+    "hint": "Tips",
+    "canPlay": "Går att lägga",
+    "noFit": "Den brickan passar inte",
+    "noMatch": "Ingen bricka passar. Dra en.",
+    "mustPass": "Ingen bricka passar. Stå över.",
+    "leadHint": "Tryck på en bricka för att börja",
+    "matchHint": "Matcha ett tal i någon ände",
+    "pickEnd": "Tryck på en lysande ände",
+    "leftEnd": "Vänstra änden",
+    "rightEnd": "Högra änden",
+    "topEnd": "Övre änden",
+    "bottomEnd": "Nedre änden",
+    "openSum": "Summa i ändarna",
+    "drew": "drog en bricka",
+    "passed": "stod över",
+    "blocked": "Låst: ingen kan lägga",
+    "roundWinner": "Rundan går till:",
+    "nobody": "Lika på händerna: inga poäng",
+    "nextRound": "Nästa runda",
+    "gameWon": "Spelet vinns av:",
+    "pipsLeft": "Prickar kvar",
+    "target": "Poäng att slå",
+    "beaten": "Du slog det!",
+    "notBeaten": "Inte slaget den här gången"
+  }
+}

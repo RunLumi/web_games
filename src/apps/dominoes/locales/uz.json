@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Ikki kishilik o‘yinlar",
+  "title": "Domino onlayn: kompyuterga qarshi, beshlik va blok o‘yini",
+  "summary": "Tosh olish, blok yoki “Beshliklar” dominosini kompyuterga qarshi yoki do‘st bilan bir telefonda o‘ynang.",
+  "description": "Dominoni bepul o‘ynang: tosh olish, blok yoki “Beshliklar”, 1–3 kompyuterga qarshi yoki bir telefonda ikki kishi. Ochiq uchlarni stol qo‘shib beradi.",
+  "keywords": "domino onlayn, domino o‘yini bepul, domino beshliklar, blok domino, tosh olinadigan domino, kompyuter bilan domino",
+  "steps": [
+    "“Tosh olish”, “Blok” yoki “Beshliklar” qoidasini tanlang va kompyuterga qarshi yoki shu telefonda do‘stingiz bilan o‘ynang.",
+    "Ko‘tarilgan toshni bosing. Uning soni ochiq uchga mos kelishi kerak. Ikki joyga tushsa, yonib turgan uchni bosing.",
+    "Hech bir tosh tushmasa, bozordan oling, “Blok”da esa yurishni o‘tkazib yuboring. Barcha toshini birinchi bo‘lib qo‘ygan o‘yinchi boshqalarda qolgan ochkolarni oladi."
+  ],
+  "example": "“Beshliklar”da ochiq uchlar 5 va 4, yig‘indisi 9. Siz 4 ga 4-6 toshini qo‘yasiz: endi uchlar 5 va 6, ya’ni 11, ochko berilmaydi. Uning o‘rniga 4-0 qo‘ying: uchlar yig‘indisi 5 bo‘ladi va 5 ochko olasiz.",
+  "faqs": [
+    {
+      "q": "“Tosh olish”, “Blok” va “Beshliklar” nimasi bilan farq qiladi?",
+      "a": "“Tosh olish”da mos toshi yo‘q o‘yinchi mosi chiqquncha bozordan tosh oladi. “Blok”da tosh olinmaydi, o‘yinchi yurishini o‘tkazib yuboradi. “Beshliklar” — tosh olinadigan domino bo‘lib, unda ochiq uchlar yig‘indisi beshga karrali bo‘lganda ham ochko beriladi."
+    },
+    {
+      "q": "“Beshliklar”da ochko qanday hisoblanadi?",
+      "a": "Har bir toshdan keyin ochiq uchlar qo‘shiladi. Beshga bo‘linadigan yig‘indi darhol ochko beradi. Uchdagi dublning ikkala yarmi ham hisoblanadi. Birinchi dubl tarmoqlanadigan toshga aylanadi: ikkala uzun tomonida tosh yotgach, uning ikki qisqa tomoni ochiladi. Raund oxirida g‘olib boshqalarda qolgan ochkolarni ham beshgacha yaxlitlab oladi."
+    },
+    {
+      "q": "O‘yinda qanday g‘alaba qozoniladi?",
+      "a": "“Tosh olish” va “Blok”da bir o‘yinchi 100 ochkoga, “Beshliklar”da esa 150 ochkoga yetguncha raundlar davom etadi. Eng ko‘p ochko to‘plagan o‘yinchi g‘olib bo‘ladi."
+    },
+    {
+      "q": "Kompyuter mening toshlarimni ko‘radimi?",
+      "a": "Yo‘q. U faqat o‘z toshlarini, stolda nima yotganini, har kimda nechta tosh borligini va kim yurishni o‘tkazganini biladi. Maslahat ham shunday ishlaydi."
+    },
+    {
+      "q": "Ikki kishi bitta telefonda o‘ynay oladimi?",
+      "a": "Ha. “Bir telefon”ni tanlang. Yurishdan keyin ikkinchi o‘yinchi o‘z toshlarini ko‘rsatish tugmasini bosmaguncha toshlar yashirin turadi."
+    },
+    {
+      "q": "Ulashilgan havolada nima bor?",
+      "a": "Kompyuterga qarshi raundda g‘olib bo‘lgach, havola ulashishingiz mumkin. Unda qoidalar, o‘yinchilar soni, aynan o‘sha toshlarni qayta tarqatadigan kod va o‘tish kerak bo‘lgan ochkoyingiz bor. Yurishlaringiz unda yo‘q."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Faqat sozlamalaringiz va kompyuterga qarshi ketma-ket g‘alabalaringizni, shu brauzerda. Uchta tosh qo‘yganingizdan keyin kompyuterga qarshi raunddan chiqsangiz, joriy g‘alabalar ketma-ketligi uziladi."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "processedLocally": "O‘yin shu qurilmada qoladi.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "turn": "Navbat",
+    "winner": "G‘olib:",
+    "newGame": "Yangi o‘yin",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "gameName": "Domino",
+    "boardLabel": "Domino stoli",
+    "opponent": "Raqib",
+    "computer": "Kompyuter",
+    "onePhone": "Bir telefon",
+    "level": "Daraja",
+    "easy": "Oson",
+    "medium": "O‘rtacha",
+    "hard": "Qiyin",
+    "you": "Siz",
+    "streak": "Ketma-ket g‘alaba",
+    "best": "Eng yaxshi",
+    "rules": "Qoidalar",
+    "player": "O‘yinchi",
+    "hideAndPass": "Yashirish va uzatish",
+    "passTo": "Telefonni bering:",
+    "draw": "Tosh olish",
+    "block": "Blok",
+    "fives": "Beshliklar",
+    "computers": "Kompyuter o‘yinchilar",
+    "playTo": "Shu ochkogacha",
+    "score": "Ochko",
+    "tiles": "Toshlar",
+    "yourTiles": "Toshlaringiz",
+    "showTiles": "Toshlarimni ko‘rsatish",
+    "boneyard": "Bozor",
+    "drawTile": "Bitta tosh olish",
+    "pass": "O‘tkazish",
+    "hint": "Maslahat",
+    "canPlay": "Yurish mumkin",
+    "noFit": "Bu tosh tushmaydi",
+    "noMatch": "Mos tosh yo‘q. Bozordan oling.",
+    "mustPass": "Mos tosh yo‘q. Yurishni o‘tkazing.",
+    "leadHint": "Boshlash uchun toshni bosing",
+    "matchHint": "Istalgan uchdagi songa moslang",
+    "pickEnd": "Yonib turgan uchni bosing",
+    "leftEnd": "Chap uch",
+    "rightEnd": "O‘ng uch",
+    "topEnd": "Yuqori uch",
+    "bottomEnd": "Pastki uch",
+    "openSum": "Uchlar yig‘indisi",
+    "drew": "tosh olindi",
+    "passed": "yurish o‘tkazildi",
+    "blocked": "O‘yin berkildi: hech kim yurolmaydi",
+    "roundWinner": "Raund g‘olibi:",
+    "nobody": "Ochkolar teng: hech kimga berilmaydi",
+    "nextRound": "Keyingi raund",
+    "gameWon": "O‘yin g‘olibi:",
+    "pipsLeft": "Qolgan nuqtalar",
+    "target": "O‘tish kerak bo‘lgan ochko",
+    "beaten": "Siz o‘tib ketdingiz!",
+    "notBeaten": "Bu safar o‘ta olmadingiz"
+  }
+}

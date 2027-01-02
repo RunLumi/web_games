@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Permainan untuk dua orang",
+  "title": "Permainan Domino Dalam Talian | Lawan Komputer Percuma",
+  "summary": "Main domino Cabut, Sekat atau Gandaan Lima menentang komputer, atau bersama rakan pada satu telefon.",
+  "description": "Main domino percuma: Cabut, Sekat atau Gandaan Lima menentang 1 hingga 3 pemain komputer, atau dua orang pada satu telefon. Hujung terbuka dijumlahkan.",
+  "keywords": "domino dalam talian, permainan domino percuma, main domino lawan komputer, domino gandaan lima, domino sekat, domino dua pemain",
+  "steps": [
+    "Pilih Cabut, Sekat atau Gandaan Lima, dan lawan komputer atau rakan pada telefon ini.",
+    "Ketik jubin yang terangkat. Nombornya mesti sepadan dengan hujung yang terbuka. Jika ada dua tempat yang sesuai, ketik hujung yang menyala.",
+    "Jika tiada jubin yang sesuai, cabut satu, atau langkau giliran dalam Sekat. Pemain pertama yang menghabiskan semua jubinnya mendapat markah daripada bintik yang tinggal di tangan pemain lain."
+  ],
+  "example": "Dalam Gandaan Lima, hujung yang terbuka ialah 5 dan 4, jadi jumlahnya 9. Anda letak 4-6 pada 4: hujungnya kini 5 dan 6, iaitu 11, dan tiada markah. Jika anda letak 4-0 pula: jumlah hujung ialah 5, jadi anda mendapat 5 mata.",
+  "faqs": [
+    {
+      "q": "Apakah perbezaan antara Cabut, Sekat dan Gandaan Lima?",
+      "a": "Dalam Cabut, pemain yang tiada jubin sesuai mengambil jubin daripada longgokan sehingga dapat yang sesuai. Dalam Sekat, tiada cabutan dan pemain melangkau giliran. Gandaan Lima ialah domino cabut yang turut memberi markah setiap kali jumlah hujung terbuka ialah gandaan lima."
+    },
+    {
+      "q": "Bagaimanakah markah dikira dalam Gandaan Lima?",
+      "a": "Selepas setiap jubin, hujung yang terbuka dijumlahkan. Jumlah yang boleh dibahagi dengan lima terus menjadi markah. Jubin kembar di hujung dikira kedua-dua bahagiannya. Jubin kembar pertama menjadi paksi, dan dua sisi pendeknya terbuka setelah ada jubin di kedua-dua sisi panjang. Pada akhir pusingan, pemenang juga mendapat bintik yang tinggal di tangan pemain lain, dibundarkan kepada gandaan lima terdekat."
+    },
+    {
+      "q": "Bagaimanakah cara memenangi permainan?",
+      "a": "Pusingan diteruskan sehingga seorang pemain mencapai 100 mata dalam Cabut dan Sekat, atau 150 dalam Gandaan Lima. Markah tertinggi menang."
+    },
+    {
+      "q": "Adakah komputer nampak jubin saya?",
+      "a": "Tidak. Ia hanya tahu jubinnya sendiri, apa yang ada di atas meja, bilangan jubin setiap pemain dan siapa yang telah melangkau giliran. Petunjuk juga begitu."
+    },
+    {
+      "q": "Bolehkah dua orang bermain pada satu telefon?",
+      "a": "Boleh. Pilih “Satu telefon”. Selepas satu giliran, jubin disembunyikan sehingga pemain seorang lagi menekan butang untuk melihat jubinnya."
+    },
+    {
+      "q": "Apakah kandungan pautan yang dikongsi?",
+      "a": "Selepas memenangi satu pusingan menentang komputer, anda boleh berkongsi pautan. Pautan itu mengandungi peraturan, bilangan pemain dan kod yang mengagihkan semula jubin yang sama, berserta mata untuk diatasi. Tiada langkah anda di dalamnya."
+    },
+    {
+      "q": "Apakah yang disimpan oleh permainan ini?",
+      "a": "Hanya tetapan dan rentetan kemenangan anda menentang komputer, dalam pelayar ini. Meninggalkan pusingan menentang komputer selepas anda meletakkan tiga jubin akan menamatkan rentetan semasa."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua permainan",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Pergi ke permainan",
+    "machineDraftNotice": "Draf terjemahan mesin. Maklum balas dialu-alukan.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "processedLocally": "Permainan kekal pada peranti ini.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Permainan berkaitan",
+    "turn": "Giliran",
+    "winner": "Menang:",
+    "newGame": "Permainan baharu",
+    "share": "Kongsi keputusan",
+    "resultShared": "Keputusan sedia untuk dikongsi.",
+    "shareUnavailable": "Perkongsian tidak tersedia dalam pelayar ini.",
+    "fullscreen": "Skrin penuh",
+    "gameName": "Domino",
+    "boardLabel": "Meja domino",
+    "opponent": "Lawan",
+    "computer": "Komputer",
+    "onePhone": "Satu telefon",
+    "level": "Tahap",
+    "easy": "Mudah",
+    "medium": "Sederhana",
+    "hard": "Sukar",
+    "you": "Anda",
+    "streak": "Menang berturut",
+    "best": "Terbaik",
+    "rules": "Peraturan",
+    "player": "Pemain",
+    "hideAndPass": "Sembunyi dan berlalu",
+    "passTo": "Serahkan telefon kepada:",
+    "draw": "Cabut",
+    "block": "Sekat",
+    "fives": "Gandaan Lima",
+    "computers": "Pemain komputer",
+    "playTo": "Main hingga",
+    "score": "Markah",
+    "tiles": "Jubin",
+    "yourTiles": "Jubin anda",
+    "showTiles": "Tunjuk jubin saya",
+    "boneyard": "Longgokan",
+    "drawTile": "Cabut jubin",
+    "pass": "Langkau",
+    "hint": "Petunjuk",
+    "canPlay": "Boleh diletak",
+    "noFit": "Jubin itu tidak sesuai",
+    "noMatch": "Tiada yang sesuai. Cabut satu.",
+    "mustPass": "Tiada yang sesuai. Langkau.",
+    "leadHint": "Ketik jubin untuk mula",
+    "matchHint": "Padankan nombor di mana-mana hujung",
+    "pickEnd": "Ketik hujung yang menyala",
+    "leftEnd": "Hujung kiri",
+    "rightEnd": "Hujung kanan",
+    "topEnd": "Hujung atas",
+    "bottomEnd": "Hujung bawah",
+    "openSum": "Jumlah hujung",
+    "drew": "mencabut jubin",
+    "passed": "melangkau",
+    "blocked": "Tersekat: tiada siapa boleh jalan",
+    "roundWinner": "Pusingan dimenangi:",
+    "nobody": "Kiraan sama: tiada mata",
+    "nextRound": "Pusingan seterusnya",
+    "gameWon": "Permainan dimenangi:",
+    "pipsLeft": "Baki bintik",
+    "target": "Mata untuk diatasi",
+    "beaten": "Anda berjaya atasinya!",
+    "notBeaten": "Belum diatasi kali ini"
+  }
+}

@@ -406,6 +406,32 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
       await press(page, 'Guess');
     },
   },
+  {
+    slug: 'dominoes',
+    replay: 'Next round',
+    finish: async (page) => {
+      // Block has no drawing, so the round is short.
+      await page.getByRole('combobox', { name: 'Rules' }).selectOption('block');
+      for (let turns = 0; turns < 20; turns++) {
+        await expect
+          .poll(
+            async () => {
+              const { mode, turn } = await gameState(page);
+              return mode === 'over' || turn === 0;
+            },
+            { timeout: 20_000 },
+          )
+          .toBe(true);
+        if ((await gameState(page)).mode === 'over') return;
+        const fitting = page.locator('.dom-held.is-playable').first();
+        if (await fitting.count()) {
+          await fitting.click();
+          const place = page.getByRole('button', { name: / end \(\d\)$/ }).first();
+          if (await place.count()) await place.click();
+        } else await press(page, 'Pass');
+      }
+    },
+  },
 ];
 
 /** The English page of these also leads to the page with all daily puzzles. */

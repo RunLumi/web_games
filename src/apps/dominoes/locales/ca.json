@@ -1,0 +1,114 @@
+{
+  "name": "Dòmino",
+  "categoryName": "Jocs per a dues persones",
+  "title": "Dòmino en línia gratis | Juga contra l’ordinador",
+  "summary": "Juga a dòmino robant, amb bloqueig o a Tot cincs, contra l’ordinador o un amic en un mòbil.",
+  "description": "Juga a dòmino gratis: Robar, Bloqueig o Tot cincs contra 1 a 3 rivals virtuals, o dues persones en un mòbil. La taula suma els extrems oberts per tu.",
+  "keywords": "dòmino en línia, dòmino gratis, jugar a dòmino contra l’ordinador, dòmino 2 jugadors, dòmino all fives, joc de dòmino",
+  "steps": [
+    "Tria Robar, Bloqueig o Tot cincs, i juga contra l’ordinador o un amic en aquest mòbil.",
+    "Toca una fitxa aixecada. El seu número ha de coincidir amb un extrem obert. Si hi ha dos llocs possibles, toca l’extrem il·luminat.",
+    "Si no n’encaixa cap, roba’n una, o passa si jugues a Bloqueig. Qui primer col·loca totes les fitxes s’anota els punts que queden a les altres mans."
+  ],
+  "example": "A Tot cincs els extrems oberts són 5 i 4, així que sumen 9. Poses el 4-6 al 4: ara els extrems són 5 i 6, que fan 11, i no puntua. Posa-hi el 4-0: els extrems sumen 5, així que t’anotes 5 punts.",
+  "faqs": [
+    {
+      "q": "Quina diferència hi ha entre Robar, Bloqueig i Tot cincs?",
+      "a": "A Robar, el jugador que no té cap fitxa que encaixi n’agafa de la pila fins que en surt una. A Bloqueig no es roba i el jugador passa. Tot cincs és un dòmino en què es roba i a més puntues quan els extrems oberts sumen un múltiple de cinc."
+    },
+    {
+      "q": "Com es puntua a Tot cincs?",
+      "a": "Després de cada fitxa se sumen els extrems oberts. Un total divisible per cinc puntua a l’instant. Un doble en un extrem compta les dues meitats. El primer doble es converteix en l’eix (spinner), i els seus dos costats curts s’obren quan hi ha fitxes als dos costats llargs. Al final d’una ronda, el guanyador rep també els punts que queden a les altres mans, arrodonits al múltiple de cinc més proper."
+    },
+    {
+      "q": "Com es guanya la partida?",
+      "a": "Les rondes continuen fins que un jugador arriba a 100 punts a Robar i Bloqueig, o a 150 a Tot cincs. Guanya la puntuació més alta."
+    },
+    {
+      "q": "L’ordinador veu les meves fitxes?",
+      "a": "No. Només coneix les seves fitxes, el que hi ha a la taula, quantes fitxes té cada jugador i qui ha passat. Passa el mateix amb la pista."
+    },
+    {
+      "q": "Poden jugar dues persones en un mòbil?",
+      "a": "Sí. Tria «Un mòbil». Després de cada torn les fitxes s’amaguen fins que l’altre jugador prem el botó per veure les seves."
+    },
+    {
+      "q": "Què conté un enllaç compartit?",
+      "a": "Després de guanyar una ronda a l’ordinador pots compartir un enllaç. Porta les regles, el nombre de jugadors i el codi que torna a repartir les mateixes fitxes, amb els teus punts a superar. No porta cap de les teves jugades."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Només la configuració i les ratxes de victòries contra l’ordinador, en aquest navegador. Si deixes una ronda contra l’ordinador després d’haver posat tres fitxes, s’acaba la ratxa actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "processedLocally": "La partida es queda en aquest dispositiu.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "turn": "Torn",
+    "winner": "Guanya:",
+    "newGame": "Nova partida",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Dòmino",
+    "boardLabel": "Taula de dòmino",
+    "opponent": "Rival",
+    "computer": "Ordinador",
+    "onePhone": "Un mòbil",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "you": "Tu",
+    "streak": "Ratxa",
+    "best": "Rècord",
+    "rules": "Regles",
+    "player": "Jugador",
+    "hideAndPass": "Amaga i passa",
+    "passTo": "Passa el mòbil a:",
+    "draw": "Robar",
+    "block": "Bloqueig",
+    "fives": "Tot cincs",
+    "computers": "Rivals virtuals",
+    "playTo": "Es juga fins a",
+    "score": "Punts",
+    "tiles": "Fitxes",
+    "yourTiles": "Les teves fitxes",
+    "showTiles": "Mostra les meves fitxes",
+    "boneyard": "Pila",
+    "drawTile": "Roba una fitxa",
+    "pass": "Passa",
+    "hint": "Pista",
+    "canPlay": "Es pot jugar",
+    "noFit": "Aquesta fitxa no encaixa",
+    "noMatch": "No n’encaixa cap. Roba’n una.",
+    "mustPass": "No n’encaixa cap. Passa.",
+    "leadHint": "Toca una fitxa per sortir",
+    "matchHint": "Casa un número en un extrem",
+    "pickEnd": "Toca un extrem il·luminat",
+    "leftEnd": "Extrem esquerre",
+    "rightEnd": "Extrem dret",
+    "topEnd": "Extrem de dalt",
+    "bottomEnd": "Extrem de baix",
+    "openSum": "Suma dels extrems",
+    "drew": "fitxa robada",
+    "passed": "passo",
+    "blocked": "Tancat: ningú no pot jugar",
+    "roundWinner": "Ronda per a:",
+    "nobody": "Mans iguals: sense punts",
+    "nextRound": "Ronda següent",
+    "gameWon": "Partida guanyada per:",
+    "pipsLeft": "Punts a la mà",
+    "target": "Punts a superar",
+    "beaten": "L’has superat!",
+    "notBeaten": "Aquest cop no l’has superat"
+  }
+}

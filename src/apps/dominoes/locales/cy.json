@@ -1,0 +1,114 @@
+{
+  "name": "Dominos",
+  "categoryName": "Gemau i ddau",
+  "title": "Dominos ar-lein yn erbyn y cyfrifiadur | Pob Pump a mwy",
+  "summary": "Chwaraewch ddominos Tynnu, Blocio neu Bob Pump yn erbyn y cyfrifiadur, neu gyda ffrind ar un ffôn.",
+  "description": "Chwaraewch ddominos am ddim: Tynnu, Blocio neu Bob Pump yn erbyn 1 i 3 chwaraewr cyfrifiadur, neu ddau ar un ffôn. Mae’r bwrdd yn adio’r pennau agored.",
+  "keywords": "dominos ar-lein, dominos ar-lein am ddim, dominos pob pump, dominos blocio, dominos tynnu, chwarae dominos yn erbyn y cyfrifiadur",
+  "steps": [
+    "Dewiswch Tynnu, Blocio neu Bob Pump, a chwaraewch yn erbyn y cyfrifiadur neu ffrind ar y ffôn hwn.",
+    "Tapiwch ddomino sydd wedi’i godi. Rhaid i’w rif gyfateb i ben agored. Os yw dau le’n ffitio, tapiwch y pen sydd wedi’i oleuo.",
+    "Os nad oes domino’n ffitio, tynnwch un, neu pasiwch yn Blocio. Y cyntaf i ddefnyddio pob domino sy’n sgorio’r smotiau sydd ar ôl yn y dwylo eraill."
+  ],
+  "example": "Yn Pob Pump, 5 a 4 yw’r pennau agored, felly eu cyfanswm yw 9. Rydych yn gosod 4-6 ar y 4: 5 a 6 yw’r pennau nawr, sef 11, ac nid yw’n sgorio dim. Gosodwch 4-0 yn lle hynny: cyfanswm y pennau yw 5, felly rydych yn sgorio 5 pwynt.",
+  "faqs": [
+    {
+      "q": "Beth yw’r gwahaniaeth rhwng Tynnu, Blocio a Phob Pump?",
+      "a": "Yn Tynnu, mae chwaraewr heb ddomino sy’n ffitio yn tynnu dominos o’r pentwr nes cael un. Yn Blocio, does dim tynnu ac mae’r chwaraewr yn pasio. Dominos tynnu yw Pob Pump, lle rydych hefyd yn sgorio pryd bynnag mae’r pennau agored yn adio i luosrif o bump."
+    },
+    {
+      "q": "Sut mae sgorio’n gweithio yn Pob Pump?",
+      "a": "Ar ôl pob domino caiff y pennau agored eu hadio. Mae cyfanswm sy’n rhannu â phump yn sgorio ar unwaith. Mae dwbl ar ben yn cyfrif y ddau hanner. Y dwbl cyntaf yw’r troellwr, ac mae ei ddwy ochr fer yn agor unwaith y bydd dominos ar y ddwy ochr hir. Ar ddiwedd rownd mae’r enillydd hefyd yn cael y smotiau sydd ar ôl yn y dwylo eraill, i’r pump agosaf."
+    },
+    {
+      "q": "Sut mae ennill y gêm?",
+      "a": "Mae’r rowndiau’n parhau nes bod chwaraewr yn cyrraedd 100 pwynt yn Tynnu a Blocio, neu 150 yn Pob Pump. Y sgôr uchaf sy’n ennill."
+    },
+    {
+      "q": "Ydy’r cyfrifiadur yn gweld fy nominos?",
+      "a": "Nac ydy. Dim ond ei ddominos ei hun y mae’n eu gwybod, beth sydd ar y bwrdd, faint o ddominos sydd gan bob chwaraewr a phwy sydd wedi pasio. Mae’r un peth yn wir am yr awgrym."
+    },
+    {
+      "q": "A all dau berson chwarae ar un ffôn?",
+      "a": "Gall. Dewiswch ‘Un ffôn’. Ar ôl tro mae’r dominos yn cael eu cuddio nes i’r chwaraewr arall bwyso’r botwm i ddangos ei rai ef."
+    },
+    {
+      "q": "Beth sydd mewn dolen wedi’i rhannu?",
+      "a": "Ar ôl ennill rownd yn erbyn y cyfrifiadur gallwch rannu dolen. Mae’n cynnwys y rheolau, nifer y chwaraewyr a’r cod sy’n delio’r un dominos eto, gyda’ch pwyntiau i’w curo. Nid yw’n cynnwys dim o’ch symudiadau."
+    },
+    {
+      "q": "Beth mae’r gêm yn ei gadw?",
+      "a": "Dim ond eich gosodiadau a’ch rhediadau buddugol yn erbyn y cyfrifiadur, yn y porwr hwn. Mae gadael rownd yn erbyn y cyfrifiadur ar ôl i chi osod tri domino yn dod â’r rhediad presennol i ben."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "processedLocally": "Mae'r gêm yn aros ar y ddyfais hon.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "turn": "Tro",
+    "winner": "Enillydd:",
+    "newGame": "Gêm newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "gameName": "Dominos",
+    "boardLabel": "Bwrdd dominos",
+    "opponent": "Gwrthwynebydd",
+    "computer": "Cyfrifiadur",
+    "onePhone": "Un ffôn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "you": "Chi",
+    "streak": "Rhediad ennill",
+    "best": "Gorau",
+    "rules": "Rheolau",
+    "player": "Chwaraewr",
+    "hideAndPass": "Cuddio a phasio",
+    "passTo": "Rhowch y ffôn i:",
+    "draw": "Tynnu",
+    "block": "Blocio",
+    "fives": "Pob Pump",
+    "computers": "Chwaraewyr cyfrifiadur",
+    "playTo": "Chwarae hyd at",
+    "score": "Sgôr",
+    "tiles": "Dominos",
+    "yourTiles": "Eich dominos",
+    "showTiles": "Dangos fy nominos",
+    "boneyard": "Pentwr",
+    "drawTile": "Tynnu domino",
+    "pass": "Pasio",
+    "hint": "Awgrym",
+    "canPlay": "Gellir ei chwarae",
+    "noFit": "Nid yw’r domino hwnnw’n ffitio",
+    "noMatch": "Does dim domino’n ffitio. Tynnwch un.",
+    "mustPass": "Does dim domino’n ffitio. Pasiwch.",
+    "leadHint": "Tapiwch ddomino i arwain",
+    "matchHint": "Parwch rif ar un o’r ddau ben",
+    "pickEnd": "Tapiwch ben sydd wedi’i oleuo",
+    "leftEnd": "Pen chwith",
+    "rightEnd": "Pen de",
+    "topEnd": "Pen uchaf",
+    "bottomEnd": "Pen isaf",
+    "openSum": "Cyfanswm y pennau",
+    "drew": "wedi tynnu domino",
+    "passed": "wedi pasio",
+    "blocked": "Wedi cloi: ni all neb chwarae",
+    "roundWinner": "Enillydd y rownd:",
+    "nobody": "Dwylo cyfartal: dim pwyntiau",
+    "nextRound": "Rownd nesaf",
+    "gameWon": "Enillydd y gêm:",
+    "pipsLeft": "Smotiau ar ôl",
+    "target": "Pwyntiau i’w curo",
+    "beaten": "Fe wnaethoch ei guro!",
+    "notBeaten": "Heb ei guro y tro hwn"
+  }
+}

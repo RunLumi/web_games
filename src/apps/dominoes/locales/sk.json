@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Hry pre dvoch",
+  "title": "Domino online | Hra proti počítaču: päťky aj blokovanie",
+  "summary": "Hrajte domino s doberaním, blokovacie alebo Všetky päťky proti počítaču či s kamarátom na jednom telefóne.",
+  "description": "Hrajte domino zadarmo: s doberaním, blokovacie alebo Všetky päťky proti 1 až 3 počítačovým hráčom či vo dvojici na telefóne. Stôl sčíta konce za vás.",
+  "keywords": "domino online, domino hra zadarmo, domino proti počítaču, domino pre dvoch, domino všetky päťky, hrať domino",
+  "steps": [
+    "Vyberte „S doberaním“, „Blokovacie“ alebo „Všetky päťky“ a hrajte proti počítaču alebo s kamarátom na tomto telefóne.",
+    "Ťuknite na vysunutú kocku. Jej číslo musí sedieť s otvoreným koncom. Ak sa hodí na dve miesta, ťuknite na rozsvietený koniec.",
+    "Ak sa žiadna kocka nehodí, potiahnite si zo zásoby, vo variante Blokovacie vynechajte ťah. Kto prvý vyloží všetky kocky, získa body za bodky, ktoré zostali ostatným."
+  ],
+  "example": "V hre Všetky päťky sú otvorené konce 5 a 4, spolu teda 9. Priložíte 4-6 k 4: konce sú teraz 5 a 6, teda 11, a body nie sú žiadne. Radšej priložte 4-0: konce dajú spolu 5 a získate 5 bodov.",
+  "faqs": [
+    {
+      "q": "Čím sa líšia varianty „S doberaním“, „Blokovacie“ a „Všetky päťky“?",
+      "a": "Vo variante S doberaním si hráč bez vhodnej kocky berie zo zásoby, kým sa niektorá nehodí. Vo variante Blokovacie sa nedoberá a hráč vynechá ťah. Všetky päťky sú domino s doberaním, kde bodujete aj vždy, keď je súčet otvorených koncov násobkom piatich."
+    },
+    {
+      "q": "Ako sa boduje v hre Všetky päťky?",
+      "a": "Po každej kocke sa spočítajú otvorené konce. Súčet deliteľný piatimi prinesie body hneď. Pri dvojitej kocke na konci sa rátajú obe polovice. Prvá dvojitá kocka sa stane rázcestím a jej dve krátke strany sa otvoria, keď pri oboch dlhých stranách ležia kocky. Na konci kola víťaz dostane aj bodky, ktoré zostali ostatným, zaokrúhlené na najbližší násobok piatich."
+    },
+    {
+      "q": "Ako sa vyhráva celá hra?",
+      "a": "Kolá pokračujú, kým niekto nezíska 100 bodov vo variantoch S doberaním a Blokovacie alebo 150 v hre Všetky päťky. Vyhráva najvyššie skóre."
+    },
+    {
+      "q": "Vidí počítač moje kocky?",
+      "a": "Nie. Pozná len svoje kocky, to, čo leží na stole, koľko kociek kto drží a kto vynechal ťah. To isté platí pre nápovedu."
+    },
+    {
+      "q": "Môžu hrať dvaja na jednom telefóne?",
+      "a": "Áno. Zvoľte Jeden mobil. Po ťahu sa kocky skryjú, kým druhý hráč nestlačí tlačidlo a neukáže tie svoje."
+    },
+    {
+      "q": "Čo obsahuje zdieľaný odkaz?",
+      "a": "Po vyhratom kole proti počítaču môžete zdieľať odkaz. Obsahuje pravidlá, počet hráčov a kód, ktorý rozdá rovnaké kocky znova, spolu s bodmi na prekonanie. Vaše ťahy v ňom nie sú."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Len vaše nastavenia a série výhier proti počítaču, v tomto prehliadači. Odchod z kola proti počítaču po vyložení troch kociek ukončí aktuálnu sériu."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "processedLocally": "Hra zostáva v tomto zariadení.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "turn": "Ťah",
+    "winner": "Vyhráva:",
+    "newGame": "Nová hra",
+    "share": "Zdieľať výsledok",
+    "resultShared": "Výsledok je pripravený na zdieľanie.",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "gameName": "Domino",
+    "boardLabel": "Stôl na domino",
+    "opponent": "Súper",
+    "computer": "Počítač",
+    "onePhone": "Jeden mobil",
+    "level": "Úroveň",
+    "easy": "Ľahká",
+    "medium": "Stredná",
+    "hard": "Ťažká",
+    "you": "Vy",
+    "streak": "Séria výhier",
+    "best": "Rekord",
+    "rules": "Pravidlá",
+    "player": "Hráč",
+    "hideAndPass": "Skryť a prejsť",
+    "passTo": "Podajte telefón:",
+    "draw": "S doberaním",
+    "block": "Blokovacie",
+    "fives": "Všetky päťky",
+    "computers": "Počítačoví hráči",
+    "playTo": "Hrá sa do",
+    "score": "Body",
+    "tiles": "Kocky",
+    "yourTiles": "Vaše kocky",
+    "showTiles": "Ukázať moje kocky",
+    "boneyard": "Zásoba",
+    "drawTile": "Potiahnuť kocku",
+    "pass": "Vynechať",
+    "hint": "Nápoveda",
+    "canPlay": "Dá sa zahrať",
+    "noFit": "Táto kocka sa nehodí",
+    "noMatch": "Nič sa nehodí. Potiahnite si.",
+    "mustPass": "Nič sa nehodí. Vynechajte ťah.",
+    "leadHint": "Ťuknutím na kocku začnete",
+    "matchHint": "Priložte číslo k niektorému koncu",
+    "pickEnd": "Ťuknite na rozsvietený koniec",
+    "leftEnd": "Ľavý koniec",
+    "rightEnd": "Pravý koniec",
+    "topEnd": "Horný koniec",
+    "bottomEnd": "Dolný koniec",
+    "openSum": "Súčet koncov",
+    "drew": "potiahnutá kocka",
+    "passed": "vynechaný ťah",
+    "blocked": "Zablokované: nikto nemôže hrať",
+    "roundWinner": "Víťaz kola:",
+    "nobody": "V rukách nerozhodne: žiadne body",
+    "nextRound": "Ďalšie kolo",
+    "gameWon": "Víťaz hry:",
+    "pipsLeft": "Zostávajúce bodky",
+    "target": "Body na prekonanie",
+    "beaten": "Prekonané!",
+    "notBeaten": "Tentoraz neprekonané"
+  }
+}
