@@ -255,6 +255,7 @@ test('a link opens the same board, and nothing else gets through', () => {
     [6, [], '', {}],
     [6, [], '', [[5, '']]],
     [6, [], '', [[5, 'x', 7]]],
+    [6, [], '', [[5, 'x', 'a', 'extra']]],
     [6, [], '', [[36, 'x']]],
     [6, [], '', [[5, 'a\nb']]],
     [6, [], '', [[5, 'a|b', 'c']]],
@@ -305,6 +306,7 @@ test('a stored table comes back whole or not at all', () => {
   const data = JSON.parse(text);
   for (const change of [
     { board: 'x' },
+    { board: 123 },
     { places: [1] },
     { places: [1, 37] },
     { places: [1, 2.5] },
@@ -313,7 +315,16 @@ test('a stored table comes back whole or not at all', () => {
     { first: -1 },
     { wins: null },
     { computers: [true] },
+    { computers: [false, 'yes'] },
+    { options: null },
+    { options: [] },
+    { options: { exact: 'yes', again: false } },
+    { asked: 'bad' },
     { asked: [1, 9] },
+    { asked: [1, 4, 99] },
+    { asked: [0, 4] },
+    { asked: ['1', 4] },
+    { places: [36, 9] },
     { places: [6, 9] },
   ]) {
     assert.equal(unpackTable(JSON.stringify({ ...data, ...change })), null, JSON.stringify(change));
