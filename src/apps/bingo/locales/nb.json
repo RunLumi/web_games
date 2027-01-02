@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Festspill på rundgang",
+  "title": "Bingo på nett: trekk tall og lag bingobrett til utskrift",
+  "summary": "Trekk 1–75, 1–90 eller dine egne ord. Send én lenke, så får alle sitt eget brett.",
+  "description": "Gratis bingotrekker og brettgenerator. Én lenke gir hver spiller et eget brett på mobilen. Bruk 1–75, 1–90 eller egne ord, eller skriv ut brettene.",
+  "keywords": "bingo, bingobrett, bingo generator, bingo på nett med venner, bingobrett til utskrift, lag egen bingo, bingotrekker, digital bingo",
+  "steps": [
+    "Velg 1–75, 1–90 eller dine egne ord.",
+    "Send lenken. Hver spiller som åpner den, får sitt eget brett og trykker på rutene.",
+    "Trykk på «Trekk» for neste. Når noen sier «Bingo», sjekker du brettet med koden."
+  ],
+  "example": "Oppleseren trekker N 42. En spiller som har 42 under N, trykker på det. Når fem ruter på rad er merket, roper spilleren «Bingo» og sier brettkoden, og oppleseren sjekker den.",
+  "faqs": [
+    {
+      "q": "Hvordan spiller jeg bingo på nett med venner?",
+      "a": "Åpne denne siden, trykk på «Inviter spillere» og send lenken til gruppen. Hver person får et brett på sin egen mobil. Du roper opp tallene, direkte eller i en videosamtale."
+    },
+    {
+      "q": "Hvor mange spillere kan være med?",
+      "a": "Det er ingen grense og ingenting å betale. Hver mobil lager sitt eget brett, og du trenger ingen konto."
+    },
+    {
+      "q": "Hvordan lager jeg bingobrett med egne ord?",
+      "a": "Trykk på «Dine ord», skriv minst 9 ord eller korte uttrykk, ett på hver linje, og trykk på «Lag brettene». 25 eller flere gir brett på 5 × 5."
+    },
+    {
+      "q": "Kan jeg skrive ut bingobrett?",
+      "a": "Ja. Velg hvor mange og trykk på «Skriv ut». Alle brettene er forskjellige og har en kode, og en trekningsliste følger med."
+    },
+    {
+      "q": "Hvordan sjekker jeg om noen virkelig har bingo?",
+      "a": "Trykk på «Sjekk et brett» og skriv inn koden under brettet. Siden viser brettet, merker tallene du har ropt opp, og sier om en rad er full."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Runden din og brettene dine, bare i denne nettleseren. Lenken inneholder typen brett, en tittel og ordene dine, og ingen navn."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "newGame": "Nytt spill",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "resultShared": "Oppgavelinken er klar til å deles.",
+    "print": "Skriv ut",
+    "titleLabel": "Tittel (valgfritt)",
+    "backToGame": "Tilbake til spillet",
+    "processedLocally": "Fremgangen din blir på denne enheten, med mindre du deler en lenke.",
+    "undo": "Angre",
+    "sound": "Lyd",
+    "words": "Ord",
+    "newRound": "Nytt spill",
+    "check": "Sjekk",
+    "gameName": "Bingo",
+    "cardKind": "Brett",
+    "ownWords": "Dine ord",
+    "call": "Trekk",
+    "auto": "Automatisk",
+    "yourCard": "Ditt brett",
+    "code": "Brettkode",
+    "toGo": "Mangler:",
+    "bingo": "Bingo!",
+    "twoLines": "To rader!",
+    "fullCard": "Fullt brett!",
+    "called": "Trukket",
+    "firstCall": "Trykk på «Trekk» for å trekke det første.",
+    "allCalled": "Alle trukket",
+    "share": "Inviter spillere",
+    "inviteNote": "Alle som åpner lenken, får sitt eget brett.",
+    "checkCard": "Sjekk et brett",
+    "notYet": "Ingen bingo ennå.",
+    "badCode": "En brettkode har 5 bokstaver og tall.",
+    "clearMarks": "Fjern merkene",
+    "newCard": "Nytt brett",
+    "guestNote": "Trykk på en rute når du hører den. Når du roper «Bingo», si brettkoden din.",
+    "wordsHelp": "Minst 9, ett på hver linje.",
+    "makeCards": "Lag brettene",
+    "errorFew": "Legg til flere ord. Det trengs minst 9.",
+    "errorMany": "Det er for mye. Du kan ha høyst 75 ord.",
+    "errorLine": "Denne linjen er for lang eller har tegn som ikke kan brukes:",
+    "howMany": "Brett til utskrift",
+    "free": "Fri",
+    "badLink": "Denne invitasjonslenken er ødelagt.",
+    "linkNote": "Lenken inneholder ordene dine. Alle som har den, kan lese dem.",
+    "callList": "Trekningsliste",
+    "boardLabel": "Bingobrett",
+    "changeWords": "Endre ordene"
+  }
+}

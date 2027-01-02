@@ -259,6 +259,12 @@
     "title": "Times tables",
     "questions": [{ "square": 12, "text": "7 × 8 = ?", "answer": "56" }]
   },
+  "bingo": {
+    "kind": "75",
+    "id": 7,
+    "cards": ["K7M2Q"],
+    "draw": 5
+  },
   "sliding-block-puzzle": {
     "level": "easy",
     "seed": 1

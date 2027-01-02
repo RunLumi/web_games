@@ -1,6 +1,20 @@
 import examples from './examples.json' with { type: 'json' };
 import { z } from 'zod';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
+import { cleanTitle as cleanBingoTitle, deckFragment as bingoFragment } from '../src/apps/bingo/link.ts';
+import {
+  callOrder as bingoOrder,
+  cardFor as bingoCard,
+  checkCard as checkBingoCard,
+  isCode as isBingoCode,
+  letterOf as bingoLetter,
+  MAX_TITLE as MAX_BINGO_TITLE,
+  MAX_WORD as MAX_BINGO_WORD,
+  MAX_WORDS as MAX_BINGO_WORDS,
+  readCode as readBingoCode,
+  readWords as readBingoWords,
+  type Deck as BingoDeck,
+} from '../src/apps/bingo/rules.ts';
 import { applyMove, createGame, type Edge } from '../src/apps/dots-and-boxes/rules.ts';
 import {
   checkQuestionAnswer,
@@ -2080,6 +2094,99 @@ export function createServer(remote = false) {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid snakes and ladders request.',
             },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'bingo',
+    {
+      title: 'Bingo cards and card check',
+      description:
+        'Make bingo cards, draw calls and check a card. kind 75 is the 5 x 5 card with the letters B I N G O, kind 90 the ticket of 3 rows and 9 columns, kind words a card of your own words (9 to 75 of them; 9 or more give 3 x 3, 16 or more 4 x 4, 25 or more 5 x 5). id names the set of cards. The url opens the set in the browser, where every phone draws its own card. cards makes the cards of the given codes, five letters or digits without I, O, 0 and 1: the same kind, id, words and code always give the same card. Each card lists its rows; null is a blank or the free middle. called lists what has been called, numbers or words, and then every card also says how many lines are complete and whether it is full. draw gives that many calls of a round in the order set by seed. The link holds the title and the words, so anyone who has it can read them.',
+      inputSchema: {
+        kind: z.enum(['75', '90', 'words']).default('75'),
+        id: z.number().int().min(0).max(0xffff_ffff).default(1),
+        title: z.string().max(MAX_BINGO_TITLE).default(''),
+        words: z
+          .array(z.string().max(MAX_BINGO_WORD * 2))
+          .max(MAX_BINGO_WORDS)
+          .default([]),
+        cards: z.array(z.string().max(12)).max(100).default([]),
+        called: z
+          .array(z.union([z.number().int(), z.string().max(MAX_BINGO_WORD)]))
+          .max(90)
+          .optional(),
+        draw: z.number().int().min(0).max(90).default(0),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ kind, id, title: given, words: typed, cards, called, draw, seed }) => {
+      try {
+        const title = cleanBingoTitle(given.trim());
+        if (title === null) throw new RangeError('The title has characters that cannot be used.');
+        let words: string[] = [];
+        if (kind === 'words') {
+          const read = readBingoWords(typed.join('\n'));
+          if (read.problem) throw new RangeError('Send 9 to 75 different words, one in each entry.');
+          words = read.words;
+        } else if (typed.length) {
+          throw new RangeError('words go with kind words.');
+        }
+        const deck: BingoDeck = { kind, id, title, words };
+        const name = (value: number) => (kind === 'words' ? words[value] : value);
+        const calls = called?.map((entry) => {
+          // Calls of 1 to 75 leave this tool with their letter, such as "G 55".
+          const lettered = kind === '75' ? /^\s*([BINGO])[\s-]*(\d+)\s*$/i.exec(String(entry)) : null;
+          const number =
+            lettered && bingoLetter(Number(lettered[2])) !== lettered[1].toUpperCase()
+              ? NaN
+              : Number(lettered ? lettered[2] : entry);
+          const value =
+            kind === 'words'
+              ? words.findIndex(
+                  (word) => word.toLocaleLowerCase() === String(entry).trim().toLocaleLowerCase(),
+                )
+              : number;
+          const isThere =
+            kind === 'words'
+              ? value >= 0
+              : Number.isInteger(value) && value >= 1 && value <= Number(kind);
+          if (!isThere) throw new RangeError(`This was never in the game: ${entry}.`);
+          return value;
+        });
+        const result = {
+          kind,
+          id,
+          title,
+          url: `https://runlumi.app/webgames/bingo${bingoFragment(deck)}`,
+          cards: cards.map((text) => {
+            const code = readBingoCode(text);
+            if (!isBingoCode(code)) throw new RangeError(`Not a card code: ${text}.`);
+            const card = bingoCard(deck, code);
+            const found = calls && checkBingoCard(card, calls);
+            return {
+              code,
+              rows: Array.from({ length: card.rows }, (_, row) =>
+                card.cells
+                  .slice(row * card.columns, (row + 1) * card.columns)
+                  .map((value) => (value === null ? null : name(value))),
+              ),
+              ...(found ? { lines: found.lines, full: found.isFull, toGo: found.toGo } : {}),
+            };
+          }),
+          calls: bingoOrder(deck, seed)
+            .slice(0, draw)
+            .map((value) => (kind === '75' ? `${bingoLetter(value)} ${value}` : name(value))),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            { type: 'text', text: error instanceof Error ? error.message : 'Invalid bingo request.' },
           ],
         };
       }

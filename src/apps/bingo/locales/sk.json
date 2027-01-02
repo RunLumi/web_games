@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Párty hry na odovzdávanie",
+  "title": "Bingo online: žrebovanie čísel a generátor kariet na tlač",
+  "summary": "Žrebujte 1–75, 1–90 alebo vlastné slová. Pošlite jeden odkaz a každý dostane vlastnú kartu.",
+  "description": "Bingo zadarmo: žrebovanie a tvorba kariet. Jeden odkaz dá každému hráčovi vlastnú kartu v telefóne. 1–75, 1–90 alebo vlastné slová, karty možno aj vytlačiť.",
+  "keywords": "bingo, bingo online, generátor bingo kariet, žrebovanie bingo čísel, bingo karty na tlač, bingo s priateľmi, vlastné bingo, vytvoriť bingo",
+  "steps": [
+    "Vyberte 1–75, 1–90 alebo vlastné slová.",
+    "Pošlite odkaz. Každý hráč, ktorý ho otvorí, dostane vlastnú kartu a ťuká na políčka.",
+    "Ťuknutím na „Žrebovať“ vyžrebujete ďalšie. Keď niekto zahlási „Bingo“, skontrolujte jeho kartu podľa kódu."
+  ],
+  "example": "Vyvolávač vyžrebuje N 42. Hráč, ktorý má pod N číslo 42, naň ťukne. Keď má označených päť políčok v rade, zahlási „Bingo“ a povie kód karty a vyvolávač ho skontroluje.",
+  "faqs": [
+    {
+      "q": "Ako hrať bingo online s priateľmi?",
+      "a": "Otvorte túto stránku, ťuknite na „Pozvať hráčov“ a pošlite odkaz svojej partii. Každý dostane kartu na vlastnom telefóne. Čísla hlásite vy, naživo alebo cez videohovor."
+    },
+    {
+      "q": "Koľko hráčov sa môže pridať?",
+      "a": "Počet nie je obmedzený a nič sa neplatí. Každý telefón si vytvorí vlastnú kartu a netreba žiadny účet."
+    },
+    {
+      "q": "Ako vytvoriť bingo karty s vlastnými slovami?",
+      "a": "Ťuknite na „Vlastné slová“, napíšte aspoň 9 slov alebo krátkych fráz, každú na jeden riadok, a ťuknite na „Vytvoriť karty“. Z 25 a viac vzniknú karty 5 × 5."
+    },
+    {
+      "q": "Dajú sa bingo karty vytlačiť?",
+      "a": "Áno. Vyberte počet a ťuknite na „Vytlačiť“. Každá karta je iná a má svoj kód a s kartami sa vytlačí aj zoznam na žrebovanie."
+    },
+    {
+      "q": "Ako overím, či má niekto naozaj bingo?",
+      "a": "Ťuknite na „Skontrolovať kartu“ a napíšte kód uvedený pod jeho kartou. Stránka kartu ukáže, označí vyžrebované čísla a povie, či je niektorý rad celý."
+    },
+    {
+      "q": "Čo si hra ukladá?",
+      "a": "Vaše kolo a karty, len v tomto prehliadači. Odkaz obsahuje druh kariet, názov a vaše slová, žiadne mená."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová hra",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "resultShared": "Odkaz na hádanku je pripravený na zdieľanie.",
+    "print": "Vytlačiť",
+    "titleLabel": "Názov (nepovinný)",
+    "backToGame": "Späť do hry",
+    "processedLocally": "Váš postup zostáva v tomto zariadení, kým nezdieľate odkaz.",
+    "undo": "Späť",
+    "sound": "Zvuk",
+    "words": "Slová",
+    "newRound": "Nová hra",
+    "check": "Skontrolovať",
+    "gameName": "Bingo",
+    "cardKind": "Karty",
+    "ownWords": "Vlastné slová",
+    "call": "Žrebovať",
+    "auto": "Automaticky",
+    "yourCard": "Vaša karta",
+    "code": "Kód karty",
+    "toGo": "Chýba:",
+    "bingo": "Bingo!",
+    "twoLines": "Dva rady!",
+    "fullCard": "Plná karta!",
+    "called": "Vyžrebované",
+    "firstCall": "Ťuknite na „Žrebovať“ a začnite žrebovať.",
+    "allCalled": "Všetko vyžrebované",
+    "share": "Pozvať hráčov",
+    "inviteNote": "Každý, kto otvorí odkaz, dostane vlastnú kartu.",
+    "checkCard": "Skontrolovať kartu",
+    "notYet": "Bingo ešte nie je.",
+    "badCode": "Kód karty má 5 písmen a číslic.",
+    "clearMarks": "Zmazať značky",
+    "newCard": "Nová karta",
+    "guestNote": "Keď políčko počujete, ťuknite naň. Keď budete hlásiť „Bingo“, povedzte kód svojej karty.",
+    "wordsHelp": "Aspoň 9, každé na jeden riadok.",
+    "makeCards": "Vytvoriť karty",
+    "errorFew": "Pridajte ďalšie slová. Musí ich byť aspoň 9.",
+    "errorMany": "To je priveľa. Najviac 75 slov.",
+    "errorLine": "Tento riadok je príliš dlhý alebo obsahuje nepovolené znaky:",
+    "howMany": "Počet kariet na tlač",
+    "free": "Voľné",
+    "badLink": "Tento odkaz s pozvánkou je poškodený.",
+    "linkNote": "Odkaz obsahuje vaše slová. Prečíta si ich každý, kto ho má.",
+    "callList": "Zoznam na žrebovanie",
+    "boardLabel": "Bingo karta",
+    "changeWords": "Zmeniť slová"
+  }
+}

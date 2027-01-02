@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Lojë e fshehtë e festave me fjalë",
+  "title": "Bingo online: nxirr numrat dhe krijo kartela bingo për printim",
+  "summary": "Nxirr 1–75, 1–90 ose fjalët e tua. Dërgo një lidhje dhe secili merr kartelën e vet.",
+  "description": "Nxjerrës numrash dhe krijues kartelash bingo falas. Një lidhje i jep çdo lojtari kartelën e vet në telefon. 1–75, 1–90, fjalët e tua ose printim.",
+  "keywords": "bingo, gjenerator kartelash bingo, nxirr numra bingo, bingo online me shokë, kartela bingo për printim, bingo me fjalë, krijo bingo, bingo virtuale",
+  "steps": [
+    "Zgjidh 1–75, 1–90 ose fjalët e tua.",
+    "Dërgo lidhjen. Çdo lojtar që e hap merr kartelën e vet dhe prek kutitë.",
+    "Prek „Nxirr“ për tjetrin. Kur dikush thotë „Bingo“, kontrolloja kartelën me anë të kodit."
+  ],
+  "example": "Drejtuesi i lojës nxjerr N 42. Lojtari që ka 42 nën N e prek. Kur shënohen pesë kuti në një rresht, lojtari thërret „Bingo“ dhe thotë kodin e kartelës, dhe drejtuesi e kontrollon.",
+  "faqs": [
+    {
+      "q": "Si të luaj bingo online me shokët?",
+      "a": "Hap këtë faqe, prek „Fto lojtarë“ dhe dërgoja lidhjen grupit tënd. Secili merr një kartelë në telefonin e vet. Numrat i thërret ti, drejtpërdrejt ose në një videotelefonatë."
+    },
+    {
+      "q": "Sa lojtarë mund të marrin pjesë?",
+      "a": "Nuk ka kufi dhe nuk paguhet asgjë. Çdo telefon krijon kartelën e vet dhe nuk nevojitet llogari."
+    },
+    {
+      "q": "Si të krijoj kartela bingo me fjalët e mia?",
+      "a": "Prek „Fjalët e tua“, shkruaj të paktën 9 fjalë ose shprehje të shkurtra, nga një në çdo rresht, dhe prek „Krijo kartelat“. Me 25 ose më shumë dalin kartela 5 × 5."
+    },
+    {
+      "q": "A mund t’i printoj kartelat e bingos?",
+      "a": "Po. Zgjidh sa do dhe prek „Printo“. Çdo kartelë është e ndryshme dhe ka një kod, dhe bashkë me to vjen edhe një fletë nxjerrjeje."
+    },
+    {
+      "q": "Si ta kontrolloj nëse dikush ka vërtet bingo?",
+      "a": "Prek „Kontrollo një kartelë“ dhe shkruaj kodin poshtë kartelës së tij. Faqja e shfaq kartelën, shënon numrat e nxjerrë dhe tregon nëse një rresht është plot."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Raundin tënd dhe kartelat e tua, vetëm në këtë shfletues. Lidhja mban llojin e kartelave, një titull dhe fjalët e tua, dhe asnjë emër."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "newGame": "Lojë e re",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "resultShared": "Lidhja e puzzle-it është gati për t’u ndarë.",
+    "print": "Printo",
+    "titleLabel": "Titulli (sipas dëshirës)",
+    "backToGame": "Kthehu te loja",
+    "processedLocally": "Përparimi juaj mbetet në këtë pajisje, veç nëse ndani një lidhje.",
+    "undo": "Zhbëj",
+    "sound": "Zëri",
+    "words": "Fjalë",
+    "newRound": "Lojë e re",
+    "check": "Kontrollo",
+    "gameName": "Bingo",
+    "cardKind": "Kartelat",
+    "ownWords": "Fjalët e tua",
+    "call": "Nxirr",
+    "auto": "Automatik",
+    "yourCard": "Kartela jote",
+    "code": "Kodi i kartelës",
+    "toGo": "Mbeten:",
+    "bingo": "Bingo!",
+    "twoLines": "Dy rreshta!",
+    "fullCard": "Kartela plot!",
+    "called": "Të nxjerra",
+    "firstCall": "Prek „Nxirr“ për të nxjerrë të parin.",
+    "allCalled": "Dolën të gjitha",
+    "share": "Fto lojtarë",
+    "inviteNote": "Kushdo që hap lidhjen merr kartelën e vet.",
+    "checkCard": "Kontrollo një kartelë",
+    "notYet": "Ende s’ka bingo.",
+    "badCode": "Kodi i kartelës ka 5 shkronja e numra.",
+    "clearMarks": "Hiq shenjat",
+    "newCard": "Kartelë e re",
+    "guestNote": "Prek një kuti kur ta dëgjosh. Kur të thërrasësh „Bingo“, thuaj kodin e kartelës.",
+    "wordsHelp": "Të paktën 9, nga një në çdo rresht.",
+    "makeCards": "Krijo kartelat",
+    "errorFew": "Shto më shumë fjalë. Më së paku 9.",
+    "errorMany": "Është tepër. Më së shumti 75 fjalë.",
+    "errorLine": "Ky rresht është shumë i gjatë ose ka shenja që nuk mund të përdoren:",
+    "howMany": "Kartela për printim",
+    "free": "E lirë",
+    "badLink": "Kjo lidhje ftese është e dëmtuar.",
+    "linkNote": "Lidhja përmban fjalët e tua. Kushdo që e ka mund t’i lexojë.",
+    "callList": "Fleta e nxjerrjes",
+    "boardLabel": "Kartelë bingo",
+    "changeWords": "Ndrysho fjalët"
+  }
+}

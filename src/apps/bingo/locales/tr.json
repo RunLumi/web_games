@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Parti ve sırayla oynanan oyunlar",
+  "title": "Bingo Sayı Çekici ve Kart Oluşturucu: Online Oyna veya Yazdır",
+  "summary": "1–75, 1–90 ya da kendi kelimelerini çek. Tek bağlantı gönder, herkes kendi kartını alsın.",
+  "description": "Ücretsiz bingo sayı çekici ve kart oluşturucu. Tek bağlantıyla herkes telefonunda kendi kartını alır. 1–75, 1–90 ya da kendi kelimelerinle oyna veya yazdır.",
+  "keywords": "bingo, bingo kartı oluşturucu, bingo sayı çekme, tombala sayı çekme, arkadaşlarla online bingo, yazdırılabilir bingo kartları, kendi bingo kartını yap, sanal bingo",
+  "steps": [
+    "1–75, 1–90 ya da kendi kelimelerini seç.",
+    "Bağlantıyı gönder. Açan her oyuncu kendi kartını alır ve karelere dokunur.",
+    "Sıradaki için “Çek” düğmesine dokun. Biri “Bingo” dediğinde kartını koduyla kontrol et."
+  ],
+  "example": "Sunucu N 42 çeker. N altında 42 olan oyuncu ona dokunur. Bir sırada beş kare işaretlenince oyuncu “Bingo” diye seslenip kart kodunu söyler, sunucu da kontrol eder.",
+  "faqs": [
+    {
+      "q": "Arkadaşlarla online bingo nasıl oynanır?",
+      "a": "Bu sayfayı aç, “Oyuncu davet et” düğmesine dokun ve bağlantıyı grubuna gönder. Herkes kendi telefonunda bir kart alır. Sayıları sen okursun, yüz yüze ya da görüntülü aramada."
+    },
+    {
+      "q": "Kaç oyuncu katılabilir?",
+      "a": "Sınır yok, ödeme de yok. Her telefon kendi kartını oluşturur ve hesap gerekmez."
+    },
+    {
+      "q": "Kendi kelimelerimle bingo kartı nasıl yaparım?",
+      "a": "“Kelimelerin” seçeneğine dokun, her satıra bir tane olacak şekilde en az 9 kelime veya kısa ifade yaz ve “Kartları oluştur” düğmesine dokun. 25 veya daha fazlasıyla 5 × 5 kartlar çıkar."
+    },
+    {
+      "q": "Bingo kartlarını yazdırabilir miyim?",
+      "a": "Evet. Kaç tane istediğini seç ve “Yazdır” düğmesine dokun. Her kart farklıdır ve bir kodu vardır, yanında da sunucu listesi gelir."
+    },
+    {
+      "q": "Birinin gerçekten bingo yaptığını nasıl kontrol ederim?",
+      "a": "“Kart kontrol et” düğmesine dokun ve kartının altındaki kodu yaz. Sayfa kartı gösterir, çektiğin sayıları işaretler ve bir sıranın tamamlanıp tamamlanmadığını söyler."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Turunu ve kartlarını, yalnızca bu tarayıcıda. Bağlantıda kart türü, bir başlık ve kelimelerin bulunur; isim yoktur."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "newGame": "Yeni oyun",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "resultShared": "Bulmaca bağlantısı paylaşmaya hazır.",
+    "print": "Yazdır",
+    "titleLabel": "Başlık (isteğe bağlı)",
+    "backToGame": "Oyuna dön",
+    "processedLocally": "Bağlantı paylaşmadığın sürece ilerlemen bu cihazda kalır.",
+    "undo": "Geri al",
+    "sound": "Ses",
+    "words": "Kelimeler",
+    "newRound": "Yeni oyun",
+    "check": "Kontrol et",
+    "gameName": "Bingo",
+    "cardKind": "Kartlar",
+    "ownWords": "Kelimelerin",
+    "call": "Çek",
+    "auto": "Otomatik",
+    "yourCard": "Kartın",
+    "code": "Kart kodu",
+    "toGo": "Kalan:",
+    "bingo": "Bingo!",
+    "twoLines": "İki sıra!",
+    "fullCard": "Tüm kart!",
+    "called": "Çekilenler",
+    "firstCall": "İlkini çekmek için “Çek” düğmesine dokun.",
+    "allCalled": "Hepsi çekildi",
+    "share": "Oyuncu davet et",
+    "inviteNote": "Bağlantıyı açan herkes kendine ait bir kart alır.",
+    "checkCard": "Kart kontrol et",
+    "notYet": "Henüz bingo yok.",
+    "badCode": "Kart kodu 5 harf ve rakamdan oluşur.",
+    "clearMarks": "İşaretleri sil",
+    "newCard": "Yeni kart",
+    "guestNote": "Duyduğunda kareye dokun. “Bingo” diye seslendiğinde kart kodunu söyle.",
+    "wordsHelp": "En az 9, her satıra bir tane.",
+    "makeCards": "Kartları oluştur",
+    "errorFew": "Daha fazla kelime ekle. En az 9 gerekir.",
+    "errorMany": "Bu çok fazla. En fazla 75 kelime olabilir.",
+    "errorLine": "Bu satır çok uzun ya da kullanılamayan karakterler içeriyor:",
+    "howMany": "Yazdırılacak kart sayısı",
+    "free": "Bedava",
+    "badLink": "Bu davet bağlantısı bozuk.",
+    "linkNote": "Bağlantı kelimelerini içerir. Bağlantıya sahip olan herkes okuyabilir.",
+    "callList": "Sunucu listesi",
+    "boardLabel": "Bingo kartı",
+    "changeWords": "Kelimeleri değiştir"
+  }
+}

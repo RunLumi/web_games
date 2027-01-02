@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Salasõna peomäng",
+  "title": "Bingo veebis: numbrite loosimine ja prinditavad bingokaardid",
+  "summary": "Loosi 1–75, 1–90 või oma sõnu. Saada üks link ja igaüks saab oma kaardi.",
+  "description": "Tasuta bingo loosimine ja kaartide tegija. Üks link annab igale mängijale telefonis oma kaardi. 1–75, 1–90 või oma sõnad, kaarte saab ka printida.",
+  "keywords": "bingo, bingo veebis, bingokaartide generaator, bingo numbrite loosimine, prinditavad bingokaardid, bingo sõpradega, tee oma bingo, bingomäng",
+  "steps": [
+    "Vali 1–75, 1–90 või oma sõnad.",
+    "Saada link. Iga mängija, kes selle avab, saab oma kaardi ja puudutab ruute.",
+    "Järgmise loosimiseks puuduta „Loosi“. Kui keegi hüüab „Bingo“, kontrolli koodi järgi tema kaarti."
+  ],
+  "example": "Mängujuht loosib N 42. Mängija, kellel on N all 42, puudutab seda numbrit. Kui viis ruutu reas on märgitud, hüüab mängija „Bingo“ ja ütleb kaardi koodi ning mängujuht kontrollib seda.",
+  "faqs": [
+    {
+      "q": "Kuidas mängida sõpradega veebis bingot?",
+      "a": "Ava see leht, puuduta „Kutsu mängijaid“ ja saada link oma seltskonnale. Igaüks saab kaardi oma telefoni. Sina hüüad numbreid, kohapeal või videokõnes."
+    },
+    {
+      "q": "Mitu mängijat saab liituda?",
+      "a": "Piirangut pole ja maksta ei tule. Iga telefon teeb ise oma kaardi ja kontot pole vaja."
+    },
+    {
+      "q": "Kuidas teha oma sõnadega bingokaarte?",
+      "a": "Puuduta „Oma sõnad“, kirjuta vähemalt 9 sõna või lühikest fraasi, igale reale üks, ja puuduta „Tee kaardid“. Alates 25-st saad 5 × 5 kaardid."
+    },
+    {
+      "q": "Kas bingokaarte saab printida?",
+      "a": "Jah. Vali, mitu kaarti soovid, ja puuduta „Prindi“. Iga kaart on erinev ja koodiga ning kaasa tuleb loosimisleht."
+    },
+    {
+      "q": "Kuidas kontrollida, kas kellelgi on tõesti bingo?",
+      "a": "Puuduta „Kontrolli kaarti“ ja sisesta tema kaardi all olev kood. Leht näitab kaarti, märgib loositud numbrid ja ütleb, kas mõni rida on täis."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Sinu vooru ja kaardid, ainult selles brauseris. Link sisaldab kaartide liiki, pealkirja ja sinu sõnu, nimesid mitte."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mäng",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "resultShared": "Sinu mõistatuse link on valmis.",
+    "print": "Prindi",
+    "titleLabel": "Pealkiri (valikuline)",
+    "backToGame": "Tagasi mängu juurde",
+    "processedLocally": "Sinu edenemine jääb sellesse seadmesse, kui sa linki ei jaga.",
+    "undo": "Võta tagasi",
+    "sound": "Heli",
+    "words": "Sõnad",
+    "newRound": "Uus mäng",
+    "check": "Kontrolli",
+    "gameName": "Bingo",
+    "cardKind": "Kaardid",
+    "ownWords": "Oma sõnad",
+    "call": "Loosi",
+    "auto": "Automaatne",
+    "yourCard": "Sinu kaart",
+    "code": "Kaardi kood",
+    "toGo": "Puudu:",
+    "bingo": "Bingo!",
+    "twoLines": "Kaks rida!",
+    "fullCard": "Täis kaart!",
+    "called": "Loositud",
+    "firstCall": "Loosimise alustamiseks puuduta „Loosi“.",
+    "allCalled": "Kõik on loositud",
+    "share": "Kutsu mängijaid",
+    "inviteNote": "Igaüks, kes lingi avab, saab oma kaardi.",
+    "checkCard": "Kontrolli kaarti",
+    "notYet": "Bingot veel pole.",
+    "badCode": "Kaardi koodis on 5 tähte ja numbrit.",
+    "clearMarks": "Eemalda märked",
+    "newCard": "Uus kaart",
+    "guestNote": "Kui sinu ruut välja hõigatakse, puuduta seda. Kui hüüad „Bingo“, ütle oma kaardi kood.",
+    "wordsHelp": "Vähemalt 9, igale reale üks.",
+    "makeCards": "Tee kaardid",
+    "errorFew": "Lisa sõnu juurde. Vaja on vähemalt 9.",
+    "errorMany": "Seda on liiga palju. Kõige rohkem 75 sõna.",
+    "errorLine": "See rida on liiga pikk või sisaldab keelatud märke:",
+    "howMany": "Prinditavaid kaarte",
+    "free": "Vaba",
+    "badLink": "See kutselink on vigane.",
+    "linkNote": "Link sisaldab sinu sõnu. Kõik, kellel see on, saavad neid lugeda.",
+    "callList": "Loosimisleht",
+    "boardLabel": "Bingokaart",
+    "changeWords": "Muuda sõnu"
+  }
+}

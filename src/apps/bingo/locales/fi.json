@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Seurapelit vuorotellen",
+  "title": "Bingo netissä: numeroiden arvonta ja tulostettavat bingolaput",
+  "summary": "Arvo 1–75, 1–90 tai omia sanoja. Lähetä yksi linkki, ja jokainen saa oman lapun.",
+  "description": "Ilmainen bingoarvonta ja bingolappujen tekijä. Yksi linkki antaa jokaiselle oman lapun puhelimeen. 1–75, 1–90 tai omat sanat, tai tulosta laput.",
+  "keywords": "bingo, bingolaput, bingo netissä kavereiden kanssa, tulostettavat bingolaput, bingon arvontakone, tee oma bingo, bingo generaattori, virtuaalibingo",
+  "steps": [
+    "Valitse 1–75, 1–90 tai omat sanat.",
+    "Lähetä linkki. Jokainen linkin avaava pelaaja saa oman lapun ja napauttaa ruutuja.",
+    "Saat seuraavan napauttamalla ”Arvo”. Kun joku sanoo ”Bingo”, tarkista hänen lappunsa koodin avulla."
+  ],
+  "example": "Huutaja arpoo N 42. Pelaaja, jolla on 42 N-sarakkeessa, napauttaa sitä. Kun viisi ruutua rivissä on merkitty, pelaaja huutaa ”Bingo” ja sanoo lapun koodin, ja huutaja tarkistaa sen.",
+  "faqs": [
+    {
+      "q": "Miten pelaan bingoa netissä kavereiden kanssa?",
+      "a": "Avaa tämä sivu, napauta ”Kutsu pelaajia” ja lähetä linkki porukalle. Jokainen saa lapun omaan puhelimeensa. Sinä huudat numerot paikan päällä tai videopuhelussa."
+    },
+    {
+      "q": "Kuinka monta pelaajaa voi osallistua?",
+      "a": "Rajaa ei ole eikä mitään tarvitse maksaa. Jokainen puhelin tekee oman lappunsa, eikä tiliä tarvita."
+    },
+    {
+      "q": "Miten teen bingolappuja omilla sanoilla?",
+      "a": "Napauta ”Omat sanat”, kirjoita vähintään 9 sanaa tai lyhyttä ilmausta, yksi kullekin riville, ja napauta ”Tee laput”. Kun niitä on 25 tai enemmän, laput ovat kokoa 5 × 5."
+    },
+    {
+      "q": "Voiko bingolaput tulostaa?",
+      "a": "Kyllä. Valitse määrä ja napauta ”Tulosta”. Jokainen lappu on erilainen ja siinä on koodi, ja mukana tulee arvontalista."
+    },
+    {
+      "q": "Miten tarkistan, että jollakulla todella on bingo?",
+      "a": "Napauta ”Tarkista lappu” ja kirjoita lapun alla oleva koodi. Sivu näyttää lapun, merkitsee huutamasi numerot ja kertoo, onko jokin rivi täysi."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Kierroksesi ja lappusi, vain tähän selaimeen. Linkissä on lappujen tyyppi, otsikko ja sanasi, eikä yhtään nimeä."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "newGame": "Uusi peli",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "resultShared": "Pulman linkki on valmis.",
+    "print": "Tulosta",
+    "titleLabel": "Otsikko (valinnainen)",
+    "backToGame": "Takaisin peliin",
+    "processedLocally": "Edistymisesi pysyy tällä laitteella, ellet jaa linkkiä.",
+    "undo": "Kumoa",
+    "sound": "Äänet",
+    "words": "Sanat",
+    "newRound": "Uusi peli",
+    "check": "Tarkista",
+    "gameName": "Bingo",
+    "cardKind": "Laput",
+    "ownWords": "Omat sanat",
+    "call": "Arvo",
+    "auto": "Automaatti",
+    "yourCard": "Lappusi",
+    "code": "Lapun koodi",
+    "toGo": "Puuttuu:",
+    "bingo": "Bingo!",
+    "twoLines": "Kaksi riviä!",
+    "fullCard": "Täysi lappu!",
+    "called": "Arvotut",
+    "firstCall": "Aloita arvonta napauttamalla ”Arvo”.",
+    "allCalled": "Kaikki arvottu",
+    "share": "Kutsu pelaajia",
+    "inviteNote": "Jokainen linkin avaaja saa oman lapun.",
+    "checkCard": "Tarkista lappu",
+    "notYet": "Ei vielä bingoa.",
+    "badCode": "Lapun koodissa on 5 kirjainta ja numeroa.",
+    "clearMarks": "Poista merkit",
+    "newCard": "Uusi lappu",
+    "guestNote": "Napauta ruutua, kun kuulet sen. Kun huudat ”Bingo”, sano lappusi koodi.",
+    "wordsHelp": "Vähintään 9, yksi kullekin riville.",
+    "makeCards": "Tee laput",
+    "errorFew": "Lisää sanoja. Niitä tarvitaan vähintään 9.",
+    "errorMany": "Liikaa. Enintään 75 sanaa mahtuu.",
+    "errorLine": "Tämä rivi on liian pitkä tai siinä on merkkejä, joita ei voi käyttää:",
+    "howMany": "Tulostettavat laput",
+    "free": "Vapaa",
+    "badLink": "Tämä kutsulinkki on vioittunut.",
+    "linkNote": "Linkki sisältää sanasi. Jokainen, jolla on linkki, voi lukea ne.",
+    "callList": "Arvontalista",
+    "boardLabel": "Bingolappu",
+    "changeWords": "Muuta sanoja"
+  }
+}

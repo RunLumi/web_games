@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Jeux de groupe à se passer",
+  "title": "Bingo en ligne : tirage et générateur de cartons à imprimer",
+  "summary": "Tirez 1–75, 1–90 ou vos propres mots. Envoyez un seul lien : chacun reçoit son carton.",
+  "description": "Tirage de bingo et créateur de cartons gratuit. Un seul lien donne à chaque joueur son carton sur son téléphone. 1–75, 1–90 ou vos mots, à imprimer aussi.",
+  "keywords": "bingo en ligne, générateur de carton de bingo, tirage bingo en ligne, bingo en ligne entre amis, carton de bingo à imprimer, bingo personnalisé, loto en ligne entre amis, bingo virtuel",
+  "steps": [
+    "Choisissez 1–75, 1–90 ou vos propres mots.",
+    "Envoyez le lien. Chaque joueur qui l’ouvre reçoit son propre carton et touche les cases.",
+    "Touchez « Tirer » pour le suivant. Quand quelqu’un dit « Bingo », vérifiez son carton avec son code."
+  ],
+  "example": "La personne qui mène le jeu tire N 42. Un joueur qui a le 42 sous le N le touche. Quand cinq cases alignées sont marquées, il crie « Bingo » et dit le code de son carton, que le meneur vérifie.",
+  "faqs": [
+    {
+      "q": "Comment jouer au bingo en ligne entre amis ?",
+      "a": "Ouvrez cette page, touchez « Inviter des joueurs » et envoyez le lien à votre groupe. Chacun reçoit un carton sur son téléphone. Vous annoncez les numéros, de vive voix ou en appel vidéo."
+    },
+    {
+      "q": "Combien de joueurs peuvent participer ?",
+      "a": "Il n’y a pas de limite et rien à payer. Chaque téléphone crée son propre carton, et aucun compte n’est nécessaire."
+    },
+    {
+      "q": "Comment créer des cartons de bingo avec mes propres mots ?",
+      "a": "Touchez « Vos mots », saisissez au moins 9 mots ou courtes expressions, un par ligne, puis touchez « Créer les cartons ». À partir de 25, les cartons font 5 × 5."
+    },
+    {
+      "q": "Puis-je imprimer des cartons de bingo ?",
+      "a": "Oui. Choisissez combien et touchez « Imprimer ». Chaque carton est différent et porte un code, et une liste des tirages les accompagne."
+    },
+    {
+      "q": "Comment vérifier qu’une personne a vraiment un bingo ?",
+      "a": "Touchez « Vérifier un carton » et saisissez le code inscrit sous son carton. La page affiche le carton, marque les numéros que vous avez tirés et indique si une ligne est complète."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Votre partie et vos cartons, uniquement dans ce navigateur. Le lien contient le type de cartons, un titre et vos mots, et aucun nom."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "newGame": "Nouvelle partie",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "resultShared": "Le lien de votre puzzle est prêt.",
+    "print": "Imprimer",
+    "titleLabel": "Titre (facultatif)",
+    "backToGame": "Retour au jeu",
+    "processedLocally": "Votre progression reste sur cet appareil, sauf si vous partagez un lien.",
+    "undo": "Annuler",
+    "sound": "Son",
+    "words": "Mots",
+    "newRound": "Nouvelle partie",
+    "check": "Vérifier",
+    "gameName": "Bingo",
+    "cardKind": "Cartons",
+    "ownWords": "Vos mots",
+    "call": "Tirer",
+    "auto": "Automatique",
+    "yourCard": "Votre carton",
+    "code": "Code du carton",
+    "toGo": "Il manque :",
+    "bingo": "Bingo !",
+    "twoLines": "Deux lignes !",
+    "fullCard": "Carton plein !",
+    "called": "Tirés",
+    "firstCall": "Touchez « Tirer » pour le premier tirage.",
+    "allCalled": "Tout est tiré",
+    "share": "Inviter des joueurs",
+    "inviteNote": "Chaque personne qui ouvre le lien reçoit son propre carton.",
+    "checkCard": "Vérifier un carton",
+    "notYet": "Pas encore de bingo.",
+    "badCode": "Un code de carton compte 5 lettres et chiffres.",
+    "clearMarks": "Effacer les marques",
+    "newCard": "Nouveau carton",
+    "guestNote": "Touchez une case quand vous l’entendez. Quand vous criez « Bingo », dites le code de votre carton.",
+    "wordsHelp": "Au moins 9, un par ligne.",
+    "makeCards": "Créer les cartons",
+    "errorFew": "Ajoutez des mots. Il en faut au moins 9.",
+    "errorMany": "C’est trop. Le maximum est de 75 mots.",
+    "errorLine": "Cette ligne est trop longue ou contient des caractères non utilisables :",
+    "howMany": "Cartons à imprimer",
+    "free": "Libre",
+    "badLink": "Ce lien d’invitation est abîmé.",
+    "linkNote": "Le lien contient vos mots. Toute personne qui l’a peut les lire.",
+    "callList": "Liste des tirages",
+    "boardLabel": "Carton de bingo",
+    "changeWords": "Changer les mots"
+  }
+}

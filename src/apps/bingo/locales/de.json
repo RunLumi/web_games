@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Party- und Weitergabespiele",
+  "title": "Bingo-Generator: Zahlen ziehen, Karten online oder zum Drucken",
+  "summary": "Ziehe 1–75, 1–90 oder eigene Wörter. Schicke einen Link, und alle bekommen ihre eigene Karte.",
+  "description": "Kostenlose Bingo-Ziehung und Kartengenerator. Ein Link gibt allen eine eigene Karte aufs Handy. Mit 1–75, 1–90 oder eigenen Wörtern, auch zum Drucken.",
+  "keywords": "Bingo, Bingokarten erstellen, Bingo Zahlen ziehen, Bingo online mit Freunden, Bingokarten zum Ausdrucken, Bingo selber machen, Bingo Generator, virtuelles Bingo",
+  "steps": [
+    "Wähle 1–75, 1–90 oder eigene Wörter.",
+    "Schicke den Link. Alle, die ihn öffnen, bekommen eine eigene Karte und tippen auf die Felder.",
+    "Tippe für die nächste Ziehung auf „Ziehen“. Ruft jemand „Bingo“, prüfst du die Karte anhand ihres Codes."
+  ],
+  "example": "Die Spielleitung zieht N 42. Wer die 42 unter dem N hat, tippt darauf. Sind fünf Felder in einer Reihe markiert, ruft man „Bingo“ und nennt den Kartencode, und die Spielleitung prüft ihn.",
+  "faqs": [
+    {
+      "q": "Wie spiele ich Bingo online mit Freunden?",
+      "a": "Öffne diese Seite, tippe auf „Spieler einladen“ und schicke den Link an deine Gruppe. Alle bekommen eine Karte auf dem eigenen Handy. Du rufst die Zahlen aus, direkt oder im Videoanruf."
+    },
+    {
+      "q": "Wie viele Spieler können mitmachen?",
+      "a": "Es gibt keine Grenze und es kostet nichts. Jedes Handy erstellt seine eigene Karte, und ein Konto ist nicht nötig."
+    },
+    {
+      "q": "Wie erstelle ich Bingokarten mit eigenen Wörtern?",
+      "a": "Tippe auf „Eigene Wörter“, gib mindestens 9 Wörter oder kurze Ausdrücke ein, eins pro Zeile, und tippe auf „Karten erstellen“. Ab 25 gibt es Karten mit 5 × 5 Feldern."
+    },
+    {
+      "q": "Kann ich Bingokarten drucken?",
+      "a": "Ja. Wähle die Anzahl und tippe auf „Drucken“. Jede Karte ist anders und hat einen Code, und eine Ziehungsliste ist dabei."
+    },
+    {
+      "q": "Wie prüfe ich, ob jemand wirklich Bingo hat?",
+      "a": "Tippe auf „Karte prüfen“ und gib den Code unter der Karte ein. Die Seite zeigt die Karte, markiert die gezogenen Zahlen und sagt, ob eine Reihe voll ist."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Deine Runde und deine Karten, nur in diesem Browser. Der Link enthält die Art der Karten, einen Titel und deine Wörter, aber keine Namen."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Spiel",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "resultShared": "Dein Rätsellink ist bereit.",
+    "print": "Drucken",
+    "titleLabel": "Titel (optional)",
+    "backToGame": "Zurück zum Spiel",
+    "processedLocally": "Dein Fortschritt bleibt auf diesem Gerät, außer du teilst einen Link.",
+    "undo": "Rückgängig",
+    "sound": "Ton",
+    "words": "Wörter",
+    "newRound": "Neues Spiel",
+    "check": "Prüfen",
+    "gameName": "Bingo",
+    "cardKind": "Karten",
+    "ownWords": "Eigene Wörter",
+    "call": "Ziehen",
+    "auto": "Automatik",
+    "yourCard": "Deine Karte",
+    "code": "Kartencode",
+    "toGo": "Noch:",
+    "bingo": "Bingo!",
+    "twoLines": "Zwei Reihen!",
+    "fullCard": "Volle Karte!",
+    "called": "Gezogen",
+    "firstCall": "Tippe auf „Ziehen“ für die erste Ziehung.",
+    "allCalled": "Alle gezogen",
+    "share": "Spieler einladen",
+    "inviteNote": "Alle, die den Link öffnen, bekommen eine eigene Karte.",
+    "checkCard": "Karte prüfen",
+    "notYet": "Noch kein Bingo.",
+    "badCode": "Ein Kartencode hat 5 Buchstaben und Ziffern.",
+    "clearMarks": "Markierungen löschen",
+    "newCard": "Neue Karte",
+    "guestNote": "Tippe auf ein Feld, wenn du es hörst. Wenn du „Bingo“ rufst, nenne deinen Kartencode.",
+    "wordsHelp": "Mindestens 9, eins pro Zeile.",
+    "makeCards": "Karten erstellen",
+    "errorFew": "Füge mehr Wörter hinzu. Es müssen mindestens 9 sein.",
+    "errorMany": "Das ist zu viel. Höchstens 75 Wörter sind möglich.",
+    "errorLine": "Diese Zeile ist zu lang oder enthält Zeichen, die nicht verwendet werden können:",
+    "howMany": "Karten zum Drucken",
+    "free": "Frei",
+    "badLink": "Dieser Einladungslink ist beschädigt.",
+    "linkNote": "Der Link enthält deine Wörter. Wer ihn hat, kann sie lesen.",
+    "callList": "Ziehungsliste",
+    "boardLabel": "Bingokarte",
+    "changeWords": "Wörter ändern"
+  }
+}

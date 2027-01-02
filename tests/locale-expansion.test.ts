@@ -68,6 +68,7 @@ const gameSlugs = [
   'sliding-puzzle',
   'sliding-block-puzzle',
   'snakes-and-ladders',
+  'bingo',
   'word-search',
   'dots-and-boxes',
   'four-in-a-row',
@@ -160,6 +161,8 @@ const allowedSharedTerms = new Set([
   'Lumi',
   // The usual name of the game in most languages with a Latin script.
   'Reversi',
+  // What a player shouts on a full line, in Latin-script languages that keep the word.
+  'Bingo!',
   'Mancala',
   'Backgammon',
   'Minesweeper',
@@ -346,6 +349,7 @@ test('no new game is made in Vietnamese', () => {
   assert.ok(!made.includes('sliding-puzzle'));
   assert.ok(!made.includes('sliding-block-puzzle'));
   assert.ok(!made.includes('snakes-and-ladders'));
+  assert.ok(!made.includes('bingo'));
   assert.ok(!made.includes('word-search'));
 });
 
