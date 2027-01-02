@@ -299,5 +299,15 @@
     "size": 6,
     "level": "easy",
     "seed": 1
+  },
+  "friend-quiz": {
+    "action": "make",
+    "name": "Sam",
+    "items": [
+      { "bank": 0, "answer": 3 },
+      { "bank": 1, "answer": 0 },
+      { "text": "My first job?", "options": ["Baker", "Driver"], "answer": 1 }
+    ],
+    "seed": 7
   }
 }

@@ -15,6 +15,27 @@ import {
   readWords as readBingoWords,
   type Deck as BingoDeck,
 } from '../src/apps/bingo/rules.ts';
+import friendQuizCopy from '../src/apps/friend-quiz/locales/en.json' with { type: 'json' };
+import {
+  quizFragment as friendQuizFragment,
+  fitsInLink as friendQuizFits,
+  readQuiz as readFriendQuiz,
+} from '../src/apps/friend-quiz/link.ts';
+import {
+  BANK_OPTIONS as FRIEND_BANK_OPTIONS,
+  BANK_SIZE as FRIEND_BANK_SIZE,
+  checkAnswers as checkFriendAnswers,
+  checkItems as checkFriendItems,
+  cleanName as cleanFriendName,
+  countRight as countFriendRight,
+  MAX_OPTION as MAX_FRIEND_OPTION,
+  MAX_OPTIONS as MAX_FRIEND_OPTIONS,
+  MAX_QUESTIONS as MAX_FRIEND_QUESTIONS,
+  MAX_TEXT as MAX_FRIEND_TEXT,
+  readOwn as readFriendOwn,
+  verdict as friendVerdict,
+  type Item as FriendItem,
+} from '../src/apps/friend-quiz/rules.ts';
 import { applyMove, createGame, type Edge } from '../src/apps/dots-and-boxes/rules.ts';
 import {
   checkQuestionAnswer,
@@ -2412,6 +2433,121 @@ export function createServer(remote = false) {
       }
     },
   );
+  server.registerTool(
+    'friend-quiz',
+    {
+      title: 'How well do you know me: friend quiz links and scores',
+      description:
+        'A quiz about one person that friends answer by link. action questions lists the ready questions with their numbers and answers, in English. action make returns the url of a quiz of 3 to 10 questions: each item is a ready question as bank (0 to 19) with answer (0 to 3), the one that is true for the quiz maker, or a question of your own as text with 2 to 4 options and answer. action score takes the quiz url as link and a friend’s answers, one number per question, and returns how many are right, not which. The url holds the name, the questions and the true answers, so anyone who has it can read them: put no secrets in it.',
+      inputSchema: {
+        action: z.enum(['questions', 'make', 'score']).default('make'),
+        name: z.string().max(60).default(''),
+        items: z
+          .array(
+            z.object({
+              bank: z
+                .number()
+                .int()
+                .min(0)
+                .max(FRIEND_BANK_SIZE - 1)
+                .optional(),
+              text: z
+                .string()
+                .max(MAX_FRIEND_TEXT * 2)
+                .optional(),
+              options: z
+                .array(z.string().max(MAX_FRIEND_OPTION * 2))
+                .max(MAX_FRIEND_OPTIONS)
+                .optional(),
+              answer: z
+                .number()
+                .int()
+                .min(0)
+                .max(MAX_FRIEND_OPTIONS - 1),
+            }),
+          )
+          .max(MAX_FRIEND_QUESTIONS)
+          .default([]),
+        link: z.string().max(12_200).default(''),
+        answers: z
+          .array(
+            z
+              .number()
+              .int()
+              .min(0)
+              .max(MAX_FRIEND_OPTIONS - 1),
+          )
+          .max(MAX_FRIEND_QUESTIONS)
+          .default([]),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+      },
+    },
+    ({ action, name: given, items: wanted, link, answers, seed }) => {
+      try {
+        const reply = (result: unknown) => ({
+          content: [{ type: 'text' as const, text: JSON.stringify(result) }],
+        });
+        const copy: Record<string, string> = friendQuizCopy.ui;
+        if (action === 'questions') {
+          return reply({
+            questions: Array.from({ length: FRIEND_BANK_SIZE }, (_, bank) => ({
+              bank,
+              text: copy[`q${bank}`],
+              options: ['a', 'b', 'c', 'd']
+                .slice(0, FRIEND_BANK_OPTIONS)
+                .map((letter) => copy[`q${bank}${letter}`]),
+            })),
+          });
+        }
+        if (action === 'score') {
+          const quiz = readFriendQuiz(link.includes('#') ? link.slice(link.indexOf('#')) : '');
+          if (!quiz) throw new RangeError('Send the url of a quiz, as action make returns it.');
+          const checked = checkFriendAnswers(quiz.items, answers);
+          if (!checked) {
+            throw new RangeError(`Send one answer for each of the ${quiz.items.length} questions.`);
+          }
+          const right = countFriendRight(quiz.items, checked);
+          const total = quiz.items.length;
+          return reply({ name: quiz.name, right, total, verdict: friendVerdict(right, total) });
+        }
+        const name = cleanFriendName(given.trim());
+        if (name === null) throw new RangeError('The name is too long or cannot be kept.');
+        const built = wanted.map(({ bank, text, options, answer }): FriendItem => {
+          if (bank !== undefined) {
+            if (text !== undefined || options !== undefined) {
+              throw new RangeError('An item is a ready question (bank) or your own, not both.');
+            }
+            return { bank, answer };
+          }
+          const read = readFriendOwn(text ?? '', options ?? [], answer);
+          if (!('item' in read))
+            throw new RangeError(`A question of your own has a bad ${read.problem}.`);
+          return read.item;
+        });
+        const items = checkFriendItems(built);
+        if (!items) {
+          throw new RangeError('A quiz has 3 to 10 questions, and no ready question twice.');
+        }
+        if (!friendQuizFits(seed, items)) throw new RangeError('That is too long for a link.');
+        const quiz = { id: seed, name, items };
+        return reply({
+          url: `https://runlumi.app/webgames/friend-quiz${friendQuizFragment(quiz)}`,
+          questions: items.length,
+        });
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid friend quiz request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
   server.registerTool(
     'binary-puzzle',
     {

@@ -37,6 +37,7 @@ const sharingGames = [
   'bingo',
   'word-search',
   'crossword-maker',
+  'friend-quiz',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

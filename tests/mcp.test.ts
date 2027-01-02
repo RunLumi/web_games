@@ -91,6 +91,7 @@ for (const mode of ['stdio', 'http'])
         'sliding-block-puzzle',
         'word-search',
         'crossword-maker',
+        'friend-quiz',
         'binary-puzzle',
         'minesweeper',
         'mobile-aim-trainer',
@@ -1035,6 +1036,38 @@ for (const mode of ['stdio', 'http'])
       { id: -1 },
     ]) {
       assert.equal((await bingo(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const friends = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'friend-quiz', arguments: args });
+    const questions = JSON.parse(textContent(await friends({ action: 'questions' }))).questions;
+    assert.equal(questions.length, 20);
+    assert.equal(new Set(questions[0].options).size, 4);
+    const quizMade = JSON.parse(textContent(await friends(examples['friend-quiz'])));
+    assert.equal(quizMade.questions, 3);
+    assert.ok(quizMade.url.startsWith('https://runlumi.app/webgames/friend-quiz#q='));
+    const scored = await friends({ action: 'score', link: quizMade.url, answers: [3, 0, 0] });
+    assert.deepEqual(JSON.parse(textContent(scored)), {
+      name: 'Sam',
+      right: 2,
+      total: 3,
+      verdict: 'middle',
+    });
+    for (const bad of [
+      { items: examples['friend-quiz'].items.slice(1) },
+      {
+        items: [
+          { bank: 0, answer: 0 },
+          { bank: 0, answer: 1 },
+          { bank: 1, answer: 0 },
+        ],
+      },
+      { items: [{ bank: 20, answer: 0 }] },
+      { ...examples['friend-quiz'], name: 'x'.repeat(21) },
+      { action: 'score', link: quizMade.url, answers: [3, 0] },
+      { action: 'score', link: 'https://runlumi.app/webgames/friend-quiz', answers: [3, 0, 1] },
+    ]) {
+      assert.equal((await friends(bad)).isError, true, JSON.stringify(bad));
     }
 
     const climb = async (args: Record<string, unknown>) =>

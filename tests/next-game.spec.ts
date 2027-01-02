@@ -281,6 +281,13 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'friend-quiz',
+    replay: 'New quiz',
+    finish: async (page) => {
+      for (let asked = 0; asked < 10; asked++) await page.locator('[data-option="0"]').click();
+    },
+  },
+  {
     slug: 'number-path',
     replay: 'New puzzle',
     finish: async (page) => {

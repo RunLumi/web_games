@@ -1,3 +1,4 @@
+import { cleanText } from '../../lib/game/clean-text.ts';
 import { createRandom } from '../../lib/game/random.ts';
 
 export const kinds = ['75', '90', 'words'] as const;
@@ -50,18 +51,7 @@ export function codeFrom(random: () => number): string {
   return code;
 }
 
-// Control characters, line separators and characters that turn the direction of the text around them.
-const unsafe = /[\u0000-\u001f\u007f-\u009f\u2028\u2029\u202a-\u202e\u2066-\u2069]/;
-
-/** One line of typed text as it is kept, or null when it is empty, too long or cannot be kept. */
-export function cleanText(text: unknown, most: number): string | null {
-  if (typeof text !== 'string') return null;
-  // Lists copied from a sheet bring tabs with them.
-  const spaced = text.replace(/\t/g, ' ');
-  if (unsafe.test(spaced)) return null;
-  const line = spaced.replace(/\s+/g, ' ').trim();
-  return line && [...line].length <= most ? line : null;
-}
+export { cleanText };
 
 /** One word or short phrase of a list. */
 export const cleanWord = (text: unknown) => cleanText(text, MAX_WORD);
