@@ -135,6 +135,7 @@ export default function App({ lang, ui, next, words }: AppProps & { words: reado
     window.render_game_to_text = () =>
       JSON.stringify({
         mode: isReady ? view.name : 'starting',
+        daily: view.name === 'daily' ? view.day : null,
         letters: secret?.letters.length ?? 0,
         guesses,
         status,
