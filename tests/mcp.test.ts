@@ -1106,16 +1106,21 @@ for (const mode of ['stdio', 'http'])
     ]);
     assert.deepEqual(advised.suggestion, { tile: '0-0', end: 'right', points: 10 });
     assert.equal(advised.boneyard, 19);
-    const dealt = JSON.parse(textContent(await dominoes({ seed: 9, players: 4 })));
-    assert.equal(dealt.hand.length, 7);
-    assert.equal(dealt.boneyard, 0);
-    assert.equal(readDominoDare(new URL(dealt.url).hash)?.seed, 9);
+    const dealt = JSON.parse(textContent(await dominoes({ seed: 9, players: 4, level: 'hard' })));
+    assert.equal(dealt.hand.length, 5);
+    assert.equal(dealt.boneyard, 8);
+    const dare = readDominoDare(new URL(dealt.url).hash);
+    assert.equal(dare?.seed, 9);
+    assert.equal(dare?.level, 'hard');
     assert.deepEqual(Object.keys(dealt).sort(), ['boneyard', 'hand', 'players', 'rule', 'seed', 'url']);
     for (const bad of [
       { action: 'advise', line: [{ tile: '5-5' }, { tile: '1-2' }] },
       { action: 'advise', line: [{ tile: '5-5' }], hand: ['5-5'] },
       { action: 'advise', hand: ['1-1'], others: [21, 21] },
       { action: 'advise', hand: ['7-1'] },
+      { action: 'advise', line: [{ tile: '5-5' }], hand: ['1-2'] },
+      { action: 'advise' },
+      { action: 'advise', hand: ['1-2'], others: [0] },
       { players: 5 },
     ]) {
       assert.equal((await dominoes(bad)).isError, true, JSON.stringify(bad));

@@ -159,10 +159,17 @@ export function layOut(table: Table): Layout {
   const openSpinner = (box: Box, way: Way) => {
     const x = box.x + box.w / 2;
     const y = box.y + box.h / 2;
-    for (const [end, out] of [
-      ['up', counter(way)],
-      ['down', clockwise(way)],
-    ] as const) {
+    // On a level part of the line the arms stand above and below, on a turned part to the sides.
+    const arms: readonly (readonly [End, Way])[] = way[0]
+      ? [
+          ['up', [0, -1]],
+          ['down', [0, 1]],
+        ]
+      : [
+          ['up', [-1, 0]],
+          ['down', [1, 0]],
+        ];
+    for (const [end, out] of arms) {
       cursors[end] = { x: x + out[0] * 2, y: y + out[1] * 2, way: out, across: 2, last: box };
     }
   };
@@ -225,4 +232,43 @@ export function layOut(table: Table): Layout {
       h: Math.max(0, ...boxes.map((box) => box.y + box.h)) - y,
     },
   };
+}
+
+export type Side = 'left' | 'right' | 'top' | 'bottom';
+
+const directions: readonly (readonly [Side, number, number])[] = [
+  ['left', -1, 0],
+  ['right', 1, 0],
+  ['top', 0, -1],
+  ['bottom', 0, 1],
+];
+
+/**
+ * What to call these places: by where they lie on the screen from one another, no two alike. The
+ * line turns, so the place at its "left" end may well be drawn on the right.
+ */
+export function sidesOf(spots: readonly Spot[]): Partial<Record<End, Side>> {
+  const middles = spots.map(({ box }) => [box.x + box.w / 2, box.y + box.h / 2]);
+  const centre = [0, 1].map(
+    (axis) => middles.reduce((sum, middle) => sum + middle[axis], 0) / (spots.length || 1),
+  );
+  let best: Side[] = [];
+  let highest = -Infinity;
+  const search = (taken: Side[], total: number) => {
+    if (taken.length === spots.length) {
+      if (total > highest) {
+        highest = total;
+        best = taken;
+      }
+      return;
+    }
+    const dx = middles[taken.length][0] - centre[0];
+    const dy = middles[taken.length][1] - centre[1];
+    const far = Math.hypot(dx, dy) || 1;
+    for (const [side, x, y] of directions) {
+      if (!taken.includes(side)) search([...taken, side], total + (dx * x + dy * y) / far);
+    }
+  };
+  search([], 0);
+  return Object.fromEntries(spots.map(({ end }, index) => [end, best[index]]));
 }

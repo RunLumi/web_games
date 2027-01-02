@@ -166,7 +166,8 @@ test('a phone 320 pixels wide has room for the table, and every tile can be tapp
       return { width: box.width, height: box.height };
     }),
   );
-  expect(boxes).toHaveLength(7);
+  // Five each when four draw, so that there is a boneyard.
+  expect(boxes).toHaveLength(5);
   for (const { width, height } of boxes) {
     expect(width).toBeGreaterThanOrEqual(44);
     expect(height).toBeGreaterThanOrEqual(44);
@@ -180,4 +181,19 @@ test('a link that is not a dare opens an ordinary game', async ({ page }) => {
   expect(
     challengeFragment({ rule: 'draw', players: 9, starter: 0, level: 'easy', seed: 1, points: 1 }),
   ).toBe('');
+});
+
+test('the hint names its tile and the keyboard keeps its place after a move', async ({ page }) => {
+  const errors = collectErrors(page);
+  await open(page, path);
+  await press(page, 'Hint');
+  await expect(page.locator('.dom-status')).toContainText(/^Hint: \d-\d/);
+  await expect(page.locator('.dom-held.is-hinted')).toHaveAccessibleName(/Hint$/);
+  await page.locator('.dom-held.is-hinted').press('Enter');
+  await expect.poll(async () => (await state(page)).turn, { timeout: 20_000 }).toBe(0);
+  // The pressed tile is gone; the focus is on another control of the game, not lost.
+  await expect
+    .poll(() => page.evaluate(() => !!document.activeElement?.closest('.dom-game')))
+    .toBe(true);
+  expect(errors).toEqual([]);
 });

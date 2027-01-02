@@ -1,5 +1,5 @@
-import { layOut, type Box, type Half } from './layout';
-import { tiles, type End, type Table } from './rules';
+import type { Box, Half, Layout } from './layout';
+import { tiles, type End } from './rules';
 
 /** Where the pips of a number sit on a three by three grid, numbered row by row. */
 const pipCells = [
@@ -52,10 +52,12 @@ export function Tile({ tile }: { tile: number }) {
 }
 
 type Props = {
-  table: Table;
+  layout: Layout;
   label: string;
   /** The ends a chosen tile can go to, each lit and tappable. */
   lit: readonly End[];
+  /** The one of them the hint points to. */
+  hinted: End | null;
   /** The tile just laid. */
   last: number | null;
   /** Nothing more can be laid, so the ends are not marked. */
@@ -67,8 +69,8 @@ const SHAPE = 6 / 5;
 /** So that the first tiles are not drawn huge. */
 const LEAST_WIDTH = 26;
 
-export function Board({ table, label, lit, last, isOver, onEnd }: Props) {
-  const { laid, spots, bounds } = layOut(table);
+export function Board({ layout, label, lit, hinted, last, isOver, onEnd }: Props) {
+  const { laid, spots, bounds } = layout;
   const width = Math.max(LEAST_WIDTH, bounds.w + 2, (bounds.h + 2) * SHAPE);
   const height = width / SHAPE;
   const left = bounds.x + bounds.w / 2 - width / 2;
@@ -106,7 +108,7 @@ export function Board({ table, label, lit, last, isOver, onEnd }: Props) {
           <g
             key={end}
             data-end={end}
-            className={isLit ? 'dom-spot is-lit' : 'dom-spot'}
+            className={`dom-spot${isLit ? ' is-lit' : ''}${hinted === end ? ' is-hinted' : ''}`}
             onClick={isLit ? () => onEnd(end) : undefined}
           >
             <rect x={box.x + 0.12} y={box.y + 0.12} width={1.76} height={1.76} rx={0.3} />

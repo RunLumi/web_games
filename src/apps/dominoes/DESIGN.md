@@ -52,7 +52,7 @@ and not read by native speakers.
 
 ## Rules as built
 
-Double-six set; seven tiles each for two to four players. Draw and All Fives take one tile at a time from the
+Double-six set; seven tiles each, but five when three or four play Draw or All Fives, so that a boneyard is left. Draw and All Fives take one tile at a time from the
 boneyard until one fits; Block passes. A round ends when a player has no tiles (they score the pips left in the
 other hands) or everyone passes in a row (the lightest hand scores the others' pips less its own; equal lightest
 hands score nothing). Games run to 100, All Fives to 150, checked after a round. All Fives: the first double is the

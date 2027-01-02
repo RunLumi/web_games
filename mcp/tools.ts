@@ -7,6 +7,7 @@ import {
   endOf as dominoEnd,
   ends as dominoEnds,
   endTotal as dominoTotal,
+  handSize as dominoHandSize,
   isPlay as isDominoPlay,
   legalMoves as dominoMoves,
   openEnds as dominoOpenEnds,
@@ -2932,7 +2933,7 @@ export function createServer(remote = false) {
     {
       title: 'Dominoes rules',
       description:
-        'For dominoes with a double-six set, in three rule sets: draw, block and fives (All Fives). deal: your seven tiles from a seed, the size of the boneyard and a link that deals a friend the same tiles. advise: from what one player can see (their hand, the tiles laid so far in order with the end each went to, and how many tiles the others hold), the open ends, every legal play, what each scores in All Fives and a suggested move. It never returns another player’s tiles or the boneyard, and saves nothing.',
+        'For dominoes with a double-six set, in three rule sets: draw, block and fives (All Fives). deal: your tiles from a seed (seven, or five when three or four play draw or fives), the size of the boneyard and a link that deals a friend the same tiles. advise: from what one player can see (their hand, the tiles laid so far in order with the end each went to, and how many tiles the others hold), the open ends, every legal play, what each scores in All Fives and a suggested move. It never returns another player’s tiles or the boneyard, and saves nothing.',
       inputSchema: {
         action: z.enum(['deal', 'advise']).default('deal'),
         rule: z.enum(dominoRules).default('draw'),
@@ -2944,7 +2945,7 @@ export function createServer(remote = false) {
           .max(28)
           .default([]),
         others: z.array(z.number().int().min(0).max(21)).max(3).default([]),
-        level: z.enum(['easy', 'medium', 'hard']).default('hard'),
+        level: z.enum(['easy', 'medium', 'hard']).optional(),
       },
     },
     ({ action, rule, players, seed, hand, line, others, level }) => {
@@ -2955,7 +2956,7 @@ export function createServer(remote = false) {
             rule,
             players,
             starter: 0,
-            level: 'medium',
+            level: level ?? 'medium',
             seed,
             points: 0,
           });
@@ -2986,13 +2987,17 @@ export function createServer(remote = false) {
         }
         const held = hand.map(dominoId);
         held.forEach(see);
+        if (!held.length) throw new RangeError('Give the tiles in your hand.');
         const unseen = dominoTiles.length - seen.size;
-        const counts = others.length
-          ? others
-          : Array.from({ length: players - 1 }, () => Math.min(7, Math.floor(unseen / (players - 1))));
+        // Before the first tile everyone holds a full deal; after it only the caller knows.
+        const counts =
+          others.length || line.length
+            ? others
+            : Array.from({ length: players - 1 }, () => dominoHandSize(rule, players));
         if (counts.length !== players - 1) {
           throw new RangeError('Give one tile count for each other player.');
         }
+        if (counts.includes(0)) throw new RangeError('The round is over: a player has no tiles.');
         const stock = unseen - counts.reduce((sum, count) => sum + count, 0);
         if (stock < 0) throw new RangeError('The others cannot hold that many tiles.');
         const moves = dominoMoves(held, table, stock, rule);
@@ -3021,7 +3026,7 @@ export function createServer(remote = false) {
           ...(rule === 'fives' ? { endTotal: dominoTotal(table) } : {}),
           boneyard: stock,
           legalMoves: moves.map(read),
-          suggestion: read(chooseDomino(view, level, seed)),
+          suggestion: read(chooseDomino(view, level ?? 'hard', seed)),
         };
         return { content: [{ type: 'text', text: JSON.stringify(result) }] };
       } catch (error) {

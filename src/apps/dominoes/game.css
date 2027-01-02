@@ -212,6 +212,19 @@ section.dom-game .dom-sum.is-five strong {
 .dom-held.is-hinted .dom-body {
   fill: var(--gold);
 }
+.dom-bulb {
+  position: absolute;
+  inset-block-start: -0.5rem;
+  inset-inline-start: -0.25rem;
+  padding: 1px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--gold);
+}
+.dom-spot.is-hinted rect {
+  stroke: var(--ivory);
+  stroke-width: 0.32;
+}
 .dom-held:focus-visible {
   outline: 3px solid var(--gold);
   outline-offset: 2px;
@@ -440,11 +453,22 @@ section.dom-game .dom-sum.is-five strong {
   .dom-held {
     transition: transform 0.15s ease;
   }
-  .dom-held.is-refused {
+  .dom-held.is-refused-0 {
     animation: dom-shake 0.3s ease;
+  }
+  .dom-held.is-refused-1 {
+    animation: dom-shake-again 0.3s ease;
   }
 }
 @keyframes dom-shake {
+  25% {
+    transform: translateX(-0.25rem);
+  }
+  75% {
+    transform: translateX(0.25rem);
+  }
+}
+@keyframes dom-shake-again {
   25% {
     transform: translateX(-0.25rem);
   }

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { chooseMove } from '../src/apps/dominoes/computer.ts';
-import { layOut, type Box } from '../src/apps/dominoes/layout.ts';
+import { layOut, sidesOf, type Box } from '../src/apps/dominoes/layout.ts';
 import { challengeFragment, readChallenge, type Challenge } from '../src/apps/dominoes/link.ts';
 import {
   dealRound,
@@ -74,11 +74,14 @@ test('a deal gives seven tiles to each player and is the same for the same seed'
   assert.equal(tiles.length, 28);
   for (const players of [2, 3, 4]) {
     const round = dealRound('draw', players, 99, 1);
+    const size = players > 2 ? 5 : 7;
     assert.deepEqual(
       round.hands.map((hand) => hand.length),
-      Array(players).fill(7),
+      Array(players).fill(size),
     );
-    assert.equal(round.boneyard.length, 28 - 7 * players);
+    assert.equal(round.boneyard.length, 28 - size * players);
+    // Block has no drawing, so everyone takes seven.
+    assert.ok(dealRound('block', players, 99).hands.every((hand) => hand.length === 7));
     assert.equal(round.turn, 1);
     assertSound(round);
     assert.deepEqual(dealRound('draw', players, 99, 1), round);
@@ -344,4 +347,46 @@ test('the tiles never cover one another, follow on, and stay where they were put
   widths.sort((a, b) => a - b);
   // A quarter tile stays at least 7 px on a 320 px phone in nineteen games out of twenty.
   assert.ok(widths[Math.floor(widths.length * 0.95)] <= 40, 'the table stays readable');
+});
+
+test('places offered together are named by where they are drawn, never two alike', () => {
+  const across = { left: -1, right: 1, top: 0, bottom: 0 } as const;
+  const down = { left: 0, right: 0, top: -1, bottom: 1 } as const;
+  let checked = 0;
+  for (let seed = 0; seed < 300; seed++) {
+    let round = dealRound(rules[seed % 3], 2 + (seed % 3), seed);
+    while (!round.result) {
+      const { spots } = layOut(round.table);
+      for (let i = 0; i < spots.length; i++) {
+        for (let j = i + 1; j < spots.length; j++) {
+          const pair = [spots[i], spots[j]];
+          const sides = sidesOf(pair);
+          const [one, two] = pair.map(({ end }) => sides[end]!);
+          assert.notEqual(one, two);
+          // The one called further left or higher up is not drawn the other way round.
+          const dx = pair[0].box.x - pair[1].box.x;
+          const dy = pair[0].box.y - pair[1].box.y;
+          assert.ok((across[one] - across[two]) * dx + (down[one] - down[two]) * dy >= 0);
+          checked++;
+        }
+      }
+      round = play(round, chooseMove(viewOf(round), 'easy', seed));
+    }
+  }
+  assert.ok(checked > 1_000);
+});
+
+test('on a level line the top arm of the spinner is drawn above the bottom one', () => {
+  // A spinner laid on the left arm, then one more tile beyond it.
+  const table = laid(
+    [
+      [1, 2, 'right'],
+      [1, 1, 'left'],
+      [1, 5, 'left'],
+    ],
+    'fives',
+  );
+  const { spots } = layOut(table);
+  const at = (end: string) => spots.find((spot) => spot.end === end)!.box;
+  assert.ok(at('up').y < at('down').y);
 });

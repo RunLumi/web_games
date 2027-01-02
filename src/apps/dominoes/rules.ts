@@ -10,7 +10,8 @@ export const rules: readonly Rule[] = ['draw', 'block', 'fives'];
 export const targets: Record<Rule, number> = { draw: 100, block: 100, fives: 150 };
 export const MIN_PLAYERS = 2;
 export const MAX_PLAYERS = 4;
-export const HAND_SIZE = 7;
+/** Seven tiles each; five when three or four play a game with drawing, so that some are left. */
+export const handSize = (rule: Rule, players: number) => (players > 2 && rule !== 'block' ? 5 : 7);
 
 /** The 28 tiles. Everywhere else a tile is its position in this list. */
 export const tiles: readonly (readonly [number, number])[] = Array.from({ length: 7 }, (_, low) =>
@@ -185,8 +186,9 @@ export function dealRound(rule: Rule, players: number, seed: number, starter = 0
     const j = Math.floor(random() * (i + 1));
     [order[i], order[j]] = [order[j], order[i]];
   }
+  const size = handSize(rule, players);
   const hands = Array.from({ length: players }, (_, seat) =>
-    order.slice(seat * HAND_SIZE, (seat + 1) * HAND_SIZE).sort(byId),
+    order.slice(seat * size, (seat + 1) * size).sort(byId),
   );
   return {
     rule,
@@ -194,7 +196,7 @@ export function dealRound(rule: Rule, players: number, seed: number, starter = 0
     players,
     starter,
     hands,
-    boneyard: order.slice(players * HAND_SIZE),
+    boneyard: order.slice(players * size),
     table: emptyTable,
     turn: starter,
     passes: 0,

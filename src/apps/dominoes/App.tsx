@@ -22,6 +22,7 @@ import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps } from '../../lib/model';
 import { Board, Tile } from './Board';
 import { chooseMove } from './computer';
+import { layOut, sidesOf, type Side } from './layout';
 import { challengeFragment, readChallenge, type Challenge } from './link';
 import {
   dealRound,
@@ -138,11 +139,14 @@ export default function App({ lang, ui, next }: AppProps) {
   const [match, setMatch] = useState<Match>(() => newMatch('computer', 'draw', 2, 1));
   const [challenge, setChallenge] = useState<Challenge | null>(null);
   const [selected, setSelected] = useState<number | null>(null);
-  const [hinted, setHinted] = useState<number | null>(null);
+  /** The move the hint points to. */
+  const [hint, setHint] = useState<number | null>(null);
   const [refused, setRefused] = useState<{ tile: number; times: number } | null>(null);
   const [notice, setNotice] = useState('');
   const fullScreen = useGameFullscreen();
   const openedLink = useRef('');
+  /** Set by the player's own actions, so that the page never takes the focus by itself. */
+  const refocus = useRef(false);
   useEarlyTaps();
 
   const { mode, round, scores, viewer, covered } = match;
@@ -158,6 +162,9 @@ export default function App({ lang, ui, next }: AppProps) {
   const moves = isHumanTurn ? legalMoves(hand, table, round.boneyard.length, rule) : [];
   const playable = new Set(moves.filter(isPlay).map(tileOf));
   const places = selected !== null && playable.has(selected) ? placesFor(round, selected) : [];
+  const layout = layOut(table);
+  const hintTile = hint !== null && isHumanTurn ? tileOf(hint) : null;
+  const hintEnd = hint !== null && places.length > 1 ? endOf(hint) : null;
   const lastTile = round.last && isPlay(round.last.move) ? tileOf(round.last.move) : null;
   // A challenge can be opened again with its deal known, so it never counts for the streak.
   const isCounted = mode === 'computer' && !challenge;
@@ -168,12 +175,18 @@ export default function App({ lang, ui, next }: AppProps) {
     return players > 2 ? `${ui.computer} ${format(seat)}` : ui.computer;
   };
   const tileName = (tile: number) => `${format(tiles[tile][0])}-${format(tiles[tile][1])}`;
-  const endName: Record<End, string> = {
+  // The ends are named by where they are drawn, since a long line turns back on itself.
+  const sideName: Record<Side, string> = {
     left: ui.leftEnd,
     right: ui.rightEnd,
-    up: ui.topEnd,
-    down: ui.bottomEnd,
+    top: ui.topEnd,
+    bottom: ui.bottomEnd,
   };
+  const namesOf = (offered: readonly End[]) => {
+    const sides = sidesOf(layout.spots.filter(({ end }) => offered.includes(end)));
+    return (end: End) => sideName[sides[end]!];
+  };
+  const placeName = namesOf(places.map(endOf));
 
   function store(changed: Settings) {
     try {
@@ -198,7 +211,7 @@ export default function App({ lang, ui, next }: AppProps) {
 
   function clearChoice() {
     setSelected(null);
-    setHinted(null);
+    setHint(null);
     setRefused(null);
     setNotice('');
   }
@@ -224,6 +237,7 @@ export default function App({ lang, ui, next }: AppProps) {
   }
 
   function nextRound() {
+    refocus.current = true;
     clearChoice();
     leaveChallenge();
     if (champion !== null) {
@@ -245,9 +259,11 @@ export default function App({ lang, ui, next }: AppProps) {
       covered: handsOver,
       viewer: handsOver ? changed.turn : viewer,
     };
+    // The button that was pressed is about to go, so the keyboard needs a new place.
+    if (isHumanTurn) refocus.current = true;
     setMatch(now);
     setSelected(null);
-    setHinted(null);
+    setHint(null);
     setRefused(null);
     if (!round.table.main.length) void platform.gameplayStart();
     if (changed.result) void platform.gameplayStop();
@@ -288,7 +304,7 @@ export default function App({ lang, ui, next }: AppProps) {
     if (!isHumanTurn) return;
     const move = chooseMove(viewOf(round), 'hard', round.seed);
     if (!isPlay(move)) return;
-    setHinted(tileOf(move));
+    setHint(move);
     setRefused(null);
     // Where there is a choice of places, they light up too.
     setSelected(placesFor(round, tileOf(move)).length > 1 ? tileOf(move) : null);
@@ -339,7 +355,7 @@ export default function App({ lang, ui, next }: AppProps) {
       };
       setSettings({ ...loaded, ...asLinked });
       setSelected(null);
-      setHinted(null);
+      setHint(null);
       setRefused(null);
       setNotice('');
       setMatch(
@@ -367,7 +383,7 @@ export default function App({ lang, ui, next }: AppProps) {
     const hide = () => {
       if (document.visibilityState === 'visible') return;
       setSelected(null);
-      setHinted(null);
+      setHint(null);
       setMatch((now) => ({ ...now, covered: true, viewer: now.round.turn }));
     };
     document.addEventListener('visibilitychange', hide);
@@ -386,6 +402,15 @@ export default function App({ lang, ui, next }: AppProps) {
     }, COMPUTER_MS);
     return () => window.clearTimeout(timer);
   }, [isComputerTurn, round, level]);
+
+  useEffect(() => {
+    if (!refocus.current || !(result || covered || isHumanTurn)) return;
+    refocus.current = false;
+    const { activeElement } = document;
+    if (activeElement && activeElement !== document.body) return;
+    const next = '.pass-handoff button, .dom-held.is-playable, .dom-actions .dom-main';
+    fullScreen.ref.current?.querySelector<HTMLElement>(next)?.focus({ preventScroll: true });
+  });
 
   useEffect(() => {
     // Only what the person holding the phone can see.
@@ -440,6 +465,10 @@ export default function App({ lang, ui, next }: AppProps) {
     if (covered) return nameOf(viewer);
     if (!isHumanTurn) return `${ui.turn}: ${nameOf(turn)}`;
     if (refused) return ui.noFit;
+    if (hintTile !== null) {
+      const where = hintEnd ? `, ${placeName(hintEnd)}` : '';
+      return `${ui.hint}: ${tileName(hintTile)}${where}`;
+    }
     if (moves[0] === DRAW) return ui.noMatch;
     if (moves[0] === PASS) return ui.mustPass;
     if (places.length > 1) return ui.pickEnd;
@@ -447,6 +476,14 @@ export default function App({ lang, ui, next }: AppProps) {
   };
 
   const sum = endTotal(table);
+  const allNames = namesOf(openEnds(table).map(({ end }) => end));
+  // The drawing is a picture to a screen reader, so its name says what lies there and what is open.
+  const boardLabel = [
+    `${ui.boardLabel}: ${[...table.main, ...table.up, ...table.down]
+      .map(({ a, b }) => `${format(a)}-${format(b)}`)
+      .join(', ')}`,
+    ...openEnds(table).map(({ end, value }) => `${allNames(end)} ${format(value)}`),
+  ].join('. ');
 
   const fullScreenButton = (
     <button
@@ -531,9 +568,10 @@ export default function App({ lang, ui, next }: AppProps) {
 
       <div className="dom-felt">
         <Board
-          table={table}
-          label={`${ui.boardLabel}: ${table.main.map(({ a, b }) => `${format(a)}-${format(b)}`).join(', ')}`}
+          layout={layout}
+          label={boardLabel}
           lit={places.map(endOf)}
+          hinted={hintEnd}
           last={lastTile}
           isOver={result !== null}
           onEnd={playAt}
@@ -560,8 +598,14 @@ export default function App({ lang, ui, next }: AppProps) {
       {places.length > 1 && (
         <div className="dom-actions">
           {places.map((move) => (
-            <button key={move} className="dom-button dom-main" type="button" onClick={() => apply(move)}>
-              {endName[endOf(move)]} (
+            <button
+              key={move}
+              className={`dom-button${hint === null || endOf(move) === hintEnd ? ' dom-main' : ''}`}
+              type="button"
+              onClick={() => apply(move)}
+            >
+              {endOf(move) === hintEnd && <IconBulb size={20} aria-hidden="true" />}
+              {placeName(endOf(move))} (
               {format(openEnds(table).find(({ end }) => end === endOf(move))!.value)})
             </button>
           ))}
@@ -576,7 +620,10 @@ export default function App({ lang, ui, next }: AppProps) {
           handoffIcon={<IconEyeOff size={36} aria-hidden="true" />}
           revealLabel={ui.showTiles}
           hideLabel={ui.hideAndPass}
-          onReveal={() => setMatch({ ...match, covered: false })}
+          onReveal={() => {
+            refocus.current = true;
+            setMatch({ ...match, covered: false });
+          }}
           onHide={() => undefined}
         >
           {null}
@@ -596,21 +643,27 @@ export default function App({ lang, ui, next }: AppProps) {
                   )
                 : 0;
             const isRefused = refused?.tile === tile;
+            const isHinted = hintTile === tile;
             return (
               <button
-                // A new key each time, so that the shake can be seen again.
-                key={isRefused ? `${tile}-${refused.times}` : tile}
+                key={tile}
                 type="button"
                 className={[
                   'dom-held',
                   canPlay && 'is-playable',
                   selected === tile && 'is-selected',
-                  hinted === tile && 'is-hinted',
-                  isRefused && 'is-refused',
+                  isHinted && 'is-hinted',
+                  // Two names for one shake, so that it starts again each time.
+                  isRefused && `is-refused-${refused.times % 2}`,
                 ]
                   .filter(Boolean)
                   .join(' ')}
-                aria-label={[tileName(tile), canPlay && ui.canPlay, points > 0 && `+${format(points)}`]
+                aria-label={[
+                  tileName(tile),
+                  canPlay && ui.canPlay,
+                  points > 0 && `+${format(points)}`,
+                  isHinted && ui.hint,
+                ]
                   .filter(Boolean)
                   .join(', ')}
                 aria-pressed={selected === tile}
@@ -618,6 +671,7 @@ export default function App({ lang, ui, next }: AppProps) {
               >
                 <Tile tile={tile} />
                 {points > 0 && <span className="dom-worth">+{format(points)}</span>}
+                {isHinted && <IconBulb className="dom-bulb" size={16} aria-hidden="true" />}
               </button>
             );
           })}
