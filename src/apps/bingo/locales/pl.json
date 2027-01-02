@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Gry imprezowe przekazywane dalej",
+  "title": "Bingo online: losowanie liczb i generator kart do druku",
+  "summary": "Losuj 1–75, 1–90 lub własne słowa. Wyślij jeden link, a każdy dostanie własną kartę.",
+  "description": "Darmowe losowanie bingo i kreator kart. Jeden link daje każdemu graczowi własną kartę w telefonie. 1–75, 1–90 lub własne słowa, karty można też wydrukować.",
+  "keywords": "bingo, bingo online, generator kart bingo, losowanie liczb bingo, karty bingo do druku, bingo ze znajomymi, własne bingo, wirtualne bingo",
+  "steps": [
+    "Wybierz 1–75, 1–90 lub własne słowa.",
+    "Wyślij link. Każdy gracz, który go otworzy, dostaje własną kartę i dotyka na niej pól.",
+    "Dotknij „Losuj”, aby losować dalej. Gdy ktoś zawoła „Bingo”, sprawdź jego kartę po kodzie."
+  ],
+  "example": "Prowadzący losuje N 42. Gracz, który ma 42 pod literą N, dotyka tej liczby. Gdy ma zaznaczone pięć pól w rzędzie, woła „Bingo” i podaje kod karty, a prowadzący ją sprawdza.",
+  "faqs": [
+    {
+      "q": "Jak grać w bingo online ze znajomymi?",
+      "a": "Otwórz tę stronę, dotknij „Zaproś graczy” i wyślij link swojej grupie. Każdy dostaje kartę na własnym telefonie. Ty ogłaszasz liczby, na żywo lub przez wideorozmowę."
+    },
+    {
+      "q": "Ilu graczy może dołączyć?",
+      "a": "Nie ma limitu i nic się nie płaci. Każdy telefon sam tworzy swoją kartę, a konto nie jest potrzebne."
+    },
+    {
+      "q": "Jak zrobić karty bingo z własnymi słowami?",
+      "a": "Dotknij „Własne słowa”, wpisz co najmniej 9 słów lub krótkich zwrotów, po jednym w wierszu, i dotknij „Utwórz karty”. Od 25 powstają karty 5 × 5."
+    },
+    {
+      "q": "Czy można wydrukować karty bingo?",
+      "a": "Tak. Wybierz liczbę kart i dotknij „Drukuj”. Każda karta jest inna i ma kod, a razem z nimi drukuje się lista prowadzącego."
+    },
+    {
+      "q": "Jak sprawdzić, czy ktoś naprawdę ma bingo?",
+      "a": "Dotknij „Sprawdź kartę” i wpisz kod widoczny pod kartą gracza. Strona pokaże tę kartę, zaznaczy wylosowane liczby i poda, czy któraś linia jest pełna."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Twoją rundę i karty, tylko w tej przeglądarce. Link zawiera rodzaj kart, tytuł i twoje słowa, bez żadnych imion."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa gra",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "resultShared": "Link do łamigłówki jest gotowy do udostępnienia.",
+    "print": "Drukuj",
+    "titleLabel": "Tytuł (opcjonalnie)",
+    "backToGame": "Wróć do gry",
+    "processedLocally": "Postępy zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "undo": "Cofnij",
+    "sound": "Dźwięk",
+    "words": "Słowa",
+    "newRound": "Nowa gra",
+    "check": "Sprawdź",
+    "gameName": "Bingo",
+    "cardKind": "Karty",
+    "ownWords": "Własne słowa",
+    "call": "Losuj",
+    "auto": "Automatycznie",
+    "yourCard": "Twoja karta",
+    "code": "Kod karty",
+    "toGo": "Brakuje:",
+    "bingo": "Bingo!",
+    "twoLines": "Dwie linie!",
+    "fullCard": "Cała karta!",
+    "called": "Wylosowane",
+    "firstCall": "Dotknij „Losuj”, aby zacząć losowanie.",
+    "allCalled": "Wszystko wylosowane",
+    "share": "Zaproś graczy",
+    "inviteNote": "Każdy, kto otworzy link, dostanie własną kartę.",
+    "checkCard": "Sprawdź kartę",
+    "notYet": "Jeszcze nie ma bingo.",
+    "badCode": "Kod karty to 5 liter i cyfr.",
+    "clearMarks": "Usuń zaznaczenia",
+    "newCard": "Nowa karta",
+    "guestNote": "Dotknij pola, gdy je usłyszysz. Wołając „Bingo”, podaj kod swojej karty.",
+    "wordsHelp": "Co najmniej 9, po jednym w wierszu.",
+    "makeCards": "Utwórz karty",
+    "errorFew": "Dodaj więcej słów. Minimum to 9.",
+    "errorMany": "To za dużo. Maksimum to 75 słów.",
+    "errorLine": "Ten wiersz jest za długi lub zawiera niedozwolone znaki:",
+    "howMany": "Liczba kart do druku",
+    "free": "Gratis",
+    "badLink": "Ten link z zaproszeniem jest uszkodzony.",
+    "linkNote": "Link zawiera twoje słowa. Każdy, kto go ma, może je przeczytać.",
+    "callList": "Lista prowadzącego",
+    "boardLabel": "Karta bingo",
+    "changeWords": "Zmień słowa"
+  }
+}

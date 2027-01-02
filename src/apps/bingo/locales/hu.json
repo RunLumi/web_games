@@ -1,0 +1,97 @@
+{
+  "name": "Bingó",
+  "categoryName": "Partijátékok és továbbadós játékok",
+  "title": "Bingó számsorsoló és bingókártya-generátor: online vagy nyomtatva",
+  "summary": "Húzz az 1–75 vagy 1–90 számok, illetve saját szavaid közül. Küldj el egyetlen linket, és mindenki saját kártyát kap.",
+  "description": "Ingyenes bingó számsorsoló és kártyakészítő. Egy linkkel minden játékos saját kártyát kap a telefonján. 1–75, 1–90 vagy saját szavak, akár nyomtatva is.",
+  "keywords": "bingó, bingókártya generátor, bingó számsorsoló, bingó online barátokkal, nyomtatható bingókártyák, saját bingó készítése, bingókártya készítő, virtuális bingó",
+  "steps": [
+    "Válassz: 1–75, 1–90 vagy saját szavak.",
+    "Küldd el a linket. Aki megnyitja, saját kártyát kap, és koppintással jelöli a mezőket.",
+    "A következőhöz koppints a „Húzás” gombra. Ha valaki „Bingó”-t mond, ellenőrizd a kártyáját a kódja alapján."
+  ],
+  "example": "A játékvezető kihúzza ezt: N 42. Akinél az N alatt ott a 42, rákoppint. Ha egy sorban öt mező meg van jelölve, a játékos „Bingó”-t kiált és bemondja a kártyakódot, a játékvezető pedig ellenőrzi.",
+  "faqs": [
+    {
+      "q": "Hogyan lehet online bingózni barátokkal?",
+      "a": "Nyisd meg ezt az oldalt, koppints a „Játékosok meghívása” gombra, és küldd el a linket a társaságnak. Mindenki a saját telefonján kap kártyát. A számokat te mondod be, élőben vagy videóhívásban."
+    },
+    {
+      "q": "Hány játékos csatlakozhat?",
+      "a": "Nincs korlát, és fizetni sem kell. Minden telefon elkészíti a saját kártyáját, és nem kell fiók."
+    },
+    {
+      "q": "Hogyan készíthetek bingókártyát saját szavakkal?",
+      "a": "Koppints a „Saját szavak” gombra, írj be legalább 9 szót vagy rövid kifejezést, soronként egyet, majd koppints a „Kártyák készítése” gombra. 25 vagy több szóból 5 × 5-ös kártyák lesznek."
+    },
+    {
+      "q": "Kinyomtathatom a bingókártyákat?",
+      "a": "Igen. Válaszd ki, hányat kérsz, és koppints a „Nyomtatás” gombra. Minden kártya más és saját kódja van, és jár hozzájuk egy játékvezetői lista is."
+    },
+    {
+      "q": "Hogyan ellenőrizhetem, hogy valakinek tényleg bingója van-e?",
+      "a": "Koppints a „Kártya ellenőrzése” gombra, és írd be a kártyája alatt látható kódot. Az oldal megmutatja a kártyát, bejelöli a kihúzott számokat, és kiírja, hogy megvan-e egy teljes sor."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Az aktuális menetet és a kártyáidat, csak ebben a böngészőben. A link a kártyák fajtáját, egy címet és a szavaidat tartalmazza, neveket nem."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "newGame": "Új játék",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "resultShared": "A rejtvény linkje készen áll.",
+    "print": "Nyomtatás",
+    "titleLabel": "Cím (nem kötelező)",
+    "backToGame": "Vissza a játékhoz",
+    "processedLocally": "A haladásod ezen az eszközön marad, hacsak nem osztasz meg linket.",
+    "undo": "Visszavonás",
+    "sound": "Hang",
+    "words": "Szavak",
+    "newRound": "Új játék",
+    "check": "Ellenőrzés",
+    "gameName": "Bingó",
+    "cardKind": "Kártyák",
+    "ownWords": "Saját szavak",
+    "call": "Húzás",
+    "auto": "Automata",
+    "yourCard": "Kártyád",
+    "code": "Kártyakód",
+    "toGo": "Hátravan:",
+    "bingo": "Bingó!",
+    "twoLines": "Két sor!",
+    "fullCard": "Tele a kártya!",
+    "called": "Kihúzva",
+    "firstCall": "Koppints a „Húzás” gombra az első húzáshoz.",
+    "allCalled": "Minden kihúzva",
+    "share": "Játékosok meghívása",
+    "inviteNote": "Aki megnyitja a linket, saját kártyát kap.",
+    "checkCard": "Kártya ellenőrzése",
+    "notYet": "Még nincs bingó.",
+    "badCode": "A kártyakód 5 betűből és számból áll.",
+    "clearMarks": "Jelek törlése",
+    "newCard": "Új kártya",
+    "guestNote": "Koppints a mezőre, amikor elhangzik. Amikor „Bingó”-t kiáltasz, mondd be a kártyakódodat.",
+    "wordsHelp": "Legalább 9, soronként egy.",
+    "makeCards": "Kártyák készítése",
+    "errorFew": "Adj meg több szót. Legalább 9 kell.",
+    "errorMany": "Ez túl sok. Legfeljebb 75 szó lehet.",
+    "errorLine": "Ez a sor túl hosszú, vagy nem használható karaktereket tartalmaz:",
+    "howMany": "Nyomtatandó kártyák",
+    "free": "Szabad",
+    "badLink": "Ez a meghívólink sérült.",
+    "linkNote": "A link tartalmazza a szavaidat. Bárki elolvashatja őket, akinél megvan.",
+    "callList": "Játékvezetői lista",
+    "boardLabel": "Bingókártya",
+    "changeWords": "Szavak módosítása"
+  }
+}

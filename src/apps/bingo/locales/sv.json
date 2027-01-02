@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Partyspel att skicka vidare",
+  "title": "Bingo online: dra nummer och skapa bingobrickor att skriva ut",
+  "summary": "Dra 1–75, 1–90 eller egna ord. Skicka en länk så får alla en egen bricka.",
+  "description": "Gratis bingodragning och brickgenerator. En länk ger varje spelare en egen bricka i mobilen. Använd 1–75, 1–90 eller egna ord, eller skriv ut brickorna.",
+  "keywords": "bingo, bingobrickor, bingogenerator, bingo online med vänner, bingobrickor att skriva ut, gör egen bingo, bingo nummerdragare, digital bingo",
+  "steps": [
+    "Välj 1–75, 1–90 eller egna ord.",
+    "Skicka länken. Varje spelare som öppnar den får en egen bricka och trycker på rutorna.",
+    "Tryck på ”Dra” för nästa. När någon säger ”Bingo” kontrollerar du brickan med dess kod."
+  ],
+  "example": "Utroparen drar N 42. En spelare som har 42 under N trycker på den. När fem rutor i rad är markerade ropar spelaren ”Bingo” och säger brickans kod, och utroparen kontrollerar den.",
+  "faqs": [
+    {
+      "q": "Hur spelar jag bingo online med vänner?",
+      "a": "Öppna den här sidan, tryck på ”Bjud in spelare” och skicka länken till gruppen. Var och en får en bricka i sin egen mobil. Du ropar upp numren, direkt eller i ett videosamtal."
+    },
+    {
+      "q": "Hur många spelare kan vara med?",
+      "a": "Det finns ingen gräns och inget att betala. Varje mobil skapar sin egen bricka och inget konto behövs."
+    },
+    {
+      "q": "Hur gör jag bingobrickor med egna ord?",
+      "a": "Tryck på ”Egna ord”, skriv minst 9 ord eller korta fraser, ett på varje rad, och tryck på ”Skapa brickorna”. Med 25 eller fler blir brickorna 5 × 5."
+    },
+    {
+      "q": "Kan jag skriva ut bingobrickor?",
+      "a": "Ja. Välj hur många och tryck på ”Skriv ut”. Alla brickor är olika och har en kod, och en dragningslista följer med."
+    },
+    {
+      "q": "Hur kontrollerar jag att någon verkligen har bingo?",
+      "a": "Tryck på ”Kontrollera en bricka” och skriv koden under brickan. Sidan visar brickan, markerar numren du har ropat upp och säger om en rad är full."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Din omgång och dina brickor, bara i den här webbläsaren. Länken innehåller typen av brickor, en rubrik och dina ord, men inga namn."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt spel",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "resultShared": "Pussellänken är redo att delas.",
+    "print": "Skriv ut",
+    "titleLabel": "Rubrik (valfritt)",
+    "backToGame": "Tillbaka till spelet",
+    "processedLocally": "Dina framsteg stannar på den här enheten om du inte delar en länk.",
+    "undo": "Ångra",
+    "sound": "Ljud",
+    "words": "Ord",
+    "newRound": "Nytt spel",
+    "check": "Rätta",
+    "gameName": "Bingo",
+    "cardKind": "Brickor",
+    "ownWords": "Egna ord",
+    "call": "Dra",
+    "auto": "Automatiskt",
+    "yourCard": "Din bricka",
+    "code": "Brickans kod",
+    "toGo": "Kvar:",
+    "bingo": "Bingo!",
+    "twoLines": "Två rader!",
+    "fullCard": "Full bricka!",
+    "called": "Dragna",
+    "firstCall": "Tryck på ”Dra” för att dra det första.",
+    "allCalled": "Alla dragna",
+    "share": "Bjud in spelare",
+    "inviteNote": "Alla som öppnar länken får en egen bricka.",
+    "checkCard": "Kontrollera en bricka",
+    "notYet": "Ingen bingo än.",
+    "badCode": "En brickkod har 5 bokstäver och siffror.",
+    "clearMarks": "Rensa markeringar",
+    "newCard": "Ny bricka",
+    "guestNote": "Tryck på en ruta när du hör den. När du ropar ”Bingo”, säg koden på din bricka.",
+    "wordsHelp": "Minst 9, ett på varje rad.",
+    "makeCards": "Skapa brickorna",
+    "errorFew": "Lägg till fler ord. Minst 9 behövs.",
+    "errorMany": "Det är för mycket. Högst 75 ord går bra.",
+    "errorLine": "Den här raden är för lång eller har tecken som inte går att använda:",
+    "howMany": "Brickor att skriva ut",
+    "free": "Fri",
+    "badLink": "Den här inbjudningslänken är trasig.",
+    "linkNote": "Länken innehåller dina ord. Alla som har den kan läsa dem.",
+    "callList": "Dragningslista",
+    "boardLabel": "Bingobricka",
+    "changeWords": "Ändra orden"
+  }
+}

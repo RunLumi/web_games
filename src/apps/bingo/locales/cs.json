@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Párty hry na předávání",
+  "title": "Bingo online: losování čísel a generátor karet k vytisknutí",
+  "summary": "Losujte 1–75, 1–90 nebo vlastní slova. Pošlete jeden odkaz a každý dostane vlastní kartu.",
+  "description": "Bingo zdarma: losování a tvorba karet. Jeden odkaz dá každému hráči vlastní kartu v telefonu. 1–75, 1–90 nebo vlastní slova, karty lze i vytisknout.",
+  "keywords": "bingo, bingo online, generátor bingo karet, losování bingo čísel, bingo karty k vytisknutí, bingo s přáteli, vlastní bingo, vytvořit bingo",
+  "steps": [
+    "Vyberte 1–75, 1–90 nebo vlastní slova.",
+    "Pošlete odkaz. Každý hráč, který ho otevře, dostane vlastní kartu a klepe na políčka.",
+    "Klepnutím na „Losovat“ vylosujete další. Když někdo zahlásí „Bingo“, zkontrolujte jeho kartu podle kódu."
+  ],
+  "example": "Vyvolávač vylosuje N 42. Hráč, který má pod N číslo 42, na něj klepne. Až má pět políček v řadě, zahlásí „Bingo“ a řekne kód karty a vyvolávač ho zkontroluje.",
+  "faqs": [
+    {
+      "q": "Jak hrát bingo online s přáteli?",
+      "a": "Otevřete tuto stránku, klepněte na „Pozvat hráče“ a pošlete odkaz své partě. Každý dostane kartu na vlastním telefonu. Čísla hlásíte vy, naživo nebo přes videohovor."
+    },
+    {
+      "q": "Kolik hráčů se může přidat?",
+      "a": "Počet není omezen a nic se neplatí. Každý telefon si vytvoří vlastní kartu a není potřeba žádný účet."
+    },
+    {
+      "q": "Jak vytvořit bingo karty s vlastními slovy?",
+      "a": "Klepněte na „Vlastní slova“, napište alespoň 9 slov nebo krátkých frází, každé na jeden řádek, a klepněte na „Vytvořit karty“. Z 25 a více vzniknou karty 5 × 5."
+    },
+    {
+      "q": "Dají se bingo karty vytisknout?",
+      "a": "Ano. Zvolte počet a klepněte na „Vytisknout“. Každá karta je jiná a má svůj kód a s kartami se vytiskne i seznam k losování."
+    },
+    {
+      "q": "Jak ověřím, že někdo opravdu má bingo?",
+      "a": "Klepněte na „Zkontrolovat kartu“ a napište kód uvedený pod jeho kartou. Stránka kartu ukáže, označí vylosovaná čísla a řekne, zda je některá řada celá."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Vaše kolo a karty, jen v tomto prohlížeči. Odkaz obsahuje druh karet, název a vaše slova, žádná jména."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová hra",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "resultShared": "Odkaz na hádanku je připraven.",
+    "print": "Vytisknout",
+    "titleLabel": "Název (nepovinný)",
+    "backToGame": "Zpět ke hře",
+    "processedLocally": "Váš postup zůstává v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "undo": "Zpět",
+    "sound": "Zvuk",
+    "words": "Slova",
+    "newRound": "Nová hra",
+    "check": "Zkontrolovat",
+    "gameName": "Bingo",
+    "cardKind": "Karty",
+    "ownWords": "Vlastní slova",
+    "call": "Losovat",
+    "auto": "Automaticky",
+    "yourCard": "Vaše karta",
+    "code": "Kód karty",
+    "toGo": "Zbývá:",
+    "bingo": "Bingo!",
+    "twoLines": "Dvě řady!",
+    "fullCard": "Plná karta!",
+    "called": "Vylosováno",
+    "firstCall": "Klepněte na „Losovat“ a začněte losovat.",
+    "allCalled": "Vše vylosováno",
+    "share": "Pozvat hráče",
+    "inviteNote": "Každý, kdo otevře odkaz, dostane vlastní kartu.",
+    "checkCard": "Zkontrolovat kartu",
+    "notYet": "Bingo ještě není.",
+    "badCode": "Kód karty má 5 písmen a číslic.",
+    "clearMarks": "Smazat značky",
+    "newCard": "Nová karta",
+    "guestNote": "Když políčko uslyšíte, klepněte na něj. Až budete hlásit „Bingo“, řekněte kód své karty.",
+    "wordsHelp": "Nejméně 9, každé na jeden řádek.",
+    "makeCards": "Vytvořit karty",
+    "errorFew": "Přidejte další slova. Nejméně jich musí být 9.",
+    "errorMany": "To je moc. Nejvýše 75 slov.",
+    "errorLine": "Tento řádek je příliš dlouhý nebo obsahuje nepovolené znaky:",
+    "howMany": "Počet karet k tisku",
+    "free": "Volné",
+    "badLink": "Tento odkaz s pozvánkou je poškozený.",
+    "linkNote": "Odkaz obsahuje vaše slova. Přečte si je každý, kdo ho má.",
+    "callList": "Seznam k losování",
+    "boardLabel": "Bingo karta",
+    "changeWords": "Změnit slova"
+  }
+}

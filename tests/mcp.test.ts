@@ -7,6 +7,7 @@ import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
 import { httpServer } from '../mcp/http.ts';
+import { readDeck as readBingoDeck } from '../src/apps/bingo/link.ts';
 import { readBoard as readClimbBoard } from '../src/apps/snakes-and-ladders/board-link.ts';
 import examples from '../mcp/examples.json' with { type: 'json' };
 import { generateQuestion } from '../src/apps/mental-math-sprint/rules.ts';
@@ -86,6 +87,7 @@ for (const mode of ['stdio', 'http'])
         'tents-and-trees',
         'sliding-puzzle',
         'snakes-and-ladders',
+        'bingo',
         'sliding-block-puzzle',
         'word-search',
         'crossword-maker',
@@ -998,6 +1000,41 @@ for (const mode of ['stdio', 'http'])
       { slides: [{ boat: 35, to: 0 }] },
     ]) {
       assert.equal((await basin(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const bingo = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'bingo', arguments: args });
+    const hall = JSON.parse(textContent(await bingo({ ...examples.bingo, draw: 75 })));
+    assert.equal(hall.cards[0].rows.length, 5);
+    assert.equal(hall.cards[0].rows[2][2], null);
+    assert.equal(new Set(hall.calls).size, 75);
+    assert.equal(readBingoDeck(new URL(hall.url).hash)?.id, 7);
+    const firstRow: number[] = hall.cards[0].rows[0];
+    const hallWon = JSON.parse(textContent(await bingo({ id: 7, cards: ['k7m-2q'], called: firstRow })));
+    assert.deepEqual(
+      [hallWon.cards[0].code, hallWon.cards[0].lines, hallWon.cards[0].full],
+      ['K7M2Q', 1, false],
+    );
+    const again = await bingo({ id: 7, cards: ['K7M2Q'], called: hall.calls });
+    assert.equal(JSON.parse(textContent(again)).cards[0].full, true);
+    const words = ['Sun', 'Sand', 'Sea', 'Boat', 'Gull', 'Shell', 'Crab', 'Kite', 'Pier'];
+    const beach = JSON.parse(
+      textContent(
+        await bingo({ kind: 'words', title: 'Beach', words, cards: ['ABCDE'], called: ['sun'] }),
+      ),
+    );
+    assert.equal(beach.cards[0].rows.length, 3);
+    assert.equal(beach.cards[0].full, false);
+    for (const bad of [
+      { kind: 'words', words: words.slice(1) },
+      { kind: '75', words },
+      { cards: ['ABC10'] },
+      { called: [76] },
+      { called: ['B 40'] },
+      { kind: 'words', words, called: ['Rain'] },
+      { id: -1 },
+    ]) {
+      assert.equal((await bingo(bad)).isError, true, JSON.stringify(bad));
     }
 
     const climb = async (args: Record<string, unknown>) =>

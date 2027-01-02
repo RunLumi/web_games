@@ -484,7 +484,8 @@ input::file-selector-button {
   .workbench:has(.dots-game),
   .workbench:has(.hex-game),
   .workbench:has(.gomoku-game),
-  .workbench:has(.uttt-game) {
+  .workbench:has(.uttt-game),
+  .workbench:has(.bingo-game) {
     width: 100vw;
     margin-inline: calc((100% - 100vw) / 2);
     padding: 6px 0;

@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Guruh va navbat bilan o‘ynaladigan o‘yinlar",
+  "title": "Bingo onlayn: raqam chiqarish va bingo kartochkasi yaratish",
+  "summary": "1–75, 1–90 yoki o‘z so‘zlaringizni chiqaring. Bitta havola yuboring, har kim o‘z kartochkasini oladi.",
+  "description": "Bepul bingo boshlovchi va kartochka yasagich. Bitta havola bilan har o‘yinchi telefonida o‘z kartochkasini oladi. 1–75, 1–90, o‘z so‘zlaringiz yoki chop etish.",
+  "keywords": "bingo, bingo kartochkalari, bingo onlayn, do‘stlar bilan onlayn bingo, chop etiladigan bingo kartochkalari, bingo yaratish, loto onlayn, virtual bingo",
+  "steps": [
+    "1–75, 1–90 yoki o‘z so‘zlaringizni tanlang.",
+    "Havolani yuboring. Uni ochgan har bir o‘yinchi o‘z kartochkasini oladi va kataklarni bosadi.",
+    "Keyingisi uchun “Chiqarish” tugmasini bosing. Kimdir “Bingo” desa, kartochkasini kodi bo‘yicha tekshiring."
+  ],
+  "example": "Boshlovchi N 42 ni chiqaradi. N ostida 42 bor o‘yinchi uni bosadi. Bir qatordagi besh katak belgilanganda, o‘yinchi “Bingo” deydi va kartochka kodini aytadi, boshlovchi esa uni tekshiradi.",
+  "faqs": [
+    {
+      "q": "Do‘stlar bilan onlayn bingo qanday o‘ynaladi?",
+      "a": "Shu sahifani oching, “O‘yinchi taklif qilish” tugmasini bosing va havolani guruhingizga yuboring. Har kim o‘z telefonida kartochka oladi. Raqamlarni siz ovoz chiqarib yoki videoqo‘ng‘iroqda e’lon qilasiz."
+    },
+    {
+      "q": "Nechta o‘yinchi qo‘shila oladi?",
+      "a": "Cheklov yo‘q va hech narsa to‘lanmaydi. Har bir telefon o‘z kartochkasini yaratadi, akkaunt kerak emas."
+    },
+    {
+      "q": "O‘z so‘zlarim bilan bingo kartochkalarini qanday yarataman?",
+      "a": "“O‘z so‘zlaringiz” tugmasini bosing, har qatorga bittadan kamida 9 ta so‘z yoki qisqa ibora yozing va “Kartochkalarni yaratish” tugmasini bosing. 25 ta va undan ko‘p bo‘lsa, kartochkalar 5 × 5 bo‘ladi."
+    },
+    {
+      "q": "Bingo kartochkalarini chop etsam bo‘ladimi?",
+      "a": "Ha. Nechta kerakligini tanlang va “Chop etish” tugmasini bosing. Har bir kartochka boshqacha va kodi bor, ular bilan birga tekshiruv varag‘i ham chiqadi."
+    },
+    {
+      "q": "Kimdadir rostdan bingo borligini qanday tekshiraman?",
+      "a": "“Kartochkani tekshirish” tugmasini bosing va uning kartochkasi ostidagi kodni yozing. Sahifa kartochkani ko‘rsatadi, siz e’lon qilgan raqamlarni belgilaydi va qator to‘lgan-to‘lmaganini aytadi."
+    },
+    {
+      "q": "O‘yin nimani saqlaydi?",
+      "a": "Raundingizni va kartochkalaringizni, faqat shu brauzerda. Havolada kartochka turi, sarlavha va so‘zlaringiz bor, ismlar esa yo‘q."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi o‘yin",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "resultShared": "Boshqotirma havolasi ulashishga tayyor.",
+    "print": "Chop etish",
+    "titleLabel": "Sarlavha (ixtiyoriy)",
+    "backToGame": "O‘yinga qaytish",
+    "processedLocally": "Havola ulashmasangiz, natijalar shu qurilmada qoladi.",
+    "undo": "Qaytarish",
+    "sound": "Ovoz",
+    "words": "So‘zlar",
+    "newRound": "Yangi o‘yin",
+    "check": "Tekshirish",
+    "gameName": "Bingo",
+    "cardKind": "Kartochkalar",
+    "ownWords": "O‘z so‘zlaringiz",
+    "call": "Chiqarish",
+    "auto": "Avto",
+    "yourCard": "Kartochkangiz",
+    "code": "Kartochka kodi",
+    "toGo": "Qoldi:",
+    "bingo": "Bingo!",
+    "twoLines": "Ikki qator!",
+    "fullCard": "To‘liq kartochka!",
+    "called": "Chiqqanlar",
+    "firstCall": "Birinchisini chiqarish uchun “Chiqarish” tugmasini bosing.",
+    "allCalled": "Hammasi chiqdi",
+    "share": "O‘yinchi taklif qilish",
+    "inviteNote": "Havolani ochgan har kim o‘z kartochkasini oladi.",
+    "checkCard": "Kartochkani tekshirish",
+    "notYet": "Hali bingo yo‘q.",
+    "badCode": "Kartochka kodi 5 ta harf va raqamdan iborat.",
+    "clearMarks": "Belgilarni o‘chirish",
+    "newCard": "Yangi kartochka",
+    "guestNote": "Eshitganingizda katakni bosing. “Bingo” deganingizda kartochka kodini ayting.",
+    "wordsHelp": "Kamida 9 ta, har qatorga bittadan.",
+    "makeCards": "Kartochkalarni yaratish",
+    "errorFew": "Yana so‘z qo‘shing. Kamida 9 ta kerak.",
+    "errorMany": "Bu juda ko‘p. Eng ko‘pi 75 ta so‘z.",
+    "errorLine": "Bu qator juda uzun yoki unda ishlatib bo‘lmaydigan belgilar bor:",
+    "howMany": "Chop etiladigan kartochkalar",
+    "free": "Bo‘sh",
+    "badLink": "Bu taklif havolasi buzilgan.",
+    "linkNote": "Havolada so‘zlaringiz bor. Havolasi bor har kim ularni o‘qiy oladi.",
+    "callList": "Tekshiruv varag‘i",
+    "boardLabel": "Bingo kartochkasi",
+    "changeWords": "So‘zlarni o‘zgartirish"
+  }
+}

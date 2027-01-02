@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Slepeno vārdu ballīšu spēle",
+  "title": "Bingo tiešsaistē: skaitļu izloze un kartītes drukāšanai",
+  "summary": "Izlozējiet 1–75, 1–90 vai savus vārdus. Nosūtiet vienu saiti, un katrs saņem savu kartīti.",
+  "description": "Bezmaksas bingo izloze un kartīšu veidotājs. Viena saite katram spēlētājam dod savu kartīti telefonā. 1–75, 1–90 vai savi vārdi, kartītes var arī izdrukāt.",
+  "keywords": "bingo, bingo tiešsaistē, bingo kartīšu ģenerators, bingo skaitļu izloze, bingo kartītes drukāšanai, bingo ar draugiem, izveidot bingo, bingo spēle",
+  "steps": [
+    "Izvēlieties 1–75, 1–90 vai savus vārdus.",
+    "Nosūtiet saiti. Katrs spēlētājs, kurš to atver, saņem savu kartīti un pieskaras lauciņiem.",
+    "Pieskarieties „Izlozēt”, lai izlozētu nākamo. Kad kāds sauc „Bingo”, pārbaudiet viņa kartīti pēc koda."
+  ],
+  "example": "Vadītājs izlozē N 42. Spēlētājs, kuram zem N ir 42, pieskaras šim skaitlim. Kad atzīmēti pieci lauciņi pēc kārtas, spēlētājs sauc „Bingo” un nosauc kartītes kodu, bet vadītājs to pārbauda.",
+  "faqs": [
+    {
+      "q": "Kā spēlēt bingo tiešsaistē ar draugiem?",
+      "a": "Atveriet šo lapu, pieskarieties „Uzaicināt spēlētājus” un nosūtiet saiti savai kompānijai. Katrs saņem kartīti savā tālrunī. Jūs nosaucat skaitļus klātienē vai videozvanā."
+    },
+    {
+      "q": "Cik spēlētāju var pievienoties?",
+      "a": "Ierobežojumu nav, un nekas nav jāmaksā. Katrs tālrunis pats izveido savu kartīti, un konts nav vajadzīgs."
+    },
+    {
+      "q": "Kā izveidot bingo kartītes ar saviem vārdiem?",
+      "a": "Pieskarieties „Savi vārdi”, ierakstiet vismaz 9 vārdus vai īsas frāzes, katru savā rindā, un pieskarieties „Izveidot kartītes”. No 25 un vairāk sanāk 5 × 5 kartītes."
+    },
+    {
+      "q": "Vai bingo kartītes var izdrukāt?",
+      "a": "Jā. Izvēlieties skaitu un pieskarieties „Drukāt”. Katra kartīte ir atšķirīga un ar kodu, un klāt ir vadītāja lapa."
+    },
+    {
+      "q": "Kā pārbaudīt, vai kādam tiešām ir bingo?",
+      "a": "Pieskarieties „Pārbaudīt kartīti” un ierakstiet kodu, kas ir zem viņa kartītes. Lapa parāda kartīti, atzīmē nosauktos skaitļus un pasaka, vai kāda rinda ir pilna."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Jūsu kārtu un kartītes, tikai šajā pārlūkā. Saitē ir kartīšu veids, nosaukums un jūsu vārdi, bet personvārdu tajā nav."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna spēle",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "resultShared": "Mīklas saite ir gatava kopīgošanai.",
+    "print": "Drukāt",
+    "titleLabel": "Nosaukums (nav obligāts)",
+    "backToGame": "Atpakaļ uz spēli",
+    "processedLocally": "Progress paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "undo": "Atsaukt",
+    "sound": "Skaņa",
+    "words": "Vārdi",
+    "newRound": "Jauna spēle",
+    "check": "Pārbaudīt",
+    "gameName": "Bingo",
+    "cardKind": "Kartītes",
+    "ownWords": "Savi vārdi",
+    "call": "Izlozēt",
+    "auto": "Automātiski",
+    "yourCard": "Jūsu kartīte",
+    "code": "Kartītes kods",
+    "toGo": "Vēl vajag:",
+    "bingo": "Bingo!",
+    "twoLines": "Divas rindas!",
+    "fullCard": "Pilna kartīte!",
+    "called": "Izlozētie",
+    "firstCall": "Pieskarieties „Izlozēt”, lai sāktu izlozi.",
+    "allCalled": "Viss izlozēts",
+    "share": "Uzaicināt spēlētājus",
+    "inviteNote": "Katrs, kurš atver saiti, saņem savu kartīti.",
+    "checkCard": "Pārbaudīt kartīti",
+    "notYet": "Bingo vēl nav.",
+    "badCode": "Kartītes kodā ir 5 burti un cipari.",
+    "clearMarks": "Noņemt atzīmes",
+    "newCard": "Jauna kartīte",
+    "guestNote": "Pieskarieties lauciņam, kad to izdzirdat. Saucot „Bingo”, nosauciet savas kartītes kodu.",
+    "wordsHelp": "Vismaz 9, katrs savā rindā.",
+    "makeCards": "Izveidot kartītes",
+    "errorFew": "Pievienojiet vēl vārdus. Vajag vismaz 9.",
+    "errorMany": "Par daudz. Lielākais skaits ir 75 vārdi.",
+    "errorLine": "Šī rinda ir pārāk gara vai satur neatļautas rakstzīmes:",
+    "howMany": "Drukājamo kartīšu skaits",
+    "free": "Brīvs",
+    "badLink": "Šī uzaicinājuma saite ir bojāta.",
+    "linkNote": "Saitē ir jūsu vārdi. Ikviens, kam tā ir, var tos izlasīt.",
+    "callList": "Vadītāja lapa",
+    "boardLabel": "Bingo kartīte",
+    "changeWords": "Mainīt vārdus"
+  }
+}

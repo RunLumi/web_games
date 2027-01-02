@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Tajna zabava riječi",
+  "title": "Bingo online: izvlačenje brojeva i kartice za printanje",
+  "summary": "Izvlačite 1–75, 1–90 ili svoje riječi. Pošaljite jedan link i svako dobija svoju karticu.",
+  "description": "Besplatno izvlačenje i kartice za bingo. Jedan link daje svakom igraču njegovu karticu na telefonu. 1–75, 1–90 ili svoje riječi, kartice možete i odštampati.",
+  "keywords": "bingo, bingo online, generator bingo kartica, izvlačenje bingo brojeva, bingo kartice za štampanje, bingo s prijateljima, vlastiti bingo, pravljenje bingo kartica",
+  "steps": [
+    "Izaberite 1–75, 1–90 ili svoje riječi.",
+    "Pošaljite link. Svaki igrač koji ga otvori dobija svoju karticu i dodiruje polja.",
+    "Dodirnite „Izvuci“ za sljedeće izvlačenje. Kad neko vikne „Bingo“, provjerite njegovu karticu po kodu."
+  ],
+  "example": "Voditelj izvuče N 42. Igrač koji ima 42 pod N dodirne taj broj. Kad ima pet označenih polja u nizu, vikne „Bingo“ i kaže kod kartice, a voditelj je provjeri.",
+  "faqs": [
+    {
+      "q": "Kako igrati bingo online s prijateljima?",
+      "a": "Otvorite ovu stranicu, dodirnite „Pozovi igrače“ i pošaljite link svom društvu. Svako dobija karticu na svom telefonu. Brojeve prozivate vi, uživo ili preko videopoziva."
+    },
+    {
+      "q": "Koliko se igrača može pridružiti?",
+      "a": "Nema ograničenja i ništa se ne plaća. Svaki telefon sam napravi svoju karticu i račun nije potreban."
+    },
+    {
+      "q": "Kako napraviti bingo kartice sa svojim riječima?",
+      "a": "Dodirnite „Vaše riječi“, upišite najmanje 9 riječi ili kratkih izraza, po jedno u svaki red, i dodirnite „Napravi kartice“. S 25 ili više dobijaju se kartice 5 × 5."
+    },
+    {
+      "q": "Mogu li odštampati bingo kartice?",
+      "a": "Da. Izaberite koliko ih želite i dodirnite „Štampaj“. Svaka kartica je drugačija i ima kod, a uz njih dolazi i spisak za izvlačenje."
+    },
+    {
+      "q": "Kako provjeriti da li neko stvarno ima bingo?",
+      "a": "Dodirnite „Provjeri karticu“ i upišite kod ispod njegove kartice. Stranica prikaže karticu, označi izvučene brojeve i kaže da li je neki red potpun."
+    },
+    {
+      "q": "Šta igra sprema?",
+      "a": "Vašu rundu i kartice, samo u ovom pregledniku. Link sadrži vrstu kartica, naslov i vaše riječi, a imena ne."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova igra",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "resultShared": "Link zagonetke je spreman.",
+    "print": "Štampaj",
+    "titleLabel": "Naslov (nije obavezno)",
+    "backToGame": "Nazad na igru",
+    "processedLocally": "Napredak ostaje na ovom uređaju, osim ako podijeliš link.",
+    "undo": "Vrati",
+    "sound": "Zvuk",
+    "words": "Riječi",
+    "newRound": "Nova igra",
+    "check": "Provjeri",
+    "gameName": "Bingo",
+    "cardKind": "Kartice",
+    "ownWords": "Vaše riječi",
+    "call": "Izvuci",
+    "auto": "Automatski",
+    "yourCard": "Vaša kartica",
+    "code": "Kod kartice",
+    "toGo": "Još treba:",
+    "bingo": "Bingo!",
+    "twoLines": "Dva reda!",
+    "fullCard": "Puna kartica!",
+    "called": "Izvučeno",
+    "firstCall": "Dodirnite „Izvuci“ za prvo izvlačenje.",
+    "allCalled": "Sve je izvučeno",
+    "share": "Pozovi igrače",
+    "inviteNote": "Svako ko otvori link dobija svoju karticu.",
+    "checkCard": "Provjeri karticu",
+    "notYet": "Još nema binga.",
+    "badCode": "Kod kartice ima 5 slova i cifara.",
+    "clearMarks": "Obriši oznake",
+    "newCard": "Nova kartica",
+    "guestNote": "Dodirnite polje kad ga čujete. Kad viknete „Bingo“, recite kod svoje kartice.",
+    "wordsHelp": "Najmanje 9, po jedna u svaki red.",
+    "makeCards": "Napravi kartice",
+    "errorFew": "Dodajte još riječi. Najmanje ih mora biti 9.",
+    "errorMany": "To je previše. Najviše je 75 riječi.",
+    "errorLine": "Ovaj red je predug ili sadrži nedozvoljene znakove:",
+    "howMany": "Broj kartica za štampanje",
+    "free": "Gratis",
+    "badLink": "Ovaj link s pozivnicom je oštećen.",
+    "linkNote": "Link sadrži vaše riječi. Može ih pročitati svako ko ga ima.",
+    "callList": "Spisak za izvlačenje",
+    "boardLabel": "Bingo kartica",
+    "changeWords": "Promijeni riječi"
+  }
+}

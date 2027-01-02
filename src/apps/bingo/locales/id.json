@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Game pesta dan oper perangkat",
+  "title": "Pemanggil Bingo dan Pembuat Kartu: Main Online atau Cetak",
+  "summary": "Panggil 1–75, 1–90, atau kata buatanmu. Kirim satu tautan dan semua dapat kartu sendiri.",
+  "description": "Pemanggil bingo dan pembuat kartu gratis. Satu tautan memberi tiap pemain kartu sendiri di ponsel. Pakai 1–75, 1–90, atau kata sendiri, atau cetak kartu.",
+  "keywords": "bingo online, pembuat kartu bingo, pemanggil angka bingo, main bingo bersama teman, cetak kartu bingo, bingo custom, bingo virtual",
+  "steps": [
+    "Pilih 1–75, 1–90, atau kata sendiri.",
+    "Kirim tautannya. Setiap pemain yang membukanya mendapat kartu sendiri dan mengetuk kotaknya.",
+    "Ketuk “Panggil” untuk yang berikutnya. Saat ada yang berseru “Bingo”, cek kartunya lewat kodenya."
+  ],
+  "example": "Pemanggil mengundi N 42. Pemain yang punya 42 di bawah N mengetuknya. Saat lima kotak sebaris sudah ditandai, pemain berseru “Bingo” dan menyebut kode kartunya, lalu pemanggil mengeceknya.",
+  "faqs": [
+    {
+      "q": "Bagaimana cara main bingo online bersama teman?",
+      "a": "Buka halaman ini, ketuk “Undang pemain”, lalu kirim tautannya ke grup. Tiap orang mendapat kartu di ponselnya sendiri. Kamu menyebut angkanya, langsung atau lewat panggilan video."
+    },
+    {
+      "q": "Berapa banyak pemain yang bisa ikut?",
+      "a": "Tidak ada batas dan tidak perlu bayar. Setiap ponsel membuat kartunya sendiri, dan tidak perlu akun."
+    },
+    {
+      "q": "Bagaimana cara membuat kartu bingo dengan kata sendiri?",
+      "a": "Ketuk “Kata sendiri”, ketik minimal 9 kata atau frasa pendek, satu di tiap baris, lalu ketuk “Buat kartu”. Dengan 25 atau lebih, kartunya berukuran 5 × 5."
+    },
+    {
+      "q": "Bisakah kartu bingo dicetak?",
+      "a": "Bisa. Pilih jumlahnya lalu ketuk “Cetak”. Setiap kartu berbeda dan punya kode, disertai lembar panggil."
+    },
+    {
+      "q": "Bagaimana cara mengecek apakah seseorang benar-benar bingo?",
+      "a": "Ketuk “Cek kartu” dan ketik kode di bawah kartunya. Halaman menampilkan kartu itu, menandai angka yang sudah kamu panggil, dan memberi tahu apakah ada garis yang lengkap."
+    },
+    {
+      "q": "Apa yang disimpan oleh gim ini?",
+      "a": "Ronde dan kartumu, hanya di peramban ini. Tautannya memuat jenis kartu, judul, dan kata-katamu, tanpa nama siapa pun."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "newGame": "Gim baru",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "resultShared": "Tautan teka-tekimu siap.",
+    "print": "Cetak",
+    "titleLabel": "Judul (opsional)",
+    "backToGame": "Kembali ke permainan",
+    "processedLocally": "Kemajuanmu tetap di perangkat ini kecuali kamu membagikan tautan.",
+    "undo": "Urungkan",
+    "sound": "Suara",
+    "words": "Kata",
+    "newRound": "Gim baru",
+    "check": "Periksa",
+    "gameName": "Bingo",
+    "cardKind": "Jenis kartu",
+    "ownWords": "Kata sendiri",
+    "call": "Panggil",
+    "auto": "Otomatis",
+    "yourCard": "Kartumu",
+    "code": "Kode kartu",
+    "toGo": "Kurang:",
+    "bingo": "Bingo!",
+    "twoLines": "Dua garis!",
+    "fullCard": "Kartu penuh!",
+    "called": "Sudah disebut",
+    "firstCall": "Ketuk “Panggil” untuk mengundi yang pertama.",
+    "allCalled": "Semua sudah disebut",
+    "share": "Undang pemain",
+    "inviteNote": "Setiap orang yang membuka tautan mendapat kartu sendiri.",
+    "checkCard": "Cek kartu",
+    "notYet": "Belum bingo.",
+    "badCode": "Kode kartu terdiri dari 5 huruf dan angka.",
+    "clearMarks": "Hapus tanda",
+    "newCard": "Kartu baru",
+    "guestNote": "Ketuk kotaknya saat kamu mendengarnya. Saat berseru “Bingo”, sebutkan kode kartumu.",
+    "wordsHelp": "Minimal 9, satu di tiap baris.",
+    "makeCards": "Buat kartu",
+    "errorFew": "Tambahkan kata. Paling sedikit 9.",
+    "errorMany": "Terlalu banyak. Paling banyak 75 kata.",
+    "errorLine": "Baris ini terlalu panjang atau berisi karakter yang tidak bisa dipakai:",
+    "howMany": "Jumlah kartu dicetak",
+    "free": "Bebas",
+    "badLink": "Tautan undangan ini rusak.",
+    "linkNote": "Tautan ini berisi kata-katamu. Siapa pun yang memilikinya bisa membacanya.",
+    "callList": "Lembar panggil",
+    "boardLabel": "Kartu bingo",
+    "changeWords": "Ubah kata"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Gêm barti geiriau cyfrinachol",
+  "title": "Bingo Ar-lein: Galw Rhifau a Chardiau Bingo i'w Hargraffu",
+  "summary": "Galwch 1–75, 1–90 neu eich geiriau eich hun. Anfonwch un ddolen a chaiff pawb ei gerdyn ei hun.",
+  "description": "Galwr bingo a chrëwr cardiau am ddim. Un ddolen sy'n rhoi cerdyn i bob chwaraewr ar ei ffôn. 1–75, 1–90 neu eich geiriau, neu argraffwch y cardiau.",
+  "keywords": "bingo, cardiau bingo, bingo ar-lein, bingo ar-lein gyda ffrindiau, cardiau bingo i'w hargraffu, galwr bingo, creu bingo, bingo rhithwir",
+  "steps": [
+    "Dewiswch 1–75, 1–90 neu eich geiriau eich hun.",
+    "Anfonwch y ddolen. Mae pob chwaraewr sy'n ei hagor yn cael ei gerdyn ei hun ac yn tapio'r sgwariau.",
+    "Tapiwch ‘Galw’ ar gyfer y nesaf. Pan fydd rhywun yn dweud ‘Bingo’, gwiriwch ei gerdyn yn ôl y cod."
+  ],
+  "example": "Mae'r galwr yn tynnu N 42. Mae chwaraewr sydd â 42 o dan N yn ei dapio. Pan fydd pum sgwâr mewn rhes wedi'u marcio, mae'r chwaraewr yn galw ‘Bingo’ ac yn dweud cod y cerdyn, ac mae'r galwr yn ei wirio.",
+  "faqs": [
+    {
+      "q": "Sut mae chwarae bingo ar-lein gyda ffrindiau?",
+      "a": "Agorwch y dudalen hon, tapiwch ‘Gwahodd chwaraewyr’ ac anfonwch y ddolen at eich grŵp. Mae pob un yn cael cerdyn ar ei ffôn ei hun. Chi sy'n galw'r rhifau, yn y fan a'r lle neu ar alwad fideo."
+    },
+    {
+      "q": "Faint o chwaraewyr all ymuno?",
+      "a": "Does dim terfyn a dim byd i'w dalu. Mae pob ffôn yn creu ei gerdyn ei hun, a does dim angen cyfrif."
+    },
+    {
+      "q": "Sut mae creu cardiau bingo gyda fy ngeiriau fy hun?",
+      "a": "Tapiwch ‘Eich geiriau’, teipiwch o leiaf 9 gair neu ymadrodd byr, un ar bob llinell, a thapiwch ‘Creu'r cardiau’. Mae 25 neu fwy yn rhoi cardiau 5 × 5."
+    },
+    {
+      "q": "A allaf argraffu cardiau bingo?",
+      "a": "Gallwch. Dewiswch faint a thapiwch ‘Argraffu’. Mae pob cerdyn yn wahanol ac mae cod arno, ac mae taflen y galwr yn dod gyda nhw."
+    },
+    {
+      "q": "Sut mae gwirio a oes gan rywun bingo go iawn?",
+      "a": "Tapiwch ‘Gwirio cerdyn’ a theipiwch y cod sydd o dan ei gerdyn. Mae'r dudalen yn dangos y cerdyn, yn marcio'r rhifau rydych wedi'u galw ac yn dweud a yw llinell yn gyflawn."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Eich rownd a'ch cardiau, yn y porwr hwn yn unig. Mae'r ddolen yn cynnwys y math o gardiau, teitl a'ch geiriau, a dim enwau."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Gêm newydd",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "resultShared": "Mae dolen eich pos yn barod.",
+    "print": "Argraffu",
+    "titleLabel": "Teitl (dewisol)",
+    "backToGame": "Yn ôl i'r gêm",
+    "processedLocally": "Mae eich cynnydd yn aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "undo": "Dadwneud",
+    "sound": "Sain",
+    "words": "Geiriau",
+    "newRound": "Gêm newydd",
+    "check": "Gwirio",
+    "gameName": "Bingo",
+    "cardKind": "Cardiau",
+    "ownWords": "Eich geiriau",
+    "call": "Galw",
+    "auto": "Awto",
+    "yourCard": "Eich cerdyn",
+    "code": "Cod y cerdyn",
+    "toGo": "Ar ôl:",
+    "bingo": "Bingo!",
+    "twoLines": "Dwy linell!",
+    "fullCard": "Cerdyn llawn!",
+    "called": "Wedi'u galw",
+    "firstCall": "Tapiwch ‘Galw’ i dynnu'r un cyntaf.",
+    "allCalled": "Pob un wedi'i alw",
+    "share": "Gwahodd chwaraewyr",
+    "inviteNote": "Mae pawb sy'n agor y ddolen yn cael ei gerdyn ei hun.",
+    "checkCard": "Gwirio cerdyn",
+    "notYet": "Dim bingo eto.",
+    "badCode": "Mae gan god cerdyn 5 nod: llythrennau a rhifau.",
+    "clearMarks": "Clirio'r marciau",
+    "newCard": "Cerdyn newydd",
+    "guestNote": "Tapiwch sgwâr pan fyddwch yn ei glywed. Wrth alw ‘Bingo’, dywedwch god eich cerdyn.",
+    "wordsHelp": "O leiaf 9, un ar bob llinell.",
+    "makeCards": "Creu'r cardiau",
+    "errorFew": "Ychwanegwch ragor o eiriau. 9 yw'r lleiaf.",
+    "errorMany": "Mae hynny'n ormod. 75 gair yw'r mwyaf.",
+    "errorLine": "Mae'r llinell hon yn rhy hir neu mae ynddi nodau na ellir eu defnyddio:",
+    "howMany": "Cardiau i'w hargraffu",
+    "free": "Rhydd",
+    "badLink": "Mae'r ddolen wahodd hon wedi torri.",
+    "linkNote": "Mae'r ddolen yn cynnwys eich geiriau. Gall unrhyw un sydd â hi eu darllen.",
+    "callList": "Taflen y galwr",
+    "boardLabel": "Cerdyn bingo",
+    "changeWords": "Newid y geiriau"
+  }
+}

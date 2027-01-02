@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Ezkutuko hitz-festa jokoa",
+  "title": "Bingo online: zenbakiak atera eta txartelak sortu edo inprimatu",
+  "summary": "Atera 1–75, 1–90 edo zure hitzak. Bidali esteka bat eta bakoitzak bere txartela jasoko du.",
+  "description": "Doako bingo-bonboa eta txartel-sortzailea. Esteka batekin jokalari bakoitzak bere txartela du mugikorrean. 1–75, 1–90, zure hitzak edo inprimatu txartelak.",
+  "keywords": "bingo, bingo txartel sortzailea, bingo zenbakiak atera, bingo online lagunekin, bingo txartelak inprimatzeko, bingo pertsonalizatua, bingo birtuala",
+  "steps": [
+    "Aukeratu 1–75, 1–90 edo zure hitzak.",
+    "Bidali esteka. Irekitzen duen jokalari bakoitzak bere txartela jasotzen du eta laukiak sakatzen ditu.",
+    "Sakatu «Atera» hurrengorako. Norbaitek «Bingo» esaten duenean, egiaztatu haren txartela kodearen bidez."
+  ],
+  "example": "Zenbakiak kantatzen dituenak N 42 ateratzen du. N azpian 42 duen jokalariak sakatu egiten du. Bost lauki jarraian markatuta daudenean, jokalariak «Bingo» oihukatzen du eta txartel-kodea esaten du, eta kantatzaileak egiaztatu egiten du.",
+  "faqs": [
+    {
+      "q": "Nola jokatu bingora online lagunekin?",
+      "a": "Ireki orri hau, sakatu «Gonbidatu jokalariak» eta bidali esteka zure taldeari. Bakoitzak txartel bat jasoko du bere telefonoan. Zuk kantatzen dituzu zenbakiak, aurrez aurre edo bideodei batean."
+    },
+    {
+      "q": "Zenbat jokalari sar daitezke?",
+      "a": "Ez dago mugarik eta ez da ezer ordaindu behar. Telefono bakoitzak bere txartela sortzen du, eta ez da konturik behar."
+    },
+    {
+      "q": "Nola egin bingo-txartelak nire hitzekin?",
+      "a": "Sakatu «Zure hitzak», idatzi gutxienez 9 hitz edo esaldi labur, bat lerro bakoitzean, eta sakatu «Sortu txartelak». 25 edo gehiagorekin 5 × 5 tamainako txartelak ateratzen dira."
+    },
+    {
+      "q": "Inprima ditzaket bingo-txartelak?",
+      "a": "Bai. Aukeratu zenbat nahi dituzun eta sakatu «Inprimatu». Txartel bakoitza desberdina da eta kode bat du, eta haiekin batera kontrol-orri bat dator."
+    },
+    {
+      "q": "Nola egiaztatu norbaitek benetan bingoa duen?",
+      "a": "Sakatu «Egiaztatu txartel bat» eta idatzi haren txartelaren azpiko kodea. Orriak txartela erakusten du, kantatu dituzun zenbakiak markatzen ditu eta lerro bat osorik dagoen esaten du."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure partida eta zure txartelak, nabigatzaile honetan bakarrik. Estekak txartel mota, izenburu bat eta zure hitzak ditu, eta izenik ez."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "newGame": "Joko berria",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "resultShared": "Zure puzzle-esteka prest dago.",
+    "print": "Inprimatu",
+    "titleLabel": "Izenburua (aukerakoa)",
+    "backToGame": "Itzuli jokora",
+    "processedLocally": "Zure aurrerapena gailu honetan geratzen da, esteka bat partekatu ezean.",
+    "undo": "Desegin",
+    "sound": "Soinua",
+    "words": "Hitzak",
+    "newRound": "Joko berria",
+    "check": "Egiaztatu",
+    "gameName": "Bingo",
+    "cardKind": "Txartelak",
+    "ownWords": "Zure hitzak",
+    "call": "Atera",
+    "auto": "Automatikoa",
+    "yourCard": "Zure txartela",
+    "code": "Txartel-kodea",
+    "toGo": "Falta:",
+    "bingo": "Bingo!",
+    "twoLines": "Bi lerro!",
+    "fullCard": "Txartel osoa!",
+    "called": "Ateratakoak",
+    "firstCall": "Sakatu «Atera» lehena ateratzeko.",
+    "allCalled": "Denak atera dira",
+    "share": "Gonbidatu jokalariak",
+    "inviteNote": "Esteka irekitzen duen bakoitzak bere txartela jasotzen du.",
+    "checkCard": "Egiaztatu txartel bat",
+    "notYet": "Oraindik ez dago bingorik.",
+    "badCode": "Txartel-kodeak 5 letra eta zenbaki ditu.",
+    "clearMarks": "Ezabatu markak",
+    "newCard": "Txartel berria",
+    "guestNote": "Sakatu lauki bat entzuten duzunean. «Bingo» oihukatzean, esan zure txartel-kodea.",
+    "wordsHelp": "Gutxienez 9, bat lerro bakoitzean.",
+    "makeCards": "Sortu txartelak",
+    "errorFew": "Gehitu hitz gehiago. Gutxienez 9 behar dira.",
+    "errorMany": "Gehiegi da. Gehienez 75 hitz izan daitezke.",
+    "errorLine": "Lerro hau luzeegia da edo erabili ezin diren karaktereak ditu:",
+    "howMany": "Inprimatzeko txartelak",
+    "free": "Libre",
+    "badLink": "Gonbidapen-esteka hau hondatuta dago.",
+    "linkNote": "Estekak zure hitzak ditu. Esteka duen edonork irakur ditzake.",
+    "callList": "Kontrol-orria",
+    "boardLabel": "Bingo-txartela",
+    "changeWords": "Aldatu hitzak"
+  }
+}

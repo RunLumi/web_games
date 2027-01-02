@@ -1,0 +1,97 @@
+{
+  "name": "Bingó",
+  "categoryName": "Leyniorðaflokksleikur",
+  "title": "Bingó á netinu: dragðu tölur og prentaðu bingóspjöld",
+  "summary": "Dragðu 1–75, 1–90 eða þín eigin orð. Sendu einn tengil og allir fá sitt eigið spjald.",
+  "description": "Ókeypis bingódráttur og spjaldasmiður. Einn tengill gefur hverjum leikmanni eigið spjald í símann. 1–75, 1–90 eða eigin orð, eða prentaðu spjöldin.",
+  "keywords": "bingó, bingóspjöld, bingó á netinu, bingó með vinum, bingóspjöld til að prenta, búa til bingó, bingó útdráttur, rafrænt bingó",
+  "steps": [
+    "Veldu 1–75, 1–90 eða þín eigin orð.",
+    "Sendu tengilinn. Hver leikmaður sem opnar hann fær sitt eigið spjald og ýtir á reitina.",
+    "Ýttu á „Draga“ fyrir næsta drátt. Þegar einhver segir „Bingó“ athugarðu spjaldið með kóðanum."
+  ],
+  "example": "Stjórnandinn dregur N 42. Leikmaður sem er með 42 undir N ýtir á töluna. Þegar fimm reitir í röð eru merktir kallar leikmaðurinn „Bingó“ og segir kóðann á spjaldinu, og stjórnandinn athugar hann.",
+  "faqs": [
+    {
+      "q": "Hvernig spila ég bingó á netinu með vinum?",
+      "a": "Opnaðu þessa síðu, ýttu á „Bjóða leikmönnum“ og sendu hópnum tengilinn. Hver og einn fær spjald í eigin síma. Þú lest upp tölurnar, á staðnum eða í myndsímtali."
+    },
+    {
+      "q": "Hversu margir geta verið með?",
+      "a": "Það eru engin mörk og ekkert að borga. Hver sími býr til sitt eigið spjald og engan reikning þarf."
+    },
+    {
+      "q": "Hvernig bý ég til bingóspjöld með eigin orðum?",
+      "a": "Ýttu á „Þín orð“, skrifaðu að minnsta kosti 9 orð eða stuttar setningar, eitt í hverja línu, og ýttu á „Búa til spjöldin“. Með 25 eða fleiri verða spjöldin 5 × 5."
+    },
+    {
+      "q": "Get ég prentað bingóspjöld?",
+      "a": "Já. Veldu fjölda og ýttu á „Prenta“. Engin tvö spjöld eru eins, hvert spjald hefur kóða og útdráttarblað fylgir með."
+    },
+    {
+      "q": "Hvernig athuga ég hvort einhver sé í raun með bingó?",
+      "a": "Ýttu á „Athuga spjald“ og sláðu inn kóðann undir spjaldinu. Síðan sýnir spjaldið, merkir tölurnar sem þú hefur lesið upp og segir hvort röð sé full."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Umferðina þína og spjöldin þín, aðeins í þessum vafra. Tengillinn geymir tegund spjaldanna, titil og orðin þín, en engin nöfn."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "newGame": "Nýr leikur",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "resultShared": "Gátutengillinn þinn er tilbúinn.",
+    "print": "Prenta",
+    "titleLabel": "Titill (valfrjálst)",
+    "backToGame": "Aftur í leikinn",
+    "processedLocally": "Framvindan þín helst á þessu tæki nema þú deilir hlekk.",
+    "undo": "Afturkalla",
+    "sound": "Hljóð",
+    "words": "Orð",
+    "newRound": "Nýr leikur",
+    "check": "Athuga",
+    "gameName": "Bingó",
+    "cardKind": "Spjöld",
+    "ownWords": "Þín orð",
+    "call": "Draga",
+    "auto": "Sjálfvirkt",
+    "yourCard": "Spjaldið þitt",
+    "code": "Kóði spjalds",
+    "toGo": "Eftir:",
+    "bingo": "Bingó!",
+    "twoLines": "Tvær raðir!",
+    "fullCard": "Fullt spjald!",
+    "called": "Dregið",
+    "firstCall": "Ýttu á „Draga“ til að hefja dráttinn.",
+    "allCalled": "Allt dregið",
+    "share": "Bjóða leikmönnum",
+    "inviteNote": "Allir sem opna tengilinn fá sitt eigið spjald.",
+    "checkCard": "Athuga spjald",
+    "notYet": "Ekkert bingó enn.",
+    "badCode": "Kóði spjalds er 5 bókstafir og tölustafir.",
+    "clearMarks": "Hreinsa merkingar",
+    "newCard": "Nýtt spjald",
+    "guestNote": "Ýttu á reit þegar þú heyrir hann. Þegar þú kallar „Bingó“ skaltu segja kóðann á spjaldinu þínu.",
+    "wordsHelp": "Að minnsta kosti 9, eitt í hverja línu.",
+    "makeCards": "Búa til spjöldin",
+    "errorFew": "Bættu við fleiri orðum. Það þarf minnst 9.",
+    "errorMany": "Þetta er of mikið. Mest mega vera 75 orð.",
+    "errorLine": "Þessi lína er of löng eða inniheldur stafi sem ekki er hægt að nota:",
+    "howMany": "Spjöld til að prenta",
+    "free": "Frítt",
+    "badLink": "Þessi boðstengill er skemmdur.",
+    "linkNote": "Tengillinn inniheldur orðin þín. Allir sem hafa hann geta lesið þau.",
+    "callList": "Útdráttarblað",
+    "boardLabel": "Bingóspjald",
+    "changeWords": "Breyta orðunum"
+  }
+}

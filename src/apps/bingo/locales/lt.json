@@ -1,0 +1,97 @@
+{
+  "name": "Bingo",
+  "categoryName": "Slaptas žodžių vakarėlio žaidimas",
+  "title": "Bingo internete: skaičių traukimas ir kortelės spausdinimui",
+  "summary": "Traukite 1–75, 1–90 ar savo žodžius. Nusiųskite vieną nuorodą ir kiekvienas gaus savo kortelę.",
+  "description": "Nemokamas bingo traukimas. Viena nuoroda kiekvienam duoda savo kortelę telefone. 1–75, 1–90 ar savi žodžiai, korteles galima ir atsispausdinti.",
+  "keywords": "bingo, bingo internete, bingo kortelių generatorius, bingo skaičių generatorius, bingo kortelės spausdinimui, bingo su draugais, sukurti bingo, bingo žaidimas",
+  "steps": [
+    "Pasirinkite 1–75, 1–90 arba savo žodžius.",
+    "Nusiųskite nuorodą. Kiekvienas ją atidaręs žaidėjas gauna savo kortelę ir liečia langelius.",
+    "Palieskite „Traukti“, kad ištrauktumėte kitą. Kai kas nors sušunka „Bingo“, patikrinkite jo kortelę pagal kodą."
+  ],
+  "example": "Vedantysis ištraukia N 42. Žaidėjas, turintis 42 po N, paliečia šį skaičių. Pažymėjęs penkis langelius iš eilės, jis sušunka „Bingo“ ir pasako kortelės kodą, o vedantysis ją patikrina.",
+  "faqs": [
+    {
+      "q": "Kaip žaisti bingo internete su draugais?",
+      "a": "Atverkite šį puslapį, palieskite „Pakviesti žaidėjus“ ir nusiųskite nuorodą savo kompanijai. Kiekvienas gauna kortelę savo telefone. Jūs skelbiate skaičius gyvai arba per vaizdo skambutį."
+    },
+    {
+      "q": "Kiek žaidėjų gali prisijungti?",
+      "a": "Apribojimų nėra ir mokėti nereikia. Kiekvienas telefonas pats sukuria savo kortelę, paskyros nereikia."
+    },
+    {
+      "q": "Kaip sukurti bingo korteles su savo žodžiais?",
+      "a": "Palieskite „Savi žodžiai“, įrašykite bent 9 žodžius ar trumpas frazes, po vieną eilutėje, ir palieskite „Sukurti korteles“. Iš 25 ar daugiau gaunamos 5 × 5 kortelės."
+    },
+    {
+      "q": "Ar galima atsispausdinti bingo korteles?",
+      "a": "Taip. Pasirinkite, kiek jų reikia, ir palieskite „Spausdinti“. Kiekviena kortelė skirtinga ir turi kodą, o kartu pateikiamas vedančiojo lapas."
+    },
+    {
+      "q": "Kaip patikrinti, ar kas nors tikrai turi bingo?",
+      "a": "Palieskite „Tikrinti kortelę“ ir įveskite kodą, esantį po žaidėjo kortele. Puslapis parodo kortelę, pažymi paskelbtus skaičius ir pasako, ar yra pilna eilė."
+    },
+    {
+      "q": "Ką žaidimas išsaugo?",
+      "a": "Jūsų raundą ir korteles, tik šioje naršyklėje. Nuorodoje yra kortelių rūšis, pavadinimas ir jūsų žodžiai, bet jokių vardų."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "newGame": "Naujas žaidimas",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "resultShared": "Galvosūkio nuoroda paruošta bendrinti.",
+    "print": "Spausdinti",
+    "titleLabel": "Pavadinimas (neprivaloma)",
+    "backToGame": "Atgal į žaidimą",
+    "processedLocally": "Pažanga lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
+    "undo": "Atšaukti",
+    "sound": "Garsas",
+    "words": "Žodžiai",
+    "newRound": "Naujas žaidimas",
+    "check": "Tikrinti",
+    "gameName": "Bingo",
+    "cardKind": "Kortelės",
+    "ownWords": "Savi žodžiai",
+    "call": "Traukti",
+    "auto": "Automatiškai",
+    "yourCard": "Jūsų kortelė",
+    "code": "Kortelės kodas",
+    "toGo": "Trūksta:",
+    "bingo": "Bingo!",
+    "twoLines": "Dvi eilės!",
+    "fullCard": "Visa kortelė!",
+    "called": "Ištraukta",
+    "firstCall": "Palieskite „Traukti“ ir pradėkite traukti.",
+    "allCalled": "Viskas ištraukta",
+    "share": "Pakviesti žaidėjus",
+    "inviteNote": "Kiekvienas, atidaręs nuorodą, gauna savo kortelę.",
+    "checkCard": "Tikrinti kortelę",
+    "notYet": "Bingo dar nėra.",
+    "badCode": "Kortelės kodą sudaro 5 raidės ir skaitmenys.",
+    "clearMarks": "Nuimti žymas",
+    "newCard": "Nauja kortelė",
+    "guestNote": "Kai paskelbiamas jūsų langelis, palieskite jį. Šaukdami „Bingo“, pasakykite savo kortelės kodą.",
+    "wordsHelp": "Bent 9, po vieną eilutėje.",
+    "makeCards": "Sukurti korteles",
+    "errorFew": "Pridėkite daugiau žodžių. Reikia bent 9.",
+    "errorMany": "Per daug. Daugiausia 75 žodžiai.",
+    "errorLine": "Ši eilutė per ilga arba joje yra neleistinų simbolių:",
+    "howMany": "Kiek kortelių spausdinti",
+    "free": "Laisvas",
+    "badLink": "Ši kvietimo nuoroda sugadinta.",
+    "linkNote": "Nuorodoje yra jūsų žodžiai. Kiekvienas, kas ją turi, gali juos perskaityti.",
+    "callList": "Vedančiojo lapas",
+    "boardLabel": "Bingo kortelė",
+    "changeWords": "Keisti žodžius"
+  }
+}

@@ -270,6 +270,16 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
   },
 
   {
+    slug: 'bingo',
+    replay: 'New round',
+    finish: async (page) => {
+      for (let call = 0; call < 75; call++) await page.locator('.bingo-caller .is-main').click();
+      for (const at of [0, 1, 2, 3, 4]) {
+        await page.locator(`.bingo-mine [data-square="${at}"]`).click();
+      }
+    },
+  },
+  {
     slug: 'number-path',
     replay: 'New puzzle',
     finish: async (page) => {
