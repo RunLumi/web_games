@@ -111,7 +111,9 @@ test('after a daily puzzle the next open ones are offered, then other games', ()
   ];
   const names = (isDaily: boolean, done: string[]) =>
     pickNextGames(next, isDaily, (slug) => done.includes(slug)).map(({ name }) => name);
-  assert.deepEqual(names(false, []), ['A', 'B']);
+  // A finished free puzzle leads to the daily ones too, whatever is done today.
+  assert.deepEqual(names(false, []), ['A', 'B', 'Daily puzzles']);
+  assert.deepEqual(names(false, ['kakuro', 'hashi', 'futoshiki']), ['A', 'B', 'Daily puzzles']);
   assert.deepEqual(names(true, ['kakuro']), ['H', 'F', 'Daily puzzles']);
   assert.deepEqual(names(true, ['kakuro', 'hashi']), ['F', 'A', 'Daily puzzles']);
   assert.deepEqual(names(true, ['kakuro', 'hashi', 'futoshiki']), ['A', 'B', 'Daily puzzles']);

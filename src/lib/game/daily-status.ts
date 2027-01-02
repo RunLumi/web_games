@@ -61,7 +61,8 @@ const OFFERED = 2;
 
 /**
  * What to offer when a round ends. After a daily puzzle these are daily puzzles that still wait
- * today, then other games, and last the page with all of them.
+ * today, then other games. Last comes the page with all of them, after a free puzzle too, so that
+ * a player learns there is something new tomorrow. Only games with a daily puzzle are given it.
  */
 export function pickNextGames(
   games: readonly NextGame[],
@@ -69,11 +70,11 @@ export function pickNextGames(
   isDone: (slug: string) => boolean,
 ): NextGame[] {
   const others = games.filter(({ daily }) => !daily);
-  if (!isDaily) return others;
+  const all = games.filter(({ daily }) => daily === 'all');
+  if (!isDaily) return [...others, ...all];
   const waiting = games.filter(({ daily }) => daily && daily !== 'all' && !isDone(daily));
   // The same game must not appear twice, once for today's puzzle and once for any other.
   const isWaiting = ({ href }: NextGame) => waiting.some((game) => game.href === href + DAILY_HASH);
   const rest = others.filter((game) => !isWaiting(game));
-  const all = games.filter(({ daily }) => daily === 'all');
   return [...[...waiting, ...rest].slice(0, OFFERED), ...all];
 }

@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { test, expect, type Page } from '@playwright/test';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
@@ -387,7 +388,12 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
   },
 ];
 
+/** The English page of these also leads to the page with all daily puzzles. */
+const hasDaily = (slug: string) =>
+  /dailyIn: ('all'|\[[^\]]*'en')/.test(readFileSync(`src/apps/${slug}/meta.ts`, 'utf8'));
+
 for (const { slug, finish, replay } of rounds) {
+  const offered = hasDaily(slug) ? 3 : 2;
   test(`${slug} offers other games only when a round ends`, async ({ page }) => {
     const errors: string[] = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -396,7 +402,9 @@ for (const { slug, finish, replay } of rounds) {
     const links = page.locator('.workbench .next-games a');
     await expect(links).toHaveCount(0);
     await finish(page);
-    await expect(links).toHaveCount(2);
+    await expect(links).toHaveCount(offered);
+    const hub = page.locator('.workbench .next-games a[href="/webgames/category/daily"]');
+    await expect(hub).toHaveCount(offered - 2);
     for (const link of await links.all()) {
       const box = (await link.boundingBox())!;
       expect(box.height).toBeGreaterThanOrEqual(44);
@@ -409,7 +417,7 @@ for (const { slug, finish, replay } of rounds) {
       await expect(links).toHaveCount(0);
     } else {
       await page.reload();
-      await expect(links).toHaveCount(2);
+      await expect(links).toHaveCount(offered);
     }
     expect(errors).toEqual([]);
   });
