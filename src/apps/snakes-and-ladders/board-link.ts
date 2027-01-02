@@ -54,7 +54,7 @@ export function readBoard(fragment: string): Board | null {
     if (problemWith(size, jumps) || list.length > MAX_NOTES) return null;
     const notes: Note[] = [];
     for (const entry of list as unknown[]) {
-      if (!Array.isArray(entry)) return null;
+      if (!Array.isArray(entry) || (entry.length !== 2 && entry.length !== 3)) return null;
       const [square, text, answer = ''] = entry as unknown[];
       if (typeof square !== 'number' || !canHoldNote(size, jumps, square)) return null;
       if (!isText(text, MAX_NOTE) || !isText(answer, MAX_ANSWER) || !isLine(text, answer)) return null;
