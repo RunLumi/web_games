@@ -37,7 +37,7 @@ export const shapes: readonly Shape[] = [
   { level: 'hard', count: 12, side: 12 },
 ];
 export const kindCount = shapes.length;
-const READY_TRIES = 12;
+const READY_TRIES = 20;
 
 export const MAX_WORDS = 20;
 export const MIN_LETTERS = 2;
@@ -93,7 +93,8 @@ export function createPuzzle(words: readonly Clued[], kind: number, seed: number
   const { count, side } = shapes[kind];
   const random = createRandom(seed ^ Math.imul(kind + 1, 0x9e3779b1));
   const fitting = words.filter(({ letters }) => letters.length <= side);
-  const order = () => shuffled(fitting.length, random).slice(0, count * 4);
+  // All words may come: in many scripts only few of them share a square.
+  const order = () => shuffled(fitting.length, random);
   const { spots, ...size } = layOut(
     fitting.map(({ letters }) => letters),
     order,

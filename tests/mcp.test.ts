@@ -86,6 +86,7 @@ for (const mode of ['stdio', 'http'])
         'sliding-puzzle',
         'sliding-block-puzzle',
         'word-search',
+        'crossword-maker',
         'binary-puzzle',
         'minesweeper',
         'mobile-aim-trainer',
@@ -834,6 +835,37 @@ for (const mode of ['stdio', 'http'])
       { words: ['sun', 'moon'], seed: -1 },
     ]) {
       assert.equal((await search(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const cross = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'crossword-maker', arguments: args });
+    const capital = examples['crossword-maker'];
+    const made = JSON.parse(textContent(await cross(capital)));
+    assert.equal(made.across.length + made.down.length, 4);
+    assert.doesNotMatch(JSON.stringify({ ...made, url: '' }), /PARIS|answer|solution/);
+    assert.match(made.url, /^https:\/\/runlumi\.app\/webgames\/crossword-maker#o=v1\./);
+    const unlocked = JSON.parse(textContent(await cross({ ...capital, solve: true })));
+    assert.deepEqual(unlocked.rows, made.rows);
+    assert.ok([...unlocked.across, ...unlocked.down].some(({ answer }) => answer === 'PARIS'));
+    const right = unlocked.solution.join(' ');
+    const proved = JSON.parse(textContent(await cross({ ...capital, marks: right })));
+    assert.deepEqual([proved.solved, proved.wrong], [true, []]);
+    const first = right.split(' ').findIndex((letter: string) => letter !== '.');
+    const spoiled = right.split(' ').with(first, 'X').join(' ');
+    const wrong = JSON.parse(textContent(await cross({ ...capital, marks: spoiled })));
+    assert.deepEqual([wrong.solved, wrong.wrong], [false, [first]]);
+    const pair = (word: string, clue = 'clue') => ({ word, clue });
+    for (const bad of [
+      { words: [pair('one')] },
+      { words: [pair('same'), pair('Same')] },
+      { words: [pair('a'), pair('bee')] },
+      { words: [pair('bee'), pair('sea', ' ')] },
+      { words: [pair('abcdefghijklmnop'), pair('bee')] },
+      { words: Array.from({ length: 21 }, (_, index) => pair(`word${index}`)) },
+      { ...capital, seed: -1 },
+      { ...capital, marks: 'A B' },
+    ]) {
+      assert.equal((await cross(bad)).isError, true, JSON.stringify(bad));
     }
 
     const wire = async (args: Record<string, unknown>) =>

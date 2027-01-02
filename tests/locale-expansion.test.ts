@@ -68,6 +68,7 @@ const gameSlugs = [
   'sliding-puzzle',
   'sliding-block-puzzle',
   'word-search',
+  'crossword-maker',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',
@@ -345,6 +346,7 @@ test('no new game is made in Vietnamese', () => {
   assert.ok(!made.includes('sliding-puzzle'));
   assert.ok(!made.includes('sliding-block-puzzle'));
   assert.ok(!made.includes('word-search'));
+  assert.ok(!made.includes('crossword-maker'));
 });
 
 test('every published game has a distinct title for each of its locale routes', () => {

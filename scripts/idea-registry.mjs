@@ -20,6 +20,7 @@ const lifecycle = {
     G427: 'sliding-puzzle',
     G400: 'sliding-block-puzzle',
     G322: 'word-search',
+    G483: 'crossword-maker',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',

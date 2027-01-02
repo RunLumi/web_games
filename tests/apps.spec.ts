@@ -339,6 +339,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
     'sliding-puzzle',
     'sliding-block-puzzle',
     'word-search',
+    'crossword-maker',
     'mobile-aim-trainer',
     'perfect-circle',
     'chinese-checkers',
@@ -359,6 +360,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
             'sliding-puzzle',
             'sliding-block-puzzle',
             'word-search',
+            'crossword-maker',
           ].includes(slug);
         expect(response.status(), locale + '/' + slug).toBe(isMade ? 200 : 404);
       }),
@@ -1290,6 +1292,7 @@ for (const slug of [
   'sliding-puzzle',
   'sliding-block-puzzle',
   'word-search',
+  'crossword-maker',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',
@@ -1338,7 +1341,7 @@ for (const slug of [
   });
 }
 
-test('all thirty-six games accept phone touch input', async ({ browser }) => {
+test('all thirty-seven games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
     baseURL: localOrigin,
     viewport: { width: 320, height: 640 },
@@ -1571,6 +1574,14 @@ test('all thirty-six games accept phone touch input', async ({ browser }) => {
     for (const at of state.words[0].line) await page.locator(`[data-cell="${at}"]`).tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state.marks).toBe(`0.${state.words[0].line.join('.')}`);
+
+    await open(page, '/crossword-maker');
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    const [crossed] = state.words;
+    await page.locator(`[data-cell="${crossed.cells[0]}"]`).tap();
+    await page.locator(`[data-key="${crossed.letters[0]}"]`).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.marks.split(' ')[crossed.cells[0]]).toBe(crossed.letters[0]);
 
     await open(page, '/minesweeper');
     await page.getByRole('button', { name: 'Flag', exact: true }).tap();

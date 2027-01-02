@@ -47,6 +47,7 @@ Do not record names, email addresses or account identifiers. Notes are enough. D
 | Sliding Number Puzzle       | Solve one 3 × 3 puzzle; say what happens when you tap a tile two away from the gap.   |
 | Sliding Block Puzzle        | Solve one puzzle; say when you first knew how a boat moves and whether a hint helped. |
 | Word Search                 | Find three words of an easy puzzle; make one with your own words.                     |
+| Crossword Maker | Solve an easy picture crossword; make one with three own words and clues and send it. |
 | Minesweeper                 | Clear one 9 × 9 board; put a flag, and say what a mine and a hint told you.           |
 | Chinese Checkers            | Play the short game to a result; say what the lines on the board showed you.          |
 
