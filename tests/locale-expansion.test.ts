@@ -71,6 +71,7 @@ const gameSlugs = [
   'bingo',
   'word-search',
   'crossword-maker',
+  'friend-quiz',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',

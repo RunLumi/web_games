@@ -23,6 +23,7 @@ const lifecycle = {
     G162: 'bingo',
     G322: 'word-search',
     G483: 'crossword-maker',
+    G489: 'friend-quiz',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',

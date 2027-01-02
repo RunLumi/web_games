@@ -115,7 +115,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(39);
+  await expect(page.locator('.card')).toHaveCount(40);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
@@ -191,7 +191,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 39);
+    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 40);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -342,6 +342,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
     'bingo',
     'word-search',
     'crossword-maker',
+    'friend-quiz',
     'mobile-aim-trainer',
     'perfect-circle',
     'chinese-checkers',
@@ -365,6 +366,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
             'bingo',
             'word-search',
             'crossword-maker',
+            'friend-quiz',
           ].includes(slug);
         expect(response.status(), locale + '/' + slug).toBe(isMade ? 200 : 404);
       }),
@@ -1298,6 +1300,7 @@ for (const slug of [
   'snakes-and-ladders',
   'word-search',
   'crossword-maker',
+  'friend-quiz',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',
