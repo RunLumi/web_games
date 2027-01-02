@@ -115,7 +115,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(37);
+  await expect(page.locator('.card')).toHaveCount(38);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
@@ -191,7 +191,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 37);
+    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 38);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -1344,7 +1344,7 @@ for (const slug of [
   });
 }
 
-test('all thirty-seven games accept phone touch input', async ({ browser }) => {
+test('all thirty-eight games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
     baseURL: localOrigin,
     viewport: { width: 320, height: 640 },

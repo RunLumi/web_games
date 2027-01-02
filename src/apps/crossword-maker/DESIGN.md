@@ -25,13 +25,13 @@ The ready puzzles have pictures (emoji) as clues, so they need no translated clu
 
 `layout.ts` tries several orders of the words and keeps the best board: all words, then one connected board, then a small one. Two words never touch without crossing. A word that shares no letter with the others lies apart; on ready boards this is common only in Chinese, whose words share few signs. Boards are at least as tall as they are wide, for phones and paper.
 
-`squares.ts` says what fills a square. Vowel signs and joined consonants stay with their letter. Accents are left out in English, Spanish, French, Portuguese, Italian, Dutch, Catalan and Galician, but Spanish Ñ and Catalan Ç stay. Japanese uses large katakana, Hebrew no final forms, and Arabic the plain alef.
+`squares.ts` says what fills a square. Vowel signs and joined consonants stay with their letter. Accents are left out in English, Spanish, French, Portuguese, Italian, Dutch, Catalan and Galician, but Spanish Ñ and Catalan Ç stay. Japanese uses large katakana, Hebrew no final forms, Arabic the plain alef. Arabic vowel marks and Hebrew points are left out.
 
 Changing how puzzles are made, the words or the pictures changes every link with a ready puzzle and the puzzle of the current day in that language. `tests/fixtures/crossword-maker.json` guards this. Links with a player's own words hold where each word lies and stay as they are, but `squares.ts` must go on reading them in the same way.
 
 ## Play
 
-Tap a square and then the letters below the board; a second tap on the square changes the direction. The keys show the letters of the puzzle when there are at most 17, else those of the word with other frequent ones, always in the same order. So nobody needs a keyboard for the script, and no keyboard of the phone covers the board. A real keyboard works at once. After a letter the next empty square is chosen, and after a word the next one that is not full.
+Tap a square and then the letters below the board; a second tap on the square changes the direction. The keys show the letters of the puzzle when there are at most 17, else those of the word with other frequent ones, always in the same order. So nobody needs a keyboard for the script, and no keyboard of the phone covers the board. A real keyboard works at once: keys of another script do nothing, and a vowel sign joins the letter before it. Japanese, Chinese and Korean need the letters on the screen. After a letter the next empty square is chosen, and after a word the next one that is not full.
 
 The keys and the clue stay at the bottom of the screen while the board scrolls. Nothing says that a word is wrong before the board is full.
 
@@ -67,4 +67,4 @@ Do not claim health or learning benefits. Screen readers say the name of a pictu
 
 ## Data
 
-In `lumi.webgames.crossword-maker.v1.<locale>`: one unfinished puzzle of each level and one from a friend, best times without hints, the run of days and the last choice. In `lumi.webgames.crossword-maker.own.v1`: the link of the last puzzle with own words, its letters, the time and the hints. Both stay on the device. A damaged link opens a normal puzzle and says so.
+In `lumi.webgames.crossword-maker.v1.<locale>`: one unfinished puzzle of each level and one from a friend, best times without hints, the run of days and the last choice. In `lumi.webgames.crossword-maker.own.v1`: the link of the last puzzle with own words, its letters, the time and the hints. What is typed in the form stays in the tab's session storage until the tab is closed. All of it stays on the device. A damaged link opens a normal puzzle and says so.

@@ -852,6 +852,8 @@ for (const mode of ['stdio', 'http'])
     const right = unlocked.solution.join(' ');
     const proved = JSON.parse(textContent(await cross({ ...capital, marks: right })));
     assert.deepEqual([proved.solved, proved.wrong], [true, []]);
+    const lower = JSON.parse(textContent(await cross({ ...capital, marks: right.toLowerCase() })));
+    assert.deepEqual([lower.solved, lower.wrong], [true, []]);
     const first = right.split(' ').findIndex((letter: string) => letter !== '.');
     const spoiled = right.split(' ').with(first, 'X').join(' ');
     const wrong = JSON.parse(textContent(await cross({ ...capital, marks: spoiled })));

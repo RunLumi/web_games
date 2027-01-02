@@ -7,7 +7,7 @@ import {
   type SyntheticEvent,
 } from 'react';
 import { IconSparkles } from '@tabler/icons-react';
-import { pasteInto, readList, withRoom, type Draft, type Row } from './draft';
+import { pasteClues, pasteInto, readList, withRoom, type Draft, type Row } from './draft';
 import { MAX_TITLE, ownFragment } from './puzzle';
 import { createOwn, MAX_CLUE, MAX_TEXT, WordError, type Puzzle, type WordProblem } from './rules';
 
@@ -49,12 +49,16 @@ export function Maker({ lang, ui, format, draft, onDraft, onMade }: MakerProps) 
     });
 
   /** A whole list fills the rows from here on. One line with a tab is a pair from a spreadsheet. */
-  function paste(event: ClipboardEvent<HTMLInputElement>, at: number) {
+  function paste(event: ClipboardEvent<HTMLInputElement>, at: number, part: keyof Row) {
     const text = event.clipboardData.getData('text/plain');
     if (!/[\n\t]/u.test(text.trim())) return;
     const list = readList(text);
     if (!list.length) return;
     event.preventDefault();
+    if (part === 'clue' && !text.includes('\t')) {
+      change({ rows: pasteClues(draft.rows, at, text) });
+      return;
+    }
     const isFree = !draft.rows[at].word.trim() && !draft.rows[at].clue.trim();
     change({ rows: pasteInto(draft.rows, isFree ? at : at + 1, list) });
   }
@@ -105,7 +109,7 @@ export function Maker({ lang, ui, format, draft, onDraft, onMade }: MakerProps) 
       enterKeyHint="next"
       value={row[part]}
       onChange={(event) => changeRow(at, { [part]: event.target.value })}
-      onPaste={(event) => paste(event, at)}
+      onPaste={(event) => paste(event, at, part)}
       onKeyDown={(event) => next(event, at, part)}
     />
   );

@@ -32,6 +32,13 @@ const hintsToEnd = async (page: Page) => {
   while ((await state(page)).mode === 'playing') await page.locator('.pool-round .is-main').click();
 };
 
+/** A key of a keyboard that Playwright does not have. */
+const pressSign = (page: Page, key: string) =>
+  page.evaluate(
+    (sign) => document.body.dispatchEvent(new KeyboardEvent('keydown', { key: sign, bubbles: true })),
+    key,
+  );
+
 async function open(page: Page, path = PATH) {
   await page.addInitScript(() => {
     Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
@@ -111,13 +118,15 @@ test('a keyboard types at once, erases, and moves with the arrows', async ({ pag
   // Shortcuts of the browser and other signs are left alone.
   await page.keyboard.press('ControlOrMeta+b');
   await page.keyboard.press('7');
-  expect((await marksOf(page))[first.cells[1]]).toBe('7');
-  await page.keyboard.press('Backspace');
   await page.keyboard.press('?');
+  await pressSign(page, 'ж');
   expect(await filled(page)).toBe(1);
 
-  await cell(page, first.cells[0]).focus();
-  const step = first.isDown ? 'ArrowDown' : 'ArrowRight';
+  // The chosen square is the only one that Tab can reach.
+  await cell(page, first.cells[1]).focus();
+  const [back, step] = first.isDown ? ['ArrowUp', 'ArrowDown'] : ['ArrowLeft', 'ArrowRight'];
+  await page.keyboard.press(back);
+  await expect(cell(page, first.cells[0])).toBeFocused();
   await page.keyboard.press(step);
   await expect(cell(page, first.cells[1])).toBeFocused();
   await expect(cell(page, first.cells[1])).toHaveAttribute('aria-pressed', 'true');
@@ -150,7 +159,7 @@ test('a full board with a wrong letter says so, and a hint corrects that letter'
     await cell(page, square).click();
     await page.keyboard.press(at === 1 ? 'Q' : first.letters[at]);
   }
-  await expect(page.locator('.pool-now')).not.toHaveClass(/is-wrong/);
+  await expect(page.locator('.pool-now.is-wrong')).toHaveCount(0);
   const wrong = first.cells[1];
   for (const word of words) {
     for (const [at, square] of word.cells.entries()) {
@@ -159,7 +168,9 @@ test('a full board with a wrong letter says so, and a hint corrects that letter'
       await page.keyboard.press(word.letters[at]);
     }
   }
-  await expect(page.locator('.pool-now')).toHaveText(
+  // The clue stays there to put it right.
+  await expect(page.locator('.pool-now .pool-clue')).toBeVisible();
+  await expect(page.locator('.pool-now.is-wrong')).toHaveText(
     'All squares are full, but some letters are wrong.',
   );
   await expect(page.locator('.pool-said')).toHaveText(
@@ -296,6 +307,11 @@ test('a pasted list fills the form, and Enter goes from field to field', async (
   await page.keyboard.type('comet');
   await page.keyboard.press('Enter');
   await page.keyboard.type('Has a tail');
+  // A reload keeps what was typed.
+  await page.reload();
+  await ready(page);
+  await button(page, 'Make your own crossword').click();
+  await expect(page.locator('[data-row="3"][data-part="clue"]')).toHaveValue('Has a tail');
   await button(page, 'Make the puzzle').click();
   await expect.poll(async () => (await state(page)).own).toBe(true);
   expect((await state(page)).words).toHaveLength(4);
@@ -366,6 +382,21 @@ test('a board of Arabic starts at the right, and the left arrow goes on', async 
   await cell(page, across.cells[0]).focus();
   await page.keyboard.press('ArrowLeft');
   await expect(cell(page, across.cells[1])).toBeFocused();
+});
+
+test('a Hindi keyboard writes a consonant and then its vowel sign into one square', async ({ page }) => {
+  await open(page, url('hi', 'crossword-maker'));
+  const { words } = await state(page);
+  for (const { cells, letters } of words as Word[]) {
+    for (const [at, square] of cells.entries()) {
+      if ((await marksOf(page))[square] !== '.') continue;
+      await cell(page, square).click();
+      for (const sign of letters[at]) {
+        await pressSign(page, sign);
+      }
+    }
+  }
+  expect((await state(page)).mode).toBe('solved');
 });
 
 test('the largest boards fit the narrowest phone in scripts with wide letters', async ({ page }) => {

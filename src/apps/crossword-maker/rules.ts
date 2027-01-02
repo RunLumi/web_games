@@ -2,7 +2,7 @@ import { capitals, isRightToLeft, lettersOf } from '../../lib/game/letters.ts';
 import { createRandom } from '../../lib/game/random.ts';
 import { layOut, type Spot } from './layout.ts';
 import { pictures } from './pictures.ts';
-import { squaresOf } from './squares.ts';
+import { languageOf, squaresOf } from './squares.ts';
 
 export type Level = 'easy' | 'medium' | 'hard';
 /** A word with its clue, before it lies anywhere. */
@@ -52,7 +52,9 @@ const OWN_TRIES = 24;
 /** The words of one language with their pictures. */
 export function readWords(words: readonly string[], lang: string): Clued[] {
   return words.flatMap((word, at) =>
-    word ? [{ text: capitals(word, lang), clue: pictures[at], letters: squaresOf(word, lang) }] : [],
+    word
+      ? [{ text: capitals(word, languageOf(lang)), clue: pictures[at], letters: squaresOf(word, lang) }]
+      : [],
   );
 }
 
@@ -146,7 +148,7 @@ export function readRows(rows: readonly { word: string; clue: string }[], lang: 
     if (!clue || clue.length > MAX_CLUE) throw fail('clue');
     if (used.has(letters.join(' '))) throw fail('twice');
     used.add(letters.join(' '));
-    return [{ text: capitals(word, lang), clue, letters }];
+    return [{ text: capitals(word, languageOf(lang)), clue, letters }];
   });
   if (clued.length < 2) throw new WordError({ reason: 'few' });
   if (clued.length > MAX_WORDS) throw new WordError({ reason: 'many' });
@@ -251,6 +253,42 @@ export function keysFor({ cells }: Puzzle, { letters }: Clued): string[] {
     .filter((letter) => !own.has(letter))
     .sort((a, b) => counts.get(b)! - counts.get(a)! || byCode(a, b));
   return [...own, ...others].slice(0, Math.max(MAX_KEYS, own.size)).sort(byCode);
+}
+
+/** Alphabets in which one key is one letter, so a wrong guess can be typed like a right one. */
+const ALPHABETS = [
+  /^\p{Script=Latin}/u,
+  /^\p{Script=Cyrillic}/u,
+  /^\p{Script=Greek}/u,
+  /^\p{Script=Arabic}/u,
+  /^\p{Script=Hebrew}/u,
+  /^\p{Script=Armenian}/u,
+  /^\p{Script=Georgian}/u,
+];
+
+/**
+ * What a key of a real keyboard writes: new letters, or the letter typed `before` together with a vowel
+ * sign or a joined consonant. Null for keys of another script, which could only spoil the board.
+ */
+export function readKey(
+  { cells }: Puzzle,
+  key: string,
+  before: string,
+  lang: string,
+): { letters: string[] } | { joined: string } | null {
+  if (before) {
+    const joined = squaresOf(before + key, lang);
+    if (joined.length === 1 && joined[0] !== before) return { joined: joined[0] };
+  }
+  const isUseful = (letter: string) =>
+    cells.some(
+      (other) =>
+        other !== null &&
+        (other.startsWith(letter) ||
+          ALPHABETS.some((alphabet) => alphabet.test(letter) && alphabet.test(other))),
+    );
+  const letters = squaresOf(key, lang);
+  return letters.length && letters.every(isUseful) ? { letters } : null;
 }
 
 /** Arabic, Hebrew and their neighbours start at the right. A list of both kinds follows most words. */

@@ -19,7 +19,7 @@ import { useOwnPuzzle } from '../../lib/game/use-own-puzzle';
 import { useSoloPuzzle } from '../../lib/game/use-solo-puzzle';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps, NextGame } from '../../lib/model';
-import { emptyDraft, withRoom, type Draft } from './draft';
+import { emptyDraft, keepDraft, storedDraft, withRoom, type Draft } from './draft';
 import { Maker } from './Maker';
 import {
   dailyNumber,
@@ -344,6 +344,11 @@ export default function App({ lang, ui, next, words }: AppProps & { words: reado
   const views = useMakerViews(readOwn, isDamagedLink);
   const { view, isDamaged, openSolo, openOwn } = views;
   const [draft, setDraft] = useState<Draft>(emptyDraft);
+  useEffect(() => setDraft(storedDraft()), []);
+  const changeDraft = (changed: Draft) => {
+    setDraft(changed);
+    keepDraft(changed);
+  };
   const clued = useMemo(() => readWords(words, lang), [words, lang]);
   const fullScreen = useGameFullscreen();
   useEarlyTaps();
@@ -359,7 +364,7 @@ export default function App({ lang, ui, next, words }: AppProps & { words: reado
   }, [format, lang]);
 
   const openMaker = (filled: Draft = draft) => {
-    setDraft(filled);
+    changeDraft(filled);
     views.openMaker();
   };
 
@@ -413,7 +418,14 @@ export default function App({ lang, ui, next, words }: AppProps & { words: reado
             </button>
             {full}
           </header>
-          <Maker lang={lang} ui={ui} format={format} draft={draft} onDraft={setDraft} onMade={openOwn} />
+          <Maker
+            lang={lang}
+            ui={ui}
+            format={format}
+            draft={draft}
+            onDraft={changeDraft}
+            onMade={openOwn}
+          />
         </>
       )}
       {view.name === 'own' && (

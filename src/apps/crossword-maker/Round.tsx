@@ -4,8 +4,16 @@ import { Board } from './Board';
 import { Clue } from './Clue';
 import { Sheet } from './Sheet';
 import type { Focus } from './puzzle';
-import { isFull, isTurnedFor, keysFor, withLetter, type Entry, type Marks, type Puzzle } from './rules';
-import { squaresOf } from './squares';
+import {
+  isFull,
+  isTurnedFor,
+  keysFor,
+  readKey,
+  withLetter,
+  type Entry,
+  type Marks,
+  type Puzzle,
+} from './rules';
 
 type RoundProps = {
   puzzle: Puzzle;
@@ -51,6 +59,10 @@ export function Round(props: RoundProps) {
   const end = useRef<HTMLDivElement | null>(null);
   // Keys can come faster than the screen is drawn, so they are played on the ref.
   const now = useRef(place);
+  /** The square that a real keyboard has just filled: a vowel sign can still join its letter. */
+  const typed = useRef<number | null>(null);
+  /** Until the first move, a tap on the square that is already chosen does not turn the direction. */
+  const isFresh = useRef(true);
 
   // A new puzzle can be on the screen for one drawing before the effect below has run.
   const isHere = puzzle.cells[place.cell] !== null && place.cell < puzzle.cells.length;
@@ -62,6 +74,8 @@ export function Round(props: RoundProps) {
   function go(next: Place) {
     const { isDown } = entryAt(puzzle, next);
     now.current = { cell: next.cell, isDown };
+    typed.current = null;
+    isFresh.current = false;
     setPlace(now.current);
     setGiven(null);
   }
@@ -70,6 +84,7 @@ export function Round(props: RoundProps) {
     if (shownPuzzle.current === puzzle) return;
     shownPuzzle.current = puzzle;
     go(firstPlace(puzzle));
+    isFresh.current = true;
     setNews('');
   }, [puzzle]);
 
@@ -106,16 +121,38 @@ export function Round(props: RoundProps) {
     if (next) go({ cell: next.cells.find(isOpen)!, isDown: next.isDown });
   }
 
+  /** The same letter twice must be news twice. */
+  const say = (letter: string) => setNews((old) => (old === letter ? `${letter}\u00A0` : letter));
+
   function type(letter: string) {
     if (isDone) return;
     const after = withLetter(readMarks(), now.current.cell, letter);
-    setNews(letter);
+    say(letter);
     onMark(after);
     advance(after);
   }
 
+  /** Whether the key of a real keyboard was for the board. */
+  function press(key: string): boolean {
+    const last = typed.current;
+    const read = readKey(puzzle, key, last === null ? '' : readMarks()[last], lang);
+    if (!read || isDone) return false;
+    if ('joined' in read) {
+      say(read.joined);
+      onMark(withLetter(readMarks(), last!, read.joined));
+      return true;
+    }
+    for (const letter of read.letters) {
+      const { cell } = now.current;
+      type(letter);
+      typed.current = cell;
+    }
+    return true;
+  }
+
   function erase() {
     if (isDone) return;
+    typed.current = null;
     const before = readMarks();
     const { cell, isDown } = now.current;
     if (before[cell]) {
@@ -131,7 +168,7 @@ export function Round(props: RoundProps) {
   }
 
   function tap(cell: number) {
-    const isSame = cell === now.current.cell;
+    const isSame = cell === now.current.cell && !isFresh.current;
     go({ cell, isDown: isSame ? !now.current.isDown : now.current.isDown });
   }
 
@@ -158,14 +195,14 @@ export function Round(props: RoundProps) {
     const word = entryAt(puzzle, now.current);
     go({ cell, isDown: word.isDown });
     setGiven(cell);
-    setNews(after[cell]);
+    say(after[cell]);
   }
 
   // A keyboard works without choosing a square first. Only what this puzzle can use is taken.
-  const play = useRef({ type, erase });
-  play.current = { type, erase };
+  const play = useRef({ press, erase });
+  play.current = { press, erase };
   useEffect(() => {
-    const press = (event: KeyboardEvent) => {
+    const listen = (event: KeyboardEvent) => {
       if (event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return;
       const { target } = event;
       const isOurs =
@@ -177,14 +214,11 @@ export function Round(props: RoundProps) {
         return;
       }
       if ([...event.key].length !== 1) return;
-      const letters = squaresOf(event.key, lang);
-      if (letters.length !== 1) return;
-      event.preventDefault();
-      play.current.type(letters[0]);
+      if (play.current.press(event.key)) event.preventDefault();
     };
-    window.addEventListener('keydown', press);
-    return () => window.removeEventListener('keydown', press);
-  }, [lang]);
+    window.addEventListener('keydown', listen);
+    return () => window.removeEventListener('keydown', listen);
+  }, []);
 
   const isWrong = !isDone && isFull(puzzle, marks);
   const lists = [
@@ -214,17 +248,12 @@ export function Round(props: RoundProps) {
         </div>
       ) : (
         <div className="pool-pad">
-          <p className={`pool-now${isWrong ? ' is-wrong' : ''}`}>
-            {isWrong ? (
-              ui.someWrong
-            ) : (
-              <>
-                <b>
-                  {format(entry.number)} {entry.isDown ? ui.down : ui.across}
-                </b>{' '}
-                <Clue text={entry.clue} /> <span>({format(entry.letters.length)})</span>
-              </>
-            )}
+          {isWrong && <p className="pool-now is-wrong">{ui.someWrong}</p>}
+          <p className="pool-now">
+            <b>
+              {format(entry.number)} {entry.isDown ? ui.down : ui.across}
+            </b>{' '}
+            <Clue text={entry.clue} /> <span>({format(entry.letters.length)})</span>
           </p>
           <div
             className="pool-keys"

@@ -179,6 +179,7 @@
   font-weight: 650;
 }
 .workbench .pool-game .pool-now.is-wrong {
+  min-height: 0;
   color: #8c1710;
   font-weight: 700;
 }

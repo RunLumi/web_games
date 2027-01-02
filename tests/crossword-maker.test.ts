@@ -1,7 +1,14 @@
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
-import { emptyDraft, pasteInto, readList, withRoom } from '../src/apps/crossword-maker/draft.ts';
+import {
+  emptyDraft,
+  pasteClues,
+  pasteInto,
+  readDraft,
+  readList,
+  withRoom,
+} from '../src/apps/crossword-maker/draft.ts';
 import { pictures } from '../src/apps/crossword-maker/pictures.ts';
 import {
   dailyPuzzleOf,
@@ -24,6 +31,7 @@ import {
   MAX_KEYS,
   noMarks,
   packMarks,
+  readKey,
   readWords,
   shapes,
   unpackMarks,
@@ -74,6 +82,13 @@ test('letters fill squares as in the crosswords of each language', () => {
   assert.equal(split('שלום', 'he'), 'ש|ל|ו|מ');
   assert.equal(split('أرنب', 'ar'), 'ا|ر|ن|ب');
   assert.equal(split('हाथी', 'hi'), 'हा|थी');
+  // Vowel marks, points and the stretching line fill no square and change none.
+  assert.equal(split('مَدْرَسَة', 'ar'), split('مـدرسة', 'ar'));
+  assert.equal(split('مَدْرَسَة', 'ar'), 'م|د|ر|س|ة');
+  assert.equal(split('שָׁלוֹם', 'he'), 'ש|ל|ו|מ');
+  // The region of a language does not change its letters.
+  const turkish = { title: '', lang: 'tr-tr', puzzle: createOwn(pairs('kilim', 'ilik'), 1, 'tr-tr') };
+  assert.deepEqual(readOwn(ownFragment(turkish)), turkish);
   // What stands in a square must stay as it is when it is read again.
   for (const id of requiredGameLocaleIds) {
     for (const { letters } of wordsOf(id)) {
@@ -339,6 +354,30 @@ test('the keys always have the letters of the word, and never too many', () => {
   }
 });
 
+test('a real keyboard writes what the puzzle can use, and joins vowel signs', () => {
+  const own = (lang: string, ...words: string[]) => createOwn(pairs(...words), 1, lang);
+  const latin = own('de', 'Straße', 'Käse');
+  assert.deepEqual(readKey(latin, 'q', '', 'de'), { letters: ['Q'] });
+  assert.deepEqual(readKey(latin, 'ß', 'A', 'de'), { letters: ['S', 'S'] });
+  for (const key of ['7', '?', ' ', 'क', 'я']) assert.equal(readKey(latin, key, 'A', 'de'), null, key);
+  assert.deepEqual(readKey(own('en', 'R2D2', 'DROID'), '2', '', 'en'), { letters: ['2'] });
+  const hindi = own('hi', 'हाथी', 'पक्षी');
+  assert.deepEqual(readKey(hindi, 'थ', '', 'hi'), { letters: ['थ'] });
+  assert.deepEqual(readKey(hindi, 'ी', 'थ', 'hi'), { joined: 'थी' });
+  // The joined consonant takes three keys and its vowel a fourth.
+  let letter = '';
+  for (const key of 'क्षी') {
+    const read = readKey(hindi, key, letter, 'hi')!;
+    letter = 'joined' in read ? read.joined : read.letters[0];
+  }
+  assert.equal(letter, 'क्षी');
+  assert.equal(readKey(hindi, 'k', '', 'hi'), null);
+  const japanese = own('ja', 'きつね', 'ねこ');
+  assert.deepEqual(readKey(japanese, 'ね', '', 'ja'), { letters: ['ネ'] });
+  assert.equal(readKey(japanese, 'k', '', 'ja'), null);
+  assert.equal(readKey(own('ko', '학교', '교실'), 'ㅎ', '', 'ko'), null);
+});
+
 test('Arabic and Hebrew boards start at the right', () => {
   assert.equal(isTurnedFor(createPuzzle(wordsOf('ar'), 0, 1)), true);
   assert.equal(isTurnedFor(createPuzzle(english, 0, 1)), false);
@@ -358,6 +397,21 @@ test('a pasted list becomes rows', () => {
       { word: 'nothing', clue: '' },
     ],
   );
+  assert.deepEqual(readList('1. dog - barks\n2) cat, meows'), [
+    { word: 'dog', clue: 'barks' },
+    { word: 'cat', clue: 'meows' },
+  ]);
+  const clues = pasteClues(withRoom(pairs('Paris', 'lion')), 0, 'Capital: France\nBig cat\nMore');
+  assert.deepEqual(clues.slice(0, 3), [
+    { word: 'Paris', clue: 'Capital: France' },
+    { word: 'lion', clue: 'Big cat' },
+    { word: '', clue: 'More' },
+  ]);
+  const draft = { title: 'Zoo', rows: clues };
+  assert.deepEqual(readDraft(JSON.stringify(draft)), draft);
+  for (const bad of [null, '', '{}', '[]', '{"title":"x","rows":[null]}', '{"title":1,"rows":[]}']) {
+    assert.deepEqual(readDraft(bad), emptyDraft, String(bad));
+  }
   assert.equal(emptyDraft.rows.length, 4);
   const rows = pasteInto(emptyDraft.rows, 0, pairs('a1', 'b2', 'c3', 'd4', 'e5'));
   assert.deepEqual(

@@ -28,8 +28,16 @@ function plain(letter: string, language: string): string {
   return letter.normalize('NFD').replace(marks, '').normalize('NFC');
 }
 
+/** Arabic vowel marks and the line that stretches a word, and Hebrew points. Crosswords leave them out. */
+const POINTS = /[\u0640\u064B-\u065F\u0670\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]/gu;
+
+/** The language of a page without its region, which decides how letters fill squares. */
+export const languageOf = (lang: string): string => lang.split('-')[0].toLowerCase();
+
 /** The squares that a word fills. Spaces and hyphens fill none. */
 export function squaresOf(text: string, lang: string): string[] {
-  const language = lang.split('-')[0].toLowerCase();
-  return lettersOf(capitals(text, language)).map((letter) => plain(letter, language));
+  const language = languageOf(lang);
+  return lettersOf(capitals(text, language).replace(POINTS, '')).map((letter) =>
+    plain(letter, language),
+  );
 }

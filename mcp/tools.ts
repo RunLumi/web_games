@@ -242,6 +242,7 @@ import {
   MAX_WORDS as MAX_CROSSED,
   unpackMarks as unpackCrossword,
 } from '../src/apps/crossword-maker/rules.ts';
+import { squaresOf } from '../src/apps/crossword-maker/squares.ts';
 import { ownFragment } from '../src/apps/word-search/puzzle.ts';
 import {
   createOwn,
@@ -2245,7 +2246,16 @@ export function createServer(remote = false) {
       try {
         const puzzle = createCrossword(words, seed, language);
         const { width, height, cells, entries } = puzzle;
-        const tried = marks === undefined ? undefined : unpackCrossword(puzzle, marks);
+        // Small letters and accents count as the letters that the board has.
+        const asTyped = (text: string) =>
+          text
+            .split(' ')
+            .map((mark) => {
+              const letters = squaresOf(mark, language);
+              return letters.length === 1 ? letters[0] : mark;
+            })
+            .join(' ');
+        const tried = marks === undefined ? undefined : unpackCrossword(puzzle, asTyped(marks));
         if (tried === null) throw new RangeError('marks does not fit this board.');
         const listOf = (isDown: boolean) =>
           entries
