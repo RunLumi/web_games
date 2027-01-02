@@ -40,7 +40,7 @@ import {
   type Marks,
   type Puzzle,
 } from '../src/apps/crossword-maker/rules.ts';
-import { squaresOf } from '../src/apps/crossword-maker/squares.ts';
+import { squaresOf } from '../src/lib/game/squares.ts';
 import { encodeLinkState } from '../src/lib/game/link-state.ts';
 import { requiredGameLocaleIds } from '../src/lib/model.ts';
 

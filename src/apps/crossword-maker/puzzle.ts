@@ -24,7 +24,7 @@ import {
   type Marks,
   type Puzzle,
 } from './rules.ts';
-import { squaresOf } from './squares.ts';
+import { squaresOf } from '../../lib/game/squares.ts';
 
 /** 2 January 2027 is puzzle 1. */
 const FIRST_DAY = Date.UTC(2027, 0, 2) / 86_400_000;

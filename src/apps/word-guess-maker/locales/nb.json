@@ -1,0 +1,74 @@
+{
+  "name": "Gjett ordet",
+  "categoryName": "Ord og quiz",
+  "title": "Gjett ordet: lag ditt eget ordspill til venner",
+  "summary": "Velg et hemmelig ord, send én lenke og se hvem som klarer å gjette det. Eller spill dagens ord.",
+  "description": "Lag ditt eget gjett ordet-spill på sekunder: skriv et hemmelig ord, legg til et hint og send lenken. Alle språk, uten konto. Også et daglig ord.",
+  "keywords": "gjett ordet, lag ditt eget ordspill, gjett ordet spill, hemmelig ord, gjett ordet mitt, ordspill med venner, dagens ord",
+  "steps": [
+    "Skriv et hemmelig ord på 2 til 12 bokstaver, legg til et hint om du vil, og lag lenken.",
+    "Send lenken. Vennen din har seks forsøk på å gjette ordet.",
+    "Etter hvert forsøk viser rutene hvilke bokstaver som er riktige, hvilke som står et annet sted og hvilke som ikke er i ordet."
+  ],
+  "example": "Ordet er BLOMST. Du prøver BORDET: B er riktig, O står et annet sted, og R er ikke i ordet.",
+  "faqs": [
+    {
+      "q": "Hvordan lager jeg mitt eget gjett ordet-spill?",
+      "a": "Skriv ordet ditt, legg til et hint om du vil, og trykk «Lag lenke». Send lenken til hvem du vil. Du trenger ingen konto."
+    },
+    {
+      "q": "Hvilke ord kan jeg bruke?",
+      "a": "Alle ord eller navn på 2 til 12 bokstaver, på alle språk. Det finnes ingen ordliste, så et gjett kan også være hvilke som helst bokstaver."
+    },
+    {
+      "q": "Kan vennen min se ordet i lenken?",
+      "a": "Ikke ved første øyekast, for det er pakket inn i lenken. Den som vet hvordan, kan pakke det ut, så ikke bruk det til hemmeligheter."
+    },
+    {
+      "q": "Finnes det et daglig ord?",
+      "a": "Ja. «Dagens ord» er det samme for alle som spiller på samme språk den dagen, med et bilde som hint."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "daily": "Dagens oppgave",
+    "solved": "Løst!",
+    "hint": "Hint",
+    "dayStreak": "Dager på rad",
+    "nextDaily": "Neste daglige oppgave kommer ved midnatt.",
+    "badLink": "Lenken til oppgaven er ødelagt.",
+    "processedLocally": "Fremgangen og ordene dine blir på denne enheten hvis du ikke deler en lenke.",
+    "resultShared": "Oppgavelinken er klar til å deles.",
+    "share": "Del oppgaven",
+    "guess": "Gjett",
+    "correct": "Riktig plass",
+    "present": "Finnes i ordet, et annet sted",
+    "absent": "Finnes ikke i ordet",
+    "gameName": "Gjett ordet",
+    "secretWord": "Ditt hemmelige ord",
+    "hintLabel": "Hint (valgfritt)",
+    "createLink": "Lag lenke",
+    "readyTitle": "Ordet ditt er klart",
+    "tryIt": "Prøv selv",
+    "newWord": "Nytt ord",
+    "yourGuess": "Ditt gjett",
+    "errorWord": "Skriv et ord på 2 til 12 bokstaver.",
+    "errorLength": "Ordet har 2 til 12 bokstaver.",
+    "wrongLength": "Antall bokstaver som trengs:",
+    "triesLeft": "Forsøk igjen",
+    "wordWas": "Ordet var:",
+    "todayWord": "Dagens ord",
+    "linkNote": "Lenken inneholder ordet og hintet ditt.",
+    "invite": "Klarer du å gjette ordet mitt?",
+    "makeOwn": "Lag ditt eget ord"
+  }
+}

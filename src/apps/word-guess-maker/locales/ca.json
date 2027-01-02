@@ -1,0 +1,74 @@
+{
+  "name": "Endevina la paraula",
+  "categoryName": "Jocs de paraules i preguntes",
+  "title": "Endevina la paraula: crea el teu joc de paraules",
+  "summary": "Tria una paraula secreta, envia un enllaç i mira qui l’encerta. O juga a la paraula del dia.",
+  "description": "Crea el teu joc d’endevinar paraules en segons: escriu una paraula secreta, afegeix una pista i envia l’enllaç. Qualsevol idioma, sense compte.",
+  "keywords": "endevina la paraula, joc d’endevinar paraules, crea el teu joc de paraules, paraula secreta, joc de paraules en català, jocs de paraules amb amics, paraula del dia",
+  "steps": [
+    "Escriu una paraula secreta de 2 a 12 lletres, afegeix una pista si vols i crea l’enllaç.",
+    "Envia l’enllaç. El teu amic té sis intents per endevinar la paraula.",
+    "Després de cada intent, les caselles mostren quines lletres són al seu lloc, quines van en un altre lloc i quines no hi són."
+  ],
+  "example": "La paraula és PLATJA. Proves PALETA: la P és al seu lloc, la A va en un altre lloc i la E no és a la paraula.",
+  "faqs": [
+    {
+      "q": "Com puc fer el meu joc d’endevinar paraules?",
+      "a": "Escriu la paraula, afegeix una pista si vols i prem «Crea l’enllaç». Envia’l a qui vulguis. No cal cap compte."
+    },
+    {
+      "q": "Quines paraules puc fer servir?",
+      "a": "Qualsevol paraula o nom de 2 a 12 lletres, en qualsevol idioma. No hi ha llista de paraules, així que els intents també poden ser lletres qualssevol."
+    },
+    {
+      "q": "El meu amic pot veure la paraula a l’enllaç?",
+      "a": "No a simple vista, perquè va empaquetada dins l’enllaç. Qui en sàpiga pot desempaquetar-la, així que no l’usis per a secrets."
+    },
+    {
+      "q": "Hi ha una paraula diària?",
+      "a": "Sí. La «Paraula d’avui» és la mateixa per a tothom que juga en un idioma aquell dia, amb una imatge com a pista."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "hint": "Pista",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "badLink": "L’enllaç d’aquests mots encreuats està malmès.",
+    "processedLocally": "El teu progrés i les teves paraules es queden en aquest dispositiu, tret que comparteixis un enllaç.",
+    "resultShared": "L’enllaç del trencaclosques està a punt.",
+    "share": "Comparteix aquest joc",
+    "guess": "Endevina",
+    "correct": "Posició correcta",
+    "present": "És a la paraula, en un altre lloc",
+    "absent": "No és a la paraula",
+    "gameName": "Endevina la paraula",
+    "secretWord": "La teva paraula secreta",
+    "hintLabel": "Pista (opcional)",
+    "createLink": "Crea l’enllaç",
+    "readyTitle": "La teva paraula és a punt",
+    "tryIt": "Juga-hi tu",
+    "newWord": "Paraula nova",
+    "yourGuess": "El teu intent",
+    "errorWord": "Escriu una paraula de 2 a 12 lletres.",
+    "errorLength": "La paraula té de 2 a 12 lletres.",
+    "wrongLength": "Nombre de lletres necessàries:",
+    "triesLeft": "Intents restants",
+    "wordWas": "La paraula era:",
+    "todayWord": "Paraula d’avui",
+    "linkNote": "L’enllaç conté la teva paraula i la pista.",
+    "invite": "Saps endevinar la meva paraula?",
+    "makeOwn": "Crea la teva paraula"
+  }
+}

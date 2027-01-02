@@ -1,0 +1,74 @@
+{
+  "name": "Tebak Kata",
+  "categoryName": "Game kata dan trivia",
+  "title": "Tebak Kata: Buat Game Tebak Kata Sendiri",
+  "summary": "Pilih kata rahasia, kirim satu tautan, dan lihat siapa yang bisa menebak. Atau mainkan kata hari ini.",
+  "description": "Buat game tebak kata sendiri dalam hitungan detik: ketik kata rahasia, beri petunjuk, kirim tautannya. Bahasa apa saja, tanpa akun. Ada kata harian.",
+  "keywords": "tebak kata, game tebak kata, buat game tebak kata sendiri, permainan tebak kata, kata rahasia, tebak kata online bareng teman, tebak kata harian",
+  "steps": [
+    "Ketik kata rahasia 2 sampai 12 huruf, tambahkan petunjuk kalau mau, lalu buat tautan.",
+    "Kirim tautannya. Temanmu punya enam kesempatan untuk menebak katanya.",
+    "Setelah tiap tebakan, kotak menunjukkan huruf mana yang tepat, mana yang salah posisi, dan mana yang tidak ada di kata itu."
+  ],
+  "example": "Katanya PLANET. Kamu mencoba PALING: P sudah tepat, A ada di posisi lain, dan G tidak ada di kata itu.",
+  "faqs": [
+    {
+      "q": "Bagaimana cara membuat game tebak kata sendiri?",
+      "a": "Ketik katamu, tambahkan petunjuk kalau mau, lalu tekan “Buat tautan”. Kirim tautan itu ke siapa saja. Tidak perlu akun."
+    },
+    {
+      "q": "Kata apa saja yang bisa dipakai?",
+      "a": "Kata atau nama apa pun yang terdiri dari 2 sampai 12 huruf, dalam bahasa apa saja. Tidak ada daftar kata, jadi tebakan juga boleh huruf apa saja."
+    },
+    {
+      "q": "Apakah temanku bisa melihat katanya di tautan?",
+      "a": "Tidak sekilas pandang, karena kata itu dikemas di dalam tautan. Orang yang tahu caranya bisa membongkarnya, jadi jangan dipakai untuk rahasia."
+    },
+    {
+      "q": "Apakah ada kata harian?",
+      "a": "Ada. “Kata hari ini” sama untuk semua orang yang bermain dalam satu bahasa pada hari itu, dengan gambar sebagai petunjuk."
+    }
+  ],
+  "ui": {
+    "allGames": "Semua gim",
+    "languageLabel": "Bahasa",
+    "skipToContent": "Lompat ke gim",
+    "machineDraftNotice": "Draf terjemahan mesin. Masukan untuk peninjauan diterima.",
+    "enableJs": "JavaScript diperlukan untuk bermain.",
+    "howToPlay": "Cara bermain",
+    "exampleLabel": "Contoh",
+    "relatedGames": "Gim terkait",
+    "shareUnavailable": "Fitur berbagi tidak tersedia di browser ini.",
+    "fullscreen": "Layar penuh",
+    "daily": "Soal harian",
+    "solved": "Terpecahkan!",
+    "hint": "Petunjuk",
+    "dayStreak": "Hari beruntun",
+    "nextDaily": "Teka-teki harian berikutnya hadir tengah malam.",
+    "badLink": "Tautan soal ini rusak.",
+    "processedLocally": "Kemajuan dan kata-katamu tetap di perangkat ini, kecuali kamu membagikan tautan.",
+    "resultShared": "Tautan teka-tekimu siap.",
+    "share": "Bagikan soal ini",
+    "guess": "Tebak",
+    "correct": "Posisi tepat",
+    "present": "Ada di kata, di tempat lain",
+    "absent": "Tidak ada di kata",
+    "gameName": "Tebak Kata",
+    "secretWord": "Kata rahasiamu",
+    "hintLabel": "Petunjuk (opsional)",
+    "createLink": "Buat tautan",
+    "readyTitle": "Katamu sudah siap",
+    "tryIt": "Mainkan sendiri",
+    "newWord": "Kata baru",
+    "yourGuess": "Tebakanmu",
+    "errorWord": "Tulis kata 2 sampai 12 huruf.",
+    "errorLength": "Kata terdiri dari 2 sampai 12 huruf.",
+    "wrongLength": "Jumlah huruf yang dibutuhkan:",
+    "triesLeft": "Sisa kesempatan",
+    "wordWas": "Katanya adalah:",
+    "todayWord": "Kata hari ini",
+    "linkNote": "Tautan ini menyimpan kata dan petunjukmu.",
+    "invite": "Bisa tebak kataku?",
+    "makeOwn": "Buat katamu sendiri"
+  }
+}

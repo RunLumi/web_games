@@ -1,0 +1,74 @@
+{
+  "name": "Gæt ordet",
+  "categoryName": "Ord og quiz",
+  "title": "Gæt ordet: Lav dit eget ordspil til venner",
+  "summary": "Vælg et hemmeligt ord, send ét link, og se hvem der kan gætte det. Eller spil dagens ord.",
+  "description": "Lav dit eget gæt ordet-spil på få sekunder: skriv et hemmeligt ord, tilføj et hint og send linket. Alle sprog, ingen konto. Også et dagligt ord.",
+  "keywords": "gæt ordet, lav dit eget ordspil, gæt ordet spil, hemmeligt ord, gæt mit ord, ordspil med venner, dagens ord",
+  "steps": [
+    "Skriv et hemmeligt ord på 2 til 12 bogstaver, tilføj et hint, hvis du vil, og lav linket.",
+    "Send linket. Din ven har seks forsøg til at gætte ordet.",
+    "Efter hvert forsøg viser felterne, hvilke bogstaver der er rigtige, hvilke der står et andet sted, og hvilke der ikke er i ordet."
+  ],
+  "example": "Ordet er BLOMST. Du prøver BORDET: B er rigtigt, O står et andet sted, og R er ikke i ordet.",
+  "faqs": [
+    {
+      "q": "Hvordan laver jeg mit eget gæt ordet-spil?",
+      "a": "Skriv dit ord, tilføj et hint, hvis du vil, og tryk på “Lav link”. Send linket til hvem som helst. Der skal ingen konto til."
+    },
+    {
+      "q": "Hvilke ord kan jeg bruge?",
+      "a": "Alle ord eller navne på 2 til 12 bogstaver, på alle sprog. Der er ingen ordliste, så et gæt kan også være alle slags bogstaver."
+    },
+    {
+      "q": "Kan min ven se ordet i linket?",
+      "a": "Ikke med det blotte øje, for det er pakket ind i linket. Den, der ved hvordan, kan pakke det ud, så brug det ikke til hemmeligheder."
+    },
+    {
+      "q": "Er der et dagligt ord?",
+      "a": "Ja. “Dagens ord” er det samme for alle, der spiller på samme sprog den dag, med et billede som hint."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "hint": "Hint",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "badLink": "Linket til opgaven er beskadiget.",
+    "processedLocally": "Dine fremskridt og dine ord bliver på denne enhed, medmindre du deler et link.",
+    "resultShared": "Linket til din opgave er klar.",
+    "share": "Del opgaven",
+    "guess": "Gæt",
+    "correct": "Rigtig placering",
+    "present": "Findes i ordet et andet sted",
+    "absent": "Findes ikke i ordet",
+    "gameName": "Gæt ordet",
+    "secretWord": "Dit hemmelige ord",
+    "hintLabel": "Hint (valgfrit)",
+    "createLink": "Lav link",
+    "readyTitle": "Dit ord er klar",
+    "tryIt": "Prøv det selv",
+    "newWord": "Nyt ord",
+    "yourGuess": "Dit gæt",
+    "errorWord": "Skriv et ord på 2 til 12 bogstaver.",
+    "errorLength": "Ordet har 2 til 12 bogstaver.",
+    "wrongLength": "Antal bogstaver, der skal bruges:",
+    "triesLeft": "Forsøg tilbage",
+    "wordWas": "Ordet var:",
+    "todayWord": "Dagens ord",
+    "linkNote": "Linket indeholder dit ord og dit hint.",
+    "invite": "Kan du gætte mit ord?",
+    "makeOwn": "Lav dit eget ord"
+  }
+}

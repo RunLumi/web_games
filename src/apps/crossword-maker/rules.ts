@@ -2,7 +2,7 @@ import { capitals, isRightToLeft, lettersOf } from '../../lib/game/letters.ts';
 import { createRandom } from '../../lib/game/random.ts';
 import { layOut, type Spot } from './layout.ts';
 import { pictures } from './pictures.ts';
-import { languageOf, squaresOf } from './squares.ts';
+import { languageOf, squaresOf } from '../../lib/game/squares.ts';
 
 export type Level = 'easy' | 'medium' | 'hard';
 /** A word with its clue, before it lies anywhere. */

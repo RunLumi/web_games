@@ -1,4 +1,4 @@
-import { capitals, lettersOf } from '../../lib/game/letters.ts';
+import { capitals, lettersOf } from './letters.ts';
 
 /** Crosswords of these languages leave accents out, so É and E can share a square. */
 const PLAIN_LETTERS = new Set(['en', 'es', 'fr', 'pt', 'it', 'ca', 'gl', 'nl']);

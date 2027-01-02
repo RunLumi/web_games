@@ -1,0 +1,74 @@
+{
+  "name": "Adiviña a palabra",
+  "categoryName": "Palabras e cuestionarios",
+  "title": "Adiviña a palabra: crea o teu propio xogo de palabras",
+  "summary": "Escolle unha palabra secreta, envía unha ligazón e mira quen a acerta. Ou xoga á do día.",
+  "description": "Crea o teu xogo de adiviñar a palabra en segundos: escribe unha palabra secreta, engade unha pista e envía a ligazón. Sen conta. E unha palabra ao día.",
+  "keywords": "adiviña a palabra, crear xogo de palabras, xogo de adiviñar palabras, palabra secreta, adiviña a miña palabra, xogos de palabras en galego, palabra do día",
+  "steps": [
+    "Escribe unha palabra secreta de 2 a 12 letras, engade unha pista se queres e crea a ligazón.",
+    "Envía a ligazón. O teu amigo ten seis intentos para adiviñar a palabra.",
+    "Despois de cada intento, os cadros amosan que letras están ben, cales van noutro sitio e cales non están na palabra."
+  ],
+  "example": "A palabra é BARCO. Probas BRUXA: o B está ben, o R vai noutro sitio e o U non está na palabra.",
+  "faqs": [
+    {
+      "q": "Como creo o meu propio xogo de adiviñar a palabra?",
+      "a": "Escribe a túa palabra, engade unha pista se queres e preme «Crear ligazón». Envíaa a quen queiras. Non fai falta conta."
+    },
+    {
+      "q": "Que palabras podo usar?",
+      "a": "Calquera palabra ou nome de 2 a 12 letras, en calquera lingua. Non hai lista de palabras, así que nos intentos tamén valen letras calquera."
+    },
+    {
+      "q": "Pode o meu amigo ver a palabra na ligazón?",
+      "a": "A primeira vista non, porque vai empaquetada na ligazón. Quen saiba como pode sacala, así que non a uses para segredos."
+    },
+    {
+      "q": "Hai unha palabra diaria?",
+      "a": "Si. «A palabra de hoxe» é a mesma para todos os que xogan nunha lingua ese día, cun debuxo como pista."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "hint": "Pista",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "badLink": "A ligazón deste encrucillado está danada.",
+    "processedLocally": "O teu progreso e as túas palabras quedan neste dispositivo, agás que compartas unha ligazón.",
+    "resultShared": "A ligazón do enigma está lista.",
+    "share": "Compartir o encrucillado",
+    "guess": "Adiviñar",
+    "correct": "Posición correcta",
+    "present": "Está na palabra, noutro lugar",
+    "absent": "Non está na palabra",
+    "gameName": "Adiviña a palabra",
+    "secretWord": "A túa palabra secreta",
+    "hintLabel": "Pista (opcional)",
+    "createLink": "Crear ligazón",
+    "readyTitle": "A túa palabra está lista",
+    "tryIt": "Xógaa ti",
+    "newWord": "Nova palabra",
+    "yourGuess": "O teu intento",
+    "errorWord": "Escribe unha palabra de 2 a 12 letras.",
+    "errorLength": "A palabra ten de 2 a 12 letras.",
+    "wrongLength": "Número de letras necesarias:",
+    "triesLeft": "Intentos restantes",
+    "wordWas": "A palabra era:",
+    "todayWord": "A palabra de hoxe",
+    "linkNote": "A ligazón contén a túa palabra e a túa pista.",
+    "invite": "Adiviñas a miña palabra?",
+    "makeOwn": "Crea a túa propia palabra"
+  }
+}

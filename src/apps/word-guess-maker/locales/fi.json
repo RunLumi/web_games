@@ -1,0 +1,74 @@
+{
+  "name": "Sananarvauspelin tekijä",
+  "categoryName": "Sanat ja tietovisat",
+  "title": "Sanan arvauspeli: tee oma sanapeli kaverille",
+  "summary": "Valitse salainen sana, lähetä yksi linkki ja katso, kuka arvaa sen. Tai pelaa päivän sana.",
+  "description": "Tee oma sananarvauspeli sekunneissa: kirjoita salainen sana, lisää vihje ja lähetä linkki. Mikä tahansa kieli, ei tiliä. Myös uusi päivän sana.",
+  "keywords": "sanan arvauspeli, arvaa sana, tee oma sanapeli, salainen sana peli, arvaa minun sanani, sanapeli kavereille, oma sanatehtävä, päivän sana",
+  "steps": [
+    "Kirjoita 2–12 kirjaimen salainen sana, lisää halutessasi vihje ja luo linkki.",
+    "Lähetä linkki. Kaverillasi on kuusi yritystä arvata sana.",
+    "Jokaisen yrityksen jälkeen ruudut näyttävät, mitkä kirjaimet ovat oikein, mitkä kuuluvat toiseen paikkaan ja mitkä eivät ole sanassa."
+  ],
+  "example": "Sana on KISSA. Kokeilet sanaa KASVI: K on oikein, A kuuluu toiseen paikkaan, eikä V ole sanassa.",
+  "faqs": [
+    {
+      "q": "Miten teen oman sananarvauspelin?",
+      "a": "Kirjoita sana, lisää halutessasi vihje ja paina ”Luo linkki”. Lähetä linkki kenelle tahansa. Tiliä ei tarvita."
+    },
+    {
+      "q": "Mitä sanoja voin käyttää?",
+      "a": "Mitä tahansa 2–12 kirjaimen sanaa tai nimeä millä tahansa kielellä. Sanalistaa ei ole, joten myös arvaus voi olla mitä tahansa kirjaimia."
+    },
+    {
+      "q": "Näkeekö kaverini sanan linkistä?",
+      "a": "Ei vilkaisulla, koska se on pakattu linkin sisään. Osaava voi purkaa sen, joten älä käytä linkkiä salaisuuksiin."
+    },
+    {
+      "q": "Onko olemassa päivän sanaa?",
+      "a": "Kyllä. ”Päivän sana” on sama kaikille, jotka pelaavat samalla kielellä sinä päivänä, ja vihjeenä on kuva."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "daily": "Päivän pulma",
+    "solved": "Ratkaistu!",
+    "hint": "Vihje",
+    "dayStreak": "Päiviä peräkkäin",
+    "nextDaily": "Seuraava päivän pulma tulee keskiyöllä.",
+    "badLink": "Ristikon linkki on viallinen.",
+    "processedLocally": "Edistymisesi ja sanasi pysyvät tällä laitteella, ellet jaa linkkiä.",
+    "resultShared": "Pulman linkki on valmis.",
+    "share": "Jaa ristikko",
+    "guess": "Arvaa",
+    "correct": "Oikea paikka",
+    "present": "Sanassa, eri kohdassa",
+    "absent": "Ei sanassa",
+    "gameName": "Sananarvauspelin tekijä",
+    "secretWord": "Salainen sanasi",
+    "hintLabel": "Vihje (valinnainen)",
+    "createLink": "Luo linkki",
+    "readyTitle": "Sanasi on valmis",
+    "tryIt": "Pelaa itse",
+    "newWord": "Uusi sana",
+    "yourGuess": "Arvauksesi",
+    "errorWord": "Kirjoita 2–12 kirjaimen sana.",
+    "errorLength": "Sanassa on 2–12 kirjainta.",
+    "wrongLength": "Tarvittavien kirjainten määrä:",
+    "triesLeft": "Yrityksiä jäljellä",
+    "wordWas": "Sana oli:",
+    "todayWord": "Päivän sana",
+    "linkNote": "Linkki sisältää sanasi ja vihjeesi.",
+    "invite": "Arvaatko sanani?",
+    "makeOwn": "Tee oma sana"
+  }
+}

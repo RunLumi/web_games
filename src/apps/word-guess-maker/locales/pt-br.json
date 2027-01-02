@@ -1,0 +1,74 @@
+{
+  "name": "Adivinhe a palavra",
+  "categoryName": "Palavras e curiosidades",
+  "title": "Adivinhe a palavra: crie seu jogo e mande aos amigos",
+  "summary": "Escolha uma palavra secreta, envie um link e veja quem acerta. Ou jogue a palavra do dia.",
+  "description": "Crie seu jogo de adivinhar a palavra em segundos: digite a palavra secreta, coloque uma dica e envie o link. Sem conta. E tem palavra do dia.",
+  "keywords": "adivinhe a palavra, jogo de adivinhar palavras, criar jogo de palavras, palavra secreta, adivinhe minha palavra, jogos de palavras com amigos, palavra do dia",
+  "steps": [
+    "Digite uma palavra secreta de 2 a 12 letras, coloque uma dica se quiser e crie o link.",
+    "Envie o link. Seu amigo tem seis tentativas para adivinhar a palavra.",
+    "Depois de cada tentativa, os quadrados mostram quais letras estão certas, quais estão em outro lugar e quais não estão na palavra."
+  ],
+  "example": "A palavra é BARCO. Você tenta BRUXA: o B está certo, o R está em outro lugar e o U não está na palavra.",
+  "faqs": [
+    {
+      "q": "Como criar meu próprio jogo de adivinhar a palavra?",
+      "a": "Digite sua palavra, coloque uma dica se quiser e toque em “Criar link”. Envie o link para quem quiser. Não precisa de conta."
+    },
+    {
+      "q": "Quais palavras posso usar?",
+      "a": "Qualquer palavra ou nome de 2 a 12 letras, em qualquer idioma. Não há lista de palavras, então os palpites também aceitam quaisquer letras."
+    },
+    {
+      "q": "Meu amigo consegue ver a palavra no link?",
+      "a": "Não de cara, porque ela vai embutida no link. Quem souber como consegue extrair, então não use para segredos."
+    },
+    {
+      "q": "Existe uma palavra do dia?",
+      "a": "Sim. A “Palavra de hoje” é a mesma para todos que jogam em um idioma naquele dia, com um desenho como dica."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os jogos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Pular para o jogo",
+    "machineDraftNotice": "Rascunho traduzido por máquina. Sua revisão é bem-vinda.",
+    "enableJs": "É necessário JavaScript para jogar.",
+    "howToPlay": "Como jogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Jogos relacionados",
+    "shareUnavailable": "Não é possível compartilhar neste navegador.",
+    "fullscreen": "Tela cheia",
+    "daily": "Desafio diário",
+    "solved": "Resolvido!",
+    "hint": "Dica",
+    "dayStreak": "Dias seguidos",
+    "nextDaily": "O próximo desafio diário chega à meia-noite.",
+    "badLink": "O link desta cruzadinha está com defeito.",
+    "processedLocally": "Seu progresso e suas palavras ficam neste aparelho, a não ser que você compartilhe um link.",
+    "resultShared": "O link do desafio está pronto para compartilhar.",
+    "share": "Compartilhar este jogo",
+    "guess": "Adivinhar",
+    "correct": "Posição correta",
+    "present": "Está na palavra, em outro lugar",
+    "absent": "Não está na palavra",
+    "gameName": "Adivinhe a palavra",
+    "secretWord": "Sua palavra secreta",
+    "hintLabel": "Dica (opcional)",
+    "createLink": "Criar link",
+    "readyTitle": "Sua palavra está pronta",
+    "tryIt": "Jogue você mesmo",
+    "newWord": "Nova palavra",
+    "yourGuess": "Seu palpite",
+    "errorWord": "Escreva uma palavra de 2 a 12 letras.",
+    "errorLength": "A palavra tem de 2 a 12 letras.",
+    "wrongLength": "Número de letras necessário:",
+    "triesLeft": "Tentativas restantes",
+    "wordWas": "A palavra era:",
+    "todayWord": "Palavra de hoje",
+    "linkNote": "O link guarda sua palavra e sua dica.",
+    "invite": "Você consegue adivinhar minha palavra?",
+    "makeOwn": "Crie sua própria palavra"
+  }
+}

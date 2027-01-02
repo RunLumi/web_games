@@ -1,0 +1,74 @@
+{
+  "name": "Woord raden",
+  "categoryName": "Woorden en trivia",
+  "title": "Woord raden: maak je eigen woordraadspel",
+  "summary": "Kies een geheim woord, stuur één link en kijk wie het raadt. Of speel het woord van vandaag.",
+  "description": "Maak in een paar tellen je eigen woordraadspel: typ een geheim woord, voeg een hint toe en stuur de link. Elke taal, geen account. Ook een dagelijks woord.",
+  "keywords": "woord raden, woordraadspel maken, zelf een woordspel maken, woord raad spel, geheim woord, raad mijn woord, woordspel met vrienden, woord van de dag",
+  "steps": [
+    "Typ een geheim woord van 2 tot 12 letters, voeg eventueel een hint toe en maak de link.",
+    "Stuur de link. Je vriend krijgt zes pogingen om het woord te raden.",
+    "Na elke poging laten de vakjes zien welke letters goed zijn, welke op een andere plek staan en welke niet in het woord zitten."
+  ],
+  "example": "Het woord is PLANEET. Je probeert PALMBOS: P is goed, A staat op een andere plek en M zit niet in het woord.",
+  "faqs": [
+    {
+      "q": "Hoe maak ik mijn eigen woordraadspel?",
+      "a": "Typ je woord, voeg eventueel een hint toe en druk op ‘Maak link’. Stuur die link naar wie je wilt. Een account is niet nodig."
+    },
+    {
+      "q": "Welke woorden kan ik gebruiken?",
+      "a": "Elk woord of elke naam van 2 tot 12 letters, in elke taal. Er is geen woordenlijst, dus een gok mag ook uit willekeurige letters bestaan."
+    },
+    {
+      "q": "Kan mijn vriend het woord in de link zien?",
+      "a": "Niet in één oogopslag, want het zit verpakt in de link. Wie weet hoe, kan het uitpakken, dus gebruik het niet voor geheimen."
+    },
+    {
+      "q": "Is er een dagelijks woord?",
+      "a": "Ja. Het ‘woord van vandaag’ is hetzelfde voor iedereen die die dag in dezelfde taal speelt, met een plaatje als hint."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "hint": "Hint",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "badLink": "Deze puzzellink is beschadigd.",
+    "processedLocally": "Je voortgang en je woorden blijven op dit apparaat, tenzij je een link deelt.",
+    "resultShared": "De puzzellink is klaar om te delen.",
+    "share": "Deel deze puzzel",
+    "guess": "Raden",
+    "correct": "Juiste plek",
+    "present": "In het woord, ergens anders",
+    "absent": "Niet in het woord",
+    "gameName": "Woord raden",
+    "secretWord": "Je geheime woord",
+    "hintLabel": "Hint (niet verplicht)",
+    "createLink": "Maak link",
+    "readyTitle": "Je woord staat klaar",
+    "tryIt": "Zelf spelen",
+    "newWord": "Nieuw woord",
+    "yourGuess": "Jouw gok",
+    "errorWord": "Schrijf een woord van 2 tot 12 letters.",
+    "errorLength": "Het woord heeft 2 tot 12 letters.",
+    "wrongLength": "Benodigd aantal letters:",
+    "triesLeft": "Pogingen over",
+    "wordWas": "Het woord was:",
+    "todayWord": "Woord van vandaag",
+    "linkNote": "De link bevat je woord en je hint.",
+    "invite": "Kun jij mijn woord raden?",
+    "makeOwn": "Maak je eigen woord"
+  }
+}

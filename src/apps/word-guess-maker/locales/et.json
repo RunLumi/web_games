@@ -1,0 +1,74 @@
+{
+  "name": "Arva sõna ära",
+  "categoryName": "Sõnad ja viktoriinid",
+  "title": "Arva sõna ära: tee oma sõnamäng",
+  "summary": "Vali salasõna, saada link ja vaata, kes selle ära arvab. Või mängi päeva sõna.",
+  "description": "Tee sekunditega oma sõnaarvamismäng: kirjuta salasõna, lisa vihje ja saada link. Mis tahes keeles, ilma kontota. Iga päev ka uus sõna.",
+  "keywords": "arva sõna, sõna arvamise mäng, sõnamäng eesti keeles, tee oma sõnamäng, salasõna mäng, sõnamäng sõpradega, päeva sõna",
+  "steps": [
+    "Kirjuta 2–12 tähe pikkune salasõna, soovi korral lisa vihje ja loo link.",
+    "Saada link. Sõbral on sõna äraarvamiseks kuus katset.",
+    "Pärast iga katset näitavad ruudud, millised tähed on õiged, millised on teises kohas ja milliseid sõnas pole."
+  ],
+  "example": "Sõna on PLANEET. Proovid sõna PALAVIK: P on õiges kohas, A on teises kohas ja K-tähte sõnas pole.",
+  "faqs": [
+    {
+      "q": "Kuidas teha oma sõnaarvamismäng?",
+      "a": "Kirjuta oma sõna, soovi korral lisa vihje ja vajuta „Loo link“. Saada link kellele tahes. Kontot pole vaja."
+    },
+    {
+      "q": "Milliseid sõnu võib kasutada?",
+      "a": "Mis tahes keele sõna või nime, milles on 2–12 tähte. Sõnaloendit pole, seega võib ka pakkumine koosneda suvalistest tähtedest."
+    },
+    {
+      "q": "Kas sõber näeb sõna lingist?",
+      "a": "Esmapilgul mitte, sest see on linki pakitud. Kes oskab, saab selle lahti pakkida, seega ära kasuta seda saladuste jaoks."
+    },
+    {
+      "q": "Kas on ka päeva sõna?",
+      "a": "Jah. „Tänane sõna“ on sel päeval kõigile samas keeles mängijatele sama ja vihjeks on pilt."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "hint": "Vihje",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "badLink": "Selle ristsõna link on vigane.",
+    "processedLocally": "Sinu edenemine ja sõnad jäävad sellesse seadmesse, kui sa linki ei jaga.",
+    "resultShared": "Sinu mõistatuse link on valmis.",
+    "share": "Jaga ristsõna",
+    "guess": "Arva",
+    "correct": "Õige koht",
+    "present": "On sõnas, mujal",
+    "absent": "Pole sõnas",
+    "gameName": "Arva sõna ära",
+    "secretWord": "Sinu salasõna",
+    "hintLabel": "Vihje (valikuline)",
+    "createLink": "Loo link",
+    "readyTitle": "Sinu sõna on valmis",
+    "tryIt": "Mängi ise",
+    "newWord": "Uus sõna",
+    "yourGuess": "Sinu pakkumine",
+    "errorWord": "Kirjuta 2–12 tähega sõna.",
+    "errorLength": "Sõnas on 2–12 tähte.",
+    "wrongLength": "Vajalik tähtede arv:",
+    "triesLeft": "Katseid jäänud",
+    "wordWas": "Õige sõna oli:",
+    "todayWord": "Tänane sõna",
+    "linkNote": "Link sisaldab sinu sõna ja vihjet.",
+    "invite": "Kas arvad mu sõna ära?",
+    "makeOwn": "Tee oma sõna"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Szókitaláló készítő",
+  "categoryName": "Szójátékok és kvízek",
+  "title": "Szókitaláló készítő: saját szójáték barátoknak",
+  "summary": "Válassz egy titkos szót, küldj el egy linket, és nézd meg, ki találja ki. Vagy játszd a mai szót.",
+  "description": "Készíts saját szókitaláló játékot pillanatok alatt: írj be egy titkos szót, adj tippet, és küldd el a linket. Bármely nyelven, fiók nélkül. Napi szó is van.",
+  "keywords": "szókitaláló, szókitaláló játék készítése, találd ki a szót, saját szójáték, titkos szó játék, találd ki a szavam, szójáték barátokkal, napi szó",
+  "steps": [
+    "Írj be egy 2–12 betűs titkos szót, ha szeretnél, adj hozzá tippet, és hozd létre a linket.",
+    "Küldd el a linket. A barátodnak hat próbálkozása van, hogy kitalálja a szót.",
+    "Minden próbálkozás után a négyzetek mutatják, mely betűk vannak jó helyen, melyek máshová valók, és melyek nincsenek a szóban."
+  ],
+  "example": "A szó: KÖRTE. Te ezt próbálod: KERÉK. A K jó helyen van, az E máshová való, az É pedig nincs a szóban.",
+  "faqs": [
+    {
+      "q": "Hogyan készíthetek saját szókitaláló játékot?",
+      "a": "Írd be a szavad, ha szeretnél, adj tippet, és nyomd meg a „Link készítése” gombot. Küldd el a linket bárkinek. Fiók nem kell."
+    },
+    {
+      "q": "Milyen szavakat használhatok?",
+      "a": "Bármilyen 2–12 betűs szót vagy nevet, bármely nyelven. Nincs szólista, ezért a tipp is lehet tetszőleges betűsor."
+    },
+    {
+      "q": "Látja a barátom a szót a linkben?",
+      "a": "Ránézésre nem, mert a linkbe van csomagolva. Aki ért hozzá, ki tudja bontani, ezért titkokra ne használd."
+    },
+    {
+      "q": "Van napi szó?",
+      "a": "Igen. „A mai szó” mindenkinek ugyanaz, aki aznap ugyanazon a nyelven játszik, és egy kép a tipp."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "daily": "Napi rejtvény",
+    "solved": "Megfejtve!",
+    "hint": "Tipp",
+    "dayStreak": "Egymást követő napok",
+    "nextDaily": "A következő napi rejtvény éjfélkor érkezik.",
+    "badLink": "A rejtvény linkje sérült.",
+    "processedLocally": "A haladásod és a szavaid ezen az eszközön maradnak, hacsak nem osztasz meg linket.",
+    "resultShared": "A rejtvény linkje készen áll.",
+    "share": "Rejtvény megosztása",
+    "guess": "Tipp",
+    "correct": "Jó helyen",
+    "present": "Benne van, máshol",
+    "absent": "Nincs benne",
+    "gameName": "Szókitaláló készítő",
+    "secretWord": "A titkos szavad",
+    "hintLabel": "Tipp (nem kötelező)",
+    "createLink": "Link készítése",
+    "readyTitle": "Elkészült a szavad",
+    "tryIt": "Próbáld ki magad",
+    "newWord": "Új szó",
+    "yourGuess": "A tipped",
+    "errorWord": "Írj be egy 2–12 betűs szót.",
+    "errorLength": "A szó 2–12 betűből áll.",
+    "wrongLength": "Szükséges betűk száma:",
+    "triesLeft": "Hátralévő próbálkozások",
+    "wordWas": "A szó ez volt:",
+    "todayWord": "A mai szó",
+    "linkNote": "A link tartalmazza a szavadat és a tippedet.",
+    "invite": "Kitalálod a szavam?",
+    "makeOwn": "Készíts saját szót"
+  }
+}

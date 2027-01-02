@@ -24,6 +24,7 @@ const lifecycle = {
     G322: 'word-search',
     G483: 'crossword-maker',
     G489: 'friend-quiz',
+    G481: 'word-guess-maker',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',

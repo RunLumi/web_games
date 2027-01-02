@@ -1,0 +1,74 @@
+{
+  "name": "Creador de Adivina la Palabra",
+  "categoryName": "Palabras y trivia",
+  "title": "Adivina la palabra: crea tu propio juego de palabras",
+  "summary": "Elige una palabra secreta, envía un enlace y mira quién la adivina. O juega la palabra de hoy.",
+  "description": "Crea tu juego de adivinar la palabra en segundos: escribe una palabra secreta, añade una pista y envía el enlace. Sin cuenta. También hay palabra del día.",
+  "keywords": "adivina la palabra, crear juego de palabras, juego de adivinar palabras, palabra secreta, crear mi propia palabra, adivina mi palabra, juegos de palabras con amigos, palabra del día",
+  "steps": [
+    "Escribe una palabra secreta de 2 a 12 letras, añade una pista si quieres y crea el enlace.",
+    "Envía el enlace. Tu amigo tiene seis intentos para adivinar la palabra.",
+    "Después de cada intento, los cuadros muestran qué letras están bien, cuáles van en otro lugar y cuáles no están en la palabra."
+  ],
+  "example": "La palabra es PLANETA. Pruebas PALOMAS: la P está bien, la A va en otro lugar y la O no está en la palabra.",
+  "faqs": [
+    {
+      "q": "¿Cómo creo mi propio juego de adivinar la palabra?",
+      "a": "Escribe tu palabra, añade una pista si quieres y presiona “Crear enlace”. Envía ese enlace a quien quieras. No necesitas cuenta."
+    },
+    {
+      "q": "¿Qué palabras puedo usar?",
+      "a": "Cualquier palabra o nombre de 2 a 12 letras, en cualquier idioma. No hay lista de palabras, así que los intentos también pueden ser cualquier combinación de letras."
+    },
+    {
+      "q": "¿Mi amigo puede ver la palabra en el enlace?",
+      "a": "No a simple vista, porque va empaquetada dentro del enlace. Quien sepa cómo hacerlo puede sacarla, así que no lo uses para secretos."
+    },
+    {
+      "q": "¿Hay una palabra diaria?",
+      "a": "Sí. “La palabra de hoy” es la misma para todos los que juegan en un idioma ese día, con un dibujo como pista."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "hint": "Pista",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El siguiente reto diario llega a medianoche.",
+    "badLink": "El enlace de este crucigrama está dañado.",
+    "processedLocally": "Tu progreso y tus palabras se quedan en este dispositivo, a menos que compartas un enlace.",
+    "resultShared": "El enlace del crucigrama está listo.",
+    "share": "Compartir este juego",
+    "guess": "Adivinar",
+    "correct": "Posición correcta",
+    "present": "Está en la palabra, en otro lugar",
+    "absent": "No está en la palabra",
+    "gameName": "Creador de Adivina la Palabra",
+    "secretWord": "Tu palabra secreta",
+    "hintLabel": "Pista (opcional)",
+    "createLink": "Crear enlace",
+    "readyTitle": "Tu palabra está lista",
+    "tryIt": "Juégala tú",
+    "newWord": "Otra palabra",
+    "yourGuess": "Tu intento",
+    "errorWord": "Escribe una palabra de 2 a 12 letras.",
+    "errorLength": "La palabra tiene de 2 a 12 letras.",
+    "wrongLength": "Cantidad de letras necesarias:",
+    "triesLeft": "Intentos restantes",
+    "wordWas": "La palabra era:",
+    "todayWord": "La palabra de hoy",
+    "linkNote": "El enlace contiene tu palabra y tu pista.",
+    "invite": "¿Puedes adivinar mi palabra?",
+    "makeOwn": "Crea tu propia palabra"
+  }
+}

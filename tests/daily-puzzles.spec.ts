@@ -19,6 +19,7 @@ const SOLO = [
   'sliding-block-puzzle',
   'word-search',
   'crossword-maker',
+  'word-guess-maker',
   'killer-sudoku',
   'minesweeper',
   'nonogram',

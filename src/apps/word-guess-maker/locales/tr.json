@@ -1,0 +1,74 @@
+{
+  "name": "Kelime Tahmin Oyunu",
+  "categoryName": "Kelime ve bilgi oyunları",
+  "title": "Kelime Tahmin Oyunu Oluştur: Arkadaşlarına Gönder",
+  "summary": "Gizli bir kelime seç, tek bir link gönder, kim bilecek gör. Ya da günün kelimesini oyna.",
+  "description": "Saniyeler içinde kelime tahmin oyunu oluştur: gizli kelimeyi yaz, ipucu ekle, linki gönder. Her dilde, üyeliksiz. Her gün yeni bir kelime de var.",
+  "keywords": "kelime tahmin oyunu, kelime oyunu oluşturma, kelime bulmaca, gizli kelime, kelimemi tahmin et, arkadaşlarla kelime oyunu, günün kelimesi",
+  "steps": [
+    "2 ile 12 harf arasında gizli bir kelime yaz, istersen ipucu ekle ve linki oluştur.",
+    "Linki gönder. Arkadaşının kelimeyi tahmin etmek için altı hakkı var.",
+    "Her denemeden sonra kareler hangi harflerin doğru, hangilerinin başka yerde olduğunu ve hangilerinin kelimede olmadığını gösterir."
+  ],
+  "example": "Kelime KALEM. KEBAP deniyorsun: K doğru yerde, E başka yerde, B ise kelimede yok.",
+  "faqs": [
+    {
+      "q": "Kendi kelime tahmin oyunumu nasıl oluştururum?",
+      "a": "Kelimeni yaz, istersen ipucu ekle ve “Link oluştur” düğmesine bas. Linki istediğin kişiye gönder. Hesap gerekmez."
+    },
+    {
+      "q": "Hangi kelimeleri kullanabilirim?",
+      "a": "Herhangi bir dilde 2 ile 12 harfli her kelime ya da isim. Kelime listesi yoktur, bu yüzden tahmin de herhangi harflerden oluşabilir."
+    },
+    {
+      "q": "Arkadaşım linkte kelimeyi görebilir mi?",
+      "a": "İlk bakışta göremez, çünkü linkin içine paketlenir. Yolunu bilen biri açabilir, o yüzden sırlar için kullanma."
+    },
+    {
+      "q": "Günlük kelime var mı?",
+      "a": "Evet. “Günün kelimesi” o gün aynı dilde oynayan herkes için aynıdır ve ipucu bir resimdir."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "daily": "Günün bulmacası",
+    "solved": "Çözüldü!",
+    "hint": "İpucu",
+    "dayStreak": "Art arda gün",
+    "nextDaily": "Sıradaki günlük bulmaca gece yarısı gelir.",
+    "badLink": "Bu bulmacanın linki bozuk.",
+    "processedLocally": "Link paylaşmadığın sürece ilerlemen ve kelimelerin bu cihazda kalır.",
+    "resultShared": "Bulmaca bağlantısı paylaşmaya hazır.",
+    "share": "Bulmacayı paylaş",
+    "guess": "Tahmin et",
+    "correct": "Doğru yerde",
+    "present": "Kelimenin içinde, başka yerde",
+    "absent": "Kelimenin içinde değil",
+    "gameName": "Kelime Tahmin Oyunu",
+    "secretWord": "Gizli kelimen",
+    "hintLabel": "İpucu (isteğe bağlı)",
+    "createLink": "Link oluştur",
+    "readyTitle": "Kelimen hazır",
+    "tryIt": "Kendin dene",
+    "newWord": "Yeni kelime",
+    "yourGuess": "Tahminin",
+    "errorWord": "2 ile 12 harfli bir kelime yaz.",
+    "errorLength": "Kelime 2 ile 12 harflidir.",
+    "wrongLength": "Gereken harf sayısı:",
+    "triesLeft": "Kalan hak",
+    "wordWas": "Kelime şuydu:",
+    "todayWord": "Günün kelimesi",
+    "linkNote": "Link, kelimeni ve ipucunu taşır.",
+    "invite": "Kelimemi tahmin edebilir misin?",
+    "makeOwn": "Kendi kelimeni oluştur"
+  }
+}

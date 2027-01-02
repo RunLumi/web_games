@@ -1,0 +1,74 @@
+{
+  "name": "Word Guess Maker",
+  "categoryName": "Word & trivia",
+  "title": "Word Guess Maker: Make Your Own Word Game",
+  "summary": "Pick a secret word, send one link and see who can guess it. Or play today's word.",
+  "description": "Make your own word guessing game in seconds: type a secret word, add a hint and send the link. Any language, no account. A new daily word too.",
+  "keywords": "word guess maker, make your own word game, guess the word game, custom word puzzle, secret word game, guess my word, word game with friends, daily word",
+  "steps": [
+    "Type a secret word of 2 to 12 letters, add a hint if you like, and create the link.",
+    "Send the link. Your friend has six tries to guess the word.",
+    "After each try the squares show which letters are right, which are in another place and which are not in the word."
+  ],
+  "example": "The word is PLANET. You try PALACE: P is right, A is in another place, and C is not in the word.",
+  "faqs": [
+    {
+      "q": "How do I make my own word guessing game?",
+      "a": "Type your word, add a hint if you like and press “Create link”. Send that link to anyone. No account is needed."
+    },
+    {
+      "q": "Which words can I use?",
+      "a": "Any word or name of 2 to 12 letters, in any language. There is no word list, so a guess can be any letters too."
+    },
+    {
+      "q": "Can my friend see the word in the link?",
+      "a": "Not at a glance, because it is packed into the link. Someone who knows how can unpack it, so do not use it for secrets."
+    },
+    {
+      "q": "Is there a daily word?",
+      "a": "Yes. “Today’s word” is the same for everyone who plays in one language on that day, with a picture as the hint."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "daily": "Daily puzzle",
+    "solved": "Solved!",
+    "hint": "Hint",
+    "dayStreak": "Days in a row",
+    "nextDaily": "The next daily puzzle comes at midnight.",
+    "badLink": "This puzzle link is damaged.",
+    "processedLocally": "Your progress and your words stay on this device unless you share a link.",
+    "resultShared": "Link ready to share.",
+    "share": "Share this puzzle",
+    "guess": "Guess",
+    "correct": "Correct place",
+    "present": "In the word, elsewhere",
+    "absent": "Not in the word",
+    "gameName": "Word Guess Maker",
+    "secretWord": "Your secret word",
+    "hintLabel": "Hint (optional)",
+    "createLink": "Create link",
+    "readyTitle": "Your word is ready",
+    "tryIt": "Play it yourself",
+    "newWord": "New word",
+    "yourGuess": "Your guess",
+    "errorWord": "Write a word of 2 to 12 letters.",
+    "errorLength": "The word has 2 to 12 letters.",
+    "wrongLength": "Number of letters needed:",
+    "triesLeft": "Tries left",
+    "wordWas": "The word was:",
+    "todayWord": "Today’s word",
+    "linkNote": "The link holds your word and your hint.",
+    "invite": "Can you guess my word?",
+    "makeOwn": "Make your own word"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Uzmini vārdu",
+  "categoryName": "Vārdi un viktorīnas",
+  "title": "Uzmini vārdu: izveido pats savu vārdu spēli",
+  "summary": "Izvēlies slepeno vārdu, nosūti saiti un skaties, kurš to uzminēs. Vai spēlē dienas vārdu.",
+  "description": "Izveido savu vārdu minēšanas spēli dažās sekundēs: uzraksti slepeno vārdu, pievieno mājienu un nosūti saiti. Jebkurā valodā, bez konta. Arī dienas vārds.",
+  "keywords": "uzmini vārdu, vārdu minēšanas spēle, vārdu spēle latviešu valodā, izveido savu vārdu spēli, slepenais vārds, vārdu spēle ar draugiem, dienas vārds",
+  "steps": [
+    "Uzraksti slepeno vārdu no 2 līdz 12 burtiem, ja vēlies, pievieno mājienu un izveido saiti.",
+    "Nosūti saiti. Draugam ir seši mēģinājumi uzminēt vārdu.",
+    "Pēc katra mēģinājuma lauciņi rāda, kuri burti ir īstajā vietā, kuri citā vietā un kuru vārdā nav."
+  ],
+  "example": "Vārds ir MAIZE. Tu mēģini MEITA: M ir īstajā vietā, E ir citā vietā, bet T vārdā nav.",
+  "faqs": [
+    {
+      "q": "Kā izveidot savu vārdu minēšanas spēli?",
+      "a": "Uzraksti vārdu, ja vēlies, pievieno mājienu un nospied “Izveidot saiti”. Nosūti saiti, kam vien gribi. Konts nav vajadzīgs."
+    },
+    {
+      "q": "Kādus vārdus var izmantot?",
+      "a": "Jebkuru vārdu no 2 līdz 12 burtiem jebkurā valodā. Vārdu saraksta nav, tāpēc arī minējumā var būt jebkādi burti."
+    },
+    {
+      "q": "Vai draugs saitē var redzēt vārdu?",
+      "a": "No pirmā acu uzmetiena nē, jo tas ir iepakots saitē. Kas prot, var to atpakot, tāpēc neizmanto to noslēpumiem."
+    },
+    {
+      "q": "Vai ir dienas vārds?",
+      "a": "Jā. “Šodienas vārds” tajā dienā ir viens un tas pats visiem, kas spēlē vienā valodā, un mājiens ir attēls."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "daily": "Dienas mīkla",
+    "solved": "Atrisināts!",
+    "hint": "Padoms",
+    "dayStreak": "Dienas pēc kārtas",
+    "nextDaily": "Nākamā dienas mīkla būs pusnaktī.",
+    "badLink": "Šīs mīklas saite ir bojāta.",
+    "processedLocally": "Progress un tavi vārdi paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "resultShared": "Mīklas saite ir gatava kopīgošanai.",
+    "share": "Kopīgot mīklu",
+    "guess": "Uzmini",
+    "correct": "Pareizā vieta",
+    "present": "Ir vārdā, citā vietā",
+    "absent": "Vārdā nav",
+    "gameName": "Uzmini vārdu",
+    "secretWord": "Tavs slepenais vārds",
+    "hintLabel": "Mājiens (neobligāts)",
+    "createLink": "Izveidot saiti",
+    "readyTitle": "Tavs vārds ir gatavs",
+    "tryIt": "Izspēlēt pašam",
+    "newWord": "Jauns vārds",
+    "yourGuess": "Tavs minējums",
+    "errorWord": "Uzraksti vārdu no 2 līdz 12 burtiem.",
+    "errorLength": "Vārdā ir no 2 līdz 12 burtiem.",
+    "wrongLength": "Vajadzīgais burtu skaits:",
+    "triesLeft": "Atlikušie mēģinājumi",
+    "wordWas": "Vārds bija:",
+    "todayWord": "Šodienas vārds",
+    "linkNote": "Saitē ir tavs vārds un mājiens.",
+    "invite": "Vai vari uzminēt manu vārdu?",
+    "makeOwn": "Izveido savu vārdu"
+  }
+}

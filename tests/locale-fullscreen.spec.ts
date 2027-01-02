@@ -52,6 +52,7 @@ for (const slug of [
   'word-search',
   'crossword-maker',
   'friend-quiz',
+  'word-guess-maker',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',

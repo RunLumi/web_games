@@ -1,0 +1,74 @@
+{
+  "name": "Devine le mot",
+  "categoryName": "Mots et quiz",
+  "title": "Devine le mot : créez votre jeu de mots à deviner",
+  "summary": "Choisissez un mot secret, envoyez un lien et voyez qui le trouve. Ou jouez au mot du jour.",
+  "description": "Créez un jeu de mots à deviner en quelques secondes : mot secret, indice, lien à envoyer. Toutes les langues, sans compte. Et un mot du jour.",
+  "keywords": "devine le mot, créer un jeu de mots à deviner, jeu du mot secret, mot mystère personnalisé, jeu de lettres entre amis, trouver le mot, mot du jour",
+  "steps": [
+    "Tapez un mot secret de 2 à 12 lettres, ajoutez un indice si vous voulez et créez le lien.",
+    "Envoyez le lien. Votre ami a six essais pour trouver le mot.",
+    "Après chaque essai, les cases montrent les lettres bien placées, les lettres mal placées et celles qui ne sont pas dans le mot."
+  ],
+  "example": "Le mot est PLANTE. Vous essayez PALAIS : le P est bien placé, le A est mal placé et le S n’est pas dans le mot.",
+  "faqs": [
+    {
+      "q": "Comment créer mon propre jeu de mot à deviner ?",
+      "a": "Tapez votre mot, ajoutez un indice si vous voulez et appuyez sur « Créer le lien ». Envoyez ce lien à qui vous voulez. Aucun compte n’est nécessaire."
+    },
+    {
+      "q": "Quels mots puis-je utiliser ?",
+      "a": "Tout mot ou nom de 2 à 12 lettres, dans n’importe quelle langue. Il n’y a pas de liste de mots : un essai peut donc être n’importe quelle suite de lettres."
+    },
+    {
+      "q": "Mon ami peut-il voir le mot dans le lien ?",
+      "a": "Pas au premier coup d’œil, car il est encodé dans le lien. Quelqu’un qui sait faire peut le décoder : ne l’utilisez pas pour des secrets."
+    },
+    {
+      "q": "Y a-t-il un mot du jour ?",
+      "a": "Oui. Le « Mot du jour » est le même pour tous ceux qui jouent dans une même langue ce jour-là, avec une image comme indice."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "daily": "Grille du jour",
+    "solved": "Résolu !",
+    "hint": "Indice",
+    "dayStreak": "Jours d’affilée",
+    "nextDaily": "La prochaine grille du jour arrive à minuit.",
+    "badLink": "Le lien de cette grille est abîmé.",
+    "processedLocally": "Votre progression et vos mots restent sur cet appareil, sauf si vous partagez un lien.",
+    "resultShared": "Le lien de votre grille est prêt.",
+    "share": "Partager cette grille",
+    "guess": "Deviner",
+    "correct": "Bonne position",
+    "present": "Dans le mot, ailleurs",
+    "absent": "Absent du mot",
+    "gameName": "Devine le mot",
+    "secretWord": "Votre mot secret",
+    "hintLabel": "Indice (facultatif)",
+    "createLink": "Créer le lien",
+    "readyTitle": "Votre mot est prêt",
+    "tryIt": "Jouer moi-même",
+    "newWord": "Nouveau mot",
+    "yourGuess": "Votre essai",
+    "errorWord": "Écrivez un mot de 2 à 12 lettres.",
+    "errorLength": "Le mot compte de 2 à 12 lettres.",
+    "wrongLength": "Nombre de lettres requis :",
+    "triesLeft": "Essais restants",
+    "wordWas": "Le mot était :",
+    "todayWord": "Mot du jour",
+    "linkNote": "Le lien contient votre mot et votre indice.",
+    "invite": "Sauras-tu deviner mon mot ?",
+    "makeOwn": "Créer mon mot"
+  }
+}
