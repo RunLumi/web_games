@@ -125,8 +125,10 @@ test('a finished daily puzzle opened after a finished free one offers only open 
   await solvedNow(page, ['code-breaker', 'futoshiki', 'hashi', 'kakuro', 'star-battle']);
   await page.getByRole('button', { name: 'New puzzle', exact: true }).click();
   await finish();
+  // The free puzzle offers two games and the page with all daily puzzles.
   const offers = page.locator('.workbench .next-games a');
-  await expect(offers).toHaveCount(2);
+  await expect(offers).toHaveCount(3);
+  await expect(offers.nth(2)).toHaveAttribute('href', HUB);
   await page.locator('.punch-daily').click();
   await expect(offers).toHaveCount(3);
   for (const offer of await offers.all()) {
