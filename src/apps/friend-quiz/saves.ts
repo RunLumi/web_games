@@ -45,6 +45,9 @@ const parse = (text: string | null): unknown => {
   }
 };
 
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  Boolean(value) && typeof value === 'object' && !Array.isArray(value);
+
 const isKey = (value: unknown): value is string =>
   typeof value === 'string' && /^[0-9a-z]{1,7}$/.test(value);
 
@@ -54,33 +57,38 @@ const isCount = (value: unknown): value is number =>
 export const packDraft = (draft: Draft) => JSON.stringify(draft);
 
 export function unpackDraft(text: string | null): Draft | null {
-  const value = parse(text) as Record<string, unknown> | null;
-  if (!value || typeof value !== 'object') return null;
+  const value = parse(text);
+  if (!isRecord(value)) return null;
   const { id, name, items, passed, isDone } = value;
   if (!isId(id) || typeof name !== 'string') return null;
   const kept = checkItems(items, 0);
   if (!kept || !Array.isArray(passed) || passed.length > BANK_SIZE) return null;
-  if (!passed.every((bank): bank is number => Number.isInteger(bank) && bank >= 0)) return null;
+  if (!passed.every((bank): bank is number => Number.isInteger(bank) && bank >= 0 && bank < BANK_SIZE)) {
+    return null;
+  }
   if (typeof isDone !== 'boolean') return null;
   // A name still being typed can end in a space: it is kept as typed, and cleaned when sent.
   return { id, name: cleanName(name.trim()) === null ? '' : name, items: kept, passed, isDone };
 }
 
-const isScore = (score: Partial<Score> | null): score is Score =>
-  Boolean(score) &&
-  isId(score?.from) &&
-  typeof score?.friend === 'string' &&
+const isScore = (score: unknown): score is Score =>
+  isRecord(score) &&
+  isId(score.from) &&
+  typeof score.friend === 'string' &&
   cleanName(score.friend) === score.friend &&
   typeof score.answers === 'string' &&
   /^[0-3]{1,10}$/.test(score.answers) &&
   isCount(score.right) &&
-  isCount(score.total);
+  isCount(score.total) &&
+  score.total >= 1 &&
+  score.right <= score.total &&
+  score.answers.length === score.total;
 
 export function readBoards(text: string | null): Board[] {
   const value = parse(text);
   if (!Array.isArray(value)) return [];
-  return value.slice(0, MAX_BOARDS).flatMap((board: Partial<Board> | null) => {
-    if (!board || !isKey(board.key) || !Array.isArray(board.scores)) return [];
+  return value.slice(0, MAX_BOARDS).flatMap((board) => {
+    if (!isRecord(board) || !isKey(board.key) || !Array.isArray(board.scores)) return [];
     return [{ key: board.key, scores: board.scores.slice(0, MAX_SCORES).filter(isScore) }];
   });
 }
@@ -111,7 +119,7 @@ export function readAnswered(text: string | null): Answered[] {
     .slice(0, MAX_ANSWERED)
     .filter(
       (entry): entry is Answered =>
-        Boolean(entry) &&
+        isRecord(entry) &&
         isKey(entry.key) &&
         isId(entry.from) &&
         Array.isArray(entry.answers) &&
