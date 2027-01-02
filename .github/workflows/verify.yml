@@ -52,11 +52,15 @@ jobs:
           - part: languages 4
             tests: --grep=@languages --shard=4/4
           - part: games 1
-            tests: --grep-invert=@languages --shard=1/3
+            tests: --grep-invert=@languages --shard=1/5
           - part: games 2
-            tests: --grep-invert=@languages --shard=2/3
+            tests: --grep-invert=@languages --shard=2/5
           - part: games 3
-            tests: --grep-invert=@languages --shard=3/3
+            tests: --grep-invert=@languages --shard=3/5
+          - part: games 4
+            tests: --grep-invert=@languages --shard=4/5
+          - part: games 5
+            tests: --grep-invert=@languages --shard=5/5
     env:
       ASTRO_TELEMETRY_DISABLED: '1'
       WRANGLER_SEND_METRICS: 'false'
