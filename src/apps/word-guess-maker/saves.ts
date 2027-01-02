@@ -1,10 +1,14 @@
 import type { Streak } from '../../lib/game/days.ts';
+import { MAX_LINK_STATE_FRAGMENT_CHARS } from '../../lib/game/link-state.ts';
+import { WORD_PREFIX } from './link.ts';
+import { MAX_TYPED } from './rules.ts';
 
 export const storageKey = (lang: string) => `lumi.webgames.word-guess-maker.v1.${lang}`;
 
 /** Words from links whose guesses are remembered. */
 const MOST_ROUNDS = 30;
 const MOST_GUESSES = 6;
+const MAX_LINK = WORD_PREFIX.length + MAX_LINK_STATE_FRAGMENT_CHARS;
 
 export type Save = {
   days: Streak;
@@ -20,6 +24,9 @@ export const emptySave = (): Save => ({
   rounds: [],
 });
 
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  value !== null && typeof value === 'object' && !Array.isArray(value);
+
 const isCount = (value: unknown): value is number =>
   Number.isInteger(value) && (value as number) >= 0 && (value as number) <= 99_999;
 
@@ -31,23 +38,48 @@ const isGuesses = (value: unknown): value is string[] =>
 /** Stored text is untrusted: anything damaged is left out. */
 export function readSave(text: string | null): Save {
   const save = emptySave();
-  let value: Partial<Save> | null;
+  let value: unknown;
   try {
-    value = JSON.parse(text ?? 'null') as Partial<Save> | null;
+    value = JSON.parse(text ?? 'null');
   } catch {
     return save;
   }
-  const { days, daily, rounds } = value ?? {};
-  if (isCount(days?.lastSolved) && isCount(days.streak) && isCount(days.best)) {
+  if (!isRecord(value)) return save;
+  const { days, daily, rounds } = value;
+  if (
+    isRecord(days) &&
+    isCount(days.lastSolved) &&
+    isCount(days.streak) &&
+    isCount(days.best) &&
+    days.streak <= days.best
+  ) {
     save.days = { lastSolved: days.lastSolved, streak: days.streak, best: days.best };
   }
-  if (isCount(daily?.day) && typeof daily.word === 'string' && isGuesses(daily.guesses)) {
+  if (
+    isRecord(daily) &&
+    isCount(daily.day) &&
+    typeof daily.word === 'string' &&
+    daily.word.length <= MAX_TYPED &&
+    isGuesses(daily.guesses)
+  ) {
     save.daily = { day: daily.day, word: daily.word, guesses: daily.guesses };
   }
   if (Array.isArray(rounds)) {
-    save.rounds = rounds
-      .filter((round) => typeof round?.link === 'string' && isGuesses(round.guesses))
-      .slice(0, MOST_ROUNDS);
+    const seen = new Set<string>();
+    for (const round of rounds) {
+      if (save.rounds.length >= MOST_ROUNDS) break;
+      if (
+        isRecord(round) &&
+        typeof round.link === 'string' &&
+        round.link.length > 0 &&
+        round.link.length <= MAX_LINK &&
+        !seen.has(round.link) &&
+        isGuesses(round.guesses)
+      ) {
+        seen.add(round.link);
+        save.rounds.push({ link: round.link, guesses: round.guesses });
+      }
+    }
   }
   return save;
 }
