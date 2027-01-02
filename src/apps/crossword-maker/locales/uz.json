@@ -1,0 +1,111 @@
+{
+  "name": "Krossvord tuzuvchi",
+  "categoryName": "So‘z va viktorina",
+  "title": "Krossvord tuzish: bepul, chop etiladigan, o‘z savollaringiz",
+  "summary": "O‘z so‘z va savollaringizdan krossvord tuzib yuboring yoki rasmli krossvord yeching.",
+  "description": "O‘z so‘z va savollaringizdan krossvord tuzing. Onlayn yeching, havola yuboring yoki javoblari bilan chop eting. Bepul, hisobsiz.",
+  "keywords": "krossvord tuzish, krossvord yaratish, bepul krossvord tuzuvchi, chop etiladigan krossvord, onlayn krossvord tuzish, rasmli krossvord, bolalar uchun krossvord",
+  "steps": [
+    "“O‘z krossvordingizni tuzing” tugmasini bosing va har bir so‘zni savoli bilan yozing. Tayyor ro‘yxatni qo‘yish ham mumkin.",
+    "“Boshqotirma tuzish” tugmasini bosing. So‘zlar o‘zi kesishadi va raqamlanadi. Havolani yuboring yoki krossvordni javoblari bilan chop eting.",
+    "Yechish uchun katakni bosing, savolni o‘qing va harflarni tering. Tayyor krossvordlarda har bir savol rasm ko‘rinishida."
+  ],
+  "example": "“OLMA” so‘zini “Daraxtda o‘sadigan meva” savoli bilan, “NOK” so‘zini “Uchi ingichka meva” savoli bilan yozing. Ikki so‘z umumiy harfda, masalan “O” harfida kesishadi.",
+  "faqs": [
+    {
+      "q": "O‘z krossvordimni qanday tuzaman?",
+      "a": "2 tadan 20 tagacha so‘z va har biriga savol yozing. Krossvord darrov tayyor bo‘ladi. Uni hisobsiz yechish, havola orqali yuborish yoki chop etish mumkin."
+    },
+    {
+      "q": "Krossvordni chop etsa bo‘ladimi?",
+      "a": "Ha. “Chop etish” bo‘sh kataklar va savollarni bir sahifaga, javoblarni keyingisiga joylaydi. Tayyor krossvordlarda ham ishlaydi."
+    },
+    {
+      "q": "So‘z boshqa birorta so‘z bilan kesishmasa nima bo‘ladi?",
+      "a": "U baribir ishlatiladi. Maydonda kesishgan so‘zlar yonidan o‘z joyini oladi."
+    },
+    {
+      "q": "So‘z va savollar ro‘yxatini qo‘ysa bo‘ladimi?",
+      "a": "Ha. Har qatorga bitta so‘z, keyin ikki nuqta yoki tabulyatsiya, so‘ng savolini yozing. Elektron jadvaldan nusxalangan ikki ustun ham bo‘ladi."
+    },
+    {
+      "q": "Maslahat nima qiladi?",
+      "a": "Yechayotgan so‘zingizga bitta to‘g‘ri harf qo‘yadi. Agar unda xato harf bo‘lsa, avval o‘shani tuzatadi."
+    },
+    {
+      "q": "Kunlik boshqotirma nima?",
+      "a": "Shu tilda o‘ynaydigan hamma uchun bir xil bo‘lgan rasmli krossvord. U yarim tunda yangilanadi, dam olish kunlari esa kattaroq bo‘ladi."
+    },
+    {
+      "q": "Yozgan so‘zlarimni kim ko‘ra oladi?",
+      "a": "Havolani ulashmaguningizcha ular brauzeringizda qoladi. Havolada so‘zlar bor, shuning uchun havolasi bor har kim ularni o‘qiy oladi."
+    },
+    {
+      "q": "O‘yin nimalarni saqlaydi?",
+      "a": "Tugallanmagan boshqotirmalarni, maslahatsiz eng yaxshi vaqtlaringizni va ketma-ket o‘ynagan kunlaringizni, faqat shu brauzerda."
+    }
+  ],
+  "ui": {
+    "allGames": "Barcha o‘yinlar",
+    "languageLabel": "Til",
+    "skipToContent": "O‘yinga o‘tish",
+    "machineDraftNotice": "Mashina tarjimasi qoralamasi. Tekshiruv va takliflar kutiladi.",
+    "enableJs": "O‘ynash uchun JavaScript kerak.",
+    "howToPlay": "Qanday o‘ynaladi",
+    "exampleLabel": "Misol",
+    "relatedGames": "O‘xshash o‘yinlar",
+    "newGame": "Yangi boshqotirma",
+    "share": "Natijani ulashish",
+    "resultShared": "Natija ulashishga tayyor.",
+    "shareUnavailable": "Bu brauzerda ulashib bo‘lmaydi.",
+    "fullscreen": "To‘liq ekran",
+    "you": "Siz",
+    "best": "Eng yaxshi",
+    "friend": "Do‘stingiz",
+    "newBest": "Yangi rekord!",
+    "daily": "Kunlik boshqotirma",
+    "solved": "Yechildi!",
+    "time": "Vaqt",
+    "hint": "Maslahat",
+    "hints": "Maslahatlar soni",
+    "dayStreak": "Ketma-ket kunlar",
+    "nextDaily": "Keyingi kunlik boshqotirma yarim tunda chiqadi.",
+    "row": "Qator",
+    "column": "Ustun",
+    "level": "Daraja",
+    "easy": "Oson",
+    "medium": "O‘rtacha",
+    "hard": "Qiyin",
+    "words": "So‘zlar",
+    "playReady": "O‘yinni boshlash",
+    "linkShared": "Boshqotirma havolasi ulashishga tayyor.",
+    "clear": "Tozalash",
+    "processedLocally": "Havolani ulashmasangiz, natijalaringiz va so‘zlaringiz shu qurilmada qoladi.",
+    "print": "Chop etish",
+    "answers": "Javoblar",
+    "titleLabel": "Sarlavha (ixtiyoriy)",
+    "makePuzzle": "Boshqotirma tuzish",
+    "errorFew": "Kamida ikkita har xil so‘z yozing.",
+    "errorMany": "Ko‘pi bilan 20 ta so‘z yozing.",
+    "errorLength": "So‘zda 2 tadan 15 tagacha harf bo‘lishi kerak.",
+    "badLink": "Bu boshqotirmaning havolasi buzilgan.",
+    "sharePuzzle": "Boshqotirmani ulashish",
+    "editWords": "So‘zlarni o‘zgartirish",
+    "linkNote": "Havolada so‘zlaringiz bor. Havolasi bor har kim ularni o‘qiy oladi.",
+    "gameName": "Krossvord tuzuvchi",
+    "makeOwn": "O‘z krossvordingizni tuzing",
+    "boardLabel": "Krossvord maydoni",
+    "across": "Eniga",
+    "down": "Bo‘yiga",
+    "word": "So‘z",
+    "clue": "Savol",
+    "letters": "Harflar",
+    "deleteLetter": "Harfni o‘chirish",
+    "emptySquare": "bo‘sh",
+    "someWrong": "Hamma katak to‘ldi, lekin ayrim harflar noto‘g‘ri.",
+    "makerHelp": "Har bir so‘zni savoli bilan yozing, 20 tagacha so‘z. Ro‘yxatni qo‘yish ham mumkin.",
+    "errorClue": "Bu so‘zga savol kerak:",
+    "errorTwice": "Bu so‘z ikki marta yozilgan:",
+    "errorRoom": "Bitta havola uchun bu juda ko‘p. Savollarni qisqartiring."
+  }
+}

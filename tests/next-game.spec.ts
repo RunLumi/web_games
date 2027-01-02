@@ -221,6 +221,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
     },
   },
   {
+    slug: 'crossword-maker',
+    replay: 'New puzzle',
+    finish: async (page) => {
+      while ((await gameState(page)).mode === 'playing') {
+        await page.locator('.pool-round .is-main').click();
+      }
+    },
+  },
+  {
     slug: 'tents-and-trees',
     replay: 'New puzzle',
     finish: async (page) => {

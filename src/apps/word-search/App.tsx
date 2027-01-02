@@ -11,19 +11,19 @@ import {
   IconShare3,
 } from '@tabler/icons-react';
 import { useEarlyTaps } from '../../lib/game/early-taps';
-import { DAILY_HASH } from '../../lib/game/daily-status';
 import { NextGames } from '../../lib/game/next-games';
 import { shareResultLines } from '../../lib/game/share';
 import { useGameFullscreen } from '../../lib/game/use-game-fullscreen';
+import { useMakerViews } from '../../lib/game/use-maker-views';
+import { useOwnPuzzle } from '../../lib/game/use-own-puzzle';
 import { useSoloPuzzle } from '../../lib/game/use-solo-puzzle';
 import { gameNumberFormatter } from '../../lib/i18n/format';
 import type { AppProps, NextGame } from '../../lib/model';
 import { emptyDraft, Maker, type Draft } from './Maker';
-import { dailyNumber, isDamagedLink, readOwn, soloRules, type Own } from './puzzle';
+import { dailyNumber, isDamagedLink, ownRules, readOwn, soloRules, type Own } from './puzzle';
 import { Round } from './Round';
 import { kindOf, levelOf, packMarks, readPack, shapes, themeOf } from './rules';
 import type { WordPack } from './rules';
-import { useOwnPuzzle } from './use-own-puzzle';
 import './game.css';
 
 declare global {
@@ -228,7 +228,7 @@ function OwnRound({
   const { lang, ui, next, format, formatTime, full, isFull } = shared;
   const { puzzle } = own;
   const title = own.title || ui.gameName;
-  const round = useOwnPuzzle(puzzle, link);
+  const round = useOwnPuzzle(ownRules, puzzle, link);
   const { marks, hint, hints, isDone, time } = round;
   const [notice, setNotice] = useState('');
 
@@ -330,15 +330,10 @@ function OwnRound({
   );
 }
 
-type View = { name: 'solo' } | { name: 'maker' } | { name: 'own'; own: Own; link: string };
-
-/** Marks the form in the browser's history. */
-const FORM = 'form';
-
 export default function App({ lang, ui, next, pack }: AppProps & { pack: WordPack }) {
-  const [view, setView] = useState<View>({ name: 'solo' });
+  const views = useMakerViews(readOwn, isDamagedLink);
+  const { view, isDamaged, openSolo, openOwn } = views;
   const [draft, setDraft] = useState<Draft>(emptyDraft);
-  const [isDamaged, setIsDamaged] = useState(false);
   const words = useMemo(() => readPack(pack, lang), [pack, lang]);
   const labels = useMemo(() => [...pack.themes.map(({ label }) => label), ui.mixed], [pack, ui]);
   const fullScreen = useGameFullscreen();
@@ -354,43 +349,10 @@ export default function App({ lang, ui, next, pack }: AppProps & { pack: WordPac
     };
   }, [format, lang]);
 
-  useEffect(() => {
-    /** A link can also be pasted into a page that is open already, and Back leaves it again. */
-    const follow = () => {
-      const { hash } = window.location;
-      const own = readOwn(hash);
-      setIsDamaged(isDamagedLink(hash));
-      if (own) setView({ name: 'own', own, link: hash });
-      else if (window.history.state === FORM) setView({ name: 'maker' });
-      // A skip link changes the address too, and must not close the form or the puzzle.
-      else if (!hash || hash === DAILY_HASH || hash.includes('=')) setView({ name: 'solo' });
-    };
-    if (window.location.hash.includes('=')) follow();
-    // Going back to the form changes no fragment.
-    window.addEventListener('popstate', follow);
-    window.addEventListener('hashchange', follow);
-    return () => {
-      window.removeEventListener('popstate', follow);
-      window.removeEventListener('hashchange', follow);
-    };
-  }, []);
-
-  /** Each screen has its own place in the history, so that Back leads to the one before. */
-  function show(next: View) {
-    const address = next.name === 'own' ? next.link : window.location.pathname;
-    window.history.pushState(next.name === 'maker' ? FORM : null, '', address);
-    setIsDamaged(false);
-    setView(next);
-  }
-  function openMaker(filled: Draft = draft) {
+  const openMaker = (filled: Draft = draft) => {
     setDraft(filled);
-    show({ name: 'maker' });
-  }
-  function openOwn(link: string) {
-    const own = readOwn(link);
-    if (own) show({ name: 'own', own, link });
-  }
-  const openSolo = () => show({ name: 'solo' });
+    views.openMaker();
+  };
 
   const full = (
     <button
@@ -418,7 +380,7 @@ export default function App({ lang, ui, next, pack }: AppProps & { pack: WordPac
     full,
     isFull: fullScreen.active,
     onMake: () => openMaker(),
-    onLeave: () => setIsDamaged(false),
+    onLeave: views.forgetDamage,
   };
 
   return (

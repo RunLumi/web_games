@@ -50,6 +50,7 @@ for (const slug of [
   'snakes-and-ladders',
   'bingo',
   'word-search',
+  'crossword-maker',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',

@@ -1,0 +1,111 @@
+{
+  "name": "Izdelovalec križank",
+  "categoryName": "Besede in kvizi",
+  "title": "Ustvarite križanko: brezplačno, za tisk, s svojimi opisi",
+  "summary": "Sestavi križanko iz svojih besed in opisov ali rešuj slikovne križanke.",
+  "description": "Sestavi križanko iz svojih besed in opisov. Rešuj na spletu, pošlji s povezavo ali natisni z rešitvami. Brezplačno, brez računa. Vsak dan slikovna uganka.",
+  "keywords": "izdelava križanke, ustvari križanko, sestavi svojo križanko, križanka za tisk, generator križank, slikovna križanka, križanke za otroke",
+  "steps": [
+    "Pritisni »Ustvarite svojo križanko« in vpiši vsako besedo z njenim opisom. Lahko tudi prilepiš seznam.",
+    "Pritisni »Sestavi križanko«. Besede se same prekrižajo in oštevilčijo. Pošlji povezavo ali natisni križanko z rešitvami.",
+    "Za reševanje tapni polje, preberi opis in tapkaj črke. V pripravljenih križankah je vsak opis slika."
+  ],
+  "example": "Vpiši SONCE z opisom »Sveti podnevi« in LUNA z opisom »Sveti ponoči«. Besedi se križata v črki, ki jo imata obe, na primer v črki N.",
+  "faqs": [
+    {
+      "q": "Kako sestavim svojo križanko?",
+      "a": "Vpiši od 2 do 20 besed in za vsako opis. Križanka je takoj pripravljena. Lahko jo rešuješ, pošlješ s povezavo ali natisneš, brez računa."
+    },
+    {
+      "q": "Ali lahko križanko natisnem?",
+      "a": "Da. »Natisni« postavi prazno križanko in opise na eno stran, rešitve pa na naslednjo. To deluje tudi pri pripravljenih križankah."
+    },
+    {
+      "q": "Kaj se zgodi, če se beseda ne križa z nobeno drugo?",
+      "a": "Vseeno je uporabljena. Dobi svoje mesto na plošči, ob besedah, ki se križajo."
+    },
+    {
+      "q": "Ali lahko prilepim seznam besed in opisov?",
+      "a": "Da. V vsako vrstico napiši eno besedo, nato dvopičje ali tabulator in opis. Delujeta tudi dva stolpca, kopirana iz preglednice."
+    },
+    {
+      "q": "Kaj naredi namig?",
+      "a": "V besedo, ki jo rešuješ, vstavi eno pravilno črko. Če je tam kakšna črka napačna, najprej popravi njo."
+    },
+    {
+      "q": "Kaj je dnevna uganka?",
+      "a": "Slikovna križanka, ki je enaka za vse, ki igrajo v tem jeziku. Zamenja se opolnoči, ob koncu tedna pa je večja."
+    },
+    {
+      "q": "Kdo vidi besede, ki jih vpišem?",
+      "a": "Ostanejo v tvojem brskalniku, dokler ne deliš povezave. Povezava vsebuje besede, zato jih lahko prebere vsak, ki jo ima."
+    },
+    {
+      "q": "Kaj si igra zapomni?",
+      "a": "Nedokončane križanke, tvoje najboljše čase brez namigov in število zaporednih dni – samo v tem brskalniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "newGame": "Nova uganka",
+    "share": "Deli rezultat",
+    "resultShared": "Rezultat je pripravljen za deljenje.",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "you": "Ti",
+    "best": "Rekord",
+    "friend": "Prijatelj",
+    "newBest": "Nov najboljši čas!",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "time": "Čas",
+    "hint": "Namig",
+    "hints": "Porabljeni namigi",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "row": "Vrstica",
+    "column": "Stolpec",
+    "level": "Stopnja",
+    "easy": "Lahka",
+    "medium": "Srednja",
+    "hard": "Težka",
+    "words": "Besede",
+    "playReady": "Igraj",
+    "linkShared": "Povezava do uganke je pripravljena za deljenje.",
+    "clear": "Počisti",
+    "processedLocally": "Napredek in besede ostanejo v tej napravi, razen če deliš povezavo.",
+    "print": "Natisni",
+    "answers": "Rešitve",
+    "titleLabel": "Naslov (neobvezno)",
+    "makePuzzle": "Sestavi križanko",
+    "errorFew": "Vpiši vsaj dve različni besedi.",
+    "errorMany": "Vpiši največ 20 besed.",
+    "errorLength": "Beseda mora imeti od 2 do 15 črk.",
+    "badLink": "Povezava do te križanke je poškodovana.",
+    "sharePuzzle": "Deli križanko",
+    "editWords": "Spremeni besede",
+    "linkNote": "Povezava vsebuje tvoje besede. Prebere jih lahko vsak, ki jo ima.",
+    "gameName": "Izdelovalec križank",
+    "makeOwn": "Ustvarite svojo križanko",
+    "boardLabel": "Polje križanke",
+    "across": "Vodoravno",
+    "down": "Navpično",
+    "word": "Beseda",
+    "clue": "Opis",
+    "letters": "Črke",
+    "deleteLetter": "Izbriši črko",
+    "emptySquare": "prazno",
+    "someWrong": "Vsa polja so polna, a nekatere črke so napačne.",
+    "makerHelp": "Vpiši vsako besedo z njenim opisom, največ 20 besed. Lahko tudi prilepiš seznam.",
+    "errorClue": "Ta beseda potrebuje opis:",
+    "errorTwice": "Ta beseda je vpisana dvakrat:",
+    "errorRoom": "To je preveč za eno povezavo. Skrajšaj opise."
+  }
+}

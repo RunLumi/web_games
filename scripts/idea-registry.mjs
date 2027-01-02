@@ -22,6 +22,7 @@ const lifecycle = {
     G315: 'snakes-and-ladders',
     G162: 'bingo',
     G322: 'word-search',
+    G483: 'crossword-maker',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',

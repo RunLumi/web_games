@@ -1,0 +1,111 @@
+{
+  "name": "Creador de encrucillados",
+  "categoryName": "Palabras e cuestionarios",
+  "title": "Crear encrucillados: de balde, para imprimir, coas túas pistas",
+  "summary": "Fai un encrucillado coas túas palabras e pistas, ou resolve encrucillados de imaxes.",
+  "description": "Crea un encrucillado coas túas palabras e pistas. Resólveo en liña, envía a ligazón ou imprímeo coas solucións. De balde, sen conta. Cada día un de imaxes.",
+  "keywords": "crear encrucillado, facer encrucillados, xerador de encrucillados, encrucillados para imprimir, encrucillados de balde, encrucillado para nenos",
+  "steps": [
+    "Preme «Crea o teu encrucillado» e escribe cada palabra coa súa pista. Tamén podes pegar unha lista.",
+    "Preme «Crear o encrucillado». As palabras crúzanse e numéranse soas. Envía a ligazón ou imprime o encrucillado coas solucións.",
+    "Para resolvelo, toca unha casa, le a pista e preme as letras. Nos encrucillados xa feitos cada pista é unha imaxe."
+  ],
+  "example": "Escribe SOL coa pista «Brilla de día» e LÚA coa pista «Brilla de noite». As dúas palabras crúzanse nunha letra que comparten, como o L.",
+  "faqs": [
+    {
+      "q": "Como fago o meu propio encrucillado?",
+      "a": "Escribe de 2 a 20 palabras e unha pista para cada unha. O encrucillado queda listo no momento. Podes resolvelo, envialo cunha ligazón ou imprimilo, sen conta."
+    },
+    {
+      "q": "Podo imprimir o encrucillado?",
+      "a": "Si. «Imprimir» pon o encrucillado baleiro e as pistas nunha páxina e as solucións na seguinte. Funciona tamén cos que xa están feitos."
+    },
+    {
+      "q": "Que pasa se unha palabra non se cruza con ningunha outra?",
+      "a": "Úsase igualmente. Ten o seu propio sitio no taboleiro, ao carón das palabras que se cruzan."
+    },
+    {
+      "q": "Podo pegar unha lista de palabras e pistas?",
+      "a": "Si. Pon unha palabra en cada liña, despois dous puntos ou un tabulador e a súa pista. Tamén serven dúas columnas copiadas dunha folla de cálculo."
+    },
+    {
+      "q": "Que fai a pista do botón?",
+      "a": "Pon unha letra correcta na palabra que estás a resolver. Se hai nela unha letra errada, corrixe esa primeiro."
+    },
+    {
+      "q": "Que é o reto diario?",
+      "a": "Un encrucillado de imaxes igual para todos os que xogan neste idioma. Cambia á medianoite e na fin de semana é máis grande."
+    },
+    {
+      "q": "Quen pode ver as palabras que escribo?",
+      "a": "Quedan no teu navegador ata que compartes a ligazón. A ligazón contén as palabras, así que calquera que a teña pode lelas."
+    },
+    {
+      "q": "Que garda o xogo?",
+      "a": "Os encrucillados sen rematar, os teus mellores tempos sen pistas e os teus días seguidos, só neste navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos os xogos",
+    "languageLabel": "Lingua",
+    "skipToContent": "Ir ao xogo",
+    "machineDraftNotice": "Borrador traducido por máquina. Agradecemos revisións e suxestións.",
+    "enableJs": "Cómpre JavaScript para xogar.",
+    "howToPlay": "Como xogar",
+    "exampleLabel": "Exemplo",
+    "relatedGames": "Xogos relacionados",
+    "newGame": "Novo taboleiro",
+    "share": "Compartir resultado",
+    "resultShared": "O resultado está listo para compartir.",
+    "shareUnavailable": "Non se pode compartir neste navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Ti",
+    "best": "Marca",
+    "friend": "Amigo",
+    "newBest": "Nova mellor marca!",
+    "daily": "Reto diario",
+    "solved": "Resolto!",
+    "time": "Tempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "O próximo reto diario chega á medianoite.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "words": "Palabras",
+    "playReady": "Xogar unha partida",
+    "linkShared": "A ligazón do enigma está lista.",
+    "clear": "Limpar",
+    "processedLocally": "O teu progreso e as túas palabras quedan neste dispositivo, agás que compartas unha ligazón.",
+    "print": "Imprimir",
+    "answers": "Solucións",
+    "titleLabel": "Título (opcional)",
+    "makePuzzle": "Crear o encrucillado",
+    "errorFew": "Escribe polo menos dúas palabras distintas.",
+    "errorMany": "Escribe 20 palabras como máximo.",
+    "errorLength": "Cada palabra debe ter de 2 a 15 letras.",
+    "badLink": "A ligazón deste encrucillado está danada.",
+    "sharePuzzle": "Compartir o encrucillado",
+    "editWords": "Cambiar as palabras",
+    "linkNote": "A ligazón contén as túas palabras. Calquera que a teña pode lelas.",
+    "gameName": "Creador de encrucillados",
+    "makeOwn": "Crea o teu encrucillado",
+    "boardLabel": "Taboleiro do encrucillado",
+    "across": "Horizontais",
+    "down": "Verticais",
+    "word": "Palabra",
+    "clue": "Pista",
+    "letters": "Letras",
+    "deleteLetter": "Borrar letra",
+    "emptySquare": "baleira",
+    "someWrong": "Todas as casas están cheas, pero algunhas letras están mal.",
+    "makerHelp": "Escribe cada palabra coa súa pista, ata 20 palabras. Tamén podes pegar unha lista.",
+    "errorClue": "Esta palabra precisa unha pista:",
+    "errorTwice": "Esta palabra está dúas veces:",
+    "errorRoom": "É demasiado para unha soa ligazón. Acurta as pistas."
+  }
+}

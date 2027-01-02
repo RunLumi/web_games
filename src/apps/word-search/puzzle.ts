@@ -1,7 +1,8 @@
 import { decodeLinkState, encodeLinkState } from '../../lib/game/link-state.ts';
 import { readChallenge } from '../../lib/game/solo-saves.ts';
+import type { OwnRules } from '../../lib/game/use-own-puzzle.ts';
 import type { SoloRules } from '../../lib/game/use-solo-puzzle.ts';
-import { lettersOf } from './letters.ts';
+import { lettersOf } from '../../lib/game/letters.ts';
 import {
   createPuzzle,
   hintFor,
@@ -39,6 +40,22 @@ export const LINK_PREFIX = '#w=';
 /** A puzzle with someone's own words. */
 export const OWN_PREFIX = '#o=';
 
+/** How a board is played, whoever made it. */
+const roundRules = {
+  start: noMarks,
+  pack: packMarks,
+  unpack: unpackMarks,
+  isSolved,
+  hintFor,
+  // The word of a hint is never found yet: finding it takes the hint away.
+  applyHint: (marks: Marks, { word, line }: Hint): Marks => [...marks, { word, line }],
+};
+
+export const ownRules: OwnRules<Puzzle, Marks, Hint> = {
+  ...roundRules,
+  storageKey: 'lumi.webgames.word-search.own.v1',
+};
+
 /** Every language has its own words, so it also has its own unfinished puzzles and run of days. */
 export const soloRules = (words: Words, lang: string): SoloRules<Puzzle, Marks, Hint> => ({
   storageKey: `lumi.webgames.word-search.v1.${lang}`,
@@ -47,13 +64,7 @@ export const soloRules = (words: Words, lang: string): SoloRules<Puzzle, Marks, 
   first: { kind: 0, seed: 1 },
   dailyOf: dailyPuzzleOf,
   create: (kind, seed) => createPuzzle(words, kind, seed),
-  start: noMarks,
-  pack: packMarks,
-  unpack: unpackMarks,
-  isSolved,
-  hintFor,
-  // The word of a hint is never found yet: finding it takes the hint away.
-  applyHint: (marks, { word, line }) => [...marks, { word, line }],
+  ...roundRules,
 });
 
 export type Own = { title: string; puzzle: Puzzle };

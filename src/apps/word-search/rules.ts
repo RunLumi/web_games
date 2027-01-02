@@ -1,6 +1,6 @@
 import { createRandom } from '../../lib/game/random.ts';
 import { unwantedAt } from './unwanted.ts';
-import { capitals, lettersOf } from './letters.ts';
+import { capitals, lettersOf } from '../../lib/game/letters.ts';
 
 /** The words of one language. One file per locale in `words/`. */
 export type WordPack = { themes: readonly { label: string; words: readonly string[] }[] };

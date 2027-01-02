@@ -1,0 +1,111 @@
+{
+  "name": "Kreuzworträtsel-Generator",
+  "categoryName": "Wortspiele und Quiz",
+  "title": "Kreuzworträtsel erstellen: kostenlos und zum Ausdrucken",
+  "summary": "Erstelle ein Kreuzworträtsel aus eigenen Wörtern zum Verschicken oder Drucken, oder löse Bilderrätsel.",
+  "description": "Kreuzworträtsel mit eigenen Wörtern erstellen. Online spielen, per Link teilen oder mit Lösung drucken. Kostenlos, ohne Konto. Täglich ein Bilderrätsel.",
+  "keywords": "Kreuzworträtsel erstellen, Kreuzworträtsel selber machen, Kreuzworträtsel Generator kostenlos, Kreuzworträtsel zum Ausdrucken, Bilder Kreuzworträtsel, Kreuzworträtsel für Kinder",
+  "steps": [
+    "Drücke auf „Eigenes Kreuzworträtsel“ und gib jedes Wort mit seiner Frage ein. Du kannst auch eine Liste einfügen.",
+    "Drücke auf „Rätsel erstellen“. Die Wörter werden für dich gekreuzt und nummeriert. Verschicke den Link oder drucke das Rätsel mit Lösung.",
+    "Zum Lösen tippe auf ein Kästchen, lies die Frage und tippe die Buchstaben. In den fertigen Rätseln ist jede Frage ein Bild."
+  ],
+  "example": "Gib HUND mit der Frage „Er bellt“ ein und MOND mit der Frage „Er leuchtet nachts“. Die beiden Wörter kreuzen sich bei einem gemeinsamen Buchstaben, zum Beispiel beim N.",
+  "faqs": [
+    {
+      "q": "Wie mache ich ein eigenes Kreuzworträtsel?",
+      "a": "Gib 2 bis 20 Wörter und zu jedem eine Frage ein. Das Rätsel ist sofort fertig. Du kannst es spielen, per Link verschicken oder drucken, ohne Konto."
+    },
+    {
+      "q": "Kann ich das Kreuzworträtsel ausdrucken?",
+      "a": "Ja. „Drucken“ bringt das leere Rätsel mit seinen Fragen auf eine Seite und die Lösung auf die nächste. Das geht auch mit den fertigen Rätseln."
+    },
+    {
+      "q": "Was passiert, wenn ein Wort kein anderes kreuzt?",
+      "a": "Es wird trotzdem verwendet. Es bekommt einen eigenen Platz im Gitter, neben den gekreuzten Wörtern."
+    },
+    {
+      "q": "Kann ich eine Liste mit Wörtern und Fragen einfügen?",
+      "a": "Ja. Schreibe ein Wort pro Zeile, dann einen Doppelpunkt oder Tabulator und dann die Frage. Zwei aus einer Tabelle kopierte Spalten gehen auch."
+    },
+    {
+      "q": "Was macht der Tipp?",
+      "a": "Er setzt einen richtigen Buchstaben in das Wort, das du gerade löst. Ist dort ein Buchstabe falsch, wird zuerst dieser verbessert."
+    },
+    {
+      "q": "Was ist das Tagesrätsel?",
+      "a": "Ein Bilder-Kreuzworträtsel, das für alle gleich ist, die in dieser Sprache spielen. Es wechselt um Mitternacht und ist am Wochenende größer."
+    },
+    {
+      "q": "Wer kann die Wörter sehen, die ich eingebe?",
+      "a": "Sie bleiben in deinem Browser, bis du den Link teilst. Die Wörter stecken im Link, also kann sie jeder lesen, der ihn hat."
+    },
+    {
+      "q": "Was speichert das Spiel?",
+      "a": "Angefangene Rätsel, deine Bestzeiten ohne Tipps und deine Tage in Folge, nur in diesem Browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "newGame": "Neues Rätsel",
+    "share": "Ergebnis teilen",
+    "resultShared": "Ergebnis zum Teilen bereit.",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "you": "Du",
+    "best": "Rekord",
+    "friend": "Freund",
+    "newBest": "Neue Bestzeit!",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "time": "Zeit",
+    "hint": "Tipp",
+    "hints": "Tipps genutzt",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "row": "Zeile",
+    "column": "Spalte",
+    "level": "Stufe",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "words": "Wörter",
+    "playReady": "Rätsel spielen",
+    "linkShared": "Dein Rätsellink ist bereit.",
+    "clear": "Leeren",
+    "processedLocally": "Dein Fortschritt und deine Wörter bleiben auf diesem Gerät, außer du teilst einen Link.",
+    "print": "Drucken",
+    "answers": "Lösung",
+    "titleLabel": "Titel (optional)",
+    "makePuzzle": "Rätsel erstellen",
+    "errorFew": "Gib mindestens zwei verschiedene Wörter ein.",
+    "errorMany": "Gib höchstens 20 Wörter ein.",
+    "errorLength": "Ein Wort braucht 2 bis 15 Buchstaben.",
+    "badLink": "Dieser Rätsel-Link ist beschädigt.",
+    "sharePuzzle": "Dieses Rätsel teilen",
+    "editWords": "Wörter ändern",
+    "linkNote": "Der Link enthält deine Wörter. Jeder, der ihn hat, kann sie lesen.",
+    "gameName": "Kreuzworträtsel-Generator",
+    "makeOwn": "Eigenes Kreuzworträtsel",
+    "boardLabel": "Kreuzworträtselgitter",
+    "across": "Waagerecht",
+    "down": "Senkrecht",
+    "word": "Wort",
+    "clue": "Frage",
+    "letters": "Buchstaben",
+    "deleteLetter": "Löschen",
+    "emptySquare": "leer",
+    "someWrong": "Alle Kästchen sind voll, aber einige Buchstaben sind falsch.",
+    "makerHelp": "Gib jedes Wort mit seiner Frage ein, bis zu 20 Wörter. Du kannst auch eine Liste einfügen.",
+    "errorClue": "Diesem Wort fehlt eine Frage:",
+    "errorTwice": "Dieses Wort ist doppelt:",
+    "errorRoom": "Das ist zu viel für einen Link. Kürze die Fragen."
+  }
+}

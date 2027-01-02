@@ -1,0 +1,111 @@
+{
+  "name": "Korsordsmakaren",
+  "categoryName": "Ord och frågesport",
+  "title": "Gör eget korsord gratis, med egna ledtrådar att skriva ut",
+  "summary": "Gör ett korsord med egna ord att skicka eller skriva ut, eller lös bildkorsord.",
+  "description": "Gör korsord med egna ord och ledtrådar. Spela online, skicka en länk eller skriv ut med facit. Gratis och utan konto. Ett nytt bildkorsord varje dag.",
+  "keywords": "gör eget korsord, skapa korsord, korsordsmakare, korsordsgenerator gratis, korsord att skriva ut, bildkorsord, korsord för barn",
+  "steps": [
+    "Tryck på ”Gör ett eget korsord” och skriv varje ord med sin ledtråd. Du kan också klistra in en lista.",
+    "Tryck på ”Skapa korsordet”. Orden korsas och numreras åt dig. Skicka länken eller skriv ut korsordet med facit.",
+    "För att lösa ett korsord trycker du på en ruta, läser ledtråden och trycker på bokstäverna. I de färdiga korsorden är varje ledtråd en bild."
+  ],
+  "example": "Skriv KATT med ledtråden ”Säger mjau” och TRÄD med ledtråden ”Har stam och löv”. De två orden korsas i en bokstav som de delar, till exempel T.",
+  "faqs": [
+    {
+      "q": "Hur gör jag ett eget korsord?",
+      "a": "Skriv 2 till 20 ord och en ledtråd till varje. Korsordet är klart direkt. Du kan spela det, skicka det med en länk eller skriva ut det, utan konto."
+    },
+    {
+      "q": "Kan jag skriva ut korsordet?",
+      "a": "Ja. ”Skriv ut” lägger det tomma korsordet och ledtrådarna på en sida och facit på nästa. Det fungerar även för de färdiga korsorden."
+    },
+    {
+      "q": "Vad händer om ett ord inte korsar något annat?",
+      "a": "Det används ändå. Det får en egen plats på planen, bredvid orden som korsar varandra."
+    },
+    {
+      "q": "Kan jag klistra in en lista med ord och ledtrådar?",
+      "a": "Ja. Skriv ett ord på varje rad, sedan kolon eller tabb och därefter ledtråden. Två kolumner kopierade från ett kalkylark går också bra."
+    },
+    {
+      "q": "Vad gör tipset?",
+      "a": "Det sätter in en rätt bokstav i ordet som du löser. Om en bokstav där är fel rättas den först."
+    },
+    {
+      "q": "Vad är dagens pussel?",
+      "a": "Ett bildkorsord som är likadant för alla som spelar på det här språket. Det byts vid midnatt och är större på helgen."
+    },
+    {
+      "q": "Vem kan se orden jag skriver?",
+      "a": "De stannar i din webbläsare tills du delar länken. Länken innehåller orden, så alla som har den kan läsa dem."
+    },
+    {
+      "q": "Vad sparar spelet?",
+      "a": "Påbörjade korsord, dina bästa tider utan tips och hur många dagar i rad du har spelat, bara i den här webbläsaren."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "newGame": "Nytt pussel",
+    "share": "Dela resultat",
+    "resultShared": "Resultatet är redo att delas.",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "you": "Du",
+    "best": "Bästa",
+    "friend": "Vän",
+    "newBest": "Nytt rekord!",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "time": "Tid",
+    "hint": "Tips",
+    "hints": "Använda tips",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "row": "Rad",
+    "column": "Kolumn",
+    "level": "Nivå",
+    "easy": "Lätt",
+    "medium": "Medel",
+    "hard": "Svår",
+    "words": "Ord",
+    "playReady": "Spela ett pussel",
+    "linkShared": "Pussellänken är redo att delas.",
+    "clear": "Rensa",
+    "processedLocally": "Dina framsteg och dina ord stannar på den här enheten om du inte delar en länk.",
+    "print": "Skriv ut",
+    "answers": "Facit",
+    "titleLabel": "Rubrik (valfritt)",
+    "makePuzzle": "Skapa korsordet",
+    "errorFew": "Skriv minst två olika ord.",
+    "errorMany": "Skriv högst 20 ord.",
+    "errorLength": "Ett ord måste ha 2 till 15 bokstäver.",
+    "badLink": "Länken till korsordet är trasig.",
+    "sharePuzzle": "Dela korsordet",
+    "editWords": "Ändra orden",
+    "linkNote": "Länken innehåller dina ord. Alla som har den kan läsa dem.",
+    "gameName": "Korsordsmakaren",
+    "makeOwn": "Gör ett eget korsord",
+    "boardLabel": "Korsordsplan",
+    "across": "Vågrätt",
+    "down": "Lodrätt",
+    "word": "Ord",
+    "clue": "Ledtråd",
+    "letters": "Bokstäver",
+    "deleteLetter": "Radera",
+    "emptySquare": "tom",
+    "someWrong": "Alla rutor är fyllda, men några bokstäver är fel.",
+    "makerHelp": "Skriv varje ord med sin ledtråd, upp till 20 ord. Du kan också klistra in en lista.",
+    "errorClue": "Det här ordet saknar ledtråd:",
+    "errorTwice": "Det här ordet finns två gånger:",
+    "errorRoom": "Det är för mycket för en länk. Korta ned ledtrådarna."
+  }
+}
