@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Giochi per due",
+  "title": "Domino online gratis | Gioca contro il computer",
+  "summary": "Gioca a domino con pesca, blocco o Tutti cinque, contro il computer o un amico su un telefono.",
+  "description": "Gioca a domino gratis: Pesca, Blocco o Tutti cinque contro 1-3 avversari del computer, o in due su un telefono. Il tavolo somma le estremità per te.",
+  "keywords": "domino online, domino gratis, domino contro il computer, gioco del domino in 2, domino all fives, domino con blocco",
+  "steps": [
+    "Scegli Pesca, Blocco o Tutti cinque e gioca contro il computer o un amico su questo telefono.",
+    "Tocca una tessera sollevata. Il suo numero deve combaciare con un capo aperto. Se può andare in due posti, tocca il capo illuminato.",
+    "Se nessuna tessera va bene, pescane una, oppure passa in Blocco. Chi per primo usa tutte le tessere segna i punti rimasti nelle altre mani."
+  ],
+  "example": "In Tutti cinque i capi aperti sono 5 e 4, quindi sommano 9. Metti il 4-6 sul 4: ora i capi sono 5 e 6, cioè 11, e non si segna nulla. Metti invece il 4-0: i capi sommano 5, quindi segni 5 punti.",
+  "faqs": [
+    {
+      "q": "Che differenza c’è tra Pesca, Blocco e Tutti cinque?",
+      "a": "In Pesca, chi non ha una tessera adatta ne prende dal pozzo finché ne trova una. In Blocco non si pesca e il giocatore passa. Tutti cinque è un domino con pesca in cui segni anche ogni volta che i capi aperti sommano un multiplo di cinque."
+    },
+    {
+      "q": "Come si fanno i punti in Tutti cinque?",
+      "a": "Dopo ogni tessera si sommano i capi aperti. Un totale divisibile per cinque vale subito punti. Un doppio a un capo conta entrambe le metà. Il primo doppio diventa il perno (spinner) e i suoi due lati corti si aprono quando ci sono tessere su entrambi i lati lunghi. Alla fine della mano il vincitore riceve anche i punti rimasti nelle altre mani, arrotondati al multiplo di cinque più vicino."
+    },
+    {
+      "q": "Come si vince la partita?",
+      "a": "Le mani continuano finché un giocatore arriva a 100 punti in Pesca e Blocco, o a 150 in Tutti cinque. Vince il punteggio più alto."
+    },
+    {
+      "q": "Il computer vede le mie tessere?",
+      "a": "No. Conosce solo le proprie tessere, quello che c’è sul tavolo, quante tessere ha ogni giocatore e chi ha passato. Lo stesso vale per l’aiuto."
+    },
+    {
+      "q": "Si può giocare in due su un solo telefono?",
+      "a": "Sì. Scegli “Un telefono”. Dopo ogni turno le tessere restano nascoste finché l’altro giocatore non preme il pulsante per vedere le sue."
+    },
+    {
+      "q": "Cosa contiene un link condiviso?",
+      "a": "Dopo aver vinto una mano contro il computer puoi condividere un link. Contiene le regole, il numero di giocatori e il codice che distribuisce di nuovo le stesse tessere, con i tuoi punti da battere. Non contiene nessuna delle tue mosse."
+    },
+    {
+      "q": "Cosa salva il gioco?",
+      "a": "Solo le impostazioni e le serie di vittorie contro il computer, in questo browser. Lasciare una mano contro il computer dopo aver posato tre tessere interrompe la serie in corso."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "processedLocally": "La partita resta su questo dispositivo.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "turn": "Turno",
+    "winner": "Vince:",
+    "newGame": "Nuova partita",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "gameName": "Domino",
+    "boardLabel": "Tavolo del domino",
+    "opponent": "Avversario",
+    "computer": "PC",
+    "onePhone": "Un telefono",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "you": "Tu",
+    "streak": "Serie di vittorie",
+    "best": "Record",
+    "rules": "Regole",
+    "player": "Giocatore",
+    "hideAndPass": "Nascondi e passa",
+    "passTo": "Passa il telefono a:",
+    "draw": "Pesca",
+    "block": "Blocco",
+    "fives": "Tutti cinque",
+    "computers": "Avversari PC",
+    "playTo": "Si arriva a",
+    "score": "Punti",
+    "tiles": "Tessere",
+    "yourTiles": "Le tue tessere",
+    "showTiles": "Mostra le mie tessere",
+    "boneyard": "Pozzo",
+    "drawTile": "Pesca una tessera",
+    "pass": "Passa",
+    "hint": "Aiuto",
+    "canPlay": "Giocabile",
+    "noFit": "Quella tessera non va bene",
+    "noMatch": "Nessuna tessera va. Pescane una.",
+    "mustPass": "Nessuna tessera va. Passa.",
+    "leadHint": "Tocca una tessera per aprire",
+    "matchHint": "Abbina un numero a un capo",
+    "pickEnd": "Tocca un capo illuminato",
+    "leftEnd": "Capo sinistro",
+    "rightEnd": "Capo destro",
+    "topEnd": "Capo in alto",
+    "bottomEnd": "Capo in basso",
+    "openSum": "Somma dei capi",
+    "drew": "pescata una tessera",
+    "passed": "passo",
+    "blocked": "Chiuso: nessuno può giocare",
+    "roundWinner": "La mano va a:",
+    "nobody": "Mani pari: nessun punto",
+    "nextRound": "Mano successiva",
+    "gameWon": "Partita vinta da:",
+    "pipsLeft": "Punti rimasti",
+    "target": "Punti da battere",
+    "beaten": "L’hai superato!",
+    "notBeaten": "Stavolta non l’hai superato"
+  }
+}

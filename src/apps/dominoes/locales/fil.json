@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Mga larong pang-dalawahan",
+  "title": "Domino Online | Laban sa Computer o Kasama ang Kaibigan",
+  "summary": "Maglaro ng domino na Bunot, Harang o Limahan laban sa computer, o kasama ang kaibigan sa isang phone.",
+  "description": "Maglaro ng domino nang libre: Bunot, Harang o Limahan laban sa 1 hanggang 3 computer, o dalawang tao sa isang phone. Kusang sinusuma ang mga dulo.",
+  "keywords": "domino online, libreng larong domino, domino laban sa computer, domino na limahan, domino 2 players, larong domino",
+  "steps": [
+    "Pumili ng Bunot, Harang o Limahan, at kalabanin ang computer o ang kaibigan sa phone na ito.",
+    "I-tap ang nakaangat na piyesa. Dapat tumugma ang numero nito sa isang bukas na dulo. Kung dalawang puwesto ang puwede, i-tap ang umiilaw na dulo.",
+    "Kung walang piyesang tumutugma, bumunot ng isa, o pumasa sa Harang. Ang unang makaubos ng piyesa ang makakakuha ng puntos mula sa mga tuldok na natira sa kamay ng iba."
+  ],
+  "example": "Sa Limahan, ang mga bukas na dulo ay 5 at 4, kaya 9 ang suma. Inilapag mo ang 4-6 sa 4: ang mga dulo ay 5 at 6 na, 11 lahat, at walang puntos. Kung 4-0 naman ang ilalapag mo: 5 ang suma ng mga dulo, kaya may 5 puntos ka.",
+  "faqs": [
+    {
+      "q": "Ano ang pagkakaiba ng Bunot, Harang at Limahan?",
+      "a": "Sa Bunot, ang manlalarong walang piyesang tumutugma ay bumubunot sa tumpok hanggang makakuha ng puwede. Sa Harang, walang bunutan at pumapasa ang manlalaro. Ang Limahan ay dominong may bunutan kung saan may puntos ka rin tuwing ang suma ng mga bukas na dulo ay multiple ng lima."
+    },
+    {
+      "q": "Paano ang puntusan sa Limahan?",
+      "a": "Pagkatapos ng bawat piyesa, sinusuma ang mga bukas na dulo. Kapag ang suma ay nahahati sa lima, puntos agad ito. Ang doble sa dulo ay binibilang ang dalawang kalahati. Ang unang doble ang nagiging sentro ng mga sanga, at bumubukas ang dalawang maikling gilid nito kapag may piyesa na sa dalawang mahabang gilid. Sa katapusan ng round, nakukuha rin ng nanalo ang mga tuldok na natira sa kamay ng iba, na inilalapit sa pinakamalapit na multiple ng lima."
+    },
+    {
+      "q": "Paano manalo sa laro?",
+      "a": "Tuloy ang mga round hanggang may umabot ng 100 puntos sa Bunot at Harang, o 150 sa Limahan. Panalo ang may pinakamataas na puntos."
+    },
+    {
+      "q": "Nakikita ba ng computer ang mga piyesa ko?",
+      "a": "Hindi. Alam lang nito ang sarili nitong mga piyesa, ang nasa mesa, ilang piyesa ang hawak ng bawat manlalaro at kung sino ang pumasa. Ganoon din ang pahiwatig."
+    },
+    {
+      "q": "Puwede bang maglaro ang dalawa sa isang phone?",
+      "a": "Oo. Piliin ang “Isang phone”. Pagkatapos ng turno, nakatago ang mga piyesa hanggang pindutin ng isa pang manlalaro ang button para makita ang sa kanya."
+    },
+    {
+      "q": "Ano ang laman ng ibinahaging link?",
+      "a": "Pagkapanalo mo ng isang round laban sa computer, puwede kang magbahagi ng link. Laman nito ang patakaran, bilang ng manlalaro at code na magbibigay ulit ng parehong mga piyesa, kasama ang puntos na tatalunin. Wala rito ang alinman sa mga tira mo."
+    },
+    {
+      "q": "Ano ang sine-save ng laro?",
+      "a": "Ang settings mo at sunod-sunod na panalo laban sa computer lang, sa browser na ito. Kapag umalis ka sa round laban sa computer matapos kang makapaglapag ng tatlong piyesa, matatapos ang kasalukuyang sunod-sunod na panalo."
+    }
+  ],
+  "ui": {
+    "allGames": "Lahat ng laro",
+    "languageLabel": "Wika",
+    "skipToContent": "Pumunta sa laro",
+    "machineDraftNotice": "Burador na isinalin ng makina. Malugod na tinatanggap ang pagsusuri.",
+    "enableJs": "Kailangan ang JavaScript para maglaro.",
+    "processedLocally": "Nananatili sa device na ito ang laro.",
+    "howToPlay": "Paano maglaro",
+    "exampleLabel": "Halimbawa",
+    "relatedGames": "Mga kaugnay na laro",
+    "turn": "Tira",
+    "winner": "Panalo:",
+    "newGame": "Bagong laro",
+    "share": "Ibahagi ang resulta",
+    "resultShared": "Handa nang ibahagi ang resulta.",
+    "shareUnavailable": "Hindi puwedeng magbahagi sa browser na ito.",
+    "fullscreen": "Buong screen",
+    "gameName": "Domino",
+    "boardLabel": "Mesa ng domino",
+    "opponent": "Kalaban",
+    "computer": "Kompyuter",
+    "onePhone": "Isang phone",
+    "level": "Antas",
+    "easy": "Madali",
+    "medium": "Katamtaman",
+    "hard": "Mahirap",
+    "you": "Ikaw",
+    "streak": "Sunod na panalo",
+    "best": "Pinakamataas",
+    "rules": "Patakaran",
+    "player": "Manlalaro",
+    "hideAndPass": "Itago at ipasa",
+    "passTo": "Ipasa ang phone kay:",
+    "draw": "Bunot",
+    "block": "Harang",
+    "fives": "Limahan",
+    "computers": "Kalabang computer",
+    "playTo": "Laro hanggang",
+    "score": "Puntos",
+    "tiles": "Piyesa",
+    "yourTiles": "Piyesa mo",
+    "showTiles": "Ipakita piyesa ko",
+    "boneyard": "Tumpok",
+    "drawTile": "Bumunot",
+    "pass": "Pasa",
+    "hint": "Pahiwatig",
+    "canPlay": "Puwedeng ilapag",
+    "noFit": "Hindi tugma ang piyesang iyan",
+    "noMatch": "Walang tugma. Bumunot ng isa.",
+    "mustPass": "Walang tugma. Pumasa.",
+    "leadHint": "Mag-tap ng piyesa para mauna",
+    "matchHint": "Itugma ang numero sa alinmang dulo",
+    "pickEnd": "I-tap ang umiilaw na dulo",
+    "leftEnd": "Kaliwang dulo",
+    "rightEnd": "Kanang dulo",
+    "topEnd": "Itaas na dulo",
+    "bottomEnd": "Ibabang dulo",
+    "openSum": "Suma ng mga dulo",
+    "drew": "bumunot ng piyesa",
+    "passed": "pumasa",
+    "blocked": "Barado: walang makatira",
+    "roundWinner": "Ang round ay kay:",
+    "nobody": "Tabla ang kamay: walang puntos",
+    "nextRound": "Susunod na round",
+    "gameWon": "Nanalo sa laro:",
+    "pipsLeft": "Natirang tuldok",
+    "target": "Puntos na tatalunin",
+    "beaten": "Natalo mo ito!",
+    "notBeaten": "Hindi pa natalo ngayon"
+  }
+}

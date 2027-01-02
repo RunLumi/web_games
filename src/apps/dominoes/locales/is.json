@@ -1,0 +1,114 @@
+{
+  "name": "Dómínó",
+  "categoryName": "Leikir fyrir tvo",
+  "title": "Dómínó á netinu | Gegn tölvu: fimmur, lokun og dráttur",
+  "summary": "Spilaðu dráttarleik, lokunarleik eða Allar fimmur í dómínó við tölvuna eða vin á einum síma.",
+  "description": "Spilaðu dómínó frítt: dráttarleik, lokunarleik eða Allar fimmur gegn 1 til 3 tölvuspilurum, eða tveir á einum síma. Borðið leggur opnu endana saman.",
+  "keywords": "dómínó á netinu, ókeypis dómínóleikur, dómínó gegn tölvu, dómínó fyrir tvo, dómínó allar fimmur, spila dómínó",
+  "steps": [
+    "Veldu Dráttarleik, Lokunarleik eða Allar fimmur og spilaðu við tölvuna eða vin á þessum síma.",
+    "Ýttu á upplyftan kubb. Talan verður að passa við opinn enda. Ef hann passar á tveimur stöðum skaltu ýta á upplýsta endann.",
+    "Ef enginn kubbur passar skaltu draga einn, eða sitja hjá í Lokunarleik. Sá sem fyrst losnar við alla kubbana fær augun sem eru eftir á höndum hinna sem stig."
+  ],
+  "example": "Í Öllum fimmum eru opnu endarnir 5 og 4, samtals 9. Þú leggur 4-6 við 4: nú eru endarnir 5 og 6, samtals 11, og það gefur ekkert. Leggðu frekar 4-0: þá verða endarnir samtals 5 og þú færð 5 stig.",
+  "faqs": [
+    {
+      "q": "Hver er munurinn á Dráttarleik, Lokunarleik og Öllum fimmum?",
+      "a": "Í Dráttarleik dregur leikmaður, sem á engan kubb sem passar, úr pottinum þar til einn passar. Í Lokunarleik er ekkert dregið og leikmaðurinn situr hjá. Allar fimmur er dráttarleikur þar sem þú færð líka stig í hvert sinn sem fimm ganga upp í summu opnu endanna."
+    },
+    {
+      "q": "Hvernig eru stigin talin í Öllum fimmum?",
+      "a": "Eftir hvern kubb eru opnu endarnir lagðir saman. Summa sem fimm ganga upp í gefur strax stig. Tvöfaldur kubbur á enda telur með báðum helmingum. Fyrsti tvöfaldi kubburinn verður krosskubbur og báðar skammhliðar hans opnast þegar kubbar liggja við báðar langhliðar. Í lok lotu fær sigurvegarinn líka augun á höndum hinna, námunduð að næsta margfeldi af fimm."
+    },
+    {
+      "q": "Hvernig vinnur maður leikinn?",
+      "a": "Lotur eru spilaðar þar til leikmaður nær 100 stigum í Dráttarleik og Lokunarleik, eða 150 í Öllum fimmum. Hæsta stigatalan vinnur."
+    },
+    {
+      "q": "Sér tölvan kubbana mína?",
+      "a": "Nei. Hún þekkir aðeins sína eigin kubba, það sem liggur á borðinu, hve marga kubba hver leikmaður er með og hver hefur setið hjá. Það sama á við um vísbendinguna."
+    },
+    {
+      "q": "Geta tveir spilað á einum síma?",
+      "a": "Já. Veldu Einn sími. Eftir hverja umferð eru kubbarnir faldir þar til hinn leikmaðurinn ýtir á hnappinn til að sýna sína."
+    },
+    {
+      "q": "Hvað er í deildum hlekk?",
+      "a": "Eftir að þú vinnur lotu gegn tölvunni geturðu deilt hlekk. Í honum eru reglurnar, fjöldi leikmanna og kóðinn sem gefur sömu kubba aftur, ásamt stigunum sem þarf að slá. Enginn af þínum leikjum er í honum."
+    },
+    {
+      "q": "Hvað vistar leikurinn?",
+      "a": "Aðeins stillingarnar þínar og sigurgöngur gegn tölvunni, í þessum vafra. Ef þú ferð úr lotu gegn tölvunni eftir að hafa lagt niður þrjá kubba lýkur núverandi sigurgöngu."
+    }
+  ],
+  "ui": {
+    "allGames": "Allir leikir",
+    "languageLabel": "Tungumál",
+    "skipToContent": "Fara í leik",
+    "machineDraftNotice": "Vélþýtt uppkast. Endurskoðun og ábendingar eru vel þegnar.",
+    "enableJs": "JavaScript þarf til að spila.",
+    "processedLocally": "Leikurinn helst á þessu tæki.",
+    "howToPlay": "Leikreglur",
+    "exampleLabel": "Dæmi",
+    "relatedGames": "Svipaðir leikir",
+    "turn": "Leikur",
+    "winner": "Sigrar:",
+    "newGame": "Nýr leikur",
+    "share": "Deila úrslitum",
+    "resultShared": "Úrslit tilbúin til að deila.",
+    "shareUnavailable": "Ekki er hægt að deila í þessum vafra.",
+    "fullscreen": "Allur skjárinn",
+    "gameName": "Dómínó",
+    "boardLabel": "Dómínóborð",
+    "opponent": "Mótherji",
+    "computer": "Tölva",
+    "onePhone": "Einn sími",
+    "level": "Styrkur",
+    "easy": "Létt",
+    "medium": "Miðlungs",
+    "hard": "Erfitt",
+    "you": "Þú",
+    "streak": "Sigurganga",
+    "best": "Met",
+    "rules": "Reglur",
+    "player": "Leikmaður",
+    "hideAndPass": "Fela og senda",
+    "passTo": "Réttu símann til:",
+    "draw": "Dráttarleikur",
+    "block": "Lokunarleikur",
+    "fives": "Allar fimmur",
+    "computers": "Tölvuspilarar",
+    "playTo": "Spilað upp í",
+    "score": "Stig",
+    "tiles": "Kubbar",
+    "yourTiles": "Þínir kubbar",
+    "showTiles": "Sýna kubbana mína",
+    "boneyard": "Pottur",
+    "drawTile": "Draga kubb",
+    "pass": "Sitja hjá",
+    "hint": "Vísbending",
+    "canPlay": "Hægt að leggja",
+    "noFit": "Þessi kubbur passar ekki",
+    "noMatch": "Enginn passar. Dragðu kubb.",
+    "mustPass": "Enginn passar. Sittu hjá.",
+    "leadHint": "Ýttu á kubb til að byrja",
+    "matchHint": "Paraðu tölu við annan hvorn endann",
+    "pickEnd": "Ýttu á upplýstan enda",
+    "leftEnd": "Vinstri endi",
+    "rightEnd": "Hægri endi",
+    "topEnd": "Efri endi",
+    "bottomEnd": "Neðri endi",
+    "openSum": "Endarnir samtals",
+    "drew": "kubbur dreginn",
+    "passed": "setið hjá",
+    "blocked": "Lokað: enginn getur lagt",
+    "roundWinner": "Sigurvegari lotunnar:",
+    "nobody": "Jafnt á höndum: engin stig",
+    "nextRound": "Næsta lota",
+    "gameWon": "Sigurvegari leiksins:",
+    "pipsLeft": "Augu eftir",
+    "target": "Stig til að slá",
+    "beaten": "Þú slóst það!",
+    "notBeaten": "Ekki slegið í þetta sinn"
+  }
+}

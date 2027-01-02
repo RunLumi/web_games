@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "İki kişilik oyunlar",
+  "title": "Domino online oyna: bilgisayara karşı, Beşli ve Bloklu",
+  "summary": "Çekmeli, Bloklu ya da Beşli dominoyu bilgisayara karşı veya tek telefonda bir arkadaşınla oyna.",
+  "description": "Ücretsiz domino oyna: Çekmeli, Bloklu ya da Beşli; 1–3 bilgisayar rakibe karşı veya tek telefonda iki kişi. Açık uçları masa senin için toplar.",
+  "keywords": "domino online, ücretsiz domino oyna, beşli domino, bloklu domino, çekmeli domino, bilgisayara karşı domino",
+  "steps": [
+    "Çekmeli, Bloklu veya Beşli’yi seç; bilgisayara karşı ya da bu telefonda bir arkadaşınla oyna.",
+    "Yukarı kalkmış bir taşa dokun. Sayısı açık bir uçla eşleşmeli. İki yere uyuyorsa yanan uca dokun.",
+    "Hiçbir taş uymuyorsa taş çek, Bloklu oyunda ise pas geç. Tüm taşlarını ilk bitiren, diğerlerinin elinde kalan noktaları puan olarak alır."
+  ],
+  "example": "Beşli’de açık uçlar 5 ve 4, toplamları 9. 4’ün yanına 4-6 koyarsın: uçlar artık 5 ve 6, yani 11, puan yok. Bunun yerine 4-0 koy: uçların toplamı 5 olur ve 5 puan alırsın.",
+  "faqs": [
+    {
+      "q": "Çekmeli, Bloklu ve Beşli arasındaki fark nedir?",
+      "a": "Çekmeli oyunda uyan taşı olmayan oyuncu, uyan gelene kadar pazardan taş çeker. Bloklu oyunda taş çekilmez, oyuncu pas geçer. Beşli, açık uçların toplamı beşin katı olduğunda da puan aldığın çekmeli dominodur."
+    },
+    {
+      "q": "Beşli’de puanlama nasıl yapılır?",
+      "a": "Her taştan sonra açık uçlar toplanır. Beşe bölünen toplam hemen puan getirir. Uçtaki çift taşın iki yarısı da sayılır. İlk çift taş dallanma taşı olur; iki uzun tarafında da taş bulununca iki kısa tarafı açılır. El sonunda kazanan, diğerlerinin elinde kalan noktaları da en yakın beşin katına yuvarlanmış olarak alır."
+    },
+    {
+      "q": "Oyun nasıl kazanılır?",
+      "a": "Bir oyuncu Çekmeli ve Bloklu oyunda 100, Beşli’de 150 puana ulaşana kadar eller sürer. En yüksek puan kazanır."
+    },
+    {
+      "q": "Bilgisayar taşlarımı görüyor mu?",
+      "a": "Hayır. Yalnızca kendi taşlarını, masadakileri, herkesin elinde kaç taş olduğunu ve kimin pas geçtiğini bilir. İpucu için de aynısı geçerli."
+    },
+    {
+      "q": "İki kişi tek telefonda oynayabilir mi?",
+      "a": "Evet. “Tek telefon” seçeneğini seç. Hamleden sonra taşlar, diğer oyuncu kendi taşlarını gösteren düğmeye basana kadar gizlenir."
+    },
+    {
+      "q": "Paylaşılan bağlantıda ne var?",
+      "a": "Bilgisayara karşı bir el kazandıktan sonra bağlantı paylaşabilirsin. İçinde kurallar, oyuncu sayısı, aynı taşları yeniden dağıtan kod ve geçilecek puanın bulunur. Hamlelerinin hiçbiri yoktur."
+    },
+    {
+      "q": "Oyun neleri kaydeder?",
+      "a": "Yalnızca ayarlarını ve bilgisayara karşı galibiyet serilerini, bu tarayıcıda. Üç taş koyduktan sonra bilgisayara karşı bir eli bırakırsan mevcut seri sona erer."
+    }
+  ],
+  "ui": {
+    "allGames": "Tüm oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna geç",
+    "machineDraftNotice": "Makine çevirisi taslağıdır. Gözden geçirme önerileri bekleniyor.",
+    "enableJs": "Oynamak için JavaScript gerekir.",
+    "processedLocally": "Oyun bu cihazda kalır.",
+    "howToPlay": "Nasıl oynanır",
+    "exampleLabel": "Örnek",
+    "relatedGames": "Benzer oyunlar",
+    "turn": "Sıra",
+    "winner": "Kazanan:",
+    "newGame": "Yeni oyun",
+    "share": "Sonucu paylaş",
+    "resultShared": "Sonuç paylaşılmaya hazır.",
+    "shareUnavailable": "Bu tarayıcıda paylaşım kullanılamıyor.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Domino",
+    "boardLabel": "Domino masası",
+    "opponent": "Rakip",
+    "computer": "Bilgisayar",
+    "onePhone": "Tek telefon",
+    "level": "Seviye",
+    "easy": "Kolay",
+    "medium": "Orta",
+    "hard": "Zor",
+    "you": "Sen",
+    "streak": "Galibiyet serisi",
+    "best": "En iyi",
+    "rules": "Kurallar",
+    "player": "Oyuncu",
+    "hideAndPass": "Gizle ve aktar",
+    "passTo": "Telefonu ver:",
+    "draw": "Çekmeli",
+    "block": "Bloklu",
+    "fives": "Beşli",
+    "computers": "Bilgisayar rakipler",
+    "playTo": "Hedef puan",
+    "score": "Puan",
+    "tiles": "Taşlar",
+    "yourTiles": "Taşların",
+    "showTiles": "Taşlarımı göster",
+    "boneyard": "Pazar",
+    "drawTile": "Taş çek",
+    "pass": "Pas geç",
+    "hint": "İpucu",
+    "canPlay": "Oynanabilir",
+    "noFit": "Bu taş uymuyor",
+    "noMatch": "Uyan taş yok. Taş çek.",
+    "mustPass": "Uyan taş yok. Pas geç.",
+    "leadHint": "Başlamak için bir taşa dokun",
+    "matchHint": "İki uçtan birindeki sayıyı eşle",
+    "pickEnd": "Yanan bir uca dokun",
+    "leftEnd": "Sol uç",
+    "rightEnd": "Sağ uç",
+    "topEnd": "Üst uç",
+    "bottomEnd": "Alt uç",
+    "openSum": "Uçların toplamı",
+    "drew": "taş çekildi",
+    "passed": "pas geçildi",
+    "blocked": "Oyun kilitlendi: kimse oynayamıyor",
+    "roundWinner": "Eli kazanan:",
+    "nobody": "Eller eşit: puan yok",
+    "nextRound": "Sonraki el",
+    "gameWon": "Oyunu kazanan:",
+    "pipsLeft": "Kalan noktalar",
+    "target": "Geçilecek puan",
+    "beaten": "Geçtin!",
+    "notBeaten": "Bu kez geçilemedi"
+  }
+}

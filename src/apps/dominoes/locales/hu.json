@@ -1,0 +1,114 @@
+{
+  "name": "Dominó",
+  "categoryName": "Kétszemélyes játékok",
+  "title": "Dominó online gép ellen | Húzós, blokkolós és ötös",
+  "summary": "Játssz húzós, blokkolós vagy ötös dominót a gép ellen, vagy egy baráttal egy telefonon.",
+  "description": "Dominózz ingyen: húzós, blokkolós vagy ötös szabállyal 1–3 gépi ellenfél ellen, vagy ketten egy telefonon. A nyitott végeket az asztal adja össze helyetted.",
+  "keywords": "dominó online, ingyen dominó online, ötös dominó, blokkolós dominó, húzós dominó, dominó gép ellen",
+  "steps": [
+    "Válaszd a Húzós, a Blokkolós vagy az Ötös játékot, és játssz a gép ellen vagy egy baráttal ezen a telefonon.",
+    "Koppints egy kiemelt kőre. A számának egyeznie kell egy nyitott véggel. Ha két helyre is illik, koppints a világító végre.",
+    "Ha egy kő sem illik, húzz egyet, a Blokkolósban pedig passzolj. Aki először rakja le az összes kövét, megkapja pontként a többiek kezében maradt pöttyöket."
+  ],
+  "example": "Az Ötösben a nyitott végek 5 és 4, tehát összegük 9. A 4-esre leraksz egy 4-6-ot: a végek most 5 és 6, ami 11, és nem ér pontot. Tedd le inkább a 4-0-t: a végek összege 5, tehát 5 pontot kapsz.",
+  "faqs": [
+    {
+      "q": "Mi a különbség a Húzós, a Blokkolós és az Ötös között?",
+      "a": "A Húzósban az a játékos, akinek nincs illő köve, addig húz a talonból, amíg nem talál egyet. A Blokkolósban nincs húzás, a játékos passzol. Az Ötös olyan húzós dominó, amelyben akkor is pontot kapsz, ha a nyitott végek összege öttel osztható."
+    },
+    {
+      "q": "Hogyan működik a pontozás az Ötösben?",
+      "a": "Minden lerakott kő után összeadódnak a nyitott végek. Az öttel osztható összeg azonnal pontot ér. A végen álló dupla mindkét fele számít. Az első dupla lesz az elágazó kő, és a két rövid oldala akkor nyílik meg, amikor mindkét hosszú oldalán már van kő. A kör végén a győztes a többiek kezében maradt pöttyöket is megkapja, a legközelebbi ötösre kerekítve."
+    },
+    {
+      "q": "Hogyan lehet megnyerni a játékot?",
+      "a": "A körök addig tartanak, amíg valaki el nem ér 100 pontot a Húzósban és a Blokkolósban, vagy 150-et az Ötösben. A legmagasabb pontszám nyer."
+    },
+    {
+      "q": "Látja a gép az én köveimet?",
+      "a": "Nem. Csak a saját köveit ismeri, azt, ami az asztalon van, azt, hogy ki hány követ tart, és hogy ki passzolt. Ugyanez igaz a tippre is."
+    },
+    {
+      "q": "Játszhatnak ketten egy telefonon?",
+      "a": "Igen. Válaszd az „Egy telefon” lehetőséget. Egy lépés után a kövek rejtve maradnak, amíg a másik játékos meg nem nyomja a gombot, hogy megmutassa a sajátjait."
+    },
+    {
+      "q": "Mi van a megosztott linkben?",
+      "a": "Ha megnyersz egy kört a gép ellen, megoszthatsz egy linket. Benne vannak a szabályok, a játékosok száma és a kód, amely újra ugyanazokat a köveket osztja, valamint a megdöntendő pontszámod. A lépéseid közül egyet sem tartalmaz."
+    },
+    {
+      "q": "Mit ment el a játék?",
+      "a": "Csak a beállításaidat és a gép elleni győzelmi sorozataidat, ebben a böngészőben. Ha három kő lerakása után hagysz ott egy gép elleni kört, az aktuális sorozat véget ér."
+    }
+  ],
+  "ui": {
+    "allGames": "Minden játék",
+    "languageLabel": "Nyelv",
+    "skipToContent": "Ugrás a játékhoz",
+    "machineDraftNotice": "Gépi fordítású vázlat. Várjuk a javításokat.",
+    "enableJs": "A játékhoz JavaScript szükséges.",
+    "processedLocally": "A játék ezen az eszközön marad.",
+    "howToPlay": "Játékszabályok",
+    "exampleLabel": "Példa",
+    "relatedGames": "Hasonló játékok",
+    "turn": "Kör",
+    "winner": "Nyertes:",
+    "newGame": "Új játék",
+    "share": "Eredmény megosztása",
+    "resultShared": "Az eredmény megosztásra kész.",
+    "shareUnavailable": "A megosztás nem érhető el ebben a böngészőben.",
+    "fullscreen": "Teljes képernyő",
+    "gameName": "Dominó",
+    "boardLabel": "Dominóasztal",
+    "opponent": "Ellenfél",
+    "computer": "Gép",
+    "onePhone": "Egy telefon",
+    "level": "Szint",
+    "easy": "Könnyű",
+    "medium": "Közepes",
+    "hard": "Nehéz",
+    "you": "Te",
+    "streak": "Győzelmi széria",
+    "best": "Legjobb",
+    "rules": "Szabályok",
+    "player": "Játékos",
+    "hideAndPass": "Elrejtés és átadás",
+    "passTo": "Add át a telefont neki:",
+    "draw": "Húzós",
+    "block": "Blokkolós",
+    "fives": "Ötös",
+    "computers": "Gépi játékosok",
+    "playTo": "Játék eddig",
+    "score": "Pontszám",
+    "tiles": "Kövek",
+    "yourTiles": "Köveid",
+    "showTiles": "Köveim mutatása",
+    "boneyard": "Talon",
+    "drawTile": "Kő húzása",
+    "pass": "Passz",
+    "hint": "Tipp",
+    "canPlay": "Lerakható",
+    "noFit": "Ez a kő nem illik",
+    "noMatch": "Egy kő sem illik. Húzz egyet.",
+    "mustPass": "Egy kő sem illik. Passzolj.",
+    "leadHint": "Koppints egy kőre a kezdéshez",
+    "matchHint": "Illessz számot valamelyik véghez",
+    "pickEnd": "Koppints egy világító végre",
+    "leftEnd": "Bal vég",
+    "rightEnd": "Jobb vég",
+    "topEnd": "Felső vég",
+    "bottomEnd": "Alsó vég",
+    "openSum": "Végek összege",
+    "drew": "húzott egy követ",
+    "passed": "passzolt",
+    "blocked": "Elakadt: senki sem tud rakni",
+    "roundWinner": "A kör győztese:",
+    "nobody": "Egyenlő kezek: nincs pont",
+    "nextRound": "Következő kör",
+    "gameWon": "A játék győztese:",
+    "pipsLeft": "Maradt pöttyök",
+    "target": "Megdöntendő pont",
+    "beaten": "Megdöntötted!",
+    "notBeaten": "Most nem sikerült megdönteni"
+  }
+}

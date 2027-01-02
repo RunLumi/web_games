@@ -1,0 +1,114 @@
+{
+  "name": "Dominoes",
+  "categoryName": "Two-player games",
+  "title": "Dominoes Online | All Fives, Block and Draw vs Computer",
+  "summary": "Play Draw, Block or All Fives dominoes against the computer, or with a friend on one phone.",
+  "description": "Play dominoes free: Draw, Block or All Fives against 1 to 3 computers, or two on one phone. In All Fives the table adds up the open ends for you.",
+  "keywords": "dominoes online, dominoes online free, all fives dominoes, block dominoes, draw dominoes, play dominoes vs computer",
+  "steps": [
+    "Choose Draw, Block or All Fives, and play the computer or a friend on this phone.",
+    "Tap a raised tile. Its number has to match an open end. If two places fit, tap the lit end.",
+    "If no tile fits, draw one, or pass in Block. The first to use every tile scores the pips left in the other hands."
+  ],
+  "example": "In All Fives the open ends are 5 and 4, so they add up to 9. You lay 4-6 on the 4: the ends are now 5 and 6, which is 11, and scores nothing. Lay 4-0 instead: the ends add up to 5, so you score 5 points.",
+  "faqs": [
+    {
+      "q": "What is the difference between Draw, Block and All Fives?",
+      "a": "In Draw, a player with no tile that fits takes tiles from the boneyard until one does. In Block, there is no drawing and the player passes. All Fives is drawing dominoes where you also score whenever the open ends add up to a multiple of five."
+    },
+    {
+      "q": "How does scoring work in All Fives?",
+      "a": "After each tile the open ends are added up. A total that five divides scores at once. A double at an end counts both halves. The first double becomes the spinner, and its two short sides open once tiles lie on both long sides. At the end of a round the winner also gets the pips left in the other hands, to the nearest five."
+    },
+    {
+      "q": "How do you win the game?",
+      "a": "Rounds go on until a player reaches 100 points in Draw and Block, or 150 in All Fives. The highest score wins."
+    },
+    {
+      "q": "Does the computer see my tiles?",
+      "a": "No. It knows only its own tiles, what lies on the table, how many tiles each player holds and who has passed. The same is true for the hint."
+    },
+    {
+      "q": "Can two people play on one phone?",
+      "a": "Yes. Choose One phone. After a turn the tiles are hidden until the other player presses the button to show theirs."
+    },
+    {
+      "q": "What is in a shared link?",
+      "a": "After you win a round against the computer you can share a link. It holds the rules, the number of players and the code that deals those same tiles again, with your points to beat. It holds none of your moves."
+    },
+    {
+      "q": "What does the game save?",
+      "a": "Only your settings and your win streaks against the computer, in this browser. Leaving a round against the computer after you have laid three tiles ends the current streak."
+    }
+  ],
+  "ui": {
+    "allGames": "All games",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to game",
+    "machineDraftNotice": "Machine-translated draft. Review welcome.",
+    "enableJs": "JavaScript is required to play.",
+    "processedLocally": "Your game stays on this device.",
+    "howToPlay": "How to play",
+    "exampleLabel": "Example",
+    "relatedGames": "Related games",
+    "turn": "Turn",
+    "winner": "Wins:",
+    "newGame": "New game",
+    "share": "Share result",
+    "resultShared": "Result ready to share.",
+    "shareUnavailable": "Sharing is unavailable in this browser.",
+    "fullscreen": "Full screen",
+    "gameName": "Dominoes",
+    "boardLabel": "Dominoes table",
+    "opponent": "Opponent",
+    "computer": "Computer",
+    "onePhone": "One phone",
+    "level": "Level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "you": "You",
+    "streak": "Win streak",
+    "best": "Best",
+    "rules": "Rules",
+    "player": "Player",
+    "hideAndPass": "Hide and pass",
+    "passTo": "Pass the phone to:",
+    "draw": "Draw",
+    "block": "Block",
+    "fives": "All Fives",
+    "computers": "Computer players",
+    "playTo": "Play to",
+    "score": "Score",
+    "tiles": "Tiles",
+    "yourTiles": "Your tiles",
+    "showTiles": "Show my tiles",
+    "boneyard": "Boneyard",
+    "drawTile": "Draw a tile",
+    "pass": "Pass",
+    "hint": "Hint",
+    "canPlay": "Can play",
+    "noFit": "That tile does not fit",
+    "noMatch": "No tile fits. Draw one.",
+    "mustPass": "No tile fits. Pass.",
+    "leadHint": "Tap a tile to lead",
+    "matchHint": "Match a number at either end",
+    "pickEnd": "Tap a lit end",
+    "leftEnd": "Left end",
+    "rightEnd": "Right end",
+    "topEnd": "Top end",
+    "bottomEnd": "Bottom end",
+    "openSum": "Ends add up to",
+    "drew": "drew a tile",
+    "passed": "passed",
+    "blocked": "Blocked: nobody can play",
+    "roundWinner": "Round goes to:",
+    "nobody": "Equal hands: no points",
+    "nextRound": "Next round",
+    "gameWon": "Game won by:",
+    "pipsLeft": "Pips left",
+    "target": "Points to beat",
+    "beaten": "You beat it!",
+    "notBeaten": "Not beaten this time"
+  }
+}

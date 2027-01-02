@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Spill for to",
+  "title": "Domino på nett | Mot maskinen: femmere, blokk og trekk",
+  "summary": "Spill trekkdomino, blokkdomino eller Alle femmere mot maskinen, eller med en venn på én telefon.",
+  "description": "Spill domino gratis: trekkdomino, blokkdomino eller Alle femmere mot 1 til 3 maskinspillere, eller to på én mobil. Bordet summerer endene for deg.",
+  "keywords": "domino på nett, spille domino gratis, domino mot maskinen, domino alle femmere, blokkdomino, domino for 2",
+  "steps": [
+    "Velg Trekkdomino, Blokkdomino eller Alle femmere, og spill mot maskinen eller en venn på denne telefonen.",
+    "Trykk på en hevet brikke. Tallet må passe til en åpen ende. Passer den to steder, trykker du på enden som lyser.",
+    "Passer ingen brikke, trekker du en, eller står over i Blokkdomino. Den som først blir kvitt alle brikkene, får poeng for øynene som er igjen på de andres hender."
+  ],
+  "example": "I Alle femmere er de åpne endene 5 og 4, så summen er 9. Du legger 4-6 inntil 4-eren: nå er endene 5 og 6, altså 11, og det gir ingenting. Legg heller 4-0: da blir summen 5, og du får 5 poeng.",
+  "faqs": [
+    {
+      "q": "Hva er forskjellen på Trekkdomino, Blokkdomino og Alle femmere?",
+      "a": "I Trekkdomino tar en spiller uten passende brikke nye brikker fra talongen til en passer. I Blokkdomino trekker man ikke, og spilleren står over. Alle femmere er trekkdomino der du også får poeng hver gang de åpne endene til sammen kan deles på fem."
+    },
+    {
+      "q": "Hvordan teller man poeng i Alle femmere?",
+      "a": "Etter hver brikke legges de åpne endene sammen. En sum som går opp i fem, gir poeng med en gang. En dobbel i en ende teller med begge halvdelene. Den første dobbelen blir en korsbrikke, og de to kortsidene åpnes når det ligger brikker på begge langsidene. Når runden er slutt, får vinneren også øynene på de andres hender, avrundet til nærmeste fem."
+    },
+    {
+      "q": "Hvordan vinner man spillet?",
+      "a": "Rundene fortsetter til en spiller når 100 poeng i Trekkdomino og Blokkdomino, eller 150 i Alle femmere. Høyeste poengsum vinner."
+    },
+    {
+      "q": "Ser maskinen brikkene mine?",
+      "a": "Nei. Den kjenner bare sine egne brikker, det som ligger på bordet, hvor mange brikker hver spiller har, og hvem som har stått over. Det samme gjelder tipset."
+    },
+    {
+      "q": "Kan to spille på én telefon?",
+      "a": "Ja. Velg Én telefon. Etter hver tur skjules brikkene til den andre spilleren trykker på knappen for å vise sine."
+    },
+    {
+      "q": "Hva ligger i en delt lenke?",
+      "a": "Når du har vunnet en runde mot maskinen, kan du dele en lenke. Den inneholder reglene, antall spillere og koden som deler ut de samme brikkene på nytt, sammen med poengene som skal slås. Ingen av trekkene dine følger med."
+    },
+    {
+      "q": "Hva lagrer spillet?",
+      "a": "Bare innstillingene dine og seiersrekkene mot maskinen, i denne nettleseren. Forlater du en runde mot maskinen etter at du har lagt tre brikker, brytes den pågående rekken."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spill",
+    "languageLabel": "Språk",
+    "skipToContent": "Hopp til spillet",
+    "machineDraftNotice": "Maskinoversatt utkast. Tilbakemeldinger er velkomne.",
+    "enableJs": "JavaScript kreves for å spille.",
+    "processedLocally": "Spillet blir på denne enheten.",
+    "howToPlay": "Slik spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spill",
+    "turn": "Tur",
+    "winner": "Vinner:",
+    "newGame": "Nytt spill",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klart til å deles.",
+    "shareUnavailable": "Deling er ikke tilgjengelig i denne nettleseren.",
+    "fullscreen": "Fullskjerm",
+    "gameName": "Domino",
+    "boardLabel": "Dominobord",
+    "opponent": "Motstander",
+    "computer": "Datamaskin",
+    "onePhone": "Én telefon",
+    "level": "Nivå",
+    "easy": "Lett",
+    "medium": "Middels",
+    "hard": "Vanskelig",
+    "you": "Du",
+    "streak": "Seiersrekke",
+    "best": "Rekord",
+    "rules": "Regler",
+    "player": "Spiller",
+    "hideAndPass": "Skjul og pass",
+    "passTo": "Gi mobilen til:",
+    "draw": "Trekkdomino",
+    "block": "Blokkdomino",
+    "fives": "Alle femmere",
+    "computers": "Maskinspillere",
+    "playTo": "Spill til",
+    "score": "Poeng",
+    "tiles": "Brikker",
+    "yourTiles": "Dine brikker",
+    "showTiles": "Vis mine brikker",
+    "boneyard": "Talong",
+    "drawTile": "Trekk en brikke",
+    "pass": "Stå over",
+    "hint": "Tips",
+    "canPlay": "Kan legges",
+    "noFit": "Den brikken passer ikke",
+    "noMatch": "Ingen brikke passer. Trekk en.",
+    "mustPass": "Ingen brikke passer. Stå over.",
+    "leadHint": "Trykk på en brikke for å starte",
+    "matchHint": "Match et tall i en av endene",
+    "pickEnd": "Trykk på en lysende ende",
+    "leftEnd": "Venstre ende",
+    "rightEnd": "Høyre ende",
+    "topEnd": "Øvre ende",
+    "bottomEnd": "Nedre ende",
+    "openSum": "Sum i endene",
+    "drew": "trakk en brikke",
+    "passed": "sto over",
+    "blocked": "Låst: ingen kan legge",
+    "roundWinner": "Runden går til:",
+    "nobody": "Likt på hendene: ingen poeng",
+    "nextRound": "Neste runde",
+    "gameWon": "Spillet vinnes av:",
+    "pipsLeft": "Øyne igjen",
+    "target": "Poeng å slå",
+    "beaten": "Du slo det!",
+    "notBeaten": "Ikke slått denne gangen"
+  }
+}

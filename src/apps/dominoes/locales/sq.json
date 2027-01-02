@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Lojëra për dy veta",
+  "title": "Domino online kundër kompjuterit: tërheqje, bllok, pesëshe",
+  "summary": "Luaj domino me tërheqje, me bllok ose “Pesëshet” kundër kompjuterit ose me një shok në një telefon.",
+  "description": "Luaj domino falas: me tërheqje, me bllok ose “Pesëshet” kundër 1 deri në 3 lojtarëve kompjuterikë, ose dy veta në një telefon. Tavolina mbledh skajet.",
+  "keywords": "domino online, domino falas online, domino pesëshet, domino me bllok, domino me tërheqje, domino kundër kompjuterit",
+  "steps": [
+    "Zgjidh “Me tërheqje”, “Me bllok” ose “Pesëshet” dhe luaj kundër kompjuterit ose me një shok në këtë telefon.",
+    "Prek një gur të ngritur. Numri i tij duhet të përputhet me një skaj të hapur. Nëse shkon në dy vende, prek skajin e ndriçuar.",
+    "Nëse asnjë gur nuk shkon, tërhiq një, ose kaloje radhën te “Me bllok”. I pari që mbaron gurët merr pikët që u kanë mbetur në dorë të tjerëve."
+  ],
+  "example": "Te “Pesëshet” skajet e hapura janë 5 dhe 4, pra mblidhen 9. Vendos 4-6 te 4-a: skajet tani janë 5 dhe 6, pra 11, dhe nuk merr pikë. Vendos më mirë 4-0: skajet mblidhen 5, pra merr 5 pikë.",
+  "faqs": [
+    {
+      "q": "Cili është ndryshimi mes “Me tërheqje”, “Me bllok” dhe “Pesëshet”?",
+      "a": "Te “Me tërheqje”, lojtari që s’ka gur të përshtatshëm tërheq nga pirgu derisa të gjejë një. Te “Me bllok” nuk tërhiqet dhe lojtari e kalon radhën. “Pesëshet” është domino me tërheqje ku merr pikë edhe kur skajet e hapura japin një shumëfish të pesës."
+    },
+    {
+      "q": "Si llogariten pikët te “Pesëshet”?",
+      "a": "Pas çdo guri mblidhen skajet e hapura. Një shumë që pjesëtohet me pesë jep pikë menjëherë. Te një dopio në skaj numërohen të dyja gjysmat. Dopioja e parë bëhet degëzim dhe dy anët e saj të shkurtra hapen kur ka gurë në të dyja anët e gjata. Në fund të raundit fituesi merr edhe pikët që u kanë mbetur të tjerëve, të rrumbullakosura te shumëfishi më i afërt i pesës."
+    },
+    {
+      "q": "Si fitohet loja?",
+      "a": "Raundet vazhdojnë derisa një lojtar të arrijë 100 pikë te “Me tërheqje” dhe “Me bllok”, ose 150 te “Pesëshet”. Fiton rezultati më i lartë."
+    },
+    {
+      "q": "A i sheh kompjuteri gurët e mi?",
+      "a": "Jo. Ai di vetëm gurët e vet, çfarë ka në tavolinë, sa gurë mban secili lojtar dhe kush e ka kaluar radhën. E njëjta vlen për ndihmën."
+    },
+    {
+      "q": "A mund të luajnë dy veta në një telefon?",
+      "a": "Po. Zgjidh “Një telefon”. Pas çdo radhe gurët fshihen derisa lojtari tjetër të shtypë butonin për të parë të vetët."
+    },
+    {
+      "q": "Çfarë përmban një lidhje e ndarë?",
+      "a": "Pasi të fitosh një raund kundër kompjuterit, mund të ndash një lidhje. Ajo përmban rregullat, numrin e lojtarëve dhe kodin që ndan përsëri të njëjtët gurë, bashkë me pikët e tua që duhen kaluar. Nuk përmban asnjë nga lëvizjet e tua."
+    },
+    {
+      "q": "Çfarë ruan loja?",
+      "a": "Vetëm cilësimet dhe seritë e tua të fitoreve kundër kompjuterit, në këtë shfletues. Nëse e lë një raund kundër kompjuterit pasi ke vendosur tre gurë, seria aktuale përfundon."
+    }
+  ],
+  "ui": {
+    "allGames": "Të gjitha lojërat",
+    "languageLabel": "Gjuha",
+    "skipToContent": "Kalo te loja",
+    "machineDraftNotice": "Skicë e përkthyer me makinë. Mirëpresim komente dhe korrigjime.",
+    "enableJs": "Duhet JavaScript për të luajtur.",
+    "processedLocally": "Loja mbetet në këtë pajisje.",
+    "howToPlay": "Si luhet",
+    "exampleLabel": "Shembull",
+    "relatedGames": "Lojëra të ngjashme",
+    "turn": "Radha",
+    "winner": "Fiton:",
+    "newGame": "Lojë e re",
+    "share": "Ndaj rezultatin",
+    "resultShared": "Rezultati është gati për t'u ndarë.",
+    "shareUnavailable": "Ndarja nuk ofrohet në këtë shfletues.",
+    "fullscreen": "Ekran i plotë",
+    "gameName": "Domino",
+    "boardLabel": "Tavolina e dominos",
+    "opponent": "Kundërshtari",
+    "computer": "Kompjuteri",
+    "onePhone": "Një telefon",
+    "level": "Niveli",
+    "easy": "Lehtë",
+    "medium": "Mesatar",
+    "hard": "Vështirë",
+    "you": "Ti",
+    "streak": "Fitore radhazi",
+    "best": "Rekordi",
+    "rules": "Rregullat",
+    "player": "Lojtari",
+    "hideAndPass": "Fshihni dhe kaloni",
+    "passTo": "Jepjani telefonin:",
+    "draw": "Me tërheqje",
+    "block": "Me bllok",
+    "fives": "Pesëshet",
+    "computers": "Lojtarë kompjuterikë",
+    "playTo": "Luhet deri në",
+    "score": "Pikët",
+    "tiles": "Gurët",
+    "yourTiles": "Gurët e tu",
+    "showTiles": "Shfaq gurët e mi",
+    "boneyard": "Pirgu",
+    "drawTile": "Tërhiq një gur",
+    "pass": "Kalo radhën",
+    "hint": "Ndihmë",
+    "canPlay": "Mund të luhet",
+    "noFit": "Ai gur nuk shkon",
+    "noMatch": "Asnjë gur nuk shkon. Tërhiq një.",
+    "mustPass": "Asnjë gur nuk shkon. Kalo radhën.",
+    "leadHint": "Prek një gur për të nisur",
+    "matchHint": "Përputh një numër në njërin skaj",
+    "pickEnd": "Prek një skaj të ndriçuar",
+    "leftEnd": "Skaji i majtë",
+    "rightEnd": "Skaji i djathtë",
+    "topEnd": "Skaji i sipërm",
+    "bottomEnd": "Skaji i poshtëm",
+    "openSum": "Shuma e skajeve",
+    "drew": "u tërhoq një gur",
+    "passed": "radha u kalua",
+    "blocked": "Loja u bllokua: s’luan dot askush",
+    "roundWinner": "Raundin e fiton:",
+    "nobody": "Duar të barabarta: pa pikë",
+    "nextRound": "Raundi tjetër",
+    "gameWon": "Lojën e fiton:",
+    "pipsLeft": "Pikat e mbetura",
+    "target": "Pikët për t’u kaluar",
+    "beaten": "Ia kalove!",
+    "notBeaten": "Këtë herë jo"
+  }
+}

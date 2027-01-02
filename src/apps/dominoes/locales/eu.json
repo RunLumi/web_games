@@ -1,0 +1,114 @@
+{
+  "name": "Dominoa",
+  "categoryName": "Bi lagunentzako jokoak",
+  "title": "Dominoa online doan | Jokatu ordenagailuaren aurka",
+  "summary": "Jokatu dominoan, Hartzea, Blokeoa edo Bostekoak moduan, ordenagailuaren edo lagun baten aurka.",
+  "description": "Jokatu dominoan doan: Hartzea, Blokeoa edo Bostekoak, 1-3 ordenagailu-aurkariren kontra edo bi lagun mugikor batean. Mahaiak muturrak batzen ditu.",
+  "keywords": "dominoa online, dominoa doan, dominoa ordenagailuaren aurka, dominoa 2 jokalari, domino jokoa euskaraz, dominoa all fives",
+  "steps": [
+    "Aukeratu Hartzea, Blokeoa edo Bostekoak, eta jokatu ordenagailuaren edo mugikor honetako lagun baten aurka.",
+    "Ukitu altxatutako fitxa bat. Bere zenbakiak mutur ireki batekin bat etorri behar du. Bi lekutan sartzen bada, ukitu piztutako muturra.",
+    "Fitxarik ez badator bat, hartu bat, edo pasatu Blokeoan. Fitxa guztiak lehenik jartzen dituenak besteen eskuetan geratu diren puntuak lortzen ditu."
+  ],
+  "example": "Bostekoak moduan, mutur irekiak 5 eta 4 dira, beraz 9 batzen dute. 4-6 fitxa 4aren ondoan jartzen duzu: muturrak orain 5 eta 6 dira, hau da 11, eta ez du punturik ematen. Jarri horren ordez 4-0: muturrek 5 batzen dute, beraz 5 puntu lortzen dituzu.",
+  "faqs": [
+    {
+      "q": "Zer alde dago Hartzea, Blokeoa eta Bostekoak moduen artean?",
+      "a": "Hartzea moduan, fitxa egokirik ez duen jokalariak pilotik hartzen du, bat etorri arte. Blokeoan ez da fitxarik hartzen eta jokalariak pasatu egiten du. Bostekoak fitxak hartzeko dominoa da, eta mutur irekiek bosten multiplo bat batzen dutenean ere puntuak lortzen dituzu."
+    },
+    {
+      "q": "Nola puntuatzen da Bostekoak moduan?",
+      "a": "Fitxa bakoitzaren ondoren mutur irekiak batzen dira. Bostez zatigarria den baturak puntuak ematen ditu berehala. Muturreko fitxa bikoitzak bi erdiak kontatzen ditu. Lehen bikoitza ardatz (spinner) bihurtzen da, eta haren bi alde laburrak irekitzen dira alde luze bietan fitxak daudenean. Eskuaren amaieran, irabazleak besteen eskuetan geratutako puntuak ere jasotzen ditu, bosten multiplo hurbilenera biribilduta."
+    },
+    {
+      "q": "Nola irabazten da partida?",
+      "a": "Eskuak jokatzen dira jokalari bat 100 puntura iritsi arte Hartzea eta Blokeoa moduetan, edo 150era Bostekoak moduan. Puntu gehien dituenak irabazten du."
+    },
+    {
+      "q": "Ordenagailuak nire fitxak ikusten ditu?",
+      "a": "Ez. Bere fitxak, mahaian dagoena, jokalari bakoitzak zenbat fitxa dituen eta nork pasatu duen baino ez daki. Gauza bera gertatzen da pistarekin."
+    },
+    {
+      "q": "Bi lagunek joka dezakete mugikor bakarrean?",
+      "a": "Bai. Aukeratu «Mugikor bat». Txanda baten ondoren fitxak ezkutatuta geratzen dira, beste jokalariak bereak ikusteko botoia sakatu arte."
+    },
+    {
+      "q": "Zer dago partekatutako esteka batean?",
+      "a": "Ordenagailuari esku bat irabazi ondoren, esteka bat parteka dezakezu. Arauak, jokalari kopurua eta fitxa berberak berriro banatzen dituen kodea ditu, gainditu beharreko zure puntuekin. Ez du zure jokaldirik batere."
+    },
+    {
+      "q": "Zer gordetzen du jokoak?",
+      "a": "Zure ezarpenak eta ordenagailuaren aurkako garaipen-boladak bakarrik, nabigatzaile honetan. Ordenagailuaren aurkako esku bat hiru fitxa jarri ondoren uzten baduzu, uneko bolada amaitu egiten da."
+    }
+  ],
+  "ui": {
+    "allGames": "Joko guztiak",
+    "languageLabel": "Hizkuntza",
+    "skipToContent": "Joan jokora",
+    "machineDraftNotice": "Makina-itzulpenaren zirriborroa. Ongi etorriak dira iritziak eta zuzenketak.",
+    "enableJs": "JavaScript behar da jokatzeko.",
+    "processedLocally": "Jokoa gailu honetan geratzen da.",
+    "howToPlay": "Nola jokatu",
+    "exampleLabel": "Adibidea",
+    "relatedGames": "Antzeko jokoak",
+    "turn": "Txanda",
+    "winner": "Irabazlea:",
+    "newGame": "Joko berria",
+    "share": "Partekatu emaitza",
+    "resultShared": "Emaitza partekatzeko prest dago.",
+    "shareUnavailable": "Ezin da partekatu nabigatzaile honetan.",
+    "fullscreen": "Pantaila osoa",
+    "gameName": "Dominoa",
+    "boardLabel": "Domino-mahaia",
+    "opponent": "Aurkaria",
+    "computer": "Ordenagailua",
+    "onePhone": "Mugikor bat",
+    "level": "Maila",
+    "easy": "Erraza",
+    "medium": "Ertaina",
+    "hard": "Zaila",
+    "you": "Zu",
+    "streak": "Garaipen-bolada",
+    "best": "Onena",
+    "rules": "Arauak",
+    "player": "Jokalaria",
+    "hideAndPass": "Ezkutatu eta pasatu",
+    "passTo": "Eman mugikorra honi:",
+    "draw": "Hartzea",
+    "block": "Blokeoa",
+    "fives": "Bostekoak",
+    "computers": "Ordenagailu-aurkariak",
+    "playTo": "Helmuga",
+    "score": "Puntuak",
+    "tiles": "Fitxak",
+    "yourTiles": "Zure fitxak",
+    "showTiles": "Ikusi nire fitxak",
+    "boneyard": "Piloa",
+    "drawTile": "Hartu fitxa bat",
+    "pass": "Pasatu",
+    "hint": "Pista",
+    "canPlay": "Joka daiteke",
+    "noFit": "Fitxa hori ez dator bat",
+    "noMatch": "Ez dator bat fitxarik. Hartu bat.",
+    "mustPass": "Ez dator bat fitxarik. Pasatu.",
+    "leadHint": "Ukitu fitxa bat irekitzeko",
+    "matchHint": "Parekatu zenbaki bat mutur batean",
+    "pickEnd": "Ukitu piztutako mutur bat",
+    "leftEnd": "Ezkerreko muturra",
+    "rightEnd": "Eskuineko muturra",
+    "topEnd": "Goiko muturra",
+    "bottomEnd": "Beheko muturra",
+    "openSum": "Muturren batura",
+    "drew": "fitxa bat hartuta",
+    "passed": "pasatuta",
+    "blocked": "Itxita: inork ezin du jokatu",
+    "roundWinner": "Eskuaren irabazlea:",
+    "nobody": "Esku berdinak: punturik ez",
+    "nextRound": "Hurrengo eskua",
+    "gameWon": "Partidaren irabazlea:",
+    "pipsLeft": "Geratzen diren puntuak",
+    "target": "Gainditu beharreko puntuak",
+    "beaten": "Gainditu duzu!",
+    "notBeaten": "Oraingoan ez duzu gainditu"
+  }
+}

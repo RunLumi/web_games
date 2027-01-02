@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "İki nəfərlik oyunlar",
+  "title": "Domino onlayn: kompüterə qarşı, beşliklər və blok oyunu",
+  "summary": "Daş götürməli, blok və ya “Beşliklər” dominosunu kompüterə qarşı, ya da dostla bir telefonda oynayın.",
+  "description": "Pulsuz domino oynayın: daş götürməli, blok və ya “Beşliklər”, 1–3 kompüterə qarşı, ya da bir telefonda iki nəfər. Açıq ucları masa özü toplayır.",
+  "keywords": "domino onlayn, pulsuz domino oyunu, domino beşliklər, blok domino, daş götürməli domino, kompüterlə domino",
+  "steps": [
+    "“Daş götürmə”, “Blok” və ya “Beşliklər” seçin və kompüterə qarşı, ya da bu telefonda dostunuzla oynayın.",
+    "Qaldırılmış daşa toxunun. Onun rəqəmi açıq uca uyğun gəlməlidir. İki yerə düşürsə, işıqlanan uca toxunun.",
+    "Heç bir daş düşmürsə, bazardan daş götürün, “Blok”da isə gedişi buraxın. Bütün daşlarını birinci qoyan başqalarının əlində qalan xalları alır."
+  ],
+  "example": "“Beşliklər”də açıq uclar 5 və 4-dür, cəmi 9 edir. Siz 4-ün yanına 4-6 qoyursunuz: uclar indi 5 və 6-dır, yəni 11, xal verilmir. Əvəzinə 4-0 qoyun: ucların cəmi 5 olur və 5 xal qazanırsınız.",
+  "faqs": [
+    {
+      "q": "“Daş götürmə”, “Blok” və “Beşliklər” arasında nə fərq var?",
+      "a": "“Daş götürmə”də uyğun daşı olmayan oyunçu uyğunu çıxana qədər bazardan daş götürür. “Blok”da daş götürülmür, oyunçu gedişi buraxır. “Beşliklər” daş götürməli dominodur, burada açıq ucların cəmi beşə bölünəndə də xal qazanırsınız."
+    },
+    {
+      "q": "“Beşliklər”də xal necə hesablanır?",
+      "a": "Hər daşdan sonra açıq uclar toplanır. Beşə bölünən cəm dərhal xal verir. Ucdakı qoşa daşın hər iki yarısı sayılır. İlk qoşa daş şaxələnən daşa çevrilir: hər iki uzun tərəfində daş olanda onun iki qısa tərəfi açılır. Raundun sonunda qalib başqalarının əlində qalan xalları da beşə qədər yuvarlaqlaşdırıb alır."
+    },
+    {
+      "q": "Oyunu necə qazanmaq olar?",
+      "a": "“Daş götürmə” və “Blok”da bir oyunçu 100, “Beşliklər”də isə 150 xala çatana qədər raundlar davam edir. Ən çox xal toplayan qalib gəlir."
+    },
+    {
+      "q": "Kompüter mənim daşlarımı görürmü?",
+      "a": "Xeyr. O yalnız öz daşlarını, masada nə olduğunu, hər kəsdə neçə daş qaldığını və kimin gedişi buraxdığını bilir. İpucu da eyni cür işləyir."
+    },
+    {
+      "q": "Bir telefonda iki nəfər oynaya bilərmi?",
+      "a": "Bəli. “Bir telefon” seçin. Gedişdən sonra o biri oyunçu öz daşlarını göstərmək düyməsini basana qədər daşlar gizlədilir."
+    },
+    {
+      "q": "Paylaşılan keçiddə nə var?",
+      "a": "Kompüterə qarşı raund qazandıqdan sonra keçid paylaşa bilərsiniz. Orada qaydalar, oyunçuların sayı, eyni daşları yenidən paylayan kod və keçilməli xalınız olur. Gedişləriniz orada yoxdur."
+    },
+    {
+      "q": "Oyun nəyi yadda saxlayır?",
+      "a": "Yalnız ayarlarınızı və kompüterə qarşı qələbə seriyalarınızı, bu brauzerdə. Üç daş qoyduqdan sonra kompüterə qarşı raunddan çıxsanız, cari seriya kəsilir."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "processedLocally": "Oyun bu cihazda qalır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "turn": "Növbə",
+    "winner": "Qalib:",
+    "newGame": "Yeni oyun",
+    "share": "Nəticəni paylaş",
+    "resultShared": "Nəticə paylaşmağa hazırdır.",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "gameName": "Domino",
+    "boardLabel": "Domino masası",
+    "opponent": "Rəqib",
+    "computer": "Kompüter",
+    "onePhone": "Bir telefon",
+    "level": "Səviyyə",
+    "easy": "Asan",
+    "medium": "Orta",
+    "hard": "Çətin",
+    "you": "Siz",
+    "streak": "Qələbə seriyası",
+    "best": "Rekord",
+    "rules": "Qaydalar",
+    "player": "Oyunçu",
+    "hideAndPass": "Gizlə və keç",
+    "passTo": "Telefonu ötür:",
+    "draw": "Daş götürmə",
+    "block": "Blok",
+    "fives": "Beşliklər",
+    "computers": "Kompüter oyunçular",
+    "playTo": "Bu xala qədər",
+    "score": "Xal",
+    "tiles": "Daşlar",
+    "yourTiles": "Daşlarınız",
+    "showTiles": "Daşlarımı göstər",
+    "boneyard": "Bazar",
+    "drawTile": "Daş götür",
+    "pass": "Gedişi burax",
+    "hint": "İpucu",
+    "canPlay": "Oynamaq olar",
+    "noFit": "Bu daş düşmür",
+    "noMatch": "Uyğun daş yoxdur. Bazardan götürün.",
+    "mustPass": "Uyğun daş yoxdur. Gedişi buraxın.",
+    "leadHint": "Başlamaq üçün daşa toxunun",
+    "matchHint": "İstənilən ucdakı rəqəmə uyğunlaşdırın",
+    "pickEnd": "İşıqlanan uca toxunun",
+    "leftEnd": "Sol uc",
+    "rightEnd": "Sağ uc",
+    "topEnd": "Yuxarı uc",
+    "bottomEnd": "Aşağı uc",
+    "openSum": "Ucların cəmi",
+    "drew": "daş götürüldü",
+    "passed": "gediş buraxıldı",
+    "blocked": "Oyun bağlandı: heç kim gedə bilmir",
+    "roundWinner": "Raundun qalibi:",
+    "nobody": "Bərabərlik: xal verilmir",
+    "nextRound": "Növbəti raund",
+    "gameWon": "Oyunun qalibi:",
+    "pipsLeft": "Qalan nöqtələr",
+    "target": "Keçilməli xal",
+    "beaten": "Siz keçdiniz!",
+    "notBeaten": "Bu dəfə keçə bilmədiniz"
+  }
+}

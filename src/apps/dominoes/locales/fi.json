@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Kahden pelaajan pelit",
+  "title": "Domino netissä | Tietokonetta vastaan, myös Viitoset",
+  "summary": "Pelaa nostodominoa, sulkudominoa tai Viitosia tietokonetta vastaan tai kaverin kanssa yhdellä puhelimella.",
+  "description": "Pelaa dominoa ilmaiseksi: nostodomino, sulkudomino tai Viitoset 1–3 tietokonepelaajaa vastaan tai kaksin yhdellä puhelimella. Pöytä laskee päät yhteen.",
+  "keywords": "domino netissä, ilmainen dominopeli, domino tietokonetta vastaan, domino kahdelle, domino viitoset, pelaa dominoa",
+  "steps": [
+    "Valitse Nostodomino, Sulkudomino tai Viitoset ja pelaa tietokonetta tai kaveria vastaan tällä puhelimella.",
+    "Napauta koholla olevaa palaa. Sen luvun täytyy sopia avoimeen päähän. Jos paikkoja on kaksi, napauta korostettua päätä.",
+    "Jos mikään pala ei sovi, nosta uusi, tai Sulkudominossa ohita vuoro. Kaikki palansa ensimmäisenä käyttänyt saa muiden käteen jääneet silmät pisteinä."
+  ],
+  "example": "Viitosissa avoimet päät ovat 5 ja 4, eli summa on 9. Pelaat palan 4-6 päähän, jossa on 4: päät ovat nyt 5 ja 6 eli 11, eikä siitä saa pisteitä. Pelaa sen sijaan 4-0: päiden summa on 5, ja saat 5 pistettä.",
+  "faqs": [
+    {
+      "q": "Mitä eroa on Nostodominolla, Sulkudominolla ja Viitosilla?",
+      "a": "Nostodominossa pelaaja, jolla ei ole sopivaa palaa, nostaa paloja nostopinosta, kunnes sopiva löytyy. Sulkudominossa ei nosteta, vaan pelaaja ohittaa vuoron. Viitoset on nostodominoa, jossa saat pisteitä myös aina, kun avoimien päiden summa on jaollinen viidellä."
+    },
+    {
+      "q": "Miten pisteet lasketaan Viitosissa?",
+      "a": "Jokaisen palan jälkeen avoimet päät lasketaan yhteen. Viidellä jaollinen summa tuo pisteet heti. Päässä olevasta tuplasta lasketaan molemmat puoliskot. Ensimmäisestä tuplasta tulee risteyspala, ja sen kaksi lyhyttä sivua avautuvat, kun molemmilla pitkillä sivuilla on paloja. Erän lopussa voittaja saa myös muiden käteen jääneet silmät lähimpään viiteen pyöristettynä."
+    },
+    {
+      "q": "Miten pelin voittaa?",
+      "a": "Eriä pelataan, kunnes joku saa 100 pistettä Nostodominossa ja Sulkudominossa tai 150 Viitosissa. Suurin pistemäärä voittaa."
+    },
+    {
+      "q": "Näkeekö tietokone palani?",
+      "a": "Ei. Se tietää vain omat palansa, pöydällä olevat palat, kunkin pelaajan palojen määrän ja sen, kuka on ohittanut. Sama koskee vihjettä."
+    },
+    {
+      "q": "Voiko kaksi pelata yhdellä puhelimella?",
+      "a": "Kyllä. Valitse Yksi puhelin. Vuoron jälkeen palat piilotetaan, kunnes toinen pelaaja painaa nappia ja näyttää omansa."
+    },
+    {
+      "q": "Mitä jaettu linkki sisältää?",
+      "a": "Kun olet voittanut erän tietokonetta vastaan, voit jakaa linkin. Siinä ovat säännöt, pelaajien määrä ja koodi, joka jakaa samat palat uudelleen, sekä ylitettävät pisteesi. Siirtojasi siinä ei ole."
+    },
+    {
+      "q": "Mitä peli tallentaa?",
+      "a": "Vain asetuksesi ja voittoputkesi tietokonetta vastaan, tähän selaimeen. Jos jätät erän tietokonetta vastaan pelattuasi kolme palaa, nykyinen putki katkeaa."
+    }
+  ],
+  "ui": {
+    "allGames": "Kaikki pelit",
+    "languageLabel": "Kieli",
+    "skipToContent": "Siirry peliin",
+    "machineDraftNotice": "Konekäännösluonnos. Palaute on tervetullutta.",
+    "enableJs": "Pelaaminen vaatii JavaScriptin.",
+    "processedLocally": "Peli pysyy tällä laitteella.",
+    "howToPlay": "Näin pelaat",
+    "exampleLabel": "Esimerkki",
+    "relatedGames": "Samankaltaisia pelejä",
+    "turn": "Vuoro",
+    "winner": "Voittaja:",
+    "newGame": "Uusi peli",
+    "share": "Jaa tulos",
+    "resultShared": "Tulos on valmis jaettavaksi.",
+    "shareUnavailable": "Jakaminen ei ole käytettävissä tässä selaimessa.",
+    "fullscreen": "Koko näyttö",
+    "gameName": "Domino",
+    "boardLabel": "Dominopöytä",
+    "opponent": "Vastustaja",
+    "computer": "Tietokone",
+    "onePhone": "Yksi puhelin",
+    "level": "Taso",
+    "easy": "Helppo",
+    "medium": "Keskitaso",
+    "hard": "Vaikea",
+    "you": "Sinä",
+    "streak": "Voittoputki",
+    "best": "Ennätys",
+    "rules": "Säännöt",
+    "player": "Pelaaja",
+    "hideAndPass": "Piilota ja siirrä eteenpäin",
+    "passTo": "Anna puhelin:",
+    "draw": "Nostodomino",
+    "block": "Sulkudomino",
+    "fives": "Viitoset",
+    "computers": "Tietokonepelaajat",
+    "playTo": "Pelataan pisteisiin",
+    "score": "Pisteet",
+    "tiles": "Palat",
+    "yourTiles": "Omat palasi",
+    "showTiles": "Näytä palani",
+    "boneyard": "Nostopino",
+    "drawTile": "Nosta pala",
+    "pass": "Ohita",
+    "hint": "Vihje",
+    "canPlay": "Voi pelata",
+    "noFit": "Se pala ei sovi",
+    "noMatch": "Mikään ei sovi. Nosta pala.",
+    "mustPass": "Mikään ei sovi. Ohita vuoro.",
+    "leadHint": "Aloita napauttamalla palaa",
+    "matchHint": "Sovita luku jompaankumpaan päähän",
+    "pickEnd": "Napauta korostettua päätä",
+    "leftEnd": "Vasen pää",
+    "rightEnd": "Oikea pää",
+    "topEnd": "Yläpää",
+    "bottomEnd": "Alapää",
+    "openSum": "Päiden summa",
+    "drew": "pala nostettu",
+    "passed": "ohitus",
+    "blocked": "Jumissa: kukaan ei voi pelata",
+    "roundWinner": "Erän voittaja:",
+    "nobody": "Tasan käsissä: ei pisteitä",
+    "nextRound": "Seuraava erä",
+    "gameWon": "Pelin voittaja:",
+    "pipsLeft": "Silmiä jäljellä",
+    "target": "Ylitettävät pisteet",
+    "beaten": "Ylitit sen!",
+    "notBeaten": "Ei ylitetty tällä kertaa"
+  }
+}

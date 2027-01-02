@@ -1,0 +1,114 @@
+{
+  "name": "Dominó",
+  "categoryName": "Juegos para dos",
+  "title": "Dominó online gratis | Jugar contra el ordenador",
+  "summary": "Juega al dominó con robo, bloqueo o todo cincos, contra el ordenador o con un amigo en un móvil.",
+  "description": "Dominó gratis: Con robo, Bloqueo o Todo cincos contra 1 a 3 rivales virtuales, o dos personas en un móvil. La mesa suma los extremos abiertos por ti.",
+  "keywords": "dominó online, dominó gratis, dominó contra el ordenador, dominó todo cincos, dominó con bloqueo, jugar al dominó",
+  "steps": [
+    "Elige Con robo, Bloqueo o Todo cincos, y juega contra el ordenador o con un amigo en este móvil.",
+    "Toca una ficha levantada. Su número tiene que coincidir con un extremo abierto. Si cabe en dos sitios, toca el extremo iluminado.",
+    "Si no encaja ninguna ficha, roba una o, en Bloqueo, pasa. El primero que coloca todas sus fichas se anota los puntos que quedan en las otras manos."
+  ],
+  "example": "En Todo cincos los extremos abiertos son 5 y 4, así que suman 9. Pones el 4-6 en el 4: ahora los extremos son 5 y 6, que suman 11, y no puntúa. Pon en cambio el 4-0: los extremos suman 5, así que anotas 5 puntos.",
+  "faqs": [
+    {
+      "q": "¿Qué diferencia hay entre Con robo, Bloqueo y Todo cincos?",
+      "a": "En Con robo, quien no tiene ninguna ficha que encaje coge fichas del pozo hasta que salga una. En Bloqueo no se roba y el jugador pasa. Todo cincos es un dominó con robo en el que además puntúas cada vez que los extremos abiertos suman un múltiplo de cinco."
+    },
+    {
+      "q": "¿Cómo se puntúa en Todo cincos?",
+      "a": "Después de cada ficha se suman los extremos abiertos. Un total divisible entre cinco puntúa al momento. Un doble en un extremo cuenta sus dos mitades. El primer doble se convierte en el eje (spinner), y sus dos lados cortos se abren cuando hay fichas en los dos lados largos. Al final de la ronda, el ganador recibe además los puntos que quedan en las otras manos, redondeados al cinco más cercano."
+    },
+    {
+      "q": "¿Cómo se gana la partida?",
+      "a": "Las rondas siguen hasta que un jugador llega a 100 puntos en Con robo y Bloqueo, o a 150 en Todo cincos. Gana la puntuación más alta."
+    },
+    {
+      "q": "¿El ordenador ve mis fichas?",
+      "a": "No. Solo conoce sus propias fichas, lo que hay en la mesa, cuántas fichas tiene cada jugador y quién ha pasado. Lo mismo vale para la pista."
+    },
+    {
+      "q": "¿Pueden jugar dos personas en un móvil?",
+      "a": "Sí. Elige «Un móvil». Después de cada turno las fichas se ocultan hasta que el otro jugador pulsa el botón para ver las suyas."
+    },
+    {
+      "q": "¿Qué contiene un enlace compartido?",
+      "a": "Tras ganar una ronda al ordenador puedes compartir un enlace. Lleva las reglas, el número de jugadores y el código que vuelve a repartir esas mismas fichas, con los puntos que hay que batir. No lleva ninguna de tus jugadas."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Solo tus ajustes y tus rachas de victorias contra el ordenador, en este navegador. Si abandonas una ronda contra el ordenador después de haber puesto tres fichas, se acaba la racha actual."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "processedLocally": "La partida se queda en este dispositivo.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "turn": "Turno",
+    "winner": "Gana:",
+    "newGame": "Nueva partida",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "gameName": "Dominó",
+    "boardLabel": "Mesa de dominó",
+    "opponent": "Rival",
+    "computer": "Ordenador",
+    "onePhone": "Un móvil",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "you": "Tú",
+    "streak": "Racha de victorias",
+    "best": "Récord",
+    "rules": "Reglas",
+    "player": "Jugador",
+    "hideAndPass": "Ocultar y pasar",
+    "passTo": "Pasa el móvil a:",
+    "draw": "Con robo",
+    "block": "Bloqueo",
+    "fives": "Todo cincos",
+    "computers": "Rivales virtuales",
+    "playTo": "Partida a",
+    "score": "Puntos",
+    "tiles": "Fichas",
+    "yourTiles": "Tus fichas",
+    "showTiles": "Ver mis fichas",
+    "boneyard": "Pozo",
+    "drawTile": "Robar ficha",
+    "pass": "Pasar",
+    "hint": "Pista",
+    "canPlay": "Se puede jugar",
+    "noFit": "Esa ficha no encaja",
+    "noMatch": "No encaja ninguna. Roba una.",
+    "mustPass": "No encaja ninguna. Pasa.",
+    "leadHint": "Toca una ficha para salir",
+    "matchHint": "Casa un número en un extremo",
+    "pickEnd": "Toca un extremo iluminado",
+    "leftEnd": "Extremo izquierdo",
+    "rightEnd": "Extremo derecho",
+    "topEnd": "Extremo superior",
+    "bottomEnd": "Extremo inferior",
+    "openSum": "Suma de extremos",
+    "drew": "ficha robada",
+    "passed": "paso",
+    "blocked": "Cierre: nadie puede jugar",
+    "roundWinner": "Ronda para:",
+    "nobody": "Manos iguales: sin puntos",
+    "nextRound": "Siguiente ronda",
+    "gameWon": "Gana la partida:",
+    "pipsLeft": "Puntos en mano",
+    "target": "Puntos a batir",
+    "beaten": "¡Lo has superado!",
+    "notBeaten": "Esta vez no lo has superado"
+  }
+}

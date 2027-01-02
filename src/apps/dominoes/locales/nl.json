@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Spellen voor twee",
+  "title": "Domino online spelen | Gratis tegen de computer",
+  "summary": "Speel domino met pakken, blokkeren of Alle vijven tegen de computer of een vriend op 1 mobiel.",
+  "description": "Speel gratis domino: Pakken, Blokkeren of Alle vijven tegen 1 tot 3 computerspelers, of met z’n tweeën op één mobiel. De uiteinden worden opgeteld.",
+  "keywords": "domino online, domino spelen gratis, domino tegen de computer, domino 2 spelers, domino alle vijven, dominostenen spel",
+  "steps": [
+    "Kies Pakken, Blokkeren of Alle vijven en speel tegen de computer of een vriend op deze telefoon.",
+    "Tik op een omhoogstaande steen. Het getal moet passen bij een open uiteinde. Past hij op twee plekken, tik dan op het oplichtende uiteinde.",
+    "Past geen steen, pak er dan een, of pas bij Blokkeren. Wie als eerste alle stenen kwijt is, krijgt de ogen die de anderen nog in handen hebben."
+  ],
+  "example": "Bij Alle vijven zijn de open uiteinden 5 en 4, samen dus 9. Je legt 4-6 aan de 4: de uiteinden zijn nu 5 en 6, samen 11, en dat levert niets op. Leg in plaats daarvan 4-0: de uiteinden zijn samen 5, dus je scoort 5 punten.",
+  "faqs": [
+    {
+      "q": "Wat is het verschil tussen Pakken, Blokkeren en Alle vijven?",
+      "a": "Bij Pakken neemt een speler zonder passende steen stenen uit de pot tot er een past. Bij Blokkeren wordt niet gepakt en past de speler. Alle vijven is domino met pakken, waarbij je ook scoort zodra de open uiteinden samen een veelvoud van vijf zijn."
+    },
+    {
+      "q": "Hoe werkt de telling bij Alle vijven?",
+      "a": "Na elke steen worden de open uiteinden opgeteld. Een som die deelbaar is door vijf levert meteen punten op. Een dubbele steen aan een uiteinde telt met beide helften. De eerste dubbele steen wordt de spinner, en zijn twee korte kanten gaan open zodra er aan beide lange kanten stenen liggen. Aan het eind van een ronde krijgt de winnaar ook de ogen uit de andere handen, afgerond op het dichtstbijzijnde vijftal."
+    },
+    {
+      "q": "Hoe win je het spel?",
+      "a": "Er worden rondes gespeeld tot iemand 100 punten haalt bij Pakken en Blokkeren, of 150 bij Alle vijven. De hoogste score wint."
+    },
+    {
+      "q": "Ziet de computer mijn stenen?",
+      "a": "Nee. Hij kent alleen zijn eigen stenen, wat er op tafel ligt, hoeveel stenen elke speler heeft en wie heeft gepast. Hetzelfde geldt voor de tip."
+    },
+    {
+      "q": "Kunnen twee mensen op één telefoon spelen?",
+      "a": "Ja. Kies ‘Eén telefoon’. Na een beurt blijven de stenen verborgen tot de andere speler op de knop drukt om de zijne te tonen."
+    },
+    {
+      "q": "Wat zit er in een gedeelde link?",
+      "a": "Als je een ronde van de computer hebt gewonnen, kun je een link delen. Daarin staan de regels, het aantal spelers en de code die precies dezelfde stenen weer deelt, met jouw punten om te verslaan. Er staat geen enkele zet van jou in."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Alleen je instellingen en je winstreeksen tegen de computer, in deze browser. Stop je met een ronde tegen de computer nadat je drie stenen hebt gelegd, dan eindigt de huidige reeks."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "processedLocally": "Het spel blijft op dit apparaat.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "turn": "Beurt",
+    "winner": "Wint:",
+    "newGame": "Nieuw spel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "gameName": "Domino",
+    "boardLabel": "Dominotafel",
+    "opponent": "Tegenstander",
+    "computer": "De computer",
+    "onePhone": "Eén telefoon",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "medium": "Gemiddeld",
+    "hard": "Moeilijk",
+    "you": "Jij",
+    "streak": "Winstreeks",
+    "best": "Record",
+    "rules": "Regels",
+    "player": "Speler",
+    "hideAndPass": "Verbergen en doorgeven",
+    "passTo": "Geef de telefoon aan:",
+    "draw": "Pakken",
+    "block": "Blokkeren",
+    "fives": "Alle vijven",
+    "computers": "Computerspelers",
+    "playTo": "Spelen tot",
+    "score": "Punten",
+    "tiles": "Stenen",
+    "yourTiles": "Jouw stenen",
+    "showTiles": "Toon mijn stenen",
+    "boneyard": "Pot",
+    "drawTile": "Steen pakken",
+    "pass": "Passen",
+    "hint": "Tip",
+    "canPlay": "Speelbaar",
+    "noFit": "Die steen past niet",
+    "noMatch": "Geen steen past. Pak er een.",
+    "mustPass": "Geen steen past. Pas.",
+    "leadHint": "Tik op een steen om uit te komen",
+    "matchHint": "Leg een gelijk getal aan",
+    "pickEnd": "Tik op een oplichtend uiteinde",
+    "leftEnd": "Linkeruiteinde",
+    "rightEnd": "Rechteruiteinde",
+    "topEnd": "Bovenste uiteinde",
+    "bottomEnd": "Onderste uiteinde",
+    "openSum": "Uiteinden samen",
+    "drew": "steen gepakt",
+    "passed": "beurt overgeslagen",
+    "blocked": "Geblokkeerd: niemand kan leggen",
+    "roundWinner": "Ronde voor:",
+    "nobody": "Gelijke handen: geen punten",
+    "nextRound": "Volgende ronde",
+    "gameWon": "Spel gewonnen door:",
+    "pipsLeft": "Ogen over",
+    "target": "Te verslaan",
+    "beaten": "Je hebt het verslagen!",
+    "notBeaten": "Deze keer niet verslagen"
+  }
+}

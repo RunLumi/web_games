@@ -1,3 +1,23 @@
+import { chooseMove as chooseDomino } from '../src/apps/dominoes/computer.ts';
+import { challengeFragment as dominoFragment } from '../src/apps/dominoes/link.ts';
+import {
+  dealRound as dealDominoes,
+  DRAW as DOMINO_DRAW,
+  emptyTable as emptyDominoTable,
+  endOf as dominoEnd,
+  ends as dominoEnds,
+  endTotal as dominoTotal,
+  handSize as dominoHandSize,
+  isPlay as isDominoPlay,
+  legalMoves as dominoMoves,
+  openEnds as dominoOpenEnds,
+  place as placeDomino,
+  playPoints as dominoPoints,
+  rules as dominoRules,
+  tileOf as dominoTile,
+  tiles as dominoTiles,
+  type Table as DominoTable,
+} from '../src/apps/dominoes/rules.ts';
 import examples from './examples.json' with { type: 'json' };
 import { z } from 'zod';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
@@ -2894,6 +2914,128 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid Chinese checkers request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  const dominoText = z
+    .string()
+    .regex(/^[0-6]-[0-6]$/, 'A tile is two numbers from 0 to 6, such as 2-5.');
+  const dominoId = (text: string) => {
+    const [a, b] = text.split('-').map(Number);
+    return dominoTiles.findIndex(([low, high]) => low === Math.min(a, b) && high === Math.max(a, b));
+  };
+  const dominoName = (tile: number) => dominoTiles[tile].join('-');
+  server.registerTool(
+    'dominoes',
+    {
+      title: 'Dominoes rules',
+      description:
+        'For dominoes with a double-six set, in three rule sets: draw, block and fives (All Fives). deal: your tiles from a seed (seven, or five when three or four play draw or fives), the size of the boneyard and a link that deals a friend the same tiles. advise: from what one player can see (their hand, the tiles laid so far in order with the end each went to, and how many tiles the others hold), the open ends, every legal play, what each scores in All Fives and a suggested move. It never returns another player’s tiles or the boneyard, and saves nothing.',
+      inputSchema: {
+        action: z.enum(['deal', 'advise']).default('deal'),
+        rule: z.enum(dominoRules).default('draw'),
+        players: z.number().int().min(2).max(4).default(2),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        hand: z.array(dominoText).max(28).default([]),
+        line: z
+          .array(z.object({ tile: dominoText, end: z.enum(dominoEnds).default('right') }))
+          .max(28)
+          .default([]),
+        others: z.array(z.number().int().min(0).max(21)).max(3).default([]),
+        level: z.enum(['easy', 'medium', 'hard']).optional(),
+      },
+    },
+    ({ action, rule, players, seed, hand, line, others, level }) => {
+      try {
+        if (action === 'deal') {
+          const round = dealDominoes(rule, players, seed);
+          const fragment = dominoFragment({
+            rule,
+            players,
+            starter: 0,
+            level: level ?? 'medium',
+            seed,
+            points: 0,
+          });
+          const result = {
+            rule,
+            players,
+            seed,
+            hand: round.hands[0].map(dominoName),
+            boneyard: round.boneyard.length,
+            url: `https://runlumi.app/webgames/dominoes${fragment}`,
+          };
+          return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+        }
+        let table: DominoTable = emptyDominoTable;
+        const seen = new Set<number>();
+        const see = (tile: number) => {
+          if (seen.has(tile)) throw new RangeError(`${dominoName(tile)} is listed twice.`);
+          seen.add(tile);
+        };
+        for (const step of line) {
+          const tile = dominoId(step.tile);
+          see(tile);
+          const open = dominoOpenEnds(table).find(({ end }) => end === step.end);
+          if (table.main.length && !(open && dominoTiles[tile].includes(open.value))) {
+            throw new RangeError(`${step.tile} does not fit at the ${step.end} end.`);
+          }
+          table = placeDomino(table, tile, step.end, rule);
+        }
+        const held = hand.map(dominoId);
+        held.forEach(see);
+        if (!held.length) throw new RangeError('Give the tiles in your hand.');
+        const unseen = dominoTiles.length - seen.size;
+        // Before the first tile everyone holds a full deal; after it only the caller knows.
+        const counts =
+          others.length || line.length
+            ? others
+            : Array.from({ length: players - 1 }, () => dominoHandSize(rule, players));
+        if (counts.length !== players - 1) {
+          throw new RangeError('Give one tile count for each other player.');
+        }
+        if (counts.includes(0)) throw new RangeError('The round is over: a player has no tiles.');
+        const stock = unseen - counts.reduce((sum, count) => sum + count, 0);
+        if (stock < 0) throw new RangeError('The others cannot hold that many tiles.');
+        const moves = dominoMoves(held, table, stock, rule);
+        const read = (move: number) =>
+          isDominoPlay(move)
+            ? {
+                tile: dominoName(dominoTile(move)),
+                end: dominoEnd(move),
+                points: dominoPoints(table, move, rule),
+              }
+            : move === DOMINO_DRAW
+              ? 'draw'
+              : 'pass';
+        const view = {
+          rule,
+          players,
+          seat: 0,
+          hand: held,
+          table,
+          counts: [held.length, ...counts],
+          stock,
+          voids: Array.from({ length: players }, () => []),
+        };
+        const result = {
+          openEnds: dominoOpenEnds(table),
+          ...(rule === 'fives' ? { endTotal: dominoTotal(table) } : {}),
+          boneyard: stock,
+          legalMoves: moves.map(read),
+          suggestion: read(chooseDomino(view, level ?? 'hard', seed)),
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid dominoes request.',
             },
           ],
         };

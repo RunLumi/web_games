@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Spil for to",
+  "title": "Domino online | Mod computeren: femmere, blok og træk",
+  "summary": "Spil trækdomino, blokdomino eller Alle femmere mod computeren, eller med en ven på én telefon.",
+  "description": "Spil domino gratis: trækdomino, blokdomino eller Alle femmere mod 1 til 3 computerspillere, eller to på én mobil. Bordet tæller enderne sammen for dig.",
+  "keywords": "domino online, spil domino gratis, domino mod computeren, domino alle femmere, blokdomino, domino for 2",
+  "steps": [
+    "Vælg Trækdomino, Blokdomino eller Alle femmere, og spil mod computeren eller en ven på denne telefon.",
+    "Tryk på en løftet brik. Tallet skal passe til en åben ende. Passer den to steder, så tryk på den ende, der lyser.",
+    "Passer ingen brik, så træk en, eller spring over i Blokdomino. Den, der først slipper af med alle brikker, får point for de øjne, der er tilbage på de andres hænder."
+  ],
+  "example": "I Alle femmere er de åbne ender 5 og 4, så summen er 9. Du lægger 4-6 til 4'eren: nu er enderne 5 og 6, altså 11, og det giver ingenting. Læg i stedet 4-0: så bliver summen 5, og du får 5 point.",
+  "faqs": [
+    {
+      "q": "Hvad er forskellen på Trækdomino, Blokdomino og Alle femmere?",
+      "a": "I Trækdomino tager en spiller uden en brik, der passer, nye brikker fra bunken, indtil en passer. I Blokdomino trækker man ikke, og spilleren springer over. Alle femmere er trækdomino, hvor du også får point, hver gang de åbne ender tilsammen kan deles med fem."
+    },
+    {
+      "q": "Hvordan tæller man point i Alle femmere?",
+      "a": "Efter hver brik lægges de åbne ender sammen. En sum, der kan deles med fem, giver point med det samme. En dobbeltbrik i en ende tæller med begge halvdele. Den første dobbeltbrik bliver en korsbrik, og dens to korte sider åbnes, når der ligger brikker på begge lange sider. Når runden er slut, får vinderen også øjnene på de andres hænder, afrundet til nærmeste fem."
+    },
+    {
+      "q": "Hvordan vinder man spillet?",
+      "a": "Der spilles runde efter runde, til en spiller når 100 point i Trækdomino og Blokdomino eller 150 i Alle femmere. Den højeste score vinder."
+    },
+    {
+      "q": "Kan computeren se mine brikker?",
+      "a": "Nej. Den kender kun sine egne brikker, det, der ligger på bordet, hvor mange brikker hver spiller har, og hvem der har sprunget over. Det samme gælder tippet."
+    },
+    {
+      "q": "Kan to spille på én telefon?",
+      "a": "Ja. Vælg Én telefon. Efter hver tur skjules brikkerne, indtil den anden spiller trykker på knappen for at vise sine."
+    },
+    {
+      "q": "Hvad ligger der i et delt link?",
+      "a": "Når du har vundet en runde mod computeren, kan du dele et link. Det indeholder reglerne, antallet af spillere og koden, der giver de samme brikker igen, sammen med de point, der skal slås. Ingen af dine træk følger med."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Kun dine indstillinger og dine sejrsstimer mod computeren, i denne browser. Forlader du en runde mod computeren, efter at du har lagt tre brikker, slutter den igangværende stime."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "processedLocally": "Spillet bliver på denne enhed.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "turn": "Tur",
+    "winner": "Vinder:",
+    "newGame": "Nyt spil",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "gameName": "Domino",
+    "boardLabel": "Dominobord",
+    "opponent": "Modstander",
+    "computer": "Computeren",
+    "onePhone": "Én telefon",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "you": "Du",
+    "streak": "Sejrsstime",
+    "best": "Rekord",
+    "rules": "Regler",
+    "player": "Spiller",
+    "hideAndPass": "Skjul og send",
+    "passTo": "Giv mobilen til:",
+    "draw": "Trækdomino",
+    "block": "Blokdomino",
+    "fives": "Alle femmere",
+    "computers": "Computerspillere",
+    "playTo": "Spil til",
+    "score": "Point",
+    "tiles": "Brikker",
+    "yourTiles": "Dine brikker",
+    "showTiles": "Vis mine brikker",
+    "boneyard": "Bunken",
+    "drawTile": "Træk en brik",
+    "pass": "Spring over",
+    "hint": "Tip",
+    "canPlay": "Kan lægges",
+    "noFit": "Den brik passer ikke",
+    "noMatch": "Ingen brik passer. Træk en.",
+    "mustPass": "Ingen brik passer. Spring over.",
+    "leadHint": "Tryk på en brik for at starte",
+    "matchHint": "Match et tal i en af enderne",
+    "pickEnd": "Tryk på en lysende ende",
+    "leftEnd": "Venstre ende",
+    "rightEnd": "Højre ende",
+    "topEnd": "Øverste ende",
+    "bottomEnd": "Nederste ende",
+    "openSum": "Sum i enderne",
+    "drew": "trak en brik",
+    "passed": "sprang over",
+    "blocked": "Låst: ingen kan lægge",
+    "roundWinner": "Runden går til:",
+    "nobody": "Lige på hånden: ingen point",
+    "nextRound": "Næste runde",
+    "gameWon": "Spillet vindes af:",
+    "pipsLeft": "Øjne tilbage",
+    "target": "Point at slå",
+    "beaten": "Du slog det!",
+    "notBeaten": "Ikke slået denne gang"
+  }
+}

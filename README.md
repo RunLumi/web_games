@@ -1,6 +1,6 @@
 # Lumi Web Games
 
-Lumi Web Games is building toward **500 distinct, excellent mobile browser games** that start in under two seconds, need no sign-in or install, and aim for **1,000 monthly players each without paid marketing**. The current catalog has forty-one published games; the registry's 500 scored rows are ideas. The site supports the 86 largest speaker-ranked languages across 122 locale routes under [runlumi.app/webgames](https://runlumi.app/webgames), with a static Astro, React and Tailwind CSS stack and no game backend. Pushes to `main` deploy after verification and browser tests pass.
+Lumi Web Games is building toward **500 distinct, excellent mobile browser games** that start in under two seconds, need no sign-in or install, and aim for **1,000 monthly players each without paid marketing**. The current catalog has forty-two published games; the registry's 500 scored rows are ideas. The site supports the 86 largest speaker-ranked languages across 122 locale routes under [runlumi.app/webgames](https://runlumi.app/webgames), with a static Astro, React and Tailwind CSS stack and no game backend. Pushes to `main` deploy after verification and browser tests pass.
 
 - **Why and how:** the [2026–2030 strategy](docs/STRATEGY.md) covers the growth engines and backend levels; the [distribution plan](docs/DISTRIBUTION.md) covers five channel groups and their gates.
 - **What next:** the [roadmap](docs/ROADMAP.md) records the completed first wave and the quality gates for growing the catalog to 500 games.

@@ -72,6 +72,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'mobile-aim-trainer',
       'perfect-circle',
       'chinese-checkers',
+      'dominoes',
     ]);
     const aimLayout = await client.callTool({
       name: 'mobile-aim-trainer',

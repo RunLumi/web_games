@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Spēles diviem",
+  "title": "Domino tiešsaistē | Pret datoru: piecnieki un bloķēšana",
+  "summary": "Spēlē domino ar vilkšanu, bloķēšanu vai Visi piecnieki pret datoru vai ar draugu vienā telefonā.",
+  "description": "Spēlē domino bez maksas: Vilkšana, Bloķēšana vai Visi piecnieki pret 1–3 datora spēlētājiem vai divatā vienā telefonā. Galds pats saskaita galus.",
+  "keywords": "domino tiešsaistē, domino spēle bez maksas, domino pret datoru, domino diviem, domino visi piecnieki, spēlēt domino",
+  "steps": [
+    "Izvēlies „Vilkšana”, „Bloķēšana” vai „Visi piecnieki” un spēlē pret datoru vai draugu šajā telefonā.",
+    "Pieskaries paceltam kauliņam. Tā skaitlim jāsakrīt ar atvērtu galu. Ja der divas vietas, pieskaries izgaismotajam galam.",
+    "Ja neviens kauliņš neder, velc jaunu vai režīmā Bloķēšana izlaid gājienu. Kas pirmais izliek visus kauliņus, saņem punktos citu rokās palikušās acis."
+  ],
+  "example": "Režīmā Visi piecnieki atvērtie gali ir 5 un 4, tātad summa ir 9. Tu pieliec 4-6 pie 4: tagad gali ir 5 un 6, kopā 11, un punktu nav. Liec labāk 4-0: tad galu summa ir 5 un tu saņem 5 punktus.",
+  "faqs": [
+    {
+      "q": "Ar ko atšķiras „Vilkšana”, „Bloķēšana” un „Visi piecnieki”?",
+      "a": "Režīmā Vilkšana spēlētājs, kuram nav derīga kauliņa, velk no krājuma, līdz kāds der. Režīmā Bloķēšana neko nevelk, un spēlētājs izlaiž gājienu. Visi piecnieki ir domino ar vilkšanu, kurā punktus saņem arī ikreiz, kad atvērto galu summa dalās ar pieci."
+    },
+    {
+      "q": "Kā skaita punktus režīmā Visi piecnieki?",
+      "a": "Pēc katra kauliņa atvērtos galus saskaita. Summa, kas dalās ar pieci, uzreiz dod punktus. Galā esošam dubultkauliņam skaita abas puses. Pirmais dubultkauliņš kļūst par krustojumu, un tā abas īsās malas atveras, kad kauliņi ir pie abām garajām malām. Raunda beigās uzvarētājs saņem arī citu rokās palikušās acis, noapaļotas līdz tuvākajam skaitlim, kas dalās ar pieci."
+    },
+    {
+      "q": "Kā uzvarēt spēlē?",
+      "a": "Raundi turpinās, līdz kāds sasniedz 100 punktus režīmos Vilkšana un Bloķēšana vai 150 režīmā Visi piecnieki. Uzvar lielākais punktu skaits."
+    },
+    {
+      "q": "Vai dators redz manus kauliņus?",
+      "a": "Nē. Tas zina tikai savus kauliņus, to, kas ir uz galda, cik kauliņu ir katram spēlētājam un kurš ir izlaidis gājienu. Tas pats attiecas uz padomu."
+    },
+    {
+      "q": "Vai divi var spēlēt vienā telefonā?",
+      "a": "Jā. Izvēlies 1 tālrunis. Pēc gājiena kauliņus paslēpj, līdz otrs spēlētājs nospiež pogu, lai parādītu savējos."
+    },
+    {
+      "q": "Kas ir kopīgotajā saitē?",
+      "a": "Pēc uzvarēta raunda pret datoru vari kopīgot saiti. Tajā ir noteikumi, spēlētāju skaits un kods, kas izdala tos pašus kauliņus vēlreiz, kā arī pārspējamie punkti. Tavu gājienu tajā nav."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Tikai tavus iestatījumus un uzvaru sērijas pret datoru, šajā pārlūkā. Ja pamet raundu pret datoru, kad jau izlikti trīs tavi kauliņi, pašreizējā sērija beidzas."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "processedLocally": "Spēle paliek šajā ierīcē.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "turn": "Gājiens",
+    "winner": "Uzvar:",
+    "newGame": "Jauna spēle",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "gameName": "Domino",
+    "boardLabel": "Domino galds",
+    "opponent": "Pretinieks",
+    "computer": "Dators",
+    "onePhone": "1 tālrunis",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "you": "Tu",
+    "streak": "Uzvaru sērija",
+    "best": "Rekords",
+    "rules": "Noteikumi",
+    "player": "Spēlētājs",
+    "hideAndPass": "Paslēpt un nodot",
+    "passTo": "Nodod telefonu:",
+    "draw": "Vilkšana",
+    "block": "Bloķēšana",
+    "fives": "Visi piecnieki",
+    "computers": "Datora spēlētāji",
+    "playTo": "Spēlē līdz",
+    "score": "Punkti",
+    "tiles": "Kauliņi",
+    "yourTiles": "Tavi kauliņi",
+    "showTiles": "Rādīt manus kauliņus",
+    "boneyard": "Krājums",
+    "drawTile": "Vilkt kauliņu",
+    "pass": "Izlaist",
+    "hint": "Padoms",
+    "canPlay": "Var likt",
+    "noFit": "Šis kauliņš neder",
+    "noMatch": "Neviens neder. Velc kauliņu.",
+    "mustPass": "Neviens neder. Izlaid gājienu.",
+    "leadHint": "Pieskaries kauliņam, lai sāktu",
+    "matchHint": "Pieskaņo skaitli kādam galam",
+    "pickEnd": "Pieskaries izgaismotam galam",
+    "leftEnd": "Kreisais gals",
+    "rightEnd": "Labais gals",
+    "topEnd": "Augšējais gals",
+    "bottomEnd": "Apakšējais gals",
+    "openSum": "Galu summa",
+    "drew": "paņemts kauliņš",
+    "passed": "izlaists gājiens",
+    "blocked": "Bloķēts: neviens nevar likt",
+    "roundWinner": "Raunda uzvarētājs:",
+    "nobody": "Vienādi rokās: punktu nav",
+    "nextRound": "Nākamais raunds",
+    "gameWon": "Spēles uzvarētājs:",
+    "pipsLeft": "Atlikušās acis",
+    "target": "Jāpārspēj punkti",
+    "beaten": "Rezultāts pārspēts!",
+    "notBeaten": "Šoreiz nav pārspēts"
+  }
+}

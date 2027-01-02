@@ -25,6 +25,7 @@ const lifecycle = {
     G483: 'crossword-maker',
     G489: 'friend-quiz',
     G481: 'word-guess-maker',
+    G268: 'dominoes',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',
@@ -57,6 +58,8 @@ const lifecycle = {
     G317: 'reversi',
     G318: 'mancala',
     G319: 'nine-mens-morris',
+    G269: 'dominoes',
+    G270: 'dominoes',
   },
 };
 const statuses = new Set(['Idea', 'Pilot', 'Draft', 'Published', 'Merged', 'Retired']);

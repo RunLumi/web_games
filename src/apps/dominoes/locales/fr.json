@@ -1,0 +1,114 @@
+{
+  "name": "Dominos",
+  "categoryName": "Jeux à deux",
+  "title": "Dominos en ligne gratuit | Contre l’ordinateur",
+  "summary": "Dominos avec pioche, blocage ou Tous les cinq, contre l’ordi ou avec un ami sur un mobile.",
+  "description": "Jouez aux dominos gratuitement : Pioche, Blocage ou Tous les cinq contre 1 à 3 adversaires ordi, ou à deux sur un téléphone. Les bouts sont additionnés.",
+  "keywords": "dominos en ligne, jeu de dominos gratuit, dominos contre l’ordinateur, dominos à deux, dominos avec pioche, dominos all fives",
+  "steps": [
+    "Choisissez Pioche, Blocage ou Tous les cinq, puis jouez contre l’ordinateur ou un ami sur ce téléphone.",
+    "Touchez un domino relevé. Son chiffre doit correspondre à un bout ouvert. S’il peut aller à deux endroits, touchez le bout allumé.",
+    "Si aucun domino ne va, piochez, ou passez en mode Blocage. Le premier qui pose tous ses dominos marque les points restés dans les autres mains."
+  ],
+  "example": "Avec Tous les cinq, les bouts ouverts sont 5 et 4, soit 9 au total. Vous posez le 4-6 sur le 4 : les bouts sont maintenant 5 et 6, soit 11, ce qui ne rapporte rien. Posez plutôt le 4-0 : les bouts font 5, vous marquez donc 5 points.",
+  "faqs": [
+    {
+      "q": "Quelle différence entre Pioche, Blocage et Tous les cinq ?",
+      "a": "Avec Pioche, le joueur qui n’a aucun domino jouable en prend dans la pioche jusqu’à en trouver un. Avec Blocage, on ne pioche pas : le joueur passe. Tous les cinq se joue avec pioche, et l’on marque aussi dès que les bouts ouverts font un multiple de cinq."
+    },
+    {
+      "q": "Comment compte-t-on les points avec Tous les cinq ?",
+      "a": "Après chaque domino, on additionne les bouts ouverts. Un total divisible par cinq rapporte aussitôt. Un double au bout compte ses deux moitiés. Le premier double devient le pivot (spinner) : ses deux petits côtés s’ouvrent quand des dominos occupent ses deux grands côtés. À la fin d’une manche, le gagnant reçoit aussi les points restés dans les autres mains, arrondis au multiple de cinq le plus proche."
+    },
+    {
+      "q": "Comment gagne-t-on la partie ?",
+      "a": "Les manches se succèdent jusqu’à ce qu’un joueur atteigne 100 points avec Pioche et Blocage, ou 150 avec Tous les cinq. Le plus haut score l’emporte."
+    },
+    {
+      "q": "L’ordinateur voit-il mes dominos ?",
+      "a": "Non. Il ne connaît que ses propres dominos, ceux posés sur la table, le nombre de dominos de chaque joueur et qui a passé. Il en va de même pour l’indice."
+    },
+    {
+      "q": "Peut-on jouer à deux sur un téléphone ?",
+      "a": "Oui. Choisissez « Un téléphone ». Après chaque tour, les dominos sont cachés jusqu’à ce que l’autre joueur appuie sur le bouton pour afficher les siens."
+    },
+    {
+      "q": "Que contient un lien partagé ?",
+      "a": "Après avoir gagné une manche contre l’ordinateur, vous pouvez partager un lien. Il contient les règles, le nombre de joueurs et le code qui redistribue ces mêmes dominos, avec vos points à battre. Il ne contient aucun de vos coups."
+    },
+    {
+      "q": "Qu’est-ce que le jeu enregistre ?",
+      "a": "Seulement vos réglages et vos séries de victoires contre l’ordinateur, dans ce navigateur. Quitter une manche contre l’ordinateur après avoir posé trois dominos met fin à la série en cours."
+    }
+  ],
+  "ui": {
+    "allGames": "Tous les jeux",
+    "languageLabel": "Langue",
+    "skipToContent": "Aller au jeu",
+    "machineDraftNotice": "Brouillon traduit automatiquement. Vos corrections sont les bienvenues.",
+    "enableJs": "JavaScript est nécessaire pour jouer.",
+    "processedLocally": "La partie reste sur cet appareil.",
+    "howToPlay": "Règles du jeu",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jeux similaires",
+    "turn": "Tour",
+    "winner": "Gagne :",
+    "newGame": "Nouvelle partie",
+    "share": "Partager le résultat",
+    "resultShared": "Résultat prêt à partager.",
+    "shareUnavailable": "Le partage n’est pas disponible dans ce navigateur.",
+    "fullscreen": "Plein écran",
+    "gameName": "Dominos",
+    "boardLabel": "Table de dominos",
+    "opponent": "Adversaire",
+    "computer": "Ordinateur",
+    "onePhone": "Un téléphone",
+    "level": "Niveau",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "you": "Vous",
+    "streak": "Série de victoires",
+    "best": "Record",
+    "rules": "Règles",
+    "player": "Joueur",
+    "hideAndPass": "Cachez et transmettez",
+    "passTo": "Passez le téléphone à :",
+    "draw": "Pioche",
+    "block": "Blocage",
+    "fives": "Tous les cinq",
+    "computers": "Adversaires ordi",
+    "playTo": "Partie en",
+    "score": "Points",
+    "tiles": "Dominos",
+    "yourTiles": "Vos dominos",
+    "showTiles": "Voir mes dominos",
+    "boneyard": "Pioche",
+    "drawTile": "Piocher",
+    "pass": "Passer",
+    "hint": "Indice",
+    "canPlay": "Jouable",
+    "noFit": "Ce domino ne va pas",
+    "noMatch": "Aucun domino ne va. Piochez.",
+    "mustPass": "Aucun domino ne va. Passez.",
+    "leadHint": "Touchez un domino pour ouvrir",
+    "matchHint": "Posez le même chiffre à un bout",
+    "pickEnd": "Touchez un bout allumé",
+    "leftEnd": "Bout gauche",
+    "rightEnd": "Bout droit",
+    "topEnd": "Bout du haut",
+    "bottomEnd": "Bout du bas",
+    "openSum": "Total des bouts",
+    "drew": "domino pioché",
+    "passed": "tour passé",
+    "blocked": "Bloqué : personne ne peut jouer",
+    "roundWinner": "Manche pour :",
+    "nobody": "Mains égales : aucun point",
+    "nextRound": "Manche suivante",
+    "gameWon": "Partie remportée par :",
+    "pipsLeft": "Points restants",
+    "target": "Points à battre",
+    "beaten": "Vous l’avez battu !",
+    "notBeaten": "Pas battu cette fois"
+  }
+}

@@ -11,6 +11,7 @@ import { readDeck as readBingoDeck } from '../src/apps/bingo/link.ts';
 import { readBoard as readClimbBoard } from '../src/apps/snakes-and-ladders/board-link.ts';
 import examples from '../mcp/examples.json' with { type: 'json' };
 import { generateQuestion } from '../src/apps/mental-math-sprint/rules.ts';
+import { readChallenge as readDominoDare } from '../src/apps/dominoes/link.ts';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 
@@ -98,6 +99,7 @@ for (const mode of ['stdio', 'http'])
         'mobile-aim-trainer',
         'perfect-circle',
         'chinese-checkers',
+        'dominoes',
       ],
     );
     const played = await client.callTool({
@@ -1087,6 +1089,41 @@ for (const mode of ['stdio', 'http'])
       { action: 'score', link: 'https://runlumi.app/webgames/friend-quiz', answers: [3, 0, 1] },
     ]) {
       assert.equal((await friends(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const dominoes = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'dominoes', arguments: args });
+    // A double five and a five-blank are down: the ends count 10, and the double blank scores 10.
+    const advised = JSON.parse(textContent(await dominoes(examples['dominoes'])));
+    assert.equal(advised.endTotal, 10);
+    assert.deepEqual(advised.openEnds, [
+      { end: 'left', value: 5 },
+      { end: 'right', value: 0 },
+    ]);
+    assert.deepEqual(advised.legalMoves, [
+      { tile: '2-5', end: 'left', points: 0 },
+      { tile: '0-0', end: 'right', points: 10 },
+    ]);
+    assert.deepEqual(advised.suggestion, { tile: '0-0', end: 'right', points: 10 });
+    assert.equal(advised.boneyard, 19);
+    const dealt = JSON.parse(textContent(await dominoes({ seed: 9, players: 4, level: 'hard' })));
+    assert.equal(dealt.hand.length, 5);
+    assert.equal(dealt.boneyard, 8);
+    const dare = readDominoDare(new URL(dealt.url).hash);
+    assert.equal(dare?.seed, 9);
+    assert.equal(dare?.level, 'hard');
+    assert.deepEqual(Object.keys(dealt).sort(), ['boneyard', 'hand', 'players', 'rule', 'seed', 'url']);
+    for (const bad of [
+      { action: 'advise', line: [{ tile: '5-5' }, { tile: '1-2' }] },
+      { action: 'advise', line: [{ tile: '5-5' }], hand: ['5-5'] },
+      { action: 'advise', hand: ['1-1'], others: [21, 21] },
+      { action: 'advise', hand: ['7-1'] },
+      { action: 'advise', line: [{ tile: '5-5' }], hand: ['1-2'] },
+      { action: 'advise' },
+      { action: 'advise', hand: ['1-2'], others: [0] },
+      { players: 5 },
+    ]) {
+      assert.equal((await dominoes(bad)).isError, true, JSON.stringify(bad));
     }
 
     const climb = async (args: Record<string, unknown>) =>

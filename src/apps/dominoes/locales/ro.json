@@ -1,0 +1,114 @@
+{
+  "name": "Domino",
+  "categoryName": "Jocuri pentru doi",
+  "title": "Domino online gratis | Joacă contra calculatorului",
+  "summary": "Joacă domino cu tragere, cu blocaj sau Cinciuri, contra calculatorului ori cu un prieten pe telefon.",
+  "description": "Joacă domino gratis: Cu tragere, Blocaj sau Cinciuri contra 1 până la 3 adversari virtuali ori în doi pe un telefon. Masa adună capetele pentru tine.",
+  "keywords": "domino online, domino gratis, domino contra calculatorului, joc domino în 2, domino all fives, joc de domino",
+  "steps": [
+    "Alege Cu tragere, Blocaj sau Cinciuri și joacă împotriva calculatorului sau a unui prieten pe acest telefon.",
+    "Atinge o piesă ridicată. Numărul ei trebuie să se potrivească cu un capăt liber. Dacă încape în două locuri, atinge capătul luminat.",
+    "Dacă nicio piesă nu se potrivește, trage una sau, la Blocaj, spune pas. Primul care pune toate piesele primește punctele rămase în mâinile celorlalți."
+  ],
+  "example": "La Cinciuri, capetele libere sunt 5 și 4, deci fac 9. Pui 4-6 pe 4: capetele sunt acum 5 și 6, adică 11, și nu aduce nimic. Pune în schimb 4-0: capetele fac 5, așa că iei 5 puncte.",
+  "faqs": [
+    {
+      "q": "Care e diferența dintre Cu tragere, Blocaj și Cinciuri?",
+      "a": "La Cu tragere, jucătorul fără o piesă potrivită ia piese din grămadă până găsește una. La Blocaj nu se trage, iar jucătorul spune pas. Cinciuri este un domino cu tragere în care mai și punctezi ori de câte ori capetele libere însumează un multiplu de cinci."
+    },
+    {
+      "q": "Cum se punctează la Cinciuri?",
+      "a": "După fiecare piesă se adună capetele libere. Un total divizibil cu cinci aduce puncte imediat. O dublă aflată la un capăt se numără cu ambele jumătăți. Prima dublă devine piesa-pivot (spinner), iar cele două laturi scurte ale ei se deschid după ce ambele laturi lungi au piese. La finalul rundei, câștigătorul primește și punctele rămase în mâinile celorlalți, rotunjite la cel mai apropiat multiplu de cinci."
+    },
+    {
+      "q": "Cum se câștigă jocul?",
+      "a": "Se joacă runde până când un jucător ajunge la 100 de puncte la Cu tragere și Blocaj sau la 150 la Cinciuri. Cel mai mare scor câștigă."
+    },
+    {
+      "q": "Calculatorul îmi vede piesele?",
+      "a": "Nu. Își știe doar propriile piese, ce se află pe masă, câte piese are fiecare jucător și cine a spus pas. La fel stau lucrurile și cu indiciul."
+    },
+    {
+      "q": "Pot juca două persoane pe un singur telefon?",
+      "a": "Da. Alege „Un telefon”. După fiecare tură piesele rămân ascunse până când celălalt jucător apasă butonul ca să le vadă pe ale lui."
+    },
+    {
+      "q": "Ce conține un link distribuit?",
+      "a": "După ce câștigi o rundă contra calculatorului poți distribui un link. El cuprinde regulile, numărul de jucători și codul care împarte din nou aceleași piese, cu punctele tale de depășit. Nu cuprinde nicio mutare de-a ta."
+    },
+    {
+      "q": "Ce salvează jocul?",
+      "a": "Doar setările și seriile tale de victorii contra calculatorului, în acest browser. Dacă părăsești o rundă contra calculatorului după ce ai pus trei piese, seria curentă se încheie."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "processedLocally": "Jocul rămâne pe acest dispozitiv.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "turn": "Tură",
+    "winner": "Câștigă:",
+    "newGame": "Joc nou",
+    "share": "Distribuie rezultatul",
+    "resultShared": "Rezultatul este gata de distribuit.",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "gameName": "Domino",
+    "boardLabel": "Masa de domino",
+    "opponent": "Adversar",
+    "computer": "Calculator",
+    "onePhone": "Un telefon",
+    "level": "Nivel",
+    "easy": "Ușor",
+    "medium": "Mediu",
+    "hard": "Greu",
+    "you": "Tu",
+    "streak": "Victorii la rând",
+    "best": "Record",
+    "rules": "Reguli",
+    "player": "Jucător",
+    "hideAndPass": "Ascunde și transmite",
+    "passTo": "Dă telefonul către:",
+    "draw": "Cu tragere",
+    "block": "Blocaj",
+    "fives": "Cinciuri",
+    "computers": "Adversari virtuali",
+    "playTo": "Se joacă până la",
+    "score": "Scor",
+    "tiles": "Piese",
+    "yourTiles": "Piesele tale",
+    "showTiles": "Arată piesele mele",
+    "boneyard": "Grămadă",
+    "drawTile": "Trage o piesă",
+    "pass": "Pas",
+    "hint": "Indiciu",
+    "canPlay": "Se poate juca",
+    "noFit": "Piesa nu se potrivește",
+    "noMatch": "Nicio piesă nu merge. Trage una.",
+    "mustPass": "Nicio piesă nu merge. Spune pas.",
+    "leadHint": "Atinge o piesă ca să începi",
+    "matchHint": "Potrivește un număr la un capăt",
+    "pickEnd": "Atinge un capăt luminat",
+    "leftEnd": "Capătul stâng",
+    "rightEnd": "Capătul drept",
+    "topEnd": "Capătul de sus",
+    "bottomEnd": "Capătul de jos",
+    "openSum": "Suma capetelor",
+    "drew": "piesă trasă",
+    "passed": "tură sărită",
+    "blocked": "Blocat: nimeni nu poate juca",
+    "roundWinner": "Runda merge la:",
+    "nobody": "Mâini egale: niciun punct",
+    "nextRound": "Runda următoare",
+    "gameWon": "Jocul e câștigat de:",
+    "pipsLeft": "Puncte rămase",
+    "target": "Puncte de depășit",
+    "beaten": "L-ai depășit!",
+    "notBeaten": "De data asta nu l-ai depășit"
+  }
+}
