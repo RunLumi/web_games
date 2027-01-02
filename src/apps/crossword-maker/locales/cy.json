@@ -1,0 +1,111 @@
+{
+  "name": "Gwneuthurwr Croeseiriau",
+  "categoryName": "Geiriau a chwisiau",
+  "title": "Creu croesair: am ddim, i’w argraffu, gyda’ch cliwiau eich hun",
+  "summary": "Gwnewch groesair o’ch geiriau a’ch cliwiau, neu datryswch groeseiriau lluniau.",
+  "description": "Gwnewch groesair o’ch geiriau a’ch cliwiau. Chwaraewch ar-lein, anfonwch ddolen neu argraffwch gyda’r atebion. Am ddim, heb gyfrif. Pos lluniau bob dydd.",
+  "keywords": "creu croesair, gwneud croesair, crëwr croeseiriau, croesair i’w argraffu, croeseiriau am ddim, croesair lluniau, croesair i blant, croeseiriau Cymraeg",
+  "steps": [
+    "Pwyswch “Crëwch eich croesair” a theipiwch bob gair gyda’i gliw. Gallwch hefyd ludo rhestr.",
+    "Pwyswch “Creu'r pos”. Caiff y geiriau eu croesi a’u rhifo ar eich rhan. Anfonwch y ddolen, neu argraffwch y pos gyda’r atebion.",
+    "I ddatrys pos, tapiwch sgwâr, darllenwch y cliw a thapiwch y llythrennau. Yn y posau parod, llun yw pob cliw."
+  ],
+  "example": "Teipiwch CATH gyda’r cliw “Mae’n mewian” a CI gyda’r cliw “Mae’n cyfarth”. Mae’r ddau air yn croesi ar lythyren sydd gan y ddau, sef C.",
+  "faqs": [
+    {
+      "q": "Sut mae gwneud fy nghroesair fy hun?",
+      "a": "Teipiwch 2 i 20 gair a chliw i bob un. Mae’r pos yn barod ar unwaith. Gallwch ei chwarae, ei anfon drwy ddolen neu ei argraffu, heb gyfrif."
+    },
+    {
+      "q": "Alla i argraffu’r croesair?",
+      "a": "Gallwch. Mae “Argraffu” yn rhoi’r pos gwag a’i gliwiau ar un dudalen a’r atebion ar y nesaf. Mae’n gweithio gyda’r posau parod hefyd."
+    },
+    {
+      "q": "Beth sy’n digwydd os nad yw gair yn croesi un arall?",
+      "a": "Mae’n dal i gael ei ddefnyddio. Caiff ei le ei hun ar y bwrdd, wrth ymyl y geiriau sy’n croesi."
+    },
+    {
+      "q": "Alla i ludo rhestr o eiriau a chliwiau?",
+      "a": "Gallwch. Rhowch un gair ar bob llinell, yna colon neu dab, yna’r cliw. Mae dwy golofn wedi’u copïo o daenlen yn gweithio hefyd."
+    },
+    {
+      "q": "Beth mae’r awgrym yn ei wneud?",
+      "a": "Mae’n rhoi un llythyren gywir yn y gair rydych yn ei ddatrys. Os oes llythyren anghywir yno, mae’n cywiro honno gyntaf."
+    },
+    {
+      "q": "Beth yw’r pos dyddiol?",
+      "a": "Croesair lluniau sydd yr un fath i bawb sy’n chwarae yn yr iaith hon. Mae’n newid am hanner nos, ac mae’n fwy ar y penwythnos."
+    },
+    {
+      "q": "Pwy all weld y geiriau rwy'n eu teipio?",
+      "a": "Maen nhw'n aros yn eich porwr nes i chi rannu'r ddolen. Mae'r geiriau yn y ddolen, felly gall unrhyw un sydd â hi eu darllen."
+    },
+    {
+      "q": "Beth mae'r gêm yn ei gadw?",
+      "a": "Posau sydd heb eu gorffen, eich amserau gorau heb awgrymiadau a'ch dyddiau yn olynol, yn y porwr hwn yn unig."
+    }
+  ],
+  "ui": {
+    "allGames": "Pob gêm",
+    "languageLabel": "Iaith",
+    "skipToContent": "Neidio i'r gêm",
+    "machineDraftNotice": "Drafft wedi'i gyfieithu gan beiriant. Croesewir adolygiadau.",
+    "enableJs": "Mae angen JavaScript i chwarae.",
+    "howToPlay": "Sut i chwarae",
+    "exampleLabel": "Enghraifft",
+    "relatedGames": "Gemau cysylltiedig",
+    "newGame": "Pos newydd",
+    "share": "Rhannu canlyniad",
+    "resultShared": "Mae'r canlyniad yn barod i'w rannu.",
+    "shareUnavailable": "Nid oes modd rhannu yn y porwr hwn.",
+    "fullscreen": "Sgrin lawn",
+    "you": "Chi",
+    "best": "Gorau",
+    "friend": "Ffrind",
+    "newBest": "Amser gorau newydd!",
+    "daily": "Pos dyddiol",
+    "solved": "Wedi’i ddatrys!",
+    "time": "Amser",
+    "hint": "Awgrym",
+    "hints": "Awgrymiadau a fu",
+    "dayStreak": "Dyddiau yn olynol",
+    "nextDaily": "Daw’r pos dyddiol nesaf am hanner nos.",
+    "row": "Rhes",
+    "column": "Colofn",
+    "level": "Lefel",
+    "easy": "Hawdd",
+    "medium": "Canolig",
+    "hard": "Anodd",
+    "words": "Geiriau",
+    "playReady": "Chwarae pos",
+    "linkShared": "Mae dolen eich pos yn barod.",
+    "clear": "Clirio",
+    "processedLocally": "Mae eich cynnydd a'ch geiriau'n aros ar y ddyfais hon oni bai eich bod yn rhannu dolen.",
+    "print": "Argraffu",
+    "answers": "Atebion",
+    "titleLabel": "Teitl (dewisol)",
+    "makePuzzle": "Creu'r pos",
+    "errorFew": "Rhowch o leiaf ddau air gwahanol.",
+    "errorMany": "Rhowch 20 gair ar y mwyaf.",
+    "errorLength": "Mae angen 2 i 15 llythyren mewn gair.",
+    "badLink": "Mae dolen y pos hwn wedi'i difrodi.",
+    "sharePuzzle": "Rhannu'r pos",
+    "editWords": "Newid y geiriau",
+    "linkNote": "Mae eich geiriau yn y ddolen. Gall unrhyw un sydd â hi eu darllen.",
+    "gameName": "Gwneuthurwr Croeseiriau",
+    "makeOwn": "Crëwch eich croesair",
+    "boardLabel": "Bwrdd croesair",
+    "across": "Ar draws",
+    "down": "I lawr",
+    "word": "Gair",
+    "clue": "Cliw",
+    "letters": "Llythrennau",
+    "deleteLetter": "Dileu llythyren",
+    "emptySquare": "gwag",
+    "someWrong": "Mae pob sgwâr yn llawn, ond mae rhai llythrennau’n anghywir.",
+    "makerHelp": "Teipiwch bob gair gyda’i gliw, hyd at 20 gair. Gallwch hefyd ludo rhestr.",
+    "errorClue": "Mae angen cliw ar y gair hwn:",
+    "errorTwice": "Mae’r gair hwn yno ddwywaith:",
+    "errorRoom": "Mae hyn yn ormod i un ddolen. Byrhewch y cliwiau."
+  }
+}

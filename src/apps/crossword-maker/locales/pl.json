@@ -1,0 +1,111 @@
+{
+  "name": "Generator krzyżówek",
+  "categoryName": "Słowa i quizy",
+  "title": "Generator krzyżówek: stwórz własną za darmo i wydrukuj",
+  "summary": "Ułóż krzyżówkę z własnych słów i haseł, wyślij ją lub wydrukuj, albo rozwiązuj krzyżówki obrazkowe.",
+  "description": "Stwórz krzyżówkę z własnych słów i haseł. Graj online, wyślij link lub wydrukuj z odpowiedziami. Za darmo, bez konta. Codziennie krzyżówka obrazkowa.",
+  "keywords": "generator krzyżówek, stwórz krzyżówkę, jak zrobić krzyżówkę, darmowy generator krzyżówek, krzyżówka do druku, własna krzyżówka, krzyżówka obrazkowa, krzyżówki dla dzieci",
+  "steps": [
+    "Naciśnij „Stwórz własną krzyżówkę” i wpisz każde słowo z jego hasłem. Możesz też wkleić listę.",
+    "Naciśnij „Utwórz krzyżówkę”. Słowa zostaną same skrzyżowane i ponumerowane. Wyślij link albo wydrukuj krzyżówkę z odpowiedziami.",
+    "Aby rozwiązywać, stuknij pole, przeczytaj hasło i stukaj litery. W gotowych krzyżówkach każde hasło to obrazek."
+  ],
+  "example": "Wpisz KOT z hasłem „Miauczy” oraz OKO z hasłem „Patrzysz nim”. Słowa krzyżują się na wspólnej literze, na przykład O.",
+  "faqs": [
+    {
+      "q": "Jak zrobić własną krzyżówkę?",
+      "a": "Wpisz od 2 do 20 słów i hasło do każdego. Krzyżówka jest gotowa od razu. Możesz ją rozwiązać, wysłać link albo wydrukować, bez konta."
+    },
+    {
+      "q": "Czy krzyżówkę można wydrukować?",
+      "a": "Tak. „Drukuj” umieszcza pustą krzyżówkę z hasłami na jednej stronie, a odpowiedzi na następnej. Działa to też z gotowymi krzyżówkami."
+    },
+    {
+      "q": "Co, jeśli jakieś słowo nie krzyżuje się z żadnym innym?",
+      "a": "Też zostaje użyte. Dostaje własne miejsce na planszy, obok słów, które się krzyżują."
+    },
+    {
+      "q": "Czy mogę wkleić listę słów i haseł?",
+      "a": "Tak. Wpisz jedno słowo w linii, potem dwukropek lub tabulator i hasło. Działają też dwie kolumny skopiowane z arkusza."
+    },
+    {
+      "q": "Co robi podpowiedź?",
+      "a": "Wstawia jedną właściwą literę do słowa, które rozwiązujesz. Jeśli jakaś litera jest błędna, najpierw poprawia ją."
+    },
+    {
+      "q": "Czym jest zagadka dnia?",
+      "a": "To jedna krzyżówka obrazkowa, taka sama dla wszystkich grających w tym języku. Zmienia się o północy, a w weekend jest większa."
+    },
+    {
+      "q": "Kto widzi słowa, które wpisuję?",
+      "a": "Zostają w twojej przeglądarce, dopóki nie udostępnisz linku. Link zawiera te słowa, więc może je przeczytać każdy, kto go ma."
+    },
+    {
+      "q": "Co zapisuje gra?",
+      "a": "Niedokończone krzyżówki, twoje najlepsze czasy bez podpowiedzi i liczbę dni z rzędu – tylko w tej przeglądarce."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "newGame": "Nowa zagadka",
+    "share": "Udostępnij wynik",
+    "resultShared": "Wynik jest gotowy do udostępnienia.",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "you": "Ty",
+    "best": "Rekord",
+    "friend": "Znajomy",
+    "newBest": "Nowy najlepszy czas!",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "time": "Czas",
+    "hint": "Podpowiedź",
+    "hints": "Użyte podpowiedzi",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "row": "Wiersz",
+    "column": "Kolumna",
+    "level": "Poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "words": "Słowa",
+    "playReady": "Zagraj",
+    "linkShared": "Link do łamigłówki jest gotowy do udostępnienia.",
+    "clear": "Wyczyść",
+    "processedLocally": "Postępy i słowa zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "print": "Drukuj",
+    "answers": "Odpowiedzi",
+    "titleLabel": "Tytuł (opcjonalnie)",
+    "makePuzzle": "Utwórz krzyżówkę",
+    "errorFew": "Wpisz co najmniej dwa różne słowa.",
+    "errorMany": "Wpisz najwyżej 20 słów.",
+    "errorLength": "Słowo musi mieć od 2 do 15 liter.",
+    "badLink": "Link do tej krzyżówki jest uszkodzony.",
+    "sharePuzzle": "Udostępnij krzyżówkę",
+    "editWords": "Zmień słowa",
+    "linkNote": "Link zawiera twoje słowa. Może je przeczytać każdy, kto go ma.",
+    "gameName": "Generator krzyżówek",
+    "makeOwn": "Stwórz własną krzyżówkę",
+    "boardLabel": "Plansza krzyżówki",
+    "across": "Poziomo",
+    "down": "Pionowo",
+    "word": "Słowo",
+    "clue": "Hasło",
+    "letters": "Litery",
+    "deleteLetter": "Usuń literę",
+    "emptySquare": "puste",
+    "someWrong": "Wszystkie pola są wypełnione, ale część liter jest błędna.",
+    "makerHelp": "Wpisz każde słowo z jego hasłem, najwyżej 20 słów. Możesz też wkleić listę.",
+    "errorClue": "To słowo nie ma hasła:",
+    "errorTwice": "To słowo występuje dwa razy:",
+    "errorRoom": "To za dużo na jeden link. Skróć hasła."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Izrada križaljki",
+  "categoryName": "Riječi i kvizovi",
+  "title": "Izrada križaljke: besplatno, za ispis, sa svojim opisima",
+  "summary": "Složi križaljku od svojih riječi i opisa ili riješi križaljku sa slikama.",
+  "description": "Izradi križaljku od svojih riječi i opisa. Rješavaj online, pošalji poveznicom ili ispiši s rješenjima. Besplatno, bez računa.",
+  "keywords": "izrada križaljke, napravi križaljku, generator križaljki, besplatna križaljka, križaljka za ispis, vlastita križaljka, križaljka sa slikama, križaljke za djecu",
+  "steps": [
+    "Pritisni „Izradi svoju križaljku” i upiši svaku riječ s njezinim opisom. Možeš i zalijepiti popis.",
+    "Pritisni „Izradi križaljku”. Riječi se same križaju i numeriraju. Pošalji poveznicu ili ispiši križaljku s rješenjima.",
+    "Za rješavanje dodirni polje, pročitaj opis i dodiruj slova. U gotovim križaljkama svaki je opis slika."
+  ],
+  "example": "Upiši MAČKA s opisom „Mijauče” i KRUH s opisom „Peče se u pekari”. Dvije se riječi križaju na zajedničkom slovu, primjerice K.",
+  "faqs": [
+    {
+      "q": "Kako mogu izraditi svoju križaljku?",
+      "a": "Upiši od 2 do 20 riječi i po jedan opis za svaku. Križaljka je odmah gotova. Možeš je riješiti, poslati poveznicom ili ispisati, bez računa."
+    },
+    {
+      "q": "Mogu li ispisati križaljku?",
+      "a": "Da. „Ispiši” stavlja praznu križaljku i opise na jednu stranicu, a rješenja na sljedeću. Radi i za gotove križaljke."
+    },
+    {
+      "q": "Što ako se neka riječ ne križa ni s jednom drugom?",
+      "a": "Ipak se koristi. Dobiva svoje mjesto na ploči, uz riječi koje se križaju."
+    },
+    {
+      "q": "Mogu li zalijepiti popis riječi i opisa?",
+      "a": "Da. U svaki redak stavi jednu riječ, zatim dvotočku ili tabulator, pa opis. Rade i dva stupca kopirana iz proračunske tablice."
+    },
+    {
+      "q": "Što radi savjet?",
+      "a": "Stavlja jedno točno slovo u riječ koju rješavaš. Ako je ondje neko slovo pogrešno, najprije ispravi njega."
+    },
+    {
+      "q": "Što je dnevna zagonetka?",
+      "a": "Križaljka sa slikama, ista za sve koji igraju na ovom jeziku. Mijenja se u ponoć, a vikendom je veća."
+    },
+    {
+      "q": "Tko vidi riječi koje upišem?",
+      "a": "Ostaju u tvojem pregledniku dok ne podijeliš poveznicu. Poveznica sadrži riječi, pa ih može pročitati svatko tko je ima."
+    },
+    {
+      "q": "Što igra sprema?",
+      "a": "Nedovršene križaljke, tvoja najbolja vremena bez savjeta i broj dana zaredom, samo u ovom pregledniku."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "newGame": "Nova zagonetka",
+    "share": "Podijeli rezultat",
+    "resultShared": "Rezultat je spreman za dijeljenje.",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "you": "Ti",
+    "best": "Najbolji",
+    "friend": "Prijatelj",
+    "newBest": "Novo najbolje vrijeme!",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "time": "Vrijeme",
+    "hint": "Savjet",
+    "hints": "Iskorišteni savjeti",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "row": "Redak",
+    "column": "Stupac",
+    "level": "Razina",
+    "easy": "Lako",
+    "medium": "Srednje",
+    "hard": "Teško",
+    "words": "Riječi",
+    "playReady": "Igraj",
+    "linkShared": "Poveznica zagonetke je spremna.",
+    "clear": "Obriši sve",
+    "processedLocally": "Napredak i riječi ostaju na ovom uređaju, osim ako podijeliš poveznicu.",
+    "print": "Ispiši",
+    "answers": "Rješenja",
+    "titleLabel": "Naslov (nije obavezno)",
+    "makePuzzle": "Izradi križaljku",
+    "errorFew": "Upiši barem dvije različite riječi.",
+    "errorMany": "Upiši najviše 20 riječi.",
+    "errorLength": "Riječ mora imati od 2 do 15 slova.",
+    "badLink": "Poveznica na ovu križaljku je oštećena.",
+    "sharePuzzle": "Podijeli križaljku",
+    "editWords": "Promijeni riječi",
+    "linkNote": "Poveznica sadrži tvoje riječi. Može ih pročitati svatko tko je ima.",
+    "gameName": "Izrada križaljki",
+    "makeOwn": "Izradi svoju križaljku",
+    "boardLabel": "Ploča križaljke",
+    "across": "Vodoravno",
+    "down": "Okomito",
+    "word": "Riječ",
+    "clue": "Opis",
+    "letters": "Slova",
+    "deleteLetter": "Obriši slovo",
+    "emptySquare": "prazno",
+    "someWrong": "Sva su polja popunjena, ali neka slova nisu točna.",
+    "makerHelp": "Upiši svaku riječ s opisom, najviše 20 riječi. Možeš i zalijepiti popis.",
+    "errorClue": "Ovoj riječi treba opis:",
+    "errorTwice": "Ova je riječ upisana dvaput:",
+    "errorRoom": "Ovo je previše za jednu poveznicu. Skrati opise."
+  }
+}

@@ -115,7 +115,7 @@ test('English and Vietnamese directories expose the current game wave', async ({
   await expect(page.locator('h1')).toContainText('Quick browser games');
   await expect(page.locator('header [data-lang-picker], header [data-game-locale]')).toHaveCount(0);
   await expect(page.locator('footer [data-language-links] a')).toHaveCount(locales.length);
-  await expect(page.locator('.card')).toHaveCount(37);
+  await expect(page.locator('.card')).toHaveCount(38);
   await expect(page.locator('.card').nth(0)).toContainText('Dots and Boxes');
   await expect(page.locator('.card').nth(1)).toContainText('Mental Math Sprint');
   await expect(page.locator('.card').nth(2)).toContainText('Word Grouping Game');
@@ -191,7 +191,7 @@ test('all locale directories and category hubs render full site UI at 320px', as
     await expect(page.locator('.landing-note')).toHaveCount(1);
     await expect(page.locator('html')).toHaveAttribute('lang', locale.code);
     await expect(page.locator('html')).toHaveAttribute('dir', locale.dir);
-    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 37);
+    await expect(page.locator('.card')).toHaveCount(locale.id === 'vi' ? 28 : 38);
     await expectNoHorizontalOverflow(page, `${locale.id} directory before footer expansion`);
     const languageLinks = page.locator('footer [data-language-links]');
     await expect(languageLinks.locator('a')).toHaveCount(locales.length);
@@ -340,6 +340,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
     'sliding-block-puzzle',
     'snakes-and-ladders',
     'word-search',
+    'crossword-maker',
     'mobile-aim-trainer',
     'perfect-circle',
     'chinese-checkers',
@@ -361,6 +362,7 @@ test('all game locales are indexed and inherited utility pages stay out', async 
             'sliding-block-puzzle',
             'snakes-and-ladders',
             'word-search',
+            'crossword-maker',
           ].includes(slug);
         expect(response.status(), locale + '/' + slug).toBe(isMade ? 200 : 404);
       }),
@@ -1293,6 +1295,7 @@ for (const slug of [
   'sliding-block-puzzle',
   'snakes-and-ladders',
   'word-search',
+  'crossword-maker',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',
@@ -1341,7 +1344,7 @@ for (const slug of [
   });
 }
 
-test('all thirty-seven games accept phone touch input', async ({ browser }) => {
+test('all thirty-eight games accept phone touch input', async ({ browser }) => {
   const context = await browser.newContext({
     baseURL: localOrigin,
     viewport: { width: 320, height: 640 },
@@ -1579,6 +1582,14 @@ test('all thirty-seven games accept phone touch input', async ({ browser }) => {
     for (const at of state.words[0].line) await page.locator(`[data-cell="${at}"]`).tap();
     state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
     expect(state.marks).toBe(`0.${state.words[0].line.join('.')}`);
+
+    await open(page, '/crossword-maker');
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    const [crossed] = state.words;
+    await page.locator(`[data-cell="${crossed.cells[0]}"]`).tap();
+    await page.locator(`[data-key="${crossed.letters[0]}"]`).tap();
+    state = JSON.parse(await page.evaluate(() => window.render_game_to_text?.() ?? '{}'));
+    expect(state.marks.split(' ')[crossed.cells[0]]).toBe(crossed.letters[0]);
 
     await open(page, '/minesweeper');
     await page.getByRole('button', { name: 'Flag', exact: true }).tap();

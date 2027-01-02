@@ -1,0 +1,111 @@
+{
+  "name": "Wopanga Crossword",
+  "categoryName": "Masewera a mawu ndi nzeru",
+  "title": "Wopanga Crossword: Waulere, Sindikizani, Malangizo Anu",
+  "summary": "Pangani crossword ndi mawu ndi malangizo anu, tumizani kapena sindikizani, kapena sewerani za zithunzi.",
+  "description": "Pangani crossword ndi mawu ndi malangizo anu. Sewerani pa intaneti, tumizani ndi ulalo kapena sindikizani ndi mayankho. Kwaulere, popanda akaunti.",
+  "keywords": "kupanga crossword, masewera a crossword, crossword yaulere, crossword yosindikiza, crossword ya zithunzi, crossword ya ana, crossword maker, free crossword puzzle maker",
+  "steps": [
+    "Dinani “Pangani crossword yanu” ndipo lembani mawu aliwonse ndi langizo lake. Mukhozanso kumata mndandanda.",
+    "Dinani “Pangani masewera”. Mawuwo amaphatikizidwa ndi kupatsidwa manambala. Tumizani ulalo, kapena sindikizani masewerawo ndi mayankho ake.",
+    "Kuti muthetse masewera, dinani bokosi, werengani langizo ndipo dinani zilembo. M’masewera okonzedwa kale, langizo lililonse ndi chithunzi."
+  ],
+  "example": "Lembani MKAKA ndi langizo “Chakumwa choyera chochokera kwa ng’ombe” ndi KALULU ndi langizo “Nyama yaing’ono ya makutu aatali”. Mawu awiriwa amadutsana pa chilembo chimene onse ali nacho, monga K.",
+  "faqs": [
+    {
+      "q": "Kodi ndingapange bwanji crossword yanga?",
+      "a": "Lembani mawu 2 mpaka 20 ndi langizo la lililonse. Masewera amakhala okonzeka nthawi yomweyo. Mutha kusewera, kutumiza ndi ulalo kapena kusindikiza, popanda akaunti."
+    },
+    {
+      "q": "Kodi ndingasindikize crossword?",
+      "a": "Inde. “Sindikizani” imaika masewera opanda mayankho ndi malangizo ake pa tsamba limodzi, ndipo mayankho pa tsamba lotsatira. Imagwiranso ntchito pa masewera okonzedwa kale."
+    },
+    {
+      "q": "Chimachitika ndi chiyani ngati mawu sakudutsana ndi ena?",
+      "a": "Amagwiritsidwabe ntchito. Amapatsidwa malo awoawo pa bolodi, pambali pa mawu amene akudutsana."
+    },
+    {
+      "q": "Kodi ndingamate mndandanda wa mawu ndi malangizo?",
+      "a": "Inde. Ikani mawu amodzi pa mzere uliwonse, kenako koloni kapena tabu, kenako langizo lake. Mizati iwiri yokopedwa ku spreadsheet imagwiranso ntchito."
+    },
+    {
+      "q": "Kodi batani la langizo limachita chiyani?",
+      "a": "Limaika chilembo chimodzi choyenera m’mawu amene mukuthetsa. Ngati pali chilembo cholakwika, limayamba ndi kuchikonza."
+    },
+    {
+      "q": "Kodi puzzle ya tsiku ndi chiyani?",
+      "a": "Ndi crossword ya zithunzi imene ili yofanana kwa aliyense wosewera m’chilankhulo ichi. Imasintha pakati pa usiku, ndipo imakhala yaikulu kumapeto kwa sabata."
+    },
+    {
+      "q": "Ndani angaone mawu amene ndalemba?",
+      "a": "Amakhala mu msakatuli wanu mpaka mutagawana ulalo. Ulalowo uli ndi mawuwo, choncho aliyense amene ali nawo angawawerenge."
+    },
+    {
+      "q": "Kodi masewerawa amasunga chiyani?",
+      "a": "Masewera amene simunamalize, nthawi zanu zabwino kwambiri popanda malangizo ndi masiku anu otsatizana, mu msakatuli uno wokha."
+    }
+  ],
+  "ui": {
+    "allGames": "Masewero onse",
+    "languageLabel": "Chilankhulo",
+    "skipToContent": "Pitani kumasewero",
+    "machineDraftNotice": "Zolemba zomasuliridwa ndi makina; malingaliro owerengera ndiolandiridwa.",
+    "enableJs": "Yatsani JavaScript kuti musewere.",
+    "howToPlay": "Mmene mungasewere",
+    "exampleLabel": "Chitsanzo",
+    "relatedGames": "Masewero ogwirizana",
+    "newGame": "Puzzle yatsopano",
+    "share": "Gawani zotsatira",
+    "resultShared": "Zotsatira zakonzeka kugawidwa.",
+    "shareUnavailable": "Msakatuliwu sungathe kugawana.",
+    "fullscreen": "Sikirini yonse",
+    "you": "Inu",
+    "best": "Zabwino koposa",
+    "friend": "Mnzanu",
+    "newBest": "Nthawi yabwino yatsopano!",
+    "daily": "Puzzle ya tsiku",
+    "solved": "Mwathetsa!",
+    "time": "Nthawi",
+    "hint": "Langizo",
+    "hints": "Malangizo ogwiritsidwa",
+    "dayStreak": "Masiku otsatizana",
+    "nextDaily": "Puzzle ya tsiku yotsatira ibwera pakati pa usiku.",
+    "row": "Mzere",
+    "column": "Ndime",
+    "level": "Mulingo",
+    "easy": "Zosavuta",
+    "medium": "Zapakati",
+    "hard": "Zovuta",
+    "words": "Mawu",
+    "playReady": "Sewerani",
+    "linkShared": "Ulalo wakonzeka kugawidwa.",
+    "clear": "Chotsani zonse",
+    "processedLocally": "Zimene mwachita ndi mawu anu zimakhala pa chipangizochi pokhapokha mutagawana ulalo.",
+    "print": "Sindikizani",
+    "answers": "Mayankho",
+    "titleLabel": "Dzina (ngati mukufuna)",
+    "makePuzzle": "Pangani masewera",
+    "errorFew": "Lembani mawu osachepera awiri osiyana.",
+    "errorMany": "Lembani mawu osapitirira 20.",
+    "errorLength": "Mawu amafunika zilembo 2 mpaka 15.",
+    "badLink": "Ulalo wa masewerawa wawonongeka.",
+    "sharePuzzle": "Gawani masewerawa",
+    "editWords": "Sinthani mawu",
+    "linkNote": "Ulalowu uli ndi mawu anu. Aliyense amene ali nawo angawawerenge.",
+    "gameName": "Wopanga Crossword",
+    "makeOwn": "Pangani crossword yanu",
+    "boardLabel": "Bolodi la crossword",
+    "across": "Mopingasa",
+    "down": "Motsika",
+    "word": "Mawu",
+    "clue": "Langizo",
+    "letters": "Zilembo",
+    "deleteLetter": "Chotsani chilembo",
+    "emptySquare": "palibe kanthu",
+    "someWrong": "Mabokosi onse adzaza, koma zilembo zina ndi zolakwika.",
+    "makerHelp": "Lembani mawu aliwonse ndi langizo lake, mpaka mawu 20. Mukhozanso kumata mndandanda.",
+    "errorClue": "Mawu awa akufunika langizo:",
+    "errorTwice": "Mawu awa alipo kawiri:",
+    "errorRoom": "Izi zachuluka pa ulalo umodzi. Fupikitsani malangizo."
+  }
+}

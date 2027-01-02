@@ -1,0 +1,111 @@
+{
+  "name": "Ristsõna koostaja",
+  "categoryName": "Sõnad ja viktoriinid",
+  "title": "Ristsõna koostamine: tasuta, prinditav, oma küsimustega",
+  "summary": "Tee oma sõnadest ja küsimustest ristsõna või lahenda piltristsõnu.",
+  "description": "Koosta ristsõna oma sõnadest ja küsimustest. Lahenda veebis, saada lingiga või prindi koos vastustega. Tasuta, ilma kontota. Iga päev ka piltristsõna.",
+  "keywords": "ristsõna koostamine, tee oma ristsõna, ristsõna generaator, prinditav ristsõna, tasuta ristsõnad, piltristsõna, ristsõna lastele",
+  "steps": [
+    "Vajuta „Loo oma ristsõna“ ja kirjuta iga sõna koos küsimusega. Võid ka nimekirja kleepida.",
+    "Vajuta „Loo ristsõna“. Sõnad ristatakse ja nummerdatakse sinu eest. Saada link või prindi ristsõna koos vastustega.",
+    "Lahendamiseks puuduta ruutu, loe küsimust ja toksi tähti. Valmis ristsõnades on iga küsimus pilt."
+  ],
+  "example": "Kirjuta KASS küsimusega „Näub“ ja KALA küsimusega „Ujub vees“. Kaks sõna ristuvad ühises tähes, näiteks A-s.",
+  "faqs": [
+    {
+      "q": "Kuidas teha oma ristsõna?",
+      "a": "Kirjuta 2 kuni 20 sõna ja igaühele küsimus. Ristsõna on kohe valmis. Saad seda lahendada, lingiga saata või printida, ilma kontota."
+    },
+    {
+      "q": "Kas ristsõna saab printida?",
+      "a": "Jah. „Prindi“ paneb tühja ristsõna ja küsimused ühele lehele ning vastused järgmisele. See toimib ka valmis ristsõnadega."
+    },
+    {
+      "q": "Mis juhtub, kui sõna ei ristu ühegi teisega?",
+      "a": "Seda kasutatakse ikkagi. See saab väljal oma koha ristuvate sõnade kõrval."
+    },
+    {
+      "q": "Kas sõnade ja küsimuste nimekirja saab kleepida?",
+      "a": "Jah. Pane igale reale üks sõna, siis koolon või tabeldusmärk ja küsimus. Sobivad ka kaks tabelarvutusest kopeeritud veergu."
+    },
+    {
+      "q": "Mida teeb vihje?",
+      "a": "See paneb lahendatavasse sõnasse ühe õige tähe. Kui mõni täht on seal vale, parandab see kõigepealt selle."
+    },
+    {
+      "q": "Mis on päeva mõistatus?",
+      "a": "Piltristsõna, mis on sama kõigile, kes selles keeles mängivad. See vahetub keskööl ja nädalavahetusel on see suurem."
+    },
+    {
+      "q": "Kes näeb sõnu, mille ma kirjutan?",
+      "a": "Need jäävad sinu brauserisse, kuni sa linki jagad. Link sisaldab sõnu, nii et igaüks, kellel see on, saab neid lugeda."
+    },
+    {
+      "q": "Mida mäng salvestab?",
+      "a": "Pooleli ristsõnad, sinu parimad ajad ilma vihjeteta ja järjest mängitud päevad, ainult selles brauseris."
+    }
+  ],
+  "ui": {
+    "allGames": "Kõik mängud",
+    "languageLabel": "Keel",
+    "skipToContent": "Liigu mängu juurde",
+    "machineDraftNotice": "Masintõlke mustand. Ootame ülevaatust ja tagasisidet.",
+    "enableJs": "Mängimiseks on vaja JavaScripti.",
+    "howToPlay": "Kuidas mängida",
+    "exampleLabel": "Näide",
+    "relatedGames": "Sarnased mängud",
+    "newGame": "Uus mõistatus",
+    "share": "Jaga tulemust",
+    "resultShared": "Tulemus on jagamiseks valmis.",
+    "shareUnavailable": "Selles brauseris ei saa jagada.",
+    "fullscreen": "Täisekraan",
+    "you": "Sina",
+    "best": "Parim",
+    "friend": "Sõber",
+    "newBest": "Uus parim aeg!",
+    "daily": "Päeva mõistatus",
+    "solved": "Lahendatud!",
+    "time": "Aeg",
+    "hint": "Vihje",
+    "hints": "Kasutatud vihjed",
+    "dayStreak": "Päevi järjest",
+    "nextDaily": "Järgmine päeva mõistatus tuleb keskööl.",
+    "row": "Rida",
+    "column": "Veerg",
+    "level": "Tase",
+    "easy": "Kerge",
+    "medium": "Keskmine",
+    "hard": "Raske",
+    "words": "Sõnad",
+    "playReady": "Mängi",
+    "linkShared": "Sinu mõistatuse link on valmis.",
+    "clear": "Tühjenda",
+    "processedLocally": "Sinu edenemine ja sõnad jäävad sellesse seadmesse, kui sa linki ei jaga.",
+    "print": "Prindi",
+    "answers": "Vastused",
+    "titleLabel": "Pealkiri (valikuline)",
+    "makePuzzle": "Loo ristsõna",
+    "errorFew": "Kirjuta vähemalt kaks erinevat sõna.",
+    "errorMany": "Kirjuta kõige rohkem 20 sõna.",
+    "errorLength": "Sõnas peab olema 2 kuni 15 tähte.",
+    "badLink": "Selle ristsõna link on vigane.",
+    "sharePuzzle": "Jaga ristsõna",
+    "editWords": "Muuda sõnu",
+    "linkNote": "Link sisaldab sinu sõnu. Igaüks, kellel see on, saab neid lugeda.",
+    "gameName": "Ristsõna koostaja",
+    "makeOwn": "Loo oma ristsõna",
+    "boardLabel": "Ristsõna väli",
+    "across": "Paremale",
+    "down": "Alla",
+    "word": "Sõna",
+    "clue": "Küsimus",
+    "letters": "Tähed",
+    "deleteLetter": "Kustuta täht",
+    "emptySquare": "tühi",
+    "someWrong": "Kõik ruudud on täis, kuid mõni täht on vale.",
+    "makerHelp": "Kirjuta iga sõna koos küsimusega, kuni 20 sõna. Võid ka nimekirja kleepida.",
+    "errorClue": "Sellel sõnal puudub küsimus:",
+    "errorTwice": "See sõna on kaks korda:",
+    "errorRoom": "Ühe lingi jaoks on seda liiga palju. Lühenda küsimusi."
+  }
+}

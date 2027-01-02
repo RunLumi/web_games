@@ -1,37 +1,52 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { platform } from '../../lib/game/platform';
-import { useRoundClock } from '../../lib/game/use-round-clock';
-import { hintFor, isSolved, noMarks, packMarks, unpackMarks } from './rules';
-import type { Hint, Marks, Puzzle } from './rules';
+import { platform } from './platform';
+import { useRoundClock } from './use-round-clock';
+import { MAX_COUNT as MAX_HINTS, MAX_TIME } from './solo-saves';
+import type { SoloRules } from './use-solo-puzzle';
 
-const KEY = 'lumi.webgames.word-search.own.v1';
-const MAX_TIME = 36_000_000;
-const MAX_HINTS = 999;
-type Round = { marks: Marks; hint: Hint | null; hints: number; isDone: boolean };
+/** No stored board of someone's own is longer than this. */
+const MAX_MARKS = 4_000;
+
+/** What the hook needs to know about a puzzle. Keep it in one constant outside the component. */
+export type OwnRules<Puzzle extends { kind: number; seed: number }, Marks, Hint> = Pick<
+  SoloRules<Puzzle, Marks, Hint>,
+  'storageKey' | 'start' | 'pack' | 'unpack' | 'isSolved' | 'hintFor' | 'applyHint'
+>;
+type OwnRound<Marks, Hint> = { marks: Marks; hint: Hint | null; hints: number; isDone: boolean };
 
 const isCount = (value: unknown, most: number): value is number =>
   Number.isInteger(value) && (value as number) >= 0 && (value as number) <= most;
 
-const emptyRound: Round = { marks: noMarks(), hint: null, hints: 0, isDone: false };
-
-/** What is stored of the last puzzle with own words, when it is this one. */
-function readStored(puzzle: Puzzle, link: string): (Round & { time: number }) | null {
+/** What is stored of the last puzzle that someone made, when it is this one. */
+function readStored<Puzzle extends { kind: number; seed: number }, Marks, Hint>(
+  rules: OwnRules<Puzzle, Marks, Hint>,
+  puzzle: Puzzle,
+  link: string,
+): (OwnRound<Marks, Hint> & { time: number }) | null {
   try {
-    const saved = JSON.parse(window.localStorage.getItem(KEY) ?? 'null') as Record<string, unknown>;
+    const text = window.localStorage.getItem(rules.storageKey);
+    const saved = JSON.parse(text ?? 'null') as Record<string, unknown>;
     if (saved?.link !== link || typeof saved.marks !== 'string') return null;
-    const marks = unpackMarks(puzzle, saved.marks.slice(0, 1_000));
+    const marks = rules.unpack(puzzle, saved.marks.slice(0, MAX_MARKS));
     if (!marks || !isCount(saved.time, MAX_TIME) || !isCount(saved.hints, MAX_HINTS)) return null;
-    return { marks, hint: null, hints: saved.hints, isDone: isSolved(puzzle, marks), time: saved.time };
+    const isDone = rules.isSolved(puzzle, marks);
+    return { marks, hint: null, hints: saved.hints, isDone, time: saved.time };
   } catch {
     return null;
   }
 }
 
-/** One round of a puzzle with someone's own words. The last one goes on after a reload. */
-export function useOwnPuzzle(puzzle: Puzzle, link: string) {
+/** One round of a puzzle that someone made. The last one goes on after a reload. */
+export function useOwnPuzzle<Puzzle extends { kind: number; seed: number }, Marks, Hint>(
+  rules: OwnRules<Puzzle, Marks, Hint>,
+  puzzle: Puzzle,
+  link: string,
+) {
+  type Round = OwnRound<Marks, Hint>;
+  const emptyRound = (): Round => ({ marks: rules.start(puzzle), hint: null, hints: 0, isDone: false });
   // This never runs on the server: only a link or the form opens such a puzzle.
-  const [stored] = useState(() => readStored(puzzle, link));
-  const [round, setRound] = useState<Round>(stored ?? emptyRound);
+  const [stored] = useState(() => readStored(rules, puzzle, link));
+  const [round, setRound] = useState<Round>(() => stored ?? emptyRound());
   const [time, setTime] = useState(stored?.time ?? 0);
   const clock = useRoundClock();
   const now = useRef(round);
@@ -47,8 +62,8 @@ export function useOwnPuzzle(puzzle: Puzzle, link: string) {
   function keep() {
     const { marks, hints } = now.current;
     try {
-      const saved = { link, marks: packMarks(marks), time: readTime(), hints };
-      window.localStorage.setItem(KEY, JSON.stringify(saved));
+      const saved = { link, marks: rules.pack(marks), time: readTime(), hints };
+      window.localStorage.setItem(rules.storageKey, JSON.stringify(saved));
     } catch {
       // The round then lasts only as long as this page.
     }
@@ -67,7 +82,7 @@ export function useOwnPuzzle(puzzle: Puzzle, link: string) {
     }
     /** Another tab went on with the same puzzle: take over what it did. */
     const follow = (event: StorageEvent) => {
-      const changed = event.key === KEY ? readStored(puzzle, link) : null;
+      const changed = event.key === rules.storageKey ? readStored(rules, puzzle, link) : null;
       if (!changed) return;
       const { time: spent, ...theirs } = changed;
       clock.start(spent);
@@ -102,7 +117,7 @@ export function useOwnPuzzle(puzzle: Puzzle, link: string) {
       clock.start(clock.read());
       setPlaying(true);
     }
-    const isDone = isSolved(puzzle, changed.marks);
+    const isDone = rules.isSolved(puzzle, changed.marks);
     if (isDone) {
       clock.stop();
       setPlaying(false);
@@ -123,10 +138,10 @@ export function useOwnPuzzle(puzzle: Puzzle, link: string) {
     takeHint() {
       const { isDone, hint, marks, hints } = now.current;
       if (isDone) return;
-      if (hint) play({ ...now.current, marks: [...marks, hint], hint: null });
+      if (hint) play({ ...now.current, marks: rules.applyHint(marks, hint), hint: null });
       else {
-        const found = hintFor(puzzle, marks);
-        play({ ...now.current, hint: found, hints: Math.min(MAX_HINTS, hints + 1) });
+        const found = rules.hintFor(puzzle, marks);
+        if (found) play({ ...now.current, hint: found, hints: Math.min(MAX_HINTS, hints + 1) });
       }
     },
     /** Take all marks away, for the next player. */
@@ -135,7 +150,7 @@ export function useOwnPuzzle(puzzle: Puzzle, link: string) {
       clock.stop();
       setTime(0);
       setPlaying(false);
-      show(emptyRound);
+      show(emptyRound());
       keep();
     },
     skipTime(milliseconds: number) {

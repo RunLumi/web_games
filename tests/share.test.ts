@@ -35,6 +35,7 @@ const sharingGames = [
   'sliding-block-puzzle',
   'snakes-and-ladders',
   'word-search',
+  'crossword-maker',
   'ultimate-tic-tac-toe',
   'vietnamese-daily-word-guess',
 ];

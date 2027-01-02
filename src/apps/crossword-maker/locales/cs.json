@@ -1,0 +1,111 @@
+{
+  "name": "Tvorba křížovek",
+  "categoryName": "Slova a kvízy",
+  "title": "Tvorba křížovek: vlastní křížovka zdarma k vytisknutí",
+  "summary": "Sestavte křížovku z vlastních slov a nápověd, pošlete ji nebo vytiskněte, nebo luštěte obrázkové.",
+  "description": "Vytvořte si křížovku z vlastních slov a nápověd. Luštěte online, pošlete odkazem nebo vytiskněte s řešením. Zdarma, bez účtu. Denně i obrázková křížovka.",
+  "keywords": "tvorba křížovek, vytvořit křížovku, vlastní křížovka, generátor křížovek zdarma, křížovka k vytisknutí, jak udělat křížovku, obrázková křížovka, křížovky pro děti",
+  "steps": [
+    "Stiskněte „Vytvořte si vlastní křížovku“ a napište každé slovo s nápovědou. Seznam můžete i vložit.",
+    "Stiskněte „Vytvořit křížovku“. Slova se sama zkříží a očíslují. Pošlete odkaz nebo vytiskněte křížovku i s řešením.",
+    "Při luštění klepněte na políčko, přečtěte si nápovědu a klepejte na písmena. V hotových křížovkách je každá nápověda obrázek."
+  ],
+  "example": "Napište PES s nápovědou „Štěká“ a LES s nápovědou „Rostou v něm stromy“. Slova se zkříží v písmenu, které mají společné, například E.",
+  "faqs": [
+    {
+      "q": "Jak si vytvořím vlastní křížovku?",
+      "a": "Napište 2 až 20 slov a ke každému nápovědu. Křížovka je hned hotová. Můžete ji luštit, poslat odkazem nebo vytisknout, bez účtu."
+    },
+    {
+      "q": "Dá se křížovka vytisknout?",
+      "a": "Ano. „Vytisknout“ dá prázdnou křížovku s nápovědami na jednu stránku a řešení na další. Funguje to i u hotových křížovek."
+    },
+    {
+      "q": "Co když se některé slovo nekříží se žádným jiným?",
+      "a": "Použije se i tak. Dostane v mřížce vlastní místo vedle slov, která se kříží."
+    },
+    {
+      "q": "Můžu vložit seznam slov a nápověd?",
+      "a": "Ano. Na každý řádek dejte jedno slovo, pak dvojtečku nebo tabulátor a nápovědu. Fungují i dva sloupce zkopírované z tabulky."
+    },
+    {
+      "q": "Co dělá nápověda?",
+      "a": "Doplní jedno správné písmeno do slova, které právě luštíte. Pokud je v něm chybné písmeno, nejdřív opraví to."
+    },
+    {
+      "q": "Co je denní úloha?",
+      "a": "Jedna obrázková křížovka, stejná pro všechny, kdo hrají v tomto jazyce. Mění se o půlnoci a o víkendu je větší."
+    },
+    {
+      "q": "Kdo uvidí slova, která napíšu?",
+      "a": "Zůstanou ve vašem prohlížeči, dokud nebudete sdílet odkaz. Ten slova obsahuje, takže si je přečte každý, kdo ho má."
+    },
+    {
+      "q": "Co si hra ukládá?",
+      "a": "Rozehrané křížovky, vaše nejlepší časy bez nápověd a počet dní v řadě – jen v tomto prohlížeči."
+    }
+  ],
+  "ui": {
+    "allGames": "Všechny hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Přejít ke hře",
+    "machineDraftNotice": "Strojově přeložený návrh. Připomínky vítáme.",
+    "enableJs": "Ke hře je potřeba JavaScript.",
+    "howToPlay": "Pravidla hry",
+    "exampleLabel": "Příklad",
+    "relatedGames": "Podobné hry",
+    "newGame": "Nová úloha",
+    "share": "Sdílet výsledek",
+    "resultShared": "Výsledek je připraven ke sdílení.",
+    "shareUnavailable": "Sdílení není v tomto prohlížeči dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "you": "Vy",
+    "best": "Rekord",
+    "friend": "Kamarád",
+    "newBest": "Nový nejlepší čas!",
+    "daily": "Denní úloha",
+    "solved": "Vyřešeno!",
+    "time": "Čas",
+    "hint": "Nápověda",
+    "hints": "Použité nápovědy",
+    "dayStreak": "Dny v řadě",
+    "nextDaily": "Další denní úloha přijde o půlnoci.",
+    "row": "Řádek",
+    "column": "Sloupec",
+    "level": "Úroveň",
+    "easy": "Lehká",
+    "medium": "Střední",
+    "hard": "Těžká",
+    "words": "Slova",
+    "playReady": "Hrát",
+    "linkShared": "Odkaz na hádanku je připraven.",
+    "clear": "Vymazat",
+    "processedLocally": "Váš postup i slova zůstávají v tomto zařízení, dokud nebudete sdílet odkaz.",
+    "print": "Vytisknout",
+    "answers": "Řešení",
+    "titleLabel": "Název (nepovinný)",
+    "makePuzzle": "Vytvořit křížovku",
+    "errorFew": "Zadejte aspoň dvě různá slova.",
+    "errorMany": "Zadejte nejvýše 20 slov.",
+    "errorLength": "Slovo musí mít 2 až 15 písmen.",
+    "badLink": "Odkaz na tuto křížovku je poškozený.",
+    "sharePuzzle": "Sdílet křížovku",
+    "editWords": "Změnit slova",
+    "linkNote": "Odkaz obsahuje vaše slova. Přečte si je každý, kdo ho má.",
+    "gameName": "Tvorba křížovek",
+    "makeOwn": "Vytvořte si vlastní křížovku",
+    "boardLabel": "Mřížka křížovky",
+    "across": "Vodorovně",
+    "down": "Svisle",
+    "word": "Slovo",
+    "clue": "Nápověda",
+    "letters": "Písmena",
+    "deleteLetter": "Smazat písmeno",
+    "emptySquare": "prázdné",
+    "someWrong": "Všechna políčka jsou plná, ale některá písmena jsou špatně.",
+    "makerHelp": "Napište každé slovo s nápovědou, nejvýše 20 slov. Seznam můžete i vložit.",
+    "errorClue": "Tomuto slovu chybí nápověda:",
+    "errorTwice": "Toto slovo je tu dvakrát:",
+    "errorRoom": "To je na jeden odkaz moc. Zkraťte nápovědy."
+  }
+}

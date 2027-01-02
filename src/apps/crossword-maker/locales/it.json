@@ -1,0 +1,111 @@
+{
+  "name": "Crea cruciverba",
+  "categoryName": "Parole e quiz",
+  "title": "Crea cruciverba gratis da stampare, con le tue definizioni",
+  "summary": "Crea un cruciverba con le tue parole da inviare o stampare, o risolvi i cruciverba illustrati.",
+  "description": "Crea un cruciverba con le tue parole e definizioni. Gioca online, invia un link o stampa con le soluzioni. Gratis, senza account. Uno illustrato al giorno.",
+  "keywords": "crea cruciverba, creare cruciverba online gratis, generatore di cruciverba, cruciverba da stampare, cruciverba personalizzato, cruciverba illustrato, cruciverba per bambini",
+  "steps": [
+    "Premi “Crea il tuo cruciverba” e scrivi ogni parola con la sua definizione. Puoi anche incollare un elenco.",
+    "Premi “Crea lo schema”. Le parole vengono incrociate e numerate da sole. Invia il link o stampa il cruciverba con le soluzioni.",
+    "Per risolvere un cruciverba, tocca una casella, leggi la definizione e tocca le lettere. Negli schemi già pronti ogni definizione è un disegno."
+  ],
+  "example": "Scrivi GATTO con la definizione “Fa miao” e LUNA con la definizione “Brilla di notte”. Le due parole si incrociano su una lettera in comune, come la A.",
+  "faqs": [
+    {
+      "q": "Come creo un cruciverba tutto mio?",
+      "a": "Scrivi da 2 a 20 parole e una definizione per ognuna. Lo schema è subito pronto. Puoi giocarci, inviarlo con un link o stamparlo, senza account."
+    },
+    {
+      "q": "Posso stampare il cruciverba?",
+      "a": "Sì. “Stampa” mette lo schema vuoto e le definizioni su una pagina e le soluzioni su quella dopo. Funziona anche con gli schemi già pronti."
+    },
+    {
+      "q": "Cosa succede se una parola non ne incrocia nessun’altra?",
+      "a": "Viene usata lo stesso. Ha un posto tutto suo nello schema, accanto alle parole incrociate."
+    },
+    {
+      "q": "Posso incollare un elenco di parole e definizioni?",
+      "a": "Sì. Metti una parola per riga, poi i due punti o una tabulazione e poi la definizione. Vanno bene anche due colonne copiate da un foglio di calcolo."
+    },
+    {
+      "q": "A cosa serve l’aiuto?",
+      "a": "Mette una lettera giusta nella parola che stai risolvendo. Se lì c’è una lettera sbagliata, corregge prima quella."
+    },
+    {
+      "q": "Che cos’è la sfida del giorno?",
+      "a": "Un cruciverba illustrato uguale per tutti quelli che giocano in questa lingua. Cambia a mezzanotte ed è più grande nel fine settimana."
+    },
+    {
+      "q": "Chi può vedere le parole che scrivo?",
+      "a": "Restano nel tuo browser finché non condividi il link. Il link contiene le parole, quindi chi ce l’ha può leggerle."
+    },
+    {
+      "q": "Che cosa salva il gioco?",
+      "a": "Gli schemi non finiti, i tuoi tempi migliori senza aiuti e i tuoi giorni di fila, solo in questo browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "newGame": "Nuovo schema",
+    "share": "Condividi risultato",
+    "resultShared": "Risultato pronto da condividere.",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "you": "Tu",
+    "best": "Record",
+    "friend": "Amico",
+    "newBest": "Nuovo tempo record!",
+    "daily": "Sfida del giorno",
+    "solved": "Risolto!",
+    "time": "Tempo",
+    "hint": "Aiuto",
+    "hints": "Aiuti usati",
+    "dayStreak": "Giorni di fila",
+    "nextDaily": "La prossima sfida del giorno arriva a mezzanotte.",
+    "row": "Riga",
+    "column": "Colonna",
+    "level": "Livello",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "words": "Parole",
+    "playReady": "Gioca una partita",
+    "linkShared": "Il link dello schema è pronto.",
+    "clear": "Cancella tutto",
+    "processedLocally": "I tuoi progressi e le tue parole restano su questo dispositivo, a meno che tu non condivida un link.",
+    "print": "Stampa",
+    "answers": "Soluzioni",
+    "titleLabel": "Titolo (facoltativo)",
+    "makePuzzle": "Crea lo schema",
+    "errorFew": "Scrivi almeno due parole diverse.",
+    "errorMany": "Scrivi al massimo 20 parole.",
+    "errorLength": "Una parola deve avere da 2 a 15 lettere.",
+    "badLink": "Il link di questo schema è danneggiato.",
+    "sharePuzzle": "Condividi lo schema",
+    "editWords": "Cambia le parole",
+    "linkNote": "Il link contiene le tue parole. Chi ce l’ha può leggerle.",
+    "gameName": "Crea cruciverba",
+    "makeOwn": "Crea il tuo cruciverba",
+    "boardLabel": "Schema del cruciverba",
+    "across": "Orizzontali",
+    "down": "Verticali",
+    "word": "Parola",
+    "clue": "Definizione",
+    "letters": "Lettere",
+    "deleteLetter": "Cancella",
+    "emptySquare": "vuota",
+    "someWrong": "Tutte le caselle sono piene, ma alcune lettere sono sbagliate.",
+    "makerHelp": "Scrivi ogni parola con la sua definizione, fino a 20 parole. Puoi anche incollare un elenco.",
+    "errorClue": "A questa parola manca la definizione:",
+    "errorTwice": "Questa parola c’è due volte:",
+    "errorRoom": "È troppo per un solo link. Accorcia le definizioni."
+  }
+}

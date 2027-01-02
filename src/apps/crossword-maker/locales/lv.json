@@ -1,0 +1,111 @@
+{
+  "name": "Krustvārdu mīklu veidotājs",
+  "categoryName": "Vārdi un viktorīnas",
+  "title": "Krustvārdu mīklas izveide: bez maksas, ar saviem jautājumiem",
+  "summary": "Izveido krustvārdu mīklu no saviem vārdiem un jautājumiem vai risini mīklas ar attēliem.",
+  "description": "Izveido krustvārdu mīklu ar saviem vārdiem un jautājumiem. Risini tiešsaistē, sūti saiti vai drukā ar atbildēm. Bez maksas un konta. Ik dienu attēlu mīkla.",
+  "keywords": "krustvārdu mīklas izveide, izveidot krustvārdu mīklu, krustvārdu mīklu ģenerators, drukājamas krustvārdu mīklas, attēlu mīkla, mīklas bērniem",
+  "steps": [
+    "Nospied „Izveidojiet savu mīklu” un ieraksti katru vārdu ar tā jautājumu. Var arī ielīmēt sarakstu.",
+    "Nospied „Izveidot mīklu”. Vārdi tiks sakrustoti un numurēti. Nosūti saiti vai izdrukā mīklu ar atbildēm.",
+    "Lai risinātu, pieskaries lauciņam, izlasi jautājumu un spied burtus. Gatavajās mīklās katrs jautājums ir attēls."
+  ],
+  "example": "Ieraksti SAULE ar jautājumu „Spīd dienā” un MĒNESS ar jautājumu „Spīd naktī”. Abi vārdi krustojas kopīgā burtā, piemēram, S.",
+  "faqs": [
+    {
+      "q": "Kā izveidot savu krustvārdu mīklu?",
+      "a": "Ieraksti no 2 līdz 20 vārdiem un katram jautājumu. Mīkla ir uzreiz gatava. Vari to risināt, nosūtīt saiti vai izdrukāt, bez konta."
+    },
+    {
+      "q": "Vai krustvārdu mīklu var izdrukāt?",
+      "a": "Jā. „Drukāt” ievieto tukšo mīklu un jautājumus vienā lapā, bet atbildes nākamajā. Tas darbojas arī ar gatavajām mīklām."
+    },
+    {
+      "q": "Kas notiek, ja vārds nekrustojas ne ar vienu citu?",
+      "a": "Tas tik un tā tiek izmantots. Tas saņem savu vietu laukumā, līdzās vārdiem, kas krustojas."
+    },
+    {
+      "q": "Vai var ielīmēt vārdu un jautājumu sarakstu?",
+      "a": "Jā. Katrā rindā ieraksti vienu vārdu, tad kolu vai tabulatoru un jautājumu. Der arī divas kolonnas, kas nokopētas no izklājlapas."
+    },
+    {
+      "q": "Ko dara padoms?",
+      "a": "Tas ieliek vienu pareizu burtu vārdā, kuru risini. Ja kāds burts tajā ir nepareizs, vispirms izlabo to."
+    },
+    {
+      "q": "Kas ir dienas mīkla?",
+      "a": "Attēlu krustvārdu mīkla, kas ir vienāda visiem, kuri spēlē šajā valodā. Tā mainās pusnaktī, un nedēļas nogalē tā ir lielāka."
+    },
+    {
+      "q": "Kas redz vārdus, ko ierakstu?",
+      "a": "Tie paliek tavā pārlūkā, līdz kopīgo saiti. Saitē ir tavi vārdi, tāpēc tos var izlasīt ikviens, kam tā ir."
+    },
+    {
+      "q": "Ko spēle saglabā?",
+      "a": "Nepabeigtās mīklas, tavus labākos laikus bez padomiem un dienu sēriju – tikai šajā pārlūkā."
+    }
+  ],
+  "ui": {
+    "allGames": "Visas spēles",
+    "languageLabel": "Valoda",
+    "skipToContent": "Pāriet uz spēli",
+    "machineDraftNotice": "Mašīntulkots uzmetums. Gaidām pārskatīšanu un ieteikumus.",
+    "enableJs": "Lai spēlētu, vajadzīgs JavaScript.",
+    "howToPlay": "Kā spēlēt",
+    "exampleLabel": "Piemērs",
+    "relatedGames": "Līdzīgas spēles",
+    "newGame": "Jauna mīkla",
+    "share": "Kopīgot rezultātu",
+    "resultShared": "Rezultāts ir gatavs kopīgošanai.",
+    "shareUnavailable": "Šajā pārlūkā kopīgošana nav pieejama.",
+    "fullscreen": "Pilnekrāns",
+    "you": "Tu",
+    "best": "Rekords",
+    "friend": "Draugs",
+    "newBest": "Jauns labākais laiks!",
+    "daily": "Dienas mīkla",
+    "solved": "Atrisināts!",
+    "time": "Laiks",
+    "hint": "Padoms",
+    "hints": "Izmantotie padomi",
+    "dayStreak": "Dienas pēc kārtas",
+    "nextDaily": "Nākamā dienas mīkla būs pusnaktī.",
+    "row": "Rinda",
+    "column": "Kolonna",
+    "level": "Līmenis",
+    "easy": "Viegls",
+    "medium": "Vidējs",
+    "hard": "Grūts",
+    "words": "Vārdi",
+    "playReady": "Spēlēt",
+    "linkShared": "Mīklas saite ir gatava kopīgošanai.",
+    "clear": "Notīrīt",
+    "processedLocally": "Progress un tavi vārdi paliek šajā ierīcē, ja vien nedalies ar saiti.",
+    "print": "Drukāt",
+    "answers": "Atbildes",
+    "titleLabel": "Nosaukums (nav obligāts)",
+    "makePuzzle": "Izveidot mīklu",
+    "errorFew": "Ieraksti vismaz divus dažādus vārdus.",
+    "errorMany": "Ieraksti ne vairāk kā 20 vārdus.",
+    "errorLength": "Vārdā jābūt no 2 līdz 15 burtiem.",
+    "badLink": "Šīs mīklas saite ir bojāta.",
+    "sharePuzzle": "Kopīgot mīklu",
+    "editWords": "Mainīt vārdus",
+    "linkNote": "Saitē ir tavi vārdi. Tos var izlasīt ikviens, kam tā ir.",
+    "gameName": "Krustvārdu mīklu veidotājs",
+    "makeOwn": "Izveidojiet savu mīklu",
+    "boardLabel": "Mīklas laukums",
+    "across": "Horizontāli",
+    "down": "Vertikāli",
+    "word": "Vārds",
+    "clue": "Jautājums",
+    "letters": "Burti",
+    "deleteLetter": "Dzēst burtu",
+    "emptySquare": "tukšs",
+    "someWrong": "Visi lauciņi ir aizpildīti, bet daži burti ir nepareizi.",
+    "makerHelp": "Ieraksti katru vārdu ar jautājumu, līdz 20 vārdiem. Var arī ielīmēt sarakstu.",
+    "errorClue": "Šim vārdam vajag jautājumu:",
+    "errorTwice": "Šis vārds ir ierakstīts divreiz:",
+    "errorRoom": "Vienai saitei tas ir par daudz. Saīsini jautājumus."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Creador de mots encreuats",
+  "categoryName": "Jocs de paraules i preguntes",
+  "title": "Creador de mots encreuats gratis i per imprimir",
+  "summary": "Fes uns mots encreuats amb les teves paraules i pistes, o resol-ne d’imatges.",
+  "description": "Crea mots encreuats amb les teves paraules i pistes. Juga en línia, envia un enllaç o imprimeix-los amb solucions. Gratis, sense compte. Repte diari.",
+  "keywords": "creador de mots encreuats, crear mots encreuats, generador de mots encreuats gratis, mots encreuats per imprimir, fer mots encreuats, encreuats amb imatges, mots encreuats per a nens",
+  "steps": [
+    "Prem «Crea els teus mots encreuats» i escriu cada paraula amb la seva pista. També pots enganxar una llista.",
+    "Prem «Crea els mots encreuats». Les paraules s’encreuen i es numeren soles. Envia l’enllaç o imprimeix els mots encreuats amb les solucions.",
+    "Per resoldre’ls, toca una casella, llegeix la pista i toca les lletres. En els que ja estan fets, cada pista és una imatge."
+  ],
+  "example": "Escriu GAT amb la pista «Miola» i GOS amb la pista «Borda». Les dues paraules s’encreuen en una lletra que comparteixen, com la G.",
+  "faqs": [
+    {
+      "q": "Com puc fer els meus mots encreuats?",
+      "a": "Escriu de 2 a 20 paraules i una pista per a cadascuna. Queden fets a l’instant. Pots resoldre’ls, enviar-los amb un enllaç o imprimir-los, sense compte."
+    },
+    {
+      "q": "Puc imprimir els mots encreuats?",
+      "a": "Sí. «Imprimeix» posa la graella buida i les pistes en una pàgina i les solucions a la següent. També funciona amb els que ja estan fets."
+    },
+    {
+      "q": "Què passa si una paraula no s’encreua amb cap altra?",
+      "a": "S’utilitza igualment. Té el seu lloc al tauler, al costat de les paraules que s’encreuen."
+    },
+    {
+      "q": "Puc enganxar una llista de paraules i pistes?",
+      "a": "Sí. Posa una paraula a cada línia, després dos punts o un tabulador i la pista. També serveixen dues columnes copiades d’un full de càlcul."
+    },
+    {
+      "q": "Què fa la pista?",
+      "a": "Posa una lletra correcta a la paraula que estàs resolent. Si hi ha una lletra equivocada, primer corregeix aquesta."
+    },
+    {
+      "q": "Què és el repte diari?",
+      "a": "Uns mots encreuats amb imatges, iguals per a tothom que juga en aquesta llengua. Canvien a mitjanit i el cap de setmana són més grans."
+    },
+    {
+      "q": "Qui pot veure les paraules que escric?",
+      "a": "Es queden al teu navegador fins que comparteixes l’enllaç. L’enllaç conté les paraules, de manera que qui el tingui les pot llegir."
+    },
+    {
+      "q": "Què desa el joc?",
+      "a": "Els mots encreuats a mitges, els teus millors temps sense pistes i els teus dies seguits, només en aquest navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Tots els jocs",
+    "languageLabel": "Llengua",
+    "skipToContent": "Ves al joc",
+    "machineDraftNotice": "Esborrany traduït automàticament. Agraïm els comentaris.",
+    "enableJs": "Cal JavaScript per jugar.",
+    "howToPlay": "Com s'hi juga",
+    "exampleLabel": "Exemple",
+    "relatedGames": "Jocs relacionats",
+    "newGame": "Nou tauler",
+    "share": "Comparteix el resultat",
+    "resultShared": "Resultat a punt per compartir.",
+    "shareUnavailable": "No es pot compartir amb aquest navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tu",
+    "best": "Rècord",
+    "friend": "Amic",
+    "newBest": "Nou millor temps!",
+    "daily": "Repte diari",
+    "solved": "Resolt!",
+    "time": "Temps",
+    "hint": "Pista",
+    "hints": "Pistes usades",
+    "dayStreak": "Dies seguits",
+    "nextDaily": "El pròxim repte diari arriba a mitjanit.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivell",
+    "easy": "Fàcil",
+    "medium": "Mitjà",
+    "hard": "Difícil",
+    "words": "Paraules",
+    "playReady": "Juga una partida",
+    "linkShared": "L’enllaç del trencaclosques està a punt.",
+    "clear": "Esborra-ho tot",
+    "processedLocally": "El teu progrés i les teves paraules es queden en aquest dispositiu, tret que comparteixis un enllaç.",
+    "print": "Imprimeix",
+    "answers": "Solucions",
+    "titleLabel": "Títol (opcional)",
+    "makePuzzle": "Crea els mots encreuats",
+    "errorFew": "Escriu com a mínim dues paraules diferents.",
+    "errorMany": "Escriu com a màxim 20 paraules.",
+    "errorLength": "Cada paraula ha de tenir de 2 a 15 lletres.",
+    "badLink": "L’enllaç d’aquests mots encreuats està malmès.",
+    "sharePuzzle": "Comparteix aquest joc",
+    "editWords": "Canvia les paraules",
+    "linkNote": "L’enllaç conté les teves paraules. Qui el tingui les pot llegir.",
+    "gameName": "Creador de mots encreuats",
+    "makeOwn": "Crea els teus mots encreuats",
+    "boardLabel": "Tauler de mots encreuats",
+    "across": "Horitzontals",
+    "down": "Verticals",
+    "word": "Paraula",
+    "clue": "Pista",
+    "letters": "Lletres",
+    "deleteLetter": "Esborra la lletra",
+    "emptySquare": "buida",
+    "someWrong": "Totes les caselles són plenes, però hi ha lletres equivocades.",
+    "makerHelp": "Escriu cada paraula amb la seva pista, fins a 20 paraules. També pots enganxar una llista.",
+    "errorClue": "A aquesta paraula li falta la pista:",
+    "errorTwice": "Aquesta paraula hi és dues vegades:",
+    "errorRoom": "És massa per a un sol enllaç. Escurça les pistes."
+  }
+}

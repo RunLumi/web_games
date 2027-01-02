@@ -49,6 +49,7 @@ for (const slug of [
   'sliding-block-puzzle',
   'snakes-and-ladders',
   'word-search',
+  'crossword-maker',
   'mobile-aim-trainer',
   'perfect-circle',
   'chinese-checkers',

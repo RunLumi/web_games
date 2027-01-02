@@ -1,0 +1,111 @@
+{
+  "name": "Creador de crucigramas",
+  "categoryName": "Palabras y trivia",
+  "title": "Crear crucigramas gratis para imprimir, con tus pistas",
+  "summary": "Crea un crucigrama con tus palabras para enviar o imprimir, o resuelve crucigramas con dibujos.",
+  "description": "Crea un crucigrama con tus palabras y pistas. Juégalo en línea, envía el enlace o imprímelo con respuestas. Gratis, sin cuenta. Uno con dibujos al día.",
+  "keywords": "crear crucigrama, hacer crucigramas gratis, creador de crucigramas, generador de crucigramas, crucigrama para imprimir, crucigrama con dibujos, crucigramas para niños",
+  "steps": [
+    "Presiona “Crea tu propio crucigrama” y escribe cada palabra con su pista. También puedes pegar una lista.",
+    "Presiona “Crear crucigrama”. Las palabras se cruzan y se numeran solas. Envía el enlace o imprime el crucigrama con sus respuestas.",
+    "Para resolver un crucigrama, toca una casilla, lee la pista y toca las letras. En los crucigramas ya listos, cada pista es un dibujo."
+  ],
+  "example": "Escribe GATO con la pista “Dice miau” y LUNA con la pista “Brilla de noche”. Las dos palabras se cruzan en una letra que comparten, como la A.",
+  "faqs": [
+    {
+      "q": "¿Cómo hago mi propio crucigrama?",
+      "a": "Escribe de 2 a 20 palabras y una pista para cada una. El crucigrama queda listo al instante. Puedes jugarlo, enviarlo con un enlace o imprimirlo, sin cuenta."
+    },
+    {
+      "q": "¿Puedo imprimir el crucigrama?",
+      "a": "Sí. “Imprimir” pone el crucigrama vacío y sus pistas en una página y las respuestas en la siguiente. También funciona con los que ya están listos."
+    },
+    {
+      "q": "¿Qué pasa si una palabra no se cruza con ninguna otra?",
+      "a": "Se usa igual. Ocupa su propio lugar en el tablero, al lado de las palabras que se cruzan."
+    },
+    {
+      "q": "¿Puedo pegar una lista de palabras y pistas?",
+      "a": "Sí. Pon una palabra en cada línea, luego dos puntos o una tabulación y después su pista. También sirven dos columnas copiadas de una hoja de cálculo."
+    },
+    {
+      "q": "¿Qué hace la pista?",
+      "a": "Pone una letra correcta en la palabra que estás resolviendo. Si allí hay una letra equivocada, primero corrige esa."
+    },
+    {
+      "q": "¿Qué es el reto diario?",
+      "a": "Un crucigrama con dibujos, igual para todos los que juegan en este idioma. Cambia a medianoche y es más grande el fin de semana."
+    },
+    {
+      "q": "¿Quién puede ver las palabras que escribo?",
+      "a": "Se quedan en tu navegador hasta que compartes el enlace. El enlace contiene las palabras, así que cualquiera que lo tenga puede leerlas."
+    },
+    {
+      "q": "¿Qué guarda el juego?",
+      "a": "Los crucigramas sin terminar, tus mejores tiempos sin pistas y tus días seguidos, solo en este navegador."
+    }
+  ],
+  "ui": {
+    "allGames": "Todos los juegos",
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al juego",
+    "machineDraftNotice": "Borrador traducido automáticamente. Se agradece revisarlo.",
+    "enableJs": "Se necesita JavaScript para jugar.",
+    "howToPlay": "Cómo jugar",
+    "exampleLabel": "Ejemplo",
+    "relatedGames": "Juegos relacionados",
+    "newGame": "Juego nuevo",
+    "share": "Compartir resultado",
+    "resultShared": "Resultado listo para compartir.",
+    "shareUnavailable": "No se puede compartir en este navegador.",
+    "fullscreen": "Pantalla completa",
+    "you": "Tú",
+    "best": "Récord",
+    "friend": "Amigo",
+    "newBest": "¡Nuevo mejor tiempo!",
+    "daily": "Reto diario",
+    "solved": "¡Resuelto!",
+    "time": "Tiempo",
+    "hint": "Pista",
+    "hints": "Pistas usadas",
+    "dayStreak": "Días seguidos",
+    "nextDaily": "El siguiente reto diario llega a medianoche.",
+    "row": "Fila",
+    "column": "Columna",
+    "level": "Nivel",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "words": "Palabras",
+    "playReady": "Jugar una partida",
+    "linkShared": "El enlace del crucigrama está listo.",
+    "clear": "Borrar todo",
+    "processedLocally": "Tu progreso y tus palabras se quedan en este dispositivo, a menos que compartas un enlace.",
+    "print": "Imprimir",
+    "answers": "Respuestas",
+    "titleLabel": "Título (opcional)",
+    "makePuzzle": "Crear crucigrama",
+    "errorFew": "Escribe al menos dos palabras distintas.",
+    "errorMany": "Escribe 20 palabras como máximo.",
+    "errorLength": "Cada palabra debe tener de 2 a 15 letras.",
+    "badLink": "El enlace de este crucigrama está dañado.",
+    "sharePuzzle": "Compartir este juego",
+    "editWords": "Cambiar las palabras",
+    "linkNote": "El enlace contiene tus palabras. Cualquiera que lo tenga puede leerlas.",
+    "gameName": "Creador de crucigramas",
+    "makeOwn": "Crea tu propio crucigrama",
+    "boardLabel": "Tablero del crucigrama",
+    "across": "Horizontales",
+    "down": "Verticales",
+    "word": "Palabra",
+    "clue": "Pista",
+    "letters": "Letras",
+    "deleteLetter": "Borrar letra",
+    "emptySquare": "vacía",
+    "someWrong": "Todas las casillas están llenas, pero hay letras equivocadas.",
+    "makerHelp": "Escribe cada palabra con su pista, hasta 20 palabras. También puedes pegar una lista.",
+    "errorClue": "Esta palabra necesita una pista:",
+    "errorTwice": "Esta palabra está repetida:",
+    "errorRoom": "Es demasiado para un solo enlace. Acorta las pistas."
+  }
+}

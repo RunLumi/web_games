@@ -1,0 +1,111 @@
+{
+  "name": "Kruiswoordpuzzelmaker",
+  "categoryName": "Woorden en trivia",
+  "title": "Kruiswoordpuzzel maken: gratis en om te printen",
+  "summary": "Maak een kruiswoordpuzzel van je eigen woorden om te sturen of te printen, of los beeldpuzzels op.",
+  "description": "Maak een kruiswoordpuzzel met eigen woorden en omschrijvingen. Speel online, deel de link of print met antwoorden. Gratis, geen account. Elke dag plaatjes.",
+  "keywords": "kruiswoordpuzzel maken, zelf kruiswoordpuzzel maken, gratis kruiswoordpuzzel generator, kruiswoordpuzzel printen, kruiswoordpuzzel met plaatjes, kruiswoordpuzzel voor kinderen",
+  "steps": [
+    "Druk op ‘Maak je eigen kruiswoord’ en typ elk woord met zijn omschrijving. Je kunt ook een lijst plakken.",
+    "Druk op ‘Maak de puzzel’. De woorden worden voor je gekruist en genummerd. Stuur de link of print de puzzel met de antwoorden.",
+    "Om een puzzel op te lossen tik je op een vakje, lees je de omschrijving en tik je de letters. In de kant-en-klare puzzels is elke omschrijving een plaatje."
+  ],
+  "example": "Typ KAT met de omschrijving ‘Zegt miauw’ en MAAN met de omschrijving ‘Schijnt ’s nachts’. De twee woorden kruisen bij een letter die ze delen, zoals de A.",
+  "faqs": [
+    {
+      "q": "Hoe maak ik zelf een kruiswoordpuzzel?",
+      "a": "Typ 2 tot 20 woorden en bij elk woord een omschrijving. De puzzel is meteen klaar. Je kunt hem spelen, via een link versturen of printen, zonder account."
+    },
+    {
+      "q": "Kan ik de kruiswoordpuzzel printen?",
+      "a": "Ja. ‘Printen’ zet de lege puzzel met de omschrijvingen op één pagina en de antwoorden op de volgende. Dat werkt ook voor de kant-en-klare puzzels."
+    },
+    {
+      "q": "Wat gebeurt er als een woord geen ander woord kruist?",
+      "a": "Het wordt toch gebruikt. Het krijgt een eigen plek in het diagram, naast de woorden die kruisen."
+    },
+    {
+      "q": "Kan ik een lijst met woorden en omschrijvingen plakken?",
+      "a": "Ja. Zet op elke regel één woord, dan een dubbele punt of tab en dan de omschrijving. Twee kolommen uit een spreadsheet werken ook."
+    },
+    {
+      "q": "Wat doet de hint?",
+      "a": "De hint zet één juiste letter in het woord dat je aan het oplossen bent. Staat daar een foute letter, dan wordt die eerst verbeterd."
+    },
+    {
+      "q": "Wat is de dagpuzzel?",
+      "a": "Een kruiswoordpuzzel met plaatjes die gelijk is voor iedereen die in deze taal speelt. Hij wisselt om middernacht en is in het weekend groter."
+    },
+    {
+      "q": "Wie kan de woorden zien die ik typ?",
+      "a": "Ze blijven in je browser tot je de link deelt. De woorden staan in de link, dus iedereen die hem heeft kan ze lezen."
+    },
+    {
+      "q": "Wat bewaart het spel?",
+      "a": "Puzzels die nog niet af zijn, je beste tijden zonder hints en je dagen op rij, alleen in deze browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spellen",
+    "languageLabel": "Taal",
+    "skipToContent": "Ga naar het spel",
+    "machineDraftNotice": "Machinevertaald concept. Feedback is welkom.",
+    "enableJs": "JavaScript is nodig om te spelen.",
+    "howToPlay": "Zo speel je",
+    "exampleLabel": "Voorbeeld",
+    "relatedGames": "Meer spellen",
+    "newGame": "Nieuwe puzzel",
+    "share": "Resultaat delen",
+    "resultShared": "Resultaat klaar om te delen.",
+    "shareUnavailable": "Delen kan niet in deze browser.",
+    "fullscreen": "Volledig scherm",
+    "you": "Jij",
+    "best": "Record",
+    "friend": "Vriend",
+    "newBest": "Nieuwe beste tijd!",
+    "daily": "Dagpuzzel",
+    "solved": "Opgelost!",
+    "time": "Tijd",
+    "hint": "Hint",
+    "hints": "Gebruikte hints",
+    "dayStreak": "Dagen op rij",
+    "nextDaily": "De volgende dagpuzzel komt om middernacht.",
+    "row": "Rij",
+    "column": "Kolom",
+    "level": "Niveau",
+    "easy": "Makkelijk",
+    "medium": "Gemiddeld",
+    "hard": "Moeilijk",
+    "words": "Woorden",
+    "playReady": "Speel een puzzel",
+    "linkShared": "De puzzellink is klaar om te delen.",
+    "clear": "Alles wissen",
+    "processedLocally": "Je voortgang en je woorden blijven op dit apparaat, tenzij je een link deelt.",
+    "print": "Printen",
+    "answers": "Antwoorden",
+    "titleLabel": "Titel (niet verplicht)",
+    "makePuzzle": "Maak de puzzel",
+    "errorFew": "Vul minstens twee verschillende woorden in.",
+    "errorMany": "Vul hoogstens 20 woorden in.",
+    "errorLength": "Een woord moet 2 tot 15 letters hebben.",
+    "badLink": "Deze puzzellink is beschadigd.",
+    "sharePuzzle": "Deel deze puzzel",
+    "editWords": "Woorden aanpassen",
+    "linkNote": "De link bevat je woorden. Iedereen die hem heeft kan ze lezen.",
+    "gameName": "Kruiswoordpuzzelmaker",
+    "makeOwn": "Maak je eigen kruiswoord",
+    "boardLabel": "Kruiswoorddiagram",
+    "across": "Horizontaal",
+    "down": "Verticaal",
+    "word": "Woord",
+    "clue": "Omschrijving",
+    "letters": "Lettertoetsen",
+    "deleteLetter": "Letter wissen",
+    "emptySquare": "leeg",
+    "someWrong": "Alle vakjes zijn vol, maar sommige letters zijn fout.",
+    "makerHelp": "Typ elk woord met zijn omschrijving, tot 20 woorden. Je kunt ook een lijst plakken.",
+    "errorClue": "Dit woord heeft nog geen omschrijving:",
+    "errorTwice": "Dit woord staat er twee keer:",
+    "errorRoom": "Dit is te veel voor één link. Maak de omschrijvingen korter."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Krydsordsmager",
+  "categoryName": "Ord og quiz",
+  "title": "Lav krydsord gratis med egne ledetråde, klar til print",
+  "summary": "Lav en krydsord med dine egne ord til at sende eller printe, eller løs billedkrydsord.",
+  "description": "Lav krydsord med egne ord og ledetråde. Spil online, send et link eller print med facit. Gratis og uden konto. Et nyt billedkrydsord hver dag.",
+  "keywords": "lav krydsord, lav dit eget krydsord, krydsordsmager, krydsord generator gratis, krydsord til print, billedkrydsord, krydsord til børn",
+  "steps": [
+    "Tryk på “Lav dit eget krydsord”, og skriv hvert ord med sin ledetråd. Du kan også indsætte en liste.",
+    "Tryk på “Lav opgaven”. Ordene bliver krydset og nummereret for dig. Send linket, eller print krydsordet med facit.",
+    "Når du løser et krydsord, trykker du på et felt, læser ledetråden og trykker på bogstaverne. I de færdige krydsord er hver ledetråd et billede."
+  ],
+  "example": "Skriv KAT med ledetråden “Siger miav” og TRÆ med ledetråden “Har stamme og blade”. De to ord krydser i et bogstav, de har til fælles, for eksempel T.",
+  "faqs": [
+    {
+      "q": "Hvordan laver jeg mit eget krydsord?",
+      "a": "Skriv 2 til 20 ord og en ledetråd til hvert. Krydsordet er klar med det samme. Du kan spille det, sende det med et link eller printe det, uden konto."
+    },
+    {
+      "q": "Kan jeg printe krydsordet?",
+      "a": "Ja. “Print” sætter det tomme krydsord og ledetrådene på én side og facit på den næste. Det virker også med de færdige krydsord."
+    },
+    {
+      "q": "Hvad sker der, hvis et ord ikke krydser noget andet?",
+      "a": "Det bliver brugt alligevel. Det får sin egen plads på pladen ved siden af de ord, der krydser."
+    },
+    {
+      "q": "Kan jeg indsætte en liste med ord og ledetråde?",
+      "a": "Ja. Skriv ét ord på hver linje, derefter kolon eller tabulator og så ledetråden. To kolonner kopieret fra et regneark virker også."
+    },
+    {
+      "q": "Hvad gør et hint?",
+      "a": "Det sætter ét rigtigt bogstav ind i det ord, du er ved at løse. Er et bogstav der forkert, bliver det rettet først."
+    },
+    {
+      "q": "Hvad er dagens opgave?",
+      "a": "Et billedkrydsord, som er det samme for alle, der spiller på dette sprog. Det skifter ved midnat og er større i weekenden."
+    },
+    {
+      "q": "Hvem kan se de ord, jeg skriver?",
+      "a": "De bliver i din browser, indtil du deler linket. Linket indeholder ordene, så alle, der har det, kan læse dem."
+    },
+    {
+      "q": "Hvad gemmer spillet?",
+      "a": "Opgaver, du ikke er færdig med, dine bedste tider uden hint og dine dage i træk, kun i denne browser."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle spil",
+    "languageLabel": "Sprog",
+    "skipToContent": "Gå til spillet",
+    "machineDraftNotice": "Maskinoversat kladde. Feedback er velkommen.",
+    "enableJs": "JavaScript kræves for at spille.",
+    "howToPlay": "Sådan spiller du",
+    "exampleLabel": "Eksempel",
+    "relatedGames": "Lignende spil",
+    "newGame": "Ny opgave",
+    "share": "Del resultat",
+    "resultShared": "Resultatet er klar til deling.",
+    "shareUnavailable": "Deling er ikke tilgængelig i denne browser.",
+    "fullscreen": "Fuld skærm",
+    "you": "Du",
+    "best": "Rekord",
+    "friend": "Ven",
+    "newBest": "Ny bedste tid!",
+    "daily": "Dagens opgave",
+    "solved": "Løst!",
+    "time": "Tid",
+    "hint": "Hint",
+    "hints": "Brugte hints",
+    "dayStreak": "Dage i træk",
+    "nextDaily": "Den næste daglige opgave kommer ved midnat.",
+    "row": "Række",
+    "column": "Kolonne",
+    "level": "Niveau",
+    "easy": "Let",
+    "medium": "Mellem",
+    "hard": "Svær",
+    "words": "Ord",
+    "playReady": "Spil en opgave",
+    "linkShared": "Linket til din opgave er klar.",
+    "clear": "Ryd",
+    "processedLocally": "Dine fremskridt og dine ord bliver på denne enhed, medmindre du deler et link.",
+    "print": "Print",
+    "answers": "Facit",
+    "titleLabel": "Titel (valgfri)",
+    "makePuzzle": "Lav opgaven",
+    "errorFew": "Skriv mindst to forskellige ord.",
+    "errorMany": "Skriv højst 20 ord.",
+    "errorLength": "Et ord skal have 2 til 15 bogstaver.",
+    "badLink": "Linket til opgaven er beskadiget.",
+    "sharePuzzle": "Del opgaven",
+    "editWords": "Ret ordene",
+    "linkNote": "Linket indeholder dine ord. Alle, der har det, kan læse dem.",
+    "gameName": "Krydsordsmager",
+    "makeOwn": "Lav dit eget krydsord",
+    "boardLabel": "Krydsordsplade",
+    "across": "Vandret",
+    "down": "Lodret",
+    "word": "Ord",
+    "clue": "Ledetråd",
+    "letters": "Bogstaver",
+    "deleteLetter": "Slet",
+    "emptySquare": "tom",
+    "someWrong": "Alle felter er udfyldt, men nogle bogstaver er forkerte.",
+    "makerHelp": "Skriv hvert ord med sin ledetråd, op til 20 ord. Du kan også indsætte en liste.",
+    "errorClue": "Dette ord mangler en ledetråd:",
+    "errorTwice": "Dette ord står der to gange:",
+    "errorRoom": "Det er for meget til ét link. Gør ledetrådene kortere."
+  }
+}

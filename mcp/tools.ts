@@ -233,6 +233,16 @@ import {
   reached as pathReached,
   unpackLines,
 } from '../src/apps/number-path/rules.ts';
+import { ownFragment as crosswordFragment } from '../src/apps/crossword-maker/puzzle.ts';
+import {
+  createOwn as createCrossword,
+  isSolved as isCrosswordSolved,
+  MAX_CLUE,
+  MAX_TEXT as MAX_WORD_TEXT,
+  MAX_WORDS as MAX_CROSSED,
+  unpackMarks as unpackCrossword,
+} from '../src/apps/crossword-maker/rules.ts';
+import { squaresOf } from '../src/apps/crossword-maker/squares.ts';
 import { ownFragment } from '../src/apps/word-search/puzzle.ts';
 import {
   createOwn,
@@ -2202,6 +2212,93 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid word search request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  server.registerTool(
+    'crossword-maker',
+    {
+      title: 'Crossword from your own words and clues',
+      description:
+        'Make a crossword from 2 to 20 words with clues in any language, each word with 2 to 15 letters, and get a link that opens it in the browser to play or print. Every word is used; one that shares no letter with the others lies beside them. The same input gives the same board. Cells count from 0, row by row; in Arabic and Hebrew the rows start at the right. rows shows the shape: # is a square for a letter and . is none. across and down have the number, the clue, the number of letters and the cells of each word. marks checks an attempt: one sign or joined letter for each cell, separated by spaces, with a dot where there is none; wrong names the cells that are filled but not right. The words themselves are returned only with solve: true, but the link holds them, so anyone who has it can read them.',
+      inputSchema: {
+        words: z
+          .array(z.object({ word: z.string().max(MAX_WORD_TEXT), clue: z.string().max(MAX_CLUE) }))
+          .min(2)
+          .max(MAX_CROSSED),
+        title: z.string().trim().max(60).default(''),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        language: z
+          .string()
+          .regex(/^[a-z]{2,3}(-[a-z]{2})?$/)
+          .default('en')
+          .describe(
+            'Decides how letters fill squares: without accents in English, French or Spanish, but not in German.',
+          ),
+        marks: z.string().max(4_000).optional(),
+        solve: z.boolean().default(false),
+      },
+    },
+    ({ words, title, seed, language, marks, solve }) => {
+      try {
+        const puzzle = createCrossword(words, seed, language);
+        const { width, height, cells, entries } = puzzle;
+        // Small letters and accents count as the letters that the board has.
+        const asTyped = (text: string) =>
+          text
+            .split(' ')
+            .map((mark) => {
+              const letters = squaresOf(mark, language);
+              return letters.length === 1 ? letters[0] : mark;
+            })
+            .join(' ');
+        const tried = marks === undefined ? undefined : unpackCrossword(puzzle, asTyped(marks));
+        if (tried === null) throw new RangeError('marks does not fit this board.');
+        const listOf = (isDown: boolean) =>
+          entries
+            .filter((entry) => entry.isDown === isDown)
+            .map(({ number, clue, letters, cells: at, text }) => ({
+              number,
+              clue,
+              length: letters.length,
+              cells: at,
+              ...(solve ? { answer: text } : {}),
+            }));
+        const rowsOf = (show: (letter: string) => string) =>
+          Array.from({ length: height }, (_, row) =>
+            cells
+              .slice(row * width, (row + 1) * width)
+              .map((letter) => (letter === null ? '.' : show(letter)))
+              .join(' '),
+          );
+        const result = {
+          title,
+          seed,
+          width,
+          height,
+          rows: rowsOf(() => '#'),
+          across: listOf(false),
+          down: listOf(true),
+          ...(tried
+            ? {
+                solved: isCrosswordSolved(puzzle, tried),
+                wrong: tried.flatMap((letter, cell) => (letter && letter !== cells[cell] ? [cell] : [])),
+              }
+            : {}),
+          ...(solve ? { solution: rowsOf((letter) => letter) } : {}),
+          url: `https://runlumi.app/webgames/crossword-maker${crosswordFragment({ title, lang: language, puzzle })}`,
+        };
+        return { content: [{ type: 'text', text: JSON.stringify(result) }] };
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid crossword request.',
             },
           ],
         };
