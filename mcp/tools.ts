@@ -1,4 +1,25 @@
 import { chooseMove as chooseDomino } from '../src/apps/dominoes/computer.ts';
+import { advise as adviseTrain } from '../src/apps/mexican-train/computer.ts';
+import { challengeFragment as trainFragment } from '../src/apps/mexican-train/link.ts';
+import {
+  dealRound as dealTrains,
+  DRAW as TRAIN_DRAW,
+  endValue as trainEnd,
+  handSize as trainHandSize,
+  holds as trainHolds,
+  isPlay as isTrainPlay,
+  legalMoves as trainMoves,
+  lowest as fewestPips,
+  otherValue as trainOther,
+  tileId as trainTileId,
+  tileOf as trainTile,
+  tiles as trainTiles,
+  totalsOf as trainTotals,
+  trainOf as trainIndex,
+  type Round as TrainRound,
+  type SetSize,
+  type Train,
+} from '../src/apps/mexican-train/rules.ts';
 import { challengeFragment as dominoFragment } from '../src/apps/dominoes/link.ts';
 import {
   dealRound as dealDominoes,
@@ -3036,6 +3057,195 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid dominoes request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+  const trainText = z
+    .string()
+    .regex(/^(1[0-2]|[0-9])-(1[0-2]|[0-9])$/, 'A tile is two numbers, such as 12-5.');
+  const trainPair = (text: string) => text.split('-').map(Number) as [number, number];
+  const trainName = (tile: number) => trainTiles[tile].join('-');
+  server.registerTool(
+    'mexican-train',
+    {
+      title: 'Mexican Train dominoes',
+      description:
+        'Mexican Train dominoes with a double-nine or double-twelve set. deal: your tiles from a seed, the station double, the size of the boneyard and a link that deals a friend the same tiles. advise: from what one player can see (their hand, each train from the station outwards with its marker, then the Mexican train last, how many tiles each other player holds), every legal play and a suggested move with its reason. score: the totals and winners of a score sheet, from the pips left in each hand after every round. It never returns another player’s tiles or the boneyard, and saves nothing.',
+      inputSchema: {
+        action: z.enum(['deal', 'advise', 'score']).default('deal'),
+        set: z.union([z.literal(9), z.literal(12)]).default(12),
+        players: z.number().int().min(2).max(4).default(4),
+        station: z.number().int().min(0).max(12).optional(),
+        seed: z.number().int().min(0).max(0xffff_ffff).default(1),
+        level: z.enum(['easy', 'medium', 'hard']).optional(),
+        hand: z.array(trainText).max(91).default([]),
+        trains: z
+          .array(
+            z.object({
+              tiles: z.array(trainText).max(91).default([]),
+              open: z.boolean().default(false),
+            }),
+          )
+          .max(5)
+          .default([]),
+        others: z.array(z.number().int().min(1).max(91)).max(3).default([]),
+        double: z.number().int().min(0).max(4).optional(),
+        drawn: z.boolean().default(false),
+        rounds: z
+          .array(z.array(z.number().int().min(0).max(999)).min(2).max(8))
+          .max(13)
+          .default([]),
+      },
+    },
+    ({ action, set, players, station, seed, level, hand, trains, others, double, drawn, rounds }) => {
+      try {
+        const answer = (result: unknown) => ({
+          content: [{ type: 'text' as const, text: JSON.stringify(result) }],
+        });
+        if (action === 'score') {
+          const count = rounds[0]?.length;
+          if (!count) throw new RangeError('Give the pips left in each hand, one list for each round.');
+          if (rounds.some((round) => round.length !== count)) {
+            throw new RangeError('Every round needs one number for each player.');
+          }
+          const totals = trainTotals(rounds, count);
+          return answer({ rounds: rounds.length, totals, winners: fewestPips(totals) });
+        }
+        const size = set as SetSize;
+        const engine = station ?? size;
+        if (engine > size) throw new RangeError('The station is a double of the set.');
+        if (action === 'deal') {
+          const round = dealTrains(size, players, engine, seed);
+          const fragment = trainFragment({
+            set: size,
+            players,
+            engine,
+            starter: 0,
+            level: level ?? 'medium',
+            seed,
+            points: 0,
+          });
+          return answer({
+            set: size,
+            players,
+            station: engine,
+            seed,
+            hand: round.hands[0].map(trainName),
+            boneyard: round.boneyard.length,
+            url: `https://runlumi.app/webgames/mexican-train${fragment}`,
+          });
+        }
+        const seen = new Set<number>([trainTileId(engine, engine)]);
+        const tileFrom = (text: string) => {
+          const [a, b] = trainPair(text);
+          if (a > size || b > size) throw new RangeError(`${text} is not in a double ${size} set.`);
+          const tile = trainTileId(a, b);
+          if (seen.has(tile)) throw new RangeError(`${text} is listed twice or is the station.`);
+          seen.add(tile);
+          return tile;
+        };
+        const given: { tiles: string[]; open: boolean }[] = trains.length
+          ? trains
+          : Array.from({ length: players + 1 }, () => ({ tiles: [], open: false }));
+        if (given.length !== players + 1) {
+          throw new RangeError('Give one train for each player, then the Mexican train.');
+        }
+        const laid: Train[] = given.map(({ tiles, open }, index) => {
+          let end = engine;
+          return {
+            isOpen: index === players || open,
+            tiles: tiles.map((text) => {
+              const tile = tileFrom(text);
+              if (!trainHolds(tile, end)) throw new RangeError(`${text} does not follow a ${end}.`);
+              const a = end;
+              end = trainOther(tile, end);
+              return { tile, a, b: end };
+            }),
+          };
+        });
+        const held = hand.map(tileFrom);
+        if (!held.length) throw new RangeError('Give the tiles in your hand.');
+        // A train that ends in a double still needs cover while a tile with that number is not laid.
+        const onTrains = new Set(laid.flatMap((train) => train.tiles.map(({ tile }) => tile)));
+        const waiting = laid.flatMap(({ tiles: line }, index) => {
+          const last = line.at(-1);
+          if (!last || last.a !== last.b) return [];
+          const isCoverable = trainTiles.some(
+            (pair, tile) =>
+              pair[1] <= size &&
+              pair.includes(last.b) &&
+              tile !== trainTileId(engine, engine) &&
+              !onTrains.has(tile),
+          );
+          return isCoverable ? [index] : [];
+        });
+        if (waiting.length > 1) throw new RangeError('Only one double can be waiting for cover.');
+        if (double !== undefined && double !== waiting[0]) {
+          throw new RangeError('That train has no double waiting for cover.');
+        }
+        const covered = waiting[0] ?? null;
+        const unseen = trainTiles.filter(([, high]) => high <= size).length - seen.size;
+        // Before the first tile everyone holds a full deal; after it only the caller knows.
+        const isDeal = !onTrains.size && held.length === trainHandSize(size, players);
+        if (others.length ? others.length !== players - 1 : !isDeal) {
+          throw new RangeError('Give one tile count for each other player.');
+        }
+        const counts = others.length ? others : Array.from({ length: players - 1 }, () => held.length);
+        const inOthers = counts.reduce((sum, count) => sum + count, 0);
+        if (inOthers > unseen) throw new RangeError('The others cannot hold that many tiles.');
+        const stock = unseen - inOthers;
+        const round: TrainRound = {
+          set: size,
+          players,
+          engine,
+          seed,
+          starter: 0,
+          hands: [held, ...Array.from({ length: players - 1 }, () => [] as number[])],
+          boneyard: Array.from({ length: stock }, () => -1),
+          trains: laid,
+          double: covered,
+          turn: 0,
+          hasDrawn: drawn,
+          passes: 0,
+          last: null,
+          result: null,
+        };
+        const read = (move: number) =>
+          isTrainPlay(move)
+            ? { tile: trainName(trainTile(move)), train: trainIndex(move) }
+            : move === TRAIN_DRAW
+              ? 'draw'
+              : 'pass';
+        const view = {
+          set: size,
+          players,
+          seat: 0,
+          hand: held,
+          engine,
+          trains: laid,
+          double: covered,
+          hasDrawn: drawn,
+          counts: [held.length, ...counts],
+          stock,
+        };
+        const advice = adviseTrain(view);
+        return answer({
+          ends: laid.map((_, train) => trainEnd(round, train)),
+          boneyard: stock,
+          legalMoves: trainMoves(round).map(read),
+          suggestion: read(advice.move),
+          why: advice.why,
+        });
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid Mexican Train request.',
             },
           ],
         };

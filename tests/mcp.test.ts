@@ -12,6 +12,7 @@ import { readBoard as readClimbBoard } from '../src/apps/snakes-and-ladders/boar
 import examples from '../mcp/examples.json' with { type: 'json' };
 import { generateQuestion } from '../src/apps/mental-math-sprint/rules.ts';
 import { readChallenge as readDominoDare } from '../src/apps/dominoes/link.ts';
+import { readChallenge as readTrainDare } from '../src/apps/mexican-train/link.ts';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 
@@ -100,6 +101,7 @@ for (const mode of ['stdio', 'http'])
         'perfect-circle',
         'chinese-checkers',
         'dominoes',
+        'mexican-train',
       ],
     );
     const played = await client.callTool({
@@ -1124,6 +1126,81 @@ for (const mode of ['stdio', 'http'])
       { players: 5 },
     ]) {
       assert.equal((await dominoes(bad)).isError, true, JSON.stringify(bad));
+    }
+
+    const trains = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'mexican-train', arguments: args });
+    // The station is 9: the own train and the Mexican train take a 9, the open one ends in 6.
+    const spare = JSON.parse(textContent(await trains(examples['mexican-train'])));
+    assert.deepEqual(spare.ends, [9, 6, 9]);
+    assert.equal(spare.boneyard, 43);
+    assert.deepEqual(spare.legalMoves, [
+      { tile: '4-9', train: 0 },
+      { tile: '4-9', train: 2 },
+      { tile: '1-9', train: 0 },
+      { tile: '1-9', train: 2 },
+    ]);
+    // 9-4 then 4-7 is the longest own train, so the 9-1 goes to the Mexican train.
+    assert.deepEqual(spare.suggestion, { tile: '1-9', train: 2 });
+    assert.equal(spare.why, 'spare');
+    const trainDeal = JSON.parse(
+      textContent(await trains({ set: 9, seed: 9, players: 4, level: 'hard' })),
+    );
+    assert.equal(trainDeal.hand.length, 10);
+    assert.equal(trainDeal.boneyard, 14);
+    assert.equal(trainDeal.station, 9);
+    assert.equal(readTrainDare(new URL(trainDeal.url).hash)?.seed, 9);
+    assert.deepEqual(Object.keys(trainDeal).sort(), [
+      'boneyard',
+      'hand',
+      'players',
+      'seed',
+      'set',
+      'station',
+      'url',
+    ]);
+    const trainSheet = JSON.parse(
+      textContent(
+        await trains({
+          action: 'score',
+          rounds: [
+            [0, 12],
+            [5, 0],
+          ],
+        }),
+      ),
+    );
+    assert.deepEqual(trainSheet, { rounds: 2, totals: [5, 12], winners: [0] });
+    // A 4-4 at the end of the own train must be covered before anything else, asked for or not.
+    const cover = JSON.parse(
+      textContent(
+        await trains({
+          action: 'advise',
+          set: 9,
+          players: 2,
+          hand: ['9-1', '4-5'],
+          trains: [{ tiles: ['9-4', '4-4'] }, {}, {}],
+          others: [8],
+        }),
+      ),
+    );
+    assert.deepEqual(cover.legalMoves, [{ tile: '4-5', train: 0 }]);
+    assert.equal(cover.why, 'only');
+    for (const bad of [
+      { action: 'advise', set: 9, players: 2, hand: ['1-2'] },
+      { action: 'advise', set: 9, hand: ['9-4', '4-9'] },
+      { action: 'advise', set: 9, hand: ['9-9'] },
+      { action: 'advise', set: 9, hand: ['12-1'] },
+      { action: 'advise', set: 9, players: 2, hand: ['1-2'], trains: [{ tiles: ['4-5'] }, {}, {}] },
+      { action: 'advise', set: 9, players: 2, hand: ['1-2'], trains: [{}, {}] },
+      { action: 'advise', set: 9, players: 2, hand: ['1-2'], double: 0 },
+      { action: 'advise', set: 9, players: 2, hand: ['1-2'], others: [90] },
+      { action: 'score', rounds: [[0, 1], [2]] },
+      { action: 'score' },
+      { set: 9, station: 12 },
+      { players: 5 },
+    ]) {
+      assert.equal((await trains(bad)).isError, true, JSON.stringify(bad));
     }
 
     const climb = async (args: Record<string, unknown>) =>
