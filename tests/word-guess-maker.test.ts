@@ -115,6 +115,33 @@ test('stored rounds are read with care, and a solved day shows on the daily page
     isDone: true,
     streak: 3,
   });
+  assert.deepEqual(readSave('[]'), emptySave());
+  assert.deepEqual(readSave('"oops"'), emptySave());
+  assert.deepEqual(
+    readSave(
+      JSON.stringify({
+        days: { lastSolved: 20_000, streak: 5, best: 3 },
+        daily: { day: 20_000, word: 'a'.repeat(73), guesses: ['cat'] },
+        rounds: [
+          null,
+          [],
+          { link: '', guesses: ['cat'] },
+          { link: '#w=' + 'x'.repeat(12_001), guesses: ['cat'] },
+          { link: '#w=ok', guesses: ['cat'], extra: 'drop-me' },
+          { link: '#w=ok', guesses: ['dog'] },
+        ],
+      }),
+    ),
+    {
+      ...emptySave(),
+      rounds: [{ link: '#w=ok', guesses: ['cat'] }],
+    },
+  );
+  const validLongLink = '#w=' + 'x'.repeat(12_000);
+  assert.deepEqual(
+    readSave(JSON.stringify({ rounds: [{ link: validLongLink, guesses: ['cat'] }] })).rounds,
+    [{ link: validLongLink, guesses: ['cat'] }],
+  );
 });
 
 test('the game has copy in every game language', () => {
