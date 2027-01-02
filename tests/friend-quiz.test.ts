@@ -230,6 +230,15 @@ test('the scoreboard keeps one line for each friend, best first', () => {
   assert.deepEqual(readBoards('[null,{"key":"!","scores":[]},{"key":"a","scores":[null,{}]}]'), [
     { key: 'a', scores: [] },
   ]);
+  const badScores = [
+    { from: 1, friend: 'A', answers: '012', right: 0, total: 0 },
+    { from: 1, friend: 'A', answers: '012', right: 4, total: 3 },
+    { from: 1, friend: 'A', answers: '01', right: 1, total: 3 },
+    [],
+  ];
+  assert.deepEqual(readBoards(JSON.stringify([{ key: 'a1', scores: badScores }, []])), [
+    { key: 'a1', scores: [] },
+  ]);
   assert.equal(boardKey(4_294_967_295), '1z141z3');
 });
 
@@ -255,6 +264,8 @@ test('the maker’s quiz comes back from storage as it was left', () => {
   // A name still being typed can end in a space.
   assert.equal(unpackDraft(packDraft({ ...draft, name: 'Sam ' }))?.name, 'Sam ');
   assert.equal(unpackDraft(packDraft({ ...draft, id: -1 })), null);
+  assert.equal(unpackDraft(packDraft({ ...draft, passed: [BANK_SIZE] })), null);
+  assert.equal(unpackDraft('[]'), null);
 });
 
 test('every language has all ready questions and answers, and no two answers alike', () => {
