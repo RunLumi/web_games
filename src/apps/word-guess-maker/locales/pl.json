@@ -1,0 +1,74 @@
+{
+  "name": "Zgadnij słowo",
+  "categoryName": "Słowa i quizy",
+  "title": "Zgadnij słowo: stwórz własną grę słowną",
+  "summary": "Wybierz tajne słowo, wyślij jeden link i zobacz, kto je odgadnie. Albo zagraj w słowo dnia.",
+  "description": "Stwórz własną grę w zgadywanie słów w kilka sekund: wpisz tajne słowo, dodaj podpowiedź i wyślij link. Dowolny język, bez konta. Co dzień nowe słowo.",
+  "keywords": "zgadnij słowo, gra w zgadywanie słów, stwórz własną grę słowną, odgadnij hasło, tajne słowo, zgadnij moje słowo, gra słowna ze znajomymi, słowo dnia",
+  "steps": [
+    "Wpisz tajne słowo od 2 do 12 liter, dodaj podpowiedź, jeśli chcesz, i utwórz link.",
+    "Wyślij link. Znajomy ma sześć prób, żeby odgadnąć słowo.",
+    "Po każdej próbie kwadraty pokazują, które litery są na miejscu, które gdzie indziej, a których nie ma w słowie."
+  ],
+  "example": "Słowo to ROWER. Próbujesz RADIO: R jest na miejscu, O jest w innym miejscu, a D nie ma w słowie.",
+  "faqs": [
+    {
+      "q": "Jak zrobić własną grę w zgadywanie słów?",
+      "a": "Wpisz słowo, dodaj podpowiedź, jeśli chcesz, i naciśnij „Utwórz link”. Wyślij link komu chcesz. Konto nie jest potrzebne."
+    },
+    {
+      "q": "Jakich słów mogę użyć?",
+      "a": "Dowolnego słowa lub imienia od 2 do 12 liter, w każdym języku. Nie ma listy słów, więc zgadywać można dowolnymi literami."
+    },
+    {
+      "q": "Czy znajomy zobaczy słowo w linku?",
+      "a": "Nie od razu, bo jest w nim zapakowane. Kto wie jak, może je rozpakować, więc nie używaj tego do sekretów."
+    },
+    {
+      "q": "Czy jest słowo dnia?",
+      "a": "Tak. „Dzisiejsze słowo” jest tego dnia takie samo dla wszystkich grających w jednym języku, a podpowiedzią jest obrazek."
+    }
+  ],
+  "ui": {
+    "allGames": "Wszystkie gry",
+    "languageLabel": "Język",
+    "skipToContent": "Przejdź do gry",
+    "machineDraftNotice": "Szkic tłumaczenia maszynowego. Uwagi mile widziane.",
+    "enableJs": "Do gry potrzebny jest JavaScript.",
+    "howToPlay": "Zasady gry",
+    "exampleLabel": "Przykład",
+    "relatedGames": "Podobne gry",
+    "shareUnavailable": "Udostępnianie jest niedostępne w tej przeglądarce.",
+    "fullscreen": "Pełny ekran",
+    "daily": "Zagadka dnia",
+    "solved": "Rozwiązane!",
+    "hint": "Podpowiedź",
+    "dayStreak": "Dni z rzędu",
+    "nextDaily": "Nowa zagadka dnia pojawi się o północy.",
+    "badLink": "Link do tej krzyżówki jest uszkodzony.",
+    "processedLocally": "Postępy i słowa zostają na tym urządzeniu, chyba że udostępnisz link.",
+    "resultShared": "Link do łamigłówki jest gotowy do udostępnienia.",
+    "share": "Udostępnij krzyżówkę",
+    "guess": "Zgadnij",
+    "correct": "Dobra pozycja",
+    "present": "Jest w słowie, w innym miejscu",
+    "absent": "Nie ma go w słowie",
+    "gameName": "Zgadnij słowo",
+    "secretWord": "Twoje tajne słowo",
+    "hintLabel": "Podpowiedź (opcjonalnie)",
+    "createLink": "Utwórz link",
+    "readyTitle": "Twoje słowo jest gotowe",
+    "tryIt": "Zagraj samemu",
+    "newWord": "Nowe słowo",
+    "yourGuess": "Twoja próba",
+    "errorWord": "Wpisz słowo od 2 do 12 liter.",
+    "errorLength": "Słowo ma od 2 do 12 liter.",
+    "wrongLength": "Wymagana liczba liter:",
+    "triesLeft": "Pozostałe próby",
+    "wordWas": "Słowo to:",
+    "todayWord": "Dzisiejsze słowo",
+    "linkNote": "Link zawiera twoje słowo i podpowiedź.",
+    "invite": "Zgadniesz moje słowo?",
+    "makeOwn": "Stwórz własne słowo"
+  }
+}

@@ -8,7 +8,7 @@ export const DAILY_HASH = '#daily';
 const WORD_GROUPS = 'word-group-maker';
 
 /** They have their own words in each language too, but keep their days like the other puzzles. */
-const BY_LANGUAGE = new Set(['word-search', 'crossword-maker']);
+const BY_LANGUAGE = new Set(['word-search', 'crossword-maker', 'word-guess-maker']);
 
 /** Its saved guesses do not say whether the round is over, and its day ends at midnight UTC. */
 const UNREADABLE = 'vietnamese-daily-word-guess';

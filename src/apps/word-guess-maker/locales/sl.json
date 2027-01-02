@@ -1,0 +1,74 @@
+{
+  "name": "Izdelovalec ugank Ugani besedo",
+  "categoryName": "Besede in kvizi",
+  "title": "Ugani besedo: ustvari svojo igro z besedami",
+  "summary": "Izberi skrivno besedo, pošlji povezavo in poglej, kdo jo ugane. Ali pa igraj današnjo besedo.",
+  "description": "Ustvari svojo igro ugibanja besed v nekaj sekundah: vpiši skrivno besedo, dodaj namig in pošlji povezavo. V vsakem jeziku, brez računa. Tudi beseda dneva.",
+  "keywords": "ugani besedo, igra ugibanja besed, ustvari svojo besedno igro, skrivna beseda, ugani mojo besedo, besedne igre s prijatelji, slovenska igra besed, beseda dneva",
+  "steps": [
+    "Vpiši skrivno besedo z 2 do 12 črkami, po želji dodaj namig in ustvari povezavo.",
+    "Pošlji povezavo. Prijatelj ima šest poskusov, da ugane besedo.",
+    "Po vsakem poskusu kvadratki pokažejo, katere črke so pravilne, katere so na drugem mestu in katerih v besedi ni."
+  ],
+  "example": "Beseda je KRUH. Poskusiš KURA: K je na pravem mestu, U je na drugem mestu, črke A pa v besedi ni.",
+  "faqs": [
+    {
+      "q": "Kako naredim svojo igro ugibanja besed?",
+      "a": "Vpiši besedo, po želji dodaj namig in pritisni »Ustvari povezavo«. Povezavo pošlji komur koli. Računa ne potrebuješ."
+    },
+    {
+      "q": "Katere besede lahko uporabim?",
+      "a": "Katero koli besedo ali ime z 2 do 12 črkami v katerem koli jeziku. Seznama besed ni, zato so lahko tudi poskusi poljubne črke."
+    },
+    {
+      "q": "Ali prijatelj vidi besedo v povezavi?",
+      "a": "Na prvi pogled ne, ker je zapakirana v povezavo. Kdor ve kako, jo lahko razpakira, zato je ne uporabljaj za skrivnosti."
+    },
+    {
+      "q": "Ali obstaja beseda dneva?",
+      "a": "Da. »Današnja beseda« je enaka za vse, ki tisti dan igrajo v istem jeziku, namig pa je slika."
+    }
+  ],
+  "ui": {
+    "allGames": "Vse igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Preskoči na igro",
+    "machineDraftNotice": "Strojno preveden osnutek. Povratne informacije so dobrodošle.",
+    "enableJs": "Za igranje je potreben JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primer",
+    "relatedGames": "Podobne igre",
+    "shareUnavailable": "Deljenje v tem brskalniku ni na voljo.",
+    "fullscreen": "Celozaslonski način",
+    "daily": "Dnevna uganka",
+    "solved": "Rešeno!",
+    "hint": "Namig",
+    "dayStreak": "Zaporedni dnevi",
+    "nextDaily": "Nova dnevna uganka pride opolnoči.",
+    "badLink": "Povezava do te križanke je poškodovana.",
+    "processedLocally": "Napredek in besede ostanejo v tej napravi, razen če deliš povezavo.",
+    "resultShared": "Povezava do uganke je pripravljena za deljenje.",
+    "share": "Deli križanko",
+    "guess": "Ugani",
+    "correct": "Pravo mesto",
+    "present": "Je v besedi, drugje",
+    "absent": "Ni v besedi",
+    "gameName": "Izdelovalec ugank Ugani besedo",
+    "secretWord": "Tvoja skrivna beseda",
+    "hintLabel": "Namig (neobvezno)",
+    "createLink": "Ustvari povezavo",
+    "readyTitle": "Tvoja beseda je pripravljena",
+    "tryIt": "Igraj sam",
+    "newWord": "Nova beseda",
+    "yourGuess": "Tvoj poskus",
+    "errorWord": "Napiši besedo z 2 do 12 črkami.",
+    "errorLength": "Beseda ima od 2 do 12 črk.",
+    "wrongLength": "Potrebno število črk:",
+    "triesLeft": "Preostali poskusi",
+    "wordWas": "Beseda je bila:",
+    "todayWord": "Današnja beseda",
+    "linkNote": "Povezava vsebuje tvojo besedo in namig.",
+    "invite": "Uganeš mojo besedo?",
+    "makeOwn": "Ustvari svojo besedo"
+  }
+}

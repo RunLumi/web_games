@@ -309,5 +309,11 @@
       { "text": "My first job?", "options": ["Baker", "Driver"], "answer": 1 }
     ],
     "seed": 7
+  },
+  "word-guess-maker": {
+    "action": "make",
+    "lang": "en",
+    "word": "planet",
+    "hint": "It turns"
   }
 }

@@ -1,0 +1,74 @@
+{
+  "name": "Ghicește cuvântul",
+  "categoryName": "Jocuri de cuvinte și trivia",
+  "title": "Ghicește cuvântul: creează propriul joc de cuvinte",
+  "summary": "Alege un cuvânt secret, trimite un link și vezi cine îl ghicește. Sau joacă cuvântul zilei.",
+  "description": "Creează-ți jocul de ghicit cuvinte în câteva secunde: scrie un cuvânt secret, adaugă un indiciu și trimite linkul. Orice limbă, fără cont.",
+  "keywords": "ghicește cuvântul, joc de ghicit cuvinte, creează joc de cuvinte, cuvânt secret, ghicește cuvântul meu, joc de cuvinte cu prietenii, cuvântul zilei",
+  "steps": [
+    "Scrie un cuvânt secret de 2 până la 12 litere, adaugă un indiciu dacă vrei și creează linkul.",
+    "Trimite linkul. Prietenul tău are șase încercări să ghicească cuvântul.",
+    "După fiecare încercare, pătratele arată ce litere sunt la locul lor, care sunt în alt loc și care nu sunt în cuvânt."
+  ],
+  "example": "Cuvântul este MUNTE. Încerci MERIT: M e la locul lui, E e în alt loc, iar R nu este în cuvânt.",
+  "faqs": [
+    {
+      "q": "Cum îmi fac propriul joc de ghicit cuvinte?",
+      "a": "Scrie cuvântul, adaugă un indiciu dacă vrei și apasă „Creează linkul”. Trimite linkul oricui. Nu ai nevoie de cont."
+    },
+    {
+      "q": "Ce cuvinte pot folosi?",
+      "a": "Orice cuvânt sau nume de 2 până la 12 litere, în orice limbă. Nu există o listă de cuvinte, așa că și încercările pot fi orice litere."
+    },
+    {
+      "q": "Poate prietenul meu să vadă cuvântul în link?",
+      "a": "Nu dintr-o privire, fiindcă e împachetat în link. Cine știe cum îl poate despacheta, deci nu-l folosi pentru secrete."
+    },
+    {
+      "q": "Există un cuvânt zilnic?",
+      "a": "Da. „Cuvântul de azi” e același pentru toți cei care joacă într-o limbă în ziua respectivă, cu o imagine drept indiciu."
+    }
+  ],
+  "ui": {
+    "allGames": "Toate jocurile",
+    "languageLabel": "Limbă",
+    "skipToContent": "Sari la joc",
+    "machineDraftNotice": "Schiță tradusă automat. Așteptăm sugestii.",
+    "enableJs": "Pentru joc este necesar JavaScript.",
+    "howToPlay": "Cum se joacă",
+    "exampleLabel": "Exemplu",
+    "relatedGames": "Jocuri similare",
+    "shareUnavailable": "Distribuirea nu este disponibilă în acest browser.",
+    "fullscreen": "Ecran complet",
+    "daily": "Provocarea zilei",
+    "solved": "Rezolvat!",
+    "hint": "Indiciu",
+    "dayStreak": "Zile la rând",
+    "nextDaily": "Următoarea provocare a zilei vine la miezul nopții.",
+    "badLink": "Linkul acestui joc este deteriorat.",
+    "processedLocally": "Progresul și cuvintele tale rămân pe acest dispozitiv, dacă nu distribui un link.",
+    "resultShared": "Linkul puzzle-ului este gata de distribuit.",
+    "share": "Distribuie acest joc",
+    "guess": "Ghicește",
+    "correct": "Loc corect",
+    "present": "Este în cuvânt, în alt loc",
+    "absent": "Nu este în cuvânt",
+    "gameName": "Ghicește cuvântul",
+    "secretWord": "Cuvântul tău secret",
+    "hintLabel": "Indiciu (opțional)",
+    "createLink": "Creează linkul",
+    "readyTitle": "Cuvântul tău e gata",
+    "tryIt": "Joacă și tu",
+    "newWord": "Cuvânt nou",
+    "yourGuess": "Încercarea ta",
+    "errorWord": "Scrie un cuvânt de 2 până la 12 litere.",
+    "errorLength": "Cuvântul are între 2 și 12 litere.",
+    "wrongLength": "Număr de litere necesare:",
+    "triesLeft": "Încercări rămase",
+    "wordWas": "Cuvântul era:",
+    "todayWord": "Cuvântul de azi",
+    "linkNote": "Linkul conține cuvântul și indiciul tău.",
+    "invite": "Poți ghici cuvântul meu?",
+    "makeOwn": "Creează cuvântul tău"
+  }
+}

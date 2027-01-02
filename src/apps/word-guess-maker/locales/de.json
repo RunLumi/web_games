@@ -1,0 +1,74 @@
+{
+  "name": "Wort erraten",
+  "categoryName": "Wortspiele und Quiz",
+  "title": "Wort erraten: Eigenes Wortratespiel erstellen",
+  "summary": "Wähle ein geheimes Wort, schick einen Link und sieh, wer es errät. Oder spiel das Wort des Tages.",
+  "description": "Erstelle in Sekunden dein eigenes Wortratespiel: Geheimwort tippen, Hinweis dazu, Link verschicken. Jede Sprache, ohne Konto. Auch ein Wort des Tages.",
+  "keywords": "Wort erraten, Wortratespiel erstellen, eigenes Wortspiel machen, Wörter raten Spiel, geheimes Wort, errate mein Wort, Wortspiel mit Freunden, Wort des Tages",
+  "steps": [
+    "Tippe ein geheimes Wort mit 2 bis 12 Buchstaben, füge wenn du magst einen Hinweis hinzu und erstelle den Link.",
+    "Verschicke den Link. Dein Gegenüber hat sechs Versuche, das Wort zu erraten.",
+    "Nach jedem Versuch zeigen die Kästchen, welche Buchstaben richtig sind, welche an anderer Stelle stehen und welche nicht im Wort vorkommen."
+  ],
+  "example": "Das Wort ist PLANET. Du probierst PALAST: P ist richtig, A steht an anderer Stelle und S kommt nicht vor.",
+  "faqs": [
+    {
+      "q": "Wie erstelle ich mein eigenes Wortratespiel?",
+      "a": "Tippe dein Wort ein, füge wenn du magst einen Hinweis hinzu und drücke auf „Link erstellen“. Schick den Link an wen du willst. Ein Konto ist nicht nötig."
+    },
+    {
+      "q": "Welche Wörter kann ich verwenden?",
+      "a": "Jedes Wort oder jeden Namen mit 2 bis 12 Buchstaben, in jeder Sprache. Es gibt keine Wortliste, daher darf auch ein Versuch aus beliebigen Buchstaben bestehen."
+    },
+    {
+      "q": "Kann man das Wort im Link sehen?",
+      "a": "Nicht auf den ersten Blick, denn es ist im Link verpackt. Wer weiß wie, kann es auslesen, also nutze ihn nicht für Geheimnisse."
+    },
+    {
+      "q": "Gibt es ein tägliches Wort?",
+      "a": "Ja. Das „Wort des Tages“ ist für alle gleich, die an dem Tag in derselben Sprache spielen, mit einem Bild als Hinweis."
+    }
+  ],
+  "ui": {
+    "allGames": "Alle Spiele",
+    "languageLabel": "Sprache",
+    "skipToContent": "Zum Spiel springen",
+    "machineDraftNotice": "Maschinell übersetzter Entwurf. Rückmeldungen sind willkommen.",
+    "enableJs": "Zum Spielen ist JavaScript nötig.",
+    "howToPlay": "So wird gespielt",
+    "exampleLabel": "Beispiel",
+    "relatedGames": "Ähnliche Spiele",
+    "shareUnavailable": "Teilen ist in diesem Browser nicht verfügbar.",
+    "fullscreen": "Vollbild",
+    "daily": "Tagesrätsel",
+    "solved": "Gelöst!",
+    "hint": "Tipp",
+    "dayStreak": "Tage in Folge",
+    "nextDaily": "Das nächste Tagesrätsel kommt um Mitternacht.",
+    "badLink": "Dieser Rätsel-Link ist beschädigt.",
+    "processedLocally": "Dein Fortschritt und deine Wörter bleiben auf diesem Gerät, außer du teilst einen Link.",
+    "resultShared": "Dein Rätsellink ist bereit.",
+    "share": "Dieses Rätsel teilen",
+    "guess": "Raten",
+    "correct": "Richtige Stelle",
+    "present": "Im Wort, an anderer Stelle",
+    "absent": "Nicht im Wort",
+    "gameName": "Wort erraten",
+    "secretWord": "Dein geheimes Wort",
+    "hintLabel": "Hinweis (freiwillig)",
+    "createLink": "Link erstellen",
+    "readyTitle": "Dein Wort ist bereit",
+    "tryIt": "Selbst spielen",
+    "newWord": "Neues Wort",
+    "yourGuess": "Dein Versuch",
+    "errorWord": "Schreib ein Wort mit 2 bis 12 Buchstaben.",
+    "errorLength": "Das Wort hat 2 bis 12 Buchstaben.",
+    "wrongLength": "Benötigte Anzahl Buchstaben:",
+    "triesLeft": "Versuche übrig",
+    "wordWas": "Das Wort war:",
+    "todayWord": "Wort des Tages",
+    "linkNote": "Der Link enthält dein Wort und deinen Hinweis.",
+    "invite": "Kannst du mein Wort erraten?",
+    "makeOwn": "Eigenes Wort erstellen"
+  }
+}

@@ -92,6 +92,7 @@ for (const mode of ['stdio', 'http'])
         'word-search',
         'crossword-maker',
         'friend-quiz',
+        'word-guess-maker',
         'binary-puzzle',
         'minesweeper',
         'mobile-aim-trainer',
@@ -1038,6 +1039,24 @@ for (const mode of ['stdio', 'http'])
       assert.equal((await bingo(bad)).isError, true, JSON.stringify(bad));
     }
 
+    const guessing = async (args: Record<string, unknown>) =>
+      client.callTool({ name: 'word-guess-maker', arguments: args });
+    const word = JSON.parse(textContent(await guessing(examples['word-guess-maker'])));
+    assert.equal(word.letters, 6);
+    assert.ok(word.url.startsWith('https://runlumi.app/webgames/word-guess-maker#w='));
+    const marked = textContent(await guessing({ action: 'guess', link: word.url, guesses: ['palace'] }));
+    assert.deepEqual(JSON.parse(marked).rows[0].marks, [
+      'correct',
+      'present',
+      'present',
+      'absent',
+      'absent',
+      'present',
+    ]);
+    assert.equal(marked.includes('PLANET'), false);
+    assert.equal((await guessing({ action: 'guess', link: word.url, guesses: ['cat'] })).isError, true);
+    assert.equal((await guessing({ word: 'a' })).isError, true);
+    assert.equal((await guessing({ word: 'planet', lang: 'vi' })).isError, true);
     const friends = async (args: Record<string, unknown>) =>
       client.callTool({ name: 'friend-quiz', arguments: args });
     const questions = JSON.parse(textContent(await friends({ action: 'questions' }))).questions;

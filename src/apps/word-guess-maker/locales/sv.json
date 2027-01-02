@@ -1,0 +1,74 @@
+{
+  "name": "Gissa ordet",
+  "categoryName": "Ord och frågesport",
+  "title": "Gissa ordet: gör ditt eget ordspel till vänner",
+  "summary": "Välj ett hemligt ord, skicka en länk och se vem som kan gissa det. Eller spela dagens ord.",
+  "description": "Gör ett eget gissa ordet-spel på några sekunder: skriv ett hemligt ord, lägg till en ledtråd och skicka länken. Alla språk, inget konto. Även dagens ord.",
+  "keywords": "gissa ordet, gör eget ordspel, gissa ordet spel, hemligt ord, gissa mitt ord, ordspel med vänner, dagens ord",
+  "steps": [
+    "Skriv ett hemligt ord på 2 till 12 bokstäver, lägg till en ledtråd om du vill och skapa länken.",
+    "Skicka länken. Din vän har sex försök att gissa ordet.",
+    "Efter varje försök visar rutorna vilka bokstäver som är rätt, vilka som ska stå på en annan plats och vilka som inte finns i ordet."
+  ],
+  "example": "Ordet är FÅGEL. Du testar FLORA: F är rätt, L ska stå på en annan plats och R finns inte i ordet.",
+  "faqs": [
+    {
+      "q": "Hur gör jag ett eget gissa ordet-spel?",
+      "a": "Skriv ditt ord, lägg till en ledtråd om du vill och tryck på ”Skapa länk”. Skicka länken till vem du vill. Inget konto behövs."
+    },
+    {
+      "q": "Vilka ord kan jag använda?",
+      "a": "Alla ord eller namn på 2 till 12 bokstäver, på alla språk. Det finns ingen ordlista, så en gissning kan också vara vilka bokstäver som helst."
+    },
+    {
+      "q": "Kan min vän se ordet i länken?",
+      "a": "Inte vid en första anblick, för det är inpackat i länken. Den som vet hur kan packa upp det, så använd det inte för hemligheter."
+    },
+    {
+      "q": "Finns det ett dagligt ord?",
+      "a": "Ja. ”Dagens ord” är detsamma för alla som spelar på samma språk den dagen, med en bild som ledtråd."
+    }
+  ],
+  "ui": {
+    "allGames": "Alla spel",
+    "languageLabel": "Språk",
+    "skipToContent": "Hoppa till spelet",
+    "machineDraftNotice": "Maskinöversatt utkast. Granskning är välkommen.",
+    "enableJs": "JavaScript krävs för att spela.",
+    "howToPlay": "Så spelar du",
+    "exampleLabel": "Exempel",
+    "relatedGames": "Liknande spel",
+    "shareUnavailable": "Det går inte att dela i den här webbläsaren.",
+    "fullscreen": "Helskärm",
+    "daily": "Dagens pussel",
+    "solved": "Löst!",
+    "hint": "Tips",
+    "dayStreak": "Dagar i rad",
+    "nextDaily": "Nästa dagliga pussel kommer vid midnatt.",
+    "badLink": "Länken till korsordet är trasig.",
+    "processedLocally": "Dina framsteg och dina ord stannar på den här enheten om du inte delar en länk.",
+    "resultShared": "Pussellänken är redo att delas.",
+    "share": "Dela korsordet",
+    "guess": "Gissa",
+    "correct": "Rätt plats",
+    "present": "Finns i ordet, på annan plats",
+    "absent": "Finns inte i ordet",
+    "gameName": "Gissa ordet",
+    "secretWord": "Ditt hemliga ord",
+    "hintLabel": "Ledtråd (valfritt)",
+    "createLink": "Skapa länk",
+    "readyTitle": "Ditt ord är klart",
+    "tryIt": "Testa själv",
+    "newWord": "Nytt ord",
+    "yourGuess": "Din gissning",
+    "errorWord": "Skriv ett ord på 2 till 12 bokstäver.",
+    "errorLength": "Ordet har 2 till 12 bokstäver.",
+    "wrongLength": "Antal bokstäver som behövs:",
+    "triesLeft": "Försök kvar",
+    "wordWas": "Ordet var:",
+    "todayWord": "Dagens ord",
+    "linkNote": "Länken innehåller ditt ord och din ledtråd.",
+    "invite": "Kan du gissa mitt ord?",
+    "makeOwn": "Gör ett eget ord"
+  }
+}

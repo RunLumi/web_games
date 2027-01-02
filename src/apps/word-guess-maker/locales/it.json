@@ -1,0 +1,74 @@
+{
+  "name": "Crea indovina la parola",
+  "categoryName": "Parole e quiz",
+  "title": "Indovina la parola: crea il tuo gioco di parole",
+  "summary": "Scegli una parola segreta, invia un link e scopri chi la indovina. Oppure gioca la parola di oggi.",
+  "description": "Crea il tuo gioco indovina la parola in pochi secondi: scrivi una parola segreta, aggiungi un indizio e invia il link. Senza account. C’è la parola del giorno.",
+  "keywords": "indovina la parola, crea gioco di parole, gioco indovina la parola personalizzato, parola segreta, indovina la mia parola, giochi di parole con amici, parola del giorno",
+  "steps": [
+    "Scrivi una parola segreta da 2 a 12 lettere, aggiungi un indizio se vuoi e crea il link.",
+    "Invia il link. Il tuo amico ha sei tentativi per indovinare la parola.",
+    "Dopo ogni tentativo i quadratini mostrano quali lettere sono giuste, quali vanno in un altro posto e quali non ci sono nella parola."
+  ],
+  "example": "La parola è PIZZA. Provi PALCO: la P è giusta, la A va in un altro posto e la L non c’è nella parola.",
+  "faqs": [
+    {
+      "q": "Come creo il mio gioco indovina la parola?",
+      "a": "Scrivi la parola, aggiungi un indizio se vuoi e premi “Crea link”. Invia il link a chi vuoi. Non serve un account."
+    },
+    {
+      "q": "Quali parole posso usare?",
+      "a": "Qualsiasi parola o nome da 2 a 12 lettere, in qualsiasi lingua. Non c’è un elenco di parole, quindi anche un tentativo può essere fatto di lettere qualsiasi."
+    },
+    {
+      "q": "Il mio amico vede la parola nel link?",
+      "a": "Non a colpo d’occhio, perché è impacchettata nel link. Chi sa come fare può estrarla, quindi non usarlo per i segreti."
+    },
+    {
+      "q": "C’è una parola del giorno?",
+      "a": "Sì. “La parola di oggi” è la stessa per tutti quelli che giocano in una lingua quel giorno, con un disegno come indizio."
+    }
+  ],
+  "ui": {
+    "allGames": "Tutti i giochi",
+    "languageLabel": "Lingua",
+    "skipToContent": "Vai al gioco",
+    "machineDraftNotice": "Bozza tradotta automaticamente. Le correzioni sono benvenute.",
+    "enableJs": "Per giocare serve JavaScript.",
+    "howToPlay": "Come si gioca",
+    "exampleLabel": "Esempio",
+    "relatedGames": "Giochi correlati",
+    "shareUnavailable": "La condivisione non è disponibile in questo browser.",
+    "fullscreen": "Schermo intero",
+    "daily": "Sfida del giorno",
+    "solved": "Risolto!",
+    "hint": "Aiuto",
+    "dayStreak": "Giorni di fila",
+    "nextDaily": "La prossima sfida del giorno arriva a mezzanotte.",
+    "badLink": "Il link di questo schema è danneggiato.",
+    "processedLocally": "I tuoi progressi e le tue parole restano su questo dispositivo, a meno che tu non condivida un link.",
+    "resultShared": "Il link dello schema è pronto.",
+    "share": "Condividi lo schema",
+    "guess": "Indovina",
+    "correct": "Posizione corretta",
+    "present": "Nella parola, in un’altra posizione",
+    "absent": "Non è nella parola",
+    "gameName": "Crea indovina la parola",
+    "secretWord": "La tua parola segreta",
+    "hintLabel": "Indizio (facoltativo)",
+    "createLink": "Crea link",
+    "readyTitle": "La tua parola è pronta",
+    "tryIt": "Giocala tu",
+    "newWord": "Nuova parola",
+    "yourGuess": "Il tuo tentativo",
+    "errorWord": "Scrivi una parola da 2 a 12 lettere.",
+    "errorLength": "La parola ha da 2 a 12 lettere.",
+    "wrongLength": "Numero di lettere necessarie:",
+    "triesLeft": "Tentativi rimasti",
+    "wordWas": "La parola era:",
+    "todayWord": "La parola di oggi",
+    "linkNote": "Il link contiene la tua parola e il tuo indizio.",
+    "invite": "Indovini la mia parola?",
+    "makeOwn": "Crea la tua parola"
+  }
+}

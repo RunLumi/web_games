@@ -1,0 +1,74 @@
+{
+  "name": "Pogodi riječ",
+  "categoryName": "Riječi i kvizovi",
+  "title": "Pogodi riječ: izradi svoju igru pogađanja riječi",
+  "summary": "Odaberi tajnu riječ, pošalji poveznicu i vidi tko će je pogoditi. Ili igraj današnju riječ.",
+  "description": "Izradi svoju igru pogađanja riječi u nekoliko sekundi: upiši tajnu riječ, dodaj trag i pošalji poveznicu. Bilo koji jezik, bez računa. I riječ dana.",
+  "keywords": "pogodi riječ, igra pogađanja riječi, napravi svoju igru riječi, tajna riječ, pogodi moju riječ, igra riječi s prijateljima, riječ dana",
+  "steps": [
+    "Upiši tajnu riječ od 2 do 12 slova, po želji dodaj trag i izradi poveznicu.",
+    "Pošalji poveznicu. Tvoj prijatelj ima šest pokušaja da pogodi riječ.",
+    "Nakon svakog pokušaja kvadratići pokazuju koja su slova točna, koja su na drugom mjestu, a kojih nema u riječi."
+  ],
+  "example": "Riječ je PLANET. Probaš PALAČA: P je točno, A je na drugom mjestu, a Č nije u riječi.",
+  "faqs": [
+    {
+      "q": "Kako napraviti svoju igru pogađanja riječi?",
+      "a": "Upiši riječ, po želji dodaj trag i pritisni „Izradi poveznicu”. Pošalji je kome želiš. Račun nije potreban."
+    },
+    {
+      "q": "Koje riječi mogu upotrijebiti?",
+      "a": "Bilo koju riječ ili ime od 2 do 12 slova, na bilo kojem jeziku. Nema popisa riječi, pa pokušaj može biti bilo koji niz slova."
+    },
+    {
+      "q": "Može li prijatelj vidjeti riječ u poveznici?",
+      "a": "Ne na prvi pogled, jer je zapakirana u poveznicu. Tko zna kako, može je raspakirati, zato je ne koristi za tajne."
+    },
+    {
+      "q": "Postoji li riječ dana?",
+      "a": "Da. „Današnja riječ” ista je za sve koji toga dana igraju na istom jeziku, uz sliku kao trag."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli zaslon",
+    "daily": "Dnevna zagonetka",
+    "solved": "Riješeno!",
+    "hint": "Savjet",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "badLink": "Poveznica na ovu križaljku je oštećena.",
+    "processedLocally": "Napredak i riječi ostaju na ovom uređaju, osim ako podijeliš poveznicu.",
+    "resultShared": "Poveznica zagonetke je spremna.",
+    "share": "Podijeli križaljku",
+    "guess": "Pogodi",
+    "correct": "Točno mjesto",
+    "present": "U riječi je, ali na drugom mjestu",
+    "absent": "Nije u riječi",
+    "gameName": "Pogodi riječ",
+    "secretWord": "Tvoja tajna riječ",
+    "hintLabel": "Trag (neobavezno)",
+    "createLink": "Izradi poveznicu",
+    "readyTitle": "Tvoja riječ je spremna",
+    "tryIt": "Odigraj i sam",
+    "newWord": "Nova riječ",
+    "yourGuess": "Tvoj pokušaj",
+    "errorWord": "Napiši riječ od 2 do 12 slova.",
+    "errorLength": "Riječ ima od 2 do 12 slova.",
+    "wrongLength": "Potreban broj slova:",
+    "triesLeft": "Preostali pokušaji",
+    "wordWas": "Riječ je bila:",
+    "todayWord": "Današnja riječ",
+    "linkNote": "Poveznica sadrži tvoju riječ i trag.",
+    "invite": "Možeš li pogoditi moju riječ?",
+    "makeOwn": "Napravi svoju riječ"
+  }
+}

@@ -3,6 +3,10 @@ import { test, expect, type Page } from '@playwright/test';
 import dailyWordBankJson from '../src/apps/vietnamese-daily-word-guess/content/word-bank.json' with { type: 'json' };
 import { createDailyGame, type WordBank } from '../src/apps/vietnamese-daily-word-guess/rules.ts';
 import { playBackgammon } from './backgammon-play.ts';
+import { pictures } from '../src/apps/crossword-maker/pictures.ts';
+import readyWords from '../src/apps/crossword-maker/words/en.json' with { type: 'json' };
+import { dailyWord } from '../src/apps/word-guess-maker/rules.ts';
+import { dayNumber } from '../src/lib/game/days.ts';
 
 const dailyWordBank = dailyWordBankJson as WordBank;
 
@@ -383,6 +387,15 @@ const rounds: { slug: string; finish: (page: Page) => Promise<void>; replay?: st
         for (const word of words) await press(page, word);
         await press(page, 'Check groups');
       }
+    },
+  },
+  {
+    slug: 'word-guess-maker',
+    finish: async (page) => {
+      await press(page, 'Today’s word');
+      const { word } = dailyWord(readyWords, pictures, dayNumber(new Date()), 'en');
+      await page.locator('.guess-form input').fill(word);
+      await press(page, 'Guess');
     },
   },
   {

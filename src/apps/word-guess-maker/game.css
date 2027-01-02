@@ -1,0 +1,247 @@
+/* An airmail letter with a secret inside: cream paper, a striped edge and stamped letter tiles. */
+.guess-game {
+  --paper: #fbf6ea;
+  --card: #fffdf8;
+  --ink: #23263a;
+  --red: #b3362f;
+  --blue: #22518f;
+  --yes: #17693f;
+  --near: #8a5600;
+  --no: #565b6b;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-auto-rows: max-content;
+  gap: 0.75rem;
+  padding: clamp(0.9rem, 3vw, 1.75rem);
+  border: 0.5rem solid transparent;
+  border-radius: 0.5rem;
+  border-image: repeating-linear-gradient(
+      -45deg,
+      var(--red) 0 0.8rem,
+      var(--paper) 0.8rem 1.4rem,
+      var(--blue) 1.4rem 2.2rem,
+      var(--paper) 2.2rem 2.8rem
+    )
+    8;
+  background: var(--paper);
+  color: var(--ink);
+}
+.guess-game.game-fullscreen-fallback {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: auto;
+}
+.guess-game:fullscreen {
+  overflow: auto;
+}
+.guess-game [tabindex='-1']:focus:not(:focus-visible) {
+  outline: none;
+}
+.workbench .guess-game :is(p, h2, label) {
+  margin: 0;
+  color: inherit;
+}
+.guess-top {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: min(100%, 30rem);
+}
+.workbench .guess-game .guess-top .guess-count {
+  min-width: 0;
+  font-weight: 700;
+}
+.guess-game .guess-full {
+  margin-inline-start: auto;
+}
+.guess-game :is(.guess-button, .guess-full) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0.4rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 0.4rem;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 0 rgb(35 38 58 / 0.25);
+}
+.guess-game :is(.guess-button, .guess-full):hover {
+  background: #f1ead9;
+}
+.guess-game :is(.guess-button, .guess-full):active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 rgb(35 38 58 / 0.25);
+}
+.guess-game :is(button, input):focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+.guess-game button svg {
+  flex: none;
+}
+.guess-game .guess-button.is-main {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+}
+.guess-game .guess-button.is-main:hover {
+  background: #1a406f;
+}
+.guess-game .guess-button.is-big {
+  width: 100%;
+  min-height: 3.25rem;
+  font-size: 1.125rem;
+}
+.guess-card,
+.guess-form {
+  display: grid;
+  justify-items: center;
+  gap: 0.7rem;
+  width: min(100%, 24rem);
+}
+.guess-card {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: var(--card);
+  box-shadow: 0 2px 10px rgb(35 38 58 / 0.14);
+  text-align: center;
+}
+.guess-field {
+  display: grid;
+  gap: 0.25rem;
+  width: 100%;
+  text-align: start;
+  font-weight: 600;
+}
+.guess-game .guess-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.9rem;
+  padding: 0.4rem 0.75rem;
+  border: 2px solid var(--ink);
+  border-radius: 0.4rem;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.125rem;
+}
+.guess-game .guess-field input.guess-secret {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+.workbench .guess-game .guess-count {
+  font-size: 0.9rem;
+}
+.workbench .guess-game .guess-note {
+  max-width: 30rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+.workbench .guess-game .guess-problem {
+  color: var(--red);
+  font-weight: 700;
+  text-align: center;
+}
+.workbench .guess-game .guess-hint {
+  font-size: 1.75rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.workbench .guess-game .guess-verdict {
+  font-size: 1.375rem;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+.workbench .guess-game :is(.guess-board, .guess-tried) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.guess-board {
+  --tile: min(3.25rem, calc((100cqi - (var(--letters) - 1) * 0.25rem) / var(--letters)));
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  width: min(100%, 40rem);
+  container-type: inline-size;
+}
+.guess-board li {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0;
+}
+.guess-board .guess-tile {
+  width: var(--tile);
+  height: var(--tile);
+  font-size: calc(var(--tile) * 0.48);
+}
+/* Each mark has its own shape too: a square, a circle, and a flat grey one. */
+.guess-tile {
+  display: grid;
+  place-items: center;
+  border: 2px solid #b9b3a3;
+  border-radius: 0.3rem;
+  background: var(--card);
+  font-weight: 800;
+  line-height: 1;
+}
+.guess-tile.is-correct {
+  border-color: var(--yes);
+  background: var(--yes);
+  color: #fff;
+}
+.guess-tile.is-present {
+  border-color: var(--near);
+  border-radius: 50%;
+  background: var(--near);
+  color: #fff;
+}
+.guess-tile.is-absent {
+  border-style: dashed;
+  border-color: var(--no);
+  background: #e4e1d8;
+  color: var(--no);
+}
+.guess-tried {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+  width: min(100%, 30rem);
+}
+.guess-tried .guess-tile {
+  width: 2rem;
+  height: 2rem;
+  margin: 0;
+}
+.guess-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .guess-board li:not([aria-hidden]) .guess-tile {
+    animation: guess-turn 240ms ease-out;
+  }
+  .guess-game :is(.guess-button, .guess-full) {
+    transition:
+      transform 120ms ease,
+      background-color 120ms ease;
+  }
+}
+@keyframes guess-turn {
+  from {
+    transform: rotateX(90deg);
+  }
+}

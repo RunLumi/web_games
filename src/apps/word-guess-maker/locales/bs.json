@@ -1,0 +1,74 @@
+{
+  "name": "Pogodi riječ",
+  "categoryName": "Riječi i kvizovi",
+  "title": "Pogodi riječ: napravi vlastitu igru riječima",
+  "summary": "Smisli tajnu riječ, pošalji jedan link i vidi ko će je pogoditi. Ili igraj riječ dana.",
+  "description": "Napravi igru pogađanja riječi za nekoliko sekundi: upiši tajnu riječ, dodaj pomoć i pošalji link. Svaki jezik, bez računa. Tu je i riječ dana.",
+  "keywords": "pogodi riječ, igra pogađanja riječi, napravi igru riječi, tajna riječ, pogodi moju riječ, igre riječima s prijateljima, riječ dana",
+  "steps": [
+    "Upiši tajnu riječ od 2 do 12 slova, po želji dodaj pomoć i napravi link.",
+    "Pošalji link. Prijatelj ima šest pokušaja da pogodi riječ.",
+    "Poslije svakog pokušaja kvadratići pokazuju koja su slova na mjestu, koja su na drugom mjestu, a kojih nema u riječi."
+  ],
+  "example": "Riječ je SUNCE. Pokušaš SCENA: S je na mjestu, C je na drugom mjestu, a A nije u riječi.",
+  "faqs": [
+    {
+      "q": "Kako da napravim vlastitu igru pogađanja riječi?",
+      "a": "Upiši riječ, po želji dodaj pomoć i pritisni „Napravi link“. Pošalji link kome god želiš. Račun ne treba."
+    },
+    {
+      "q": "Koje riječi mogu koristiti?",
+      "a": "Bilo koju riječ ili ime od 2 do 12 slova, na bilo kojem jeziku. Nema spiska riječi, pa i pokušaj mogu biti bilo koja slova."
+    },
+    {
+      "q": "Može li prijatelj vidjeti riječ u linku?",
+      "a": "Ne na prvi pogled, jer je zapakovana u link. Ko zna kako, može je raspakovati, zato ga ne koristi za tajne."
+    },
+    {
+      "q": "Postoji li riječ dana?",
+      "a": "Da. „Riječ dana“ ista je za sve koji tog dana igraju na istom jeziku, a pomoć je slika."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Strojno preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako igrati",
+    "exampleLabel": "Primjer",
+    "relatedGames": "Slične igre",
+    "shareUnavailable": "Dijeljenje nije dostupno u ovom pregledniku.",
+    "fullscreen": "Cijeli ekran",
+    "daily": "Dnevna mozgalica",
+    "solved": "Riješeno!",
+    "hint": "Savjet",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna mozgalica stiže u ponoć.",
+    "badLink": "Link za ovu križaljku je oštećen.",
+    "processedLocally": "Napredak i riječi ostaju na ovom uređaju, osim ako podijeliš link.",
+    "resultShared": "Link zagonetke je spreman.",
+    "share": "Podijeli križaljku",
+    "guess": "Pogodi",
+    "correct": "Tačno mjesto",
+    "present": "U riječi je, ali na drugom mjestu",
+    "absent": "Nije u riječi",
+    "gameName": "Pogodi riječ",
+    "secretWord": "Tvoja tajna riječ",
+    "hintLabel": "Pomoć (neobavezno)",
+    "createLink": "Napravi link",
+    "readyTitle": "Tvoja riječ je spremna",
+    "tryIt": "Probaj i sam",
+    "newWord": "Nova riječ",
+    "yourGuess": "Tvoj pokušaj",
+    "errorWord": "Napiši riječ od 2 do 12 slova.",
+    "errorLength": "Riječ ima od 2 do 12 slova.",
+    "wrongLength": "Potreban broj slova:",
+    "triesLeft": "Preostalo pokušaja",
+    "wordWas": "Riječ je bila:",
+    "todayWord": "Riječ dana",
+    "linkNote": "Link sadrži tvoju riječ i pomoć.",
+    "invite": "Možeš li pogoditi moju riječ?",
+    "makeOwn": "Napravi svoju riječ"
+  }
+}

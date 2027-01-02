@@ -1,0 +1,74 @@
+{
+  "name": "Atspėk žodį",
+  "categoryName": "Žodžiai ir viktorinos",
+  "title": "Atspėk žodį: sukurk savo žodžių žaidimą draugams",
+  "summary": "Sugalvok slaptą žodį, nusiųsk nuorodą ir pažiūrėk, kas atspės. Arba žaisk dienos žodį.",
+  "description": "Sukurk žaidimą „atspėk žodį“ per kelias sekundes: įrašyk slaptą žodį, pridėk užuominą ir nusiųsk nuorodą. Be paskyros. Yra ir dienos žodis.",
+  "keywords": "atspėk žodį, žodžių spėjimo žaidimas, sukurti žodžių žaidimą, slaptas žodis, atspėk mano žodį, žodžių žaidimai su draugais, dienos žodis",
+  "steps": [
+    "Įrašyk slaptą žodį iš 2–12 raidžių, jei nori, pridėk užuominą ir sukurk nuorodą.",
+    "Nusiųsk nuorodą. Draugas turi šešis spėjimus žodžiui atspėti.",
+    "Po kiekvieno spėjimo langeliai parodo, kurios raidės vietoje, kurios kitoje vietoje, o kurių žodyje nėra."
+  ],
+  "example": "Žodis yra SAULĖ. Bandai SLYVA: S yra savo vietoje, L yra kitoje vietoje, o Y žodyje nėra.",
+  "faqs": [
+    {
+      "q": "Kaip sukurti savo žodžio spėjimo žaidimą?",
+      "a": "Įrašyk žodį, jei nori, pridėk užuominą ir paspausk „Sukurti nuorodą“. Siųsk ją kam tik nori. Paskyros nereikia."
+    },
+    {
+      "q": "Kokius žodžius galima naudoti?",
+      "a": "Bet kokį 2–12 raidžių žodį ar vardą bet kuria kalba. Žodžių sąrašo nėra, todėl ir spėjime gali būti bet kokios raidės."
+    },
+    {
+      "q": "Ar draugas gali pamatyti žodį nuorodoje?",
+      "a": "Iš pirmo žvilgsnio ne, nes jis supakuotas nuorodoje. Mokantis gali jį išpakuoti, todėl nenaudok paslaptims."
+    },
+    {
+      "q": "Ar yra dienos žodis?",
+      "a": "Taip. „Šios dienos žodis“ tą dieną vienodas visiems, žaidžiantiems ta pačia kalba, o užuomina yra paveikslėlis."
+    }
+  ],
+  "ui": {
+    "allGames": "Visi žaidimai",
+    "languageLabel": "Kalba",
+    "skipToContent": "Pereiti prie žaidimo",
+    "machineDraftNotice": "Mašininio vertimo juodraštis. Kviečiame peržiūrėti ir pataisyti.",
+    "enableJs": "Žaidimui reikia „JavaScript“.",
+    "howToPlay": "Kaip žaisti",
+    "exampleLabel": "Pavyzdys",
+    "relatedGames": "Panašūs žaidimai",
+    "shareUnavailable": "Šioje naršyklėje bendrinti negalima.",
+    "fullscreen": "Per visą ekraną",
+    "daily": "Dienos galvosūkis",
+    "solved": "Išspręsta!",
+    "hint": "Užuomina",
+    "dayStreak": "Dienos iš eilės",
+    "nextDaily": "Kitas dienos galvosūkis pasirodys vidurnaktį.",
+    "badLink": "Šio galvosūkio nuoroda sugadinta.",
+    "processedLocally": "Pažanga ir tavo žodžiai lieka šiame įrenginyje, nebent pasidalytum nuoroda.",
+    "resultShared": "Galvosūkio nuoroda paruošta bendrinti.",
+    "share": "Bendrinti galvosūkį",
+    "guess": "Spėti",
+    "correct": "Tinkama vieta",
+    "present": "Yra žodyje, kitoje vietoje",
+    "absent": "Žodyje nėra",
+    "gameName": "Atspėk žodį",
+    "secretWord": "Tavo slaptas žodis",
+    "hintLabel": "Užuomina (nebūtina)",
+    "createLink": "Sukurti nuorodą",
+    "readyTitle": "Tavo žodis paruoštas",
+    "tryIt": "Išbandyk pats",
+    "newWord": "Naujas žodis",
+    "yourGuess": "Tavo spėjimas",
+    "errorWord": "Įrašyk žodį iš 2–12 raidžių.",
+    "errorLength": "Žodyje yra nuo 2 iki 12 raidžių.",
+    "wrongLength": "Reikalingas raidžių skaičius:",
+    "triesLeft": "Liko spėjimų",
+    "wordWas": "Žodis buvo:",
+    "todayWord": "Šios dienos žodis",
+    "linkNote": "Nuorodoje yra tavo žodis ir užuomina.",
+    "invite": "Ar atspėsi mano žodį?",
+    "makeOwn": "Sukurk savo žodį"
+  }
+}

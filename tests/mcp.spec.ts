@@ -66,6 +66,7 @@ test('Cloudflare MCP exposes the published game rules tool', async ({ baseURL })
       'word-search',
       'crossword-maker',
       'friend-quiz',
+      'word-guess-maker',
       'binary-puzzle',
       'minesweeper',
       'mobile-aim-trainer',

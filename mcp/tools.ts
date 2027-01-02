@@ -15,6 +15,20 @@ import {
   readWords as readBingoWords,
   type Deck as BingoDeck,
 } from '../src/apps/bingo/rules.ts';
+import {
+  readPuzzle as readGuessPuzzle,
+  wordFragment as guessFragment,
+} from '../src/apps/word-guess-maker/link.ts';
+import {
+  cleanHint as cleanGuessHint,
+  MAX_HINT as MAX_GUESS_HINT,
+  MAX_LETTERS as MAX_GUESS_LETTERS,
+  MAX_TRIES as MAX_GUESS_TRIES,
+  MAX_TYPED as MAX_GUESS_TYPED,
+  readWord as readGuessWord,
+  replay as replayGuesses,
+} from '../src/apps/word-guess-maker/rules.ts';
+import { requiredGameLocaleIds } from '../src/lib/model.ts';
 import friendQuizCopy from '../src/apps/friend-quiz/locales/en.json' with { type: 'json' };
 import {
   quizFragment as friendQuizFragment,
@@ -277,7 +291,7 @@ import {
   MAX_WORDS as MAX_CROSSED,
   unpackMarks as unpackCrossword,
 } from '../src/apps/crossword-maker/rules.ts';
-import { squaresOf } from '../src/apps/crossword-maker/squares.ts';
+import { squaresOf } from '../src/lib/game/squares.ts';
 import { ownFragment } from '../src/apps/word-search/puzzle.ts';
 import {
   createOwn,
@@ -2541,6 +2555,73 @@ export function createServer(remote = false) {
             {
               type: 'text',
               text: error instanceof Error ? error.message : 'Invalid friend quiz request.',
+            },
+          ],
+        };
+      }
+    },
+  );
+
+  server.registerTool(
+    'word-guess-maker',
+    {
+      title: 'Word guess maker: make a secret word link and mark guesses',
+      description:
+        'A game in which one person sets a secret word and a friend has six tries to guess it. action make takes a word of 2 to 12 letters in the language lang, and an optional hint, and returns the url to send. action guess takes that url as link and the guesses made so far, and returns each guess with correct, present or absent for every letter; it never returns the word. The url holds the word and hint, packed and not encrypted, so put no secrets in it.',
+      inputSchema: {
+        action: z.enum(['make', 'guess']).default('make'),
+        lang: z.string().max(12).default('en'),
+        word: z
+          .string()
+          .max(MAX_GUESS_TYPED * 2)
+          .default(''),
+        hint: z
+          .string()
+          .max(MAX_GUESS_HINT * 2)
+          .default(''),
+        link: z.string().max(12_200).default(''),
+        guesses: z
+          .array(z.string().max(MAX_GUESS_TYPED * 2))
+          .max(MAX_GUESS_TRIES)
+          .default([]),
+      },
+    },
+    ({ action, lang, word, hint, link, guesses }) => {
+      try {
+        const reply = (result: unknown) => ({
+          content: [{ type: 'text' as const, text: JSON.stringify(result) }],
+        });
+        if (action === 'guess') {
+          const puzzle = readGuessPuzzle(link.includes('#') ? link.slice(link.indexOf('#')) : '');
+          if (!puzzle) throw new RangeError('Send the url of a word, as action make returns it.');
+          const size = puzzle.letters.length;
+          const wrong = guesses.find(
+            (guess) => readGuessWord(guess, puzzle.lang)?.letters.length !== size,
+          );
+          if (wrong !== undefined) throw new RangeError(`Every guess needs ${size} letters.`);
+          const { rows, status } = replayGuesses(puzzle, guesses, puzzle.lang);
+          return reply({ letters: size, hint: puzzle.hint, status, rows });
+        }
+        if (!requiredGameLocaleIds.some((id) => id === lang)) {
+          throw new RangeError('The game has no pages in that language.');
+        }
+        const secret = readGuessWord(word, lang);
+        const clean = cleanGuessHint(hint.trim());
+        if (!secret) throw new RangeError(`A word has 2 to ${MAX_GUESS_LETTERS} letters.`);
+        if (clean === null) throw new RangeError('The hint is too long or cannot be kept.');
+        const path = lang === 'en' ? '' : `/${lang}`;
+        const fragment = guessFragment({ lang, word: secret.word, hint: clean });
+        return reply({
+          url: `https://runlumi.app/webgames${path}/word-guess-maker${fragment}`,
+          letters: secret.letters.length,
+        });
+      } catch (error) {
+        return {
+          isError: true,
+          content: [
+            {
+              type: 'text',
+              text: error instanceof Error ? error.message : 'Invalid word guess request.',
             },
           ],
         };

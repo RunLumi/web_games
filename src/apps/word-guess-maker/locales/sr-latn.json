@@ -1,0 +1,74 @@
+{
+  "name": "Pogodi reč",
+  "categoryName": "Reči i kvizovi",
+  "title": "Pogodi reč: napravi svoju igru reči",
+  "summary": "Izaberi tajnu reč, pošalji jedan link i vidi ko će je pogoditi. Ili odigraj reč dana.",
+  "description": "Napravi svoju igru pogađanja reči za nekoliko sekundi: upiši tajnu reč, dodaj pomoć i pošalji link. Bilo koji jezik, bez naloga. Svaki dan nova reč.",
+  "keywords": "pogodi reč, igra pogađanja reči, napravi igru reči, tajna reč, pogodi moju reč, igra reči sa prijateljima, reč dana, igre rečima",
+  "steps": [
+    "Upiši tajnu reč od 2 do 12 slova, po želji dodaj pomoć i napravi link.",
+    "Pošalji link. Prijatelj ima šest pokušaja da pogodi reč.",
+    "Posle svakog pokušaja kvadrati pokazuju koja su slova na pravom mestu, koja su na drugom, a koja nisu u reči."
+  ],
+  "example": "Reč je SRCE. Probaš SELO: S je na pravom mestu, E je na drugom mestu, a L nije u reči.",
+  "faqs": [
+    {
+      "q": "Kako da napravim svoju igru pogađanja reči?",
+      "a": "Upiši reč, po želji dodaj pomoć i pritisni „Napravi link“. Pošalji link kome god želiš. Nalog nije potreban."
+    },
+    {
+      "q": "Koje reči mogu da koristim?",
+      "a": "Bilo koju reč ili ime od 2 do 12 slova, na bilo kom jeziku. Nema spiska reči, pa i pokušaj može biti od bilo kojih slova."
+    },
+    {
+      "q": "Može li prijatelj da vidi reč u linku?",
+      "a": "Ne na prvi pogled, jer je upakovana u link. Ko zna kako, može da je otpakuje, zato ga ne koristi za tajne."
+    },
+    {
+      "q": "Postoji li reč dana?",
+      "a": "Da. „Današnja reč“ je tog dana ista za sve koji igraju na jednom jeziku, a pomoć je slika."
+    }
+  ],
+  "ui": {
+    "allGames": "Sve igre",
+    "languageLabel": "Jezik",
+    "skipToContent": "Idi na igru",
+    "machineDraftNotice": "Mašinski preveden nacrt. Povratne informacije su dobrodošle.",
+    "enableJs": "Za igru je potreban JavaScript.",
+    "howToPlay": "Kako se igra",
+    "exampleLabel": "Primer",
+    "relatedGames": "Slične igre",
+    "shareUnavailable": "Deljenje nije dostupno u ovom pregledaču.",
+    "fullscreen": "Ceo ekran",
+    "daily": "Dnevna zagonetka",
+    "solved": "Rešeno!",
+    "hint": "Savet",
+    "dayStreak": "Dana zaredom",
+    "nextDaily": "Nova dnevna zagonetka stiže u ponoć.",
+    "badLink": "Link za ovu ukrštenicu je oštećen.",
+    "processedLocally": "Napredak i reči ostaju na ovom uređaju, osim ako podeliš link.",
+    "resultShared": "Link zagonetke je spreman za deljenje.",
+    "share": "Podeli ukrštenicu",
+    "guess": "Pogodi",
+    "correct": "Tačno mesto",
+    "present": "U reči je, ali na drugom mestu",
+    "absent": "Nije u reči",
+    "gameName": "Pogodi reč",
+    "secretWord": "Tvoja tajna reč",
+    "hintLabel": "Pomoć (nije obavezno)",
+    "createLink": "Napravi link",
+    "readyTitle": "Tvoja reč je spremna",
+    "tryIt": "Odigraj i sam",
+    "newWord": "Nova reč",
+    "yourGuess": "Tvoj pokušaj",
+    "errorWord": "Upiši reč od 2 do 12 slova.",
+    "errorLength": "Reč ima od 2 do 12 slova.",
+    "wrongLength": "Potreban broj slova:",
+    "triesLeft": "Preostalo pokušaja",
+    "wordWas": "Reč je bila:",
+    "todayWord": "Današnja reč",
+    "linkNote": "Link sadrži tvoju reč i pomoć.",
+    "invite": "Možeš li da pogodiš moju reč?",
+    "makeOwn": "Napravi svoju reč"
+  }
+}

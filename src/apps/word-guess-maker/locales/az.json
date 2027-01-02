@@ -1,0 +1,74 @@
+{
+  "name": "Sözü tap",
+  "categoryName": "Söz və viktorina",
+  "title": "Sözü tap oyunu: öz söz oyununu yarat",
+  "summary": "Gizli söz seç, bir link göndər və kimin tapacağına bax. Ya da günün sözünü oyna.",
+  "description": "Saniyələr içində öz söz tapmaca oyununu yarat: gizli sözü yaz, ipucu əlavə et və linki göndər. İstənilən dildə, hesabsız. Hər gün yeni söz.",
+  "keywords": "sözü tap oyunu, söz oyunu yaratmaq, söz tapmaca, gizli söz oyunu, mənim sözümü tap, dostlarla söz oyunu, günün sözü",
+  "steps": [
+    "2-12 hərfli gizli söz yaz, istəsən ipucu əlavə et və linki yarat.",
+    "Linki göndər. Dostunun sözü tapmaq üçün altı cəhdi var.",
+    "Hər cəhddən sonra xanalar hansı hərflərin düz yerdə, hansıların başqa yerdə olduğunu və hansıların sözdə olmadığını göstərir."
+  ],
+  "example": "Söz DƏNİZ-dir. Sən DİLƏK yoxlayırsan: D düz yerdədir, İ başqa yerdədir, L isə sözdə yoxdur.",
+  "faqs": [
+    {
+      "q": "Öz söz tapmaca oyunumu necə yaradım?",
+      "a": "Sözünü yaz, istəsən ipucu əlavə et və “Link yarat” düyməsini bas. Linki istədiyin adama göndər. Hesab lazım deyil."
+    },
+    {
+      "q": "Hansı sözlərdən istifadə edə bilərəm?",
+      "a": "İstənilən dildə 2-12 hərfli istənilən söz və ya ad. Söz siyahısı yoxdur, ona görə cəhd də istənilən hərflərdən ibarət ola bilər."
+    },
+    {
+      "q": "Dostum linkdə sözü görə bilərmi?",
+      "a": "İlk baxışdan yox, çünki söz linkin içinə gizlədilib. Üsulunu bilən adam onu aça bilər, ona görə sirlər üçün istifadə etmə."
+    },
+    {
+      "q": "Günün sözü varmı?",
+      "a": "Bəli. “Günün sözü” həmin gün bir dildə oynayan hamı üçün eynidir, ipucu isə şəkildir."
+    }
+  ],
+  "ui": {
+    "allGames": "Bütün oyunlar",
+    "languageLabel": "Dil",
+    "skipToContent": "Oyuna keç",
+    "machineDraftNotice": "Maşın tərcüməsi qaralaması. Rəy və düzəlişlər gözlənilir.",
+    "enableJs": "Oynamaq üçün JavaScript lazımdır.",
+    "howToPlay": "Necə oynanır",
+    "exampleLabel": "Nümunə",
+    "relatedGames": "Oxşar oyunlar",
+    "shareUnavailable": "Bu brauzerdə paylaşmaq mümkün deyil.",
+    "fullscreen": "Tam ekran",
+    "daily": "Günün tapmacası",
+    "solved": "Həll olundu!",
+    "hint": "İpucu",
+    "dayStreak": "Ardıcıl günlər",
+    "nextDaily": "Növbəti gündəlik tapmaca gecə yarısı gəlir.",
+    "badLink": "Bu tapmacanın linki zədələnib.",
+    "processedLocally": "Link paylaşmasanız, irəliləyişiniz və sözləriniz bu cihazda qalır.",
+    "resultShared": "Tapmaca linkiniz hazırdır.",
+    "share": "Tapmacanı paylaş",
+    "guess": "Tap",
+    "correct": "Düzgün yer",
+    "present": "Sözdə var, başqa yerdə",
+    "absent": "Sözdə yoxdur",
+    "gameName": "Sözü tap",
+    "secretWord": "Gizli sözün",
+    "hintLabel": "İpucu (istəyə görə)",
+    "createLink": "Link yarat",
+    "readyTitle": "Sözün hazırdır",
+    "tryIt": "Özün oyna",
+    "newWord": "Yeni söz",
+    "yourGuess": "Sənin cavabın",
+    "errorWord": "2-12 hərfli söz yaz.",
+    "errorLength": "Söz 2-12 hərfdən ibarətdir.",
+    "wrongLength": "Lazım olan hərf sayı:",
+    "triesLeft": "Qalan cəhd",
+    "wordWas": "Söz bu idi:",
+    "todayWord": "Günün sözü",
+    "linkNote": "Linkdə sənin sözün və ipucun saxlanılır.",
+    "invite": "Mənim sözümü tapa bilərsən?",
+    "makeOwn": "Öz sözünü yarat"
+  }
+}

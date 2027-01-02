@@ -1,0 +1,74 @@
+{
+  "name": "Uhádni slovo",
+  "categoryName": "Slovné hry a kvízy",
+  "title": "Uhádni slovo: vytvor si vlastnú slovnú hru",
+  "summary": "Vyber tajné slovo, pošli jeden odkaz a uvidíš, kto ho uhádne. Alebo hraj dnešné slovo.",
+  "description": "Vytvor si vlastnú hru na hádanie slov za pár sekúnd: napíš tajné slovo, pridaj nápovedu a pošli odkaz. Akýkoľvek jazyk, bez účtu. Aj slovo dňa.",
+  "keywords": "uhádni slovo, hádanie slov hra, vytvoriť vlastnú slovnú hru, tajné slovo, uhádni moje slovo, slovná hra s priateľmi, slovo dňa",
+  "steps": [
+    "Napíš tajné slovo s 2 až 12 písmenami, ak chceš pridaj nápovedu a vytvor odkaz.",
+    "Pošli odkaz. Tvoj priateľ má šesť pokusov na uhádnutie slova.",
+    "Po každom pokuse políčka ukážu, ktoré písmená sú správne, ktoré sú na inom mieste a ktoré v slove nie sú."
+  ],
+  "example": "Slovo je PLANÉTA. Skúsiš PAPRIKA: P je správne, A je na inom mieste a R v slove nie je.",
+  "faqs": [
+    {
+      "q": "Ako si vytvorím vlastnú hru na hádanie slov?",
+      "a": "Napíš slovo, ak chceš pridaj nápovedu a stlač „Vytvoriť odkaz“. Pošli ho komukoľvek. Účet netreba."
+    },
+    {
+      "q": "Aké slová môžem použiť?",
+      "a": "Akékoľvek slovo alebo meno s 2 až 12 písmenami, v akomkoľvek jazyku. Zoznam slov neexistuje, takže tipom môžu byť ľubovoľné písmená."
+    },
+    {
+      "q": "Môže priateľ vidieť slovo v odkaze?",
+      "a": "Na prvý pohľad nie, pretože je v odkaze zabalené. Kto vie ako, dokáže ho rozbaliť, preto ho nepoužívaj na tajomstvá."
+    },
+    {
+      "q": "Existuje denné slovo?",
+      "a": "Áno. „Dnešné slovo“ je rovnaké pre všetkých, ktorí v ten deň hrajú v jednom jazyku, a nápovedou je obrázok."
+    }
+  ],
+  "ui": {
+    "allGames": "Všetky hry",
+    "languageLabel": "Jazyk",
+    "skipToContent": "Prejsť na hru",
+    "machineDraftNotice": "Strojovo preložený návrh. Spätná väzba je vítaná.",
+    "enableJs": "Na hranie treba JavaScript.",
+    "howToPlay": "Ako hrať",
+    "exampleLabel": "Príklad",
+    "relatedGames": "Podobné hry",
+    "shareUnavailable": "Zdieľanie nie je v tomto prehliadači dostupné.",
+    "fullscreen": "Celá obrazovka",
+    "daily": "Denná úloha",
+    "solved": "Vyriešené!",
+    "hint": "Nápoveda",
+    "dayStreak": "Dni za sebou",
+    "nextDaily": "Ďalšia denná úloha príde o polnoci.",
+    "badLink": "Odkaz na túto krížovku je poškodený.",
+    "processedLocally": "Váš postup aj slová zostávajú v tomto zariadení, kým nezdieľate odkaz.",
+    "resultShared": "Odkaz na hádanku je pripravený na zdieľanie.",
+    "share": "Zdieľať krížovku",
+    "guess": "Hádaj",
+    "correct": "Správne miesto",
+    "present": "Je v slove, inde",
+    "absent": "Nie je v slove",
+    "gameName": "Uhádni slovo",
+    "secretWord": "Tvoje tajné slovo",
+    "hintLabel": "Nápoveda (nepovinná)",
+    "createLink": "Vytvoriť odkaz",
+    "readyTitle": "Tvoje slovo je pripravené",
+    "tryIt": "Zahraj si ho sám",
+    "newWord": "Nové slovo",
+    "yourGuess": "Tvoj tip",
+    "errorWord": "Napíš slovo s 2 až 12 písmenami.",
+    "errorLength": "Slovo má 2 až 12 písmen.",
+    "wrongLength": "Potrebný počet písmen:",
+    "triesLeft": "Zostávajúce pokusy",
+    "wordWas": "Slovo bolo:",
+    "todayWord": "Dnešné slovo",
+    "linkNote": "Odkaz obsahuje tvoje slovo a nápovedu.",
+    "invite": "Uhádneš moje slovo?",
+    "makeOwn": "Vytvor si vlastné slovo"
+  }
+}
