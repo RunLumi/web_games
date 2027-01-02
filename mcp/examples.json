@@ -323,5 +323,13 @@
     "hand": ["5-2", "0-0", "1-4"],
     "others": [4],
     "level": "medium"
+  },
+  "mexican-train": {
+    "action": "advise",
+    "set": 9,
+    "players": 2,
+    "hand": ["9-4", "4-7", "2-3", "9-1"],
+    "trains": [{ "tiles": [] }, { "tiles": ["9-6"], "open": true }, { "tiles": [] }],
+    "others": [6]
   }
 }

@@ -74,6 +74,7 @@ const gameSlugs = [
   'friend-quiz',
   'word-guess-maker',
   'dominoes',
+  'mexican-train',
   'dots-and-boxes',
   'four-in-a-row',
   'gomoku',
@@ -357,6 +358,7 @@ test('no new game is made in Vietnamese', () => {
   assert.ok(!made.includes('word-search'));
   assert.ok(!made.includes('crossword-maker'));
   assert.ok(!made.includes('dominoes'));
+  assert.ok(!made.includes('mexican-train'));
 });
 
 test('every published game has a distinct title for each of its locale routes', () => {

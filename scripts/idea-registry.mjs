@@ -26,6 +26,7 @@ const lifecycle = {
     G489: 'friend-quiz',
     G481: 'word-guess-maker',
     G268: 'dominoes',
+    G271: 'mexican-train',
     G021: 'sea-battle-solitaire',
     G093: 'vietnamese-daily-word-guess',
     G106: 'gomoku',

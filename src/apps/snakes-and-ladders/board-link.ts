@@ -1,3 +1,4 @@
+import { plainDigits } from '../../lib/game/plain-digits.ts';
 import { createRandom } from '../../lib/game/random.ts';
 import { decodeLinkState, encodeLinkState } from '../../lib/game/link-state.ts';
 import {
@@ -69,15 +70,6 @@ export function readBoard(fragment: string): Board | null {
     return null;
   }
 }
-
-/** Digits of every script count, because phones in many countries type their own. */
-const plainDigits = (text: string) =>
-  text.replace(/\p{Nd}/gu, (digit) => {
-    // Every set of decimal digits is ten characters in a row, and 0 is a multiple of 10 from its start.
-    let zero = digit.codePointAt(0)!;
-    while (/\p{Nd}/u.test(String.fromCodePoint(zero - 1)) && digit.codePointAt(0)! - zero < 9) zero--;
-    return String(digit.codePointAt(0)! - zero);
-  });
 
 export const jumpsText = (jumps: readonly Jump[]): string =>
   jumps.map(([from, to]) => `${from}-${to}`).join(', ');
