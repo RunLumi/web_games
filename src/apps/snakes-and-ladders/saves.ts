@@ -50,8 +50,11 @@ const isCount = (value: unknown, most: number): value is number =>
 export function unpackTable(text: string | null): Table | null {
   if (!text) return null;
   try {
-    const data = JSON.parse(text) as Record<string, unknown>;
-    const board = readBoard(String(data.board));
+    const raw: unknown = JSON.parse(text);
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+    const data = raw as Record<string, unknown>;
+    if (typeof data.board !== 'string') return null;
+    const board = readBoard(data.board);
     if (!board) return null;
     const last = squaresOf(board.size);
     const { places, throws, wins, computers } = data;
@@ -61,10 +64,18 @@ export function unpackTable(text: string | null): Table | null {
       list.length === places.length &&
       list.every((value) => isCount(value, most));
     if (!isList(places, last) || !isList(throws, 1e6) || !isList(wins, 1e6)) return null;
-    if (!Array.isArray(computers) || computers.length !== places.length) return null;
+    if (
+      !Array.isArray(computers) ||
+      computers.length !== places.length ||
+      !computers.every((value) => typeof value === 'boolean')
+    ) {
+      return null;
+    }
     if (!isCount(data.turn, places.length - 1) || !isCount(data.first, places.length - 1)) return null;
-    const given = data.options as Partial<Options> | null;
-    const options = { exact: given?.exact === true, again: given?.again === true };
+    if (!data.options || typeof data.options !== 'object' || Array.isArray(data.options)) return null;
+    const given = data.options as Record<string, unknown>;
+    if (typeof given.exact !== 'boolean' || typeof given.again !== 'boolean') return null;
+    const options: Options = { exact: given.exact, again: given.again };
     const winner = places.indexOf(last);
     const game: Game = {
       places,
@@ -74,17 +85,21 @@ export function unpackTable(text: string | null): Table | null {
       last: null,
       asked: null,
     };
-    if (Array.isArray(data.asked) && winner < 0) {
-      const [from, roll] = data.asked as number[];
+    if (data.asked !== null) {
+      if (winner >= 0 || !Array.isArray(data.asked) || data.asked.length !== 2) return null;
+      const [from, roll] = data.asked as unknown[];
+      if (typeof from !== 'number' || typeof roll !== 'number') return null;
       const asked = board.notes.find(({ square }) => square === places[game.turn]);
       if (!asked) return null;
+      const moved = moveFrom(board, from, roll, options.exact);
+      if (moved.to !== places[game.turn]) return null;
       game.asked = asked;
-      game.last = { ...moveFrom(board, from, roll, options.exact), seat: game.turn, from, roll };
+      game.last = { ...moved, seat: game.turn, from, roll };
     }
     return {
       board,
       game,
-      computers: computers.map((value) => value === true),
+      computers,
       options,
       wins,
       first: data.first,
